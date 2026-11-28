@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { useSession } from "@/hooks/useSession";
-import { ClockAlertIcon } from "lucide-react";
+import { ClockAlertIcon, Dot } from "lucide-react";
 
 type NextLesson = {
   studentId: string;
@@ -145,24 +145,8 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
 
   return (
     <div
-      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-center ${className}`}
+      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-center flex justify-end gap-4 ${className}`}
     >
-      <div
-        className="flex flex-nowrap items-center justify-center gap-3 whitespace-nowrap
-      max-[450px]:flex-col
-      max-[450px]:gap-0
-      max-[450px]:text-sm"
-      >
-        <time dateTime={now.toISOString()} className="font-bold">
-          {fullDate}
-        </time>
-        <span aria-hidden="true" className="max-[450px]:hidden">
-          |
-        </span>
-        <time dateTime={now.toISOString()} className="tabular-nums font-bold">
-          {fullTime}
-        </time>
-      </div>
       {isTeacher && !lessonError && (
         <p
           className="flex flex-wrap items-center justify-center gap-x-1.5"
@@ -185,6 +169,25 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
           )}
         </p>
       )}
+      <span aria-hidden="true" className="max-[450px]:hidden">
+          |
+        </span>
+      <div
+        className="flex flex-nowrap items-center justify-center whitespace-nowrap
+      max-[655px]:flex-col
+      max-[655px]:gap-0
+      max-[655px]:text-sm"
+      >
+        <time dateTime={now.toISOString()} className="font-bold">
+          {fullDate}
+        </time>
+        <span aria-hidden="true" className="max-[655px]:hidden">
+          <Dot />
+        </span>
+        <time dateTime={now.toISOString()} className="tabular-nums font-bold">
+          {fullTime}
+        </time>
+      </div>
     </div>
   );
 };
