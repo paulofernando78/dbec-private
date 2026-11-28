@@ -9,7 +9,7 @@ export function Student(props: SVGProps<SVGSVGElement>) {
       height="24"
       fill="currentColor"
       stroke="currentColor"
-      strokeWidth="0.5"
+      strokeWidth="0.4"
       strokeLinejoin="round"
       aria-hidden="true"
       {...props}
