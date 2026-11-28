@@ -27,10 +27,34 @@ const dashboardToneClasses: Record<"teacher" | "student", string> = {
 };
 
 // Faixa da conta no topo: botão do dashboard, professores e alunos conectados.
+const useCurrentTime = () => {
+  const [now, setNow] = useState<Date | null>(null);
+
+  useEffect(() => {
+    let intervalId: number | undefined;
+    const currentTime = new Date();
+    setNow(currentTime);
+    const millisecondsUntilNextMinute =
+      (60 - currentTime.getSeconds()) * 1_000 - currentTime.getMilliseconds();
+    const timeoutId = window.setTimeout(() => {
+      setNow(new Date());
+      intervalId = window.setInterval(() => setNow(new Date()), 60_000);
+    }, millisecondsUntilNextMinute);
+
+    return () => {
+      window.clearTimeout(timeoutId);
+      if (intervalId) window.clearInterval(intervalId);
+    };
+  }, []);
+
+  return now;
+};
+
 export const AccountBar = ({ className }: { className?: string }) => {
   const session = useSession();
   const location = useLocation();
   const navigate = useNavigate();
+  const now = useCurrentTime();
   const [selectedStudent, setSelectedStudent] =
     useState<SelectedStudent | null>(null);
   const [connectedStudentCount, setConnectedStudentCount] = useState(0);
@@ -123,18 +147,34 @@ export const AccountBar = ({ className }: { className?: string }) => {
   if (!session) return null;
 
   const dashboardPath = session.dashboardPath ?? "/dashboard";
+  const formattedNow = now
+    ? {
+        iso: now.toISOString(),
+        date: new Intl.DateTimeFormat("en-US", {
+          weekday: "short",
+          month: "short",
+          day: "numeric",
+        }).format(now),
+        time: new Intl.DateTimeFormat("en-US", {
+          timeStyle: "short",
+        }).format(now),
+      }
+    : null;
 
   return (
     <div
       className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-0.25 max-[480px]:flex-col ${className ?? ""}`}
     >
-      {/* O atalho do dashboard fica no lugar do avatar: é a conta logada que abre o próprio painel. */}
+      {/* O botão do dashboard fica no lugar do avatar e o nome de quem está
+          logado ao lado, com a data e o horário embaixo. A barra só renderiza
+          com sessão, então a cor de professor/aluno nunca aparece para quem
+          não está logado. */}
       <div
-        className={
+        className={`flex min-w-0 items-center gap-2.5 ${
           selectedStudent
             ? "border-r border-gray-300 pr-4 dark:border-gray-600"
-            : undefined
-        }
+            : ""
+        }`}
       >
         <Button
           ariaLabel="Dashboard"
@@ -145,6 +185,25 @@ export const AccountBar = ({ className }: { className?: string }) => {
           onClick={() => navigate(dashboardPath)}
           className={dashboardToneClasses[session.role]}
         />
+        <div className="leading-tight whitespace-nowrap">
+          <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
+            {session.displayName}
+          </p>
+          {formattedNow && (
+            <p className="flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+              <time dateTime={formattedNow.iso} className="font-bold">
+                {formattedNow.date}
+              </time>
+              <span aria-hidden="true">|</span>
+              <time
+                dateTime={formattedNow.iso}
+                className="font-bold tabular-nums"
+              >
+                {formattedNow.time}
+              </time>
+            </p>
+          )}
+        </div>
       </div>
       {session.role === "teacher" && (
         <>
