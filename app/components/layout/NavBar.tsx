@@ -2,7 +2,7 @@ import { useSession } from "@/hooks/useSession";
 import { useLocation, useNavigate } from "react-router";
 import { links } from "@/data/nav-bar-links";
 import { useEffect, type ElementType } from "react";
-import { LockKeyhole, NotebookPen, User } from "lucide-react";
+import { LockKeyhole } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { GlobalSearch } from "./GlobalSearch";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
@@ -11,16 +11,9 @@ import { DASHBOARD_PATH_STORAGE_KEY } from "@/utils/session-storage";
 type NavBarProps = {
   isOpen: boolean;
   closeNavBar: () => void;
-  isNotesOpen: boolean;
-  toggleNotes: () => void;
 };
 
-export function NavBar({
-  isOpen,
-  closeNavBar,
-  isNotesOpen,
-  toggleNotes,
-}: NavBarProps) {
+export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
   const session = useSession();
   const dashboardPath = session
     ? (session.dashboardPath ?? "/dashboard")
@@ -168,39 +161,20 @@ export function NavBar({
         }
 
         const { href, label, icon: Icon } = item;
-        const isAuthenticatedLink = href === "/dashboard";
-        const resolvedHref = href === "/dashboard" ? dashboardPath : href;
 
         if (href === "/dashboard") {
           return dashboardPath ? (
             <div key={href} className={navbarBlockStyle}>
               <GlobalSearch closeNavBar={closeNavBar} />
-              {renderNavigationButton(dashboardPath, "Dashboard", User, "mb-2")}
-              <ActionTextRow
-                as="div"
-                gap="gap-3"
-                action={
-                  <Button
-                    ariaLabel={isNotesOpen ? "Close notes" : "Open notes"}
-                    pressed={isNotesOpen}
-                    icon={<NotebookPen />}
-                    onClick={toggleNotes}
-                    className="size-10! p-0.75!"
-                  />
-                }
-              >
-                <span className="font-bold uppercase">notes shortcut</span>
-              </ActionTextRow>
             </div>
           ) : null;
         }
 
         return (
           <div key={href}>
-            {resolvedHref &&
+            {href &&
               Icon &&
-              (!isAuthenticatedLink || dashboardPath) &&
-              renderNavigationButton(resolvedHref, label, Icon, "mb-2")}
+              renderNavigationButton(href, label, Icon, "mb-2")}
           </div>
         );
       })}

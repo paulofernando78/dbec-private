@@ -3,6 +3,7 @@ import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { useState } from "react";
 import { Checkbox } from "@/components/ui/Checkbox";
 import { CalendarNotes } from "@/components/content/CalendarNotes";
+import { isHoliday } from "../../../shared/school-calendar.mjs";
 
 const statusOptions = [
   {
@@ -75,30 +76,6 @@ const months = [
 
 const weekdays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-const holidayDates = new Set([
-  "2026-01-01", // Janeiro: Confraternização Universal
-  "2026-02-16", // Fevereiro: Carnaval (Segunda)
-  "2026-02-17", // Fevereiro: Carnaval (Terça)
-  "2026-04-03", // Abril: Paixão de Cristo (Sexta-feira Santa)
-  "2026-04-21", // Abril: Tiradentes
-  "2026-05-01", // Maio: Dia do Trabalhador
-  "2026-06-04", // Junho: Corpus Christi
-  "2026-09-07", // Setembro: Independência do Brasil
-  "2026-10-12", // Outubro: Nossa Senhora Aparecida / Dia das Crianças
-  "2026-10-15", // Outubro: Dia do Professor (Feriado Escolar)
-  "2026-11-02", // Novembro: Finados
-  "2026-11-15", // Novembro: Proclamação da República
-  "2026-11-20", // Novembro: Dia da Consciência Negra
-  "2026-12-24", // Dezembro: Pre-Natal
-  "2026-12-25", // Dezembro: Natal
-  "2026-12-26", // Dezembro: Férias
-  "2026-12-27", // Dezembro: Férias
-  "2026-12-28", // Dezembro: Férias
-  "2026-12-29", // Dezembro: Férias
-  "2026-12-30", // Dezembro: Férias
-  "2026-12-31", // Dezembro: Férias
-]);
-
 const getDateKey = (year: number, monthIndex: number, day: number) =>
   `${year}-${String(monthIndex + 1).padStart(2, "0")}-${String(day).padStart(
     2,
@@ -116,7 +93,7 @@ const getDatesInMonth = (year: number, monthIndex: number) => {
     return {
       day,
       weekday: weekdays[weekday],
-      status: holidayDates.has(getDateKey(year, monthIndex, day)) ? "H" : "...",
+      status: isHoliday(getDateKey(year, monthIndex, day)) ? "H" : "...",
     };
   });
 };

@@ -26,12 +26,7 @@ export default function Layout() {
         max-[920px]:grid-cols-1!
       "
     >
-      <NavBar
-        isOpen={isNavBarOpen}
-        closeNavBar={closeNavBar}
-        isNotesOpen={isNotesOpen}
-        toggleNotes={toggleNotes}
-      />
+      <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
       <main className="relative min-h-0">
         <div
           id="student-notes-panel-host"

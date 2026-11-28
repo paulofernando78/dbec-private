@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
-import { useLocation } from "react-router";
+import { useLocation, useNavigate } from "react-router";
+import { Presentation } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
+import { Button } from "@/components/ui/Button";
+import { Student } from "@/components/icons/Student";
 import { useSession } from "@/hooks/useSession";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
 
@@ -13,19 +16,21 @@ type SelectedStudent = {
   lastSeenMs?: number;
 };
 
-// O admin também entra como role "teacher"; só o rótulo diferencia os dois.
-const accountSubtitle = (session: {
-  role: "teacher" | "student";
-  isAdmin?: boolean;
-}) => {
-  if (session.role === "student") return "Full access";
-  return session.isAdmin ? "Admin" : "Teacher";
+// O botão do dashboard segue o tema do avatar: azul para professor e verde para
+// aluno. As variáveis repintam o relevo do Button (gradientes, borda e sombra)
+// sem trocar o componente padrão.
+const dashboardToneClasses: Record<"teacher" | "student", string> = {
+  teacher:
+    "[--button-outer-start:#dbeafe] [--button-outer-end:#bfdbfe] [--button-border:#93c5fd] [--button-inner-start:#eff6ff] [--button-inner-end:#dbeafe] [--button-icon:#2563eb] [--button-text:#2563eb] dark:[--button-outer-start:#1e3a8a] dark:[--button-outer-end:#172554] dark:[--button-border:#1d4ed8] dark:[--button-inner-start:#1e40af] dark:[--button-inner-end:#172554] dark:[--button-icon:#93c5fd] dark:[--button-text:#93c5fd]",
+  student:
+    "[--button-outer-start:#dcfce7] [--button-outer-end:#bbf7d0] [--button-border:#86efac] [--button-inner-start:#f0fdf4] [--button-inner-end:#dcfce7] [--button-icon:#16a34a] [--button-text:#16a34a] dark:[--button-outer-start:#14532d] dark:[--button-outer-end:#052e16] dark:[--button-border:#15803d] dark:[--button-inner-start:#166534] dark:[--button-inner-end:#052e16] dark:[--button-icon:#86efac] dark:[--button-text:#86efac]",
 };
 
-// Faixa da conta no topo: avatar, professores e alunos conectados.
+// Faixa da conta no topo: botão do dashboard, professores e alunos conectados.
 export const AccountBar = ({ className }: { className?: string }) => {
   const session = useSession();
   const location = useLocation();
+  const navigate = useNavigate();
   const [selectedStudent, setSelectedStudent] =
     useState<SelectedStudent | null>(null);
   const [connectedStudentCount, setConnectedStudentCount] = useState(0);
@@ -117,21 +122,30 @@ export const AccountBar = ({ className }: { className?: string }) => {
 
   if (!session) return null;
 
+  const dashboardPath = session.dashboardPath ?? "/dashboard";
+
   return (
     <div
-      className={`flex min-w-0 items-center gap-2 overflow-x-auto overflow-y-hidden ${className ?? ""}`}
+      className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-0.25 max-[480px]:flex-col ${className ?? ""}`}
     >
-      <AccountSummary
-        name={session.displayName}
-        role={session.role}
-        online
-        subtitle={accountSubtitle(session)}
+      {/* O atalho do dashboard fica no lugar do avatar: é a conta logada que abre o próprio painel. */}
+      <div
         className={
           selectedStudent
             ? "border-r border-gray-300 pr-4 dark:border-gray-600"
-            : ""
+            : undefined
         }
-      />
+      >
+        <Button
+          ariaLabel="Dashboard"
+          icon={
+            session.role === "teacher" ? <Presentation /> : <Student />
+          }
+          pressed={location.pathname.startsWith(dashboardPath)}
+          onClick={() => navigate(dashboardPath)}
+          className={dashboardToneClasses[session.role]}
+        />
+      </div>
       {session.role === "teacher" && (
         <>
           <span

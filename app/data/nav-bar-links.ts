@@ -88,6 +88,11 @@ export const links: NavItem[] = [
         subgroup: "specific purposes",
         children: [
           {
+            href: "/everyday-activities",
+            label: "everyday activites",
+            icon: Plane,
+          },
+          {
             href: "/travel",
             label: "travel english (A2+)",
             icon: Plane,
