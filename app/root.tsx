@@ -38,7 +38,6 @@ import {
 } from "lucide-react";
 import { BrandLogo } from "./components/layout/BrandLogo";
 import { Card } from "./components/ui/Card";
-import { Contact } from "./components/layout/Contact";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
 
@@ -79,9 +78,6 @@ function AppContent() {
   const navigate = useNavigate();
   const isPresentationPage =
     location.pathname === "/" || location.pathname === "/about";
-  // O painel do professor tem formulário + lista lado a lado: precisa de mais
-  // largura que as páginas de leitura.
-  const isWideLayout = location.pathname.startsWith("/teacher/dashboard");
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
   const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -193,7 +189,7 @@ function AppContent() {
   }
 
   return (
-    <div className={`app ${isWideLayout ? "app--wide" : ""}`}>
+    <div className="app">
       <div className="app-container">
         {showTopBar && (
           <Card className="flex min-h-10.25 items-center justify-between gap-2">
