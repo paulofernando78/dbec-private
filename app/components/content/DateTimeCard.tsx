@@ -169,7 +169,7 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
           )}
         </p>
       )}
-      <span aria-hidden="true" className="max-[450px]:hidden">
+      <span aria-hidden="true" className="max-[783px]:hidden">
           |
         </span>
       <div
