@@ -4,7 +4,8 @@ import { Presentation } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
 import { Button } from "@/components/ui/Button";
-import { Student } from "@/components/icons/Student";
+//! Arrumar depois
+import { Student } from "../icons/student";
 import { useSession } from "@/hooks/useSession";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
 
