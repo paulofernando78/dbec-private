@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { useSession } from "@/hooks/useSession";
+import { ClockAlertIcon } from "lucide-react";
 
 type NextLesson = {
   studentId: string;
@@ -165,6 +166,7 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
             <span className="text-gray-500">…</span>
           ) : nextLesson ? (
             <>
+            <ClockAlertIcon />
               <span>upcoming student:</span>
               <span className="font-semibold">{nextLesson.name}</span>
               {lessonDetails.length > 0 && (
