@@ -261,9 +261,21 @@ export const Calendar = ({
             items-stretch"
           >
             {calendarMonths.map(({ month, dates }) => {
-              const totalClasses = dates.filter(({ day }) => {
-                const lessonDate = getDateKey(2026, months.indexOf(month), day);
-                const currentStatus = statuses[lessonDate];
+              const monthIndex = months.indexOf(month);
+              const lessonStatus = (day: number, fallback: string) =>
+                statuses[getDateKey(2026, monthIndex, day)] ?? fallback;
+              // Mostra os dias do schedule e também qualquer data com status
+              // salvo (ex.: uma aula de um schedule anterior ou uma reposição).
+              // Assim o Total sempre corresponde às linhas verdes do mês.
+              const visibleDates = dates.filter(({ day, weekday }) => {
+                if (showAllDates || scheduledWeekdays.has(weekday)) return true;
+
+                const savedStatus = statuses[getDateKey(2026, monthIndex, day)];
+
+                return savedStatus !== undefined && savedStatus !== "...";
+              });
+              const totalClasses = visibleDates.filter(({ day, status }) => {
+                const currentStatus = lessonStatus(day, status);
 
                 return currentStatus === "OK" || currentStatus === "ROK";
               }).length;
@@ -278,65 +290,57 @@ export const Calendar = ({
                     className="
                   mb-2
                   font-bold"
+                    title="OK + ROK lessons shown in this month"
                   >
                     Total: <span className="font-normal">{totalClasses}</span>
                   </p>
 
                   <ol className="space-y-1">
-                    {dates
-                      .filter(
-                        ({ weekday }) =>
-                          showAllDates || scheduledWeekdays.has(weekday),
-                      )
-                      .map(({ day, weekday, status }, index) => {
-                        const lessonDate = getDateKey(
-                          2026,
-                          months.indexOf(month),
-                          day,
-                        );
-                        const currentStatus = statuses[lessonDate] ?? status;
+                    {visibleDates.map(({ day, weekday, status }, index) => {
+                      const lessonDate = getDateKey(2026, monthIndex, day);
+                      const currentStatus = lessonStatus(day, status);
 
-                        return (
-                          <li
-                            key={`${month}-${day}`}
-                            className="flex items-center gap-1"
-                          >
-                            <span className="w-[1.35rem] shrink-0">
-                              {index + 1}.
-                            </span>
-                            <div className="w-14 shrink-0">
-                              <StatusSelect
-                                status={currentStatus}
-                                disabled={readOnly}
-                                onStatusChange={(nextStatus) =>
-                                  onStatusChange?.(lessonDate, nextStatus)
-                                }
-                              />
-                            </div>
-                            <span className="shrink-0 whitespace-nowrap">
-                              &bull; {weekday} {day}
-                            </span>
-                            {(currentStatus === "R" ||
-                              currentStatus === "ROK") && (
-                              <input
-                                type="text"
-                                aria-label={`Replacement date for ${month} ${day}`}
-                                maxLength={30}
-                                value={replacementDates[lessonDate] ?? ""}
-                                disabled={readOnly}
-                                onMouseDown={(event) => event.stopPropagation()}
-                                onChange={(event) =>
-                                  onReplacementDateChange?.(
-                                    lessonDate,
-                                    event.target.value,
-                                  )
-                                }
-                                className="ml-1 px-[.4rem] w-[3.8rem] min-w-0 h-6 text-xs rounded-lg border border-gray-300 bg-(--surface) disabled:opacity-100"
-                              />
-                            )}
-                          </li>
-                        );
-                      })}
+                      return (
+                        <li
+                          key={`${month}-${day}`}
+                          className="flex items-center gap-1"
+                        >
+                          <span className="w-[1.35rem] shrink-0">
+                            {index + 1}.
+                          </span>
+                          <div className="w-14 shrink-0">
+                            <StatusSelect
+                              status={currentStatus}
+                              disabled={readOnly}
+                              onStatusChange={(nextStatus) =>
+                                onStatusChange?.(lessonDate, nextStatus)
+                              }
+                            />
+                          </div>
+                          <span className="shrink-0 whitespace-nowrap">
+                            &bull; {weekday} {day}
+                          </span>
+                          {(currentStatus === "R" ||
+                            currentStatus === "ROK") && (
+                            <input
+                              type="text"
+                              aria-label={`Replacement date for ${month} ${day}`}
+                              maxLength={30}
+                              value={replacementDates[lessonDate] ?? ""}
+                              disabled={readOnly}
+                              onMouseDown={(event) => event.stopPropagation()}
+                              onChange={(event) =>
+                                onReplacementDateChange?.(
+                                  lessonDate,
+                                  event.target.value,
+                                )
+                              }
+                              className="ml-1 px-[.4rem] w-[3.8rem] min-w-0 h-6 text-xs rounded-lg border border-gray-300 bg-(--surface) disabled:opacity-100"
+                            />
+                          )}
+                        </li>
+                      );
+                    })}
                   </ol>
                 </Card>
               );
