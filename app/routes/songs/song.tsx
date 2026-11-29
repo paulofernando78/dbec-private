@@ -3,7 +3,9 @@ import { Link, useLocation, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
+import { SongChoiceExercise } from "@/components/content/SongChoiceExercise";
 import { Card } from "@/components/ui/Card";
+import { Button } from "@/components/ui/Button";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
 import { albumId, findBand, findSong } from "@/data/content/songs/index";
 
@@ -95,7 +97,7 @@ export default function SongsSong() {
       </Card>
 
       <Card className="grid gap-4">
-        {youtubeUrl ? <section ref={videoRef} className="rounded-xl">
+        {youtubeUrl && !song.choiceExercise ? <section ref={videoRef} className="rounded-xl">
           <div className={floating ? "aspect-video" : undefined}>
             <div className={floating ? "fixed z-40" : undefined} style={floating ?? undefined}>
               <Card className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
@@ -107,7 +109,7 @@ export default function SongsSong() {
               </Card>
             </div>
           </div>
-        </section> : (
+        </section> : !youtubeUrl ? (
           <a
             href={youtubeSearchUrl.href}
             target="_blank"
@@ -116,6 +118,11 @@ export default function SongsSong() {
           >
             Search on YouTube
           </a>
+        ) : null}
+
+        <SongChoiceExercise key={song.slug} song={song} />
+        {song.practiceYoutubeUrl && youtubeUrl && (
+          <div><Button href={youtubeUrl}>Watch the music video</Button></div>
         )}
 
         <section className="rounded-xl bg-(--background) p-4">

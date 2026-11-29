@@ -10,11 +10,12 @@ import { soundgarden } from "./soundgarden";
 import { stoneTemplePilots } from "./stone-temple-pilots";
 import { tearsForFears } from "./tears-for-fears";
 import { theBeatles } from "./the-beatles";
+import { songChoiceTimings } from "./choice-timings";
 import type { Band } from "./types";
 
 export type { Band, Song, SongLine } from "./types";
 
-export const bands: Band[] = [
+const catalog: Band[] = [
   pinkFloyd,
   davidBowie,
   blackSabbath,
@@ -28,6 +29,17 @@ export const bands: Band[] = [
   tearsForFears,
   theBeatles,
 ];
+
+export const bands: Band[] = catalog.map((band) => ({
+  ...band,
+  songs: band.songs.map((song) => ({
+    ...song,
+    practiceYoutubeUrl: songChoiceTimings[`${band.slug}/${song.slug}`]?.practiceVideoUrl,
+    choiceExercise: songChoiceTimings[`${band.slug}/${song.slug}`]?.lines.map(
+      ([lineIndex, startSeconds, endSeconds]) => ({ lineIndex, startSeconds, endSeconds }),
+    ),
+  })),
+}));
 
 export const findBand = (slug?: string) =>
   bands.find((band) => band.slug === slug);

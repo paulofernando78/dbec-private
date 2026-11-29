@@ -9,7 +9,13 @@ export type Song = {
   album: string;
   year: number;
   youtubeUrl?: string;
+  practiceYoutubeUrl?: string;
   lines: SongLine[];
+  choiceExercise?: {
+    lineIndex: number;
+    startSeconds: number;
+    endSeconds: number;
+  }[];
 };
 
 export type Band = {

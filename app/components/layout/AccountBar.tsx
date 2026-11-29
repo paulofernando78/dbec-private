@@ -5,7 +5,7 @@ import { Presentation } from "lucide-react";
 import { AccountSummary } from "./AccountSummary";
 import { Button } from "@/components/ui/Button";
 //! Arrumar depois
-import { Student } from "../icons/student";
+import { Student } from "../icons/Student";
 import { useSession } from "@/hooks/useSession";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
 
@@ -17,9 +17,7 @@ type SelectedStudent = {
   lastSeenMs?: number;
 };
 
-// O botão do dashboard segue o tema do avatar: azul para professor e verde para
-// aluno. As variáveis repintam o relevo do Button (gradientes, borda e sombra)
-// sem trocar o componente padrão.
+// O botão do dashboard segue o tema do avatar: azul para professor e verde para aluno. As variáveis repintam o relevo do Button (gradientes, borda e sombra) sem trocar o componente padrão.
 const dashboardToneClasses: Record<"teacher" | "student", string> = {
   teacher:
     "[--button-outer-start:#dbeafe] [--button-outer-end:#bfdbfe] [--button-border:#93c5fd] [--button-inner-start:#eff6ff] [--button-inner-end:#dbeafe] [--button-icon:#2563eb] [--button-text:#2563eb] dark:[--button-outer-start:#1e3a8a] dark:[--button-outer-end:#172554] dark:[--button-border:#1d4ed8] dark:[--button-inner-start:#1e40af] dark:[--button-inner-end:#172554] dark:[--button-icon:#93c5fd] dark:[--button-text:#93c5fd]",
