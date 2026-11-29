@@ -1,4 +1,4 @@
-import type { CSSProperties, MouseEventHandler, ReactNode } from "react";
+import type { CSSProperties, DragEventHandler, MouseEventHandler, ReactNode } from "react";
 
 type ButtonProps = {
   ariaLabel?: string;
@@ -9,6 +9,8 @@ type ButtonProps = {
   pressed?: boolean;
   onClick?: () => void;
   onMouseDown?: MouseEventHandler<HTMLButtonElement>;
+  draggable?: boolean;
+  onDragStart?: DragEventHandler<HTMLButtonElement>;
   href?: string;
   className?: string;
   style?: CSSProperties;
@@ -32,6 +34,8 @@ export const Button = ({
   pressed,
   onClick,
   onMouseDown,
+  draggable,
+  onDragStart,
   href,
   className = "",
   style,
@@ -85,6 +89,8 @@ export const Button = ({
       className={classes}
       onClick={onClick}
       onMouseDown={onMouseDown}
+      draggable={draggable}
+      onDragStart={onDragStart}
       disabled={disabled}
     >
       {content}

@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
 import { Card } from "@/components/ui/Card";
 import { businessTwoGroups, businessTwoPath, businessTwoReviewElevenToFifteen, businessTwoReviewOneToFive, businessTwoReviewSixteenToTwenty, businessTwoReviewSixToTen, businessTwoReviewTwentyOneToTwentyFive, businessTwoReviewTwentySixToThirty } from "@/data/language/expressions/business-2/business-two";
 import { Dialogue } from "@/features/Dialogue";
@@ -41,27 +42,30 @@ export default function BusinessTwoLesson() {
         <Card title="Practice the Idioms">
           <Radio instruction={reviewExercise.instruction} exercise={reviewExercise} questionClassName="rounded-xl bg-(--background) p-4" />
         </Card>
-      ) : (
-        <>
-          <Card>
+      ) : content!.exercise ? (
+        <ExpressionLessonSteps key={entry.slug} backTo={businessTwoPath} listen={<Card>
             <Dialogue
-              instruction="Listen to the dialogue."
               audioSrc={`/media/audio/language/expressions/business-2/${entry.slug}.mp3`}
               context={content!.context}
               lines={content!.lines}
               segmented
             />
-          </Card>
-          {content!.exercise && (
-            <Card title="Practice the Idioms" className="mt-4">
+          </Card>} practice={<Card title="Practice the Idioms">
               <Radio
                 instruction={content!.exercise.instruction ?? "Choose the most appropriate response to each question."}
                 exercise={content!.exercise}
                 questionClassName="rounded-xl bg-(--background) p-4"
               />
-            </Card>
-          )}
-        </>
+            </Card>} />
+      ) : (
+        <Card>
+          <Dialogue
+            audioSrc={`/media/audio/language/expressions/business-2/${entry.slug}.mp3`}
+            context={content!.context}
+            lines={content!.lines}
+            segmented
+          />
+        </Card>
       )}
     </div>
   );

@@ -1,39 +1,56 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useLocation, useParams } from "react-router";
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
 import { SongChoiceExercise } from "@/components/content/SongChoiceExercise";
+import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
 import { albumId, findBand, findSong } from "@/data/content/songs/index";
 
 const VIDEO_SCROLL_OFFSET = 16;
+const songSteps = [
+  { slug: "get-ready", label: "Get ready" },
+  { slug: "practice", label: "Listen & choose" },
+  { slug: "lyrics", label: "Lyrics" },
+] as const;
 
 export default function SongsSong() {
   const { key: navigationKey } = useLocation();
+  const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const { band: bandSlug, song: songSlug } = useParams();
   const band = findBand(bandSlug);
   const song = band ? findSong(band, songSlug) : undefined;
   const youtubeUrl = song?.youtubeUrl;
   const videoRef = useRef<HTMLElement>(null);
   const [floating, setFloating] = useState<{ right: number; top: number; width: number } | null>(null);
+  const requestedStep = searchParams.get("step");
+  const stepIndex = Math.max(0, songSteps.findIndex(({ slug }) => slug === requestedStep));
+  const step = songSteps[stepIndex];
+  const [openedPracticeSong, setOpenedPracticeSong] = useState<string | null>(null);
+  const practiceMounted = step.slug === "practice" || openedPracticeSong === song?.slug;
+
+  useEffect(() => {
+    if (step.slug === "practice" && song) setOpenedPracticeSong(song.slug);
+  }, [step.slug, song]);
 
   useEffect(() => {
     const video = videoRef.current;
     const scrollArea = video?.closest<HTMLElement>("[data-scroll-container]");
-    if (!video || !scrollArea) return;
+    if (!video || !scrollArea || step.slug !== "practice") return;
 
     const top = scrollArea.scrollTop + video.getBoundingClientRect().top
       - scrollArea.getBoundingClientRect().top - scrollArea.clientTop
       - VIDEO_SCROLL_OFFSET;
     scrollArea.scrollTo({ top, behavior: "smooth" });
-  }, [navigationKey, youtubeUrl]);
+  }, [navigationKey, youtubeUrl, step.slug]);
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!youtubeUrl || !video) return;
+    if (!youtubeUrl || !video || step.slug !== "practice") return;
     const scrollArea = video.closest("[data-scroll-container]");
     if (!scrollArea) return;
     const update = () => {
@@ -55,7 +72,7 @@ export default function SongsSong() {
       scrollArea.removeEventListener("scroll", update);
       resize.disconnect();
     };
-  }, [youtubeUrl]);
+  }, [youtubeUrl, step.slug]);
 
   if (!band || !song) {
     return (
@@ -78,6 +95,15 @@ export default function SongsSong() {
   })).values());
   const youtubeSearchUrl = new URL("https://www.youtube.com/results");
   youtubeSearchUrl.searchParams.set("search_query", `${band.name} ${song.title} official audio`);
+  const albumPath = `/songs/${band.slug}/albums/${albumId(song.album, song.year)}`;
+  const hasTranslations = song.lines.some((line) => line.portuguese.trim().length > 0);
+  const goToStep = (slug: string) => {
+    setSearchParams((previous) => {
+      const next = new URLSearchParams(previous);
+      next.set("step", slug);
+      return next;
+    });
+  };
 
   return (
     <div>
@@ -96,7 +122,20 @@ export default function SongsSong() {
         />
       </Card>
 
-      <Card className="grid gap-4">
+      <p className="mb-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
+        {step.label} — Step {stepIndex + 1} of {songSteps.length}
+      </p>
+
+      {step.slug === "get-ready" && (
+        <Card inset title="Get ready">
+          <p className="font-semibold">{song.title} · {band.name}</p>
+          <p className="mt-2 text-slate-500">From {song.album} ({song.year}). Listen to each sung line, then put its words in the order you hear.</p>
+          <p className="mt-2 text-slate-500">When you finish, review the {hasTranslations ? "lyrics and translations" : "lyrics"} on the last screen.</p>
+        </Card>
+      )}
+
+      <div className={step.slug === "practice" ? "" : "hidden"} aria-hidden={step.slug !== "practice"}>
+        {practiceMounted && <Card className="grid gap-4">
         {youtubeUrl && !song.choiceExercise ? <section ref={videoRef} className="rounded-xl">
           <div className={floating ? "aspect-video" : undefined}>
             <div className={floating ? "fixed z-40" : undefined} style={floating ?? undefined}>
@@ -120,11 +159,14 @@ export default function SongsSong() {
           </a>
         ) : null}
 
-        <SongChoiceExercise key={song.slug} song={song} />
+        <SongChoiceExercise key={song.slug} song={song} active={step.slug === "practice"} />
         {song.practiceYoutubeUrl && youtubeUrl && (
           <div><Button href={youtubeUrl}>Watch the music video</Button></div>
         )}
+        </Card>}
+      </div>
 
+      {step.slug === "lyrics" && <Card>
         <section className="rounded-xl bg-(--background) p-4">
           <h2 className="mb-4 text-lg font-bold">{song.title}</h2>
           {song.lines.length > 0 ? (
@@ -135,7 +177,7 @@ export default function SongsSong() {
                   className="last:pb-0"
                 >
                   <p className="font-semibold">{line.english}</p>
-                  <p className="mt-1 text-slate-500">{line.portuguese}</p>
+                  {line.portuguese && <p className="mt-1 text-slate-500">{line.portuguese}</p>}
                 </div>
               ))}
             </div>
@@ -143,7 +185,15 @@ export default function SongsSong() {
             <p className="text-slate-500">No English or Portuguese content added yet.</p>
           )}
         </section>
-      </Card>
+      </Card>}
+
+      <SequenceNavigation
+        previousLabel={songSteps[stepIndex - 1]?.label ?? song.album}
+        nextLabel={songSteps[stepIndex + 1]?.label ?? "Album"}
+        onPrevious={() => stepIndex > 0 ? goToStep(songSteps[stepIndex - 1].slug) : navigate(albumPath)}
+        onNext={() => stepIndex < songSteps.length - 1 ? goToStep(songSteps[stepIndex + 1].slug) : navigate(albumPath)}
+        ariaLabel="Song steps"
+      />
     </div>
   );
 }

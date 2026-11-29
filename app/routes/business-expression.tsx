@@ -1,6 +1,7 @@
 import { Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
 import { Card } from "@/components/ui/Card";
 import { Dialogue } from "@/features/Dialogue";
 import { Radio } from "@/features/exercises/Radio";
@@ -229,10 +230,9 @@ export default function BusinessExpression() {
         title={title}
       />
 
-      <Card>
+      <ExpressionLessonSteps key={lesson} backTo="/expressions/business" listen={<Card>
         <section>
           <Dialogue
-            instruction="Listen to the..."
             audioSrc={`/media/audio/language/expressions/business-1/lesson-${lessonNumber}.mp3`}
             context={context}
             lines={lines}
@@ -301,7 +301,7 @@ export default function BusinessExpression() {
             <p>* base salary — the salary not including bonuses or any other benefits</p>
           </section>
         )}
-      </Card>
+      </Card>} practice={<>
 
       {isLessonOne && (
         <Card className="mt-4">
@@ -501,7 +501,7 @@ export default function BusinessExpression() {
       {isLessonThirty && (
         <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirtyExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
       )}
-
+      </>} />
     </div>
   );
 }

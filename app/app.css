@@ -165,3 +165,16 @@ body {
     transition: none;
   }
 }
+@keyframes song-word-enter {
+  0%, 100% { transform: translateX(0); }
+  25%, 75% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+}
+
+.song-word-enter {
+  animation: song-word-enter 240ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .song-word-enter { animation: none; }
+}

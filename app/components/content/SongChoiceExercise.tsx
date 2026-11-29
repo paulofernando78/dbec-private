@@ -42,7 +42,7 @@ function loadYouTubeApi(): Promise<YouTubeApi> {
   return apiPromise;
 }
 
-type Props = { song: Song };
+type Props = { song: Song; active?: boolean };
 type Tile = { id: number; word: string };
 type Level = "Beginner" | "Intermediate" | "Advanced";
 const levels: Level[] = ["Beginner", "Intermediate", "Advanced"];
@@ -55,7 +55,7 @@ const shuffle = (items: Tile[]) => {
   return result;
 };
 
-export function SongChoiceExercise({ song }: Props) {
+export function SongChoiceExercise({ song, active = true }: Props) {
   const exercise = song.choiceExercise ?? [];
   const mountRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YouTubePlayer | null>(null);
@@ -66,6 +66,7 @@ export function SongChoiceExercise({ song }: Props) {
   const [started, setStarted] = useState(false);
   const [played, setPlayed] = useState(false);
   const [selected, setSelected] = useState<number[]>([]);
+  const [wrongAttempt, setWrongAttempt] = useState<number | null>(null);
   const [tiles, setTiles] = useState<Tile[]>([]);
   const [advancing, setAdvancing] = useState(false);
   const [score, setScore] = useState(0);
@@ -77,7 +78,20 @@ export function SongChoiceExercise({ song }: Props) {
   const item = exercise[index];
   const line = item && song.lines[item.lineIndex];
   const words = line?.english?.match(/\S+/g) ?? [];
-  const correct = selected.length === words.length && selected.every((id, position) => words[id] === words[position]);
+
+  useEffect(() => {
+    if (wrongAttempt === null) return;
+    const timeout = window.setTimeout(() => setWrongAttempt(null), 400);
+    return () => window.clearTimeout(timeout);
+  }, [wrongAttempt]);
+
+  useEffect(() => {
+    if (active) return;
+    playerRef.current?.pauseVideo();
+    if (timerRef.current !== null) window.clearInterval(timerRef.current);
+    timerRef.current = null;
+    setPlayed(false);
+  }, [active]);
 
   useEffect(() => {
     if (!advancing) return;
@@ -145,6 +159,7 @@ export function SongChoiceExercise({ song }: Props) {
       .map((word, offset) => ({ id: words.length + offset, word }));
     setTiles(shuffle(level === "Advanced" ? [...answerTiles, ...distractors] : answerTiles));
     setSelected([]);
+    setWrongAttempt(null);
     setAdvancing(false);
     setIndex(lineIndex);
     setStarted(true);
@@ -152,10 +167,15 @@ export function SongChoiceExercise({ song }: Props) {
   }
 
   function chooseWord(id: number) {
-    if (!played || advancing) return;
+    if (!played || advancing || wrongAttempt !== null) return;
+    if (words[id] !== words[selected.length]) {
+      setWrongAttempt(id);
+      return;
+    }
     const next = [...selected, id];
     setSelected(next);
-    if (next.length === words.length && next.every((wordId, position) => words[wordId] === words[position])) {
+    setWrongAttempt(null);
+    if (next.length === words.length) {
       setScore((value) => value + 1);
       setAdvancing(true);
     }
@@ -194,16 +214,24 @@ export function SongChoiceExercise({ song }: Props) {
           <p className="text-sm text-slate-500">{played ? "Video paused. Arrange the words:" : "Listen to the line…"}</p>
           {level === "Beginner" && played && <p className="mt-2 text-sm text-slate-500" aria-label="First-letter hint">{words.map((word) => `${word[0]}${"_".repeat(Math.max(0, word.length - 1))}`).join(" ")}</p>}
           <div
-            className={`my-3 flex min-h-15 flex-wrap items-center gap-2 rounded-xl border-2 bg-(--surface) p-3 ${played && selected.length === words.length ? correct ? "border-green-500" : "border-red-500" : "border-transparent"}`}
+            className={`my-3 flex min-h-15 flex-wrap items-center gap-2 rounded-xl border-2 bg-(--surface) p-3 ${wrongAttempt !== null ? "border-red-500" : "border-transparent"}`}
             aria-label="Your answer"
+            onDragOver={(event) => { if (played && !advancing) event.preventDefault(); }}
+            onDrop={(event) => {
+              event.preventDefault();
+              const value = event.dataTransfer.getData("text/plain");
+              const id = Number(value);
+              if (value !== "" && Number.isInteger(id) && tiles.some((tile) => tile.id === id) && !selected.includes(id)) chooseWord(id);
+            }}
           >
             {selected.map((id) => (
               <Button key={id} onClick={() => setSelected((value) => value.filter((selectedId) => selectedId !== id))} disabled={advancing}>{tiles.find((tile) => tile.id === id)?.word}</Button>
             ))}
+            {wrongAttempt !== null && <Button key={`wrong-${wrongAttempt}`} className="song-word-enter" disabled>{tiles.find((tile) => tile.id === wrongAttempt)?.word}</Button>}
           </div>
           <div className="flex flex-wrap gap-2" aria-label="Available words">
-            {tiles.filter(({ id }) => !selected.includes(id)).map(({ id, word }) => (
-              <Button key={id} onClick={() => chooseWord(id)} disabled={!played || advancing}>{word}</Button>
+            {tiles.filter(({ id }) => !selected.includes(id) && id !== wrongAttempt).map(({ id, word }) => (
+              <Button key={id} onClick={() => chooseWord(id)} draggable={played && !advancing && wrongAttempt === null} onDragStart={(event) => event.dataTransfer.setData("text/plain", String(id))} disabled={!played || advancing || wrongAttempt !== null}>{word}</Button>
             ))}
           </div>
         </div>

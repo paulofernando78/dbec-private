@@ -9,7 +9,7 @@ type DialogueLine = {
 };
 
 type DialogueProps = {
-  instruction: RichContent | string;
+  instruction?: RichContent | string;
   audioSrc: string;
   lines: DialogueLine[];
   context?: RichContent | string;
@@ -37,19 +37,20 @@ export const Dialogue = ({
 
   if (segmented) return (
     <div className="mb-4 grid gap-4">
-      <div className="grid gap-4 rounded-xl bg-(--background) p-3">
-        <div className="flex items-center gap-2">
+      {instruction && <div className="flex items-center gap-2">
           <b><InlineRichContent value={instruction}/></b>
-        </div>
-        {(audioSrc || speechText) && (
+        </div>}
+      {(audioSrc || speechText) && (
+        <div className="sticky top-0 z-10">
           <AudioPlayer
             src={audioSrc}
             fallbackText={speechText}
             ariaLabel="Play dialogue"
             withBottomMargin={false}
+            background="background"
           />
-        )}
-      </div>
+        </div>
+      )}
       {context && (
         <p className="rounded-xl bg-white p-3 text-lg leading-8 text-gray-900">
           <InlineRichContent value={context} />
@@ -74,9 +75,9 @@ export const Dialogue = ({
 
   return (
     <div className="space-y-4 mb-0.5">
-      <div className="flex items-center gap-2">
+      {instruction && <div className="flex items-center gap-2">
         <b><InlineRichContent value={instruction}/></b>
-      </div>
+      </div>}
       {(audioSrc || speechText) && (
         <AudioPlayer
           src={audioSrc}
