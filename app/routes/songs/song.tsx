@@ -40,7 +40,7 @@ export default function SongsSong() {
   useEffect(() => {
     const video = videoRef.current;
     const scrollArea = video?.closest<HTMLElement>("[data-scroll-container]");
-    if (!video || !scrollArea || step.slug !== "practice") return;
+    if (!video || !scrollArea || (step.slug !== "practice" && step.slug !== "lyrics")) return;
 
     const top = scrollArea.scrollTop + video.getBoundingClientRect().top
       - scrollArea.getBoundingClientRect().top - scrollArea.clientTop
@@ -50,16 +50,16 @@ export default function SongsSong() {
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!youtubeUrl || !video || step.slug !== "practice") return;
+    if (!youtubeUrl || !video || (step.slug !== "practice" && step.slug !== "lyrics")) return;
     const scrollArea = video.closest("[data-scroll-container]");
     if (!scrollArea) return;
     const update = () => {
       const { top, right, width, height } = scrollArea.getBoundingClientRect();
-      setFloating(video.getBoundingClientRect().bottom <= top && width >= 266 && height >= 250
+      setFloating(video.getBoundingClientRect().top < top + 8 && width >= 266 && height >= 250
         ? {
-            right: window.innerWidth - right + 0,
-            top,
-            width: Math.min(160, width - 10),
+            right: window.innerWidth - right + 8,
+            top: top + 8,
+            width: Math.min(220, width * 0.3),
           }
         : null);
     };
@@ -135,19 +135,16 @@ export default function SongsSong() {
       )}
 
       <div className={step.slug === "practice" ? "" : "hidden"} aria-hidden={step.slug !== "practice"}>
-        {practiceMounted && <Card className="grid gap-4">
-        {youtubeUrl && !song.choiceExercise ? <section ref={videoRef} className="rounded-xl">
-          <div className={floating ? "aspect-video" : undefined}>
-            <div className={floating ? "fixed z-40" : undefined} style={floating ?? undefined}>
+        {practiceMounted && (step.slug === "practice" || Boolean(song.choiceExercise)) && <Card className="grid gap-4">
+        {youtubeUrl && !song.choiceExercise ? <section ref={videoRef} className="relative mx-auto aspect-video w-full max-w-[65dvh]">
+            <div className={floating ? "fixed z-40 aspect-video" : "absolute inset-0"} style={floating ?? undefined}>
               <Card className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
                 <VideoPlayer
                   src={youtubeUrl}
-                  compact={Boolean(floating)}
                   withBottomMargin={false}
                 />
               </Card>
             </div>
-          </div>
         </section> : !youtubeUrl ? (
           <a
             href={youtubeSearchUrl.href}
@@ -166,7 +163,14 @@ export default function SongsSong() {
         </Card>}
       </div>
 
-      {step.slug === "lyrics" && <Card>
+      {step.slug === "lyrics" && <Card className="grid gap-4">
+        {youtubeUrl && <section ref={videoRef} className="relative mx-auto aspect-video w-full max-w-[65dvh]">
+          <div className={floating ? "fixed z-40 aspect-video" : "absolute inset-0"} style={floating ?? undefined}>
+            <Card className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
+              <VideoPlayer src={youtubeUrl} withBottomMargin={false} />
+            </Card>
+          </div>
+        </section>}
         <section className="rounded-xl bg-(--background) p-4">
           <h2 className="mb-4 text-lg font-bold">{song.title}</h2>
           {song.lines.length > 0 ? (
