@@ -57,6 +57,7 @@ const shuffle = (items: Tile[]) => {
 
 export function SongChoiceExercise({ song, active = true }: Props) {
   const exercise = song.choiceExercise ?? [];
+  const videoSlotRef = useRef<HTMLDivElement>(null);
   const mountRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YouTubePlayer | null>(null);
   const timerRef = useRef<number | null>(null);
@@ -72,6 +73,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
   const [level, setLevel] = useState<Level>("Intermediate");
+  const [floatingVideo, setFloatingVideo] = useState<{ top: number; right: number; width: number } | null>(null);
 
   const practiceUrl = song.practiceYoutubeUrl ?? song.youtubeUrl;
   const videoId = practiceUrl ? new URL(practiceUrl).searchParams.get("v") : null;
@@ -91,6 +93,37 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
+  }, [active]);
+
+  useEffect(() => {
+    const slot = videoSlotRef.current;
+    const scrollArea = slot?.closest<HTMLElement>("[data-scroll-container]");
+    const section = slot?.closest<HTMLElement>("[aria-label='Song practice']");
+    if (!slot || !scrollArea || !section || !active) {
+      setFloatingVideo(null);
+      return;
+    }
+    const update = () => {
+      const area = scrollArea.getBoundingClientRect();
+      const video = slot.getBoundingClientRect();
+      const practice = section.getBoundingClientRect();
+      setFloatingVideo(video.top < area.top + 8 && practice.bottom > area.top + 8
+        ? {
+            top: area.top + 8,
+            right: window.innerWidth - area.right + 8,
+            width: Math.min(220, Math.max(120, area.width * 0.3)),
+          }
+        : null);
+    };
+    update();
+    scrollArea.addEventListener("scroll", update, { passive: true });
+    const resize = new ResizeObserver(update);
+    resize.observe(scrollArea);
+    resize.observe(slot);
+    return () => {
+      scrollArea.removeEventListener("scroll", update);
+      resize.disconnect();
+    };
   }, [active]);
 
   useEffect(() => {
@@ -185,7 +218,13 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     <section className="rounded-xl bg-(--background) p-4" aria-label="Song practice">
       <h2 className="text-lg font-bold">Choose the word order</h2>
       <p className="mt-1 text-sm text-slate-500">Listen to one sung line, then arrange its words in the order you hear.</p>
-      <div className="mt-4 aspect-video overflow-hidden rounded-lg [&_iframe]:h-full [&_iframe]:w-full" ref={mountRef} />
+      <div ref={videoSlotRef} className="relative mx-auto mt-4 aspect-video w-full max-w-[65dvh]">
+        <div
+          className={`${floatingVideo ? "fixed z-40 aspect-video shadow-xl" : "absolute inset-0"} overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full`}
+          style={floatingVideo ?? undefined}
+          ref={mountRef}
+        />
+      </div>
       {error && <p role="alert" className="mt-3 text-red-600">The video could not be loaded.</p>}
       {!started ? (
         <div className="mt-4">
