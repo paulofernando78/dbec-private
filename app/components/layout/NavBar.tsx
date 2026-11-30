@@ -42,7 +42,7 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
           target="_blank"
           rel="noopener noreferrer"
           onClick={closeNavBar}
-          className={`block rounded-xl no-underline focus-visible:outline-2 focus-visible:outline-offset-2 ${className}`}
+          className={`block rounded-xl no-underline hover:no-underline focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 ${className}`}
         >
           <ActionTextRow
             as="div"

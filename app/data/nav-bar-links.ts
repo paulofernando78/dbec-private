@@ -47,11 +47,6 @@ export const links: NavItem[] = [
         subgroup: "course",
         children: [
           {
-            href: "/course",
-            label: "course (A1–C1)",
-            icon: BookOpenCheck,
-          },
-          {
             href: "/course/a1",
             label: "a1 beginner",
             icon: BookOpenCheck,
