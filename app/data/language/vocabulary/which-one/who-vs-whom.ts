@@ -33,10 +33,10 @@ export const whoVsWhom = {
   ],
   quickRule: "Se a resposta for he ou she, use who. Se for him ou her, whom é a forma formal; depois de preposição, prefira whom.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/who-vs-whom.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/who-vs-whom.avif?v=3",
     alt: "Dois painéis: em Who, a pessoa em destaque entrega um presente; em Whom, a pessoa em destaque recebe um presente.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "___ sent the message?", choices: ["who", "whom"], answer: "who" },

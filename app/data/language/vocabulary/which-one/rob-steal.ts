@@ -40,10 +40,10 @@ export const robVsSteal = {
   quickRule:
     "Pergunte o que vem logo depois do verbo: pessoa ou lugar → rob; objeto levado → steal. Compare rob the bank com steal money from the bank.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/rob-vs-steal.avif?v=2",
+    src: "/media/images/language/vocabulary/which-one/instagram/rob-vs-steal.avif?v=3",
     alt: "Em dois painéis, uma pessoa percebe sinais de que sua casa foi roubada e outra nota que seu livro desapareceu do banco do parque; os painéis estão identificados como ROB e STEAL.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "The criminals ___ the small bank.", choices: ["stole", "robbed"], answer: "robbed" },

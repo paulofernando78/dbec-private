@@ -33,10 +33,10 @@ export const acceptVsExcept = {
   ],
   quickRule: "Associe accept a “aceitar” e except a “excluir”.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/accept-vs-except.avif?v=2",
+    src: "/media/images/language/vocabulary/which-one/instagram/accept-vs-except.avif?v=3",
     alt: "Uma aluna aceita um presente. Em outra cena, um garoto fica triste do lado de fora enquanto os colegas entram na sala.",
-    width: 1440,
-    height: 720,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "I will ___ your request soon.", choices: ["accept", "except"], answer: "accept" },

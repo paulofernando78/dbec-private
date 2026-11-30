@@ -48,10 +48,10 @@ export const seeVsWatch = {
   quickRule:
     "See = perceber com os olhos; watch = acompanhar com atenção. Compare see a bird de repente com watch a game durante algum tempo.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/see-vs-watch.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/see-vs-watch.avif?v=3",
     alt: "Em dois painéis, uma mulher percebe um pássaro pela janela e um homem acompanha atentamente um jogo na televisão; os painéis estão identificados como SEE e WATCH.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "Can you ___ the mountains from here?", choices: ["see", "watch"], answer: "see" },

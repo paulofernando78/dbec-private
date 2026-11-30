@@ -48,10 +48,10 @@ export const sinkVsDrown = {
   quickRule:
     "Objetos sink; pessoas e animais drown. Uma pessoa pode sink fisicamente, mas drown descreve a falta de ar causada pela submersão.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/sink-vs-drown.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/sink-vs-drown.avif?v=3",
     alt: "Em dois painéis, um barco vazio afunda em um lago e uma salva-vidas resgata um nadador em risco de afogamento; os painéis estão identificados como SINK e DROWN.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "The damaged ship began to ___.", choices: ["sink", "drown"], answer: "sink" },

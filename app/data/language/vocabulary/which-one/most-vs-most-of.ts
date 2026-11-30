@@ -48,10 +48,10 @@ export const mostVsMostOf = {
   quickRule:
     "Use most + substantivo para generalizar. Use most of antes de the, my, these, us, them etc. Compare most people com most of the people.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/most-vs-most-of.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/most-vs-most-of.avif?v=3",
     alt: "Em dois painéis, a maioria de uma multidão geral escuta música e a maioria dos alunos de uma turma específica levanta a mão; os painéis estão identificados como MOST e MOST OF.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "___ people need about eight hours of sleep.", choices: ["Most", "Most of"], answer: "Most" },

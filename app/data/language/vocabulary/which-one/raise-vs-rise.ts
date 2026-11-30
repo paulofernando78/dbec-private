@@ -48,10 +48,10 @@ export const raiseVsRise = {
   quickRule:
     "Raise precisa de objeto: someone raises something. Rise não recebe objeto: something rises by itself.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/raise-vs-rise.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/raise-vs-rise.avif?v=3",
     alt: "Em dois painéis, uma mulher levanta uma bandeira e o sol sobe sozinho no horizonte; os painéis estão identificados como RAISE e RISE.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "Please ___ the window a little higher.", choices: ["raise", "rise"], answer: "raise" },

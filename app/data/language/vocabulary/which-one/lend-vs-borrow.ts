@@ -58,10 +58,10 @@ export const lendVsBorrow = {
   quickRule:
     "Quem entrega lends; quem recebe borrows. Use lend something to someone e borrow something from someone.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/lend-vs-borrow.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/lend-vs-borrow.avif?v=3",
     alt: "Em dois painéis, uma estudante empresta um livro a um colega e outro estudante pega um livro emprestado com uma bibliotecária; os painéis estão identificados como LEND e BORROW.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "Could you ___ me ten dollars?", choices: ["lend", "borrow"], answer: "lend" },

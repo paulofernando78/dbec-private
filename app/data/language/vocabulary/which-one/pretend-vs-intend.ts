@@ -48,10 +48,10 @@ export const pretendVsIntend = {
   quickRule:
     "Pretend = fazer de conta; intend = planejar de verdade. Em português, “pretender fazer” normalmente corresponde a intend to do, não a pretend to do.",
   image: {
-    src: "/media/images/language/vocabulary/which-one/pretend-vs-intend.avif?v=1",
+    src: "/media/images/language/vocabulary/which-one/instagram/pretend-vs-intend.avif?v=3",
     alt: "Em dois painéis, uma criança finge ser astronauta e uma jovem organiza planos concretos de estudo e viagem; os painéis estão identificados como PRETEND e INTEND.",
-    width: 1774,
-    height: 887,
+    width: 1080,
+    height: 1350,
   },
   practice: [
     { question: "The children ___ to be superheroes.", choices: ["pretended", "intended"], answer: "pretended" },
