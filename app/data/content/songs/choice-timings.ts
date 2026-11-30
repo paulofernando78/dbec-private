@@ -69,31 +69,31 @@ export const songChoiceTimings: Record<string, {
     captionVideoId: "pBZs_Py-1_0",
     lines: [
       [0, 28.0, 32.90], // Oh, you wired me awake
-      [1, 32.90, 37.92], // And hit me with a hand of broken nails
-      [2, 37.92, 42.85], // Yeah, you tied my lead and pulled my chain
-      [3, 41.0, 45.92], // To watch my blood begin to boil
-      [4, 46.0, 50.92], // But I’m gonna break, I’m gonna break my
-      [5, 51.0, 55.92], // I’m gonna break my rusty cage and run
-      [6, 56.0, 60.92], // Yeah, I’m gonna break, I’m gonna break my
-      [7, 61.0, 75.92], // I’m gonna break my rusty cage and run
-      [8, 76.0, 78.92], // Too cold to start a fire
-      [9, 79.0, 85.92], // I’m burning diesel, burning dinosaur bones
-      [10, 86.0, 89.92], // Yeah, I’ll take the river down to still water
-      [11, 90.0, 93.92], // And ride a pack of dogs
-      [12, 94.0, 98.92], // But I’m gonna break, I’m gonna break my
-      [13, 99.0, 103.92], // I’m gonna break my rusty cage and run
-      [14, 104.0, 108.92], // Yeah, I’m gonna break, I’m gonna break my
-      [15, 109.0, 126.92], // I’m gonna break my rusty cage and run
-      [16, 127.0, 135.92], // Hit like a Phillips head into my brain
-      [17, 136.0, 145.92], // It’s gonna be too dark to sleep again
-      [18, 146.0, 152.92], // Cutting my teeth on bars and rusty chains
-      [19, 153.0, 171.92], // I’m gonna break my rusty cage and run
-      [20, 172.0, 180.92], // When the forest burns along the road
-      [21, 181.0, 188.92], // Like God’s eyes in my headlights
-      [22, 189.0, 197.92], // And when the dogs are looking for their bones
-      [23, 198.0, 205.92], // And it’s raining ice picks on your steel shore
-      [24, 206.0, 214.92], // I’m gonna break, I’m gonna break my
-      [25, 215.0, 226.15], // I’m gonna break my rusty cage and run
+      [1, 32.90, 37.80], // And hit me with a hand of broken nails
+      [2, 37.80, 42.85], // Yeah, you tied my lead and pulled my chain
+      [3, 42.85, 46.50], // To watch my blood begin to boil
+      [4, 46.50, 52.60], // But I’m gonna break, I’m gonna break my
+      [5, 52.55, 56.50], // I’m gonna break my rusty cage and run
+      [6, 56.0, 62], // Yeah, I’m gonna break, I’m gonna break my
+      [7, 62, 75.92], // I’m gonna break my rusty cage and run
+      [8, 76.0, 80.50], // Too cold to start a fire
+      [9, 80.50, 86.50], // I’m burning diesel, burning dinosaur bones
+      [10, 86.50, 91.50], // Yeah, I’ll take the river down to still water
+      [11, 91.80, 95.30], // And ride a pack of dogs
+      [12, 95.30, 100.70], // But I’m gonna break, I’m gonna break my
+      [13, 100.70, 105], // I’m gonna break my rusty cage and run
+      [14, 105, 110], // Yeah, I’m gonna break, I’m gonna break my
+      [15, 110, 119], // I’m gonna break my rusty cage and run
+      [16, 127.50, 135], // Hit like a Phillips head into my brain
+      [17, 137.35, 143.80], // It’s gonna be too dark to sleep again
+      [18, 146.70, 153.50], // Cutting my teeth on bars and rusty chains
+      [19, 154, 164], // I’m gonna break my rusty cage and run
+      [20, 173.30, 178.50], // When the forest burns along the road
+      [21, 181.50, 187], // Like God’s eyes in my headlights
+      [22, 190, 196], // And when the dogs are looking for their bones
+      [23, 199, 204.60], // And it’s raining ice picks on your steel shore
+      [24, 207, 214], // I’m gonna break, I’m gonna break my
+      [25, 216, 227], // I’m gonna break my rusty cage and run
     ],
   },
   "soundgarden/jesus-christ-pose": {

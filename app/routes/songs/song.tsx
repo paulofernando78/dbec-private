@@ -100,11 +100,18 @@ export default function SongsSong() {
   youtubeSearchUrl.searchParams.set("search_query", `${band.name} ${song.title} official audio`);
   const albumPath = `/songs/${band.slug}/albums/${albumId(song.album, song.year)}`;
   const timedLines = song.choiceExercise ?? [];
-  const sungLineIndex = timedLines.findIndex(({ startSeconds, endSeconds }) => karaokeTime >= startSeconds && karaokeTime < endSeconds);
+  const sungLineIndex = timedLines.reduce(
+    (latest, { startSeconds }, index) =>
+      karaokeTime >= startSeconds ? index : latest,
+    -1,
+  );
   const sungLine = timedLines[sungLineIndex];
   const activeLine = sungLine ? song.lines[sungLine.lineIndex] : undefined;
-  const upcomingSegment = timedLines[sungLineIndex >= 0 ? sungLineIndex + 1 : timedLines.findIndex(({ startSeconds }) => startSeconds > karaokeTime)];
-  const upcomingLine = upcomingSegment ? song.lines[upcomingSegment.lineIndex] : undefined;
+  const visibleLineStart = Math.min(
+    Math.max(0, sungLineIndex - 1),
+    Math.max(0, timedLines.length - 3),
+  );
+  const visibleLines = timedLines.slice(visibleLineStart, visibleLineStart + 3);
   const wordCount = activeLine?.english.match(/\S+/g)?.length ?? 0;
   const markedCount = sungLine && activeLine
     ? sungLine.wordStartSeconds?.length === wordCount
@@ -172,14 +179,21 @@ export default function SongsSong() {
               </div>
               <Button ariaLabel="Close Karaoke" icon={<X />} onClick={() => goToStep("practice")} />
             </div>
-            {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} onTimeUpdate={setKaraokeTime} /></div>}
-            <div className="flex min-h-28 flex-col items-center justify-center gap-2 rounded-xl bg-(--surface) p-4 text-center" aria-live="off">
-              <p className="min-h-7 text-xl font-bold">{activeLine && karaokeWords(activeLine.english, markedCount)}</p>
-              {upcomingLine && (
-                <p className="[mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)] text-xl font-bold text-(--text-color)/60">
-                  {upcomingLine.english}
-                </p>
-              )}
+            {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} segments={timedLines} onTimeUpdate={setKaraokeTime} /></div>}
+            <div className="flex min-h-32 flex-col items-center justify-center gap-2 rounded-xl bg-(--surface) p-4 text-center" aria-live="off">
+              {visibleLines.map((segment, offset) => {
+                const lineIndex = visibleLineStart + offset;
+                const line = song.lines[segment.lineIndex];
+                if (!line) return null;
+                return (
+                  <p
+                    key={lineIndex}
+                    className={`min-h-7 text-base font-bold sm:text-xl ${lineIndex === sungLineIndex ? "text-(--text-color)" : lineIndex < sungLineIndex ? "text-(--text-color)/55 [mask-image:linear-gradient(to_bottom,transparent_0%,black_100%)]" : "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)]"}`}
+                  >
+                    {lineIndex === sungLineIndex ? karaokeWords(line.english, markedCount) : line.english}
+                  </p>
+                );
+              })}
             </div>
             <SequenceNavigation
               previousLabel="Listen & choose"
