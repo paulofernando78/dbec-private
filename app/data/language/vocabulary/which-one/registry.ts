@@ -1,4 +1,5 @@
 import { acceptVsExcept } from "./accept-except";
+import { assureVsEnsureVsInsure } from "./assure-vs-ensure-vs-insure";
 import { frozenVsFrostbite } from "./frozen-vs-frostbite";
 import { hearVsListen } from "./hear-vs-listen";
 import { poisonousVsVenomous } from "./poisonous-vs-venomous";
@@ -25,6 +26,7 @@ export const vocabularyTopics = [
   lieVsLay,
   stationaryVsStationery,
   acceptVsExcept,
+  assureVsEnsureVsInsure,
   robVsSteal,
   pretendVsIntend,
   lendVsBorrow,
