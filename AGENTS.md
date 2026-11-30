@@ -8,6 +8,11 @@
 
 - Use typographic double quotation marks (`“...”`) for dialogue and quoted words, phrases, or examples in content. Use the typographic apostrophe (`’`) in contractions and possessives. Never use guillemets (Unicode U+00AB and U+00BB).
 
+# Songs
+
+- In song lyrics and listening exercises, one data line must match one complete sung line in the official video. Do not split a sung line into separate exercise items merely because the written lyrics or a caption wraps it across text rows.
+- Check each line against the official video's accessible captions and the audio. If one caption contains a complete sung line assembled from multiple existing data lines, combine those lines and their translations, then update the exercise's line indexes and start/end times so playback pauses after the complete sung line.
+
 # Tailwind CSS
 
 - When the user asks for a button, use the shared `Button` component with its standard `default` variant and appearance. Do not substitute a styled link, a plain icon, or the `list` variant for the requested button. If the button navigates to a URL or page anchor, use the `Button` component's `href` support so it remains a semantic link.

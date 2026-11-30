@@ -1,4 +1,5 @@
 import { aliceInChains } from "./alice-in-chains";
+import { rush } from "./rush";
 import { soundgarden } from "./soundgarden";
 import { songChoiceTimings } from "./choice-timings";
 import type { Band } from "./types";
@@ -6,6 +7,7 @@ import type { Band } from "./types";
 export type { Band, Song, SongLine } from "./types";
 
 const catalog: Band[] = [
+  rush,
   soundgarden,
   aliceInChains,
 ];
