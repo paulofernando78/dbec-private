@@ -16,14 +16,6 @@ type SelectedStudent = {
   lastSeenMs?: number;
 };
 
-// O botão do dashboard segue o tema do avatar: azul para professor e verde para aluno. As variáveis repintam o relevo do Button (gradientes, borda e sombra) sem trocar o componente padrão.
-const dashboardToneClasses: Record<"teacher" | "student", string> = {
-  teacher:
-    "[--button-outer-start:#dbeafe] [--button-outer-end:#bfdbfe] [--button-border:#93c5fd] [--button-inner-start:#eff6ff] [--button-inner-end:#dbeafe] [--button-icon:#2563eb] [--button-text:#2563eb] dark:[--button-outer-start:#1e3a8a] dark:[--button-outer-end:#172554] dark:[--button-border:#1d4ed8] dark:[--button-inner-start:#1e40af] dark:[--button-inner-end:#172554] dark:[--button-icon:#93c5fd] dark:[--button-text:#93c5fd]",
-  student:
-    "[--button-outer-start:#dcfce7] [--button-outer-end:#bbf7d0] [--button-border:#86efac] [--button-inner-start:#f0fdf4] [--button-inner-end:#dcfce7] [--button-icon:#16a34a] [--button-text:#16a34a] dark:[--button-outer-start:#14532d] dark:[--button-outer-end:#052e16] dark:[--button-border:#15803d] dark:[--button-inner-start:#166534] dark:[--button-inner-end:#052e16] dark:[--button-icon:#86efac] dark:[--button-text:#86efac]",
-};
-
 // Faixa da conta no topo: botão do dashboard, professores e alunos conectados.
 export const AccountBar = ({ className }: { className?: string }) => {
   const session = useSession();
@@ -120,15 +112,15 @@ export const AccountBar = ({ className }: { className?: string }) => {
   if (!session) return null;
 
   const dashboardPath = session.dashboardPath ?? "/dashboard";
-  // Aluno vê os próprios dias e horário de aula; professor vê quantos alunos
-  // estão logados. Nunca a data/hora atual.
+  // Aluno vê os próprios dias e horário de aula; professor vê as contagens
+  // de professores e alunos logados. Nunca a data/hora atual.
   const studentSchedule = [session.schedule, session.time]
     .filter(Boolean)
     .join(" · ");
 
   return (
     <div
-      className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-0.25 max-[480px]:flex-col ${className ?? ""}`}
+      className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-px max-[480px]:flex-col ${className ?? ""}`}
     >
       {/* Avatar, nome e botão do dashboard da conta conectada. */}
       <div
@@ -138,6 +130,12 @@ export const AccountBar = ({ className }: { className?: string }) => {
             : ""
         }`}
       >
+        <Button
+          ariaLabel="Dashboard"
+          icon={<Eye />}
+          pressed={location.pathname.startsWith(dashboardPath)}
+          href={dashboardPath}
+        />
         <span
           className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
           aria-hidden="true"
@@ -156,39 +154,13 @@ export const AccountBar = ({ className }: { className?: string }) => {
             )
           ) : (
             <p className="text-xs text-gray-500 dark:text-gray-400">
-              students logged:{" "}
-              <span className="font-bold tabular-nums">
-                {connectedStudentCount}
-              </span>
+              T: <span className="font-bold tabular-nums">{connectedTeacherCount}</span>
+              {" · "}
+              S: <span className="font-bold tabular-nums">{connectedStudentCount}</span>
             </p>
           )}
         </div>
-        <Button
-          ariaLabel="Dashboard"
-          icon={<Eye />}
-          pressed={location.pathname.startsWith(dashboardPath)}
-          href={dashboardPath}
-          className={dashboardToneClasses[session.role]}
-        />
       </div>
-      {session.role === "teacher" && (
-        <>
-          <span
-            className={`flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${connectedTeacherCount > 0 ? "bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-200" : "bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-200"}`}
-            aria-label={`${connectedTeacherCount} professores logados`}
-            title={`${connectedTeacherCount} professores logados`}
-          >
-            {connectedTeacherCount}
-          </span>
-          <span
-            className={`flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${connectedStudentCount > 0 ? "bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-200" : "bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-200"}`}
-            aria-label={`${connectedStudentCount} alunos conectados`}
-            title={`${connectedStudentCount} alunos conectados`}
-          >
-            {connectedStudentCount}
-          </span>
-        </>
-      )}
       {selectedStudent && (
         <AccountSummary
           name={selectedStudent.name}
