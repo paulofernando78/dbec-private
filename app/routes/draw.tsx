@@ -11,10 +11,16 @@ import themes from "@/data/content/games/draw-and-guess/themes.json";
 import { notifySessionActivity } from "@/hooks/useSession";
 
 type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
+type Difficulty = "beginner" | "intermediate" | "advanced";
+const difficulties: { id: Difficulty; label: string }[] = [
+  { id: "beginner", label: "Beginner" },
+  { id: "intermediate", label: "Intermediate" },
+  { id: "advanced", label: "Advanced" },
+];
 type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
   type: "room:state"; status: "lobby" | "playing" | "round-end" | "finished";
-  themeId: string; hostId: string; players: Player[]; round: number;
+  themeId: string; difficulty: Difficulty; hostId: string; players: Player[]; round: number;
   drawerId: string | null; word: string | null; wordLength: number; hint: string | null;
   strokes: DrawOperation[]; guesses: { playerId: string; name: string; guess: string; correct: boolean }[];
   revealedWord: string | null;
@@ -40,6 +46,7 @@ export default function DrawAndGuess() {
   const [session, setSession] = useState<Session | null>(null);
   const [roomCode, setRoomCode] = useState("");
   const [themeId, setThemeId] = useState(themes[0].id);
+  const [difficulty, setDifficulty] = useState<Difficulty>("beginner");
   const [room, setRoom] = useState<Room | null>(null);
   const [connection, setConnection] = useState("idle");
   const [error, setError] = useState("");
@@ -63,6 +70,7 @@ export default function DrawAndGuess() {
   const isDrawer = room?.drawerId === myId;
   const drawerName = room?.players.find((player) => player.id === room.drawerId)?.name ?? "Player";
   const selectedTheme = themes.find((theme) => theme.id === (room?.themeId ?? themeId));
+  const selectedDifficulty = difficulties.find((level) => level.id === (room?.difficulty ?? difficulty));
 
   function send(message: object) {
     if (socketRef.current?.readyState === WebSocket.OPEN) socketRef.current.send(JSON.stringify(message));
@@ -104,7 +112,7 @@ export default function DrawAndGuess() {
   async function createRoom() {
     setError("");
     try {
-      const response = await fetch("/api/draw", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ themeId }) });
+      const response = await fetch("/api/draw", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ themeId, difficulty }) });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error ?? "The room could not be created.");
       connect(result.code);
@@ -148,13 +156,21 @@ export default function DrawAndGuess() {
         {session && <Card className="mb-4 shadow-sm"><AccountSummary name={session.displayName} role={session.role} online subtitle={session.role === "student" ? "Full access" : "Teacher"} /></Card>}
         {!room ? (
           <GameRoomEntryCard>
-            <p className="mb-4 text-slate-500">Choose a theme, create a room, and share its code. Players draw and guess English words on their own devices.</p>
+            <p className="mb-4 text-slate-500">Choose a theme and level, create a room, and share its code. Players draw and guess English words on their own devices.</p>
             <label htmlFor="draw-theme" className="mb-2 block font-bold">Theme</label>
             <div className="relative mb-4">
               <select id="draw-theme" value={themeId} onChange={(event) => setThemeId(event.target.value)} className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500">
                 {themes.map((theme) => <option key={theme.id} value={theme.id}>{theme.label}</option>)}
               </select>
               <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700" />
+            </div>
+            <p className="mb-2 font-bold">Level</p>
+            <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="Word level">
+              {difficulties.map((level) => (
+                <Button key={level.id} pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={difficulty === level.id ? "outline-2 outline-offset-2 outline-green-600" : ""}>
+                  {level.label}
+                </Button>
+              ))}
             </div>
             {session && <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>}
             <div className="flex gap-2"><input value={roomCode} onChange={(event) => setRoomCode(event.target.value.replace(/\D/g, "").slice(0, 5))} onKeyDown={(event) => { if (event.key === "Enter") connect(roomCode); }} placeholder="ROOM CODE" aria-label="Room code" inputMode="numeric" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-center text-xl font-black tracking-widest text-slate-900" /><Button onClick={() => connect(roomCode)} icon={<LogIn />}>Join</Button></div>
@@ -163,7 +179,7 @@ export default function DrawAndGuess() {
           </GameRoomEntryCard>
         ) : (
           <div className="space-y-4">
-            <Card className="bg-(--surface) shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-black uppercase text-slate-400">Room · {selectedTheme?.label}</p><div className="flex items-center gap-2"><span className="text-3xl font-black tracking-widest">{roomCode}</span><Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} /></div></div><div className="flex items-center gap-3"><span className="flex items-center gap-2 text-sm font-bold"><Users className="size-4" />{room.players.filter((player) => player.connected).length} players</span>{isHost && room.status === "lobby" && <Button disabled={room.players.filter((player) => player.connected).length < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}{isHost && room.status === "playing" && <Button onClick={() => send({ type: "game:skip" })}>Skip word</Button>}{isHost && room.status === "round-end" && <Button onClick={() => send({ type: "game:next" })}>Next word</Button>}</div></div></Card>
+            <Card className="bg-(--surface) shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-black uppercase text-slate-400">Room · {selectedTheme?.label} · {selectedDifficulty?.label}</p><div className="flex items-center gap-2"><span className="text-3xl font-black tracking-widest">{roomCode}</span><Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} /></div></div><div className="flex items-center gap-3"><span className="flex items-center gap-2 text-sm font-bold"><Users className="size-4" />{room.players.filter((player) => player.connected).length} players</span>{isHost && room.status === "lobby" && <Button disabled={room.players.filter((player) => player.connected).length < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}{isHost && room.status === "playing" && <Button onClick={() => send({ type: "game:skip" })}>Skip word</Button>}{isHost && room.status === "round-end" && <Button onClick={() => send({ type: "game:next" })}>Next word</Button>}</div></div></Card>
             <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
               <Card title="Players" className="bg-(--surface) shadow-sm"><ul className="space-y-2">{room.players.map((player) => <li key={player.id} className="rounded-lg bg-(--background) p-2"><div className="flex items-center gap-2"><span className={`size-2 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} /><strong className="min-w-0 flex-1 truncate">{player.name}{player.id === myId ? " (you)" : ""}</strong></div><p className="text-xs text-slate-500">{player.score} points{player.id === room.drawerId ? " · drawing" : ""}</p></li>)}</ul></Card>
               <Card title={room.status === "lobby" ? "Waiting for players" : room.status === "playing" ? `Round ${room.round} · ${drawerName} is drawing` : "Round complete"} className="min-h-112 bg-(--surface) shadow-sm">

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
-import { GraduationCap, Presentation } from "lucide-react";
+import { Eye, GraduationCap, Presentation } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
 import { Button } from "@/components/ui/Button";
@@ -165,7 +165,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
         </div>
         <Button
           ariaLabel="Dashboard"
-          icon={session.role === "teacher" ? <Presentation /> : <GraduationCap />}
+          icon={<Eye />}
           pressed={location.pathname.startsWith(dashboardPath)}
           href={dashboardPath}
           className={dashboardToneClasses[session.role]}
