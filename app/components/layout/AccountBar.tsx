@@ -1,11 +1,9 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
-import { Presentation } from "lucide-react";
+import { GraduationCap, Presentation } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
 import { Button } from "@/components/ui/Button";
-//! Arrumar depois
-import { Student } from "../icons/Student";
 import { useSession } from "@/hooks/useSession";
 import { onlineAvatarClasses } from "@/utils/avatar-theme";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
@@ -144,7 +142,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
           className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
           aria-hidden="true"
         >
-          {session.role === "teacher" ? <Presentation className="size-5" /> : <Student className="size-5" />}
+          {session.role === "teacher" ? <Presentation className="size-5" /> : <GraduationCap className="size-5" />}
         </span>
         <div className="leading-tight whitespace-nowrap">
           <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
@@ -167,7 +165,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
         </div>
         <Button
           ariaLabel="Dashboard"
-          icon={session.role === "teacher" ? <Presentation /> : <Student />}
+          icon={session.role === "teacher" ? <Presentation /> : <GraduationCap />}
           pressed={location.pathname.startsWith(dashboardPath)}
           href={dashboardPath}
           className={dashboardToneClasses[session.role]}
