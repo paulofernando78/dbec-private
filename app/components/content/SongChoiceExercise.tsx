@@ -350,7 +350,7 @@ export function SongChoiceExercise({
         <div
           className={
             started
-              ? "flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center lg:gap-6"
+              ? "flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start lg:gap-6"
               : ""
           }
         >
