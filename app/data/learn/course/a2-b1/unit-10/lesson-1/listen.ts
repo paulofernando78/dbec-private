@@ -22,27 +22,27 @@ export const listen = {
     ["A", [mark("Neither can I"), ". Let's limit each planning meeting to thirty minutes."]],
     ["B", ["Deal. I think we'll make a good team."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What will speakers A and B plan together?",
-  options: ["The conference schedule", "The company budget", "The volunteer interviews"],
-  answer: "The conference schedule",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly doing?",
+  options: [
+    "Dividing tasks for an event",
+    "Interviewing for a new job",
+    "Planning a company party",
+  ],
+  answer: "Dividing tasks for an event",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "What will speakers A and B plan together?",
+      answer: "The conference schedule",
+    },
     {
       question: "Who will lead the volunteer training?",
       answer: "Speaker B.",
     },
     {
-      question: "What time does speaker A turn off the work phone?",
-      answer: "At eight.",
-    },
-    {
       question: "Who will manage the budget?",
       answer: "Speaker A.",
-    },
-    {
-      question: "How often will speaker A review the expenses?",
-      answer: "Every Friday.",
     },
     {
       question: "How long will each planning meeting be?",

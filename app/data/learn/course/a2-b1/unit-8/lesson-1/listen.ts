@@ -20,12 +20,20 @@ export const listen = {
     ["A", ["The last Friday in October is an evening ", mark("when neighbors share food and music"), ". This year, I'm bringing homemade bread."]],
     ["B", ["That sounds wonderful. I'd love to visit it someday."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Who graduates this year?",
-  options: ["Speaker B's sister", "Speaker A's brother", "Speaker B's cousin"],
-  answer: "Speaker B's sister",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
+  options: [
+    "Special days in their communities",
+    "A holiday they dislike",
+    "Plans for a family dinner",
+  ],
+  answer: "Special days in their communities",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "Who graduates this year?",
+      answer: "Speaker B’s sister",
+    },
     {
       question: "On what date does the town hold its summer festival?",
       answer: "June 21.",
@@ -35,16 +43,8 @@ export const listen = {
       answer: "At two in the afternoon.",
     },
     {
-      question: "Where do local artists perform?",
-      answer: "In the park.",
-    },
-    {
       question: "When is the neighborhood celebration?",
       answer: "On the last Friday in October.",
-    },
-    {
-      question: "What is speaker A bringing this year?",
-      answer: "Homemade bread.",
     },
   ],
 } satisfies ListenData;

@@ -6,7 +6,7 @@ export const languageFocus = {
   slug: "language-focus",
   label: "Language focus",
   instruction:
-    "Compare careers using adjectives, verbs, nouns, and past participles.",
+    "Compare careers using adjectives, verbs, adverbs, nouns, and past participles.",
   items: [
     [
       ["Being a nurse sounds ", bold("more challenging than"), " being an accountant, but it isn't ", bold("as predictable as"), " office work."],

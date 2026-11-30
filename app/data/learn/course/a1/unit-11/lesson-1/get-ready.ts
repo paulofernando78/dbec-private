@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "A birthday party or a trip?" },
+          { prompt: "What is Laura going to do?", support: ["She’s going to have a party."] },
         ],
       },
 

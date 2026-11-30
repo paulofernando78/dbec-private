@@ -10,24 +10,26 @@ export const listen = {
     "/media/audio/learn/course/a2-b1/unit-11/lesson-2-countries-in-focus/listen/listen.mp3",
   dialogue: [
     ["A", ["We need three facts for our international fair display. Which country should we start with?"]],
-    ["B", ["Let's start with Brazil. People ", mark("speak"), " Portuguese there, so we can write, ‘Portuguese ", mark("is spoken"), " in Brazil.’"]],
-    ["A", ["Good. More than two hundred million people live there."]],
-    ["B", ["For our second fact, farmers ", mark("grow"), " coffee in Colombia."]],
-    ["A", ["Right. Coffee ", mark("is grown"), " in Colombia, especially in the country's central region."]],
-    ["B", ["What should our final country be?"]],
-    ["A", ["Iceland. Many homes ", mark("use"), " geothermal energy there."]],
-    ["B", ["Then let's write, ‘Geothermal energy ", mark("is used"), " in many Icelandic homes.’ It helps heat buildings and water."]],
-    ["A", ["Perfect. I'll print a map for each country this afternoon."]],
-    ["B", ["And I'll add the facts to the display before class tomorrow."]],
+    ["B", ["Brazil. Portuguese ", mark("is spoken"), " there, and more than two hundred million people live in the country."]],
+    ["A", ["That's a good one. What about our second country?"]],
+    ["B", ["Colombia. Coffee ", mark("is grown"), " there, especially in the central region."]],
+    ["A", ["Right. And for the last one?"]],
+    ["B", ["Iceland. Geothermal energy ", mark("is used"), " in many Icelandic homes; it heats buildings and water."]],
+    ["A", ["That's an interesting mix. I'll print a map for each country this afternoon."]],
+    ["B", ["Great. And I'll add the facts to the display before class tomorrow."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Which language is spoken in Brazil?",
-  options: ["Portuguese", "Spanish", "English"],
-  answer: "Portuguese",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly doing?",
+  options: [
+    "Preparing facts for an international fair",
+    "Planning a trip to Iceland",
+    "Writing a report about farming",
+  ],
+  answer: "Preparing facts for an international fair",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "How many people live in Brazil according to speaker A?",
+      question: "How many people live in Brazil according to speaker B?",
       answer: "More than two hundred million.",
     },
     {
@@ -41,10 +43,6 @@ export const listen = {
     {
       question: "What is geothermal energy used to heat in Iceland?",
       answer: "Buildings and water.",
-    },
-    {
-      question: "When will speaker B add the facts to the display?",
-      answer: "Before class tomorrow.",
     },
   ],
 } satisfies ListenData;

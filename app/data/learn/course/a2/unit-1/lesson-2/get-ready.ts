@@ -15,12 +15,12 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           {
-            prompt: "What might these students have in common?",
-            support: ["They might both ..."],
+            prompt: "Where are they?",
+            support: ["They’re at a café."],
           },
           {
-            prompt: "How could one person politely join this conversation?",
-            support: ["They could say ..."],
+            prompt: "What do you ask a new classmate?",
+            support: ["Are you free after class?"],
           },
         ],
       },

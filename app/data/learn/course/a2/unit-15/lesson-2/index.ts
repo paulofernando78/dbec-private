@@ -1,9 +1,13 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["15/2"];
-const focusedLanguage = { ...languageFocus, items: languageFocus.items.slice(0, 4) };
+const focusedLanguage = {
+  ...languageFocus,
+  items: languageFocus.items.slice(0, 4),
+};
 
 const useIt = {
   type: "use-it" as const,
@@ -17,10 +21,19 @@ const useIt = {
     "The final receiver repeats the fact and action. Compare them with Student A's original and correct any change.",
   ],
   model: [
-    ["A", "Please tell Maya that the meeting is at ten. Ask her to bring the report."],
+    [
+      "A",
+      "Please tell Maya that the meeting is at ten. Ask her to bring the report.",
+    ],
     ["B", "Okay. The meeting is at ten, and Maya needs to bring the report."],
-    ["B", "Please tell Maya that the meeting is at ten. Please ask her to bring the report."],
-    ["C", "The meeting is at ten, and I need to bring the report. Is that right?"],
+    [
+      "B",
+      "Please tell Maya that the meeting is at ten. Please ask her to bring the report.",
+    ],
+    [
+      "C",
+      "The meeting is at ten, and I need to bring the report. Is that right?",
+    ],
   ] as const,
 };
 
@@ -30,6 +43,7 @@ export const a2Unit15Lesson2 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return focusedLanguage;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

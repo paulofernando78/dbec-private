@@ -26,11 +26,15 @@ export const listen = {
     ["A", ["And what do you usually eat with them?"]],
     ["B", [mark("Finally"), ", serve them with rice."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What are the speakers preparing?",
-  options: ["Roasted vegetables", "Macaroni", "A fruit salad"],
-  answer: "Roasted vegetables",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What is speaker B explaining?",
+  options: [
+    "How to prepare a dish",
+    "Where to buy vegetables",
+    "How to set the table",
+  ],
+  answer: "How to prepare a dish",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
       question: "What should you do first?",
@@ -39,10 +43,6 @@ export const listen = {
     {
       question: "Where should you place the vegetables?",
       answer: "On a baking tray.",
-    },
-    {
-      question: "What should you add before roasting them?",
-      answer: "Olive oil and some seasoning.",
     },
     {
       question: "How long should you roast the vegetables?",

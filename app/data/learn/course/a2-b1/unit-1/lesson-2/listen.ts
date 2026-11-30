@@ -21,11 +21,11 @@ export const listen = {
     ["A", ["So you were outdoors most of the day?"]],
     ["B", ["Exactly. I ", mark("didn't use to stay"), " indoors very much."]],
   ],
-  questionInstruction: "Choose the correct answer.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
   question: "What is speaker B mainly describing?",
   options: ["Childhood routines", "A current school schedule", "Plans for the weekend"],
   answer: "Childhood routines",
-  followUpInstruction: "Answer the questions.",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
       question: "How did speaker B get to school?",
@@ -38,6 +38,10 @@ export const listen = {
     {
       question: "Did speaker B use to own a phone?",
       answer: "No, speaker B didn't use to own a phone.",
+    },
+    {
+      question: "Why didn't speaker B's parents call?",
+      answer: "Because speaker B didn't use to own a phone.",
     },
   ],
 } satisfies ListenData;

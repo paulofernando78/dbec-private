@@ -15,7 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "A school reunion or a sports game?" },
-          { prompt: "What was your favorite subject at school?" },
+          { prompt: "What was your favorite subject at school?", support: ["My favorite subject was history."] },
         ],
       },
 

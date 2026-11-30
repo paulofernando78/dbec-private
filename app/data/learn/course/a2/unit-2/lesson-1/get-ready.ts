@@ -15,12 +15,12 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           {
-            prompt: "What job could the person in this setting have? Which detail gives you a clue?",
-            support: ["They could be a ... because ..."],
+            prompt: "What can you see in their hands?",
+            support: ["She has a notebook and he has a yoga mat."],
           },
           {
-            prompt: "What would you ask to learn where this person works?",
-            support: ["I would ask ..."],
+            prompt: "What do you do?",
+            support: ["I’m a fitness instructor."],
           },
         ],
       },

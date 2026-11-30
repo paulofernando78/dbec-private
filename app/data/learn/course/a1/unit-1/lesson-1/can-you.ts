@@ -4,11 +4,11 @@ export const canYou = {
   type: "can-you",
   slug: "can-you",
   label: "Your progress",
-  instruction: "Mini-conversation without the model. Check each success.",
+  instruction:
+    "Have the conversation again without the model. Check what you can do now.",
   checks: [
-    "Hello / Hi",
-    "I’m… / My name is…",
-    "What’s your name?",
-    "Nice to meet you, too.",
+    "Can you greet someone and say your name?",
+    "Can you ask someone their name?",
+    "Can you introduce a classmate to another person?",
   ],
 } satisfies CanYouData;

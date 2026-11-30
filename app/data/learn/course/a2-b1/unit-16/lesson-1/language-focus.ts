@@ -13,7 +13,7 @@ export const languageFocus = {
       "Stress asked, submit, report, and before noon.",
       "ask + object + to + base verb",
       undefined,
-      "‘Por favor, envie o relatório antes do meio-dia.’ — Ela me pediu para enviar o relatório antes do meio-dia.",
+      "“Por favor, envie o relatório antes do meio-dia.” — Ela me pediu para enviar o relatório antes do meio-dia.",
       "Affirmative requests",
     ],
     [
@@ -22,7 +22,7 @@ export const languageFocus = {
       "Stress told, submit, report, and before noon.",
       "tell + object + to + base verb",
       undefined,
-      "‘Envie o relatório antes do meio-dia.’ — Ela me disse para enviar o relatório antes do meio-dia.",
+      "“Envie o relatório antes do meio-dia.” — Ela me disse para enviar o relatório antes do meio-dia.",
       "Affirmative requests",
     ],
     [
@@ -31,7 +31,7 @@ export const languageFocus = {
       "Stress asked, not to share, and access code.",
       "ask + object + not to + base verb",
       undefined,
-      "‘Não compartilhe o código de acesso.’ — Ele me pediu para não compartilhar o código de acesso.",
+      "“Não compartilhe o código de acesso.” — Ele me pediu para não compartilhar o código de acesso.",
       "Negative requests",
     ],
     [
@@ -40,7 +40,7 @@ export const languageFocus = {
       "Stress told, not to share, and access code.",
       "tell + object + not to + base verb",
       undefined,
-      "‘Não compartilhe o código de acesso.’ — Ele me disse para não compartilhar o código de acesso.",
+      "“Não compartilhe o código de acesso.” — Ele me disse para não compartilhar o código de acesso.",
       "Negative requests",
     ],
     [
@@ -49,7 +49,7 @@ export const languageFocus = {
       "Stress manager, asked, reserve, and conference room.",
       "ask + object + to + base verb",
       undefined,
-      "‘Você poderia reservar a sala de reuniões?’ — A gerente me pediu para reservar a sala de reuniões.",
+      "“Você poderia reservar a sala de reuniões?” — A gerente me pediu para reservar a sala de reuniões.",
       "Polite requests",
     ],
   ],

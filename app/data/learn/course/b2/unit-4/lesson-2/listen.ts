@@ -4,12 +4,12 @@ import { mark } from "@/helpers/content";
 export const listen = {
   type: "listen",
   slug: "listen",
-  label: "Conversation",
+  label: "Listen",
   instruction: "Listen to two friends discussing sleeping habits and possible solutions.",
   audio: "",
   dialogue: [
     ["Lena", ["You seem tired. Did you have another sleepless night?"]],
-    ["Ravi", ["Pretty much. Even if I'm exhausted, I stay wide awake as soon as I get into bed."]],
+    ["Ravi", ["Pretty much. Even if I'm exhausted, I stay wide awake in bed."]],
     ["Lena", ["Could it be your evening routine?"]],
     ["Ravi", ["Possibly. I work late and check messages just in case a client needs something."]],
     ["Lena", ["Considering that your brain never gets a chance to slow down, it's not surprising you can't drift off."]],

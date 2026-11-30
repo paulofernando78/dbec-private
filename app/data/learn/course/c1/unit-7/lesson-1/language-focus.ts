@@ -1,0 +1,103 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Discuss social trends, describe personal and generational lifestyle changes, and analyze how change affects different people using optional and required relative pronouns and prefixes that create antonyms.",
+  items: [
+    [
+      [
+        "The routines ",
+        bold("that"),
+        " we once associated with stability are precisely ",
+        bold("what"),
+        " younger generations are questioning.",
+      ],
+      "That introduces a defining relative clause and refers to the routines. Because it is the object of associated with, it can be left out. The what-clause names the thing being questioned.",
+      "Stress routines and questioning. That is weak /ðət/ and links to we: /ðət wiː/.",
+      "defining relative clause: noun + (that/which) + subject + verb · the object pronoun may be omitted · what + clause after be as a nominal",
+      undefined,
+      "As rotinas que antes associávamos à estabilidade são exatamente o que as gerações mais jovens estão questionando.",
+      "Optional relative pronouns",
+    ],
+    [
+      [
+        "A lifestyle ",
+        bold("that looks liberating"),
+        " from the outside may still involve considerable ",
+        bold("economic insecurity"),
+        ".",
+      ],
+      "Here that is the subject of the relative clause, so it cannot be omitted. Liberating means freeing, and economic insecurity is the constant uncertainty of not having a reliable income.",
+      "Stress liberating and insecurity. Insecurity takes its stress on the third syllable: /ˌɪnsɪˈkjʊərəti/.",
+      "subject relative pronoun is obligatory: noun + that/which + verb · that cannot be deleted here · the prefix in- forms the antonym of security",
+      undefined,
+      "Um estilo de vida que parece libertador visto de fora ainda pode envolver considerável insegurança econômica.",
+      "Required relative pronouns",
+    ],
+    [
+      [
+        "The changes ",
+        bold("affecting"),
+        " urban professionals are not necessarily ",
+        bold("the ones"),
+        " rural communities experience.",
+      ],
+      "Affecting urban professionals is a reduced relative clause: who or which are + -ing becomes just the -ing form. The ones substitutes the plural noun and is followed by a zero relative pronoun.",
+      "Stress affecting and ones, and link the ones to rural: /ðə wʌnz ˈrʊərəl/.",
+      "reduced relative: noun + -ing clause with no pronoun · the ones + zero relative pronoun · the one/the ones for substitution",
+      undefined,
+      "As mudanças que afetam profissionais urbanos não são necessariamente as que as comunidades rurais vivem.",
+      "Reduced relative clauses",
+    ],
+    [
+      [
+        "My parents, ",
+        bold("who"),
+        " worked the same hours for thirty years, find my restlessness ",
+        bold("incomprehensible"),
+        ".",
+      ],
+      "A non-defining relative clause adds extra information about someone already identified and needs commas on both sides. Incomprehensible means impossible to understand or accept.",
+      "Drop your pitch after parents and pause. Incomprehensible stresses the fourth syllable: /ɪnˌkɒmprɪˈhensəbl/.",
+      "non-defining relative: comma + who/which + clause + comma · that is not possible in this position · in-/im- before a consonant forms a negative adjective",
+      undefined,
+      "Meus pais, que trabalharam os mesmos horários por trinta anos, acham minha inquietude incompreensível.",
+      "Non-defining relative clauses",
+    ],
+    [
+      [
+        "The assumptions ",
+        bold("on which"),
+        " my old job rested were increasingly ",
+        bold("unsustainable"),
+        ".",
+      ],
+      "Preposition + which is the formal written alternative to which … on or where. Unsustainable means impossible to maintain at the same level over time.",
+      "Stress assumptions and unsustainable, and keep on which together: /ɒn wɪtʃ/. Unsustainable stresses the third syllable.",
+      "preposition + which + clause (formal) · the preposition may also stay at the end: which my job rested on · un- + sustainable",
+      undefined,
+      "As premissas sobre as quais meu antigo emprego se apoiava eram cada vez mais insustentáveis.",
+      "Preposition + which",
+    ],
+    [
+      [
+        "The colleague ",
+        bold("whose"),
+        " contract was renewed has since become ",
+        bold("disillusioned"),
+        " with the role.",
+      ],
+      "Whose shows possession and cannot be omitted; it replaces his, her, or their. Disillusioned means disappointed after discovering that something is not as good as you expected.",
+      "Stress colleague and disillusioned. Whose is /huːz/ and links to contract.",
+      "whose + noun + clause · become disillusioned with + noun or -ing · the prefix dis- reverses the sense of illusion",
+      undefined,
+      "O colega cujo contrato foi renovado desde então se desiludiu com o cargo.",
+      "Whose and prefixes",
+    ],
+  ],
+} satisfies LanguageFocusData;

@@ -42,7 +42,7 @@ export const listen = {
       ["That's true. And when people do drive, there isn't ", mark("enough"), " parking downtown."],
     ],
   ],
-  questionInstruction: "Choose the correct answer.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
   question: "What are the speakers mainly discussing?",
   options: [
     "Problems and services in their city",
@@ -50,7 +50,7 @@ export const listen = {
     "A new apartment",
   ],
   answer: "Problems and services in their city",
-  followUpInstruction: "Answer the questions.",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
       question: "What causes pollution downtown?",
@@ -63,6 +63,10 @@ export const listen = {
     {
       question: "What isn't there enough of?",
       answer: "There aren't enough police officers, and there isn't enough parking.",
+    },
+    {
+      question: "What should happen to the number of cars?",
+      answer: "There should be fewer cars on the road.",
     },
   ],
 } satisfies ListenData;

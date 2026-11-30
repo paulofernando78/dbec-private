@@ -42,7 +42,7 @@ export const listen = {
       ["No, and we don't get ", mark("as much natural light as"), " before. I think we should keep looking."],
     ],
   ],
-  questionInstruction: "Choose the correct answer.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
   question: "How do the speakers feel about the house?",
   options: [
     "It has several problems, so they may keep looking",
@@ -50,7 +50,7 @@ export const listen = {
     "It is better than their previous homes in every way",
   ],
   answer: "It has several problems, so they may keep looking",
-  followUpInstruction: "Answer the questions.",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
       question: "Why isn't the house suitable for the family?",
@@ -63,6 +63,10 @@ export const listen = {
     {
       question: "How does this house compare with the other homes?",
       answer: "It doesn't have as many closets as the other one, and they don't get as much natural light as before.",
+    },
+    {
+      question: "What is positive about the balcony?",
+      answer: "It is just as sunny as the one in their old apartment.",
     },
   ],
 } satisfies ListenData;

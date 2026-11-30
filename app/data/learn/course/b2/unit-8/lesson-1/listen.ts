@@ -4,7 +4,7 @@ import { mark } from "@/helpers/content";
 export const listen = {
   type: "listen",
   slug: "listen",
-  label: "Conversation",
+  label: "Listen",
   instruction: "Listen to two managers discussing candidates for a creative role.",
   audio: "",
   dialogue: [

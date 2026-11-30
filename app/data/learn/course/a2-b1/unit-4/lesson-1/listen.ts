@@ -30,19 +30,23 @@ export const listen = {
     ["B", [mark("Did"), " you ", mark("go"), " alone?"]],
     ["A", ["No, I ", mark("went"), " with my cousin."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Where did speaker B climb a volcano?",
-  options: ["Costa Rica", "Thailand", "Argentina"],
-  answer: "Costa Rica",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
+  options: [
+    "Experiences they have had",
+    "Plans for next summer",
+    "A class they are taking",
+  ],
+  answer: "Experiences they have had",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "Where did speaker B climb a volcano?",
+      answer: "Costa Rica",
+    },
     {
       question: "When did speaker B climb the volcano?",
       answer: "Speaker B climbed it three years ago.",
-    },
-    {
-      question: "How were the views?",
-      answer: "The views were incredible.",
     },
     {
       question: "Has speaker A ever taken a pottery class?",
@@ -51,10 +55,6 @@ export const listen = {
     {
       question: "What workshop did speaker A join last summer?",
       answer: "A photography workshop.",
-    },
-    {
-      question: "Who went to the workshop with speaker A?",
-      answer: "Speaker A's cousin.",
     },
   ],
 } satisfies ListenData;

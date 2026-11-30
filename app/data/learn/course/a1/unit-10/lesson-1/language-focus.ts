@@ -7,7 +7,8 @@ export const languageFocus = {
   slug: "language-focus",
   label: "Language focus",
   component: Sports,
-  instruction: "Use simple present Wh-questions to ask about sports.",
+  instruction:
+    "Use simple present questions to ask about sports you play and watch.",
   items: [
     [
       [bold("What sports do you play"), "? — I play tennis and volleyball."],
@@ -62,6 +63,15 @@ export const languageFocus = {
       undefined,
       "A que horas você começa? — Às sete e meia da noite.",
       "Questions with what time",
+    ],
+    [
+      [bold("Do you watch soccer"), "? — Yes, I watch it every weekend."],
+      "Ask about a sport you watch, not play. Answer with a frequency.",
+      "Use rising intonation. Stress WATCH and EVERY WEEKend.",
+      "Do + you + watch + sport? · Yes, I watch it + frequency.",
+      undefined,
+      "Você assiste futebol? — Sim, assisto todo fim de semana.",
+      "Sports you watch",
     ],
   ],
 } satisfies LanguageFocusData;

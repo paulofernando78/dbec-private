@@ -5,7 +5,8 @@ export const languageFocus = {
   type: "language-focus",
   slug: "language-focus",
   label: "Language focus",
-  instruction: "Listen, repeat, and notice how this and these describe objects in different places.",
+  instruction:
+    "Listen, repeat, and notice how we ask about objects and say where they are.",
   items: [
     [
       [bold("This laptop is"), " ", bold("on"), " the desk."],
@@ -66,6 +67,24 @@ export const languageFocus = {
       "Estes cadernos estão sobre a mesa.",
       "More than one object and its place",
       [{ image: "/media/images/learn/course/a1/unit-2/lesson-1-whats-this/language-focus/notebooks.avif?v=1", caption: "These notebooks are on the desk." }],
+    ],
+    [
+      [bold("What’s this"), "? — It’s a laptop."],
+      "Ask about one object near you. Answer with it’s and a singular noun.",
+      "Use rising intonation. Stress THIS and LAPtop.",
+      "What’s + this? · It’s + a/an + singular noun.",
+      undefined,
+      "O que é isto? — É um laptop.",
+      "Asking about one object",
+    ],
+    [
+      [bold("What are these"), "? — They’re keys."],
+      "Ask about two or more objects near you. Answer with they’re and a plural noun.",
+      "Use rising intonation. Stress THESE and KEYS.",
+      "What are + these? · They’re + plural noun.",
+      undefined,
+      "O que são estes? — São chaves.",
+      "Asking about more than one object",
     ],
   ],
 } satisfies LanguageFocusData;

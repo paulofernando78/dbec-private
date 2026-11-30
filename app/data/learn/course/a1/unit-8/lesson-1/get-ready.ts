@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Name one thing you can see." },
+          { prompt: "What does Eric do?", support: ["He’s a designer."] },
         ],
       },
 

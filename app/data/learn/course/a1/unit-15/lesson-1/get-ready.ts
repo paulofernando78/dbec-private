@@ -14,8 +14,9 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Are these family photos?" },
-          { prompt: "Who’s in one of your family photos?" },
+          { prompt: "Are these family photos?", support: ["Yes, they are."] },
+          { prompt: "Who’s in one of your family photos?", support: ["My mother and my brother are in this photo."] },
+          { prompt: "Where were you born?", support: ["I was born in Recife."] },
         ],
       },
 

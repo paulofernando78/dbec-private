@@ -1,15 +1,20 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["7/1"];
-const focusedLanguage = { ...languageFocus, items: languageFocus.items.slice(0, 4) };
+const focusedLanguage = {
+  ...languageFocus,
+  items: languageFocus.items.slice(0, 4),
+};
 
 const useIt = {
   type: "use-it" as const,
   slug: "use-it",
   label: "Use it",
-  instruction: "Interview a partner and reconstruct a three-event weekend timeline.",
+  instruction:
+    "Interview a partner and reconstruct a three-event weekend timeline.",
   prompts: [
     "Round 1: use the model. Change the activities and places.",
     "Ask one Wh-question and at least one yes/no question with did.",
@@ -30,6 +35,7 @@ export const a2Unit7Lesson1 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return focusedLanguage;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

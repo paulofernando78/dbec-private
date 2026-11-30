@@ -5,7 +5,8 @@ export const languageFocus = {
   type: "language-focus",
   slug: "language-focus",
   label: "Language focus",
-  instruction: "Give clear reasons for opinions and outcomes.",
+  instruction:
+    "Describe features and give reasons using because, since, because of, for, due to, and the reason.",
   items: [
     [
       ["The Firefly is famous ", bold("for"), " its fantastic music."],

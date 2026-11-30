@@ -32,27 +32,23 @@ export const listen = {
       ["I do. My roommates won't clean the kitchen, either. I wish they ", mark("would clean"), " it more often."],
     ],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What does speaker B wish they could afford?",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
   options: [
-    "A small studio",
-    "A new car",
-    "A longer vacation",
+    "Things speaker B wants to change",
+    "Plans for a new apartment",
+    "A problem at the office",
   ],
-  answer: "A small studio",
-  followUpInstruction: "Answer the questions.",
+  answer: "Things speaker B wants to change",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "How many roommates does speaker B live with?",
-      answer: "Speaker B lives with two roommates.",
+      question: "What does speaker B wish they could afford?",
+      answer: "A small studio",
     },
     {
       question: "What does speaker B wish were different about the living situation?",
       answer: "Speaker B wishes they didn't live with roommates and had a place of their own.",
-    },
-    {
-      question: "How does speaker B describe the new job?",
-      answer: "Speaker B says it is exhausting.",
     },
     {
       question: "What does speaker B wish were different at work?",

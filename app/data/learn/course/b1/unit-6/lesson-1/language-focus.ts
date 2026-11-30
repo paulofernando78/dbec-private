@@ -6,7 +6,7 @@ export const languageFocus = {
   slug: "language-focus",
   label: "Language focus",
   instruction:
-    "Describe faults and damage using past participles as adjectives and nouns.",
+    "Describe faults and damage using past participles as adjectives and related nouns.",
   items: [
     [
       ["The suitcase lining is ", bold("torn"), ". The car is ", bold("damaged"), "."],

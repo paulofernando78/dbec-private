@@ -21,19 +21,23 @@ export const listen = {
     ["B", ["A little. ", mark("If I move abroad"), ", ", mark("I won't see my family as often"), ". I'd call them every Sunday."]],
     ["A", ["It sounds like a big decision, but you have time to think about it."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What will speaker B qualify for after completing the course?",
-  options: ["An internship", "A scholarship", "A teaching position"],
-  answer: "An internship",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly discussing?",
+  options: [
+    "Possible results of speaker B’s plans",
+    "A course speaker A is taking",
+    "Problems with a design project",
+  ],
+  answer: "Possible results of speaker B’s plans",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "What will speaker B qualify for after completing the course?",
+      answer: "An internship",
+    },
     {
       question: "What kind of team may speaker B work with?",
       answer: "An international team.",
-    },
-    {
-      question: "How often will speaker B practice English with that team?",
-      answer: "Every day.",
     },
     {
       question: "Where might speaker B apply for a position?",
@@ -42,10 +46,6 @@ export const listen = {
     {
       question: "Who won't speaker B see as often after moving abroad?",
       answer: "The family.",
-    },
-    {
-      question: "When would speaker B call the family?",
-      answer: "Every Sunday.",
     },
   ],
 } satisfies ListenData;

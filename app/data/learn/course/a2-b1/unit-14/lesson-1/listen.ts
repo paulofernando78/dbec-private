@@ -10,8 +10,8 @@ export const listen = {
     "/media/audio/learn/course/a2-b1/unit-14/lesson-1-what-does-that-gesture-mean/listen/listen.mp3",
   dialogue: [
     ["A", ["The video has no sound. Why is the woman holding up one open hand?"]],
-    ["B", ["It ", mark("might"), " or ", mark("may"), " mean she wants the man to wait."]],
-    ["A", [mark("Maybe"), " she wants him to wait while she answers the phone."]],
+    ["B", ["It ", mark("might"), " mean she wants the man to wait."]],
+    ["A", [mark("Maybe"), ". She ", mark("may"), " want him to wait while she answers the phone."]],
     ["B", ["Now the man is raising both shoulders. What does that gesture mean?"]],
     ["A", ["It ", mark("could"), " mean he's unsure."]],
     ["B", ["Yes, it ", mark("probably"), " means he's unsure because he doesn't know which door to use."]],
@@ -20,15 +20,19 @@ export const listen = {
     ["A", ["I agree. That ", mark("definitely"), " means everything is fine. He found the correct door."]],
     ["B", ["Great. Let's write those three interpretations in our assignment."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What may the woman's open hand mean?",
-  options: ["She wants the man to wait", "She wants the man to leave", "She needs a new phone"],
-  answer: "She wants the man to wait",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly doing?",
+  options: [
+    "Interpreting gestures in a silent video",
+    "Watching a film with subtitles",
+    "Practicing a phone conversation",
+  ],
+  answer: "Interpreting gestures in a silent video",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "What is the woman doing while the man waits?",
-      answer: "Answering the phone.",
+      question: "What may the woman’s open hand mean?",
+      answer: "She wants the man to wait",
     },
     {
       question: "Which gesture does the man make when he is unsure?",
@@ -41,10 +45,6 @@ export const listen = {
     {
       question: "Which gesture does the woman make at the end?",
       answer: "She gives the man two thumbs up.",
-    },
-    {
-      question: "What did the man find?",
-      answer: "The correct door.",
     },
   ],
 } satisfies ListenData;

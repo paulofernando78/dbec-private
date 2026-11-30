@@ -1,0 +1,101 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Describe superstitions from different cultures, compare personal beliefs, and discuss ideas about luck using reporting clauses and expressions with luck.",
+  items: [
+    [
+      [
+        "It is often ",
+        bold("claimed that"),
+        " superstitions persist because they offer an ",
+        bold("illusion of control"),
+        ".",
+      ],
+      "Claimed that introduces a view that is widely repeated but not necessarily proved. An illusion of control is the false sense that a ritual or small action influences an outcome you cannot actually control.",
+      "Stress claimed and control, and pause briefly before because.",
+      "It is claimed/said/believed that + clause · an illusion of control",
+      undefined,
+      "Costuma-se afirmar que as superstições persistem porque oferecem uma ilusão de controle.",
+      "Reporting clauses",
+    ],
+    [
+      [
+        "Research ",
+        bold("suggests that"),
+        " rituals can reduce anxiety even when people recognize their ",
+        bold("irrational basis"),
+        ".",
+      ],
+      "Suggests that reports a finding cautiously rather than asserting it as fact. The irrational basis of a belief is the fact that it has no logical foundation, even when it feels meaningful.",
+      "Stress suggests and anxiety, keep that weak, and link recognize its.",
+      "Research suggests that + clause · even when + clause · recognize + noun",
+      undefined,
+      "Pesquisas sugerem que rituais podem reduzir a ansiedade mesmo quando as pessoas reconhecem sua base irracional.",
+      "Reporting clauses",
+    ],
+    [
+      [
+        "I’ve had remarkably ",
+        bold("good luck"),
+        " with chance opportunities, though I wouldn’t ",
+        bold("attribute that to fate"),
+        ".",
+      ],
+      "Good luck with something means repeated fortunate outcomes in that area. Attribute something to fate means explain it as destined rather than accidental.",
+      "Stress remarkably and fate, and link good luck and attribute that to.",
+      "have good/bad luck with + noun · attribute + noun + to + noun",
+      undefined,
+      "Tenho tido uma sorte extraordinária com oportunidades casuais, embora não atribua isso ao destino.",
+      "Expressions with luck",
+    ],
+    [
+      [
+        "What ",
+        bold("counts as superstition"),
+        " in one culture may be ",
+        bold("regarded as"),
+        " ordinary caution in another.",
+      ],
+      "Count as means be considered to be. Regarded as introduces how a group sees something. The sentence contrasts two cultural framings of one action rather than judging either as wrong.",
+      "Stress superstition and caution, and keep as weak in both phrases.",
+      "count as + noun · be regarded as + noun or adjective · may be + past participle",
+      undefined,
+      "O que é considerado superstição em uma cultura pode ser visto como cautela comum em outra.",
+      "Framing belief",
+    ],
+    [
+      [
+        "My grandmother called it ",
+        bold("tempting fate"),
+        " to celebrate before anything had been confirmed.",
+      ],
+      "Tempt fate means do something that seems to invite bad luck, especially by celebrating too early or sounding too confident.",
+      "Stress fate, and say tempting fate as one unbroken unit.",
+      "call it + noun or -ing · tempt fate · before + clause",
+      undefined,
+      "Minha avó chamava de tentar o destino comemorar antes de qualquer coisa ser confirmada.",
+      "Expressions with luck",
+    ],
+    [
+      [
+        "People ",
+        bold("maintain that"),
+        " luck favours the prepared, and I’m ",
+        bold("inclined to agree"),
+        " — with reservations.",
+      ],
+      "Maintain that means state firmly, often against opposition. Luck favours the prepared is a familiar idea that success comes from readiness rather than chance. With reservations means with doubts you have not resolved.",
+      "Stress maintain and prepared, then drop your pitch on with reservations.",
+      "maintain that + clause · be inclined to + infinitive · with reservations",
+      undefined,
+      "As pessoas sustentam que a sorte favorece os preparados, e eu tendo a concordar — com ressalvas.",
+      "Reporting clauses",
+    ],
+  ],
+} satisfies LanguageFocusData;

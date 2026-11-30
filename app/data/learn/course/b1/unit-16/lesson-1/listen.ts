@@ -6,7 +6,7 @@ export const listen = {
   slug: "listen",
   label: "Listen",
   instruction: "Listen to friends discuss accomplishments they are proud of.",
-  audio: "/media/audio/learn/course/b1/unit-16/lesson-1-what-im-proud-of/listen/listen.mp3",
+  audio: "/media/audio/learn/course/b1/unit-16/lesson-1-what-i-m-proud-of/listen/listen.mp3",
   dialogue: [
     ["Tara", ["What accomplishment are you most proud of?"]],
     ["Jon", ["I managed to finish my first marathon last year, although I had never been very athletic."]],

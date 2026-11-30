@@ -30,19 +30,19 @@ export const listen = {
       ["I don't know. I think I", mark("'ll take"), " a short road trip. I probably ", mark("won't stay"), " home all week."],
     ],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Who is speaker B going to visit?",
-  options: ["A cousin", "A teacher", "A coworker"],
-  answer: "A cousin",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly discussing?",
+  options: [
+    "Plans for spring break",
+    "A problem at work",
+    "A place they visited",
+  ],
+  answer: "Plans for spring break",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "Where is speaker B going?",
-      answer: "Speaker B is going to Florianópolis.",
-    },
-    {
-      question: "What are speaker B and the cousin going to do on Saturday?",
-      answer: "They are going to hike.",
+      question: "Who is speaker B going to visit?",
+      answer: "A cousin",
     },
     {
       question: "What aren't they going to rent?",

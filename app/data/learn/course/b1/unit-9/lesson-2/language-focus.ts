@@ -6,11 +6,11 @@ export const languageFocus = {
   slug: "language-focus",
   label: "Language focus",
   instruction:
-    "Use three-word phrasal verbs and varied structures to propose practical solutions.",
+    "Use multi-word phrasal verbs and varied structures to propose practical solutions.",
   items: [
     [
       ["We need to ", bold("come up with"), " a solution and ", bold("look into"), " affordable options."],
-      "Use three-word phrasal verbs as complete units to discuss problems and responses.",
+      "Use multi-word phrasal verbs as complete units to discuss problems and responses.",
       "Stress the particle or key noun according to the expression.",
       "come up with · keep up with · get along with · cut down on · put up with · take care of · look forward to · break up with",
       undefined,

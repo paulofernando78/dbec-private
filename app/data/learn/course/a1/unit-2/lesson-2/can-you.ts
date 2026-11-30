@@ -1,7 +1,14 @@
 import type { CanYouData } from "../../../lesson-step-types";
 
 export const canYou = {
-  type: "can-you", slug: "can-you", label: "Your progress",
-  instruction: "Ask for and give two object locations without reading. Then check.",
-  checks: ["Where’s the…?", "Where are the…?", "It’s… / They’re…", "in / on / under / next to"],
+  type: "can-you",
+  slug: "can-you",
+  label: "Your progress",
+  instruction:
+    "Ask for and give locations again without reading. Check what you can do now.",
+  checks: [
+    "Can you ask where an object is?",
+    "Can you answer with in, on, under, and next to?",
+    "Can you ask about more than one object?",
+  ],
 } satisfies CanYouData;

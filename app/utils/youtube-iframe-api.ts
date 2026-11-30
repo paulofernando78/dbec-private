@@ -3,13 +3,14 @@ export type YouTubePlayer = {
   playVideo: () => void;
   pauseVideo: () => void;
   getCurrentTime: () => number;
+  getDuration: () => number;
   destroy: () => void;
 };
 
 type YouTubeApi = {
   Player: new (element: HTMLElement, config: {
     videoId: string;
-    playerVars: { playsinline: number; origin: string };
+    playerVars: { playsinline: number; origin: string; controls?: number };
     events: { onReady: () => void; onError: () => void };
   }) => YouTubePlayer;
 };

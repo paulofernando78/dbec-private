@@ -15,7 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Breakfast or dinner?" },
-          { prompt: "What do you eat for breakfast?" },
+          { prompt: "What do you eat for breakfast?", support: ["I eat bread and coffee."] },
         ],
       },
 

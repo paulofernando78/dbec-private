@@ -1,4 +1,5 @@
 import { aliceInChains } from "./alice-in-chains";
+import { bonJovi } from "./bon-jovi";
 import { rush } from "./rush";
 import { soundgarden } from "./soundgarden";
 import { songChoiceTimings } from "./choice-timings";
@@ -10,6 +11,7 @@ const catalog: Band[] = [
   rush,
   soundgarden,
   aliceInChains,
+  bonJovi,
 ];
 
 export const bands: Band[] = catalog.map((band) => ({

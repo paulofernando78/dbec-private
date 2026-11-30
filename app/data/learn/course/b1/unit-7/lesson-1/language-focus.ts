@@ -6,7 +6,7 @@ export const languageFocus = {
   slug: "language-focus",
   label: "Language focus",
   instruction:
-    "Discuss environmental problems using present continuous and present perfect passive forms and prepositions of cause.",
+    "Discuss environmental problems using the present continuous passive, the present perfect passive, and prepositions of cause.",
   items: [
     [
       ["Our water supply ", bold("is being contaminated"), " by toxic chemicals."],

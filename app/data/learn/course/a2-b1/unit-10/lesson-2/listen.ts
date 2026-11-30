@@ -20,12 +20,20 @@ export const listen = {
     ["A", ["Great. I'll research park-ranger programs, and you can look into photography courses."]],
     ["B", ["Deal. Let's compare what we find on Friday."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Why would speaker B make a good event planner?",
-  options: ["Because speaker B is highly organized", "Because speaker B enjoys pressure", "Because speaker B remembers every name"],
-  answer: "Because speaker B is highly organized",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly discussing?",
+  options: [
+    "Jobs that might suit them",
+    "A workshop they disliked",
+    "Problems with a photographer",
+  ],
+  answer: "Jobs that might suit them",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "Why would speaker B make a good event planner?",
+      answer: "Because speaker B is highly organized",
+    },
     {
       question: "Why could speaker A be a park ranger?",
       answer: "Because speaker A enjoys working outdoors.",
@@ -37,14 +45,6 @@ export const listen = {
     {
       question: "Why could speaker B never be a tour guide?",
       answer: "Because speaker B has trouble remembering names.",
-    },
-    {
-      question: "How often does speaker B take photos?",
-      answer: "Every weekend.",
-    },
-    {
-      question: "When will the friends compare their research?",
-      answer: "On Friday.",
     },
   ],
 } satisfies ListenData;

@@ -4,11 +4,11 @@ export const canYou = {
   type: "can-you",
   slug: "can-you",
   label: "Your progress",
-  instruction: "Exchange contact information without the model. Check each success.",
+  instruction:
+    "Exchange contact information again without the model. Check what you can do now.",
   checks: [
-    "What’s your phone number?",
-    "Numbers 0–9",
-    "What’s your email address?",
-    "Goodbye. / See you soon.",
+    "Can you ask for someone’s phone number?",
+    "Can you give your email address?",
+    "Can you end a conversation politely?",
   ],
 } satisfies CanYouData;

@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Does Eric look well or sick?" },
+          { prompt: "Is Eric well or sick?" },
         ],
       },
 
@@ -26,7 +26,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Does Pedro look well or sick?" },
+          { prompt: "Is Pedro well or sick?" },
         ],
       },
 

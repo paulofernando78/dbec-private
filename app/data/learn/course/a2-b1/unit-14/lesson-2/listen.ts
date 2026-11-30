@@ -15,6 +15,8 @@ export const listen = {
     ["B", ["You're ", mark("allowed to use"), " the free lockers next to the information desk."]],
     ["A", ["Do I need to put this backpack there?"]],
     ["B", ["Yes. You ", mark("have to leave"), " large backpacks downstairs."]],
+    ["A", ["What about this small camera bag?"]],
+    ["B", ["You ", mark("don't have to leave"), " a small bag at the desk, but please keep it with you."]],
     ["A", ["Can I throw my ticket away after I enter?"]],
     ["B", ["No. You've ", mark("got to keep"), " your ticket until you exit because the guard may check it."]],
     ["A", ["Understood. Are there any other important rules?"]],
@@ -22,31 +24,31 @@ export const listen = {
     ["A", ["No problem. The café is upstairs, right?"]],
     ["B", ["Yes, it's on the second floor and closes at five thirty."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Where can visitors take photos?",
-  options: ["In the lobby", "Inside the special exhibition", "In every gallery"],
-  answer: "In the lobby",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "Why is the visitor talking to the employee?",
+  options: [
+    "To learn about the museum’s rules",
+    "To buy a ticket for the exhibition",
+    "To complain about the café",
+  ],
+  answer: "To learn about the museum’s rules",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "Where are the free lockers?",
-      answer: "Next to the information desk.",
+      question: "Where can visitors take photos?",
+      answer: "In the lobby",
+    },
+    {
+      question: "Do visitors have to leave small bags at the desk?",
+      answer: "No, they don't have to.",
     },
     {
       question: "Where do visitors have to leave large backpacks?",
       answer: "Downstairs.",
     },
     {
-      question: "Why must visitors keep their tickets?",
-      answer: "Because the guard may check them.",
-    },
-    {
       question: "What two things are prohibited in the galleries?",
       answer: "Touching the exhibits and bringing drinks.",
-    },
-    {
-      question: "What time does the café close?",
-      answer: "At five thirty.",
     },
   ],
 } satisfies ListenData;

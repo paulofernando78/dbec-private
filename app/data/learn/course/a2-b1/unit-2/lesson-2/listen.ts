@@ -34,12 +34,20 @@ export const listen = {
     ],
     ["B", ["You can catch it at platform six, just outside these doors."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What time does the bookstore open?",
-  options: ["At eight", "At nine", "At ten"],
-  answer: "At nine",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "Why is the visitor talking to the employee?",
+  options: [
+    "To ask for information about the terminal",
+    "To buy a bus ticket",
+    "To complain about a delay",
+  ],
+  answer: "To ask for information about the terminal",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "What time does the bookstore open?",
+      answer: "At nine",
+    },
     {
       question: "Where is the nearest ATM?",
       answer: "It's beside the coffee shop, near the main entrance.",

@@ -21,27 +21,27 @@ export const listen = {
     ["B", ["Let's watch the documentary at seven thirty and the thriller at nine."]],
     ["A", ["Perfect. I'll buy the tickets online now."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What does filmmaker Maya Chen write?",
-  options: ["Her own scripts", "Film reviews", "Festival programs"],
-  answer: "Her own scripts",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly doing?",
+  options: [
+    "Choosing films at a festival",
+    "Making a film about musicians",
+    "Buying tickets for a concert",
+  ],
+  answer: "Choosing films at a festival",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "What does filmmaker Maya Chen write?",
+      answer: "Her own scripts",
+    },
     {
       question: "What does actor Leo Martins perform?",
       answer: "His own stunts.",
     },
     {
-      question: "What time does the documentary begin?",
-      answer: "At seven thirty.",
-    },
-    {
       question: "Who does the documentary follow?",
       answer: "Young musicians on their first tour.",
-    },
-    {
-      question: "In how many cities was the documentary filmed?",
-      answer: "Five different cities.",
     },
     {
       question: "Which award did the thriller win?",

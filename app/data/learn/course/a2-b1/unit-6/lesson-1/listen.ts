@@ -24,11 +24,11 @@ export const listen = {
     ["A", ["And can you ", mark("put away"), " the groceries?"]],
     ["B", ["All right. I", mark("'ll put them away"), " after I move the packages."]],
   ],
-  questionInstruction: "Choose the correct answer.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
   question: "What are the speakers doing?",
   options: ["Organizing the kitchen", "Packing for a trip", "Cleaning an office"],
   answer: "Organizing the kitchen",
-  followUpInstruction: "Answer the questions.",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
       question: "When will speaker B turn off the kitchen light?",

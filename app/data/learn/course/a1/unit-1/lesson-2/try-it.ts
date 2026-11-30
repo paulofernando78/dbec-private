@@ -5,20 +5,40 @@ export const tryIt = {
   slug: "try-it",
   label: "Try it",
   instruction:
-    "Build the sentences. Start with the short answer, then build the questions.",
-  items: [
-    { words: ["5510-8246.", "It’s"], answer: ["It’s", "5510-8246."] },
+    "Complete the gaps with the words in the box, then build two sentences.",
+  tasks: [
     {
-      words: ["number?", "phone", "your", "What’s"],
-      answer: ["What’s", "your", "phone", "number?"],
+      exercise: "gap-fill",
+      showWordBank: true,
+      blocks: [
+        {
+          block: [
+            { text: "What’s your " },
+            { blank: ["phone number", "Phone number"] },
+            { text: "?" },
+          ],
+        },
+        {
+          block: [
+            { text: "Goodbye. " },
+            { blank: ["See you soon", "see you soon"] },
+            { text: "." },
+          ],
+        },
+      ],
     },
     {
-      words: ["address?", "your", "email", "What’s"],
-      answer: ["What’s", "your", "email", "address?"],
-    },
-    {
-      words: ["soon.", "you", "See"],
-      answer: ["See", "you", "soon."],
+      exercise: "unscramble",
+      items: [
+        {
+          words: ["address?", "email", "your", "What’s"],
+          answer: ["What’s", "your", "email", "address?"],
+        },
+        {
+          words: ["5510-8246.", "It’s"],
+          answer: ["It’s", "5510-8246."],
+        },
+      ],
     },
   ],
 } satisfies TryItData;

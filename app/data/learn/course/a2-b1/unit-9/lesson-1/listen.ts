@@ -19,23 +19,23 @@ export const listen = {
     ["B", ["Probably. In the future, delivery robots ", mark("might become"), " common."]],
     ["A", ["That would be convenient, but I'd still visit the street market for fresh vegetables."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "How many small markets did the neighborhood have ten years ago?",
-  options: ["One", "Two", "Three"],
-  answer: "One",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly discussing?",
+  options: [
+    "How shopping in the neighborhood has changed",
+    "Where to open a new market",
+    "How to use a delivery app",
+  ],
+  answer: "How shopping in the neighborhood has changed",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "How far did the neighbors use to walk for groceries?",
-      answer: "Several blocks.",
+      question: "How many small markets did the neighborhood have ten years ago?",
+      answer: "One",
     },
     {
       question: "Where are local farmers selling produce these days?",
       answer: "At a weekly street market.",
-    },
-    {
-      question: "How often does speaker A order groceries through an app?",
-      answer: "Twice a month.",
     },
     {
       question: "Where will the city open a public market next year?",

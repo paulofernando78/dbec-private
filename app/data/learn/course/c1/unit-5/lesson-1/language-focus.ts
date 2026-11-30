@@ -1,0 +1,100 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Discuss movie trends, compare genres, and express nuanced attitudes and preferences using sentence adverbs and precise adjectives for describing films.",
+  items: [
+    [
+      [
+        "Admittedly, the film is ",
+        bold("visually arresting"),
+        "; ",
+        bold("narratively, however"),
+        ", it never quite ",
+        bold("finds its footing"),
+        ".",
+      ],
+      "Admittedly concedes a point before a contrast. Narratively, however moves the criticism from images to story. Visually arresting means immediately striking to look at; find your footing means begin to work steadily and confidently.",
+      "Stress arresting and footing, pause at the semicolon, and give however its own beat.",
+      "Admittedly, + clause · narratively/visually/stylistically, + clause · find your footing",
+      undefined,
+      "É verdade que o filme é visualmente impactante; narrativamente, porém, ele nunca chega a encontrar seu ritmo.",
+      "Sentence adverbs",
+    ],
+    [
+      [
+        bold("Curiously"),
+        ", audiences have embraced genres that critics had repeatedly declared exhausted.",
+      ],
+      "Curiously marks something the speaker finds surprising. Declared exhausted means publicly pronounced used up, here by critics who expected the genre to die.",
+      "Give Curiously a light rise, then stress embraced and exhausted.",
+      "Curiously/Oddly/Interestingly, + clause · declare + object + adjective",
+      undefined,
+      "Curiosamente, o público abraçou gêneros que os críticos haviam declarado esgotados repetidas vezes.",
+      "Sentence adverbs",
+    ],
+    [
+      [
+        "The documentary is ",
+        bold("unsettling without being sensationalist"),
+        " and ",
+        bold("restrained without becoming detached"),
+        ".",
+      ],
+      "Unsettling means disturbing in a quiet, lasting way; sensationalist means exaggerated for shock. Restrained means deliberately held back; detached means emotionally uninvolved. Without being marks the limit the film avoids.",
+      "Stress unsettling and restrained, and keep without being light and quick.",
+      "adjective + without being + adjective · without becoming + adjective",
+      undefined,
+      "O documentário é perturbador sem ser sensacionalista e contido sem se tornar distante.",
+      "Describing films",
+    ],
+    [
+      [
+        "What I found ",
+        bold("most compelling"),
+        " was its ",
+        bold("refusal to offer an artificially tidy resolution"),
+        ".",
+      ],
+      "Compelling means holding your attention forcefully. A tidy resolution closes every question; artificially tidy suggests the closure feels manufactured rather than earned.",
+      "Stress compelling and tidy, and link refusal to offer.",
+      "What I found most + adjective was + noun · refusal to + infinitive · artificially + adjective",
+      undefined,
+      "O que achei mais envolvente foi sua recusa em oferecer um desfecho artificialmente arrumado.",
+      "Describing films",
+    ],
+    [
+      [
+        bold("Oddly"),
+        ", her absence is more affecting than any explanation would have been.",
+      ],
+      "Oddly signals that the speaker’s own reaction surprises them. Affecting means producing a strong emotional effect. Would have been presents the explanation as a hypothetical alternative.",
+      "Stress Oddly and affecting, and keep would have been weak.",
+      "Oddly/Strangely, + clause · more affecting than + clause · would have been",
+      undefined,
+      "Estranhamente, a ausência dela é mais comovente do que qualquer explicação teria sido.",
+      "Sentence adverbs",
+    ],
+    [
+      [
+        bold("Honestly"),
+        ", the middle ",
+        bold("drags"),
+        "; the ",
+        bold("pacing"),
+        " is the one thing I’d defend less enthusiastically.",
+      ],
+      "Honestly marks a frank admission. Drag means pass too slowly. Pacing is the rhythm at which a film unfolds, and less enthusiastically softens a criticism the speaker has already made.",
+      "Stress Honestly and drags, then drop your pitch on less enthusiastically.",
+      "Honestly/Frankly, + clause · drag (intransitive) · the one thing I’d + verb",
+      undefined,
+      "Sinceramente, o meio arrasta; o ritmo é a única coisa que eu defenderia com menos entusiasmo.",
+      "Describing films",
+    ],
+  ],
+} satisfies LanguageFocusData;

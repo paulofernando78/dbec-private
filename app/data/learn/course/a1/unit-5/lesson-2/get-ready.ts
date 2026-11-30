@@ -26,7 +26,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Studying or sleeping?" },
+          { prompt: "What is Eva doing?", support: ["She’s sleeping."] },
         ],
       },
 

@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Rain or sun?" },
+          { prompt: "What’s the weather like?", support: ["It’s raining."] },
         ],
       },
 

@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What color is the jacket?" },
+          { prompt: "What color is the jacket?", support: ["It’s blue."] },
         ],
       },
 

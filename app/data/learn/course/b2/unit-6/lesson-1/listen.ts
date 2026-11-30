@@ -4,7 +4,7 @@ import { mark } from "@/helpers/content";
 export const listen = {
   type: "listen",
   slug: "listen",
-  label: "Conversation",
+  label: "Listen",
   instruction: "Listen to two friends discussing a developing news story.",
   audio: "",
   dialogue: [
@@ -14,7 +14,7 @@ export const listen = {
     ["Tom", ["When did the storm reach the coast?"]],
     ["Aisha", ["It arrived late last night. Rescue teams started working before dawn."]],
     ["Tom", ["Have they reported any casualties?"]],
-    ["Aisha", ["Not yet. Officials said this morning that everyone in the evacuation zone had been contacted."]],
+    ["Aisha", ["Not yet. Officials said this morning that the evacuation was complete."]],
     ["Tom", [mark("That's encouraging, but the crisis hasn't ended yet"), "."]],
     ["Aisha", ["Right. The weather service issued another warning an hour ago."]],
   ],

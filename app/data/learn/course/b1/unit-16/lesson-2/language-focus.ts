@@ -32,6 +32,14 @@ export const languageFocus = {
       "Até esta época no ano que vem, terei concluído minha certificação.",
     ],
     [
+      ["By the end of the year, I ", bold("will be working"), " with a new team."],
+      "Use the future continuous for an activity that will be in progress around a future time.",
+      "Will is often contracted; stress the -ing verb and the future time.",
+      "will be + verb-ing",
+      undefined,
+      "Até o final do ano, estarei trabalhando com uma nova equipe.",
+    ],
+    [
       ["What ", bold("would you like to have achieved"), "?"],
       "Use would like to have plus the past participle to describe an ideal future accomplishment.",
       "Would is contracted to 'd and have is reduced.",

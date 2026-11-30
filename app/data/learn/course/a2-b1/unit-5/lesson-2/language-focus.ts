@@ -36,7 +36,7 @@ export const languageFocus = {
     ],
     [
       ["You ", bold("don't have to exchange"), " all your money before the trip."],
-      "Use don't have to when something is not necessary.",
+      "Use don't have to when something is not necessary. Do not confuse it with mustn't, which means it is not allowed.",
       "Stress don't have to and all your money.",
       "don't have to + base verb",
       undefined,

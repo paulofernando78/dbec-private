@@ -6,7 +6,7 @@ export const listen = {
   slug: "listen",
   label: "Listen",
   instruction: "Listen to a customer describing damage after a repair visit.",
-  audio: "/media/audio/learn/course/b1/unit-6/lesson-1-whats-the-problem/listen/listen.mp3",
+  audio: "/media/audio/learn/course/b1/unit-6/lesson-1-what-s-the-problem/listen/listen.mp3",
   dialogue: [
     ["Agent", ["How can I help you?"]],
     ["Customer", ["Your repair service damaged my kitchen floor yesterday."]],
@@ -24,7 +24,7 @@ export const listen = {
   answer: "The kitchen floor",
   followUpInstruction: "Answer the questions.",
   followUp: [
-    { question: "What is in the refrigerator?", answer: "There's a dent in it." },
+    { question: "What is wrong with the refrigerator?", answer: "There's a dent in it." },
     { question: "What happened to the washing-machine hose?", answer: "It was torn." },
     { question: "What will the agent arrange?", answer: "An inspection." },
   ],

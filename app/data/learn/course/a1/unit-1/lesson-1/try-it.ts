@@ -4,11 +4,41 @@ export const tryIt = {
   type: "try-it",
   slug: "try-it",
   label: "Try it",
-  instruction: "Drag or tap the words to build the sentence.",
-  items: [
-    { words: ["Laura.", "I'm"], answer: ["I'm", "Laura."] },
-    { words: ["name", "My", "Eric.", "is"], answer: ["My", "name", "is", "Eric."] },
-    { words: ["name?", "your", "What's"], answer: ["What's", "your", "name?"] },
-    { words: ["you.", "meet", "Nice", "to"], answer: ["Nice", "to", "meet", "you."] },
+  instruction:
+    "Complete the gaps with the words in the box, then build two sentences.",
+  tasks: [
+    {
+      exercise: "gap-fill",
+      showWordBank: true,
+      blocks: [
+        {
+          block: [
+            { text: "Hi, " },
+            { blank: ["my name’s", "My name’s"] },
+            { text: " Laura." },
+          ],
+        },
+        {
+          block: [
+            { text: "How are you? I’m Tony. I’m " },
+            { blank: ["the manager", "The manager"] },
+            { text: "." },
+          ],
+        },
+      ],
+    },
+    {
+      exercise: "unscramble",
+      items: [
+        {
+          words: ["receptionist.", "the", "I’m"],
+          answer: ["I’m", "the", "receptionist."],
+        },
+        {
+          words: ["going?", "it", "How’s"],
+          answer: ["How’s", "it", "going?"],
+        },
+      ],
+    },
   ],
 } satisfies TryItData;

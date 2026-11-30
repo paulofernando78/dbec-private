@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What is Laura looking at?" },
+          { prompt: "What is Laura looking at?", support: ["She’s looking at her phone."] },
         ],
       },
 

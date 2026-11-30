@@ -15,12 +15,12 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           {
-            prompt: "What clues show these people are meeting for the first time?",
-            support: ["They seem to be ... because ..."],
+            prompt: "What are the people doing?",
+            support: ["They’re introducing themselves."],
           },
           {
-            prompt: "What could each person ask to get to know the other better?",
-            support: ["They could ask ..."],
+            prompt: "What do you say when you meet someone new?",
+            support: ["Hi, I’m ... Nice to meet you."],
           },
         ],
       },

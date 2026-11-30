@@ -9,7 +9,7 @@ export const languageFocus = {
   items: [
     [
       ["Where ", bold("were"), " you born? — I ", bold("was"), " born in Argentina."],
-      "Use was or were to ask and answer about a past situation.",
+      "Use was and were as the past of be to ask and answer about a past situation.",
       "Stress born and the place: Where were you BORN? — I was born in ArGENtina.",
       [
         {
@@ -80,7 +80,7 @@ export const languageFocus = {
         bold("didn't speak"),
         " English then.",
       ],
-      "Use did to ask about a completed past action. Use the simple past in affirmative answers.",
+      "Use did to ask about a completed past action. Use the simple past in affirmative answers and didn’t plus the base verb in negatives.",
       "Did is usually unstressed. Stress move, moved, and didn't.",
       [
         {

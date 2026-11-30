@@ -15,6 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to Brazil on the map." },
+          { prompt: "Where are you from?", support: ["I’m from Brazil."] },
         ],
       },
 
@@ -39,6 +40,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to the Brazil flag." },
+          { prompt: "Is Pedro Brazilian?", support: ["Yes, he is."] },
         ],
       },
 

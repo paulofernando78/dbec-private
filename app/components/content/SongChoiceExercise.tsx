@@ -23,8 +23,13 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   const mountRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YouTubePlayer | null>(null);
   const timerRef = useRef<number | null>(null);
+  const beginnerAnswerRef = useRef(false);
+  const lineEndedRef = useRef(false);
+  const scoredLinesRef = useRef(new Set<number>());
   const [ready, setReady] = useState(false);
   const [error, setError] = useState(false);
+  const [videoTime, setVideoTime] = useState(0);
+  const [videoDuration, setVideoDuration] = useState(0);
   const [index, setIndex] = useState(0);
   const [started, setStarted] = useState(false);
   const [played, setPlayed] = useState(false);
@@ -57,6 +62,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     timerRef.current = null;
     setPlayed(false);
     setLineStarted(false);
+    lineEndedRef.current = false;
     setStarted(false);
   }, [active]);
 
@@ -89,8 +95,12 @@ export function SongChoiceExercise({ song, active = true }: Props) {
       if (disposed) return;
       playerRef.current = new YT.Player(target, {
         videoId,
-        playerVars: { playsinline: 1, origin: window.location.origin },
-        events: { onReady: () => { if (!disposed) setReady(true); }, onError: () => { if (!disposed) setError(true); } },
+        playerVars: { playsinline: 1, controls: 1, origin: window.location.origin },
+        events: { onReady: () => {
+          if (disposed) return;
+          setReady(true);
+          setVideoDuration(playerRef.current?.getDuration() || exercise.at(-1)?.endSeconds || 0);
+        }, onError: () => { if (!disposed) setError(true); } },
       });
     }).catch(() => { if (!disposed) setError(true); });
     return () => {
@@ -110,6 +120,8 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     timerRef.current = null;
     setPlayed(false);
     setLineStarted(false);
+    lineEndedRef.current = false;
+    beginnerAnswerRef.current = false;
   }
 
   function exitPractice() {
@@ -125,14 +137,30 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     setPlayed(false);
     setLineStarted(false);
+    lineEndedRef.current = false;
+    let lastTime = player.getCurrentTime();
     timerRef.current = window.setInterval(() => {
       const time = player.getCurrentTime();
+      setVideoTime(time);
+      const duration = player.getDuration();
+      if (duration > 0) setVideoDuration(duration);
+      if (Math.abs(time - lastTime) > 1.5 && (time < segment.startSeconds - 0.08 || time >= segment.endSeconds + 0.08)) {
+        const targetIndex = lineForTime(time);
+        if (targetIndex !== lineIndex) {
+          prepareLine(targetIndex);
+          watchLine(targetIndex);
+          return;
+        }
+      }
+      lastTime = time;
       if (time >= segment.startSeconds - 0.08) setLineStarted(true);
       if (time >= segment.endSeconds - 0.08) {
-        player.pauseVideo();
         if (timerRef.current !== null) window.clearInterval(timerRef.current);
         timerRef.current = null;
+        lineEndedRef.current = true;
+        player.pauseVideo();
         setPlayed(true);
+        if (level === "Beginner" && beginnerAnswerRef.current) setAdvancing(true);
       }
     }, 80);
   }
@@ -146,15 +174,27 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     watchLine(lineIndex);
   }
 
-  /** Continua do ponto em que o vídeo parou, sem pular para o início da linha. */
-  function resumeLine(lineIndex: number) {
+  function lineForTime(seconds: number) {
+    const nextIndex = exercise.findIndex(({ endSeconds }) => seconds < endSeconds);
+    return nextIndex === -1 ? exercise.length - 1 : nextIndex;
+  }
+
+  function seekToTime(seconds: number) {
     const player = playerRef.current;
     if (!player) return;
+    const targetIndex = lineForTime(seconds);
+    if (timerRef.current !== null) window.clearInterval(timerRef.current);
+    prepareLine(targetIndex);
+    setFinished(false);
+    player.seekTo(seconds, true);
     player.playVideo();
-    watchLine(lineIndex);
+    setVideoTime(seconds);
+    watchLine(targetIndex);
   }
 
   function prepareLine(lineIndex: number) {
+    beginnerAnswerRef.current = false;
+    lineEndedRef.current = false;
     const songLineIndex = exercise[lineIndex].lineIndex;
     const words = song.lines[songLineIndex].english.match(/\S+/g) ?? [];
     const answerTiles = words.map((word, id) => ({ id, word }));
@@ -182,6 +222,8 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   }
 
   function beginLine(lineIndex: number) {
+    scoredLinesRef.current.clear();
+    setScore(0);
     prepareLine(lineIndex);
     setStarted(true);
     playLine(lineIndex, lineIndex === 0);
@@ -189,11 +231,11 @@ export function SongChoiceExercise({ song, active = true }: Props) {
 
   function advanceLine(lineIndex: number) {
     prepareLine(lineIndex);
-    resumeLine(lineIndex);
+    playLine(lineIndex);
   }
 
   function chooseWord(id: number) {
-    if (!played || advancing || wrongAttempt !== null) return;
+    if (!(played || (level === "Beginner" && lineStarted)) || advancing || wrongAttempt !== null || (level === "Beginner" && beginnerAnswerRef.current)) return;
     if (level === "Beginner" ? id !== blankIndex : words[id] !== words[selected.length]) {
       setWrongAttempt(id);
       return;
@@ -202,8 +244,14 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     setSelected(next);
     setWrongAttempt(null);
     if (level === "Beginner" || next.length === words.length) {
-      setScore((value) => value + 1);
-      setAdvancing(true);
+      if (!scoredLinesRef.current.has(index)) {
+        scoredLinesRef.current.add(index);
+        setScore((value) => value + 1);
+      }
+      if (level === "Beginner") {
+        beginnerAnswerRef.current = true;
+        if (lineEndedRef.current) setAdvancing(true);
+      } else setAdvancing(true);
     }
   }
 
@@ -243,17 +291,47 @@ export function SongChoiceExercise({ song, active = true }: Props) {
                   <Button key={option} onClick={() => setLevel(option)} pressed={level === option} className={level === option ? "ring-2 ring-blue-500" : undefined}>{option}</Button>
                 ))}
               </div>
-              <p className="my-3 text-sm text-slate-500">{level === "Beginner" ? "Complete one missing word in each line." : level === "Advanced" ? "Extra words in the word bank." : "Arrange the words without hints."}</p>
+              <p className="my-3 text-sm text-slate-500">{level === "Beginner" ? "Complete one missing word in each line. The next line starts after this one finishes." : level === "Advanced" ? "Extra words in the word bank." : "Arrange the words without hints."}</p>
               <Button onClick={() => beginLine(0)} disabled={!ready || error}>Start</Button>
             </div>
           )}
-          <div
-            ref={mountRef}
-            aria-hidden={started ? undefined : true}
-            className={started
-              ? "mx-0 aspect-video overflow-hidden rounded-lg bg-black shadow-xl sm:mx-4 md:mx-40 lg:mx-0 lg:w-full [&_iframe]:h-full [&_iframe]:w-full"
-              : "hidden"}
-          />
+          <div className={started ? "mx-0 sm:mx-4 md:mx-40 lg:mx-0 lg:w-full" : "hidden"}>
+            <div
+              ref={mountRef}
+              aria-hidden={started ? undefined : true}
+              className="aspect-video overflow-hidden rounded-lg bg-black shadow-xl [&_iframe]:h-full [&_iframe]:w-full"
+            />
+            {started && <div className="mt-2 flex items-center gap-3 text-xs font-semibold tabular-nums">
+              <span>{Math.floor(videoTime / 60)}:{String(Math.floor(videoTime % 60)).padStart(2, "0")}</span>
+              <div className="relative flex h-4 min-w-0 flex-1 items-center">
+                <input
+                  type="range"
+                  min="0"
+                  max={videoDuration || exercise.at(-1)?.endSeconds || 1}
+                  step="0.1"
+                  value={videoTime}
+                  aria-label="Video position"
+                  onChange={(event) => seekToTime(Number(event.target.value))}
+                  className="m-0 h-4 w-full appearance-none bg-transparent accent-orange-500 [&::-moz-range-track]:h-2.5 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-700 [&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-orange-500 [&::-webkit-slider-runnable-track]:h-2.5 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-700 [&::-webkit-slider-thumb]:-mt-0.75 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-orange-500"
+                />
+                <div className="pointer-events-none absolute left-0 top-1/2 h-2.5 -translate-y-1/2 rounded-full bg-orange-500" style={{ width: `calc(0.5rem + (100% - 1rem) * ${videoTime / (videoDuration || exercise.at(-1)?.endSeconds || 1)})` }} />
+                <div className="pointer-events-none absolute inset-x-2 top-0 h-full">
+                {exercise.map((segment, markerIndex) => (
+                  <button
+                    key={markerIndex}
+                    type="button"
+                    aria-label={`Jump to line ${markerIndex + 1}`}
+                    title={`Line ${markerIndex + 1}`}
+                    onClick={() => seekToTime(segment.startSeconds)}
+                    className={`pointer-events-auto absolute top-1/2 z-10 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${markerIndex === index ? "bg-orange-500" : "bg-slate-500"}`}
+                    style={{ left: `${segment.startSeconds / (videoDuration || exercise.at(-1)?.endSeconds || 1) * 100}%` }}
+                  />
+                ))}
+                </div>
+              </div>
+              <span>{Math.floor(videoDuration / 60)}:{String(Math.floor(videoDuration % 60)).padStart(2, "0")}</span>
+            </div>}
+          </div>
           {error && <p role="alert" className="mt-3 text-red-600">The video could not be loaded.</p>}
           {finished ? (
             <div>
@@ -268,7 +346,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
               <p className="text-sm font-semibold">Line {index + 1} / {exercise.length} · {score} correct</p>
               {level === "Beginner" && <p className="mt-2 text-sm text-slate-500">{line.portuguese}</p>}
               <div className="my-3"><Button onClick={() => playLine(index)} disabled={advancing}>Listen again</Button></div>
-              <p className="text-sm text-slate-500">{played ? level === "Beginner" ? "Video paused. Choose the missing word:" : "Video paused. Arrange the words:" : lineStarted ? "Listen to the line…" : "Listen to the song…"}</p>
+              <p className="text-sm text-slate-500">{level === "Beginner" && selected.length ? "Correct. Waiting for the end of the line…" : played ? level === "Beginner" ? "Video paused. Choose the missing word:" : "Video paused. Arrange the words:" : lineStarted ? "Listen to the line…" : "Listen to the song…"}</p>
               <div
                 className={`my-3 flex min-h-15 flex-wrap items-center gap-2 rounded-xl border-2 bg-(--surface) p-3 ${wrongAttempt !== null ? "border-red-500" : "border-transparent"}`}
                 aria-label="Your answer"
@@ -295,7 +373,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
               </div>
               <div className="flex flex-wrap gap-2" aria-label="Available words">
                 {tiles.filter(({ id }) => !selected.includes(id) && id !== wrongAttempt).map(({ id, word }) => (
-                  <Button key={id} onClick={() => chooseWord(id)} draggable={played && !advancing && wrongAttempt === null} onDragStart={(event) => event.dataTransfer.setData("text/plain", String(id))} disabled={!played || advancing || wrongAttempt !== null}>{word}</Button>
+                  <Button key={id} onClick={() => chooseWord(id)} draggable={(played || (level === "Beginner" && lineStarted)) && !advancing && wrongAttempt === null} onDragStart={(event) => event.dataTransfer.setData("text/plain", String(id))} disabled={!(played || (level === "Beginner" && lineStarted)) || advancing || wrongAttempt !== null}>{word}</Button>
                 ))}
               </div>
             </div>

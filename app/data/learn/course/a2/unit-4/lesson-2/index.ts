@@ -1,6 +1,7 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["4/2"];
 
@@ -8,7 +9,8 @@ const useIt = {
   type: "use-it" as const,
   slug: "use-it",
   label: "Use it",
-  instruction: "Make plans with a partner and agree on one activity, day, and time.",
+  instruction:
+    "Make plans with a partner and agree on one activity, day, and time.",
   prompts: [
     "Round 1: use the model. Change the activity, day, time, and reason.",
     "Accept one invitation and politely decline another with a reason.",
@@ -29,6 +31,7 @@ export const a2Unit4Lesson2 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return languageFocus;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

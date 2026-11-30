@@ -159,6 +159,30 @@ import { b2Unit11Lesson2 } from "./b2/unit-11/lesson-2";
 import { b2Unit12Lesson1 } from "./b2/unit-12/lesson-1";
 import { b2Unit12Lesson2 } from "./b2/unit-12/lesson-2";
 import { c1SkeletonLessons } from "./c1/skeleton-lessons";
+import { c1Unit1Lesson1 } from "./c1/unit-1/lesson-1";
+import { c1Unit1Lesson2 } from "./c1/unit-1/lesson-2";
+import { c1Unit2Lesson1 } from "./c1/unit-2/lesson-1";
+import { c1Unit2Lesson2 } from "./c1/unit-2/lesson-2";
+import { c1Unit3Lesson1 } from "./c1/unit-3/lesson-1";
+import { c1Unit3Lesson2 } from "./c1/unit-3/lesson-2";
+import { c1Unit4Lesson1 } from "./c1/unit-4/lesson-1";
+import { c1Unit4Lesson2 } from "./c1/unit-4/lesson-2";
+import { c1Unit5Lesson1 } from "./c1/unit-5/lesson-1";
+import { c1Unit5Lesson2 } from "./c1/unit-5/lesson-2";
+import { c1Unit6Lesson1 } from "./c1/unit-6/lesson-1";
+import { c1Unit6Lesson2 } from "./c1/unit-6/lesson-2";
+import { c1Unit7Lesson1 } from "./c1/unit-7/lesson-1";
+import { c1Unit7Lesson2 } from "./c1/unit-7/lesson-2";
+import { c1Unit8Lesson1 } from "./c1/unit-8/lesson-1";
+import { c1Unit8Lesson2 } from "./c1/unit-8/lesson-2";
+import { c1Unit9Lesson1 } from "./c1/unit-9/lesson-1";
+import { c1Unit9Lesson2 } from "./c1/unit-9/lesson-2";
+import { c1Unit10Lesson1 } from "./c1/unit-10/lesson-1";
+import { c1Unit10Lesson2 } from "./c1/unit-10/lesson-2";
+import { c1Unit11Lesson1 } from "./c1/unit-11/lesson-1";
+import { c1Unit11Lesson2 } from "./c1/unit-11/lesson-2";
+import { c1Unit12Lesson1 } from "./c1/unit-12/lesson-1";
+import { c1Unit12Lesson2 } from "./c1/unit-12/lesson-2";
 import { travelLessons } from "@/data/learn/specific-purposes/travel/lessons";
 import { levels } from "./index";
 import type {
@@ -323,6 +347,30 @@ export const lessonRegistry: Record<string, LessonContent> = {
       lesson,
     ]),
   ),
+  "c1/1/1": c1Unit1Lesson1,
+  "c1/1/2": c1Unit1Lesson2,
+  "c1/2/1": c1Unit2Lesson1,
+  "c1/2/2": c1Unit2Lesson2,
+  "c1/3/1": c1Unit3Lesson1,
+  "c1/3/2": c1Unit3Lesson2,
+  "c1/4/1": c1Unit4Lesson1,
+  "c1/4/2": c1Unit4Lesson2,
+  "c1/5/1": c1Unit5Lesson1,
+  "c1/5/2": c1Unit5Lesson2,
+  "c1/6/1": c1Unit6Lesson1,
+  "c1/6/2": c1Unit6Lesson2,
+  "c1/7/1": c1Unit7Lesson1,
+  "c1/7/2": c1Unit7Lesson2,
+  "c1/8/1": c1Unit8Lesson1,
+  "c1/8/2": c1Unit8Lesson2,
+  "c1/9/1": c1Unit9Lesson1,
+  "c1/9/2": c1Unit9Lesson2,
+  "c1/10/1": c1Unit10Lesson1,
+  "c1/10/2": c1Unit10Lesson2,
+  "c1/11/1": c1Unit11Lesson1,
+  "c1/11/2": c1Unit11Lesson2,
+  "c1/12/1": c1Unit12Lesson1,
+  "c1/12/2": c1Unit12Lesson2,
   ...Object.fromEntries(
     Object.entries(travelLessons).map(([key, lesson]) => [
       `travel/${key}`,
@@ -403,12 +451,19 @@ const makeCheckpointSection = (
   const tryIt = lesson.steps.find(
     (step): step is TryItData => step.type === "try-it",
   );
+  const tryItItems = tryIt
+    ? "tasks" in tryIt
+      ? tryIt.tasks.flatMap((task) =>
+          task.exercise === "unscramble" ? task.items : [],
+        )
+      : tryIt.items
+    : [];
 
   return {
     lessonTitle: lesson.lesson.title,
     questions: conceptCheck?.questions ?? [],
     sentences:
-      tryIt?.items.slice(0, 2).map((item) => ({
+      tryItItems.slice(0, 2).map((item) => ({
         prompt: item.words.join(" "),
         answer: item.answer.join(" "),
       })) ?? [],
@@ -424,6 +479,23 @@ for (const level of Object.values(levels)) {
     const checkpointTitle =
       unit.lessons[2]?.title ?? `Checkpoint ${unit.number}`;
     const sections = [firstLesson, secondLesson].map(makeCheckpointSection);
+    const isDetailedLevel =
+      level.slug === "a1" ||
+      level.slug === "a2" ||
+      level.slug === "a2-b1" ||
+      level.slug === "b1" ||
+      level.slug === "b2" ||
+      level.slug === "c1";
+    const genericTask = `Complete an integrated ${unit.title.toLowerCase()} task using language from both lessons, then communicate one clear result to a partner.`;
+    const detailedTasks = firstLesson.finalTask
+      ? [`Warm-up: ${firstLesson.finalTask}`]
+      : [];
+    const detailedCriteria = [
+      ...new Set([
+        ...(firstLesson.successCriteria ?? []),
+        ...(secondLesson.successCriteria ?? []),
+      ]),
+    ];
 
     lessonRegistry[`${level.slug}/${unit.number}/3`] = {
       level: level.slug,
@@ -437,12 +509,20 @@ for (const level of Object.values(levels)) {
           label: "Review",
           instruction:
             "Review both lessons and rebuild key sentences before doing the final task.",
-          task: `Complete an integrated ${unit.title.toLowerCase()} task using language from both lessons, then communicate one clear result to a partner.`,
-          successCriteria: [
-            "recovers and uses language from both lessons",
-            "responds to the partner's meaning rather than only reading a model",
-            "completes the task with a clear and understandable result",
-          ],
+          task: isDetailedLevel
+            ? (secondLesson.finalTask ?? genericTask)
+            : genericTask,
+          ...(isDetailedLevel && detailedTasks.length
+            ? { taskSteps: detailedTasks }
+            : {}),
+          successCriteria:
+            isDetailedLevel && detailedCriteria.length
+              ? detailedCriteria
+              : [
+                  "recovers and uses language from both lessons",
+                  "responds to the partner's meaning rather than only reading a model",
+                  "completes the task with a clear and understandable result",
+                ],
           ...(level.slug === "a1" && unit.number === 3 ? {
             task: "Interview a partner and introduce them to the class.",
             taskSteps: [

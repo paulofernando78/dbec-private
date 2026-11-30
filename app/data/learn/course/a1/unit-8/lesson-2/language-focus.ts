@@ -43,5 +43,14 @@ export const languageFocus = {
       "O trabalho de gerente de escritório é movimentado. — Um gerente de escritório tem um trabalho movimentado.",
       "Placement of adjectives",
     ],
+    [
+      ["My job ", bold("is interesting"), ". — That ", bold("sounds interesting"), "."],
+      "Use an adjective after be. Use sounds plus an adjective to react to an opinion.",
+      "Stress interesting and sounds.",
+      "be + adjective · That sounds + adjective",
+      undefined,
+      "Meu trabalho é interessante. — Isso parece interessante.",
+      "Reacting to an opinion",
+    ],
   ],
 } satisfies LanguageFocusData;

@@ -15,7 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to the clock." },
-          { prompt: "What number can you see?" },
+          { prompt: "Is it seven o’clock?", support: ["Yes, it is."] },
         ],
       },
 
@@ -28,7 +28,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to London." },
-          { prompt: "Point to the clock." },
+          { prompt: "Point to the clock in London." },
         ],
       },
 
@@ -41,7 +41,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Breakfast or lunch?" },
-          { prompt: "Point to the clock." },
+          { prompt: "What time is it?", support: ["It’s twelve thirty."] },
         ],
       },
 

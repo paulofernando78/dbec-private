@@ -22,15 +22,19 @@ export const listen = {
     ["A", ["I'll call them at nine this morning. My presentation isn't until tomorrow afternoon."]],
     ["B", ["Good. You still have time to solve the problem."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What did speaker A lose?",
-  options: ["The final version of a presentation", "A new computer", "A warning message"],
-  answer: "The final version of a presentation",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly discussing?",
+  options: [
+    "A past problem and what could have been done",
+    "A new computer speaker A wants to buy",
+    "A presentation for tomorrow morning",
+  ],
+  answer: "A past problem and what could have been done",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "When did speaker A's computer stop working?",
-      answer: "Last night.",
+      question: "What did speaker A lose?",
+      answer: "The final version of a presentation",
     },
     {
       question: "When should speaker A have backed up the files?",
@@ -43,10 +47,6 @@ export const listen = {
     {
       question: "Who would speaker B have contacted?",
       answer: "Technical support.",
-    },
-    {
-      question: "When is speaker A's presentation?",
-      answer: "Tomorrow afternoon.",
     },
   ],
 } satisfies ListenData;

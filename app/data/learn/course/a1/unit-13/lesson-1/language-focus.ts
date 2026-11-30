@@ -54,5 +54,14 @@ export const languageFocus = {
       "O correio fica entre o banco e a cafeteria.",
       "Prepositions of place",
     ],
+    [
+      [bold("Where can I buy"), " cold medicine? — At the drugstore."],
+      "Ask where to buy something. Answer with at plus the store.",
+      "Use rising intonation. Stress BUY, COLD MEDicine, and DRUGstore.",
+      "Where can I buy + item? · At the + store.",
+      undefined,
+      "Onde posso comprar remédio para resfriado? — Na farmácia.",
+      "Asking where to buy",
+    ],
   ],
 } satisfies LanguageFocusData;

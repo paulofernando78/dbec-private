@@ -61,5 +61,14 @@ export const languageFocus = {
       "Bebidas não são permitidas nas galerias.",
       "Prohibition",
     ],
+    [
+      ["You ", bold("don't have to leave"), " your camera at the desk."],
+      "Use don't have to when an action is not necessary. Do not confuse it with can't, which prohibits an action.",
+      "Stress don't have to and the main action.",
+      "don't have to + base verb",
+      undefined,
+      "Você não precisa deixar sua câmera na recepção.",
+      "No obligation",
+    ],
   ],
 } satisfies LanguageFocusData;

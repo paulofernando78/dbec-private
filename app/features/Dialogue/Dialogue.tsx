@@ -1,3 +1,7 @@
+import { useState } from "react";
+import { Eye, EyeClosed } from "lucide-react";
+
+import { Button } from "@/components/ui/Button";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
 
@@ -14,6 +18,8 @@ type DialogueProps = {
   lines: DialogueLine[];
   context?: RichContent | string;
   segmented?: boolean;
+  /** Keep the transcript hidden until the learner asks for it. */
+  collapsibleTranscript?: boolean;
 };
 
 const lineToSpeech = (line: RichContent) =>
@@ -23,13 +29,44 @@ const lineToSpeech = (line: RichContent) =>
     .replace(/\s+/g, " ")
     .trim();
 
+const DialogueLines = ({
+  lines,
+  boxed = true,
+}: {
+  lines: DialogueLine[];
+  boxed?: boolean;
+}) => {
+  const content = lines.map((line, index) => (
+    <p key={index}>
+      {line.speaker && (
+        <>
+          <b className="rounded-lg border border-gray-400 px-1 py-1">
+            {line.speaker}
+          </b>{" "}
+        </>
+      )}
+      <InlineRichContent value={line.line ?? []} />
+    </p>
+  ));
+
+  if (!boxed) return <>{content}</>;
+
+  return (
+    <div className="grid gap-4 rounded-xl bg-(--background) p-4">
+      {content}
+    </div>
+  );
+};
+
 export const Dialogue = ({
   instruction,
   audioSrc,
   lines = [],
   context,
   segmented = false,
+  collapsibleTranscript = false,
 }: DialogueProps) => {
+  const [showTranscript, setShowTranscript] = useState(false);
   const speechText = lines
     .map(({ line }) => lineToSpeech(line))
     .filter(Boolean)
@@ -56,20 +93,7 @@ export const Dialogue = ({
           <InlineRichContent value={context} />
         </p>
       )}
-      <div className="grid gap-4 rounded-xl bg-(--background) p-4">
-        {lines.map((line, index) => (
-          <p key={index}>
-            {line.speaker && (
-              <>
-                <b className="rounded-lg border border-gray-400 px-1 py-1">
-                  {line.speaker}
-                </b>{" "}
-              </>
-            )}
-            <InlineRichContent value={line.line ?? []} />
-          </p>
-        ))}
-      </div>
+      <DialogueLines lines={lines} />
     </div>
   );
 
@@ -90,18 +114,19 @@ export const Dialogue = ({
           <InlineRichContent value={context} />
         </p>
       )}
-      {lines.map((line, index) => (
-        <p key={index}>
-          {line.speaker && (
-            <>
-              <b className="rounded-lg border border-gray-400 px-1 py-1">
-                {line.speaker}
-              </b>{" "}
-            </>
-          )}
-          <InlineRichContent value={line.line ?? []} />
-        </p>
-      ))}
+      {collapsibleTranscript ? (
+        <>
+          <Button
+            ariaLabel={showTranscript ? "Hide transcript" : "Show transcript"}
+            pressed={showTranscript}
+            icon={showTranscript ? <EyeClosed /> : <Eye />}
+            onClick={() => setShowTranscript((current) => !current)}
+          />
+          {showTranscript ? <DialogueLines lines={lines} /> : null}
+        </>
+      ) : (
+        <DialogueLines lines={lines} boxed={false} />
+      )}
     </div>
   );
 };

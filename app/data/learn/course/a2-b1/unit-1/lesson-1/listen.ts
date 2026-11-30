@@ -50,12 +50,20 @@ export const listen = {
       ],
     ],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Where was Laura born?",
-  options: ["Buenos Aires", "Córdoba", "Los Angeles"],
-  answer: "Córdoba",
-  followUpInstruction: "Listen for details. Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
+  options: [
+    "Laura’s life before and after moving to Los Angeles",
+    "Plans for a trip to Argentina",
+    "Eric’s English classes",
+  ],
+  answer: "Laura’s life before and after moving to Los Angeles",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "Where was Laura born?",
+      answer: "Córdoba",
+    },
     {
       question: "When did Laura move to Los Angeles?",
       answer: "Laura moved there ten years ago.",

@@ -19,19 +19,23 @@ export const listen = {
     ["B", ["You're right. Starting tonight, I'll stop editing at ten and get some rest."]],
     ["A", ["Good plan. You'll need plenty of energy for the race."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What has speaker B been training for?",
-  options: ["A charity race", "A photography contest", "A cycling trip"],
-  answer: "A charity race",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
+  options: [
+    "Recent activities and how long they have continued",
+    "Plans for a charity race",
+    "A photography exhibition",
+  ],
+  answer: "Recent activities and how long they have continued",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "What has speaker B been training for?",
+      answer: "A charity race",
+    },
     {
       question: "How long has speaker B been training?",
       answer: "For the last two months.",
-    },
-    {
-      question: "When is the charity race?",
-      answer: "On May 18.",
     },
     {
       question: "Since when has speaker B been taking photography classes?",
@@ -40,10 +44,6 @@ export const listen = {
     {
       question: "On which days do the photography classes meet?",
       answer: "Every Tuesday and Thursday.",
-    },
-    {
-      question: "What time will speaker B stop editing photos tonight?",
-      answer: "At ten.",
     },
   ],
 } satisfies ListenData;

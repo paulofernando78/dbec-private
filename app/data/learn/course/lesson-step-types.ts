@@ -111,16 +111,55 @@ export type ConceptCheckData = StepExtension & {
   }[];
 };
 
+export type TryItUnscrambleItem = {
+  words: readonly string[];
+  answer: readonly string[];
+};
+
+export type TryItGapFillBlock = {
+  lineBreak?: boolean;
+  block?: {
+    text?: string;
+    blank?: string | string[];
+    placeholder?: string;
+  }[];
+};
+
+export type TryItTransformationItem = {
+  sentence: string;
+  cue?: string;
+  answer: string | readonly string[];
+  explanation?: string;
+};
+
+export type TryItCorrectionItem = {
+  sentence: string;
+  answer: string | readonly string[];
+  explanation?: string;
+};
+
+export type TryItGapFillTask = {
+  exercise: "gap-fill";
+  blocks: TryItGapFillBlock[];
+  showWordBank?: boolean;
+  description?: string;
+};
+
+export type TryItTask =
+  | { exercise: "unscramble"; items: readonly TryItUnscrambleItem[] }
+  | TryItGapFillTask
+  | { exercise: "transform"; items: readonly TryItTransformationItem[] }
+  | { exercise: "correct"; items: readonly TryItCorrectionItem[] };
+
 export type TryItData = StepExtension & {
   type: "try-it";
   slug: string;
   label: string;
   instruction: string;
-  items: readonly {
-    words: readonly string[];
-    answer: readonly string[];
-  }[];
-};
+} & (
+  | { items: readonly TryItUnscrambleItem[] }
+  | { tasks: readonly TryItTask[] }
+);
 
 export type UseItData = StepExtension & {
   type: "use-it";

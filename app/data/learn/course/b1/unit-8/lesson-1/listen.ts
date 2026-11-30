@@ -6,7 +6,7 @@ export const listen = {
   slug: "listen",
   label: "Listen",
   instruction: "Listen to friends choosing between different ways to learn.",
-  audio: "/media/audio/learn/course/b1/unit-8/lesson-1-id-rather/listen/listen.mp3",
+  audio: "/media/audio/learn/course/b1/unit-8/lesson-1-i-d-rather/listen/listen.mp3",
   dialogue: [
     ["Rina", [mark("Would you prefer to study online or at a school?")]],
     ["Jon", ["I'd prefer to study online because I work full time."]],

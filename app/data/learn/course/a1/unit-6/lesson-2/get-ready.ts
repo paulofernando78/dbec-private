@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Morning or night?" },
+          { prompt: "What time does Pedro get up?", support: ["He gets up at seven."] },
         ],
       },
 

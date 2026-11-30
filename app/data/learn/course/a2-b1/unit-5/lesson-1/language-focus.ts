@@ -5,7 +5,8 @@ export const languageFocus = {
   type: "language-focus",
   slug: "language-focus",
   label: "Language focus",
-  instruction: "Use be going to for decided plans and will for possible plans before a decision.",
+  instruction:
+    "Use be going to for plans you have already decided and will for decisions and predictions you make as you speak.",
   relatedGrammar: ["future-forms"],
   items: [
     [
@@ -28,7 +29,7 @@ export const languageFocus = {
     ],
     [
       ["What ", bold("will"), " you do? — I'm not sure. I guess I", bold("'ll catch up"), " on sleep. / Maybe I", bold("'ll join"), " a cooking workshop."],
-      "Use will with expressions such as I guess and maybe when considering possibilities before deciding.",
+      "Use will for a decision made at the moment of speaking, often after I guess or maybe.",
       "Stress not sure, catch up, and cooking workshop.",
       "I guess/maybe + subject + will + base verb",
       undefined,
@@ -37,7 +38,7 @@ export const languageFocus = {
     ],
     [
       ["I don't know. I think I", bold("'ll take"), " a short road trip. — I probably ", bold("won't stay"), " home all week."],
-      "Use I think with will for a possible choice and probably won't for an unlikely future action.",
+      "Use I think with will for a likely choice and probably won't for something you do not expect to happen.",
       "Stress road trip, probably, and stay home.",
       "I think + subject + will + base verb · subject + probably won't + base verb",
       undefined,

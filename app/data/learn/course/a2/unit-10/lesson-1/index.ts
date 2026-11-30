@@ -1,6 +1,7 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["10/1"];
 
@@ -8,7 +9,8 @@ const useIt = {
   type: "use-it" as const,
   slug: "use-it",
   label: "Use it",
-  instruction: "Compare two trip checklists and create one shared list of completed and incomplete activities.",
+  instruction:
+    "Compare two trip checklists and create one shared list of completed and incomplete activities.",
   prompts: [
     "Round 1: use the model. Change the activities and results.",
     "Use already for completed activities and yet in questions or incomplete activities.",
@@ -29,6 +31,7 @@ export const a2Unit10Lesson1 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return languageFocus;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

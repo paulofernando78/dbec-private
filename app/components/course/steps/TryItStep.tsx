@@ -3,6 +3,9 @@ import { Check, Eye, RotateCcw } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import type { TryItData } from "@/data/learn/course/lesson-step-types";
+import { ErrorCorrection } from "@/features/exercises/ErrorCorrection";
+import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
+import { SentenceTransformation } from "@/features/exercises/SentenceTransformation";
 import { recordExerciseAttempt } from "@/utils/student-report";
 
 type Token = { id: string; word: string };
@@ -236,6 +239,61 @@ export function SentenceBuilder({
 }
 
 export function TryItStep({ data }: { data: TryItData }) {
+  if ("tasks" in data) {
+    return (
+      <div className="rounded-2xl bg-(--surface) p-4">
+        <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
+        <div className="grid gap-8">
+          {data.tasks.map((task, taskIndex) => (
+            <section
+              key={`${task.exercise}-${taskIndex}`}
+              className="grid gap-4"
+            >
+              {task.exercise === "gap-fill" ? (
+                <FillInTheBlanks
+                  instruction="Complete each sentence with the target language."
+                  showWordBank={task.showWordBank ?? false}
+                  exercise={{
+                    blocks: task.blocks,
+                    ...(task.description
+                      ? { description: task.description }
+                      : {}),
+                  }}
+                />
+              ) : task.exercise === "transform" ? (
+                <SentenceTransformation
+                  instruction="Rewrite each sentence using the cue."
+                  items={task.items}
+                />
+              ) : task.exercise === "correct" ? (
+                <ErrorCorrection
+                  instruction="Find and correct the error."
+                  items={task.items}
+                />
+              ) : (
+                <>
+                  <p className="font-bold">
+                    Now rebuild each sentence without support.
+                  </p>
+                  <div className="grid gap-6">
+                    {task.items.map((item, index) => (
+                      <SentenceBuilder
+                        key={index}
+                        number={index + 1}
+                        words={item.words}
+                        correctAnswer={item.answer}
+                      />
+                    ))}
+                  </div>
+                </>
+              )}
+            </section>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="rounded-2xl bg-(--surface) p-4">
       <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>

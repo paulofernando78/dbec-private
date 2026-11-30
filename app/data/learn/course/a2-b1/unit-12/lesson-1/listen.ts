@@ -10,7 +10,7 @@ export const listen = {
     "/media/audio/learn/course/a2-b1/unit-12/lesson-1-when-it-happened/listen/listen.mp3",
   dialogue: [
     ["A", ["Why were you so late yesterday afternoon?"]],
-    ["B", ["First, I ", mark("was waiting"), " for the bus when a cyclist ", mark("dropped"), " a bag."]],
+    ["B", ["I ", mark("was waiting"), " for the bus when a cyclist ", mark("dropped"), " a bag."]],
     ["A", ["Did you help the cyclist?"]],
     ["B", ["Yes. I picked up the bag, but then I missed my bus at three fifteen."]],
     ["A", ["So what did you do next?"]],
@@ -21,19 +21,19 @@ export const listen = {
     ["B", ["Luckily, no. It landed on my backpack, so it wasn't damaged."]],
     ["A", ["What an afternoon! At least your phone is all right."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What did the cyclist drop?",
-  options: ["A bag", "A phone", "A backpack"],
-  answer: "A bag",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly talking about?",
+  options: [
+    "An eventful afternoon",
+    "A planned trip downtown",
+    "A problem with a bus schedule",
+  ],
+  answer: "An eventful afternoon",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "What time did speaker B miss the bus?",
-      answer: "At three fifteen.",
-    },
-    {
-      question: "Who met speaker B after the missed bus?",
-      answer: "Speaker B's cousin.",
+      question: "What did the cyclist drop?",
+      answer: "A bag",
     },
     {
       question: "Where were they when the storm started?",

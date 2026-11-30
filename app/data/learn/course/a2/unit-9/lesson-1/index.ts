@@ -1,18 +1,25 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["9/1"];
 const focusedLanguage = {
   ...languageFocus,
-  items: [languageFocus.items[0], languageFocus.items[1], languageFocus.items[2], languageFocus.items[4]],
+  items: [
+    languageFocus.items[0],
+    languageFocus.items[1],
+    languageFocus.items[2],
+    languageFocus.items[4],
+  ],
 };
 
 const useIt = {
   type: "use-it" as const,
   slug: "use-it",
   label: "Use it",
-  instruction: "Describe a real public figure or fictional character for a partner to identify.",
+  instruction:
+    "Describe a real public figure or fictional character for a partner to identify.",
   prompts: [
     "Round 1: use the model. Change the height, hair, features, and age group.",
     "Give at least four physical details without saying the person's name.",
@@ -33,6 +40,7 @@ export const a2Unit9Lesson1 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return focusedLanguage;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

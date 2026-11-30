@@ -6,7 +6,7 @@ export const listen = {
   slug: "listen",
   label: "Listen",
   instruction: "Listen to neighbors discuss problems in their community.",
-  audio: "/media/audio/learn/course/b1/unit-15/lesson-2-dont-you-agree/listen/listen.mp3",
+  audio: "/media/audio/learn/course/b1/unit-15/lesson-2-don-t-you-agree/listen/listen.mp3",
   dialogue: [
     ["Nora", ["Noise pollution has become a serious problem, hasn't it?"]],
     ["Emil", ["It has. There aren't enough regulations, are there?"]],

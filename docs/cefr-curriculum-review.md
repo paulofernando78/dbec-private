@@ -7,7 +7,7 @@ It does not change the DBEC site yet.
 
 - Added a clear `Can do` outcome to each unit.
 - Treated difficult A1 grammar as fixed classroom/useful chunks instead of full grammar systems.
-- Moved several A1-heavy items into A2 or A2+.
+- Moved A1-heavy items into A2 or A2+ (polite requests, quantities, object pronouns, tag questions), keeping only high-frequency past forms as fixed chunks in late A1.
 - Corrected the B1 section flow and removed the duplicated `Section 10` issue.
 - Made B2 more task-based, with grammar serving debate, analysis, professional communication, and persuasion.
 - Added review/project checkpoints so the course cycles back through skills instead of moving only grammar-forward.
@@ -15,7 +15,9 @@ It does not change the DBEC site yet.
 
 ## A1 Beginner
 
-Target: students can handle immediate personal, classroom, home, routine, shopping, and town situations with short, prepared language.
+Target: students can handle immediate personal, classroom, home, routine, shopping, and town situations with short, prepared language, and say two or three simple things about the past.
+
+> **Scope decision (implemented).** The DBEC A1 course has 16 units. Units 14-16 close the level as A1+ with short, personal past language: regular simple past and `didn't`, `was/were` including `I was born`, and invitations with `Do you want to` / `I'd like to` as fixed chunks. A2 then recycles the past as a connected narrative with irregular verbs. The tables below describe the original five-section proposal; the shipped course adds units 14-16 in that A1+ position.
 
 ### Section 1 - Introductions & Personal Information
 
@@ -59,15 +61,20 @@ Target: students can handle immediate personal, classroom, home, routine, shoppi
 
 ### A1 Project
 
-Can introduce themselves, describe family/home/routine, order something simple, and ask for a place in town.
+Can introduce themselves, describe family/home/routine, order something simple, ask for a place in town, and tell two things they did last weekend.
 
 Moved out of A1 as full grammar systems:
 
 - `Could you...?` -> A2 polite requests.
 - `How much/How many` as grammar -> A2 quantities.
 - `object pronouns` -> A2 shopping/services.
-- `was/were` and last weekend -> A2 past events.
 - tag questions -> later, or only as fixed conversational chunks.
+
+Past language stays in A1, but only the frequent forms and always in short personal contexts:
+
+- Simple past of regular verbs (`visited`, `cleaned`, `planned`) and `didn't` + base verb. `Did you...?` appears only as receptive exposure in the listening.
+- `was/were`, including `I was born...`, for family and school memories.
+- `Do you want to` and `I'd like to` as fixed invitation chunks. `would like` as a full system stays in A2.
 
 ## A2 Elementary
 
@@ -77,9 +84,9 @@ Target: students can describe past events, make plans, handle travel/health/serv
 
 | Section | Can do focus | Main language |
 | --- | --- | --- |
-| 1 - Past Events | Can describe a completed weekend or recent event. | Past Simple regular/irregular; did questions |
+| 1 - Past Narratives | Can tell a connected story about a recent event. | Past Simple review with irregular verbs; time expressions; longer narratives |
 | 2 - Holidays & Travel | Can describe a trip and basic travel problems. | Past Simple narratives; travel vocabulary |
-| 3 - Future Plans | Can describe intentions and arrangements. | going to; Present Continuous for arrangements |
+| 3 - Future Plans | Can describe intentions and arrangements. | going to review; Present Continuous for arrangements |
 | 4 - Health | Can describe symptoms and give simple advice. | have got; should/shouldn't |
 | 5 - Describing People | Can describe appearance/personality and compare people. | look like; comparatives |
 | 6 - Transport & Directions | Can ask for and give step-by-step directions. | imperatives; sequence words; can for possibility |

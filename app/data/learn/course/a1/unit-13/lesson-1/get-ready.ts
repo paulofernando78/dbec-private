@@ -15,6 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to the bookstore." },
+          { prompt: "Where can I buy cold medicine?", support: ["At the drugstore."] },
         ],
       },
 
@@ -27,6 +28,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to the post office." },
+          { prompt: "Where can I buy stamps?", support: ["At the post office."] },
         ],
       },
 
@@ -39,6 +41,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to the coffee shop." },
+          { prompt: "Where is the coffee shop?", support: ["It’s on the corner."] },
         ],
       },
 

@@ -1,3 +1,4 @@
+import { a1SkeletonLessons } from "../../skeleton-lessons";
 import { canYou } from "./can-you";
 import { conceptCheck } from "./concept-check";
 import { languageFocus } from "./language-focus";
@@ -7,16 +8,6 @@ import { useIt } from "./use-it";
 import { getReady } from "./get-ready";
 
 export const a1Unit1Lesson2 = {
-  level: "a1",
-  unit: { number: 1, title: "Meeting People" },
-  lesson: { number: 2, title: "Stay in Touch" },
-  steps: [
-    getReady,
-    listen,
-    languageFocus,
-    conceptCheck,
-    tryIt,
-    useIt,
-    canYou,
-  ],
+  ...a1SkeletonLessons["1/2"],
+  steps: [getReady, listen, languageFocus, conceptCheck, tryIt, useIt, canYou],
 };

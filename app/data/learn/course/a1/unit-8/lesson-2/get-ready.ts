@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Is Naomi at work?" },
+          { prompt: "Is Naomi at work?", support: ["Yes, she is."] },
         ],
       },
 
@@ -26,7 +26,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Does Laura look busy?" },
+          { prompt: "Is Laura’s job stressful or relaxing?" },
         ],
       },
 
@@ -38,7 +38,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Name one thing you can see at Eric’s workplace." },
+          { prompt: "Name one thing you can see at Eric’s workplace.", support: ["I can see a laptop and a big screen."] },
         ],
       },
 

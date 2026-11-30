@@ -11,7 +11,7 @@ export const listen = {
     ["Dana", ["Why were you late yesterday?"]],
     ["Kai", ["When I came out of the café, my bike had disappeared."]],
     ["Dana", [mark("Had someone stolen it?")]],
-    ["Kai", ["That's what I thought. I called the police because I had forgotten where I parked it."]],
+    ["Kai", ["That's what I thought, so I called the police. Then I found it further down the street."]],
     ["Dana", ["So what had actually happened?"]],
     ["Kai", ["A worker had moved it before cleaning the sidewalk."]],
     ["Dana", [mark("Had the police already arrived when you found it?")]],

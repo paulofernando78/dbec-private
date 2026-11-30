@@ -1,11 +1,17 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["3/2"];
 const focusedLanguage = {
   ...languageFocus,
-  items: [languageFocus.items[0], languageFocus.items[1], languageFocus.items[3], languageFocus.items[4]],
+  items: [
+    languageFocus.items[0],
+    languageFocus.items[1],
+    languageFocus.items[3],
+    languageFocus.items[4],
+  ],
 };
 
 const useIt = {
@@ -33,6 +39,7 @@ export const a2Unit3Lesson2 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return focusedLanguage;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

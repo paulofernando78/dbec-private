@@ -15,7 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "A vacation or a day at work?" },
-          { prompt: "Do you like to travel?" },
+          { prompt: "Do you like to travel?", support: ["Yes, I do. I like the beach."] },
         ],
       },
 

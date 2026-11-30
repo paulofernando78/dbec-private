@@ -22,7 +22,7 @@ const seeds: readonly LessonSeed[] = [
   { unit: 6, lesson: 1, phrases: ["I go running after work.", "I play tennis on Saturdays.", "Do you exercise at home?", "Yes, I do weight training."] },
   { unit: 6, lesson: 2, phrases: ["How often do you go swimming?", "I go twice a week.", "How long do you swim?", "About an hour each time."] },
   { unit: 7, lesson: 1, phrases: ["What did you do last weekend?", "I went shopping downtown.", "Did you have dinner there?", "Yes, we went to a new restaurant."] },
-  { unit: 7, lesson: 2, phrases: ["Where were you on vacation?", "I was in Florianópolis.", "How was the weather?", "It was warm and sunny."] },
+  { unit: 7, lesson: 2, phrases: ["Where were you on vacation?", "I was in California.", "How was the weather?", "It was warm and sunny."] },
   { unit: 8, lesson: 1, phrases: ["Is there a bank near here?", "Yes, there's one across from the park.", "Are there any cafés nearby?", "There's a good café on King Street."] },
   { unit: 8, lesson: 2, phrases: ["Are there many stores nearby?", "There are a few.", "How much traffic is there?", "There isn't much traffic at night."] },
   { unit: 9, lesson: 1, phrases: ["What does your new teacher look like?", "She's tall, has curly hair, and wears glasses.", "How old is she?", "She's in her thirties."] },
@@ -37,45 +37,368 @@ const seeds: readonly LessonSeed[] = [
   { unit: 13, lesson: 2, phrases: ["I'd like the vegetable soup, please.", "I'll have the grilled chicken.", "Would you like anything to drink?", "Yes, I'll have sparkling water."] },
   { unit: 14, lesson: 1, phrases: ["The Amazon is larger than the Congo rainforest.", "Everest is the highest mountain in the world.", "Which city is more crowded, City A or City B?", "City A is more crowded than City B."] },
   { unit: 14, lesson: 2, phrases: ["How far is the airport?", "It's about fifteen kilometers away.", "How high is that mountain?", "It's nearly two thousand meters high."] },
-  { unit: 15, lesson: 1, phrases: ["I'm meeting Carla tomorrow morning.", "We're going to discuss the new project.", "Are you doing anything on Friday?", "I'm having lunch with a client."] },
+  { unit: 15, lesson: 1, phrases: ["I'm meeting Carla tomorrow morning.", "We're going to discuss the new project.", "Are you doing anything on Friday?", "I'm seeing a musical on Friday."] },
   { unit: 15, lesson: 2, phrases: ["Please tell Marcus the meeting is at ten.", "Can you ask him to call me?", "What should I tell Ana?", "Tell her to bring the documents."] },
   { unit: 16, lesson: 1, phrases: ["My new apartment is much quieter.", "I changed jobs two months ago.", "Have you made many new friends?", "Yes, I've met some great people."] },
   { unit: 16, lesson: 2, phrases: ["I plan to study engineering.", "I'd like to work abroad.", "Do you hope to travel next year?", "Yes, I want to visit Canada."] },
 ];
 
 const getReadyDiscuss: Record<string, readonly [string, string, string, string]> = {
-  "1/1": ["What clues suggest these people are introducing themselves?", "What could you ask to discover something you have in common?", "They seem to be ... because ...", "I could ask ..."],
-  "1/2": ["What might these students have in common?", "How could you politely join their conversation?", "They might both ...", "I could say ..."],
-  "2/1": ["What job might this person do? Which visible clue supports your guess?", "What question would help you learn about their workplace?", "They could be a ... because ...", "I would ask, “Where do you work?”"],
-  "2/2": ["What do you notice about these people's work schedules?", "When would be a good time for them to meet, and why?", "They start work at ...", "They could meet ... because ..."],
-  "3/1": ["Which item would you choose within a limited budget? Why?", "What would you compare before deciding between these items?", "I would choose ... because ...", "I would compare the ... and the ..."],
-  "3/2": ["Which jacket seems more suitable for the weather or activity shown?", "What makes the other jacket a reasonable choice too?", "The ... jacket seems ... because ...", "The other one might be better if ..."],
-  "4/1": ["What are the people watching or listening to? What clue do you see?", "Would you enjoy the same kind of entertainment? Why or why not?", "They are watching ...", "I would (not) enjoy it because ..."],
-  "4/2": ["What invitation might fit this scene?", "How could someone accept or decline it politely?", "Would you like to ...?", "I'd love to, but ... / Yes, I'd love to."],
-  "5/1": ["What are the family members doing right now?", "Which activity may be temporary? What makes you think so?", "They are ...", "The ... may be temporary because ..."],
-  "5/2": ["How many people can you see, and what are they doing together?", "What might be fun or challenging about spending time with a large family?", "I can see ... people. They are ...", "It might be ... because ..."],
-  "6/1": ["Which activity would you include in your weekly routine?", "What equipment or setting does the activity need?", "I would ... because ...", "You need ... to ..."],
-  "6/2": ["What exercise are the people doing? Which detail tells you?", "How often do you do an activity like this?", "They are ...", "I ... once/twice ..."],
-  "7/1": ["What might these people have done earlier in the weekend?", "What detail could they mention when telling someone about it?", "They might have ...", "They could say, “We ...”"],
-  "7/2": ["Where might these people be on vacation? What clue supports your guess?", "What could they do there in this weather?", "They might be in ... because ...", "They could ..."],
-  "8/1": ["Which places or services can you identify in this neighborhood?", "Where would you go first, and how would you describe its location?", "I can see a ...", "I would go to ... It is ... the ..."],
-  "8/2": ["What do you notice about the shops, services, or traffic here?", "Would this neighborhood be convenient for you? Give one reason from the picture.", "There is/are ...", "It would be ... because ..."],
-  "9/1": ["How would you describe this person so a partner can identify them?", "Which two visible features are the clearest clues?", "The person is ... and has ...", "The clearest clues are ... and ..."],
-  "9/2": ["Choose someone in the picture. Where are they, and what are they doing?", "What detail distinguishes them from the other people?", "The person ... is ...", "They are the one who ..."],
-  "10/1": ["Which activities on the screen look completed, and which are still planned?", "What would you ask to find out whether someone has done one yet?", "They have already ... / They haven't ... yet.", "Have you ... yet?"],
-  "10/2": ["What experience might the people be sharing?", "What follow-up question would tell you when or where it happened?", "They may have ...", "When/Where did you ...?"],
-  "11/1": ["Which place might this person recommend to a visitor?", "What could a visitor do there? Use a clue from the image.", "They should visit ...", "They can ... there."],
-  "11/2": ["Which place might this person be choosing to visit?", "What advice would you give them, and why?", "They might visit ...", "You should ... because ..."],
-  "12/1": ["What health problem might this person have? What clue suggests it?", "What simple advice could help them feel better?", "They may have ...", "They should ..."],
-  "12/2": ["What might this customer ask the pharmacist for?", "What should the pharmacist ask before recommending something?", "Could I have something for ...?", "How long have you ...? / Do you have ...?"],
-  "13/1": ["Which foods might these people like? What can you see that gives you a clue?", "How could two people with different tastes agree on a meal?", "They might like ...", "They could order ... or ..."],
-  "13/2": ["What food or drink can you identify in the scene?", "What would you ask before ordering a dish?", "I can see ...", "Does it have ...? / Could I have ...?"],
-  "14/1": ["Which place or landmark can you identify? What clue helps you recognize it?", "How could you compare two places shown here?", "It might be ... because ...", "The ... is larger/taller/more ... than ..."],
-  "14/2": ["Which places or routes can you identify on the map or screen?", "What distance or measurement would you want to know before going?", "I can see ...", "How far/high/long is ...?"],
-  "15/1": ["What plans or appointments can you spot?", "When could everyone meet? Explain your choice.", "They are meeting ...", "... works best because ..."],
-  "15/2": ["What message does one person need to pass on?", "Which details should they repeat exactly?", "They asked me to tell you ...", "I should include the ... and ..."],
-  "16/1": ["What changes in these people's lives can you infer?", "Which detail suggests how one of them feels about the change?", "They have ... / They changed ...", "The person seems ... because ..."],
-  "16/2": ["What future goal might this person have?", "What question would help you learn more about the plan?", "They hope/plan to ...", "When do you hope to ...?"],
+  "1/1": [
+    "What are the people doing?",
+    "What do you say when you meet someone new?",
+    "They’re introducing themselves.",
+    "Hi, I’m ... Nice to meet you.",
+  ],
+  "1/2": [
+    "Where are they?",
+    "What do you ask a new classmate?",
+    "They’re at a café.",
+    "Are you free after class?",
+  ],
+  "2/1": [
+    "What can you see in their hands?",
+    "What do you do?",
+    "She has a notebook and he has a yoga mat.",
+    "I’m a fitness instructor.",
+  ],
+  "2/2": [
+    "What are they looking at?",
+    "When are you free this week?",
+    "They’re looking at their calendars.",
+    "I’m free on Tuesday afternoon.",
+  ],
+  "3/1": [
+    "What can you see in the shop?",
+    "Which one would you like to buy?",
+    "I can see a backpack and some shoes.",
+    "I’d like the backpack.",
+  ],
+  "3/2": [
+    "What are the men holding?",
+    "Which jacket do you prefer?",
+    "They’re holding two jackets.",
+    "I prefer the blue one.",
+  ],
+  "4/1": [
+    "What are they watching?",
+    "What kind of shows do you watch?",
+    "They’re watching a documentary.",
+    "I like comedies.",
+  ],
+  "4/2": [
+    "What can you see on the wall?",
+    "Would you like to see a film tonight?",
+    "I can see a film poster.",
+    "Yes, I’d love to.",
+  ],
+  "5/1": [
+    "What are the people doing?",
+    "What is your family doing these days?",
+    "They’re talking to their family on a video call.",
+    "My sister is studying abroad.",
+  ],
+  "5/2": [
+    "How many people can you see?",
+    "Do you have a big family or a small family?",
+    "I can see about ten people.",
+    "I have a big family.",
+  ],
+  "6/1": [
+    "What can you see on the table?",
+    "What do you do to stay active?",
+    "I can see a weekly exercise plan.",
+    "I go running twice a week.",
+  ],
+  "6/2": [
+    "What are they doing?",
+    "How often do you exercise?",
+    "They’re swimming.",
+    "I exercise three times a week.",
+  ],
+  "7/1": [
+    "Where are they?",
+    "What did you do last weekend?",
+    "They’re downtown.",
+    "I went shopping.",
+  ],
+  "7/2": [
+    "What are they looking at?",
+    "Where did you go on your last vacation?",
+    "They’re looking at vacation photos.",
+    "I went to the beach.",
+  ],
+  "8/1": [
+    "What can you see in the picture?",
+    "Is there a bank near your home?",
+    "I can see a map and a bank.",
+    "Yes, there is.",
+  ],
+  "8/2": [
+    "What are the two neighborhoods like?",
+    "Which neighborhood do you prefer?",
+    "One is busy and one is quiet.",
+    "I prefer the quiet one.",
+  ],
+  "9/1": [
+    "Choose one person. What does he or she look like?",
+    "How would you describe yourself?",
+    "She’s tall and has curly hair.",
+    "I’m short and I wear glasses.",
+  ],
+  "9/2": [
+    "Which person are they talking about?",
+    "How do you identify a friend in a crowd?",
+    "The man in the blue shirt.",
+    "He’s the one wearing a green jacket.",
+  ],
+  "10/1": [
+    "Where are they?",
+    "Have you visited a space museum yet?",
+    "They’re at a space museum.",
+    "No, I haven’t, but I’d like to.",
+  ],
+  "10/2": [
+    "What is the man planning?",
+    "Have you ever traveled alone?",
+    "He’s planning a trip.",
+    "Yes, I have. I went to Chile last year.",
+  ],
+  "11/1": [
+    "Where are the people?",
+    "What is your hometown like?",
+    "They’re in a park.",
+    "It’s small but lively.",
+  ],
+  "11/2": [
+    "What is the woman showing the man?",
+    "What should a visitor see in your town?",
+    "She’s showing him the museum on the map.",
+    "You should visit the old market.",
+  ],
+  "12/1": [
+    "What’s the matter with them?",
+    "What do you do when you have a cold?",
+    "They have a cold.",
+    "I get some rest.",
+  ],
+  "12/2": [
+    "Where are they?",
+    "What do you ask for at a pharmacy?",
+    "They’re at the pharmacy.",
+    "Could I have something for a cough?",
+  ],
+  "13/1": [
+    "What are they eating?",
+    "Do you like spicy food?",
+    "They’re eating spicy food.",
+    "Yes, I do. / No, I don’t.",
+  ],
+  "13/2": [
+    "What are they doing?",
+    "What would you like to order?",
+    "They’re ordering food.",
+    "I’d like the vegetable soup.",
+  ],
+  "14/1": [
+    "Which places can you see?",
+    "Which is bigger, Brazil or Portugal?",
+    "I can see a world map and some mountains.",
+    "Brazil is much bigger than Portugal.",
+  ],
+  "14/2": [
+    "What are they doing?",
+    "How far is your school from your home?",
+    "They’re measuring the Colosseum.",
+    "It’s about two kilometers away.",
+  ],
+  "15/1": [
+    "What are they looking at?",
+    "Are you doing anything on Friday?",
+    "They’re looking at their calendars.",
+    "Yes, I’m meeting a friend.",
+  ],
+  "15/2": [
+    "What is the woman doing?",
+    "How do you pass a message to a friend?",
+    "She’s telling her colleague something.",
+    "I tell them the details.",
+  ],
+  "16/1": [
+    "What change is happening in the picture?",
+    "What has changed in your life this year?",
+    "She’s moving to a new apartment.",
+    "I changed jobs two months ago.",
+  ],
+  "16/2": [
+    "What is the person planning?",
+    "What do you want to do next year?",
+    "She’s planning to study abroad.",
+    "I want to study engineering.",
+  ],
+};
+
+const canDos: Record<string, readonly string[]> = {
+  "1/1": [
+    "Can you introduce yourself and say where you are from?",
+    "Can you introduce another person?",
+    "Can you ask three follow-up questions?",
+  ],
+  "1/2": [
+    "Can you ask yes/no questions about availability, origin, and classes?",
+    "Can you answer those questions about yourself?",
+    "Can you find one thing you have in common?",
+  ],
+  "2/1": [
+    "Can you ask about someone’s job?",
+    "Can you ask where someone works?",
+    "Can you report two facts about the person?",
+  ],
+  "2/2": [
+    "Can you compare two daily schedules?",
+    "Can you use at, in, on, around, and until?",
+    "Can you agree on a time to meet?",
+  ],
+  "3/1": [
+    "Can you ask about nearby and distant products?",
+    "Can you ask and say prices?",
+    "Can you choose an item within a budget?",
+  ],
+  "3/2": [
+    "Can you compare two products?",
+    "Can you say which one you prefer and why?",
+    "Can you agree on one product with two reasons?",
+  ],
+  "4/1": [
+    "Can you ask about entertainment preferences?",
+    "Can you use object pronouns in your answers?",
+    "Can you agree on one recommendation?",
+  ],
+  "4/2": [
+    "Can you invite someone to an activity?",
+    "Can you accept an invitation?",
+    "Can you decline politely and give a reason?",
+  ],
+  "5/1": [
+    "Can you ask what someone is doing now?",
+    "Can you answer with a temporary activity?",
+    "Can you report two family updates?",
+  ],
+  "5/2": [
+    "Can you ask how many people are in a family?",
+    "Can you use a lot of, a few, and any?",
+    "Can you report one similarity and one difference?",
+  ],
+  "6/1": [
+    "Can you ask about exercise habits?",
+    "Can you describe activities with play, go, and do?",
+    "Can you agree on a three-activity weekly plan?",
+  ],
+  "6/2": [
+    "Can you ask how often and how long?",
+    "Can you answer with frequency and duration?",
+    "Can you report one similarity and one difference?",
+  ],
+  "7/1": [
+    "Can you ask about a past weekend?",
+    "Can you report three events in order?",
+    "Can you use regular and irregular past verbs?",
+  ],
+  "7/2": [
+    "Can you ask about a past vacation?",
+    "Can you use was and were?",
+    "Can you summarize the destination, weather, and duration?",
+  ],
+  "8/1": [
+    "Can you ask if a place exists nearby?",
+    "Can you locate places with five prepositions?",
+    "Can you complete a neighborhood map?",
+  ],
+  "8/2": [
+    "Can you compare two neighborhoods?",
+    "Can you use many, much, how many, and how much?",
+    "Can you recommend one with two reasons?",
+  ],
+  "9/1": [
+    "Can you describe a person’s appearance?",
+    "Can you give height and an approximate age group?",
+    "Can you identify a person from a picture?",
+  ],
+  "9/2": [
+    "Can you identify someone by clothing and action?",
+    "Can you use the one and the ones?",
+    "Can you identify a person by location?",
+  ],
+  "10/1": [
+    "Can you ask what someone has done yet?",
+    "Can you answer with already and yet?",
+    "Can you report completed and incomplete activities?",
+  ],
+  "10/2": [
+    "Can you ask about life experiences?",
+    "Can you add a specific past detail?",
+    "Can you describe a continuing situation with for or since?",
+  ],
+  "11/1": [
+    "Can you describe a hometown with adjectives?",
+    "Can you use and, but, and though?",
+    "Can you give a balanced four-sentence profile?",
+  ],
+  "11/2": [
+    "Can you recommend a place with should?",
+    "Can you describe an option with can?",
+    "Can you warn someone with shouldn’t?",
+  ],
+  "12/1": [
+    "Can you name a health problem?",
+    "Can you give an appropriate next step?",
+    "Can you match three problems with advice?",
+  ],
+  "12/2": [
+    "Can you make a polite request at a pharmacy?",
+    "Can you give possible and stronger suggestions?",
+    "Can you choose two products and close the visit?",
+  ],
+  "13/1": [
+    "Can you say what food you like?",
+    "Can you agree with so, too, neither, and either?",
+    "Can you report three agreements and one disagreement?",
+  ],
+  "13/2": [
+    "Can you order a meal with I’d like and I’ll have?",
+    "Can you ask What would you like?",
+    "Can you close the order politely?",
+  ],
+  "14/1": [
+    "Can you compare two places?",
+    "Can you use comparatives and superlatives?",
+    "Can you ask and answer a geography quiz question?",
+  ],
+  "14/2": [
+    "Can you ask how far, how big, how high, and how long?",
+    "Can you answer with metric measurements?",
+    "Can you record four accurate facts?",
+  ],
+  "15/1": [
+    "Can you talk about arrangements with the present continuous?",
+    "Can you talk about intentions with going to?",
+    "Can you agree on an activity, day, and time?",
+  ],
+  "15/2": [
+    "Can you relay a fact with tell?",
+    "Can you relay a request with ask?",
+    "Can you pass a message without changing its meaning?",
+  ],
+  "16/1": [
+    "Can you describe a current change?",
+    "Can you add a dated past event?",
+    "Can you compare your life before and now?",
+  ],
+  "16/2": [
+    "Can you talk about a plan with plan to?",
+    "Can you talk about a desire with want to?",
+    "Can you talk about a hope with hope to?",
+  ],
 };
 
 const words = (sentence: string) => sentence.split(" ");
@@ -329,6 +652,11 @@ const createLesson = ({ unit, lesson, phrases }: LessonSeed): LessonContent => {
     "",
   );
   const finalTask = finalTasks[`${unit}/${lesson}`] ?? `Complete a short exchange about ${lessonData.title.toLowerCase()} and reach a clear outcome.`;
+  const canDo = canDos[`${unit}/${lesson}`] ?? [
+    "Can you use the target language from this lesson?",
+    "Can you respond to your partner?",
+    "Can you reach the outcome of the task?",
+  ];
 
   const steps: readonly LessonStepData[] = [
     {
@@ -417,13 +745,9 @@ const createLesson = ({ unit, lesson, phrases }: LessonSeed): LessonContent => {
       type: "can-you",
       slug: "can-you",
       label: "Your progress",
-      instruction: "Check your progress.",
-      checks: [
-        `Target: ${lessonObjective}`,
-        `I understand key expressions about ${lessonData.title.toLowerCase()}.`,
-        `I use: ${phrases[0]}`,
-        `I respond: ${phrases[1]}`,
-      ],
+      instruction:
+        "Do the final task again without the model. Check what you can do now.",
+      checks: [...canDo],
     },
   ];
 
@@ -432,14 +756,10 @@ const createLesson = ({ unit, lesson, phrases }: LessonSeed): LessonContent => {
     unit: { number: unitData.number, title: unitData.title },
     lesson: { number: lesson, title: lessonData.title },
     finalTask,
-    successCriteria: [
-      "uses the target language with understandable meaning",
-      "asks or answers at least one relevant follow-up",
-      "reaches the stated outcome of the exchange",
-    ],
+    successCriteria: [...canDo],
     celtaPlan: {
       objective: finalTask,
-      evidence: "The learner reaches the outcome and reports or records the agreed information.",
+      evidence: `The learner completes the task and shows: ${canDo[0]}`,
       stages: [
         { name: "Lead-in", interaction: "pairs, then class", purpose: "Establish context and activate prior knowledge." },
         { name: "Listening", interaction: "individual, then pairs", purpose: "Identify the main idea and task-relevant details." },

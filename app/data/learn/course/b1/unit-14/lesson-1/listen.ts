@@ -6,7 +6,7 @@ export const listen = {
   slug: "listen",
   label: "Listen",
   instruction: "Listen to a filmmaker explain how an animated scene is produced.",
-  audio: "/media/audio/learn/course/b1/unit-14/lesson-1-how-its-made/listen/listen.mp3",
+  audio: "/media/audio/learn/course/b1/unit-14/lesson-1-how-it-s-made/listen/listen.mp3",
   dialogue: [
     ["Host", ["How is an animated scene created?"]],
     ["Director", ["First, a screenplay is chosen and a storyboard is prepared."]],

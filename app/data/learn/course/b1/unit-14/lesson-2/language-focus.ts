@@ -48,6 +48,14 @@ export const languageFocus = {
       "O estúdio, que abriu no ano passado, desenvolve jogos educativos.",
     ],
     [
+      ["A workshop is a place ", bold("where people make things"), ". Designers ", bold("whose work is shown online"), " often find clients quickly."],
+      "Use where for a place and whose for possession inside a relative clause.",
+      "Link where and whose smoothly to the following noun.",
+      "place + where + information · person + whose + noun + information",
+      undefined,
+      "Uma oficina é um lugar onde as pessoas fazem coisas. Designers cujo trabalho é divulgado on-line costumam encontrar clientes rapidamente.",
+    ],
+    [
       ["Band manager, talk show host, game animator, news photographer, and stunt person are compound job titles."],
       "Use compound nouns to name specialized roles in film, publishing, gaming, and music.",
       "The first word in a compound noun usually receives greater stress.",

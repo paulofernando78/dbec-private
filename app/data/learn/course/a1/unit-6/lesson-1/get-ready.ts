@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Bus or train?" },
+          { prompt: "How does Pedro travel?", support: ["He takes the train."] },
         ],
       },
 

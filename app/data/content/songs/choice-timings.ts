@@ -1,5 +1,8 @@
-// Timings for official YouTube videos with an accessible caption transcript.
-// Recheck each line against that video's captions when its URL changes.
+// Times are absolute seconds in the exact YouTube video used by the exercise.
+// A line must start before its first sung word and end AFTER its final sung word,
+// even when the Beginner blank is answered early. Check every transition by
+// listening to the video; do not estimate intervals from line count.
+// Recheck every line when its video URL changes.
 export const songChoiceTimings: Record<string, {
   captionVideoId: string;
   practiceVideoUrl?: string;
@@ -7,6 +10,22 @@ export const songChoiceTimings: Record<string, {
   // Absolute video times for each word in a line, keyed by its line index.
   wordStartSeconds?: Record<number, number[]>;
 }> = {
+  "bon-jovi/livin-on-a-prayer": {
+    captionVideoId: "lDK9QqIzhwk",
+    lines: [
+      [0, 38.6, 45.72], [1, 45.72, 51.5], [2, 51.5, 57.27],
+      [3, 61.56, 67], [4, 67, 76.05],
+      [5, 76.05, 81.08], [6, 81.08, 85.09], [7, 85.09, 90.75], [8, 90.75, 93.04],
+      [9, 93.04, 96.94], [10, 96.94, 100.84], [11, 100.84, 104.64], [12, 104.64, 108.12],
+      [13, 112.58, 118], [14, 118, 123.89], [15, 128.17, 131.52], [16, 131.52, 134.92], [17, 134.92, 138.78],
+      [18, 143.04, 147.56], [19, 147.56, 151.48], [20, 151.48, 157.2], [21, 157.2, 159.58],
+      [22, 159.58, 163.32], [23, 163.32, 167.32], [24, 167.32, 171.28], [25, 171.28, 174.98], [26, 174.98, 178.13],
+      [27, 194.3, 200.1], [28, 200.1, 203.66],
+      [29, 203.66, 207.63], [30, 207.63, 211.56], [31, 211.56, 215.42], [32, 215.42, 219.25],
+      [33, 219.25, 223.15], [34, 223.15, 227.08], [35, 227.08, 230.77], [36, 230.77, 234.46],
+      [37, 234.46, 238.57], [38, 238.57, 242.46], [39, 242.46, 247],
+    ],
+  },
   "rush/tom-sawyer": {
     captionVideoId: "auLBLk4ibAk",
     lines: [

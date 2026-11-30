@@ -31,5 +31,13 @@ export const languageFocus = {
       undefined,
       "Antes de a refeição começar, a família expressa gratidão.",
     ],
+    [
+      ["Guests usually stay ", bold("until"), " the host serves dessert."],
+      "Use until to show when an action or situation ends.",
+      "Stress until and the final action.",
+      "until + subject + simple present",
+      undefined,
+      "Os convidados geralmente ficam até o anfitrião servir a sobremesa.",
+    ],
   ],
 } satisfies LanguageFocusData;

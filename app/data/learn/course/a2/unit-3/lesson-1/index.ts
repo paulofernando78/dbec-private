@@ -1,15 +1,20 @@
 import { a2SkeletonLessons } from "../../skeleton-lessons";
 import { languageFocus } from "./language-focus";
 import { listen } from "./listen";
+import { tryIt } from "./try-it";
 
 const baseLesson = a2SkeletonLessons["3/1"];
-const focusedLanguage = { ...languageFocus, items: languageFocus.items.slice(0, 4) };
+const focusedLanguage = {
+  ...languageFocus,
+  items: languageFocus.items.slice(0, 4),
+};
 
 const useIt = {
   type: "use-it" as const,
   slug: "use-it",
   label: "Use it",
-  instruction: "Complete a short customer–sales associate role-play and choose one product.",
+  instruction:
+    "Complete a short customer–sales associate role-play and choose one product.",
   prompts: [
     "Round 1: use the model. Change the products, colors, and prices.",
     "Ask about one nearby item and one item farther away.",
@@ -30,6 +35,7 @@ export const a2Unit3Lesson1 = {
     if (step.type === "listen") return listen;
     if (step.type === "language-focus") return focusedLanguage;
     if (step.type === "use-it") return useIt;
+    if (step.type === "try-it") return tryIt;
     return step;
   }),
 };

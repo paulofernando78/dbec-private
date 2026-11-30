@@ -20,15 +20,19 @@ export const listen = {
     ["A", ["I agree. I feel ", mark("relaxed"), " after watching it. Let's watch the episode about Italian bread."]],
     ["B", ["Perfect. It starts at eight thirty."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "What is the nature documentary about?",
-  options: ["Wildlife rescuers", "Famous chefs", "Mystery writers"],
-  answer: "Wildlife rescuers",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What are the speakers mainly doing?",
+  options: [
+    "Recommending things to watch and read",
+    "Writing a review of a cooking show",
+    "Planning a trip to South Africa",
+  ],
+  answer: "Recommending things to watch and read",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
     {
-      question: "In which country does the documentary take place?",
-      answer: "South Africa.",
+      question: "What is the nature documentary about?",
+      answer: "Wildlife rescuers",
     },
     {
       question: "Why is speaker B confused by the novel's first chapter?",
@@ -41,10 +45,6 @@ export const listen = {
     {
       question: "Which cooking-show episode will the friends watch?",
       answer: "The episode about Italian bread.",
-    },
-    {
-      question: "What time does the show start?",
-      answer: "At eight thirty.",
     },
   ],
 } satisfies ListenData;

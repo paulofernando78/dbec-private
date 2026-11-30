@@ -1,0 +1,100 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Discuss career ambitions, give advice to aspiring musicians, and compare different definitions of success using will and would for habits and general truths and idioms from the entertainment industry.",
+  items: [
+    [
+      [
+        "A ",
+        bold("seasoned performer"),
+        " ",
+        bold("will treat"),
+        " a flat show as information rather than a verdict.",
+      ],
+      "Will here describes typical behaviour, not the future: it is what experienced performers generally do. A seasoned performer is experienced and difficult to unsettle, and a verdict is a final judgement on the whole career.",
+      "Stress seasoned and verdict. Keep will weak /wɪl/ and link treat a: /ˈtriːt ə/.",
+      "will + base verb for characteristic behaviour · treat something as + noun · rather than + noun (not rather than as)",
+      undefined,
+      "Um artista experiente trata uma apresentação fraca como informação, não como um veredito.",
+      "Will for typical behaviour",
+    ],
+    [
+      [
+        "At twenty-two I ",
+        bold("would rehearse"),
+        " for hours and still assume I wasn’t ready.",
+      ],
+      "Would + base verb describes a repeated habit in the past, often with a reflective tone. The time marker establishes the past, so the sentence is not a conditional.",
+      "Stress rehearse and ready. Would is weak /wəd/ and runs into the verb: /wəd rɪˈhɜːs/.",
+      "would + base verb for repeated past habits · a past time marker usually appears in the sentence · would is not used for past states (I would know him)",
+      undefined,
+      "Aos vinte e dois anos, eu ensaiava por horas e ainda assim achava que não estava pronto.",
+      "Would for past habits",
+    ],
+    [
+      [
+        bold("Breaking into the industry"),
+        " requires persistence, but ",
+        bold("staying relevant"),
+        " demands artistic adaptability.",
+      ],
+      "Breaking into the industry means getting your first sustained work in it. Staying relevant means remaining current after early success, and adaptability is the willingness to change your approach.",
+      "Stress industry and relevant. Adaptability has six syllables with the main stress on the fourth: /əˌdæptəˈbɪləti/.",
+      "gerund as subject + singular verb · break into + industry or market · stay relevant · demand + noun (no preposition)",
+      undefined,
+      "Entrar na indústria exige persistência, mas continuar relevante demanda adaptabilidade artística.",
+      "Industry idioms",
+    ],
+    [
+      [
+        "A ",
+        bold("big break"),
+        " changes your schedule, not your standards; ",
+        bold("overnight success"),
+        " is usually a decade of ",
+        bold("paying your dues"),
+        ".",
+      ],
+      "A big break is the opportunity that finally brings wide attention. Overnight success refers to fame that looks sudden but follows years of unseen work. Pay your dues means do the unglamorous work that earns your place.",
+      "Stress break and dues, and hold the pause at the semicolon so the contrast lands.",
+      "noun + noun compounds (big break, overnight success) · pay your dues is fixed and takes a possessive · a decade of + noun or -ing",
+      undefined,
+      "Uma grande oportunidade muda sua agenda, não seus padrões; o sucesso da noite para o dia costuma ser uma década pagando o preço.",
+      "Industry idioms",
+    ],
+    [
+      [
+        "Success may mean critical recognition, financial stability, or simply ",
+        bold("retaining creative independence"),
+        ".",
+      ],
+      "Critical recognition is respect from reviewers, financial stability is a reliable income, and creative independence is the freedom to make artistic decisions without commercial pressure. May mean introduces possible definitions.",
+      "Stress recognition and independence. Independence has four syllables with the stress on the third: /ˌɪndɪˈpendəns/.",
+      "may mean + noun or -ing · a list of alternatives separated by commas with or before the last · retain + noun (formal)",
+      undefined,
+      "Sucesso pode significar reconhecimento da crítica, estabilidade financeira ou simplesmente manter a independência criativa.",
+      "Defining success",
+    ],
+    [
+      [
+        "Ask any touring musician and they ",
+        bold("will tell you"),
+        " that stamina matters more than a ",
+        bold("support slot"),
+        ".",
+      ],
+      "Will tell you states a general truth rather than a prediction: the imperative + and + will structure presents the observation as self-evident. A support slot is the opening performance for a better-known act.",
+      "Stress stamina and slot. Keep and weak /ən/ and link it to they.",
+      "imperative + and + subject + will + base verb (general truth) · matter more than + noun · a support slot for a tour or concert",
+      undefined,
+      "Pergunte a qualquer músico em turnê e ele dirá que resistência física importa mais do que abrir o show de um artista famoso.",
+      "Will for general truths",
+    ],
+  ],
+} satisfies LanguageFocusData;

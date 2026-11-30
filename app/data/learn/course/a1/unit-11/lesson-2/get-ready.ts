@@ -14,7 +14,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What can you see in the picture?" },
+          { prompt: "What can you see in the picture?", support: ["I can see lights and glasses."] },
         ],
       },
 

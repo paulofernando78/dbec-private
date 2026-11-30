@@ -1,0 +1,101 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Discuss television preferences, explain why programs become popular, and develop and present an idea for a new show using such … that and so … that and vocabulary for types of television programs.",
+  items: [
+    [
+      [
+        "The premise was ",
+        bold("so adaptable that"),
+        " it generated entirely different stories each season.",
+      ],
+      "So + adjective + that introduces a result. Adaptable here means flexible enough to support new stories without losing its identity as the same programme.",
+      "Stress adaptable and season, and keep that weak.",
+      "so + adjective/adverb + that + clause",
+      undefined,
+      "A premissa era tão adaptável que gerou histórias completamente diferentes a cada temporada.",
+      "so … that",
+    ],
+    [
+      [
+        "It featured ",
+        bold("such morally ambiguous characters that"),
+        " viewers constantly reassessed their loyalties.",
+      ],
+      "Such + adjective + plural noun + that introduces a result. Morally ambiguous means hard to judge as simply good or bad, so the audience keeps changing sides.",
+      "Stress ambiguous and loyalties, and link such morally.",
+      "such + adjective + plural noun + that + clause · reassess + noun",
+      undefined,
+      "Tinha personagens tão moralmente ambíguos que os espectadores reavaliavam constantemente suas lealdades.",
+      "such … that",
+    ],
+    [
+      [
+        "A successful format gives audiences ",
+        bold("familiarity"),
+        " while leaving enough ",
+        bold("uncertainty"),
+        " to ",
+        bold("sustain curiosity"),
+        ".",
+      ],
+      "Familiarity is the comfort of recognizing conventions; uncertainty is not knowing what will happen next. Sustain curiosity means keep interest alive across many episodes.",
+      "Stress familiarity and curiosity, and keep while leaving light.",
+      "give + object + noun · enough + noun + to + infinitive · while + -ing",
+      undefined,
+      "Um formato bem-sucedido oferece familiaridade ao público e, ao mesmo tempo, deixa incerteza suficiente para manter a curiosidade.",
+      "Television formats",
+    ],
+    [
+      [
+        "Our ",
+        bold("concept combines"),
+        " investigative storytelling with live audience decisions that ",
+        bold("alter the outcome"),
+        ".",
+      ],
+      "A concept is the underlying idea of a programme. Combine X with Y means use both elements together. Alter the outcome means change how the story ends.",
+      "Stress combines and outcome, and link decisions that alter.",
+      "combine + noun + with + noun · decisions that + verb · alter + noun",
+      undefined,
+      "Nosso conceito combina narrativa investigativa com decisões do público ao vivo que alteram o desfecho.",
+      "Television formats",
+    ],
+    [
+      [
+        "Live episodes are ",
+        bold("so expensive that"),
+        " we’d need a ",
+        bold("co-production"),
+        ".",
+      ],
+      "So expensive that states the consequence of the cost. A co-production is a programme made and funded jointly by two or more companies, which spreads the financial risk.",
+      "Stress expensive and co-production, and keep that weak.",
+      "so + adjective + that + clause · would need + noun",
+      undefined,
+      "Episódios ao vivo são tão caros que precisaríamos de uma coprodução.",
+      "so … that",
+    ],
+    [
+      [
+        "The ",
+        bold("pilot"),
+        " was ",
+        bold("such a hit that"),
+        " the service commissioned a full series before the finale aired.",
+      ],
+      "A pilot is the first episode, made to test whether a format works. Such a hit that introduces the result. Commission a series means formally order it.",
+      "Stress pilot and aired, and keep such a weak.",
+      "such a + adjective + singular noun + that + clause",
+      undefined,
+      "O piloto foi um sucesso tão grande que o serviço encomendou uma temporada completa antes de o final ir ao ar.",
+      "such … that",
+    ],
+  ],
+} satisfies LanguageFocusData;

@@ -14,8 +14,8 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "Name one activity you can see." },
-          { prompt: "Do you like movies?" },
+          { prompt: "Name one activity you can see.", support: ["I can see a concert."] },
+          { prompt: "Do you like movies?", support: ["Yes, I do. I like comedies."] },
         ],
       },
 

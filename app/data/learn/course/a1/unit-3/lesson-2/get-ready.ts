@@ -40,7 +40,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "Point to Camila." },
-          { prompt: "Is she smiling?" },
+          { prompt: "Is she smiling?", support: ["Yes, she is."] },
         ],
       },
 

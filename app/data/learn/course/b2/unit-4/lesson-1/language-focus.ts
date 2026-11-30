@@ -18,6 +18,15 @@ export const languageFocus = {
       "Reduced time clauses",
     ],
     [
+      [bold("Before returning to work"), ", take a few minutes to calm down and reset."],
+      "A time clause with before can be reduced in the same way when both clauses share the same subject.",
+      "Pause after the reduced clause and stress the main action.",
+      "before + subject + verb → before + verb-ing",
+      undefined,
+      "Antes de voltar ao trabalho, reserve alguns minutos para se acalmar e recomeçar.",
+      "Reduced time clauses",
+    ],
+    [
       [bold("While taking"), " my lunch break, I often sneak a five-minute nap."],
       "Reduce a while clause when its subject is the same as the subject of the main clause.",
       "Keep while light and emphasize the important actions.",

@@ -1,0 +1,102 @@
+import type { LanguageFocusData } from "../../../lesson-step-types";
+import { bold } from "@/helpers/content";
+
+export const languageFocus = {
+  type: "language-focus",
+  slug: "language-focus",
+  label: "Language focus",
+  supportLanguage: "pt-BR",
+  instruction:
+    "Express nuanced attitudes toward change, discuss ways of coping with transitions, and evaluate initiatives that improve people’s lives using as if, as though, as, the way, and like and collocations with change.",
+  items: [
+    [
+      [
+        "She approached the transition ",
+        bold("as though"),
+        " uncertainty ",
+        bold("were"),
+        " a problem to be explored rather than avoided.",
+      ],
+      "As though introduces an imagined comparison. Were is the past subjunctive and is used with every subject to mark the situation as hypothetical rather than real.",
+      "Stress transition and explored. Link as though: /əz ˈðəʊ/, and give were slight stress to signal the hypothesis.",
+      "as though + past subjunctive (were) for a hypothetical present · as if is interchangeable here · rather than + past participle when the verb is passive",
+      undefined,
+      "Ela encarou a transição como se a incerteza fosse um problema a ser explorado, e não evitado.",
+      "Hypothetical comparison",
+    ],
+    [
+      [
+        "People reacted ",
+        bold("as if"),
+        " the proposal ",
+        bold("threatened"),
+        " established identities, not merely familiar routines.",
+      ],
+      "As if + past simple describes an unreal comparison in the present: the proposal did not literally threaten identities, but that is how the change felt. Merely means only.",
+      "Stress threatened and identities, and link as if: /əz ˈɪf/.",
+      "as if + past simple for an unreal present comparison · not merely + noun (formal alternative to not just) · established + noun",
+      undefined,
+      "As pessoas reagiram como se a proposta ameaçasse identidades estabelecidas, e não apenas rotinas familiares.",
+      "Hypothetical comparison",
+    ],
+    [
+      [
+        "The initiative changed ",
+        bold("the way"),
+        " residents ",
+        bold("perceived"),
+        " their capacity to influence local decisions.",
+      ],
+      "The way introduces the manner in which something happens and already contains the idea of how, so how is never added after it. Capacity here means the sense of being able to act.",
+      "Stress initiative on its second syllable and capacity on its third: /kəˈpæsəti/. Keep the way weak before residents.",
+      "the way + subject + verb (never the way how) · change the way someone perceives + noun · capacity to + base verb",
+      undefined,
+      "A iniciativa mudou a maneira como os moradores percebiam sua capacidade de influenciar decisões locais.",
+      "The way and as",
+    ],
+    [
+      [
+        bold("Meaningful change"),
+        " tends to endure when those affected help shape it ",
+        bold("from the outset"),
+        ".",
+      ],
+      "Endure means continue over time rather than fade. From the outset means from the very beginning. Those affected is a reduced relative clause working as a noun phrase.",
+      "Stress meaningful and outset, and link from the outset: /frəm ði ˈaʊtset/.",
+      "tend to + base verb · those affected (those + past participle) · from the outset is a fixed collocation",
+      undefined,
+      "Mudanças significativas tendem a durar quando as pessoas afetadas ajudam a moldá-las desde o início.",
+      "Collocations with change",
+    ],
+    [
+      [
+        "Residents came to see the scheme ",
+        bold("as"),
+        " their own, ",
+        bold("like"),
+        " a shared project rather than a council decision.",
+      ],
+      "See something as + noun states an interpretation. Like + noun phrase introduces a comparison and cannot be followed by a clause. Rather than contrasts the two descriptions.",
+      "Stress own and decision. Keep as and like weak, and pause slightly before like.",
+      "see/regard something as + noun · like + noun phrase, not like + clause · rather than + noun",
+      undefined,
+      "Os moradores passaram a ver o projeto como deles, como um empreendimento compartilhado e não uma decisão da prefeitura.",
+      "The way and as",
+    ],
+    [
+      [
+        "The redesign became ",
+        bold("a turning point"),
+        ", and the atmosphere changed ",
+        bold("as though"),
+        " permission had finally been given.",
+      ],
+      "A turning point is the moment when a situation begins to change decisively. As though + past perfect compares the atmosphere to an earlier moment that did not actually happen in that way.",
+      "Stress turning and permission, and hold the pause at the comma after point.",
+      "a turning point (fixed collocation) · as though + past perfect for an unreal comparison about an earlier moment · the passive had been given",
+      undefined,
+      "O projeto tornou-se um ponto de virada, e o clima mudou como se finalmente tivesse sido dada permissão.",
+      "Collocations with change",
+    ],
+  ],
+} satisfies LanguageFocusData;

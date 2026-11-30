@@ -26,7 +26,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What sport is this?" },
+          { prompt: "What sport is this?", support: ["It’s tennis."] },
         ],
       },
 
@@ -38,7 +38,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What sport is on TV?" },
+          { prompt: "What sport is on TV?", support: ["It’s soccer."] },
         ],
       },
 

@@ -15,7 +15,7 @@ export const getReady = {
         interaction: ["pairs", "teacher-class"],
         questions: [
           { prompt: "At home or at a picnic?" },
-          { prompt: "What do you like to eat at a picnic?" },
+          { prompt: "What did you do last weekend?", support: ["I visited my family."] },
         ],
       },
 

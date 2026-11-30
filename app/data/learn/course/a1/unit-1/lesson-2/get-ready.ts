@@ -11,7 +11,7 @@ export const getReady = {
       discuss: {
         interaction: ["teacher-class"],
         questions: [
-          { prompt: "Point to the phone." },
+          { prompt: "Point to the number." },
         ],
       },
 

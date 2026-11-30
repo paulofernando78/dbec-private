@@ -33,12 +33,12 @@ export const languageFocus = {
       "Um homem procurava seu gato quando encontrou um pacote suspeito.",
     ],
     [
-      ["As Marcia ", bold("was walking"), " home, she ", bold("remembered"), " she had left money in her pocket."],
+      ["As Marcia ", bold("was walking"), " home, she ", bold("noticed"), " a wallet on the ground."],
       "Use as or while for simultaneous background action and the simple past for a new thought or event.",
       "Use separate intonation groups for the clauses and fall on the final information.",
       "as/while + background clause, main past event",
       undefined,
-      "Enquanto Marcia caminhava para casa, lembrou que havia deixado dinheiro no bolso.",
+      "Enquanto Marcia caminhava para casa, ela notou uma carteira no chão.",
     ],
     [
       ["The story appeared in the ", bold("news"), " and became a ", bold("trending topic"), " about health and technology."],

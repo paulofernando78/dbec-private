@@ -154,7 +154,7 @@ const seeds: readonly LessonSeed[] = [
     phrases: [
       "There is a sofa in the living room.",
       "There are two lamps by the bed.",
-      "Is there a dishwasher?",
+      "Is there a coffee table?",
       "Yes, there is.",
     ],
   },
@@ -173,8 +173,8 @@ const seeds: readonly LessonSeed[] = [
     lesson: 2,
     phrases: [
       "Being a nurse is rewarding.",
-      "It's a stressful job.",
-      "The hours are flexible.",
+      "Her job is tiring.",
+      "My job is interesting.",
       "That sounds interesting.",
     ],
   },
@@ -194,7 +194,7 @@ const seeds: readonly LessonSeed[] = [
     phrases: [
       "I usually eat breakfast.",
       "She often cooks at home.",
-      "We rarely order takeout.",
+      "We hardly ever order food.",
       "He never drinks coffee.",
     ],
   },
@@ -235,7 +235,7 @@ const seeds: readonly LessonSeed[] = [
       "How are you going to celebrate?",
       "We're going to have a party.",
       "Who is going to come?",
-      "Our friends and family are coming.",
+      "Our cousins are going to come.",
     ],
   },
   {
@@ -243,9 +243,9 @@ const seeds: readonly LessonSeed[] = [
     lesson: 1,
     phrases: [
       "What's wrong?",
-      "I have a headache.",
-      "I feel tired.",
-      "My back hurts.",
+      "I have a cold.",
+      "I have a fever.",
+      "I feel awful.",
     ],
   },
   {
@@ -262,20 +262,20 @@ const seeds: readonly LessonSeed[] = [
     unit: 13,
     lesson: 1,
     phrases: [
-      "Where can I buy a charger?",
-      "There's an electronics store near here.",
-      "It's across from the bank.",
-      "The pharmacy is next to the supermarket.",
+      "Where can I buy cold medicine?",
+      "At the drugstore.",
+      "Where can I buy stamps?",
+      "At the post office.",
     ],
   },
   {
     unit: 13,
     lesson: 2,
     phrases: [
-      "How do I get to the station?",
-      "Go straight for two blocks.",
-      "Turn left at the corner.",
-      "It's on your right.",
+      "How do I get to Times Square?",
+      "Walk up Broadway for two blocks.",
+      "Turn left on 46th Street.",
+      "It's on the right.",
     ],
   },
   {
@@ -284,8 +284,8 @@ const seeds: readonly LessonSeed[] = [
     phrases: [
       "What did you do last weekend?",
       "I visited my grandparents.",
-      "We went to a concert.",
-      "I stayed home and relaxed.",
+      "I cleaned the house.",
+      "We planned a picnic.",
     ],
   },
   {
@@ -312,10 +312,10 @@ const seeds: readonly LessonSeed[] = [
     unit: 15,
     lesson: 2,
     phrases: [
+      "Where did you grow up?",
+      "I grew up in Curitiba.",
       "What was your favorite subject?",
-      "I loved history.",
-      "Did you like your teachers?",
-      "Yes, they were very kind.",
+      "It was science.",
     ],
   },
   {
@@ -332,10 +332,10 @@ const seeds: readonly LessonSeed[] = [
     unit: 16,
     lesson: 2,
     phrases: [
-      "Would you like to come to my party?",
-      "I'd love to.",
-      "Do you want to have dinner on Friday?",
-      "Sorry, I can't make it.",
+      "Do you want to go to a concert?",
+      "I'd like to, but I have to work.",
+      "Would you like to have lunch?",
+      "Yes, I'd love to.",
     ],
   },
 ];
@@ -442,12 +442,12 @@ const ccqs: Record<
   ],
   "6/2": [
     {
-      context: "I get up at seven every day.",
+      context: "I get up at seven on weekdays.",
       question: "One time or routine?",
       answer: "Routine",
     },
     {
-      context: "every day",
+      context: "on weekdays",
       question: "One day or all days?",
       answer: "All days",
     },
@@ -491,9 +491,9 @@ const ccqs: Record<
       answer: "Positive",
     },
     {
-      context: "It’s stressful.",
-      question: "Relaxed or under pressure?",
-      answer: "Under pressure",
+      context: "My job is interesting.",
+      question: "Boring or interesting?",
+      answer: "Interesting",
     },
   ],
   "9/1": [
@@ -566,11 +566,15 @@ const ccqs: Record<
   ],
   "12/1": [
     {
-      context: "I have a headache.",
+      context: "I have a cold.",
       question: "Well or sick?",
       answer: "Sick",
     },
-    { context: "a headache", question: "Head or back?", answer: "Head" },
+    {
+      context: "I have a fever.",
+      question: "Normal temperature or high?",
+      answer: "High",
+    },
   ],
   "12/2": [
     {
@@ -586,19 +590,19 @@ const ccqs: Record<
   ],
   "13/1": [
     {
-      context: "a charger",
-      question: "Electronics store or pharmacy?",
-      answer: "Electronics store",
+      context: "cold medicine",
+      question: "Drugstore or bookstore?",
+      answer: "Drugstore",
     },
     {
-      context: "The pharmacy is next to the supermarket.",
+      context: "The drugstore is next to the bookstore.",
       question: "Near or far?",
       answer: "Near",
     },
   ],
   "13/2": [
     {
-      context: "Go straight.",
+      context: "Walk up Broadway.",
       question: "Forward or back?",
       answer: "Forward",
     },
@@ -638,14 +642,14 @@ const ccqs: Record<
   ],
   "15/2": [
     {
-      context: "My favorite subject was history.",
+      context: "What was your favorite subject?",
       question: "Past or present?",
       answer: "Past",
     },
     {
-      context: "The teachers were kind.",
-      question: "Kind or unkind?",
-      answer: "Kind",
+      context: "I grew up in Curitiba.",
+      question: "Child or adult?",
+      answer: "Child",
     },
   ],
   "16/1": [
@@ -667,7 +671,7 @@ const ccqs: Record<
       answer: "Invitation",
     },
     {
-      context: "Sorry, I can’t make it.",
+      context: "I’d like to, but I have to work.",
       question: "Accept or decline?",
       answer: "Decline",
     },
@@ -710,6 +714,358 @@ const finalTasks: Record<string, string> = {
   "16/2": "Invite a partner to an event, respond to the invitation, and agree on the details.",
 };
 
+const useItPrompts: Record<string, readonly string[]> = {
+  "1/2": [
+    "Greet your partner and say your name.",
+    "Ask for a phone number.",
+    "Listen and repeat the number to check it.",
+    "Ask for an email address, then say goodbye.",
+  ],
+  "2/1": [
+    "Point to one object and ask what it is.",
+    "Answer with it’s and a singular noun.",
+    "Point to two objects and ask what they are.",
+    "Answer with they’re and a plural noun.",
+  ],
+  "2/2": [
+    "Choose three objects near you.",
+    "Ask where each object is.",
+    "Answer with in, on, under, or next to.",
+    "Change roles and choose three new objects.",
+  ],
+  "3/1": [
+    "Ask your partner where they are from.",
+    "Ask one yes/no question about their city or nationality.",
+    "Write one detail about your partner.",
+    "Change roles and report one detail to the class.",
+  ],
+  "3/2": [
+    "Choose two people in the picture.",
+    "Ask who each person is.",
+    "Describe their appearance and personality.",
+    "Change roles and describe two new people without the model.",
+  ],
+  "4/1": [
+    "Choose two situations: work and the weekend.",
+    "Pick clothes for each situation and ask whose they are.",
+    "Say who owns each item.",
+    "Change roles and choose two new items.",
+  ],
+  "4/2": [
+    "Look at the weather scene and say what the weather is like.",
+    "Describe what two people are wearing.",
+    "Ask your partner one yes/no question about their clothes.",
+    "Change roles and describe another scene without the model.",
+  ],
+  "5/1": [
+    "Choose two cities with different times.",
+    "Ask what time it is in each city.",
+    "Write both times.",
+    "Change roles, cover the answers, and ask again.",
+  ],
+  "5/2": [
+    "Choose two people in the pictures.",
+    "Ask what each person is doing now.",
+    "Report both activities.",
+    "Change roles and ask about two new people.",
+  ],
+  "6/1": [
+    "Ask your partner how they travel to work or school.",
+    "Ask about one more person in their family.",
+    "Write two transport habits.",
+    "Change roles and report one habit to the class.",
+  ],
+  "6/2": [
+    "Ask what time your partner gets up, eats breakfast, and leaves home.",
+    "Write the three times.",
+    "Ask one more routine question.",
+    "Change roles and compare your routines.",
+  ],
+  "7/1": [
+    "Ask your partner if they live in a house or an apartment.",
+    "Ask two questions about rooms and features.",
+    "Write two things their home has.",
+    "Change roles and describe the home without the model.",
+  ],
+  "7/2": [
+    "Choose your dream room.",
+    "Say four things that are in it.",
+    "Say one thing that is not in it.",
+    "Change roles and ask two questions about your partner’s room.",
+  ],
+  "8/1": [
+    "Ask your partner what they do.",
+    "Ask where they work.",
+    "Write both answers.",
+    "Change roles and introduce your partner to the class.",
+  ],
+  "8/2": [
+    "Choose two jobs from the lesson.",
+    "Describe each job with one adjective.",
+    "Say which job sounds more interesting and why.",
+    "Change roles and compare two new jobs.",
+  ],
+  "9/1": [
+    "Write a shopping list with four foods.",
+    "Ask your partner what is available.",
+    "Say what you need and what you do not have.",
+    "Change roles and complete the list.",
+  ],
+  "9/2": [
+    "Ask your partner about breakfast, lunch, and dinner.",
+    "Ask how often they cook and order food.",
+    "Write two frequency patterns.",
+    "Change roles and report one pattern to the class.",
+  ],
+  "10/1": [
+    "Ask your partner what sports they play.",
+    "Ask who they play with and how often.",
+    "Ask about a sport they watch.",
+    "Change roles and find one shared interest.",
+  ],
+  "10/2": [
+    "Ask your partner about two skills.",
+    "Ask one yes/no question with can.",
+    "Write one skill your partner has.",
+    "Change roles and find one skill to practise.",
+  ],
+  "11/1": [
+    "Ask your partner about their weekend plans.",
+    "Ask two yes/no questions with going to.",
+    "Write one plan.",
+    "Change roles and find one plan you can do together.",
+  ],
+  "11/2": [
+    "Choose a celebration.",
+    "Ask who is going to come.",
+    "Ask where and when it is going to start.",
+    "Change roles and agree on the details.",
+  ],
+  "12/1": [
+    "Choose a health problem for your partner.",
+    "Ask what the matter is.",
+    "Ask two more questions about symptoms.",
+    "Change roles and identify the main problem.",
+  ],
+  "12/2": [
+    "Choose one health problem.",
+    "Give three pieces of advice.",
+    "Include one negative imperative.",
+    "Change roles and respond to the advice.",
+  ],
+  "13/1": [
+    "Choose two items to buy.",
+    "Ask where you can buy each item.",
+    "Say where each place is on the map.",
+    "Change roles and choose two new items.",
+  ],
+  "13/2": [
+    "Choose a start and a place on the map.",
+    "Ask how to get there.",
+    "Give directions in three steps.",
+    "Change roles and choose a new place.",
+  ],
+  "14/1": [
+    "Ask your partner about last weekend.",
+    "Listen and write two activities.",
+    "Ask one more question with did.",
+    "Change roles and report one activity.",
+  ],
+  "14/2": [
+    "Ask your partner about their last vacation.",
+    "Ask where they went and where they stayed.",
+    "Write two details.",
+    "Change roles and report the vacation.",
+  ],
+  "15/1": [
+    "Ask your partner where they were born.",
+    "Ask two questions about their family in the past.",
+    "Write two past facts.",
+    "Change roles and report one fact to the class.",
+  ],
+  "15/2": [
+    "Ask your partner where they grew up.",
+    "Ask about their school and favorite subject.",
+    "Write who, where, and what happened.",
+    "Change roles and report the memory.",
+  ],
+  "16/1": [
+    "Choose a person to call.",
+    "Ask to speak to them politely.",
+    "Leave a message with your name and number.",
+    "Change roles and take the message.",
+  ],
+  "16/2": [
+    "Choose an event and a day.",
+    "Invite your partner.",
+    "Accept or decline and give a reason.",
+    "Change roles and agree on the details.",
+  ],
+};
+
+const canDos: Record<string, readonly string[]> = {
+  "1/1": [
+    "Can you greet someone and say your name?",
+    "Can you ask someone their name?",
+    "Can you introduce a classmate to another person?",
+  ],
+  "1/2": [
+    "Can you ask for someone’s phone number?",
+    "Can you give your email address?",
+    "Can you end a conversation politely?",
+  ],
+  "2/1": [
+    "Can you ask what an object is?",
+    "Can you say what one or more objects are?",
+    "Can you say where an object is?",
+  ],
+  "2/2": [
+    "Can you ask where an object is?",
+    "Can you answer with in, on, under, and next to?",
+    "Can you ask about more than one object?",
+  ],
+  "3/1": [
+    "Can you ask where someone is from?",
+    "Can you say your country and nationality?",
+    "Can you check if someone is from a city?",
+  ],
+  "3/2": [
+    "Can you ask who someone is?",
+    "Can you describe someone’s appearance and personality?",
+    "Can you ask and give someone’s age?",
+  ],
+  "4/1": [
+    "Can you ask whose item it is?",
+    "Can you say who owns an item?",
+    "Can you choose clothes for two situations?",
+  ],
+  "4/2": [
+    "Can you say what someone is wearing now?",
+    "Can you ask yes/no questions about clothes?",
+    "Can you describe the weather now?",
+  ],
+  "5/1": [
+    "Can you ask what time it is?",
+    "Can you tell digital time with o’clock, A.M., and P.M.?",
+    "Can you compare times in two cities?",
+  ],
+  "5/2": [
+    "Can you ask what someone is doing now?",
+    "Can you say what one or more people are doing?",
+    "Can you use the -ing form correctly?",
+  ],
+  "6/1": [
+    "Can you say how you travel?",
+    "Can you ask how someone travels?",
+    "Can you describe a family member’s transport habit?",
+  ],
+  "6/2": [
+    "Can you ask about a daily routine?",
+    "Can you answer with a time and a day?",
+    "Can you ask when someone does something?",
+  ],
+  "7/1": [
+    "Can you ask yes/no questions about a home?",
+    "Can you answer about rooms and features?",
+    "Can you ask if someone has a balcony?",
+  ],
+  "7/2": [
+    "Can you say what is in a room?",
+    "Can you say what is not in a room?",
+    "Can you describe a dream room with four items?",
+  ],
+  "8/1": [
+    "Can you ask what someone does?",
+    "Can you ask where someone works?",
+    "Can you introduce a person’s job?",
+  ],
+  "8/2": [
+    "Can you describe a job with an adjective?",
+    "Can you say if a job is rewarding or tiring?",
+    "Can you compare two jobs and say which sounds more interesting?",
+  ],
+  "9/1": [
+    "Can you ask if there is some milk?",
+    "Can you say what food you have or need?",
+    "Can you use some, any, and a few?",
+  ],
+  "9/2": [
+    "Can you say how often you do something?",
+    "Can you ask about someone’s eating habits?",
+    "Can you report two frequency patterns?",
+  ],
+  "10/1": [
+    "Can you ask what sports someone plays?",
+    "Can you ask who, where, and how often?",
+    "Can you talk about a sport you watch?",
+  ],
+  "10/2": [
+    "Can you say what you can and can’t do?",
+    "Can you ask someone about a skill?",
+    "Can you find a skill you share with a partner?",
+  ],
+  "11/1": [
+    "Can you ask about weekend plans?",
+    "Can you say what you are going to do?",
+    "Can you find a plan you can do together?",
+  ],
+  "11/2": [
+    "Can you ask who is going to come?",
+    "Can you ask where and when a party is going to start?",
+    "Can you plan a celebration with a partner?",
+  ],
+  "12/1": [
+    "Can you ask what the matter is?",
+    "Can you name two health problems?",
+    "Can you say how you feel?",
+  ],
+  "12/2": [
+    "Can you give affirmative advice?",
+    "Can you give negative advice?",
+    "Can you give three pieces of advice for one problem?",
+  ],
+  "13/1": [
+    "Can you ask where to buy something?",
+    "Can you say where a place is?",
+    "Can you locate two places on a map?",
+  ],
+  "13/2": [
+    "Can you ask for directions?",
+    "Can you give directions in three steps?",
+    "Can you ask if a place is far?",
+  ],
+  "14/1": [
+    "Can you ask what someone did last weekend?",
+    "Can you say two things you did?",
+    "Can you give a negative past statement?",
+  ],
+  "14/2": [
+    "Can you ask about a past vacation?",
+    "Can you say where you went and where you stayed?",
+    "Can you answer a past yes/no question?",
+  ],
+  "15/1": [
+    "Can you ask where someone was born?",
+    "Can you say two past facts about your family?",
+    "Can you use was and were correctly?",
+  ],
+  "15/2": [
+    "Can you ask about a school memory?",
+    "Can you ask with did, was, and were?",
+    "Can you report who, where, and what happened?",
+  ],
+  "16/1": [
+    "Can you make a short phone call?",
+    "Can you ask for someone politely?",
+    "Can you leave a clear message?",
+  ],
+  "16/2": [
+    "Can you invite someone to an event?",
+    "Can you accept an invitation?",
+    "Can you decline an invitation and give a reason?",
+  ],
+};
+
 const ccqPairs: Record<string, readonly string[]> = {
   End: ["Start", "End"],
   Number: ["Name", "Number"],
@@ -750,6 +1106,9 @@ const ccqPairs: Record<string, readonly string[]> = {
   Advice: ["Problem", "Advice"],
   "Stay home": ["Go", "Stay home"],
   "Electronics store": ["Electronics store", "Pharmacy"],
+  Drugstore: ["Drugstore", "Bookstore"],
+  Interesting: ["Boring", "Interesting"],
+  High: ["Normal", "High"],
   Near: ["Near", "Far"],
   Forward: ["Forward", "Back"],
   Left: ["Left", "Right"],
@@ -758,6 +1117,7 @@ const ccqPairs: Record<string, readonly string[]> = {
   Small: ["Small", "Large"],
   Recife: ["Recife", "Rio"],
   Kind: ["Kind", "Unkind"],
+  Child: ["Child", "Adult"],
   Later: ["Now", "Later"],
   Invitation: ["Invitation", "Information"],
   Decline: ["Accept", "Decline"],
@@ -786,6 +1146,11 @@ const createLesson = ({
     "",
   );
   const finalTask = finalTasks[`${unit}/${lesson}`] ?? `Complete a short exchange about ${lessonData.title.toLowerCase()} and communicate one clear result.`;
+  const canDo = canDos[`${unit}/${lesson}`] ?? [
+    "Can you use the target expressions from this lesson?",
+    "Can you respond to your partner?",
+    "Can you complete the task?",
+  ];
   const steps: readonly LessonStepData[] = [
     {
       type: "get-ready",
@@ -855,7 +1220,7 @@ const createLesson = ({
       type: "try-it",
       slug: "try-it",
       label: "Try it",
-      instruction: "Put the words in order, say the sentence aloud, and change one detail using the model.",
+      instruction: "Put the words in order and say the sentence aloud.",
       items: phrases.map((phrase) => {
         const answer = words(phrase);
         return { words: [...answer].reverse(), answer };
@@ -866,7 +1231,7 @@ const createLesson = ({
       slug: "use-it",
       label: "Use it",
       instruction: finalTask,
-      prompts: [
+      prompts: useItPrompts[`${unit}/${lesson}`] ?? [
         "Read the model once and identify the information you need to exchange.",
         `Complete this task: ${finalTask}`,
         "Change roles and check that your partner understood the result.",
@@ -881,8 +1246,8 @@ const createLesson = ({
       slug: "can-you",
       label: "Your progress",
       instruction:
-        "Complete the mini-task without the model. Check each expression you use.",
-      checks: [...phrases],
+        "Do the final task again without the model. Check what you can do now.",
+      checks: [...canDo],
     },
   ];
 
@@ -891,14 +1256,10 @@ const createLesson = ({
     unit: { number: unitData.number, title: unitData.title },
     lesson: { number: lesson, title: lessonData.title },
     finalTask,
-    successCriteria: [
-      "uses at least two target expressions",
-      "responds to the partner's meaning",
-      "communicates the intended result clearly",
-    ],
+    successCriteria: [...canDo],
     celtaPlan: {
       objective: finalTask,
-      evidence: "The learner completes the task and communicates the result to a partner.",
+      evidence: `The learner completes the task and shows: ${canDo[0]}`,
       stages: [
         { name: "Context", interaction: "pairs", purpose: "Activate the situation and essential vocabulary." },
         { name: "Input", interaction: "individual, then pairs", purpose: "Listen for gist and useful details." },

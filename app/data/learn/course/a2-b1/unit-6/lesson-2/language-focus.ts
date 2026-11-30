@@ -5,7 +5,8 @@ export const languageFocus = {
   type: "language-focus",
   slug: "language-focus",
   label: "Language focus",
-  instruction: "Make polite requests with modals or Would you mind followed by a gerund.",
+  instruction:
+    "Make and respond to polite requests with modals or Would you mind followed by a gerund.",
   items: [
     [
       [bold("Can"), " you ", bold("bring"), " the recycling bins inside, please? — ", bold("Would you mind bringing"), " the recycling bins inside?"],
@@ -30,6 +31,14 @@ export const languageFocus = {
       "Would + subject + please + base verb? · Would you mind not + gerund?",
       undefined,
       "Você poderia tirar seus sapatos da entrada, por favor? — Você se importaria de não deixar seus sapatos perto da entrada?",
+    ],
+    [
+      [bold("Would you mind"), " closing the window? — No, ", bold("not at all"), "."],
+      "Answer No, not at all to accept the request. Use I’m sorry, but ... to refuse politely.",
+      "Use a falling tone in No, not at all so the answer sounds willing, not annoyed.",
+      "Would you mind + gerund? · No, not at all. · I’m sorry, but ...",
+      undefined,
+      "Você se importaria de fechar a janela? — Não, tudo bem.",
     ],
   ],
 } satisfies LanguageFocusData;

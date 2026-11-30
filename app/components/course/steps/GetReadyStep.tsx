@@ -15,6 +15,16 @@ import type {
   GetReadyData,
 } from "@/data/learn/course/lesson-step-types";
 
+function isAlwaysVisibleSupport(support: readonly string[]) {
+  return support.every((item) => {
+    const normalizedSupport = item.trim().toLowerCase();
+    return (
+      normalizedSupport.startsWith("i can see") ||
+      normalizedSupport.startsWith("i think")
+    );
+  });
+}
+
 function ActivityBlock({
   title,
   activity,
@@ -77,13 +87,9 @@ function ActivityBlock({
       <ul className="grid gap-3">
         {activity.questions.map((question, index) => {
           const answerIsVisible = visibleAnswers.has(question.prompt);
-          const supportIsAlwaysVisible = question.support?.every((support) => {
-            const normalizedSupport = support.trim().toLowerCase();
-            return (
-              normalizedSupport.startsWith("i can see") ||
-              normalizedSupport.startsWith("i think")
-            );
-          });
+          const supportIsAlwaysVisible = question.support
+            ? isAlwaysVisibleSupport(question.support)
+            : false;
           return (
             <Fragment key={question.prompt}>
               <li className="rounded-xl bg-(--background) p-3 text-slate-800">
@@ -311,12 +317,15 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
               <ul className="grid gap-3">
                 {data.slides[currentImage].discuss.questions.map((question) => {
                   const answerVisible = visibleDiscussAnswers.has(question.prompt);
+                  const supportIsAlwaysVisible = question.support
+                    ? isAlwaysVisibleSupport(question.support)
+                    : false;
                   return (
                     <li key={question.prompt} className="rounded-xl bg-(--background) p-3 text-slate-800">
                       <div className="grid grid-cols-[auto_1fr] items-center gap-x-2 gap-y-3">
                         <Audio asButton src="" fallbackText={question.prompt} speechLang="en-US" ariaLabel={`Play ${question.prompt}`} />
                         <p className="font-semibold">{question.prompt}</p>
-                        {question.support?.length ? (
+                        {question.support?.length && !supportIsAlwaysVisible ? (
                           <Button
                             ariaLabel={answerVisible ? "Hide answer" : "Show answer"}
                             pressed={answerVisible}
@@ -328,8 +337,13 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
                             })}
                             icon={answerVisible ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
                           />
+                        ) : question.support?.length ? (
+                          <span aria-hidden="true" />
                         ) : null}
-                        {answerVisible && question.support?.length ? <p>{question.support.join(" / ")}</p> : null}
+                        {question.support?.length &&
+                        (answerVisible || supportIsAlwaysVisible) ? (
+                          <p>{question.support.join(" / ")}</p>
+                        ) : null}
                       </div>
                     </li>
                   );

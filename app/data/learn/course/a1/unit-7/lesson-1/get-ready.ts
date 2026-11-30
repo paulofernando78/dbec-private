@@ -38,7 +38,7 @@ export const getReady = {
       discuss: {
         interaction: ["pairs", "teacher-class"],
         questions: [
-          { prompt: "What room is this?" },
+          { prompt: "What room is this?", support: ["It’s the living room."] },
         ],
       },
 

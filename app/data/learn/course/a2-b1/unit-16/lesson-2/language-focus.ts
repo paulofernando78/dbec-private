@@ -13,7 +13,7 @@ export const languageFocus = {
       "Stress said, was working, and that day.",
       "am/is/are + verb-ing → was/were + verb-ing",
       undefined,
-      "‘Estou trabalhando de casa hoje.’ — Ela disse que estava trabalhando de casa naquele dia.",
+      "“Estou trabalhando de casa hoje.” — Ela disse que estava trabalhando de casa naquele dia.",
     ],
     [
       ["“I've finished the budget.” — He said he ", bold("had finished"), " the budget."],
@@ -21,7 +21,7 @@ export const languageFocus = {
       "Stress said, had finished, and budget.",
       "have/has + past participle → had + past participle",
       undefined,
-      "‘Terminei o orçamento.’ — Ele disse que tinha terminado o orçamento.",
+      "“Terminei o orçamento.” — Ele disse que tinha terminado o orçamento.",
     ],
     [
       ["“I booked the restaurant yesterday.” — She said she ", bold("had booked"), " the restaurant the day before."],
@@ -29,7 +29,7 @@ export const languageFocus = {
       "Stress booked, had booked, and day before.",
       "simple past → had + past participle",
       undefined,
-      "‘Reservei o restaurante ontem.’ — Ela disse que tinha reservado o restaurante no dia anterior.",
+      "“Reservei o restaurante ontem.” — Ela disse que tinha reservado o restaurante no dia anterior.",
     ],
     [
       ["“I'll send the invitations tomorrow.” — He said he ", bold("would send"), " the invitations the following day."],
@@ -37,7 +37,7 @@ export const languageFocus = {
       "Stress would send, invitations, and following day.",
       "will → would",
       undefined,
-      "‘Enviarei os convites amanhã.’ — Ele disse que enviaria os convites no dia seguinte.",
+      "“Enviarei os convites amanhã.” — Ele disse que enviaria os convites no dia seguinte.",
     ],
     [
       ["“We can't attend on Friday.” — They told me that they ", bold("couldn't attend"), " on Friday."],
@@ -45,7 +45,7 @@ export const languageFocus = {
       "Stress told, couldn't attend, and Friday.",
       "can/can't → could/couldn't",
       undefined,
-      "‘Não podemos comparecer na sexta-feira.’ — Eles me disseram que não poderiam comparecer na sexta-feira.",
+      "“Não podemos comparecer na sexta-feira.” — Eles me disseram que não poderiam comparecer na sexta-feira.",
     ],
     [
       ["“We may join online.” — They said they ", bold("might join"), " online."],
@@ -53,7 +53,7 @@ export const languageFocus = {
       "Stress said, might join, and online.",
       "may → might",
       undefined,
-      "‘Talvez participemos on-line.’ — Eles disseram que talvez participassem on-line.",
+      "“Talvez participemos on-line.” — Eles disseram que talvez participassem on-line.",
     ],
   ],
 } satisfies LanguageFocusData;

@@ -15,17 +15,27 @@ export const listen = {
     ["B", [mark("After everyone sits down"), ", the host serves tea. My grandmother is the host this time."]],
     ["A", ["Should I start eating as soon as the food arrives?"]],
     ["B", ["Not yet. ", mark("Before the meal begins"), ", the family expresses gratitude for about one minute."]],
+    ["A", ["And how long does dinner usually last?"]],
+    ["B", ["People usually stay ", mark("until"), " the host serves dessert. Then everyone helps with the dishes."]],
     ["A", ["Thanks for explaining. Should I bring anything?"]],
     ["B", ["You can bring fruit. We usually share it after dinner."]],
     ["A", ["Great. I'll bring some oranges, and I'll arrive at seven."]],
     ["B", ["Perfect. Everyone will be happy to meet you."]],
   ],
-  questionInstruction: "Choose the correct answer.",
-  question: "Where do guests leave their shoes?",
-  options: ["By the door", "Under the table", "In the dining room"],
-  answer: "By the door",
-  followUpInstruction: "Answer the questions.",
+  questionInstruction: "Listen for gist. Choose the correct answer.",
+  question: "What is speaker B explaining?",
+  options: [
+    "Customs for a family dinner",
+    "A recipe for a family dinner",
+    "Directions to speaker B’s house",
+  ],
+  answer: "Customs for a family dinner",
+  followUpInstruction: "Listen again for details. Answer the questions.",
   followUp: [
+    {
+      question: "Where do guests leave their shoes?",
+      answer: "By the door",
+    },
     {
       question: "Who serves tea after everyone sits down?",
       answer: "The host, speaker B's grandmother.",
@@ -35,16 +45,8 @@ export const listen = {
       answer: "They express gratitude.",
     },
     {
-      question: "How long does the family express gratitude?",
-      answer: "For about one minute.",
-    },
-    {
-      question: "What will speaker A bring?",
-      answer: "Some oranges.",
-    },
-    {
-      question: "What time will speaker A arrive?",
-      answer: "At seven.",
+      question: "How long do guests usually stay?",
+      answer: "Until the host serves dessert.",
     },
   ],
 } satisfies ListenData;
