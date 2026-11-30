@@ -38,6 +38,15 @@ export const songChoiceTimings: Record<string, {
       [30, 235, 235.92], [31, 236, 237.92], [32, 238, 241],
     ],
   },
+  "alice-in-chains/man-in-the-box": {
+    captionVideoId: "TAqZb52sgpU",
+    lines: [
+      [0, 29.5, 47.9], [1, 47.9, 64.9], [2, 64.9, 73.9], [3, 73.9, 82.9], [4, 82.9, 90.9],
+      [5, 90.9, 100], [6, 108.9, 126.9], [7, 126.9, 143.9], [8, 143.9, 152.9], [9, 152.9, 161.9],
+      [10, 161.9, 169.9], [11, 169.9, 179], [12, 213.9, 222.9], [13, 222.9, 231.9], [14, 231.9, 239.9],
+      [15, 239.9, 249],
+    ],
+  },
   "soundgarden/black-hole-sun": {
     captionVideoId: "3mbBbFH9fAg",
     lines: [
@@ -56,24 +65,35 @@ export const songChoiceTimings: Record<string, {
       [60, 296.67, 299.55],
     ],
   },
-  "alice-in-chains/man-in-the-box": {
-    captionVideoId: "TAqZb52sgpU",
-    lines: [
-      [0, 29.5, 47.9], [1, 47.9, 64.9], [2, 64.9, 73.9], [3, 73.9, 82.9], [4, 82.9, 90.9],
-      [5, 90.9, 100], [6, 108.9, 126.9], [7, 126.9, 143.9], [8, 143.9, 152.9], [9, 152.9, 161.9],
-      [10, 161.9, 169.9], [11, 169.9, 179], [12, 213.9, 222.9], [13, 222.9, 231.9], [14, 231.9, 239.9],
-      [15, 239.9, 249],
-    ],
-  },
   "soundgarden/rusty-cage": {
     captionVideoId: "pBZs_Py-1_0",
     lines: [
-      [0, 28.0, 31.92], [1, 32.0, 37.92], [2, 38.0, 40.92], [3, 41.0, 45.92], [4, 46.0, 50.92],
-      [5, 51.0, 55.92], [6, 56.0, 60.92], [7, 61.0, 75.92], [8, 76.0, 78.92], [9, 79.0, 85.92],
-      [10, 86.0, 89.92], [11, 90.0, 93.92], [12, 94.0, 98.92], [13, 99.0, 103.92], [14, 104.0, 108.92],
-      [15, 109.0, 126.92], [16, 127.0, 135.92], [17, 136.0, 145.92], [18, 146.0, 152.92], [19, 153.0, 171.92],
-      [20, 172.0, 180.92], [21, 181.0, 188.92], [22, 189.0, 197.92], [23, 198.0, 205.92], [24, 206.0, 214.92],
-      [25, 215.0, 226.15],
+      [0, 28.0, 32.90], // Oh, you wired me awake
+      [1, 32.90, 37.92], // And hit me with a hand of broken nails
+      [2, 37.92, 42.85], // Yeah, you tied my lead and pulled my chain
+      [3, 41.0, 45.92], // To watch my blood begin to boil
+      [4, 46.0, 50.92], // But I’m gonna break, I’m gonna break my
+      [5, 51.0, 55.92], // I’m gonna break my rusty cage and run
+      [6, 56.0, 60.92], // Yeah, I’m gonna break, I’m gonna break my
+      [7, 61.0, 75.92], // I’m gonna break my rusty cage and run
+      [8, 76.0, 78.92], // Too cold to start a fire
+      [9, 79.0, 85.92], // I’m burning diesel, burning dinosaur bones
+      [10, 86.0, 89.92], // Yeah, I’ll take the river down to still water
+      [11, 90.0, 93.92], // And ride a pack of dogs
+      [12, 94.0, 98.92], // But I’m gonna break, I’m gonna break my
+      [13, 99.0, 103.92], // I’m gonna break my rusty cage and run
+      [14, 104.0, 108.92], // Yeah, I’m gonna break, I’m gonna break my
+      [15, 109.0, 126.92], // I’m gonna break my rusty cage and run
+      [16, 127.0, 135.92], // Hit like a Phillips head into my brain
+      [17, 136.0, 145.92], // It’s gonna be too dark to sleep again
+      [18, 146.0, 152.92], // Cutting my teeth on bars and rusty chains
+      [19, 153.0, 171.92], // I’m gonna break my rusty cage and run
+      [20, 172.0, 180.92], // When the forest burns along the road
+      [21, 181.0, 188.92], // Like God’s eyes in my headlights
+      [22, 189.0, 197.92], // And when the dogs are looking for their bones
+      [23, 198.0, 205.92], // And it’s raining ice picks on your steel shore
+      [24, 206.0, 214.92], // I’m gonna break, I’m gonna break my
+      [25, 215.0, 226.15], // I’m gonna break my rusty cage and run
     ],
   },
   "soundgarden/jesus-christ-pose": {

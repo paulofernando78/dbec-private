@@ -9,7 +9,7 @@ export const bonJovi: Band = {
   artistPhoto:
     "https://static.universal-music.de/asset_new/494024/195/view/bon-jovi-2020-1.jpg",
   albumCovers: {
-    [album]: "https://recordstore.co.uk/cdn/shop/files/SharedImage-148344.jpg?v=1745540429",
+    [album]: "/media/images/content/songs/bon-jovi/slippery-when-wet.avif?v=1",
   },
   songs: [
     {

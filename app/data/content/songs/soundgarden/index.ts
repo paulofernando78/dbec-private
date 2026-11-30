@@ -12,9 +12,9 @@ export const soundgarden: Band = {
   description: "American rock band formed in Seattle.",
   artistPhoto: "https://c02.purpledshub.com/uploads/sites/16/2023/04/soundgarden_universal_music_2012.jpg",
   albumCovers: {
-    Badmotorfinger: "https://creators-images-production.fra1.cdn.digitaloceanspaces.com/releases/0310100878/img-c-7691568912.jpeg",
-    Superunknown: "https://uploads.tenhomaisdiscosqueamigos.com/2019/04/Soundgarden-Superunknown.jpg",
-    "Down on the Upside": "https://i5.walmartimages.com/seo/Soundgarden-Down-On-The-Upside-Music-Performance-Vinyl_192e5def-310b-4912-ba56-1a12f99ff928.ed1be970495b750cbc17f9ed3135a8eb.jpeg",
+    Badmotorfinger: "/media/images/content/songs/soundgarden/badmotorfinger.avif?v=1",
+    Superunknown: "/media/images/content/songs/soundgarden/superunknown.avif?v=1",
+    "Down on the Upside": "/media/images/content/songs/soundgarden/down-on-the-upside.avif?v=1",
   },
   songs: [
     {

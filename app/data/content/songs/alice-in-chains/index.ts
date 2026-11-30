@@ -8,7 +8,7 @@ export const aliceInChains: Band = {
   name: "Alice in Chains",
   artistPhoto: "https://craftrecordings.com/cdn/shop/collections/Alice-In-Chains.jpg?v=1723823346",
   albumCovers: {
-    [album]: "https://shop.sonymusic.ca/cdn/shop/files/AliceInChains_Facelift_1500x1500x_194397838619.webp?v=1743448177&width=640",
+    [album]: "/media/images/content/songs/alice-in-chains/facelift.avif?v=1",
   },
   songs: [
     {

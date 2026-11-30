@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
-import { Pause, Play, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, RotateCcw, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button/Button";
+import { PageHeader } from "@/components/content/PageHeader";
 import type { Song } from "@/data/content/songs/types";
 import { loadYouTubeApi, type YouTubePlayer } from "@/utils/youtube-iframe-api";
 
-type Props = { song: Song; active?: boolean };
+type Props = { song: Song; albumCoverUrl?: string; active?: boolean };
 type Tile = { id: number; word: string };
 type Level = "Beginner" | "Intermediate" | "Advanced";
 const levels: Level[] = ["Beginner", "Intermediate", "Advanced"];
@@ -18,7 +19,7 @@ const shuffle = (items: Tile[]) => {
   return result;
 };
 
-export function SongChoiceExercise({ song, active = true }: Props) {
+export function SongChoiceExercise({ song, albumCoverUrl, active = true }: Props) {
   const exercise = song.choiceExercise ?? [];
   const mountRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YouTubePlayer | null>(null);
@@ -33,7 +34,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   const [index, setIndex] = useState(0);
   const [started, setStarted] = useState(false);
   const [played, setPlayed] = useState(false);
-  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
   const [lineStarted, setLineStarted] = useState(false);
   const [selected, setSelected] = useState<number[]>([]);
   const [wrongAttempt, setWrongAttempt] = useState<number | null>(null);
@@ -46,6 +46,8 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   const practiceUrl = song.practiceYoutubeUrl ?? song.youtubeUrl;
   const videoId = practiceUrl ? new URL(practiceUrl).searchParams.get("v") : null;
   const item = exercise[index];
+  const progressDuration = videoDuration || exercise.at(-1)?.endSeconds || 1;
+  const progressRatio = Math.max(0, Math.min(1, videoTime / progressDuration));
   const line = item && song.lines[item.lineIndex];
   const words = line?.english?.match(/\S+/g) ?? [];
   const blankIndex = Math.floor(words.length / 2);
@@ -62,7 +64,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
-    setIsVideoPlaying(false);
     setLineStarted(false);
     lineEndedRef.current = false;
     setStarted(false);
@@ -118,7 +119,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
 
   function stopPlayback() {
     playerRef.current?.pauseVideo();
-    setIsVideoPlaying(false);
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
@@ -162,7 +162,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
         timerRef.current = null;
         lineEndedRef.current = true;
         player.pauseVideo();
-        setIsVideoPlaying(false);
         setPlayed(true);
         if (level === "Beginner" && beginnerAnswerRef.current) setAdvancing(true);
       }
@@ -174,24 +173,9 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     if (!player) return;
     player.pauseVideo();
     player.seekTo(fromBeginning ? 0 : exercise[lineIndex].startSeconds, true);
+    setVideoTime(fromBeginning ? 0 : exercise[lineIndex].startSeconds);
     player.playVideo();
-    setIsVideoPlaying(true);
     watchLine(lineIndex);
-  }
-
-  function togglePlayback() {
-    const player = playerRef.current;
-    if (!player) return;
-    if (isVideoPlaying) {
-      player.pauseVideo();
-      if (timerRef.current !== null) window.clearInterval(timerRef.current);
-      timerRef.current = null;
-      setIsVideoPlaying(false);
-    } else {
-      player.playVideo();
-      setIsVideoPlaying(true);
-      watchLine(index);
-    }
   }
 
   function lineForTime(seconds: number) {
@@ -208,7 +192,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     setFinished(false);
     player.seekTo(seconds, true);
     player.playVideo();
-    setIsVideoPlaying(true);
     setVideoTime(seconds);
     watchLine(targetIndex);
   }
@@ -255,6 +238,13 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     playLine(lineIndex);
   }
 
+  function jumpToLine(lineIndex: number) {
+    if (lineIndex < 0 || lineIndex >= exercise.length) return;
+    prepareLine(lineIndex);
+    setFinished(false);
+    playLine(lineIndex);
+  }
+
   function chooseWord(id: number) {
     if (!(played || (level === "Beginner" && lineStarted)) || advancing || wrongAttempt !== null || (level === "Beginner" && beginnerAnswerRef.current)) return;
     if (level === "Beginner" ? id !== blankIndex : words[id] !== words[selected.length]) {
@@ -297,11 +287,16 @@ export function SongChoiceExercise({ song, active = true }: Props) {
         <div className={started ? "flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center lg:gap-6" : ""}>
           {started && (
             <div className="flex items-center justify-between gap-4 lg:col-span-2">
-              <div className="min-w-0">
-                <p className="text-xs font-bold tracking-widest text-slate-400 uppercase">Listen &amp; choose</p>
-                <p className="truncate text-lg font-bold">{song.title}</p>
+              <div className="min-w-0 flex-1 [&>div]:mb-0">
+                <PageHeader
+                  eyebrow="Listen & choose"
+                  title={song.title}
+                  description={`${song.album} (${song.year})`}
+                  image={albumCoverUrl ? { src: albumCoverUrl, alt: `${song.album} album cover` } : undefined}
+                  showNavigationTrail={false}
+                />
               </div>
-              <Button ariaLabel="Close practice" icon={<X />} onClick={exitPractice} className="size-11! p-1!" />
+              <Button ariaLabel="Close practice" icon={<X />} onClick={exitPractice} className="size-11! self-start p-1!" />
             </div>
           )}
           {!started && (
@@ -323,24 +318,32 @@ export function SongChoiceExercise({ song, active = true }: Props) {
               className="aspect-video overflow-hidden rounded-lg bg-black shadow-xl [&_iframe]:h-full [&_iframe]:w-full"
             />
             {started && <div className="mt-2 flex items-center gap-3">
-              <Button ariaLabel={isVideoPlaying ? "Pause video" : "Play video"} icon={isVideoPlaying ? <Pause /> : <Play />} onClick={togglePlayback} />
+              <Button ariaLabel={`Replay line ${index + 1}`} icon={<RotateCcw />} onClick={() => playLine(index)} disabled={advancing} />
+              <Button ariaLabel="Previous line" icon={<ChevronLeft />} onClick={() => jumpToLine(index - 1)} disabled={advancing || index === 0} />
               <div className="min-w-0 flex-1 text-xs tabular-nums text-slate-500">
               <div className="mb-0.5 flex justify-between">
                 <span>{Math.floor(videoTime / 60)}:{String(Math.floor(videoTime % 60)).padStart(2, "0")}</span>
                 <span>{Math.floor(videoDuration / 60)}:{String(Math.floor(videoDuration % 60)).padStart(2, "0")}</span>
               </div>
-              <div className="relative h-9">
+              <div className="relative h-12">
                 <input
                   type="range"
                   min="0"
-                  max={videoDuration || exercise.at(-1)?.endSeconds || 1}
+                  max={progressDuration}
                   step="0.1"
                   value={videoTime}
-                  aria-label="Video position"
+                  aria-label={`Video position, line ${index + 1} of ${exercise.length}`}
                   onChange={(event) => seekToTime(Number(event.target.value))}
-                  className="relative z-10 m-0 h-4 w-full cursor-pointer appearance-none bg-transparent accent-blue-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-moz-range-thumb]:size-3 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-blue-500 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 [&::-webkit-slider-thumb]:-mt-1 [&::-webkit-slider-thumb]:size-3 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-500"
+                  className="relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
                 />
-                <div className="absolute inset-x-1.5 top-4 h-5">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
+                  style={{ left: `calc(${progressRatio * 100}% + ${0.875 - progressRatio * 1.75}rem)` }}
+                >
+                  {index + 1}
+                </span>
+                <div className="absolute inset-x-3.5 top-7 h-5">
                 {exercise.map((segment, markerIndex) => (
                   <button
                     key={markerIndex}
@@ -349,7 +352,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
                     title={`Line ${markerIndex + 1}`}
                     onClick={() => seekToTime(segment.startSeconds)}
                     className="absolute top-0 flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-                    style={{ left: `${segment.startSeconds / (videoDuration || exercise.at(-1)?.endSeconds || 1) * 100}%` }}
+                    style={{ left: `${segment.startSeconds / progressDuration * 100}%` }}
                   >
                     <svg aria-hidden="true" viewBox="0 0 12 14" className="size-3 fill-current">
                       <path d="M6 1C4.5 3.5 1.5 6.5 1.5 9a4.5 4.5 0 0 0 9 0C10.5 6.5 7.5 3.5 6 1Z" />
@@ -359,6 +362,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
                 </div>
               </div>
               </div>
+              <Button ariaLabel="Next line" icon={<ChevronRight />} onClick={() => jumpToLine(index + 1)} disabled={advancing || index === exercise.length - 1} />
             </div>}
           </div>
           {error && <p role="alert" className="mt-3 text-red-600">The video could not be loaded.</p>}
@@ -374,7 +378,6 @@ export function SongChoiceExercise({ song, active = true }: Props) {
             <div>
               <p className="text-sm font-semibold">Line {index + 1} / {exercise.length} · {score} correct</p>
               {level === "Beginner" && <p className="mt-2 text-sm text-slate-500">{line.portuguese}</p>}
-              <div className="my-3"><Button onClick={() => playLine(index)} disabled={advancing}>Listen again</Button></div>
               <p className="text-sm text-slate-500">{level === "Beginner" && selected.length ? "Correct. Waiting for the end of the line…" : played ? level === "Beginner" ? "Video paused. Choose the missing word:" : "Video paused. Arrange the words:" : lineStarted ? "Listen to the line…" : "Listen to the song…"}</p>
               <div
                 className={`my-3 flex min-h-15 flex-wrap items-center gap-2 rounded-xl border-2 bg-(--surface) p-3 ${wrongAttempt !== null ? "border-red-500" : "border-transparent"}`}

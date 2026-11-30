@@ -125,6 +125,7 @@ export default function SongsSong() {
         eyebrow={`Content • Songs • ${band.name}`}
         title={song.title}
         description={`${song.album} (${song.year})`}
+        image={band.albumCovers?.[song.album] ? { src: band.albumCovers[song.album], alt: `${song.album} album cover` } : undefined}
       />
 
       <p className="mb-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
@@ -153,7 +154,7 @@ export default function SongsSong() {
           </a>
         ) : null}
 
-        <SongChoiceExercise key={song.slug} song={song} active={step.slug === "practice"} />
+        <SongChoiceExercise key={song.slug} song={song} albumCoverUrl={band.albumCovers?.[song.album]} active={step.slug === "practice"} />
         {song.practiceYoutubeUrl && youtubeUrl && (
           <div><Button href={youtubeUrl}>Watch the music video</Button></div>
         )}

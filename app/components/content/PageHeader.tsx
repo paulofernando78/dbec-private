@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { CalendarDays, Clock } from "lucide-react";
+import { NavigationTrail } from "./NavigationTrail";
 import {
   levelGradientClasses,
   type LevelTheme,
@@ -14,6 +15,8 @@ export type PageHeaderProps = {
   footer?: string;
   date?: string;
   time?: string;
+  image?: { src: string; alt: string };
+  showNavigationTrail?: boolean;
   variant?: "default" | "level" | "dashboard";
   levelTheme?: LevelTheme;
 };
@@ -27,6 +30,8 @@ export const PageHeader = ({
   footer,
   date,
   time,
+  image,
+  showNavigationTrail = true,
   variant = "default",
   levelTheme = "amber",
 }: PageHeaderProps) => {
@@ -105,7 +110,15 @@ export const PageHeader = ({
         </>
       )}
 
-      <div className="relative z-10">
+      <div className={`relative z-10 ${image ? "flex items-start gap-2 sm:gap-4" : ""}`}>
+        {image && (
+          <img
+            src={image.src}
+            alt={image.alt}
+            className="size-16 shrink-0 rounded-lg object-cover sm:size-20"
+          />
+        )}
+        <div className={image ? "min-w-0" : ""}>
         {eyebrow && (isDashboard ? (
           <p className="mb-1 text-sm font-bold text-slate-500">{eyebrow}</p>
         ) : (
@@ -128,9 +141,11 @@ export const PageHeader = ({
         {title && (
           <h1
             className={
-              isLevel
-                ? "text-3xl font-black md:text-4xl"
-                : "text-4xl font-black"
+              image
+                ? "whitespace-nowrap text-[clamp(1.125rem,calc(0.75rem+1.2vw),1.75rem)] font-black"
+                : isLevel
+                  ? "text-3xl font-black md:text-4xl"
+                  : "text-4xl font-black"
             }
           >
             {title}
@@ -163,19 +178,19 @@ export const PageHeader = ({
             </span>
           </div>
         )}
+        </div>
       </div>
     </header>
   );
 
-  if (isDashboard) {
-    return <div className="mb-8">{header}</div>;
-  }
-
   return (
-    <div
-      className={`border border-gray-300 rounded-xl ${isLevel ? "mb-4" : "mb-8"} bg-white p-2!`}
-    >
-      {header}
+    <div className={isLevel ? "mb-4" : "mb-8"}>
+      {isDashboard ? header : (
+        <div className="rounded-xl border border-gray-300 bg-white p-2!">
+          {header}
+        </div>
+      )}
+      {showNavigationTrail && title && <NavigationTrail title={title} />}
     </div>
   );
 };
