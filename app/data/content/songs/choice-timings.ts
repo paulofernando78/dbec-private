@@ -1,6 +1,12 @@
 // Timings for official YouTube videos with an accessible caption transcript.
 // Recheck each line against that video's captions when its URL changes.
-export const songChoiceTimings: Record<string, { captionVideoId: string; practiceVideoUrl?: string; lines: [number, number, number][] }> = {
+export const songChoiceTimings: Record<string, {
+  captionVideoId: string;
+  practiceVideoUrl?: string;
+  lines: [number, number, number][];
+  // Absolute video times for each word in a line, keyed by its line index.
+  wordStartSeconds?: Record<number, number[]>;
+}> = {
   "rush/tom-sawyer": {
     captionVideoId: "auLBLk4ibAk",
     lines: [
@@ -12,7 +18,8 @@ export const songChoiceTimings: Record<string, { captionVideoId: string; practic
       [25, 214, 216.92], [26, 217, 220.5], [27, 221, 224.5], [28, 231, 231.92], [29, 232, 234.92],
       [30, 235, 235.92], [31, 236, 237.92], [32, 238, 241],
     ],
-  },  "soundgarden/black-hole-sun": {
+  },
+  "soundgarden/black-hole-sun": {
     captionVideoId: "3mbBbFH9fAg",
     lines: [
       [0, 16.55, 18.79], [1, 18.91, 21.26], [2, 21.38, 25.45], [3, 25.57, 30.11], [4, 30.23, 34.7],
@@ -29,7 +36,8 @@ export const songChoiceTimings: Record<string, { captionVideoId: string; practic
       [55, 263.36, 270.19], [56, 270.31, 276.27], [57, 276.39, 283.31], [58, 283.43, 289.8], [59, 289.92, 296.55],
       [60, 296.67, 299.55],
     ],
-  },  "alice-in-chains/man-in-the-box": {
+  },
+  "alice-in-chains/man-in-the-box": {
     captionVideoId: "TAqZb52sgpU",
     lines: [
       [0, 29.5, 47.9], [1, 47.9, 64.9], [2, 64.9, 73.9], [3, 73.9, 82.9], [4, 82.9, 90.9],

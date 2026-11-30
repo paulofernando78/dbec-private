@@ -3,45 +3,7 @@ import { X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button/Button";
 import type { Song } from "@/data/content/songs/types";
-
-type YouTubePlayer = {
-  seekTo: (seconds: number, allowSeekAhead: boolean) => void;
-  playVideo: () => void;
-  pauseVideo: () => void;
-  getCurrentTime: () => number;
-  destroy: () => void;
-};
-type YouTubeApi = {
-  Player: new (element: HTMLElement, config: {
-    videoId: string;
-    playerVars: { playsinline: number; origin: string };
-    events: { onReady: () => void; onError: () => void };
-  }) => YouTubePlayer;
-};
-type YouTubeWindow = Window & {
-  YT?: YouTubeApi;
-  onYouTubeIframeAPIReady?: () => void;
-};
-
-let apiPromise: Promise<YouTubeApi> | undefined;
-function loadYouTubeApi(): Promise<YouTubeApi> {
-  if (apiPromise) return apiPromise;
-  apiPromise = new Promise((resolve, reject) => {
-    const win = window as YouTubeWindow;
-    if (win.YT?.Player) { resolve(win.YT); return; }
-    const previous = win.onYouTubeIframeAPIReady;
-    win.onYouTubeIframeAPIReady = () => {
-      previous?.();
-      if (win.YT?.Player) resolve(win.YT);
-      else reject(new Error("YouTube player unavailable"));
-    };
-    const script = document.createElement("script");
-    script.src = "https://www.youtube.com/iframe_api";
-    script.onerror = () => reject(new Error("YouTube player unavailable"));
-    document.head.appendChild(script);
-  });
-  return apiPromise;
-}
+import { loadYouTubeApi, type YouTubePlayer } from "@/utils/youtube-iframe-api";
 
 type Props = { song: Song; active?: boolean };
 type Tile = { id: number; word: string };
@@ -263,7 +225,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
         />
       )}
       <div className={started ? "relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col overflow-y-auto overscroll-contain rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl" : ""}>
-        <div className={started ? "mx-auto flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center lg:gap-6" : ""}>
+        <div className={started ? "flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center lg:gap-6" : ""}>
           {started && (
             <div className="flex items-center justify-between gap-4 lg:col-span-2">
               <div className="min-w-0">
@@ -289,7 +251,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
             ref={mountRef}
             aria-hidden={started ? undefined : true}
             className={started
-              ? "mx-auto aspect-video w-full overflow-hidden rounded-lg bg-black shadow-xl [&_iframe]:h-full [&_iframe]:w-full"
+              ? "mx-0 aspect-video overflow-hidden rounded-lg bg-black shadow-xl sm:mx-4 md:mx-40 lg:mx-0 lg:w-full [&_iframe]:h-full [&_iframe]:w-full"
               : "hidden"}
           />
           {error && <p role="alert" className="mt-3 text-red-600">The video could not be loaded.</p>}

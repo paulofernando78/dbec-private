@@ -15,6 +15,7 @@ export type Song = {
     lineIndex: number;
     startSeconds: number;
     endSeconds: number;
+    wordStartSeconds?: number[];
   }[];
 };
 

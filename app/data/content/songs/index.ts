@@ -18,7 +18,12 @@ export const bands: Band[] = catalog.map((band) => ({
     ...song,
     practiceYoutubeUrl: songChoiceTimings[`${band.slug}/${song.slug}`]?.practiceVideoUrl,
     choiceExercise: songChoiceTimings[`${band.slug}/${song.slug}`]?.lines.map(
-      ([lineIndex, startSeconds, endSeconds]) => ({ lineIndex, startSeconds, endSeconds }),
+      ([lineIndex, startSeconds, endSeconds]) => ({
+        lineIndex,
+        startSeconds,
+        endSeconds,
+        wordStartSeconds: songChoiceTimings[`${band.slug}/${song.slug}`]?.wordStartSeconds?.[lineIndex],
+      }),
     ),
   })),
 }));

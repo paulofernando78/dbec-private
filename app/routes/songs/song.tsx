@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from "react-router";
+import { X } from "lucide-react";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { SongChoiceExercise } from "@/components/content/SongChoiceExercise";
+import { SongKaraokeVideo } from "@/components/content/SongKaraokeVideo";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
@@ -15,6 +17,18 @@ const songSteps = [
   { slug: "karaoke", label: "Karaoke" },
 ] as const;
 
+function karaokeWords(text: string, markedCount: number) {
+  let wordIndex = 0;
+  return text.split(/(\s+)/).map((part, index) => {
+    if (!part.trim()) return part;
+    const marked = wordIndex < markedCount;
+    wordIndex += 1;
+    return marked
+      ? <mark key={index} className="rounded bg-yellow-300 px-0.5 text-slate-900">{part}</mark>
+      : <span key={index}>{part}</span>;
+  });
+}
+
 export default function SongsSong() {
   const { key: navigationKey } = useLocation();
   const navigate = useNavigate();
@@ -25,6 +39,7 @@ export default function SongsSong() {
   const youtubeUrl = song?.youtubeUrl;
   const videoRef = useRef<HTMLElement>(null);
   const [floating, setFloating] = useState<{ right: number; top: number; width: number } | null>(null);
+  const [karaokeTime, setKaraokeTime] = useState(0);
   const requestedStep = searchParams.get("step");
   const stepIndex = Math.max(0, songSteps.findIndex(({ slug }) => slug === requestedStep || (slug === "karaoke" && requestedStep === "lyrics")));
   const step = songSteps[stepIndex];
@@ -38,7 +53,7 @@ export default function SongsSong() {
   useEffect(() => {
     const video = videoRef.current;
     const scrollArea = video?.closest<HTMLElement>("[data-scroll-container]");
-    if (!video || !scrollArea || (step.slug !== "practice" && step.slug !== "karaoke")) return;
+    if (!video || !scrollArea || step.slug !== "practice") return;
 
     const top = scrollArea.scrollTop + video.getBoundingClientRect().top
       - scrollArea.getBoundingClientRect().top - scrollArea.clientTop
@@ -48,7 +63,7 @@ export default function SongsSong() {
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!youtubeUrl || !video || (step.slug !== "practice" && step.slug !== "karaoke")) return;
+    if (!youtubeUrl || !video || step.slug !== "practice") return;
     const scrollArea = video.closest("[data-scroll-container]");
     if (!scrollArea) return;
     const update = () => {
@@ -84,6 +99,18 @@ export default function SongsSong() {
   const youtubeSearchUrl = new URL("https://www.youtube.com/results");
   youtubeSearchUrl.searchParams.set("search_query", `${band.name} ${song.title} official audio`);
   const albumPath = `/songs/${band.slug}/albums/${albumId(song.album, song.year)}`;
+  const timedLines = song.choiceExercise ?? [];
+  const sungLineIndex = timedLines.findIndex(({ startSeconds, endSeconds }) => karaokeTime >= startSeconds && karaokeTime < endSeconds);
+  const sungLine = timedLines[sungLineIndex];
+  const activeLine = sungLine ? song.lines[sungLine.lineIndex] : undefined;
+  const upcomingSegment = timedLines[sungLineIndex >= 0 ? sungLineIndex + 1 : timedLines.findIndex(({ startSeconds }) => startSeconds > karaokeTime)];
+  const upcomingLine = upcomingSegment ? song.lines[upcomingSegment.lineIndex] : undefined;
+  const wordCount = activeLine?.english.match(/\S+/g)?.length ?? 0;
+  const markedCount = sungLine && activeLine
+    ? sungLine.wordStartSeconds?.length === wordCount
+      ? sungLine.wordStartSeconds.filter((start) => karaokeTime >= start).length
+      : Math.min(wordCount, Math.floor((karaokeTime - sungLine.startSeconds) / (sungLine.endSeconds - sungLine.startSeconds) * wordCount) + 1)
+    : 0;
   const goToStep = (slug: string) => {
     setSearchParams((previous) => {
       const next = new URLSearchParams(previous);
@@ -133,41 +160,46 @@ export default function SongsSong() {
         </Card>}
       </div>
 
-      {step.slug === "karaoke" && <Card className="grid gap-4">
-        {youtubeUrl && <section ref={videoRef} className="relative mx-auto aspect-video w-full max-w-[65dvh]">
-          <div className={floating ? "fixed z-40 aspect-video" : "absolute inset-0"} style={floating ?? undefined}>
-            <Card className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
-              <VideoPlayer src={youtubeUrl} withBottomMargin={false} />
-            </Card>
-          </div>
-        </section>}
-        <section className="rounded-xl bg-(--background) p-4">
-          <h2 className="mb-4 text-lg font-bold">{song.title}</h2>
-          {song.lines.length > 0 ? (
-            <div className="grid gap-4">
-              {song.lines.map((line, index) => (
-                <div
-                  key={`${line.english}-${index}`}
-                  className="last:pb-0"
-                >
-                  <p className="font-semibold">{line.english}</p>
-                  {line.portuguese && <p className="mt-1 text-slate-500">{line.portuguese}</p>}
-                </div>
-              ))}
+      {step.slug === "karaoke" && (
+        <section className="fixed inset-0 z-100 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={`Karaoke: ${song.title}`}>
+          <button type="button" aria-label="Close Karaoke" className="absolute inset-0 bg-black/50" onClick={() => goToStep("practice")} />
+          <div className="relative z-10 flex max-h-[95dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl">
+            <div className="flex items-center justify-between gap-4">
+              <div className="min-w-0">
+                <p className="text-xs font-bold tracking-widest text-slate-400 uppercase">Karaoke</p>
+                <p className="truncate text-lg font-bold">{song.title}</p>
+              </div>
+              <Button ariaLabel="Close Karaoke" icon={<X />} onClick={() => goToStep("practice")} />
             </div>
-          ) : (
-            <p className="text-slate-500">No English or Portuguese content added yet.</p>
-          )}
+            {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} onTimeUpdate={setKaraokeTime} /></div>}
+            <div className="flex min-h-28 flex-col items-center justify-center gap-2 rounded-xl bg-(--surface) p-4 text-center" aria-live="off">
+              <p className="min-h-7 text-xl font-bold">{activeLine && karaokeWords(activeLine.english, markedCount)}</p>
+              {upcomingLine && (
+                <p className="[mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)] text-xl font-bold text-(--text-color)/60">
+                  {upcomingLine.english}
+                </p>
+              )}
+            </div>
+            <SequenceNavigation
+              previousLabel="Listen & choose"
+              nextLabel="Album"
+              onPrevious={() => goToStep("practice")}
+              onNext={() => navigate(albumPath)}
+              ariaLabel="Song steps"
+            />
+          </div>
         </section>
-      </Card>}
+      )}
 
-      <SequenceNavigation
-        previousLabel={songSteps[stepIndex - 1]?.label ?? song.album}
-        nextLabel={songSteps[stepIndex + 1]?.label ?? "Album"}
-        onPrevious={() => stepIndex > 0 ? goToStep(songSteps[stepIndex - 1].slug) : navigate(albumPath)}
-        onNext={() => stepIndex < songSteps.length - 1 ? goToStep(songSteps[stepIndex + 1].slug) : navigate(albumPath)}
-        ariaLabel="Song steps"
-      />
+      {step.slug === "practice" && (
+        <SequenceNavigation
+          previousLabel={song.album}
+          nextLabel="Karaoke"
+          onPrevious={() => navigate(albumPath)}
+          onNext={() => goToStep("karaoke")}
+          ariaLabel="Song steps"
+        />
+      )}
     </div>
   );
 }
