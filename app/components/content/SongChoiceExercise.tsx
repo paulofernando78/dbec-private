@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { X } from "lucide-react";
+import { Pause, Play, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button/Button";
 import type { Song } from "@/data/content/songs/types";
@@ -33,6 +33,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
   const [index, setIndex] = useState(0);
   const [started, setStarted] = useState(false);
   const [played, setPlayed] = useState(false);
+  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
   const [lineStarted, setLineStarted] = useState(false);
   const [selected, setSelected] = useState<number[]>([]);
   const [wrongAttempt, setWrongAttempt] = useState<number | null>(null);
@@ -61,6 +62,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
+    setIsVideoPlaying(false);
     setLineStarted(false);
     lineEndedRef.current = false;
     setStarted(false);
@@ -95,7 +97,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
       if (disposed) return;
       playerRef.current = new YT.Player(target, {
         videoId,
-        playerVars: { playsinline: 1, controls: 1, origin: window.location.origin },
+        playerVars: { playsinline: 1, controls: 0, origin: window.location.origin },
         events: { onReady: () => {
           if (disposed) return;
           setReady(true);
@@ -116,6 +118,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
 
   function stopPlayback() {
     playerRef.current?.pauseVideo();
+    setIsVideoPlaying(false);
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
@@ -159,6 +162,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
         timerRef.current = null;
         lineEndedRef.current = true;
         player.pauseVideo();
+        setIsVideoPlaying(false);
         setPlayed(true);
         if (level === "Beginner" && beginnerAnswerRef.current) setAdvancing(true);
       }
@@ -171,7 +175,23 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     player.pauseVideo();
     player.seekTo(fromBeginning ? 0 : exercise[lineIndex].startSeconds, true);
     player.playVideo();
+    setIsVideoPlaying(true);
     watchLine(lineIndex);
+  }
+
+  function togglePlayback() {
+    const player = playerRef.current;
+    if (!player) return;
+    if (isVideoPlaying) {
+      player.pauseVideo();
+      if (timerRef.current !== null) window.clearInterval(timerRef.current);
+      timerRef.current = null;
+      setIsVideoPlaying(false);
+    } else {
+      player.playVideo();
+      setIsVideoPlaying(true);
+      watchLine(index);
+    }
   }
 
   function lineForTime(seconds: number) {
@@ -188,6 +208,7 @@ export function SongChoiceExercise({ song, active = true }: Props) {
     setFinished(false);
     player.seekTo(seconds, true);
     player.playVideo();
+    setIsVideoPlaying(true);
     setVideoTime(seconds);
     watchLine(targetIndex);
   }
@@ -301,9 +322,14 @@ export function SongChoiceExercise({ song, active = true }: Props) {
               aria-hidden={started ? undefined : true}
               className="aspect-video overflow-hidden rounded-lg bg-black shadow-xl [&_iframe]:h-full [&_iframe]:w-full"
             />
-            {started && <div className="mt-2 flex items-center gap-3 text-xs font-semibold tabular-nums">
-              <span>{Math.floor(videoTime / 60)}:{String(Math.floor(videoTime % 60)).padStart(2, "0")}</span>
-              <div className="relative flex h-4 min-w-0 flex-1 items-center">
+            {started && <div className="mt-2 flex items-center gap-3">
+              <Button ariaLabel={isVideoPlaying ? "Pause video" : "Play video"} icon={isVideoPlaying ? <Pause /> : <Play />} onClick={togglePlayback} />
+              <div className="min-w-0 flex-1 text-xs tabular-nums text-slate-500">
+              <div className="mb-0.5 flex justify-between">
+                <span>{Math.floor(videoTime / 60)}:{String(Math.floor(videoTime % 60)).padStart(2, "0")}</span>
+                <span>{Math.floor(videoDuration / 60)}:{String(Math.floor(videoDuration % 60)).padStart(2, "0")}</span>
+              </div>
+              <div className="relative h-9">
                 <input
                   type="range"
                   min="0"
@@ -312,10 +338,9 @@ export function SongChoiceExercise({ song, active = true }: Props) {
                   value={videoTime}
                   aria-label="Video position"
                   onChange={(event) => seekToTime(Number(event.target.value))}
-                  className="m-0 h-4 w-full appearance-none bg-transparent accent-orange-500 [&::-moz-range-track]:h-2.5 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-700 [&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-orange-500 [&::-webkit-slider-runnable-track]:h-2.5 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-700 [&::-webkit-slider-thumb]:-mt-0.75 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-orange-500"
+                  className="relative z-10 m-0 h-4 w-full cursor-pointer appearance-none bg-transparent accent-blue-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-moz-range-thumb]:size-3 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-blue-500 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 [&::-webkit-slider-thumb]:-mt-1 [&::-webkit-slider-thumb]:size-3 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-500"
                 />
-                <div className="pointer-events-none absolute left-0 top-1/2 h-2.5 -translate-y-1/2 rounded-full bg-orange-500" style={{ width: `calc(0.5rem + (100% - 1rem) * ${videoTime / (videoDuration || exercise.at(-1)?.endSeconds || 1)})` }} />
-                <div className="pointer-events-none absolute inset-x-2 top-0 h-full">
+                <div className="absolute inset-x-1.5 top-4 h-5">
                 {exercise.map((segment, markerIndex) => (
                   <button
                     key={markerIndex}
@@ -323,13 +348,17 @@ export function SongChoiceExercise({ song, active = true }: Props) {
                     aria-label={`Jump to line ${markerIndex + 1}`}
                     title={`Line ${markerIndex + 1}`}
                     onClick={() => seekToTime(segment.startSeconds)}
-                    className={`pointer-events-auto absolute top-1/2 z-10 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${markerIndex === index ? "bg-orange-500" : "bg-slate-500"}`}
+                    className="absolute top-0 flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
                     style={{ left: `${segment.startSeconds / (videoDuration || exercise.at(-1)?.endSeconds || 1) * 100}%` }}
-                  />
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 12 14" className="size-3 fill-current">
+                      <path d="M6 1C4.5 3.5 1.5 6.5 1.5 9a4.5 4.5 0 0 0 9 0C10.5 6.5 7.5 3.5 6 1Z" />
+                    </svg>
+                  </button>
                 ))}
                 </div>
               </div>
-              <span>{Math.floor(videoDuration / 60)}:{String(Math.floor(videoDuration % 60)).padStart(2, "0")}</span>
+              </div>
             </div>}
           </div>
           {error && <p role="alert" className="mt-3 text-red-600">The video could not be loaded.</p>}
