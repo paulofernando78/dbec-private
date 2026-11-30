@@ -108,10 +108,10 @@ export default function SongsSong() {
   const sungLine = timedLines[sungLineIndex];
   const activeLine = sungLine ? song.lines[sungLine.lineIndex] : undefined;
   const visibleLineStart = Math.min(
-    Math.max(0, sungLineIndex - 1),
-    Math.max(0, timedLines.length - 3),
+    Math.max(0, sungLineIndex),
+    Math.max(0, timedLines.length - 2),
   );
-  const visibleLines = timedLines.slice(visibleLineStart, visibleLineStart + 3);
+  const visibleLines = timedLines.slice(visibleLineStart, visibleLineStart + 2);
   const wordCount = activeLine?.english.match(/\S+/g)?.length ?? 0;
   const markedCount = sungLine && activeLine
     ? sungLine.wordStartSeconds?.length === wordCount
@@ -180,7 +180,7 @@ export default function SongsSong() {
               <Button ariaLabel="Close Karaoke" icon={<X />} onClick={() => goToStep("practice")} />
             </div>
             {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} segments={timedLines} onTimeUpdate={setKaraokeTime} /></div>}
-            <div className="flex min-h-32 flex-col items-center justify-center gap-2 rounded-xl bg-(--surface) p-4 text-center" aria-live="off">
+            <div className="flex h-44 flex-col items-center justify-center gap-2 overflow-hidden rounded-xl bg-(--surface) p-4 text-center sm:h-32" aria-live="off">
               {visibleLines.map((segment, offset) => {
                 const lineIndex = visibleLineStart + offset;
                 const line = song.lines[segment.lineIndex];
@@ -188,7 +188,7 @@ export default function SongsSong() {
                 return (
                   <p
                     key={lineIndex}
-                    className={`min-h-7 text-base font-bold sm:text-xl ${lineIndex === sungLineIndex ? "text-(--text-color)" : lineIndex < sungLineIndex ? "text-(--text-color)/55 [mask-image:linear-gradient(to_bottom,transparent_0%,black_100%)]" : "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)]"}`}
+                    className={`min-h-7 text-base font-bold sm:text-xl ${lineIndex === sungLineIndex ? "text-(--text-color)" : lineIndex < sungLineIndex ? "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,transparent_0%,black_80%)]" : "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)]"}`}
                   >
                     {lineIndex === sungLineIndex ? karaokeWords(line.english, markedCount) : line.english}
                   </p>
