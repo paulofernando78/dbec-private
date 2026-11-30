@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useLocation, useNavigate } from "react-router";
+import { useLocation } from "react-router";
 import { Presentation } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 //! Arrumar depois
 import { Student } from "../icons/Student";
 import { useSession } from "@/hooks/useSession";
+import { onlineAvatarClasses } from "@/utils/avatar-theme";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
 
 type SelectedStudent = {
@@ -29,7 +30,6 @@ const dashboardToneClasses: Record<"teacher" | "student", string> = {
 export const AccountBar = ({ className }: { className?: string }) => {
   const session = useSession();
   const location = useLocation();
-  const navigate = useNavigate();
   const [selectedStudent, setSelectedStudent] =
     useState<SelectedStudent | null>(null);
   const [connectedStudentCount, setConnectedStudentCount] = useState(0);
@@ -132,11 +132,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
     <div
       className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-0.25 max-[480px]:flex-col ${className ?? ""}`}
     >
-      {/* O botão do dashboard fica no lugar do avatar e o nome de quem está
-          logado ao lado. Embaixo do nome: os dias e o horário do aluno, ou,
-          para o professor, quantos alunos estão logados. A barra só renderiza
-          com sessão, então a cor de professor/aluno nunca aparece para quem
-          não está logado. */}
+      {/* Avatar, nome e botão do dashboard da conta conectada. */}
       <div
         className={`flex min-w-0 items-center gap-2.5 ${
           selectedStudent
@@ -144,15 +140,12 @@ export const AccountBar = ({ className }: { className?: string }) => {
             : ""
         }`}
       >
-        <Button
-          ariaLabel="Dashboard"
-          icon={
-            session.role === "teacher" ? <Presentation /> : <Student />
-          }
-          pressed={location.pathname.startsWith(dashboardPath)}
-          onClick={() => navigate(dashboardPath)}
-          className={dashboardToneClasses[session.role]}
-        />
+        <span
+          className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
+          aria-hidden="true"
+        >
+          {session.role === "teacher" ? <Presentation className="size-5" /> : <Student className="size-5" />}
+        </span>
         <div className="leading-tight whitespace-nowrap">
           <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
             {session.displayName}
@@ -172,6 +165,13 @@ export const AccountBar = ({ className }: { className?: string }) => {
             </p>
           )}
         </div>
+        <Button
+          ariaLabel="Dashboard"
+          icon={session.role === "teacher" ? <Presentation /> : <Student />}
+          pressed={location.pathname.startsWith(dashboardPath)}
+          href={dashboardPath}
+          className={dashboardToneClasses[session.role]}
+        />
       </div>
       {session.role === "teacher" && (
         <>

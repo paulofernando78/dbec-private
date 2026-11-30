@@ -1,4 +1,5 @@
-import { GraduationCap, Presentation } from "lucide-react";
+import { Presentation } from "lucide-react";
+import { Student } from "@/components/icons/Student";
 import {
   offlineAvatarClasses,
   onlineAvatarClasses,
@@ -24,7 +25,7 @@ export const AccountSummary = ({ name, subtitle, role, online = false, className
         className={`flex size-10 shrink-0 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
         aria-hidden="true"
       >
-        {role === "teacher" ? <Presentation className="size-5" /> : <GraduationCap className="size-5" />}
+        {role === "teacher" ? <Presentation className="size-5" /> : <Student className="size-5" />}
       </span>
 
       <div className="leading-tight whitespace-nowrap">
