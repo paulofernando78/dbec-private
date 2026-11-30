@@ -609,7 +609,12 @@ export class DrawRoom {
       } else if (message.type === "draw:stroke") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
         const stroke = message.stroke;
-        if (!stroke || !Array.isArray(stroke.points) || stroke.points.length < 2 || stroke.points.length > 400 || !/^#[0-9a-f]{6}$/i.test(stroke.color) || !Number.isFinite(stroke.width) || stroke.width < 1 || stroke.width > 24 || stroke.points.some((point) => !Array.isArray(point) || point.length !== 2 || point.some((n) => !Number.isFinite(n) || n < 0 || n > 1))) throw new Error("Invalid stroke.");
+        const validPoint = (point) => Array.isArray(point) && point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1);
+        const validColor = stroke && /^#[0-9a-f]{6}$/i.test(stroke.color);
+        const validStroke = stroke?.tool === "bucket"
+          ? validPoint(stroke.point) && validColor
+          : ["brush", "eraser"].includes(stroke?.tool) && validColor && Array.isArray(stroke.points) && stroke.points.length >= 2 && stroke.points.length <= 400 && stroke.points.every(validPoint) && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
+        if (!validStroke) throw new Error("Invalid drawing action.");
         room.strokes.push(stroke);
         if (room.strokes.length > 400) room.strokes.shift();
       } else if (message.type === "draw:clear") {

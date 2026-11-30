@@ -1,37 +1,42 @@
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Copy, Eraser, LogIn, Plus, Send, Users, X } from "lucide-react";
+import { Brush, ChevronDown, Copy, Eraser, PaintBucket, LogIn, Plus, Send, Users, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { CANVAS_HEIGHT, CANVAS_WIDTH, renderDrawing, type DrawOperation, type Point } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
 import { notifySessionActivity } from "@/hooks/useSession";
 
-type Point = [number, number];
-type Stroke = { points: Point[]; color: string; width: number };
+type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
 type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
   type: "room:state"; status: "lobby" | "playing" | "round-end" | "finished";
   themeId: string; hostId: string; players: Player[]; round: number;
   drawerId: string | null; word: string | null; wordLength: number;
-  strokes: Stroke[]; guesses: { playerId: string; name: string; guess: string; correct: boolean }[];
+  strokes: DrawOperation[]; guesses: { playerId: string; name: string; guess: string; correct: boolean }[];
   revealedWord: string | null;
 };
 type Session = { username: string; displayName: string; role: "teacher" | "student"; studentId?: string };
 
 const colors = ["#1e293b", "#ef4444", "#f97316", "#eab308", "#22c55e", "#3b82f6", "#a855f7"];
 
-function pathFor(points: Point[]) {
-  return points.map(([x, y], index) => `${index ? "L" : "M"}${x * 1000} ${y * 600}`).join(" ");
-}
+const toolCursor = (tool: "brush" | "eraser" | "bucket") => {
+  const icon = tool === "brush"
+    ? '<path d="M21 3 9 15m-2 2-3 3-1-1 3-4 2 2Z"/>'
+    : tool === "eraser"
+      ? '<path d="m20 12-8 8H6l-3-3a2 2 0 0 1 0-3l9-9a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 2Z"/>'
+      : '<path d="m4 14 9-9 6 6-9 9-6-6Zm13-2h4m-2-2v4"/>';
+  return `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>`)}") 2 22, crosshair`;
+};
 
 export default function DrawAndGuess() {
   const navigate = useNavigate();
   const socketRef = useRef<WebSocket | null>(null);
   const drawingRef = useRef<Stroke | null>(null);
-  const canvasRef = useRef<SVGSVGElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [roomCode, setRoomCode] = useState("");
   const [themeId, setThemeId] = useState(themes[0].id);
@@ -41,7 +46,12 @@ export default function DrawAndGuess() {
   const [guess, setGuess] = useState("");
   const [color, setColor] = useState(colors[0]);
   const [width, setWidth] = useState(5);
+  const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
   const [draft, setDraft] = useState<Stroke | null>(null);
+
+  useEffect(() => {
+    if (canvasRef.current) renderDrawing(canvasRef.current, [...(room?.strokes ?? []), ...(draft ? [draft] : [])]);
+  }, [room?.strokes, draft, room?.status]);
 
   useEffect(() => {
     fetch("/api/session").then((response) => response.ok ? response.json() : null).then(setSession).catch(() => setError("Sign in to play."));
@@ -101,20 +111,24 @@ export default function DrawAndGuess() {
     } catch (cause) { setError(cause instanceof Error ? cause.message : "The room could not be created."); }
   }
 
-  function pointFromEvent(event: React.PointerEvent<SVGSVGElement>): Point {
+  function pointFromEvent(event: React.PointerEvent<HTMLCanvasElement>): Point {
     const rect = canvasRef.current!.getBoundingClientRect();
     return [Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width)), Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height))];
   }
 
-  function startStroke(event: React.PointerEvent<SVGSVGElement>) {
+  function startStroke(event: React.PointerEvent<HTMLCanvasElement>) {
     if (!isDrawer || room?.status !== "playing") return;
+    if (tool === "bucket") {
+      send({ type: "draw:stroke", stroke: { tool, point: pointFromEvent(event), color } });
+      return;
+    }
     event.currentTarget.setPointerCapture(event.pointerId);
     const point = pointFromEvent(event);
-    drawingRef.current = { points: [point, point], color, width };
+    drawingRef.current = { tool, points: [point, point], color, width: tool === "eraser" ? 24 : width };
     setDraft({ ...drawingRef.current });
   }
 
-  function moveStroke(event: React.PointerEvent<SVGSVGElement>) {
+  function moveStroke(event: React.PointerEvent<HTMLCanvasElement>) {
     if (!drawingRef.current) return;
     drawingRef.current.points.push(pointFromEvent(event));
     setDraft({ ...drawingRef.current, points: [...drawingRef.current.points] });
@@ -140,7 +154,7 @@ export default function DrawAndGuess() {
               <select id="draw-theme" value={themeId} onChange={(event) => setThemeId(event.target.value)} className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500">
                 {themes.map((theme) => <option key={theme.id} value={theme.id}>{theme.label}</option>)}
               </select>
-              <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-slate-700" />
+              <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700" />
             </div>
             {session && <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>}
             <div className="flex gap-2"><input value={roomCode} onChange={(event) => setRoomCode(event.target.value.replace(/\D/g, "").slice(0, 5))} onKeyDown={(event) => { if (event.key === "Enter") connect(roomCode); }} placeholder="ROOM CODE" aria-label="Room code" inputMode="numeric" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-center text-xl font-black tracking-widest text-slate-900" /><Button onClick={() => connect(roomCode)} icon={<LogIn />}>Join</Button></div>
@@ -154,11 +168,20 @@ export default function DrawAndGuess() {
               <Card title="Players" className="bg-(--surface) shadow-sm"><ul className="space-y-2">{room.players.map((player) => <li key={player.id} className="rounded-lg bg-(--background) p-2"><div className="flex items-center gap-2"><span className={`size-2 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} /><strong className="min-w-0 flex-1 truncate">{player.name}{player.id === myId ? " (you)" : ""}</strong></div><p className="text-xs text-slate-500">{player.score} points{player.id === room.drawerId ? " · drawing" : ""}</p></li>)}</ul></Card>
               <Card title={room.status === "lobby" ? "Waiting for players" : room.status === "playing" ? isDrawer ? `Draw: ${room.word}` : `${drawerName} is drawing · ${room.wordLength} letters` : `The word was ${room.revealedWord}`} className="min-h-112 bg-(--surface) shadow-sm">
                 {room.status === "lobby" ? <div className="grid min-h-80 place-items-center text-center"><div><Users className="mx-auto mb-3 size-12" /><p className="text-xl font-bold">Share code {roomCode}</p><p className="mt-2 text-slate-500">{selectedTheme?.label} · Start with two or more players.</p></div></div> : <div className="space-y-3">
-                  {isDrawer && room.status === "playing" && <div className="flex flex-wrap items-center gap-2"><span className="text-sm font-bold">Brush</span>{colors.map((item) => <button key={item} type="button" aria-label={`Select ${item} brush`} aria-pressed={color === item} onClick={() => setColor(item)} className={`size-8 rounded-full border-2 ${color === item ? "border-slate-900 ring-2 ring-blue-400" : "border-white"}`} style={{ backgroundColor: item }} />)}<select aria-label="Brush width" value={width} onChange={(event) => setWidth(Number(event.target.value))} className="rounded-lg border border-slate-300 bg-white p-2 text-slate-900"><option value={3}>Thin</option><option value={5}>Medium</option><option value={10}>Thick</option></select><Button ariaLabel="Clear drawing" icon={<Eraser />} onClick={() => send({ type: "draw:clear" })} /></div>}
-                  <svg ref={canvasRef} viewBox="0 0 1000 600" role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "cursor-crosshair touch-none" : ""}`}>
-                    {room.strokes.map((stroke, index) => <path key={index} d={pathFor(stroke.points)} fill="none" stroke={stroke.color} strokeWidth={stroke.width} strokeLinecap="round" strokeLinejoin="round" />)}
-                    {draft && <path d={pathFor(draft.points)} fill="none" stroke={draft.color} strokeWidth={draft.width} strokeLinecap="round" strokeLinejoin="round" />}
-                  </svg>
+                  {isDrawer && room.status === "playing" && (
+                    <div className="flex flex-wrap items-center gap-2">
+                      <Button ariaLabel="Brush" icon={<Brush />} pressed={tool === "brush"} onClick={() => setTool("brush")} />
+                      <Button ariaLabel="Erase where you drag" icon={<Eraser />} pressed={tool === "eraser"} onClick={() => setTool("eraser")} />
+                      <Button ariaLabel="Fill an area with color" icon={<PaintBucket />} pressed={tool === "bucket"} onClick={() => setTool("bucket")} />
+                      {colors.map((item) => <button key={item} type="button" aria-label={`Select ${item} color`} aria-pressed={color === item} onClick={() => setColor(item)} className={`size-8 rounded-full border-2 ${color === item ? "border-slate-900 ring-2 ring-blue-400" : "border-white"}`} style={{ backgroundColor: item }} />)}
+                      <div className="relative">
+                        <select aria-label="Brush width" value={width} onChange={(event) => setWidth(Number(event.target.value))} className="appearance-none rounded-lg border border-slate-300 bg-white py-2 pr-10 pl-3 text-slate-900"><option value={3}>Thin</option><option value={5}>Medium</option><option value={10}>Thick</option></select>
+                        <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-slate-700" />
+                      </div>
+                      <Button ariaLabel="Clear entire drawing" icon={<X />} onClick={() => send({ type: "draw:clear" })} />
+                    </div>
+                  )}
+                  <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
                   {room.status === "playing" && !isDrawer && <form onSubmit={(event) => { event.preventDefault(); send({ type: "guess:submit", guess }); setGuess(""); }} className="flex gap-2"><input value={guess} onChange={(event) => setGuess(event.target.value)} maxLength={60} placeholder="Type your guess in English" aria-label="Your guess" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-slate-900" /><Button type="submit" icon={<Send />}>Guess</Button></form>}
                   <ul aria-live="polite" className="max-h-40 space-y-1 overflow-y-auto text-sm">{room.guesses.map((item, index) => <li key={index} className={item.correct ? "font-bold text-green-700" : "text-slate-600"}>{item.name}: {item.guess}</li>)}</ul>
                 </div>}
