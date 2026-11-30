@@ -568,7 +568,11 @@ export class DrawRoom {
       players: room.players.map(({ id, name, role, connected, score }) => ({ id, name, role, connected, score })),
       round: room.round, drawerId: room.players[room.drawerIndex]?.id ?? null,
       word: room.status === "playing" && room.players[room.drawerIndex]?.id === playerId ? room.word : null,
-      wordLength: room.word?.length ?? 0, strokes: room.strokes, guesses: room.guesses,
+      wordLength: room.word?.replace(/[^a-z]/gi, "").length ?? 0,
+      hint: room.status === "playing" && room.word
+        ? room.word.split(" ").map((part) => part[0]?.toUpperCase() + "_".repeat(Math.max(0, part.length - 1))).join("  ")
+        : null,
+      strokes: room.strokes, guesses: room.guesses,
       revealedWord: room.status === "round-end" || room.status === "finished" ? room.word : null,
     };
   }

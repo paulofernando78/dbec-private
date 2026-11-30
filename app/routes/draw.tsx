@@ -15,7 +15,7 @@ type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
   type: "room:state"; status: "lobby" | "playing" | "round-end" | "finished";
   themeId: string; hostId: string; players: Player[]; round: number;
-  drawerId: string | null; word: string | null; wordLength: number;
+  drawerId: string | null; word: string | null; wordLength: number; hint: string | null;
   strokes: DrawOperation[]; guesses: { playerId: string; name: string; guess: string; correct: boolean }[];
   revealedWord: string | null;
 };
@@ -166,8 +166,16 @@ export default function DrawAndGuess() {
             <Card className="bg-(--surface) shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-black uppercase text-slate-400">Room · {selectedTheme?.label}</p><div className="flex items-center gap-2"><span className="text-3xl font-black tracking-widest">{roomCode}</span><Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} /></div></div><div className="flex items-center gap-3"><span className="flex items-center gap-2 text-sm font-bold"><Users className="size-4" />{room.players.filter((player) => player.connected).length} players</span>{isHost && room.status === "lobby" && <Button disabled={room.players.filter((player) => player.connected).length < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}{isHost && room.status === "playing" && <Button onClick={() => send({ type: "game:skip" })}>Skip word</Button>}{isHost && room.status === "round-end" && <Button onClick={() => send({ type: "game:next" })}>Next word</Button>}</div></div></Card>
             <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
               <Card title="Players" className="bg-(--surface) shadow-sm"><ul className="space-y-2">{room.players.map((player) => <li key={player.id} className="rounded-lg bg-(--background) p-2"><div className="flex items-center gap-2"><span className={`size-2 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} /><strong className="min-w-0 flex-1 truncate">{player.name}{player.id === myId ? " (you)" : ""}</strong></div><p className="text-xs text-slate-500">{player.score} points{player.id === room.drawerId ? " · drawing" : ""}</p></li>)}</ul></Card>
-              <Card title={room.status === "lobby" ? "Waiting for players" : room.status === "playing" ? isDrawer ? `Draw: ${room.word}` : `${drawerName} is drawing · ${room.wordLength} letters` : `The word was ${room.revealedWord}`} className="min-h-112 bg-(--surface) shadow-sm">
+              <Card title={room.status === "lobby" ? "Waiting for players" : room.status === "playing" ? `Round ${room.round} · ${drawerName} is drawing` : "Round complete"} className="min-h-112 bg-(--surface) shadow-sm">
                 {room.status === "lobby" ? <div className="grid min-h-80 place-items-center text-center"><div><Users className="mx-auto mb-3 size-12" /><p className="text-xl font-bold">Share code {roomCode}</p><p className="mt-2 text-slate-500">{selectedTheme?.label} · Start with two or more players.</p></div></div> : <div className="space-y-3">
+                  {room.status === "playing" && (
+                    <div className={`rounded-xl border p-4 text-center ${isDrawer ? "border-blue-300 bg-blue-50 text-blue-950" : "border-slate-200 bg-slate-50 text-slate-900"}`}>
+                      <p className="text-sm font-bold uppercase tracking-widest">{isDrawer ? "Your word — draw this" : `Guess the word · ${room.wordLength} letters`}</p>
+                      <p className="mt-2 text-3xl font-black tracking-wider" aria-live="polite">{isDrawer ? room.word : room.hint ?? "_"}</p>
+                      {!isDrawer && <p className="mt-2 text-sm text-slate-500">Watch the drawing and type your answer in English below.</p>}
+                    </div>
+                  )}
+                  {room.status === "round-end" && <div className="rounded-xl bg-green-50 p-4 text-center text-green-950"><p className="text-sm font-bold uppercase tracking-widest">The word was</p><p className="mt-2 text-3xl font-black">{room.revealedWord}</p></div>}
                   {isDrawer && room.status === "playing" && (
                     <div className="flex flex-wrap items-center gap-2">
                       <Button ariaLabel="Brush" icon={<Brush />} pressed={tool === "brush"} onClick={() => setTool("brush")} />
@@ -182,7 +190,7 @@ export default function DrawAndGuess() {
                     </div>
                   )}
                   <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
-                  {room.status === "playing" && !isDrawer && <form onSubmit={(event) => { event.preventDefault(); send({ type: "guess:submit", guess }); setGuess(""); }} className="flex gap-2"><input value={guess} onChange={(event) => setGuess(event.target.value)} maxLength={60} placeholder="Type your guess in English" aria-label="Your guess" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-slate-900" /><Button type="submit" icon={<Send />}>Guess</Button></form>}
+                  {room.status === "playing" && !isDrawer && <form onSubmit={(event) => { event.preventDefault(); send({ type: "guess:submit", guess }); setGuess(""); }} className="flex gap-2 rounded-xl bg-blue-50 p-3"><input value={guess} onChange={(event) => setGuess(event.target.value)} maxLength={60} placeholder="Write your guess in English" aria-label="Your guess" className="min-w-0 flex-1 rounded-lg border border-blue-300 bg-white p-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-blue-500" /><Button type="submit" icon={<Send />} disabled={!guess.trim()}>Guess</Button></form>}
                   <ul aria-live="polite" className="max-h-40 space-y-1 overflow-y-auto text-sm">{room.guesses.map((item, index) => <li key={index} className={item.correct ? "font-bold text-green-700" : "text-slate-600"}>{item.name}: {item.guess}</li>)}</ul>
                 </div>}
                 {error && <p role="alert" className="mt-3 text-red-600">{error}</p>}
