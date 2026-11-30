@@ -1,0 +1,12 @@
+[
+  { "id": "animals", "label": "Animals", "words": ["cat", "dog", "elephant", "lion", "giraffe", "rabbit", "penguin", "turtle", "butterfly", "shark", "horse", "monkey"] },
+  { "id": "food", "label": "Food & drinks", "words": ["apple", "banana", "pizza", "cake", "sandwich", "carrot", "ice cream", "coffee", "watermelon", "egg", "cheese", "bread"] },
+  { "id": "home", "label": "At home", "words": ["chair", "table", "bed", "lamp", "door", "window", "mirror", "sofa", "clock", "toothbrush", "pillow", "television"] },
+  { "id": "school", "label": "School", "words": ["book", "pencil", "backpack", "notebook", "scissors", "ruler", "desk", "computer", "globe", "eraser", "pen", "school bus"] },
+  { "id": "clothes", "label": "Clothes", "words": ["shirt", "dress", "shoes", "hat", "jacket", "socks", "skirt", "gloves", "scarf", "jeans", "boots", "sweater"] },
+  { "id": "body", "label": "Body", "words": ["hand", "foot", "eye", "ear", "nose", "mouth", "hair", "arm", "leg", "finger", "tooth", "face"] },
+  { "id": "transport", "label": "Transport", "words": ["car", "bus", "train", "airplane", "bicycle", "boat", "taxi", "truck", "helicopter", "motorcycle", "ship", "subway"] },
+  { "id": "jobs", "label": "Jobs", "words": ["doctor", "teacher", "chef", "firefighter", "police officer", "farmer", "pilot", "dentist", "artist", "nurse", "builder", "musician"] },
+  { "id": "nature", "label": "Nature", "words": ["tree", "flower", "mountain", "river", "sun", "moon", "rainbow", "cloud", "beach", "snowman", "volcano", "forest"] },
+  { "id": "sports", "label": "Sports", "words": ["football", "basketball", "tennis", "swimming", "running", "skateboard", "surfing", "baseball", "golf", "boxing", "volleyball", "cycling"] }
+]

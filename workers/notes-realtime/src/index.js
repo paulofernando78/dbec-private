@@ -1,3 +1,5 @@
+import themes from "../../../app/data/content/games/draw-and-guess/themes.json";
+
 export class NotesRoom {
   constructor(state) {
     this.state = state;
@@ -502,9 +504,161 @@ export class UnoRoom {
     socket.close(code, reason);
   }
 }
-
 export default {
   async fetch() {
     return new Response("Not found.", { status: 404 });
   },
 };
+const drawThemes = new Map(themes.map((theme) => [theme.id, theme]));
+
+export class DrawRoom {
+  constructor(state) {
+    this.state = state;
+  }
+
+  async getRoom() {
+    return (await this.state.storage.get("room")) ?? null;
+  }
+
+  async saveRoom(room) {
+    await this.state.storage.put("room", room);
+  }
+
+  async fetch(request) {
+    const url = new URL(request.url);
+    const player = {
+      id: request.headers.get("X-DBEC-Player-Id"),
+      name: request.headers.get("X-DBEC-Player-Name"),
+      role: request.headers.get("X-DBEC-Role"),
+    };
+    if (!player.id || !player.name || !["teacher", "student"].includes(player.role)) {
+      return new Response("Unauthorized.", { status: 401 });
+    }
+    if (request.method === "POST" && url.pathname === "/create") {
+      const themeId = (await request.json().catch(() => null))?.themeId;
+      if (!drawThemes.has(themeId)) return Response.json({ error: "Choose a theme." }, { status: 400 });
+      if (await this.getRoom()) return Response.json({ error: "Room code already in use." }, { status: 409 });
+      await this.saveRoom({ status: "lobby", themeId, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], guesses: [], usedWords: [] });
+      return Response.json({ ok: true });
+    }
+    if (request.headers.get("Upgrade") !== "websocket") return new Response("WebSocket upgrade required.", { status: 426 });
+    const room = await this.getRoom();
+    if (!room) return new Response("Room not found.", { status: 404 });
+    let member = room.players.find((item) => item.id === player.id);
+    if (!member) {
+      if (room.status !== "lobby") return new Response("Game already started.", { status: 409 });
+      member = { ...player, connected: true, score: 0 };
+      room.players.push(member);
+    } else {
+      member.connected = true;
+      member.name = player.name;
+    }
+    await this.saveRoom(room);
+    const pair = new WebSocketPair();
+    const [client, server] = Object.values(pair);
+    this.state.acceptWebSocket(server);
+    server.serializeAttachment({ playerId: player.id });
+    await this.broadcast(room);
+    return new Response(null, { status: 101, webSocket: client });
+  }
+
+  viewFor(room, playerId) {
+    return {
+      type: "room:state", status: room.status, themeId: room.themeId, hostId: room.hostId,
+      players: room.players.map(({ id, name, role, connected, score }) => ({ id, name, role, connected, score })),
+      round: room.round, drawerId: room.players[room.drawerIndex]?.id ?? null,
+      word: room.status === "playing" && room.players[room.drawerIndex]?.id === playerId ? room.word : null,
+      wordLength: room.word?.length ?? 0, strokes: room.strokes, guesses: room.guesses,
+      revealedWord: room.status === "round-end" || room.status === "finished" ? room.word : null,
+    };
+  }
+
+  async broadcast(room) {
+    for (const socket of this.state.getWebSockets()) {
+      try { socket.send(JSON.stringify(this.viewFor(room, socket.deserializeAttachment()?.playerId))); } catch {}
+    }
+  }
+
+  nextRound(room) {
+    const connected = room.players.filter((player) => player.connected);
+    if (connected.length < 2) throw new Error("At least two connected players are required.");
+    const words = drawThemes.get(room.themeId).words;
+    const available = words.filter((word) => !room.usedWords.includes(word));
+    if (!available.length) room.usedWords = [];
+    const pool = available.length ? available : words;
+    room.word = pool[Math.floor(Math.random() * pool.length)];
+    room.usedWords.push(room.word);
+    room.drawerIndex = room.round === 0 ? room.players.findIndex((player) => player.connected) : (room.drawerIndex + 1) % room.players.length;
+    while (!room.players[room.drawerIndex].connected) room.drawerIndex = (room.drawerIndex + 1) % room.players.length;
+    room.round += 1;
+    room.status = "playing";
+    room.strokes = [];
+    room.guesses = [];
+  }
+
+  async webSocketMessage(socket, rawMessage) {
+    const { playerId } = socket.deserializeAttachment() ?? {};
+    const room = await this.getRoom();
+    if (!room || !playerId) return;
+    try {
+      const message = JSON.parse(rawMessage);
+      if (message.type === "game:start" || message.type === "game:next") {
+        if (playerId !== room.hostId) throw new Error("Only the host can start a round.");
+        if (message.type === "game:start" && room.status !== "lobby" || message.type === "game:next" && room.status !== "round-end") throw new Error("The round cannot start yet.");
+        this.nextRound(room);
+      } else if (message.type === "draw:stroke") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
+        const stroke = message.stroke;
+        if (!stroke || !Array.isArray(stroke.points) || stroke.points.length < 2 || stroke.points.length > 400 || !/^#[0-9a-f]{6}$/i.test(stroke.color) || !Number.isFinite(stroke.width) || stroke.width < 1 || stroke.width > 24 || stroke.points.some((point) => !Array.isArray(point) || point.length !== 2 || point.some((n) => !Number.isFinite(n) || n < 0 || n > 1))) throw new Error("Invalid stroke.");
+        room.strokes.push(stroke);
+        if (room.strokes.length > 400) room.strokes.shift();
+      } else if (message.type === "draw:clear") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can clear the canvas.");
+        room.strokes = [];
+      } else if (message.type === "guess:submit") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id === playerId) throw new Error("Wait for your turn to guess.");
+        const guess = String(message.guess ?? "").trim().slice(0, 60);
+        if (!guess) throw new Error("Enter a guess.");
+        const player = room.players.find((item) => item.id === playerId);
+        if (!player) throw new Error("Player not found.");
+        const correct = guess.toLocaleLowerCase("en").replace(/[^a-z0-9]/g, "") === room.word.toLocaleLowerCase("en").replace(/[^a-z0-9]/g, "");
+        room.guesses.push({ playerId, name: player.name, guess: correct ? "guessed the word!" : guess, correct });
+        if (room.guesses.length > 40) room.guesses.shift();
+        if (correct) {
+          player.score += 10;
+          room.players[room.drawerIndex].score += 5;
+          room.status = "round-end";
+        }
+      } else if (message.type === "game:skip") {
+        if (playerId !== room.hostId || room.status !== "playing") throw new Error("Only the host can skip a round.");
+        room.status = "round-end";
+      } else throw new Error("Unknown action.");
+      await this.saveRoom(room);
+      await this.broadcast(room);
+    } catch (error) {
+      socket.send(JSON.stringify({ type: "error", error: error instanceof Error ? error.message : "Invalid action." }));
+    }
+  }
+
+  async webSocketClose(socket, code, reason) {
+    const { playerId } = socket.deserializeAttachment() ?? {};
+    const room = await this.getRoom();
+    if (room && playerId) {
+      const player = room.players.find((item) => item.id === playerId);
+      if (player && !this.state.getWebSockets().some((peer) => peer !== socket && peer.deserializeAttachment()?.playerId === playerId)) {
+        player.connected = false;
+        if (playerId === room.hostId) {
+          for (const peer of this.state.getWebSockets()) {
+            if (peer !== socket) { try { peer.send(JSON.stringify({ type: "room:closed" })); peer.close(1000, "Host left"); } catch {} }
+          }
+          await this.state.storage.delete("room");
+        } else {
+          if (room.status === "playing" && room.players[room.drawerIndex]?.id === playerId) room.status = "round-end";
+          await this.saveRoom(room);
+          await this.broadcast(room);
+        }
+      }
+    }
+    socket.close(code, reason);
+  }
+}

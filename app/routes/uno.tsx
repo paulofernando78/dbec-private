@@ -5,6 +5,7 @@ import { useNavigate } from "react-router";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { AccountSummary } from "@/components/layout/AccountSummary";
+import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { notifySessionActivity } from "@/hooks/useSession";
 
 type Color = "red" | "yellow" | "green" | "blue" | "wild";
@@ -335,7 +336,7 @@ export default function Uno() {
           </Card>
         )}
       {!room ? (
-        <Card title="Online classroom game" className="mx-auto max-w-xl bg-(--surface) shadow-sm">
+        <GameRoomEntryCard>
           <p className="mb-5 text-slate-500">Create a room and share its code. Each player should open this page on their own device.</p>
           {session && (
             <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>
@@ -356,7 +357,7 @@ export default function Uno() {
           </div>
           {connection === "connecting" && <p className="mt-3 text-sm text-slate-500">Connecting…</p>}
           {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
-        </Card>
+        </GameRoomEntryCard>
       ) : (
         <div className="space-y-4">
           <Card className="bg-(--surface) shadow-sm">

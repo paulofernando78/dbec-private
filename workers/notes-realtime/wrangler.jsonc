@@ -12,6 +12,10 @@
       {
         "name": "UNO_REALTIME",
         "class_name": "UnoRoom"
+      },
+      {
+        "name": "DRAW_REALTIME",
+        "class_name": "DrawRoom"
       }
     ]
   },
@@ -23,6 +27,10 @@
     {
       "tag": "v2",
       "new_sqlite_classes": ["UnoRoom"]
+    },
+    {
+      "tag": "v3",
+      "new_sqlite_classes": ["DrawRoom"]
     }
   ]
 }

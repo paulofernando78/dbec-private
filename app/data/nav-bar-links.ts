@@ -364,6 +364,7 @@ export const links: NavItem[] = [
         subgroup: "games",
         children: [
           { href: "/games/uno", label: "UNO", icon: Gamepad2 },
+          { href: "/games/draw", label: "Draw & Guess", icon: Gamepad2 },
           { href: "/games", label: "old PC games", icon: Monitor },
         ],
       },
