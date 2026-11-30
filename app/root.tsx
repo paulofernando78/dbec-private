@@ -132,7 +132,6 @@ function AppContent() {
   }, [navigation.state]);
 
   const handleAuthentication = async () => {
-    if (session === undefined) return;
     if (!isAuthenticated) {
       window.dispatchEvent(new Event("dbec:open-login"));
       return;
@@ -243,7 +242,6 @@ function AppContent() {
                 <Button
                   ariaLabel={isAuthenticated ? "Log out" : "Log in"}
                   icon={isAuthenticated ? <LogOut /> : <LogIn />}
-                  disabled={session === undefined}
                   onClick={handleAuthentication}
                 />
               )}
