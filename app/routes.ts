@@ -33,6 +33,11 @@ export default [
     ),
     route("/levels/*", "routes/legacy-course.tsx"),
     route("/travel", "routes/travel.tsx"),
+    route("/everyday-activities", "routes/everyday-activities.tsx"),
+    route(
+      "/everyday-activities/first-thing-in-the-morning",
+      "routes/everyday-activities/first-thing-in-the-morning.tsx",
+    ),
     route(
       "/travel/unit/:unit/lesson/:lesson/:step?",
       "routes/travel/lesson.tsx",

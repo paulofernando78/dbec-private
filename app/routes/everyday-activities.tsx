@@ -1,0 +1,76 @@
+import { BookOpen } from "lucide-react";
+
+import { everydaySections } from "@/data/learn/specific-purposes/everyday-activities";
+import { ActionTextRow } from "@/components/content/ActionTextRow";
+import { PageHeader } from "@/components/content/PageHeader";
+import { PageContainer } from "@/components/layout/PageContainer";
+import { Button } from "@/components/ui/Button";
+
+export default function EverydayActivities() {
+  return (
+    <PageContainer>
+      <PageHeader
+        eyebrow="Learn • Specific Purposes"
+        title="Everyday Activities"
+        subtitle="English for your daily routine"
+        description="Learn useful English through everyday actions and illustrated sequences."
+        footer="57 units across 6 sections • 1 available now"
+        variant="level"
+        levelTheme="amber"
+      />
+
+      <div className="grid gap-4">
+        {everydaySections.map((section) => (
+          <article
+            key={section.number}
+            className="overflow-hidden rounded-xl bg-(--surface)"
+          >
+            <header className="border-b border-gray-200 bg-gray-200 p-4 dark:border-gray-600 dark:bg-gray-700">
+              <p className="text-xs font-bold uppercase text-orange-700">
+                Section {section.number}
+              </p>
+              <h2 className="text-2xl font-black text-black dark:text-(--text-color)">
+                {section.title}
+              </h2>
+              <p className="text-sm text-slate-500">
+                {section.units.length} units
+              </p>
+            </header>
+
+            <ol className="grid gap-3 p-4">
+              {section.units.map((unit) => (
+                <li key={unit.number} className="rounded-xl bg-(--background) p-4">
+                  <ActionTextRow
+                    as="div"
+                    gap="gap-4"
+                    textAtTop
+                    action={
+                      <Button
+                        href={unit.href}
+                        disabled={!unit.href}
+                        ariaLabel={unit.href ? `Open Unit ${unit.number}: ${unit.title}` : `Unit ${unit.number}: ${unit.title} is not available yet`}
+                        icon={<BookOpen aria-hidden="true" />}
+                      />
+                    }
+                  >
+                    <div>
+                      <span className="block text-xs font-bold uppercase text-orange-700">
+                        Unit {unit.number}
+                      </span>
+                      <h3 className="text-xl font-black text-black dark:text-(--text-color)">
+                        {unit.title}
+                      </h3>
+                      {unit.group && (
+                        <p className="text-sm text-slate-500">{unit.group}</p>
+                      )}
+                    </div>
+                  </ActionTextRow>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))}
+      </div>
+    </PageContainer>
+  );
+}

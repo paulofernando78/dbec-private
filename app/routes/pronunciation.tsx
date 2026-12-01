@@ -8,14 +8,16 @@ import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Phonetics } from "@/components/content/Phonetics";
 import { Audio } from "@/components/ui/Audio";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
+import { VocabularyExample } from "@/components/content/VocabularyExample";
 import { Card } from "@/components/ui/Card";
 import { Section } from "@/components/ui/Section";
 import { accentSections } from "@/data/language/pronunciation/accents";
 import { pronunciationSections } from "@/data/language/pronunciation/linking-sounds";
 import { phoneticSections } from "@/data/language/pronunciation/phonetics";
 import { pronunciationSites } from "@/data/language/pronunciation/sites";
+import { wordStressPairs, type WordStressForm } from "@/data/language/pronunciation/word-stress";
 import type { PronunciationItem } from "@/data/language/pronunciation/types";
-import { wordAudio, type RichContent } from "@/helpers/content";
+import { mark, wordAudio, type RichContent } from "@/helpers/content";
 
 export function meta() {
   return [{ title: "Pronunciation | Daily Basis English Course" }];
@@ -145,6 +147,23 @@ function PronunciationRow({ item }: { item: PronunciationItem }) {
   );
 }
 
+function WordStressFormCard({ form }: { form: WordStressForm }) {
+  return (
+    <section className="rounded-xl bg-(--background) p-4">
+      <h3 lang="en" className="text-xl font-black">
+        <InlineRichContent value={form.syllables.map((syllable, index) =>
+          index === form.stressedSyllable ? mark(syllable) : syllable,
+        )} />
+        <span className="ml-2 text-sm font-semibold text-slate-500">{form.role}</span>
+      </h3>
+      <p lang="pt-BR" className="mb-2">{form.meaning}</p>
+      <ul className="grid gap-2">
+        <VocabularyExample english={form.example} portuguese={form.translation} />
+      </ul>
+    </section>
+  );
+}
+
 export default function Pronunciation() {
   const { topic } = useParams();
 
@@ -153,11 +172,12 @@ export default function Pronunciation() {
   }
 
   const isPhonetics = topic === "phonetics";
+  const isWordStress = topic === "word-stress";
   const isLinkingSounds = topic === "linking-sounds";
   const isAccents = topic === "accents";
   const isSites = topic === "sites";
 
-  if (!isPhonetics && !isLinkingSounds && !isAccents && !isSites) {
+  if (!isPhonetics && !isWordStress && !isLinkingSounds && !isAccents && !isSites) {
     return <Navigate to="/pronunciation/phonetics" replace />;
   }
 
@@ -168,6 +188,8 @@ export default function Pronunciation() {
         title={
           isPhonetics
             ? "Phonetics"
+            : isWordStress
+              ? "Word Stress"
             : isAccents
               ? "Accents"
               : isSites
@@ -177,6 +199,8 @@ export default function Pronunciation() {
         description={
           isPhonetics
             ? "Learn English vowel and consonant sounds"
+            : isWordStress
+              ? "Hear how stress changes between nouns and verbs"
             : isAccents
               ? "Compare common American and British pronunciation differences"
               : isSites
@@ -195,7 +219,29 @@ export default function Pronunciation() {
           </Link>
         </p>
       )}
+      {isWordStress && (
+        <p className="mb-4 text-slate-600">A sílaba destacada é a mais forte. Nestes pares, o substantivo costuma ter a primeira sílaba forte; o verbo, a segunda. Ouça a frase para perceber a diferença.</p>
+      )}
       <PageSections showTableOfContents={!isSites}>
+        {isWordStress &&
+          wordStressPairs.map((pair) => (
+              <Section key={pair.word} id={pair.word} label={pair.word} heading={2} showHeader={false} className="mb-4">
+                <Card title={pair.word}>
+                  <div className="grid gap-4 text-black dark:text-white">
+                    <img
+                      src={pair.image}
+                      alt={`Two illustrated scenes showing ${pair.word} as a noun and a verb.`}
+                      width={1080}
+                      height={1350}
+                      loading="lazy"
+                      className="mx-auto h-auto max-w-full rounded-lg"
+                    />
+                    <WordStressFormCard form={pair.noun} />
+                    <WordStressFormCard form={pair.verb} />
+                  </div>
+                </Card>
+              </Section>
+          ))}
         {isPhonetics &&
           phoneticSections.map((section) => (
             <Section

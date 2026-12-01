@@ -84,7 +84,7 @@ export const links: NavItem[] = [
         children: [
           {
             href: "/everyday-activities",
-            label: "everyday activites",
+            label: "everyday activities",
             icon: Plane,
           },
           {
@@ -294,6 +294,11 @@ export const links: NavItem[] = [
           {
             href: "/pronunciation/phonetics",
             label: "phonetics",
+            icon: BookMarked,
+          },
+          {
+            href: "/pronunciation/word-stress",
+            label: "word stress",
             icon: BookMarked,
           },
           {
