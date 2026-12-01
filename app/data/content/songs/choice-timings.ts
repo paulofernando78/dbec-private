@@ -97,28 +97,28 @@ export const songChoiceTimings: Record<
       [8, 57.20, 59.92], // Is what you say about society
       [9, 60, 62.92], // Catch the mist, catch the myth
       [10, 63, 66], // Catch the mystery, catch the drift
-      [11, 73, 75.92], // The world is, the world is
-      [12, 76, 79.5], // Love and life are deep
-      [13, 81, 84.5], // Maybe as his skies are wide
+      [11, 73, 76.75], // The world is, the world is
+      [12, 76.75, 80.10], // Love and life are deep
+      [13, 80.50, 87.20], // Maybe as his skies are wide
       [14, 90, 92.92], // Today’s Tom Sawyer, he gets high on you
-      [15, 93, 95.9], // And the space he invades, he gets by on you
-      [16, 166, 168.92], // No, his mind is not for rent
-      [17, 169, 170.92], // To any god or government
+      [15, 92.95, 96.20], // And the space he invades, he gets by on you
+      [16, 165.80, 168.20], // No, his mind is not for rent
+      [17, 168.50, 170.92], // To any god or government
       [18, 171, 173.92], // Always hopeful, yet discontent
-      [19, 174, 176.92], // He knows changes aren’t permanent
+      [19, 173.80, 176.92], // He knows changes aren’t permanent
       [20, 177, 179.5], // But change is
       [21, 195, 197.92], // And what you say about his company
       [22, 198, 200.92], // Is what you say about society
-      [23, 201, 203.92], // Catch the witness, catch the wit
-      [24, 204, 207], // Catch the spirit, catch the spit
-      [25, 214, 216.92], // The world is, the world is
-      [26, 217, 220.5], // Love and life are deep
-      [27, 221, 224.5], // Maybe as his eyes are wide
-      [28, 231, 231.92], // Exit the warrior
-      [29, 232, 234.92], // Today’s Tom Sawyer, he gets high on you
-      [30, 235, 235.92], // And the energy you trade
-      [31, 236, 237.92], // He gets right on to
-      [32, 238, 241], // The friction of the day
+      [23, 200.95, 203.40], // Catch the witness, catch the wit
+      [24, 203.60, 206.80], // Catch the spirit, catch the spit
+      [25, 214, 217.40], // The world is, the world is
+      [26, 217.50, 220.5], // Love and life are deep
+      [27, 221, 228], // Maybe as his eyes are wide
+      [28, 230.80, 232.31], // Exit the warrior
+      [29, 232.32, 235], // Today’s Tom Sawyer, he gets high on you
+      [30, 235, 236.35], // And the energy you trade
+      [31, 236.35, 237.65], // He gets right on to
+      [32, 237.65, 241], // The friction of the day
     ],
   },
   "soundgarden/black-hole-sun": {
