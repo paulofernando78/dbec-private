@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button/Button";
 import { PageHeader } from "@/components/content/PageHeader";
 import type { Song } from "@/data/content/songs/types";
 import { loadYouTubeApi, type YouTubePlayer } from "@/utils/youtube-iframe-api";
+import { updateYouTubeFadeOut } from "@/utils/youtube-fade-out";
 
 type Props = { song: Song; albumCoverUrl?: string; active?: boolean };
 type Tile = { id: number; word: string };
@@ -24,17 +25,21 @@ export function SongChoiceExercise({
   albumCoverUrl,
   active = true,
 }: Props) {
-  const exercise = song.choiceExercise ?? [];
+  const exercise = song.choiceEndLineIndex === undefined
+    ? song.choiceExercise ?? []
+    : song.choiceExercise?.slice(0, song.choiceEndLineIndex + 1) ?? [];
   const mountRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YouTubePlayer | null>(null);
   const timerRef = useRef<number | null>(null);
   const beginnerAnswerRef = useRef(false);
   const lineEndedRef = useRef(false);
+  const originalVolumeRef = useRef(100);
   const scoredLinesRef = useRef(new Set<number>());
   const [ready, setReady] = useState(false);
   const [error, setError] = useState(false);
   const [videoTime, setVideoTime] = useState(0);
   const [videoDuration, setVideoDuration] = useState(0);
+  const [fadeProgress, setFadeProgress] = useState(0);
   const [index, setIndex] = useState(0);
   const [started, setStarted] = useState(false);
   const [played, setPlayed] = useState(false);
@@ -52,7 +57,8 @@ export function SongChoiceExercise({
     ? new URL(practiceUrl).searchParams.get("v")
     : null;
   const item = exercise[index];
-  const progressDuration = videoDuration || exercise.at(-1)?.endSeconds || 1;
+  const fadeEndSeconds = song.fadeOutSeconds ? exercise.at(-1)?.endSeconds : undefined;
+  const progressDuration = fadeEndSeconds || videoDuration || exercise.at(-1)?.endSeconds || 1;
   const progressRatio = Math.max(0, Math.min(1, videoTime / progressDuration));
   const line = item && song.lines[item.lineIndex];
   const words = line?.english?.match(/\S+/g) ?? [];
@@ -113,6 +119,7 @@ export function SongChoiceExercise({
           events: {
             onReady: () => {
               if (disposed) return;
+              originalVolumeRef.current = playerRef.current?.getVolume() ?? 100;
               setReady(true);
               setVideoDuration(
                 playerRef.current?.getDuration() ||
@@ -142,6 +149,8 @@ export function SongChoiceExercise({
 
   function stopPlayback() {
     playerRef.current?.pauseVideo();
+    playerRef.current?.setVolume(originalVolumeRef.current);
+    setFadeProgress(0);
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     timerRef.current = null;
     setPlayed(false);
@@ -184,11 +193,25 @@ export function SongChoiceExercise({
       }
       lastTime = time;
       if (time >= segment.startSeconds - 0.08) setLineStarted(true);
-      if (time >= segment.endSeconds - 0.08) {
+      const isFinalLine = lineIndex === exercise.length - 1;
+      if (isFinalLine && song.fadeOutSeconds) {
+        setFadeProgress(updateYouTubeFadeOut(player, {
+          currentSeconds: time,
+          endSeconds: segment.endSeconds,
+          durationSeconds: song.fadeOutSeconds,
+          originalVolume: originalVolumeRef.current,
+        }));
+      }
+      if (time >= segment.endSeconds - (isFinalLine && song.fadeOutSeconds ? 0 : 0.08)) {
         if (timerRef.current !== null) window.clearInterval(timerRef.current);
         timerRef.current = null;
         lineEndedRef.current = true;
         player.pauseVideo();
+        if (isFinalLine && song.fadeOutSeconds) {
+          player.setVolume(0);
+          setFadeProgress(1);
+          setVideoTime(segment.endSeconds);
+        }
         setPlayed(true);
         if (level === "Beginner" && beginnerAnswerRef.current)
           setAdvancing(true);
@@ -200,6 +223,8 @@ export function SongChoiceExercise({
     const player = playerRef.current;
     if (!player) return;
     player.pauseVideo();
+    player.setVolume(originalVolumeRef.current);
+    setFadeProgress(0);
     player.seekTo(fromBeginning ? 0 : exercise[lineIndex].startSeconds, true);
     setVideoTime(fromBeginning ? 0 : exercise[lineIndex].startSeconds);
     player.playVideo();
@@ -216,10 +241,13 @@ export function SongChoiceExercise({
   function seekToTime(seconds: number) {
     const player = playerRef.current;
     if (!player) return;
+    seconds = Math.min(seconds, progressDuration);
     const targetIndex = lineForTime(seconds);
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     prepareLine(targetIndex);
     setFinished(false);
+    player.setVolume(originalVolumeRef.current);
+    setFadeProgress(0);
     player.seekTo(seconds, true);
     player.playVideo();
     setVideoTime(seconds);
@@ -415,11 +443,14 @@ export function SongChoiceExercise({
               started ? "mx-0 sm:mx-4 md:mx-40 lg:mx-0 lg:w-full" : "hidden"
             }
           >
-            <div
-              ref={mountRef}
-              aria-hidden={started ? undefined : true}
-              className="aspect-video overflow-hidden rounded-lg bg-black shadow-xl [&_iframe]:h-full [&_iframe]:w-full"
-            />
+            <div className="aspect-video overflow-hidden rounded-lg bg-black shadow-xl">
+              <div
+                ref={mountRef}
+                aria-hidden={started ? undefined : true}
+                className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full"
+                style={{ opacity: 1 - fadeProgress }}
+              />
+            </div>
             {started && (
               <div className="mt-2 flex items-center gap-3">
                 <Button

@@ -19,6 +19,8 @@ export const bands: Band[] = catalog.map((band) => ({
   songs: band.songs.map((song) => ({
     ...song,
     practiceYoutubeUrl: songChoiceTimings[`${band.slug}/${song.slug}`]?.practiceVideoUrl,
+    fadeOutSeconds: songChoiceTimings[`${band.slug}/${song.slug}`]?.fadeOutSeconds,
+    choiceEndLineIndex: songChoiceTimings[`${band.slug}/${song.slug}`]?.choiceEndLineIndex,
     choiceExercise: songChoiceTimings[`${band.slug}/${song.slug}`]?.lines.map(
       ([lineIndex, startSeconds, endSeconds]) => ({
         lineIndex,

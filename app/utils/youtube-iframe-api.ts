@@ -4,6 +4,8 @@ export type YouTubePlayer = {
   pauseVideo: () => void;
   getCurrentTime: () => number;
   getDuration: () => number;
+  getVolume: () => number;
+  setVolume: (volume: number) => void;
   destroy: () => void;
 };
 

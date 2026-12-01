@@ -10,6 +10,8 @@ export type Song = {
   year: number;
   youtubeUrl?: string;
   practiceYoutubeUrl?: string;
+  fadeOutSeconds?: number;
+  choiceEndLineIndex?: number;
   lines: SongLine[];
   choiceExercise?: {
     lineIndex: number;

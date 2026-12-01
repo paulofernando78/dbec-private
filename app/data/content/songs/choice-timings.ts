@@ -3,74 +3,81 @@
 // even when the Beginner blank is answered early. Check every transition by
 // listening to the video; do not estimate intervals from line count.
 // Recheck every line when its video URL changes.
-export const songChoiceTimings: Record<string, {
-  captionVideoId: string;
-  practiceVideoUrl?: string;
-  lines: [number, number, number][];
-  // Absolute video times for each word in a line, keyed by its line index.
-  wordStartSeconds?: Record<number, number[]>;
-}> = {
+export const songChoiceTimings: Record<
+  string,
+  {
+    captionVideoId: string;
+    practiceVideoUrl?: string;
+    fadeOutSeconds?: number;
+    choiceEndLineIndex?: number;
+    lines: [number, number, number][];
+    // Absolute video times for each word in a line, keyed by its line index.
+    wordStartSeconds?: Record<number, number[]>;
+  }
+> = {
   "alice-in-chains/man-in-the-box": {
     captionVideoId: "TAqZb52sgpU",
     lines: [
       [0, 29.5, 45], // I’m the man in the box, buried in my pit
       [1, 47, 64.9], // Won't you come and save me, save me?
-      [2, 64.9, 74.90], // Feed my eyes, can you sew them shut?
-      [3, 74.40, 83.45], // Jesus Christ, deny your maker
-      [4, 82.9, 92.10], // He who tries, will be wasted
-      [5, 91.50, 101], // Oh, feed my eyes, now you’ve sewn them shut
-      [6, 108.9, 124.80], // I’m the dog who gets beat, shove my nose in spit
+      [2, 64.9, 74.9], // Feed my eyes, can you sew them shut?
+      [3, 74.4, 83.45], // Jesus Christ, deny your maker
+      [4, 82.9, 92.1], // He who tries, will be wasted
+      [5, 91.5, 101], // Oh, feed my eyes, now you’ve sewn them shut
+      [6, 108.9, 124.8], // I’m the dog who gets beat, shove my nose in spit
       [7, 126.9, 143.9], // Won't you come and save me, save me?
-      [8, 144.50, 154], // Feed my eyes, can you sew them shut?
-      [9, 153.60, 162.50], // Jesus Christ, deny your maker
+      [8, 144.5, 154], // Feed my eyes, can you sew them shut?
+      [9, 153.6, 162.5], // Jesus Christ, deny your maker
       [10, 161.9, 171], // He who tries, will be wasted
-      [11, 170.80, 180.50], // Oh, feed my eyes, now you’ve sewn them shut
-      [12, 213.9, 223.80], // Feed my eyes, can you sew them shut?
-      [13, 223.20, 232.10], // Jesus Christ, deny your maker
-      [14, 232.10, 240.55], // He who tries, will be wasted
-      [15, 239.80, 250], // Oh, feed my eyes, now you’ve sewn them shut
+      [11, 170.8, 180.5], // Oh, feed my eyes, now you’ve sewn them shut
+      [12, 213.9, 223.8], // Feed my eyes, can you sew them shut?
+      [13, 223.2, 232.1], // Jesus Christ, deny your maker
+      [14, 232.1, 240.55], // He who tries, will be wasted
+      [15, 239.8, 250], // Oh, feed my eyes, now you’ve sewn them shut
     ],
   },
   "bon-jovi/livin-on-a-prayer": {
     captionVideoId: "lDK9QqIzhwk",
+    fadeOutSeconds: 1.2,
+    choiceEndLineIndex: 33,
     lines: [
-      [0, 38.6, 45.72], // Once upon a time, not so long ago
-      [1, 45.72, 51.5], // Tommy used to work on the docks; union’s been on strike
-      [2, 51.5, 57.27], // He’s down on his luck, it’s tough, so tough
-      [3, 61.56, 67], // Gina works the diner all day, working for her man
-      [4, 67, 76.05], // She brings home her pay for love, mmm, for love
-      [5, 76.05, 81.08], // She says, “We’ve gotta hold on to what we’ve got
-      [6, 81.08, 85.09], // It doesn’t make a difference if we make it or not
-      [7, 85.09, 90.75], // We’ve got each other and that’s a lot for love
-      [8, 90.75, 93.04], // We’ll give it a shot”
-      [9, 93.04, 96.94], // Whoa, we’re halfway there
-      [10, 96.94, 100.84], // Whoa-oh, livin’ on a prayer
-      [11, 100.84, 104.64], // Take my hand, we’ll make it, I swear
-      [12, 104.64, 108.12], // Whoa-oh, livin’ on a prayer
-      [13, 112.58, 118], // Tommy’s got his six-string in hock, now he’s holding in
-      [14, 118, 123.89], // What he used to make it talk, so tough, ooh, it’s tough
-      [15, 128.17, 131.52], // Gina dreams of running away
-      [16, 131.52, 134.92], // She cries in the night, Tommy whispers
-      [17, 134.92, 138.78], // “Baby, it’s okay, someday”
-      [18, 143.04, 147.56], // We’ve gotta hold on to what we’ve got
-      [19, 147.56, 151.48], // It doesn’t make a difference if we make it or not
-      [20, 151.48, 157.2], // We’ve got each other and that’s a lot for love
-      [21, 157.2, 159.58], // We’ll give it a shot
-      [22, 159.58, 163.32], // Whoa, we’re halfway there
-      [23, 163.32, 167.32], // Whoa-oh, livin’ on a prayer
-      [24, 167.32, 171.28], // Take my hand, we’ll make it, I swear
-      [25, 171.28, 174.98], // Whoa-oh, livin’ on a prayer
-      [26, 174.98, 178.13], // Livin’ on a prayer
-      [27, 194.3, 200.1], // Oh, we’ve gotta hold on, ready or not
-      [28, 200.1, 203.66], // You live for the fight when that’s all that you’ve got
-      [29, 203.66, 207.63], // Whoa, we’re halfway there
-      [30, 207.63, 211.56], // Whoa-oh, livin’ on a prayer
-      [31, 211.56, 215.42], // Take my hand, we’ll make it, I swear
-      [32, 215.42, 219.25], // Whoa-oh, livin’ on a prayer
-      [33, 219.25, 223.15], // Whoa, we’re halfway there
-      [34, 223.15, 227.08], // Whoa-oh, livin’ on a prayer
-      [35, 227.08, 230.77], // Take my hand, we’ll make it, I swear
-      [36, 230.77, 234.46], // Whoa-oh, livin’ on a prayer
+      [0, 38.6, 44.5], // Once upon a time, not so long ago
+      [1, 45.72, 52.3], // Tommy used to work on the docks; union’s been on strike
+      [2, 52.2, 60.2], // He’s down on his luck, it’s tough, so tough
+      [3, 62.1, 68.1], // Gina works the diner all day, working for her man
+      [4, 68.1, 76.8], // She brings home her pay for love, mmm, for love
+      [5, 76.8, 82], // She says, “We’ve gotta hold on to what we’ve got
+      [6, 82, 85.75], // It doesn’t make a difference if we make it or not
+      [7, 85.7, 91.75], // We’ve got each other and that’s a lot for love
+      [8, 91, 93.6], // We’ll give it a shot”
+      [9, 93.6, 97.8], // Whoa, we’re halfway there
+      [10, 97.8, 101.5], // Whoa-oh, livin’ on a prayer
+      [11, 101.5, 105.6], // Take my hand, we’ll make it, I swear
+      [12, 105.5, 110.1], // Whoa-oh, livin’ on a prayer
+      [13, 113, 119], // Tommy’s got his six-string in hock, now he’s holding in
+      [14, 119, 128.15], // What he used to make it talk, so tough, ooh, it’s tough
+      [15, 128.17, 132.2], // Gina dreams of running away
+      [16, 132.2, 135.7], // She cries in the night, Tommy whispers
+      [17, 135.7, 143], // “Baby, it’s okay, someday”
+      [18, 143.5, 148.3], // We’ve gotta hold on to what we’ve got
+      [19, 148.3, 152], // It doesn’t make a difference if we make it or not
+      [20, 152, 158], // We’ve got each other and that’s a lot for love
+      [21, 158, 160.1], // We’ll give it a shot
+      [22, 160.1, 164.2], // Whoa, we’re halfway there
+      [23, 164.15, 168.1], // Whoa-oh, livin’ on a prayer
+      [24, 168.1, 172], // Take my hand, we’ll make it, I swear
+      [25, 172, 175.8], // Whoa-oh, livin’ on a prayer
+      [26, 176.8, 180.3], // Livin’ on a prayer
+      [27, 194.7, 200.65], // Oh, we’ve gotta hold on, ready or not
+      [28, 200.65, 204.5], // You live for the fight when that’s all that you’ve got
+      [29, 204.5, 208.4], // Whoa, we’re halfway there
+      [30, 208.4, 212.3], // Whoa-oh, livin’ on a prayer
+      [31, 212.3, 216], // Take my hand, we’ll make it, I swear
+      [32, 216, 220], // Whoa-oh, livin’ on a prayer
+      [33, 220, 223.80], // Whoa, we’re halfway there
+      [34, 223.80, 227.70], // Whoa-oh, livin’ on a prayer
+      [35, 227.70, 231.70], // Take my hand, we’ll make it, I swear
+      [36, 231.70, 234.46], // Whoa-oh, livin’ on a prayer
       [37, 234.46, 238.57], // Whoa, we’re halfway there
       [38, 238.57, 242.46], // Whoa-oh, livin’ on a prayer
       [39, 242.46, 247], // Take my hand and we’ll make
@@ -79,15 +86,15 @@ export const songChoiceTimings: Record<string, {
   "rush/tom-sawyer": {
     captionVideoId: "auLBLk4ibAk",
     lines: [
-      [0, 8, 10.92], // A modern-day warrior, mean, mean stride
-      [1, 11, 14.2], // Today’s Tom Sawyer, mean, mean pride
-      [2, 25, 27.92], // Though his mind is not for rent
-      [3, 28, 30.92], // Don’t put him down as arrogant
-      [4, 31, 33.92], // His reserve, a quiet defense
-      [5, 34, 36.92], // Riding out the day’s events
-      [6, 37, 39.3], // The river
-      [7, 55, 56.92], // What you say about his company
-      [8, 57, 59.92], // Is what you say about society
+      [0, 7.50, 10.81], // A modern-day warrior, mean, mean stride
+      [1, 10.81, 14], // Today’s Tom Sawyer, mean, mean pride
+      [2, 25, 27.70], // Though his mind is not for rent
+      [3, 28, 30.80], // Don’t put him down as arrogant
+      [4, 31, 33.60], // His reserve, a quiet defense
+      [5, 33.75, 36.10], // Riding out the day’s events
+      [6, 37, 39], // The river
+      [7, 54.50, 57.20], // What you say about his company
+      [8, 57.20, 59.92], // Is what you say about society
       [9, 60, 62.92], // Catch the mist, catch the myth
       [10, 63, 66], // Catch the mystery, catch the drift
       [11, 73, 75.92], // The world is, the world is
@@ -318,30 +325,30 @@ export const songChoiceTimings: Record<string, {
   "soundgarden/rusty-cage": {
     captionVideoId: "pBZs_Py-1_0",
     lines: [
-      [0, 28.0, 32.90], // Oh, you wired me awake
-      [1, 32.90, 37.80], // And hit me with a hand of broken nails
-      [2, 37.80, 42.85], // Yeah, you tied my lead and pulled my chain
-      [3, 42.85, 46.50], // To watch my blood begin to boil
-      [4, 46.50, 52.60], // But I’m gonna break, I’m gonna break my
-      [5, 52.55, 56.50], // I’m gonna break my rusty cage and run
+      [0, 28.0, 32.9], // Oh, you wired me awake
+      [1, 32.9, 37.8], // And hit me with a hand of broken nails
+      [2, 37.8, 42.85], // Yeah, you tied my lead and pulled my chain
+      [3, 42.85, 46.5], // To watch my blood begin to boil
+      [4, 46.5, 52.6], // But I’m gonna break, I’m gonna break my
+      [5, 52.55, 56.5], // I’m gonna break my rusty cage and run
       [6, 56.0, 62], // Yeah, I’m gonna break, I’m gonna break my
       [7, 62, 75.92], // I’m gonna break my rusty cage and run
-      [8, 76.0, 80.50], // Too cold to start a fire
-      [9, 80.50, 86.50], // I’m burning diesel, burning dinosaur bones
-      [10, 86.50, 91.50], // Yeah, I’ll take the river down to still water
-      [11, 91.80, 95.30], // And ride a pack of dogs
-      [12, 95.30, 100.70], // But I’m gonna break, I’m gonna break my
-      [13, 100.70, 105], // I’m gonna break my rusty cage and run
+      [8, 76.0, 80.5], // Too cold to start a fire
+      [9, 80.5, 86.5], // I’m burning diesel, burning dinosaur bones
+      [10, 86.5, 91.5], // Yeah, I’ll take the river down to still water
+      [11, 91.8, 95.3], // And ride a pack of dogs
+      [12, 95.3, 100.7], // But I’m gonna break, I’m gonna break my
+      [13, 100.7, 105], // I’m gonna break my rusty cage and run
       [14, 105, 110], // Yeah, I’m gonna break, I’m gonna break my
       [15, 110, 119], // I’m gonna break my rusty cage and run
-      [16, 127.50, 135], // Hit like a Phillips head into my brain
-      [17, 137.35, 143.80], // It’s gonna be too dark to sleep again
-      [18, 146.70, 153.50], // Cutting my teeth on bars and rusty chains
+      [16, 127.5, 135], // Hit like a Phillips head into my brain
+      [17, 137.35, 143.8], // It’s gonna be too dark to sleep again
+      [18, 146.7, 153.5], // Cutting my teeth on bars and rusty chains
       [19, 154, 164], // I’m gonna break my rusty cage and run
-      [20, 173.30, 178.50], // When the forest burns along the road
-      [21, 181.50, 187], // Like God’s eyes in my headlights
+      [20, 173.3, 178.5], // When the forest burns along the road
+      [21, 181.5, 187], // Like God’s eyes in my headlights
       [22, 190, 196], // And when the dogs are looking for their bones
-      [23, 199, 204.60], // And it’s raining ice picks on your steel shore
+      [23, 199, 204.6], // And it’s raining ice picks on your steel shore
       [24, 207, 214], // I’m gonna break, I’m gonna break my
       [25, 216, 227], // I’m gonna break my rusty cage and run
     ],
@@ -389,5 +396,4 @@ export const songChoiceTimings: Record<string, {
       [37, 257.0, 261.15], // Spoonman
     ],
   },
-
 };
