@@ -17,10 +17,10 @@ export const everydaySections: EverydaySection[] = [
     title: "Starting the Day",
     units: [
       { number: 1, title: "First Thing in the Morning", href: "/everyday-activities/first-thing-in-the-morning" },
-      { number: 2, title: "Brushing Your Teeth / Flossing" },
+      { number: 2, title: "Brushing Your Teeth / Flossing", href: "/everyday-activities/brushing-your-teeth-flossing" },
       { number: 3, title: "Taking a Shower" },
-      { number: 4, title: "Getting Dressed—A Man" },
-      { number: 5, title: "Getting Dressed—A Woman" },
+      { number: 4, title: "Getting Dressed—A Man", href: "/everyday-activities/getting-dressed-a-man" },
+      { number: 5, title: "Getting Dressed—A Woman", href: "/everyday-activities/getting-dressed-a-woman" },
       { number: 6, title: "Making a Bed" },
       { number: 7, title: "Making Coffee / Making Tea", group: "Making Breakfast 1" },
       { number: 8, title: "Preparing Cold Cereal / Making Toast", group: "Making Breakfast 2" },

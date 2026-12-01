@@ -39,6 +39,18 @@ export default [
       "routes/everyday-activities/first-thing-in-the-morning.tsx",
     ),
     route(
+      "/everyday-activities/brushing-your-teeth-flossing",
+      "routes/everyday-activities/brushing-your-teeth-flossing.tsx",
+    ),
+    route(
+      "/everyday-activities/getting-dressed-a-man",
+      "routes/everyday-activities/getting-dressed-a-man.tsx",
+    ),
+    route(
+      "/everyday-activities/getting-dressed-a-woman",
+      "routes/everyday-activities/getting-dressed-a-woman.tsx",
+    ),
+    route(
       "/travel/unit/:unit/lesson/:lesson/:step?",
       "routes/travel/lesson.tsx",
     ),
