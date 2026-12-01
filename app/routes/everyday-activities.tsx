@@ -44,6 +44,7 @@ export default function EverydayActivities() {
                     as="div"
                     gap="gap-4"
                     textAtTop
+                    alignCenter
                     action={
                       <Button
                         href={unit.href}

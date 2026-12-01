@@ -13,22 +13,22 @@ export const songChoiceTimings: Record<string, {
   "alice-in-chains/man-in-the-box": {
     captionVideoId: "TAqZb52sgpU",
     lines: [
-      [0, 29.5, 47.9], // I’m the man in the box, buried in my pit
-      [1, 47.9, 64.9], // Won't you come and save me, save me?
-      [2, 64.9, 73.9], // Feed my eyes, can you sew them shut?
-      [3, 73.9, 82.9], // Jesus Christ, deny your maker
-      [4, 82.9, 90.9], // He who tries, will be wasted
-      [5, 90.9, 100], // Oh, feed my eyes, now you’ve sewn them shut
-      [6, 108.9, 126.9], // I’m the dog who gets beat, shove my nose in spit
+      [0, 29.5, 45], // I’m the man in the box, buried in my pit
+      [1, 47, 64.9], // Won't you come and save me, save me?
+      [2, 64.9, 74.90], // Feed my eyes, can you sew them shut?
+      [3, 74.40, 83.45], // Jesus Christ, deny your maker
+      [4, 82.9, 92.10], // He who tries, will be wasted
+      [5, 91.50, 101], // Oh, feed my eyes, now you’ve sewn them shut
+      [6, 108.9, 124.80], // I’m the dog who gets beat, shove my nose in spit
       [7, 126.9, 143.9], // Won't you come and save me, save me?
-      [8, 143.9, 152.9], // Feed my eyes, can you sew them shut?
-      [9, 152.9, 161.9], // Jesus Christ, deny your maker
-      [10, 161.9, 169.9], // He who tries, will be wasted
-      [11, 169.9, 179], // Oh, feed my eyes, now you’ve sewn them shut
-      [12, 213.9, 222.9], // Feed my eyes, can you sew them shut?
-      [13, 222.9, 231.9], // Jesus Christ, deny your maker
-      [14, 231.9, 239.9], // He who tries, will be wasted
-      [15, 239.9, 249], // Oh, feed my eyes, now you’ve sewn them shut
+      [8, 144.50, 154], // Feed my eyes, can you sew them shut?
+      [9, 153.60, 162.50], // Jesus Christ, deny your maker
+      [10, 161.9, 171], // He who tries, will be wasted
+      [11, 170.80, 180.50], // Oh, feed my eyes, now you’ve sewn them shut
+      [12, 213.9, 223.80], // Feed my eyes, can you sew them shut?
+      [13, 223.20, 232.10], // Jesus Christ, deny your maker
+      [14, 232.10, 240.55], // He who tries, will be wasted
+      [15, 239.80, 249], // Oh, feed my eyes, now you’ve sewn them shut
     ],
   },
   "bon-jovi/livin-on-a-prayer": {
