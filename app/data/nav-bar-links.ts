@@ -5,6 +5,7 @@ import {
   Gamepad2,
   Monitor,
   Plane,
+  ListTodo,
   BookMarked,
   MessageSquareQuote,
   Music2,
@@ -85,7 +86,7 @@ export const links: NavItem[] = [
           {
             href: "/everyday-activities",
             label: "everyday activities",
-            icon: Plane,
+            icon: ListTodo,
           },
           {
             href: "/travel",

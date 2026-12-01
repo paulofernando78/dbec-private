@@ -1,32 +1,122 @@
-const mediaPath =
-  "/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man";
-
-const step = (
-  id: string,
-  sentence: string,
-  translation: string,
-  alt: string,
-  imageVersion = 1,
-) => ({
-  id,
-  sentence,
-  translation,
-  image: `/media/images${mediaPath}/${id}.avif?v=${imageVersion}`,
-  audio: `/media/audio${mediaPath}/${id}.mp3`,
-  alt,
-});
-
 export const gettingDressedSteps = [
-  step("put-on-underwear", "Eric puts on his underwear.", "Eric veste a cueca.", "Eric pulls on his underwear in his bedroom."),
-  step("put-on-tshirt", "He puts on a T-shirt.", "Ele veste uma camiseta.", "Eric pulls a white T-shirt over his head."),
-  step("put-on-socks", "He puts on a pair of socks.", "Ele calça um par de meias.", "Eric sits on the bed and puts on socks."),
-  step("step-into-pants", "He steps into his pants.", "Ele coloca as pernas na calça.", "Eric steps into his charcoal trousers."),
-  step("pull-up-pants", "He pulls them up.", "Ele puxa a calça para cima.", "Eric pulls his trousers up to his waist."),
-  step("zip-pants", "He zips up his pants.", "Ele fecha o zíper da calça.", "Eric zips up his trousers."),
-  step("thread-belt", "He slips a belt through the belt loops.", "Ele passa o cinto pelos passadores da calça.", "Eric threads a belt through his trouser loops.", 2),
-  step("buckle-belt", "He buckles the belt.", "Ele afivela o cinto.", "Eric fastens the buckle of his belt.", 2),
-  step("put-on-shirt", "He puts on a shirt.", "Ele veste uma camisa.", "Eric puts his arm into the sleeve of a navy shirt."),
-  step("button-shirt", "He buttons his shirt.", "Ele abotoa a camisa.", "Eric buttons the front of his navy shirt."),
-  step("straighten-collar", "He straightens his collar.", "Ele ajeita a gola.", "Eric straightens the collar of his shirt in a mirror."),
-  step("tuck-in-shirt", "He tucks his shirt into his pants.", "Ele coloca a camisa por dentro da calça.", "Eric tucks his shirt into his trousers."),
+  {
+    id: "put-on-underwear",
+    sentence: "Eric puts on his underwear.",
+    translation: "Eric veste a cueca.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-underwear.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-underwear.mp3",
+    alt: "Eric pulls on his underwear in his bedroom.",
+  },
+  {
+    id: "put-on-tshirt",
+    sentence: "He puts on a T-shirt.",
+    translation: "Ele veste uma camiseta.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-tshirt.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-tshirt.mp3",
+    alt: "Eric pulls a white T-shirt over his head.",
+  },
+  {
+    id: "put-on-socks",
+    sentence: "He puts on a pair of socks.",
+    translation: "Ele calça um par de meias.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-socks.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-socks.mp3",
+    alt: "Eric sits on the bed and puts on socks.",
+  },
+  {
+    id: "step-into-pants",
+    sentence: "He steps into his pants.",
+    translation: "Ele coloca as pernas na calça.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/step-into-pants.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/step-into-pants.mp3",
+    alt: "Eric steps into his charcoal trousers.",
+  },
+  {
+    id: "pull-up-pants",
+    sentence: "He pulls them up.",
+    translation: "Ele puxa a calça para cima.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/pull-up-pants.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/pull-up-pants.mp3",
+    alt: "Eric pulls his trousers up to his waist.",
+  },
+  {
+    id: "zip-pants",
+    sentence: "He zips up his pants.",
+    translation: "Ele fecha o zíper da calça.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/zip-pants.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/zip-pants.mp3",
+    alt: "Eric zips up his trousers.",
+  },
+  {
+    id: "thread-belt",
+    sentence: "He slips a belt through the belt loops.",
+    translation: "Ele passa o cinto pelos passadores da calça.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/thread-belt.avif?v=2",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/thread-belt.mp3",
+    alt: "Eric threads a belt through his trouser loops.",
+  },
+  {
+    id: "buckle-belt",
+    sentence: "He buckles the belt.",
+    translation: "Ele afivela o cinto.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/buckle-belt.avif?v=2",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/buckle-belt.mp3",
+    alt: "Eric fastens the buckle of his belt.",
+  },
+  {
+    id: "put-on-shirt",
+    sentence: "He puts on a shirt.",
+    translation: "Ele veste uma camisa.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-shirt.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/put-on-shirt.mp3",
+    alt: "Eric puts his arm into the sleeve of a navy shirt.",
+  },
+  {
+    id: "button-shirt",
+    sentence: "He buttons his shirt.",
+    translation: "Ele abotoa a camisa.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/button-shirt.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/button-shirt.mp3",
+    alt: "Eric buttons the front of his navy shirt.",
+  },
+  {
+    id: "straighten-collar",
+    sentence: "He straightens his collar.",
+    translation: "Ele ajeita a gola.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/straighten-collar.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/straighten-collar.mp3",
+    alt: "Eric straightens the collar of his shirt in a mirror.",
+  },
+  {
+    id: "tuck-in-shirt",
+    sentence: "He tucks his shirt into his pants.",
+    translation: "Ele coloca a camisa por dentro da calça.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/tuck-in-shirt.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-getting-dressed-a-man/tuck-in-shirt.mp3",
+    alt: "Eric tucks his shirt into his trousers.",
+  },
 ];

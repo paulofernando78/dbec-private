@@ -1,31 +1,122 @@
-const mediaPath =
-  "/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing";
-
-const step = (
-  id: string,
-  sentence: string,
-  translation: string,
-  alt: string,
-) => ({
-  id,
-  sentence,
-  translation,
-  image: `/media/images${mediaPath}/${id}.avif?v=1`,
-  audio: `/media/audio${mediaPath}/${id}.mp3`,
-  alt,
-});
-
 export const brushingSteps = [
-  step("wet-toothbrush", "Eric wets his toothbrush.", "Eric molha a escova de dentes.", "Eric holds his toothbrush under the running faucet."),
-  step("add-toothpaste", "He puts toothpaste on the toothbrush.", "Ele coloca creme dental na escova.", "Eric squeezes toothpaste onto his toothbrush."),
-  step("brush-up-down", "He brushes his teeth up and down.", "Ele escova os dentes para cima e para baixo.", "Eric brushes his teeth with an up-and-down motion."),
-  step("brush-back-forth", "He brushes them back and forth.", "Ele os escova para a frente e para trás.", "Eric brushes his teeth with a side-to-side motion."),
-  step("take-water", "He takes some water to rinse his mouth.", "Ele toma um pouco de água para enxaguar a boca.", "Eric takes a sip of water from a glass."),
-  step("swish-water", "He swishes the water around in his mouth.", "Ele bochecha a água.", "Eric swishes water around in his mouth."),
-  step("spit-into-sink", "He spits it into the sink.", "Ele cospe a água na pia.", "Eric spits the rinse water into the sink."),
-  step("rinse-toothbrush", "He rinses his toothbrush.", "Ele enxágua a escova de dentes.", "Eric rinses his toothbrush under the faucet."),
-  step("put-away-toothbrush", "He puts his toothbrush away.", "Ele guarda a escova de dentes.", "Eric puts his toothbrush in its holder."),
-  step("pull-out-floss", "He pulls out a piece of dental floss.", "Ele puxa um pedaço de fio dental.", "Eric pulls dental floss from a dispenser."),
-  step("floss-between-teeth", "He slides the floss between his teeth.", "Ele passa o fio dental entre os dentes.", "Eric slides dental floss between his teeth."),
-  step("floss-up-down", "He moves the floss gently up and down.", "Ele move o fio dental suavemente para cima e para baixo.", "Eric moves dental floss up and down between his teeth."),
+  {
+    id: "wet-toothbrush",
+    sentence: "Eric wets his toothbrush.",
+    translation: "Eric molha a escova de dentes.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/wet-toothbrush.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/wet-toothbrush.mp3",
+    alt: "Eric holds his toothbrush under the running faucet.",
+  },
+  {
+    id: "add-toothpaste",
+    sentence: "He puts toothpaste on the toothbrush.",
+    translation: "Ele coloca creme dental na escova.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/add-toothpaste.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/add-toothpaste.mp3",
+    alt: "Eric squeezes toothpaste onto his toothbrush.",
+  },
+  {
+    id: "brush-up-down",
+    sentence: "He brushes his teeth up and down.",
+    translation: "Ele escova os dentes para cima e para baixo.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/brush-up-down.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/brush-up-down.mp3",
+    alt: "Eric brushes his teeth with an up-and-down motion.",
+  },
+  {
+    id: "brush-back-forth",
+    sentence: "He brushes them back and forth.",
+    translation: "Ele os escova para a frente e para trás.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/brush-back-forth.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/brush-back-forth.mp3",
+    alt: "Eric brushes his teeth with a side-to-side motion.",
+  },
+  {
+    id: "take-water",
+    sentence: "He takes some water to rinse his mouth.",
+    translation: "Ele toma um pouco de água para enxaguar a boca.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/take-water.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/take-water.mp3",
+    alt: "Eric takes a sip of water from a glass.",
+  },
+  {
+    id: "swish-water",
+    sentence: "He swishes the water around in his mouth.",
+    translation: "Ele bochecha a água.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/swish-water.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/swish-water.mp3",
+    alt: "Eric swishes water around in his mouth.",
+  },
+  {
+    id: "spit-into-sink",
+    sentence: "He spits it into the sink.",
+    translation: "Ele cospe a água na pia.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/spit-into-sink.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/spit-into-sink.mp3",
+    alt: "Eric spits the rinse water into the sink.",
+  },
+  {
+    id: "rinse-toothbrush",
+    sentence: "He rinses his toothbrush.",
+    translation: "Ele enxágua a escova de dentes.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/rinse-toothbrush.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/rinse-toothbrush.mp3",
+    alt: "Eric rinses his toothbrush under the faucet.",
+  },
+  {
+    id: "put-away-toothbrush",
+    sentence: "He puts his toothbrush away.",
+    translation: "Ele guarda a escova de dentes.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/put-away-toothbrush.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/put-away-toothbrush.mp3",
+    alt: "Eric puts his toothbrush in its holder.",
+  },
+  {
+    id: "pull-out-floss",
+    sentence: "He pulls out a piece of dental floss.",
+    translation: "Ele puxa um pedaço de fio dental.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/pull-out-floss.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/pull-out-floss.mp3",
+    alt: "Eric pulls dental floss from a dispenser.",
+  },
+  {
+    id: "floss-between-teeth",
+    sentence: "He slides the floss between his teeth.",
+    translation: "Ele passa o fio dental entre os dentes.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/floss-between-teeth.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/floss-between-teeth.mp3",
+    alt: "Eric slides dental floss between his teeth.",
+  },
+  {
+    id: "floss-up-down",
+    sentence: "He moves the floss gently up and down.",
+    translation: "Ele move o fio dental suavemente para cima e para baixo.",
+    image:
+      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/floss-up-down.avif?v=1",
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-brushing-your-teeth-flossing/floss-up-down.mp3",
+    alt: "Eric moves dental floss up and down between his teeth.",
+  },
 ];
