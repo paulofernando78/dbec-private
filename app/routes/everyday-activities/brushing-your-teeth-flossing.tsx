@@ -16,7 +16,7 @@ export default function BrushingYourTeethFlossing() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 2
+            Unit 3
           </p>
           <h2 className="text-2xl font-black">Brushing Your Teeth / Flossing</h2>
         </div>
