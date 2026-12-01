@@ -28,7 +28,7 @@ export const songChoiceTimings: Record<string, {
       [12, 213.9, 223.80], // Feed my eyes, can you sew them shut?
       [13, 223.20, 232.10], // Jesus Christ, deny your maker
       [14, 232.10, 240.55], // He who tries, will be wasted
-      [15, 239.80, 249], // Oh, feed my eyes, now you’ve sewn them shut
+      [15, 239.80, 250], // Oh, feed my eyes, now you’ve sewn them shut
     ],
   },
   "bon-jovi/livin-on-a-prayer": {
