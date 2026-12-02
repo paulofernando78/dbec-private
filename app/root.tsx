@@ -23,6 +23,7 @@ import {
 
 import { Header } from "@/components/layout/Header";
 import { AccountBar } from "@/components/layout/AccountBar";
+import { StudentCalendarCard } from "@/components/content/StudentCalendarCard";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
@@ -219,7 +220,10 @@ function AppContent() {
               </div>
             )}
             {location.pathname !== "/" && (
-              <BrandLogo variant="header" className=" max-w-full translate-y-[0.1rem] dark:invert" />
+              <BrandLogo
+                variant="header"
+                className=" max-w-full translate-y-[0.1rem] dark:invert"
+              />
             )}
             {/* {session === undefined ? null : isAuthenticated ? (
               <div
@@ -232,6 +236,7 @@ function AppContent() {
                 </div>
               )
             )} */}
+
             <div className="flex gap-2">
               <Button
                 ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
@@ -248,12 +253,12 @@ function AppContent() {
             </div>
           </Card>
         )}
-        <Card className="flex flex-nowrap items-center gap-2 min-[920px]:gap-4">
-          <AccountBar className="justify-end" />
-          <div className="min-w-0 flex-1 [container-type:inline-size]">
-            <DateTimeCard />
-          </div>
+        <Card className="flex justify-between">
+          <AccountBar className="self-start"/>
+          <StudentCalendarCard />
+          <DateTimeCard />
         </Card>
+
         <Header />
         <div className="app-content">
           <div
