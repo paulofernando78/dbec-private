@@ -1,6 +1,11 @@
 import { Image } from "@/components/ui/Image";
 import { Audio } from "@/components/ui/Audio";
 import { Card } from "@/components/ui/Card";
+import {
+  dictionaryTtsFolder,
+  ttsAudioName,
+  ttsAudioUrl,
+} from "@/utils/tts-audio-url";
 
 const emojis = [
   {
@@ -353,36 +358,15 @@ const getWordSizeClass = (word: string) => {
 const getSpeechText = (word: string) =>
   word.replace(/\s*\([^)]*\)/g, "").trim();
 
-const recordedEmojiAudio: Record<string, string> = {
-  good: "/media/audio/dictionary/g/good.mp3",
-  happy: "/media/audio/dictionary/h/happy.mp3",
-  sad: "/media/audio/dictionary/s/sad.mp3",
-  angry: "/media/audio/dictionary/a/angry.mp3",
-  annoyed: "/media/audio/dictionary/a/annoyed.mp3",
-  calm: "/media/audio/dictionary/c/calm.mp3",
-  crazy: "/media/audio/dictionary/c/crazy.mp3",
-  tired: "/media/audio/dictionary/t/tired.mp3",
-  anxious: "/media/audio/dictionary/a/anxious.mp3",
-  bored: "/media/audio/dictionary/b/bored.mp3",
-  hot: "/media/audio/dictionary/h/hot.mp3",
-  "in love": "/media/audio/dictionary/i/in-love.mp3",
-  loved: "/media/audio/dictionary/l/loved.mp3",
-  heartbroken: "/media/audio/dictionary/h/heartbroken.mp3",
-  silly: "/media/audio/dictionary/s/silly.mp3",
-  scared: "/media/audio/dictionary/s/scared.mp3",
-  thoughtful: "/media/audio/dictionary/t/thoughtful.mp3",
-  frustrated: "/media/audio/dictionary/f/frustrated.mp3",
-  disappointed: "/media/audio/dictionary/d/disappointed-1.mp3",
-  embarrassed: "/media/audio/dictionary/e/embarrassed.mp3",
-  sleepy: "/media/audio/dictionary/s/sleepy.mp3",
-  peaceful: "/media/audio/dictionary/p/peaceful.mp3",
-  thankful: "/media/audio/dictionary/t/thankful.mp3",
-  sick: "/media/audio/dictionary/s/sick.mp3",
-};
-
 const getAudioSource = (word: string) => {
   const speechText = getSpeechText(word);
-  return recordedEmojiAudio[speechText] ?? speechText;
+
+  // Emoji words are dictionary words: use the same Gemini voice and the same
+  // audio/dictionary/<letter>/<name> cache as the dictionary.
+  return ttsAudioUrl(speechText, {
+    folder: dictionaryTtsFolder(speechText),
+    name: ttsAudioName(speechText),
+  });
 };
 
 export default function Emojis() {
