@@ -301,13 +301,16 @@ const RadioComponent = ({
             })}
           </div>
 
-          {currentSolved && (
-            <div className="mt-4 flex justify-end">
-              <Button icon={<ArrowRight />} onClick={handleNext}>
-                Next
-              </Button>
-            </div>
-          )}
+          <div className="mt-4 flex justify-end">
+            <Button
+              icon={<ArrowRight />}
+              onClick={handleNext}
+              disabled={!currentSolved}
+              className={currentSolved ? "" : "opacity-45!"}
+            >
+              Next
+            </Button>
+          </div>
         </div>
       </div>
 

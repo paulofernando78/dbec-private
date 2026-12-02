@@ -8,3 +8,14 @@ export declare const lessonDateKeys: (
   schedule: string,
   from: string,
 ) => string[];
+export type LessonPhase = "future" | "soon" | "now" | "past";
+export declare const nowMinutesInBrazil: (moment?: Date) => number;
+export declare const lessonStartMinutes: (time: string | null) => number | null;
+export declare const lessonEndMinutes: (time: string | null) => number | null;
+export declare const LESSON_SOON_MINUTES: number;
+export declare const lessonPhase: (
+  lessonDate: string,
+  time: string | null,
+  today: string,
+  nowMinutes: number,
+) => LessonPhase;

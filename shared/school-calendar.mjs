@@ -65,6 +65,80 @@ const holidayDateSet = new Set(HOLIDAY_DATES);
 
 export const isHoliday = (dateKey) => holidayDateSet.has(dateKey);
 
+// Minutos desde a meia-noite no fuso do professor. A "próxima aula" não pode
+// depender do fuso do servidor (UTC), senão uma aula do fim do dia já teria
+// "terminado" no cálculo.
+const brazilTimeFormatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Sao_Paulo",
+  hour: "2-digit",
+  minute: "2-digit",
+  hourCycle: "h23",
+});
+
+export const nowMinutesInBrazil = (moment = new Date()) => {
+  const parts = Object.fromEntries(
+    brazilTimeFormatter
+      .formatToParts(moment)
+      .map(({ type, value }) => [type, value]),
+  );
+
+  return Number(parts.hour) * 60 + Number(parts.minute);
+};
+
+// "15:00 - 16:00" → 900 (15:00). Sem faixa, usa o horário informado.
+export const lessonStartMinutes = (time) => {
+  const value = String(time ?? "");
+  const range = value.match(
+    /(\d{1,2}):(\d{2})\s*[-–]\s*(\d{1,2}):(\d{2})/,
+  );
+
+  if (range) return Number(range[1]) * 60 + Number(range[2]);
+
+  const start = value.match(/(\d{1,2}):(\d{2})/);
+  return start ? Number(start[1]) * 60 + Number(start[2]) : null;
+};
+
+// "15:00 - 16:00" → 960 (16:00). Sem faixa, assume uma aula de uma hora a
+// partir do horário de início.
+export const lessonEndMinutes = (time) => {
+  const start = lessonStartMinutes(time);
+
+  if (start === null) return null;
+
+  const value = String(time ?? "");
+  const range = value.match(
+    /(\d{1,2}):(\d{2})\s*[-–]\s*(\d{1,2}):(\d{2})/,
+  );
+
+  return range ? Number(range[3]) * 60 + Number(range[4]) : start + 60;
+};
+
+// Quanto falta para a aula começar para o ícone ficar amarelo.
+export const LESSON_SOON_MINUTES = 10;
+
+// Estado da aula usada pelas cores do cartão:
+// - "future": ainda vai acontecer (verde);
+// - "soon": começa em até 10 minutos (amarelo);
+// - "now": já começou e ainda não terminou (vermelho);
+// - "past": já terminou (cinza).
+export const lessonPhase = (lessonDate, time, today, nowMinutes) => {
+  if (lessonDate > today) return "future";
+
+  const start = lessonStartMinutes(time);
+
+  if (lessonDate < today || start === null) {
+    return lessonDate < today ? "past" : "future";
+  }
+
+  const end = lessonEndMinutes(time) ?? start + 60;
+
+  if (nowMinutes >= end) return "past";
+  if (nowMinutes >= start) return "now";
+  if (nowMinutes >= start - LESSON_SOON_MINUTES) return "soon";
+
+  return "future";
+};
+
 // "Tue / Fri" → Set { "Tue", "Fri" }. Ignora espaços e entradas vazias.
 export const parseScheduleDays = (schedule) =>
   new Set(

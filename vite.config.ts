@@ -1376,8 +1376,13 @@ const localAuth = (): Plugin => ({
 
         const pending = [...localStudents.values()]
           .filter((student) => ownsLocalStudent(viewer, student))
-          .flatMap((student) =>
-            [...(localCalendar.get(student.studentId) ?? new Map())].flatMap(
+          .flatMap((student) => {
+            // Mesmo efeito de syncPendingLessons na rota de produção: a leitura
+            // cria as datas "P" que faltavam e descarta as que deixaram de ser
+            // dia de aula do aluno.
+            syncLocalPendingLessons(student);
+
+            return [...(localCalendar.get(student.studentId) ?? new Map())].flatMap(
               ([lessonDate, entry]) =>
                 entry.status === "P" && lessonDate >= today
                   ? [
@@ -1390,17 +1395,20 @@ const localAuth = (): Plugin => ({
                       },
                     ]
                   : [],
-            ),
-          )
+            );
+          })
           .sort(
             (a, b) =>
               a.lessonDate.localeCompare(b.lessonDate) ||
               a.time.localeCompare(b.time) ||
               a.name.localeCompare(b.name),
-          );
+          )
+          .slice(0, 3);
 
         response.statusCode = 200;
-        response.end(JSON.stringify({ lesson: pending[0] ?? null }));
+        response.end(
+          JSON.stringify({ lesson: pending[0] ?? null, lessons: pending }),
+        );
       },
     );
 

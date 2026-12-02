@@ -16,6 +16,7 @@ import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
+import { notifyCalendarChanged } from "@/utils/calendar-events";
 import {
   fetchDashboard,
   getCachedDashboard,
@@ -425,6 +426,7 @@ export default function TeacherDashboard() {
     lessonDate: string,
     status: string,
     replacementDate: string | null,
+    { notify = false }: { notify?: boolean } = {},
   ) => {
     if (!studentId) return;
     const key = `${studentId}:${lessonDate}`;
@@ -443,6 +445,8 @@ export default function TeacherDashboard() {
         });
         if (!response.ok) throw new Error(`Calendar HTTP ${response.status}`);
         invalidateDashboard(studentId);
+        // Atualiza o nome no topo na hora, sem recarregar a página.
+        if (notify) notifyCalendarChanged();
       })
       .catch((error) => console.error("Calendar save failed", error));
 
@@ -459,6 +463,7 @@ export default function TeacherDashboard() {
       lessonDate,
       status,
       replacementDates[lessonDate] ?? null,
+      { notify: true },
     );
   };
 

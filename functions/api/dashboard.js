@@ -1,5 +1,7 @@
 import { readCookie, verifySession } from "../_auth.js";
+import { syncPendingLessons } from "../_calendar.js";
 import { isAdmin, loadAccessibleStudent } from "../_ownership.js";
+import { todayDateKey } from "../../shared/school-calendar.mjs";
 
 const noStoreHeaders = {
   "Cache-Control": "no-store",
@@ -96,6 +98,15 @@ export async function onRequestGet(context) {
       { status: 404, headers: noStoreHeaders },
     );
   }
+
+  // Mantém o calendário do aluno coerente com o schedule mesmo para quem foi
+  // cadastrado antes da geração automática de aulas pendentes.
+  await syncPendingLessons(
+    context.env.DB,
+    student.id,
+    student.schedule,
+    todayDateKey(),
+  );
 
   const [notesResult, calendarResult] = await Promise.all([
     context.env.DB.prepare(
