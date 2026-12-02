@@ -129,7 +129,7 @@ export default function Dashboard() {
   if (!studentId) {
     return (
       <>
-        <PageHeader title="Welcome!" variant="dashboard" />
+        <PageHeader title="Welcome!" />
         <div className="grid gap-4">
           <Emojis />
         </div>
@@ -142,10 +142,7 @@ export default function Dashboard() {
   if (!student) {
     return (
       <>
-        <PageHeader
-          title={greeting}
-          variant="dashboard"
-        />
+        <PageHeader title={greeting} />
         <div className="grid gap-4">
           <DashboardSkeleton />
         </div>
@@ -161,7 +158,6 @@ export default function Dashboard() {
         title={`${greeting}, ${firstName}.`}
         date={student.schedule}
         time={student.time}
-        variant="dashboard"
       />
       <TableOfContents
         items={[

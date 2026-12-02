@@ -497,7 +497,6 @@ export default function TeacherDashboard() {
     <>
       <PageHeader
         title={isAdmin ? "Admin Dashboard" : "Teacher's Dashboard"}
-        variant="dashboard"
       />
 
       <div className="grid gap-4">

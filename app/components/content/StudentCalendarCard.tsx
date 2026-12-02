@@ -7,6 +7,7 @@ import { subscribeCalendarChanged } from "@/utils/calendar-events";
 import { getCalendarStatusOption } from "@/utils/calendar-status";
 import {
   CalendarDays,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
@@ -249,8 +250,8 @@ export const StudentCalendarCard = ({
     : "";
 
   return (
-    <div className={`min-w-0 flex-1 ${className}`}>
-      <div className="mb-2 flex flex-wrap items-center justify-between gap-2 max-[550px]:flex-col">
+    <details open className={`group min-w-0 flex-1 ${className}`}>
+      <summary className="mb-2 flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
         <div className="flex items-center gap-2">
           <Button
             ariaLabel="Previous week"
@@ -272,8 +273,14 @@ export const StudentCalendarCard = ({
             disabled={weekOffset === 0}
           />
         </div>
-        <DateTimeCard className="max-[550px]:mt-2 mb-0.25"/>
-      </div>
+        <div className="flex items-center gap-2">
+          <DateTimeCard className="max-[550px]:mt-2 mb-px"/>
+          <ChevronDown
+            aria-hidden="true"
+            className="size-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180"
+          />
+        </div>
+      </summary>
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
           cartão e não empurra o conteúdo da página. */}
@@ -345,6 +352,6 @@ export const StudentCalendarCard = ({
           <p className="text-center text-gray-500">no lessons this week</p>
         )}
       </div>
-    </div>
+    </details>
   );
 };
