@@ -33,11 +33,20 @@ export type AudiobookRetell = {
   cards: readonly AudiobookRetellCard[];
 };
 
+/** Uma frase do parágrafo com o MP3 que o aluno repete. */
+export type AudiobookSentence = {
+  text: string;
+  /** Caminho do MP3 da frase; um arquivo por frase. */
+  audio: string;
+};
+
 export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
   text?: string | readonly AudiobookBlock[];
+  /** Frases do parágrafo para o player de repetição abaixo do texto. */
+  sentences?: readonly AudiobookSentence[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
   retell?: AudiobookRetell;

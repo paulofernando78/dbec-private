@@ -1,0 +1,1022 @@
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import {
+  AudioLines,
+  ChevronLeft,
+  ChevronRight,
+  LoaderCircle,
+  Pause,
+  Play,
+  RotateCcw,
+} from "lucide-react";
+
+import { Button } from "@/components/ui/Button";
+import {
+  loadYouTubeApi,
+  youTubeVideoId,
+  type YouTubePlayer,
+} from "@/utils/youtube-iframe-api";
+
+export type StopsMedia =
+  | { kind: "audio"; src: string; title?: string }
+  | { kind: "video"; src: string; title?: string; poster?: string }
+  | { kind: "youtube"; url: string; title?: string };
+
+/** Uma frase/trecho com MP3 próprio; cada clip é um stop do player. */
+export type StopsPlayerClip = {
+  src: string;
+  label?: string;
+};
+
+export type MediaStop = {
+  /** Segundo absoluto na mídia onde o stop fica. */
+  time: number;
+  /** Texto do marcador; por padrão "Stop N". */
+  label?: string;
+  /** Sobrescreve `pauseOnStop` só neste stop. */
+  pause?: boolean;
+};
+
+export type StopsPlayerState = {
+  currentTime: number;
+  duration: number;
+  isPlaying: boolean;
+  isReady: boolean;
+  /** Índice do stop atual; -1 antes do primeiro. */
+  activeIndex: number;
+  activeStop: MediaStop | null;
+  play: () => void;
+  pause: () => void;
+  toggle: () => void;
+  goToStop: (index: number) => void;
+};
+
+type SharedProps = {
+  /** Pausa a mídia ao chegar em um stop (Edpuzzle/audiobook). */
+  pauseOnStop?: boolean;
+  onStop?: (stop: MediaStop, index: number) => void;
+  onTimeUpdate?: (seconds: number, duration: number) => void;
+  /** Onde o conteúdo do stop aparece: nenhum (songs), embaixo (audiobooks) ou à direita (TED-Ed). */
+  placement?: "none" | "below" | "right";
+  renderCompanion?: (state: StopsPlayerState) => ReactNode;
+  showPlayPause?: boolean;
+  showStopControls?: boolean;
+  /** Nome do stop nos rótulos: "line", "sentence", "question"... */
+  stopLabel?: string;
+  className?: string;
+};
+
+export type StopsPlayerProps = SharedProps & {
+  /** Mídia única (áudio/vídeo/YouTube) com stops por tempo. */
+  media?: StopsMedia;
+  stops?: readonly MediaStop[];
+  /** Alternativa ao `media`: um MP3 por clip, tocados em sequência. */
+  clips?: readonly StopsPlayerClip[];
+};
+
+const formatTime = (seconds: number) => {
+  const safe = Number.isFinite(seconds) ? Math.max(0, seconds) : 0;
+  const minutes = Math.floor(safe / 60);
+  const rest = Math.floor(safe % 60);
+
+  return `${minutes}:${String(rest).padStart(2, "0")}`;
+};
+
+const stopMarkerPath =
+  "M6 1C4.5 3.5 1.5 6.5 1.5 9a4.5 4.5 0 0 0 9 0C10.5 6.5 7.5 3.5 6 1Z";
+
+type PlayerControlsProps = {
+  currentTime: number;
+  progressDuration: number;
+  activeIndex: number;
+  stops: readonly MediaStop[];
+  stopLabel: string;
+  isReady: boolean;
+  isPlaying: boolean;
+  error: boolean;
+  showPlayPause: boolean;
+  showStopControls: boolean;
+  previousDisabled: boolean;
+  nextDisabled: boolean;
+  onToggle: () => void;
+  onReplay: () => void;
+  onPrevious: () => void;
+  onNext: () => void;
+  onJump: (index: number) => void;
+  onSeek: (seconds: number) => void;
+};
+
+function PlayerControls({
+  currentTime,
+  progressDuration,
+  activeIndex,
+  stops,
+  stopLabel,
+  isReady,
+  isPlaying,
+  error,
+  showPlayPause,
+  showStopControls,
+  previousDisabled,
+  nextDisabled,
+  onToggle,
+  onReplay,
+  onPrevious,
+  onNext,
+  onJump,
+  onSeek,
+}: PlayerControlsProps) {
+  const progressRatio = Math.max(0, Math.min(1, currentTime / progressDuration));
+  const visibleStopIndex = Math.max(0, activeIndex);
+  const hasStops = stops.length > 0;
+
+  return (
+    <div
+      className="mt-2 flex items-center gap-3"
+      role="group"
+      aria-label={`${stopLabel} controls`}
+    >
+      {showPlayPause && (
+        <Button
+          ariaLabel={isPlaying ? "Pause" : "Play"}
+          icon={
+            !isReady && !error ? (
+              <LoaderCircle className="animate-spin" />
+            ) : isPlaying ? (
+              <Pause />
+            ) : (
+              <Play />
+            )
+          }
+          onClick={onToggle}
+          disabled={!isReady || error}
+        />
+      )}
+      {showStopControls && hasStops && (
+        <>
+          <Button
+            ariaLabel={`Replay ${stopLabel} ${visibleStopIndex + 1}`}
+            icon={<RotateCcw />}
+            onClick={onReplay}
+            disabled={!isReady || error}
+          />
+          <Button
+            ariaLabel={`Previous ${stopLabel}`}
+            icon={<ChevronLeft />}
+            onClick={onPrevious}
+            disabled={previousDisabled}
+          />
+        </>
+      )}
+      <div className="min-w-0 flex-1 text-xs tabular-nums text-slate-500">
+        <div className="mb-0.5 flex justify-between">
+          <span>{formatTime(currentTime)}</span>
+          <span>{formatTime(progressDuration)}</span>
+        </div>
+        <div className="relative h-12">
+          <input
+            type="range"
+            min="0"
+            max={progressDuration}
+            step="0.1"
+            value={Math.min(currentTime, progressDuration)}
+            aria-label={
+              hasStops
+                ? `Media position, ${stopLabel} ${visibleStopIndex + 1} of ${stops.length}`
+                : "Media position"
+            }
+            onChange={(event) => onSeek(Number(event.target.value))}
+            className="relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
+          />
+          {hasStops && (
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
+              style={{
+                left: `calc(${progressRatio * 100}% + ${0.875 - progressRatio * 1.75}rem)`,
+              }}
+            >
+              {visibleStopIndex + 1}
+            </span>
+          )}
+          <div className="absolute inset-x-3.5 top-7 h-5">
+            {stops.map((stop, index) => (
+              <button
+                key={`${stop.time}-${index}`}
+                type="button"
+                aria-label={`Jump to ${stopLabel} ${index + 1}`}
+                title={stop.label ?? `${stopLabel} ${index + 1}`}
+                onClick={() => onJump(index)}
+                className="absolute top-0 flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+                style={{
+                  left: `${(stop.time / progressDuration) * 100}%`,
+                }}
+              >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 12 14"
+                  className="size-3 fill-current"
+                >
+                  <path d={stopMarkerPath} />
+                </svg>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+      {showStopControls && hasStops && (
+        <Button
+          ariaLabel={`Next ${stopLabel}`}
+          icon={<ChevronRight />}
+          onClick={onNext}
+          disabled={nextDisabled}
+        />
+      )}
+    </div>
+  );
+}
+
+function PlayerLayout({
+  mediaView,
+  controls,
+  errorMessage,
+  companion,
+  placement,
+  className,
+}: {
+  mediaView: ReactNode;
+  controls: ReactNode;
+  errorMessage: ReactNode;
+  companion: ReactNode;
+  placement: "none" | "below" | "right";
+  className: string;
+}) {
+  if (placement === "right") {
+    return (
+      <div
+        className={`grid gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start ${className}`}
+      >
+        <div className="min-w-0">
+          {mediaView}
+          {controls}
+          {errorMessage}
+        </div>
+        {companion && <div className="min-w-0">{companion}</div>}
+      </div>
+    );
+  }
+
+  if (placement === "below") {
+    return (
+      <div className={`grid gap-4 ${className}`}>
+        <div className="min-w-0">
+          {mediaView}
+          {controls}
+          {errorMessage}
+        </div>
+        {companion && <div className="min-w-0">{companion}</div>}
+      </div>
+    );
+  }
+
+  return (
+    <div className={`min-w-0 ${className}`}>
+      {mediaView}
+      {controls}
+      {errorMessage}
+      {companion && <div className="mt-3 min-w-0">{companion}</div>}
+    </div>
+  );
+}
+
+/**
+ * Player único para áudio e vídeo (YouTube ou arquivo) com stops na linha do
+ * tempo. Cada stop é um marcador clicável; com `pauseOnStop`, a mídia pausa
+ * exatamente nele e o consumidor pode abrir uma pergunta (TED-Ed) ou repetir
+ * uma frase (audiobook) pelo `renderCompanion`.
+ *
+ * Com `clips`, o player toca um MP3 por frase em sequência e a linha do tempo
+ * mostra a duração somada, cada clip sendo um stop.
+ */
+export function StopsPlayer(props: StopsPlayerProps) {
+  if (props.clips && props.clips.length > 0) {
+    return <ClipsStopsPlayer {...props} clips={props.clips} />;
+  }
+
+  if (!props.media) return null;
+
+  return <SingleMediaStopsPlayer {...props} media={props.media} />;
+}
+
+function SingleMediaStopsPlayer({
+  media,
+  stops = [],
+  pauseOnStop = false,
+  onStop,
+  onTimeUpdate,
+  placement = "none",
+  renderCompanion,
+  showPlayPause = true,
+  showStopControls = true,
+  stopLabel = "stop",
+  className = "",
+}: StopsPlayerProps & { media: StopsMedia }) {
+  const youtubeMountRef = useRef<HTMLDivElement>(null);
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const youtubeRef = useRef<YouTubePlayer | null>(null);
+  const previousTimeRef = useRef(0);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isReady, setIsReady] = useState(false);
+  const [error, setError] = useState(false);
+
+  const sortedStops = useMemo(
+    () => [...stops].sort((a, b) => a.time - b.time),
+    [stops],
+  );
+  const mediaKey =
+    media.kind === "youtube"
+      ? `youtube:${media.url}`
+      : `${media.kind}:${media.src}`;
+  // Um vídeo do YouTube sem stops mantém os controles nativos, como antes.
+  const hasCustomControls =
+    media.kind !== "youtube" || sortedStops.length > 0;
+
+  // O intervalo de 100ms lê os refs para não recriar o player a cada render.
+  const stopsRef = useRef(sortedStops);
+  stopsRef.current = sortedStops;
+  const pauseOnStopRef = useRef(pauseOnStop);
+  pauseOnStopRef.current = pauseOnStop;
+  const onStopRef = useRef(onStop);
+  onStopRef.current = onStop;
+  const onTimeUpdateRef = useRef(onTimeUpdate);
+  onTimeUpdateRef.current = onTimeUpdate;
+
+  const mediaElement = () => audioRef.current ?? videoRef.current;
+
+  const readTime = () =>
+    youtubeRef.current
+      ? youtubeRef.current.getCurrentTime()
+      : (mediaElement()?.currentTime ?? 0);
+
+  const readDuration = () => {
+    const value = youtubeRef.current
+      ? youtubeRef.current.getDuration()
+      : (mediaElement()?.duration ?? 0);
+
+    return Number.isFinite(value) ? Math.max(0, value) : 0;
+  };
+
+  const play = () => {
+    if (youtubeRef.current) {
+      youtubeRef.current.playVideo();
+      return;
+    }
+
+    void mediaElement()?.play().catch(() => {});
+  };
+
+  const pause = () => {
+    if (youtubeRef.current) {
+      youtubeRef.current.pauseVideo();
+      return;
+    }
+
+    mediaElement()?.pause();
+  };
+
+  const seek = (seconds: number) => {
+    const target = Math.max(0, seconds);
+
+    if (youtubeRef.current) {
+      youtubeRef.current.seekTo(target, true);
+    } else {
+      const element = mediaElement();
+      if (element) element.currentTime = target;
+    }
+
+    previousTimeRef.current = target;
+    setCurrentTime(target);
+  };
+
+  const seekAndPlay = (seconds: number) => {
+    seek(seconds);
+    play();
+  };
+
+  const goToStop = (index: number) => {
+    const stop = sortedStops[index];
+
+    if (!stop) {
+      if (index < 0) seekAndPlay(0);
+      return;
+    }
+
+    seekAndPlay(stop.time);
+  };
+
+  const toggle = () => {
+    if (isPlaying) pause();
+    else play();
+  };
+
+  useEffect(() => {
+    if (media.kind !== "youtube") return;
+
+    const mount = youtubeMountRef.current;
+    const videoId = youTubeVideoId(media.url);
+
+    if (!mount || !videoId) {
+      setError(true);
+      return;
+    }
+
+    let disposed = false;
+    const target = document.createElement("div");
+    mount.appendChild(target);
+
+    loadYouTubeApi()
+      .then((YT) => {
+        if (disposed) return;
+
+        youtubeRef.current = new YT.Player(target, {
+          videoId,
+          playerVars: {
+            playsinline: 1,
+            controls: hasCustomControls ? 0 : 1,
+            origin: window.location.origin,
+          },
+          events: {
+            onReady: () => {
+              if (disposed) return;
+              setIsReady(true);
+              setDuration(readDuration());
+            },
+            onError: () => {
+              if (!disposed) setError(true);
+            },
+          },
+        });
+      })
+      .catch(() => {
+        if (!disposed) setError(true);
+      });
+
+    return () => {
+      disposed = true;
+      youtubeRef.current?.destroy();
+      youtubeRef.current = null;
+      mount.replaceChildren();
+      setIsReady(false);
+      setIsPlaying(false);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mediaKey, hasCustomControls]);
+
+  useEffect(() => {
+    if (media.kind === "youtube") return;
+
+    const element =
+      media.kind === "audio" ? audioRef.current : videoRef.current;
+
+    if (!element) return;
+
+    const handleLoaded = () => {
+      setDuration(readDuration());
+      setIsReady(true);
+    };
+    const handlePlay = () => setIsPlaying(true);
+    const handlePause = () => setIsPlaying(false);
+    const handleTime = () => setCurrentTime(element.currentTime);
+    const handleEnded = () => setIsPlaying(false);
+    const handleError = () => setError(true);
+
+    element.addEventListener("loadedmetadata", handleLoaded);
+    element.addEventListener("play", handlePlay);
+    element.addEventListener("pause", handlePause);
+    element.addEventListener("timeupdate", handleTime);
+    element.addEventListener("ended", handleEnded);
+    element.addEventListener("error", handleError);
+
+    if (element.readyState >= 1) handleLoaded();
+
+    return () => {
+      element.removeEventListener("loadedmetadata", handleLoaded);
+      element.removeEventListener("play", handlePlay);
+      element.removeEventListener("pause", handlePause);
+      element.removeEventListener("timeupdate", handleTime);
+      element.removeEventListener("ended", handleEnded);
+      element.removeEventListener("error", handleError);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mediaKey, media.kind]);
+
+  useEffect(() => {
+    if (!isReady) return;
+
+    const intervalId = window.setInterval(() => {
+      const time = readTime();
+      const total = readDuration();
+
+      if (total > 0) setDuration(total);
+      setCurrentTime(time);
+
+      if (media.kind === "youtube" && youtubeRef.current) {
+        setIsPlaying(youtubeRef.current.getPlayerState() === 1);
+      }
+
+      onTimeUpdateRef.current?.(time, total);
+
+      const previous = previousTimeRef.current;
+      // Só considera que "passou" por um stop quando o tempo avançou sozinho;
+      // um salto (arrastar a barra) não deve disparar pausas perdidas.
+      const isAdvancing = time > previous && time - previous < 0.75;
+      const crossed = isAdvancing
+        ? stopsRef.current.findIndex(
+            (stop) =>
+              stop.time > previous &&
+              stop.time <= time + 0.02 &&
+              stop.pause !== false,
+          )
+        : -1;
+
+      if (crossed !== -1 && pauseOnStopRef.current) {
+        const stop = stopsRef.current[crossed];
+        pause();
+        seek(stop.time);
+        onTimeUpdateRef.current?.(stop.time, total);
+        onStopRef.current?.(stop, crossed);
+        return;
+      }
+
+      previousTimeRef.current = time;
+    }, 100);
+
+    return () => window.clearInterval(intervalId);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isReady, media.kind]);
+
+  const activeIndex = useMemo(() => {
+    let index = -1;
+
+    for (let position = 0; position < sortedStops.length; position += 1) {
+      if (currentTime + 0.02 >= sortedStops[position].time) index = position;
+      else break;
+    }
+
+    return index;
+  }, [currentTime, sortedStops]);
+
+  const progressDuration = duration || sortedStops.at(-1)?.time || 1;
+  const previousDisabled = !isReady || error || activeIndex <= 0;
+  const nextDisabled =
+    !isReady || error || activeIndex + 1 >= sortedStops.length;
+
+  const jumpTo = (index: number) => {
+    if (index < 0 || index >= sortedStops.length) return;
+    goToStop(index);
+  };
+
+  const replay = () => {
+    if (activeIndex < 0) seekAndPlay(0);
+    else goToStop(activeIndex);
+  };
+
+  const state: StopsPlayerState = {
+    currentTime,
+    duration,
+    isPlaying,
+    isReady,
+    activeIndex,
+    activeStop:
+      activeIndex >= 0 ? (sortedStops[activeIndex] ?? null) : null,
+    play,
+    pause,
+    toggle,
+    goToStop,
+  };
+
+  const mediaView =
+    media.kind === "youtube" ? (
+      <div
+        ref={youtubeMountRef}
+        className="aspect-video w-full overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full"
+      />
+    ) : media.kind === "video" ? (
+      <div className="aspect-video w-full overflow-hidden rounded-lg bg-black">
+        <video
+          ref={videoRef}
+          src={media.src}
+          poster={media.poster}
+          playsInline
+          preload="metadata"
+          onClick={toggle}
+          className="h-full w-full object-contain"
+        />
+      </div>
+    ) : (
+      <>
+        <audio ref={audioRef} src={media.src} preload="metadata" className="hidden" />
+        {media.title && (
+          <div className="flex items-center gap-2 rounded-xl bg-(--surface) p-3">
+            <AudioLines
+              aria-hidden="true"
+              className="size-4.5 shrink-0 text-slate-500"
+            />
+            <p className="min-w-0 flex-1 truncate text-sm font-bold">
+              {media.title}
+            </p>
+          </div>
+        )}
+      </>
+    );
+
+  return (
+    <PlayerLayout
+      placement={placement}
+      className={className}
+      mediaView={mediaView}
+      controls={
+        hasCustomControls ? (
+          <PlayerControls
+            currentTime={currentTime}
+            progressDuration={progressDuration}
+            activeIndex={activeIndex}
+            stops={sortedStops}
+            stopLabel={stopLabel}
+            isReady={isReady}
+            isPlaying={isPlaying}
+            error={error}
+            showPlayPause={showPlayPause}
+            showStopControls={showStopControls}
+            previousDisabled={previousDisabled}
+            nextDisabled={nextDisabled}
+            onToggle={toggle}
+            onReplay={replay}
+            onPrevious={() => jumpTo(activeIndex - 1)}
+            onNext={() => jumpTo(activeIndex + 1)}
+            onJump={jumpTo}
+            onSeek={seekAndPlay}
+          />
+        ) : null
+      }
+      errorMessage={
+        error ? (
+          <p role="alert" className="mt-2 text-red-600">
+            The media could not be loaded.
+          </p>
+        ) : null
+      }
+      companion={renderCompanion ? renderCompanion(state) : null}
+    />
+  );
+}
+
+function ClipsStopsPlayer({
+  clips,
+  pauseOnStop = false,
+  onStop,
+  onTimeUpdate,
+  placement = "none",
+  renderCompanion,
+  showPlayPause = true,
+  showStopControls = true,
+  stopLabel = "sentence",
+  className = "",
+}: StopsPlayerProps & { clips: readonly StopsPlayerClip[] }) {
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [clipTime, setClipTime] = useState(0);
+  const [durations, setDurations] = useState<number[]>(() =>
+    clips.map(() => 0),
+  );
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isReady, setIsReady] = useState(false);
+  const [error, setError] = useState(false);
+  const clipsKey = clips.map((clip) => clip.src).join("|");
+  const seekRequestRef = useRef(0);
+
+  const pauseOnStopRef = useRef(pauseOnStop);
+  pauseOnStopRef.current = pauseOnStop;
+  const onStopRef = useRef(onStop);
+  onStopRef.current = onStop;
+  const onTimeUpdateRef = useRef(onTimeUpdate);
+  onTimeUpdateRef.current = onTimeUpdate;
+  const activeIndexRef = useRef(activeIndex);
+  activeIndexRef.current = activeIndex;
+
+  const starts = useMemo(() => {
+    const result: number[] = [];
+    let total = 0;
+
+    durations.forEach((duration) => {
+      result.push(total);
+      total += duration;
+    });
+
+    return result;
+  }, [durations]);
+  const startsRef = useRef(starts);
+  startsRef.current = starts;
+  const totalDuration = durations.reduce((sum, duration) => sum + duration, 0);
+  const totalRef = useRef(totalDuration);
+  totalRef.current = totalDuration;
+
+  const stops = useMemo(
+    () =>
+      clips.map((clip, index) => ({
+        time: starts[index] ?? 0,
+        label: clip.label,
+      })),
+    [clips, starts],
+  );
+  const currentTime = (starts[activeIndex] ?? 0) + clipTime;
+  const progressDuration = totalDuration || 1;
+
+  // Carrega só os metadados de cada frase para montar a linha do tempo.
+  useEffect(() => {
+    let cancelled = false;
+    let failed = 0;
+    setDurations(clips.map(() => 0));
+    setError(false);
+
+    const cleanups = clips.map((clip, index) => {
+      const audio = new Audio();
+      audio.preload = "metadata";
+      const handleLoaded = () => {
+        if (cancelled) return;
+        const value = Number.isFinite(audio.duration) ? audio.duration : 0;
+        setDurations((current) => {
+          if (current[index] === value) return current;
+          const next = [...current];
+          next[index] = value;
+          return next;
+        });
+      };
+      const handleError = () => {
+        if (cancelled) return;
+        failed += 1;
+        // Só avisa quando nenhum MP3 carregou; um arquivo faltando ainda
+        // permite navegar para as outras frases.
+        if (failed === clips.length) setError(true);
+      };
+      audio.addEventListener("loadedmetadata", handleLoaded);
+      audio.addEventListener("error", handleError);
+      audio.src = clip.src;
+
+      return () => {
+        audio.removeEventListener("loadedmetadata", handleLoaded);
+        audio.removeEventListener("error", handleError);
+        audio.src = "";
+      };
+    });
+
+    return () => {
+      cancelled = true;
+      cleanups.forEach((cleanup) => cleanup());
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [clipsKey]);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    audio.src = clips[0]?.src ?? "";
+    audio.load();
+    setActiveIndex(0);
+    activeIndexRef.current = 0;
+    setClipTime(0);
+    setIsPlaying(false);
+    setIsReady(false);
+    setError(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [clipsKey]);
+
+  const loadClip = (index: number, autoplay: boolean) => {
+    const audio = audioRef.current;
+    const clip = clips[index];
+
+    if (!audio || !clip) return;
+
+    seekRequestRef.current += 1;
+    audio.pause();
+    audio.src = clip.src;
+    audio.load();
+    setActiveIndex(index);
+    activeIndexRef.current = index;
+    setClipTime(0);
+    setIsReady(false);
+    setError(false);
+
+    if (autoplay) void audio.play().catch(() => setError(true));
+  };
+
+  const play = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    if (audio.ended) {
+      loadClip(activeIndexRef.current, true);
+      return;
+    }
+
+    void audio.play().catch(() => setError(true));
+  };
+
+  const pause = () => audioRef.current?.pause();
+
+  const toggle = () => {
+    if (isPlaying) pause();
+    else play();
+  };
+
+  const goToStop = (index: number) => loadClip(index, true);
+
+  const jumpTo = (index: number) => {
+    if (index < 0 || index >= clips.length) return;
+    loadClip(index, true);
+  };
+
+  const replay = () => loadClip(activeIndexRef.current, true);
+
+  const seek = (seconds: number) => {
+    const clamped = Math.max(0, Math.min(seconds, totalRef.current));
+    let index = 0;
+
+    for (let position = 0; position < clips.length; position += 1) {
+      if (clamped >= (startsRef.current[position] ?? 0) - 0.01) index = position;
+    }
+
+    const previousIndex = activeIndexRef.current;
+    const offset = Math.max(0, clamped - (startsRef.current[index] ?? 0));
+    const audio = audioRef.current;
+
+    setActiveIndex(index);
+    activeIndexRef.current = index;
+    setClipTime(offset);
+
+    if (!audio) return;
+
+    if (previousIndex !== index) {
+      const request = ++seekRequestRef.current;
+      audio.src = clips[index].src;
+      audio.load();
+      audio.addEventListener(
+        "loadedmetadata",
+        () => {
+          if (seekRequestRef.current !== request) return;
+          audio.currentTime = Math.min(
+            offset,
+            Math.max(0, audio.duration - 0.05),
+          );
+          void audio.play().catch(() => setError(true));
+        },
+        { once: true },
+      );
+      return;
+    }
+
+    if (Number.isFinite(audio.duration)) {
+      audio.currentTime = Math.min(offset, Math.max(0, audio.duration - 0.05));
+    }
+    void audio.play().catch(() => setError(true));
+  };
+
+  useEffect(() => {
+    const intervalId = window.setInterval(() => {
+      const audio = audioRef.current;
+      if (!audio) return;
+
+      setClipTime(audio.currentTime);
+      onTimeUpdateRef.current?.(
+        (startsRef.current[activeIndexRef.current] ?? 0) + audio.currentTime,
+        totalRef.current,
+      );
+    }, 100);
+
+    return () => window.clearInterval(intervalId);
+  }, []);
+
+  const handleLoadedMetadata = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    setIsReady(true);
+    const index = activeIndexRef.current;
+    const value = Number.isFinite(audio.duration) ? audio.duration : 0;
+
+    setDurations((current) => {
+      if (current[index] === value) return current;
+      const next = [...current];
+      next[index] = value;
+      return next;
+    });
+  };
+
+  const handleEnded = () => {
+    setIsPlaying(false);
+
+    const audio = audioRef.current;
+    const index = activeIndexRef.current;
+    const clipDuration = audio?.duration || durations[index] || 0;
+    const start = startsRef.current[index] ?? 0;
+
+    setClipTime(clipDuration);
+    setDurations((current) => {
+      if (current[index] === clipDuration) return current;
+      const next = [...current];
+      next[index] = clipDuration;
+      return next;
+    });
+
+    if (pauseOnStopRef.current) {
+      onStopRef.current?.(
+        { time: start + clipDuration, label: clips[index]?.label },
+        index,
+      );
+      return;
+    }
+
+    if (index + 1 < clips.length) loadClip(index + 1, true);
+  };
+
+  const state: StopsPlayerState = {
+    currentTime,
+    duration: totalDuration,
+    isPlaying,
+    isReady,
+    activeIndex,
+    activeStop: { time: starts[activeIndex] ?? 0, label: clips[activeIndex]?.label },
+    play,
+    pause,
+    toggle,
+    goToStop,
+  };
+
+  const activeClip = clips[activeIndex];
+
+  const mediaView = (
+    <>
+      <audio
+        ref={audioRef}
+        preload="metadata"
+        className="hidden"
+        onPlay={() => setIsPlaying(true)}
+        onPause={() => setIsPlaying(false)}
+        onTimeUpdate={(event) => setClipTime(event.currentTarget.currentTime)}
+        onLoadedMetadata={handleLoadedMetadata}
+        onEnded={handleEnded}
+        onError={() => setError(true)}
+      />
+      <div className="flex items-center gap-2 rounded-xl bg-(--surface) p-3">
+        <AudioLines
+          aria-hidden="true"
+          className="size-4.5 shrink-0 text-slate-500"
+        />
+        <p className="min-w-0 flex-1 truncate text-sm font-bold">
+          {activeClip?.label ?? "Audio"}
+        </p>
+      </div>
+    </>
+  );
+
+  return (
+    <PlayerLayout
+      placement={placement}
+      className={className}
+      mediaView={mediaView}
+      controls={
+        <PlayerControls
+          currentTime={currentTime}
+          progressDuration={progressDuration}
+          activeIndex={activeIndex}
+          stops={stops}
+          stopLabel={stopLabel}
+          isReady={isReady}
+          isPlaying={isPlaying}
+          error={error}
+          showPlayPause={showPlayPause}
+          showStopControls={showStopControls}
+          previousDisabled={activeIndex <= 0}
+          nextDisabled={activeIndex + 1 >= clips.length}
+          onToggle={toggle}
+          onReplay={replay}
+          onPrevious={() => jumpTo(activeIndex - 1)}
+          onNext={() => jumpTo(activeIndex + 1)}
+          onJump={jumpTo}
+          onSeek={seek}
+        />
+      }
+      errorMessage={
+        error ? (
+          <p role="alert" className="mt-2 text-red-600">
+            The media could not be loaded.
+          </p>
+        ) : null
+      }
+      companion={renderCompanion ? renderCompanion(state) : null}
+    />
+  );
+}

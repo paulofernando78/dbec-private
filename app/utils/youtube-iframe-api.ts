@@ -4,6 +4,7 @@ export type YouTubePlayer = {
   pauseVideo: () => void;
   getCurrentTime: () => number;
   getDuration: () => number;
+  getPlayerState: () => number;
   getVolume: () => number;
   setVolume: (volume: number) => void;
   destroy: () => void;
@@ -41,4 +42,30 @@ export function loadYouTubeApi(): Promise<YouTubeApi> {
     document.head.appendChild(script);
   });
   return apiPromise;
+}
+
+// Aceita a URL normal, a curta (youtu.be), a de embed ou o próprio id.
+export function youTubeVideoId(src: string): string | null {
+  const value = src.trim();
+  if (!value) return null;
+
+  if (!value.includes("/") && !value.includes(".")) return value;
+
+  try {
+    const url = new URL(value);
+
+    if (url.hostname === "youtu.be") {
+      return url.pathname.slice(1).split("/")[0] || null;
+    }
+
+    const id = url.searchParams.get("v");
+    if (id) return id;
+
+    const embed = url.pathname.match(/\/embed\/([^/?#]+)/);
+    if (embed) return embed[1];
+  } catch {
+    return value;
+  }
+
+  return null;
 }

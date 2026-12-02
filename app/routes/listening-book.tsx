@@ -11,6 +11,7 @@ import { FlipCards } from "@/components/content/FlipCards";
 import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
+import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import {
   audiobooks,
   audiobookPreview,
@@ -24,6 +25,7 @@ import {
 import { Checkbox } from "@/components/ui/Checkbox";
 
 import { type ContentToken } from "@/helpers/content";
+import { Card } from "@/components/ui/Card";
 
 const TOKEN_TAG: Partial<
   Record<NonNullable<ContentToken["type"]>, "em" | "strong" | "mark">
@@ -126,7 +128,9 @@ export default function ListeningBookPage() {
   >({});
   const isAuthenticated = session === undefined ? null : Boolean(session);
   const isPreview = book === audiobookPreview.slug;
-  const isLocalDraft = import.meta.env.DEV && (book === "treasure-island" || book === "tinkers-island");
+  const isLocalDraft =
+    import.meta.env.DEV &&
+    (book === "treasure-island" || book === "tinkers-island");
 
   useEffect(() => {
     if (audiobook)
@@ -170,6 +174,7 @@ export default function ListeningBookPage() {
       !(isPreview && section.id === audiobookPreview.audioSectionId);
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
+    const sentences = section.sentences ?? [];
 
     return (
       <article
@@ -231,7 +236,8 @@ export default function ListeningBookPage() {
                           );
                         }
 
-                        const blockText = "text" in block ? block.text : undefined;
+                        const blockText =
+                          "text" in block ? block.text : undefined;
 
                         return (
                           <p key={index} className="whitespace-pre-line">
@@ -243,56 +249,102 @@ export default function ListeningBookPage() {
                   </div>
                 )}
               </div>
-              {section.footnotes && section.footnotes.length > 0 && (
-                <aside className="mt-3 rounded-lg bg-(--background) p-3" aria-label="Footnotes">
-                  <h3 className="mb-2 text-lg font-black">Footnotes</h3>
-                  <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
-                    {section.footnotes.map((note, index) => (
-                      <li key={index}>{note}</li>
-                    ))}
-                  </ol>
-                </aside>
-              )}
-              <AudiobookQuestions
-                key={`${audiobook.slug}/${section.id}`}
-                questions={questions}
-                answers={answers}
-              />
-              {section.retell && (
-                <div className="mt-3 rounded-lg bg-(--background) p-3">
-                  <p className="mb-4">{retellIntro}</p>
-                  <FlipCards
-                    cards={section.retell.cards.map((card) => ({
-                      frontImg: card.img,
-                      frontAlt: card.alt,
-                      backContent: card.summary,
-                      className: "aspect-3/4!"
-                    }))}
-                  />
-                </div>
-              )}
-              {section.id !== summary?.id && (
-                <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--background) p-3 text-left text-sm font-bold">
-                  <Checkbox
-                    ariaLabel={`${section.title} done`}
-                    checked={Boolean(completedSections[section.id])}
-                    onCheckedChange={(completed) => {
-                      setCompletedSections((current) => ({
-                        ...current,
-                        [section.id]: completed,
-                      }));
-                      setAudiobookSectionCompleted(
-                        audiobook.slug,
-                        section.id,
-                        completed,
-                      );
-                    }}
-                  />
-                  <span>{section.title} done</span>
-                </div>
-              )}
             </MediaWrapper.Content>
           </MediaWrapper>
+            {sentences.length > 0 && (
+              <Card className="mt-3 bg-(--background)">
+                <StopsPlayer
+                  clips={sentences.map((sentence, index) => ({
+                    src: sentence.audio,
+                    label: `Sentence by sentence`,
+                  }))}
+                  pauseOnStop
+                  placement="below"
+                  stopLabel="sentence"
+                  renderCompanion={({ activeIndex, goToStop }) => (
+                    <ol className="space-y-2">
+                      {sentences.map((sentence, index) => (
+                        <li key={`${section.id}-sentence-${index}`}>
+                          <button
+                            type="button"
+                            onClick={() => goToStop(index)}
+                            className={`flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left ${
+                              index === activeIndex
+                                ? "bg-blue-100 font-bold text-blue-900 dark:bg-blue-950 dark:text-blue-100"
+                                : "bg-(--surface)"
+                            }`}
+                          >
+                            <span
+                              aria-hidden="true"
+                              className={`flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                                index === activeIndex
+                                  ? "bg-blue-500 text-white"
+                                  : "bg-(--background) text-slate-500 dark:text-slate-300"
+                              }`}
+                            >
+                              {index + 1}
+                            </span>
+                            <span className="min-w-0">{sentence.text}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                />
+              </Card>
+            )}
+            {section.footnotes && section.footnotes.length > 0 && (
+              <aside
+                className="mt-3 rounded-lg bg-(--background) p-3"
+                aria-label="Footnotes"
+              >
+                <h3 className="mb-2 text-lg font-black">Footnotes</h3>
+                <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
+                  {section.footnotes.map((note, index) => (
+                    <li key={index}>{note}</li>
+                  ))}
+                </ol>
+              </aside>
+            )}
+            <AudiobookQuestions
+              key={`${audiobook.slug}/${section.id}`}
+              questions={questions}
+              answers={answers}
+            />
+
+            {section.retell && (
+              <div className="mt-3 rounded-lg bg-(--background) p-3">
+                <p className="mb-4">{retellIntro}</p>
+                <FlipCards
+                  cards={section.retell.cards.map((card) => ({
+                    frontImg: card.img,
+                    frontAlt: card.alt,
+                    backContent: card.summary,
+                    className: "aspect-3/4!",
+                  }))}
+                />
+              </div>
+            )}
+            {section.id !== summary?.id && (
+              <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--background) p-3 text-left text-sm font-bold">
+                <Checkbox
+                  ariaLabel={`${section.title} done`}
+                  checked={Boolean(completedSections[section.id])}
+                  onCheckedChange={(completed) => {
+                    setCompletedSections((current) => ({
+                      ...current,
+                      [section.id]: completed,
+                    }));
+                    setAudiobookSectionCompleted(
+                      audiobook.slug,
+                      section.id,
+                      completed,
+                    );
+                  }}
+                />
+                <span>{section.title} done</span>
+              </div>
+            )}
         </div>
       </article>
     );
