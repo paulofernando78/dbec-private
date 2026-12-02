@@ -27,7 +27,7 @@ export type AudiobookSection = AudiobookImage & {
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure";
 const audioBase =
-  "/media/audio/skills/listening/audiobooks/starter/a-new-zealand-adventure/sentences";
+  "/media/audio/skills/listening/audiobooks/starter/a-new-zealand-adventure";
 
 const sentenceTracks = (
   sectionId: string,
@@ -35,7 +35,7 @@ const sentenceTracks = (
 ): { text: string; audio: string }[] =>
   texts.map((text, index) => ({
     text,
-    audio: `${audioBase}/${sectionId}-${index + 1}.mp3`,
+    audio: `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`,
   }));
 
 export const newZealandAdventure = {
@@ -86,41 +86,16 @@ export const newZealandAdventure = {
         },
       ],
       localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-1.avif`, r2: `${imageBase}/paragraph-1.avif`, imageAlt: "Sarah and Jessica arriving in New Zealand by plane.", mediaPosition: "left",
-      // Cada frase terá seu próprio MP3; os arquivos ainda serão criados.
-      sentences: [
-        {
-          text: "Sarah and Jessica are going to New Zealand for a holiday.",
-          audio: `${audioBase}/paragraph-1-1.mp3`,
-        },
-        {
-          text: "They are very excited.",
-          audio: `${audioBase}/paragraph-1-2.mp3`,
-        },
-        {
-          text: "Jessica is near the window.",
-          audio: `${audioBase}/paragraph-1-3.mp3`,
-        },
-        {
-          text: "“Look!” she says, “There’s Auckland! We’re here!”",
-          audio: `${audioBase}/paragraph-1-4.mp3`,
-        },
-        {
-          text: "“But we’re late,” Sarah answers.",
-          audio: `${audioBase}/paragraph-1-5.mp3`,
-        },
-        {
-          text: "“When’s our bus?”",
-          audio: `${audioBase}/paragraph-1-6.mp3`,
-        },
-        {
-          text: "“At one o’clock,” Jessica says.",
-          audio: `${audioBase}/paragraph-1-7.mp3`,
-        },
-        {
-          text: "“We can get a taxi from the airport to the bus station.”",
-          audio: `${audioBase}/paragraph-1-8.mp3`,
-        },
-      ],
+      sentences: sentenceTracks("paragraph-1", [
+        "Sarah and Jessica are going to New Zealand for a holiday.",
+        "They are very excited.",
+        "Jessica is near the window.",
+        "“Look!” she says, “There’s Auckland! We’re here!”",
+        "“But we’re late,” Sarah answers.",
+        "“When’s our bus?”",
+        "“At one o’clock,” Jessica says.",
+        "“We can get a taxi from the airport to the bus station.”",
+      ]),
     },
     {
       id: "paragraph-2",
