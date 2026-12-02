@@ -3,61 +3,11 @@ import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { useState } from "react";
 import { Checkbox } from "@/components/ui/Checkbox";
 import { CalendarNotes } from "@/components/content/CalendarNotes";
+import {
+  calendarStatusOptions as statusOptions,
+  getCalendarStatusColor as getStatusColor,
+} from "@/utils/calendar-status";
 import { isHoliday } from "../../../shared/school-calendar.mjs";
-
-const statusOptions = [
-  {
-    value: "...",
-    label: "...",
-    color: "bg-gray-300 border border-gray-400 text-gray-500",
-  },
-  {
-    value: "P",
-    label: "P",
-    description: "Pending",
-    color: "bg-gray-400 border border-gray-500 text-white",
-  },
-  {
-    value: "OK",
-    label: "OK",
-    description: "Okay",
-    color: "bg-green-400 border border-green-600 text-white",
-  },
-  {
-    value: "SC",
-    label: "SC",
-    description: "Student canceled",
-    color: "bg-red-400 border border-red-600 text-white",
-  },
-  {
-    value: "TC",
-    label: "TC",
-    description: "Teacher canceled",
-    color: "bg-red-400 border border-red-600 text-white",
-  },
-  {
-    value: "R",
-    label: "R",
-    description: "Replacement",
-    color: "bg-yellow-400 border border-yellow-600 text-white",
-  },
-  {
-    value: "ROK",
-    label: "ROK",
-    description: "Replacement OK",
-    color: "bg-green-400 border border-green-700 text-white",
-  },
-  {
-    value: "H",
-    label: "H",
-    description: "Holiday",
-    color: "bg-purple-400 border border-purple-600 text-white",
-  },
-];
-
-const getStatusColor = (status: string) =>
-  statusOptions.find((option) => option.value === status)?.color ??
-  "bg-gray-100 text-gray-700";
 
 const months = [
   "January",
@@ -93,7 +43,7 @@ const getDatesInMonth = (year: number, monthIndex: number) => {
     return {
       day,
       weekday: weekdays[weekday],
-      status: isHoliday(getDateKey(year, monthIndex, day)) ? "H" : "...",
+      status: isHoliday(getDateKey(year, monthIndex, day)) ? "H" : "",
     };
   });
 };
@@ -188,20 +138,18 @@ export const Calendar = ({
             gap-2
             "
           >
-            {statusOptions
-              .filter((options) => options.value !== "...")
-              .map((option) => (
-                <li
-                  key={option.value}
-                  className="
+            {statusOptions.map((option) => (
+              <li
+                key={option.value}
+                className="
                   flex
                   items-center
                   gap-2
                   min-w-0 text-[.7rem]
                   "
-                >
-                  <span
-                    className={`
+              >
+                <span
+                  className={`
                     inline-flex
                     shrink-0
                     items-center
@@ -211,14 +159,14 @@ export const Calendar = ({
                     rounded-lg
                     ${option.color}
                 `}
-                  >
-                    {option.label}
-                  </span>
-                  <span className="[@media(max-width:420px)]:whitespace-nowrap">
-                    {option.description}
-                  </span>
-                </li>
-              ))}
+                >
+                  {option.label}
+                </span>
+                <span className="[@media(max-width:420px)]:whitespace-nowrap">
+                  {option.description}
+                </span>
+              </li>
+            ))}
           </ul>
         </Card>
       </Card>
@@ -272,7 +220,7 @@ export const Calendar = ({
 
                 const savedStatus = statuses[getDateKey(2026, monthIndex, day)];
 
-                return savedStatus !== undefined && savedStatus !== "...";
+                return savedStatus !== undefined && savedStatus !== "";
               });
               const totalClasses = visibleDates.filter(({ day, status }) => {
                 const currentStatus = lessonStatus(day, status);

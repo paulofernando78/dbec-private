@@ -1,12 +1,21 @@
 import { useEffect, useState } from "react";
 
+import { Button } from "@/components/ui/Button";
+import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { useSession } from "@/hooks/useSession";
 import { subscribeCalendarChanged } from "@/utils/calendar-events";
-import { ClockAlertIcon } from "lucide-react";
+import { getCalendarStatusOption } from "@/utils/calendar-status";
 import {
+  CalendarDays,
+  ChevronLeft,
+  ChevronRight,
+} from "lucide-react";
+import {
+  addDaysToKey,
   lessonPhase,
   nowMinutesInBrazil,
-  type LessonPhase,
+  weekdayOfKey,
+  weekStartKey,
 } from "../../../shared/school-calendar.mjs";
 
 type PendingLesson = {
@@ -17,21 +26,14 @@ type PendingLesson = {
   status: string;
 };
 
-// Verde: a aula ainda vai acontecer. Amarelo: começa em até 10 minutos.
-// Vermelho: começou e ainda não terminou. Cinza: já terminou (o nome também
-// fica cinza para o professor ver o que passou sem marcar).
-const phaseStyles: Record<
-  LessonPhase,
-  { icon: string; name: string; details: string }
-> = {
-  future: { icon: "text-green-600", name: "", details: "" },
-  soon: { icon: "text-yellow-500", name: "", details: "" },
-  now: { icon: "text-red-500", name: "", details: "" },
-  past: {
-    icon: "text-gray-400",
-    name: "text-gray-400",
-    details: "text-gray-400",
-  },
+type DayLesson = {
+  key: string;
+  name: string;
+  time: string | null;
+  statusLabel: string;
+  statusColor: string;
+  statusTitle: string;
+  isPast: boolean;
 };
 
 const getDateKey = (date: Date) =>
@@ -51,14 +53,39 @@ const formatLessonDate = (lessonDate: string) => {
   }).format(new Date(year, month - 1, day));
 };
 
-// "15:00 - 16:00" → "15:00". O cartão já mostra a hora atual por extenso; ao
-// lado da data da aula basta o horário de início.
+// "15:00 - 16:00" → "15:00". O mini calendário já diz o dia; na coluna basta o
+// horário de início.
 const formatLessonTime = (time: string | null) =>
   time?.match(/\d{1,2}:\d{2}/)?.[0] ?? null;
 
-// Lista das próximas aulas pendentes dos alunos do professor, com a cor de
-// urgência de cada uma. Só o professor enxerga outros alunos; para o aluno a
-// lista não faz sentido.
+// "2026-11-30" + "2026-12-04" → "Nov 30 – Dec 4".
+const formatWeekRange = (startKey: string, endKey: string) => {
+  const formatter = new Intl.DateTimeFormat("en-US", {
+    timeZone: "UTC",
+    month: "short",
+    day: "numeric",
+  });
+  const start = new Date(`${startKey}T00:00:00Z`);
+  const end = new Date(`${endKey}T00:00:00Z`);
+
+  if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) {
+    return `${startKey} – ${endKey}`;
+  }
+
+  return `${formatter.format(start)} – ${formatter.format(end)}`;
+};
+
+// A segunda-feira da semana atual: sábado e domingo olham para a segunda
+// seguinte, igual à API.
+const currentWeekStart = () => {
+  const today = getDateKey(new Date());
+
+  return weekStartKey(today) ?? today;
+};
+
+// Mini calendário da semana (MON–FRI) com as aulas de cada dia e o status
+// marcado no calendário do aluno. Só o professor enxerga outros alunos; para o
+// aluno o cartão não faz sentido.
 export const StudentCalendarCard = ({
   className = "",
 }: {
@@ -68,12 +95,14 @@ export const StudentCalendarCard = ({
   const isTeacher = session?.role === "teacher";
   const teacherId = session?.userId;
   const [now, setNow] = useState<Date | null>(null);
+  const [weekOffset, setWeekOffset] = useState(0);
+  const [weekStart, setWeekStart] = useState<string | null>(null);
   const [lessons, setLessons] = useState<PendingLesson[]>([]);
   const [isLessonLoading, setIsLessonLoading] = useState(true);
   const [lessonError, setLessonError] = useState(false);
 
   // A cor muda sozinha quando o horário da aula chega; um tique por minuto
-  // basta para o amarelo/vermelho/cinza acompanharem o relógio.
+  // basta para o amarelo/vermelho acompanharem o relógio.
   useEffect(() => {
     let intervalId: number | undefined;
     const currentTime = new Date();
@@ -93,6 +122,7 @@ export const StudentCalendarCard = ({
 
   useEffect(() => {
     if (!isTeacher) {
+      setWeekStart(null);
       setLessons([]);
       setIsLessonLoading(false);
       setLessonError(false);
@@ -101,10 +131,12 @@ export const StudentCalendarCard = ({
 
     let cancelled = false;
 
-    const loadNextLessons = async () => {
+    const loadWeek = async () => {
       try {
+        const today = getDateKey(new Date());
+        const targetWeek = addDaysToKey(currentWeekStart(), weekOffset * 7);
         const response = await fetch(
-          `/api/next-lesson?today=${getDateKey(new Date())}`,
+          `/api/next-lesson?today=${today}&weekStart=${targetWeek}`,
           { headers: { Accept: "application/json" }, cache: "no-store" },
         );
 
@@ -116,12 +148,13 @@ export const StudentCalendarCard = ({
         }
 
         const result = (await response.json()) as {
-          lesson?: PendingLesson | null;
+          weekStart?: string | null;
           lessons?: PendingLesson[];
         };
 
         if (!cancelled) {
-          setLessons(result.lessons ?? (result.lesson ? [result.lesson] : []));
+          setWeekStart(result.weekStart ?? null);
+          setLessons(result.lessons ?? []);
           setLessonError(false);
         }
       } catch {
@@ -133,21 +166,21 @@ export const StudentCalendarCard = ({
     };
 
     setIsLessonLoading(true);
-    void loadNextLessons();
+    void loadWeek();
 
     // O calendário muda enquanto a página está aberta; confere a cada minuto e
     // na volta para a aba.
     const intervalId = window.setInterval(() => {
-      if (document.visibilityState === "visible") void loadNextLessons();
+      if (document.visibilityState === "visible") void loadWeek();
     }, 60_000);
 
     const refreshWhenVisible = () => {
-      if (document.visibilityState === "visible") void loadNextLessons();
+      if (document.visibilityState === "visible") void loadWeek();
     };
 
     // Mudou o status para "P" no calendário? Atualiza na hora, sem reload.
     const unsubscribe = subscribeCalendarChanged(() => {
-      if (document.visibilityState === "visible") void loadNextLessons();
+      if (document.visibilityState === "visible") void loadWeek();
     });
 
     window.addEventListener("focus", refreshWhenVisible);
@@ -160,58 +193,154 @@ export const StudentCalendarCard = ({
       window.removeEventListener("focus", refreshWhenVisible);
       document.removeEventListener("visibilitychange", refreshWhenVisible);
     };
-  }, [isTeacher, teacherId]);
+  }, [isTeacher, teacherId, weekOffset]);
 
   if (!isTeacher || lessonError || !now) return null;
 
   const today = getDateKey(now);
   const nowMinutes = nowMinutesInBrazil(now);
+  const days = weekStart
+    ? Array.from({ length: 5 }, (_, index) => {
+        const key = addDaysToKey(weekStart, index);
+
+        return {
+          key,
+          label: weekdayOfKey(key),
+          number: Number(key.slice(8, 10)),
+          full: formatLessonDate(key),
+        };
+      })
+    : [];
+
+  // Agrupa por dia uma vez só. Aula já terminada continua na lista, só que
+  // mais apagada.
+  const lessonsByDay = new Map<string, DayLesson[]>();
+
+  for (const lesson of lessons) {
+    const status = getCalendarStatusOption(lesson.status);
+
+    // Status fora da legenda (linhas antigas) não aparece.
+    if (!status) continue;
+
+    const phase = lessonPhase(
+      lesson.lessonDate,
+      lesson.time,
+      today,
+      nowMinutes,
+    );
+
+    const dayLessons = lessonsByDay.get(lesson.lessonDate) ?? [];
+    dayLessons.push({
+      key: `${lesson.studentId}-${lesson.lessonDate}`,
+      name: lesson.name,
+      time: formatLessonTime(lesson.time),
+      statusLabel: status.label,
+      statusColor: status.color,
+      statusTitle: status.description ?? status.label,
+      isPast: phase === "past",
+    });
+    lessonsByDay.set(lesson.lessonDate, dayLessons);
+  }
+
+  const hasLessons = lessonsByDay.size > 0;
+  const weekLabel = weekStart
+    ? formatWeekRange(weekStart, addDaysToKey(weekStart, 4))
+    : "";
 
   return (
-    <ul className={`grid gap-0.5 ${className}`} aria-live="polite">
-      {isLessonLoading ? (
-        <li className="text-gray-500">…</li>
-      ) : lessons.length > 0 ? (
-        lessons.map((lesson) => {
-          const phase = lessonPhase(
-            lesson.lessonDate,
-            lesson.time,
-            today,
-            nowMinutes,
-          );
-          const styles = phaseStyles[phase] ?? phaseStyles.future;
-          const lessonTime = formatLessonTime(lesson.time);
-          const lessonDate =
-            lesson.lessonDate !== today
-              ? formatLessonDate(lesson.lessonDate)
-              : null;
-          const lessonDetails = [lessonDate, lessonTime].filter(Boolean);
+    <div className={`min-w-0 flex-1 ${className}`}>
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-1">
+          <Button
+            ariaLabel="Previous week"
+            icon={<ChevronLeft />}
+            onClick={() => setWeekOffset((offset) => offset - 1)}
+          />
+          <Button
+            ariaLabel="Next week"
+            icon={<ChevronRight />}
+            onClick={() => setWeekOffset((offset) => offset + 1)}
+          />
+          <Button
+            ariaLabel="Today"
+            icon={<CalendarDays />}
+            onClick={() => setWeekOffset(0)}
+            disabled={weekOffset === 0}
+          />
+        </div>
+        <span className="text-xs font-semibold text-gray-500">{weekLabel}</span>
+        <DateTimeCard />
+      </div>
 
-          return (
-            <li
-              key={`${lesson.studentId}-${lesson.lessonDate}`}
-              className="flex flex-wrap items-center justify-center gap-x-1.5"
-            >
-              <ClockAlertIcon
-                aria-hidden="true"
-                className={`size-4 shrink-0 ${styles.icon}`}
-              />
-              <span className={`font-semibold ${styles.name}`}>
-                {lesson.name}
-              </span>
-              {lessonDetails.length > 0 && (
-                <span
-                  className={`whitespace-nowrap tabular-nums ${styles.details}`}
-                >
-                  ({lessonDetails.join(" · ")})
-                </span>
-              )}
-            </li>
-          );
-        })
-      ) : (
-        <li className="text-gray-500">no pending lessons</li>
-      )}
-    </ul>
+      {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
+          cartão e não empurra o conteúdo da página. */}
+      <div className="flex min-h-35 flex-col justify-center" aria-live="polite">
+        {isLessonLoading ? (
+          <p className="text-center text-gray-500">…</p>
+        ) : hasLessons ? (
+          <div className="overflow-x-auto pb-1">
+            <ul className="grid min-w-125 grid-cols-5 gap-2">
+              {days.map((day) => {
+                const dayLessons = lessonsByDay.get(day.key) ?? [];
+                const isToday = day.key === today;
+
+                return (
+                  <li
+                    key={day.key}
+                    className={`min-w-0 rounded-lg px-1.5 py-1 ${
+                      isToday ? "bg-(--background)" : ""
+                    }`}
+                  >
+                    <p
+                      className={`text-center text-[.65rem] font-bold uppercase tracking-wide ${
+                        isToday
+                          ? "text-gray-700 dark:text-gray-100"
+                          : "text-gray-500"
+                      }`}
+                      title={day.full}
+                    >
+                      {day.label}
+                      <span className="ml-1 font-normal tabular-nums opacity-70">
+                        {day.number}
+                      </span>
+                    </p>
+                    <ul className="mt-1 grid gap-1">
+                      {dayLessons.map((lesson) => (
+                        <li
+                          key={lesson.key}
+                          className={`flex min-w-0 flex-col items-center leading-tight ${
+                            lesson.isPast ? "opacity-60" : ""
+                          }`}
+                        >
+                          <span className="flex items-center gap-1">
+                            <span
+                              className={`inline-flex h-4 w-7 shrink-0 items-center justify-center rounded-md text-[.6rem] font-bold leading-none ${lesson.statusColor}`}
+                              title={lesson.statusTitle}
+                            >
+                              {lesson.statusLabel}
+                            </span>
+                            <span className="text-[.7rem] font-semibold tabular-nums">
+                              {lesson.time ?? "—"}
+                            </span>
+                          </span>
+                          <span
+                            className="w-full break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300"
+                            title={lesson.name}
+                          >
+                            {lesson.name}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ) : (
+          <p className="text-center text-gray-500">no lessons this week</p>
+        )}
+      </div>
+    </div>
   );
 };

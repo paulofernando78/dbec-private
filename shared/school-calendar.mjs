@@ -113,30 +113,56 @@ export const lessonEndMinutes = (time) => {
   return range ? Number(range[3]) * 60 + Number(range[4]) : start + 60;
 };
 
-// Quanto falta para a aula começar para o ícone ficar amarelo.
-export const LESSON_SOON_MINUTES = 10;
+// "2026-12-02" → "2026-11-30" (a segunda-feira da semana). Sábado e domingo
+// apontam para a segunda seguinte: o mini calendário do cartão mostra MON–FRI.
+export const weekStartKey = (dateKey) => {
+  const date = new Date(`${dateKey}T00:00:00Z`);
 
-// Estado da aula usada pelas cores do cartão:
-// - "future": ainda vai acontecer (verde);
-// - "soon": começa em até 10 minutos (amarelo);
-// - "now": já começou e ainda não terminou (vermelho);
-// - "past": já terminou (cinza).
+  if (Number.isNaN(date.getTime())) return null;
+
+  const weekday = date.getUTCDay();
+  const offset = weekday === 0 ? 1 : weekday === 6 ? 2 : 1 - weekday;
+  date.setUTCDate(date.getUTCDate() + offset);
+
+  return date.toISOString().slice(0, 10);
+};
+
+export const addDaysToKey = (dateKey, days) => {
+  const date = new Date(`${dateKey}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+
+  return date.toISOString().slice(0, 10);
+};
+
+export const weekdayOfKey = (dateKey) =>
+  SCHOOL_WEEKDAYS[new Date(`${dateKey}T00:00:00Z`).getUTCDay()];
+
+// Janelas das cores do ícone: amarelo na última hora e vermelho nos últimos
+// dez minutos, até a aula terminar.
+export const LESSON_SOON_MINUTES = 60;
+export const LESSON_URGENT_MINUTES = 10;
+
+// Estado da aula usada pelas cores do ícone:
+// - "later": ainda falta mais de uma hora (cinza);
+// - "soon": começa em até uma hora (amarelo);
+// - "urgent": começa em até dez minutos ou já está acontecendo (vermelho);
+// - "past": já terminou (não aparece no cartão).
 export const lessonPhase = (lessonDate, time, today, nowMinutes) => {
-  if (lessonDate > today) return "future";
+  if (lessonDate > today) return "later";
+
+  if (lessonDate < today) return "past";
 
   const start = lessonStartMinutes(time);
 
-  if (lessonDate < today || start === null) {
-    return lessonDate < today ? "past" : "future";
-  }
+  if (start === null) return "later";
 
   const end = lessonEndMinutes(time) ?? start + 60;
 
   if (nowMinutes >= end) return "past";
-  if (nowMinutes >= start) return "now";
+  if (nowMinutes >= start - LESSON_URGENT_MINUTES) return "urgent";
   if (nowMinutes >= start - LESSON_SOON_MINUTES) return "soon";
 
-  return "future";
+  return "later";
 };
 
 // "Tue / Fri" → Set { "Tue", "Fri" }. Ignora espaços e entradas vazias.

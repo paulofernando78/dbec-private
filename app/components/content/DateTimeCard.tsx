@@ -36,10 +36,11 @@ export const DateTimeCard = () => {
     <div
       className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-end flex-col`}
     >
-      <div className="flex flex-col">
+      <div className="flex gap-2 text-sm">
         <time dateTime={now.toISOString()} className="font-bold">
           {fullDate}
         </time>
+        <span>|</span>
         <time dateTime={now.toISOString()} className="tabular-nums font-bold">
           {fullTime}
         </time>

@@ -1,7 +1,7 @@
 import { readCookie, verifySession } from "../_auth.js";
 import { loadAccessibleStudent } from "../_ownership.js";
 
-const statuses = new Set(["...", "P", "OK", "ROK", "SC", "TC", "R", "H"]);
+const statuses = new Set(["P", "OK", "ROK", "SC", "TC", "R", "H"]);
 
 export async function onRequestPut(context) {
   const session = await verifySession(

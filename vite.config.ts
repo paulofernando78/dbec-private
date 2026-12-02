@@ -21,7 +21,7 @@ import { synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tt
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
 import { rosterSignature } from "./shared/roster-version.mjs";
-import { lessonDateKeys, todayDateKey } from "./shared/school-calendar.mjs";
+import { addDaysToKey, lessonDateKeys, todayDateKey, weekStartKey } from "./shared/school-calendar.mjs";
 
 import { students as developmentStudents } from "./app/data/students";
 
@@ -36,7 +36,6 @@ const localCalendar = new Map<
   Map<string, { status: string; replacementDate: string | null }>
 >();
 const localCalendarStatuses = new Set([
-  "...",
   "P",
   "OK",
   "ROK",
@@ -1366,15 +1365,23 @@ const localAuth = (): Plugin => ({
           return;
         }
 
-        const requestedToday = new URL(
-          request.url ?? "",
-          "http://localhost",
-        ).searchParams.get("today");
+        const params = new URL(request.url ?? "", "http://localhost")
+          .searchParams;
+        const requestedToday = params.get("today");
         const today = /^\d{4}-\d{2}-\d{2}$/.test(requestedToday ?? "")
           ? requestedToday!
           : new Date().toISOString().slice(0, 10);
 
-        const pending = [...localStudents.values()]
+        const requestedWeekStart = params.get("weekStart");
+        const weekStart =
+          (/^\d{4}-\d{2}-\d{2}$/.test(requestedWeekStart ?? "")
+            ? weekStartKey(requestedWeekStart!)
+            : null) ??
+          weekStartKey(today) ??
+          weekStartKey(new Date().toISOString().slice(0, 10))!;
+        const weekEnd = addDaysToKey(weekStart, 4);
+
+        const lessons = [...localStudents.values()]
           .filter((student) => ownsLocalStudent(viewer, student))
           .flatMap((student) => {
             // Mesmo efeito de syncPendingLessons na rota de produção: a leitura
@@ -1384,7 +1391,8 @@ const localAuth = (): Plugin => ({
 
             return [...(localCalendar.get(student.studentId) ?? new Map())].flatMap(
               ([lessonDate, entry]) =>
-                entry.status === "P" && lessonDate >= today
+                lessonDate >= weekStart &&
+                lessonDate <= weekEnd
                   ? [
                       {
                         lessonDate,
@@ -1402,13 +1410,10 @@ const localAuth = (): Plugin => ({
               a.lessonDate.localeCompare(b.lessonDate) ||
               a.time.localeCompare(b.time) ||
               a.name.localeCompare(b.name),
-          )
-          .slice(0, 3);
+          );
 
         response.statusCode = 200;
-        response.end(
-          JSON.stringify({ lesson: pending[0] ?? null, lessons: pending }),
-        );
+        response.end(JSON.stringify({ weekStart, lessons }));
       },
     );
 

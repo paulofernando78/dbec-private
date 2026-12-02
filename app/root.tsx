@@ -84,6 +84,7 @@ function AppContent() {
   const [isDarkMode, setIsDarkMode] = useState(false);
   const session = useSession();
   const isAuthenticated = Boolean(session);
+  const isTeacher = session?.role === "teacher";
   // O “buy me a coffee” é um convite para quem ainda não entrou (“start free”).
   // Depois do login ele sai do topo e, no mesmo lugar, entra a faixa da conta.
   const showCoffee = !session;
@@ -254,11 +255,14 @@ function AppContent() {
           </Card>
         )}
         <Card className="flex justify-between">
-          <AccountBar className="self-start"/>
-          <StudentCalendarCard />
-          <DateTimeCard />
+          <AccountBar className="self-start" />
+          {/* O professor vê o relógio dentro do StudentCalendarCard; aluno e
+              visitante continuam vendo aqui. */}
+          {!isTeacher && <DateTimeCard />}
         </Card>
-
+        <Card>
+          <StudentCalendarCard />
+        </Card>
         <Header />
         <div className="app-content">
           <div

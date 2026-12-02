@@ -1,11 +1,15 @@
-// Próximas aulas ainda marcadas como pendentes (P) no calendário.
+// Aulas da semana com o status marcado, para o mini calendário do topo.
 //
-// O DateTimeCard no topo lista os próximos alunos pendentes. Percorre as
-// entradas de calendário dos alunos do professor e devolve até três delas, a
-// partir de hoje: o cartão é estreito e mostra no máximo três datas por vez.
+// O StudentCalendarCard mostra uma coluna por dia útil (MON–FRI) com as aulas
+// de cada data e o legend que o professor marcou no calendário do aluno (P, OK,
+// SC, ROK…). A semana padrão é a de `today`; sábado e domingo já apontam para a
+// segunda seguinte, senão o cartão ficaria vazio no fim de semana.
 //
-// As aulas de hoje que já terminaram continuam na lista para o professor ver o
-// que ficou sem marcar; o cartão pinta essas linhas de cinza.
+// `weekStart` (opcional) navega para outra semana: o cartão manda sempre uma
+// segunda-feira.
+//
+// As aulas que já passaram continuam aparecendo, com cor mais suave, para o
+// professor enxergar a semana inteira.
 //
 // `today` vem do navegador (fuso local do professor). O servidor roda em UTC, e
 // sem esse parâmetro a virada do dia poderia mostrar a aula de ontem à noite.
@@ -13,12 +17,14 @@
 import { readCookie, verifySession } from "../_auth.js";
 import { syncPendingLessons } from "../_calendar.js";
 import { isAdmin } from "../_ownership.js";
+import {
+  addDaysToKey,
+  weekStartKey,
+} from "../../shared/school-calendar.mjs";
 
 const noStoreHeaders = {
   "Cache-Control": "no-store",
 };
-
-const MAX_LESSONS = 3;
 
 const json = (body, status = 200) =>
   Response.json(body, { status, headers: noStoreHeaders });
@@ -49,11 +55,19 @@ export async function onRequestGet(context) {
   }
 
   if (!isAdmin(session) && !Number.isInteger(session.userId)) {
-    return json({ lesson: null, lessons: [] });
+    return json({ weekStart: null, lessons: [] });
   }
 
   const requestedToday = new URL(context.request.url).searchParams.get("today");
   const today = isDateKey(requestedToday) ? requestedToday : currentDateKey();
+  const requestedWeekStart = new URL(context.request.url).searchParams.get(
+    "weekStart",
+  );
+  const weekStart =
+    (isDateKey(requestedWeekStart) ? weekStartKey(requestedWeekStart) : null) ??
+    weekStartKey(today) ??
+    weekStartKey(currentDateKey());
+  const weekEnd = addDaysToKey(weekStart, 4);
 
   // As datas pendentes só eram criadas ao cadastrar/editar o aluno. Quem já
   // existia antes disso (ou foi ajustado fora do cadastro) ficava sem "P" e
@@ -85,25 +99,21 @@ export async function onRequestGet(context) {
         `SELECT ${lessonColumns}
          FROM calendar_entries
          JOIN users ON users.id = calendar_entries.student_id
-         WHERE calendar_entries.status = 'P'
-           AND calendar_entries.lesson_date >= ?
+         WHERE calendar_entries.lesson_date BETWEEN ? AND ?
            AND users.role = 'student'
-         ORDER BY calendar_entries.lesson_date, users.class_time, users.display_name
-         LIMIT ${MAX_LESSONS}`,
-      ).bind(today)
+         ORDER BY calendar_entries.lesson_date, users.class_time, users.display_name`,
+      ).bind(weekStart, weekEnd)
     : context.env.DB.prepare(
         `SELECT ${lessonColumns}
          FROM calendar_entries
          JOIN users ON users.id = calendar_entries.student_id
-         WHERE calendar_entries.status = 'P'
-           AND calendar_entries.lesson_date >= ?
+         WHERE calendar_entries.lesson_date BETWEEN ? AND ?
            AND users.role = 'student'
            AND users.teacher_id = ?
-         ORDER BY calendar_entries.lesson_date, users.class_time, users.display_name
-         LIMIT ${MAX_LESSONS}`,
-      ).bind(today, session.userId);
+         ORDER BY calendar_entries.lesson_date, users.class_time, users.display_name`,
+      ).bind(weekStart, weekEnd, session.userId);
 
   const { results: lessons = [] } = await query.all();
 
-  return json({ lesson: lessons[0] ?? null, lessons });
+  return json({ weekStart, lessons });
 }
