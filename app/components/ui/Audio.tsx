@@ -5,6 +5,12 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { LoaderCircle, Lock, Pause, Play, Rabbit, Turtle } from "lucide-react";
 
 import { Button } from "@/components/ui/Button/Button";
+import {
+  audioElementOwner,
+  releaseAudio,
+  startAudio,
+  type AudioOwner,
+} from "@/utils/audio-playback";
 
 type AudioSource = string | { src: string; fallbackText?: string };
 
@@ -24,10 +30,11 @@ type AudioProps = {
   locked?: boolean;
 };
 
-let currentGlobalAudio: HTMLAudioElement | null = null;
 let currentUtterance: SpeechSynthesisUtterance | null = null;
 let currentUtteranceReset: (() => void) | null = null;
 let speechRequestId = 0;
+
+const speechOwner: AudioOwner = { stop: () => stopCurrentSpeech() };
 
 const isAudioFileSource = (source: string) =>
   /\.(mp3|wav|ogg)(?:[?#]|$)/i.test(source);
@@ -44,6 +51,8 @@ const stopCurrentSpeech = () => {
   const resetPreviousAudio = currentUtteranceReset;
   currentUtteranceReset = null;
   resetPreviousAudio?.();
+
+  releaseAudio(speechOwner);
 };
 
 const selectBestVoice = (voices: SpeechSynthesisVoice[], language: string) => {
@@ -184,9 +193,7 @@ export const Audio = ({
       el.load();
     }
 
-    if (currentGlobalAudio === el) {
-      currentGlobalAudio = null;
-    }
+    if (el) releaseAudio(audioElementOwner(el));
 
     setLoading(false);
     setPlaying(false);
@@ -221,9 +228,10 @@ export const Audio = ({
     el.src = sources[nextIndex].src;
     el.load();
 
+    startAudio(audioElementOwner(el));
+
     try {
       await el.play();
-      currentGlobalAudio = el;
     } catch {
       playCurrentSourceFallback();
     }
@@ -236,13 +244,8 @@ export const Audio = ({
     startOffset = 0,
   ) => {
     stopCurrentSpeech();
+    startAudio(speechOwner);
     setLoading(true);
-
-    if (currentGlobalAudio) {
-      currentGlobalAudio.pause();
-      currentGlobalAudio.currentTime = 0;
-      currentGlobalAudio = null;
-    }
 
     const requestId = speechRequestId;
 
@@ -374,13 +377,6 @@ export const Audio = ({
 
     stopCurrentSpeech();
 
-    // Is there another audio being played?
-    if (currentGlobalAudio && currentGlobalAudio !== el) {
-      // if so, stop it
-      currentGlobalAudio.pause();
-      currentGlobalAudio.currentTime = 0;
-    }
-
     setLoading(true);
     playbackRequestRef.current += 1;
     playbackActiveRef.current = true;
@@ -393,10 +389,13 @@ export const Audio = ({
       el.load();
     }
 
+    // Starting a paragraph stops any other player (a sentence clip, another
+    // paragraph or the browser voice) before this one makes a sound.
+    startAudio(audioElementOwner(el));
+
     try {
       await el.play();
 
-      currentGlobalAudio = el;
       setLoading(false);
       setPlaying(true);
     } catch (error) {
@@ -412,7 +411,7 @@ export const Audio = ({
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
 
-    if (utteranceRef.current) {
+    if (utteranceRef.current || !isAudioFile) {
       stopCurrentSpeech();
       return;
     }
@@ -425,9 +424,7 @@ export const Audio = ({
     playlistIndexRef.current = 0;
     advancingPlaylistRef.current = false;
 
-    if (currentGlobalAudio === el) {
-      currentGlobalAudio = null;
-    }
+    releaseAudio(audioElementOwner(el));
 
     setPlaying(false);
     setProgress(0);
@@ -459,10 +456,8 @@ export const Audio = ({
 
     playbackRequestRef.current += 1;
 
-    // If this audio was the global one, clear it
-    if (currentGlobalAudio === el) {
-      currentGlobalAudio = null;
-    }
+    // Pausing gives up the turn so another player can start cleanly.
+    releaseAudio(audioElementOwner(el));
 
     setLoading(false);
     setPlaying(false);

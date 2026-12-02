@@ -431,7 +431,7 @@ export const tinkersIsland = {
           text: [
             "Sam Tinker stands up in the small boat. He puts one hand across his eyes. “Yes, Jenny, you’re right! I can see it. There ",
             italic("is"),
-            " an island!!”",
+            " an island!”",
           ],
         },
       ],
@@ -448,7 +448,7 @@ export const tinkersIsland = {
         "“Do you think there’s an island near here?”",
         "Sam Tinker stands up in the small boat.",
         "He puts one hand across his eyes.",
-        "“Yes, Jenny, you’re right! I can see it. There is an island!!”",
+        "“Yes, Jenny, you’re right! I can see it. There is an island!”",
       ]),
     },
     {
@@ -929,13 +929,14 @@ export const tinkersIsland = {
         "Sam and Jenny on the deck of the Red Rose, looking back at Tinkers Island for the last time.",
       mediaPosition: "left",
       sentences: sentenceTracks("paragraph-15", [
-        "That evening one of the men says to the Tinkers, “Our ship, the Red Rose, is going to America. Come with us. You can start a new life there.”",
+        "That evening one of the men says to the Tinkers, “Our ship, the Red Rose, is going to America.",
+        "Come with us.",
+        "You can start a new life there.”",
         "The next day is January 1st, 1800.",
         "Sam and Jenny are on the Red Rose.",
         "They are happy, but sad, too.",
         "The island is very small now.",
-        "“Goodbye, Tinkers Island,” they say.",
-        "“Goodbye. Goodbye.”",
+        "“Goodbye, Tinkers Island,” they say. “Goodbye. Goodbye.”",
       ]),
     },
     {

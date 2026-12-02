@@ -11,6 +11,11 @@ import {
 
 import { Button } from "@/components/ui/Button";
 import {
+  audioElementOwner,
+  releaseAudio,
+  startAudio,
+} from "@/utils/audio-playback";
+import {
   loadYouTubeApi,
   youTubeVideoId,
   type YouTubePlayer,
@@ -355,6 +360,16 @@ function SingleMediaStopsPlayer({
 
   const mediaElement = () => audioRef.current ?? videoRef.current;
 
+  const claimAudioPlayback = () => {
+    const element = audioRef.current;
+    if (element) startAudio(audioElementOwner(element));
+  };
+
+  const releaseAudioPlayback = () => {
+    const element = audioRef.current;
+    if (element) releaseAudio(audioElementOwner(element));
+  };
+
   const readTime = () =>
     youtubeRef.current
       ? youtubeRef.current.getCurrentTime()
@@ -374,7 +389,10 @@ function SingleMediaStopsPlayer({
       return;
     }
 
-    void mediaElement()?.play().catch(() => {});
+    if (media.kind === "audio") claimAudioPlayback();
+    void mediaElement()
+      ?.play()
+      .catch(() => {});
   };
 
   const pause = () => {
@@ -383,6 +401,7 @@ function SingleMediaStopsPlayer({
       return;
     }
 
+    if (media.kind === "audio") releaseAudioPlayback();
     mediaElement()?.pause();
   };
 
@@ -706,6 +725,26 @@ function ClipsStopsPlayer({
   const activeIndexRef = useRef(activeIndex);
   activeIndexRef.current = activeIndex;
 
+  // Sentence clips share the page with paragraph narration: claiming the
+  // playback stops whatever else is sounding.
+  const claimPlayback = () => {
+    const audio = audioRef.current;
+    if (audio) startAudio(audioElementOwner(audio));
+  };
+
+  const releasePlayback = () => {
+    const audio = audioRef.current;
+    if (audio) releaseAudio(audioElementOwner(audio));
+  };
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    return () => {
+      audio?.pause();
+      if (audio) releaseAudio(audioElementOwner(audio));
+    };
+  }, []);
+
   const starts = useMemo(() => {
     const result: number[] = [];
     let total = 0;
@@ -810,7 +849,10 @@ function ClipsStopsPlayer({
     setIsReady(false);
     setError(false);
 
-    if (autoplay) void audio.play().catch(() => setError(true));
+    if (autoplay) {
+      claimPlayback();
+      void audio.play().catch(() => setError(true));
+    }
   };
 
   const play = () => {
@@ -822,10 +864,14 @@ function ClipsStopsPlayer({
       return;
     }
 
+    claimPlayback();
     void audio.play().catch(() => setError(true));
   };
 
-  const pause = () => audioRef.current?.pause();
+  const pause = () => {
+    releasePlayback();
+    audioRef.current?.pause();
+  };
 
   const toggle = () => {
     if (isPlaying) pause();
@@ -871,6 +917,7 @@ function ClipsStopsPlayer({
             offset,
             Math.max(0, audio.duration - 0.05),
           );
+          claimPlayback();
           void audio.play().catch(() => setError(true));
         },
         { once: true },
@@ -881,6 +928,7 @@ function ClipsStopsPlayer({
     if (Number.isFinite(audio.duration)) {
       audio.currentTime = Math.min(offset, Math.max(0, audio.duration - 0.05));
     }
+    claimPlayback();
     void audio.play().catch(() => setError(true));
   };
 
@@ -932,6 +980,7 @@ function ClipsStopsPlayer({
     });
 
     if (pauseOnStopRef.current) {
+      releasePlayback();
       onStopRef.current?.(
         { time: start + clipDuration, label: clips[index]?.label },
         index,
@@ -940,6 +989,7 @@ function ClipsStopsPlayer({
     }
 
     if (index + 1 < clips.length) loadClip(index + 1, true);
+    else releasePlayback();
   };
 
   const state: StopsPlayerState = {
