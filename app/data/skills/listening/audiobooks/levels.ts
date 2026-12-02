@@ -103,7 +103,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         title: "Tinkers Island",
         description:
           "A girl disguises herself as a boy to rescue her father from a prison ship bound for Australia.",
-        duration: "08:00",
+        duration: "07:27",
       },
       {
         slug: "who-wants-to-be-a-star",

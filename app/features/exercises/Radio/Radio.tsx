@@ -6,10 +6,9 @@ import { Text } from "@/components/content/Text";
 
 import type { RichContent } from "@/helpers/content";
 
-import { Check, RotateCcw, X } from "lucide-react";
+import { Check, RotateCcw, X, ArrowRight } from "lucide-react";
 import { recordExerciseAttempt } from "@/utils/student-report";
 
-const ADVANCE_DELAY_MS = 1400;
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 type RadioOption = {
@@ -112,22 +111,6 @@ const RadioComponent = ({
     onCompletionChange?.(true);
   }, [allSolved]);
 
-  useEffect(() => {
-    if (!currentSolved || total < 2 || completed) return;
-
-    const timeout = window.setTimeout(() => {
-      if (currentIndex === total - 1) {
-        setCompleted(true);
-        return;
-      }
-
-      setCurrentIndex((index) => index + 1);
-      setFeedback(null);
-    }, ADVANCE_DELAY_MS);
-
-    return () => window.clearTimeout(timeout);
-  }, [currentSolved, currentIndex, completed, total]);
-
   const handleSelect = (optionIndex: number) => {
     if (currentSolved || currentWrong.includes(optionIndex)) return;
 
@@ -155,6 +138,18 @@ const RadioComponent = ({
     setFeedback("wrong");
   };
 
+  const handleNext = () => {
+    if (!currentSolved) return;
+
+    if (currentIndex >= total - 1) {
+      setCompleted(true);
+      return;
+    }
+
+    setCurrentIndex((index) => index + 1);
+    setFeedback(null);
+  };
+
   const handleReset = () => {
     setCurrentIndex(0);
     setSolved({});
@@ -178,7 +173,9 @@ const RadioComponent = ({
           </span>
           <p className="text-xl font-black text-green-900">Well done!</p>
           <p className="text-green-800">
-            You answered all {total} questions.
+            {total === 1
+              ? "You answered the question."
+              : `You answered all ${total} questions.`}
           </p>
           {score && (
             <p className="text-sm font-semibold text-green-700">
@@ -303,6 +300,14 @@ const RadioComponent = ({
               );
             })}
           </div>
+
+          {currentSolved && (
+            <div className="mt-4 flex justify-end">
+              <Button icon={<ArrowRight />} onClick={handleNext}>
+                Next
+              </Button>
+            </div>
+          )}
         </div>
       </div>
 
