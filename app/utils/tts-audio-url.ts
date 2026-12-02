@@ -29,6 +29,16 @@ const slug = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
+// Server TTS is generated only for the dictionary: the headword and its
+// examples. Every other page speaks with the browser voice.
+export const dictionaryTtsFolderPrefix = "dictionary/";
+
+export const isDictionaryTtsFolder = (folder?: string) =>
+  Boolean(
+    folder &&
+      (folder === "dictionary" || folder.startsWith(dictionaryTtsFolderPrefix)),
+  );
+
 /** Hash curto do texto falado; é o `h` da URL e a metadata gravada no R2. */
 export const ttsTextHash = (text: string) => shortHash(text.trim());
 
@@ -52,66 +62,22 @@ export const ttsAudioName = (text: string) => {
     : base;
 };
 
-/**
- * Converte a rota atual na pasta de mídia correspondente, seguindo a mesma
- * hierarquia da navegação usada em local-media/audio.
- */
-export const ttsFolderForPath = (pathname: string) => {
-  const parts = pathname
-    .split("/")
-    .map(slug)
-    .filter(Boolean);
-
-  if (!parts.length) return "pages/home";
-
-  const [root, ...rest] = parts;
-
-  if (root === "course" || root === "travel") {
-    const isTravel = root === "travel";
-    const level = isTravel ? undefined : rest[0];
-    const tail = isTravel ? rest : rest.slice(1);
-
-    if (!isTravel && !level) return "learn/course";
-
-    const grouped: string[] = [];
-    for (let index = 0; index < tail.length; index += 2) {
-      const key = tail[index];
-      const value = tail[index + 1];
-      grouped.push(value ? `${key}-${value}` : key);
-      if (!value) break;
-    }
-
-    return isTravel
-      ? ["learn", "specific-purposes", "travel", ...grouped].join("/")
-      : ["learn", "course", level ?? "", ...grouped].join("/");
-  }
-
-  if (root === "audiobooks") {
-    return ["skills", "listening", "audiobooks", ...rest].join("/");
-  }
-
-  if (
-    root === "vocabulary" ||
-    root === "expressions" ||
-    root === "grammar" ||
-    root === "pronunciation"
-  ) {
-    return ["language", root, ...rest].join("/");
-  }
-
-  if (root === "culture") return ["content", "culture", ...rest].join("/");
-  if (root === "songs") return ["content", "songs", ...rest].join("/");
-
-  return ["pages", root, ...rest].join("/");
-};
-
 /** Audio compartilhado de uma palavra do dicionário. */
 export const dictionaryTtsFolder = (word: string) =>
   `dictionary/${slug(word).charAt(0) || "a"}`;
 
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
-  if (!value) return "";
+
+  // The server synthesizes only dictionary words and examples, and only up to
+  // maxTtsTextLength. Anything else is spoken by the browser voice.
+  if (
+    !value ||
+    value.length > maxTtsTextLength ||
+    !isDictionaryTtsFolder(options.folder)
+  ) {
+    return "";
+  }
 
   const params = new URLSearchParams({
     v: String(ttsAudioVersion),
@@ -123,11 +89,4 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   if (options.name) params.set("name", options.name);
 
   return `/api/dictionary-tts.wav?${params.toString()}`;
-};
-
-/** Server TTS only accepts short texts; longer ones keep the browser voice. */
-export const ttsAudioUrlForText = (text: string, options: TtsAudioOptions = {}) => {
-  const value = text.trim();
-  if (!value || value.length > maxTtsTextLength) return "";
-  return ttsAudioUrl(value, options);
 };

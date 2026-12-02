@@ -145,6 +145,14 @@ const normalizeTtsTextHash = (value?: string | null) => {
   return /^[0-9a-f]{8,64}$/.test(hash) ? hash : null;
 };
 
+// TTS exists only for the dictionary: the headword and its examples. Every
+// other page uses the browser voice, so refuse any other folder before
+// spending provider quota.
+const isDictionaryTtsFolder = (folder: string | null) =>
+  Boolean(
+    folder && (folder === "dictionary" || folder.startsWith("dictionary/")),
+  );
+
 const localTtsFileBase = (folder: string, name: string) =>
   resolve(localMediaAudioRoot(), folder, name);
 
@@ -742,6 +750,16 @@ const localAuth = (): Plugin => ({
           }
 
           const folder = normalizeTtsFolder(url.searchParams.get("folder"));
+          if (!isDictionaryTtsFolder(folder)) {
+            response.statusCode = 403;
+            response.end(
+              JSON.stringify({
+                error: "TTS is only available for dictionary words and examples.",
+              }),
+            );
+            return;
+          }
+
           const name = normalizeTtsName(url.searchParams.get("name"));
           const textHash = normalizeTtsTextHash(url.searchParams.get("h"));
           const named = folder && name ? { folder, name } : null;

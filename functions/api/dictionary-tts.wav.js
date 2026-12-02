@@ -31,6 +31,14 @@ const normalizeName = (value) => {
   return segmentPattern.test(name) && name.length <= 60 ? name : null;
 };
 
+// TTS exists only for the dictionary: the headword and its examples. Every
+// other page uses the browser voice, so refuse any other folder before
+// spending provider quota.
+const isDictionaryFolder = (folder) =>
+  Boolean(
+    folder && (folder === "dictionary" || folder.startsWith("dictionary/")),
+  );
+
 const normalizeTextHash = (value) => {
   if (!value) return null;
   const hash = value.trim().toLowerCase();
@@ -206,6 +214,13 @@ export async function onRequestGet(context) {
   }
 
   const folder = normalizeFolder(url.searchParams.get("folder"));
+  if (!isDictionaryFolder(folder)) {
+    return Response.json(
+      { error: "TTS is only available for dictionary words and examples." },
+      { status: 403, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
   const name = normalizeName(url.searchParams.get("name"));
   const namedPath = folder && name ? `audio/${folder}/${name}` : null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));

@@ -3,14 +3,8 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 import { LoaderCircle, Lock, Pause, Play, Rabbit, Turtle } from "lucide-react";
-import { useLocation } from "react-router";
 
 import { Button } from "@/components/ui/Button/Button";
-import { useSession } from "@/hooks/useSession";
-import {
-  ttsAudioUrlForText,
-  ttsFolderForPath,
-} from "@/utils/tts-audio-url";
 
 type AudioSource = string | { src: string; fallbackText?: string };
 
@@ -28,12 +22,6 @@ type AudioProps = {
   allowSpeechFallback?: boolean;
   showPlayerControls?: boolean;
   locked?: boolean;
-  /** Use the server TTS voice for sources that carry text instead of audio. */
-  serverTts?: boolean;
-  /** Pasta do R2 onde o TTS gravado deve ficar; por padrão vem da rota. */
-  ttsFolder?: string;
-  /** Nome do arquivo gerado; por padrão vem do texto falado. */
-  ttsName?: string;
 };
 
 let currentGlobalAudio: HTMLAudioElement | null = null;
@@ -119,9 +107,6 @@ export const Audio = ({
   allowSpeechFallback = true,
   showPlayerControls = false,
   locked = false,
-  serverTts = true,
-  ttsFolder,
-  ttsName,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
@@ -130,7 +115,6 @@ export const Audio = ({
   const playbackRequestRef = useRef(0);
   const playbackActiveRef = useRef(false);
   const fallbackStartedRef = useRef(false);
-  const ttsFallbackRef = useRef<"idle" | "loading" | "done">("idle");
   const speechFullTextRef = useRef("");
   const speechCompleteRef = useRef<(() => void) | undefined>(undefined);
   const playbackRateRef = useRef<1 | 0.75>(1);
@@ -141,31 +125,12 @@ export const Audio = ({
   const [duration, setDuration] = useState(0);
   const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
 
-  const session = useSession();
-  const location = useLocation();
-  const ttsOptions =
-    ttsFolder || ttsName
-      ? { folder: ttsFolder, name: ttsName }
-      : { folder: ttsFolderForPath(location.pathname) };
-  const rawSources = (typeof src === "string" ? [src] : [...src]).map((source) =>
+  const sources = (typeof src === "string" ? [src] : [...src]).map((source) =>
     typeof source === "string" ? { src: source } : source,
   );
-  const rawPrimarySource = rawSources[0]?.src ?? "";
+  const primarySource = sources[0]?.src ?? "";
   const defaultFallbackText =
     fallbackText ?? ariaLabel?.replace(/^play\s+/i, "").trim();
-  // Buttons that only carry text (no mp3) speak through the server TTS voice;
-  // the browser voice stays as the last resort when TTS is unavailable.
-  const ttsSource =
-    session && serverTts && !locked && !isAudioFileSource(rawPrimarySource)
-      ? ttsAudioUrlForText(
-          rawPrimarySource.trim() || defaultFallbackText || "",
-          ttsOptions,
-        )
-      : "";
-  const sources = ttsSource
-    ? [{ ...rawSources[0], src: ttsSource }, ...rawSources.slice(1)]
-    : rawSources;
-  const primarySource = sources[0]?.src ?? "";
   const isAudioFile =
     sources.length > 0 &&
     sources.every(({ src: source }) => isAudioFileSource(source));
@@ -213,7 +178,6 @@ export const Audio = ({
     advancingPlaylistRef.current = false;
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
-    ttsFallbackRef.current = "idle";
 
     if (el && el.getAttribute("src") !== primarySource) {
       el.src = primarySource;
@@ -253,7 +217,6 @@ export const Audio = ({
     playlistIndexRef.current = nextIndex;
     advancingPlaylistRef.current = true;
     fallbackStartedRef.current = false;
-    ttsFallbackRef.current = "idle";
     setLoading(true);
     el.src = sources[nextIndex].src;
     el.load();
@@ -389,33 +352,7 @@ export const Audio = ({
       return;
     }
 
-    // A missing or broken mp3 still gets a voice: try the server TTS first,
-    // then the browser voice as the last resort.
-    const el = audioRef.current;
-    const ttsUrl =
-      session && serverTts && ttsFallbackRef.current === "idle"
-        ? ttsAudioUrlForText(sourceFallbackText, ttsOptions)
-        : "";
-
-    if (ttsUrl && el) {
-      ttsFallbackRef.current = "loading";
-      el.src = ttsUrl;
-      el.load();
-
-      void el
-        .play()
-        .then(() => {
-          ttsFallbackRef.current = "done";
-          currentGlobalAudio = el;
-        })
-        .catch(() => {
-          if (ttsFallbackRef.current !== "loading") return;
-          ttsFallbackRef.current = "done";
-          void playSpeech(sourceFallbackText, () => void playNextSource());
-        });
-      return;
-    }
-
+    // A missing or broken mp3 still gets a voice: the browser speaks the text.
     void playSpeech(sourceFallbackText, () => void playNextSource());
   };
 
@@ -448,7 +385,6 @@ export const Audio = ({
     playbackRequestRef.current += 1;
     playbackActiveRef.current = true;
     fallbackStartedRef.current = false;
-    ttsFallbackRef.current = "idle";
     playlistIndexRef.current = 0;
     advancingPlaylistRef.current = false;
 
@@ -636,18 +572,6 @@ export const Audio = ({
       onPause={handlePause}
       onError={() => {
         setReady(true);
-
-        if (ttsFallbackRef.current === "loading") {
-          ttsFallbackRef.current = "done";
-          const fallbackSourceText =
-            sources[playlistIndexRef.current]?.fallbackText ??
-            defaultFallbackText;
-          if (fallbackSourceText) {
-            void playSpeech(fallbackSourceText, () => void playNextSource());
-            return;
-          }
-        }
-
         playCurrentSourceFallback();
       }}
     />

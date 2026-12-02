@@ -68,8 +68,6 @@ export function DictionaryWordCard({
             fallbackText={entry.word}
             speechLang="en-US"
             ariaLabel={`Play ${entry.word}`}
-            ttsFolder={ttsFolder}
-            ttsName={ttsName}
             wrapperClassName="shrink-0"
           />
           <h3 className="font-black">{entry.word}</h3>
@@ -117,8 +115,6 @@ export function DictionaryWordCard({
                   fallbackText={example.enExample}
                   speechLang="en-US"
                   ariaLabel={`Play example: ${example.enExample}`}
-                  ttsFolder={ttsFolder}
-                  ttsName={`${ttsName}-example${index === 0 ? "" : `-${index + 1}`}`}
                   wrapperClassName="shrink-0"
                 />
               ) : null}

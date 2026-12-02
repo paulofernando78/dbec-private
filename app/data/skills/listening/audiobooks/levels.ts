@@ -25,20 +25,20 @@ export const listeningLevels: readonly ListeningLevel[] = [
         title: "A New Zealand Adventure",
         description:
           "Two friends search New Zealand for the owner of a lost phone.",
-        duration: "05:12",
+        duration: "01:41",
       },
       {
         slug: "flying-home",
         title: "Flying Home",
         description: "A bird escapes from New York and flies home to Brazil.",
-        duration: "00:46",
+        duration: "--",
       },
       {
         slug: "marcel-and-the-mona-lisa",
         title: "Marcel and the Mona Lisa",
         description:
           "A French mouse detective follows the thief who stole the Mona Lisa.",
-        duration: "01:08",
+        duration: "--",
       },
       {
         slug: "marcel-and-the-white-star",
@@ -147,7 +147,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         slug: "alice-in-wonderland",
         title: "Alice in Wonderland",
         description: "Lewis Carroll’s story retold by Mary Tomalin.",
-        duration: "1:13:06",
+        duration: "--",
       },
       {
         slug: "don-quixote",
@@ -160,13 +160,13 @@ export const listeningLevels: readonly ListeningLevel[] = [
         slug: "project-omega",
         title: "Project Omega",
         description: "Eight-chapter audiobook.",
-        duration: "38:11",
+        duration: "--",
       },
       {
         slug: "treasure-island",
         title: "Treasure Island",
         description: "Robert Louis Stevenson · Penguin Readers",
-        duration: "52:03",
+        duration: "--",
       },
       {
         slug: "moby-dick",
@@ -219,7 +219,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         slug: "brave-new-world",
         title: "Brave New World",
         description: "Aldous Huxley · complete 17-chapter Advanced reader.",
-        duration: "8:59:09",
+        duration: "--",
       },
     ],
   },

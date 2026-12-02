@@ -66,6 +66,7 @@
 
 ## Generated TTS audio
 
+- Server TTS is generated only for the dictionary: the headword and its examples. Every other page speaks with the browser voice, and the server rejects non-dictionary folders.
 - TTS audio is stored as MP3 (48 kbps mono) and mirrors the navigation under `audio/`: `audio/dictionary/{letter}/{word}.mp3`, `audio/skills/listening/audiobooks/{level}/{book}/{section}.mp3` and `audio/learn/course/{level}/unit-{n}/lesson-{n}/{step}/{name}.mp3`.
 - In development the generated file lands in `local-media/audio/...`; in production the same key is written straight to R2. Keep names stable and readable, and let the `?h=` text hash in the request URL handle cache invalidation.
 - Never store the WAV returned by Gemini: development converts with `ffmpeg` and production converts in the Worker (`functions/_mp3.mjs`). `TTS_MP3=off` in the Pages environment falls back to WAV. `npm run tts:mp3` converts leftovers in `local-media/audio`.
