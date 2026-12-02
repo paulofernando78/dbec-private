@@ -1,7 +1,6 @@
 import type { Band } from "../types";
 import { blackHoleSunLyrics } from "./black-hole-sun";
 import { fellOnBlackDaysLyrics } from "./fell-on-black-days";
-import { jesusChristPoseLyrics } from "./jesus-christ-pose";
 import { prettyNooseLyrics } from "./pretty-noose";
 import { rustyCageLyrics } from "./rusty-cage";
 import { spoonmanLyrics } from "./spoonman";
@@ -24,14 +23,6 @@ export const soundgarden: Band = {
       year: 1991,
       youtubeUrl: "https://www.youtube.com/watch?v=pBZs_Py-1_0",
       lines: rustyCageLyrics,
-    },
-    {
-      slug: "jesus-christ-pose",
-      title: "Jesus Christ Pose",
-      album: "Badmotorfinger",
-      year: 1991,
-      youtubeUrl: "https://www.youtube.com/watch?v=14r7y6rM6zA",
-      lines: jesusChristPoseLyrics,
     },
     {
       slug: "fell-on-black-days",

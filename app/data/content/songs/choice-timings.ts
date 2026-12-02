@@ -234,51 +234,6 @@ export const songChoiceTimings: Record<
       [41, 291.0, 295.15], // I sure don’t mind a change
     ],
   },
-  "soundgarden/jesus-christ-pose": {
-    captionVideoId: "14r7y6rM6zA",
-    lines: [
-      [0, 116.0, 119.92], // And you stare at me
-      [1, 120.0, 123.92], // In your Jesus Christ pose
-      [2, 124.0, 126.92], // Arms held out
-      [3, 127.0, 130.92], // Like you’ve been carrying a load
-      [4, 131.0, 133.92], // And you swear to me
-      [5, 134.0, 136.92], // You don’t want to be my slave
-      [6, 137.0, 143.92], // But you’re staring at me like I
-      [7, 144.0, 148.92], // Like I need to be saved
-      [8, 149.0, 150.92], // Saved
-      [9, 151.0, 155.92], // Like I need to be saved
-      [10, 156.0, 159.92], // Saved
-      [11, 160.0, 165.92], // In your Jesus Christ pose
-      [12, 166.0, 178.15], // In your Jesus Christ pose
-      [13, 188.0, 190.92], // Arms held out
-      [14, 191.0, 194.92], // In your Jesus Christ pose
-      [15, 195.0, 197.92], // Thorns and shroud
-      [16, 198.0, 201.92], // Like it’s the coming of the Lord
-      [17, 202.0, 204.92], // And I swear to you
-      [18, 205.0, 208.92], // That I would never feed you pain
-      [19, 209.0, 214.92], // But you’re staring at me like I
-      [20, 215.0, 219.92], // Like I’m driving the nails
-      [21, 220.0, 221.92], // Nails
-      [22, 222.0, 227.92], // Like I’m driving the nails
-      [23, 228.0, 229.92], // Nails
-      [24, 230.0, 232.92], // Like I’m driving the nails
-      [25, 233.0, 236.92], // Nails, nails
-      [26, 237.0, 239.92], // Like I’m driving the nails
-      [27, 240.0, 244.92], // Nails
-      [28, 245.0, 251.92], // In your Jesus Christ pose
-      [29, 252.0, 264.15], // In your Jesus Christ pose
-      [30, 274.0, 276.92], // Arms held out
-      [31, 277.0, 280.92], // In your Jesus Christ pose
-      [32, 281.0, 283.92], // Thorns and shroud
-      [33, 284.0, 287.92], // Like it’s the coming of the Lord
-      [34, 288.0, 290.92], // Would it pain you more to walk on water
-      [35, 291.0, 294.92], // Than to wear a crown of thorns?
-      [36, 295.0, 300.92], // It wouldn’t pain me more to bury you rich
-      [37, 301.0, 304.92], // Than to bury you
-      [38, 305.0, 309.92], // Poor (in your Jesus Christ pose)
-      [39, 310.0, 317.15], // Poor (in your Jesus Christ pose)
-    ],
-  },
   "soundgarden/pretty-noose": {
     captionVideoId: "f8nkHrv_4Mg",
     lines: [
