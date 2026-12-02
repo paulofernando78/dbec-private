@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
-import { Dot } from "lucide-react";
 
-export const DateTimeCard = () => {
+interface DateTimeCardProps {
+  className?: string
+}
+
+export const DateTimeCard = ({ className }: DateTimeCardProps) => {
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
@@ -34,7 +37,7 @@ export const DateTimeCard = () => {
 
   return (
     <div
-      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-end flex-col`}
+      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-end flex-col ${className}`}
     >
       <div className="flex gap-2 text-sm">
         <time dateTime={now.toISOString()} className="font-bold">

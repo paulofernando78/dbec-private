@@ -17,6 +17,7 @@ import {
   weekdayOfKey,
   weekStartKey,
 } from "../../../shared/school-calendar.mjs";
+import { Card } from "../ui/Card";
 
 type PendingLesson = {
   studentId: string;
@@ -249,13 +250,16 @@ export const StudentCalendarCard = ({
 
   return (
     <div className={`min-w-0 flex-1 ${className}`}>
-      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-1">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2 max-[550px]:flex-col">
+        <div className="flex items-center gap-2">
           <Button
             ariaLabel="Previous week"
             icon={<ChevronLeft />}
             onClick={() => setWeekOffset((offset) => offset - 1)}
           />
+          <span className="min-w-30 text-center text-sm font-semibold whitespace-nowrap text-gray-600 tabular-nums dark:text-gray-300">
+            {weekLabel}
+          </span>
           <Button
             ariaLabel="Next week"
             icon={<ChevronRight />}
@@ -268,13 +272,13 @@ export const StudentCalendarCard = ({
             disabled={weekOffset === 0}
           />
         </div>
-        <span className="text-xs font-semibold text-gray-500">{weekLabel}</span>
-        <DateTimeCard />
+        <DateTimeCard className="max-[550px]:mt-2 mb-0.25"/>
       </div>
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
           cartão e não empurra o conteúdo da página. */}
       <div className="flex min-h-35 flex-col justify-center" aria-live="polite">
+        <hr className="m-2 mb-4 text-gray-300"/>
         {isLessonLoading ? (
           <p className="text-center text-gray-500">…</p>
         ) : hasLessons ? (
