@@ -1,9 +1,14 @@
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/the-troy-stone";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/the-troy-stone";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/the-troy-stone";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const theTroyStone = {
   slug: "the-troy-stone",
@@ -22,7 +27,7 @@ export const theTroyStone = {
     {
       id: "paragraph-1",
       title: "Paragraph 1",
-      text: `The Jackson family are on holiday in Turkey. They are staying at a big hotel in Istanbul. Mark (13), his sister Fay (12) and their parents like Turkey. It is beautiful, the weather is hot and the food is good. There is a lot to see, too. Today they are visiting the city of Troy. It is 9 o'clock in the morning. They are getting on a bus in front of their hotel.`,
+      text: `The Jackson family are on holiday in Turkey. They are staying at a big hotel in Istanbul. Mark (13), his sister Fay (12) and their parents like Turkey. It is beautiful, the weather is hot and the food is good. There is a lot to see, too. Today they are visiting the city of Troy. It is 9 o’clock in the morning. They are getting on a bus in front of their hotel.`,
       questions: [
         {
           question: "Where is the Jackson family on holiday?",
@@ -49,11 +54,21 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "The Jackson family getting on a bus in Istanbul.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "The Jackson family are on holiday in Turkey.",
+        "They are staying at a big hotel in Istanbul.",
+        "Mark (13), his sister Fay (12) and their parents like Turkey.",
+        "It is beautiful, the weather is hot and the food is good.",
+        "There is a lot to see, too.",
+        "Today they are visiting the city of Troy.",
+        "It is 9 o’clock in the morning.",
+        "They are getting on a bus in front of their hotel.",
+      ]),
     },
     {
       id: "paragraph-2",
       title: "Paragraph 2",
-      text: `There are forty people on the bus. They come from Britain, America, France, Italy and Holland. At Troy they all have lunch. Then they start to look at the old city. It is a very hot day. After an hour, Mark sits under a tree. 'I'm going to stop here for a moment,' he tells Fay. 'OK,' she answers. Then Mark sees something on the ground. 'What's that?' he thinks.`,
+      text: `There are forty people on the bus. They come from Britain, America, France, Italy and Holland. At Troy they all have lunch. Then they start to look at the old city. It is a very hot day. After an hour, Mark sits under a tree. “I’m going to stop here for a moment,” he tells Fay. “OK,” she answers. Then Mark sees something on the ground. “What’s that?” he thinks.`,
       questions: [
         {
           question: "Where does Mark sit?",
@@ -76,11 +91,23 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt: "Mark sitting under a tree at Troy.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "There are forty people on the bus.",
+        "They come from Britain, America, France, Italy and Holland.",
+        "At Troy they all have lunch.",
+        "Then they start to look at the old city.",
+        "It is a very hot day.",
+        "After an hour, Mark sits under a tree.",
+        "“I’m going to stop here for a moment,” he tells Fay.",
+        "“OK,” she answers.",
+        "Then Mark sees something on the ground.",
+        "“What’s that?” he thinks.",
+      ]),
     },
     {
       id: "paragraph-3",
       title: "Paragraph 3",
-      text: `It is a flat, yellow stone. Mark picks it up. Then he starts to clean it with his hands. 'But I know this stone,' he thinks. 'It comes from ... from ...' Suddenly there is a white light in his eyes. Mark closes them. The light is strong. Now there is a loud wind in his ears. He cannot hear or see anything. 'What's happening?' he thinks.`,
+      text: `It is a flat, yellow stone. Mark picks it up. Then he starts to clean it with his hands. “But I know this stone,” he thinks. “It comes from ... from ...” Suddenly there is a white light in his eyes. Mark closes them. The light is strong. Now there is a loud wind in his ears. He cannot hear or see anything. “What’s happening?” he thinks.`,
       questions: [
         {
           question: "What colour is the stone?",
@@ -106,11 +133,24 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "Mark holding the yellow stone as a bright light appears.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "It is a flat, yellow stone.",
+        "Mark picks it up.",
+        "Then he starts to clean it with his hands.",
+        "“But I know this stone,” he thinks.",
+        "“It comes from ... from ...”",
+        "Suddenly there is a white light in his eyes.",
+        "Mark closes them.",
+        "The light is strong.",
+        "Now there is a loud wind in his ears.",
+        "He cannot hear or see anything.",
+        "“What’s happening?” he thinks.",
+      ]),
     },
     {
       id: "paragraph-4",
       title: "Paragraph 4",
-      text: `Ten seconds later the light and the wind stop. Mark opens his eyes. He is standing on a beach. He can see hundreds of ships and men. Behind him there is a beautiful city with high walls. 'Where am I?' he thinks. 'Where's my family?' He puts the yellow stone in his pocket. Then one of the men says to him, 'Boy! Come here!'`,
+      text: `Ten seconds later the light and the wind stop. Mark opens his eyes. He is standing on a beach. He can see hundreds of ships and men. Behind him there is a beautiful city with high walls. “Where am I?” he thinks. “Where’s my family?” He puts the yellow stone in his pocket. Then one of the men says to him, “Boy! Come here!”`,
       questions: [
         {
           question: "Where is Mark standing?",
@@ -136,11 +176,22 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "Mark standing on a beach full of ships.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "Ten seconds later the light and the wind stop.",
+        "Mark opens his eyes.",
+        "He is standing on a beach.",
+        "He can see hundreds of ships and men.",
+        "Behind him there is a beautiful city with high walls.",
+        "“Where am I?” he thinks.",
+        "“Where’s my family?”",
+        "He puts the yellow stone in his pocket.",
+        "Then one of the men says to him, “Boy! Come here!”",
+      ]),
     },
     {
       id: "paragraph-5",
       title: "Paragraph 5",
-      text: `'Me?' Mark walks across the beach to a long, black ship. 'Carry this,' the man says. He gives Mark a lot of wood. Then he gets off the ship. 'Follow me,' he says. Mark follows him. The man is very tall and has a short, brown beard. 'I don't know your face,' he says. 'Are you new here?' 'Y-yes,' Mark answers. 'That's right. I'm new here.'`,
+      text: `“Me?” Mark walks across the beach to a long, black ship. “Carry this,” the man says. He gives Mark a lot of wood. Then he gets off the ship. “Follow me,” he says. Mark follows him. The man is very tall and has a short, brown beard. “I don’t know your face,” he says. “Are you new here?” “Y-yes,” Mark answers. “That’s right. I’m new here.”`,
       questions: [
         {
           question: "Where does Mark walk?",
@@ -163,11 +214,25 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "Mark carrying wood near a black ship.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "“Me?”",
+        "Mark walks across the beach to a long, black ship.",
+        "“Carry this,” the man says.",
+        "He gives Mark a lot of wood.",
+        "Then he gets off the ship.",
+        "“Follow me,” he says.",
+        "Mark follows him.",
+        "The man is very tall and has a short, brown beard.",
+        "“I don’t know your face,” he says.",
+        "“Are you new here?”",
+        "“Y-yes,” Mark answers.",
+        "“That’s right. I’m new here.”",
+      ]),
     },
     {
       id: "paragraph-6",
       title: "Paragraph 6",
-      text: `'My name is Andros,' says the man. He and Mark walk for another ten minutes. Then they climb a small hill. At the top Mark stops. There, in front of them, is a big wooden horse. Andros sees Mark's face and smiles. 'Well ... what do you think of it?' he asks. Mark does not answer, and Andros says, 'This horse is going to win the war for us Greeks.'`,
+      text: `“My name is Andros,” says the man. He and Mark walk for another ten minutes. Then they climb a small hill. At the top Mark stops. There, in front of them, is a big wooden horse. Andros sees Mark’s face and smiles. “Well ... what do you think of it?” he asks. Mark does not answer, and Andros says, “This horse is going to win the war for us Greeks.”`,
       questions: [
         {
           question: "What do they see at the top of the hill?",
@@ -193,11 +258,21 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-6.avif`,
       imageAlt: "Andros showing Mark the wooden horse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "“My name is Andros,” says the man.",
+        "He and Mark walk for another ten minutes.",
+        "Then they climb a small hill.",
+        "At the top Mark stops.",
+        "There, in front of them, is a big wooden horse.",
+        "Andros sees Mark’s face and smiles.",
+        "“Well ... what do you think of it?” he asks.",
+        "Mark does not answer, and Andros says, “This horse is going to win the war for us Greeks.”",
+      ]),
     },
     {
       id: "paragraph-7",
       title: "Paragraph 7",
-      text: `They walk down the hill. There are a lot of men working under the horse. One of them talks to Andros. 'There's a problem,' he says. 'We can't find a stone for the second eye. We must find one before tomorrow.' Mark looks at the horse's one bright eye. Then he remembers the stone in his pocket. 'Wait!' he says. 'I think I can help you.'`,
+      text: `They walk down the hill. There are a lot of men working under the horse. One of them talks to Andros. “There’s a problem,” he says. “We can’t find a stone for the second eye. We must find one before tomorrow.” Mark looks at the horse’s one bright eye. Then he remembers the stone in his pocket. “Wait!” he says. “I think I can help you.”`,
       questions: [
         {
           question: "What problem do the men have?",
@@ -226,11 +301,22 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt: "Mark looking at the wooden horse's eye.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "They walk down the hill.",
+        "There are a lot of men working under the horse.",
+        "One of them talks to Andros.",
+        "“There’s a problem,” he says.",
+        "“We can’t find a stone for the second eye. We must find one before tomorrow.”",
+        "Mark looks at the horse’s one bright eye.",
+        "Then he remembers the stone in his pocket.",
+        "“Wait!” he says.",
+        "“I think I can help you.”",
+      ]),
     },
     {
       id: "paragraph-8",
       title: "Paragraph 8",
-      text: `He takes the stone out of his pocket. 'But how ...?!' says Andros. The man smiles. 'That's it. That's it!' He looks at Mark. 'What's your name, boy?' Mark tells him. 'He's new here,' says Andros. 'Ah!' The man is very happy. 'Well ... we must thank him. I know. You can come with us in the horse tomorrow night.' Mark's mouth opens. 'Me?!'`,
+      text: `He takes the stone out of his pocket. “But how ...?!” says Andros. The man smiles. “That’s it. That’s it!” He looks at Mark. “What’s your name, boy?” Mark tells him. “He’s new here,” says Andros. “Ah!” The man is very happy. “Well ... we must thank him. I know. You can come with us in the horse tomorrow night.” Mark’s mouth opens. “Me?!”`,
       questions: [
         {
           question: "What does Mark give the man?",
@@ -253,11 +339,26 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-8.avif`,
       imageAlt: "Mark giving the stone to the Greek soldiers.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "He takes the stone out of his pocket.",
+        "“But how ...?!” says Andros.",
+        "The man smiles.",
+        "“That’s it. That’s it!”",
+        "He looks at Mark.",
+        "“What’s your name, boy?”",
+        "Mark tells him.",
+        "“He’s new here,” says Andros.",
+        "“Ah!”",
+        "The man is very happy.",
+        "“Well ... we must thank him. I know. You can come with us in the horse tomorrow night.”",
+        "Mark’s mouth opens.",
+        "“Me?!”",
+      ]),
     },
     {
       id: "paragraph-9",
       title: "Paragraph 9",
-      text: `That evening Mark sits near a big fire on the beach. There is an old woman beside him. Her name is Ana and she is a cook. She tells Mark lots of stories. Stories about Greece, the war, and the beautiful princess — Helen. In the end she goes to bed. 'Goodbye, boy,' she says. 'Come and see me again one day. Come and see me again.'`,
+      text: `That evening Mark sits near a big fire on the beach. There is an old woman beside him. Her name is Ana and she is a cook. She tells Mark lots of stories. Stories about Greece, the war, and the beautiful princess — Helen. In the end she goes to bed. “Goodbye, boy,” she says. “Come and see me again one day. Come and see me again.”`,
       questions: [
         {
           question: "Who is Ana?",
@@ -283,11 +384,21 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-9.avif`,
       imageAlt: "Mark sitting by the fire with Ana.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "That evening Mark sits near a big fire on the beach.",
+        "There is an old woman beside him.",
+        "Her name is Ana and she is a cook.",
+        "She tells Mark lots of stories.",
+        "Stories about Greece, the war, and the beautiful princess — Helen.",
+        "In the end she goes to bed.",
+        "“Goodbye, boy,” she says.",
+        "“Come and see me again one day. Come and see me again.”",
+      ]),
     },
     {
       id: "paragraph-10",
       title: "Paragraph 10",
-      text: `Next morning the horse is ready. Greek soldiers pull it to the gates of Troy. Then they leave it there. Inside the horse there are forty Greeks. They wait all afternoon under the hot, yellow sun. Mark is sitting in the horse's head. 'What happens now?' he thinks. Suddenly the gates open. Trojan soldiers walk out. They pull the horse inside and shut the gates again.`,
+      text: `Next morning the horse is ready. Greek soldiers pull it to the gates of Troy. Then they leave it there. Inside the horse there are forty Greeks. They wait all afternoon under the hot, yellow sun. Mark is sitting in the horse’s head. “What happens now?” he thinks. Suddenly the gates open. Trojan soldiers walk out. They pull the horse inside and shut the gates again.`,
       questions: [
         {
           question: "How many Greeks are inside the horse?",
@@ -313,11 +424,23 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt: "Mark looking out from inside the wooden horse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "Next morning the horse is ready.",
+        "Greek soldiers pull it to the gates of Troy.",
+        "Then they leave it there.",
+        "Inside the horse there are forty Greeks.",
+        "They wait all afternoon under the hot, yellow sun.",
+        "Mark is sitting in the horse’s head.",
+        "“What happens now?” he thinks.",
+        "Suddenly the gates open.",
+        "Trojan soldiers walk out.",
+        "They pull the horse inside and shut the gates again.",
+      ]),
     },
     {
       id: "paragraph-11",
       title: "Paragraph 11",
-      text: `Mark can hear the Trojans. 'Why are the Greeks giving us this horse?' asks one. 'Do you think they want to end the war?' 'Yes! Look!' says a soldier on top of the city walls. 'Their ships are leaving!' After that the Trojans eat, sing and dance all evening. Then they go to bed very late and Troy is quiet. At that moment the Greeks climb out of the horse.`,
+      text: `Mark can hear the Trojans. “Why are the Greeks giving us this horse?” asks one. “Do you think they want to end the war?” “Yes! Look!” says a soldier on top of the city walls. “Their ships are leaving!” After that the Trojans eat, sing and dance all evening. Then they go to bed very late and Troy is quiet. At that moment the Greeks climb out of the horse.`,
       questions: [
         {
           question: "What do the Trojans think about the Greek ships?",
@@ -343,11 +466,21 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt: "The wooden horse inside the walls of Troy.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Mark can hear the Trojans.",
+        "“Why are the Greeks giving us this horse?” asks one.",
+        "“Do you think they want to end the war?”",
+        "“Yes! Look!” says a soldier on top of the city walls.",
+        "“Their ships are leaving!”",
+        "After that the Trojans eat, sing and dance all evening.",
+        "Then they go to bed very late and Troy is quiet.",
+        "At that moment the Greeks climb out of the horse.",
+      ]),
     },
     {
       id: "paragraph-12",
       title: "Paragraph 12",
-      text: `Four men go to the gates and open them. A minute later there are thousands of Greek soldiers in the city. They and their ships are back! They run from one building to another. In five minutes Troy is on fire. Mark watches all this. Suddenly he sees a beautiful woman. She is running along the city walls. 'It's Helen,' he thinks, 'Helen of Troy!'`,
+      text: `Four men go to the gates and open them. A minute later there are thousands of Greek soldiers in the city. They and their ships are back! They run from one building to another. In five minutes Troy is on fire. Mark watches all this. Suddenly he sees a beautiful woman. She is running along the city walls. “It’s Helen,” he thinks, “Helen of Troy!”`,
       questions: [
         {
           question: "What happens to Troy?",
@@ -373,11 +506,22 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt: "Helen running along the burning walls of Troy.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "Four men go to the gates and open them.",
+        "A minute later there are thousands of Greek soldiers in the city.",
+        "They and their ships are back!",
+        "They run from one building to another.",
+        "In five minutes Troy is on fire.",
+        "Mark watches all this.",
+        "Suddenly he sees a beautiful woman.",
+        "She is running along the city walls.",
+        "“It’s Helen,” he thinks, “Helen of Troy!”",
+      ]),
     },
     {
       id: "paragraph-13",
       title: "Paragraph 13",
-      text: `At that moment Andros says, 'Follow me, boy.' He runs down a small street very fast. Mark follows, but the street is full of smoke. After a minute he cannot see anything. 'Andros!' he says. 'Where are you?' Then suddenly two Trojans with swords come out of the smoke. Mark looks at them. 'Please don't kill me,' he says. 'Don't kill me! Please!'`,
+      text: `At that moment Andros says, “Follow me, boy.” He runs down a small street very fast. Mark follows, but the street is full of smoke. After a minute he cannot see anything. “Andros!” he says. “Where are you?” Then suddenly two Trojans with swords come out of the smoke. Mark looks at them. “Please don’t kill me,” he says. “Don’t kill me! Please!”`,
       questions: [
         {
           question: "Who runs down the street with Mark?",
@@ -406,11 +550,23 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-13.avif`,
       imageAlt: "Two Trojan soldiers with swords in the smoke.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "At that moment Andros says, “Follow me, boy.”",
+        "He runs down a small street very fast.",
+        "Mark follows, but the street is full of smoke.",
+        "After a minute he cannot see anything.",
+        "“Andros!” he says.",
+        "“Where are you?”",
+        "Then suddenly two Trojans with swords come out of the smoke.",
+        "Mark looks at them.",
+        "“Please don’t kill me,” he says.",
+        "“Don’t kill me! Please!”",
+      ]),
     },
     {
       id: "paragraph-14",
       title: "Paragraph 14",
-      text: `'Mark! Mark! It's 4 o'clock. The bus is leaving in a minute.' Fay is looking down at Mark. After a moment he suddenly wakes up. 'What?' he asks. 'The bus is leaving,' Fay says again. Then she asks, 'Are you OK? Your face is white. And what's that dirty stone?' Mark looks at the yellow stone in his hand. 'This? Oh ... it's nothing,' he says.`,
+      text: `“Mark! Mark! It’s 4 o’clock. The bus is leaving in a minute.” Fay is looking down at Mark. After a moment he suddenly wakes up. “What?” he asks. “The bus is leaving,” Fay says again. Then she asks, “Are you OK? Your face is white. And what’s that dirty stone?” Mark looks at the yellow stone in his hand. “This? Oh ... it’s nothing,” he says.`,
       questions: [
         {
           question: "Who wakes Mark up?",
@@ -433,11 +589,21 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt: "Fay looking down at Mark under the tree.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "“Mark! Mark! It’s 4 o’clock. The bus is leaving in a minute.”",
+        "Fay is looking down at Mark.",
+        "After a moment he suddenly wakes up.",
+        "“What?” he asks.",
+        "“The bus is leaving,” Fay says again.",
+        "Then she asks, “Are you OK? Your face is white. And what’s that dirty stone?”",
+        "Mark looks at the yellow stone in his hand.",
+        "“This? Oh ... it’s nothing,” he says.",
+      ]),
     },
     {
       id: "paragraph-15",
       title: "Paragraph 15",
-      text: `Mark stands up. He sees an old woman. She has lots of small wooden horses in a basket. 'Do you want one, boy?' she asks. 'Yes. Why not?' Mark buys a horse and looks at the woman. 'No. It can't be,' he thinks. He walks to the bus. Behind him the old woman smiles. 'Goodbye, boy,' she says. 'Come and see me again one day. Come and see me again.'`,
+      text: `Mark stands up. He sees an old woman. She has lots of small wooden horses in a basket. “Do you want one, boy?” she asks. “Yes. Why not?” Mark buys a horse and looks at the woman. “No. It can’t be,” he thinks. He walks to the bus. Behind him the old woman smiles. “Goodbye, boy,” she says. “Come and see me again one day. Come and see me again.”`,
       questions: [
         {
           question: "What does Mark buy?",
@@ -463,6 +629,19 @@ export const theTroyStone = {
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Mark walking away as the old woman smiles.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "Mark stands up.",
+        "He sees an old woman.",
+        "She has lots of small wooden horses in a basket.",
+        "“Do you want one, boy?” she asks.",
+        "“Yes. Why not?”",
+        "Mark buys a horse and looks at the woman.",
+        "“No. It can’t be,” he thinks.",
+        "He walks to the bus.",
+        "Behind him the old woman smiles.",
+        "“Goodbye, boy,” she says.",
+        "“Come and see me again one day. Come and see me again.”",
+      ]),
     },
     {
       id: "retell-the-story",

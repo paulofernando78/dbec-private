@@ -1,9 +1,14 @@
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/who-wants-to-be-a-star";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/who-wants-to-be-a-star";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/who-wants-to-be-a-star";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const whoWantsToBeAStar = {
   slug: "who-wants-to-be-a-star",
@@ -49,6 +54,17 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "Tina posing for photographers as the star Curls.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "Tina Daniels is thirteen years old and she is a star.",
+        "She can sing and dance.",
+        "Everyone knows her.",
+        "Everyone loves her.",
+        "They call her “Curls” because she has beautiful curly hair.",
+        "They all want her photo.",
+        "She can have anything she wants.",
+        "But is she happy?",
+        "Does she want to be a star?",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -90,6 +106,14 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt: "Tina arguing with her mother about eating chocolates.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "“Tina, why are you eating chocolates?” her mother asks.",
+        "“I like them. They’re nice!” Tina says.",
+        "“You’re getting fat, and a fat girl doesn’t get lots of money in Hollywood,” Mrs. Daniels says.",
+        "“You want the money—I don’t!” Tina says.",
+        "Tina is angry with her mother and Mrs. Daniels is angry with Tina.",
+        "Tina leaves the room and cries.",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -123,6 +147,17 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "Tina looking at a photograph of Mrs. White's country house.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "Tina is very sad.",
+        "She doesn’t want to be a star.",
+        "She wants a quiet life.",
+        "One day she has an idea.",
+        "Her school friend Mary has a grandmother, Mrs. White.",
+        "Old Mrs. White lives in the country, in Stonechurch.",
+        "Tina has a photo of Mary in front of Mrs. White’s house.",
+        "It looks very pretty—not like the city!",
+        "Tina decides to go there.",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -160,6 +195,15 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "Tina buying a train ticket to Stonechurch.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "Tina is at the city station.",
+        "She is wearing jeans and an old jumper.",
+        "People do not know who she is.",
+        "“Where do you want to go, young girl?” the man at the ticket office asks her.",
+        "“Stonechurch, please. When’s the next train?” Tina asks.",
+        "“The train leaves at two o’clock from platform three,” the man says.",
+        "Tina buys her ticket.",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -197,6 +241,16 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "Tina arriving at Mrs. White's house in Stonechurch.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "Tina arrives at Stonechurch.",
+        "She sees an old house near the river.",
+        "It is the house in the photo!",
+        "There are flowers and trees in the garden.",
+        "“Mrs. White must live here,” Tina thinks.",
+        "She goes to the front door and rings the bell.",
+        "An old lady with white hair and a kind face opens the door.",
+        "A black cat comes out, too.",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -241,6 +295,13 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-6.avif`,
       imageAlt: "Mrs. White welcoming Tina into her house.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "“Good afternoon. Who are you?” the old lady asks.",
+        "“Oh, hello, Mrs. White. My name is Tina. I am a school friend of your granddaughter, Mary.”",
+        "“Mary’s school friend—how nice to meet you! What are you doing in Stonechurch, Tina?” Mrs. White asks.",
+        "Tina says she hates city life.",
+        "“Well,” says Mrs. White, “come in and have a cup of tea, my dear.”",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -286,6 +347,16 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt: "Tina and Mrs. White drinking tea together.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "Tina and Mrs. White drink tea and talk.",
+        "Mrs. White doesn’t know Tina is a star.",
+        "She does not have a television or a radio.",
+        "Tina is very happy!",
+        "Mrs. White says, “Tina, you can stay with me for a week, but first you have to telephone your mother.”",
+        "Tina is angry with her mother and doesn’t telephone her.",
+        "“Mother says yes!” she says to Mrs. White later.",
+        "Her face is a little red.",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -324,6 +395,13 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-8.avif`,
       imageAlt: "Tina and Mrs. White watching lambs in the country.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "Two days later, Mrs. White is taking Tina for a walk.",
+        "“Look at the lambs!” Mrs. White says.",
+        "“Yes, I love them. I want to be a lamb. They can jump and run and be happy.”",
+        "“You can run and jump and be happy too, Tina.”",
+        "“No, I can’t. I—” “Tina, you’re young. Run!”",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -364,6 +442,16 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-9.avif`,
       imageAlt: "Tina and Mrs. White watching hedgehogs in the garden.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "Tina is living a very different life in the country.",
+        "She sees new things all the time.",
+        "Now it is night, and Tina and Mrs. White are waiting.",
+        "It is very quiet.",
+        "Every night some hedgehogs come to the garden.",
+        "Mrs. White puts out food for them.",
+        "“I love their long brown noses,” Mrs. White says.",
+        "“So do I,” says Tina.",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -401,6 +489,15 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt: "A fox running away with one of Mrs. White's chickens.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "“Oh, look!” says Tina.",
+        "A big brown fox is running across the garden.",
+        "At first, Tina is very happy to see the fox.",
+        "There aren’t any foxes in the gardens in the city!",
+        "Then she sees the fox has something in its mouth.",
+        "The “something” is Mrs. White’s chicken!",
+        "Mrs. White is very angry and wants to kill the fox!",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -430,6 +527,14 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt: "Mrs. White and Tina checking the frightened chickens.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Mrs. White and Tina look at the fox’s work.",
+        "The chickens are making a terrible noise.",
+        "“We can’t have eggs for breakfast this morning, Tina,” says Mrs. White.",
+        "“Why not?” asks Tina.",
+        "“The chickens aren’t very happy. When they aren’t happy, they can’t give us eggs,” Mrs. White explains.",
+        "For breakfast, Tina has toast and fresh orange juice.",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -468,6 +573,14 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt: "The postman recognizing Tina beside Bella the horse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "Three days later Tina is with Bella, the horse.",
+        "She loves Bella and gives her some sugar.",
+        "Today the postman has a letter for Mrs. White.",
+        "When he sees Tina, he says, “I don’t believe it—it’s Curls!”",
+        "Then he says to her, “Everyone’s looking for you. You’re in all the newspapers!”",
+        "He runs to his red van to find his newspaper.",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -507,6 +620,12 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-13.avif`,
       imageAlt: "Mrs. White discovering Tina's identity in the newspaper.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "Mrs. White reads the postman’s newspaper.",
+        "“Tina,” says Mrs. White, “you’re the ‘Lost TV Star’, aren’t you? I don’t understand... Your mother...”",
+        "“Yes, I’m Curls, but please don’t send me home. I’m happy here with you.”",
+        "“I’m coming with you to see your mother. I’ve got a good idea,” Mrs. White says.",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -552,6 +671,13 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt: "Mrs. White explaining her plan to Tina's mother.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "Tina’s mother is very happy to see Tina again.",
+        "Mrs. White explains her idea: Tina can go to her friend’s school on the island of Guernsey, between England and France.",
+        "Tina can have friends there who do not know she is Curls.",
+        "“What? I want Tina to be a star!” Mrs. Daniels says.",
+        "“She wants to be happy,” Mrs. White says quietly.",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -589,6 +715,18 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Tina enjoying school life with her new friends in Guernsey.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "Tina is at school in Guernsey.",
+        "She has new friends and new interests.",
+        "One day, Tina’s friend is reading a magazine.",
+        "It’s about film and television stars.",
+        "There are lots of beautiful photos of beautiful people.",
+        "Everyone looks very happy.",
+        "“What a wonderful life!” the friend says.",
+        "Tina smiles to herself.",
+        "“Who wants to be a star?” she says.",
+        "“I don’t.”",
+      ]),
     },
     {
       id: "retell-the-story",

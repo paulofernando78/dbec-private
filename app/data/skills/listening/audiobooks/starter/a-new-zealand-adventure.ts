@@ -1,5 +1,7 @@
 import type { AudiobookQuestion, AudiobookRetell } from "../index";
 
+import { createSentenceTracks } from "../sentence-tracks";
+
 type AudiobookImage = {
   localMedia?: string;
   r2?: string;
@@ -29,14 +31,7 @@ const imageBase =
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/a-new-zealand-adventure";
 
-const sentenceTracks = (
-  sectionId: string,
-  texts: readonly string[],
-): { text: string; audio: string }[] =>
-  texts.map((text, index) => ({
-    text,
-    audio: `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`,
-  }));
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const newZealandAdventure = {
   slug: "a-new-zealand-adventure",

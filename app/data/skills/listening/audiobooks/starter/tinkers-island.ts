@@ -1,9 +1,14 @@
 import { italic } from "@/helpers/content";
 
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "../index";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/tinkers-island";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/tinkers-island";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const tinkersIsland = {
   slug: "tinkers-island",
@@ -66,6 +71,15 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny and her father Sam selling fruit and vegetables in Covent Garden market.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "London, November 1798",
+        "Jenny Tinker is fourteen.",
+        "She and her father, Sam, work in Covent Garden market.",
+        "They sell fruit and vegetables.",
+        "The Tinkers get up early every morning and work very hard.",
+        "One day after work Jenny sees a man.",
+        "He is running and he has got a watch in his hand.",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -105,6 +119,13 @@ export const tinkersIsland = {
       imageAlt:
         "Angry people running down the street after Sam while two policemen hold his arms.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "“Here – take this,” he says, and gives Sam the watch.",
+        "Five seconds later a lot of angry people run down the street after Sam.",
+        "“There’s the thief! He’s got my watch – stop him!” says an old man.",
+        "“You’re coming with us,” two policemen say to Sam.",
+        "They do not listen to Jenny’s story.",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -163,6 +184,18 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny talking to Peter Stone, with the Black Star waiting on the River Thames.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "Jenny does not have a mother or any brothers and sisters.",
+        "Who can she talk to?",
+        "She goes to Peter Stone’s house.",
+        "Peter works in the market.",
+        "“What’s going to happen?” asks Jenny.",
+        "Peter looks sad.",
+        "“They send thieves to Australia,” he says.",
+        "Peter is right.",
+        "A week later Jenny watches a big ship – the Black Star – on the River Thames.",
+        "One of the men on it is her father.",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -206,6 +239,17 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny, dressed as a boy, talking to the captain of the Black Star.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "“How can I help him?” thinks Jenny.",
+        "Then she sees a pair of trousers and a shirt on a line above the street.",
+        "“Yes,” she says.",
+        "“That’s it!”",
+        "Five minutes later she talks to the ship’s captain.",
+        "“I want a job,” she says.",
+        "“My name’s Ned Bell.”",
+        "“Well ... why not,” says the captain.",
+        "“OK, Ned – you can help the cook.”",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -256,6 +300,18 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny unlocking the prisoners’ room deep in the bottom of the Black Star.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "For six weeks Jenny works very hard on the Black Star.",
+        "Then one night she goes to the captain’s room.",
+        "Usually his keys are next to the bed.",
+        "Tonight they are on the table.",
+        "Jenny takes them and goes down to the bottom of the ship.",
+        "There she finds her father.",
+        "“Jenny!” he says.",
+        "“But how ...?”",
+        "“Ssshh – don’t ask questions,” says Jenny.",
+        "“Come with me.”",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -315,6 +371,17 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny and Sam escaping in a small boat under a big moon, the Black Star behind them.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "Fifteen minutes later the Tinkers are in a small boat.",
+        "The Black Star is behind them.",
+        "They can hear nothing but the sea and the wind.",
+        "It is a beautiful night and there is a big moon.",
+        "It shines on Sam Tinker’s thin, tired face.",
+        "Jenny looks at her father.",
+        "“Oh, Dad,” she says.",
+        "“You’re free!”",
+        "Then she tells him her story.",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -373,6 +440,16 @@ export const tinkersIsland = {
       imageAlt:
         "Sam standing up in the small boat and pointing to an island on the horizon.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "After three days Sam and Jenny are very hungry and thirsty.",
+        "Then, after five days Jenny sees a big white bird.",
+        "It is carrying some grass.",
+        "“Look Dad,” she says.",
+        "“Do you think there’s an island near here?”",
+        "Sam Tinker stands up in the small boat.",
+        "He puts one hand across his eyes.",
+        "“Yes, Jenny, you’re right! I can see it. There is an island!!”",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -413,6 +490,16 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny drinking from a small river on the wooded island.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "The island is big and has lots of tall, thick trees.",
+        "First Sam and Jenny look for food and water.",
+        "They find a small river.",
+        "The water is cold and clean.",
+        "They drink and drink and drink.",
+        "There are coconuts on the island, too.",
+        "The Tinkers know coconuts from Covent Garden market.",
+        "Sam opens two of them and gives the first one to Jenny.",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -458,6 +545,17 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny looking up at their new grass-and-wood house with Sam’s shirt as a flag on the roof.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "That night Sam and Jenny sleep on the beach.",
+        "They are very tired.",
+        "In the morning they start to make a small house with grass and wood.",
+        "They work very hard.",
+        "After four days they finish.",
+        "Then Sam makes a flag with his shirt and puts it on the roof.",
+        "He and Jenny look up at the flag.",
+        "“This is ‘Tinkers Island’ now,” Sam says.",
+        "“It’s our new home and we’re going to be happy here.”",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -508,6 +606,18 @@ export const tinkersIsland = {
       imageAlt:
         "Sam stepping on a long snake on the ground while Jenny fishes nearby.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "Sam and Jenny are very happy for the first year.",
+        "Every day they work, talk, eat and swim.",
+        "They like their new home.",
+        "It is quiet and beautiful.",
+        "Then one day something happens.",
+        "It is early in the morning.",
+        "Jenny is fishing.",
+        "Sam is looking for coconuts.",
+        "He does not see a long, thick snake on the ground.",
+        "He puts his foot on the snake and it bites him.",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -557,6 +667,18 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny sitting beside her father’s bed in the island house, watching over him.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Two hours later Jenny finds her father on the ground.",
+        "He cannot walk.",
+        "She pulls him along the beach to the house.",
+        "After that there is nothing she can do.",
+        "Sam is very, very weak.",
+        "He cannot eat or drink.",
+        "Jenny sits next to his bed for three days and nights.",
+        "Then Sam opens his eyes.",
+        "“Jenny?” he asks.",
+        "“Jenny – is that you?”",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -611,6 +733,16 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny running to the house to tell her father about the ship coming to the island.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "After ten days Sam is well again, but not very strong.",
+        "He sleeps a lot and Jenny does all the work.",
+        "She catches fish, finds coconuts, makes fires and cooks.",
+        "Then, one morning, she sees something.",
+        "It is a ship and it is coming to the island.",
+        "She runs to the house to find her father.",
+        "“Dad, Dad!” she says.",
+        "“Come and look!”",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -664,6 +796,17 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny watching from the house as three men lower a boat from the ship.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "Sam walks to the door of the small house.",
+        "“Do you think it’s the Black Star?” he asks.",
+        "“I don’t know,” Jenny answers.",
+        "Sam looks at the ship.",
+        "He can see three men.",
+        "They are putting a boat in the water.",
+        "“I don’t like this,” he says.",
+        "“I don’t like this at all. Come on.”",
+        "He starts to run and Jenny helps him.",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -710,6 +853,17 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny hiding behind a big tree as a man with a gun turns toward them.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "Twenty minutes later the three men are on Tinkers Island.",
+        "Sam and Jenny stand behind a big tree and look at them.",
+        "“It’s OK, Dad,” says Jenny.",
+        "“They’re not from the Black Star.”",
+        "At that moment one of the men turns and says, “Who’s there?”",
+        "He has got a gun.",
+        "“P-please don’t k-kill us,” says Jenny.",
+        "The man looks at her and his mouth opens.",
+        "“You’re English!!” he says.",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -774,6 +928,15 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny on the deck of the Red Rose, looking back at Tinkers Island for the last time.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "That evening one of the men says to the Tinkers, “Our ship, the Red Rose, is going to America. Come with us. You can start a new life there.”",
+        "The next day is January 1st, 1800.",
+        "Sam and Jenny are on the Red Rose.",
+        "They are happy, but sad, too.",
+        "The island is very small now.",
+        "“Goodbye, Tinkers Island,” they say.",
+        "“Goodbye. Goodbye.”",
+      ]),
     },
     {
       id: "retell-the-story",

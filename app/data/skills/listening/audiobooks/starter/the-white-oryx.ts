@@ -1,30 +1,12 @@
-import type { AudiobookQuestion, AudiobookRetell } from "../index";
-
-type AudiobookImage = {
-  localMedia?: string;
-  r2?: string;
-  imageAlt?: string;
-};
-
-type AudiobookBlock =
-  | { text: string; r2?: never }
-  | (AudiobookImage & { r2: string; text?: never });
-
-export type AudiobookSection = AudiobookImage & {
-  id: string;
-  title: string;
-  timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
-  questions?: readonly (string | AudiobookQuestion)[];
-  answers?: readonly string[];
-  retell?: AudiobookRetell;
-  mediaPosition?: "left" | "right" | "top" | "bottom";
-  localAudio?: string;
-  r2Audio?: string;
-};
+import { createSentenceTracks } from "../sentence-tracks";
+import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/the-white-oryx";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/the-white-oryx";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const theWhiteOryx = {
   slug: "the-white-oryx",
@@ -34,7 +16,7 @@ export const theWhiteOryx = {
     {
       id: "summary",
       title: "Summary",
-      text: "Mandy Brown is in the desert with Abdullah, an oryx ranger. But there are poachers in the desert too - and a mother oryx is dead. Can Mandy and Abdullah catch the poachers? And can they find the dead oryx’s baby?", //[span_0](start_span)[span_0](end_span)
+      text: "Mandy Brown is in the desert with Abdullah, an oryx ranger. But there are poachers in the desert too - and a mother oryx is dead. Can Mandy and Abdullah catch the poachers? And can they find the dead oryx’s baby?",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of The White Oryx.",
@@ -64,11 +46,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `‘There! Near the trees. Can you see them? They’re the white oryx of Arabia,’ Abdullah says very quietly. Mandy Brown takes some photos of the oryx. She is writing a book about the animals of Arabia. Today she is in the desert with Abdullah. He is an oryx ranger. ‘They’re beautiful animals,’ Mandy says. ‘But the desert is very big. How do you find them?’`, //[span_1](start_span)[span_1](end_span)
+      text: `‘There! Near the trees. Can you see them? They’re the white oryx of Arabia,’ Abdullah says very quietly. Mandy Brown takes some photos of the oryx. She is writing a book about the animals of Arabia. Today she is in the desert with Abdullah. He is an oryx ranger. ‘They’re beautiful animals,’ Mandy says. ‘But the desert is very big. How do you find them?’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-1.avif`,
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "Abdullah and Mandy in the desert looking toward trees.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "‘There! Near the trees. Can you see them? They’re the white oryx of Arabia,’ Abdullah says very quietly.",
+        "Mandy Brown takes some photos of the oryx.",
+        "She is writing a book about the animals of Arabia.",
+        "Today she is in the desert with Abdullah.",
+        "He is an oryx ranger.",
+        "‘They’re beautiful animals,’ Mandy says.",
+        "‘But the desert is very big. How do you find them?’",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -97,12 +88,21 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `‘We put little radios on the oryx,’ Abdullah says. "You can see one there, on its neck. With the radios we can usually find them.’ Suddenly there is a noise behind them. It is the big radio in the car. The oryx look up and run away quickly. ‘Abdullah!’ the radio says. ‘Can you hear me? There’s a problem in Wadi Bidbid. Perhaps poachers.’`, //[span_2](start_span)[span_2](end_span)
+      text: `‘We put little radios on the oryx,’ Abdullah says. ‘You can see one there, on its neck. With the radios we can usually find them.’ Suddenly there is a noise behind them. It is the big radio in the car. The oryx look up and run away quickly. ‘Abdullah!’ the radio says. ‘Can you hear me? There’s a problem in Wadi Bidbid. Perhaps poachers.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-2.avif`,
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt:
         "Abdullah talking on the radio next to the car while Mandy watches.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "‘We put little radios on the oryx,’ Abdullah says.",
+        "‘You can see one there, on its neck. With the radios we can usually find them.’",
+        "Suddenly there is a noise behind them.",
+        "It is the big radio in the car.",
+        "The oryx look up and run away quickly.",
+        "‘Abdullah!’ the radio says.",
+        "‘Can you hear me? There’s a problem in Wadi Bidbid. Perhaps poachers.’",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -128,11 +128,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `‘I’m very near there,’ Abdullah says. ‘I can go there, but I’ve got the Australian woman with me.’ ‘That’s OK,’ Mandy says. ‘I can come with you. Perhaps I can help you.’ ‘OK,’ Abdullah says. ‘Let’s go.’ Mandy gets into the car and they drive away quickly across the desert.`, //[span_3](start_span)[span_3](end_span)
+      text: `‘I’m very near there,’ Abdullah says. ‘I can go there, but I’ve got the Australian woman with me.’ ‘That’s OK,’ Mandy says. ‘I can come with you. Perhaps I can help you.’ ‘OK,’ Abdullah says. ‘Let’s go.’ Mandy gets into the car and they drive away quickly across the desert.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-3.avif`,
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "The car driving fast across the desert.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "‘I’m very near there,’ Abdullah says.",
+        "‘I can go there, but I’ve got the Australian woman with me.’",
+        "‘That’s OK,’ Mandy says.",
+        "‘I can come with you. Perhaps I can help you.’",
+        "‘OK,’ Abdullah says.",
+        "‘Let’s go.’",
+        "Mandy gets into the car and they drive away quickly across the desert.",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -158,11 +167,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `The sand makes a long yellow cloud behind the car. ‘Poachers?’ Mandy asks. ‘What do they do?’ ‘They’re a big problem,’ Abdullah says. ‘Usually they shoot the oryx. They sell the heads. And sometimes they catch the young oryx and sell them.’ ‘There’s Wadi Bidbid in front of us,’ Abdullah says. ‘I can’t see any oryx. Let’s look for tracks in the sand.’`, //[span_4](start_span)[span_4](end_span)
+      text: `The sand makes a long yellow cloud behind the car. ‘Poachers?’ Mandy asks. ‘What do they do?’ ‘They’re a big problem,’ Abdullah says. ‘Usually they shoot the oryx. They sell the heads. And sometimes they catch the young oryx and sell them.’ ‘There’s Wadi Bidbid in front of us,’ Abdullah says. ‘I can’t see any oryx. Let’s look for tracks in the sand.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-4.avif`,
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "The car in the desert with tracks and blood in the sand.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "The sand makes a long yellow cloud behind the car.",
+        "‘Poachers?’ Mandy asks.",
+        "‘What do they do?’",
+        "‘They’re a big problem,’ Abdullah says.",
+        "‘Usually they shoot the oryx. They sell the heads. And sometimes they catch the young oryx and sell them.’",
+        "‘There’s Wadi Bidbid in front of us,’ Abdullah says.",
+        "‘I can’t see any oryx. Let’s look for tracks in the sand.’",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -187,11 +205,19 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `They open the windows and drive slowly. ‘Look! There!’ Mandy says. ‘I can see tracks.’ ‘You’re right,’ Abdullah says. ‘There are the tracks of a truck, and some oryx. And look! There’s some blood in the sand here - and there. This is the work of poachers.’ They follow the tracks of the truck slowly across the sand.`, //[span_5](start_span)[span_5](end_span)
+      text: `They open the windows and drive slowly. ‘Look! There!’ Mandy says. ‘I can see tracks.’ ‘You’re right,’ Abdullah says. ‘There are the tracks of a truck, and some oryx. And look! There’s some blood in the sand here - and there. This is the work of poachers.’ They follow the tracks of the truck slowly across the sand.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-5.avif`,
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "Mandy and Abdullah looking at a dead oryx under a tree.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "They open the windows and drive slowly.",
+        "‘Look! There!’ Mandy says.",
+        "‘I can see tracks.’",
+        "‘You’re right,’ Abdullah says.",
+        "‘There are the tracks of a truck, and some oryx. And look! There’s some blood in the sand here - and there. This is the work of poachers.’",
+        "They follow the tracks of the truck slowly across the sand.",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -213,12 +239,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Under the tree they find an oryx with a big hole in its neck. It is dead. ‘We’ve got a problem,’ Abdullah says. ‘Look! I can see the tracks of a young oryx here. This dead oryx is its mother. But the baby oryx isn’t here.’ ‘Can we follow the tracks of their truck in the sand?’ Mandy asks. ‘Can we catch them?’`, //[span_6](start_span)[span_6](end_span)
+      text: `Under the tree they find an oryx with a big hole in its neck. It is dead. ‘We’ve got a problem,’ Abdullah says. ‘Look! I can see the tracks of a young oryx here. This dead oryx is its mother. But the baby oryx isn’t here.’ ‘Can we follow the tracks of their truck in the sand?’ Mandy asks. ‘Can we catch them?’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-6.avif`,
       r2: `${imageBase}/paragraph-6.avif`,
       imageAlt:
         "Mandy looking out the car window while Abdullah speaks on the radio.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "Under the tree they find an oryx with a big hole in its neck.",
+        "It is dead.",
+        "‘We’ve got a problem,’ Abdullah says.",
+        "‘Look! I can see the tracks of a young oryx here. This dead oryx is its mother. But the baby oryx isn’t here.’",
+        "‘Can we follow the tracks of their truck in the sand?’ Mandy asks.",
+        "‘Can we catch them?’",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -247,12 +281,22 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `They drive quickly across the desert again. Mandy is watching the tracks. Abdullah is talking on the radio. ‘One mother oryx is dead,’ he says. ‘But the poachers have got her baby. We’re following them.’ Abdullah listens to the radio and smiles. ‘That’s good,’ he says to Mandy. ‘The police have a helicopter near here. They’re coming, too.’`, //[span_7](start_span)[span_7](end_span)
+      text: `They drive quickly across the desert again. Mandy is watching the tracks. Abdullah is talking on the radio. ‘One mother oryx is dead,’ he says. ‘But the poachers have got her baby. We’re following them.’ Abdullah listens to the radio and smiles. ‘That’s good,’ he says to Mandy. ‘The police have a helicopter near here. They’re coming, too.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-7.avif`,
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt:
         "Mandy on top of the car pointing left while Abdullah checks the road.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "They drive quickly across the desert again.",
+        "Mandy is watching the tracks.",
+        "Abdullah is talking on the radio.",
+        "‘One mother oryx is dead,’ he says.",
+        "‘But the poachers have got her baby. We’re following them.’",
+        "Abdullah listens to the radio and smiles.",
+        "‘That’s good,’ he says to Mandy.",
+        "‘The police have a helicopter near here. They’re coming, too.’",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -282,12 +326,22 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Suddenly they come to a road in the desert. Now they can’t see the tracks of the truck. ‘Left or right?’ Abdullah says. ‘What do you think?’ Mandy climbs quickly on the car. ‘Go to the left,’ she says. ‘I can see a small cloud of sand on the left. It’s the poachers!’ She climbs down and they follow the road to the left.`, //[span_8](start_span)[span_8](end_span)
+      text: `Suddenly they come to a road in the desert. Now they can’t see the tracks of the truck. ‘Left or right?’ Abdullah says. ‘What do you think?’ Mandy climbs quickly on the car. ‘Go to the left,’ she says. ‘I can see a small cloud of sand on the left. It’s the poachers!’ She climbs down and they follow the road to the left.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-8.avif`,
       r2: `${imageBase}/paragraph-8.avif`,
       imageAlt:
         "Mandy and Abdullah reacting to a bullet hole in the car window.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "Suddenly they come to a road in the desert.",
+        "Now they can’t see the tracks of the truck.",
+        "‘Left or right?’ Abdullah says.",
+        "‘What do you think?’",
+        "Mandy climbs quickly on the car.",
+        "‘Go to the left,’ she says.",
+        "‘I can see a small cloud of sand on the left. It’s the poachers!’",
+        "She climbs down and they follow the road to the left.",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -316,12 +370,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Now they can see the cloud of sand behind the poachers. ‘We’re very near them now,’ Mandy says. ‘Look! They’re not moving. We can catch them. Oh no! There’s a man with a gun near the truck.’ Suddenly there is a loud noise in the car. ‘Get down!’ Abdullah says quickly. ‘They’re shooting at us. Look at the hole in the window.’`, //[span_9](start_span)[span_9](end_span)
+      text: `Now they can see the cloud of sand behind the poachers. ‘We’re very near them now,’ Mandy says. ‘Look! They’re not moving. We can catch them. Oh no! There’s a man with a gun near the truck.’ Suddenly there is a loud noise in the car. ‘Get down!’ Abdullah says quickly. ‘They’re shooting at us. Look at the hole in the window.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-9.avif`,
       r2: `${imageBase}/paragraph-9.avif`,
       imageAlt:
         "The poachers' truck kicking up sand as Mandy and Abdullah take cover.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "Now they can see the cloud of sand behind the poachers.",
+        "‘We’re very near them now,’ Mandy says.",
+        "‘Look! They’re not moving. We can catch them. Oh no! There’s a man with a gun near the truck.’",
+        "Suddenly there is a loud noise in the car.",
+        "‘Get down!’ Abdullah says quickly.",
+        "‘They’re shooting at us. Look at the hole in the window.’",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -350,12 +412,22 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Abdullah drives into some small trees and stops the car. He gets his gun and talks on the radio again. Mandy goes into the trees and looks at the road. ‘The poachers are moving again!’ she says. ‘They’re in the truck. And the man with the gun is on the back.’ ‘Are they driving away?’ Abdullah asks. ‘No!’ Mandy says. ‘Help! They’re coming back here!’`, //[span_10](start_span)[span_10](end_span)
+      text: `Abdullah drives into some small trees and stops the car. He gets his gun and talks on the radio again. Mandy goes into the trees and looks at the road. ‘The poachers are moving again!’ she says. ‘They’re in the truck. And the man with the gun is on the back.’ ‘Are they driving away?’ Abdullah asks. ‘No!’ Mandy says. ‘Help! They’re coming back here!’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-10.avif`,
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt:
         "A police helicopter hovering above the poachers' truck in the sand.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "Abdullah drives into some small trees and stops the car.",
+        "He gets his gun and talks on the radio again.",
+        "Mandy goes into the trees and looks at the road.",
+        "‘The poachers are moving again!’ she says.",
+        "‘They’re in the truck. And the man with the gun is on the back.’",
+        "‘Are they driving away?’ Abdullah asks.",
+        "‘No!’ Mandy says.",
+        "‘Help! They’re coming back here!’",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -382,12 +454,21 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Abdullah starts the car again. But it is in the sand now and it doesn’t move. He goes in front of the car with his gun. Mandy goes behind the car. Suddenly there is a very loud noise and they see a helicopter in front of them. It makes a big cloud of sand and the poachers can’t see the road. The truck stops in the sand and two men run from it into the desert.`, //[span_11](start_span)[span_11](end_span)
+      text: `Abdullah starts the car again. But it is in the sand now and it doesn’t move. He goes in front of the car with his gun. Mandy goes behind the car. Suddenly there is a very loud noise and they see a helicopter in front of them. It makes a big cloud of sand and the poachers can’t see the road. The truck stops in the sand and two men run from it into the desert.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-11.avif`,
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt:
         "The young oryx in the truck while police arrest the poachers outside.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Abdullah starts the car again.",
+        "But it is in the sand now and it doesn’t move.",
+        "He goes in front of the car with his gun.",
+        "Mandy goes behind the car.",
+        "Suddenly there is a very loud noise and they see a helicopter in front of them.",
+        "It makes a big cloud of sand and the poachers can’t see the road.",
+        "The truck stops in the sand and two men run from it into the desert.",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -416,12 +497,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `The police helicopter comes down near the poachers. The poachers quickly put their guns on the sand and put up their hands. Abdullah and Mandy run to the truck. The young oryx is in the back of the truck. There is no blood, but it isn’t moving. ‘Is it dead?’ Mandy asks quietly.`, //[span_12](start_span)[span_12](end_span)
+      text: `The police helicopter comes down near the poachers. The poachers quickly put their guns on the sand and put up their hands. Abdullah and Mandy run to the truck. The young oryx is in the back of the truck. There is no blood, but it isn’t moving. ‘Is it dead?’ Mandy asks quietly.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-12.avif`,
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt:
         "Abdullah checking the young oryx in the truck while Mandy takes photos.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "The police helicopter comes down near the poachers.",
+        "The poachers quickly put their guns on the sand and put up their hands.",
+        "Abdullah and Mandy run to the truck.",
+        "The young oryx is in the back of the truck.",
+        "There is no blood, but it isn’t moving.",
+        "‘Is it dead?’ Mandy asks quietly.",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -449,11 +538,23 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Abdullah takes its head in his hands. The little oryx opens its eyes and moves its legs. ‘No, it’s OK.’ Abdullah smiles. ‘But its mother is dead,’ Mandy says. ‘Can it live?’ ‘Yes,’ Abdullah says. ‘It’s young, but it isn’t a baby. We can find it a new mother. No problem.’ ‘Wait,’ Mandy says suddenly. ‘I want some photos.’`, //[span_13](start_span)[span_13](end_span)
+      text: `Abdullah takes its head in his hands. The little oryx opens its eyes and moves its legs. ‘No, it’s OK.’ Abdullah smiles. ‘But its mother is dead,’ Mandy says. ‘Can it live?’ ‘Yes,’ Abdullah says. ‘It’s young, but it isn’t a baby. We can find it a new mother. No problem.’ ‘Wait,’ Mandy says suddenly. ‘I want some photos.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-13.avif`,
       r2: `${imageBase}/paragraph-13.avif`,
       imageAlt: "A policeman talking to Abdullah and Mandy by the young oryx.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "Abdullah takes its head in his hands.",
+        "The little oryx opens its eyes and moves its legs.",
+        "‘No, it’s OK.’",
+        "Abdullah smiles.",
+        "‘But its mother is dead,’ Mandy says.",
+        "‘Can it live?’",
+        "‘Yes,’ Abdullah says.",
+        "‘It’s young, but it isn’t a baby. We can find it a new mother. No problem.’",
+        "‘Wait,’ Mandy says suddenly.",
+        "‘I want some photos.’",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -480,12 +581,21 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `Mandy takes photos of Abdullah and the young oryx. Then she takes photos of the police and their helicopter. She takes pictures of the poachers, too. A policeman comes and looks at the young oryx. ‘Not a bad day,’ the policeman says. ‘No,’ Abdullah says. ‘The mother oryx is dead, but this young oryx is OK. And you’ve got two poachers.’`, //[span_14](start_span)[span_14](end_span)
+      text: `Mandy takes photos of Abdullah and the young oryx. Then she takes photos of the police and their helicopter. She takes pictures of the poachers, too. A policeman comes and looks at the young oryx. ‘Not a bad day,’ the policeman says. ‘No,’ Abdullah says. ‘The mother oryx is dead, but this young oryx is OK. And you’ve got two poachers.’`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-14.avif`,
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt:
         "Abdullah holding the young oryx while talking with the policeman and Mandy.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "Mandy takes photos of Abdullah and the young oryx.",
+        "Then she takes photos of the police and their helicopter.",
+        "She takes pictures of the poachers, too.",
+        "A policeman comes and looks at the young oryx.",
+        "‘Not a bad day,’ the policeman says.",
+        "‘No,’ Abdullah says.",
+        "‘The mother oryx is dead, but this young oryx is OK. And you’ve got two poachers.’",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -514,11 +624,20 @@ export const theWhiteOryx = {
           ],
         },
       ],
-      text: `‘It’s a good day for me, too.’ Mandy smiles. ‘I’ve got some very interesting pictures for my book about the animals of the desert.’ ‘Perhaps you can write a new book,’ the policeman says. ‘A book about the oryx poachers and the famous ranger, Abdullah.’ ‘Why not?’ Mandy smiles again.`, //[span_15](start_span)[span_15](end_span)
+      text: `‘It’s a good day for me, too.’ Mandy smiles. ‘I’ve got some very interesting pictures for my book about the animals of the desert.’ ‘Perhaps you can write a new book,’ the policeman says. ‘A book about the oryx poachers and the famous ranger, Abdullah.’ ‘Why not?’ Mandy smiles again.`,
       localMedia: `local-media/images/skills/listening/audiobooks/starter/the-white-oryx/paragraph-15.avif`,
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Abdullah holding the young oryx with Mandy and the policeman.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "‘It’s a good day for me, too.’",
+        "Mandy smiles.",
+        "‘I’ve got some very interesting pictures for my book about the animals of the desert.’",
+        "‘Perhaps you can write a new book,’ the policeman says.",
+        "‘A book about the oryx poachers and the famous ranger, Abdullah.’",
+        "‘Why not?’",
+        "Mandy smiles again.",
+      ]),
     },
     {
       id: "retell-the-story",

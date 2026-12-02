@@ -1,9 +1,14 @@
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/the-leopard-and-the-lighthouse";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/the-leopard-and-the-lighthouse";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/the-leopard-and-the-lighthouse";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const theLeopardAndTheLighthouse = {
   slug: "the-leopard-and-the-lighthouse",
@@ -59,6 +64,16 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "The island of Sindi and its old lighthouse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "Sindi is an island in East Africa.",
+        "It has beautiful beaches with white sand.",
+        "The sea is clear and blue.",
+        "There are lovely trees and flowers in Sindi.",
+        "There is also a small village with white houses.",
+        "An old lighthouse stands near the village on the rocks by the sea.",
+        "This lighthouse is empty now.",
+        "Sometimes children from the village play in the lighthouse.",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -90,6 +105,15 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt: "A leopard swimming from the mainland to Sindi.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "Sindi lies about five hundred metres from the mainland of Africa.",
+        "A lot of animals live on the mainland—monkeys, elephants, and leopards.",
+        "One day a leopard swims across the sea to Sindi.",
+        "The leopard is very hungry and he is looking for food.",
+        "He swims quickly.",
+        "He comes to the beach and gets out of the water.",
+        "Then he walks along the road to the village.",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -121,6 +145,16 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "The leopard running through the crowded marketplace.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "There is a marketplace in the village.",
+        "Many people with small children are shopping in the market.",
+        "They are buying meat, vegetables, and fruit.",
+        "Suddenly, the hungry leopard runs into the marketplace.",
+        "The people see him.",
+        "Children cry and men throw stones.",
+        "Some of the stones hit the leopard.",
+        "He runs out of the market.",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -155,6 +189,17 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "Villagers chasing the leopard through the streets.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "The leopard runs through the streets of the village.",
+        "Behind him, the people are following and throwing stones.",
+        "They are very angry.",
+        "They do not want a leopard in their village.",
+        "The leopard is very tired now.",
+        "But where can he run?",
+        "He sees a small road between two high walls.",
+        "He turns and runs along this road.",
+        "The people follow him.",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -183,6 +228,20 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "The leopard entering the old lighthouse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "The leopard runs quickly along the road.",
+        "He cannot see over the walls.",
+        "He cannot go back and there is no way out.",
+        "Suddenly, he sees a tall building.",
+        "The door of this building is open.",
+        "He runs through the door.",
+        "Then he stops.",
+        "What now?",
+        "The people are coming.",
+        "He sees some stairs.",
+        "He runs up the stairs—up into the building.",
+        "The building is the old lighthouse.",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -208,6 +267,18 @@ export const theLeopardAndTheLighthouse = {
       imageAlt:
         "The villagers seeing the leopard at the top of the lighthouse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "Then the people stop running.",
+        "“What’s happening?” they ask.",
+        "“Where is the leopard?”",
+        "Then one man looks up at the lighthouse.",
+        "“Look!” he says.",
+        "“The leopard is in the lighthouse!”",
+        "The people look up.",
+        "They can see the leopard high up on the wall at the top of the lighthouse.",
+        "The leopard looks down at the people.",
+        "The people look up at the leopard.",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -238,6 +309,17 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt: "The leopard and villagers waiting outside the lighthouse.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "The leopard stays in the lighthouse for three days and nights.",
+        "He has no food or water, but he does not come down the stairs.",
+        "“What now?” ask the people.",
+        "“How can we get the leopard out of the lighthouse?”",
+        "They talk and talk.",
+        "But they do not go into the lighthouse.",
+        "The people watch the leopard.",
+        "The leopard watches the people.",
+        "The people wait and the leopard waits.",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -277,6 +359,13 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-8.avif`,
       imageAlt: "Mohammed announcing a competition to the people of Sindi.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "The Head Man of Sindi is called Mohammed.",
+        "Mohammed has a beautiful daughter, Tanza.",
+        "“What can we do?” the people ask Mohammed.",
+        "“The leopard is very hungry and can kill our children. We must catch him. But how?” Mohammed thinks.",
+        "Then he says, “Let the men of Sindi have a competition. The competition is to kill the leopard. The winner can marry Tanza.”",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -311,6 +400,18 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-9.avif`,
       imageAlt: "Ahmed firing his gun at the leopard.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "Many men in Sindi are in love with Tanza.",
+        "One man is called Ahmed.",
+        "Ahmed has a big house and lots of animals, but he is old and Tanza does not like him.",
+        "Ahmed has a gun.",
+        "He brings the gun to the lighthouse.",
+        "The leopard is high up on the walls of the lighthouse.",
+        "Ahmed fires the gun.",
+        "Bang!",
+        "But the leopard does not fall off the wall.",
+        "Tanza is very happy.",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -345,6 +446,16 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt: "Jamal tying a goat near the lighthouse stairs.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "There is a young man called Jamal.",
+        "Jamal is big and strong.",
+        "But he talks a lot and Tanza does not like him.",
+        "Now Jamal says, “I can kill the leopard. I can kill him with my knife.”",
+        "He brings a goat and some rope to the lighthouse.",
+        "The leopard is at the top of the lighthouse.",
+        "Jamal ties the goat to the bottom of the stairs.",
+        "Then he waits.",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -380,6 +491,18 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt: "The goat escaping as the leopard comes down the stairs.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "The leopard is very hungry.",
+        "He can smell the goat.",
+        "It smells good.",
+        "At last, the leopard comes down the stairs.",
+        "He sees the goat but he does not see Jamal.",
+        "Now the goat can see the leopard.",
+        "He pulls and pulls at the rope.",
+        "The rope breaks and the goat runs away.",
+        "The leopard turns and runs back up the stairs.",
+        "Jamal is very angry but Tanza is happy.",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -411,6 +534,18 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt: "A quiet young man showing Mohammed a tranquilizer dart.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "“What now?” asks Mohammed.",
+        "“Perhaps I can help,” says a quiet young man.",
+        "He has a gun but it is not like Ahmed’s gun.",
+        "He also has something in his hand.",
+        "“What’s that?” asks Mohammed.",
+        "“It’s a dart,” says the young man.",
+        "“I can shoot the dart into the leopard with the gun.”",
+        "“And then what happens?” asks Mohammed.",
+        "“Watch,” says the young man.",
+        "He puts the dart into the gun.",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -450,6 +585,23 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-13.avif`,
       imageAlt: "Saied firing the dart at the leopard.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "Tanza looks at the young man.",
+        "He has nice eyes and a kind face.",
+        "“What’s your name?” she asks.",
+        "“Saied,” says the young man.",
+        "He smiles at her.",
+        "Tanza smiles, too.",
+        "She likes him.",
+        "The leopard is on the lighthouse wall.",
+        "Saied holds his gun and fires.",
+        "Pop!",
+        "But nothing happens.",
+        "The leopard does not fall off the wall.",
+        "Ahmed and Jamal are laughing.",
+        "“Wait,” says Saied.",
+        "Fifteen minutes pass.",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -481,6 +633,19 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt: "Saied protecting the sleeping leopard from the villagers.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "“Look!” says Saied.",
+        "“The leopard is falling. Come on!”",
+        "He runs up the stairs and the people follow.",
+        "“Is the leopard dead?” asks Tanza.",
+        "“No,” says Saied.",
+        "“My dart doesn’t kill animals. He is only sleeping.”",
+        "“Let’s kill him now,” shout the people.",
+        "“No,” says Saied.",
+        "“The leopard is beautiful. Please give him to me.”",
+        "“All right,” says Mohammed.",
+        "“The leopard is yours, Saied.”",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -521,6 +686,17 @@ export const theLeopardAndTheLighthouse = {
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Saied and Tanza visiting the leopard with their children.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "Saied takes the leopard to the Animal Park in Nairobi.",
+        "Then he comes back to Sindi.",
+        "Later, Tanza and Saied get married.",
+        "Five years pass.",
+        "They have children now—two boys and a girl.",
+        "They are very happy.",
+        "They often visit the Animal Park and sometimes the children see the leopard.",
+        "“Tell us the story of the leopard and the lighthouse,” say the children.",
+        "And Saied tells them the story.",
+      ]),
     },
     {
       id: "retell-the-story",

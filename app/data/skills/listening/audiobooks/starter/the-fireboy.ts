@@ -1,7 +1,12 @@
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase = "/media/images/skills/listening/audiobooks/starter/the-fireboy";
 const localBase = "local-media/images/skills/listening/audiobooks/starter/the-fireboy";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/the-fireboy";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const theFireboy = {
   slug: "the-fireboy",
@@ -50,6 +55,19 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "Hapu working as a fireboy in his father's factory.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "This is the story of Hapu.",
+        "He lives in Ancient Egypt at the time of Queen Cleopatra.",
+        "His father, Bak, has a small factory.",
+        "He makes gold tables and chairs.",
+        "Hapu helps him.",
+        "He is a “fireboy”.",
+        "Every day he pushes a long handle up and down.",
+        "The work is hot and very hard.",
+        "But what can he and his father do?",
+        "They are poor people.",
+        "They need to make money.",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -77,6 +95,18 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt: "Hapu and Bak talking beside the Nile.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "Every evening they sit beside the Nile.",
+        "Bak talks to his son about the factory, tomorrow’s work—everything.",
+        "“One day we’re going to be very rich,” he tells Hapu.",
+        "“Are we?”",
+        "The fireboy looks into his father’s tired eyes.",
+        "“Yes,” Bak smiles.",
+        "“I don’t know how and I don’t know when, but we are.”",
+        "Then he stands up.",
+        "“Come on,” he says.",
+        "“It’s late. Let’s go home.”",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -104,6 +134,20 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "Hapu helping Bak after he falls in the factory.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "Three days later Hapu and Bak are making a table.",
+        "It is very hot in the room.",
+        "Suddenly, Bak stops work.",
+        "“What is it, Father?” Hapu asks.",
+        "“Is something wrong?”",
+        "“I don’t know,” Bak answers.",
+        "He closes his eyes.",
+        "“It’s my head. I can’t...”",
+        "And then he falls on the ground.",
+        "“Father!”",
+        "Hapu runs to Bak and puts one hand under his head.",
+        "“Father—are you all right?”",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -131,6 +175,17 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "Hapu speaking to his ill father in bed.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "The next day Bak stays in bed.",
+        "“I’m sorry, Hapu,” he says.",
+        "“I want to work but I can’t. I’m ill.”",
+        "Hapu is very sad.",
+        "“Father works too hard,” he thinks.",
+        "“That’s why he’s ill. We need more money—but what can I do?”",
+        "Then he has an idea.",
+        "“Of course!” he thinks.",
+        "“I must make something for somebody very rich. Somebody like... the Queen!”",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -166,6 +221,18 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "Hapu holding the gold necklace he made.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "Bak is ill for two weeks.",
+        "In that time, Hapu makes a lot of tables and chairs.",
+        "But not only tables and chairs.",
+        "He makes a gold necklace, too.",
+        "“There!” he thinks late one night.",
+        "“It’s ready.”",
+        "He smiles.",
+        "The necklace is very beautiful.",
+        "“Queen Cleopatra is going to like this,” Hapu thinks.",
+        "“She’s going to pay a lot of money for it, too. I know she is.”",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -193,6 +260,17 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-6.avif`,
       imageAlt: "The palace guards refusing to let Hapu see Cleopatra.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "The next morning he goes to Cleopatra’s palace.",
+        "The necklace is in a bag under his shirt.",
+        "“What do you want?” asks a palace guard.",
+        "There are two guards.",
+        "Each one has a sword.",
+        "“I want to see the Queen,” Hapu answers.",
+        "Both guards laugh.",
+        "“Go home, boy,” says one of them.",
+        "“Queen Cleopatra doesn’t see people like you.”",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -220,6 +298,15 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt: "Hapu hearing two men talk in the market.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "Hapu is very unhappy.",
+        "“What do I do now?” he thinks.",
+        "He leaves the palace and begins to walk home.",
+        "But ten minutes later he passes two men in the market.",
+        "“Cleopatra’s women are coming here tomorrow morning,” says one.",
+        "“They’re arriving very early. They want to buy lots of new clothes for her.”",
+        "“That’s very good news,” Hapu thinks.",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -244,6 +331,18 @@ export const theFireboy = {
       title: "Paragraph 8",
       timestamp: "5:39",
       text: `The next day the fireboy gets up very early. He makes a cup of sweet tea for Bak. Then he goes to the market. “I can give the necklace to Cleopatra's women,” he thinks. “They can give it to the Queen for me.” He waits and waits. For a long time, nothing happens. Then the music starts to play. A moment later Hapu sees a long line of people. They are coming from the palace.`,
+      sentences: sentenceTracks("paragraph-8", [
+        "The next day the fireboy gets up very early.",
+        "He makes a cup of sweet tea for Bak.",
+        "Then he goes to the market.",
+        "“I can give the necklace to Cleopatra’s women,” he thinks.",
+        "“They can give it to the Queen for me.”",
+        "He waits and waits.",
+        "For a long time, nothing happens.",
+        "Then the music starts to play.",
+        "A moment later Hapu sees a long line of people.",
+        "They are coming from the palace.",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -272,6 +371,19 @@ export const theFireboy = {
       imageAlt:
         "Hapu stepping in front of Queen Cleopatra's procession in the market.",
       mediaPosition: "bottom",
+      sentences: sentenceTracks("paragraph-9", [
+        "Four men are carrying a very beautiful chair.",
+        "A woman is sitting in it.",
+        "Hapu puts one hand across his eyes.",
+        "“It’s the Queen!” he thinks.",
+        "“She’s coming, too!”",
+        "A minute later Cleopatra arrives.",
+        "Suddenly, everyone is very quiet.",
+        "Then Hapu thinks, “This is the moment.”",
+        "He runs in front of Cleopatra’s chair.",
+        "“Stop!” he says.",
+        "“Please, stop!”",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -300,6 +412,18 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt: "Hapu giving his necklace to Queen Cleopatra.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "The Queen looks at him.",
+        "“What do you want?” she asks.",
+        "Hapu gives her the necklace.",
+        "“Is this really your work?” asks Cleopatra.",
+        "“Yes, it is,” Hapu answers.",
+        "“Guards!” says Cleopatra.",
+        "“Give this boy some money.”",
+        "She holds the necklace in her hands.",
+        "“This is beautiful,” she says.",
+        "Then she leaves.",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -327,6 +451,19 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt: "Hapu showing Cleopatra's money to his father.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Hapu runs home.",
+        "He is very, very happy.",
+        "Bak is in bed.",
+        "“Look!” Hapu says.",
+        "He shows the money from Cleopatra’s necklace to his father.",
+        "“But how...?”",
+        "Bak closes his eyes, then opens them again.",
+        "“I don’t understand,” he says.",
+        "Hapu smiles.",
+        "He sits down and tells his father everything.",
+        "At the end of the story, Bak says, “You’re a good son, Hapu. Thank you.”",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -355,6 +492,17 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt: "A palace guard finding Hapu beneath the night sky.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "That night Hapu looks up at the stars.",
+        "“Now I can pay for a doctor to visit Father,” he thinks.",
+        "“Then, after Father is strong again...”",
+        "But at that moment he stops.",
+        "One of Cleopatra’s guards is standing in front of him.",
+        "He has a big sword.",
+        "“Are you Hapu, son of Bak?” he asks.",
+        "Hapu looks at him.",
+        "“Yes. Yes, I am,” he answers.",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -382,6 +530,16 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-13.avif`,
       imageAlt: "The guard ordering Hapu to come to the palace.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "“Come with me,” says the guard.",
+        "“Queen Cleopatra likes your work. She wants to give you a job at the palace.”",
+        "“But I have a job,” Hapu says.",
+        "“I work with my father. I can’t leave him. You don’t underst...”",
+        "“No, you don’t understand,” the guard says.",
+        "“When the Queen gives you a job, you take it.”",
+        "He puts one hand on his sword.",
+        "“Now go and say goodbye to your father.”",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -410,6 +568,17 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt: "Hapu explaining his father's illness to Cleopatra.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "At the palace, Cleopatra talks to Hapu.",
+        "She is wearing his necklace.",
+        "“I want you to live here and make lots of beautiful things for me,” she says.",
+        "“Thank you, Queen of the Nile,” Hapu says.",
+        "“But...”",
+        "“But?”",
+        "The Queen looks at Hapu.",
+        "“But... I can’t live here. You see, my father is very ill and...”",
+        "Hapu tells the Queen everything.",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -438,6 +607,18 @@ export const theFireboy = {
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Hapu smiling after Cleopatra gives him and his father work.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "At the end of Hapu’s story, Cleopatra looks at him.",
+        "“All right,” she says.",
+        "“You can go home to your father. But...”",
+        "“But?” asks Hapu.",
+        "“But from today, the two of you work only for me. Do you understand?”",
+        "“Oh, yes!”",
+        "Hapu smiles.",
+        "He is very happy.",
+        "Now he and his father can make lots of beautiful things and be rich.",
+        "“Yes, I understand.”",
+      ]),
     },
     {
       id: "retell-the-story",

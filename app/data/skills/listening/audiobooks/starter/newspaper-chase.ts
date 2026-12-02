@@ -1,8 +1,13 @@
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase = "/media/images/skills/listening/audiobooks/starter/newspaper-chase";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/newspaper-chase";
+
+const audioBase =
+  "/media/audio/skills/listening/audiobooks/starter/newspaper-chase";
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const newspaperChase = {
   slug: "newspaper-chase",
@@ -55,6 +60,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "Harry Black entering the art gallery at night.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-1", [
+        "The time is one o’clock in the morning.",
+        "The place is the Ritesville town art gallery.",
+        "A window opens and a man comes in.",
+        "His name is Harry Black, and he is a thief.",
+        "It is dark in the art gallery, but Harry has a light.",
+        "He looks across the room at a painting.",
+        "“There it is!” he says.",
+      ]),
     },
     {
       id: "paragraph-2",
@@ -76,6 +90,14 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-2.avif`,
       imageAlt: "Harry cutting the painting from its frame.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-2", [
+        "Harry moves quickly across the room.",
+        "He stands and looks at the painting.",
+        "“A million dollars for this?” he thinks.",
+        "“I don’t understand it.”",
+        "But he takes a knife from his coat.",
+        "Then he takes the painting very, very slowly from its frame.",
+      ]),
     },
     {
       id: "paragraph-3",
@@ -106,6 +128,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-3.avif`,
       imageAlt: "Harry standing beside the broken glass vase.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-3", [
+        "Harry goes back across the room to the window, but he walks into a table.",
+        "There is a beautiful blue glass vase on the table.",
+        "It falls on the floor and breaks into a hundred pieces.",
+        "Harry smiles.",
+        "“Is that a million-dollar vase?” he thinks.",
+        "“It isn’t now!”",
+        "He runs across the pieces of glass to the window.",
+      ]),
     },
     {
       id: "paragraph-4",
@@ -140,6 +171,14 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-4.avif`,
       imageAlt: "Harry carrying the wrapped painting up the stairs.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-4", [
+        "Harry has a room in Mrs. Allen’s rooming house.",
+        "He goes quietly up to his room and closes the door.",
+        "Mrs. Allen and her daughter, Janey, are sleeping.",
+        "They don’t hear him.",
+        "In his room, Harry takes the painting from his bag.",
+        "He puts it in a newspaper, then he puts the newspaper under his bed.",
+      ]),
     },
     {
       id: "paragraph-5",
@@ -171,6 +210,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-5.avif`,
       imageAlt: "Janey recycling bottles while watching the news.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-5", [
+        "In the morning, Janey Allen is in the kitchen.",
+        "She is putting old bottles into a box.",
+        "“Recycling is important,” Janey thinks.",
+        "On the TV, a reporter is at the Ritesville Art Gallery.",
+        "He is talking about the painting.",
+        "“It’s a million-dollar painting,” he is saying.",
+        "“Here’s a photo of it.”",
+      ]),
     },
     {
       id: "paragraph-6",
@@ -202,6 +250,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-6.avif`,
       imageAlt: "Janey remembering that the recycling truck is coming.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-6", [
+        "Now the reporter is talking about the blue glass vase.",
+        "“It’s in a hundred pieces now,” he says.",
+        "Janey looks at the photo of the vase, then she asks her mother, “Do you have any old bottles?”",
+        "“No,” Mrs. Allen says.",
+        "“That’s all, Janey. But the newspaper recycling truck is coming today.”",
+        "“Of course!” Janey says.",
+        "“It’s Friday!”",
+      ]),
     },
     {
       id: "paragraph-7",
@@ -233,6 +290,13 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-7.avif`,
       imageAlt: "Harry arguing on the telephone.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-7", [
+        "Harry isn’t in his room.",
+        "He is talking on his telephone to a man in Seattle.",
+        "The man wants the painting, but Harry isn’t happy.",
+        "“Five thousand dollars?” Harry says.",
+        "“No! It’s a million-dollar painting! ... What? ... No, I want fifty thousand, not five! ... What? ... The painting? Yes, I have it, and it’s OK.”",
+      ]),
     },
     {
       id: "paragraph-8",
@@ -264,6 +328,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-8.avif`,
       imageAlt: "Janey finding the newspaper under Harry's bed.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-8", [
+        "Janey is looking for old newspapers.",
+        "Early on Friday morning, she takes them from every room in the house.",
+        "Then later, the newspaper recycling truck arrives.",
+        "Janey opens Harry’s door and looks into his room.",
+        "She always takes his old newspapers or bottles for recycling.",
+        "“Ah!” she thinks.",
+        "“There’s a newspaper under Harry’s bed.”",
+      ]),
     },
     {
       id: "paragraph-9",
@@ -299,6 +372,16 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-9.avif`,
       imageAlt: "Janey handing the recycling box to a worker.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-9", [
+        "Janey puts the old newspapers into a black recycling box.",
+        "She runs from the house and sees the truck.",
+        "“Wait!” she says.",
+        "And she quickly gives the box to one of the men.",
+        "Harry is coming back to the house.",
+        "He sees the recycling truck, and he sees Janey.",
+        "“It’s Friday!” he says.",
+        "“The newspaper—! Oh, no!”",
+      ]),
     },
     {
       id: "paragraph-10",
@@ -332,6 +415,16 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-10.avif`,
       imageAlt: "Harry chasing and jumping onto the recycling truck.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-10", [
+        "Harry chases after the truck.",
+        "“Wait! Wait!” he says.",
+        "Janey watches him.",
+        "“What is he doing?” she thinks.",
+        "Harry jumps into the back of the truck.",
+        "“I want my newspaper!” he says.",
+        "“Where’s my newspaper?”",
+        "But there are thousands of newspapers in the truck.",
+      ]),
     },
     {
       id: "paragraph-11",
@@ -374,6 +467,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-11.avif`,
       imageAlt: "Janey noticing something in Harry's shoe.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-11", [
+        "Janey walks quickly from the house to the truck.",
+        "“Why is your newspaper important, Harry?” she asks.",
+        "“It’s two days old.”",
+        "But Harry doesn’t hear her.",
+        "He is thinking, “My million-dollar painting! Where is it?”",
+        "The men from the recycling truck are watching Harry, too.",
+        "But now Janey is looking at Harry’s shoe.",
+      ]),
     },
     {
       id: "paragraph-12",
@@ -409,6 +511,13 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-12.avif`,
       imageAlt: "Janey seeing a piece of blue glass in Harry's shoe.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-12", [
+        "“There’s some blue glass in Harry’s shoe,” Janey thinks.",
+        "“Where—? Oh!”",
+        "Suddenly, she remembers the photo of the blue glass vase on the TV. She looks again at the piece of glass in Harry’s shoe.",
+        "“Is it from the vase in the art gallery?” she thinks.",
+        "“Is Harry Black the thief?”",
+      ]),
     },
     {
       id: "paragraph-13",
@@ -440,6 +549,15 @@ export const newspaperChase = {
       imageAlt:
         "Harry arguing with the recycling workers while Janey calls the police.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-13", [
+        "The men from the recycling truck are angry.",
+        "“We’re going now,” they are saying.",
+        "“We’re late.”",
+        "“But I want my newspaper!” Harry says.",
+        "In the house, Janey is talking to the police on the telephone.",
+        "“Maybe I’m wrong,” she is saying.",
+        "“But there’s blue glass in his shoe ... What? ... Yes, he’s looking for the newspaper now.”",
+      ]),
     },
     {
       id: "paragraph-14",
@@ -471,6 +589,17 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-14.avif`,
       imageAlt: "A policeman examining the blue glass from Harry's shoe.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-14", [
+        "Two policemen arrive quickly.",
+        "“Let’s look at your shoe,” they say to Harry.",
+        "Harry doesn’t understand.",
+        "“What’s wrong?” he asks.",
+        "One of the policemen takes the glass from Harry’s shoe.",
+        "“This is a very expensive piece of glass,” he says.",
+        "“From a very expensive vase. Remember?”",
+        "Suddenly, Harry understands.",
+        "“Oh, no!” he says.",
+      ]),
     },
     {
       id: "paragraph-15",
@@ -507,6 +636,15 @@ export const newspaperChase = {
       r2: `${imageBase}/paragraph-15.avif`,
       imageAlt: "Janey speaking with a policeman after Harry is arrested.",
       mediaPosition: "left",
+      sentences: sentenceTracks("paragraph-15", [
+        "Police cars and policemen arrive.",
+        "The men look in the truck for the million-dollar painting.",
+        "Later, they find the right newspaper — and they find the painting.",
+        "“Good work, Janey,” one of the policemen says.",
+        "“And there’s a reward.”",
+        "“Maybe I can buy a painting with the reward!” Janey says.",
+        "“I like pictures!”",
+      ]),
     },
     {
       id: "retell-the-story",
