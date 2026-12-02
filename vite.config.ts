@@ -17,7 +17,7 @@ import { tmpdir } from "node:os";
 import { dirname, extname, resolve, sep } from "node:path";
 import { promisify } from "node:util";
 import { defineConfig, type Plugin } from "vite";
-import { isAudiobookFolder, synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tts.mjs";
+import { synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tts.mjs";
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
 import { rosterSignature } from "./shared/roster-version.mjs";
@@ -776,10 +776,8 @@ const localAuth = (): Plugin => ({
             variables.match(new RegExp(`^${name}=(.*)$`, "m"))?.[1]?.trim();
 
           const env = {
-            OPENROUTER_API_KEY: readVariable("OPENROUTER_API_KEY"),
-            OPENROUTER_TTS_MODELS: readVariable("OPENROUTER_TTS_MODELS"),
-            OPENROUTER_TTS_VOICE: readVariable("OPENROUTER_TTS_VOICE"),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
+            GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
             GEMINI_TTS_VOICE: readVariable("GEMINI_TTS_VOICE"),
             GEMINI_TTS_AUDIOBOOK_VOICE: readVariable("GEMINI_TTS_AUDIOBOOK_VOICE"),
@@ -787,19 +785,16 @@ const localAuth = (): Plugin => ({
             GEMINI_TTS_AUDIOBOOK_MODELS: readVariable("GEMINI_TTS_AUDIOBOOK_MODELS"),
           };
 
-          const audiobook = isAudiobookFolder(folder);
           const voiceTag = ttsVoiceTag(env, { folder });
-          const withVoice = (value: string) =>
-            audiobook ? `${value}:${voiceTag}` : value;
+          const withVoice = (value: string) => `${value}:${voiceTag}`;
 
           const hash = createHash("sha256").update(text).digest("hex");
           const cacheKey = named
-            ? `${named.folder}/${named.name}${audiobook ? `:${voiceTag}` : ""}`
+            ? `${named.folder}/${named.name}:${voiceTag}`
             : hash;
 
           // Sem hash gravado o arquivo é tratado como a versão oficial (foi
-          // colocado ali à mão); com hash diferente, o texto (ou a voz do
-          // audiobook) mudou.
+          // colocado ali à mão); com hash diferente, o texto ou a voz mudou.
           const matchesText = (entry: { textHash?: string }) =>
             !entry.textHash || !textHash || entry.textHash === withVoice(textHash);
 
@@ -820,7 +815,7 @@ const localAuth = (): Plugin => ({
           }
 
           if (!entry) {
-            if (!env.OPENROUTER_API_KEY && !env.GEMINI_API_KEY) {
+            if (!env.GEMINI_API_KEY) {
               response.statusCode = 503;
               response.end(
                 JSON.stringify({ error: "Dictionary TTS is not configured." }),

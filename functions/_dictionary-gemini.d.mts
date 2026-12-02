@@ -1,4 +1,5 @@
 export const defaultAudiobookVoice: string;
+export const defaultDictionaryVoice: string;
 export const audiobookLanguage: string;
 
 export function dictionaryGemini(

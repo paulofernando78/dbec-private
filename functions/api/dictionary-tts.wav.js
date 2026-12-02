@@ -1,9 +1,5 @@
 import { readCookie, verifySession } from "../_auth.js";
-import {
-  isAudiobookFolder,
-  synthesizeDictionaryTts,
-  ttsVoiceTag,
-} from "../_dictionary-tts.mjs";
+import { synthesizeDictionaryTts, ttsVoiceTag } from "../_dictionary-tts.mjs";
 import { wavToMp3 } from "../_mp3.mjs";
 
 const maxTextLength = 500;
@@ -203,9 +199,7 @@ export async function onRequestGet(context) {
     return Response.json({ error: "Invalid text." }, { status: 400 });
   }
 
-  const hasProvider = Boolean(
-    context.env.OPENROUTER_API_KEY || context.env.GEMINI_API_KEY,
-  );
+  const hasProvider = Boolean(context.env.GEMINI_API_KEY);
   if (!hasProvider) {
     return Response.json(
       { error: "Dictionary TTS is not configured." },
@@ -225,14 +219,13 @@ export async function onRequestGet(context) {
   const namedPath = folder && name ? `audio/${folder}/${name}` : null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));
 
-  // Audiobooks usam uma voz de narrador. A voz entra na identidade do áudio:
-  // trocar de voz muda a chave do cache e o textHash gravado no R2, então o
-  // áudio antigo é descartado em vez de continuar sendo servido.
-  const audiobook = isAudiobookFolder(folder);
+  // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
+  // chave do cache e o textHash gravado no R2, então o áudio antigo é
+  // descartado em vez de continuar sendo servido com outra voz.
   const voiceTag = ttsVoiceTag(context.env, { folder });
-  const withVoice = (value) => (audiobook ? `${value}:${voiceTag}` : value);
+  const withVoice = (value) => `${value}:${voiceTag}`;
   const cacheKeyUrl = new URL(context.request.url);
-  if (audiobook) cacheKeyUrl.searchParams.set("ttsVoice", voiceTag);
+  cacheKeyUrl.searchParams.set("ttsVoice", voiceTag);
   const cacheKey = cacheKeyUrl.toString();
 
   const cache = caches.default;
@@ -282,8 +275,8 @@ export async function onRequestGet(context) {
 
     if (stored.object) {
       // Sem textHash o arquivo foi colocado ali à mão (ou é do cache antigo) e
-      // passa a ser a versão oficial. Com hash diferente, o texto (ou a voz do
-      // audiobook) mudou e o áudio precisa ser regerado.
+      // passa a ser a versão oficial. Com hash diferente, o texto ou a voz
+      // mudou e o áudio precisa ser regerado.
       // O rclone grava a metadata em minúsculas; aceita as duas formas.
       const custom = stored.object.customMetadata ?? {};
       const storedHash = custom.textHash ?? custom.texthash ?? null;
@@ -312,11 +305,7 @@ export async function onRequestGet(context) {
 
   if (!result) {
     return Response.json(
-      {
-        error: audiobook
-          ? "Audiobook narration is temporarily unavailable."
-          : "Dictionary TTS is temporarily unavailable.",
-      },
+      { error: "Dictionary TTS is temporarily unavailable." },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
   }
@@ -359,8 +348,8 @@ export async function onRequestGet(context) {
       }),
     );
 
-    // Ao trocar de provider a extensão muda; remove a sobra para a leitura não
-    // achar o arquivo antigo primeiro.
+    // Se a extensão mudou (WAV → MP3 ou o contrário), remove a sobra para a
+    // leitura não achar o arquivo antigo primeiro.
     if (namedPath) {
       const stale = ["wav", "mp3", "ogg", "m4a"]
         .map((value) => `${namedPath}.${value}`)

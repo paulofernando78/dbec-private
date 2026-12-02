@@ -7,7 +7,7 @@ const defaultModels = [
 
 // One fixed, neutral voice for every generated word or sentence so the
 // fallback audio always sounds the same.
-const defaultVoice = "Charon";
+export const defaultDictionaryVoice = "Charon";
 
 // Audiobooks get a narrator instead of the neutral dictionary voice. Algieba is
 // a male low-pitch voice listed as "General American" and recommended for
@@ -74,7 +74,7 @@ export async function dictionaryGemini(input, apiKey, models, voice, style, lang
     .map((value) => value.trim())
     .filter(Boolean);
 
-  const voiceName = voice?.trim() || defaultVoice;
+  const voiceName = voice?.trim() || defaultDictionaryVoice;
   const speechStyle = style?.trim() || neutralStyle;
   const languageCode = language?.trim();
 

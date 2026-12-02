@@ -2,9 +2,9 @@ import {
   audiobookLanguage,
   audiobookStyle,
   defaultAudiobookVoice,
+  defaultDictionaryVoice,
   dictionaryGemini,
 } from "./_dictionary-gemini.mjs";
-import { dictionaryOpenRouter } from "./_dictionary-openrouter.mjs";
 
 export const defaultCooldownSeconds = 300;
 
@@ -12,9 +12,9 @@ export const defaultCooldownSeconds = 300;
 // without touching the neutral dictionary voice.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
-// Gemini is always tried first so generated audio keeps one fixed voice; the
-// other provider only covers outages.
-export const providerOrder = () => ["gemini", "openrouter"];
+// One provider only. A fallback provider would switch the voice mid-site; if
+// Gemini is unavailable the caller falls back to the browser voice instead.
+export const providerOrder = () => ["gemini"];
 
 export const isAudiobookFolder = (folder) =>
   Boolean(folder?.startsWith(audiobookFolderPrefix));
@@ -38,6 +38,16 @@ export const resolveAudiobookModel = (env) =>
   firstModel(env?.GEMINI_TTS_MODELS);
 
 /**
+ * Modelo fixo do dicionário. Trocar de modelo no meio também muda o timbre,
+ * então só o primeiro modelo configurado é usado.
+ *
+ * @param {Record<string, string | undefined>} env
+ */
+export const resolveDictionaryModel = (env) =>
+  env?.GEMINI_TTS_MODEL?.trim() || firstModel(env?.GEMINI_TTS_MODELS);
+
+
+/**
  * Voz e estilo usados na síntese. Dicionário e páginas seguem com a voz neutra;
  * audiobooks usam uma voz de narrador.
  *
@@ -46,7 +56,11 @@ export const resolveAudiobookModel = (env) =>
  */
 export const resolveTtsVoice = (env, options = {}) => {
   if (!isAudiobookFolder(options.folder)) {
-    return { voice: env?.GEMINI_TTS_VOICE, style: undefined, language: undefined };
+    return {
+      voice: env?.GEMINI_TTS_VOICE?.trim() || defaultDictionaryVoice,
+      style: undefined,
+      language: undefined,
+    };
   }
 
   return {
@@ -73,10 +87,11 @@ const shortHash = (value) => {
  * @param {{ folder?: string | null }} [options]
  */
 export const ttsVoiceTag = (env, options = {}) => {
-  if (!isAudiobookFolder(options.folder)) return "default";
-
   const { voice, style, language } = resolveTtsVoice(env, options);
-  const model = resolveAudiobookModel(env);
+  const model = isAudiobookFolder(options.folder)
+    ? resolveAudiobookModel(env)
+    : resolveDictionaryModel(env);
+
   return shortHash(`${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}`);
 };
 
@@ -92,7 +107,7 @@ export const ttsVoiceTag = (env, options = {}) => {
 export async function synthesizeDictionaryTts(text, env, hooks = {}, options = {}) {
   const { voice, style, language } = resolveTtsVoice(env, options);
   const audiobook = isAudiobookFolder(options.folder);
-  const providers = audiobook ? ["gemini"] : providerOrder();
+  const providers = ["gemini"];
 
   for (const provider of providers) {
     // O cooldown nasce do tráfego do dicionário; ele não deve bloquear a
@@ -101,28 +116,16 @@ export async function synthesizeDictionaryTts(text, env, hooks = {}, options = {
       continue;
     }
 
-    let result = null;
-
-    if (provider === "openrouter") {
-      result = await dictionaryOpenRouter(
-        text,
-        env.OPENROUTER_API_KEY,
-        // OPENROUTER_MODELS is the legacy name still set in some environments.
-        env.OPENROUTER_TTS_MODELS || env.OPENROUTER_MODELS,
-        env.OPENROUTER_TTS_VOICE,
-      );
-    } else {
-      result = await dictionaryGemini(
-        text,
-        env.GEMINI_API_KEY,
-        // Um único modelo para o livro inteiro: sem troca de voz no meio.
-        audiobook ? resolveAudiobookModel(env) : env.GEMINI_TTS_MODELS,
-        voice,
-        audiobook ? style : undefined,
-        // Só o audiobook fixa o idioma; o dicionário continua livre.
-        audiobook ? language : undefined,
-      );
-    }
+    const result = await dictionaryGemini(
+      text,
+      env.GEMINI_API_KEY,
+      // Um único modelo para o dicionário inteiro: sem troca de voz no meio.
+      audiobook ? resolveAudiobookModel(env) : resolveDictionaryModel(env),
+      voice,
+      audiobook ? style : undefined,
+      // Só o audiobook fixa o idioma; o dicionário continua livre.
+      audiobook ? language : undefined,
+    );
 
     if (result && "audio" in result) return result;
 
