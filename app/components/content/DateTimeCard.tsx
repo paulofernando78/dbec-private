@@ -82,9 +82,7 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
     };
   }, []);
 
-  // As aulas pendentes mais próximas entre os alunos do professor. Só o
-  // professor enxerga outros alunos no topo; para o aluno a linha não faz
-  // sentido.
+  // As aulas pendentes mais próximas entre os alunos do professor. Só o professor enxerga outros alunos no topo; para o aluno a linha não faz sentido.
   useEffect(() => {
     if (!isTeacher) {
       setLessons([]);
@@ -171,31 +169,13 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
 
   return (
     <div
-      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-center flex-col justify-between gap-4 ${className}`}
+      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-center flex justify-end gap-4 ${className}`}
     >
 
-      <div
-        className="flex flex-nowrap items-center justify-center whitespace-nowrap
-      max-[655px]:flex-col
-      max-[655px]:gap-0
-      max-[655px]:text-sm"
-      >
-        <time dateTime={now.toISOString()} className="text-sm font-bold">
-          {fullDate}
-        </time>
-        <span aria-hidden="true" className="max-[655px]:hidden">
-          <Dot />
-        </span>
-        <time
-          dateTime={now.toISOString()}
-          className="text-sm tabular-nums font-bold"
-        >
-          {fullTime}
-        </time>
-      </div>
+      
 
       {isTeacher && !lessonError && (
-        <ul className="grid gap-0.5" aria-live="polite">
+        <ul className="" aria-live="polite">
           {isLessonLoading ? (
             <li className="text-gray-500">…</li>
           ) : lessons.length > 0 ? (
@@ -217,7 +197,7 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
               return (
                 <li
                   key={`${lesson.studentId}-${lesson.lessonDate}`}
-                  className="flex flex-wrap items-center justify-center gap-x-1.5"
+                  className="flex items-center justify-start gap-x-1.5"
                 >
                   <ClockAlertIcon
                     aria-hidden="true"
@@ -241,6 +221,24 @@ export const DateTimeCard = ({ className = "" }: { className?: string }) => {
           )}
         </ul>
       )}
+
+      <div
+        className="flex flex-col items-center justify-center whitespace-nowrap
+      max-[655px]:flex-col
+      max-[655px]:gap-0
+      max-[655px]:text-sm"
+      >
+        <time dateTime={now.toISOString()} className="text-sm font-bold">
+          {fullDate}
+        </time>
+
+        <time
+          dateTime={now.toISOString()}
+          className="text-sm tabular-nums font-bold"
+        >
+          {fullTime}
+        </time>
+      </div>
     </div>
   );
 };
