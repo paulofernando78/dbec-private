@@ -169,9 +169,9 @@ export default function ListeningBookPage() {
       .join("\n");
 
     const openingImage = blocks[0]?.r2 ? blocks[0] : undefined;
-    const audioLocked =
-      !isAuthenticated &&
-      !(isPreview && section.id === audiobookPreview.audioSectionId);
+    // No livro de preview, o áudio fica aberto em todas as seções para o aluno
+    // poder testar sem login.
+    const audioLocked = !isAuthenticated && !isPreview;
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
     const sentences = section.sentences ?? [];
