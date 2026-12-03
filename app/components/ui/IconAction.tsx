@@ -9,11 +9,13 @@ export const IconAction = ({
   label,
   disabled,
   onClick,
+  className = "",
 }: {
   icon: ReactNode;
   label: string;
   disabled?: boolean;
   onClick: () => void;
+  className?: string;
 }) => (
   <span title={label} className="inline-flex">
     <Button
@@ -21,6 +23,7 @@ export const IconAction = ({
       ariaLabel={label}
       disabled={disabled}
       onClick={onClick}
+      className={className}
     />
   </span>
 );
