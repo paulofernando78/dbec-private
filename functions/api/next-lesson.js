@@ -17,6 +17,7 @@
 import { readCookie, verifySession } from "../_auth.js";
 import { syncPendingLessons } from "../_calendar.js";
 import { isAdmin } from "../_ownership.js";
+import { ensurePresenceStorage } from "../_presence.js";
 import {
   addDaysToKey,
   weekStartKey,
@@ -38,7 +39,8 @@ const lessonColumns = `
   calendar_entries.status,
   users.student_slug AS studentId,
   users.display_name AS name,
-  users.class_time AS time`;
+  users.class_time AS time,
+  COALESCE(student_presence.last_seen_ms, 0) AS lastSeenMs`;
 
 export async function onRequestGet(context) {
   const session = await verifySession(
@@ -53,6 +55,8 @@ export async function onRequestGet(context) {
   if (!context.env.DB) {
     return json({ error: "O banco D1 não está configurado." }, 503);
   }
+
+  await ensurePresenceStorage(context.env.DB);
 
   if (!isAdmin(session) && !Number.isInteger(session.userId)) {
     return json({ weekStart: null, lessons: [] });
@@ -99,6 +103,7 @@ export async function onRequestGet(context) {
         `SELECT ${lessonColumns}
          FROM calendar_entries
          JOIN users ON users.id = calendar_entries.student_id
+         LEFT JOIN student_presence ON student_presence.student_id = users.id
          WHERE calendar_entries.lesson_date BETWEEN ? AND ?
            AND users.role = 'student'
          ORDER BY calendar_entries.lesson_date, users.class_time, users.display_name`,
@@ -107,6 +112,7 @@ export async function onRequestGet(context) {
         `SELECT ${lessonColumns}
          FROM calendar_entries
          JOIN users ON users.id = calendar_entries.student_id
+         LEFT JOIN student_presence ON student_presence.student_id = users.id
          WHERE calendar_entries.lesson_date BETWEEN ? AND ?
            AND users.role = 'student'
            AND users.teacher_id = ?

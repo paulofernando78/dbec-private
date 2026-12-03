@@ -1400,6 +1400,7 @@ const localAuth = (): Plugin => ({
                         studentId: student.studentId,
                         name: student.name,
                         time: student.time,
+                        lastSeenMs: 0,
                       },
                     ]
                   : [],

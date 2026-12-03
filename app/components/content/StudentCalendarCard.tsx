@@ -10,7 +10,12 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
+  GraduationCap,
 } from "lucide-react";
+import {
+  offlineAvatarClasses,
+  onlineAvatarClasses,
+} from "@/utils/avatar-theme";
 import {
   addDaysToKey,
   lessonPhase,
@@ -26,6 +31,7 @@ type PendingLesson = {
   time: string | null;
   lessonDate: string;
   status: string;
+  lastSeenMs?: number;
 };
 
 type DayLesson = {
@@ -36,6 +42,7 @@ type DayLesson = {
   statusColor: string;
   statusTitle: string;
   isPast: boolean;
+  online: boolean;
 };
 
 const getDateKey = (date: Date) =>
@@ -201,6 +208,7 @@ export const StudentCalendarCard = ({
 
   const today = getDateKey(now);
   const nowMinutes = nowMinutesInBrazil(now);
+  const nowMs = now.getTime();
   const days = weekStart
     ? Array.from({ length: 5 }, (_, index) => {
         const key = addDaysToKey(weekStart, index);
@@ -240,6 +248,8 @@ export const StudentCalendarCard = ({
       statusColor: status.color,
       statusTitle: status.description ?? status.label,
       isPast: phase === "past",
+      // Aluno online: mesma janela de 90s usada na lista de alunos.
+      online: Boolean(lesson.lastSeenMs && nowMs - lesson.lastSeenMs < 90_000),
     });
     lessonsByDay.set(lesson.lessonDate, dayLessons);
   }
@@ -274,7 +284,7 @@ export const StudentCalendarCard = ({
           />
         </div>
         <div className="flex items-center gap-2">
-          <DateTimeCard className="max-[550px]:mt-2 mb-px"/>
+          <DateTimeCard className="max-[550px]:mt-2 mb-px" />
           <ChevronDown
             aria-hidden="true"
             className="size-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180"
@@ -284,8 +294,8 @@ export const StudentCalendarCard = ({
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
           cartão e não empurra o conteúdo da página. */}
-      <div className="flex min-h-35 flex-col justify-center" aria-live="polite">
-        <hr className="m-2 mb-4 text-gray-300"/>
+      <div className="flex min-h-35 flex-col" aria-live="polite">
+        <hr className="m-2 mb-4 text-gray-300" />
         {isLessonLoading ? (
           <p className="text-center text-gray-500">…</p>
         ) : hasLessons ? (
@@ -303,7 +313,7 @@ export const StudentCalendarCard = ({
                     }`}
                   >
                     <p
-                      className={`text-center text-[.65rem] font-bold uppercase tracking-wide ${
+                      className={`text-center text-[.65rem] font-bold uppercase tracking-wide mb-4 ${
                         isToday
                           ? "text-gray-700 dark:text-gray-100"
                           : "text-gray-500"
@@ -315,30 +325,56 @@ export const StudentCalendarCard = ({
                         {day.number}
                       </span>
                     </p>
-                    <ul className="mt-1 grid gap-1">
+
+                    <ul className="grid gap-3">
                       {dayLessons.map((lesson) => (
                         <li
                           key={lesson.key}
-                          className={`flex min-w-0 flex-col items-center leading-tight ${
+                          className={`flex min-w-0 flex-col leading-tight w-35 mx-auto border-b border-gray-400 last:border-0 ${
                             lesson.isPast ? "opacity-60" : ""
                           }`}
                         >
-                          <span className="flex items-center gap-1">
+                          {/* legend + time */}
+                          <span className="flex items-center gap-1 mb-1">
+                            {/* legend */}
                             <span
                               className={`inline-flex h-4 w-7 shrink-0 items-center justify-center rounded-md text-[.6rem] font-bold leading-none ${lesson.statusColor}`}
                               title={lesson.statusTitle}
                             >
                               {lesson.statusLabel}
                             </span>
+
+                            {/* time */}
                             <span className="text-[.7rem] font-semibold tabular-nums">
                               {lesson.time ?? "—"}
                             </span>
                           </span>
+
+                          {/* cap + student  */}
                           <span
-                            className="w-full break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300"
+                            className="flex w-full items-center gap-1 mb-3"
                             title={lesson.name}
                           >
-                            {lesson.name}
+                            {/* cap */}
+                            <span
+                              className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
+                                lesson.online
+                                  ? `${onlineAvatarClasses.student.container} ${onlineAvatarClasses.student.icon}`
+                                  : `${offlineAvatarClasses.container} ${offlineAvatarClasses.icon}`
+                              }`}
+                              title={lesson.online ? "Online" : "Offline"}
+                              aria-label={lesson.online ? "Online" : "Offline"}
+                            >
+                              <GraduationCap
+                                className="size-3"
+                                aria-hidden="true"
+                              />
+                            </span>
+
+                            {/* student */}
+                            <span className="min-w-0 break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300">
+                              {lesson.name}
+                            </span>
                           </span>
                         </li>
                       ))}
