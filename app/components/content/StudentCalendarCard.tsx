@@ -261,7 +261,7 @@ export const StudentCalendarCard = ({
 
   return (
     <details open className={`group min-w-0 flex-1 ${className}`}>
-      <summary className="mb-2 flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
+      <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
         <div className="flex items-center gap-2">
           <Button
             ariaLabel="Previous week"
@@ -283,6 +283,8 @@ export const StudentCalendarCard = ({
             disabled={weekOffset === 0}
           />
         </div>
+
+        {/* Date Time Card */}
         <div className="flex items-center gap-2">
           <DateTimeCard className="max-[550px]:mt-2 mb-px" />
           <ChevronDown
@@ -294,7 +296,7 @@ export const StudentCalendarCard = ({
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
           cartão e não empurra o conteúdo da página. */}
-      <div className="flex min-h-35 flex-col" aria-live="polite">
+      <div className="flex min-h-35 flex-col mt-2" aria-live="polite">
         <hr className="m-2 mb-4 text-gray-300" />
         {isLessonLoading ? (
           <p className="text-center text-gray-500">…</p>
