@@ -182,8 +182,7 @@ export const StudentCalendarCard = ({
     setIsLessonLoading(true);
     void loadWeek();
 
-    // O calendário muda enquanto a página está aberta; confere a cada minuto e
-    // na volta para a aba.
+    // O calendário muda enquanto a página está aberta; confere a cada minuto e na volta para a aba.
     const intervalId = window.setInterval(() => {
       if (document.visibilityState === "visible") void loadWeek();
     }, 60_000);
@@ -274,7 +273,28 @@ export const StudentCalendarCard = ({
   return (
     <details open className={`group min-w-0 flex-1 ${className}`}>
       <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
+        {/* Date Time Card */}
         <div className="flex items-center gap-2">
+          <ChevronDown
+            aria-hidden="true"
+            className="size-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180"
+          />
+          <DateTimeCard className="max-[550px]:mt-2 mb-px" />
+        </div>
+      </summary>
+
+      {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do cartão e não empurra o conteúdo da página. */}
+      <div className="flex flex-col mt-2 min-h-[333px]" aria-live="polite">
+        <hr className="m-2 mb-4 text-gray-300" />
+
+        {/* Navigation */}
+        <div className="flex items-center gap-2 mb-4">
+          <Button
+            ariaLabel="Today"
+            icon={<CalendarDays />}
+            onClick={() => setWeekOffset(0)}
+            disabled={weekOffset === 0}
+          />
           <Button
             ariaLabel="Previous week"
             icon={<ChevronLeft />}
@@ -288,33 +308,14 @@ export const StudentCalendarCard = ({
             icon={<ChevronRight />}
             onClick={() => setWeekOffset((offset) => offset + 1)}
           />
-          <Button
-            ariaLabel="Today"
-            icon={<CalendarDays />}
-            onClick={() => setWeekOffset(0)}
-            disabled={weekOffset === 0}
-          />
+          
         </div>
 
-        {/* Date Time Card */}
-        <div className="flex items-center gap-2">
-          <DateTimeCard className="max-[550px]:mt-2 mb-px" />
-          <ChevronDown
-            aria-hidden="true"
-            className="size-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180"
-          />
-        </div>
-      </summary>
-
-      {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do
-          cartão e não empurra o conteúdo da página. */}
-      <div className="flex min-h-35 flex-col mt-2" aria-live="polite">
-        <hr className="m-2 mb-4 text-gray-300" />
         {isLessonLoading ? (
           <p className="text-center text-gray-500">…</p>
         ) : hasLessons ? (
           <div className="overflow-x-auto pb-1">
-            <ul className="grid min-w-183 grid-cols-5 gap-2">
+            <ul className="grid min-w-277 grid-cols-5 gap-2">
               {days.map((day) => {
                 const dayLessons = lessonsByDay.get(day.key) ?? [];
                 const isToday = day.key === today;
@@ -326,8 +327,8 @@ export const StudentCalendarCard = ({
                       isToday ? "border-red-300" : ""
                     }`}
                   >
-                    <p
-                      className={`text-center text-[.65rem] font-bold uppercase tracking-wide mb-4 ${
+                    <span
+                      className={`mt-2 block text-center text-[.65rem] font-bold uppercase tracking-wide mb-4 ${
                         isToday
                           ? "text-gray-700 dark:text-gray-100"
                           : "text-gray-500"
@@ -338,13 +339,13 @@ export const StudentCalendarCard = ({
                       <span className="ml-1 font-normal tabular-nums opacity-70">
                         {day.number}
                       </span>
-                    </p>
+                    </span>
 
                     <ul className="grid gap-3">
                       {dayLessons.map((lesson) => (
                         <li
                           key={lesson.key}
-                          className={`flex min-w-0 flex-col leading-tight w-35 mx-auto border-b border-gray-400 last:border-0 ${
+                          className={`flex min-w-0 flex-col leading-tight mx-2 border-b border-gray-400 last:border-0 ${
                             lesson.isPast ? "opacity-60" : ""
                           }`}
                         >
@@ -365,7 +366,6 @@ export const StudentCalendarCard = ({
                                 onClick={() =>
                                   openStudentDashboard(lesson.studentId)
                                 }
-                                className="size-8!"
                               />
                             </span>
                             <div className="min-w-0 flex-1">
@@ -378,13 +378,13 @@ export const StudentCalendarCard = ({
                                 >
                                   {lesson.statusLabel}
                                 </span>
-  
+
                                 {/* time */}
                                 <span className="text-[.7rem] font-semibold tabular-nums">
                                   {lesson.time ?? "—"}
                                 </span>
                               </span>
-  
+
                               {/* cap + student  */}
                               <span
                                 className="flex w-full items-center gap-1 mb-3"
@@ -407,7 +407,7 @@ export const StudentCalendarCard = ({
                                     aria-hidden="true"
                                   />
                                 </span>
-  
+
                                 {/* student */}
                                 <span className="min-w-0 break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300">
                                   {lesson.name}
