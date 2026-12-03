@@ -9,6 +9,7 @@
     "typecheck": "react-router typegen && tsc",
     "audit:course": "node ./scripts/audit-course-content.mjs",
     "audit:expressions": "node ./scripts/audit-expression-dictionary.mjs",
+    "audit:search": "node ./scripts/audit-search-index.mjs",
     "audiobooks:sync": "node ./scripts/sync-audiobook-durations.mjs",
     "tts:mp3": "node ./scripts/tts-to-mp3.mjs",
     "tts:migrate": "node ./scripts/tts-migrate-legacy.mjs",

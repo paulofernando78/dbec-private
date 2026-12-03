@@ -33,12 +33,7 @@ export type NavSubgroup = {
 export type NavItem = NavLinkItem | NavGroup;
 
 export const links: NavItem[] = [
-  // DASHBOARD
-  {
-    href: "/dashboard",
-    label: "dashboard",
-    icon: CircleUserRound,
-  },
+  
   // LEARN
   {
     group: "learn (start here)",

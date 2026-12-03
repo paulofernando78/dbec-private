@@ -4,7 +4,6 @@ import { links } from "@/data/nav-bar-links";
 import { useEffect, type ElementType } from "react";
 import { LockKeyhole } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { GlobalSearch } from "./GlobalSearch";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { DASHBOARD_PATH_STORAGE_KEY } from "@/utils/session-storage";
 
@@ -161,14 +160,6 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
         }
 
         const { href, label, icon: Icon } = item;
-
-        if (href === "/dashboard") {
-          return dashboardPath ? (
-            <div key={href} className={navbarBlockStyle}>
-              <GlobalSearch closeNavBar={closeNavBar} />
-            </div>
-          ) : null;
-        }
 
         return (
           <div key={href}>

@@ -1,0 +1,158 @@
+import type { DictionaryDefinition } from "@/utils/loadDictionaryWord";
+
+import type { SearchItem, SearchResult } from "./types";
+
+export const normalize = (value: string) =>
+  value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+export const normalizeDictionaryTerm = (value: string) =>
+  normalize(value)
+    .replace(/[’‘]/g, "'")
+    .replace(/[^a-z0-9']+/g, " ")
+    .trim();
+
+// Formas prováveis de uma palavra (plural, passado, gerúndio). É um stemmer
+// mínimo, só para casar “planned” com “plan” e “studies” com “study”.
+export const wordForms = (word: string) => {
+  const forms = new Set([word]);
+  if (!/^[a-z]{3,}$/.test(word)) return forms;
+  const consonantY = /[^aeiou]y$/.test(word);
+  forms.add(
+    consonantY
+      ? `${word.slice(0, -1)}ies`
+      : /(?:s|x|z|ch|sh)$/.test(word)
+        ? `${word}es`
+        : `${word}s`,
+  );
+  forms.add(
+    consonantY
+      ? `${word.slice(0, -1)}ied`
+      : word.endsWith("e")
+        ? `${word}d`
+        : `${word}ed`,
+  );
+  const ingBase = /[^eoy]e$/.test(word) ? word.slice(0, -1) : word;
+  forms.add(`${ingBase}ing`);
+  if (
+    /[aeiou][^aeiouwxy]$/.test(word) &&
+    /[^aeiou][aeiou][^aeiouwxy]$/.test(word)
+  ) {
+    forms.add(`${word}${word.at(-1)}ing`);
+    forms.add(`${word}${word.at(-1)}ed`);
+  }
+  return forms;
+};
+
+export const searchWords = (text: string) =>
+  [...text.matchAll(/[\p{L}\p{M}\p{N}]+(?:['’‘][\p{L}\p{M}\p{N}]+)*/gu)].map(
+    (match) => ({
+      index: match.index,
+      text: match[0],
+      word: normalizeDictionaryTerm(match[0]).replace(/'s$/, ""),
+    }),
+  );
+
+const createSnippet = (text: string, forms: ReadonlySet<string>) => {
+  const matchAt =
+    searchWords(text).find(({ word }) => forms.has(word))?.index ?? 0;
+  const start = Math.max(0, matchAt - 70);
+  const end = Math.min(text.length, matchAt + 150);
+  const prefix = start > 0 ? "…" : "";
+  const suffix = end < text.length ? "…" : "";
+
+  return `${prefix}${text.slice(start, end).trim()}${suffix}`;
+};
+
+export const searchSite = (
+  query: string,
+  index: readonly SearchItem[],
+  limit = 12,
+): SearchResult[] => {
+  const terms = searchWords(query).map(({ word }) => word);
+  if (!terms.length) return [];
+
+  const phrase = terms.join(" ");
+  const forms = terms.map(wordForms);
+  const highlightForms = new Set(forms.flatMap((termForms) => [...termForms]));
+  const titleRank = ({ title }: SearchItem) => {
+    const normalizedTitle = searchWords(title)
+      .map(({ word }) => word)
+      .join(" ");
+    if (normalizedTitle === phrase) return 0;
+    if (` ${normalizedTitle} `.includes(` ${phrase} `)) return 1;
+    return 2;
+  };
+
+  return index
+    .filter((item) => {
+      const words = new Set(
+        searchWords(
+          `${item.title} ${item.category} ${item.fullText ?? item.description} ${item.keywords ?? ""}`,
+        ).map(({ word }) => word),
+      );
+
+      return forms.every((termForms) =>
+        [...termForms].some((form) => words.has(form)),
+      );
+    })
+    .sort((first, second) => titleRank(first) - titleRank(second))
+    .slice(0, limit)
+    .map((item) => ({
+      ...item,
+      snippet: createSnippet(
+        item.fullText ?? `${item.description} ${item.keywords ?? ""}`,
+        highlightForms,
+      ),
+    }));
+};
+
+// Entradas do dicionário para o termo digitado: palavra exata, termo dentro de
+// uma expressão e, por último, as formas (plural/passado/gerúndio).
+export const rankDictionaryMatches = (
+  definitions: readonly DictionaryDefinition[],
+  searchedWord: string,
+  query: string,
+  limit = 6,
+): DictionaryDefinition[] => {
+  const forms = searchWords(query)
+    .map(({ word }) => word)
+    .map(wordForms);
+
+  const matches = definitions.flatMap((entry) => {
+    const word = normalizeDictionaryTerm(entry.word);
+    const paddedWord = ` ${word} `;
+    if (word === searchedWord) return [{ entry, rank: 0 }];
+    if (paddedWord.includes(` ${searchedWord} `))
+      return [{ entry, rank: 1 }];
+
+    const words = searchWords(entry.word);
+    if (
+      forms.length > 0 &&
+      words.some((_, index) =>
+        forms.every((termForms, offset) =>
+          termForms.has(words[index + offset]?.word ?? ""),
+        ),
+      )
+    ) {
+      return [{ entry, rank: 2 }];
+    }
+
+    return [];
+  });
+
+  matches.sort(
+    (a, b) =>
+      a.rank - b.rank || a.entry.word.localeCompare(b.entry.word, "en"),
+  );
+
+  const unique = new Map<string, DictionaryDefinition>();
+  for (const { entry } of matches) {
+    const key = normalize(entry.word);
+    if (!unique.has(key)) unique.set(key, entry);
+  }
+
+  return [...unique.values()].slice(0, limit);
+};

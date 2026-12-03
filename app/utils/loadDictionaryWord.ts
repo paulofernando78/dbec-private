@@ -81,6 +81,46 @@ export const flattenDictionaryDefinitions = (
     );
 };
 
+const dictionaryAlphabet = [..."abcdefghijklmnopqrstuvwxyz"];
+
+// Todo o material de consulta de um termo: a letra inicial e, quando vale a
+// pena, as outras letras. A regra de “carregar o dicionário inteiro” vive aqui,
+// num lugar só, para a busca e a página da palavra não divergirem.
+export const loadDictionarySearchSpace = async (
+  term: string,
+): Promise<DictionaryDefinition[]> => {
+  const firstLetter = term[0];
+
+  if (!firstLetter) return [];
+
+  const initialLetter = /[a-z]/.test(firstLetter) ? firstLetter : "a";
+  const definitions = flattenDictionaryDefinitions(
+    await loadDictionaryLetter(initialLetter),
+  );
+
+  // Busca de 1–2 letras fica na letra inicial: carregar as 26 para cada tecla
+  // não compensa.
+  if (term.length < 3 && initialLetter === firstLetter) return definitions;
+
+  const otherLetters = await Promise.allSettled(
+    dictionaryAlphabet
+      .filter((letter) => letter !== initialLetter)
+      .map(loadDictionaryLetter),
+  );
+
+  for (const result of otherLetters) {
+    if (result.status === "fulfilled") {
+      definitions.push(...flattenDictionaryDefinitions(result.value));
+    }
+  }
+
+  if (initialLetter !== firstLetter) {
+    definitions.push(...nonAlphabeticDictionaryDefinitions());
+  }
+
+  return definitions;
+};
+
 export const loadDictionaryWord = async (
   word: string,
 ): Promise<DictionaryDefinition | null> => {
@@ -109,7 +149,7 @@ export const loadDictionaryWord = async (
 
   // Some older entries live in a letter file that does not match their first word.
   const otherLetters = await Promise.all(
-    [..."abcdefghijklmnopqrstuvwxyz"]
+    dictionaryAlphabet
       .filter((letter) => !hasLetterFile || letter !== firstLetter)
       .map(loadDictionaryLetter),
   );

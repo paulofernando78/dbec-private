@@ -41,6 +41,7 @@ import { BrandLogo } from "./components/layout/BrandLogo";
 import { Card } from "./components/ui/Card";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
+import { GlobalSearch } from "./components/layout/GlobalSearch";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -229,7 +230,7 @@ function AppContent() {
             {/* {session === undefined ? null : isAuthenticated ? (
               <div
                 className={`flex shrink-0 items-center justify-end gap-2 ${isPresentationPage ? "w-10" : "w-22"}`}
-              >aaa</div>
+              ></div>
             ) : (
               showCoffee && (
                 <div className="ml-auto shrink-0">
@@ -256,9 +257,8 @@ function AppContent() {
         )}
         <Card className="flex justify-between">
           <AccountBar className="self-start" />
-          {/* O professor vê o relógio dentro do StudentCalendarCard; aluno e
-              visitante continuam vendo aqui. */}
           {!isTeacher && <DateTimeCard />}
+          <GlobalSearch closeNavBar={closeNavBar} />
         </Card>
         <Card>
           <StudentCalendarCard />
@@ -294,7 +294,7 @@ function AppContent() {
               className="size-6 animate-spin text-(--text-color)"
             />
           </span>
-          <span className="sr-only">Carregando página…</span>
+          <span className="sr-only">Loading.…</span>
         </div>
       )}
     </div>
