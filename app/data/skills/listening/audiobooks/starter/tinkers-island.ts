@@ -1,14 +1,19 @@
 import { italic } from "@/helpers/content";
 
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
 import type { AudiobookSection } from "../index";
+import { tinkersIslandSegments } from "./tinkers-island-segments";
 
 const imageBase =
   "/media/images/skills/listening/audiobooks/starter/tinkers-island";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/tinkers-island";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(tinkersIslandSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const tinkersIsland = {
   slug: "tinkers-island",
@@ -137,8 +142,7 @@ export const tinkersIsland = {
             { option: "She goes to her mother for help." },
             { option: "She goes to the ship’s captain for help." },
             {
-              option:
-                "She goes to Peter Stone, a man who works in the market.",
+              option: "She goes to Peter Stone, a man who works in the market.",
               isCorrect: true,
             },
           ],
@@ -206,8 +210,7 @@ export const tinkersIsland = {
           options: [
             { option: "She sees a bag and a hat on the line." },
             {
-              option:
-                "She sees a pair of trousers and a shirt on the line.",
+              option: "She sees a pair of trousers and a shirt on the line.",
               isCorrect: true,
             },
             { option: "She sees a flag and a coat on the line." },
@@ -334,8 +337,7 @@ export const tinkersIsland = {
           options: [
             { option: "They can hear the men on the Black Star." },
             {
-              option:
-                "They can hear nothing but the sea and the wind.",
+              option: "They can hear nothing but the sea and the wind.",
               isCorrect: true,
             },
             { option: "They can hear a big bird above the boat." },
@@ -469,8 +471,7 @@ export const tinkersIsland = {
             { option: "They find a big house near the beach." },
             { option: "They find a village between the trees." },
             {
-              option:
-                "They find a small river with cold, clean water.",
+              option: "They find a small river with cold, clean water.",
               isCorrect: true,
             },
           ],
@@ -525,8 +526,7 @@ export const tinkersIsland = {
           question: "How does Sam make the flag, and where does he put it?",
           options: [
             {
-              option:
-                "He makes it with his shirt and puts it on the roof.",
+              option: "He makes it with his shirt and puts it on the roof.",
               isCorrect: true,
             },
             {

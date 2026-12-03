@@ -33,8 +33,10 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
     className = "",
     locked = false,
   ) => {
+    // O cadeado é “precisa entrar”: com sessão aberta o link funciona normal.
+    const isLocked = locked && !session;
     const isExternal = /^https?:\/\//i.test(href);
-    if (isExternal && !locked) {
+    if (isExternal && !isLocked) {
       return (
         <a
           href={href}
@@ -71,7 +73,7 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
       <ActionTextRow
         as="div"
         gap="gap-3"
-        textAtTop={locked}
+        textAtTop={isLocked}
         className={className}
         action={
           <Button
@@ -81,14 +83,14 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
                 ? location.pathname.startsWith(hrefPath)
                 : isCurrentDestination
             }
-            icon={locked ? <LockKeyhole /> : <Icon />}
+            icon={isLocked ? <LockKeyhole /> : <Icon />}
             onClick={() => {
-              if (locked) return;
+              if (isLocked) return;
               navigate(href);
               closeNavBar();
             }}
-            disabled={locked}
-            ariaDisabled={locked}
+            disabled={isLocked}
+            ariaDisabled={isLocked}
             className="size-10! p-0.75!"
           />
         }

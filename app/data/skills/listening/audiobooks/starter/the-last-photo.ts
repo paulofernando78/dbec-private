@@ -1,18 +1,25 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { theLastPhotoSegments } from "./the-last-photo-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
-const imageBase = "/media/images/skills/listening/audiobooks/starter/the-last-photo";
+const imageBase =
+  "/media/images/skills/listening/audiobooks/starter/the-last-photo";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/the-last-photo";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-last-photo";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(theLastPhotoSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const theLastPhoto = {
   slug: "the-last-photo",
   title: "The Last Photo",
-  audio: "/media/audio/skills/listening/audiobooks/starter/the-last-photo/the-last-photo.mp3",
+  audio:
+    "/media/audio/skills/listening/audiobooks/starter/the-last-photo/the-last-photo.mp3",
   sections: [
     {
       id: "summary",
@@ -609,8 +616,7 @@ export const theLastPhoto = {
           {
             img: `${imageBase}/paragraph-1.avif`,
             alt: "Pam and Martin visiting Cambridge.",
-            summary:
-              "Pam and Martin visit Cambridge, and Pam takes photos.",
+            summary: "Pam and Martin visit Cambridge, and Pam takes photos.",
           },
           {
             img: `${imageBase}/paragraph-2.avif`,
@@ -638,8 +644,7 @@ export const theLastPhoto = {
           {
             img: `${imageBase}/paragraph-6.avif`,
             alt: "Pam and Martin looking at the developed photos.",
-            summary:
-              "Pam gets her photos, and the last one shows the man.",
+            summary: "Pam gets her photos, and the last one shows the man.",
           },
           {
             img: `${imageBase}/paragraph-7.avif`,

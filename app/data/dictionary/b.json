@@ -1809,6 +1809,24 @@
         "synonyms": ["fault", "responsibility", "accuse"],
         "antonyms": ["credit", "praise", "absolve"],
         "seeAlso": ["take the blame", "shift the blame", "blame game"]
+      },
+      {
+        "word": "Brazil",
+        "phonetics": "/brəˈzɪl/",
+        "partOfSpeech": "proper noun",
+        "enDefinition": "a country in South America, the largest on the continent, known for the Amazon rainforest, football, and Carnival",
+        "ptDefinition": "um país da América do Sul, o maior do continente, conhecido pela Floresta Amazônica, pelo futebol e pelo Carnaval",
+        "examples": [
+          {
+            "enExample": "Felix comes from Brazil.",
+            "ptExample": "Felix vem do Brasil."
+          },
+          {
+            "enExample": "Brazil is famous for its carnival and football.",
+            "ptExample": "O Brasil é famoso pelo carnaval e pelo futebol."
+          }
+        ],
+        "seeAlso": ["Brazilian", "Brasília", "South America"]
       }
     ]
   },

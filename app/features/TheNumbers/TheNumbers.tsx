@@ -1,5 +1,6 @@
 import { Audio } from "@/components/ui/Audio";
 import { Card } from "@/components/ui/Card";
+import { Phonetics } from "@/components/content/Phonetics";
 
 const numbers = [
   { numeral: "0", word: "zero", phonetics: "/ˈzɪroʊ/" },
@@ -79,9 +80,9 @@ export const TheNumbers = () => (
             <span className="block font-bold capitalize leading-none">
               {word}
             </span>
-            <span className="phonetics mt-1 block whitespace-nowrap text-sm leading-none">
+            <Phonetics className="mt-1 block whitespace-nowrap text-sm leading-none">
               {phonetics}
-            </span>
+            </Phonetics>
           </span>
         </li>
       ))}

@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { IconAction } from "@/components/ui/IconAction";
 import { useSession } from "@/hooks/useSession";
+import { CALENDAR_CARD_OPEN_STORAGE_KEY } from "@/utils/session-storage";
 import { subscribeCalendarChanged } from "@/utils/calendar-events";
 import { getCalendarStatusOption } from "@/utils/calendar-status";
 import { prefetchDashboard } from "@/utils/dashboard-cache";
@@ -96,6 +97,20 @@ const currentWeekStart = () => {
   return weekStartKey(today) ?? today;
 };
 
+// O cartão abre no primeiro login. Depois disso, o que o professor escolher
+// (aberto ou fechado) fica gravado e vale nos próximos reloads. O logout limpa
+// a preferência, então um novo login sempre começa aberto.
+const readCalendarOpen = () => {
+  if (typeof window === "undefined") return true;
+  try {
+    return (
+      window.localStorage.getItem(CALENDAR_CARD_OPEN_STORAGE_KEY) !== "false"
+    );
+  } catch {
+    return true;
+  }
+};
+
 // Mini calendário da semana (MON–FRI) com as aulas de cada dia e o status
 // marcado no calendário do aluno. Só o professor enxerga outros alunos; para o
 // aluno o cartão não faz sentido.
@@ -114,6 +129,7 @@ export const StudentCalendarCard = ({
   const [lessons, setLessons] = useState<PendingLesson[]>([]);
   const [isLessonLoading, setIsLessonLoading] = useState(true);
   const [lessonError, setLessonError] = useState(false);
+  const [isCalendarOpen, setIsCalendarOpen] = useState(readCalendarOpen);
 
   // A cor muda sozinha quando o horário da aula chega; um tique por minuto
   // basta para o amarelo/vermelho acompanharem o relógio.
@@ -271,7 +287,22 @@ export const StudentCalendarCard = ({
     : "";
 
   return (
-    <details open className={`group min-w-0 flex-1 ${className}`}>
+    <details
+      open={isCalendarOpen}
+      onToggle={(event) => {
+        const open = event.currentTarget.open;
+        setIsCalendarOpen(open);
+        try {
+          window.localStorage.setItem(
+            CALENDAR_CARD_OPEN_STORAGE_KEY,
+            String(open),
+          );
+        } catch {
+          // Sem storage o cartão apenas volta ao padrão aberto no próximo reload.
+        }
+      }}
+      className={`group min-w-0 flex-1 ${className}`}
+    >
       <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
         {/* Date Time Card */}
         <div className="flex items-center gap-2">
@@ -308,7 +339,6 @@ export const StudentCalendarCard = ({
             icon={<ChevronRight />}
             onClick={() => setWeekOffset((offset) => offset + 1)}
           />
-          
         </div>
 
         {isLessonLoading ? (
@@ -323,8 +353,8 @@ export const StudentCalendarCard = ({
                 return (
                   <li
                     key={day.key}
-                    className={`min-w-0 rounded-lg border border-transparent bg-(--background) px-1.5 py-1 ${
-                      isToday ? "border-red-300" : ""
+                    className={`min-w-0 rounded-lg border bg-(--background) px-1.5 py-1 ${
+                      isToday ? "border-red-300" : "border-transparent"
                     }`}
                   >
                     <span

@@ -2,7 +2,6 @@
 @import "./styles/reset.css";
 @import "./styles/variables.css";
 
-
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -72,22 +71,15 @@ body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  
 }
 
 .app-scrollArea--document {
   overflow-y: auto;
   @apply px-4;
-  
 }
 
 .shadows {
   @apply shadow-[0_0_1px_var(--slate-3)] border;
-}
-
-.phonetics {
-  font-family: "Times New Roman", Times, serif;
-  color: var(--color-blue-500);
 }
 
 @keyframes uno-turn-attention {
@@ -166,9 +158,17 @@ body {
   }
 }
 @keyframes song-word-enter {
-  0%, 100% { transform: translateX(0); }
-  25%, 75% { transform: translateX(-3px); }
-  50% { transform: translateX(3px); }
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25%,
+  75% {
+    transform: translateX(-3px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
 }
 
 .song-word-enter {
@@ -176,7 +176,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .song-word-enter { animation: none; }
+  .song-word-enter {
+    animation: none;
+  }
 }
 
 @keyframes quiz-question-enter {
@@ -194,6 +196,42 @@ body {
   animation: quiz-question-enter 220ms ease-out;
 }
 
+@keyframes sentence-slide-next {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes sentence-slide-previous {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sentence-slide-next {
+  animation: sentence-slide-next 220ms ease-out;
+}
+
+.sentence-slide-previous {
+  animation: sentence-slide-previous 220ms ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .quiz-question-enter { animation: none; }
+  .quiz-question-enter {
+    animation: none;
+  }
+  .sentence-slide-next,
+  .sentence-slide-previous {
+    animation: none;
+  }
 }

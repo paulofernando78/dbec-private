@@ -37,6 +37,7 @@ export default function LevelBuilder() {
         subtitle={level.subtitle}
         description={level.description}
         footer={`${level.units.length} units available`}
+        trail={[{ label: "Course", to: "/course" }]}
         variant="level"
         levelTheme={level.theme}
       />

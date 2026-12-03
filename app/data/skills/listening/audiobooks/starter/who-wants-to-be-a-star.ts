@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { whoWantsToBeAStarSegments } from "./who-wants-to-be-a-star-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -8,7 +9,11 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/who-wants-to-be-a-star";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(whoWantsToBeAStarSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const whoWantsToBeAStar = {
   slug: "who-wants-to-be-a-star",
@@ -736,32 +741,27 @@ export const whoWantsToBeAStar = {
           {
             img: `${imageBase}/paragraph-1.avif`,
             alt: "Tina posing for photographers as the star Curls.",
-            summary:
-              "Tina is a young star and everyone calls her Curls.",
+            summary: "Tina is a young star and everyone calls her Curls.",
           },
           {
             img: `${imageBase}/paragraph-2.avif`,
             alt: "Tina arguing with her mother about eating chocolates.",
-            summary:
-              "Tina’s mother says she is getting fat, so Tina cries.",
+            summary: "Tina’s mother says she is getting fat, so Tina cries.",
           },
           {
             img: `${imageBase}/paragraph-3.avif`,
             alt: "Tina looking at a photograph of Mrs. White's country house.",
-            summary:
-              "Tina decides to go to Mrs. White’s house in the country.",
+            summary: "Tina decides to go to Mrs. White’s house in the country.",
           },
           {
             img: `${imageBase}/paragraph-4.avif`,
             alt: "Tina buying a train ticket to Stonechurch.",
-            summary:
-              "Tina buys a train ticket and goes to Stonechurch.",
+            summary: "Tina buys a train ticket and goes to Stonechurch.",
           },
           {
             img: `${imageBase}/paragraph-5.avif`,
             alt: "Tina arriving at Mrs. White's house in Stonechurch.",
-            summary:
-              "Tina finds the house and an old lady opens the door.",
+            summary: "Tina finds the house and an old lady opens the door.",
           },
           {
             img: `${imageBase}/paragraph-6.avif`,
@@ -778,8 +778,7 @@ export const whoWantsToBeAStar = {
           {
             img: `${imageBase}/paragraph-8.avif`,
             alt: "Tina and Mrs. White watching lambs in the country.",
-            summary:
-              "They see the lambs, and Mrs. White tells Tina to run.",
+            summary: "They see the lambs, and Mrs. White tells Tina to run.",
           },
           {
             img: `${imageBase}/paragraph-9.avif`,

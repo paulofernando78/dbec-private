@@ -5,6 +5,7 @@ import { CircleX, LockKeyhole, Search, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
+import { useSession } from "@/hooks/useSession";
 import { searchSite, searchWords, wordForms } from "@/search/query";
 import type { SearchItem } from "@/search/types";
 import { useDictionaryLookup } from "@/hooks/useDictionaryLookup";
@@ -29,6 +30,7 @@ function HighlightedSnippet({ text, query }: { text: string; query: string }) {
 }
 
 export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
+  const session = useSession();
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
@@ -99,8 +101,14 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
   };
 
   const selectResult = (item: SearchItem) => {
-    // Link com cadeado na navbar continua bloqueado na busca.
-    if (item.locked) return;
+    // Cadeado = precisa entrar. Sem sessão, fecha a busca e abre o login; o
+    // mesmo evento que a navbar e as aulas usam.
+    if (item.locked && !session) {
+      close();
+      closeNavBar();
+      window.dispatchEvent(new Event("dbec:open-login"));
+      return;
+    }
 
     if (/^https?:\/\//i.test(item.href)) {
       window.open(item.href, "_blank", "noopener,noreferrer");
@@ -297,45 +305,53 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
                   </h2>
                 )}
                 <div ref={resultsRef} className="grid gap-2">
-                  {results.map((item, resultIndex) => (
-                    <Button
-                      key={`${item.href}-${item.category}-${item.title}-${resultIndex}`}
-                      ariaLabel={
-                        item.locked ? `Locked: ${item.title}` : `Open ${item.title}`
-                      }
-                      variant="list"
-                      pressed={resultIndex === activeIndex}
-                      disabled={item.locked}
-                      onClick={() => selectResult(item)}
-                      className="bg-(--background) p-3!"
-                    >
-                      <span
-                        onMouseEnter={() => setActiveIndex(resultIndex)}
-                        className="block w-full"
+                  {results.map((item, resultIndex) => {
+                    // Cadeado = precisa entrar. Continua clicável para abrir o
+                    // login, por isso `ariaDisabled` e não `disabled`.
+                    const isLocked = Boolean(item.locked) && !session;
+
+                    return (
+                      <Button
+                        key={`${item.href}-${item.category}-${item.title}-${resultIndex}`}
+                        ariaLabel={
+                          isLocked
+                            ? `Locked: ${item.title}`
+                            : `Open ${item.title}`
+                        }
+                        variant="list"
+                        pressed={resultIndex === activeIndex}
+                        ariaDisabled={isLocked}
+                        onClick={() => selectResult(item)}
+                        className={`bg-(--background) p-3! ${isLocked ? "opacity-70" : ""}`}
                       >
-                        <span className="mb-1 block text-xs font-black uppercase tracking-wide text-blue-600 dark:text-blue-400">
-                          {item.category}
-                        </span>
-                        <span className="flex items-center gap-1.5 font-black text-(--text-color)">
-                          {item.locked && (
-                            <LockKeyhole
-                              className="size-3.5 shrink-0"
-                              aria-hidden="true"
-                            />
-                          )}
-                          {item.title}
-                        </span>
-                        {item.snippet && (
-                          <span className="mt-1 block text-sm font-normal whitespace-normal text-slate-500">
-                            <HighlightedSnippet
-                              text={item.snippet}
-                              query={query}
-                            />
+                        <span
+                          onMouseEnter={() => setActiveIndex(resultIndex)}
+                          className="block w-full"
+                        >
+                          <span className="mb-1 block text-xs font-black uppercase tracking-wide text-blue-600 dark:text-blue-400">
+                            {item.category}
                           </span>
-                        )}
-                      </span>
-                    </Button>
-                  ))}
+                          <span className="flex items-center gap-1.5 font-black text-(--text-color)">
+                            {isLocked && (
+                              <LockKeyhole
+                                className="size-3.5 shrink-0"
+                                aria-hidden="true"
+                              />
+                            )}
+                            {item.title}
+                          </span>
+                          {item.snippet && (
+                            <span className="mt-1 block text-sm font-normal whitespace-normal text-slate-500">
+                              <HighlightedSnippet
+                                text={item.snippet}
+                                query={query}
+                              />
+                            </span>
+                          )}
+                        </span>
+                      </Button>
+                    );
+                  })}
                 </div>
               </div>
             </section>

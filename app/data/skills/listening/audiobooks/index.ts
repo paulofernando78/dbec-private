@@ -33,11 +33,32 @@ export type AudiobookRetell = {
   cards: readonly AudiobookRetellCard[];
 };
 
+/** Palavra ou grupo de linking sounds dentro da frase. */
+export type AudiobookSentenceSegment = {
+  /** Texto falado: uma palavra ou um grupo, como "take a look". */
+  text: string;
+  /**
+   * Transcrição fonética (IPA) opcional, exibida junto do texto no player de
+   * repetição — por exemplo, "/ˈfiːlɪks/" para o nome "Felix".
+   */
+  phonetics?: string;
+  /**
+   * Início do segmento no MP3 da frase, em segundos. O início do próximo
+   * segmento (ou o fim do áudio) encerra este.
+   */
+  start: number;
+  /** Palavras que formam o grupo quando o segmento é um linking sound. */
+  words?: readonly string[];
+  kind?: "word" | "linking";
+};
+
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
 export type AudiobookSentence = {
   text: string;
   /** Caminho do MP3 da frase; um arquivo por frase. */
   audio: string;
+  /** Segmentos manuais para destacar palavras e linking sounds. */
+  segments?: readonly AudiobookSentenceSegment[];
 };
 
 export type AudiobookSection = AudiobookImage & {
@@ -127,7 +148,11 @@ export const audiobooks = {
   // Starter
   // v=1: o áudio destes livros foi apagado para ser regerado com a voz de
   // audiobook, então a URL precisa mudar para o cache antigo ser descartado.
-  [newZealandAdventure.slug]: withSectionAudioPaths(newZealandAdventure, "starter", 1),
+  [newZealandAdventure.slug]: withSectionAudioPaths(
+    newZealandAdventure,
+    "starter",
+    1,
+  ),
   [flyingHome.slug]: withSectionAudioPaths(flyingHome, "starter", 1),
   [marcelAndTheMonaLisa.slug]: withSectionAudioPaths(
     marcelAndTheMonaLisa,

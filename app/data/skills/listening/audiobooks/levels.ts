@@ -31,7 +31,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         slug: "flying-home",
         title: "Flying Home",
         description: "A bird escapes from New York and flies home to Brazil.",
-        duration: "--",
+        duration: "01:01",
       },
       {
         slug: "marcel-and-the-mona-lisa",
@@ -103,7 +103,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         title: "Tinkers Island",
         description:
           "A girl disguises herself as a boy to rescue her father from a prison ship bound for Australia.",
-        duration: "07:27",
+        duration: "08:00",
       },
       {
         slug: "who-wants-to-be-a-star",

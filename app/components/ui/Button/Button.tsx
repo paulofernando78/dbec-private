@@ -45,10 +45,12 @@ export const Button = ({
   const hasChildren = children != null;
   const hasText = typeof children === "string" || typeof children === "number";
   const isList = variant === "list";
+  const focusClasses =
+    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500";
   const baseClasses =
     isList
-      ? "group relative block h-auto w-full cursor-pointer rounded-xl text-left text-(--text-color) transition-colors hover:bg-(--background) disabled:cursor-not-allowed disabled:opacity-55"
-      : "group relative grid size-10 cursor-pointer place-items-center rounded-[12px] border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)] disabled:cursor-not-allowed disabled:opacity-55 disabled:brightness-[1.15]";
+      ? `group relative block h-auto w-full cursor-pointer rounded-xl text-left text-(--text-color) transition-colors hover:bg-(--background) disabled:cursor-not-allowed disabled:opacity-55 ${focusClasses}`
+      : `group relative grid size-10 cursor-pointer place-items-center rounded-[12px] border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)] disabled:cursor-not-allowed disabled:opacity-55 disabled:brightness-[1.15] ${focusClasses}`;
   const textClasses = hasChildren
     ? isList
       ? ""

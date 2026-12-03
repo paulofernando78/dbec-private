@@ -3,15 +3,16 @@ import { type AudiobookSection } from "@/data/skills/listening/audiobooks/index"
 import { useSession } from "@/hooks/useSession";
 import { useEffect, useState, type ReactNode } from "react";
 
-import { Navigate, useParams } from "react-router";
+import { Navigate, useNavigate, useParams } from "react-router";
 
 import { MediaWrapper } from "@/components/content/MediaWrapper";
 import { AudiobookQuestions } from "@/components/content/AudiobookQuestions";
+import { AudioSequencePlayer } from "@/components/content/AudioSequencePlayer";
 import { FlipCards } from "@/components/content/FlipCards";
 import { PageHeader } from "@/components/content/PageHeader";
+import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
-import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import {
   audiobooks,
   audiobookPreview,
@@ -25,7 +26,6 @@ import {
 import { Checkbox } from "@/components/ui/Checkbox";
 
 import { type ContentToken } from "@/helpers/content";
-import { Card } from "@/components/ui/Card";
 
 const TOKEN_TAG: Partial<
   Record<NonNullable<ContentToken["type"]>, "em" | "strong" | "mark">
@@ -118,7 +118,8 @@ const retellIntro =
   "Look at each picture and retell that part of the story, then flip the card to check.";
 
 export default function ListeningBookPage() {
-  const { book } = useParams();
+  const { book, section: sectionId } = useParams();
+  const navigate = useNavigate();
   const audiobook = book
     ? audiobooks[book as keyof typeof audiobooks]
     : undefined;
@@ -151,7 +152,12 @@ export default function ListeningBookPage() {
   }
 
   const audiobookSections: readonly AudiobookSection[] = audiobook.sections;
-  const [summary, ...sections] = audiobookSections;
+  const [summary, ...paragraphs] = audiobookSections;
+  const basePath = `/audiobooks/${audiobook.slug}`;
+  const goToSection = (id: string) => navigate(`${basePath}/${id}`);
+  const doneCount = audiobookSections.filter(
+    (section) => completedSections[section.id],
+  ).length;
 
   const renderSection = (section: AudiobookSection) => {
     const blocks =
@@ -180,7 +186,7 @@ export default function ListeningBookPage() {
       <article
         key={section.id}
         id={section.id}
-        className="scroll-mt-28 rounded-xl bg-(--surface) p-3 sm:p-4"
+        className="rounded-xl bg-(--surface) p-3 sm:p-4"
       >
         {openingImage && (
           <div className="rounded-lg bg-(--background)">
@@ -190,14 +196,8 @@ export default function ListeningBookPage() {
             />
           </div>
         )}
-        <header className={`mb-3 px-1 py-2 ${openingImage ? "mt-3" : ""}`}>
-          <h2 className="text-2xl font-black">{section.title}</h2>
-          {section.timestamp && (
-            <p className="text-sm text-slate-500">{section.timestamp}</p>
-          )}
-        </header>
 
-        <div className="@container">
+        <div className={`@container ${openingImage ? "mt-3" : ""}`}>
           <MediaWrapper
             mediaPosition={section.mediaPosition ?? "right"}
             className="@max-[34rem]:flex-col!"
@@ -249,122 +249,145 @@ export default function ListeningBookPage() {
               </div>
             </MediaWrapper.Content>
           </MediaWrapper>
-            {sentences.length > 0 && (
-              <Card className="mt-3 bg-(--background)">
-                <StopsPlayer
-                  clips={sentences.map((sentence, index) => ({
-                    src: sentence.audio,
-                    label: `Sentence by sentence`,
-                  }))}
-                  pauseOnStop
-                  placement="below"
-                  stopLabel="sentence"
-                  renderCompanion={({ activeIndex, goToStop }) => (
-                    <ol className="space-y-2">
-                      {sentences.map((sentence, index) => (
-                        <li key={`${section.id}-sentence-${index}`}>
-                          <button
-                            type="button"
-                            onClick={() => goToStop(index)}
-                            className={`flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left ${
-                              index === activeIndex
-                                ? "bg-blue-100 font-bold text-blue-900 dark:bg-blue-950 dark:text-blue-100"
-                                : "bg-(--surface)"
-                            }`}
-                          >
-                            <span
-                              aria-hidden="true"
-                              className={`flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-                                index === activeIndex
-                                  ? "bg-blue-500 text-white"
-                                  : "bg-(--background) text-slate-500 dark:text-slate-300"
-                              }`}
-                            >
-                              {index + 1}
-                            </span>
-                            <span className="min-w-0">{sentence.text}</span>
-                          </button>
-                        </li>
-                      ))}
-                    </ol>
-                  )}
-                />
-              </Card>
-            )}
-            {section.footnotes && section.footnotes.length > 0 && (
-              <aside
-                className="mt-3 rounded-lg bg-(--background) p-3"
-                aria-label="Footnotes"
-              >
-                <h3 className="mb-2 text-lg font-black">Footnotes</h3>
-                <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
-                  {section.footnotes.map((note, index) => (
-                    <li key={index}>{note}</li>
-                  ))}
-                </ol>
-              </aside>
-            )}
-            <AudiobookQuestions
-              key={`${audiobook.slug}/${section.id}`}
-              questions={questions}
-              answers={answers}
-            />
+          {sentences.length > 0 && (
+            <AudioSequencePlayer sentences={sentences} stopLabel="segment" />
+          )}
+          {section.footnotes && section.footnotes.length > 0 && (
+            <aside
+              className="mt-3 rounded-lg bg-(--background) p-3"
+              aria-label="Footnotes"
+            >
+              <h3 className="mb-2 text-lg font-black">Footnotes</h3>
+              <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
+                {section.footnotes.map((note, index) => (
+                  <li key={index}>{note}</li>
+                ))}
+              </ol>
+            </aside>
+          )}
+          <AudiobookQuestions
+            key={`${audiobook.slug}/${section.id}`}
+            questions={questions}
+            answers={answers}
+          />
 
-            {section.retell && (
-              <div className="mt-3 rounded-lg bg-(--background) p-3">
-                <p className="mb-4">{retellIntro}</p>
-                <FlipCards
-                  cards={section.retell.cards.map((card) => ({
-                    frontImg: card.img,
-                    frontAlt: card.alt,
-                    backContent: card.summary,
-                    className: "aspect-3/4!",
-                  }))}
-                />
-              </div>
-            )}
-            {section.id !== summary?.id && (
-              <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--background) p-3 text-left text-sm font-bold">
-                <Checkbox
-                  ariaLabel={`${section.title} done`}
-                  checked={Boolean(completedSections[section.id])}
-                  onCheckedChange={(completed) => {
-                    setCompletedSections((current) => ({
-                      ...current,
-                      [section.id]: completed,
-                    }));
-                    setAudiobookSectionCompleted(
-                      audiobook.slug,
-                      section.id,
-                      completed,
-                    );
-                  }}
-                />
-                <span>{section.title} done</span>
-              </div>
-            )}
+          {section.retell && (
+            <div className="mt-3 rounded-lg bg-(--background) p-3">
+              <p className="mb-4">{retellIntro}</p>
+              <FlipCards
+                cards={section.retell.cards.map((card) => ({
+                  frontImg: card.img,
+                  frontAlt: card.alt,
+                  backContent: card.summary,
+                  className: "aspect-3/4!",
+                }))}
+              />
+            </div>
+          )}
+          {section.id !== summary?.id && (
+            <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--background) p-3 text-left text-sm font-bold">
+              <Checkbox
+                ariaLabel={`${section.title} done`}
+                checked={Boolean(completedSections[section.id])}
+                onCheckedChange={(completed) => {
+                  setCompletedSections((current) => ({
+                    ...current,
+                    [section.id]: completed,
+                  }));
+                  setAudiobookSectionCompleted(
+                    audiobook.slug,
+                    section.id,
+                    completed,
+                  );
+                }}
+              />
+              <span>{section.title} done</span>
+            </div>
+          )}
         </div>
       </article>
     );
   };
+
+  // Sem seção na URL: o sumário do livro é a primeira página, como o índice
+  // de um curso, e cada parágrafo abre em uma página própria.
+  if (!sectionId) {
+    return (
+      <div>
+        <PageHeader
+          eyebrow="Skills • Listening • Audiobooks"
+          title={audiobook.title}
+          trail={[{ label: "Audiobooks", to: "/audiobooks" }]}
+        />
+
+        <TableOfContents
+          subtitle={`${doneCount} of ${paragraphs.length} pages done`}
+          items={audiobookSections.map((section) => ({
+            to: `${basePath}/${section.id}`,
+            label: section.title,
+          }))}
+        />
+      </div>
+    );
+  }
+
+  const sectionIndex = audiobookSections.findIndex(
+    (section) => section.id === sectionId,
+  );
+  const current = audiobookSections[sectionIndex];
+
+  if (!current) return <Navigate to={basePath} replace />;
+
+  const previous = audiobookSections[sectionIndex - 1];
+  const next = audiobookSections[sectionIndex + 1];
 
   return (
     <div>
       <PageHeader
         eyebrow="Skills • Listening • Audiobooks"
         title={audiobook.title}
+        trail={[
+          { label: "Audiobooks", to: "/audiobooks" },
+          { label: audiobook.title, to: basePath },
+        ]}
+        trailTitle={current.title}
       />
 
-      <TableOfContents
-        items={audiobookSections.map((section) => ({
-          href: section.id,
-          label: section.title,
-        }))}
+      <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
+        <div className="bg-gray-200 p-4">
+          <p className="text-xs font-bold uppercase text-orange-700">
+            Audiobook
+          </p>
+          <h1 className="text-xl font-black">{audiobook.title}</h1>
+        </div>
+        <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
+          <p className="text-xs font-bold uppercase text-orange-700">
+            Page {sectionIndex + 1}
+          </p>
+          <h2 className="text-xl font-black">{current.title}</h2>
+        </div>
+      </header>
+
+      <p className="mt-4 mb-4 inline-flex items-center gap-2 rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
+        Page {sectionIndex + 1} of {audiobookSections.length}
+        {current.timestamp && (
+          <span className="font-normal text-slate-500">
+            {current.timestamp}
+          </span>
+        )}
+      </p>
+
+      {renderSection(current)}
+
+      <SequenceNavigation
+        previousLabel={previous?.title ?? "Table of contents"}
+        nextLabel={next?.title ?? "Table of contents"}
+        onPrevious={() =>
+          previous ? goToSection(previous.id) : navigate(basePath)
+        }
+        onNext={() => (next ? goToSection(next.id) : navigate(basePath))}
+        ariaLabel="Book pages"
       />
-
-      {summary && <div className="mb-4">{renderSection(summary)}</div>}
-
-      <div className="grid gap-4">{sections.map(renderSection)}</div>
     </div>
   );
 }

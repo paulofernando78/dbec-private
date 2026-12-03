@@ -1,11 +1,12 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Portuguese } from "@/components/content/Portuguese";
+import { Phonetics } from "@/components/content/Phonetics";
 import { Audio } from "@/components/ui/Audio";
 
 export function PhoneticText({ text }: { text: string }) {
   return <>{text.split(/(\/[^/\n]+\/)/g).map((part, index) => (
     part.startsWith("/") && part.endsWith("/")
-      ? <span key={index} className="phonetics">{part}</span>
+      ? <Phonetics key={index}>{part}</Phonetics>
       : part
   ))}</>;
 }

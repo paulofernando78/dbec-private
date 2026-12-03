@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { theTroyStoneSegments } from "./the-troy-stone-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -8,7 +9,11 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-troy-stone";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(theTroyStoneSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const theTroyStone = {
   slug: "the-troy-stone",

@@ -614,7 +614,7 @@ export const Audio = ({
         disabled={locked}
         min={0}
         max={Math.max(duration, 1)}
-        step={isAudioFile ? 0.1 : 1}
+        step={isAudioFile ? "any" : 1}
         value={Math.min(progress, Math.max(duration, 1))}
         onChange={(event) => handleSeek(Number(event.currentTarget.value))}
         aria-label="Audio progress"

@@ -1,0 +1,187 @@
+import { Fragment, useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
+import { Button } from "@/components/ui/Button";
+import { StopsPlayer } from "@/components/ui/StopsPlayer";
+import { Card } from "@/components/ui/Card";
+import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { Phonetics } from "@/components/content/Phonetics";
+import { mark } from "@/helpers/content";
+import { loadDictionaryPhonetics } from "@/utils/loadDictionaryWord";
+import type { AudiobookSentence } from "@/data/skills/listening/audiobooks/index";
+
+type AudioSequencePlayerProps = {
+  sentences: readonly AudiobookSentence[];
+  /** Nome usado nos rótulos dos stops: "word", "segment", "line"... */
+  stopLabel?: string;
+  className?: string;
+};
+
+/**
+ * Toca uma sequência de frases como um slide: o player fica em cima e apenas
+ * a frase atual aparece embaixo. Dentro da frase, os stops do StopsPlayer
+ * destacam e repetem palavras ou grupos de linking sounds. Os tempos vêm de
+ * `sentence.segments`; o próximo início encerra o segmento anterior.
+ */
+export function AudioSequencePlayer({
+  sentences,
+  stopLabel = "segment",
+  className = "",
+}: AudioSequencePlayerProps) {
+  const [sentenceIndex, setSentenceIndex] = useState(0);
+  const [direction, setDirection] = useState<"next" | "previous">("next");
+  const [dictionaryPhonetics, setDictionaryPhonetics] = useState<
+    Record<string, string>
+  >({});
+  const sentence = sentences[sentenceIndex];
+
+  useEffect(() => {
+    if (!sentence) return;
+
+    let active = true;
+    const words = [
+      ...new Set((sentence.segments ?? []).map((segment) => segment.text)),
+    ];
+    setDictionaryPhonetics({});
+    if (words.length === 0) return;
+
+    void Promise.all(
+      words.map(
+        async (word) =>
+          [word, await loadDictionaryPhonetics(word)] as const,
+      ),
+    ).then((entries) => {
+      if (!active) return;
+      const next: Record<string, string> = {};
+      for (const [word, phonetics] of entries) {
+        if (phonetics) next[word] = phonetics;
+      }
+      setDictionaryPhonetics(next);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [sentence]);
+
+  if (!sentence) return null;
+
+  const segments = sentence.segments ?? [];
+  const stops = segments.map((segment) => ({
+    time: segment.start,
+    label: segment.text,
+  }));
+  const goToSentence = (index: number) => {
+    if (index < 0 || index >= sentences.length) return;
+    setDirection(index >= sentenceIndex ? "next" : "previous");
+    setSentenceIndex(index);
+  };
+
+  return (
+    <Card className={`mt-3 bg-(--background) ${className}`}>
+      <span className="block mb-4 font-bold">Sentence by sentence</span>
+      {segments.length > 0 && (
+        <div className="mb-2">
+          <StopsPlayer
+            key={`whole-${sentence.audio}`}
+            media={{ kind: "audio", src: sentence.audio }}
+            stopLabel="sentence"
+            showStopControls={false}
+            showStopNumber={false}
+            placement="none"
+          />
+        </div>
+      )}
+      <StopsPlayer
+        key={sentence.audio}
+        media={{ kind: "audio", src: sentence.audio }}
+        stops={stops}
+        stopLabel={stopLabel}
+        showStopNumber={false}
+        pauseOnStop={segments.length > 0}
+        placement="below"
+        renderCompanion={({ activeIndex, goToStop }) => (
+          <div>
+            <div
+              key={sentence.audio}
+              className={`min-h-24 rounded-lg bg-(--surface) p-4 text-lg leading-8 ${
+                direction === "next"
+                  ? "sentence-slide-next"
+                  : "sentence-slide-previous"
+              }`}
+            >
+              {segments.length > 0
+                ? segments.map((segment, index) => {
+                    const phonetics =
+                      index === activeIndex
+                        ? dictionaryPhonetics[segment.text] ||
+                          segment.phonetics
+                        : undefined;
+
+                    return (
+                      <Fragment key={`${segment.text}-${index}`}>
+                        {index > 0 && " "}
+                        <button
+                          type="button"
+                          onClick={() => goToStop(index)}
+                          aria-label={
+                            segment.kind === "linking"
+                              ? `Play linking sound: ${segment.text}`
+                              : `Play ${segment.text}`
+                          }
+                          className={`rounded px-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
+                            index === activeIndex
+                              ? "font-bold"
+                              : "hover:bg-blue-50 dark:hover:bg-blue-950/40"
+                          } ${
+                            segment.kind === "linking"
+                              ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
+                              : ""
+                          }`}
+                        >
+                          {index === activeIndex ? (
+                            <InlineRichContent value={[mark(segment.text)]} />
+                          ) : (
+                            segment.text
+                          )}
+                          {phonetics ? (
+                            <>
+                              {" "}
+                              <span className="text-sm">
+                                <Phonetics>{phonetics}</Phonetics>
+                              </span>
+                            </>
+                          ) : null}
+                        </button>
+                      </Fragment>
+                    );
+                  })
+                : sentence.text}
+            </div>
+
+            <nav
+              aria-label="Sentence navigation"
+              className="mt-3 grid grid-cols-[auto_1fr_auto] items-center gap-3"
+            >
+              <Button
+                ariaLabel="Previous sentence"
+                icon={<ChevronLeft />}
+                onClick={() => goToSentence(sentenceIndex - 1)}
+                disabled={sentenceIndex === 0}
+              />
+              <p aria-live="polite" className="text-center text-sm font-bold">
+                Sentence {sentenceIndex + 1} of {sentences.length}
+              </p>
+              <Button
+                ariaLabel="Next sentence"
+                icon={<ChevronRight />}
+                onClick={() => goToSentence(sentenceIndex + 1)}
+                disabled={sentenceIndex === sentences.length - 1}
+              />
+            </nav>
+          </div>
+        )}
+      />
+    </Card>
+  );
+}

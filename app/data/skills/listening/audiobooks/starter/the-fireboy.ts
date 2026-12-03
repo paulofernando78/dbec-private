@@ -1,12 +1,19 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { theFireboySegments } from "./the-fireboy-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
-const imageBase = "/media/images/skills/listening/audiobooks/starter/the-fireboy";
-const localBase = "local-media/images/skills/listening/audiobooks/starter/the-fireboy";
+const imageBase =
+  "/media/images/skills/listening/audiobooks/starter/the-fireboy";
+const localBase =
+  "local-media/images/skills/listening/audiobooks/starter/the-fireboy";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-fireboy";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(theFireboySegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const theFireboy = {
   slug: "the-fireboy",
@@ -37,7 +44,10 @@ export const theFireboy = {
           question: "What work does he do?",
           options: [
             { option: "He is a teacher at the palace." },
-            { option: "He is a fireboy in his father’s factory.", isCorrect: true },
+            {
+              option: "He is a fireboy in his father’s factory.",
+              isCorrect: true,
+            },
           ],
         },
         {
@@ -84,7 +94,10 @@ export const theFireboy = {
           question: "What does Bak say about their future?",
           options: [
             { option: "He says they will never have money." },
-            { option: "He says they are going to be very rich.", isCorrect: true },
+            {
+              option: "He says they are going to be very rich.",
+              isCorrect: true,
+            },
           ],
         },
       ],
@@ -115,14 +128,20 @@ export const theFireboy = {
           question: "What happens to Bak while he is working?",
           options: [
             { option: "He falls asleep at the table." },
-            { option: "He feels ill and falls to the ground.", isCorrect: true },
+            {
+              option: "He feels ill and falls to the ground.",
+              isCorrect: true,
+            },
             { option: "He leaves the factory to find a doctor." },
           ],
         },
         {
           question: "How does Hapu help him?",
           options: [
-            { option: "He runs to him and puts a hand under his head.", isCorrect: true },
+            {
+              option: "He runs to him and puts a hand under his head.",
+              isCorrect: true,
+            },
             { option: "He carries him home on his back." },
           ],
         },
@@ -164,7 +183,11 @@ export const theFireboy = {
           question: "What idea does Hapu have?",
           options: [
             { option: "He decides to leave his father and go away." },
-            { option: "He decides to make something for somebody very rich, like the Queen.", isCorrect: true },
+            {
+              option:
+                "He decides to make something for somebody very rich, like the Queen.",
+              isCorrect: true,
+            },
           ],
         },
       ],
@@ -240,7 +263,10 @@ export const theFireboy = {
         {
           question: "Why does Hapu go to the palace?",
           options: [
-            { option: "He goes to see Queen Cleopatra with the necklace.", isCorrect: true },
+            {
+              option: "He goes to see Queen Cleopatra with the necklace.",
+              isCorrect: true,
+            },
             { option: "He goes to buy a sword from the guards." },
             { option: "He goes to look for his father." },
           ],
@@ -279,7 +305,11 @@ export const theFireboy = {
           question: "What does Hapu hear in the market?",
           options: [
             { option: "He hears that the guards are looking for him." },
-            { option: "He hears that Cleopatra’s women are coming to the market the next morning.", isCorrect: true },
+            {
+              option:
+                "He hears that Cleopatra’s women are coming to the market the next morning.",
+              isCorrect: true,
+            },
             { option: "He hears that Queen Cleopatra is ill." },
           ],
         },
@@ -287,7 +317,10 @@ export const theFireboy = {
           question: "Why is it good news for him?",
           options: [
             { option: "He can sell the necklace to the guards." },
-            { option: "He can give them the necklace for the Queen.", isCorrect: true },
+            {
+              option: "He can give them the necklace for the Queen.",
+              isCorrect: true,
+            },
           ],
         },
       ],
@@ -350,7 +383,10 @@ export const theFireboy = {
         {
           question: "Who arrives at the market?",
           options: [
-            { option: "Queen Cleopatra arrives at the market.", isCorrect: true },
+            {
+              option: "Queen Cleopatra arrives at the market.",
+              isCorrect: true,
+            },
             { option: "Bak arrives at the market." },
             { option: "The palace guards arrive without the Queen." },
           ],
@@ -359,7 +395,10 @@ export const theFireboy = {
           question: "How does Hapu stop her?",
           options: [
             { option: "He calls to the guards to stop the chair." },
-            { option: "He runs in front of her chair and asks her to stop.", isCorrect: true },
+            {
+              option: "He runs in front of her chair and asks her to stop.",
+              isCorrect: true,
+            },
           ],
         },
       ],
@@ -399,7 +438,10 @@ export const theFireboy = {
         {
           question: "How does she reward him?",
           options: [
-            { option: "She tells the guards to give him some money.", isCorrect: true },
+            {
+              option: "She tells the guards to give him some money.",
+              isCorrect: true,
+            },
             { option: "She gives him a job in the market." },
             { option: "She gives him one of her own necklaces." },
           ],
@@ -433,13 +475,19 @@ export const theFireboy = {
           options: [
             { option: "He shows him a new table from the factory." },
             { option: "He shows him the palace guard’s sword." },
-            { option: "He shows him the money from Cleopatra’s necklace.", isCorrect: true },
+            {
+              option: "He shows him the money from Cleopatra’s necklace.",
+              isCorrect: true,
+            },
           ],
         },
         {
           question: "What does Bak say to his son?",
           options: [
-            { option: "He says Hapu is a good son and thanks him.", isCorrect: true },
+            {
+              option: "He says Hapu is a good son and thanks him.",
+              isCorrect: true,
+            },
             { option: "He says Hapu must go back to the market." },
           ],
         },
@@ -472,14 +520,20 @@ export const theFireboy = {
           question: "What does Hapu want to use the money for?",
           options: [
             { option: "He wants to buy a bigger factory." },
-            { option: "He wants to pay for a doctor for his father.", isCorrect: true },
+            {
+              option: "He wants to pay for a doctor for his father.",
+              isCorrect: true,
+            },
             { option: "He wants to buy a necklace for the Queen." },
           ],
         },
         {
           question: "Who comes to find him?",
           options: [
-            { option: "One of Cleopatra’s guards comes to find him.", isCorrect: true },
+            {
+              option: "One of Cleopatra’s guards comes to find him.",
+              isCorrect: true,
+            },
             { option: "His father comes to find him." },
             { option: "Two men from the market come to find him." },
           ],
@@ -510,15 +564,28 @@ export const theFireboy = {
         {
           question: "What does the guard tell Hapu about the Queen?",
           options: [
-            { option: "He tells him that the Queen wants to give him a job at the palace.", isCorrect: true },
-            { option: "He tells him that the Queen wants to buy a gold necklace." },
-            { option: "He tells him that the Queen wants him to work in the market." },
+            {
+              option:
+                "He tells him that the Queen wants to give him a job at the palace.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "He tells him that the Queen wants to buy a gold necklace.",
+            },
+            {
+              option:
+                "He tells him that the Queen wants him to work in the market.",
+            },
           ],
         },
         {
           question: "Why doesn’t he want to leave his current job?",
           options: [
-            { option: "He does not want to leave his father.", isCorrect: true },
+            {
+              option: "He does not want to leave his father.",
+              isCorrect: true,
+            },
             { option: "He does not like the Queen’s necklace." },
           ],
         },
@@ -549,7 +616,11 @@ export const theFireboy = {
           options: [
             { option: "She wants him to live in the market." },
             { option: "She wants him to live in his father’s factory." },
-            { option: "She wants him to live at the palace, making beautiful things for her.", isCorrect: true },
+            {
+              option:
+                "She wants him to live at the palace, making beautiful things for her.",
+              isCorrect: true,
+            },
           ],
         },
         {
@@ -586,8 +657,15 @@ export const theFireboy = {
         {
           question: "What solution does Cleopatra offer?",
           options: [
-            { option: "Hapu can go home, and both he and his father will work only for her.", isCorrect: true },
-            { option: "Hapu can go home, but he must never make necklaces again." },
+            {
+              option:
+                "Hapu can go home, and both he and his father will work only for her.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Hapu can go home, but he must never make necklaces again.",
+            },
             { option: "Hapu must stay at the palace and forget his father." },
           ],
         },
@@ -640,20 +718,17 @@ export const theFireboy = {
           {
             img: `${imageBase}/paragraph-3.avif`,
             alt: "Hapu helping Bak after he falls in the factory.",
-            summary:
-              "Bak feels ill and falls down in the hot factory.",
+            summary: "Bak feels ill and falls down in the hot factory.",
           },
           {
             img: `${imageBase}/paragraph-4.avif`,
             alt: "Hapu speaking to his ill father in bed.",
-            summary:
-              "Bak is ill in bed, so Hapu has an idea.",
+            summary: "Bak is ill in bed, so Hapu has an idea.",
           },
           {
             img: `${imageBase}/paragraph-5.avif`,
             alt: "Hapu holding the gold necklace he made.",
-            summary:
-              "Hapu makes a beautiful gold necklace for the Queen.",
+            summary: "Hapu makes a beautiful gold necklace for the Queen.",
           },
           {
             img: `${imageBase}/paragraph-6.avif`,
@@ -682,20 +757,17 @@ export const theFireboy = {
           {
             img: `${imageBase}/paragraph-11.avif`,
             alt: "Hapu showing Cleopatra's money to his father.",
-            summary:
-              "Hapu runs home and shows his father the money.",
+            summary: "Hapu runs home and shows his father the money.",
           },
           {
             img: `${imageBase}/paragraph-12.avif`,
             alt: "A palace guard finding Hapu beneath the night sky.",
-            summary:
-              "That night a palace guard comes to find Hapu.",
+            summary: "That night a palace guard comes to find Hapu.",
           },
           {
             img: `${imageBase}/paragraph-13.avif`,
             alt: "The guard ordering Hapu to come to the palace.",
-            summary:
-              "A guard tells Hapu that he must work at the palace.",
+            summary: "A guard tells Hapu that he must work at the palace.",
           },
           {
             img: `${imageBase}/paragraph-14.avif`,

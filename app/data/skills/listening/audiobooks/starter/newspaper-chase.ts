@@ -1,13 +1,19 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { newspaperChaseSegments } from "./newspaper-chase-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
-const imageBase = "/media/images/skills/listening/audiobooks/starter/newspaper-chase";
+const imageBase =
+  "/media/images/skills/listening/audiobooks/starter/newspaper-chase";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/newspaper-chase";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/newspaper-chase";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(newspaperChaseSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const newspaperChase = {
   slug: "newspaper-chase",
@@ -725,8 +731,7 @@ export const newspaperChase = {
           },
           {
             img: `${imageBase}/paragraph-13.avif`,
-            alt:
-              "Harry arguing with the recycling workers while Janey calls the police.",
+            alt: "Harry arguing with the recycling workers while Janey calls the police.",
             summary:
               "Janey calls the police and tells them about the blue glass in Harry’s shoe.",
           },

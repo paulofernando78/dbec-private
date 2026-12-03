@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { marcelAndTheWhiteStarSegments } from "./marcel-and-the-white-star-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -8,7 +9,11 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/marcel-and-the-white-star";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(marcelAndTheWhiteStarSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const marcelAndTheWhiteStar = {
   slug: "marcel-and-the-white-star",
@@ -53,8 +58,7 @@ export const marcelAndTheWhiteStar = {
             { option: "He enjoys cooking, gardening and sailing." },
             { option: "He enjoys working, shopping and travelling." },
             {
-              option:
-                "He enjoys books, restaurants, old films and the opera.",
+              option: "He enjoys books, restaurants, old films and the opera.",
               isCorrect: true,
             },
           ],
@@ -181,8 +185,7 @@ export const marcelAndTheWhiteStar = {
           question: "What does Zaza tell the police?",
           options: [
             {
-              option:
-                "She tells them that two men have stolen the White Star.",
+              option: "She tells them that two men have stolen the White Star.",
               isCorrect: true,
             },
             { option: "She tells them that a mouse has her ring." },
@@ -733,8 +736,7 @@ export const marcelAndTheWhiteStar = {
           {
             img: `${imageBase}/paragraph-7.avif`,
             alt: "The thieves showing the White Star to a woman in the café.",
-            summary:
-              "In the café, the thieves show the White Star to a woman.",
+            summary: "In the café, the thieves show the White Star to a woman.",
           },
           {
             img: `${imageBase}/paragraph-8-9.avif`,

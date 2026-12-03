@@ -1,12 +1,19 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { flyingHomeSegments } from "./flying-home-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
-const imageBase = "/media/images/skills/listening/audiobooks/starter/flying-home";
-const localBase = "local-media/images/skills/listening/audiobooks/starter/flying-home";
+const imageBase =
+  "/media/images/skills/listening/audiobooks/starter/flying-home";
+const localBase =
+  "local-media/images/skills/listening/audiobooks/starter/flying-home";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/flying-home";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(flyingHomeSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const flyingHome = {
   slug: "flying-home",
@@ -54,7 +61,7 @@ export const flyingHome = {
         },
       ],
       title: "Paragraph 1",
-      text: `Felix is a blue and yellow bird from Brazil. He lives with the Baxter family in New York. His home is a big cage. It is on the fortieth floor of a tall building. Felix likes the Baxters, and the Baxters like him, they give him food. They talk to him and show him to all their friends. But Felix isn't happy. He wants to go home to Brazil.`,
+      text: `Felix is a blue and yellow bird from Brazil. He lives with the Baxter family in New York. His home is a big cage. It is on the fortieth floor of a tall building. Felix likes the Baxters, and the Baxters like him. They give him food. They talk to him and show him to all their friends. But Felix isn't happy. He wants to go home to Brazil.`,
       localMedia: `${localBase}/paragraph-1.avif`,
       r2: `${imageBase}/paragraph-1.avif`,
       imageAlt: "Felix in his cage high above New York City.",
@@ -64,7 +71,7 @@ export const flyingHome = {
         "He lives with the Baxter family in New York.",
         "His home is a big cage.",
         "It is on the fortieth floor of a tall building.",
-        "Felix likes the Baxters, and the Baxters like him, they give him food.",
+        "Felix likes the Baxters, and the Baxters like him.","They give him food.",
         "They talk to him and show him to all their friends.",
         "But Felix isn’t happy.",
         "He wants to go home to Brazil.",
@@ -740,8 +747,7 @@ export const flyingHome = {
           {
             img: `${imageBase}/paragraph-5.avif`,
             alt: "Felix flying through New York above a café.",
-            summary:
-              "Felix flies out of the window and through the cold city.",
+            summary: "Felix flies out of the window and through the cold city.",
           },
           {
             img: `${imageBase}/paragraph-6.avif`,
@@ -775,14 +781,12 @@ export const flyingHome = {
           {
             img: `${imageBase}/paragraph-11.avif`,
             alt: "Felix talking to a large Andean bird.",
-            summary:
-              "A big bird tells Felix to find his friend Aca in Rio.",
+            summary: "A big bird tells Felix to find his friend Aca in Rio.",
           },
           {
             img: `${imageBase}/paragraph-12.avif`,
             alt: "Felix flying over a colorful celebration in Rio.",
-            summary:
-              "Felix arrives in Rio and calls Aca, but a boy wants him.",
+            summary: "Felix arrives in Rio and calls Aca, but a boy wants him.",
           },
           {
             img: `${imageBase}/paragraph-13.avif`,

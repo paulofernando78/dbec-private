@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { theLeopardAndTheLighthouseSegments } from "./the-leopard-and-the-lighthouse-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -8,7 +9,11 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-leopard-and-the-lighthouse";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(theLeopardAndTheLighthouseSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const theLeopardAndTheLighthouse = {
   slug: "the-leopard-and-the-lighthouse",
@@ -90,7 +95,8 @@ export const theLeopardAndTheLighthouse = {
           question: "Why does he swim to Sindi?",
           options: [
             {
-              option: "He swims to Sindi because he is hungry and looking for food.",
+              option:
+                "He swims to Sindi because he is hungry and looking for food.",
               isCorrect: true,
             },
             { option: "He swims to Sindi because he wants a new home." },
@@ -164,7 +170,8 @@ export const theLeopardAndTheLighthouse = {
           options: [
             { option: "They chase him because he is very hungry." },
             {
-              option: "They chase him because they do not want him in their village.",
+              option:
+                "They chase him because they do not want him in their village.",
               isCorrect: true,
             },
             { option: "They chase him because he takes their food." },
@@ -563,7 +570,8 @@ export const theLeopardAndTheLighthouse = {
           options: [
             { option: "They laugh because Tanza smiles at them." },
             {
-              option: "They laugh because the leopard does not fall off the wall.",
+              option:
+                "They laugh because the leopard does not fall off the wall.",
               isCorrect: true,
             },
             { option: "They laugh because Saied has no gun." },
@@ -655,8 +663,7 @@ export const theLeopardAndTheLighthouse = {
           options: [
             { option: "He takes the leopard to the old lighthouse." },
             {
-              option:
-                "He takes the leopard to the Animal Park in Nairobi.",
+              option: "He takes the leopard to the Animal Park in Nairobi.",
               isCorrect: true,
             },
             { option: "He takes the leopard to the African mainland." },

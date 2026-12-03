@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { marcelAndTheMonaLisaSegments } from "./marcel-and-the-mona-lisa-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -8,7 +9,11 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/marcel-and-the-mona-lisa";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(marcelAndTheMonaLisaSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const marcelAndTheMonaLisa = {
   slug: "marcel-and-the-mona-lisa",
@@ -41,7 +46,8 @@ export const marcelAndTheMonaLisa = {
           question: "Why does Marcel think the guard is new?",
           options: [
             {
-              option: "He thinks the guard is new because he does not know him.",
+              option:
+                "He thinks the guard is new because he does not know him.",
               isCorrect: true,
             },
             {
@@ -163,7 +169,10 @@ export const marcelAndTheMonaLisa = {
           question: "What does the thief put the painting into?",
           options: [
             { option: "He puts the painting into a car." },
-            { option: "He puts the painting into a black bag.", isCorrect: true },
+            {
+              option: "He puts the painting into a black bag.",
+              isCorrect: true,
+            },
             { option: "He puts the painting into his coat." },
           ],
         },
@@ -302,7 +311,8 @@ export const marcelAndTheMonaLisa = {
           options: [
             { option: "He cannot hear any more because he goes to sleep." },
             {
-              option: "He cannot hear any more because the Mona Lisa is talking.",
+              option:
+                "He cannot hear any more because the Mona Lisa is talking.",
             },
             {
               option:
@@ -388,7 +398,10 @@ export const marcelAndTheMonaLisa = {
         {
           question: "Where do the thieves stop?",
           options: [
-            { option: "They stop at Signor Spandini’s house.", isCorrect: true },
+            {
+              option: "They stop at Signor Spandini’s house.",
+              isCorrect: true,
+            },
             { option: "They stop at a railway station." },
             { option: "They stop at the Louvre." },
           ],
@@ -537,7 +550,10 @@ export const marcelAndTheMonaLisa = {
           question: "Who tells Angelina to bring water?",
           options: [
             { option: "Henri tells Angelina to bring water." },
-            { option: "Spandini tells Angelina to bring water.", isCorrect: true },
+            {
+              option: "Spandini tells Angelina to bring water.",
+              isCorrect: true,
+            },
             { option: "Antoine tells Angelina to bring water." },
           ],
         },
@@ -638,8 +654,7 @@ export const marcelAndTheMonaLisa = {
             { option: "She is angry and tells Marcel to leave." },
             { option: "She laughs and says the cats are friendly." },
             {
-              option:
-                "She is surprised and asks if Marcel is all right.",
+              option: "She is surprised and asks if Marcel is all right.",
               isCorrect: true,
             },
           ],
@@ -681,8 +696,7 @@ export const marcelAndTheMonaLisa = {
           {
             img: `${imageBase}/paragraph-3.avif`,
             alt: "Marcel watching the guard steal the Mona Lisa.",
-            summary:
-              "Marcel sees the new guard stealing the Mona Lisa.",
+            summary: "Marcel sees the new guard stealing the Mona Lisa.",
           },
           {
             img: `${imageBase}/paragraph-4.avif`,
@@ -722,8 +736,7 @@ export const marcelAndTheMonaLisa = {
           {
             img: `${imageBase}/paragraph-10.avif`,
             alt: "The thieves meeting Signor Spandini.",
-            summary:
-              "Marcel jumps out of the bag and hides behind a chair.",
+            summary: "Marcel jumps out of the bag and hides behind a chair.",
           },
           {
             img: `${imageBase}/paragraph-11.avif`,

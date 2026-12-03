@@ -1,6 +1,7 @@
 import type { AudiobookQuestion, AudiobookRetell } from "../index";
 
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { aNewZealandAdventureSegments } from "./a-new-zealand-adventure-segments";
 
 type AudiobookImage = {
   localMedia?: string;
@@ -31,7 +32,11 @@ const imageBase =
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/a-new-zealand-adventure";
 
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(aNewZealandAdventureSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const newZealandAdventure = {
   slug: "a-new-zealand-adventure",
@@ -80,7 +85,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-1.avif`, r2: `${imageBase}/paragraph-1.avif`, imageAlt: "Sarah and Jessica arriving in New Zealand by plane.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-1.avif`,
+      r2: `${imageBase}/paragraph-1.avif`,
+      imageAlt: "Sarah and Jessica arriving in New Zealand by plane.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-1", [
         "Sarah and Jessica are going to New Zealand for a holiday.",
         "They are very excited.",
@@ -94,7 +102,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-2",
-      title: "Paragraph 2", timestamp: "0:31",
+      title: "Paragraph 2",
+      timestamp: "0:31",
       text: `At the airport, the girls look for a taxi. “Look!” Jessica says. “That boy's waving to us!” “Excuse me! Are you late?” the boy calls to them. “Do you want this taxi? I can wait.” “Thank you very much!” the girls answer. “To the bus station, please,” Sarah says to the driver. She smiles at the boy and they drive away.`,
       questions: [
         {
@@ -120,7 +129,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-2.avif`, r2: `${imageBase}/paragraph-2.avif`, imageAlt: "The girls finding a taxi outside the airport.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-2.avif`,
+      r2: `${imageBase}/paragraph-2.avif`,
+      imageAlt: "The girls finding a taxi outside the airport.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-2", [
         "At the airport, the girls look for a taxi.",
         "“Look!” Jessica says.",
@@ -134,7 +146,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-3",
-      title: "Paragraph 3", timestamp: "1:08",
+      title: "Paragraph 3",
+      timestamp: "1:08",
       text: `The taxi stops at the bus station. Suddenly, Jessica sees a mobile phone on the taxi floor. “Is that your mobile phone?” she asks the driver. He looks at it. “No,” he answers. “It's the boy's mobile.” Sarah takes it. “Perhaps I can find his address,” she says. “Yes! His name's Michael. Tomorrow he's at Ninety Mile Beach. We can give it to him there.”`,
       questions: [
         {
@@ -171,7 +184,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-3.avif`, r2: `${imageBase}/paragraph-3.avif`, imageAlt: "Sarah and Jessica discovering a mobile phone in the taxi.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-3.avif`,
+      r2: `${imageBase}/paragraph-3.avif`,
+      imageAlt: "Sarah and Jessica discovering a mobile phone in the taxi.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-3", [
         "The taxi stops at the bus station.",
         "Suddenly, Jessica sees a mobile phone on the taxi floor.",
@@ -186,7 +202,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-4",
-      title: "Paragraph 4", timestamp: "1:47",
+      title: "Paragraph 4",
+      timestamp: "1:47",
       text: `The girls wait at Ninety Mile Beach. They eat and watch the buses. The buses aren't driving on a road — they are driving on the long beach. “Look for Michael!” Jessica says. But Sarah is looking at the sea. Suddenly, Jessica sees him. “He's on that bus!” she says. She waves. Michael waves to her, but the bus doesn't stop.`,
       questions: [
         {
@@ -217,7 +234,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-4.avif`, r2: `${imageBase}/paragraph-4.avif`, imageAlt: "The girls watching buses drive along Ninety Mile Beach.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-4.avif`,
+      r2: `${imageBase}/paragraph-4.avif`,
+      imageAlt: "The girls watching buses drive along Ninety Mile Beach.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-4", [
         "The girls wait at Ninety Mile Beach.",
         "They eat and watch the buses.",
@@ -232,7 +252,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-5",
-      title: "Paragraph 5", timestamp: "2:22",
+      title: "Paragraph 5",
+      timestamp: "2:22",
       text: `The girls get on a bus. “Can we catch him?” Jessica asks. “I don't know,” Sarah answers. “I can't see his bus now.” Suddenly, they hear a beep. Sarah looks at the mobile. “There's a message for Michael,” she says. She reads the message. “It's important,” she says. “Perhaps we can find him tomorrow at the Sky Tower in Auckland.”`,
       questions: [
         {
@@ -261,7 +282,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-5.avif`, r2: `${imageBase}/paragraph-5.avif`, imageAlt: "Sarah reading Michael's message on a bus.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-5.avif`,
+      r2: `${imageBase}/paragraph-5.avif`,
+      imageAlt: "Sarah reading Michael's message on a bus.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-5", [
         "The girls get on a bus.",
         "“Can we catch him?” Jessica asks.",
@@ -277,7 +301,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-6",
-      title: "Paragraph 6", timestamp: "2:59",
+      title: "Paragraph 6",
+      timestamp: "2:59",
       text: `At the Sky Tower, the girls can't see Michael. “He isn't here,” Sarah says. A woman bungy jumps from the tower. “I can do that,” she says. “Are you coming, Jessica?” “No,” Jessica answers. “But I can watch you from here.” “Please watch my bag, too,” Sarah says. She gives her bag to Jessica and she goes up the tower.`,
       questions: [
         {
@@ -300,7 +325,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-6.avif`, r2: `${imageBase}/paragraph-6.avif`, imageAlt: "Sarah and Jessica at Auckland's Sky Tower.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-6.avif`,
+      r2: `${imageBase}/paragraph-6.avif`,
+      imageAlt: "Sarah and Jessica at Auckland's Sky Tower.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-6", [
         "At the Sky Tower, the girls can’t see Michael.",
         "“He isn’t here,” Sarah says.",
@@ -315,7 +343,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-7",
-      title: "Paragraph 7", timestamp: "3:34",
+      title: "Paragraph 7",
+      timestamp: "3:34",
       text: `Sarah jumps. It is a very long jump. She comes down near the street and she sees Michael. Jessica sees him, too. “Michael! Come back! We've got your mobile!” she calls to him. But Michael is walking away. She runs after him. She doesn't take Sarah's bag. “Jessica! My bag!” Sarah calls.`,
       questions: [
         {
@@ -346,7 +375,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-7.avif`, r2: `${imageBase}/paragraph-7.avif`, imageAlt: "Sarah bungy jumping from the Sky Tower.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-7.avif`,
+      r2: `${imageBase}/paragraph-7.avif`,
+      imageAlt: "Sarah bungy jumping from the Sky Tower.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-7", [
         "Sarah jumps.",
         "It is a very long jump.",
@@ -361,7 +393,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-8",
-      title: "Paragraph 8", timestamp: "4:10",
+      title: "Paragraph 8",
+      timestamp: "4:10",
       text: `Jessica and Sarah are very unhappy. They can't find Michael and they can't find Sarah's bag. Sarah has no money now. “Sorry,” Jessica says. “But I've got some money — and we've got tickets for the glow-worm caves.” “OK. Let's go there tomorrow,” Sarah says. “Michael is going, too. We can look for him there.”`,
       questions: [
         {
@@ -388,7 +421,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-8.avif`, r2: `${imageBase}/paragraph-8.avif`, imageAlt: "Sarah and Jessica in their room planning the next day.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-8.avif`,
+      r2: `${imageBase}/paragraph-8.avif`,
+      imageAlt: "Sarah and Jessica in their room planning the next day.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-8", [
         "Jessica and Sarah are very unhappy.",
         "They can’t find Michael and they can’t find Sarah’s bag.",
@@ -401,7 +437,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-9",
-      title: "Paragraph 9", timestamp: "4:42",
+      title: "Paragraph 9",
+      timestamp: "4:42",
       text: `The girls go on a boat into the dark cave. The lights from the glow-worms are very beautiful and it is very quiet. Suddenly, there is a beep from Michael's mobile. The lights go dark. The people in the boat are angry. “No mobiles!” they say. “We're very sorry,” Sarah says. She sees a new message for Michael. “Perhaps we can find him in Rotorua.”`,
       questions: [
         {
@@ -438,7 +475,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-9.avif`, r2: `${imageBase}/paragraph-9.avif`, imageAlt: "Visitors riding a boat through the glow-worm caves.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-9.avif`,
+      r2: `${imageBase}/paragraph-9.avif`,
+      imageAlt: "Visitors riding a boat through the glow-worm caves.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-9", [
         "The girls go on a boat into the dark cave.",
         "The lights from the glow-worms are very beautiful and it is very quiet.",
@@ -453,7 +493,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-10",
-      title: "Paragraph 10", timestamp: "5:19",
+      title: "Paragraph 10",
+      timestamp: "5:19",
       text: `“Rotorua is very interesting,” Jessica says. “I like the hot water.” “Yes,” Sarah answers, “but I can't see Michael.” “Where is he tomorrow?” Jessica asks. Sarah looks at the mobile. “He's in the South Island,” she says. “The boat's very expensive. Can we go?” “Yes,” Jessica says. “I've got money for the tickets.”`,
       questions: [
         {
@@ -487,7 +528,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-10.avif`, r2: `${imageBase}/paragraph-10.avif`, imageAlt: "Sarah and Jessica visiting Rotorua.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-10.avif`,
+      r2: `${imageBase}/paragraph-10.avif`,
+      imageAlt: "Sarah and Jessica visiting Rotorua.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-10", [
         "“Rotorua is very interesting,” Jessica says.",
         "“I like the hot water.”",
@@ -502,7 +546,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-11",
-      title: "Paragraph 11", timestamp: "5:55",
+      title: "Paragraph 11",
+      timestamp: "5:55",
       text: `Sarah and Jessica take a boat to the South Island. It is very cold, but the café is expensive. Suddenly, there is a beep from Michael's mobile phone. “Oh, no! Not again!” Sarah says. She reads the message. “Michael's mother and father are worrying about him, and we can't find him. Let's take his mobile phone to the police station in Kaikoura.”`,
       questions: [
         {
@@ -535,7 +580,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-11.avif`, r2: `${imageBase}/paragraph-11.avif`, imageAlt: "Sarah and Jessica travelling by boat to the South Island.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-11.avif`,
+      r2: `${imageBase}/paragraph-11.avif`,
+      imageAlt: "Sarah and Jessica travelling by boat to the South Island.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-11", [
         "Sarah and Jessica take a boat to the South Island.",
         "It is very cold, but the café is expensive.",
@@ -547,7 +595,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-12",
-      title: "Paragraph 12", timestamp: "6:29",
+      title: "Paragraph 12",
+      timestamp: "6:29",
       text: `The girls take the phone to the police station. Then they go down to the sea. “Let's go and see the whales,” Jessica says. “We can't,” Sarah answers. “The tickets are expensive.” Suddenly, Jessica sees Michael. She runs to him. “Your mobile's at the police station,” she says, “and you've got messages from home.”`,
       questions: [
         {
@@ -581,7 +630,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-12.avif`, r2: `${imageBase}/paragraph-12.avif`, imageAlt: "The girls near a whale-watching ticket office.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-12.avif`,
+      r2: `${imageBase}/paragraph-12.avif`,
+      imageAlt: "The girls near a whale-watching ticket office.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-12", [
         "The girls take the phone to the police station.",
         "Then they go down to the sea.",
@@ -595,7 +647,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-13",
-      title: "Paragraph 13", timestamp: "7:03",
+      title: "Paragraph 13",
+      timestamp: "7:03",
       text: `Michael quickly calls home. He smiles. “My mother and father are well,” he says, “and they've got £100,000 from the lottery! They're sending some money to me for my holiday. Now I can give you a surprise.” “What surprise?” Jessica asks. “Wait and see,” Michael says. He walks to the Whale Watch ticket office.`,
       questions: [
         {
@@ -625,7 +678,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-13.avif`, r2: `${imageBase}/paragraph-13.avif`, imageAlt: "Michael meeting Sarah and Jessica outside the police station.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-13.avif`,
+      r2: `${imageBase}/paragraph-13.avif`,
+      imageAlt: "Michael meeting Sarah and Jessica outside the police station.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-13", [
         "Michael quickly calls home.",
         "He smiles.",
@@ -637,7 +693,8 @@ export const newZealandAdventure = {
     },
     {
       id: "paragraph-14",
-      title: "Paragraph 14", timestamp: "7:35",
+      title: "Paragraph 14",
+      timestamp: "7:35",
       text: `“Thank you for my mobile,” Michael says to the girls. “Thank you for the surprise,” Jessica says. She is very excited. “Do you like the whales?” Michael asks. “I love them,” Jessica answers. “They're beautiful.” “Yes, and New Zealand is beautiful, too,” Sarah says. “This is an adventure!”`,
       questions: [
         {
@@ -671,7 +728,10 @@ export const newZealandAdventure = {
           ],
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-14.avif`, r2: `${imageBase}/paragraph-14.avif`, imageAlt: "The friends enjoying a whale-watching trip.", mediaPosition: "left",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/paragraph-14.avif`,
+      r2: `${imageBase}/paragraph-14.avif`,
+      imageAlt: "The friends enjoying a whale-watching trip.",
+      mediaPosition: "left",
       sentences: sentenceTracks("paragraph-14", [
         "“Thank you for my mobile,” Michael says to the girls.",
         "“Thank you for the surprise,” Jessica says.",
@@ -691,8 +751,7 @@ export const newZealandAdventure = {
           {
             img: `${imageBase}/paragraph-1.avif`,
             alt: "Sarah and Jessica arriving in New Zealand by plane.",
-            summary:
-              "They take a taxi from the airport to the bus station.",
+            summary: "They take a taxi from the airport to the bus station.",
           },
           {
             img: `${imageBase}/paragraph-2.avif`,
@@ -727,8 +786,7 @@ export const newZealandAdventure = {
           {
             img: `${imageBase}/paragraph-7.avif`,
             alt: "Sarah bungy jumping from the Sky Tower.",
-            summary:
-              "Jessica runs after Michael and forgets Sarah's bag.",
+            summary: "Jessica runs after Michael and forgets Sarah's bag.",
           },
           {
             img: `${imageBase}/paragraph-8.avif`,
@@ -769,8 +827,7 @@ export const newZealandAdventure = {
           {
             img: `${imageBase}/paragraph-14.avif`,
             alt: "The friends enjoying a whale-watching trip.",
-            summary:
-              "Michael thanks the girls and takes them whale watching.",
+            summary: "Michael thanks the girls and takes them whale watching.",
           },
         ],
       },

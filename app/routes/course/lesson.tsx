@@ -33,7 +33,9 @@ export default function LessonPage() {
     lessonRegistry[`${level}/${unit}/${lesson}` as keyof typeof lessonRegistry];
   const levelData = isTravel ? travel : levels[level as keyof typeof levels];
   const isFreeLesson = level === "a1" && Number(unit) <= 3;
-  const [completedChecklistKey, setCompletedChecklistKey] = useState<string | null>(null);
+  const [completedChecklistKey, setCompletedChecklistKey] = useState<
+    string | null
+  >(null);
   const session = useSession();
   const isAuthenticated = session === undefined ? null : Boolean(session);
 
@@ -82,6 +84,14 @@ export default function LessonPage() {
         subtitle={levelData.subtitle}
         description={levelData.description}
         footer={`${levelData.units.length} units available`}
+        trail={[
+          {
+            label: isTravel ? "Travel" : "Course",
+            to: isTravel ? "/travel" : "/course",
+          },
+          { label: `${levelData.code} ${levelData.name}`, to: sectionPath },
+        ]}
+        trailTitle={current.label}
         variant="level"
         levelTheme={levelData.theme}
       />
@@ -122,7 +132,9 @@ export default function LessonPage() {
       <SequenceNavigation
         previousLabel={previous?.label ?? `${levelData.code} ${levelData.name}`}
         nextLabel={next?.label ?? (isTravel ? "Travel" : "Course")}
-        onPrevious={() => (previous ? go(previous.slug) : navigate(sectionPath))}
+        onPrevious={() =>
+          previous ? go(previous.slug) : navigate(sectionPath)
+        }
         nextDisabled={nextDisabled}
         onNext={() => {
           if (nextDisabled) return;

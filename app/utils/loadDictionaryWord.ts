@@ -155,6 +155,68 @@ export const loadDictionaryWord = async (
   );
   return otherLetters.map(findWord).find(Boolean) || null;
 };
+
+const dictionaryDefinitionsByLetter = new Map<
+  string,
+  Promise<DictionaryDefinition[]>
+>();
+
+const loadDictionaryDefinitionsForLetter = (letter: string) => {
+  const normalizedLetter = letter.toLowerCase();
+  let definitions = dictionaryDefinitionsByLetter.get(normalizedLetter);
+  if (!definitions) {
+    definitions = loadDictionaryLetter(normalizedLetter).then(
+      flattenDictionaryDefinitions,
+    );
+    dictionaryDefinitionsByLetter.set(normalizedLetter, definitions);
+  }
+  return definitions;
+};
+
+const dictionaryPhoneticsCache = new Map<
+  string,
+  Promise<string | undefined>
+>();
+
+const findDictionaryPhonetics = async (
+  normalizedWord: string,
+): Promise<string | undefined> => {
+  const firstLetter = normalizedWord[0];
+  if (!firstLetter) return undefined;
+
+  const findIn = (definitions: readonly DictionaryDefinition[]) =>
+    definitions.find(
+      (item) => normalizeDictionaryWord(item.word) === normalizedWord,
+    )?.phonetics;
+
+  if (/[a-z]/.test(firstLetter)) {
+    return findIn(await loadDictionaryDefinitionsForLetter(firstLetter));
+  }
+
+  return findIn([
+    ...flattenDictionaryDefinitions(businessOneDictionary),
+    ...flattenDictionaryDefinitions(expressionsDictionary),
+  ]);
+};
+
+/**
+ * Procura a transcrição fonética de uma palavra no dicionário. Diferente de
+ * `loadDictionaryWord`, não varre as 26 letras quando não encontra: a busca de
+ * phonetics do player de audiobooks só precisa da letra inicial.
+ */
+export const loadDictionaryPhonetics = (
+  word: string,
+): Promise<string | undefined> => {
+  const normalizedWord = normalizeDictionaryWord(word);
+  if (!normalizedWord) return Promise.resolve(undefined);
+
+  let phonetics = dictionaryPhoneticsCache.get(normalizedWord);
+  if (!phonetics) {
+    phonetics = findDictionaryPhonetics(normalizedWord).catch(() => undefined);
+    dictionaryPhoneticsCache.set(normalizedWord, phonetics);
+  }
+  return phonetics;
+};
 import businessOneDictionary from "@/data/dictionary/business-1.generated.json";
 import expressionsDictionary from "@/data/dictionary/expressions.generated.json";
 

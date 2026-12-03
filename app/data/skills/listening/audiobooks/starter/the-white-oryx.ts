@@ -1,4 +1,5 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { theWhiteOryxSegments } from "./the-white-oryx-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -6,7 +7,11 @@ const imageBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-white-oryx";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(theWhiteOryxSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const theWhiteOryx = {
   slug: "the-white-oryx",

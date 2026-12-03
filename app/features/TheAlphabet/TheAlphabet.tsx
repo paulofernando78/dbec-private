@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/Card";
 import { Audio } from "@/components/ui/Audio";
 import { content } from "@/helpers/content";
 import { Notes } from "@/components/content/Notes";
+import { Phonetics } from "@/components/content/Phonetics";
 
 const alphabet = [
   {
@@ -210,9 +211,9 @@ export const TheAlphabet = () => {
               className="flex w-[60px] shrink-0 flex-col items-center gap-1"
             >
               <span className="text-[0.8rem]">{a.number}</span>
-              <span className="phonetics whitespace-nowrap text-sm leading-none">
+              <Phonetics className="whitespace-nowrap text-sm leading-none">
                 {a.phonetics}
-              </span>
+              </Phonetics>
               <Audio
                 ariaLabel={`Play letter ${a.letter}`}
                 src={a.audio}

@@ -1,5 +1,6 @@
 import { acceptVsExcept } from "./accept-except";
 import { assureVsEnsureVsInsure } from "./assure-vs-ensure-vs-insure";
+import { deceasedVsDiseased } from "./deceased-vs-diseased";
 import { frozenVsFrostbite } from "./frozen-vs-frostbite";
 import { hearVsListen } from "./hear-vs-listen";
 import { poisonousVsVenomous } from "./poisonous-vs-venomous";
@@ -23,6 +24,7 @@ export const vocabularyTopics = [
   quickVsFast,
   frozenVsFrostbite,
   poisonousVsVenomous,
+  deceasedVsDiseased,
   lieVsLay,
   stationaryVsStationery,
   acceptVsExcept,
@@ -43,4 +45,3 @@ export type VocabularyTopicId = (typeof vocabularyTopics)[number]["id"];
 export const vocabularyTopicsById = Object.fromEntries(
   vocabularyTopics.map((topic) => [topic.id, topic]),
 ) as Record<VocabularyTopicId, (typeof vocabularyTopics)[number]>;
-

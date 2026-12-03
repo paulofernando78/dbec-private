@@ -1,13 +1,19 @@
-import { createSentenceTracks } from "../sentence-tracks";
+import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
+import { thePearlGirlSegments } from "./the-pearl-girl-segments";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
-const imageBase = "/media/images/skills/listening/audiobooks/starter/the-pearl-girl";
+const imageBase =
+  "/media/images/skills/listening/audiobooks/starter/the-pearl-girl";
 const localBase =
   "local-media/images/skills/listening/audiobooks/starter/the-pearl-girl";
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-pearl-girl";
-const sentenceTracks = createSentenceTracks(audioBase);
+const createTracks = createSentenceTracks(audioBase);
+const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
+  withSentenceSegments(thePearlGirlSegments[sectionId])(
+    createTracks(sectionId, texts),
+  );
 
 export const thePearlGirl = {
   slug: "the-pearl-girl",

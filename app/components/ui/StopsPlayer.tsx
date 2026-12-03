@@ -6,7 +6,9 @@ import {
   LoaderCircle,
   Pause,
   Play,
+  Rabbit,
   RotateCcw,
+  Turtle,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
@@ -65,6 +67,13 @@ type SharedProps = {
   renderCompanion?: (state: StopsPlayerState) => ReactNode;
   showPlayPause?: boolean;
   showStopControls?: boolean;
+  /** Mostra o botão de velocidade (coelho: normal, tartaruga: 0,75x). */
+  showPlaybackRate?: boolean;
+  /**
+   * Mostra o índice do stop num círculo sobre a barra. Desligue para usar um
+   * thumb comum, que desliza sem número (usado nas frases do audiobook).
+   */
+  showStopNumber?: boolean;
   /** Nome do stop nos rótulos: "line", "sentence", "question"... */
   stopLabel?: string;
   className?: string;
@@ -100,6 +109,11 @@ type PlayerControlsProps = {
   error: boolean;
   showPlayPause: boolean;
   showStopControls: boolean;
+  /** Mostra o índice do stop num círculo sobre a barra; desligue para um thumb comum. */
+  showStopNumber: boolean;
+  showPlaybackRate: boolean;
+  playbackRate: 1 | 0.75;
+  onTogglePlaybackRate: () => void;
   previousDisabled: boolean;
   nextDisabled: boolean;
   onToggle: () => void;
@@ -121,6 +135,10 @@ function PlayerControls({
   error,
   showPlayPause,
   showStopControls,
+  showStopNumber,
+  showPlaybackRate,
+  playbackRate,
+  onTogglePlaybackRate,
   previousDisabled,
   nextDisabled,
   onToggle,
@@ -130,13 +148,20 @@ function PlayerControls({
   onJump,
   onSeek,
 }: PlayerControlsProps) {
-  const progressRatio = Math.max(0, Math.min(1, currentTime / progressDuration));
+  const progressRatio = Math.max(
+    0,
+    Math.min(1, currentTime / progressDuration),
+  );
   const visibleStopIndex = Math.max(0, activeIndex);
   const hasStops = stops.length > 0;
+  const showNumber = showStopNumber && hasStops;
+  const thumbClassName = showStopNumber
+    ? "[&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
+    : "[&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-blue-500 [&::-webkit-slider-thumb]:-mt-1.5 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-500";
 
   return (
     <div
-      className="mt-2 flex items-center gap-3"
+      className="flex items-center gap-3"
       role="group"
       aria-label={`${stopLabel} controls`}
     >
@@ -153,6 +178,15 @@ function PlayerControls({
             )
           }
           onClick={onToggle}
+          disabled={!isReady || error}
+        />
+      )}
+      {showPlaybackRate && showPlayPause && (
+        <Button
+          ariaLabel={`Playback speed: ${playbackRate === 1 ? "normal" : "slow"}. Click to switch to ${playbackRate === 1 ? "slow" : "normal"}.`}
+          icon={playbackRate === 1 ? <Rabbit /> : <Turtle />}
+          pressed={playbackRate === 0.75}
+          onClick={onTogglePlaybackRate}
           disabled={!isReady || error}
         />
       )}
@@ -182,7 +216,7 @@ function PlayerControls({
             type="range"
             min="0"
             max={progressDuration}
-            step="0.1"
+            step="any"
             value={Math.min(currentTime, progressDuration)}
             aria-label={
               hasStops
@@ -190,9 +224,9 @@ function PlayerControls({
                 : "Media position"
             }
             onChange={(event) => onSeek(Number(event.target.value))}
-            className="relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
+            className={`relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 ${thumbClassName}`}
           />
-          {hasStops && (
+          {showNumber && (
             <span
               aria-hidden="true"
               className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
@@ -322,6 +356,8 @@ function SingleMediaStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
+  showStopNumber = true,
+  showPlaybackRate = true,
   stopLabel = "stop",
   className = "",
 }: StopsPlayerProps & { media: StopsMedia }) {
@@ -335,6 +371,8 @@ function SingleMediaStopsPlayer({
   const [isPlaying, setIsPlaying] = useState(false);
   const [isReady, setIsReady] = useState(false);
   const [error, setError] = useState(false);
+  const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
+  const playbackRateRef = useRef<1 | 0.75>(1);
 
   const sortedStops = useMemo(
     () => [...stops].sort((a, b) => a.time - b.time),
@@ -345,8 +383,7 @@ function SingleMediaStopsPlayer({
       ? `youtube:${media.url}`
       : `${media.kind}:${media.src}`;
   // Um vídeo do YouTube sem stops mantém os controles nativos, como antes.
-  const hasCustomControls =
-    media.kind !== "youtube" || sortedStops.length > 0;
+  const hasCustomControls = media.kind !== "youtube" || sortedStops.length > 0;
 
   // O intervalo de 100ms lê os refs para não recriar o player a cada render.
   const stopsRef = useRef(sortedStops);
@@ -383,16 +420,41 @@ function SingleMediaStopsPlayer({
     return Number.isFinite(value) ? Math.max(0, value) : 0;
   };
 
+  const applyPlaybackRate = (rate: 1 | 0.75) => {
+    playbackRateRef.current = rate;
+    setPlaybackRate(rate);
+
+    const element = mediaElement();
+    if (element) element.playbackRate = rate;
+    youtubeRef.current?.setPlaybackRate?.(rate);
+  };
+
+  const togglePlaybackRate = () =>
+    applyPlaybackRate(playbackRateRef.current === 1 ? 0.75 : 1);
+
   const play = () => {
     if (youtubeRef.current) {
       youtubeRef.current.playVideo();
       return;
     }
 
-    if (media.kind === "audio") claimAudioPlayback();
-    void mediaElement()
-      ?.play()
-      .catch(() => {});
+    if (media.kind === "audio") {
+      claimAudioPlayback();
+
+      // O pauseOnStop pausa um pouco antes do próximo stop para o trecho
+      // anterior continuar ativo. Ao retomar, pula para o stop de verdade
+      // para não repetir 50 ms do trecho anterior.
+      const time = readTime();
+      const upcoming = sortedStops.find(
+        (stop) => stop.time > time && stop.time - time <= 0.1,
+      );
+      if (upcoming) seek(upcoming.time);
+    }
+
+    const element = mediaElement();
+    if (element) element.playbackRate = playbackRateRef.current;
+
+    void element?.play().catch(() => {});
   };
 
   const pause = () => {
@@ -471,6 +533,7 @@ function SingleMediaStopsPlayer({
               if (disposed) return;
               setIsReady(true);
               setDuration(readDuration());
+              youtubeRef.current?.setPlaybackRate?.(playbackRateRef.current);
             },
             onError: () => {
               if (!disposed) setError(true);
@@ -503,6 +566,7 @@ function SingleMediaStopsPlayer({
 
     const handleLoaded = () => {
       setDuration(readDuration());
+      element.playbackRate = playbackRateRef.current;
       setIsReady(true);
     };
     const handlePlay = () => setIsPlaying(true);
@@ -562,9 +626,14 @@ function SingleMediaStopsPlayer({
 
       if (crossed !== -1 && pauseOnStopRef.current) {
         const stop = stopsRef.current[crossed];
+        // No áudio, pausa logo antes do próximo stop. Assim o destaque e o
+        // botão de repetir continuam no trecho que acabou de tocar, em vez
+        // de avançar para o próximo.
+        const pauseTime =
+          media.kind === "audio" ? Math.max(0, stop.time - 0.05) : stop.time;
         pause();
-        seek(stop.time);
-        onTimeUpdateRef.current?.(stop.time, total);
+        seek(pauseTime);
+        onTimeUpdateRef.current?.(pauseTime, total);
         onStopRef.current?.(stop, crossed);
         return;
       }
@@ -608,8 +677,7 @@ function SingleMediaStopsPlayer({
     isPlaying,
     isReady,
     activeIndex,
-    activeStop:
-      activeIndex >= 0 ? (sortedStops[activeIndex] ?? null) : null,
+    activeStop: activeIndex >= 0 ? (sortedStops[activeIndex] ?? null) : null,
     play,
     pause,
     toggle,
@@ -636,7 +704,12 @@ function SingleMediaStopsPlayer({
       </div>
     ) : (
       <>
-        <audio ref={audioRef} src={media.src} preload="metadata" className="hidden" />
+        <audio
+          ref={audioRef}
+          src={media.src}
+          preload="metadata"
+          className="hidden"
+        />
         {media.title && (
           <div className="flex items-center gap-2 rounded-xl bg-(--surface) p-3">
             <AudioLines
@@ -669,6 +742,10 @@ function SingleMediaStopsPlayer({
             error={error}
             showPlayPause={showPlayPause}
             showStopControls={showStopControls}
+            showStopNumber={showStopNumber}
+            showPlaybackRate={showPlaybackRate}
+            playbackRate={playbackRate}
+            onTogglePlaybackRate={togglePlaybackRate}
             previousDisabled={previousDisabled}
             nextDisabled={nextDisabled}
             onToggle={toggle}
@@ -701,6 +778,8 @@ function ClipsStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
+  showStopNumber = true,
+  showPlaybackRate = true,
   stopLabel = "sentence",
   className = "",
 }: StopsPlayerProps & { clips: readonly StopsPlayerClip[] }) {
@@ -713,6 +792,8 @@ function ClipsStopsPlayer({
   const [isPlaying, setIsPlaying] = useState(false);
   const [isReady, setIsReady] = useState(false);
   const [error, setError] = useState(false);
+  const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
+  const playbackRateRef = useRef<1 | 0.75>(1);
   const clipsKey = clips.map((clip) => clip.src).join("|");
   const seekRequestRef = useRef(0);
 
@@ -833,6 +914,17 @@ function ClipsStopsPlayer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [clipsKey]);
 
+  const applyPlaybackRate = (rate: 1 | 0.75) => {
+    playbackRateRef.current = rate;
+    setPlaybackRate(rate);
+
+    const audio = audioRef.current;
+    if (audio) audio.playbackRate = rate;
+  };
+
+  const togglePlaybackRate = () =>
+    applyPlaybackRate(playbackRateRef.current === 1 ? 0.75 : 1);
+
   const loadClip = (index: number, autoplay: boolean) => {
     const audio = audioRef.current;
     const clip = clips[index];
@@ -842,6 +934,7 @@ function ClipsStopsPlayer({
     seekRequestRef.current += 1;
     audio.pause();
     audio.src = clip.src;
+    audio.playbackRate = playbackRateRef.current;
     audio.load();
     setActiveIndex(index);
     activeIndexRef.current = index;
@@ -892,7 +985,8 @@ function ClipsStopsPlayer({
     let index = 0;
 
     for (let position = 0; position < clips.length; position += 1) {
-      if (clamped >= (startsRef.current[position] ?? 0) - 0.01) index = position;
+      if (clamped >= (startsRef.current[position] ?? 0) - 0.01)
+        index = position;
     }
 
     const previousIndex = activeIndexRef.current;
@@ -951,6 +1045,7 @@ function ClipsStopsPlayer({
     const audio = audioRef.current;
     if (!audio) return;
 
+    audio.playbackRate = playbackRateRef.current;
     setIsReady(true);
     const index = activeIndexRef.current;
     const value = Number.isFinite(audio.duration) ? audio.duration : 0;
@@ -998,7 +1093,10 @@ function ClipsStopsPlayer({
     isPlaying,
     isReady,
     activeIndex,
-    activeStop: { time: starts[activeIndex] ?? 0, label: clips[activeIndex]?.label },
+    activeStop: {
+      time: starts[activeIndex] ?? 0,
+      label: clips[activeIndex]?.label,
+    },
     play,
     pause,
     toggle,
@@ -1049,6 +1147,10 @@ function ClipsStopsPlayer({
           error={error}
           showPlayPause={showPlayPause}
           showStopControls={showStopControls}
+          showStopNumber={showStopNumber}
+          showPlaybackRate={showPlaybackRate}
+          playbackRate={playbackRate}
+          onTogglePlaybackRate={togglePlaybackRate}
           previousDisabled={activeIndex <= 0}
           nextDisabled={activeIndex + 1 >= clips.length}
           onToggle={toggle}

@@ -91,7 +91,7 @@ export default [
     route("/grammar/:topic?", "routes/grammar.tsx"),
     route("/pronunciation/:topic?", "routes/pronunciation.tsx"),
     route("/audiobooks", "routes/audiobooks.tsx"),
-    route("/audiobooks/:book", "routes/listening-book.tsx"),
+    route("/audiobooks/:book/:section?", "routes/listening-book.tsx"),
     route("/culture/history", "routes/history.tsx"),
     route("/culture/history/bluetooth", "routes/history/bluetooth.tsx"),
     route("/culture/history/uk-great-britain-and-ireland", "routes/history/uk-great-britain-and-ireland.tsx"),
