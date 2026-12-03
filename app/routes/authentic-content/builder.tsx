@@ -22,6 +22,11 @@ import { Guess } from "@/features/exercises/Guess";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { Unscramble } from "@/features/exercises/Unscramble";
 import { VocabularyReview } from "@/components/authentic-content/VocabularyReview";
+import {
+  VideoSequence,
+  type VideoSequenceQuestion,
+  type VideoSequenceVideo,
+} from "@/components/authentic-content/VideoSequence";
 
 const lessonSteps = [
   { slug: "before-watching", label: "Before watching" },
@@ -93,6 +98,13 @@ export default function AuthenticContents() {
     image?: string;
     imageAlt?: string;
   };
+  const details = content.sections.details as {
+    video?: VideoSequenceVideo;
+    questions?: VideoSequenceQuestion[];
+    instruction?: string;
+    radio?: ComponentProps<typeof Radio>;
+  };
+  const hasVideoSequence = Boolean(details.video && details.questions?.length);
 
   const stepIndex = Math.max(
     0,
@@ -153,7 +165,15 @@ export default function AuthenticContents() {
     details: (
       <Card className="grid gap-4">
         <div className="rounded-xl bg-(--background) p-4">
-          <Radio {...content.sections.details.radio} />
+          {hasVideoSequence ? (
+            <VideoSequence
+              video={details.video!}
+              questions={details.questions!}
+              instruction={details.instruction}
+            />
+          ) : (
+            details.radio && <Radio {...details.radio} />
+          )}
         </div>
         <div className="rounded-xl bg-(--background) p-4">
           <Script {...content.sections.script} />

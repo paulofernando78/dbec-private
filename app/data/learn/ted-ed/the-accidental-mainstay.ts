@@ -63,67 +63,73 @@ export const theAccidentalMainstay = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
-            {
-              question: "Where and when did people begin selectively breeding teosinte?",
-              options: shuffle([
-                { option: "In what is now southern Mexico, about 9,000 years ago.", isCorrect: true },
-                { option: "In northern Peru, about 2,000 years ago.", isCorrect: false },
-                { option: "In Europe during the late 1400s.", isCorrect: false },
-                { option: "In the United States during the 1800s.", isCorrect: false },
-              ]),
-            },
-            {
-              question: "Why does a popcorn kernel burst when heated?",
-              options: shuffle([
-                { option: "Steam increases the internal pressure until it overcomes the pericarp's resistance.", isCorrect: true },
-                { option: "Seasoning dissolves the kernel's outer shell.", isCorrect: false },
-                { option: "The starch disappears and leaves the kernel hollow.", isCorrect: false },
-                { option: "Heat causes air outside the kernel to force its way in.", isCorrect: false },
-              ]),
-            },
-            {
-              question: "What made preparing popcorn easier around 1837?",
-              options: shuffle([
-                { option: "The invention of wire-over-the-fire baskets.", isCorrect: true },
-                { option: "The first microwave oven.", isCorrect: false },
-                { option: "The introduction of silent films.", isCorrect: false },
-                { option: "The development of thinner pericarps.", isCorrect: false },
-              ]),
-            },
-            {
-              question: "Why did many early cinema operators reject popcorn?",
-              options: shuffle([
-                { option: "They considered it a messy, low-brow street food that conflicted with their grand-theater image.", isCorrect: true },
-                { option: "They believed its aroma would damage film equipment.", isCorrect: false },
-                { option: "They could not legally sell food inside theaters.", isCorrect: false },
-                { option: "They thought audiences preferred expensive meals.", isCorrect: false },
-              ]),
-            },
-            {
-              question: "Why did the Great Depression change theaters' attitude toward popcorn?",
-              options: shuffle([
-                { option: "It was an affordable luxury for audiences and a profitable opportunity for theaters.", isCorrect: true },
-                { option: "The government required every theater to sell inexpensive food.", isCorrect: false },
-                { option: "Corn became the only food available in American cities.", isCorrect: false },
-                { option: "Silent movies returned and made eating less distracting.", isCorrect: false },
-              ]),
-            },
-            {
-              question: "What does the video say about modern movie-theater profits?",
-              options: shuffle([
-                { option: "Popcorn sales generate nearly 40% of them.", isCorrect: true },
-                { option: "Ticket sales generate exactly 40% of them.", isCorrect: false },
-                { option: "Microwave popcorn generates nearly 60% of them.", isCorrect: false },
-                { option: "Popcorn sales no longer contribute significantly to them.", isCorrect: false },
-              ]),
-            },
+      video: {
+        videoId: "5EsICTVo2dM",
+        title: "Why do we eat popcorn at the movies? - Andrew Smith",
+      },
+      instruction: "Watch again and answer each question when the video pauses.",
+      questions: [
+        {
+          time: 38,
+          question: "Where and when did people begin selectively breeding teosinte?",
+          options: shuffle([
+            { option: "In what is now southern Mexico, about 9,000 years ago.", isCorrect: true },
+            { option: "In northern Peru, about 2,000 years ago.", isCorrect: false },
+            { option: "In Europe during the late 1400s.", isCorrect: false },
+            { option: "In the United States during the 1800s.", isCorrect: false },
           ]),
         },
-      },
+        {
+          time: 87,
+          question: "Why does a popcorn kernel burst when heated?",
+          options: shuffle([
+            { option: "Steam increases the internal pressure until it overcomes the pericarp's resistance.", isCorrect: true },
+            { option: "Seasoning dissolves the kernel's outer shell.", isCorrect: false },
+            { option: "The starch disappears and leaves the kernel hollow.", isCorrect: false },
+            { option: "Heat causes air outside the kernel to force its way in.", isCorrect: false },
+          ]),
+        },
+        {
+          time: 151,
+          question: "What made preparing popcorn easier around 1837?",
+          options: shuffle([
+            { option: "The invention of wire-over-the-fire baskets.", isCorrect: true },
+            { option: "The first microwave oven.", isCorrect: false },
+            { option: "The introduction of silent films.", isCorrect: false },
+            { option: "The development of thinner pericarps.", isCorrect: false },
+          ]),
+        },
+        {
+          time: 205,
+          question: "Why did many early cinema operators reject popcorn?",
+          options: shuffle([
+            { option: "They considered it a messy, low-brow street food that conflicted with their grand-theater image.", isCorrect: true },
+            { option: "They believed its aroma would damage film equipment.", isCorrect: false },
+            { option: "They could not legally sell food inside theaters.", isCorrect: false },
+            { option: "They thought audiences preferred expensive meals.", isCorrect: false },
+          ]),
+        },
+        {
+          time: 232,
+          question: "Why did the Great Depression change theaters' attitude toward popcorn?",
+          options: shuffle([
+            { option: "It was an affordable luxury for audiences and a profitable opportunity for theaters.", isCorrect: true },
+            { option: "The government required every theater to sell inexpensive food.", isCorrect: false },
+            { option: "Corn became the only food available in American cities.", isCorrect: false },
+            { option: "Silent movies returned and made eating less distracting.", isCorrect: false },
+          ]),
+        },
+        {
+          time: 253,
+          question: "What does the video say about modern movie-theater profits?",
+          options: shuffle([
+            { option: "Popcorn sales generate nearly 40% of them.", isCorrect: true },
+            { option: "Ticket sales generate exactly 40% of them.", isCorrect: false },
+            { option: "Microwave popcorn generates nearly 60% of them.", isCorrect: false },
+            { option: "Popcorn sales no longer contribute significantly to them.", isCorrect: false },
+          ]),
+        },
+      ],
     },
     script: {
       content: [
