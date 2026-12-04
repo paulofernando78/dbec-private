@@ -1,4 +1,5 @@
 import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Audio } from "@/components/ui/Audio";
 import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
@@ -71,6 +72,7 @@ export default function BrushingYourTeethFlossing() {
           </p>
         </div>
       </section>
+      <EverydayLessonNavigation currentHref="/everyday-activities/brushing-your-teeth-flossing" />
     </PageContainer>
   );
 }
