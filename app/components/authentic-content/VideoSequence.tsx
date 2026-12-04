@@ -1,18 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Check, Play, X } from "lucide-react";
+import { Eye, EyeClosed, Play } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { Image } from "@/components/ui/Image";
-import { Text } from "@/components/content/Text";
 import {
   StopsPlayer,
   type StopsPlayerState,
 } from "@/components/ui/StopsPlayer";
+import { Script, type ScriptProps } from "@/components/content/Script";
+import { Radio } from "@/features/exercises/Radio";
 import { recordExerciseAttempt } from "@/utils/student-report";
+import { shuffleOptions as randomizeOptions } from "@/utils/shuffle";
 
 import type { RichContent } from "@/helpers/content";
-
-const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 export type VideoSequenceVideo =
   | { videoId: string; src?: never; title?: string }
@@ -30,6 +29,8 @@ export type VideoSequenceQuestion = {
   options?: VideoSequenceOption[];
   imgSrc?: string;
   imgAlt?: string;
+  /** Desliga a randomização só nesta pergunta. */
+  shuffleOptions?: boolean;
 };
 
 type VideoSequenceProps = {
@@ -39,6 +40,13 @@ type VideoSequenceProps = {
   instruction?: string;
   className?: string;
   onCompletionChange?: (complete: boolean) => void;
+  /**
+   * Embaralha a ordem das opções (padrão ligado). "All of the above" e
+   * "None of the above" continuam sempre por último.
+   */
+  shuffleOptions?: boolean;
+  /** Script do vídeo, aberto/fechado pelo botão nos controles do player. */
+  script?: ScriptProps;
 };
 
 const plainText = (question: VideoSequenceQuestion | undefined, index: number) => {
@@ -51,52 +59,34 @@ const plainText = (question: VideoSequenceQuestion | undefined, index: number) =
   );
 };
 
-const hasCorrectOption = (question: VideoSequenceQuestion) =>
-  Boolean(question.options?.some((option) => option.isCorrect));
-
-const optionClasses = ({
-  isCorrectChoice,
-  isWrongChoice,
-  isMuted,
-}: {
-  isCorrectChoice: boolean;
-  isWrongChoice: boolean;
-  isMuted: boolean;
-}) =>
-  [
-    "border px-4 py-3 transition-[background-color,border-color,color,opacity] duration-150",
-    isCorrectChoice
-      ? "border-green-700! bg-green-600! text-white! hover:bg-green-600!"
-      : isWrongChoice
-        ? "border-red-700! bg-red-600! text-white! hover:bg-red-600!"
-        : isMuted
-          ? "border-slate-200! bg-(--background)! opacity-55 hover:bg-(--background)!"
-          : "border-(--button-border) bg-(--background) hover:border-slate-400 hover:shadow-sm",
-  ]
-    .filter(Boolean)
-    .join(" ");
-
-type SequenceQuestionProps = {
+type VideoQuestionProps = {
   state: StopsPlayerState;
+  question: VideoSequenceQuestion;
   index: number;
   total: number;
-  question: VideoSequenceQuestion;
   isSolved: boolean;
   wrongOptions: number[];
   allSolved: boolean;
-  onSelect: (optionIndex: number) => void;
+  onCorrect: (optionIndex: number) => void;
+  onWrongOption: (optionIndex: number) => void;
 };
 
-function SequenceQuestion({
+/**
+ * Pergunta embutida no vídeo: usa o `Radio` (mesmas regras, opções e
+ * espaçamentos dos quizzes) no modo `embedded`, em que o vídeo continua
+ * quando a resposta certa é escolhida.
+ */
+function VideoQuestion({
   state,
+  question,
   index,
   total,
-  question,
   isSolved,
   wrongOptions,
   allSolved,
-  onSelect,
-}: SequenceQuestionProps) {
+  onCorrect,
+  onWrongOption,
+}: VideoQuestionProps) {
   // Se o aluno pular direto para uma pergunta pela barra/marcador, o player
   // começa a tocar; segura o vídeo até a pergunta ser respondida.
   useEffect(() => {
@@ -105,107 +95,43 @@ function SequenceQuestion({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isSolved, state.isPlaying, state.currentTime, question.time]);
 
-  const options = question.options ?? [];
   const atEnd =
     state.duration > 0 && state.currentTime >= state.duration - 0.5;
 
   return (
-    <div className="rounded-xl bg-(--surface) p-4">
-      <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
-        Question {index + 1} of {total}
-      </p>
-      <div className="mt-2 text-lg font-semibold leading-snug">
-        {Array.isArray(question.question) ? (
-          <Text as="span" value={question.question} />
+    <Radio
+      embedded
+      className="rounded-xl bg-(--surface) p-4"
+      questionLabel={`Question ${index + 1} of ${total}`}
+      exercise={{ questions: [question] }}
+      shuffleOptions={false}
+      initiallySolved={isSolved}
+      initialWrongOptions={wrongOptions}
+      onCorrect={onCorrect}
+      onWrongOption={onWrongOption}
+      solvedContent={
+        state.isPlaying ? (
+          <span className="text-green-700">
+            Correct — the video is continuing.
+          </span>
+        ) : allSolved && atEnd ? (
+          <span className="text-green-700">
+            You answered all the questions.
+          </span>
         ) : (
-          <span>{question.question}</span>
-        )}
-      </div>
-
-      {question.imgSrc && (
-        <div className="mt-3">
-          <Image
-            src={question.imgSrc}
-            alt={question.imgAlt ?? ""}
-            width={200}
-            height={200}
-          />
-        </div>
-      )}
-
-      <div className="mt-4 grid gap-2">
-        {options.map((option, optionIndex) => {
-          const isCorrectChoice = isSolved && Boolean(option.isCorrect);
-          const isWrongChoice = wrongOptions.includes(optionIndex);
-          const isMuted = isSolved && !isCorrectChoice && !isWrongChoice;
-
-          return (
-            <Button
-              key={optionIndex}
-              variant="list"
-              ariaLabel={`Choose ${option.option ?? LETTERS[optionIndex]}`}
-              ariaDisabled={isSolved}
-              pressed={isCorrectChoice}
-              onClick={() => onSelect(optionIndex)}
-              className={optionClasses({
-                isCorrectChoice,
-                isWrongChoice,
-                isMuted,
-              })}
-            >
-              <span
-                className={[
-                  "grid size-9 shrink-0 place-items-center rounded-full border text-sm font-black [--button-icon:currentColor]",
-                  isCorrectChoice
-                    ? "border-transparent bg-white text-green-700"
-                    : isWrongChoice
-                      ? "border-transparent bg-white text-red-700"
-                      : "border-slate-300 bg-(--surface) text-slate-500",
-                ]
-                  .filter(Boolean)
-                  .join(" ")}
-              >
-                {isCorrectChoice ? (
-                  <Check />
-                ) : isWrongChoice ? (
-                  <X />
-                ) : (
-                  LETTERS[optionIndex] ?? optionIndex + 1
-                )}
-              </span>
-              <span className="min-w-0 flex-1">{option.option}</span>
-            </Button>
-          );
-        })}
-      </div>
-
-      <div className="mt-3 min-h-6 text-sm font-semibold" aria-live="polite">
-        {isSolved ? (
-          state.isPlaying ? (
-            <span className="text-green-700">
-              Correct — the video is continuing.
-            </span>
-          ) : allSolved && atEnd ? (
-            <span className="text-green-700">
-              You answered all the questions.
-            </span>
-          ) : (
-            <Button icon={<Play />} onClick={state.play}>
-              Continue
-            </Button>
-          )
-        ) : wrongOptions.length > 0 ? (
-          <span className="text-red-600">Try again.</span>
-        ) : null}
-      </div>
-    </div>
+          <Button icon={<Play />} onClick={state.play}>
+            Continue
+          </Button>
+        )
+      }
+    />
   );
 }
 
 /**
  * Vídeo com paradas (Edpuzzle style): a cada pergunta o player pausa, mostra a
  * questão ao lado e só continua depois que o aluno acerta. Compõe o
- * `StopsPlayer`; as questões são um `stop` cada, ordenadas por tempo.
+ * `StopsPlayer` e usa o `Radio` no modo embutido para a pergunta.
  */
 export function VideoSequence({
   video,
@@ -213,10 +139,35 @@ export function VideoSequence({
   instruction,
   className = "",
   onCompletionChange,
+  shuffleOptions = true,
+  script,
 }: VideoSequenceProps) {
+  const [showScript, setShowScript] = useState(false);
+  // A ordem é sorteada uma vez por montagem; responder não reembaralha, e um
+  // render do pai com as mesmas perguntas mantém a ordem sorteada.
+  const questionsSignature = JSON.stringify(questions);
   const orderedQuestions = useMemo(
-    () => [...questions].sort((a, b) => a.time - b.time),
-    [questions],
+    () => {
+      const sorted = [...questions].sort((a, b) => a.time - b.time);
+
+      if (!shuffleOptions) return sorted;
+
+      return sorted.map((question) => {
+        const options = question.options;
+
+        if (
+          question.shuffleOptions === false ||
+          !options ||
+          options.length < 2
+        ) {
+          return question;
+        }
+
+        return { ...question, options: randomizeOptions(options) };
+      });
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [questionsSignature, shuffleOptions],
   );
   const questionsKey = orderedQuestions.map((question) => question.time).join("|");
 
@@ -274,37 +225,12 @@ export function VideoSequence({
     label: `Question ${index + 1}`,
   }));
 
-  const selectOption = (
-    index: number,
-    optionIndex: number,
-    play: StopsPlayerState["play"],
-  ) => {
-    if (solved.has(index)) return;
-    if ((wrong[index] ?? []).includes(optionIndex)) return;
-
-    const question = orderedQuestions[index];
-    const selectedOption = question?.options?.[optionIndex];
-    const isCorrect = hasCorrectOption(question)
-      ? Boolean(selectedOption?.isCorrect)
-      : true;
-
+  const recordFirstAnswer = (index: number, optionIndex: number) => {
     setFirstAnswers((previous) =>
       previous[index] === undefined
         ? { ...previous, [index]: optionIndex }
         : previous,
     );
-
-    if (isCorrect) {
-      setSolved((previous) => new Set(previous).add(index));
-      // Retoma o vídeo assim que a resposta certa é escolhida.
-      play();
-      return;
-    }
-
-    setWrong((previous) => ({
-      ...previous,
-      [index]: [...(previous[index] ?? []), optionIndex],
-    }));
   };
 
   const renderCompanion = (state: StopsPlayerState) => {
@@ -341,16 +267,28 @@ export function VideoSequence({
     if (!question) return null;
 
     return (
-      <SequenceQuestion
+      <VideoQuestion
         key={index}
         state={state}
+        question={question}
         index={index}
         total={orderedQuestions.length}
-        question={question}
         isSolved={solved.has(index)}
         wrongOptions={wrong[index] ?? []}
         allSolved={allSolved}
-        onSelect={(optionIndex) => selectOption(index, optionIndex, state.play)}
+        onCorrect={(optionIndex) => {
+          recordFirstAnswer(index, optionIndex);
+          setSolved((previous) => new Set(previous).add(index));
+          // Retoma o vídeo assim que a resposta certa é escolhida.
+          state.play();
+        }}
+        onWrongOption={(optionIndex) => {
+          recordFirstAnswer(index, optionIndex);
+          setWrong((previous) => ({
+            ...previous,
+            [index]: [...(previous[index] ?? []), optionIndex],
+          }));
+        }}
       />
     );
   };
@@ -364,7 +302,25 @@ export function VideoSequence({
         pauseOnStop
         placement="right"
         stopLabel="question"
+        stackControlsOnMobile
         renderCompanion={renderCompanion}
+        extraControls={
+          script ? (
+            <Button
+              ariaLabel={showScript ? "Hide script" : "Show script"}
+              icon={showScript ? <EyeClosed /> : <Eye />}
+              pressed={showScript}
+              onClick={() => setShowScript((open) => !open)}
+            />
+          ) : null
+        }
+        afterControls={
+          script ? (
+            <div className="mt-">
+              <Script {...script} hideButton open={showScript} />
+            </div>
+          ) : null
+        }
       />
     </div>
   );

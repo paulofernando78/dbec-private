@@ -354,7 +354,7 @@ export const StudentCalendarCard = ({
                   <li
                     key={day.key}
                     className={`min-w-0 rounded-lg border bg-(--background) px-1.5 py-1 ${
-                      isToday ? "border-red-300" : "border-transparent"
+                      isToday ? "border-2 border-red-300 shadow-sm shadow-amber-600" : "border-transparent"
                     }`}
                   >
                     <span

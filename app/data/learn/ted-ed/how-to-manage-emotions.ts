@@ -95,11 +95,14 @@ export const howToManageEmotions = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: [
+      video: {
+        videoId: "Uew5BbvmLks",
+        title: "How to Manage Your Emotions",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 65.9,
               question:
                 "According to the Process Model, what is the first step?",
               options: [
@@ -113,6 +116,7 @@ export const howToManageEmotions = {
               ],
             },
             {
+              time: 164.4,
               question:
                 "Which strategy does the speaker recommend instead of suppressing emotions?",
               options: [
@@ -126,6 +130,7 @@ export const howToManageEmotions = {
               ],
             },
             {
+              time: 212.6,
               question: "Why isn't sadness always a bad emotion?",
               options: [
                 {
@@ -144,6 +149,7 @@ export const howToManageEmotions = {
               ],
             },
             {
+              time: 135,
               question: "What does reappraisal involve?",
               options: [
                 {
@@ -155,9 +161,8 @@ export const howToManageEmotions = {
                 { option: "Ignoring your support system.", isCorrect: false },
               ],
             },
-          ],
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

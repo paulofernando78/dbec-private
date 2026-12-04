@@ -67,7 +67,11 @@ type SharedProps = {
   renderCompanion?: (state: StopsPlayerState) => ReactNode;
   showPlayPause?: boolean;
   showStopControls?: boolean;
-  /** Mostra o botão de velocidade (coelho: normal, tartaruga: 0,75x). */
+  /**
+   * Mostra o botão de velocidade (coelho: normal, tartaruga: 0,75x). Ligado
+   * por padrão só em áudio único (parágrafo/capítulo); vídeos e frases usam
+   * o player sem esse controle.
+   */
   showPlaybackRate?: boolean;
   /**
    * Mostra o índice do stop num círculo sobre a barra. Desligue para usar um
@@ -76,7 +80,20 @@ type SharedProps = {
   showStopNumber?: boolean;
   /** Nome do stop nos rótulos: "line", "sentence", "question"... */
   stopLabel?: string;
+  /**
+   * Desenho do marcador na barra: "pin" (padrão) ou o número do stop.
+   */
+  markerStyle?: "pin" | "number";
   className?: string;
+  /** Controle extra entre o botão de play e os de repetir/anterior. */
+  extraControls?: ReactNode;
+  /** Conteúdo abaixo dos controles e antes da pergunta (ex.: script). */
+  afterControls?: ReactNode;
+  /**
+   * No mobile, coloca anterior + barra + próximo numa linha abaixo dos
+   * botões. Ligado só onde há espaço curto (vídeo Edpuzzle/TED-Ed).
+   */
+  stackControlsOnMobile?: boolean;
 };
 
 export type StopsPlayerProps = SharedProps & {
@@ -98,6 +115,11 @@ const formatTime = (seconds: number) => {
 const stopMarkerPath =
   "M6 1C4.5 3.5 1.5 6.5 1.5 9a4.5 4.5 0 0 0 9 0C10.5 6.5 7.5 3.5 6 1Z";
 
+/** Largura visual de cada marcador na barra (size-5). */
+const MARKER_SIZE_PX = 20;
+/** Espaço mínimo entre dois marcadores antes de escalonar em duas alturas. */
+const MARKER_MIN_GAP_PX = MARKER_SIZE_PX + 2;
+
 type PlayerControlsProps = {
   currentTime: number;
   progressDuration: number;
@@ -111,9 +133,12 @@ type PlayerControlsProps = {
   showStopControls: boolean;
   /** Mostra o índice do stop num círculo sobre a barra; desligue para um thumb comum. */
   showStopNumber: boolean;
+  markerStyle: "pin" | "number";
   showPlaybackRate: boolean;
   playbackRate: 1 | 0.75;
   onTogglePlaybackRate: () => void;
+  extraControls?: ReactNode;
+  stackControlsOnMobile: boolean;
   previousDisabled: boolean;
   nextDisabled: boolean;
   onToggle: () => void;
@@ -136,9 +161,12 @@ function PlayerControls({
   showPlayPause,
   showStopControls,
   showStopNumber,
+  markerStyle,
   showPlaybackRate,
   playbackRate,
   onTogglePlaybackRate,
+  extraControls,
+  stackControlsOnMobile,
   previousDisabled,
   nextDisabled,
   onToggle,
@@ -159,9 +187,63 @@ function PlayerControls({
     ? "[&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
     : "[&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-blue-500 [&::-webkit-slider-thumb]:-mt-1.5 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-500";
 
+  // Marcadores próximos (comum no mobile) se sobrepõem. Medimos a barra e,
+  // quando não cabem lado a lado, distribuímos em duas alturas.
+  const markersRef = useRef<HTMLDivElement>(null);
+  const [trackWidth, setTrackWidth] = useState(0);
+
+  useEffect(() => {
+    const element = markersRef.current;
+    if (!element) return;
+
+    const update = () => setTrackWidth(element.getBoundingClientRect().width);
+
+    update();
+
+    if (typeof ResizeObserver === "undefined") {
+      window.addEventListener("resize", update);
+      return () => window.removeEventListener("resize", update);
+    }
+
+    const observer = new ResizeObserver(update);
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, []);
+
+  const { markerRows, staggered } = useMemo(() => {
+    if (!trackWidth || stops.length === 0) {
+      return { markerRows: stops.map(() => 0), staggered: false };
+    }
+
+    const lastX = [-Infinity, -Infinity];
+    const rows = stops.map((stop) => {
+      const x = (stop.time / progressDuration) * trackWidth;
+      let row = 0;
+
+      if (x - lastX[0] < MARKER_MIN_GAP_PX) {
+        if (x - lastX[1] >= MARKER_MIN_GAP_PX) {
+          row = 1;
+        } else {
+          // As duas alturas estão cheias: usa a que tem mais espaço livre.
+          row = lastX[0] <= lastX[1] ? 0 : 1;
+        }
+      }
+
+      lastX[row] = x;
+      return row;
+    });
+
+    return { markerRows: rows, staggered: rows.includes(1) };
+  }, [stops, progressDuration, trackWidth]);
+
   return (
     <div
-      className="flex items-center gap-3"
+      className={
+        stackControlsOnMobile
+          ? "flex flex-wrap items-center gap-3"
+          : "flex items-center gap-3"
+      }
       role="group"
       aria-label={`${stopLabel} controls`}
     >
@@ -190,86 +272,111 @@ function PlayerControls({
           disabled={!isReady || error}
         />
       )}
+      {extraControls}
       {showStopControls && hasStops && (
-        <>
-          <Button
-            ariaLabel={`Replay ${stopLabel} ${visibleStopIndex + 1}`}
-            icon={<RotateCcw />}
-            onClick={onReplay}
-            disabled={!isReady || error}
-          />
+        <Button
+          ariaLabel={`Replay ${stopLabel} ${visibleStopIndex + 1}`}
+          icon={<RotateCcw />}
+          onClick={onReplay}
+          disabled={!isReady || error}
+        />
+      )}
+      {/* Só no vídeo (com `stackControlsOnMobile`) anterior + barra + próximo
+          ficam numa linha embaixo dos botões no mobile; os demais players
+          mantêm a barra no meio, como antes. */}
+      <div
+        className={
+          stackControlsOnMobile
+            ? "order-last flex w-full min-w-0 items-center gap-3 sm:order-none sm:contents"
+            : "contents"
+        }
+      >
+        {showStopControls && hasStops && (
           <Button
             ariaLabel={`Previous ${stopLabel}`}
             icon={<ChevronLeft />}
             onClick={onPrevious}
             disabled={previousDisabled}
           />
-        </>
-      )}
-      <div className="min-w-0 flex-1 text-xs tabular-nums text-slate-500">
-        <div className="mb-0.5 flex justify-between">
-          <span>{formatTime(currentTime)}</span>
-          <span>{formatTime(progressDuration)}</span>
-        </div>
-        <div className="relative h-12">
-          <input
-            type="range"
-            min="0"
-            max={progressDuration}
-            step="any"
-            value={Math.min(currentTime, progressDuration)}
-            aria-label={
-              hasStops
-                ? `Media position, ${stopLabel} ${visibleStopIndex + 1} of ${stops.length}`
-                : "Media position"
-            }
-            onChange={(event) => onSeek(Number(event.target.value))}
-            className={`relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 ${thumbClassName}`}
-          />
-          {showNumber && (
-            <span
-              aria-hidden="true"
-              className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
-              style={{
-                left: `calc(${progressRatio * 100}% + ${0.875 - progressRatio * 1.75}rem)`,
-              }}
-            >
-              {visibleStopIndex + 1}
-            </span>
-          )}
-          <div className="absolute inset-x-3.5 top-7 h-5">
-            {stops.map((stop, index) => (
-              <button
-                key={`${stop.time}-${index}`}
-                type="button"
-                aria-label={`Jump to ${stopLabel} ${index + 1}`}
-                title={stop.label ?? `${stopLabel} ${index + 1}`}
-                onClick={() => onJump(index)}
-                className="absolute top-0 flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-                style={{
-                  left: `${(stop.time / progressDuration) * 100}%`,
-                }}
-              >
-                <svg
+        )}
+        <div className="min-w-0 flex-1">
+          <div className="text-xs tabular-nums text-slate-500">
+            <div className="mb-0.5 flex justify-between">
+              <span>{formatTime(currentTime)}</span>
+              <span>{formatTime(progressDuration)}</span>
+            </div>
+            <div className={`relative ${staggered ? "h-16" : "h-12"}`}>
+              <input
+                type="range"
+                min="0"
+                max={progressDuration}
+                step="any"
+                value={Math.min(currentTime, progressDuration)}
+                aria-label={
+                  hasStops
+                    ? `Media position, ${stopLabel} ${visibleStopIndex + 1} of ${stops.length}`
+                    : "Media position"
+                }
+                onChange={(event) => onSeek(Number(event.target.value))}
+                className={`relative z-10 m-0 h-7 w-full cursor-pointer appearance-none bg-transparent focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-200 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-slate-200 ${thumbClassName}`}
+              />
+              {showNumber && (
+                <span
                   aria-hidden="true"
-                  viewBox="0 0 12 14"
-                  className="size-3 fill-current"
+                  className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
+                  style={{
+                    left: `calc(${progressRatio * 100}% + ${0.875 - progressRatio * 1.75}rem)`,
+                  }}
                 >
-                  <path d={stopMarkerPath} />
-                </svg>
-              </button>
-            ))}
+                  {visibleStopIndex + 1}
+                </span>
+              )}
+              <div
+                ref={markersRef}
+                className={`absolute inset-x-3.5 top-7 ${staggered ? "h-9" : "h-5"}`}
+              >
+                {stops.map((stop, index) => (
+                  <button
+                    key={`${stop.time}-${index}`}
+                    type="button"
+                    aria-label={`Jump to ${stopLabel} ${index + 1}`}
+                    title={stop.label ?? `${stopLabel} ${index + 1}`}
+                    onClick={() => onJump(index)}
+                    className={`absolute ${markerRows[index] === 1 ? "top-4" : "top-0"} flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500`}
+                    style={{
+                      left: `${(stop.time / progressDuration) * 100}%`,
+                    }}
+                  >
+                    {markerStyle === "number" ? (
+                      <span className="grid size-4 place-items-center rounded-full bg-(--surface) text-[10px] font-bold leading-none text-slate-700 shadow-sm ring-1 ring-slate-300">
+                        {index + 1}
+                      </span>
+                    ) : (
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 12 14"
+                        className="size-3 fill-current"
+                      >
+                        <path d={stopMarkerPath} />
+                      </svg>
+                    )}
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
+        {/* Um único stop (por exemplo, a pergunta única do TED-Ed) não tem
+            próximo: o botão Next só faz sentido com mais de um stop. */}
+        {showStopControls && hasStops && stops.length > 1 && (
+          <Button
+            ariaLabel={`Next ${stopLabel}`}
+            icon={<ChevronRight />}
+            onClick={onNext}
+            disabled={nextDisabled}
+          />
+        )}
       </div>
-      {showStopControls && hasStops && (
-        <Button
-          ariaLabel={`Next ${stopLabel}`}
-          icon={<ChevronRight />}
-          onClick={onNext}
-          disabled={nextDisabled}
-        />
-      )}
     </div>
   );
 }
@@ -277,6 +384,7 @@ function PlayerControls({
 function PlayerLayout({
   mediaView,
   controls,
+  afterControls,
   errorMessage,
   companion,
   placement,
@@ -284,6 +392,7 @@ function PlayerLayout({
 }: {
   mediaView: ReactNode;
   controls: ReactNode;
+  afterControls?: ReactNode;
   errorMessage: ReactNode;
   companion: ReactNode;
   placement: "none" | "below" | "right";
@@ -297,6 +406,7 @@ function PlayerLayout({
         <div className="min-w-0">
           {mediaView}
           {controls}
+          {afterControls}
           {errorMessage}
         </div>
         {companion && <div className="min-w-0">{companion}</div>}
@@ -310,6 +420,7 @@ function PlayerLayout({
         <div className="min-w-0">
           {mediaView}
           {controls}
+          {afterControls}
           {errorMessage}
         </div>
         {companion && <div className="min-w-0">{companion}</div>}
@@ -321,6 +432,7 @@ function PlayerLayout({
     <div className={`min-w-0 ${className}`}>
       {mediaView}
       {controls}
+      {afterControls}
       {errorMessage}
       {companion && <div className="mt-3 min-w-0">{companion}</div>}
     </div>
@@ -356,10 +468,14 @@ function SingleMediaStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
-  showStopNumber = true,
-  showPlaybackRate = true,
+  showStopNumber = false,
+  markerStyle = "number",
+  showPlaybackRate = media.kind === "audio",
   stopLabel = "stop",
   className = "",
+  extraControls,
+  afterControls,
+  stackControlsOnMobile = false,
 }: StopsPlayerProps & { media: StopsMedia }) {
   const youtubeMountRef = useRef<HTMLDivElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -441,9 +557,7 @@ function SingleMediaStopsPlayer({
     if (media.kind === "audio") {
       claimAudioPlayback();
 
-      // O pauseOnStop pausa um pouco antes do próximo stop para o trecho
-      // anterior continuar ativo. Ao retomar, pula para o stop de verdade
-      // para não repetir 50 ms do trecho anterior.
+      // O pauseOnStop pausa um pouco antes do próximo stop para o trecho anterior continuar ativo. Ao retomar, pula para o stop de verdade para não repetir 50 ms do trecho anterior.
       const time = readTime();
       const upcoming = sortedStops.find(
         (stop) => stop.time > time && stop.time - time <= 0.1,
@@ -612,8 +726,7 @@ function SingleMediaStopsPlayer({
       onTimeUpdateRef.current?.(time, total);
 
       const previous = previousTimeRef.current;
-      // Só considera que "passou" por um stop quando o tempo avançou sozinho;
-      // um salto (arrastar a barra) não deve disparar pausas perdidas.
+      // Só considera que "passou" por um stop quando o tempo avançou sozinho; um salto (arrastar a barra) não deve disparar pausas perdidas.
       const isAdvancing = time > previous && time - previous < 0.75;
       const crossed = isAdvancing
         ? stopsRef.current.findIndex(
@@ -626,9 +739,7 @@ function SingleMediaStopsPlayer({
 
       if (crossed !== -1 && pauseOnStopRef.current) {
         const stop = stopsRef.current[crossed];
-        // No áudio, pausa logo antes do próximo stop. Assim o destaque e o
-        // botão de repetir continuam no trecho que acabou de tocar, em vez
-        // de avançar para o próximo.
+        // No áudio, pausa logo antes do próximo stop. Assim o destaque e o botão de repetir continuam no trecho que acabou de tocar, em vez de avançar para o próximo.
         const pauseTime =
           media.kind === "audio" ? Math.max(0, stop.time - 0.05) : stop.time;
         pause();
@@ -688,7 +799,7 @@ function SingleMediaStopsPlayer({
     media.kind === "youtube" ? (
       <div
         ref={youtubeMountRef}
-        className="aspect-video w-full overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full"
+        className="mb-4 aspect-video w-full overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full"
       />
     ) : media.kind === "video" ? (
       <div className="aspect-video w-full overflow-hidden rounded-lg bg-black">
@@ -729,6 +840,7 @@ function SingleMediaStopsPlayer({
       placement={placement}
       className={className}
       mediaView={mediaView}
+      afterControls={afterControls}
       controls={
         hasCustomControls ? (
           <PlayerControls
@@ -743,9 +855,12 @@ function SingleMediaStopsPlayer({
             showPlayPause={showPlayPause}
             showStopControls={showStopControls}
             showStopNumber={showStopNumber}
+            markerStyle={markerStyle}
             showPlaybackRate={showPlaybackRate}
             playbackRate={playbackRate}
             onTogglePlaybackRate={togglePlaybackRate}
+            extraControls={extraControls}
+            stackControlsOnMobile={stackControlsOnMobile}
             previousDisabled={previousDisabled}
             nextDisabled={nextDisabled}
             onToggle={toggle}
@@ -778,10 +893,14 @@ function ClipsStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
-  showStopNumber = true,
-  showPlaybackRate = true,
+  showStopNumber = false,
+  markerStyle = "number",
+  showPlaybackRate = false,
   stopLabel = "sentence",
   className = "",
+  extraControls,
+  afterControls,
+  stackControlsOnMobile = false,
 }: StopsPlayerProps & { clips: readonly StopsPlayerClip[] }) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -1135,6 +1254,7 @@ function ClipsStopsPlayer({
       placement={placement}
       className={className}
       mediaView={mediaView}
+      afterControls={afterControls}
       controls={
         <PlayerControls
           currentTime={currentTime}
@@ -1148,9 +1268,12 @@ function ClipsStopsPlayer({
           showPlayPause={showPlayPause}
           showStopControls={showStopControls}
           showStopNumber={showStopNumber}
+          markerStyle={markerStyle}
           showPlaybackRate={showPlaybackRate}
           playbackRate={playbackRate}
           onTogglePlaybackRate={togglePlaybackRate}
+          extraControls={extraControls}
+          stackControlsOnMobile={stackControlsOnMobile}
           previousDisabled={activeIndex <= 0}
           nextDisabled={activeIndex + 1 >= clips.length}
           onToggle={toggle}

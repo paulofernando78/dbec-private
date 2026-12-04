@@ -63,9 +63,9 @@ export const howDidAncientCivilizationsBrewBeer = {
       videoPlayer: {
         instruction: "Watch the video and answer the question.",
 
-        videoId: "YpFrrTHM1XQ",
+        videoId: "D98UJl6Ea6o",
 
-        title: "A Drink with a Long History",
+        title: "How did ancient civilizations brew beer? - Malcolm Purinton",
       },
 
       radio: {
@@ -106,12 +106,14 @@ export const howDidAncientCivilizationsBrewBeer = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "D98UJl6Ea6o",
+        title: "How did ancient civilizations brew beer? - Malcolm Purinton",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 53.6,
               question: "Where was the oldest evidence of beer brewing found?",
 
               options: shuffle([
@@ -135,6 +137,7 @@ export const howDidAncientCivilizationsBrewBeer = {
             },
 
             {
+              time: 97.2,
               question: "What had to happen before fermentation could begin?",
 
               options: shuffle([
@@ -158,6 +161,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 124.9,
               question: "How did wild yeast reach the beer mixture?",
               options: shuffle([
                 {
@@ -179,6 +183,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 245.1,
               question: "Why did brewers begin adding hops?",
               options: shuffle([
                 {
@@ -201,6 +206,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 279,
               question: "Who identified yeast's role in beer fermentation?",
               options: shuffle([
                 {
@@ -222,6 +228,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 311.9,
               question: "Which type of beer ferments at colder temperatures?",
               options: shuffle([
                 {
@@ -243,6 +250,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 340.3,
               question: "What makes Belgian Lambics different?",
               options: shuffle([
                 {
@@ -265,6 +273,7 @@ export const howDidAncientCivilizationsBrewBeer = {
               ]),
             },
             {
+              time: 354.4,
               question: "What challenge do many brewers face today?",
               options: shuffle([
                 {
@@ -285,9 +294,8 @@ export const howDidAncientCivilizationsBrewBeer = {
                 },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

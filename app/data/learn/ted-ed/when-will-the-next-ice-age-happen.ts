@@ -97,11 +97,14 @@ export const whenWillTheNextIceAgeHappen = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "I4EZCy14te0",
+        title: "When Will the Next Ice Age Happen?",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 34.6,
               question: "What is the Last Glacial Maximum?",
               options: shuffle([
                 {
@@ -121,6 +124,7 @@ export const whenWillTheNextIceAgeHappen = {
               ]),
             },
             {
+              time: 69.6,
               question:
                 "Which gas is described as a major driver of Earth's climate?",
               options: shuffle([
@@ -131,6 +135,7 @@ export const whenWillTheNextIceAgeHappen = {
               ]),
             },
             {
+              time: 91.1,
               question:
                 "What causes repeated glacial periods according to the video?",
               options: shuffle([
@@ -144,6 +149,7 @@ export const whenWillTheNextIceAgeHappen = {
               ]),
             },
             {
+              time: 231,
               question:
                 "Why are scientists concerned about rising carbon dioxide levels?",
               options: shuffle([
@@ -159,9 +165,8 @@ export const whenWillTheNextIceAgeHappen = {
                 { option: "They stop Earth's orbit.", isCorrect: false },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

@@ -1,4 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 
 import { Button } from "@/components/ui/Button";
 import { Image } from "@/components/ui/Image";
@@ -8,6 +14,7 @@ import type { RichContent } from "@/helpers/content";
 
 import { Check, RotateCcw, X, ArrowRight } from "lucide-react";
 import { recordExerciseAttempt } from "@/utils/student-report";
+import { shuffleOptions as randomizeOptions } from "@/utils/shuffle";
 
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
@@ -21,6 +28,8 @@ type RadioQuestion = {
   options?: RadioOption[];
   imgSrc?: string;
   imgAlt?: string;
+  /** Desliga a randomização só nesta pergunta. */
+  shuffleOptions?: boolean;
 };
 
 type RadioExercise = {
@@ -35,6 +44,29 @@ type RadioProps = {
   onCompletionChange?: (complete: boolean) => void;
   className?: string;
   questionClassName?: string;
+  /**
+   * Embaralha a ordem das opções (padrão ligado). "All of the above" e
+   * "None of the above" continuam sempre por último.
+   */
+  shuffleOptions?: boolean;
+  /**
+   * Modo embutido (vídeo Edpuzzle/TED-Ed): mostra uma pergunta por vez, sem
+   * progresso, Next, tela final ou registro próprio. O consumidor controla o
+   * que acontece ao acertar.
+   */
+  embedded?: boolean;
+  /** Rótulo acima da pergunta no modo embutido ("Question 2 of 5"). */
+  questionLabel?: string;
+  /** A pergunta já foi respondida ao montar (stop revisitado). */
+  initiallySolved?: boolean;
+  /** Opções erradas já escolhidas ao montar (stop revisitado). */
+  initialWrongOptions?: readonly number[];
+  /** Chamado ao acertar, com o índice da opção escolhida. */
+  onCorrect?: (optionIndex: number) => void;
+  /** Chamado ao errar, com o índice da opção escolhida. */
+  onWrongOption?: (optionIndex: number) => void;
+  /** Conteúdo mostrado quando a pergunta está resolvida (ex.: Continue). */
+  solvedContent?: ReactNode;
 };
 
 const plainText = (question: RadioQuestion | undefined, index: number) => {
@@ -57,13 +89,52 @@ const RadioComponent = ({
   onCompletionChange,
   className,
   questionClassName,
+  shuffleOptions = true,
+  embedded = false,
+  questionLabel,
+  initiallySolved = false,
+  initialWrongOptions,
+  onCorrect,
+  onWrongOption,
+  solvedContent,
 }: RadioProps) => {
-  const questions = Array.isArray(exercise.questions) ? exercise.questions : [];
+  const sourceQuestions = Array.isArray(exercise.questions)
+    ? exercise.questions
+    : [];
+  // A ordem é sorteada uma vez por montagem; responder não reembaralha, e um render do pai com as mesmas perguntas mantém a ordem sorteada.
+  const questionsSignature = JSON.stringify(sourceQuestions);
+  const questions = useMemo(
+    () =>
+      sourceQuestions.map((question) => {
+        const options = question.options;
+
+        if (
+          !shuffleOptions ||
+          question.shuffleOptions === false ||
+          !options ||
+          options.length < 2
+        ) {
+          return question;
+        }
+
+        return { ...question, options: randomizeOptions(options) };
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [questionsSignature, shuffleOptions],
+  );
   const total = questions.length;
 
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [solved, setSolved] = useState<Record<number, boolean>>({});
-  const [wrong, setWrong] = useState<Record<number, number[]>>({});
+  const [solved, setSolved] = useState<Record<number, boolean>>(
+    (): Record<number, boolean> =>
+      embedded && initiallySolved ? { 0: true } : {},
+  );
+  const [wrong, setWrong] = useState<Record<number, number[]>>(
+    (): Record<number, number[]> =>
+      embedded && initialWrongOptions?.length
+        ? { 0: [...initialWrongOptions] }
+        : {},
+  );
   const [firstAnswers, setFirstAnswers] = useState<Record<number, number>>({});
   const [feedback, setFeedback] = useState<"correct" | "wrong" | null>(null);
   const [completed, setCompleted] = useState(false);
@@ -76,7 +147,7 @@ const RadioComponent = ({
   const currentWrong = wrong[currentIndex] ?? [];
   const solvedCount = questions.filter((_, index) => solved[index]).length;
   const allSolved = total > 0 && solvedCount === total;
-  const showProgress = total > 1;
+  const showProgress = total > 1 && !embedded;
   const firstTryScore = questions.filter(
     (question, index) => {
       const answer = firstAnswers[index];
@@ -87,7 +158,8 @@ const RadioComponent = ({
   ).length;
 
   useEffect(() => {
-    if (!allSolved) return;
+    // No modo embutido o registro é responsabilidade de quem consome.
+    if (embedded || !allSolved) return;
 
     if (!recordedRef.current) {
       recordedRef.current = true;
@@ -128,6 +200,14 @@ const RadioComponent = ({
     if (isCorrect) {
       setSolved((previous) => ({ ...previous, [currentIndex]: true }));
       setFeedback("correct");
+
+      if (embedded) {
+        onCorrect?.(optionIndex);
+        return;
+      }
+
+      // Com uma pergunta só não existe Next: acertar já encerra o quiz.
+      if (total === 1) setCompleted(true);
       return;
     }
 
@@ -136,6 +216,7 @@ const RadioComponent = ({
       [currentIndex]: [...(previous[currentIndex] ?? []), optionIndex],
     }));
     setFeedback("wrong");
+    onWrongOption?.(optionIndex);
   };
 
   const handleNext = () => {
@@ -163,7 +244,7 @@ const RadioComponent = ({
 
   if (!questions.length) return null;
 
-  if (completed) {
+  if (!embedded && completed) {
     return (
       <div className={[className].filter(Boolean).join(" ")}>
         {instruction && <p className="mb-4 font-bold">{instruction}</p>}
@@ -240,6 +321,12 @@ const RadioComponent = ({
         )}
 
         <div className="w-full min-w-0 flex-1">
+          {embedded && questionLabel && (
+            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">
+              {questionLabel}
+            </p>
+          )}
+
           <div className="mb-3 text-lg font-semibold leading-snug">
             {Array.isArray(currentQuestion.question) ? (
               <Text as="span" value={currentQuestion.question} />
@@ -252,7 +339,8 @@ const RadioComponent = ({
             {currentOptions.map((option, optionIndex) => {
               const isCorrectChoice = currentSolved && Boolean(option.isCorrect);
               const isWrongChoice = currentWrong.includes(optionIndex);
-              const isMuted = currentSolved && !isCorrectChoice && !isWrongChoice;
+              const isMuted =
+                currentSolved && !isCorrectChoice && !isWrongChoice;
 
               return (
                 <Button
@@ -263,7 +351,7 @@ const RadioComponent = ({
                   pressed={isCorrectChoice}
                   onClick={() => handleSelect(optionIndex)}
                   className={[
-                    "border px-4 py-3 transition-[background-color,border-color,color,opacity] duration-150",
+                    "border p-3 transition-[background-color,border-color,color,opacity] duration-150",
                     isCorrectChoice
                       ? "border-green-700! bg-green-600! text-white! hover:bg-green-600!"
                       : isWrongChoice
@@ -301,16 +389,35 @@ const RadioComponent = ({
             })}
           </div>
 
-          <div className="mt-4 flex justify-end">
-            <Button
-              icon={<ArrowRight />}
-              onClick={handleNext}
-              disabled={!currentSolved}
-              className={currentSolved ? "" : "opacity-45!"}
+          {embedded && (
+            <div
+              className="mt-3 min-h-6 text-sm font-semibold"
+              aria-live="polite"
             >
-              Next
-            </Button>
-          </div>
+              {currentSolved ? (
+                (solvedContent ?? (
+                  <span className="text-green-700">Correct!</span>
+                ))
+              ) : currentWrong.length > 0 ? (
+                <span className="text-red-600">Try again.</span>
+              ) : null}
+            </div>
+          )}
+
+          {/* Uma pergunta única (por exemplo, o gist do TED-Ed) não tem
+              próxima: o botão Next só faz sentido com mais de uma pergunta. */}
+          {total > 1 && !embedded && (
+            <div className="mt-4 flex justify-end">
+              <Button
+                icon={<ArrowRight />}
+                onClick={handleNext}
+                disabled={!currentSolved}
+                className={currentSolved ? "" : "opacity-45!"}
+              >
+                Next
+              </Button>
+            </div>
+          )}
         </div>
       </div>
 

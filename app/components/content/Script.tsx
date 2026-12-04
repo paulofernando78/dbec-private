@@ -7,25 +7,38 @@ import type { RichContent } from "@/helpers/content";
 
 import { Eye, EyeClosed } from "lucide-react";
 
-interface CollapsibleProps {
+export interface ScriptProps {
   title?: string;
   content: {
     en: RichContent;
     pt: string;
   }[];
+  /** Esconde o botão interno quando o toggle fica em outro lugar. */
+  hideButton?: boolean;
+  /** Estado controlado externamente (usado com `hideButton`). */
+  open?: boolean;
+  onToggle?: () => void;
 }
 
-export const Script = ({ title, content }: CollapsibleProps) => {
-  const [isOpen, setIsOpen] = useState(false);
+export const Script = ({
+  title,
+  content,
+  hideButton = false,
+  open,
+  onToggle,
+}: ScriptProps) => {
+  const [internalOpen, setInternalOpen] = useState(false);
+  const isOpen = open ?? internalOpen;
   const contentId = useId();
 
   const toggleCollapsible = () => {
-    setIsOpen((prev) => !prev);
+    setInternalOpen((prev) => !prev);
+    onToggle?.();
   };
   return (
     <div className="mb-4">
-      <div>
-        <div className="flex items-center gap-2 mb-6">
+      {!hideButton && (
+        <div className="mb-6 flex items-center gap-2">
           <Button
             variant="answer"
             icon={isOpen ? <EyeClosed /> : <Eye />}
@@ -34,11 +47,11 @@ export const Script = ({ title, content }: CollapsibleProps) => {
             aria-controls={contentId}
           >
             <span className="pr-[.14rem] font-bold text-yellow-800">
-              Script
+              {title ?? "Script"}
             </span>
           </Button>
         </div>
-      </div>
+      )}
       <div
         id={contentId}
         className="smooth-collapse"
@@ -46,8 +59,8 @@ export const Script = ({ title, content }: CollapsibleProps) => {
         aria-hidden={!isOpen}
       >
         <div className="smooth-collapse__inner">
-          <div className="border rounded-lg overflow-hidden">
-            <div className="h-100 overflow-scroll bg-white p-3 ">
+          <div className="overflow-hidden rounded-lg border">
+            <div className="max-h-100 min-h-40 overflow-y-auto bg-white p-3">
               {/* <AudioPlayer src="" /> */}
               {content.map((line) => (
                 <div key={line.pt} className="mb-4 last:mb-0">

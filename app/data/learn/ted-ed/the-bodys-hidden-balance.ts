@@ -1,5 +1,5 @@
 import { content } from "@/helpers/content";
-import { shuffle } from "@/utils/shuffle";
+import { shuffle, shuffleOptions } from "@/utils/shuffle";
 
 const words = [
   { word: "cushion", img: 0 },
@@ -100,11 +100,14 @@ export const theBodysHiddenBalance = {
     },
 
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "9iMGFqMmUFs",
+        title: "What would happen if you didn’t drink water? - Mia Nacamulli",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 32.4,
               question:
                 "At birth, what percentage of a human baby is comprised of water?",
               options: shuffle([
@@ -115,6 +118,7 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 120.6,
               question:
                 "When antidiuretic hormones reach the kidneys, what is created?",
               options: shuffle([
@@ -125,6 +129,7 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 142.7,
               question: "What processes occur in your body with dehydration?",
               options: shuffle([
                 {
@@ -150,6 +155,7 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 188.3,
               question: "What are some symptoms of overhydration?",
               options: shuffle([
                 {
@@ -175,6 +181,7 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 254.2,
               question: "What are some of the different ways you can hydrate?",
               options: shuffle([
                 {
@@ -200,9 +207,10 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 88.5,
               question:
                 "We lose 2 to 3 liters of water each day by doing which of the following?",
-              options: shuffle([
+              options: shuffleOptions([
                 { option: "Breathing", isCorrect: false },
                 { option: "Urinating", isCorrect: false },
                 { option: "Sweating", isCorrect: false },
@@ -210,6 +218,7 @@ export const theBodysHiddenBalance = {
               ]),
             },
             {
+              time: 150.8,
               question:
                 "Drinking too much water in a short amount of time is referred to as:",
               options: shuffle([
@@ -219,9 +228,8 @@ export const theBodysHiddenBalance = {
                 { option: "Supplementation", isCorrect: false },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
 
     script: {

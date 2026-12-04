@@ -94,11 +94,14 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "aDblEBU41nA",
+        title: "Why is pepper such a popular spice? - Carolyn Beans",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 26,
               question:
                 "What were locals in Lisbon looking for when a trading ship struck a rock in 1606?",
               options: shuffle([
@@ -112,6 +115,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               ]),
             },
             {
+              time: 80.2,
               question: "How are black peppercorns produced?",
               options: shuffle([
                 {
@@ -137,6 +141,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               ]),
             },
             {
+              time: 132.8,
               question:
                 "What did the Visigoths demand when they captured Rome in 410 AD?",
               options: shuffle([
@@ -160,6 +165,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               ]),
             },
             {
+              time: 161.7,
               question:
                 "What changed for Lisbon in the late 15th century?",
               options: shuffle([
@@ -186,6 +192,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               ]),
             },
             {
+              time: 212.9,
               question: "Why did Europeans call chilies \"pepper\" too?",
               options: shuffle([
                 {
@@ -208,6 +215,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               ]),
             },
             {
+              time: 246.5,
               question:
                 "Why did black pepper stop being a status symbol in the mid-17th century?",
               options: shuffle([
@@ -233,9 +241,8 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
                 },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

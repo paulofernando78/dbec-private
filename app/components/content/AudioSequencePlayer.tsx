@@ -88,6 +88,7 @@ export function AudioSequencePlayer({
             stopLabel="sentence"
             showStopControls={false}
             showStopNumber={false}
+            showPlaybackRate={false}
             placement="none"
           />
         </div>
@@ -98,6 +99,7 @@ export function AudioSequencePlayer({
         stops={stops}
         stopLabel={stopLabel}
         showStopNumber={false}
+        showPlaybackRate={false}
         pauseOnStop={segments.length > 0}
         placement="below"
         renderCompanion={({ activeIndex, goToStop }) => (

@@ -63,11 +63,14 @@ export const theUnseenInvitation = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "V6rRifwIaio",
+        title: "Why mosquitoes bite some people more than others - Maria Elena De Obaldia",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 31.2,
               question: "Why do mosquitoes bite humans?",
               options: shuffle([
                 { option: "Mosquitoes like to annoy us.", isCorrect: false },
@@ -77,6 +80,7 @@ export const theUnseenInvitation = {
               ]),
             },
             {
+              time: 138.5,
               question: "Which of these diseases is spread by mosquitoes?",
               options: shuffle([
                 { option: "Chickenpox", isCorrect: false },
@@ -86,6 +90,7 @@ export const theUnseenInvitation = {
               ]),
             },
             {
+              time: 51.1,
               question: "Why do scientists think that some mosquitoes evolved to bite humans?",
               options: shuffle([
                 { option: "They like the same foods as humans.", isCorrect: false },
@@ -95,6 +100,7 @@ export const theUnseenInvitation = {
               ]),
             },
             {
+              time: 58.7,
               question: "How do female mosquitoes detect odors?",
               options: shuffle([
                 { option: "Through receptors in their mouthparts.", isCorrect: false },
@@ -103,9 +109,8 @@ export const theUnseenInvitation = {
                 { option: "Through receptors in their legs only.", isCorrect: false },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

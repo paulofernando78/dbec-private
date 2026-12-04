@@ -97,11 +97,14 @@ export const whatCausesConstipation = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: [
+      video: {
+        videoId: "0IVO50DuMCs",
+        title: "What Causes Constipation",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 35,
               question: "Where does constipation usually occur?",
               options: shuffle([
                 {
@@ -123,6 +126,7 @@ export const whatCausesConstipation = {
               ]),
             },
             {
+              time: 65,
               question: "What happens as stool moves through the colon?",
               options: shuffle([
                 {
@@ -144,6 +148,7 @@ export const whatCausesConstipation = {
               ]),
             },
             {
+              time: 121,
               question:
                 "What are the two main causes of constipation mentioned in the video?",
               options: shuffle([
@@ -167,6 +172,7 @@ export const whatCausesConstipation = {
               ]),
             },
             {
+              time: 194.3,
               question: "What may help relieve chronic constipation?",
               options: shuffle([
                 {
@@ -188,9 +194,8 @@ export const whatCausesConstipation = {
                 },
               ]),
             },
-          ],
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

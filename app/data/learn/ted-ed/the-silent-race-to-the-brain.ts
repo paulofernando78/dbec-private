@@ -95,11 +95,14 @@ export const theSilentRaceToTheBrain = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "gePOX4nbMU4",
+        title: "Why is getting bitten by a rabid animal so dangerous? - Charles Rupprecht",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 70.1,
               question: "Which animals maintain Lyssaviruses over long periods?",
               options: shuffle([
                 { option: "Bat populations", isCorrect: true },
@@ -109,6 +112,7 @@ export const theSilentRaceToTheBrain = {
               ]),
             },
             {
+              time: 91.7,
               question: "How does the virus usually enter a new host?",
               options: shuffle([
                 {
@@ -131,6 +135,7 @@ export const theSilentRaceToTheBrain = {
               ]),
             },
             {
+              time: 102.6,
               question: "Why can an infection near the head progress faster?",
               options: shuffle([
                 {
@@ -153,6 +158,7 @@ export const theSilentRaceToTheBrain = {
               ]),
             },
             {
+              time: 169.9,
               question:
                 "Why is the immune system less effective once the virus reaches nerve cells?",
               options: shuffle([
@@ -177,6 +183,7 @@ export const theSilentRaceToTheBrain = {
               ]),
             },
             {
+              time: 203.8,
               question: "What does hydrophobia involve in people with rabies?",
               options: shuffle([
                 {
@@ -199,6 +206,7 @@ export const theSilentRaceToTheBrain = {
               ]),
             },
             {
+              time: 290.6,
               question: "When are rabies vaccinations most effective?",
               options: shuffle([
                 {
@@ -220,9 +228,8 @@ export const theSilentRaceToTheBrain = {
                 },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

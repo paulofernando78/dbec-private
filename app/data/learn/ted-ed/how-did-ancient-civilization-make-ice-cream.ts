@@ -106,11 +106,14 @@ export const howDidAncientCivilizationsMakeIceCream = {
     },
 
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "7K3KdgDcdYc",
+        title: "How did ancient civilizations make ice cream? - Vivian Jiang",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 43.5,
               question:
                 "Why did the CIA's 1963 plot to poison Fidel Castro's milkshake fail?",
               options: shuffle([
@@ -136,6 +139,7 @@ export const howDidAncientCivilizationsMakeIceCream = {
               ]),
             },
             {
+              time: 95.2,
               question:
                 "How did ancient Persians freeze water in shallow pools at night?",
               options: shuffle([
@@ -161,6 +165,7 @@ export const howDidAncientCivilizationsMakeIceCream = {
               ]),
             },
             {
+              time: 134.1,
               question:
                 "Who recorded a milk-based recipe in 1692 that historians call the first ice cream?",
               options: shuffle([
@@ -171,6 +176,7 @@ export const howDidAncientCivilizationsMakeIceCream = {
               ]),
             },
             {
+              time: 245.8,
               question:
                 "What happened when the sale of alcohol was banned in America in 1920?",
               options: shuffle([
@@ -195,9 +201,8 @@ export const howDidAncientCivilizationsMakeIceCream = {
                 },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
 
     script: {

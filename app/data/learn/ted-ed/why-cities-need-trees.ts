@@ -93,11 +93,14 @@ export const whyCitiesNeedTrees = {
       },
     },
     details: {
-      radio: {
-        instruction: "Watch again and listen for specific information.",
-        exercise: {
-          questions: shuffle([
+      video: {
+        videoId: "zarll9bx6FI",
+        title: "What happens if you cut down all of a city's trees?",
+      },
+      instruction: "Watch again and listen for specific information.",
+      questions: [
             {
+              time: 83.2,
               question:
                 "What happened in Uruk when farmers cut down trees to expand agriculture?",
               options: shuffle([
@@ -123,6 +126,7 @@ export const whyCitiesNeedTrees = {
               ]),
             },
             {
+              time: 67,
               question:
                 "Why did Anuradhapura protect and plant additional trees?",
               options: shuffle([
@@ -147,6 +151,7 @@ export const whyCitiesNeedTrees = {
               ]),
             },
             {
+              time: 129.7,
               question: "How do tree roots help cities?",
               options: shuffle([
                 {
@@ -172,6 +177,7 @@ export const whyCitiesNeedTrees = {
               ]),
             },
             {
+              time: 173.3,
               question:
                 "Why did Manhattan become especially dangerous during summer heat waves in the 1870s?",
               options: shuffle([
@@ -198,6 +204,7 @@ export const whyCitiesNeedTrees = {
               ]),
             },
             {
+              time: 188,
               question:
                 "What problem does Hong Kong illustrate in the video?",
               options: shuffle([
@@ -224,6 +231,7 @@ export const whyCitiesNeedTrees = {
               ]),
             },
             {
+              time: 289.5,
               question:
                 "What makes Singapore the strongest modern example?",
               options: shuffle([
@@ -249,9 +257,8 @@ export const whyCitiesNeedTrees = {
                 },
               ]),
             },
-          ]),
-        },
-      },
+          
+      ],
     },
     script: {
       content: [

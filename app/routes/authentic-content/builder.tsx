@@ -170,14 +170,17 @@ export default function AuthenticContents() {
               video={details.video!}
               questions={details.questions!}
               instruction={details.instruction}
+              script={content.sections.script}
             />
           ) : (
             details.radio && <Radio {...details.radio} />
           )}
         </div>
-        <div className="rounded-xl bg-(--background) p-4">
-          <Script {...content.sections.script} />
-        </div>
+        {!hasVideoSequence && (
+          <div className="rounded-xl bg-(--background) p-4">
+            <Script {...content.sections.script} />
+          </div>
+        )}
       </Card>
     ),
     review: (

@@ -30,3 +30,6 @@
 /.local-game-saves/
 /.local-tts-cache/
 /.local-media-pruned/
+
+# Local preview screenshots
+/.preview/
