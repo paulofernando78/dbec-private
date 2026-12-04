@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Map, X } from "lucide-react";
 import { useNavigate, useParams } from "react-router";
 
@@ -36,8 +36,20 @@ export default function GameBuilder() {
   const [progressError, setProgressError] = useState("");
   const [isMapOpen, setIsMapOpen] = useState(false);
   const mapDialogRef = useRef<HTMLDialogElement>(null);
+  const monitorRef = useRef<HTMLDivElement>(null);
+  const [monitorHeight, setMonitorHeight] = useState(0);
   const walkthroughSearchRef = useRef<HTMLDivElement>(null);
   const checked = progress?.gameId === gameHref ? progress.checked : undefined;
+
+  useEffect(() => {
+    const monitor = monitorRef.current;
+    if (!monitor) return;
+    const updateHeight = () => setMonitorHeight(monitor.getBoundingClientRect().height);
+    updateHeight();
+    const observer = new ResizeObserver(updateHeight);
+    observer.observe(monitor);
+    return () => observer.disconnect();
+  }, [game]);
 
   useEffect(() => {
     if (!isMapOpen) return;
@@ -121,8 +133,8 @@ export default function GameBuilder() {
 
         {game && (
           <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-            <div className="sticky top-4 z-10 min-w-0 self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <Card className="bg-transparent p-0!">
+            <div ref={monitorRef} className="sticky top-4 z-10 flex min-w-0 justify-end self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
+              <Card className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
                 {game.bundleUrl ? (
                   <JsDosPlayer
                     bundleUrl={game.bundleUrl}
@@ -164,7 +176,11 @@ export default function GameBuilder() {
 
             <div className="min-w-0 lg:col-start-1 lg:row-start-2">
               {progressError && <p role="alert" className="mb-4">{progressError}</p>}
-              <div ref={walkthroughSearchRef} className="sticky top-4 z-20 flex h-0 justify-end pr-4">
+              <div
+                ref={walkthroughSearchRef}
+                className="sticky top-[var(--monitor-offset)] z-20 flex h-0 justify-end pr-4 lg:top-4"
+                style={{ "--monitor-offset": `${monitorHeight + 32}px` } as CSSProperties}
+              >
                 <GlobalSearch closeNavBar={() => {}} panelContainerRef={walkthroughSearchRef} triggerClassName="relative top-4" />
               </div>
               {game.sections.map((section) => {
