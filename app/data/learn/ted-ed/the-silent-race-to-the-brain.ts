@@ -99,7 +99,6 @@ export const theSilentRaceToTheBrain = {
         videoId: "gePOX4nbMU4",
         title: "Why is getting bitten by a rabid animal so dangerous? - Charles Rupprecht",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 70.1,

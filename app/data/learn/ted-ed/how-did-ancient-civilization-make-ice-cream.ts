@@ -110,7 +110,6 @@ export const howDidAncientCivilizationsMakeIceCream = {
         videoId: "7K3KdgDcdYc",
         title: "How did ancient civilizations make ice cream? - Vivian Jiang",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 43.5,

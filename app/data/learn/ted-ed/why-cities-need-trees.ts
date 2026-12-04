@@ -97,7 +97,6 @@ export const whyCitiesNeedTrees = {
         videoId: "zarll9bx6FI",
         title: "What happens if you cut down all of a city's trees?",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 83.2,

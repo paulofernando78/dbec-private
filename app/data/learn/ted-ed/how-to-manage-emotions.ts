@@ -99,7 +99,6 @@ export const howToManageEmotions = {
         videoId: "Uew5BbvmLks",
         title: "How to Manage Your Emotions",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 65.9,

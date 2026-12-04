@@ -110,7 +110,6 @@ export const howDidAncientCivilizationsBrewBeer = {
         videoId: "D98UJl6Ea6o",
         title: "How did ancient civilizations brew beer? - Malcolm Purinton",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 53.6,

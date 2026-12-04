@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
-import { notifySessionActivity } from "@/hooks/useSession";
+import { notifySessionActivity, useSession } from "@/hooks/useSession";
+import { leaveGame } from "@/utils/game-navigation";
 
 type Color = "red" | "yellow" | "green" | "blue" | "wild";
 type UnoCard = { id: string; color: Color; value: string };
@@ -145,6 +146,12 @@ function CardBack({ disabled, onClick }: { disabled?: boolean; onClick?: () => v
 
 export default function Uno() {
   const navigate = useNavigate();
+  const appSession = useSession();
+  // Lido antes de qualquer replaceState do jogo apagar o state do histórico.
+  const hasPreviousPage = useRef(
+    typeof window !== "undefined" &&
+      Number((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0,
+  ).current;
   const socketRef = useRef<WebSocket | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [roomCode, setRoomCode] = useState("");
@@ -274,13 +281,7 @@ export default function Uno() {
     setIsExitConfirmOpen(false);
     setPlayerToRemove(null);
     setWasRemoved(false);
-    navigate(
-      session?.role === "teacher"
-        ? "/teacher/dashboard"
-        : session?.studentId
-          ? `/dashboard/${encodeURIComponent(session.studentId)}`
-          : "/",
-    );
+    leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
   };
 
   const returnToUnoLobby = () => {

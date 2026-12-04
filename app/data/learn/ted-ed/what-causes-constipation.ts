@@ -101,7 +101,6 @@ export const whatCausesConstipation = {
         videoId: "0IVO50DuMCs",
         title: "What Causes Constipation",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 35,

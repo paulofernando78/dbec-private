@@ -104,7 +104,6 @@ export const theBodysHiddenBalance = {
         videoId: "9iMGFqMmUFs",
         title: "What would happen if you didn’t drink water? - Mia Nacamulli",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 32.4,

@@ -60,6 +60,11 @@ export function SongChoiceExercise({
   const fadeEndSeconds = song.fadeOutSeconds ? exercise.at(-1)?.endSeconds : undefined;
   const progressDuration = fadeEndSeconds || videoDuration || exercise.at(-1)?.endSeconds || 1;
   const progressRatio = Math.max(0, Math.min(1, videoTime / progressDuration));
+  const activeLineIndex = exercise.reduce(
+    (latest, segment, markerIndex) =>
+      videoTime + 0.02 >= segment.startSeconds ? markerIndex : latest,
+    -1,
+  );
   const line = item && song.lines[item.lineIndex];
   const words = line?.english?.match(/\S+/g) ?? [];
   const blankIndex = Math.floor(words.length / 2);
@@ -499,27 +504,34 @@ export function SongChoiceExercise({
                       {index + 1}
                     </span>
                     <div className="absolute inset-x-3.5 top-7 h-5">
-                      {exercise.map((segment, markerIndex) => (
-                        <button
-                          key={markerIndex}
-                          type="button"
-                          aria-label={`Jump to line ${markerIndex + 1}`}
-                          title={`Line ${markerIndex + 1}`}
-                          onClick={() => seekToTime(segment.startSeconds)}
-                          className="absolute top-0 flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-                          style={{
-                            left: `${(segment.startSeconds / progressDuration) * 100}%`,
-                          }}
-                        >
-                          <svg
-                            aria-hidden="true"
-                            viewBox="0 0 12 14"
-                            className="size-3 fill-current"
+                      {exercise.map((segment, markerIndex) => {
+                        const isActive = markerIndex === activeLineIndex;
+
+                        return (
+                          <button
+                            key={markerIndex}
+                            type="button"
+                            aria-label={`Jump to line ${markerIndex + 1}`}
+                            aria-current={isActive ? "true" : undefined}
+                            title={`Line ${markerIndex + 1}`}
+                            onClick={() => seekToTime(segment.startSeconds)}
+                            className="group absolute top-0 flex size-5 -translate-x-1/2 cursor-pointer items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+                            style={{
+                              left: `${(segment.startSeconds / progressDuration) * 100}%`,
+                            }}
                           >
-                            <path d="M6 1C4.5 3.5 1.5 6.5 1.5 9a4.5 4.5 0 0 0 9 0C10.5 6.5 7.5 3.5 6 1Z" />
-                          </svg>
-                        </button>
-                      ))}
+                            <span
+                              className={`grid size-4 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
+                                isActive
+                                  ? "bg-blue-500 text-white ring-blue-500"
+                                  : "bg-(--surface) text-slate-700 ring-slate-300 group-hover:bg-blue-500 group-hover:text-white group-hover:ring-blue-400 group-focus-visible:bg-blue-500 group-focus-visible:text-white"
+                              }`}
+                            >
+                              {markerIndex + 1}
+                            </span>
+                          </button>
+                        );
+                      })}
                     </div>
                   </div>
                 </div>

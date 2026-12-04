@@ -98,7 +98,6 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
         videoId: "aDblEBU41nA",
         title: "Why is pepper such a popular spice? - Carolyn Beans",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 26,

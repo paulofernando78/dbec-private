@@ -64,7 +64,7 @@ export const List = ({ instruction, checklist, items = [], type = "none" }: List
   const Tag = type === "ol" ? "ol" : "ul";
 
   return (
-    <div className="mb-4">
+    <div>
       <p className="font-bold mb-4">{instruction}</p>
 
       <Tag

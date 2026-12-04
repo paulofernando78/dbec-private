@@ -67,7 +67,6 @@ export const theAccidentalMainstay = {
         videoId: "5EsICTVo2dM",
         title: "Why do we eat popcorn at the movies? - Andrew Smith",
       },
-      instruction: "Watch again and answer each question when the video pauses.",
       questions: [
         {
           time: 38,

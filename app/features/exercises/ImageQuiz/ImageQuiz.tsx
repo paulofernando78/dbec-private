@@ -248,7 +248,7 @@ export const ImageQuiz = ({
   if (!currentQuestion) return null;
 
   return (
-    <div className="mb-4">
+    <div>
       <p className="mb-4 font-bold">
         Look at the pictures. Describe what you see.
       </p>
@@ -327,37 +327,40 @@ export const ImageQuiz = ({
                   const selectedWrong = isSelected && !option.isCorrect;
 
                   return (
-                    <Button
+                    <div
                       key={`${option.option}-${optionIndex}`}
-                      ariaLabel={`Choose ${option.option}`}
-                      pressed={isSelected}
-                      onClick={() => selectOption(optionIndex)}
-                      icon={
-                        <Audio
-                          src={option.option}
-                          fallbackText={option.option}
-                          ariaLabel={`Play ${option.option}`}
-                          wrapperClassName="grid size-8 shrink-0 place-items-center text-(--button-icon)"
-                        />
-                      }
-                      className={[
-                        "h-auto! min-h-18! w-full! min-w-0! justify-start! rounded-xl! p-[3px]! text-left! [&>span]:h-full! [&>span]:w-full! [&>span]:place-items-stretch! [&>span]:rounded-lg! [&>span]:px-4! [&>span]:py-3! [&>span>span]:w-full!",
-                        selectedCorrect
-                          ? "border-green-600! ring-2 ring-green-300"
-                          : selectedWrong
-                            ? "border-red-600! ring-2 ring-red-300"
-                            : "hover:brightness-[1.03]",
-                      ].join(" ")}
+                      className="flex w-full gap-2"
                     >
-                      <span className="flex min-w-0 flex-1 flex-col items-start justify-center">
-                        <span>{option.option}</span>
-                        {optionPhonetics[option.option.toLowerCase()] && (
-                          <Phonetics>
-                            {optionPhonetics[option.option.toLowerCase()]}
-                          </Phonetics>
-                        )}
-                      </span>
-                    </Button>
+                      <Audio
+                        asButton
+                        src={option.option}
+                        fallbackText={option.option}
+                        ariaLabel={`Play ${option.option}`}
+                        wrapperClassName="shrink-0"
+                      />
+                      <Button
+                        ariaLabel={`Choose ${option.option}`}
+                        pressed={isSelected}
+                        onClick={() => selectOption(optionIndex)}
+                        className={[
+                          "h-auto! flex-1! w-auto! min-w-0! justify-start! rounded-xl! p-[3px]! text-left! [&>span]:h-full! [&>span]:w-full! [&>span]:rounded-lg! [&>span]:px-4! [&>span]:py-3! [&>span>span]:w-full!",
+                          selectedCorrect
+                            ? "border-green-600! ring-2 ring-green-300"
+                            : selectedWrong
+                              ? "border-red-600! ring-2 ring-red-300"
+                              : "hover:brightness-[1.03]",
+                        ].join(" ")}
+                      >
+                        <span className="flex min-w-0 flex-1 flex-col items-start justify-center">
+                          <span>{option.option}</span>
+                          {optionPhonetics[option.option.toLowerCase()] && (
+                            <Phonetics>
+                              {optionPhonetics[option.option.toLowerCase()]}
+                            </Phonetics>
+                          )}
+                        </span>
+                      </Button>
+                    </div>
                   );
                 })}
               </div>

@@ -67,7 +67,6 @@ export const theUnseenInvitation = {
         videoId: "V6rRifwIaio",
         title: "Why mosquitoes bite some people more than others - Maria Elena De Obaldia",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 31.2,

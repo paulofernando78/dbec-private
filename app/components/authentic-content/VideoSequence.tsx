@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Eye, EyeClosed, Play } from "lucide-react";
+import { Eye, EyeClosed, Play, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import {
@@ -47,6 +47,8 @@ type VideoSequenceProps = {
   shuffleOptions?: boolean;
   /** Script do vídeo, aberto/fechado pelo botão nos controles do player. */
   script?: ScriptProps;
+  /** Texto do botão que abre a atividade em tela cheia. */
+  openLabel?: string;
 };
 
 const plainText = (question: VideoSequenceQuestion | undefined, index: number) => {
@@ -141,8 +143,22 @@ export function VideoSequence({
   onCompletionChange,
   shuffleOptions = true,
   script,
+  openLabel = "Play",
 }: VideoSequenceProps) {
   const [showScript, setShowScript] = useState(false);
+  const [isFullScreen, setIsFullScreen] = useState(false);
+
+  // Esc sai da tela cheia, como nos jogos (Uno, Draw & Guess).
+  useEffect(() => {
+    if (!isFullScreen) return;
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsFullScreen(false);
+    };
+
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [isFullScreen]);
   // A ordem é sorteada uma vez por montagem; responder não reembaralha, e um
   // render do pai com as mesmas perguntas mantém a ordem sorteada.
   const questionsSignature = JSON.stringify(questions);
@@ -293,35 +309,76 @@ export function VideoSequence({
     );
   };
 
+  // Fora do modal só aparece o botão: o player (e o vídeo) só monta ao abrir.
+  if (!isFullScreen) {
+    return (
+      <div className={className}>
+        {instruction && <p className="mb-4 font-bold">{instruction}</p>}
+        <Button icon={<Play />} onClick={() => setIsFullScreen(true)}>
+          {openLabel}
+        </Button>
+      </div>
+    );
+  }
+
   return (
-    <div className={className}>
-      {instruction && <p className="mb-4 font-bold">{instruction}</p>}
-      <StopsPlayer
-        media={media}
-        stops={stops}
-        pauseOnStop
-        placement="right"
-        stopLabel="question"
-        stackControlsOnMobile
-        renderCompanion={renderCompanion}
-        extraControls={
-          script ? (
-            <Button
-              ariaLabel={showScript ? "Hide script" : "Show script"}
-              icon={showScript ? <EyeClosed /> : <Eye />}
-              pressed={showScript}
-              onClick={() => setShowScript((open) => !open)}
-            />
-          ) : null
-        }
-        afterControls={
-          script ? (
-            <div className="mt-">
-              <Script {...script} hideButton open={showScript} />
-            </div>
-          ) : null
-        }
+    <div
+      className="fixed inset-0 z-100 flex items-center justify-center p-4 text-(--text-color)"
+      role="dialog"
+      aria-modal="true"
+      aria-label={instruction ?? "Video activity"}
+    >
+      <button
+        type="button"
+        aria-label="Close video"
+        className="absolute inset-0 cursor-default bg-black/40"
+        onClick={() => setIsFullScreen(false)}
       />
+      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto overscroll-contain rounded-xl bg-(--background) p-4 shadow-xl">
+        <header className="flex items-center justify-between gap-4">
+          <div className="min-w-0">
+            <p className="text-xs font-black uppercase tracking-widest text-slate-400">
+              Video activity
+            </p>
+            <h2 className="truncate text-2xl font-black">
+              {instruction ?? "Watch the video"}
+            </h2>
+          </div>
+          <Button
+            icon={<X />}
+            ariaLabel="Close video"
+            onClick={() => setIsFullScreen(false)}
+            className="size-11! self-start p-1!"
+          />
+        </header>
+
+        <div className="rounded-xl bg-(--surface) p-4">
+          <StopsPlayer
+            media={media}
+            stops={stops}
+            pauseOnStop
+            placement="right"
+            stopLabel="question"
+            stackControlsOnMobile
+            renderCompanion={renderCompanion}
+            extraControls={
+              script ? (
+                <Button
+                  ariaLabel={showScript ? "Hide script" : "Show script"}
+                  icon={showScript ? <EyeClosed /> : <Eye />}
+                  pressed={showScript}
+                  onClick={() => setShowScript((open) => !open)}
+                />
+              ) : null
+            }
+            afterControls={
+              script ? (
+                <Script {...script} hideButton open={showScript} />
+              ) : null
+            }
+          />
+        </div>
+      </div>
     </div>
   );
 }

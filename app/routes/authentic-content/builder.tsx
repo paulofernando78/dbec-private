@@ -3,8 +3,6 @@ import { Navigate, useNavigate, useParams } from "react-router";
 import type { ComponentProps } from "react";
 import { CalendarDays } from "lucide-react";
 
-import { template } from "@/data/authentic-content/template";
-
 // Content routes
 import { authenticContentsTedEdRoutes } from "@/data/learn/ted-ed";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
@@ -38,6 +36,8 @@ const lessonSteps = [
   { slug: "follow-up-discussion", label: "Follow-up discussion" },
 ] as const;
 
+const detailsInstruction = "Watch again for specific information.";
+
 const fullMonthNames: Record<string, string> = {
   Jan: "January",
   Feb: "February",
@@ -63,25 +63,19 @@ export default function AuthenticContents() {
     category === "ted-ed"
       ? authenticContentTedEdLessons.find((card) => card.href === lessonHref)
       : undefined;
-  let content;
+  let contents;
 
-  if (category === "template") {
-    content = template;
-  } else {
-    let contents;
+  switch (category) {
+    case "ted-ed":
+      contents = authenticContentsTedEdRoutes;
+      break;
 
-    switch (category) {
-      case "ted-ed":
-        contents = authenticContentsTedEdRoutes;
-        break;
-
-      default:
-        contents = undefined;
-    }
-
-    content =
-      slug && contents ? contents[slug as keyof typeof contents] : undefined;
+    default:
+      contents = undefined;
   }
+
+  const content =
+    slug && contents ? contents[slug as keyof typeof contents] : undefined;
 
   if (!content) {
     return <Navigate to="/authentic-content" replace />;
@@ -101,7 +95,6 @@ export default function AuthenticContents() {
   const details = content.sections.details as {
     video?: VideoSequenceVideo;
     questions?: VideoSequenceQuestion[];
-    instruction?: string;
     radio?: ComponentProps<typeof Radio>;
   };
   const hasVideoSequence = Boolean(details.video && details.questions?.length);
@@ -147,11 +140,13 @@ export default function AuthenticContents() {
         </div>
       </Card>
     ),
+    
     vocabulary: (
       <Card inset>
         <ImageQuiz {...content.sections.vocabulary} />
       </Card>
     ),
+
     gist: (
       <Card className="grid gap-4">
         <div className="rounded-xl bg-(--background) p-4">
@@ -162,6 +157,7 @@ export default function AuthenticContents() {
         </div>
       </Card>
     ),
+
     details: (
       <Card className="grid gap-4">
         <div className="rounded-xl bg-(--background) p-4">
@@ -169,7 +165,7 @@ export default function AuthenticContents() {
             <VideoSequence
               video={details.video!}
               questions={details.questions!}
-              instruction={details.instruction}
+              instruction={detailsInstruction}
               script={content.sections.script}
             />
           ) : (
@@ -183,11 +179,13 @@ export default function AuthenticContents() {
         )}
       </Card>
     ),
+
     review: (
       <Card inset>
         <VocabularyReview words={content.sections.vocabulary.words} />
       </Card>
     ),
+
     practice: (
       <Card className="grid gap-4">
         <div className="rounded-xl bg-(--background) p-4">

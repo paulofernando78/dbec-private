@@ -85,7 +85,7 @@ type SharedProps = {
    */
   markerStyle?: "pin" | "number";
   className?: string;
-  /** Controle extra entre o botão de play e os de repetir/anterior. */
+  /** Controle extra no fim da linha de controles (depois do botão próximo). */
   extraControls?: ReactNode;
   /** Conteúdo abaixo dos controles e antes da pergunta (ex.: script). */
   afterControls?: ReactNode;
@@ -272,7 +272,6 @@ function PlayerControls({
           disabled={!isReady || error}
         />
       )}
-      {extraControls}
       {showStopControls && hasStops && (
         <Button
           ariaLabel={`Replay ${stopLabel} ${visibleStopIndex + 1}`}
@@ -335,33 +334,48 @@ function PlayerControls({
                 ref={markersRef}
                 className={`absolute inset-x-3.5 top-7 ${staggered ? "h-9" : "h-5"}`}
               >
-                {stops.map((stop, index) => (
-                  <button
-                    key={`${stop.time}-${index}`}
-                    type="button"
-                    aria-label={`Jump to ${stopLabel} ${index + 1}`}
-                    title={stop.label ?? `${stopLabel} ${index + 1}`}
-                    onClick={() => onJump(index)}
-                    className={`absolute ${markerRows[index] === 1 ? "top-4" : "top-0"} flex size-5 -translate-x-1/2 items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500`}
-                    style={{
-                      left: `${(stop.time / progressDuration) * 100}%`,
-                    }}
-                  >
-                    {markerStyle === "number" ? (
-                      <span className="grid size-4 place-items-center rounded-full bg-(--surface) text-[10px] font-bold leading-none text-slate-700 shadow-sm ring-1 ring-slate-300">
-                        {index + 1}
-                      </span>
-                    ) : (
-                      <svg
-                        aria-hidden="true"
-                        viewBox="0 0 12 14"
-                        className="size-3 fill-current"
-                      >
-                        <path d={stopMarkerPath} />
-                      </svg>
-                    )}
-                  </button>
-                ))}
+                {stops.map((stop, index) => {
+                  const isActive = index === activeIndex;
+
+                  return (
+                    <button
+                      key={`${stop.time}-${index}`}
+                      type="button"
+                      aria-label={`Jump to ${stopLabel} ${index + 1}`}
+                      aria-current={isActive ? "true" : undefined}
+                      title={stop.label ?? `${stopLabel} ${index + 1}`}
+                      onClick={() => onJump(index)}
+                      className={`group absolute ${markerRows[index] === 1 ? "top-4" : "top-0"} flex size-5 -translate-x-1/2 cursor-pointer items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500`}
+                      style={{
+                        left: `${(stop.time / progressDuration) * 100}%`,
+                      }}
+                    >
+                      {markerStyle === "number" ? (
+                        <span
+                          className={`grid size-4 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
+                            isActive
+                              ? "bg-blue-500 text-white ring-blue-500"
+                              : "bg-(--surface) text-slate-700 ring-slate-300 group-hover:bg-blue-500 group-hover:text-white group-hover:ring-blue-400 group-focus-visible:bg-blue-500 group-focus-visible:text-white"
+                          }`}
+                        >
+                          {index + 1}
+                        </span>
+                      ) : (
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 12 14"
+                          className={`size-3 fill-current transition-colors ${
+                            isActive
+                              ? "text-blue-500"
+                              : "group-hover:text-blue-500 group-focus-visible:text-blue-500"
+                          }`}
+                        >
+                          <path d={stopMarkerPath} />
+                        </svg>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
             </div>
           </div>
@@ -376,6 +390,7 @@ function PlayerControls({
             disabled={nextDisabled}
           />
         )}
+        {extraControls}
       </div>
     </div>
   );

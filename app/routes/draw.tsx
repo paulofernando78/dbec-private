@@ -8,7 +8,8 @@ import { CANVAS_HEIGHT, CANVAS_WIDTH, renderDrawing, type DrawOperation, type Po
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
-import { notifySessionActivity } from "@/hooks/useSession";
+import { notifySessionActivity, useSession } from "@/hooks/useSession";
+import { leaveGame } from "@/utils/game-navigation";
 
 type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
 type Difficulty = "beginner" | "intermediate" | "advanced";
@@ -40,6 +41,12 @@ const toolCursor = (tool: "brush" | "eraser" | "bucket") => {
 
 export default function DrawAndGuess() {
   const navigate = useNavigate();
+  const appSession = useSession();
+  // Lido antes de qualquer replaceState do jogo apagar o state do histórico.
+  const hasPreviousPage = useRef(
+    typeof window !== "undefined" &&
+      Number((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0,
+  ).current;
   const socketRef = useRef<WebSocket | null>(null);
   const drawingRef = useRef<Stroke | null>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -152,7 +159,7 @@ export default function DrawAndGuess() {
   return (
     <div className="fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" role="dialog" aria-modal="true" aria-label="Draw and guess online game" onPointerMove={notifySessionActivity}>
       <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
-        <Card className="mb-4 shadow-sm"><header className="flex items-center justify-between"><div><p className="text-xs font-black uppercase tracking-widest text-slate-400">Online classroom game</p><h1 className="text-4xl font-black">Draw & Guess</h1></div><Button ariaLabel="Close game" icon={<X />} onClick={() => { leave(); navigate(session?.role === "teacher" ? "/teacher/dashboard" : session?.studentId ? `/dashboard/${encodeURIComponent(session.studentId)}` : "/"); }} /></header></Card>
+        <Card className="mb-4 shadow-sm"><header className="flex items-center justify-between"><div><p className="text-xs font-black uppercase tracking-widest text-slate-400">Online classroom game</p><h1 className="text-4xl font-black">Draw & Guess</h1></div><Button ariaLabel="Close game" icon={<X />} onClick={() => { leave(); leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath); }} /></header></Card>
         {session && <Card className="mb-4 shadow-sm"><AccountSummary name={session.displayName} role={session.role} online subtitle={session.role === "student" ? "Full access" : "Teacher"} /></Card>}
         {!room ? (
           <GameRoomEntryCard>

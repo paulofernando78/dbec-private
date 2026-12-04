@@ -101,7 +101,6 @@ export const whenWillTheNextIceAgeHappen = {
         videoId: "I4EZCy14te0",
         title: "When Will the Next Ice Age Happen?",
       },
-      instruction: "Watch again and listen for specific information.",
       questions: [
             {
               time: 34.6,

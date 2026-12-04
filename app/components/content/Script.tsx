@@ -36,7 +36,7 @@ export const Script = ({
     onToggle?.();
   };
   return (
-    <div className="mb-4">
+    <div>
       {!hideButton && (
         <div className="mb-6 flex items-center gap-2">
           <Button
@@ -59,7 +59,7 @@ export const Script = ({
         aria-hidden={!isOpen}
       >
         <div className="smooth-collapse__inner">
-          <div className="overflow-hidden rounded-lg border">
+          <div className="mt-4 overflow-hidden rounded-lg border border-gray-300">
             <div className="max-h-100 min-h-40 overflow-y-auto bg-white p-3">
               {/* <AudioPlayer src="" /> */}
               {content.map((line) => (
