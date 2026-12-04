@@ -1,8 +1,6 @@
-import { useState } from "react";
 import { Rabbit, Turtle } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
-import { Button } from "@/components/ui/Button";
 import type { EnglishVariant } from "@/components/ui/LanguageVariantControls";
 
 const audioRoot = "/media/audio/learn/specific-purposes/everyday-activities";
@@ -20,28 +18,31 @@ export function EverydayStepAudio({
   accent,
   sentence,
 }: EverydayStepAudioProps) {
-  const [slow, setSlow] = useState(false);
-  const speed = slow ? "slow" : "fast";
-  const src = `${audioRoot}/${unit}/${accent}-${speed}/${String(index + 1).padStart(2, "0")}.mp3`;
-
   return (
-    <div className="flex w-full items-center gap-2">
-      <Audio
-        key={src}
-        asButton
-        src={src}
-        fallbackText={sentence}
-        speechLang={accent === "us" ? "en-US" : "en-GB"}
-        ariaLabel={`Play ${sentence}`}
-        wrapperClassName="min-w-0 flex-1"
-        speechRate={slow ? 0.75 : 1}
-      />
-      <Button
-        pressed={slow}
-        ariaLabel={`Playback speed: ${slow ? "slow" : "normal"}. Click to switch to ${slow ? "normal" : "slow"}.`}
-        icon={slow ? <Turtle /> : <Rabbit />}
-        onClick={() => setSlow((current) => !current)}
-      />
+    <div className="flex w-full flex-col gap-2">
+      {(["fast", "slow"] as const).map((speed) => {
+        const src = `${audioRoot}/${unit}/${accent}-${speed}/${String(index + 1).padStart(2, "0")}.mp3`;
+        const Icon = speed === "fast" ? Rabbit : Turtle;
+        return (
+          <div key={speed} className="flex items-center gap-2">
+            <span
+              aria-hidden="true"
+              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
+            >
+              <Icon className="size-5" />
+            </span>
+            <Audio
+              asButton
+              src={src}
+              fallbackText={sentence}
+              speechLang={accent === "us" ? "en-US" : "en-GB"}
+              ariaLabel={`Play ${speed === "fast" ? "fast" : "slow"}: ${sentence}`}
+              wrapperClassName="min-w-0 flex-1"
+              speechRate={speed === "slow" ? 0.75 : 1}
+            />
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -57,7 +58,10 @@ export function EverydayFullAudio({
 }) {
   const src = `${audioRoot}/${unit}/${unit}.mp3`;
   return (
-    <div className="mb-4 rounded-xl bg-(--background) p-3" aria-label="Áudio completo da aula">
+    <div
+      className="mb-4 rounded-xl bg-(--background) p-3"
+      aria-label="Áudio completo da aula"
+    >
       <Audio
         key={`${unit}-${accent}`}
         showPlayerControls
