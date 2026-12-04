@@ -255,16 +255,20 @@ function AppContent() {
             </div>
           </Card>
         )}
-        <Card className="flex justify-between">
+        <Card className="flex items-center justify-between">
           <AccountBar className="self-start" />
-          {!isTeacher && <DateTimeCard />}
-          <GlobalSearch closeNavBar={closeNavBar} />
+          {!isTeacher && <DateTimeCard className="ml-auto" />}
         </Card>
-        <Card>
-          <StudentCalendarCard />
-        </Card>
+        {isTeacher && (
+          <Card>
+            <StudentCalendarCard />
+          </Card>
+        )}
         <Header />
-        <div className="app-content">
+        <div className="app-content relative">
+          <div className="absolute top-4 right-4 z-10">
+            <GlobalSearch closeNavBar={closeNavBar} />
+          </div>
           <div
             id="content-scroll"
             className={`app-scrollArea ${isPresentationPage ? "app-scrollArea--document" : ""}`}

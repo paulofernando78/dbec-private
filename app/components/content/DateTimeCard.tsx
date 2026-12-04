@@ -37,17 +37,10 @@ export const DateTimeCard = ({ className }: DateTimeCardProps) => {
 
   return (
     <div
-      className={`text-[clamp(0.875rem,calc(100cqw/13),1rem)] text-end flex-col ${className}`}
+      className={`flex flex-col items-end justify-end text-end text-sm ${className ?? ""}`}
     >
-      <div className="flex gap-2 text-sm">
-        <time dateTime={now.toISOString()} className="font-bold">
-          {fullDate}
-        </time>
-        <span>|</span>
-        <time dateTime={now.toISOString()} className="tabular-nums font-bold">
-          {fullTime}
-        </time>
-      </div>
+      <time dateTime={now.toISOString()} className="font-bold">{fullDate}</time>
+      <time dateTime={now.toISOString()} className="tabular-nums font-bold">{fullTime}</time>
     </div>
   );
 };

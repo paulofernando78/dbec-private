@@ -34,7 +34,6 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
-  const [shortcutLabel, setShortcutLabel] = useState<string | null>(null);
   // O índice é grande e só serve quando alguém busca: carrega no primeiro uso.
   const [index, setIndex] = useState<readonly SearchItem[] | null>(null);
   const [isIndexLoading, setIsIndexLoading] = useState(false);
@@ -123,28 +122,6 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
   };
 
   useEffect(() => {
-    const browserNavigator = navigator as Navigator & {
-      userAgentData?: { mobile?: boolean; platform?: string };
-    };
-    const isTouchMac =
-      /mac/i.test(browserNavigator.platform) &&
-      browserNavigator.maxTouchPoints > 1;
-    const isMobile =
-      browserNavigator.userAgentData?.mobile === true ||
-      /Android|iPhone|iPad|iPod|Mobile/i.test(browserNavigator.userAgent) ||
-      isTouchMac;
-
-    if (isMobile) {
-      setShortcutLabel(null);
-      return;
-    }
-
-    const platform =
-      browserNavigator.userAgentData?.platform ?? browserNavigator.platform;
-    setShortcutLabel(/mac/i.test(platform) ? "⌘ K" : "Ctrl + K");
-  }, []);
-
-  useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
@@ -163,19 +140,11 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
 
   return (
     <>
-      <div className="flex items-center gap-2">
-        <Button
-          ariaLabel="Search"
-          icon={<Search />}
-          onClick={() => setIsOpen(true)}
-          className="size-10! p-0.75!"
-        />
-        {shortcutLabel && (
-          <kbd className="ml-auto rounded bg-(--background) px-1.5 py-0.5 text-xs">
-            {shortcutLabel}
-          </kbd>
-        )}
-      </div>
+      <Button
+        ariaLabel="Search"
+        icon={<Search />}
+        onClick={() => setIsOpen(true)}
+      />
 
       {isOpen &&
         typeof document !== "undefined" &&
