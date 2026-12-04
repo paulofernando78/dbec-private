@@ -266,7 +266,7 @@ function AppContent() {
         )}
         <Header />
         <div className="app-content relative">
-          <div className="absolute top-4 right-4 z-10">
+          <div className="pointer-events-auto absolute top-4 right-4 z-50">
             <GlobalSearch closeNavBar={closeNavBar} />
           </div>
           <div
