@@ -15,7 +15,7 @@ export default function FirstThingInTheMorning() {
         eyebrow="Learn • Specific Purposes"
         title="First Thing in the Morning"
         subtitle="Section 1 • Starting the Day"
-        description="Veja a rotina da manhã de Eric, do despertador até a saída de casa."
+        description="Acompanhe Eric desde o despertador até ele se preparar para o banho."
       />
 
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">

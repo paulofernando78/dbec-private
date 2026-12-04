@@ -43,65 +43,72 @@ const ReviewFlipCard = ({
   const borderClass = mastered ? "border-green-500" : "border-slate-300";
 
   return (
-    <div className="relative aspect-[4/5] w-full max-w-72 perspective-[1400px]">
-      {!flipped && (
-        <Button
-          pressed={mastered}
-          ariaLabel={`Mark ${card.word} as ${mastered ? "needs review" : "known"}`}
-          icon={<Check />}
-          className={`absolute! left-3 top-3 z-20 ${
-            mastered
-              ? "border-green-600! bg-green-100! [&>span]:bg-green-100! [&_svg]:stroke-green-700!"
-              : "hover:border-green-500! hover:[&_svg]:stroke-green-600!"
-          }`}
-          onClick={onMasteredChange}
-        />
-      )}
-
-      <button
-        type="button"
-        aria-pressed={flipped}
-        aria-label={`${flipped ? "Showing" : "Reveal"} the word for: ${card.meaning}`}
-        className="group block size-full cursor-pointer"
-        onClick={() => setFlipped((current) => !current)}
-      >
-        <span
-          className={`relative block size-full transform-3d transition-transform duration-700 ${flipped ? "transform-[rotateY(180deg)]" : ""}`}
+    <div className="flex w-full max-w-72 flex-col items-center gap-2">
+      <div className="relative aspect-[4/5] w-full perspective-[1400px]">
+        <button
+          type="button"
+          aria-pressed={flipped}
+          aria-label={`${flipped ? "Showing" : "Reveal"} the word for: ${card.meaning}`}
+          className="group block size-full cursor-pointer"
+          onClick={() => setFlipped((current) => !current)}
         >
-          <span className={`absolute inset-0 flex backface-hidden flex-col items-center justify-center gap-4 rounded-xl border-4 ${borderClass} bg-(--background) p-6 text-center shadow-sm`}>
-            <FlipHorizontal2
-              aria-hidden="true"
-              className="absolute right-3 top-3 size-6 text-slate-400"
-            />
-            <span className="text-xs font-black uppercase tracking-wider text-slate-400">
-              Meaning
+          <span
+            className={`relative block size-full transform-3d transition-transform duration-700 ${flipped ? "transform-[rotateY(180deg)]" : ""}`}
+          >
+            <span
+              className={`absolute inset-0 flex backface-hidden flex-col items-center gap-3 overflow-hidden rounded-xl border-4 ${borderClass} bg-(--background) p-4 text-center shadow-sm`}
+            >
+              <FlipHorizontal2
+                aria-hidden="true"
+                className="absolute right-3 top-3 size-6 text-slate-400"
+              />
+              <span className="shrink-0 text-xs font-black uppercase tracking-wider text-slate-400">
+                Meaning
+              </span>
+              <span className="min-h-0 w-full flex-1 overflow-y-auto overscroll-contain text-base font-semibold leading-7 text-slate-700">
+                {card.meaning}
+              </span>
+              <span className="shrink-0 text-xs text-slate-400">
+                Think of the word, then flip.
+              </span>
             </span>
-            <span className="text-base font-semibold leading-7 text-slate-700">
-              {card.meaning}
-            </span>
-            <span className="text-xs text-slate-400">Think of the word, then flip.</span>
-          </span>
 
-          <span className={`absolute inset-0 flex backface-hidden transform-[rotateY(180deg)] flex-col items-center justify-center gap-3 overflow-hidden rounded-xl border-4 ${mastered ? "border-green-500" : "border-blue-300"} bg-(--background) p-4 text-center shadow-sm`}>
-            {card.imageSrc && (
-              <span className="block h-48 w-full min-h-0 shrink overflow-hidden rounded-lg bg-slate-100">
-                <img
-                  src={card.imageSrc}
-                  alt={card.imageAlt}
-                  loading="lazy"
-                  className="size-full object-contain"
-                />
+            <span
+              className={`absolute inset-0 flex backface-hidden transform-[rotateY(180deg)] flex-col items-center justify-center gap-3 overflow-hidden rounded-xl border-4 ${mastered ? "border-green-500" : "border-blue-300"} bg-(--background) p-4 text-center shadow-sm`}
+            >
+              {card.imageSrc && (
+                <span className="block h-48 w-full min-h-0 shrink overflow-hidden rounded-lg bg-slate-100">
+                  <img
+                    src={card.imageSrc}
+                    alt={card.imageAlt}
+                    loading="lazy"
+                    className="size-full object-contain"
+                  />
+                </span>
+              )}
+              <span className="shrink-0 text-xl font-black leading-tight">
+                {card.word}
               </span>
-            )}
-            <span className="shrink-0 text-xl font-black leading-tight">{card.word}</span>
-            {card.phonetic && (
-              <span className="shrink-0">
-                <Phonetics>{card.phonetic}</Phonetics>
-              </span>
-            )}
+              {card.phonetic && (
+                <span className="shrink-0">
+                  <Phonetics>{card.phonetic}</Phonetics>
+                </span>
+              )}
+            </span>
           </span>
-        </span>
-      </button>
+        </button>
+      </div>
+      <Button
+        pressed={mastered}
+        ariaLabel={`Mark ${card.word} as ${mastered ? "needs review" : "known"}`}
+        icon={<Check />}
+        className={
+          mastered
+            ? "border-green-600! bg-green-100! [&>span]:bg-green-100! [&_svg]:stroke-green-700!"
+            : "hover:border-green-500! hover:[&_svg]:stroke-green-600!"
+        }
+        onClick={onMasteredChange}
+      />
     </div>
   );
 };
@@ -123,7 +130,8 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
         return {
           word: item.word,
           phonetic: item.phonetic ?? entry?.phonetics ?? "",
-          meaning: entry?.enDefinition ?? `Review the meaning of “${item.word}”.`,
+          meaning:
+            entry?.enDefinition ?? `Review the meaning of “${item.word}”.`,
           imageSrc: image?.src ? dictionary(image.src) : undefined,
           imageAlt: image?.alt ?? item.word,
         };
@@ -148,7 +156,8 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
         <div>
           <h3 className="font-black">Recall the word from its meaning.</h3>
           <p className="text-sm text-slate-500">
-            Think of the answer, then flip the card to check the word, pronunciation, and image.
+            Think of the answer, then flip the card to check the word,
+            pronunciation, and image.
           </p>
           <p className="mt-1 text-xs font-semibold text-green-700">
             Known: {masteredWords.size} of {cards.length}

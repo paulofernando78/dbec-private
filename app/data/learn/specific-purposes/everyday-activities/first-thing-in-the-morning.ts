@@ -6,7 +6,7 @@ export const morningSteps = [
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/alarm-rings.avif?v=1",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/alarm-rings.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/01.mp3",
     alt: "An alarm clock rings beside the bed.",
   },
   {
@@ -16,7 +16,7 @@ export const morningSteps = [
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wake-up.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wake-up.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/02.mp3",
     alt: "Eric wakes up in bed.",
   },
   {
@@ -26,7 +26,7 @@ export const morningSteps = [
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/get-out-of-bed.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/get-out-of-bed.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/03.mp3",
     alt: "Eric gets out of bed.",
   },
   {
@@ -36,17 +36,17 @@ export const morningSteps = [
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/go-into-bathroom.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/go-into-bathroom.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/04.mp3",
     alt: "Eric enters the bathroom.",
   },
   {
     id: "flush-toilet",
-    sentence: "after using the toilet and flushing it,... ",
+    sentence: "After using the toilet and flushing it,... ",
     translation: "Ele dá descarga.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/flush-toilet.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/flush-toilet.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/05.mp3",
     alt: "Eric flushes the toilet.",
   },
   {
@@ -56,77 +56,17 @@ export const morningSteps = [
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wash-hands.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wash-hands.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/06.mp3",
     alt: "Eric washes his hands at the sink.",
   },
   {
-    id: "brush-teeth",
-    sentence: "He brushes his teeth.",
-    translation: "Ele escova os dentes.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/brush-teeth.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/brush-teeth.mp3",
-    alt: "Eric brushes his teeth in front of a mirror.",
-  },
-  {
     id: "shave",
-    sentence: "He shaves.",
+    sentence: "Then , he shaves.",
     translation: "Ele faz a barba.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/shave.avif?v=2",
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/shave.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/07.mp3",
     alt: "Eric shaves in front of a mirror.",
-  },
-  {
-    id: "take-shower",
-    sentence: "He takes a shower.",
-    translation: "Ele toma banho.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/take-shower.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/take-shower.mp3",
-    alt: "Eric takes a shower.",
-  },
-  {
-    id: "get-dressed",
-    sentence: "He gets dressed.",
-    translation: "Ele se veste.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/get-dressed.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/get-dressed.mp3",
-    alt: "Eric puts on his clothes.",
-  },
-  {
-    id: "make-breakfast",
-    sentence: "He makes breakfast.",
-    translation: "Ele prepara o café da manhã.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/make-breakfast.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/make-breakfast.mp3",
-    alt: "Eric prepares breakfast in the kitchen.",
-  },
-  {
-    id: "eat-breakfast",
-    sentence: "He eats breakfast.",
-    translation: "Ele toma o café da manhã.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/eat-breakfast.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/eat-breakfast.mp3",
-    alt: "Eric eats breakfast at the table.",
-  },
-  {
-    id: "leave-home",
-    sentence: "He leaves home.",
-    translation: "Ele sai de casa.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/leave-home.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/leave-home.mp3",
-    alt: "Eric leaves home to begin his day.",
   },
 ];

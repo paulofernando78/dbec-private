@@ -1,7 +1,7 @@
 export const showerSteps = [
   {
     id: "turn-on-water",
-    sentence: "He turns on the water.",
+    sentence: "Eric turns on the water.",
     translation: "Ele liga o chuveiro.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-taking-a-shower/turn-on-water.avif?v=1",
