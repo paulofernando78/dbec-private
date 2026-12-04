@@ -47,6 +47,12 @@ export const deceasedVsDiseased = {
   ],
   quickRule:
     "Deceased é “morto” e tem o som de /s/ mais o final /st/. Diseased é “doente”, tem um /z/ no meio e termina em /zd/.",
+  image: {
+    src: "/media/images/language/vocabulary/which-one/deceased-vs-diseased.avif?v=1",
+    alt: "À esquerda, uma mulher homenageia o avô falecido; à direita, uma jardineira examina folhas doentes.",
+    width: 1080,
+    height: 1350,
+  },
   practice: [
     {
       question: "The family of the ___ man asked for privacy.",

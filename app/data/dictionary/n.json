@@ -970,5 +970,46 @@
         "enDefinition": "To know nothing about."
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "nuclear magnetic resonance",
+        "phonetics": "/ˈnuː.kli.ɚ mæɡˈnet̬.ɪk ˈrez.ən.əns/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A technique that uses magnetic fields to study the structure of molecules and that led to the development of MRI scanning.",
+        "ptDefinition": "Ressonância magnética nuclear; técnica que usa campos magnéticos para estudar a estrutura das moléculas e que levou ao desenvolvimento da ressonância magnética.",
+        "examples": [
+          {
+            "enExample": "Nuclear magnetic resonance was invented in 1945.",
+            "ptExample": "A ressonância magnética nuclear foi inventada em 1945."
+          },
+          {
+            "enExample": "Nuclear magnetic resonance helped scientists map molecular structures.",
+            "ptExample": "A ressonância magnética nuclear ajudou os cientistas a mapear estruturas moleculares."
+          }
+        ],
+        "synonyms": [
+          "NMR"
+        ],
+        "seeAlso": [
+          "MRI",
+          "spectroscopy",
+          "magnetic field"
+        ],
+        "notes": [
+          {
+            "enNote": "In everyday English, the medical scan is usually called an MRI, not NMR.",
+            "ptNote": "No inglês cotidiano, o exame médico geralmente é chamado de MRI, não de NMR."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "nuclear-magnetic-resonance.avif",
+            "alt": "A patient enters an MRI scanner in a medical imaging room."
+          }
+        ]
+      }
+    ]
   }
 ]

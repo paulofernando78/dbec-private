@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { StepRenderer } from "@/components/course/steps/StepRenderer";
 import { levels } from "@/data/learn/course";
@@ -24,7 +25,7 @@ export default function LessonPage() {
     level: routeLevel,
     unit = "1",
     lesson = "1",
-    step = "get-ready",
+    step,
   } = useParams();
   const isTravel = location.pathname.startsWith("/travel/");
   const level = isTravel ? "travel" : (routeLevel ?? "a1");
@@ -76,40 +77,65 @@ export default function LessonPage() {
     navigate(sectionPath);
   };
 
+  const pageHeader = (
+    <PageHeader
+      eyebrow="Learn • Course"
+      title={`${levelData.code} ${levelData.name}`}
+      subtitle={levelData.subtitle}
+      description={levelData.description}
+      footer={`${levelData.units.length} units available`}
+      trail={[
+        {
+          label: isTravel ? "Travel" : "Course",
+          to: isTravel ? "/travel" : "/course",
+        },
+        { label: `${levelData.code} ${levelData.name}`, to: sectionPath },
+        ...(step ? [{ label: lessonData.lesson.title, to: basePath }] : []),
+      ]}
+      trailTitle={step ? current.label : lessonData.lesson.title}
+      variant="level"
+      levelTheme={levelData.theme}
+    />
+  );
+
+  const lessonHeading = (
+    <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
+      <div className="p-4 bg-gray-200">
+        <p className="text-xs font-bold uppercase text-orange-700">
+          Unit {lessonData.unit.number}
+        </p>
+        <h1 className="text-xl font-black">{lessonData.unit.title}</h1>
+      </div>
+      <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
+        <p className="text-xs font-bold uppercase text-orange-700">
+          Lesson {lessonData.lesson.number}
+        </p>
+        <h2 className="text-xl font-black">{lessonData.lesson.title}</h2>
+      </div>
+    </header>
+  );
+
+  if (!step || !lessonData.steps.some((item) => item.slug === step)) {
+    return (
+      <div className="w-full">
+        {pageHeader}
+        {lessonHeading}
+        <div className="mt-4">
+          <TableOfContents
+            items={lessonData.steps.map((item) => ({
+              to: `${basePath}/${item.slug}`,
+              label: item.label,
+            }))}
+          />
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="w-full">
-      <PageHeader
-        eyebrow="Learn • Course"
-        title={`${levelData.code} ${levelData.name}`}
-        subtitle={levelData.subtitle}
-        description={levelData.description}
-        footer={`${levelData.units.length} units available`}
-        trail={[
-          {
-            label: isTravel ? "Travel" : "Course",
-            to: isTravel ? "/travel" : "/course",
-          },
-          { label: `${levelData.code} ${levelData.name}`, to: sectionPath },
-        ]}
-        trailTitle={current.label}
-        variant="level"
-        levelTheme={levelData.theme}
-      />
-
-      <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
-        <div className="p-4 bg-gray-200">
-          <p className="text-xs font-bold uppercase text-orange-700">
-            Unit {lessonData.unit.number}
-          </p>
-          <h1 className="text-xl font-black">{lessonData.unit.title}</h1>
-        </div>
-        <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
-          <p className="text-xs font-bold uppercase text-orange-700">
-            Lesson {lessonData.lesson.number}
-          </p>
-          <h2 className="text-xl font-black">{lessonData.lesson.title}</h2>
-        </div>
-      </header>
+      {pageHeader}
+      {lessonHeading}
 
       <p className="mt-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold mb-12">
         {current.slug.charAt(0).toUpperCase() +
@@ -130,10 +156,10 @@ export default function LessonPage() {
       />
 
       <SequenceNavigation
-        previousLabel={previous?.label ?? `${levelData.code} ${levelData.name}`}
+        previousLabel={previous?.label ?? "Table of Contents"}
         nextLabel={next?.label ?? (isTravel ? "Travel" : "Course")}
         onPrevious={() =>
-          previous ? go(previous.slug) : navigate(sectionPath)
+          previous ? go(previous.slug) : navigate(basePath)
         }
         nextDisabled={nextDisabled}
         onNext={() => {

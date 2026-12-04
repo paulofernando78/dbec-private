@@ -181,12 +181,12 @@ export const Guess = ({ words }: GuessProps) => {
   const meaning = currentWord.meaning ?? selected.enDefinition;
 
   return (
-    <div className="mb-4">
+    <div className="@container mb-4">
       <p className="mb-4">
         <b>Click the letters to reveal the answer.</b>
       </p>
-      <div className="grid grid-cols-2 gap-2 max-[920px]:grid-cols-1">
-        <div className="flex flex-col gap-4 justify-between">
+      <div className="flex min-w-0 flex-col gap-4 @min-[38rem]:flex-row">
+        <div className="flex min-w-0 flex-1 flex-col justify-between gap-4">
           <span className="text-center">
             <b>Word:</b> {currentIndex + 1} | {words.length}
           </span>
@@ -215,7 +215,7 @@ export const Guess = ({ words }: GuessProps) => {
 
         {/* !!! */}
 
-        <div className="flex flex-col items-center gap-4 justify-between">
+        <div className="flex min-w-0 flex-1 flex-col items-center justify-between gap-4">
           {/* STEP 10: Show attempts counter */}
           <span>
             <b>Attempts:</b> {attempts} | {maxAttempts}
@@ -223,24 +223,23 @@ export const Guess = ({ words }: GuessProps) => {
           {/* STEP 11: Display hidden/revealed word */}
           <div className="h-8.75">{message && <span>{message}</span>}</div>
           {/* _ _ _ _ _ */}
-          <span>
-            {selected.word
-              .toUpperCase()
-              .split("")
-              .map((char, index) => (
-                <span
-                  key={index}
-                  className="inline-flex items-center justify-center w-8 text-2xl"
-                >
-                  {char === " "
-                    ? "\u2002"
-                    : !/[A-Z']/.test(char) || usedLetters.includes(char)
+          <div className="flex max-w-full flex-wrap justify-center gap-x-3 gap-y-1">
+            {selected.word.toUpperCase().split(" ").map((word, wordIndex) => (
+              <span key={wordIndex} className="flex whitespace-nowrap">
+                {word.split("").map((char, index) => (
+                  <span
+                    key={index}
+                    className="inline-flex w-8 items-center justify-center text-2xl"
+                  >
+                    {!/[A-Z']/.test(char) || usedLetters.includes(char)
                       ? char
                       : "_"}
-                </span>
-              ))}
-          </span>
-          <div className=" flex flex-wrap justify-center gap-4">
+                  </span>
+                ))}
+              </span>
+            ))}
+          </div>
+          <div className="flex flex-wrap justify-center gap-2">
             {/* STEP 12: Create one button for each letter */}
             {letters.map((letter, index) => (
               <Button

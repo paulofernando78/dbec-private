@@ -113,5 +113,43 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "quantum spin",
+        "phonetics": "/ˈkwɑːn.t̬əm spɪn/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A fundamental property of particles that gives them an intrinsic direction and determines the direction of their magnetic field.",
+        "ptDefinition": "Spin quântico; propriedade fundamental das partículas que lhes dá uma direção intrínseca e determina a direção do seu campo magnético.",
+        "examples": [
+          {
+            "enExample": "Quantum spin determines the direction of a particle’s magnetic field.",
+            "ptExample": "O spin quântico determina a direção do campo magnético de uma partícula."
+          },
+          {
+            "enExample": "Electrons with the same quantum spin can align and create a magnet.",
+            "ptExample": "Elétrons com o mesmo spin quântico podem se alinhar e criar um ímã."
+          }
+        ],
+        "seeAlso": [
+          "quantum mechanics",
+          "electron",
+          "magnetism"
+        ],
+        "notes": [
+          {
+            "enNote": "Despite the name, particles are not actually spinning in space.",
+            "ptNote": "Apesar do nome, as partículas não estão realmente girando no espaço."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "quantum-spin.avif",
+            "alt": "An electron spins around an atomic nucleus."
+          }
+        ]
+      }
+    ]
   }
 ]

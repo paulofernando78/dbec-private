@@ -29,11 +29,13 @@ export type ImageQuizWord = {
 export type ImageQuizProps = {
   questions?: ImageQuizQuestion[];
   words?: ImageQuizWord[];
+  hideInstruction?: boolean;
 };
 
 export const ImageQuiz = ({
   questions: explicitQuestions = [],
   words = [],
+  hideInstruction = false,
 }: ImageQuizProps) => {
   const explicitQuestionsSignature = JSON.stringify(explicitQuestions);
   const wordsSignature = JSON.stringify(words);
@@ -249,9 +251,11 @@ export const ImageQuiz = ({
 
   return (
     <div>
-      <p className="mb-4 font-bold">
-        Look at the pictures. Describe what you see.
-      </p>
+      {!hideInstruction && (
+        <p className="mb-4 font-bold">
+          Look at the pictures. Describe what you see.
+        </p>
+      )}
 
       {completed ? (
         <div className="flex flex-col items-center gap-4 rounded-lg border border-gray-300 p-6">

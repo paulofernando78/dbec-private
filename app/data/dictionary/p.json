@@ -1884,5 +1884,43 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "pole",
+        "phonetics": "/poʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "One of the two ends of a magnet, where the magnetic field is strongest.",
+        "ptDefinition": "Polo; uma das duas extremidades de um ímã, onde o campo magnético é mais forte.",
+        "examples": [
+          {
+            "enExample": "The north pole of one magnet attracts the south pole of another.",
+            "ptExample": "O polo norte de um ímã atrai o polo sul de outro."
+          },
+          {
+            "enExample": "The paper clips stuck to the ends of the magnet’s poles.",
+            "ptExample": "Os clipes de papel grudaram nas extremidades dos polos do ímã."
+          }
+        ],
+        "seeAlso": [
+          "north pole",
+          "south pole",
+          "magnet"
+        ],
+        "notes": [
+          {
+            "enNote": "Opposite poles attract each other, while the same poles repel each other.",
+            "ptNote": "Polos opostos se atraem, enquanto polos iguais se repelem."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "pole.avif",
+            "alt": "Iron filings gather around opposite magnetic poles."
+          }
+        ]
+      }
+    ]
   }
 ]

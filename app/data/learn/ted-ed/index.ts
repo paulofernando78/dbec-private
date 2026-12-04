@@ -14,6 +14,7 @@ import { theUnseenInvitation } from "./the-unseen-invitation";
 import { theAccidentalMainstay } from "./the-accidental-mainstay";
 import { theSilentRaceToTheBrain } from "./the-silent-race-to-the-brain";
 import { howDidPepperEndUpOnEveryDinnerTable } from "./how-did-pepper-end-up-on-every-dinner-table";
+import { thePhysicsOfMagnets } from "./the-physics-of-magnets";
 
 export const authenticContentsTedEdRoutes = {
   // ...
@@ -37,4 +38,6 @@ export const authenticContentsTedEdRoutes = {
   "the-silent-race-to-the-brain": theSilentRaceToTheBrain,
   "how-did-pepper-end-up-on-every-dinner-table":
     howDidPepperEndUpOnEveryDinnerTable,
+  // Sep 24, 2026
+  "the-physics-of-magnets": thePhysicsOfMagnets,
 };

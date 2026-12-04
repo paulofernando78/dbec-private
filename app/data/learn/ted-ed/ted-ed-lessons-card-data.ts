@@ -222,6 +222,26 @@ export const authenticContentTedEdLessonsCardData = {
     publishedAt: "2026-11-12",
     duration: "04:56",
   },
+  // Sep 24, 2026
+  thePhysicsOfMagnets: {
+    href: "/authentic-content/ted-ed/the-physics-of-magnets",
+    label: "The Mystery of Magnetism",
+    description:
+      "How quantum spin explains why some materials are magnetic—and how magnetism powers modern technology.",
+    objective:
+      "Explain how quantum spin determines magnetism and evaluate how magnetic materials are used in modern technology.",
+    usefulLanguage:
+      "This occurs because…; The direction of… determines…; As a result…; The evidence indicates…",
+    vocabulary:
+      "Magnetism, magnetic field, pole, quantum spin, align, unpaired, magnetize, nuclear magnetic resonance",
+    skills:
+      "Authentic listening, scientific explanation, cause-and-effect sequencing, and evidence-based discussion",
+    finalTask:
+      "Explain why a material is or is not magnetic, then discuss one technology that depends on magnetism.",
+    date: "Sep 24, 2026",
+    publishedAt: "2026-09-24",
+    duration: "05:47",
+  },
 };
 
 export const authenticContentTedEdLessons = Object.values(

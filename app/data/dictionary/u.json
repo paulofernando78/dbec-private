@@ -238,5 +238,40 @@
         "enDefinition": "Not yet determined; uncertain."
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "unpaired",
+        "phonetics": "/ʌnˈperd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "Not matched with another particle of the same kind, especially an electron that has no partner in an atom.",
+        "ptDefinition": "Desemparelhado; que não está combinado com outra partícula do mesmo tipo, especialmente um elétron sem par em um átomo.",
+        "examples": [
+          {
+            "enExample": "Iron, nickel and cobalt have unpaired electrons.",
+            "ptExample": "O ferro, o níquel e o cobalto têm elétrons desemparelhados."
+          },
+          {
+            "enExample": "Unpaired electrons can make a material magnetic if they spin in the same direction.",
+            "ptExample": "Elétrons desemparelhados podem tornar um material magnético se girarem na mesma direção."
+          }
+        ],
+        "antonyms": [
+          "paired"
+        ],
+        "seeAlso": [
+          "electron",
+          "pair",
+          "magnetism"
+        ],
+        "imgs": [
+          {
+            "src": "unpaired.avif",
+            "alt": "One electron sits alone beside several electron pairs."
+          }
+        ]
+      }
+    ]
   }
 ]

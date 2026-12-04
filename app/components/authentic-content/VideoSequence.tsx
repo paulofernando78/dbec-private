@@ -335,22 +335,14 @@ export function VideoSequence({
         onClick={() => setIsFullScreen(false)}
       />
       <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto overscroll-contain rounded-xl bg-(--background) p-4 shadow-xl">
-        <header className="flex items-center justify-between gap-4">
-          <div className="min-w-0">
-            <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-              Video activity
-            </p>
-            <h2 className="truncate text-2xl font-black">
-              {instruction ?? "Watch the video"}
-            </h2>
-          </div>
+        <div className="flex justify-end">
           <Button
             icon={<X />}
             ariaLabel="Close video"
             onClick={() => setIsFullScreen(false)}
-            className="size-11! self-start p-1!"
+            className="size-11! p-1!"
           />
-        </header>
+        </div>
 
         <div className="rounded-xl bg-(--surface) p-4">
           <StopsPlayer

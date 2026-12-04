@@ -1433,5 +1433,128 @@
         "enDefinition": "To feel positive about one aspect of something and negative about another."
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "magnetism",
+        "phonetics": "/ˈmæɡ.nə.tɪz.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "The force produced by the movement and spin of electrons, which makes some materials attract or repel other materials.",
+        "ptDefinition": "Magnetismo; força produzida pelo movimento e pelo spin dos elétrons que faz alguns materiais atrair ou repelir outros.",
+        "examples": [
+          {
+            "enExample": "Magnetism is what makes a compass needle point north.",
+            "ptExample": "O magnetismo é o que faz a agulha de uma bússola apontar para o norte."
+          },
+          {
+            "enExample": "The magnetism of the iron was strong enough to lift the paper clips.",
+            "ptExample": "O magnetismo do ferro era forte o suficiente para levantar os clipes de papel."
+          }
+        ],
+        "synonyms": [
+          "magnetic force"
+        ],
+        "seeAlso": [
+          "magnetic field",
+          "magnet",
+          "electron"
+        ],
+        "notes": [
+          {
+            "enNote": "In physics, magnetism is one part of the electromagnetic force.",
+            "ptNote": "Na física, o magnetismo é uma parte da força eletromagnética."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "magnetism.avif",
+            "alt": "A horseshoe magnet attracts small iron objects."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "magnetic field",
+        "phonetics": "/mæɡˈnet̬.ɪk fiːld/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "The invisible area around a magnet or a moving charge where magnetic force can be felt.",
+        "ptDefinition": "Campo magnético; região invisível ao redor de um ímã ou de uma carga em movimento onde se pode sentir a força magnética.",
+        "examples": [
+          {
+            "enExample": "A magnetic field surrounds every magnet.",
+            "ptExample": "Um campo magnético envolve todo ímã."
+          },
+          {
+            "enExample": "The iron filings showed the shape of the magnetic field.",
+            "ptExample": "A limalha de ferro mostrou a forma do campo magnético."
+          }
+        ],
+        "synonyms": [
+          "field"
+        ],
+        "seeAlso": [
+          "magnet",
+          "pole",
+          "magnetic field lines"
+        ],
+        "notes": [
+          {
+            "enNote": "Magnetic field lines are drawn from the north pole to the south pole outside a magnet.",
+            "ptNote": "As linhas do campo magnético são desenhadas do polo norte ao polo sul fora de um ímã."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "magnetic-field.avif",
+            "alt": "Curved field lines loop around a bar magnet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "magnetize",
+        "phonetics": "/ˈmæɡ.nə.taɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "To make a material magnetic, either temporarily or permanently.",
+        "ptDefinition": "Magnetizar; tornar um material magnético, de forma temporária ou permanente.",
+        "examples": [
+          {
+            "enExample": "A strong magnetic field can magnetize a piece of iron.",
+            "ptExample": "Um campo magnético forte pode magnetizar um pedaço de ferro."
+          },
+          {
+            "enExample": "The MRI machine magnetizes the water in our bodies before it maps our tissues.",
+            "ptExample": "A máquina de ressonância magnética magnetiza a água do nosso corpo antes de mapear os tecidos."
+          }
+        ],
+        "synonyms": [
+          "magnetise"
+        ],
+        "seeAlso": [
+          "magnetism",
+          "magnet",
+          "align"
+        ],
+        "notes": [
+          {
+            "enNote": "Magnetize is the American spelling; magnetise is British.",
+            "ptNote": "Magnetize é a grafia americana; magnetise é a britânica."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "magnetize.avif",
+            "alt": "A magnet makes an iron needle attract paper clips."
+          }
+        ]
+      }
+    ]
   }
 ]

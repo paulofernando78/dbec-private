@@ -1103,5 +1103,44 @@
         "enDefinition": "Throughout; everywhere."
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "align",
+        "phonetics": "/əˈlaɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "To move into a straight line or to point in the same direction.",
+        "ptDefinition": "Alinhar; mover para uma linha reta ou apontar na mesma direção.",
+        "examples": [
+          {
+            "enExample": "The electrons align when the material is placed in a strong magnetic field.",
+            "ptExample": "Os elétrons se alinham quando o material é colocado em um campo magnético forte."
+          },
+          {
+            "enExample": "When the electrons align, their tiny fields point the same way.",
+            "ptExample": "Quando os elétrons se alinham, seus campos minúsculos apontam para a mesma direção."
+          }
+        ],
+        "synonyms": [
+          "line up",
+          "straighten"
+        ],
+        "antonyms": [
+          "misalign",
+          "scatter"
+        ],
+        "seeAlso": [
+          "alignment",
+          "magnetize"
+        ],
+        "imgs": [
+          {
+            "src": "align.avif",
+            "alt": "Compass needles point in the same direction near a magnet."
+          }
+        ]
+      }
+    ]
   }
 ]

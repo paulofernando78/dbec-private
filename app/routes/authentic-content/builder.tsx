@@ -8,11 +8,12 @@ import { authenticContentsTedEdRoutes } from "@/data/learn/ted-ed";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { Card } from "@/components/ui/Card";
 import { Image } from "@/components/ui/Image";
 import { List } from "@/components/content/List";
-import { ImageQuiz } from "@/features/exercises/ImageQuiz";
+import { VocabularyModal } from "@/components/authentic-content/VocabularyModal";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
 import { Script } from "@/components/content/Script";
 import { Radio } from "@/features/exercises/Radio";
@@ -57,7 +58,7 @@ const expandMonthName = (date: string) =>
 
 export default function AuthenticContents() {
   const navigate = useNavigate();
-  const { category, slug, step = "before-watching" } = useParams();
+  const { category, slug, step } = useParams();
   const lessonHref = `/authentic-content/${category}/${slug}`;
   const lessonCard =
     category === "ted-ed"
@@ -125,6 +126,25 @@ export default function AuthenticContents() {
     navigate("/authentic-content");
   };
 
+  if (!step || !lessonSteps.some((item) => item.slug === step)) {
+    return (
+      <PageContainer>
+        <PageHeader
+          eyebrow="Learn • TED-Ed"
+          title={lessonCard?.label ?? content.metadata.description}
+          description={lessonCard?.description}
+          trail={[{ label: "TED-Ed", to: "/authentic-content" }]}
+        />
+        <TableOfContents
+          items={lessonSteps.map((item) => ({
+            to: `${basePath}/${item.slug}`,
+            label: item.label,
+          }))}
+        />
+      </PageContainer>
+    );
+  }
+
   const stepContent = {
     "before-watching": (
       <Card className="grid gap-4">
@@ -142,8 +162,10 @@ export default function AuthenticContents() {
     ),
     
     vocabulary: (
-      <Card inset>
-        <ImageQuiz {...content.sections.vocabulary} />
+      <Card className="grid gap-4">
+        <div className="rounded-xl bg-(--background) p-4">
+          <VocabularyModal {...content.sections.vocabulary} />
+        </div>
       </Card>
     ),
 
@@ -247,9 +269,9 @@ export default function AuthenticContents() {
       {stepContent}
 
       <SequenceNavigation
-        previousLabel={previous?.label ?? "TED-Ed"}
+        previousLabel={previous?.label ?? "Table of Contents"}
         nextLabel={next?.label ?? "TED-Ed"}
-        onPrevious={() => previous ? go(previous.slug) : navigate("/authentic-content")}
+        onPrevious={() => previous ? go(previous.slug) : navigate(basePath)}
         onNext={() => next ? go(next.slug) : void finish()}
         ariaLabel="Lesson steps"
         dockScrollToTop

@@ -84,11 +84,7 @@ export function UnitCard({
               return;
             }
 
-            navigate(
-              isCheckpoint
-                ? `${basePath}/unit/${unit.number}/lesson/3/review`
-                : `${basePath}/unit/${unit.number}/lesson/${lessonNumber}/get-ready`,
-            );
+            navigate(`${basePath}/unit/${unit.number}/lesson/${lessonNumber}`);
           },
         };
       }), ...(extraListening ? [{
