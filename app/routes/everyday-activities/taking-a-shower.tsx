@@ -1,9 +1,13 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Audio } from "@/components/ui/Audio";
+import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
 import { showerSteps } from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
 
 export default function TakingAShower() {
+  const language = useEverydayLanguage();
+  const { accent, showPortuguese } = language;
+
   return (
     <PageContainer>
       <PageHeader
@@ -20,6 +24,8 @@ export default function TakingAShower() {
           </p>
           <h2 className="text-2xl font-black">Taking a Shower</h2>
         </div>
+
+        <EverydayLanguageControls {...language} />
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {showerSteps.map((step, index) => (
@@ -41,16 +47,16 @@ export default function TakingAShower() {
               <div className="p-3">
                 <Audio
                   asButton
-                  src={step.audio}
-                  fallbackText={step.sentence}
-                  speechLang="en-US"
-                  ariaLabel={`Play ${step.sentence}`}
+                  src={accent === "us" ? step.audio : everydaySentence(step.sentence, accent)}
+                  fallbackText={everydaySentence(step.sentence, accent)}
+                  speechLang={accent === "us" ? "en-US" : "en-GB"}
+                  ariaLabel={`Play ${everydaySentence(step.sentence, accent)}`}
                   wrapperClassName="!w-full"
                 />
-                <p className="mt-2 font-semibold">{step.sentence}</p>
-                <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                  {step.translation}
-                </p>
+                <p className="mt-2 font-semibold">{everydaySentence(step.sentence, accent)}</p>
+                {showPortuguese && (
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{step.translation}</p>
+                )}
               </div>
             </li>
           ))}

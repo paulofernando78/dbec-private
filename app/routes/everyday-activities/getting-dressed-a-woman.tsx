@@ -1,6 +1,7 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Audio } from "@/components/ui/Audio";
+import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
 import {
   gettingDressedVocabulary,
   lauraOtherOutfitSteps,
@@ -9,6 +10,9 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-woman";
 
 export default function GettingDressedAWoman() {
+  const language = useEverydayLanguage();
+  const { accent, showPortuguese } = language;
+
   return (
     <PageContainer>
       <PageHeader
@@ -27,6 +31,8 @@ export default function GettingDressedAWoman() {
           </p>
         </div>
 
+        <EverydayLanguageControls {...language} />
+
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {lauraDressingSteps.map((item, index) => (
             <li
@@ -38,9 +44,9 @@ export default function GettingDressedAWoman() {
                 </span>
                 <img src={item.image} alt={item.alt} width={768} height={768} loading={index < 3 ? "eager" : "lazy"} className="aspect-square w-full object-cover" />
                 <div className="p-3">
-                  <Audio asButton src={item.audio} fallbackText={item.sentence} speechLang="en-US" ariaLabel={`Play ${item.sentence}`} wrapperClassName="!w-full" />
-                  <p className="mt-2 font-semibold">{item.sentence}</p>
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>
+                  <Audio asButton src={accent === "us" ? item.audio : everydaySentence(item.sentence, accent)} fallbackText={everydaySentence(item.sentence, accent)} speechLang={accent === "us" ? "en-US" : "en-GB"} ariaLabel={`Play ${everydaySentence(item.sentence, accent)}`} wrapperClassName="!w-full" />
+                  <p className="mt-2 font-semibold">{everydaySentence(item.sentence, accent)}</p>
+                  {showPortuguese && <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>}
                 </div>
             </li>
           ))}
@@ -57,9 +63,9 @@ export default function GettingDressedAWoman() {
                 </span>
                 <img src={item.image} alt={item.alt} width={768} height={768} loading="lazy" className="aspect-square w-full object-cover" />
                 <div className="p-3">
-                  <Audio asButton src={item.audio} fallbackText={item.sentence} speechLang="en-US" ariaLabel={`Play ${item.sentence}`} wrapperClassName="!w-full" />
-                  <p className="mt-2 font-semibold">{item.sentence}</p>
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>
+                  <Audio asButton src={accent === "us" ? item.audio : everydaySentence(item.sentence, accent)} fallbackText={everydaySentence(item.sentence, accent)} speechLang={accent === "us" ? "en-US" : "en-GB"} ariaLabel={`Play ${everydaySentence(item.sentence, accent)}`} wrapperClassName="!w-full" />
+                  <p className="mt-2 font-semibold">{everydaySentence(item.sentence, accent)}</p>
+                  {showPortuguese && <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>}
                 </div>
               </li>
             ))}
@@ -77,9 +83,9 @@ export default function GettingDressedAWoman() {
                 </span>
                 <img src={item.image} alt={item.alt} width={768} height={768} loading="lazy" className="aspect-square w-full object-cover" />
                 <div className="p-3">
-                  <Audio asButton src={item.audio} fallbackText={item.sentence} speechLang="en-US" ariaLabel={`Play ${item.sentence}`} wrapperClassName="!w-full" />
-                  <p className="mt-2 font-semibold">{item.sentence}</p>
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>
+                  <Audio asButton src={accent === "us" ? item.audio : everydaySentence(item.sentence, accent)} fallbackText={everydaySentence(item.sentence, accent)} speechLang={accent === "us" ? "en-US" : "en-GB"} ariaLabel={`Play ${everydaySentence(item.sentence, accent)}`} wrapperClassName="!w-full" />
+                  <p className="mt-2 font-semibold">{everydaySentence(item.sentence, accent)}</p>
+                  {showPortuguese && <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>}
                 </div>
               </li>
             ))}

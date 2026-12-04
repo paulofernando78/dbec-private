@@ -1,8 +1,8 @@
 export const morningSteps = [
   {
     id: "alarm-rings",
-    sentence: "His alarm clock rings.",
-    translation: "O despertador dele toca.",
+    sentence: "Eric’s alarm clock rings.",
+    translation: "O despertador do Eric toca.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/alarm-rings.avif?v=1",
     audio:
@@ -11,7 +11,7 @@ export const morningSteps = [
   },
   {
     id: "wake-up",
-    sentence: "He wakes up.",
+    sentence: "... and he wakes up.",
     translation: "Ele acorda.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wake-up.avif?v=2",
@@ -41,7 +41,7 @@ export const morningSteps = [
   },
   {
     id: "flush-toilet",
-    sentence: "He flushes the toilet.",
+    sentence: "after using the toilet and flushing it,... ",
     translation: "Ele dá descarga.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/flush-toilet.avif?v=2",
@@ -51,7 +51,7 @@ export const morningSteps = [
   },
   {
     id: "wash-hands",
-    sentence: "He washes his hands.",
+    sentence: "...he washes his hands.",
     translation: "Ele lava as mãos.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/wash-hands.avif?v=2",

@@ -14,7 +14,7 @@ export default function EverydayActivities() {
         title="Everyday Activities"
         subtitle="English for your daily routine"
         description="Learn useful English through everyday actions and illustrated sequences."
-        footer="57 units across 6 sections • 5 available now"
+        footer={`${everydaySections.reduce((total, section) => total + section.units.length, 0)} units across ${everydaySections.length} sections • ${everydaySections.reduce((total, section) => total + section.units.filter((unit) => unit.href).length, 0)} available now`}
         variant="level"
         levelTheme="amber"
       />

@@ -1,10 +1,14 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Audio } from "@/components/ui/Audio";
+import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
 import { gettingDressedSteps } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-man";
 import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/fasteners";
 
 export default function GettingDressedAMan() {
+  const language = useEverydayLanguage();
+  const { accent, showPortuguese } = language;
+
   return (
     <PageContainer>
       <PageHeader
@@ -21,6 +25,8 @@ export default function GettingDressedAMan() {
           </p>
           <h2 className="text-2xl font-black">Getting Dressed—A Man</h2>
         </div>
+
+        <EverydayLanguageControls {...language} />
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {gettingDressedSteps.map((step, index) => (
@@ -42,16 +48,16 @@ export default function GettingDressedAMan() {
               <div className="p-3">
                 <Audio
                   asButton
-                  src={step.audio}
-                  fallbackText={step.sentence}
-                  speechLang="en-US"
-                  ariaLabel={`Play ${step.sentence}`}
+                  src={accent === "us" ? step.audio : everydaySentence(step.sentence, accent)}
+                  fallbackText={everydaySentence(step.sentence, accent)}
+                  speechLang={accent === "us" ? "en-US" : "en-GB"}
+                  ariaLabel={`Play ${everydaySentence(step.sentence, accent)}`}
                   wrapperClassName="!w-full"
                 />
-                <p className="mt-2 font-semibold">{step.sentence}</p>
-                <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                  {step.translation}
-                </p>
+                <p className="mt-2 font-semibold">{everydaySentence(step.sentence, accent)}</p>
+                {showPortuguese && (
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{step.translation}</p>
+                )}
               </div>
             </li>
           ))}
@@ -75,9 +81,9 @@ export default function GettingDressedAMan() {
                 />
                 <div className="min-w-0">
                   <h4 className="font-bold">{item.name}</h4>
-                  <p className="text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>
+                  {showPortuguese && <p className="text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>}
                   <p className="mt-1 text-sm">{item.sentence}</p>
-                  <p className="text-sm text-slate-600 dark:text-slate-300">{item.sentenceTranslation}</p>
+                  {showPortuguese && <p className="text-sm text-slate-600 dark:text-slate-300">{item.sentenceTranslation}</p>}
                 </div>
               </li>
             ))}
