@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router";
 import { CircleX, LockKeyhole, Search, X } from "lucide-react";
@@ -29,7 +29,15 @@ function HighlightedSnippet({ text, query }: { text: string; query: string }) {
   );
 }
 
-export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
+export function GlobalSearch({
+  closeNavBar,
+  panelContainerRef,
+  triggerClassName,
+}: {
+  closeNavBar: () => void;
+  panelContainerRef?: RefObject<HTMLDivElement | null>;
+  triggerClassName?: string;
+}) {
   const session = useSession();
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -144,18 +152,19 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
         ariaLabel="Search"
         icon={<Search />}
         onClick={() => setIsOpen(true)}
+        className={triggerClassName}
       />
 
       {isOpen &&
         typeof document !== "undefined" &&
         createPortal(
-          <div className="fixed inset-0 z-100 flex items-center justify-center bg-black/45 p-4 backdrop-blur-[2px]">
+          <div className={panelContainerRef ? "absolute left-0 right-0 top-0 z-30" : "fixed inset-0 z-110 flex items-center justify-center bg-black/45 p-4 backdrop-blur-[2px]"}>
             <section
               ref={dialogRef}
               role="dialog"
               aria-modal="true"
               aria-label="Global search"
-              className="flex h-[min(70vh,600px)] w-full max-w-2xl flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300"
+              className={`flex w-full flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 ${panelContainerRef ? "h-[min(70dvh,600px)]" : "h-[min(70vh,600px)] max-w-2xl"}`}
               onKeyDown={(event) => {
                 // Tab circula dentro do modal em vez de vazar para a página.
                 if (event.key === "Tab") {
@@ -325,7 +334,7 @@ export function GlobalSearch({ closeNavBar }: { closeNavBar: () => void }) {
               </div>
             </section>
           </div>,
-          document.body,
+          panelContainerRef?.current ?? document.body,
         )}
     </>
   );

@@ -10,6 +10,7 @@ import { Section } from "@/components/ui/Section";
 import { List } from "@/components/content/List";
 import { JsDosPlayer } from "@/components/games/JsDosPlayer";
 import { GameManualDetails } from "@/components/games/GameManualDetails";
+import { GlobalSearch } from "@/components/layout/GlobalSearch";
 
 import { getGameSlug } from "@/data/content/games/old-pc-games/games-slug";
 import { gamesLucasArtsCardData } from "@/data/content/games/old-pc-games/lucas-arts/games-lucas-arts-card-data";
@@ -35,6 +36,7 @@ export default function GameBuilder() {
   const [progressError, setProgressError] = useState("");
   const [isMapOpen, setIsMapOpen] = useState(false);
   const mapDialogRef = useRef<HTMLDialogElement>(null);
+  const walkthroughSearchRef = useRef<HTMLDivElement>(null);
   const checked = progress?.gameId === gameHref ? progress.checked : undefined;
 
   useEffect(() => {
@@ -162,12 +164,15 @@ export default function GameBuilder() {
 
             <div className="min-w-0 lg:col-start-1 lg:row-start-2">
               {progressError && <p role="alert" className="mb-4">{progressError}</p>}
+              <div ref={walkthroughSearchRef} className="sticky top-4 z-20 flex h-0 justify-end pr-4">
+                <GlobalSearch closeNavBar={() => {}} panelContainerRef={walkthroughSearchRef} triggerClassName="relative top-4" />
+              </div>
               {game.sections.map((section) => {
                 const start = sectionOffset;
                 sectionOffset += section.items.length;
 
                 return (
-                  <Section key={section.id} id={section.id} label={section.title} heading={3} inset={false}>
+                  <Section key={section.id} id={section.id} label={section.title} heading={3} inset={false} titleClassName="pr-12 pb-3">
                     <List
                       type="checkbox"
                       items={section.items}

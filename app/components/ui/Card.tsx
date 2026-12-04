@@ -7,6 +7,7 @@ type CardProps = {
   children: ReactNode;
   className?: string;
   contentClassName?: string;
+  titleClassName?: string;
   maxContent?: boolean;
   inset?: boolean;
 };
@@ -33,6 +34,7 @@ export const Card = ({
   inset = false,
   className = "",
   contentClassName = "",
+  titleClassName = "",
 }: CardProps) => {
   const hasCustomBackground = /(?:^|\s)bg-/.test(className ?? "");
   const lastChild = getLastChild(children);
@@ -56,7 +58,7 @@ export const Card = ({
       ${hasCustomBackground ? "" : "bg-(--surface)"}
       ${maxContent ? "w-fit max-w-full" : ""} ${className}`}
     >
-      {title && <Title className="text-lg font-bold mb-4">{title}</Title>}
+      {title && <Title className={`text-lg font-bold mb-4 ${titleClassName}`}>{title}</Title>}
       {inset ? (
         <div
           className={`rounded-xl bg-(--background) p-4 ${contentClassName}`}

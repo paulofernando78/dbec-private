@@ -10,6 +10,7 @@ type SectionProps = {
   className?: string;
   tocTitle?: string;
   iconClassName?: string;
+  titleClassName?: string;
   tocItemClassName?: string;
   tocContentAfter?: ReactNode;
   showInTableOfContents?: boolean;
@@ -24,6 +25,7 @@ export const Section = ({
   label,
   className = "",
   heading = 2,
+  titleClassName,
   showHeader = true,
   inset = true,
   children,
@@ -34,7 +36,7 @@ export const Section = ({
   return (
     <section id={id} className={`scroll-mt-2 ${className}`}>
       {showHeader ? (
-        <Card title={resolvedLabel} titleAs={`h${heading}`} className="mb-4" inset={inset}>
+        <Card title={resolvedLabel} titleAs={`h${heading}`} titleClassName={titleClassName} className="mb-4" inset={inset}>
           {children}
         </Card>
       ) : (

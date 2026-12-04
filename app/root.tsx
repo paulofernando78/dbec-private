@@ -266,9 +266,11 @@ function AppContent() {
         )}
         <Header />
         <div className="app-content relative">
-          <div className="pointer-events-auto absolute top-4 right-4 z-50">
-            <GlobalSearch closeNavBar={closeNavBar} />
-          </div>
+          {!location.pathname.startsWith("/games/") && (
+            <div className="pointer-events-auto absolute top-4 right-4 z-50">
+              <GlobalSearch closeNavBar={closeNavBar} />
+            </div>
+          )}
           <div
             id="content-scroll"
             className={`app-scrollArea ${isPresentationPage ? "app-scrollArea--document" : ""}`}
