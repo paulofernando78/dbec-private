@@ -1,8 +1,17 @@
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
-import { Audio } from "@/components/ui/Audio";
-import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
+import {
+  EverydayLanguageControls,
+  everydaySentence,
+  everydaySentenceContent,
+  useEverydayLanguage,
+} from "@/components/content/EverydayLanguageControls";
 import { gettingDressedSteps } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-man";
 import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/fasteners";
 
@@ -28,6 +37,13 @@ export default function GettingDressedAMan() {
         </div>
 
         <EverydayLanguageControls {...language} />
+        <EverydayFullAudio
+          unit="unit-4-getting-dressed-a-man"
+          accent={accent}
+          sentences={[...gettingDressedSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {gettingDressedSteps.map((step, index) => (
@@ -47,31 +63,43 @@ export default function GettingDressedAMan() {
                 className="aspect-square w-full object-cover"
               />
               <div className="p-3">
-                <Audio
-                  asButton
-                  src={accent === "us" ? step.audio : everydaySentence(step.sentence, accent)}
-                  fallbackText={everydaySentence(step.sentence, accent)}
-                  speechLang={accent === "us" ? "en-US" : "en-GB"}
-                  ariaLabel={`Play ${everydaySentence(step.sentence, accent)}`}
-                  wrapperClassName="!w-full"
+                <EverydayStepAudio
+                  unit="unit-4-getting-dressed-a-man"
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
                 />
-                <p className="mt-2 font-semibold">{everydaySentence(step.sentence, accent)}</p>
+                <p className="mt-2 font-semibold">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
                 {showPortuguese && (
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{step.translation}</p>
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    {step.translation}
+                  </p>
                 )}
               </div>
             </li>
           ))}
         </ol>
 
-        <section className="mt-6 rounded-xl bg-(--background) p-4" aria-labelledby="fasteners-heading">
-          <h3 id="fasteners-heading" className="text-xl font-black">Fasteners</h3>
+        <section
+          className="mt-6 rounded-xl bg-(--background) p-4"
+          aria-labelledby="fasteners-heading"
+        >
+          <h3 id="fasteners-heading" className="text-xl font-black">
+            Fasteners
+          </h3>
           <p className="mb-4 text-sm text-slate-600 dark:text-slate-300">
             Fechos e formas de prender roupas e acessórios.
           </p>
           <ul className="grid gap-3 sm:grid-cols-2">
             {fasteners.map((item) => (
-              <li key={item.name} className="flex items-start gap-3 rounded-xl bg-(--surface) p-3">
+              <li
+                key={item.name}
+                className="flex items-start gap-3 rounded-xl bg-(--surface) p-3"
+              >
                 <img
                   src={item.image}
                   alt={item.alt}
@@ -82,9 +110,17 @@ export default function GettingDressedAMan() {
                 />
                 <div className="min-w-0">
                   <h4 className="font-bold">{item.name}</h4>
-                  {showPortuguese && <p className="text-sm text-slate-600 dark:text-slate-300">{item.translation}</p>}
+                  {showPortuguese && (
+                    <p className="text-sm text-slate-600 dark:text-slate-300">
+                      {item.translation}
+                    </p>
+                  )}
                   <p className="mt-1 text-sm">{item.sentence}</p>
-                  {showPortuguese && <p className="text-sm text-slate-600 dark:text-slate-300">{item.sentenceTranslation}</p>}
+                  {showPortuguese && (
+                    <p className="text-sm text-slate-600 dark:text-slate-300">
+                      {item.sentenceTranslation}
+                    </p>
+                  )}
                 </div>
               </li>
             ))}

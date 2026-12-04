@@ -23,6 +23,8 @@ type AudioProps = {
   children?: ReactNode;
   showIcon?: boolean;
   asButton?: boolean;
+  showSpeedControl?: boolean;
+  speechRate?: 1 | 0.75;
   pauseAfterFirstMs?: number;
   fallbackText?: string;
   allowSpeechFallback?: boolean;
@@ -115,6 +117,8 @@ export const Audio = ({
   fallbackText,
   allowSpeechFallback = true,
   showPlayerControls = false,
+  showSpeedControl = false,
+  speechRate = 1,
   locked = false,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -283,7 +287,12 @@ export const Audio = ({
         text.slice(chunkStart, chunkEnd),
       );
       utterance.lang = speechLang;
-      utterance.rate = playbackRateRef.current === 1 ? 0.92 : 0.72;
+      utterance.rate =
+        (showSpeedControl || showPlayerControls
+          ? playbackRateRef.current
+          : speechRate) === 1
+          ? 0.92
+          : 0.72;
       utterance.pitch = 1;
       utterance.volume = 1;
       if (voice) utterance.voice = voice;
@@ -639,7 +648,13 @@ export const Audio = ({
           icon={locked ? <Lock /> : icon}
           ariaDisabled={locked || undefined}
           onClick={
-            locked ? undefined : loading ? handleStop : playing ? handlePauseButton : handlePlay
+            locked
+              ? undefined
+              : loading
+                ? handleStop
+                : playing
+                  ? handlePauseButton
+                  : handlePlay
           }
         />
         {playerControls}
@@ -663,6 +678,26 @@ export const Audio = ({
   }
 
   if (asButton) {
+    if (showSpeedControl) {
+      return (
+        <div className={`flex items-center gap-2 ${wrapperClassName ?? ""}`}>
+          <Button
+            ariaLabel={ariaLabel}
+            className="min-w-0 flex-1"
+            icon={content}
+            onClick={
+              loading ? handleStop : playing ? handlePauseButton : handlePlay
+            }
+          />
+          <Button
+            onClick={togglePlaybackRate}
+            pressed={playbackRate === 0.75}
+            ariaLabel={`Playback speed: ${playbackRate === 1 ? "normal" : "slow"}. Click to switch to ${playbackRate === 1 ? "slow" : "normal"}.`}
+            icon={playbackRate === 1 ? <Rabbit /> : <Turtle />}
+          />
+        </div>
+      );
+    }
     return (
       <Button
         ariaLabel={ariaLabel}

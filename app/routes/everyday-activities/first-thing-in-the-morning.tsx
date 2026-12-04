@@ -1,8 +1,17 @@
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
-import { Audio } from "@/components/ui/Audio";
-import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
+import {
+  EverydayLanguageControls,
+  everydaySentence,
+  everydaySentenceContent,
+  useEverydayLanguage,
+} from "@/components/content/EverydayLanguageControls";
 import { morningSteps } from "@/data/learn/specific-purposes/everyday-activities/first-thing-in-the-morning";
 
 export default function FirstThingInTheMorning() {
@@ -27,6 +36,13 @@ export default function FirstThingInTheMorning() {
         </div>
 
         <EverydayLanguageControls {...language} />
+        <EverydayFullAudio
+          unit="unit-1-first-thing-in-the-morning"
+          accent={accent}
+          sentences={[...morningSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {morningSteps.map((step, index) => (
@@ -46,17 +62,21 @@ export default function FirstThingInTheMorning() {
                 className="aspect-square w-full object-cover"
               />
               <div className="p-3">
-                <Audio
-                  asButton
-                  src={accent === "us" ? step.audio : everydaySentence(step.sentence, accent)}
-                  fallbackText={everydaySentence(step.sentence, accent)}
-                  speechLang={accent === "us" ? "en-US" : "en-GB"}
-                  ariaLabel={`Play ${everydaySentence(step.sentence, accent)}`}
-                  wrapperClassName="!w-full"
+                <EverydayStepAudio
+                  unit="unit-1-first-thing-in-the-morning"
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
                 />
-                <p className="mt-2 font-semibold">{everydaySentence(step.sentence, accent)}</p>
+                <p className="mt-2 font-semibold">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
                 {showPortuguese && (
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{step.translation}</p>
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    {step.translation}
+                  </p>
                 )}
               </div>
             </li>
@@ -66,8 +86,8 @@ export default function FirstThingInTheMorning() {
         <div className="mt-5 rounded-xl bg-(--background) p-4">
           <h3 className="font-bold">Preste atenção</h3>
           <p className="mt-1 text-sm">
-            <strong>Wake up</strong> é acordar. <strong>Get out of bed</strong> é sair
-            da cama: são duas ações diferentes na sequência.
+            <strong>Wake up</strong> é acordar. <strong>Get out of bed</strong>{" "}
+            é sair da cama: são duas ações diferentes na sequência.
           </p>
         </div>
       </section>

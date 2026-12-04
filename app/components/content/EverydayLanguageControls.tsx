@@ -1,6 +1,19 @@
 import { useState } from "react";
 
-import { LanguageVariantControls, type EnglishVariant } from "@/components/ui/LanguageVariantControls";
+import {
+  LanguageVariantControls,
+  type EnglishVariant,
+} from "@/components/ui/LanguageVariantControls";
+import type { RichContent } from "@/helpers/content";
+
+export type EverydaySentence = string | RichContent;
+
+const localizeText = (text: string, accent: EnglishVariant) =>
+  accent === "us"
+    ? text
+    : text
+        .replace(/\bpants\b/g, "trousers")
+        .replace(/\bsneakers\b/g, "trainers");
 
 export function useEverydayLanguage() {
   const [accent, setAccent] = useState<EnglishVariant>("us");
@@ -8,9 +21,34 @@ export function useEverydayLanguage() {
   return { accent, setAccent, showPortuguese, setShowPortuguese };
 }
 
-export function everydaySentence(sentence: string, accent: EnglishVariant) {
-  if (accent === "us") return sentence;
-  return sentence.replace(/\bpants\b/g, "trousers").replace(/\bsneakers\b/g, "trainers");
+export function everydaySentence(
+  sentence: EverydaySentence,
+  accent: EnglishVariant,
+) {
+  if (typeof sentence === "string") return localizeText(sentence, accent);
+  return sentence
+    .map((part) =>
+      localizeText(typeof part === "string" ? part : (part.part ?? ""), accent),
+    )
+    .join("");
+}
+
+export function everydaySentenceContent(
+  sentence: EverydaySentence,
+  accent: EnglishVariant,
+): EverydaySentence {
+  if (typeof sentence === "string") return localizeText(sentence, accent);
+  return sentence.map((part) =>
+    typeof part === "string"
+      ? localizeText(part, accent)
+      : {
+          ...part,
+          part:
+            part.part === undefined
+              ? undefined
+              : localizeText(part.part, accent),
+        },
+  );
 }
 
 export function EverydayLanguageControls({
@@ -26,6 +64,6 @@ export function EverydayLanguageControls({
       showPortuguese={showPortuguese}
       onPortugueseChange={setShowPortuguese}
       className="mb-4"
-      />
+    />
   );
 }

@@ -1,8 +1,17 @@
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
-import { Audio } from "@/components/ui/Audio";
-import { EverydayLanguageControls, everydaySentence, useEverydayLanguage } from "@/components/content/EverydayLanguageControls";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
+import {
+  EverydayLanguageControls,
+  everydaySentence,
+  everydaySentenceContent,
+  useEverydayLanguage,
+} from "@/components/content/EverydayLanguageControls";
 import { brushingSteps } from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
 
 export default function BrushingYourTeethFlossing() {
@@ -23,10 +32,19 @@ export default function BrushingYourTeethFlossing() {
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 3
           </p>
-          <h2 className="text-2xl font-black">Brushing Your Teeth / Flossing</h2>
+          <h2 className="text-2xl font-black">
+            Brushing Your Teeth / Flossing
+          </h2>
         </div>
 
         <EverydayLanguageControls {...language} />
+        <EverydayFullAudio
+          unit="unit-3-brushing-your-teeth-flossing"
+          accent={accent}
+          sentences={[...brushingSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {brushingSteps.map((step, index) => (
@@ -46,17 +64,21 @@ export default function BrushingYourTeethFlossing() {
                 className="aspect-square w-full object-cover"
               />
               <div className="p-3">
-                <Audio
-                  asButton
-                  src={accent === "us" ? step.audio : everydaySentence(step.sentence, accent)}
-                  fallbackText={everydaySentence(step.sentence, accent)}
-                  speechLang={accent === "us" ? "en-US" : "en-GB"}
-                  ariaLabel={`Play ${everydaySentence(step.sentence, accent)}`}
-                  wrapperClassName="!w-full"
+                <EverydayStepAudio
+                  unit="unit-3-brushing-your-teeth-flossing"
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
                 />
-                <p className="mt-2 font-semibold">{everydaySentence(step.sentence, accent)}</p>
+                <p className="mt-2 font-semibold">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
                 {showPortuguese && (
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{step.translation}</p>
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    {step.translation}
+                  </p>
                 )}
               </div>
             </li>
@@ -66,9 +88,10 @@ export default function BrushingYourTeethFlossing() {
         <div className="mt-5 rounded-xl bg-(--background) p-4">
           <h3 className="font-bold">Preste atenção</h3>
           <p className="mt-1 text-sm">
-            <strong>Brush your teeth</strong> é escovar os dentes. <strong>Floss</strong> é
-            passar fio dental. Observe a diferença entre <strong>rinse your mouth</strong>
-            e <strong>rinse your toothbrush</strong>.
+            <strong>Brush your teeth</strong> é escovar os dentes.{" "}
+            <strong>Floss</strong> é passar fio dental. Observe a diferença
+            entre <strong>rinse your mouth</strong>e{" "}
+            <strong>rinse your toothbrush</strong>.
           </p>
         </div>
       </section>
