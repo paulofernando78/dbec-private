@@ -70,7 +70,7 @@ export const morningSteps = [
   // 07
   {
     id: "shave",
-    sentence: "Then , he shaves.",
+    sentence: "Then, he shaves.",
     translation: "Ele faz a barba.",
     image:
       "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/shave.avif?v=2",
