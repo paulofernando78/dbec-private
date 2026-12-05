@@ -1,0 +1,95 @@
+import { useState } from "react";
+import {
+  DndContext,
+  KeyboardSensor,
+  PointerSensor,
+  closestCenter,
+  useSensor,
+  useSensors,
+  type DragEndEvent,
+} from "@dnd-kit/core";
+import {
+  SortableContext,
+  arrayMove,
+  sortableKeyboardCoordinates,
+  useSortable,
+  verticalListSortingStrategy,
+} from "@dnd-kit/sortable";
+import { CSS } from "@dnd-kit/utilities";
+import { GripVertical } from "lucide-react";
+
+import { Button } from "@/components/ui/Button";
+
+type SequenceStep = { id: string; image: string; alt: string };
+
+const initialOrder = [3, 0, 5, 1, 6, 2, 4];
+
+function SortableStep({ step }: { step: SequenceStep }) {
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } =
+    useSortable({ id: step.id });
+
+  return (
+    <li
+      ref={setNodeRef}
+      style={{ transform: CSS.Transform.toString(transform), transition }}
+      className={`flex items-center gap-3 rounded-xl bg-(--background) p-2 ${isDragging ? "relative z-10 shadow-lg" : ""}`}
+    >
+      <button
+        type="button"
+        aria-label={`Move ${step.alt}`}
+        className="grid size-10 shrink-0 cursor-grab touch-none place-items-center rounded-lg focus-visible:outline-2 focus-visible:outline-blue-500 active:cursor-grabbing"
+        {...attributes}
+        {...listeners}
+      >
+        <GripVertical aria-hidden="true" className="size-5" />
+      </button>
+      <img src={step.image} alt="" className="size-16 shrink-0 rounded-lg object-cover" />
+      <span className="text-sm font-semibold">{step.alt}</span>
+    </li>
+  );
+}
+
+export function EverydaySequencePractice({ steps }: { steps: readonly SequenceStep[] }) {
+  const [order, setOrder] = useState(() => initialOrder.map((index) => steps[index].id));
+  const [checked, setChecked] = useState(false);
+  const sensors = useSensors(
+    useSensor(PointerSensor),
+    useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
+  );
+  const isCorrect = order.every((id, index) => id === steps[index].id);
+  const stepsById = new Map(steps.map((step) => [step.id, step]));
+
+  const handleDragEnd = ({ active, over }: DragEndEvent) => {
+    if (!over || active.id === over.id) return;
+    setOrder((current) => {
+      const from = current.indexOf(String(active.id));
+      const to = current.indexOf(String(over.id));
+      return from < 0 || to < 0 ? current : arrayMove(current, from, to);
+    });
+    setChecked(false);
+  };
+
+  return (
+    <div>
+      <p className="mb-4">Drag the pictures into the order of Eric’s morning routine.</p>
+      <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
+        <SortableContext items={order} strategy={verticalListSortingStrategy}>
+          <ol className="space-y-2">
+            {order.map((id) => {
+              const step = stepsById.get(id);
+              return step ? <SortableStep key={id} step={step} /> : null;
+            })}
+          </ol>
+        </SortableContext>
+      </DndContext>
+      <div className="mt-4 flex flex-wrap items-center gap-3">
+        <Button onClick={() => setChecked(true)}>Check order</Button>
+        {checked && (
+          <p role="status" className={isCorrect ? "font-semibold text-green-700" : "font-semibold text-red-700"}>
+            {isCorrect ? "That’s the correct order!" : "Not yet. Try moving the pictures again."}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}

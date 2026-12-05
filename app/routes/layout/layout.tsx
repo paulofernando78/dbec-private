@@ -2,6 +2,7 @@ import { Outlet, useOutletContext } from "react-router";
 import { NavBar } from "@/components/layout/NavBar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { StudentNotesPanel } from "@/components/content/StudentNotesPanel";
+import { GlobalSearch } from "@/components/layout/GlobalSearch";
 
 type LayoutContext = {
   isNavBarOpen: boolean;
@@ -28,6 +29,9 @@ export default function Layout() {
     >
       <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
       <main className="relative min-h-0">
+        <div className="absolute right-2 top-0 z-50">
+          <GlobalSearch closeNavBar={closeNavBar} />
+        </div>
         <div
           id="student-notes-panel-host"
           className="pointer-events-none absolute inset-y-0 left-1/2 z-40 w-[calc(100%_-_0.1rem)]

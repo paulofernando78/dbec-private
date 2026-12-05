@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { CalendarDays, Clock } from "lucide-react";
 import { NavigationTrail, type NavigationTrailCrumb } from "./NavigationTrail";
 import { levelGradientClasses, type LevelTheme } from "@/utils/level-theme";
@@ -20,6 +20,7 @@ export type PageHeaderProps = {
   trailTitle?: string;
   variant?: "default" | "level" | "dashboard";
   levelTheme?: LevelTheme;
+  action?: ReactNode;
 };
 
 export const PageHeader = ({
@@ -37,6 +38,7 @@ export const PageHeader = ({
   trailTitle,
   variant = "default",
   levelTheme = "amber",
+  action,
 }: PageHeaderProps) => {
   const isLevel = variant === "level";
   const isDashboard = variant === "dashboard";
@@ -90,6 +92,7 @@ export const PageHeader = ({
             : "bg-linear-to-br from-gray-200 to-gray-300 p-4"
       } ${isDashboard ? "" : isLevel ? levelGradientClasses[levelTheme] : ""}`}
     >
+      {action && <div className="absolute right-4 top-4 z-20">{action}</div>}
       {!isDashboard && (
         <>
           <span
@@ -112,7 +115,7 @@ export const PageHeader = ({
       )}
 
       <div
-        className={`relative z-10 ${image ? "flex items-start gap-2 sm:gap-4" : ""}`}
+        className={`relative z-10 ${image ? "flex items-start gap-2 sm:gap-4" : ""} ${action ? "pr-12" : ""}`}
       >
         {image && (
           <img

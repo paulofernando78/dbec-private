@@ -41,7 +41,6 @@ import { BrandLogo } from "./components/layout/BrandLogo";
 import { Card } from "./components/ui/Card";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
-import { GlobalSearch } from "./components/layout/GlobalSearch";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -265,12 +264,7 @@ function AppContent() {
           </Card>
         )}
         <Header />
-        <div className="app-content relative">
-          {!location.pathname.startsWith("/games/") && (
-            <div className="pointer-events-auto absolute top-4 right-4 z-50">
-              <GlobalSearch closeNavBar={closeNavBar} />
-            </div>
-          )}
+        <div className="app-content">
           <div
             id="content-scroll"
             className={`app-scrollArea ${isPresentationPage ? "app-scrollArea--document" : ""}`}

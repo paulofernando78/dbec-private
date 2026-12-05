@@ -13,6 +13,8 @@ import {
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
 import { morningSteps } from "@/data/learn/specific-purposes/everyday-activities/first-thing-in-the-morning";
+import { EverydaySequencePractice } from "@/components/content/EverydaySequencePractice";
+import { FlipCards } from "@/components/content/FlipCards";
 
 export default function FirstThingInTheMorning() {
   const language = useEverydayLanguage();
@@ -90,6 +92,20 @@ export default function FirstThingInTheMorning() {
             é sair da cama: são duas ações diferentes na sequência.
           </p>
         </div>
+      </section>
+      <section className="mt-4 rounded-xl bg-(--surface) p-4 sm:p-6">
+        <h2 className="mb-4 text-2xl font-black">Practice</h2>
+        <h3 className="mb-3 text-lg font-bold">Put the morning routine in order</h3>
+        <EverydaySequencePractice steps={morningSteps} />
+        <h3 className="mb-3 mt-8 text-lg font-bold">Retell the routine</h3>
+        <p className="mb-4">Look at each picture. Say what happens, then flip the card to check.</p>
+        <FlipCards
+          cards={morningSteps.map((step) => ({
+            frontImg: step.image,
+            frontAlt: step.alt,
+            backContent: step.alt,
+          }))}
+        />
       </section>
       <EverydayLessonNavigation currentHref="/everyday-activities/first-thing-in-the-morning" />
     </PageContainer>
