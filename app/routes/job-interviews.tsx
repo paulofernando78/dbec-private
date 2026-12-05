@@ -1,5 +1,8 @@
+import { ChevronRight } from "lucide-react";
+
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
+import { AudioPlayer } from "@/components/ui/AudioPlayer";
 import { Card } from "@/components/ui/Card";
 import { TextArea } from "@/components/ui/TextArea";
 import {
@@ -32,9 +35,10 @@ export default function JobInterviews() {
         <p className="leading-relaxed">
           Esta página reúne as perguntas mais comuns em entrevistas de emprego e
           respostas possíveis em inglês. Leia a tradução de cada pergunta, veja
-          as expressões úteis e adapte as respostas à sua realidade. A ideia não
-          é decorar: é entender o que o entrevistador quer ouvir e responder com
-          naturalidade.
+          as expressões úteis e abra o exemplo da sua área — desenvolvedor,
+          cozinheiro, mercado financeiro, vendas ou enfermagem. A ideia não é
+          decorar: é entender o que o entrevistador quer ouvir e adaptar as
+          respostas à sua realidade.
         </p>
       </Card>
 
@@ -75,23 +79,37 @@ export default function JobInterviews() {
                 </p>
               </header>
 
-              <div className="p-4">
+              <div className="p-4 mb-6">
                 <p className="text-xs font-bold uppercase text-orange-700">
-                  Respostas possíveis
+                  Respostas possíveis por área
                 </p>
-                <ul className="mt-2 grid gap-2">
-                  {possibleAnswers.map(({ text, note }) => (
-                    <li
-                      key={text}
-                      className="rounded-xl bg-(--background) p-4 leading-relaxed"
+                <div className="mt-2 grid gap-2">
+                  {possibleAnswers.map(({ profession, text, note }) => (
+                    <details
+                      key={profession}
+                      className="group rounded-xl bg-(--background) p-4 leading-relaxed"
                     >
-                      <p>{text}</p>
+                      <summary className="flex cursor-pointer list-none items-center gap-2 mb-3 font-bold [&::-webkit-details-marker]:hidden">
+                        <ChevronRight
+                          aria-hidden="true"
+                          className="size-5 shrink-0 transition-transform group-open:rotate-90"
+                        />
+                        {profession}
+                      </summary>
+                      {/* Sem MP3 ainda: o AudioPlayer usa a voz do navegador. */}
+                      <AudioPlayer
+                        src=""
+                        fallbackText={text}
+                        ariaLabel={`Ouvir a resposta de ${profession}`}
+                        withBottomMargin={false}
+                      />
+                      <p className="mt-4">{text}</p>
                       <p className="mt-2 text-sm text-slate-500">
                         <strong>Nota:</strong> {note}
                       </p>
-                    </li>
+                    </details>
                   ))}
-                </ul>
+                </div>
 
                 <div className="mt-4 rounded-xl bg-(--background) p-4">
                   <p className="text-xs font-bold uppercase text-orange-700">
