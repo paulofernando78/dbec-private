@@ -1,7 +1,6 @@
-import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
-import { createPortal } from "react-dom";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router";
-import { CircleX, LockKeyhole, Search, X } from "lucide-react";
+import { LockKeyhole, Search, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
@@ -31,11 +30,9 @@ function HighlightedSnippet({ text, query }: { text: string; query: string }) {
 
 export function GlobalSearch({
   closeNavBar,
-  panelContainerRef,
   triggerClassName,
 }: {
   closeNavBar: () => void;
-  panelContainerRef?: RefObject<HTMLDivElement | null>;
   triggerClassName?: string;
 }) {
   const session = useSession();
@@ -45,47 +42,34 @@ export function GlobalSearch({
   // O índice é grande e só serve quando alguém busca: carrega no primeiro uso.
   const [index, setIndex] = useState<readonly SearchItem[] | null>(null);
   const [isIndexLoading, setIsIndexLoading] = useState(false);
-  // Guarda a requisição em andamento: fechar o modal não cancela o download, ele
-  // só termina na próxima abertura.
+  // O painel de resultados ocupa a tela toda: altura medida a partir da posição
+  // real dele até o fim da viewport.
+  const [panelHeight, setPanelHeight] = useState<number>();
+  // Guarda a requisição em andamento: fechar o painel não cancela o download.
   const isIndexRequested = useRef(false);
   const { entries: dictionaryEntries, isLoading: isDictionaryLoading } =
     useDictionaryLookup(query);
+  const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-  const dialogRef = useRef<HTMLElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
-  const previousFocusRef = useRef<HTMLElement | null>(null);
+  const panelRef = useRef<HTMLElement>(null);
   const navigate = useNavigate();
 
-  // Fecha e devolve o foco para onde ele estava antes de abrir (o gatilho ou o
-  // atalho de teclado).
   useEffect(() => {
-    if (isOpen) {
-      previousFocusRef.current =
-        document.activeElement instanceof HTMLElement
-          ? document.activeElement
-          : null;
-      return;
-    }
-
-    previousFocusRef.current?.focus();
-    previousFocusRef.current = null;
-  }, [isOpen]);
-
-  useEffect(() => {
-    if (!isOpen || index || isIndexRequested.current) return;
+    if (!query.trim() || index || isIndexRequested.current) return;
 
     isIndexRequested.current = true;
     setIsIndexLoading(true);
 
-    // O índice é público e imutável: não há o que cancelar ao fechar o modal.
+    // O índice é público e imutável: não há o que cancelar ao fechar o painel.
     void import("@/search/index-data")
       .then(({ searchIndex }) => setIndex(searchIndex))
       .catch(() => {
-        // Falhou o carregamento: o modal continua abrindo, sem resultados.
+        // Falhou o carregamento: o painel continua abrindo, sem resultados.
         setIndex([]);
       })
       .finally(() => setIsIndexLoading(false));
-  }, [isOpen, index]);
+  }, [query, index]);
 
   const results = useMemo(
     () => (index ? searchSite(query, index) : []),
@@ -101,15 +85,32 @@ export function GlobalSearch({
     items?.[activeIndex]?.scrollIntoView({ block: "nearest" });
   }, [activeIndex, results]);
 
+  // O painel acompanha o campo: clique fora (ou Esc) fecha.
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handlePointerDown = (event: MouseEvent | TouchEvent) => {
+      if (containerRef.current?.contains(event.target as Node)) return;
+      setIsOpen(false);
+    };
+
+    document.addEventListener("mousedown", handlePointerDown);
+    document.addEventListener("touchstart", handlePointerDown);
+    return () => {
+      document.removeEventListener("mousedown", handlePointerDown);
+      document.removeEventListener("touchstart", handlePointerDown);
+    };
+  }, [isOpen]);
+
   const close = () => {
     setIsOpen(false);
     setQuery("");
     setActiveIndex(0);
+    inputRef.current?.blur();
   };
 
   const selectResult = (item: SearchItem) => {
-    // Cadeado = precisa entrar. Sem sessão, fecha a busca e abre o login; o
-    // mesmo evento que a navbar e as aulas usam.
+    // Cadeado = precisa entrar. Sem sessão, fecha a busca e abre o login; o mesmo evento que a navbar e as aulas usam.
     if (item.locked && !session) {
       close();
       closeNavBar();
@@ -133,209 +134,225 @@ export function GlobalSearch({
     const handleShortcut = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
-        setIsOpen((current) => !current);
+        setIsOpen(true);
+        inputRef.current?.focus();
+        inputRef.current?.select();
       }
     };
     window.addEventListener("keydown", handleShortcut);
     return () => window.removeEventListener("keydown", handleShortcut);
   }, []);
 
-  useEffect(() => {
-    if (isOpen) inputRef.current?.focus();
-  }, [isOpen]);
-
   useEffect(() => setActiveIndex(0), [query]);
 
+  const isPanelOpen = isOpen && Boolean(query.trim());
+
+  // Altura do painel: vai da posição real dele até o rodapé, usando o mesmo
+  // respiro que existe entre o card da busca e o topo do painel.
+  useLayoutEffect(() => {
+    const panel = panelRef.current;
+    const container = containerRef.current;
+
+    if (!isPanelOpen || !panel) {
+      setPanelHeight(undefined);
+      return;
+    }
+
+    const updateHeight = () => {
+      const panelTop = panel.getBoundingClientRect().top;
+
+      // Gap visual de cima: do card que envolve a busca (quando existe) até o
+      // painel. É esse valor que repetimos embaixo para ficar uniforme.
+      const parent = container?.parentElement ?? null;
+      const reference =
+        parent &&
+        getComputedStyle(parent).backgroundColor !== "rgba(0, 0, 0, 0)"
+          ? parent
+          : container;
+      const topGap = reference
+        ? Math.max(panelTop - reference.getBoundingClientRect().bottom, 0)
+        : 0;
+
+      const viewport = window.visualViewport;
+      const viewportBottom = viewport
+        ? viewport.offsetTop + viewport.height
+        : window.innerHeight;
+      // O painel nunca passa do footer nem é cortado pelo container principal.
+      const footerTop = document
+        .querySelector("footer")
+        ?.getBoundingClientRect().top;
+      const mainBottom = container
+        ?.closest("main")
+        ?.getBoundingClientRect().bottom;
+      const panelBottom = Math.min(
+        viewportBottom,
+        (footerTop ?? viewportBottom) - topGap,
+        mainBottom ?? viewportBottom,
+      );
+
+      setPanelHeight(Math.max(panelBottom - panelTop, 0));
+    };
+
+    updateHeight();
+    window.addEventListener("resize", updateHeight);
+    window.visualViewport?.addEventListener("resize", updateHeight);
+    return () => {
+      window.removeEventListener("resize", updateHeight);
+      window.visualViewport?.removeEventListener("resize", updateHeight);
+    };
+  });
+
   return (
-    <>
-      <Button
-        ariaLabel="Search"
-        icon={<Search />}
-        onClick={() => setIsOpen(true)}
-        className={triggerClassName}
-      />
+    <div ref={containerRef} className={`relative ${triggerClassName ?? ""}`}>
+      <div className="flex w-full min-w-0 items-center gap-2">
+        <Button
+          ariaLabel="Search"
+          icon={<Search />}
+          onClick={() => {
+            setIsOpen(true);
+            inputRef.current?.focus();
+          }}
+        />
+        <input
+          ref={inputRef}
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          onFocus={() => setIsOpen(true)}
+          placeholder="Search…"
+          aria-label="Search all content"
+          role="combobox"
+          aria-expanded={isPanelOpen}
+          aria-controls="global-search-results"
+          aria-autocomplete="list"
+          className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-(--background) px-3 py-2 text-sm outline-none transition-shadow placeholder:text-slate-400 focus:ring-2 focus:ring-blue-500/40 dark:border-slate-700"
+          onKeyDown={(event) => {
+            if (event.key === "Escape") {
+              if (query) {
+                setQuery("");
+                inputRef.current?.focus();
+              } else {
+                close();
+              }
+            }
+            if (event.key === "ArrowDown") {
+              event.preventDefault();
+              setActiveIndex((index) =>
+                Math.min(index + 1, results.length - 1),
+              );
+            }
+            if (event.key === "ArrowUp") {
+              event.preventDefault();
+              setActiveIndex((index) => Math.max(index - 1, 0));
+            }
+            if (event.key === "Enter" && results[activeIndex])
+              selectResult(results[activeIndex]);
+          }}
+        />
+        <Button
+          ariaLabel="Clear search"
+          icon={<X />}
+          onClick={() => {
+            setQuery("");
+            inputRef.current?.focus();
+          }}
+        />
+      </div>
 
-      {isOpen &&
-        typeof document !== "undefined" &&
-        createPortal(
-          <div className={panelContainerRef ? "absolute left-0 right-0 top-0 z-30" : "fixed inset-0 z-110 flex items-center justify-center bg-black/45 p-4 backdrop-blur-[2px]"}>
-            <section
-              ref={dialogRef}
-              role="dialog"
-              aria-modal="true"
-              aria-label="Global search"
-              className={`flex w-full flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 ${panelContainerRef ? "h-[min(70dvh,600px)]" : "h-[min(70vh,600px)] max-w-2xl"}`}
-              onKeyDown={(event) => {
-                // Tab circula dentro do modal em vez de vazar para a página.
-                if (event.key === "Tab") {
-                  const focusables =
-                    dialogRef.current?.querySelectorAll<HTMLElement>(
-                      'button:not([disabled]), input:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
-                    );
-
-                  if (focusables?.length) {
-                    const first = focusables[0];
-                    const last = focusables[focusables.length - 1];
-
-                    if (event.shiftKey && document.activeElement === first) {
-                      event.preventDefault();
-                      last.focus();
-                    } else if (
-                      !event.shiftKey &&
-                      document.activeElement === last
-                    ) {
-                      event.preventDefault();
-                      first.focus();
-                    }
-                  }
-                }
-                if (event.key === "Escape") {
-                  if (query) {
-                    setQuery("");
-                    inputRef.current?.focus();
-                  } else {
-                    close();
-                  }
-                }
-                if (event.key === "ArrowDown") {
-                  event.preventDefault();
-                  setActiveIndex((index) =>
-                    Math.min(index + 1, results.length - 1),
-                  );
-                }
-                if (event.key === "ArrowUp") {
-                  event.preventDefault();
-                  setActiveIndex((index) => Math.max(index - 1, 0));
-                }
-                if (event.key === "Enter" && results[activeIndex])
-                  selectResult(results[activeIndex]);
-              }}
-            >
-              <div className="flex items-center gap-3 border-b border-slate-200 p-3 dark:border-slate-700">
-                <Search className="size-5 shrink-0 text-slate-400" />
-                <input
-                  ref={inputRef}
-                  value={query}
-                  onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Search the site…"
-                  aria-label="Search all content"
-                  className="min-w-0 flex-1 bg-transparent py-2 text-lg outline-none placeholder:text-slate-400"
-                />
-                {query && (
-                  <Button
-                    ariaLabel="Clear search"
-                    icon={<CircleX />}
-                    onClick={() => {
-                      setQuery("");
-                      inputRef.current?.focus();
-                    }}
-                    className="size-10! p-0.75!"
-                  />
-                )}
-                <Button
-                  ariaLabel="Close search"
-                  icon={<X />}
-                  onClick={close}
-                  className="size-10! p-0.75!"
-                />
-              </div>
-              <div className="min-h-0 flex-1 overflow-y-auto p-2">
-                {!query.trim() && (
-                  <p className="p-6 text-center text-slate-500">
-                    Type any word to search across the site.
-                  </p>
-                )}
-                {query.trim() && isIndexLoading && (
-                  <p className="px-4 py-2 text-sm text-slate-500">
-                    Loading the search index…
-                  </p>
-                )}
-                {query.trim() && isDictionaryLoading && (
-                  <p className="px-4 py-2 text-sm text-slate-500">
-                    Checking Dictionary…
-                  </p>
-                )}
-                {dictionaryEntries.length > 0 && (
-                  <section className="mb-3">
-                    <h2 className="px-2 pb-2 text-xs font-black uppercase tracking-wider text-blue-600 dark:text-blue-400">
-                      Dictionary
-                    </h2>
-                    <div className="grid gap-2">
-                      {dictionaryEntries.map((entry) => (
-                        <DictionaryWordCard key={entry.word} entry={entry} />
-                      ))}
-                    </div>
-                  </section>
-                )}
-                {query.trim() &&
-                  index &&
-                  !isIndexLoading &&
-                  !isDictionaryLoading &&
-                  !dictionaryEntries.length &&
-                  !results.length && (
-                    <p className="p-6 text-center text-slate-500">
-                      No results found.
-                    </p>
-                  )}
-                {!!results.length && (
-                  <h2 className="px-2 pb-1 pt-2 text-xs font-black uppercase tracking-wider text-slate-500">
-                    Site results
-                  </h2>
-                )}
-                <div ref={resultsRef} className="grid gap-2">
-                  {results.map((item, resultIndex) => {
-                    // Cadeado = precisa entrar. Continua clicável para abrir o
-                    // login, por isso `ariaDisabled` e não `disabled`.
-                    const isLocked = Boolean(item.locked) && !session;
-
-                    return (
-                      <Button
-                        key={`${item.href}-${item.category}-${item.title}-${resultIndex}`}
-                        ariaLabel={
-                          isLocked
-                            ? `Locked: ${item.title}`
-                            : `Open ${item.title}`
-                        }
-                        variant="list"
-                        pressed={resultIndex === activeIndex}
-                        ariaDisabled={isLocked}
-                        onClick={() => selectResult(item)}
-                        className={`bg-(--background) p-3! ${isLocked ? "opacity-70" : ""}`}
-                      >
-                        <span
-                          onMouseEnter={() => setActiveIndex(resultIndex)}
-                          className="block w-full"
-                        >
-                          <span className="mb-1 block text-xs font-black uppercase tracking-wide text-blue-600 dark:text-blue-400">
-                            {item.category}
-                          </span>
-                          <span className="flex items-center gap-1.5 font-black text-(--text-color)">
-                            {isLocked && (
-                              <LockKeyhole
-                                className="size-3.5 shrink-0"
-                                aria-hidden="true"
-                              />
-                            )}
-                            {item.title}
-                          </span>
-                          {item.snippet && (
-                            <span className="mt-1 block text-sm font-normal whitespace-normal text-slate-500">
-                              <HighlightedSnippet
-                                text={item.snippet}
-                                query={query}
-                              />
-                            </span>
-                          )}
-                        </span>
-                      </Button>
-                    );
-                  })}
+      {isPanelOpen && (
+        <section
+          ref={panelRef}
+          id="global-search-results"
+          aria-label="Search results"
+          style={{ height: panelHeight }}
+          className="absolute -left-4 -right-4 top-15 z-60 mt-3 flex flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 dark:ring-slate-700"
+        >
+          <div className="min-h-0 flex-1 overflow-y-auto p-2">
+            {isIndexLoading && (
+              <p className="px-4 py-2 text-sm text-slate-500">
+                Loading the search index…
+              </p>
+            )}
+            {isDictionaryLoading && (
+              <p className="px-4 py-2 text-sm text-slate-500">
+                Checking Dictionary…
+              </p>
+            )}
+            {dictionaryEntries.length > 0 && (
+              <section className="mb-3">
+                <h2 className="px-2 pb-2 text-xs font-black uppercase tracking-wider text-blue-600 dark:text-blue-400">
+                  Dictionary
+                </h2>
+                <div className="grid gap-2">
+                  {dictionaryEntries.map((entry) => (
+                    <DictionaryWordCard key={entry.word} entry={entry} />
+                  ))}
                 </div>
-              </div>
-            </section>
-          </div>,
-          panelContainerRef?.current ?? document.body,
-        )}
-    </>
+              </section>
+            )}
+            {index &&
+              !isIndexLoading &&
+              !isDictionaryLoading &&
+              !dictionaryEntries.length &&
+              !results.length && (
+                <p className="p-6 text-center text-slate-500">
+                  No results found.
+                </p>
+              )}
+            {!!results.length && (
+              <h2 className="px-2 pb-1 pt-2 text-xs font-black uppercase tracking-wider text-slate-500">
+                Site results
+              </h2>
+            )}
+            <div ref={resultsRef} className="grid gap-2">
+              {results.map((item, resultIndex) => {
+                // Cadeado = precisa entrar. Continua clicável para abrir o
+                // login, por isso `ariaDisabled` e não `disabled`.
+                const isLocked = Boolean(item.locked) && !session;
+
+                return (
+                  <Button
+                    key={`${item.href}-${item.category}-${item.title}-${resultIndex}`}
+                    ariaLabel={
+                      isLocked ? `Locked: ${item.title}` : `Open ${item.title}`
+                    }
+                    variant="list"
+                    pressed={resultIndex === activeIndex}
+                    ariaDisabled={isLocked}
+                    onClick={() => selectResult(item)}
+                    className={`bg-(--background) p-3! ${isLocked ? "opacity-70" : ""}`}
+                  >
+                    <span
+                      onMouseEnter={() => setActiveIndex(resultIndex)}
+                      className="block w-full"
+                    >
+                      <span className="mb-1 block text-xs font-black uppercase tracking-wide text-blue-600 dark:text-blue-400">
+                        {item.category}
+                      </span>
+                      <span className="flex items-center gap-1.5 font-black text-(--text-color)">
+                        {isLocked && (
+                          <LockKeyhole
+                            className="size-3.5 shrink-0"
+                            aria-hidden="true"
+                          />
+                        )}
+                        {item.title}
+                      </span>
+                      {item.snippet && (
+                        <span className="mt-1 block text-sm font-normal whitespace-normal text-slate-500">
+                          <HighlightedSnippet
+                            text={item.snippet}
+                            query={query}
+                          />
+                        </span>
+                      )}
+                    </span>
+                  </Button>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+    </div>
   );
 }

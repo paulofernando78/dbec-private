@@ -1,9 +1,10 @@
-import { GraduationCap, Presentation } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 import {
   offlineAvatarClasses,
   onlineAvatarClasses,
   type AvatarRole,
 } from "@/utils/avatar-theme";
+import { TeacherAvatarIcon } from "@/components/ui/TeacherAvatarIcon";
 
 type AccountSummaryProps = {
   name: string;
@@ -24,7 +25,7 @@ export const AccountSummary = ({ name, subtitle, role, online = false, className
         className={`flex size-10 shrink-0 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
         aria-hidden="true"
       >
-        {role === "teacher" ? <Presentation className="size-5" /> : <GraduationCap className="size-5" />}
+        {role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap className="size-5" />}
       </span>
 
       <div className="leading-tight whitespace-nowrap">

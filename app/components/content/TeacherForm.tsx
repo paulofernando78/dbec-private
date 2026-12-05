@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Eye, Trash2, UserCheck, UserRound, Users, UserX } from "lucide-react";
+import { Eye, Trash2, UserCheck, Users, UserX } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
@@ -7,6 +7,7 @@ import { FeedbackModal } from "@/components/ui/FeedbackModal";
 import { IconAction } from "@/components/ui/IconAction";
 import { Modal } from "@/components/ui/Modal";
 import { SearchField } from "@/components/ui/SearchField";
+import { TeacherAvatarIcon } from "@/components/ui/TeacherAvatarIcon";
 import { useElementHeight } from "@/hooks/useElementHeight";
 import {
   offlineAvatarClasses,
@@ -327,7 +328,6 @@ export const TeacherForm = ({
                         role="teacher"
                         online={isOnline}
                         title={isOnline ? "Online" : "Offline"}
-                        isAdmin
                       />
                       <span className="block min-w-0 flex-1">
                         <span
@@ -684,12 +684,10 @@ const TeacherAvatar = ({
   role,
   online,
   title,
-  isAdmin = false,
 }: {
   role: AvatarRole;
   online: boolean;
   title: string;
-  isAdmin?: boolean;
 }) => {
   const colors = online ? onlineAvatarClasses[role] : offlineAvatarClasses;
 
@@ -699,11 +697,8 @@ const TeacherAvatar = ({
       title={title}
       aria-label={title}
     >
-      {isAdmin ? (
-        <UserRound className="size-5" aria-hidden="true" />
-      ) : (
-        <Users className="size-5" aria-hidden="true" />
-      )}
+      <TeacherAvatarIcon />
     </span>
   );
 };
+

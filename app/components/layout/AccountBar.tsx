@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
-import { Eye, GraduationCap, Presentation } from "lucide-react";
+import { Eye, GraduationCap } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
 import { Button } from "@/components/ui/Button";
+import { TeacherAvatarIcon } from "@/components/ui/TeacherAvatarIcon";
 import { useSession } from "@/hooks/useSession";
-import { onlineAvatarClasses } from "@/utils/avatar-theme";
+import { offlineAvatarClasses, onlineAvatarClasses, type AvatarRole } from "@/utils/avatar-theme";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
 
 type SelectedStudent = {
@@ -112,8 +113,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
   if (!session) return null;
 
   const dashboardPath = session.dashboardPath ?? "/dashboard";
-  // Aluno vê os próprios dias e horário de aula; professor vê as contagens
-  // de professores e alunos logados. Nunca a data/hora atual.
+  // Aluno vê os próprios dias e horário de aula; professor vê as contagens de professores e alunos logados. Nunca a data/hora atual.
   const studentSchedule = [session.schedule, session.time]
     .filter(Boolean)
     .join(" · ");
@@ -140,23 +140,23 @@ export const AccountBar = ({ className }: { className?: string }) => {
           className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
           aria-hidden="true"
         >
-          {session.role === "teacher" ? <Presentation className="size-5" /> : <GraduationCap className="size-5" />}
+          {session.role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap className="size-5" />}
         </span>
         <div className="leading-tight whitespace-nowrap">
-          <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
-            {session.displayName}
-          </p>
-          {session.role === "student" ? (
-            studentSchedule && (
-              <p className="text-xs text-gray-500 dark:text-gray-400">
-                {studentSchedule}
-              </p>
-            )
-          ) : (
+          <div className="flex items-center gap-2">
+            <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
+              {session.displayName}
+            </p>
+            {session.role === "teacher" && (
+              <span className="inline-flex items-center gap-1.5">
+                <PresenceAvatar role="teacher" count={connectedTeacherCount} />
+                <PresenceAvatar role="student" count={connectedStudentCount} />
+              </span>
+            )}
+          </div>
+          {session.role === "student" && studentSchedule && (
             <p className="text-xs text-gray-500 dark:text-gray-400">
-              T: <span className="font-bold tabular-nums">{connectedTeacherCount}</span>
-              {" · "}
-              S: <span className="font-bold tabular-nums">{connectedStudentCount}</span>
+              {studentSchedule}
             </p>
           )}
         </div>
@@ -173,5 +173,41 @@ export const AccountBar = ({ className }: { className?: string }) => {
         />
       )}
     </div>
+  );
+};
+
+// Contagem de quem está logado, com o avatar do papel: azul para professores
+// e verde para alunos quando há alguém; cinza quando a contagem é zero.
+const PresenceAvatar = ({
+  role,
+  count,
+}: {
+  role: AvatarRole;
+  count: number;
+}) => {
+  const online = count > 0;
+  const colors = online ? onlineAvatarClasses[role] : offlineAvatarClasses;
+  const label =
+    role === "teacher"
+      ? `${count} teacher${count === 1 ? "" : "s"} online`
+      : `${count} student${count === 1 ? "" : "s"} online`;
+
+  return (
+    <span className="inline-flex items-center gap-1" title={label}>
+      <span
+        className={`flex size-5 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
+        aria-hidden="true"
+      >
+        {role === "teacher" ? (
+          <TeacherAvatarIcon className="size-3" />
+        ) : (
+          <GraduationCap className="size-3" />
+        )}
+      </span>
+      <span className={`text-xs font-bold tabular-nums ${colors.icon}`}>
+        {count}
+      </span>
+      <span className="sr-only">{label}</span>
+    </span>
   );
 };

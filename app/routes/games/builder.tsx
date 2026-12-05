@@ -181,7 +181,7 @@ export default function GameBuilder() {
                 className="sticky top-[var(--monitor-offset)] z-20 flex h-0 justify-end pr-4 lg:top-4"
                 style={{ "--monitor-offset": `${monitorHeight + 32}px` } as CSSProperties}
               >
-                <GlobalSearch closeNavBar={() => {}} panelContainerRef={walkthroughSearchRef} triggerClassName="relative top-4" />
+                <GlobalSearch closeNavBar={() => {}} triggerClassName="top-4 w-72" />
               </div>
               {game.sections.map((section) => {
                 const start = sectionOffset;

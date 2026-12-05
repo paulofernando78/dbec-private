@@ -3,6 +3,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { StudentNotesPanel } from "@/components/content/StudentNotesPanel";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
+import { Card } from "@/components/ui/Card";
 
 type LayoutContext = {
   isNavBarOpen: boolean;
@@ -28,9 +29,11 @@ export default function Layout() {
       "
     >
       <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
-      <main className="relative min-h-0">
-        <div className="absolute right-6 top-2 z-50">
-          <GlobalSearch closeNavBar={closeNavBar} />
+      <main className="relative flex min-h-0 flex-col">
+        <div className="shrink-0 pr-3 pb-4">
+          <Card className="p-4!">
+            <GlobalSearch closeNavBar={closeNavBar} />
+          </Card>
         </div>
         <div
           id="student-notes-panel-host"
@@ -41,7 +44,7 @@ export default function Layout() {
           max-[700px]:translate-x-0"
         />
         <div
-          className="h-full min-h-0 overflow-x-hidden overflow-y-auto pb-1"
+          className="min-h-0 flex-1 overflow-x-hidden overflow-y-auto pb-1"
           data-scroll-container
         >
           <div className="mr-2">
