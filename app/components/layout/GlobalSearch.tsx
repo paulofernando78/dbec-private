@@ -45,6 +45,7 @@ export function GlobalSearch({
   // O painel de resultados ocupa a tela toda: altura medida a partir da posição
   // real dele até o fim da viewport.
   const [panelHeight, setPanelHeight] = useState<number>();
+  const [panelTop, setPanelTop] = useState<number>();
   // Guarda a requisição em andamento: fechar o painel não cancela o download.
   const isIndexRequested = useRef(false);
   const { entries: dictionaryEntries, isLoading: isDictionaryLoading } =
@@ -147,31 +148,37 @@ export function GlobalSearch({
 
   const isPanelOpen = isOpen && Boolean(query.trim());
 
-  // Altura do painel: vai da posição real dele até o rodapé, usando o mesmo
-  // respiro que existe entre o card da busca e o topo do painel.
+  // Posição e altura do painel. `mt-*` controla o respiro de cima (do card, se
+  // existir, ou do campo) e `mb-*` controla o respiro de baixo (até o footer).
   useLayoutEffect(() => {
     const panel = panelRef.current;
     const container = containerRef.current;
 
-    if (!isPanelOpen || !panel) {
+    if (!isPanelOpen || !panel || !container) {
       setPanelHeight(undefined);
+      setPanelTop(undefined);
       return;
     }
 
     const updateHeight = () => {
-      const panelTop = panel.getBoundingClientRect().top;
+      const styles = getComputedStyle(panel);
+      const marginTop = Number.parseFloat(styles.marginTop) || 0;
+      const marginBottom = Number.parseFloat(styles.marginBottom) || 0;
+      // Sem `mb-*`, o respiro de baixo espelha o de cima.
+      const bottomGap = marginBottom || marginTop;
 
-      // Gap visual de cima: do card que envolve a busca (quando existe) até o
-      // painel. É esse valor que repetimos embaixo para ficar uniforme.
-      const parent = container?.parentElement ?? null;
+      // Ancora no card que envolve a busca (quando existe) para o `mt-*` ser
+      // exatamente o espaço visível entre o card e o painel.
+      const parent = container.parentElement;
       const reference =
         parent &&
         getComputedStyle(parent).backgroundColor !== "rgba(0, 0, 0, 0)"
           ? parent
           : container;
-      const topGap = reference
-        ? Math.max(panelTop - reference.getBoundingClientRect().bottom, 0)
-        : 0;
+
+      const containerTop = container.getBoundingClientRect().top;
+      const anchorBottom = reference.getBoundingClientRect().bottom;
+      const panelTopAbsolute = anchorBottom + marginTop;
 
       const viewport = window.visualViewport;
       const viewportBottom = viewport
@@ -182,15 +189,16 @@ export function GlobalSearch({
         .querySelector("footer")
         ?.getBoundingClientRect().top;
       const mainBottom = container
-        ?.closest("main")
+        .closest("main")
         ?.getBoundingClientRect().bottom;
       const panelBottom = Math.min(
         viewportBottom,
-        (footerTop ?? viewportBottom) - topGap,
+        (footerTop ?? viewportBottom) - bottomGap,
         mainBottom ?? viewportBottom,
       );
 
-      setPanelHeight(Math.max(panelBottom - panelTop, 0));
+      setPanelTop(anchorBottom - containerTop);
+      setPanelHeight(Math.max(panelBottom - panelTopAbsolute, 0));
     };
 
     updateHeight();
@@ -263,8 +271,8 @@ export function GlobalSearch({
           ref={panelRef}
           id="global-search-results"
           aria-label="Search results"
-          style={{ height: panelHeight }}
-          className="absolute -left-4 -right-4 top-15 z-60 mt-3 flex flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 dark:ring-slate-700"
+          style={{ top: panelTop, height: panelHeight }}
+          className="absolute -left-4 -right-4 z-60 mt-4 mb-8 flex flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 dark:ring-slate-700"
         >
           <div className="min-h-0 flex-1 overflow-y-auto p-2">
             {isIndexLoading && (

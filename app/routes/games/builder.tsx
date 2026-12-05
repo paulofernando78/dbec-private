@@ -38,7 +38,6 @@ export default function GameBuilder() {
   const mapDialogRef = useRef<HTMLDialogElement>(null);
   const monitorRef = useRef<HTMLDivElement>(null);
   const [monitorHeight, setMonitorHeight] = useState(0);
-  const walkthroughSearchRef = useRef<HTMLDivElement>(null);
   const checked = progress?.gameId === gameHref ? progress.checked : undefined;
 
   useEffect(() => {
@@ -174,15 +173,17 @@ export default function GameBuilder() {
               )}
             </div>
 
-            <div className="min-w-0 lg:col-start-1 lg:row-start-2">
-              {progressError && <p role="alert" className="mb-4">{progressError}</p>}
-              <div
-                ref={walkthroughSearchRef}
-                className="sticky top-[var(--monitor-offset)] z-20 flex h-0 justify-end pr-4 lg:top-4"
-                style={{ "--monitor-offset": `${monitorHeight + 32}px` } as CSSProperties}
-              >
-                <GlobalSearch closeNavBar={() => {}} triggerClassName="top-4 w-72" />
+            <div
+              className="min-w-0 [--search-top:var(--monitor-offset)] lg:[--search-top:0px] lg:col-start-1 lg:row-start-2"
+              style={{ "--monitor-offset": `${monitorHeight + 16}px` } as CSSProperties}
+            >
+              {/* A busca acompanha o scroll: no mobile ela para abaixo do monitor, no desktop no topo da coluna. */}
+              <div className="sticky top-(--search-top) z-20 bg-(--background) pt-4 pb-4">
+                <Card>
+                  <GlobalSearch closeNavBar={() => {}} />
+                </Card>
               </div>
+              {progressError && <p role="alert" className="mb-4">{progressError}</p>}
               {game.sections.map((section) => {
                 const start = sectionOffset;
                 sectionOffset += section.items.length;

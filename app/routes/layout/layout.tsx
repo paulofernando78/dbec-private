@@ -30,7 +30,7 @@ export default function Layout() {
     >
       <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
       <main className="relative flex min-h-0 flex-col">
-        <div className="shrink-0 pr-3 pb-4">
+        <div className="shrink-0 pr-0 pb-4">
           <Card className="p-4!">
             <GlobalSearch closeNavBar={closeNavBar} />
           </Card>
