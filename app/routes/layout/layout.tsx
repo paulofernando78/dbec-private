@@ -29,7 +29,7 @@ export default function Layout() {
     >
       <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
       <main className="relative min-h-0">
-        <div className="absolute right-2 top-0 z-50">
+        <div className="absolute right-6 top-2 z-50">
           <GlobalSearch closeNavBar={closeNavBar} />
         </div>
         <div
