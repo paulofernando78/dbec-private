@@ -305,12 +305,12 @@ export const StudentCalendarCard = ({
     >
       <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 marker:content-none max-[550px]:flex-col">
         {/* Date Time Card */}
-        <div className="flex items-center gap-2">
+        <div className="flex w-full items-center gap-2">
           <ChevronDown
             aria-hidden="true"
             className="size-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180"
           />
-          <DateTimeCard className="max-[550px]:mt-2 mb-px" />
+          <DateTimeCard className="ml-auto max-[550px]:mt-2 mb-px" />
         </div>
       </summary>
 
