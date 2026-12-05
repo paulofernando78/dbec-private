@@ -25,6 +25,10 @@ export type VideoSequenceOption = {
 export type VideoSequenceQuestion = {
   /** Segundo do vídeo onde a pergunta aparece (Edpuzzle style). */
   time: number;
+  /** Início do trecho que ajuda a responder esta pergunta. */
+  replayStart?: number;
+  /** Fim do trecho que ajuda a responder esta pergunta. */
+  replayEnd?: number;
   question?: string | RichContent;
   options?: VideoSequenceOption[];
   imgSrc?: string;
@@ -92,10 +96,10 @@ function VideoQuestion({
   // Se o aluno pular direto para uma pergunta pela barra/marcador, o player
   // começa a tocar; segura o vídeo até a pergunta ser respondida.
   useEffect(() => {
-    if (isSolved || !state.isPlaying) return;
+    if (isSolved || !state.isPlaying || state.isReplaying) return;
     if (state.currentTime + 0.05 >= question.time) state.pause();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isSolved, state.isPlaying, state.currentTime, question.time]);
+  }, [isSolved, state.isPlaying, state.isReplaying, state.currentTime, question.time]);
 
   const atEnd =
     state.duration > 0 && state.currentTime >= state.duration - 0.5;
@@ -238,6 +242,8 @@ export function VideoSequence({
 
   const stops = orderedQuestions.map((question, index) => ({
     time: question.time,
+    replayStart: question.replayStart,
+    replayEnd: question.replayEnd,
     label: `Question ${index + 1}`,
   }));
 

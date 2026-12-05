@@ -33,23 +33,23 @@ export const thePhysicsOfMagnets = {
       items: [
         {
           suggestedAnswer:
-            "Classical physics could not explain how electrons moving inside atoms produce a stable magnetic field. Their movement should cancel out, so magnetism seemed impossible.",
+            "Yes, I have played with a magnet on the fridge.",
           content: [
-            "Why did magnetism seem impossible to physicists at the beginning of the twentieth century?",
+            "Have you ever played with a magnet?",
           ],
         },
         {
           suggestedAnswer:
-            "In most materials, electrons come in pairs and spin in opposite directions, so their tiny magnetic fields cancel each other out.",
+            "A magnet can attract some metal objects, such as paper clips and iron nails.",
           content: [
-            "If every atom contains tiny magnets, why is not every object magnetic?",
+            "What objects can a magnet attract?",
           ],
         },
         {
           suggestedAnswer:
-            "In speakers, headphones, bank cards, electric motors, hard drives, the fridge door, and MRI scans. Most people use magnetism many times a day without noticing.",
+            "I see magnets on the fridge door at home.",
           content: [
-            "Where have you used magnetism today, perhaps without realizing it?",
+            "Where do you see magnets at home or at school?",
           ],
         },
       ],
@@ -100,7 +100,9 @@ export const thePhysicsOfMagnets = {
       },
       questions: [
         {
-          time: 70,
+          time: 60,
+          replayStart: 69,
+          replayEnd: 74,
           question: "What is the origin of proton and electron properties?",
           options: shuffle([
             { option: "Their individual elements", isCorrect: false },
@@ -113,7 +115,9 @@ export const thePhysicsOfMagnets = {
           ]),
         },
         {
-          time: 81,
+          time: 78,
+          replayStart: 75,
+          replayEnd: 83,
           question:
             "An electron and a proton, as a set, are the smallest example of what?",
           options: shuffle([
@@ -124,7 +128,9 @@ export const thePhysicsOfMagnets = {
           ]),
         },
         {
-          time: 167,
+          time: 158,
+          replayStart: 162,
+          replayEnd: 169,
           question: "What does quantum spin determine?",
           options: shuffle([
             {
@@ -140,7 +146,9 @@ export const thePhysicsOfMagnets = {
           ]),
         },
         {
-          time: 181,
+          time: 176,
+          replayStart: 169,
+          replayEnd: 181,
           question:
             "Which part of an atom determines whether or not something is magnetic?",
           options: shuffle([
@@ -151,7 +159,9 @@ export const thePhysicsOfMagnets = {
           ]),
         },
         {
-          time: 265,
+          time: 204,
+          replayStart: 209,
+          replayEnd: 265,
           question:
             "Why are most materials not magnetic, and how can some be made magnetic?",
           options: shuffle([
@@ -178,7 +188,9 @@ export const thePhysicsOfMagnets = {
           ]),
         },
         {
-          time: 335,
+          time: 307,
+          replayStart: 312,
+          replayEnd: 335,
           question: "What modern technologies rely on magnetism?",
           options: shuffle([
             {

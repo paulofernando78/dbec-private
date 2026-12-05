@@ -41,6 +41,10 @@ export type MediaStop = {
   label?: string;
   /** Sobrescreve `pauseOnStop` só neste stop. */
   pause?: boolean;
+  /** Início do trecho de resposta desta pergunta. */
+  replayStart?: number;
+  /** Fim do trecho de resposta desta pergunta. */
+  replayEnd?: number;
 };
 
 export type StopsPlayerState = {
@@ -48,6 +52,7 @@ export type StopsPlayerState = {
   duration: number;
   isPlaying: boolean;
   isReady: boolean;
+  isReplaying: boolean;
   /** Índice do stop atual; -1 antes do primeiro. */
   activeIndex: number;
   activeStop: MediaStop | null;
@@ -501,6 +506,11 @@ function SingleMediaStopsPlayer({
   const [duration, setDuration] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isReady, setIsReady] = useState(false);
+  const [isReplaying, setIsReplaying] = useState(false);
+  const [replayingStopIndex, setReplayingStopIndex] = useState<number | null>(
+    null,
+  );
+  const replayEndRef = useRef<number | null>(null);
   const [error, setError] = useState(false);
   const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
   const playbackRateRef = useRef<1 | 0.75>(1);
@@ -616,6 +626,10 @@ function SingleMediaStopsPlayer({
   };
 
   const goToStop = (index: number) => {
+    setIsReplaying(false);
+    setReplayingStopIndex(null);
+    replayEndRef.current = null;
+
     const stop = sortedStops[index];
 
     if (!stop) {
@@ -743,6 +757,23 @@ function SingleMediaStopsPlayer({
       const previous = previousTimeRef.current;
       // Só considera que "passou" por um stop quando o tempo avançou sozinho; um salto (arrastar a barra) não deve disparar pausas perdidas.
       const isAdvancing = time > previous && time - previous < 0.75;
+      const replayEnd = replayEndRef.current;
+
+      if (replayEnd !== null) {
+        if (replayEnd > previous && replayEnd <= time + 0.02) {
+          pause();
+          replayEndRef.current = null;
+          setIsReplaying(false);
+          setReplayingStopIndex(null);
+          seek(replayEnd);
+          onTimeUpdateRef.current?.(replayEnd, total);
+          return;
+        }
+
+        previousTimeRef.current = time;
+        return;
+      }
+
       const crossed = isAdvancing
         ? stopsRef.current.findIndex(
             (stop) =>
@@ -758,6 +789,9 @@ function SingleMediaStopsPlayer({
         const pauseTime =
           media.kind === "audio" ? Math.max(0, stop.time - 0.05) : stop.time;
         pause();
+        setIsReplaying(false);
+        setReplayingStopIndex(null);
+        replayEndRef.current = null;
         seek(pauseTime);
         onTimeUpdateRef.current?.(pauseTime, total);
         onStopRef.current?.(stop, crossed);
@@ -772,6 +806,10 @@ function SingleMediaStopsPlayer({
   }, [isReady, media.kind]);
 
   const activeIndex = useMemo(() => {
+    if (isReplaying && replayingStopIndex !== null) {
+      return replayingStopIndex;
+    }
+
     let index = -1;
 
     for (let position = 0; position < sortedStops.length; position += 1) {
@@ -780,7 +818,7 @@ function SingleMediaStopsPlayer({
     }
 
     return index;
-  }, [currentTime, sortedStops]);
+  }, [currentTime, isReplaying, replayingStopIndex, sortedStops]);
 
   const progressDuration = duration || sortedStops.at(-1)?.time || 1;
   const previousDisabled = !isReady || error || activeIndex <= 0;
@@ -793,8 +831,21 @@ function SingleMediaStopsPlayer({
   };
 
   const replay = () => {
-    if (activeIndex < 0) seekAndPlay(0);
-    else goToStop(activeIndex);
+    if (activeIndex < 0) {
+      seekAndPlay(0);
+      return;
+    }
+
+    const stop = sortedStops[activeIndex];
+    const previousStopTime = sortedStops[activeIndex - 1]
+      ? sortedStops[activeIndex - 1].time + 0.1
+      : 0;
+    const start = stop.replayStart ?? previousStopTime;
+    const end = stop.replayEnd ?? stop.time;
+    setReplayingStopIndex(activeIndex);
+    setIsReplaying(true);
+    replayEndRef.current = end;
+    seekAndPlay(Math.max(0, Math.min(start, end - 0.1)));
   };
 
   const state: StopsPlayerState = {
@@ -802,6 +853,7 @@ function SingleMediaStopsPlayer({
     duration,
     isPlaying,
     isReady,
+    isReplaying,
     activeIndex,
     activeStop: activeIndex >= 0 ? (sortedStops[activeIndex] ?? null) : null,
     play,
@@ -883,7 +935,12 @@ function SingleMediaStopsPlayer({
             onPrevious={() => jumpTo(activeIndex - 1)}
             onNext={() => jumpTo(activeIndex + 1)}
             onJump={jumpTo}
-            onSeek={seekAndPlay}
+            onSeek={(seconds) => {
+              setIsReplaying(false);
+              setReplayingStopIndex(null);
+              replayEndRef.current = null;
+              seekAndPlay(seconds);
+            }}
           />
         ) : null
       }
@@ -1226,6 +1283,7 @@ function ClipsStopsPlayer({
     duration: totalDuration,
     isPlaying,
     isReady,
+    isReplaying: false,
     activeIndex,
     activeStop: {
       time: starts[activeIndex] ?? 0,

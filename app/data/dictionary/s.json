@@ -3426,6 +3426,39 @@
             "ptNote": "Imagem: \"Salt, sugar and pepper shakers\", de Paul Goyette, Wikimedia Commons, CC BY-SA 2.0."
           }
         ]
+      },
+      {
+        "word": "subsidize",
+        "phonetics": "/ˈsʌb.sə.daɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "To give money to a person, business, or activity, often by a government, to help it continue or to keep its costs or prices lower.",
+        "ptDefinition": "Subsidiar; dar dinheiro a uma pessoa, empresa ou atividade, muitas vezes por meio do governo, para ajudá-la a continuar ou reduzir seus custos ou preços.",
+        "examples": [
+          {
+            "enExample": "The city subsidizes bus fares for students.",
+            "ptExample": "A cidade subsidia as tarifas de ônibus para estudantes."
+          },
+          {
+            "enExample": "The government subsidized local farms during the drought.",
+            "ptExample": "O governo subsidiou as fazendas locais durante a seca."
+          }
+        ],
+        "synonyms": [
+          "fund",
+          "support",
+          "finance"
+        ],
+        "seeAlso": [
+          "subsidy",
+          "grant",
+          "public funding"
+        ],
+        "notes": [
+          {
+            "enNote": "In British English, subsidise is the usual spelling; American English uses subsidize.",
+            "ptNote": "No inglês britânico, subsidise é a grafia mais comum; no inglês americano, usa-se subsidize."
+          }
+        ]
       }
     ]
   }
