@@ -100,102 +100,195 @@ export const thePhysicsOfMagnets = {
       },
       questions: [
         {
-          time: 60,
+          time: 73,
           replayStart: 69,
-          replayEnd: 74,
-          question: "What is the origin of proton and electron properties?",
-          options: shuffle([
-            { option: "Their individual elements", isCorrect: false },
-            {
-              option: "Their interactions with each other",
-              isCorrect: false,
-            },
-            { option: "We don’t know! It’s a mystery!", isCorrect: true },
-            { option: "Machine theory", isCorrect: false },
-          ]),
-        },
-        {
-          time: 78,
-          replayStart: 75,
-          replayEnd: 83,
+          replayEnd: 73,
           question:
-            "An electron and a proton, as a set, are the smallest example of what?",
-          options: shuffle([
-            { option: "A machine", isCorrect: false },
-            { option: "An element", isCorrect: false },
-            { option: "A weapon", isCorrect: false },
-            { option: "A magnet", isCorrect: true },
-          ]),
-        },
-        {
-          time: 158,
-          replayStart: 162,
-          replayEnd: 169,
-          question: "What does quantum spin determine?",
+            "What do physicists still not know about protons and electrons?",
           options: shuffle([
             {
-              option: "The speed of a particle’s movement through space",
-              isCorrect: false,
-            },
-            {
-              option: "The direction of that particle’s magnetic field",
+              option: "Where their intrinsic properties come from.",
               isCorrect: true,
             },
-            { option: "The power of that particle", isCorrect: false },
-            { option: "The acceleration of the particle", isCorrect: false },
+            { option: "How much mass they have.", isCorrect: false },
+            {
+              option: "What kind of electrical charge they carry.",
+              isCorrect: false,
+            },
+            {
+              option: "How the electrons orbit the nucleus.",
+              isCorrect: false,
+            },
           ]),
         },
         {
-          time: 176,
+          time: 82,
+          replayStart: 73,
+          replayEnd: 82,
+          question:
+            "What is every electron and proton, according to the video?",
+          options: shuffle([
+            {
+              option: "A tiny magnet that works like a full-size one.",
+              isCorrect: true,
+            },
+            {
+              option: "A tiny compass that always points north.",
+              isCorrect: false,
+            },
+            {
+              option: "A tiny atom with its own nucleus.",
+              isCorrect: false,
+            },
+            {
+              option: "A tiny battery that stores energy.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        {
+          time: 149,
+          replayStart: 138,
+          replayEnd: 149,
+          question: "What does quantum spin actually describe?",
+          options: shuffle([
+            {
+              option:
+                "An innate direction that influences how a particle behaves.",
+              isCorrect: true,
+            },
+            {
+              option: "The speed at which a particle travels through space.",
+              isCorrect: false,
+            },
+            {
+              option: "The physical rotation of a particle around its axis.",
+              isCorrect: false,
+            },
+            {
+              option: "The electrical charge that a particle carries.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        {
+          time: 179,
           replayStart: 169,
-          replayEnd: 181,
+          replayEnd: 179,
           question:
-            "Which part of an atom determines whether or not something is magnetic?",
-          options: shuffle([
-            { option: "A proton", isCorrect: false },
-            { option: "A neutron", isCorrect: false },
-            { option: "An electron", isCorrect: true },
-            { option: "None of the above", isCorrect: false },
-          ]),
-        },
-        {
-          time: 204,
-          replayStart: 209,
-          replayEnd: 265,
-          question:
-            "Why are most materials not magnetic, and how can some be made magnetic?",
+            "Which particles decide whether a material is magnetic, and why?",
           options: shuffle([
             {
               option:
-                "Most electrons are paired and cancel out; materials with unpaired electrons can be aligned with a strong field or by heating and cooling.",
+                "Electrons, because their magnetic fields are much stronger than protons’.",
+              isCorrect: true,
+            },
+            {
+              option: "Protons, because they sit inside the nucleus.",
+              isCorrect: false,
+            },
+            {
+              option: "Neutrons, because they have no electrical charge.",
+              isCorrect: false,
+            },
+            {
+              option:
+                "Protons and electrons equally, because both have the same field strength.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        {
+          time: 218,
+          replayStart: 209,
+          replayEnd: 218,
+          question: "Why are most materials not magnetic?",
+          options: shuffle([
+            {
+              option:
+                "Their electrons come in pairs and spin in opposite directions.",
+              isCorrect: true,
+            },
+            {
+              option: "Their atoms do not contain any electrons.",
+              isCorrect: false,
+            },
+            {
+              option: "Their electrons always spin in the same direction.",
+              isCorrect: false,
+            },
+            {
+              option: "They contain too many protons in the nucleus.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        {
+          time: 261,
+          replayStart: 239,
+          replayEnd: 261,
+          question:
+            "How can researchers magnetize iron, nickel or cobalt, and when do those metals lose their magnetism?",
+          options: shuffle([
+            {
+              option:
+                "By applying a strong field or by heating and cooling them in a weaker field; intense heat or an extremely strong field can later scramble their electrons.",
               isCorrect: true,
             },
             {
               option:
-                "Their atoms contain no electrons, so they need to be given extra electrons first.",
+                "By cooling them to absolute zero; they then stay magnetic in every condition.",
               isCorrect: false,
             },
             {
               option:
-                "Their protons block every magnetic field, so the protons must be removed.",
+                "By removing their unpaired electrons; they lose their magnetism when they get warm.",
               isCorrect: false,
             },
             {
               option:
-                "All materials are already magnetic, but the effect is too small to notice.",
+                "By pairing all their electrons; they lose their magnetism when they touch other metals.",
               isCorrect: false,
             },
           ]),
         },
         {
-          time: 307,
-          replayStart: 312,
-          replayEnd: 335,
-          question: "What modern technologies rely on magnetism?",
+          time: 301,
+          replayStart: 266,
+          replayEnd: 301,
+          question:
+            "What did nuclear magnetic resonance spectroscopy allow researchers to do?",
           options: shuffle([
             {
               option:
-                "MRI machines, computer hard drives, electric motors, speakers, and wireless communication.",
+                "Map a material’s molecular structure, and it later led to MRI machines.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Photograph the inside of a living human body for the first time.",
+              isCorrect: false,
+            },
+            {
+              option: "Make permanent magnets that never lose their magnetism.",
+              isCorrect: false,
+            },
+            {
+              option: "Measure how fast electrons travel around the nucleus.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        {
+          time: 331,
+          replayStart: 312,
+          replayEnd: 331,
+          question:
+            "Which technologies does the video mention as relying on magnetism?",
+          options: shuffle([
+            {
+              option:
+                "Hard drives, electric motors, speakers, and wireless communication.",
               isCorrect: true,
             },
             {
@@ -203,12 +296,11 @@ export const thePhysicsOfMagnets = {
               isCorrect: false,
             },
             {
-              option: "Only devices that contain iron or steel.",
+              option: "Only medical equipment, such as MRI scanners.",
               isCorrect: false,
             },
             {
-              option:
-                "Only medical equipment, not everyday devices such as speakers.",
+              option: "Solar panels, wind turbines, and batteries.",
               isCorrect: false,
             },
           ]),
