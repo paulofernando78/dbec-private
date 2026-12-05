@@ -4,7 +4,12 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
 import { Card } from "@/components/ui/Card";
 import { Dialogue } from "@/features/Dialogue";
+import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { Radio } from "@/features/exercises/Radio";
+import {
+  fillInTheBlanksFromDialogue,
+  hasFillInTheBlanks,
+} from "@/utils/expressionFillInTheBlanks";
 import * as businessLessons from "@/data/language/expressions/business-1/lessons";
 
 export default function BusinessExpression() {
@@ -222,6 +227,8 @@ export default function BusinessExpression() {
               : isLessonTwo
                 ? businessLessons.lessonTwoLines
                 : businessLessons.lessonOneLines;
+
+  const fillInTheBlanks = fillInTheBlanksFromDialogue(lines);
 
   return (
     <div>
@@ -500,6 +507,16 @@ export default function BusinessExpression() {
       )}
       {isLessonThirty && (
         <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirtyExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+      )}
+
+      {hasFillInTheBlanks(fillInTheBlanks) && (
+        <Card className="mt-4">
+          <h2 className="mb-2 text-xl font-black">Complete the Expressions</h2>
+          <FillInTheBlanks
+            instruction="Complete each line by typing the expression you heard."
+            exercise={fillInTheBlanks}
+          />
+        </Card>
       )}
       </>} />
     </div>

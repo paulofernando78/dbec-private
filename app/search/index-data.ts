@@ -75,6 +75,13 @@ const pageItems: readonly SearchItem[] = [
     href: "/travel",
   },
   {
+    title: "Job Interviews",
+    category: "Learn · Specific purposes",
+    description: "Common interview questions and possible answers.",
+    href: "/job-interviews",
+    keywords: "jobs work interview perguntas respostas entrevista emprego",
+  },
+  {
     title: "Audiobooks",
     category: "Skills · Listening",
     description: "Practice listening with graded stories.",

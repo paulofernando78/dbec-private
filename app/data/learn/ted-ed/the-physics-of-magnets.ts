@@ -313,137 +313,181 @@ export const thePhysicsOfMagnets = {
           en: [
             ...content({
               parts: [
-                "In the early 1900s, physicists Niels Bohr and Hendrika Johanna van Leeuwen separately discovered something shocking: according to every known rule of physics, ",
+                "In the early 1900s, physicists Niels Bohr and Hendrika Johanna van Leeuwen separately discovered something shocking. According to every known rule of physics, ",
                 mark("magnetism"),
-                " was impossible. Yet humans had relied on magnetic compasses for a thousand years.",
+                " was impossible. This finding made no sense. Humans had relied on magnetic compasses for a thousand years, and anyone who had ever held two magnetized metals could tell you that some invisible force was acting on them. Bohr and van Leeuwen knew they were missing something—but what?",
               ],
             }),
           ],
-          pt: "No início dos anos 1900, os físicos Niels Bohr e Hendrika Johanna van Leeuwen descobriram, de forma independente, algo chocante: segundo todas as regras conhecidas da física, o magnetismo era impossível. No entanto, os humanos usavam bússolas magnéticas havia mil anos.",
+          pt: "No início dos anos 1900, os físicos Niels Bohr e Hendrika Johanna van Leeuwen descobriram, separadamente, algo chocante. Segundo todas as regras conhecidas da física, o magnetismo era impossível. Essa descoberta não fazia sentido. Os humanos dependiam de bússolas magnéticas havia mil anos, e qualquer pessoa que já tivesse tido dois metais magnetizados nas mãos poderia dizer que alguma força invisível agia sobre eles. Bohr e van Leeuwen sabiam que estavam perdendo alguma coisa — mas o quê?",
         },
         {
           en: [
             ...content({
               parts: [
-                "By the 1920s, physicists had learned that every material is made of atoms, each with a nucleus containing protons and orbited by electrons. Both particles have mass, an electrical charge, and some amount of ",
+                "By the 1920s, physicists had learned quite a bit about the fundamentals of matter. They knew that every material is made of atoms, each comprised of a nucleus containing protons and orbited by electrons. They also knew that both of these particles have a few fundamental properties, including a small amount of mass, an electrical charge, and some amount of ",
                 mark("magnetism"),
-                ".",
+                ". The origin of these intrinsic properties remains an ongoing mystery.",
               ],
             }),
           ],
-          pt: "Na década de 1920, os físicos já sabiam que todo material é feito de átomos, cada um com um núcleo contendo prótons e orbitado por elétrons. Ambas as partículas têm massa, carga elétrica e alguma quantidade de magnetismo.",
+          pt: "Na década de 1920, os físicos já haviam aprendido bastante sobre os fundamentos da matéria. Sabiam que todo material é feito de átomos, cada um composto por um núcleo que contém prótons e é orbitado por elétrons. Também sabiam que ambas as partículas têm algumas propriedades fundamentais, incluindo uma pequena quantidade de massa, uma carga elétrica e alguma quantidade de magnetismo. A origem dessas propriedades intrínsecas continua sendo um mistério.",
         },
         {
           en: [
             ...content({
               parts: [
-                "The origin of these intrinsic properties remains an ongoing mystery. But the result is that every electron and proton is a tiny magnet, with a ",
-                mark("magnetic field"),
-                " that radiates out in ",
+                "But the result is that every electron and proton is a tiny magnet that works just like their full-size counterparts. Both have invisible ",
+                mark("magnetic fields"),
+                " that radiate out in ",
                 underline("closed loops"),
                 " from one end to the other.",
               ],
             }),
           ],
-          pt: "A origem dessas propriedades intrínsecas continua sendo um mistério. Mas o resultado é que todo elétron e todo próton é um ímã minúsculo, com um campo magnético que irradia em laços fechados de uma extremidade à outra.",
+          pt: "Mas o resultado é que cada elétron e cada próton é um ímã minúsculo que funciona como seus equivalentes de tamanho normal. Ambos têm campos magnéticos invisíveis que irradiam em laços fechados de uma extremidade à outra.",
         },
         {
           en: [
             ...content({
               parts: [
-                "These ",
+                "These magnetic ",
                 mark("poles"),
-                " are attracted to the dense field lines of the opposite pole of other magnets, and repelled by fields flowing in the opposite direction. Still, researchers wondered what determines the direction of these fields—and why the whole world is not magnetic.",
+                " are attracted to the dense field lines of the opposite pole of other magnets, and repelled by fields flowing in the opposite direction.",
               ],
             }),
           ],
-          pt: "Esses polos são atraídos pelas linhas densas do polo oposto de outros ímãs e repelidos por campos que fluem na direção contrária. Ainda assim, os pesquisadores se perguntavam o que determina a direção desses campos — e por que o mundo inteiro não é magnético.",
+          pt: "Esses polos magnéticos são atraídos pelas linhas densas do polo oposto de outros ímãs e repelidos por campos que fluem na direção contrária.",
         },
         {
           en: [
             ...content({
               parts: [
-                "The answers emerged with quantum mechanics. In ",
-                underline("1926"),
-                ", a pair of Dutch physicists discovered that particles also have ",
-                mark("quantum spin"),
-                ". The label is confusing because nothing is actually spinning, but spin refers to an innate direction that influences a particle’s behavior.",
+                "Of course, researchers still had questions. What determines the direction of these magnetic fields? And if every atom is composed of tiny magnets, why isn’t everything magnetic?",
               ],
             }),
           ],
-          pt: "As respostas surgiram com a mecânica quântica. Em 1926, dois físicos holandeses descobriram que as partículas também têm spin quântico. O nome é confuso porque nada está realmente girando, mas o spin se refere a uma direção inata que influencia o comportamento da partícula.",
+          pt: "Claro, os pesquisadores ainda tinham dúvidas. O que determina a direção desses campos magnéticos? E, se cada átomo é composto de ímãs minúsculos, por que nem tudo é magnético?",
         },
         {
           en: [
             ...content({
               parts: [
-                "In the 1930s, Nobel Prize laureate John H. Van Vleck showed that the direction of a particle’s spin determines the direction of its magnetic field. Because electrons have much stronger fields than protons, their spin determines whether or not something is magnetic.",
+                "The answers emerged with the birth of quantum mechanics: a new branch of physics exploring how the laws of nature work differently at the sub-atomic level.",
               ],
             }),
           ],
-          pt: "Na década de 1930, o laureado com o Nobel John H. Van Vleck mostrou que a direção do spin de uma partícula determina a direção do seu campo magnético. Como os elétrons têm campos muito mais fortes que os prótons, o spin deles determina se algo é ou não magnético.",
-        },
-        {
-          en: [
-            ...content({
-              parts: [
-                "If enough of a material’s electrons spin in the same direction, their many tiny fields ",
-                mark("align"),
-                ", turning the material into a magnet. The more aligned the electrons, the stronger the magnet. If the spins compete, however, their fields cancel each other out.",
-              ],
-            }),
-          ],
-          pt: "Se elétrons suficientes de um material giram na mesma direção, seus muitos campos minúsculos se alinham e transformam o material em um ímã. Quanto mais alinhados os elétrons, mais forte o ímã. Se os spins competem, porém, seus campos se cancelam.",
-        },
-        {
-          en: [
-            ...content({
-              parts: [
-                "Most elements have electrons that come in pairs and spin in opposite directions, which is why most materials are not magnetic. But ",
-                underline("iron, nickel and cobalt"),
-                " prefer to leave some electrons ",
-                mark("unpaired"),
-                ".",
-              ],
-            }),
-          ],
-          pt: "A maioria dos elementos tem elétrons que vêm em pares e giram em direções opostas, e é por isso que a maioria dos materiais não é magnética. Mas o ferro, o níquel e o cobalto preferem deixar alguns elétrons desemparelhados.",
-        },
-        {
-          en: [
-            ...content({
-              parts: [
-                "Unpaired electrons do not automatically make a material magnetic, because they do not always spin the same way. They can, however, be nudged into alignment by neighboring atoms, a strong magnetic field, or by heating and cooling the material inside a weaker field. Researchers can ",
-                mark("magnetize"),
-                " these metals permanently unless intense heat or an extremely strong field scrambles their electrons.",
-              ],
-            }),
-          ],
-          pt: "Elétrons desemparelhados não tornam um material magnético automaticamente, porque nem sempre giram na mesma direção. Eles podem, no entanto, ser empurrados para o alinhamento por átomos vizinhos, por um campo magnético forte ou pelo aquecimento e resfriamento dentro de um campo mais fraco. Os pesquisadores podem magnetizar esses metais permanentemente, a menos que calor intenso ou um campo extremamente forte bagunce seus elétrons.",
+          pt: "As respostas surgiram com o nascimento da mecânica quântica: um novo ramo da física que explora como as leis da natureza funcionam de modo diferente no nível subatômico.",
         },
         {
           en: [
             ...content({
               parts: [
                 "In ",
-                underline("1945"),
-                ", Felix Bloch and Edward Mills Purcell used this process to invent ",
-                mark("nuclear magnetic resonance"),
-                " spectroscopy. A strong field temporarily aligns a material’s protons, and a weaker field knocks specific molecules out of alignment. The machine then tracks the energy released as the protons realign, revealing the material’s molecular structure.",
+                underline("1926"),
+                ", a pair of Dutch physicists discovered that—in addition to mass, charge, and magnetism—particles had another fundamental property: ",
+                mark("quantum spin"),
+                ". This is a confusing label because while nothing is actually spinning, spin does refer to a kind of innate direction that influences a particle’s behavior.",
               ],
             }),
           ],
-          pt: "Em 1945, Felix Bloch e Edward Mills Purcell usaram esse processo para inventar a espectroscopia de ressonância magnética nuclear. Um campo forte alinha temporariamente os prótons do material, e um campo mais fraco tira moléculas específicas do alinhamento. A máquina então acompanha a energia liberada quando os prótons se realinham, revelando a estrutura molecular do material.",
+          pt: "Em 1926, dois físicos holandeses descobriram que — além de massa, carga e magnetismo — as partículas tinham outra propriedade fundamental: o spin quântico. É um nome confuso, porque nada está realmente girando, mas o spin se refere a um tipo de direção inata que influencia o comportamento da partícula.",
         },
         {
           en: [
             ...content({
               parts: [
-                "This invention laid the groundwork for MRI machines, which use a similar approach to magnetize the water in our bodies and map our tissues. NMR and MRI are just two of countless technologies that rely on magnetism, including hard drives, electric motors, speakers, and wireless communication.",
+                "And in the 1930s, Nobel Prize laureate John H. Van Vleck discovered that this property held the answer to countless questions about magnetism—including Bohr and van Leeuwen’s. Basically, the direction of a particle’s spin determines the direction of its magnetic field.",
               ],
             }),
           ],
-          pt: "Essa invenção abriu caminho para as máquinas de ressonância magnética, que usam uma abordagem semelhante para magnetizar a água do nosso corpo e mapear os tecidos. A RMN e a ressonância magnética são apenas duas entre inúmeras tecnologias que dependem do magnetismo, incluindo discos rígidos, motores elétricos, alto-falantes e comunicação sem fio.",
+          pt: "E, na década de 1930, o laureado com o Nobel John H. Van Vleck descobriu que essa propriedade guardava a resposta para inúmeras perguntas sobre o magnetismo — incluindo as de Bohr e van Leeuwen. Basicamente, a direção do spin de uma partícula determina a direção do seu campo magnético.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "And since electrons have much stronger magnetic fields than protons, the direction of their spin determines whether or not something is magnetic. If enough of a material’s electrons spin in the same direction, their many tiny magnetic fields will ",
+                mark("align"),
+                ", turning the material into a magnet with a field pointing in that direction.",
+              ],
+            }),
+          ],
+          pt: "E, como os elétrons têm campos magnéticos muito mais fortes que os prótons, a direção do spin deles determina se algo é ou não magnético. Se elétrons suficientes de um material giram na mesma direção, seus muitos campos magnéticos minúsculos se alinham, transformando o material em um ímã com um campo apontando nessa direção.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "The more aligned electrons, the stronger the magnet. On the other hand, if a material is full of electrons with competing spins, their fields cancel each other out, leaving you with something non-magnetic.",
+              ],
+            }),
+          ],
+          pt: "Quanto mais alinhados os elétrons, mais forte o ímã. Por outro lado, se um material está cheio de elétrons com spins que competem, seus campos se cancelam, deixando algo não magnético.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "Most elements have electrons that come in pairs and spin in opposite directions, which is why most materials aren’t magnetic. But ",
+                underline("iron, nickel, cobalt"),
+                ", and a few rare metals prefer to leave some of their electrons ",
+                mark("unpaired"),
+                ".",
+              ],
+            }),
+          ],
+          pt: "A maioria dos elementos tem elétrons que vêm em pares e giram em direções opostas, e é por isso que a maioria dos materiais não é magnética. Mas o ferro, o níquel, o cobalto e alguns metais raros preferem deixar alguns de seus elétrons desemparelhados.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "This doesn’t automatically make them magnetic—just because their electrons are ",
+                mark("unpaired"),
+                " doesn’t mean they always spin in the same direction. However, they can be nudged into alignment by interacting with neighboring atoms. And researchers can kick-start this process by applying a strong magnetic field or by heating and cooling the material inside a weaker magnetic field.",
+              ],
+            }),
+          ],
+          pt: "Isso não os torna magnéticos automaticamente — só porque seus elétrons estão desemparelhados não significa que eles sempre girem na mesma direção. No entanto, eles podem ser levados ao alinhamento pela interação com átomos vizinhos. E os pesquisadores podem iniciar esse processo aplicando um campo magnético forte ou aquecendo e resfriando o material dentro de um campo magnético mais fraco.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "These metals will stay magnets permanently unless their electrons are scrambled by intense heat or an extremely strong magnetic field. But this magnetization process can make anything magnetic temporarily.",
+              ],
+            }),
+          ],
+          pt: "Esses metais permanecerão ímãs permanentemente, a menos que seus elétrons sejam bagunçados por calor intenso ou por um campo extremamente forte. Mas esse processo de magnetização pode tornar qualquer coisa magnética temporariamente.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "Felix Bloch and Edward Mills Purcell took advantage of this in ",
+                underline("1945"),
+                " when they invented ",
+                mark("nuclear magnetic resonance"),
+                " spectroscopy. This technology uses a strong magnetic field to temporarily align a material’s protons, then a weaker field to knock specific molecules out of alignment. The machine then tracks the electromagnetic energy expended by the jostled protons as they realign, allowing researchers to map the material’s molecular structure.",
+              ],
+            }),
+          ],
+          pt: "Felix Bloch e Edward Mills Purcell aproveitaram isso em 1945, quando inventaram a espectroscopia de ressonância magnética nuclear. Essa tecnologia usa um campo magnético forte para alinhar temporariamente os prótons de um material e, depois, um campo mais fraco para tirar moléculas específicas do alinhamento. A máquina então acompanha a energia eletromagnética gastada pelos prótons agitados enquanto eles se realinham, permitindo que os pesquisadores mapeiem a estrutura molecular do material.",
+        },
+        {
+          en: [
+            ...content({
+              parts: [
+                "This invention laid the groundwork for MRI machines, which use a similar approach to ",
+                mark("magnetize"),
+                " the water in our bodies and map our tissues. Of course, NMR and MRI are just two of countless modern technologies that rely on ",
+                mark("magnetism"),
+                ". Computer hard drives, electric motors, speakers, wireless communication—all these inventions prove that not only does magnetism exist, but studying this phenomenon remains endlessly attractive.",
+              ],
+            }),
+          ],
+          pt: "Essa invenção abriu caminho para as máquinas de ressonância magnética, que usam uma abordagem semelhante para magnetizar a água do nosso corpo e mapear nossos tecidos. Claro, a RMN e a ressonância magnética são apenas duas entre inúmeras tecnologias modernas que dependem do magnetismo. Discos rígidos de computador, motores elétricos, alto-falantes, comunicação sem fio — todas essas invenções provam que não só o magnetismo existe, mas que estudar esse fenômeno continua sendo infinitamente atraente.",
         },
       ],
     },

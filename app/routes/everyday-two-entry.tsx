@@ -3,7 +3,13 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
 import { Card } from "@/components/ui/Card";
 import { Dialogue } from "@/features/Dialogue";
+import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { Radio } from "@/features/exercises/Radio";
+import {
+  fillInTheBlanksFromDialogue,
+  fillInTheBlanksFromQuestions,
+  hasFillInTheBlanks,
+} from "@/utils/expressionFillInTheBlanks";
 import { everydayTwoEntries, everydayTwoPath } from "@/data/language/expressions/everyday-2/lessons";
 
 export default function EverydayTwoEntry() {
@@ -26,6 +32,29 @@ export default function EverydayTwoEntry() {
       <Radio instruction={instruction} exercise={{ questions }} questionClassName="rounded-xl bg-(--background) p-4" />
     </Card>
   ));
+  const fillInTheBlanks = current.dialogue
+    ? fillInTheBlanksFromDialogue(current.dialogue.lines)
+    : fillInTheBlanksFromQuestions(
+        current.exercises.flatMap(({ questions }) => questions),
+      );
+
+  if (hasFillInTheBlanks(fillInTheBlanks)) {
+    practice.push(
+      <Card
+        key="fill-in-the-blanks"
+        title={current.dialogue ? "Complete the Expressions" : "Complete the Sentences"}
+      >
+        <FillInTheBlanks
+          instruction={
+            current.dialogue
+              ? "Complete each line by typing the expression you heard."
+              : "Complete each sentence by typing the missing word or words."
+          }
+          exercise={fillInTheBlanks}
+        />
+      </Card>,
+    );
+  }
 
   return (
     <div className="space-y-4">
