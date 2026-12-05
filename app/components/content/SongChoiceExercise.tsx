@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, RotateCcw, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button/Button";
@@ -11,6 +11,10 @@ type Props = { song: Song; albumCoverUrl?: string; active?: boolean };
 type Tile = { id: number; word: string };
 type Level = "Beginner" | "Intermediate" | "Advanced";
 const levels: Level[] = ["Beginner", "Intermediate", "Advanced"];
+/** Visual width of each marker on the progress bar (size-5). */
+const MARKER_SIZE_PX = 20;
+/** Minimum gap between two markers before staggering them into two rows. */
+const MARKER_MIN_GAP_PX = MARKER_SIZE_PX + 2;
 const shuffle = (items: Tile[]) => {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {
@@ -35,6 +39,8 @@ export function SongChoiceExercise({
   const lineEndedRef = useRef(false);
   const originalVolumeRef = useRef(100);
   const scoredLinesRef = useRef(new Set<number>());
+  const seekTargetRef = useRef<number | null>(null);
+  const seekTargetAtRef = useRef(0);
   const [ready, setReady] = useState(false);
   const [error, setError] = useState(false);
   const [videoTime, setVideoTime] = useState(0);
@@ -51,6 +57,8 @@ export function SongChoiceExercise({
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
   const [level, setLevel] = useState<Level>("Intermediate");
+  const markersRef = useRef<HTMLDivElement>(null);
+  const [markersWidth, setMarkersWidth] = useState(0);
 
   const practiceUrl = song.practiceYoutubeUrl ?? song.youtubeUrl;
   const videoId = practiceUrl
@@ -60,14 +68,51 @@ export function SongChoiceExercise({
   const fadeEndSeconds = song.fadeOutSeconds ? exercise.at(-1)?.endSeconds : undefined;
   const progressDuration = fadeEndSeconds || videoDuration || exercise.at(-1)?.endSeconds || 1;
   const progressRatio = Math.max(0, Math.min(1, videoTime / progressDuration));
-  const activeLineIndex = exercise.reduce(
-    (latest, segment, markerIndex) =>
-      videoTime + 0.02 >= segment.startSeconds ? markerIndex : latest,
-    -1,
-  );
   const line = item && song.lines[item.lineIndex];
   const words = line?.english?.match(/\S+/g) ?? [];
   const blankIndex = Math.floor(words.length / 2);
+
+  // Os marcadores das linhas do refrão ficam a poucos segundos uns dos outros.
+  // Sem escalonar, o botão de uma linha cobre o da anterior e o clique cai na
+  // linha errada.
+  const { markerRows, markersStaggered } = useMemo(() => {
+    if (!markersWidth || exercise.length === 0) {
+      return { markerRows: exercise.map(() => 0), markersStaggered: false };
+    }
+
+    const lastX = [-Infinity, -Infinity];
+    const rows = exercise.map((segment) => {
+      const x = (segment.startSeconds / progressDuration) * markersWidth;
+      let row = 0;
+
+      if (x - lastX[0] < MARKER_MIN_GAP_PX) {
+        if (x - lastX[1] >= MARKER_MIN_GAP_PX) row = 1;
+        else row = lastX[0] <= lastX[1] ? 0 : 1;
+      }
+
+      lastX[row] = x;
+      return row;
+    });
+
+    return { markerRows: rows, markersStaggered: rows.includes(1) };
+  }, [exercise, progressDuration, markersWidth]);
+
+  useEffect(() => {
+    const element = markersRef.current;
+    if (!element) return;
+
+    const update = () => setMarkersWidth(element.getBoundingClientRect().width);
+    update();
+
+    if (typeof ResizeObserver === "undefined") {
+      window.addEventListener("resize", update);
+      return () => window.removeEventListener("resize", update);
+    }
+
+    const observer = new ResizeObserver(update);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [started]);
 
   useEffect(() => {
     if (wrongAttempt === null) return;
@@ -152,6 +197,14 @@ export function SongChoiceExercise({
 
   if (!videoId || exercise.length === 0 || !line) return null;
 
+  // A line never sounds past the start of the next one: when the timing data
+  // overlaps, the pause (and the jump target) belongs to the next start.
+  function lineEndSeconds(lineIndex: number) {
+    const segment = exercise[lineIndex];
+    const next = exercise[lineIndex + 1];
+    return next ? Math.min(segment.endSeconds, next.startSeconds) : segment.endSeconds;
+  }
+
   function stopPlayback() {
     playerRef.current?.pauseVideo();
     playerRef.current?.setVolume(originalVolumeRef.current);
@@ -162,6 +215,7 @@ export function SongChoiceExercise({
     setLineStarted(false);
     lineEndedRef.current = false;
     beginnerAnswerRef.current = false;
+    seekTargetRef.current = null;
   }
 
   function exitPractice() {
@@ -170,10 +224,18 @@ export function SongChoiceExercise({
     setStarted(false);
   }
 
+  // Depois de um seek o player pode devolver o tempo antigo por alguns ticks.
+  // Sem esperar o seek assentar, o tempo antigo encerra a linha na hora errada.
+  function expectSeek(seconds: number) {
+    seekTargetRef.current = seconds;
+    seekTargetAtRef.current = Date.now();
+  }
+
   function watchLine(lineIndex: number) {
     const player = playerRef.current;
     if (!player) return;
     const segment = exercise[lineIndex];
+    const endSeconds = lineEndSeconds(lineIndex);
     if (timerRef.current !== null) window.clearInterval(timerRef.current);
     setPlayed(false);
     setLineStarted(false);
@@ -181,13 +243,24 @@ export function SongChoiceExercise({
     let lastTime = player.getCurrentTime();
     timerRef.current = window.setInterval(() => {
       const time = player.getCurrentTime();
+      const seekTarget = seekTargetRef.current;
+      if (seekTarget !== null) {
+        const settling =
+          Math.abs(time - seekTarget) > 1.5 &&
+          Date.now() - seekTargetAtRef.current < 2000;
+        if (settling) {
+          lastTime = time;
+          return;
+        }
+        seekTargetRef.current = null;
+      }
       setVideoTime(time);
       const duration = player.getDuration();
       if (duration > 0) setVideoDuration(duration);
       if (
         Math.abs(time - lastTime) > 1.5 &&
         (time < segment.startSeconds - 0.08 ||
-          time >= segment.endSeconds + 0.08)
+          time >= endSeconds + 0.08)
       ) {
         const targetIndex = lineForTime(time);
         if (targetIndex !== lineIndex) {
@@ -202,12 +275,12 @@ export function SongChoiceExercise({
       if (isFinalLine && song.fadeOutSeconds) {
         setFadeProgress(updateYouTubeFadeOut(player, {
           currentSeconds: time,
-          endSeconds: segment.endSeconds,
+          endSeconds,
           durationSeconds: song.fadeOutSeconds,
           originalVolume: originalVolumeRef.current,
         }));
       }
-      if (time >= segment.endSeconds - (isFinalLine && song.fadeOutSeconds ? 0 : 0.08)) {
+      if (time >= endSeconds - (isFinalLine && song.fadeOutSeconds ? 0 : 0.08)) {
         if (timerRef.current !== null) window.clearInterval(timerRef.current);
         timerRef.current = null;
         lineEndedRef.current = true;
@@ -215,7 +288,7 @@ export function SongChoiceExercise({
         if (isFinalLine && song.fadeOutSeconds) {
           player.setVolume(0);
           setFadeProgress(1);
-          setVideoTime(segment.endSeconds);
+          setVideoTime(endSeconds);
         }
         setPlayed(true);
         if (level === "Beginner" && beginnerAnswerRef.current)
@@ -230,15 +303,17 @@ export function SongChoiceExercise({
     player.pauseVideo();
     player.setVolume(originalVolumeRef.current);
     setFadeProgress(0);
-    player.seekTo(fromBeginning ? 0 : exercise[lineIndex].startSeconds, true);
-    setVideoTime(fromBeginning ? 0 : exercise[lineIndex].startSeconds);
+    const startSeconds = fromBeginning ? 0 : exercise[lineIndex].startSeconds;
+    expectSeek(startSeconds);
+    player.seekTo(startSeconds, true);
+    setVideoTime(startSeconds);
     player.playVideo();
     watchLine(lineIndex);
   }
 
   function lineForTime(seconds: number) {
     const nextIndex = exercise.findIndex(
-      ({ endSeconds }) => seconds < endSeconds,
+      (_, markerIndex) => seconds < lineEndSeconds(markerIndex),
     );
     return nextIndex === -1 ? exercise.length - 1 : nextIndex;
   }
@@ -253,6 +328,7 @@ export function SongChoiceExercise({
     setFinished(false);
     player.setVolume(originalVolumeRef.current);
     setFadeProgress(0);
+    expectSeek(seconds);
     player.seekTo(seconds, true);
     player.playVideo();
     setVideoTime(seconds);
@@ -481,7 +557,7 @@ export function SongChoiceExercise({
                       {String(Math.floor(videoDuration % 60)).padStart(2, "0")}
                     </span>
                   </div>
-                  <div className="relative h-12">
+                  <div className={`relative ${markersStaggered ? "h-16" : "h-12"}`}>
                     <input
                       type="range"
                       min="0"
@@ -503,9 +579,12 @@ export function SongChoiceExercise({
                     >
                       {index + 1}
                     </span>
-                    <div className="absolute inset-x-3.5 top-7 h-5">
+                    <div
+                      ref={markersRef}
+                      className={`absolute inset-x-3.5 top-7 ${markersStaggered ? "h-9" : "h-5"}`}
+                    >
                       {exercise.map((segment, markerIndex) => {
-                        const isActive = markerIndex === activeLineIndex;
+                        const isActive = markerIndex === index;
 
                         return (
                           <button
@@ -515,7 +594,7 @@ export function SongChoiceExercise({
                             aria-current={isActive ? "true" : undefined}
                             title={`Line ${markerIndex + 1}`}
                             onClick={() => seekToTime(segment.startSeconds)}
-                            className="group absolute top-0 flex size-5 -translate-x-1/2 cursor-pointer items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+                            className={`group absolute ${markerRows[markerIndex] === 1 ? "top-4" : "top-0"} flex size-5 -translate-x-1/2 cursor-pointer items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500`}
                             style={{
                               left: `${(segment.startSeconds / progressDuration) * 100}%`,
                             }}

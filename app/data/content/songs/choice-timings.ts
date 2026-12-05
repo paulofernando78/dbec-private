@@ -1,8 +1,3 @@
-// Times are absolute seconds in the exact YouTube video used by the exercise.
-// A line must start before its first sung word and end AFTER its final sung word,
-// even when the Beginner blank is answered early. Check every transition by
-// listening to the video; do not estimate intervals from line count.
-// Recheck every line when its video URL changes.
 export const songChoiceTimings: Record<
   string,
   {
@@ -18,22 +13,22 @@ export const songChoiceTimings: Record<
   "alice-in-chains/man-in-the-box": {
     captionVideoId: "TAqZb52sgpU",
     lines: [
-      [0, 29.5, 45], // I’m the man in the box, buried in my pit
-      [1, 47, 64.9], // Won't you come and save me, save me?
-      [2, 64.9, 74.9], // Feed my eyes, can you sew them shut?
-      [3, 74.4, 83.45], // Jesus Christ, deny your maker
-      [4, 82.9, 92.1], // He who tries, will be wasted
-      [5, 91.5, 101], // Oh, feed my eyes, now you’ve sewn them shut
-      [6, 108.9, 124.8], // I’m the dog who gets beat, shove my nose in spit
-      [7, 126.9, 143.9], // Won't you come and save me, save me?
-      [8, 144.5, 154], // Feed my eyes, can you sew them shut?
-      [9, 153.6, 162.5], // Jesus Christ, deny your maker
-      [10, 161.9, 171], // He who tries, will be wasted
-      [11, 170.8, 180.5], // Oh, feed my eyes, now you’ve sewn them shut
-      [12, 213.9, 223.8], // Feed my eyes, can you sew them shut?
-      [13, 223.2, 232.1], // Jesus Christ, deny your maker
-      [14, 232.1, 240.55], // He who tries, will be wasted
-      [15, 239.8, 250], // Oh, feed my eyes, now you’ve sewn them shut
+      [0, 30.1, 45], // I’m the man in the box, buried in my pit
+      [1, 48.1, 65.9], // Won't you come and save me, save me?
+      [2, 65.9, 74.65], // Feed my eyes, can you sew them shut?
+      [3, 74.65, 83.25], // Jesus Christ, deny your maker
+      [4, 83.25, 91.45], // He who tries, will be wasted
+      [5, 91.45, 101], // Oh, feed my eyes, now you’ve sewn them shut
+      [6, 110.1, 124.8], // I’m the dog who gets beat, shove my nose in spit
+      [7, 127.6, 144.9], // Won't you come and save me, save me?
+      [8, 144.9, 153.85], // Feed my eyes, can you sew them shut?
+      [9, 153.85, 162.35], // Jesus Christ, deny your maker
+      [10, 162.35, 170.45], // He who tries, will be wasted
+      [11, 170.45, 180.5], // Oh, feed my eyes, now you’ve sewn them shut
+      [12, 215, 223.55], // Feed my eyes, can you sew them shut?
+      [13, 223.55, 231.95], // Jesus Christ, deny your maker
+      [14, 231.95, 240.15], // He who tries, will be wasted
+      [15, 240.15, 250], // Oh, feed my eyes, now you’ve sewn them shut
     ],
   },
   "bon-jovi/livin-on-a-prayer": {
