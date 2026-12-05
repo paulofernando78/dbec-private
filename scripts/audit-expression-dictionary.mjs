@@ -57,10 +57,23 @@ for (const file of lessonFiles) {
     ts.forEachChild(node, visit);
   };
   visit(source);
-  const missing = [...terms].filter((term) => !findMeaning(term)?.ptDefinition?.trim());
+  const missing = [...terms]
+    .map((term) => ({ term, entry: findMeaning(term) }))
+    .filter(
+      ({ entry }) =>
+        !entry?.enDefinition?.trim() || !entry?.ptDefinition?.trim(),
+    );
   missingCount += missing.length;
-  console.log(`${file}: ${terms.size} terms, ${missing.length} without a Portuguese meaning`);
-  for (const term of missing) console.error(`  ${term}`);
+  console.log(
+    `${file}: ${terms.size} terms, ${missing.length} without the English meaning and Portuguese translation`,
+  );
+  for (const { term, entry } of missing) {
+    const gaps = [
+      !entry?.enDefinition?.trim() ? "enDefinition" : null,
+      !entry?.ptDefinition?.trim() ? "ptDefinition" : null,
+    ].filter(Boolean);
+    console.error(`  ${term} (missing ${gaps.join(" + ")})`);
+  }
 }
 
 if (missingCount) process.exitCode = 1;
