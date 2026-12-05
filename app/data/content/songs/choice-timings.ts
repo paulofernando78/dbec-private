@@ -69,10 +69,10 @@ export const songChoiceTimings: Record<
       [30, 208.4, 212.3], // Whoa-oh, livin’ on a prayer
       [31, 212.3, 216], // Take my hand, we’ll make it, I swear
       [32, 216, 220], // Whoa-oh, livin’ on a prayer
-      [33, 220, 223.80], // Whoa, we’re halfway there
-      [34, 223.80, 227.70], // Whoa-oh, livin’ on a prayer
-      [35, 227.70, 231.70], // Take my hand, we’ll make it, I swear
-      [36, 231.70, 234.46], // Whoa-oh, livin’ on a prayer
+      [33, 220, 223.8], // Whoa, we’re halfway there
+      [34, 223.8, 227.7], // Whoa-oh, livin’ on a prayer
+      [35, 227.7, 231.7], // Take my hand, we’ll make it, I swear
+      [36, 231.7, 234.46], // Whoa-oh, livin’ on a prayer
       [37, 234.46, 238.57], // Whoa, we’re halfway there
       [38, 238.57, 242.46], // Whoa-oh, livin’ on a prayer
       [39, 242.46, 247], // Take my hand and we’ll make
@@ -81,35 +81,35 @@ export const songChoiceTimings: Record<
   "rush/tom-sawyer": {
     captionVideoId: "auLBLk4ibAk",
     lines: [
-      [0, 7.50, 10.81], // A modern-day warrior, mean, mean stride
+      [0, 7.5, 10.81], // A modern-day warrior, mean, mean stride
       [1, 10.81, 14], // Today’s Tom Sawyer, mean, mean pride
-      [2, 25, 27.70], // Though his mind is not for rent
-      [3, 28, 30.80], // Don’t put him down as arrogant
-      [4, 31, 33.60], // His reserve, a quiet defense
-      [5, 33.75, 36.10], // Riding out the day’s events
+      [2, 25, 27.7], // Though his mind is not for rent
+      [3, 28, 30.8], // Don’t put him down as arrogant
+      [4, 31, 33.6], // His reserve, a quiet defense
+      [5, 33.75, 36.1], // Riding out the day’s events
       [6, 37, 39], // The river
-      [7, 54.50, 57.20], // What you say about his company
-      [8, 57.20, 59.92], // Is what you say about society
+      [7, 54.5, 57.2], // What you say about his company
+      [8, 57.2, 59.92], // Is what you say about society
       [9, 60, 62.92], // Catch the mist, catch the myth
       [10, 63, 66], // Catch the mystery, catch the drift
       [11, 73, 76.75], // The world is, the world is
-      [12, 76.75, 80.10], // Love and life are deep
-      [13, 80.50, 87.20], // Maybe as his skies are wide
+      [12, 76.75, 80.1], // Love and life are deep
+      [13, 80.5, 87.2], // Maybe as his skies are wide
       [14, 90, 92.92], // Today’s Tom Sawyer, he gets high on you
-      [15, 92.95, 96.20], // And the space he invades, he gets by on you
-      [16, 165.80, 168.20], // No, his mind is not for rent
-      [17, 168.50, 170.92], // To any god or government
+      [15, 92.95, 96.2], // And the space he invades, he gets by on you
+      [16, 165.8, 168.2], // No, his mind is not for rent
+      [17, 168.5, 170.92], // To any god or government
       [18, 171, 173.92], // Always hopeful, yet discontent
-      [19, 173.80, 176.92], // He knows changes aren’t permanent
+      [19, 173.8, 176.92], // He knows changes aren’t permanent
       [20, 177, 179.5], // But change is
       [21, 195, 197.92], // And what you say about his company
       [22, 198, 200.92], // Is what you say about society
-      [23, 200.95, 203.40], // Catch the witness, catch the wit
-      [24, 203.60, 206.80], // Catch the spirit, catch the spit
-      [25, 214, 217.40], // The world is, the world is
-      [26, 217.50, 220.5], // Love and life are deep
+      [23, 200.95, 203.4], // Catch the witness, catch the wit
+      [24, 203.6, 206.8], // Catch the spirit, catch the spit
+      [25, 214, 217.4], // The world is, the world is
+      [26, 217.5, 220.5], // Love and life are deep
       [27, 221, 228], // Maybe as his eyes are wide
-      [28, 230.80, 232.31], // Exit the warrior
+      [28, 230.8, 232.31], // Exit the warrior
       [29, 232.32, 235], // Today’s Tom Sawyer, he gets high on you
       [30, 235, 236.35], // And the energy you trade
       [31, 236.35, 237.65], // He gets right on to
