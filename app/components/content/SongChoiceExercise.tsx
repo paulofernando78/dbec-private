@@ -240,7 +240,6 @@ export function SongChoiceExercise({
     setPlayed(false);
     setLineStarted(false);
     lineEndedRef.current = false;
-    let lastTime = player.getCurrentTime();
     timerRef.current = window.setInterval(() => {
       const time = player.getCurrentTime();
       const seekTarget = seekTargetRef.current;
@@ -249,7 +248,6 @@ export function SongChoiceExercise({
           Math.abs(time - seekTarget) > 1.5 &&
           Date.now() - seekTargetAtRef.current < 2000;
         if (settling) {
-          lastTime = time;
           return;
         }
         seekTargetRef.current = null;
@@ -257,19 +255,6 @@ export function SongChoiceExercise({
       setVideoTime(time);
       const duration = player.getDuration();
       if (duration > 0) setVideoDuration(duration);
-      if (
-        Math.abs(time - lastTime) > 1.5 &&
-        (time < segment.startSeconds - 0.08 ||
-          time >= endSeconds + 0.08)
-      ) {
-        const targetIndex = lineForTime(time);
-        if (targetIndex !== lineIndex) {
-          prepareLine(targetIndex);
-          watchLine(targetIndex);
-          return;
-        }
-      }
-      lastTime = time;
       if (time >= segment.startSeconds - 0.08) setLineStarted(true);
       const isFinalLine = lineIndex === exercise.length - 1;
       if (isFinalLine && song.fadeOutSeconds) {
