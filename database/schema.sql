@@ -71,6 +71,17 @@ CREATE TABLE IF NOT EXISTS exercise_attempts (
 );
 CREATE INDEX IF NOT EXISTS idx_exercise_attempts_student_time ON exercise_attempts(student_id, checked_at_ms DESC);
 
+CREATE TABLE IF NOT EXISTS job_interview_answers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  student_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  question_id TEXT NOT NULL,
+  content TEXT NOT NULL DEFAULT '',
+  updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE (student_id, question_id)
+);
+CREATE INDEX IF NOT EXISTS idx_job_interview_answers_student
+  ON job_interview_answers (student_id);
+
 CREATE TABLE IF NOT EXISTS calendar_notes (
   student_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
   content TEXT NOT NULL DEFAULT '',

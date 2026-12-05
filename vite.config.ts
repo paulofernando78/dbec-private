@@ -29,6 +29,7 @@ const localLessonCompletionByUser = new Map<string, Map<string, boolean>>();
 const maxGameSaveSize = 10 * 1024 * 1024;
 const gameSaveIdPattern = /^\/games\/(sierra|lucas-arts)\/([a-z0-9-]+)$/;
 const localNotes = new Map<string, { teacher: string; student: string }>();
+const localJobInterviewAnswers = new Map<string, Map<string, string>>();
 const localCalendarNotes = new Map<string, string>();
 // Espelha calendar_entries no dev: { [studentId]: { [lessonDate]: entry } }.
 const localCalendar = new Map<
@@ -1479,6 +1480,68 @@ const localAuth = (): Plugin => ({
         response.end(JSON.stringify({ error: "Dados inválidos." }));
       }
     });
+
+    server.middlewares.use(
+      "/api/job-interview-answers",
+      async (request, response, next) => {
+        if (!["GET", "PUT"].includes(request.method ?? "")) return next();
+
+        response.setHeader("Content-Type", "application/json");
+        response.setHeader("Cache-Control", "no-store");
+
+        if (!localSession || localSession.role !== "student") {
+          response.statusCode = 401;
+          response.end(JSON.stringify({ error: "Não autorizado." }));
+          return;
+        }
+
+        const studentId = localSession.studentId;
+
+        if (!studentId) {
+          response.statusCode = 401;
+          response.end(JSON.stringify({ error: "Aluno não encontrado." }));
+          return;
+        }
+
+        const answers = localJobInterviewAnswers.get(studentId) ?? new Map();
+
+        if (request.method === "GET") {
+          response.statusCode = 200;
+          response.end(
+            JSON.stringify({ answers: Object.fromEntries(answers) }),
+          );
+          return;
+        }
+
+        try {
+          request.setEncoding("utf8");
+          let body = "";
+          for await (const chunk of request) body += chunk;
+
+          const { questionId, content } = JSON.parse(body);
+
+          if (
+            typeof questionId !== "string" ||
+            !/^[a-z0-9-]{1,80}$/.test(questionId.trim()) ||
+            typeof content !== "string" ||
+            content.length > 4_000
+          ) {
+            response.statusCode = 400;
+            response.end(JSON.stringify({ error: "Dados inválidos." }));
+            return;
+          }
+
+          answers.set(questionId.trim(), content);
+          localJobInterviewAnswers.set(studentId, answers);
+
+          response.statusCode = 200;
+          response.end(JSON.stringify({ ok: true }));
+        } catch {
+          response.statusCode = 400;
+          response.end(JSON.stringify({ error: "Dados inválidos." }));
+        }
+      },
+    );
 
     server.middlewares.use(
       "/api/students",

@@ -77,9 +77,9 @@ const pageItems: readonly SearchItem[] = [
   {
     title: "Job Interviews",
     category: "Learn · Specific purposes",
-    description: "Common interview questions and possible answers.",
+    description: "Perguntas e respostas para entrevistas de emprego, com notas em português.",
     href: "/job-interviews",
-    keywords: "jobs work interview perguntas respostas entrevista emprego",
+    keywords: "jobs work interview perguntas respostas entrevista emprego currículo salário",
   },
   {
     title: "Audiobooks",
