@@ -1,5 +1,7 @@
 import { walkthrough } from "../walkthrough-factory";
 import kq4ManualSearch from "./kq4-manual-search.json";
+import kqManualSearch from "./kq-manual-search.json";
+import sq5ManualSearch from "./sq5-manual-search.json";
 
 export const kingsQuestIV = {
   ...walkthrough(
@@ -80,6 +82,10 @@ export const kingsQuestV = {
   ],
   ),
   bundleUrl: "/media/games/sierra/kings-quest-v/kq5.jsdos?v=6",
+  manualUrl: "/media/games/sierra/kings-quest-v/kq-manual.pdf?v=1",
+  manualPageCount: 52,
+  manualPageOffset: 0,
+  manualSearchPages: kqManualSearch,
 };
 
 export const policeQuestI = {
@@ -319,4 +325,8 @@ export const spaceQuestV = {
   ],
   ),
   bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=6",
+  manualUrl: "/media/games/sierra/space-quest-v/sq5-manual.pdf?v=1",
+  manualPageCount: 23,
+  manualPageOffset: 0,
+  manualSearchPages: sq5ManualSearch,
 };

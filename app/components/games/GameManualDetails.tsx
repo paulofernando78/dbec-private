@@ -136,37 +136,39 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
         </span>
       </summary>
       <p className="mb-3 mt-4 text-sm text-slate-500">
-        Consult the manual when the game asks an ownership question.
+        Consult the manual when the game asks for a word, spell, or code.
       </p>
-      <form
-        className="mb-2 flex items-center gap-2"
-        onSubmit={(event) => {
-          event.preventDefault();
-          findInManual();
-        }}
-      >
-        <input
-          aria-label="Find in manual"
-          className="min-w-0 flex-1 rounded-lg bg-(--background) px-3 py-2 text-sm outline-none"
-          onChange={(event) => setSearchQuery(event.target.value)}
-          placeholder="Find in manual…"
-          type="search"
-          value={searchQuery}
-        />
-        <button
-          aria-label="Find next"
-          className="button flex size-10 shrink-0 items-center justify-center"
-          disabled={!searchQuery.trim()}
-          type="submit"
+      {searchPages.length > 0 && (
+        <form
+          className="mb-2 flex items-center gap-2"
+          onSubmit={(event) => {
+            event.preventDefault();
+            findInManual();
+          }}
         >
-          <Search aria-hidden="true" className="size-5" />
-        </button>
-        {searchedQuery && (
-          <span aria-live="polite" className="shrink-0 text-xs text-slate-500">
-            {searchResults.length > 0 ? `${searchIndex + 1} / ${searchResults.length}` : "No results"}
-          </span>
-        )}
-      </form>
+          <input
+            aria-label="Find in manual"
+            className="min-w-0 flex-1 rounded-lg bg-(--background) px-3 py-2 text-sm outline-none"
+            onChange={(event) => setSearchQuery(event.target.value)}
+            placeholder="Find in manual…"
+            type="search"
+            value={searchQuery}
+          />
+          <button
+            aria-label="Find next"
+            className="button flex size-10 shrink-0 items-center justify-center"
+            disabled={!searchQuery.trim()}
+            type="submit"
+          >
+            <Search aria-hidden="true" className="size-5" />
+          </button>
+          {searchedQuery && (
+            <span aria-live="polite" className="shrink-0 text-xs text-slate-500">
+              {searchResults.length > 0 ? `${searchIndex + 1} / ${searchResults.length}` : "No results"}
+            </span>
+          )}
+        </form>
+      )}
       <div aria-label="Manual controls" className="mb-2 flex items-center justify-end gap-2" role="toolbar">
         <button aria-label="Previous page" className="button flex size-10 items-center justify-center" disabled={currentPage <= 1} onClick={() => goToPage(Math.max(1, currentPage - 1))} type="button">
           <ChevronLeft aria-hidden="true" className="size-4" />
