@@ -252,8 +252,8 @@ function AppContent() {
             </div>
           </Card>
         )}
-        <Card className="flex items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2">
+        <Card className="flex items-center justify-between gap-3">
+          <div className="flex min-w-0 items-center gap-3">
             {!isPresentationPage && (
               <Button
                 ariaLabel={isAuthenticated ? "Log out" : "Log in"}
@@ -261,7 +261,7 @@ function AppContent() {
                 onClick={handleAuthentication}
               />
             )}
-            <AccountBar className="self-start" />
+            <AccountBar className="self-start translate-y-px" />
           </div>
           {!isTeacher && <DateTimeCard className="ml-auto" />}
         </Card>
