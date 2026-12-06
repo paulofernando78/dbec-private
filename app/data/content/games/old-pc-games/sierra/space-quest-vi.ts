@@ -36,5 +36,7 @@ export const spaceQuestVI = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-vi/sq6.jsdos?v=5",
+  // The bundle's AUTOEXEC must start SIERRA.EXE with -o (old resource naming),
+  // as in the game's SQ6DOS.BAT, or it fails with "Error 99: ... 999.pal".
+  bundleUrl: "/media/games/sierra/space-quest-vi/sq6.jsdos?v=6",
 };
