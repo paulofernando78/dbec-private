@@ -1,28 +1,22 @@
 import { Outlet, useOutletContext } from "react-router";
-import { Bot, NotebookPen } from "lucide-react";
 import { NavBar } from "@/components/layout/NavBar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { StudentNotesPanel } from "@/components/content/StudentNotesPanel";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
-import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import type { SidePanel } from "@/utils/side-panel";
 
 type LayoutContext = {
   isNavBarOpen: boolean;
   closeNavBar: () => void;
-  openPanel: "notes" | "ai-tutor" | null;
-  togglePanel: (panel: "notes" | "ai-tutor") => void;
+  openPanel: SidePanel | null;
+  togglePanel: (panel: SidePanel) => void;
   closePanel: () => void;
 };
 
 export default function Layout() {
-  const {
-    isNavBarOpen,
-    closeNavBar,
-    openPanel,
-    togglePanel,
-    closePanel,
-  } = useOutletContext<LayoutContext>();
+  const { isNavBarOpen, closeNavBar, openPanel, togglePanel, closePanel } =
+    useOutletContext<LayoutContext>();
   return (
     <div
       className="
@@ -36,36 +30,21 @@ export default function Layout() {
         max-[920px]:grid-cols-1!
       "
     >
-      <NavBar isOpen={isNavBarOpen} closeNavBar={closeNavBar} />
+      <NavBar
+        isOpen={isNavBarOpen}
+        closeNavBar={closeNavBar}
+        openPanel={openPanel}
+        togglePanel={togglePanel}
+      />
       <main className="relative flex min-h-0 flex-col">
         <div className="flex shrink-0 flex-wrap items-center gap-4 pb-4">
           <Card className="min-w-0 flex-1 basis-64 p-4!">
             <GlobalSearch closeNavBar={closeNavBar} />
           </Card>
-          <Card maxContent className="flex w-fit! shrink-0 items-center gap-2 p-4!">
-            <Button
-              ariaLabel="Notes"
-              icon={<NotebookPen />}
-              pressed={openPanel === "notes"}
-              onClick={() => {
-                togglePanel("notes");
-                closeNavBar();
-              }}
-            />
-            <Button
-              ariaLabel="AI Tutor"
-              icon={<Bot />}
-              pressed={openPanel === "ai-tutor"}
-              onClick={() => {
-                togglePanel("ai-tutor");
-                closeNavBar();
-              }}
-            />
-          </Card>
         </div>
         <div
           id="student-notes-panel-host"
-          className="pointer-events-none absolute inset-y-0 left-1/2 z-40 w-[calc(100%_-_0.1rem)]
+          className="pointer-events-none absolute top-0 bottom-4 left-1/2 z-40 w-[calc(100%_-_0.1rem)]
           max-w-4xl -translate-x-1/2
           max-[700px]:inset-x-0
           max-[700px]:w-full

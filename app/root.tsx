@@ -41,6 +41,7 @@ import { BrandLogo } from "./components/layout/BrandLogo";
 import { Card } from "./components/ui/Card";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
+import type { SidePanel } from "@/utils/side-panel";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -80,7 +81,7 @@ function AppContent() {
   const isPresentationPage =
     location.pathname === "/" || location.pathname === "/about";
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
-  const [openPanel, setOpenPanel] = useState<"notes" | "ai-tutor" | null>(null);
+  const [openPanel, setOpenPanel] = useState<SidePanel | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
   const session = useSession();
   const isAuthenticated = Boolean(session);
@@ -165,7 +166,7 @@ function AppContent() {
     setIsNavBarOpen(false);
   };
 
-  const togglePanel = (panel: "notes" | "ai-tutor") => {
+  const togglePanel = (panel: SidePanel) => {
     setOpenPanel((current) => (current === panel ? null : panel));
   };
 

@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
-import { Eye, GraduationCap } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
-import { Button } from "@/components/ui/Button";
 import { TeacherAvatarIcon } from "@/components/ui/TeacherAvatarIcon";
 import { useSession } from "@/hooks/useSession";
 import { offlineAvatarClasses, onlineAvatarClasses, type AvatarRole } from "@/utils/avatar-theme";
@@ -110,7 +109,6 @@ export const AccountBar = ({ className }: { className?: string }) => {
     };
   }, [session?.role, location.pathname]);
 
-  const dashboardPath = session?.dashboardPath ?? "/dashboard";
   // Aluno vê os próprios dias e horário de aula; professor vê as contagens de professores e alunos logados. Nunca a data/hora atual.
   const studentSchedule = session
     ? [session.schedule, session.time].filter(Boolean).join(" · ")
@@ -120,7 +118,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
     <div
       className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-px max-[480px]:flex-col ${className ?? ""}`}
     >
-      {/* Avatar, nome e botão do dashboard da conta conectada. */}
+      {/* Avatar e nome da conta conectada. O atalho do dashboard fica na navbar. */}
       <div
         className={`flex min-w-0 items-center gap-2.5 ${
           selectedStudent
@@ -128,19 +126,6 @@ export const AccountBar = ({ className }: { className?: string }) => {
             : ""
         }`}
       >
-        <Button
-          ariaLabel={session ? "Dashboard" : "Log in"}
-          icon={<Eye />}
-          pressed={
-            Boolean(session) && location.pathname.startsWith(dashboardPath)
-          }
-          href={session ? dashboardPath : undefined}
-          onClick={
-            session
-              ? undefined
-              : () => window.dispatchEvent(new Event("dbec:open-login"))
-          }
-        />
         {session ? (
           <>
             <span

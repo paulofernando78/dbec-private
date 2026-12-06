@@ -2,17 +2,25 @@ import { useSession } from "@/hooks/useSession";
 import { useLocation, useNavigate } from "react-router";
 import { links } from "@/data/nav-bar-links";
 import { useEffect, type ElementType } from "react";
-import { LockKeyhole } from "lucide-react";
+import { Bot, Eye, LockKeyhole, NotebookPen } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { DASHBOARD_PATH_STORAGE_KEY } from "@/utils/session-storage";
+import type { SidePanel } from "@/utils/side-panel";
 
 type NavBarProps = {
   isOpen: boolean;
   closeNavBar: () => void;
+  openPanel: SidePanel | null;
+  togglePanel: (panel: SidePanel) => void;
 };
 
-export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
+export function NavBar({
+  isOpen,
+  closeNavBar,
+  openPanel,
+  togglePanel,
+}: NavBarProps) {
   const session = useSession();
   const dashboardPath = session
     ? (session.dashboardPath ?? "/dashboard")
@@ -32,6 +40,8 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
     Icon: ElementType,
     className = "",
     locked = false,
+    signedOutAction?: () => void,
+    isActive = false,
   ) => {
     // O cadeado é “precisa entrar”: com sessão aberta o link funciona normal.
     const isLocked = locked && !session;
@@ -79,13 +89,19 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
           <Button
             ariaLabel={label}
             pressed={
-              href === dashboardPath
-                ? location.pathname.startsWith(hrefPath)
-                : isCurrentDestination
+              isActive ||
+              (href === dashboardPath
+                ? Boolean(session) && location.pathname.startsWith(hrefPath)
+                : isCurrentDestination)
             }
             icon={isLocked ? <LockKeyhole /> : <Icon />}
             onClick={() => {
               if (isLocked) return;
+              if (signedOutAction && !session) {
+                signedOutAction();
+                closeNavBar();
+                return;
+              }
               navigate(href);
               closeNavBar();
             }}
@@ -103,6 +119,34 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
       </ActionTextRow>
     );
   };
+  const renderPanelButton = (
+    panel: "notes" | "ai-tutor",
+    label: string,
+    Icon: ElementType,
+    className = "",
+  ) => {
+    return (
+      <ActionTextRow
+        as="div"
+        gap="gap-3"
+        className={className}
+        action={
+          <Button
+            ariaLabel={label}
+            pressed={openPanel === panel}
+            icon={<Icon />}
+            onClick={() => {
+              togglePanel(panel);
+              closeNavBar();
+            }}
+            className="size-10! p-0.75!"
+          />
+        }
+      >
+        <span className="font-bold uppercase">{label}</span>
+      </ActionTextRow>
+    );
+  };
   const navbarBlockStyle = `
     p-4 rounded-xl bg-gray-200
   `;
@@ -114,6 +158,23 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
       max-[420px]:w-full
       ${isOpen ? "max-[920px]:translate-x-0" : "max-[920px]:-translate-x-full max-[920px]:invisible"}`}
     >
+      <div className={navbarBlockStyle}>
+        <div className="space-y-2">
+          <div>
+            {renderNavigationButton(
+              dashboardPath ?? "/dashboard",
+              "dashboard",
+              Eye,
+              "",
+              false,
+              () => togglePanel("dashboard"),
+              openPanel === "dashboard",
+            )}
+          </div>
+          <div>{renderPanelButton("notes", "notes", NotebookPen)}</div>
+          <div>{renderPanelButton("ai-tutor", "IA Tutor", Bot)}</div>
+        </div>
+      </div>
       {links.map((item) => {
         if ("group" in item) {
           return (
@@ -165,9 +226,7 @@ export function NavBar({ isOpen, closeNavBar }: NavBarProps) {
 
         return (
           <div key={href}>
-            {href &&
-              Icon &&
-              renderNavigationButton(href, label, Icon, "mb-2")}
+            {href && Icon && renderNavigationButton(href, label, Icon, "mb-2")}
           </div>
         );
       })}

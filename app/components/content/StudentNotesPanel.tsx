@@ -12,6 +12,7 @@ import { RichTextArea } from "@/components/ui/RichTextArea";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { combineNotes } from "@/utils/shared-notes";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
+import type { SidePanel } from "@/utils/side-panel";
 
 type Notes = {
   teacher: string;
@@ -21,7 +22,7 @@ type Notes = {
 const emptyNotes: Notes = { teacher: "", student: "" };
 
 type StudentNotesPanelProps = {
-  activePanel: "notes" | "ai-tutor" | null;
+  activePanel: SidePanel | null;
   onClose: () => void;
 };
 
@@ -38,6 +39,12 @@ export function StudentNotesPanel({
   const [error, setError] = useState("");
   const [panelHost, setPanelHost] = useState<HTMLElement | null>(null);
   const isNotesOpen = activePanel === "notes";
+  const isDashboardPanel = activePanel === "dashboard";
+  const panelTitle = isDashboardPanel
+    ? "Dashboard"
+    : isNotesOpen
+      ? "Notes"
+      : "AI Tutor";
 
   useEffect(() => {
     setPanelHost(document.getElementById("student-notes-panel-host"));
@@ -157,9 +164,7 @@ export function StudentNotesPanel({
     <div className="pointer-events-auto flex h-full max-h-full w-full translate-y-[0.05rem] touch-pan-y flex-col overflow-x-hidden overflow-y-auto overscroll-contain rounded-xl bg-(--surface) p-3 shadow-2xl ring-1 ring-slate-300 [-webkit-overflow-scrolling:touch]">
       <div className="mb-3 flex items-center justify-between gap-3">
         <div>
-          <h2 className="text-lg font-black">
-            {isNotesOpen ? "Notes" : "AI Tutor"}
-          </h2>
+          <h2 className="text-lg font-black">{panelTitle}</h2>
           {isNotesOpen && session && studentName && (
             <p className="text-sm text-slate-500">{studentName}</p>
           )}
@@ -191,7 +196,13 @@ export function StudentNotesPanel({
       {!session ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-4 px-4 pb-8 text-center">
           <p className="max-w-sm text-slate-500">
-            Log in to use your {isNotesOpen ? "notes" : "AI Tutor"}.
+            Log in to use your{" "}
+            {isDashboardPanel
+              ? "dashboard"
+              : isNotesOpen
+                ? "notes"
+                : "AI Tutor"}
+            .
           </p>
           <Button
             icon={<LogIn />}
@@ -224,7 +235,7 @@ export function StudentNotesPanel({
             />
           </Card>
         ) : null
-      ) : (
+      ) : isDashboardPanel ? null : (
         <AiTutor
           key={`${session.role}:${studentId}`}
           className="mt-0 h-full min-h-0 flex-1"
