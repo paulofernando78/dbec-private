@@ -318,5 +318,5 @@ export const spaceQuestV = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=5",
+  bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=6",
 };
