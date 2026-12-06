@@ -23,21 +23,23 @@ const saveStatusLabel = {
 function groupAnswersByProfession(
   answers: JobInterviewQuestion["answers"],
 ): { profession: string; answers: JobInterviewQuestion["answers"] }[] {
-  const groups: {
-    profession: string;
-    answers: JobInterviewQuestion["answers"];
-  }[] = [];
+  const groups = new Map<string, JobInterviewQuestion["answers"]>();
 
   for (const answer of answers) {
-    const last = groups.at(-1);
-    if (last?.profession === answer.profession) {
-      last.answers.push(answer);
+    const group = groups.get(answer.profession);
+    if (group) {
+      group.push(answer);
     } else {
-      groups.push({ profession: answer.profession, answers: [answer] });
+      groups.set(answer.profession, [answer]);
     }
   }
 
-  return groups;
+  return [...groups.entries()]
+    .map(([profession, professionAnswers]) => ({
+      profession,
+      answers: professionAnswers,
+    }))
+    .sort((a, b) => a.profession.localeCompare(b.profession, "pt-BR"));
 }
 
 function InterviewAnswerBody({
