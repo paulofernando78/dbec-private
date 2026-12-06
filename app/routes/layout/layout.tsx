@@ -6,7 +6,6 @@ import { StudentNotesPanel } from "@/components/content/StudentNotesPanel";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { useSession } from "@/hooks/useSession";
 
 type LayoutContext = {
   isNavBarOpen: boolean;
@@ -24,7 +23,6 @@ export default function Layout() {
     togglePanel,
     closePanel,
   } = useOutletContext<LayoutContext>();
-  const session = useSession();
   return (
     <div
       className="
@@ -44,28 +42,26 @@ export default function Layout() {
           <Card className="min-w-0 flex-1 basis-64 p-4!">
             <GlobalSearch closeNavBar={closeNavBar} />
           </Card>
-          {session && (
-            <Card maxContent className="flex shrink-0 items-center gap-2 p-2!">
-              <Button
-                ariaLabel="Notes"
-                icon={<NotebookPen />}
-                pressed={openPanel === "notes"}
-                onClick={() => {
-                  togglePanel("notes");
-                  closeNavBar();
-                }}
-              />
-              <Button
-                ariaLabel="AI Tutor"
-                icon={<Bot />}
-                pressed={openPanel === "ai-tutor"}
-                onClick={() => {
-                  togglePanel("ai-tutor");
-                  closeNavBar();
-                }}
-              />
-            </Card>
-          )}
+          <Card maxContent className="flex w-fit! shrink-0 items-center gap-2 p-4!">
+            <Button
+              ariaLabel="Notes"
+              icon={<NotebookPen />}
+              pressed={openPanel === "notes"}
+              onClick={() => {
+                togglePanel("notes");
+                closeNavBar();
+              }}
+            />
+            <Button
+              ariaLabel="AI Tutor"
+              icon={<Bot />}
+              pressed={openPanel === "ai-tutor"}
+              onClick={() => {
+                togglePanel("ai-tutor");
+                closeNavBar();
+              }}
+            />
+          </Card>
         </div>
         <div
           id="student-notes-panel-host"

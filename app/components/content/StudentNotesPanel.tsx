@@ -1,7 +1,7 @@
 import { useSession } from "@/hooks/useSession";
 import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { LoaderCircle, X } from "lucide-react";
+import { LoaderCircle, LogIn, X } from "lucide-react";
 import { useLocation } from "react-router";
 
 import { Button } from "@/components/ui/Button";
@@ -105,8 +105,8 @@ export function StudentNotesPanel({
   }, [studentId]);
 
   useEffect(() => {
-    if (isNotesOpen) void loadNotes();
-  }, [isNotesOpen, loadNotes]);
+    if (isNotesOpen && session) void loadNotes();
+  }, [isNotesOpen, loadNotes, session]);
 
   const saveNote = async () => {
     if (!studentId || !session) return;
@@ -151,7 +151,7 @@ export function StudentNotesPanel({
         ]
       : [];
 
-  if (!session || !panelHost || !activePanel) return null;
+  if (!panelHost || !activePanel || session === undefined) return null;
 
   return createPortal(
     <div className="pointer-events-auto flex h-full max-h-full w-full translate-y-[0.05rem] touch-pan-y flex-col overflow-x-hidden overflow-y-auto overscroll-contain rounded-xl bg-(--surface) p-3 shadow-2xl ring-1 ring-slate-300 [-webkit-overflow-scrolling:touch]">
@@ -160,10 +160,10 @@ export function StudentNotesPanel({
           <h2 className="text-lg font-black">
             {isNotesOpen ? "Notes" : "AI Tutor"}
           </h2>
-          {isNotesOpen && studentName && (
+          {isNotesOpen && session && studentName && (
             <p className="text-sm text-slate-500">{studentName}</p>
           )}
-          {isNotesOpen && (
+          {isNotesOpen && session && (
             <p className="text-xs text-slate-400">
               {connectionState === "connected"
                 ? "Live"
@@ -188,7 +188,22 @@ export function StudentNotesPanel({
         <p className="mb-3 text-sm font-semibold text-red-600">{error}</p>
       )}
 
-      {isNotesOpen ? (
+      {!session ? (
+        <div className="flex flex-1 flex-col items-center justify-center gap-4 px-4 pb-8 text-center">
+          <p className="max-w-sm text-slate-500">
+            Log in to use your {isNotesOpen ? "notes" : "AI Tutor"}.
+          </p>
+          <Button
+            icon={<LogIn />}
+            onClick={() => {
+              onClose();
+              window.dispatchEvent(new Event("dbec:open-login"));
+            }}
+          >
+            Log in
+          </Button>
+        </div>
+      ) : isNotesOpen ? (
         studentId ? (
           <Card className="flex min-h-0 flex-1 flex-col overflow-hidden bg-(--background)">
             <NoteAuthorLegend
