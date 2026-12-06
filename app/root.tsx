@@ -248,18 +248,20 @@ function AppContent() {
                 icon={isDarkMode ? <Sun /> : <MoonStar />}
                 onClick={() => setIsDarkMode((current) => !current)}
               />
-              {!isPresentationPage && (
-                <Button
-                  ariaLabel={isAuthenticated ? "Log out" : "Log in"}
-                  icon={isAuthenticated ? <LogOut /> : <LogIn />}
-                  onClick={handleAuthentication}
-                />
-              )}
             </div>
           </Card>
         )}
-        <Card className="flex items-center justify-between">
-          <AccountBar className="self-start" />
+        <Card className="flex items-center justify-between gap-2">
+          <div className="flex min-w-0 items-center gap-2">
+            {!isPresentationPage && (
+              <Button
+                ariaLabel={isAuthenticated ? "Log out" : "Log in"}
+                icon={isAuthenticated ? <LogOut /> : <LogIn />}
+                onClick={handleAuthentication}
+              />
+            )}
+            <AccountBar className="self-start" />
+          </div>
           {!isTeacher && <DateTimeCard className="ml-auto" />}
         </Card>
         {isTeacher && (
