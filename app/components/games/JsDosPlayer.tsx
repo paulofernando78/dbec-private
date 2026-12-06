@@ -7,6 +7,7 @@ type JsDosPlayerProps = {
   gameId: string;
   title: string;
   mouseCapture?: boolean;
+  captions?: boolean;
 };
 
 const sessionBridgeScript = `
@@ -30,7 +31,7 @@ const sessionBridgeScript = `
       })();
 `;
 
-const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, mouseCapture: boolean) => `<!doctype html>
+const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, mouseCapture: boolean, captions: boolean) => `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -52,6 +53,7 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, 
     <script src="https://v8.js-dos.com/latest/js-dos.js"></script>
     <script>
       const gameId = ${JSON.stringify(gameId)};
+      const captions = ${captions ? "true" : "false"};
       const saveUrl = "/api/game-save?gameId=" + encodeURIComponent(gameId);
       const start = async () => {
         const sessionResponse = await fetch("/api/session", { credentials: "same-origin" });
@@ -103,7 +105,36 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, 
         lang: "en",
         mouseCapture: ${mouseCapture ? "true" : "false"},
         renderAspect: "4/3",
-        theme: "dark"
+        theme: "dark",
+        onEvent: (event, ci) => {
+          if (event !== "ci-ready" || !captions) return;
+
+          const enableCaptions = async () => {
+            // Wait for the game executable to take over from the DOS boot.
+            // Ctrl+T sent while AUTOEXEC is still running can be swallowed by
+            // a "press any key" screen instead of reaching the SCUMM engine.
+            const deadline = Date.now() + (typeof ci.getRunningProgram === "function" ? 30000 : 8000);
+            while (Date.now() < deadline) {
+              try {
+                const program = await ci.getRunningProgram?.();
+                if (program && /ATLANTIS|MONKEY|TENTACLE|THROTTLE|FT\.EXE|DIG|CURSE|SCUMMVM/i.test(program)) break;
+              } catch (error) {}
+              await new Promise((resolve) => setTimeout(resolve, 500));
+            }
+            await new Promise((resolve) => setTimeout(resolve, 1500));
+
+            // SCUMM cycles "speech only" -> "speech and subtitles" -> "subtitles only".
+            // The key codes are js-dos codes: 341 is Ctrl and 84 is T.
+            ci.sendKeyEvent(341, true);
+            setTimeout(() => ci.sendKeyEvent(84, true), 80);
+            setTimeout(() => {
+              ci.sendKeyEvent(84, false);
+              ci.sendKeyEvent(341, false);
+            }, 160);
+          };
+
+          void enableCaptions();
+        },
         });
       };
       start().catch((error) => {
@@ -118,7 +149,7 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, 
   </body>
 </html>`;
 
-export function JsDosPlayer({ bundleUrl, gameId, title, mouseCapture = false }: JsDosPlayerProps) {
+export function JsDosPlayer({ bundleUrl, gameId, title, mouseCapture = false, captions = false }: JsDosPlayerProps) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
@@ -141,7 +172,7 @@ export function JsDosPlayer({ bundleUrl, gameId, title, mouseCapture = false }: 
               allowFullScreen
               className="block aspect-4/3 w-full bg-slate-950"
               sandbox="allow-downloads allow-pointer-lock allow-same-origin allow-scripts"
-              srcDoc={createPlayerDocument(bundleUrl, gameId, title, mouseCapture)}
+              srcDoc={createPlayerDocument(bundleUrl, gameId, title, mouseCapture, captions)}
               title={`${title} game player`}
             />
             <div

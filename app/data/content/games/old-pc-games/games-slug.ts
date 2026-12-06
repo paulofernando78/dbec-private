@@ -39,6 +39,9 @@ export type GameData = {
   bundleUrl?: string;
   saveId?: string;
   mouseCapture?: boolean;
+  // SCUMM talkie games toggle voice/subtitles with Ctrl+T. LucasArts games
+  // enable captions at boot by default; set this to false to opt out.
+  captions?: boolean;
   manualUrl?: string;
   manualPageCount?: number;
   manualPageOffset?: number;

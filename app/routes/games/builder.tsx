@@ -140,6 +140,7 @@ export default function GameBuilder() {
                     gameId={game.saveId ?? gameHref}
                     title={gameCard?.label ?? game.whiteboard.title}
                     mouseCapture={game.mouseCapture}
+                    captions={game.captions ?? developer === "lucas-arts"}
                   />
                 ) : (
                   <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
