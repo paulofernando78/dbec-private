@@ -66,6 +66,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       { en: "professional summary", pt: "resumo profissional" },
       { en: "hands-on experience", pt: "experiência prática" },
       { en: "grow into a role", pt: "crescer/evoluir para um cargo" },
+      { en: "a good fit for the role", pt: "a pessoa certa para a vaga" },
     ],
     tip: "Mantenha a resposta com menos de dois minutos e conecte sua experiência à vaga. Evite contar detalhes pessoais.",
   },
@@ -96,7 +97,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Cozinheiro",
-        text: "I’ve eaten here twice and I admire how the menu changes with the seasons. Your kitchen has a reputation for training young cooks, and I’d like to bring my experience with high-volume service while learning your style.",
+        text: "I’ve dined here twice and I admire how the menu changes with the seasons. Your kitchen has a reputation for training young cooks, and I’d like to bring my experience with high-volume service while learning your style.",
         note: "Mostra que conhece o restaurante, o menu e a cultura de treinamento da cozinha.",
       },
       {
@@ -111,14 +112,14 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Enfermeiro",
-        text: "Your hospital is known for its strong training programme and for listening to its nursing staff. I want to work in a place where patient care comes first and where I can keep learning from experienced colleagues.",
+        text: "Your hospital is known for its strong training program and for listening to its nursing staff. I want to work in a place where patient care comes first and where I can keep learning from experienced colleagues.",
         note: "Destaca treinamento, valorização da equipe e cuidado com o paciente.",
       },
     ],
     expressions: [
       { en: "research", pt: "pesquisa/análise" },
       { en: "values I share", pt: "valores que compartilho" },
-      { en: "training programme", pt: "programa de treinamento" },
+      { en: "training program", pt: "programa de treinamento" },
       { en: "patient care", pt: "cuidado com o paciente" },
     ],
     tip: "Cite algo específico da empresa: um produto, um projeto, a cultura ou uma notícia recente. Falar só de salário ou localização enfraquece a resposta.",
@@ -150,7 +151,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Cozinheiro",
-        text: "I stay organised and calm during a busy service. I can keep track of several orders at once, and my last head chef trusted me to run the kitchen on Saturday nights.",
+        text: "I stay organized and calm during a busy service. I can keep track of several orders at once, and my last head chef trusted me to run the kitchen on Saturday nights.",
         note: "Organização sob pressão e confiança do chefe de cozinha.",
       },
       {
@@ -165,7 +166,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Enfermeiro",
-        text: "I’m calm and empathetic under pressure. When a patient became very anxious before surgery, I stayed with him, explained each step and helped him feel safe.",
+        text: "I’m calm and empathetic under pressure. When a patient became very anxious before surgery, I stayed with the patient, explained each step and helped them feel safe.",
         note: "Controle emocional e empatia com um exemplo concreto.",
       },
     ],
@@ -187,19 +188,19 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       {
         profession: "Desenvolvedor de software",
         subtitle: "Frontend",
-        text: "I used to spend too long adjusting small visual details before sharing the screen. Now I show prototypes earlier and ask the designer for feedback, which saves time for the whole team.",
+        text: "I used to spend too long adjusting small visual details before showing my work to the team. Now I share prototypes earlier and ask the designer for feedback, which saves time for everyone.",
         note: "Perfeccionismo visual e ação prática: protótipos e feedback mais cedo.",
       },
       {
         profession: "Desenvolvedor de software",
         subtitle: "Backend",
-        text: "I used to focus only on making the code work and postponed documentation. I’ve started writing short notes and diagrams with each feature, so the team can understand and maintain my work.",
+        text: "I used to focus only on making the code work and would postpone documentation. I’ve started writing short notes and diagrams with each feature, so the team can understand and maintain my work.",
         note: "Documentação técnica e evolução para o trabalho em equipe.",
       },
       {
         profession: "Desenvolvedor de software",
         subtitle: "Fullstack",
-        text: "I used to agree to do every part of a feature by myself instead of asking for help. I’ve learned to split the work with other developers, and now deliveries are faster and safer.",
+        text: "I used to try to do every part of a feature by myself instead of asking for help. I’ve learned to split the work with other developers, and now deliveries are faster and safer.",
         note: "Dificuldade de delegar e evolução para a colaboração.",
       },
       {
@@ -209,7 +210,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Analista de mercado financeiro",
-        text: "I sometimes focus too much on the data and take longer to write the final recommendation. I now set a deadline for the analysis and write a short summary first.",
+        text: "I sometimes spend too long analyzing the data and take longer to write the final recommendation. I now set a deadline for the analysis and write a short summary first.",
         note: "Excesso de análise e método para decidir e comunicar.",
       },
       {
@@ -268,7 +269,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Vendedor",
-        text: "I reached the top of the career path there and there was no opportunity to manage a team. I’m looking for a position where I can develop as a leader.",
+        text: "I reached the top of my role there, and there was no opportunity to manage a team. I’m looking for a position where I can develop as a leader.",
         note: "Falta de plano de carreira e ambição de liderança.",
       },
       {
@@ -366,12 +367,12 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Cozinheiro",
-        text: "You need a cook who can handle a busy service and follow high standards. I’ve worked in high-volume kitchens, I’m fast and organised, and I can help train new team members.",
+        text: "You need a cook who can handle a busy service and work to high standards. I’ve worked in high-volume kitchens, I’m fast and organized, and I can help train new team members.",
         note: "Ritmo, padrão de qualidade e treinamento.",
       },
       {
         profession: "Analista de mercado financeiro",
-        text: "You need someone who can analyse companies carefully and explain the results clearly. I have three years of equity research experience and I’m comfortable presenting to clients.",
+        text: "You need someone who can analyze companies carefully and explain the results clearly. I have three years of equity research experience and I’m comfortable presenting to clients.",
         note: "Análise e comunicação com clientes.",
       },
       {
@@ -403,7 +404,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       {
         profession: "Desenvolvedor de software",
         subtitle: "Frontend",
-        text: "A bug broke the layout of our checkout page on mobile on a Friday afternoon. I stopped the release, told the team immediately, found the CSS issue and shipped a fix. We restored the page in two hours and added a visual test to prevent the same problem.",
+        text: "A bug broke the mobile layout of our checkout page on a Friday afternoon. I stopped the release, told the team immediately, found the CSS issue and shipped a fix. We restored the page in two hours and added a visual test to prevent the same problem.",
         note: "Incidente de interface, comunicação e prevenção.",
       },
       {
@@ -420,7 +421,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Cozinheiro",
-        text: "Two cooks called in sick before a fully booked dinner service. I reorganised the stations, simplified two dishes and asked the manager for extra help. We served every table and the feedback was positive.",
+        text: "Two cooks called in sick before a fully booked dinner service. I reorganized the stations, simplified two dishes and asked the manager for extra help. We served every table and the feedback was positive.",
         note: "Problema de equipe e reorganização da cozinha.",
       },
       {
@@ -441,7 +442,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     ],
     expressions: [
       { en: "deployment", pt: "implantação/publicação de software" },
-      { en: "reorganise the stations", pt: "reorganizar as praças da cozinha" },
+      { en: "reorganize the stations", pt: "reorganizar as praças da cozinha" },
       { en: "outdated data", pt: "dados desatualizados" },
       { en: "renew the contract", pt: "renovar o contrato" },
     ],
@@ -489,7 +490,7 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
       },
       {
         profession: "Enfermeiro",
-        text: "Based on my hospital experience and the shift pattern of this position, I’m looking for a salary in the range of X to Y. I’d also like to understand the overtime and training opportunities.",
+        text: "Based on my hospital experience and the shift pattern of this position, I’m looking for a salary in the range of X to Y. I’d also like to ask about overtime and training opportunities.",
         note: "Faixa salarial e dúvidas sobre turnos e treinamento.",
       },
     ],
@@ -565,6 +566,8 @@ export const jobInterviewNotes = [
   "Fale de resultados com números quando puder: “reduced costs by 10%”, “served 40 customers a day”.",
   "“Actually” significa “na verdade”; “eventually” significa “finalmente/um dia”, não “eventualmente”.",
   "“Pretensão salarial” = “salary expectations”; “aviso prévio” = “notice period”; “benefícios” = “benefits”.",
+  "Nas respostas de salário, troque X e Y por valores que você pesquisou para a função e a região.",
+  "O material usa inglês americano: “program”, “organize” e “analyze”, não “programme”, “organise” e “analyse”.",
   "Depois da entrevista, envie um e-mail de agradecimento. Isso é comum em processos internacionais.",
 ];
 
