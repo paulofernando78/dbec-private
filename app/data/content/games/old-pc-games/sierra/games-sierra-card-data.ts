@@ -1,3 +1,5 @@
+// Cards are listed by series (King's Quest, Police Quest, Space Quest) and then
+// by release order inside each series. The old PC games page keeps this order.
 export const gamesSierraCardData = {
   kingsQuestI: {
     href: "/games/sierra/kings-quest-i",
@@ -32,6 +34,12 @@ export const gamesSierraCardData = {
     description: "Help King Graham cross Serenia and infiltrate Mordack's castle to rescue his family and Daventry.",
     date: "1990",
   },
+  kingsQuestVI: {
+    href: "/games/sierra/kings-quest-vi",
+    label: "King's Quest VI",
+    description: "Help Prince Alexander explore the Green Isles and break the vizier's hold on Princess Cassima.",
+    date: "1992",
+  },
   policeQuestI: {
     href: "/games/sierra/police-quest-i",
     label: "Police Quest I",
@@ -49,6 +57,12 @@ export const gamesSierraCardData = {
     label: "Police Quest III",
     description: "Investigate murder, corruption, and gang activity as Sonny Bonds pursues Steve Rocklin.",
     date: "1991",
+  },
+  policeQuestIV: {
+    href: "/games/sierra/police-quest-iv",
+    label: "Police Quest IV",
+    description: "Work a serial-killer case in Los Angeles and process every crime scene by the book as Sonny Bonds.",
+    date: "1993",
   },
   spaceQuestI: {
     href: "/games/sierra/space-quest-i",
@@ -79,5 +93,11 @@ export const gamesSierraCardData = {
     label: "Space Quest V",
     description: "Command the garbage scow Eureka and uncover Captain Quirk's mutagenic waste conspiracy.",
     date: "1993",
+  },
+  spaceQuestVI: {
+    href: "/games/sierra/space-quest-vi",
+    label: "Space Quest VI",
+    description: "Escape Polysorbate LX and travel inside Commander Sharpei to stop an illegal immortality project.",
+    date: "1995",
   },
 };

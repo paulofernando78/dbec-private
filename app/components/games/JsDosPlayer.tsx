@@ -6,6 +6,7 @@ type JsDosPlayerProps = {
   bundleUrl: string;
   gameId: string;
   title: string;
+  mouseCapture?: boolean;
 };
 
 const sessionBridgeScript = `
@@ -29,7 +30,7 @@ const sessionBridgeScript = `
       })();
 `;
 
-const createPlayerDocument = (bundleUrl: string, gameId: string, title: string) => `<!doctype html>
+const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, mouseCapture: boolean) => `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -99,7 +100,7 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string) 
         },
         imageRendering: "pixelated",
         lang: "en",
-        mouseCapture: false,
+        mouseCapture: ${mouseCapture ? "true" : "false"},
         renderAspect: "4/3",
         theme: "dark"
         });
@@ -116,7 +117,7 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string) 
   </body>
 </html>`;
 
-export function JsDosPlayer({ bundleUrl, gameId, title }: JsDosPlayerProps) {
+export function JsDosPlayer({ bundleUrl, gameId, title, mouseCapture = false }: JsDosPlayerProps) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
@@ -139,7 +140,7 @@ export function JsDosPlayer({ bundleUrl, gameId, title }: JsDosPlayerProps) {
               allowFullScreen
               className="block aspect-4/3 w-full bg-slate-950"
               sandbox="allow-downloads allow-pointer-lock allow-same-origin allow-scripts"
-              srcDoc={createPlayerDocument(bundleUrl, gameId, title)}
+              srcDoc={createPlayerDocument(bundleUrl, gameId, title, mouseCapture)}
               title={`${title} game player`}
             />
             <div

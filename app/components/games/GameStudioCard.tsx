@@ -8,6 +8,7 @@ export type StudioGame = {
   label: string;
   description: string;
   date: string;
+  series?: string;
   comingSoon?: boolean;
 };
 
@@ -51,11 +52,15 @@ export function GameStudioCard({
       onReset={resetStudio}
       disableResetWhenEmpty
       itemIcon={<Monitor aria-hidden="true" />}
-      items={games.map((game) => ({
+      items={games.map((game, index) => ({
         id: game.href,
         eyebrow: game.date,
         title: game.label,
         description: game.description,
+        groupTitle:
+          game.series && game.series !== games[index - 1]?.series
+            ? game.series
+            : undefined,
         meta: game.comingSoon ? "Coming soon" : undefined,
         metaItalic: game.comingSoon,
         isCompleted: gameCompletion[game.href] ?? false,

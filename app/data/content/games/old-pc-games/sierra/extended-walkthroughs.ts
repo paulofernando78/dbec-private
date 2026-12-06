@@ -36,7 +36,7 @@ export const kingsQuestIV = {
     ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/kings-quest-iv/kq4.jsdos?v=2",
+  bundleUrl: "/media/games/sierra/kings-quest-iv/kq4.jsdos?v=4",
   manualUrl: "/media/games/sierra/kings-quest-iv/kq-manual.pdf?v=2",
   manualPageCount: 20,
   manualPageOffset: 2,
@@ -79,7 +79,7 @@ export const kingsQuestV = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/kings-quest-v/kq5.jsdos?v=2",
+  bundleUrl: "/media/games/sierra/kings-quest-v/kq5.jsdos?v=4",
 };
 
 export const policeQuestI = {
@@ -145,7 +145,8 @@ export const policeQuestII = {
   bundleUrl: "/media/games/sierra/police-quest-ii/pq2.jsdos?v=1",
 };
 
-export const policeQuestIII = walkthrough(
+export const policeQuestIII = {
+  ...walkthrough(
   "Lead Sonny Bonds through internal discipline, traffic duty, a brutal murder investigation, gang evidence, and the pursuit of Steve Rocklin.",
   "1991",
   [
@@ -170,7 +171,9 @@ export const policeQuestIII = walkthrough(
       "Secure the suspects, recover the case evidence, and finish the investigation at Lytton Police Department.",
     ]],
   ],
-);
+  ),
+  bundleUrl: "/media/games/sierra/police-quest-iii/pq3.jsdos?v=3",
+};
 
 export const spaceQuestI = {
   ...walkthrough(
@@ -289,7 +292,8 @@ export const spaceQuestIV = {
   saveId: "/games/sierra/space-quest-iv-v2",
 };
 
-export const spaceQuestV = walkthrough(
+export const spaceQuestV = {
+  ...walkthrough(
   "Graduate from StarCon Academy, command the garbage scow Eureka, investigate a mutagenic waste conspiracy, rescue Beatrice, and defeat Captain Quirk.",
   "1993",
   [
@@ -313,4 +317,6 @@ export const spaceQuestV = walkthrough(
       "Use the garbage scow's unconventional systems to defeat Quirk, distribute the cure, and prevent the mutagen from spreading.",
     ]],
   ],
-);
+  ),
+  bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=3",
+};

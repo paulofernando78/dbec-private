@@ -1,13 +1,16 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import type { ReactNode } from "react";
-import { BookOpen, Check, Headphones, LockKeyhole, RotateCcw } from "lucide-react";
+import {
+  BookOpen,
+  Check,
+  Headphones,
+  LockKeyhole,
+  RotateCcw,
+} from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
-import {
-  levelButtonClasses,
-  type LevelTheme,
-} from "@/utils/level-theme";
+import { levelButtonClasses, type LevelTheme } from "@/utils/level-theme";
 
 export type ProgressCollectionItem = {
   id: string;
@@ -22,6 +25,7 @@ export type ProgressCollectionItem = {
   listening?: boolean;
   ariaLabel: string;
   onClick?: () => void;
+  groupTitle?: string;
 };
 
 type ProgressCollectionCardProps = {
@@ -113,64 +117,73 @@ export function ProgressCollectionCard({
         {items.length > 0 && (
           <ol className="px-4 py-4">
             {items.map((item) => (
-              <div className=" mb-4 p-4 rounded-xl bg-(--background)">
-                <ActionTextRow
-                  key={item.id}
-                  className="pb-5 last:pb-0"
-                  gap="gap-4"
-                  textAtTop
-                  action={
-                    <>
-                      <Button
-                    ariaLabel={item.ariaLabel}
-                    ariaDisabled={item.isLocked}
-                    icon={
-                      item.isLocked ? (
-                        <LockKeyhole aria-hidden="true" />
-                      ) : item.listening ? (
-                        <Headphones aria-hidden="true" />
-                      ) : item.isCompleted ? (
-                        <Check aria-hidden="true" />
-                      ) : (
-                        itemIcon ?? <BookOpen aria-hidden="true" />
-                      )
-                    }
-                    onClick={item.onClick}
-                    className={`z-10 ${
-                      item.isCompleted && !item.isLocked
-                        ? levelTheme
-                          ? levelButtonClasses[levelTheme]
-                          : "brightness-90"
-                        : ""
-                    }`}
-                      />
-                    </>
-                  }
-                >
-                  <div>
-                    {item.eyebrow && (
-                      <span className="block text-xs font-bold uppercase text-orange-700!">
-                        {item.eyebrow}
-                      </span>
-                    )}
-                    <h3 className="text-xl font-black text-black dark:text-(--text-color)">
-                      {item.title}
-                    </h3>
-                    <p
-                      className={`text-base md:text-lg ${item.descriptionItalic ? "italic" : ""}`}
-                    >
-                      {item.description}
-                    </p>
-                    {item.meta && (
-                      <p
-                        className={`text-lg text-slate-500 ${item.metaItalic ? "italic" : ""}`}
-                      >
-                        {item.meta}
-                      </p>
-                    )}
+              <Fragment key={item.id}>
+                {item.groupTitle && (
+                  <div className="mb-3 mt-5 flex items-center gap-3 first:mt-0">
+                    <span className="text-sm font-bold uppercase tracking-wide text-orange-700!">
+                      {item.groupTitle}
+                    </span>
+                    <span className="h-px flex-1 bg-gray-300 dark:bg-gray-600" />
                   </div>
-                </ActionTextRow>
-              </div>
+                )}
+                <div className=" mb-4 p-4 rounded-xl bg-(--background)">
+                  <ActionTextRow
+                    className="pb-5 last:pb-0"
+                    gap="gap-4"
+                    textAtTop
+                    action={
+                      <>
+                        <Button
+                          ariaLabel={item.ariaLabel}
+                          ariaDisabled={item.isLocked}
+                          icon={
+                            item.isLocked ? (
+                              <LockKeyhole aria-hidden="true" />
+                            ) : item.listening ? (
+                              <Headphones aria-hidden="true" />
+                            ) : item.isCompleted ? (
+                              <Check aria-hidden="true" />
+                            ) : (
+                              (itemIcon ?? <BookOpen aria-hidden="true" />)
+                            )
+                          }
+                          onClick={item.onClick}
+                          className={`z-10 ${
+                            item.isCompleted && !item.isLocked
+                              ? levelTheme
+                                ? levelButtonClasses[levelTheme]
+                                : "brightness-90"
+                              : ""
+                          }`}
+                        />
+                      </>
+                    }
+                  >
+                    <div>
+                      {item.eyebrow && (
+                        <span className="block text-xs font-bold uppercase text-orange-700!">
+                          {item.eyebrow}
+                        </span>
+                      )}
+                      <h3 className="text-xl font-black text-black dark:text-(--text-color)">
+                        {item.title}
+                      </h3>
+                      <p
+                        className={`text-base md:text-lg ${item.descriptionItalic ? "italic" : ""}`}
+                      >
+                        {item.description}
+                      </p>
+                      {item.meta && (
+                        <p
+                          className={`text-lg text-slate-500 ${item.metaItalic ? "italic" : ""}`}
+                        >
+                          {item.meta}
+                        </p>
+                      )}
+                    </div>
+                  </ActionTextRow>
+                </div>
+              </Fragment>
             ))}
           </ol>
         )}

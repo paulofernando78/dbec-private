@@ -5,6 +5,9 @@ import { monkeyIsland } from "./lucas-arts/monkey-island";
 import { kingsQuestI } from "./sierra/kings-quest-i";
 import { kingsQuestII } from "./sierra/kings-quest-ii";
 import { kingsQuestIII } from "./sierra/kings-quest-iii";
+import { kingsQuestVI } from "./sierra/kings-quest-vi";
+import { policeQuestIV } from "./sierra/police-quest-iv";
+import { spaceQuestVI } from "./sierra/space-quest-vi";
 import {
   kingsQuestIV,
   kingsQuestV,
@@ -35,6 +38,7 @@ type GameSection = {
 export type GameData = {
   bundleUrl?: string;
   saveId?: string;
+  mouseCapture?: boolean;
   manualUrl?: string;
   manualPageCount?: number;
   manualPageOffset?: number;
@@ -65,14 +69,17 @@ export const games: Record<string, Record<string, GameData>> = {
     "kings-quest-iii": kingsQuestIII,
     "kings-quest-iv": kingsQuestIV,
     "kings-quest-v": kingsQuestV,
+    "kings-quest-vi": kingsQuestVI,
     "police-quest-i": policeQuestI,
     "police-quest-ii": policeQuestII,
     "police-quest-iii": policeQuestIII,
+    "police-quest-iv": policeQuestIV,
     "space-quest-i": spaceQuestI,
     "space-quest-ii": spaceQuestII,
     "space-quest-iii": spaceQuestIII,
     "space-quest-iv": spaceQuestIV,
     "space-quest-v": spaceQuestV,
+    "space-quest-vi": spaceQuestVI,
   },
 };
 

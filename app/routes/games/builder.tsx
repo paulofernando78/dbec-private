@@ -139,6 +139,7 @@ export default function GameBuilder() {
                     bundleUrl={game.bundleUrl}
                     gameId={game.saveId ?? gameHref}
                     title={gameCard?.label ?? game.whiteboard.title}
+                    mouseCapture={game.mouseCapture}
                   />
                 ) : (
                   <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
