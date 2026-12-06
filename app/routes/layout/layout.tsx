@@ -8,13 +8,19 @@ import { Card } from "@/components/ui/Card";
 type LayoutContext = {
   isNavBarOpen: boolean;
   closeNavBar: () => void;
-  isNotesOpen: boolean;
-  toggleNotes: () => void;
+  openPanel: "notes" | "ai-tutor" | null;
+  togglePanel: (panel: "notes" | "ai-tutor") => void;
+  closePanel: () => void;
 };
 
 export default function Layout() {
-  const { isNavBarOpen, closeNavBar, isNotesOpen, toggleNotes } =
-    useOutletContext<LayoutContext>();
+  const {
+    isNavBarOpen,
+    closeNavBar,
+    openPanel,
+    togglePanel,
+    closePanel,
+  } = useOutletContext<LayoutContext>();
   return (
     <div
       className="
@@ -32,7 +38,14 @@ export default function Layout() {
       <main className="relative flex min-h-0 flex-col">
         <div className="shrink-0 pr-0 pb-4">
           <Card className="p-4!">
-            <GlobalSearch closeNavBar={closeNavBar} />
+            <GlobalSearch
+              closeNavBar={closeNavBar}
+              activePanel={openPanel}
+              onTogglePanel={(panel) => {
+                togglePanel(panel);
+                closeNavBar();
+              }}
+            />
           </Card>
         </div>
         <div
@@ -52,7 +65,7 @@ export default function Layout() {
           </div>
         </div>
         <ScrollToTop />
-        <StudentNotesPanel isOpen={isNotesOpen} onClose={toggleNotes} />
+        <StudentNotesPanel activePanel={openPanel} onClose={closePanel} />
       </main>
     </div>
   );

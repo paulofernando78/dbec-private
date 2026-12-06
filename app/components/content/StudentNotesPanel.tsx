@@ -6,7 +6,6 @@ import { useLocation } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { AiTutor } from "@/components/content/AiTutor";
 import { NoteAuthorLegend } from "@/components/content/NoteAuthorLegend";
 import { RichTextArea } from "@/components/ui/RichTextArea";
@@ -22,11 +21,14 @@ type Notes = {
 const emptyNotes: Notes = { teacher: "", student: "" };
 
 type StudentNotesPanelProps = {
-  isOpen: boolean;
+  activePanel: "notes" | "ai-tutor" | null;
   onClose: () => void;
 };
 
-export function StudentNotesPanel({ isOpen, onClose }: StudentNotesPanelProps) {
+export function StudentNotesPanel({
+  activePanel,
+  onClose,
+}: StudentNotesPanelProps) {
   const location = useLocation();
   const session = useSession();
   const [studentId, setStudentId] = useState("");
@@ -35,13 +37,14 @@ export function StudentNotesPanel({ isOpen, onClose }: StudentNotesPanelProps) {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
   const [panelHost, setPanelHost] = useState<HTMLElement | null>(null);
+  const isNotesOpen = activePanel === "notes";
 
   useEffect(() => {
     setPanelHost(document.getElementById("student-notes-panel-host"));
   }, []);
 
   const { connectionState, sendNote } = useNotesRealtime(
-    isOpen ? studentId : undefined,
+    isNotesOpen ? studentId : undefined,
     session?.role,
     (noteType, content) => {
       setNotes((current) =>
@@ -102,8 +105,8 @@ export function StudentNotesPanel({ isOpen, onClose }: StudentNotesPanelProps) {
   }, [studentId]);
 
   useEffect(() => {
-    if (isOpen) void loadNotes();
-  }, [isOpen, loadNotes]);
+    if (isNotesOpen) void loadNotes();
+  }, [isNotesOpen, loadNotes]);
 
   const saveNote = async () => {
     if (!studentId || !session) return;
@@ -148,27 +151,31 @@ export function StudentNotesPanel({ isOpen, onClose }: StudentNotesPanelProps) {
         ]
       : [];
 
-  if (!session || !panelHost) return null;
+  if (!session || !panelHost || !activePanel) return null;
 
   return createPortal(
-    <div
-      className={`${isOpen ? "flex" : "hidden"} pointer-events-auto h-full max-h-full w-full translate-y-[0.05rem] touch-pan-y flex-col overflow-x-hidden overflow-y-auto overscroll-contain rounded-xl bg-(--surface) p-3 shadow-2xl ring-1 ring-slate-300 [-webkit-overflow-scrolling:touch]`}
-    >
+    <div className="pointer-events-auto flex h-full max-h-full w-full translate-y-[0.05rem] touch-pan-y flex-col overflow-x-hidden overflow-y-auto overscroll-contain rounded-xl bg-(--surface) p-3 shadow-2xl ring-1 ring-slate-300 [-webkit-overflow-scrolling:touch]">
       <div className="mb-3 flex items-center justify-between gap-3">
         <div>
-          <h2 className="text-lg font-black">Notes</h2>
-          {studentName && (
+          <h2 className="text-lg font-black">
+            {isNotesOpen ? "Notes" : "AI Tutor"}
+          </h2>
+          {isNotesOpen && studentName && (
             <p className="text-sm text-slate-500">{studentName}</p>
           )}
-          <p className="text-xs text-slate-400">
-            {connectionState === "connected"
-              ? "Live"
-              : connectionState === "polling"
-                ? "Live sync"
-                : "Reconnecting…"}
-          </p>
+          {isNotesOpen && (
+            <p className="text-xs text-slate-400">
+              {connectionState === "connected"
+                ? "Live"
+                : connectionState === "polling"
+                  ? "Live sync"
+                  : "Reconnecting…"}
+            </p>
+          )}
         </div>
-        {isLoading && <LoaderCircle className="animate-spin text-slate-400" />}
+        {isLoading && isNotesOpen && (
+          <LoaderCircle className="animate-spin text-slate-400" />
+        )}
         <Button
           ariaLabel="Close notes"
           onClick={onClose}
@@ -177,39 +184,38 @@ export function StudentNotesPanel({ isOpen, onClose }: StudentNotesPanelProps) {
         />
       </div>
 
-      {error && (
+      {isNotesOpen && error && (
         <p className="mb-3 text-sm font-semibold text-red-600">{error}</p>
       )}
 
-      {studentId && (
-        <>
-          <div className="grid min-h-0 flex-1 grid-cols-2 items-stretch gap-3 max-[930px]:flex-none max-[930px]:grid-cols-1">
-            <Card className="flex min-h-0 flex-col overflow-hidden bg-(--background) max-[930px]:min-h-[24rem]">
-              <NoteAuthorLegend
-                value={notes.student}
-                currentAuthor={currentAuthor}
-                participants={noteParticipants}
-              />
-              <RichTextArea
-                value={notes.student}
-                author={currentAuthor}
-                participants={noteParticipants}
-                onChange={(content) => {
-                  setNotes((current) => ({ ...current, student: content }));
-                  sendNote("student", content, true);
-                }}
-                onBlur={() => void saveNote()}
-                className="min-h-0 max-h-none flex-1"
-              />
-            </Card>
-            <AiTutor
-              key={`${session.role}:${studentId}`}
-              className="mt-0 h-full min-h-0 max-[930px]:min-h-[24rem]"
-              fill
-              visible={isOpen}
+      {isNotesOpen ? (
+        studentId ? (
+          <Card className="flex min-h-0 flex-1 flex-col overflow-hidden bg-(--background)">
+            <NoteAuthorLegend
+              value={notes.student}
+              currentAuthor={currentAuthor}
+              participants={noteParticipants}
             />
-          </div>
-        </>
+            <RichTextArea
+              value={notes.student}
+              author={currentAuthor}
+              participants={noteParticipants}
+              onChange={(content) => {
+                setNotes((current) => ({ ...current, student: content }));
+                sendNote("student", content, true);
+              }}
+              onBlur={() => void saveNote()}
+              className="min-h-0 max-h-none flex-1"
+            />
+          </Card>
+        ) : null
+      ) : (
+        <AiTutor
+          key={`${session.role}:${studentId}`}
+          className="mt-0 h-full min-h-0 flex-1"
+          fill
+          visible
+        />
       )}
     </div>,
     panelHost,

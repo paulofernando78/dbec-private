@@ -80,7 +80,7 @@ function AppContent() {
   const isPresentationPage =
     location.pathname === "/" || location.pathname === "/about";
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
-  const [isNotesOpen, setIsNotesOpen] = useState(false);
+  const [openPanel, setOpenPanel] = useState<"notes" | "ai-tutor" | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
   const session = useSession();
   const isAuthenticated = Boolean(session);
@@ -165,8 +165,12 @@ function AppContent() {
     setIsNavBarOpen(false);
   };
 
-  const toggleNotes = () => {
-    setIsNotesOpen((current) => !current);
+  const togglePanel = (panel: "notes" | "ai-tutor") => {
+    setOpenPanel((current) => (current === panel ? null : panel));
+  };
+
+  const closePanel = () => {
+    setOpenPanel(null);
   };
 
   useEffect(() => {
@@ -174,7 +178,7 @@ function AppContent() {
     const handleBreakpointChange = (event: MediaQueryListEvent) => {
       if (event.matches) {
         setIsNavBarOpen(false);
-        setIsNotesOpen(false);
+        setOpenPanel(null);
       }
     };
 
@@ -273,8 +277,9 @@ function AppContent() {
               context={{
                 isNavBarOpen,
                 closeNavBar,
-                isNotesOpen,
-                toggleNotes,
+                openPanel,
+                togglePanel,
+                closePanel,
               }}
             />
           </div>

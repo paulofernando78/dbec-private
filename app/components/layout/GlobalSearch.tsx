@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router";
-import { LockKeyhole, Search, X } from "lucide-react";
+import { LockKeyhole, Bot, NotebookPen, Search, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
@@ -31,9 +31,13 @@ function HighlightedSnippet({ text, query }: { text: string; query: string }) {
 export function GlobalSearch({
   closeNavBar,
   triggerClassName,
+  activePanel,
+  onTogglePanel,
 }: {
   closeNavBar: () => void;
   triggerClassName?: string;
+  activePanel?: "notes" | "ai-tutor" | null;
+  onTogglePanel?: (panel: "notes" | "ai-tutor") => void;
 }) {
   const session = useSession();
   const [isOpen, setIsOpen] = useState(false);
@@ -264,6 +268,22 @@ export function GlobalSearch({
             inputRef.current?.focus();
           }}
         />
+        {onTogglePanel && session && (
+          <div className="flex shrink-0 items-center gap-2">
+            <Button
+              ariaLabel="Notes"
+              icon={<NotebookPen />}
+              pressed={activePanel === "notes"}
+              onClick={() => onTogglePanel("notes")}
+            />
+            <Button
+              ariaLabel="AI Tutor"
+              icon={<Bot />}
+              pressed={activePanel === "ai-tutor"}
+              onClick={() => onTogglePanel("ai-tutor")}
+            />
+          </div>
+        )}
       </div>
 
       {isPanelOpen && (
