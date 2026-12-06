@@ -110,13 +110,11 @@ export const AccountBar = ({ className }: { className?: string }) => {
     };
   }, [session?.role, location.pathname]);
 
-  if (!session) return null;
-
-  const dashboardPath = session.dashboardPath ?? "/dashboard";
+  const dashboardPath = session?.dashboardPath ?? "/dashboard";
   // Aluno vê os próprios dias e horário de aula; professor vê as contagens de professores e alunos logados. Nunca a data/hora atual.
-  const studentSchedule = [session.schedule, session.time]
-    .filter(Boolean)
-    .join(" · ");
+  const studentSchedule = session
+    ? [session.schedule, session.time].filter(Boolean).join(" · ")
+    : "";
 
   return (
     <div
@@ -131,35 +129,58 @@ export const AccountBar = ({ className }: { className?: string }) => {
         }`}
       >
         <Button
-          ariaLabel="Dashboard"
+          ariaLabel={session ? "Dashboard" : "Log in"}
           icon={<Eye />}
-          pressed={location.pathname.startsWith(dashboardPath)}
-          href={dashboardPath}
+          pressed={
+            Boolean(session) && location.pathname.startsWith(dashboardPath)
+          }
+          href={session ? dashboardPath : undefined}
+          onClick={
+            session
+              ? undefined
+              : () => window.dispatchEvent(new Event("dbec:open-login"))
+          }
         />
-        <span
-          className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
-          aria-hidden="true"
-        >
-          {session.role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap className="size-5" />}
-        </span>
-        <div className="leading-tight whitespace-nowrap">
-          <div className="flex items-center gap-2">
-            <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
-              {session.displayName}
-            </p>
-            {session.role === "teacher" && (
-              <span className="inline-flex items-center gap-1.5">
-                <PresenceAvatar role="teacher" count={connectedTeacherCount} />
-                <PresenceAvatar role="student" count={connectedStudentCount} />
-              </span>
-            )}
-          </div>
-          {session.role === "student" && studentSchedule && (
-            <p className="text-xs text-gray-500 dark:text-gray-400">
-              {studentSchedule}
-            </p>
-          )}
-        </div>
+        {session ? (
+          <>
+            <span
+              className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[session.role].container} ${onlineAvatarClasses[session.role].icon}`}
+              aria-hidden="true"
+            >
+              {session.role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap className="size-5" />}
+            </span>
+            <div className="leading-tight whitespace-nowrap">
+              <div className="flex items-center gap-2">
+                <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
+                  {session.displayName}
+                </p>
+                {session.role === "teacher" && (
+                  <span className="inline-flex items-center gap-1.5">
+                    <PresenceAvatar role="teacher" count={connectedTeacherCount} />
+                    <PresenceAvatar role="student" count={connectedStudentCount} />
+                  </span>
+                )}
+              </div>
+              {session.role === "student" && studentSchedule && (
+                <p className="text-xs text-gray-500 dark:text-gray-400">
+                  {studentSchedule}
+                </p>
+              )}
+            </div>
+          </>
+        ) : (
+          <>
+            <span
+              className="size-10 shrink-0 animate-pulse rounded-full bg-slate-200 dark:bg-slate-700"
+              aria-hidden="true"
+            />
+            <div className="space-y-2" aria-hidden="true">
+              <span className="block h-3.5 w-32 animate-pulse rounded bg-slate-200 dark:bg-slate-700" />
+              <span className="block h-2.5 w-24 animate-pulse rounded bg-slate-200 dark:bg-slate-700" />
+            </div>
+            <span className="sr-only">Log in to see your account.</span>
+          </>
+        )}
       </div>
       {selectedStudent && (
         <AccountSummary
