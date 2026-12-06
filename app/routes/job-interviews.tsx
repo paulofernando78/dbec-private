@@ -6,9 +6,12 @@ import { AudioPlayer } from "@/components/ui/AudioPlayer";
 import { Card } from "@/components/ui/Card";
 import { TextArea } from "@/components/ui/TextArea";
 import {
+  jobInterviewClosing,
   jobInterviewNotes,
+  jobInterviewOpening,
   jobInterviewQuestions,
   jobInterviewVocabulary,
+  type JobInterviewDialogueLine,
   type JobInterviewQuestion,
 } from "@/data/learn/specific-purposes/job-interviews/questions";
 import { useJobInterviewAnswers } from "@/hooks/useJobInterviewAnswers";
@@ -65,9 +68,41 @@ function InterviewAnswerBody({
   );
 }
 
+function DialogueBubble({
+  speaker,
+  text,
+  translation,
+}: JobInterviewDialogueLine) {
+  const isCandidate = speaker === "Candidate";
+  return (
+    <div className={`flex ${isCandidate ? "justify-end" : "justify-start"}`}>
+      <div
+        className={`max-w-[90%] rounded-xl p-4 sm:max-w-[80%] ${
+          isCandidate
+            ? "bg-orange-100 dark:bg-orange-950"
+            : "bg-(--background)"
+        }`}
+      >
+        <p className="text-xs font-bold uppercase text-orange-700">
+          {isCandidate ? "Você (candidate)" : "Interviewer"}
+        </p>
+        <p className="mt-1 font-semibold">{text}</p>
+        <p className="mt-1 text-sm italic text-slate-500">{translation}</p>
+      </div>
+    </div>
+  );
+}
+
 export default function JobInterviews() {
   const { session, canSave, answers, status, loadError, update, save } =
     useJobInterviewAnswers();
+
+  const saveStatusText = (id: string) =>
+    canSave
+      ? saveStatusLabel[status[id] ?? "idle"]
+      : session?.role === "teacher"
+        ? "Esta resposta é editada pelo aluno."
+        : "Entre na sua conta para salvar sua resposta.";
 
   return (
     <PageContainer>
@@ -85,6 +120,10 @@ export default function JobInterviews() {
           })),
           { href: "job-interview-notes", label: "Notas para brasileiros" },
           { href: "job-interview-vocabulary", label: "Vocabulário essencial" },
+          {
+            href: "job-interview-dialogue",
+            label: "Diálogo completo com o entrevistador",
+          },
         ]}
       />
 
@@ -169,36 +208,6 @@ export default function JobInterviews() {
                   </ul>
                 </div>
 
-                <div className="mt-4">
-                  <label
-                    htmlFor={`answer-${id}`}
-                    className="text-xs font-bold uppercase text-orange-700"
-                  >
-                    Sua versão
-                  </label>
-                  <TextArea
-                    id={`answer-${id}`}
-                    value={answers[id] ?? ""}
-                    onChange={(event) => update(id, event.target.value)}
-                    onBlur={(event) => void save(id, event.target.value)}
-                    disabled={!canSave}
-                    rows={4}
-                    placeholder={
-                      canSave
-                        ? "Escreva sua própria resposta usando as expressões acima."
-                        : "Entre na sua conta para salvar sua resposta."
-                    }
-                    className="mt-2"
-                  />
-                  <p className="mt-1 text-xs text-slate-500">
-                    {canSave
-                      ? saveStatusLabel[status[id] ?? "idle"]
-                      : session?.role === "teacher"
-                        ? "Esta resposta é editada pelo aluno."
-                        : "Entre na sua conta para salvar sua resposta."}
-                  </p>
-                </div>
-
                 <p className="mt-4 text-sm">
                   <strong>Dica:</strong> {tip}
                 </p>
@@ -234,6 +243,66 @@ export default function JobInterviews() {
               </div>
             ))}
           </dl>
+        </Card>
+
+        <Card
+          id="job-interview-dialogue"
+          title="Diálogo completo com o entrevistador"
+          className="scroll-mt-4"
+        >
+          <p className="text-sm text-slate-500">
+            A conversa começa com small talk, passa pelas perguntas principais e
+            termina com os próximos passos. Onde aparece “Você (candidate)”,
+            escreva a sua versão da resposta.
+          </p>
+
+          <div className="mt-4 grid gap-4">
+            {jobInterviewOpening.map((line) => (
+              <DialogueBubble key={line.text} {...line} />
+            ))}
+
+            {jobInterviewQuestions.map(
+              ({ id, question, translation }, index) => (
+                <div key={id} className="grid gap-2">
+                  <DialogueBubble
+                    speaker="Interviewer"
+                    text={question}
+                    translation={translation}
+                  />
+
+                  <div className="rounded-xl border border-dashed border-orange-300 bg-(--background) p-4">
+                    <label
+                      htmlFor={`dialogue-answer-${id}`}
+                      className="text-xs font-bold uppercase text-orange-700"
+                    >
+                      Você (candidate) — Sua versão
+                    </label>
+                    <TextArea
+                      id={`dialogue-answer-${id}`}
+                      value={answers[id] ?? ""}
+                      onChange={(event) => update(id, event.target.value)}
+                      onBlur={(event) => void save(id, event.target.value)}
+                      disabled={!canSave}
+                      rows={4}
+                      placeholder={
+                        canSave
+                          ? `Escreva sua resposta para a pergunta ${index + 1}.`
+                          : "Entre na sua conta para salvar sua resposta."
+                      }
+                      className="mt-2"
+                    />
+                    <p className="mt-1 text-xs text-slate-500">
+                      {saveStatusText(id)}
+                    </p>
+                  </div>
+                </div>
+              ),
+            )}
+
+            {jobInterviewClosing.map((line) => (
+              <DialogueBubble key={line.text} {...line} />
+            ))}
+          </div>
         </Card>
       </div>
     </PageContainer>
