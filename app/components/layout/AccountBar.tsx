@@ -195,13 +195,13 @@ const PresenceAvatar = ({
   return (
     <span className="inline-flex items-center gap-1" title={label}>
       <span
-        className={`flex size-5 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
+        className={`flex size-10 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
         aria-hidden="true"
       >
         {role === "teacher" ? (
-          <TeacherAvatarIcon className="size-3" />
+          <TeacherAvatarIcon className="size-5" />
         ) : (
-          <GraduationCap className="size-3" />
+          <GraduationCap className="size-5" />
         )}
       </span>
       <span className={`text-xs font-bold tabular-nums ${colors.icon}`}>
