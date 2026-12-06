@@ -36,5 +36,5 @@ export const spaceQuestVI = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-vi/sq6.jsdos?v=3",
+  bundleUrl: "/media/games/sierra/space-quest-vi/sq6.jsdos?v=5",
 };

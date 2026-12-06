@@ -66,7 +66,7 @@ export const fateOfAtlantis = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/lucasarts/indiana-jones-and-the-fate-of-atlantis/atlantis.jsdos?v=2",
+  bundleUrl: "/media/games/lucasarts/indiana-jones-and-the-fate-of-atlantis/atlantis.jsdos?v=7",
 };
 
 export const monkeyIsland2 = walkthrough(

@@ -1,7 +1,7 @@
 import { mark } from "@/helpers/content";
 
 export const kingsQuestI = {
-  bundleUrl: "/media/games/sierra/kings-quest-i/kq1.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/kings-quest-i/kq1.jsdos?v=3",
   whiteboard: {
     title: "Advanced",
     descriptions: [

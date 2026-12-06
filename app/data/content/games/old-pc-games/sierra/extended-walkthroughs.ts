@@ -36,7 +36,7 @@ export const kingsQuestIV = {
     ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/kings-quest-iv/kq4.jsdos?v=4",
+  bundleUrl: "/media/games/sierra/kings-quest-iv/kq4.jsdos?v=6",
   manualUrl: "/media/games/sierra/kings-quest-iv/kq-manual.pdf?v=2",
   manualPageCount: 20,
   manualPageOffset: 2,
@@ -79,7 +79,7 @@ export const kingsQuestV = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/kings-quest-v/kq5.jsdos?v=4",
+  bundleUrl: "/media/games/sierra/kings-quest-v/kq5.jsdos?v=6",
 };
 
 export const policeQuestI = {
@@ -113,7 +113,7 @@ export const policeQuestI = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/police-quest-i/pq1-ega.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/police-quest-i/pq1-ega.jsdos?v=3",
 };
 
 export const policeQuestII = {
@@ -142,7 +142,7 @@ export const policeQuestII = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/police-quest-ii/pq2.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/police-quest-ii/pq2.jsdos?v=3",
 };
 
 export const policeQuestIII = {
@@ -172,7 +172,7 @@ export const policeQuestIII = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/police-quest-iii/pq3.jsdos?v=3",
+  bundleUrl: "/media/games/sierra/police-quest-iii/pq3.jsdos?v=5",
 };
 
 export const spaceQuestI = {
@@ -203,7 +203,7 @@ export const spaceQuestI = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-i/sq1.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/space-quest-i/sq1.jsdos?v=3",
 };
 
 export const spaceQuestII = {
@@ -232,7 +232,7 @@ export const spaceQuestII = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-ii/sq2.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/space-quest-ii/sq2.jsdos?v=3",
 };
 
 export const spaceQuestIII = {
@@ -261,7 +261,7 @@ export const spaceQuestIII = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-iii/sq3.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/space-quest-iii/sq3.jsdos?v=3",
 };
 
 export const spaceQuestIV = {
@@ -288,7 +288,7 @@ export const spaceQuestIV = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-iv/sq4-controlled-speed.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/space-quest-iv/sq4-controlled-speed.jsdos?v=7",
   saveId: "/games/sierra/space-quest-iv-v2",
 };
 
@@ -318,5 +318,5 @@ export const spaceQuestV = {
     ]],
   ],
   ),
-  bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=3",
+  bundleUrl: "/media/games/sierra/space-quest-v/sq5.jsdos?v=5",
 };

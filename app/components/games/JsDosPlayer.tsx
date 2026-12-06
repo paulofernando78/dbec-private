@@ -65,6 +65,7 @@ const createPlayerDocument = (bundleUrl: string, gameId: string, title: string, 
         url: ${JSON.stringify(bundleUrl)},
         autoStart: true,
         autoSave: true,
+        backend: "dosboxX",
         fsChanges: {
           local: true,
           urlToKey: async () => account + ":" + gameId,

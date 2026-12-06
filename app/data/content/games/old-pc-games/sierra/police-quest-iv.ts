@@ -37,6 +37,6 @@ export const policeQuestIV = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/police-quest-iv/pq4.jsdos?v=4",
+  bundleUrl: "/media/games/sierra/police-quest-iv/pq4.jsdos?v=6",
   mouseCapture: true,
 };

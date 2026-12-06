@@ -1,5 +1,5 @@
 export const kingsQuestII = {
-  bundleUrl: "/media/games/sierra/kings-quest-ii/kq2.jsdos?v=1",
+  bundleUrl: "/media/games/sierra/kings-quest-ii/kq2.jsdos?v=3",
   whiteboard: {
     title: "Advanced",
     descriptions: [

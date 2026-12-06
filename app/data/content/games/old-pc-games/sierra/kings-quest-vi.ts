@@ -37,5 +37,5 @@ export const kingsQuestVI = {
       ]],
     ],
   ),
-  bundleUrl: "/media/games/sierra/kings-quest-vi/kq6.jsdos?v=5",
+  bundleUrl: "/media/games/sierra/kings-quest-vi/kq6.jsdos?v=7",
 };
