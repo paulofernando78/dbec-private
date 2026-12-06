@@ -10,6 +10,8 @@ export type Song = {
   year: number;
   youtubeUrl?: string;
   practiceYoutubeUrl?: string;
+  /** Song is listed but not playable yet; lists show a padlock instead of the disc. */
+  locked?: boolean;
   fadeOutSeconds?: number;
   choiceEndLineIndex?: number;
   lines: SongLine[];
@@ -18,6 +20,7 @@ export type Song = {
     startSeconds: number;
     endSeconds: number;
     wordStartSeconds?: number[];
+    text: [english: string, portuguese: string];
   }[];
 };
 

@@ -96,6 +96,23 @@ export default function SongsSong() {
       </Card>
     );
   }
+  if (song.locked) {
+    return (
+      <div className="grid gap-4">
+        <PageHeader
+          eyebrow={`Content • Songs • ${band.name}`}
+          title={song.title}
+          description={`${song.album} (${song.year})`}
+        />
+        <Card inset title="Coming soon">
+          <p className="text-slate-500">This song is not available yet.</p>
+          <Link className="mt-2 inline-block font-bold underline" to={`/songs/${band.slug}`}>
+            Back to {band.name}
+          </Link>
+        </Card>
+      </div>
+    );
+  }
   const youtubeSearchUrl = new URL("https://www.youtube.com/results");
   youtubeSearchUrl.searchParams.set("search_query", `${band.name} ${song.title} official audio`);
   const albumPath = `/songs/${band.slug}/albums/${albumId(song.album, song.year)}`;
@@ -106,13 +123,13 @@ export default function SongsSong() {
     -1,
   );
   const sungLine = timedLines[sungLineIndex];
-  const activeLine = sungLine ? song.lines[sungLine.lineIndex] : undefined;
+  const activeLine = sungLine?.text[0];
   const visibleLineStart = Math.min(
     Math.max(0, sungLineIndex),
     Math.max(0, timedLines.length - 2),
   );
   const visibleLines = timedLines.slice(visibleLineStart, visibleLineStart + 2);
-  const wordCount = activeLine?.english.match(/\S+/g)?.length ?? 0;
+  const wordCount = activeLine?.match(/\S+/g)?.length ?? 0;
   const markedCount = sungLine && activeLine
     ? sungLine.wordStartSeconds?.length === wordCount
       ? sungLine.wordStartSeconds.filter((start) => karaokeTime >= start).length
@@ -173,24 +190,40 @@ export default function SongsSong() {
           <button type="button" aria-label="Close Karaoke" className="absolute inset-0 bg-black/50" onClick={() => goToStep("practice")} />
           <div className="relative z-10 flex max-h-[95dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl">
             <div className="flex items-center justify-between gap-4">
-              <div className="min-w-0">
-                <p className="text-xs font-bold tracking-widest text-slate-400 uppercase">Karaoke</p>
-                <p className="truncate text-lg font-bold">{song.title}</p>
+              <div className="min-w-0 flex-1 [&>div]:mb-0">
+                <PageHeader
+                  eyebrow="Karaoke"
+                  title={song.title}
+                  description={`${song.album} (${song.year})`}
+                  image={
+                    band.albumCovers?.[song.album]
+                      ? {
+                          src: band.albumCovers[song.album],
+                          alt: `${song.album} album cover`,
+                        }
+                      : undefined
+                  }
+                  showNavigationTrail={false}
+                />
               </div>
-              <Button ariaLabel="Close Karaoke" icon={<X />} onClick={() => goToStep("practice")} />
+              <Button
+                ariaLabel="Close Karaoke"
+                icon={<X />}
+                onClick={() => goToStep("practice")}
+                className="size-11! self-start p-1!"
+              />
             </div>
             {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} segments={timedLines} onTimeUpdate={setKaraokeTime} /></div>}
             <div className="flex h-44 flex-col items-center justify-center gap-2 overflow-hidden rounded-xl bg-(--surface) p-4 text-center sm:h-32" aria-live="off">
               {visibleLines.map((segment, offset) => {
                 const lineIndex = visibleLineStart + offset;
-                const line = song.lines[segment.lineIndex];
-                if (!line) return null;
+                if (!segment.text) return null;
                 return (
                   <p
                     key={lineIndex}
                     className={`min-h-7 text-base font-bold sm:text-xl ${lineIndex === sungLineIndex ? "text-(--text-color)" : lineIndex < sungLineIndex ? "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,transparent_0%,black_80%)]" : "text-(--text-color)/60 [mask-image:linear-gradient(to_bottom,black_20%,transparent_100%)]"}`}
                   >
-                    {lineIndex === sungLineIndex ? karaokeWords(line.english, markedCount) : line.english}
+                    {lineIndex === sungLineIndex ? karaokeWords(segment.text[0], markedCount) : segment.text[0]}
                   </p>
                 );
               })}

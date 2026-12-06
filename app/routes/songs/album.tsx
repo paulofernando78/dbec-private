@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useParams } from "react-router";
-import { Disc3 } from "lucide-react";
+import { Disc3, LockKeyhole } from "lucide-react";
 
-import { PageHeader } from "@/components/content/PageHeader";
+import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
+import { PageHeader } from "@/components/content/PageHeader";
+import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { albumId, findBand } from "@/data/content/songs/index";
 
@@ -67,15 +69,35 @@ export default function SongsAlbum() {
       <Card inset title="Tracks">
         <ol ref={tracksRef} className="grid divide-y divide-slate-300">
           {selected.songs.map((song) => (
-            <li key={song.slug}>
-              <Link
-                to={`${bandPath}/${song.slug}`}
-                className="flex items-center gap-3 rounded-lg px-2 py-3 font-bold hover:bg-(--background)"
-              >
-                <Disc3 aria-hidden="true" className="size-5 shrink-0" />
-                {song.title}
-              </Link>
-            </li>
+            <ActionTextRow
+              key={song.slug}
+              className="px-2 py-2"
+              action={
+                <Button
+                  href={song.locked ? undefined : `${bandPath}/${song.slug}`}
+                  disabled={song.locked}
+                  ariaLabel={
+                    song.locked
+                      ? `${song.title} is locked`
+                      : `Open ${song.title}`
+                  }
+                  icon={
+                    song.locked ? (
+                      <LockKeyhole aria-hidden="true" />
+                    ) : (
+                      <Disc3 aria-hidden="true" />
+                    )
+                  }
+                  className={
+                    song.locked
+                      ? "disabled:opacity-100! disabled:brightness-100!"
+                      : undefined
+                  }
+                />
+              }
+            >
+              <span className="font-bold">{song.title}</span>
+            </ActionTextRow>
           ))}
         </ol>
       </Card>

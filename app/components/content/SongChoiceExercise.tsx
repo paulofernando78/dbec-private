@@ -68,7 +68,9 @@ export function SongChoiceExercise({
   const fadeEndSeconds = song.fadeOutSeconds ? exercise.at(-1)?.endSeconds : undefined;
   const progressDuration = fadeEndSeconds || videoDuration || exercise.at(-1)?.endSeconds || 1;
   const progressRatio = Math.max(0, Math.min(1, videoTime / progressDuration));
-  const line = item && song.lines[item.lineIndex];
+  const line = item
+    ? { english: item.text[0], portuguese: item.text[1] }
+    : undefined;
   const words = line?.english?.match(/\S+/g) ?? [];
   const blankIndex = Math.floor(words.length / 2);
 
@@ -323,11 +325,10 @@ export function SongChoiceExercise({
   function prepareLine(lineIndex: number) {
     beginnerAnswerRef.current = false;
     lineEndedRef.current = false;
-    const songLineIndex = exercise[lineIndex].lineIndex;
-    const words = song.lines[songLineIndex].english.match(/\S+/g) ?? [];
+    const words = exercise[lineIndex].text[0].match(/\S+/g) ?? [];
     const answerTiles = words.map((word, id) => ({ id, word }));
     const neighboringWords =
-      song.lines[songLineIndex + 1]?.english.match(/\S+/g) ?? [];
+      exercise[lineIndex + 1]?.text[0].match(/\S+/g) ?? [];
     const answerWords = new Set(
       words.map((word) => word.toLowerCase().replace(/[^a-z’']/g, "")),
     );
@@ -335,7 +336,9 @@ export function SongChoiceExercise({
       level === "Beginner"
         ? [
             ...neighboringWords,
-            ...song.lines.flatMap(({ english }) => english.match(/\S+/g) ?? []),
+            ...(song.choiceExercise?.flatMap(
+              ({ text }) => text[0].match(/\S+/g) ?? [],
+            ) ?? []),
           ]
         : neighboringWords;
     const distractors = distractorWords
