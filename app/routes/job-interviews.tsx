@@ -1,6 +1,6 @@
-import { ChevronRight } from "lucide-react";
-
+import { Collapsible } from "@/components/content/Collapsible";
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
 import { Card } from "@/components/ui/Card";
@@ -77,6 +77,17 @@ export default function JobInterviews() {
         subtitle="Perguntas e respostas com notas em português"
       />
 
+      <TableOfContents
+        items={[
+          ...jobInterviewQuestions.map(({ id, question }, index) => ({
+            href: id,
+            label: `${index + 1}. ${question}`,
+          })),
+          { href: "job-interview-notes", label: "Notas para brasileiros" },
+          { href: "job-interview-vocabulary", label: "Vocabulário essencial" },
+        ]}
+      />
+
       {loadError && (
         <p className="mb-4 text-sm font-semibold text-red-600">{loadError}</p>
       )}
@@ -97,7 +108,8 @@ export default function JobInterviews() {
           ) => (
             <article
               key={question}
-              className="overflow-hidden rounded-xl bg-(--surface)"
+              id={id}
+              className="scroll-mt-4 overflow-hidden rounded-xl bg-(--surface)"
             >
               <header className="border-b border-gray-200 bg-gray-200 p-4 dark:border-gray-600 dark:bg-gray-700">
                 <p className="text-xs font-bold uppercase text-orange-700">
@@ -121,35 +133,17 @@ export default function JobInterviews() {
                 <div className="mt-2 grid gap-2">
                   {groupAnswersByProfession(possibleAnswers).map(
                     ({ profession, answers: professionAnswers }) => (
-                      <details
-                        key={profession}
-                        className="group/profession rounded-xl bg-(--background) p-4 leading-relaxed"
-                      >
-                        <summary className="flex cursor-pointer list-none items-center gap-2 mb-3 font-bold [&::-webkit-details-marker]:hidden">
-                          <ChevronRight
-                            aria-hidden="true"
-                            className="size-5 shrink-0 transition-transform group-open/profession:rotate-90"
-                          />
-                          {profession}
-                        </summary>
+                      <Collapsible key={profession} title={profession}>
                         <div className="grid gap-2">
                           {professionAnswers.map((answer) =>
                             answer.subtitle ? (
-                              <details
+                              <Collapsible
                                 key={answer.subtitle}
-                                className="group/variant rounded-lg bg-(--surface) p-3"
+                                title={answer.subtitle}
+                                variant="compact"
                               >
-                                <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-bold uppercase text-orange-700 [&::-webkit-details-marker]:hidden">
-                                  <ChevronRight
-                                    aria-hidden="true"
-                                    className="size-4 shrink-0 transition-transform group-open/variant:rotate-90"
-                                  />
-                                  {answer.subtitle}
-                                </summary>
-                                <div className="mt-3">
-                                  <InterviewAnswerBody {...answer} />
-                                </div>
-                              </details>
+                                <InterviewAnswerBody {...answer} />
+                              </Collapsible>
                             ) : (
                               <div key={answer.text} className="p-1">
                                 <InterviewAnswerBody {...answer} />
@@ -157,7 +151,7 @@ export default function JobInterviews() {
                             ),
                           )}
                         </div>
-                      </details>
+                      </Collapsible>
                     ),
                   )}
                 </div>
@@ -215,7 +209,11 @@ export default function JobInterviews() {
       </div>
 
       <div className="mt-4 grid gap-4">
-        <Card title="Notas para brasileiros">
+        <Card
+          id="job-interview-notes"
+          title="Notas para brasileiros"
+          className="scroll-mt-4"
+        >
           <ul className="list-disc list-outside space-y-2 pl-6 leading-relaxed">
             {jobInterviewNotes.map((note) => (
               <li key={note}>{note}</li>
@@ -223,7 +221,11 @@ export default function JobInterviews() {
           </ul>
         </Card>
 
-        <Card title="Vocabulário essencial">
+        <Card
+          id="job-interview-vocabulary"
+          title="Vocabulário essencial"
+          className="scroll-mt-4"
+        >
           <dl className="grid gap-2 sm:grid-cols-2">
             {jobInterviewVocabulary.map(({ en, pt }) => (
               <div key={en} className="rounded-xl bg-(--background) p-3">

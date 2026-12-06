@@ -1,52 +1,55 @@
-import { useId, useState } from "react";
+import type { ReactNode } from "react";
+import { ChevronRight } from "lucide-react";
 
-import { Button } from "@/components/ui/Button";
+type CollapsibleVariant = "default" | "compact";
 
 interface CollapsibleProps {
-  title?: string;
-  content: {
-    en: string;
-    pt: string;
-  }[];
+  title: ReactNode;
+  children: ReactNode;
+  variant?: CollapsibleVariant;
+  className?: string;
 }
 
-export const Collapsible = ({ title, content }: CollapsibleProps) => {
-  const [isOpen, setIsOpen] = useState(false);
-  const contentId = useId();
+const variantStyles: Record<
+  CollapsibleVariant,
+  { details: string; summary: string; icon: string; content: string }
+> = {
+  default: {
+    details: "rounded-xl bg-(--background) p-4 leading-relaxed",
+    summary:
+      "flex cursor-pointer list-none items-center gap-2 font-bold [&::-webkit-details-marker]:hidden",
+    icon: "size-5",
+    content: "mt-3",
+  },
+  compact: {
+    details: "rounded-lg bg-(--surface) p-3",
+    summary:
+      "flex cursor-pointer list-none items-center gap-2 text-sm font-bold uppercase text-orange-700 [&::-webkit-details-marker]:hidden",
+    icon: "size-4",
+    content: "mt-3",
+  },
+};
 
-  const toggleCollapsible = () => {
-    setIsOpen((prev) => !prev);
-  };
+export const Collapsible = ({
+  title,
+  children,
+  variant = "default",
+  className,
+}: CollapsibleProps) => {
+  const styles = variantStyles[variant];
+
   return (
-    <div>
-      <div>
-        <div className="flex items-center gap-2 mb-6">
-          <Button
-            icon={isOpen ? "Hide" : "Show"}
-            onClick={toggleCollapsible}
-            aria-expanded={isOpen}
-            aria-controls={contentId}
-          />
-          {title && <span className="block font-bold translate-y-1">{title}</span>}
-        </div>
-      </div>
-      <div
-        id={contentId}
-        className="smooth-collapse"
-        data-open={isOpen}
-        aria-hidden={!isOpen}
-      >
-        <div className="smooth-collapse__inner">
-          <div className="bg-white border rounded-lg">
-            {content.map((line) => (
-              <div key={line.en} className="mb-4 last:mb-0">
-                <p>{line.en}</p>
-                <p className="text-gray-500">{line.pt}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
+    <details
+      className={[styles.details, className].filter(Boolean).join(" ")}
+    >
+      <summary className={styles.summary}>
+        <ChevronRight
+          aria-hidden="true"
+          className={`${styles.icon} shrink-0 transition-transform [details[open]>summary>&]:rotate-90`}
+        />
+        {title}
+      </summary>
+      <div className={styles.content}>{children}</div>
+    </details>
   );
 };
