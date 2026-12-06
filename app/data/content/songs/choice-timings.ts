@@ -116,6 +116,8 @@ export const songChoiceTimings: Record<
       [32, 237.65, 241], // The friction of the day
     ],
   },
+
+  // Soundgarden
   "soundgarden/black-hole-sun": {
     captionVideoId: "3mbBbFH9fAg",
     lines: [
@@ -186,31 +188,32 @@ export const songChoiceTimings: Record<
     captionVideoId: "ySzrJ4GRF7s",
     lines: [
       [0, 32.0, 38.92], // Whatsoever I’ve feared has come to life
-      [1, 39.0, 45.92], // Whatsoever I’ve fought off became my life
-      [2, 46.0, 52.92], // Just when everyday seemed to greet me with a smile
-      [3, 53.0, 59.92], // Sunspots have faded, now I’m doing time
-      [4, 60.0, 69.92], // Now I’m doing time
-      [5, 70.0, 76.92], // ’Cause I fell on black days
-      [6, 77.0, 85.92], // I fell on black days
-      [7, 86.0, 92.92], // Whomsoever I’ve cured, I’ve sickened now
-      [8, 93.0, 100.92], // And whomsoever I’ve cradled, I’ve put you down
-      [9, 101.0, 104.92], // I’m a search light soul they say
-      [10, 105.0, 107.92], // But I can’t see it in the night
-      [11, 108.0, 113.92], // I’m only faking when I get it right
-      [12, 114.0, 123.92], // When I get it right
-      [13, 124.0, 131.92], // ’Cause I fell on black days
-      [14, 132.0, 138.92], // I fell on black days
-      [15, 139.0, 140.92], // How would I know
-      [16, 141.0, 145.92], // That this could be my fate?
-      [17, 146.0, 147.92], // How would I know
-      [18, 148.0, 160.15], // That this could be my fate? Yeah
-      [19, 181.0, 184.92], // What you wanted to see good
-      [20, 185.0, 187.92], // Has made you blind
-      [21, 188.0, 191.92], // And what you wanted to be yours
-      [22, 192.0, 195.92], // Has made it mine
-      [23, 196.0, 199.92], // So don’t you lock up something
-      [24, 200.0, 202.92], // That you wanted to see fly
-      [25, 203.0, 205.92], // Hands are for shaking
+      [1, 39.0, 47], // Whatsoever I’ve fought off became my life
+      [2, 47, 54.45], // Just when everyday seemed to greet me with a smile
+      [3, 54.45, 60.10], // Sunspots have faded, now I’m doing time
+      [4, 60.10, 69.80], // Now I’m doing time
+      [5, 70, 77.80], // ’Cause I fell on black days
+      [6, 77.80, 85.50], // I fell on black days
+      [7, 86.10, 94], // Whomsoever I’ve cured, I’ve sickened now
+      [8, 94.10, 102], // And whomsoever I’ve cradled, I’ve put you down
+      [9, 102, 106], // Search my soul they say
+      [10, 106, 109.30], // But I can’t see it in the night
+      [11, 109.30, 115.40], // I’m only faking when I get it right
+      [12, 115.40, 125], // When I get it right
+      [13, 125, 132.50], // ’Cause I fell on black days
+      [14, 132.50, 139.60], // I fell on black days
+      [15, 139.60, 142], // How would I know
+      [16, 142, 146.70], // That this could be my fate?
+      [17, 146.70, 149.20], // How would I know
+      [18, 149.20, 160.15], // That this could be my fate? Yeah
+
+      [19, 181.0, 185.50], // What you wanted to see good
+      [20, 185.80, 189], // Has made you blind
+      [21, 189, 193], // And what you wanted to be yours
+      [22, 193, 196.55], // Has made it mine
+      [23, 196.55, 200.80], // So don’t you lock up something
+      [24, 200.80, 204.25], // That you wanted to see fly
+      [25, 204.25, 205.92], // Hands are for shaking
       [26, 206.0, 213.92], // Not tying, no, not tying
       [27, 214.0, 219.92], // I sure don’t mind a change
       [28, 220.0, 225.92], // I sure don’t mind a change

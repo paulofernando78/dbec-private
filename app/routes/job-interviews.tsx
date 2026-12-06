@@ -9,6 +9,7 @@ import {
   jobInterviewNotes,
   jobInterviewQuestions,
   jobInterviewVocabulary,
+  type JobInterviewQuestion,
 } from "@/data/learn/specific-purposes/job-interviews/questions";
 import { useJobInterviewAnswers } from "@/hooks/useJobInterviewAnswers";
 
@@ -18,6 +19,49 @@ const saveStatusLabel = {
   saved: "Resposta salva.",
   error: "Não foi possível salvar. Tente novamente.",
 } as const;
+
+function groupAnswersByProfession(
+  answers: JobInterviewQuestion["answers"],
+): { profession: string; answers: JobInterviewQuestion["answers"] }[] {
+  const groups: {
+    profession: string;
+    answers: JobInterviewQuestion["answers"];
+  }[] = [];
+
+  for (const answer of answers) {
+    const last = groups.at(-1);
+    if (last?.profession === answer.profession) {
+      last.answers.push(answer);
+    } else {
+      groups.push({ profession: answer.profession, answers: [answer] });
+    }
+  }
+
+  return groups;
+}
+
+function InterviewAnswerBody({
+  profession,
+  subtitle,
+  text,
+  note,
+}: JobInterviewQuestion["answers"][number]) {
+  return (
+    <>
+      {/* Sem MP3 ainda: o AudioPlayer usa a voz do navegador. */}
+      <AudioPlayer
+        src=""
+        fallbackText={text}
+        ariaLabel={`Ouvir a resposta de ${profession}${subtitle ? ` (${subtitle})` : ""}`}
+        withBottomMargin={false}
+      />
+      <p className="mt-4">{text}</p>
+      <p className="mt-2 text-sm text-slate-500">
+        <strong>Nota:</strong> {note}
+      </p>
+    </>
+  );
+}
 
 export default function JobInterviews() {
   const { session, canSave, answers, status, loadError, update, save } =
@@ -30,17 +74,6 @@ export default function JobInterviews() {
         title="Job Interviews"
         subtitle="Perguntas e respostas com notas em português"
       />
-
-      <Card className="mb-4" inset>
-        <p className="leading-relaxed">
-          Esta página reúne as perguntas mais comuns em entrevistas de emprego e
-          respostas possíveis em inglês. Leia a tradução de cada pergunta, veja
-          as expressões úteis e abra o exemplo da sua área — desenvolvedor,
-          cozinheiro, mercado financeiro, vendas ou enfermagem. A ideia não é
-          decorar: é entender o que o entrevistador quer ouvir e adaptar as
-          respostas à sua realidade.
-        </p>
-      </Card>
 
       {loadError && (
         <p className="mb-4 text-sm font-semibold text-red-600">{loadError}</p>
@@ -84,31 +117,47 @@ export default function JobInterviews() {
                   Respostas possíveis por área
                 </p>
                 <div className="mt-2 grid gap-2">
-                  {possibleAnswers.map(({ profession, text, note }) => (
-                    <details
-                      key={profession}
-                      className="group rounded-xl bg-(--background) p-4 leading-relaxed"
-                    >
-                      <summary className="flex cursor-pointer list-none items-center gap-2 mb-3 font-bold [&::-webkit-details-marker]:hidden">
-                        <ChevronRight
-                          aria-hidden="true"
-                          className="size-5 shrink-0 transition-transform group-open:rotate-90"
-                        />
-                        {profession}
-                      </summary>
-                      {/* Sem MP3 ainda: o AudioPlayer usa a voz do navegador. */}
-                      <AudioPlayer
-                        src=""
-                        fallbackText={text}
-                        ariaLabel={`Ouvir a resposta de ${profession}`}
-                        withBottomMargin={false}
-                      />
-                      <p className="mt-4">{text}</p>
-                      <p className="mt-2 text-sm text-slate-500">
-                        <strong>Nota:</strong> {note}
-                      </p>
-                    </details>
-                  ))}
+                  {groupAnswersByProfession(possibleAnswers).map(
+                    ({ profession, answers: professionAnswers }) => (
+                      <details
+                        key={profession}
+                        className="group/profession rounded-xl bg-(--background) p-4 leading-relaxed"
+                      >
+                        <summary className="flex cursor-pointer list-none items-center gap-2 mb-3 font-bold [&::-webkit-details-marker]:hidden">
+                          <ChevronRight
+                            aria-hidden="true"
+                            className="size-5 shrink-0 transition-transform group-open/profession:rotate-90"
+                          />
+                          {profession}
+                        </summary>
+                        <div className="grid gap-2">
+                          {professionAnswers.map((answer) =>
+                            answer.subtitle ? (
+                              <details
+                                key={answer.subtitle}
+                                className="group/variant rounded-lg bg-(--surface) p-3"
+                              >
+                                <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-bold uppercase text-orange-700 [&::-webkit-details-marker]:hidden">
+                                  <ChevronRight
+                                    aria-hidden="true"
+                                    className="size-4 shrink-0 transition-transform group-open/variant:rotate-90"
+                                  />
+                                  {answer.subtitle}
+                                </summary>
+                                <div className="mt-3">
+                                  <InterviewAnswerBody {...answer} />
+                                </div>
+                              </details>
+                            ) : (
+                              <div key={answer.text} className="p-1">
+                                <InterviewAnswerBody {...answer} />
+                              </div>
+                            ),
+                          )}
+                        </div>
+                      </details>
+                    ),
+                  )}
                 </div>
 
                 <div className="mt-4 rounded-xl bg-(--background) p-4">

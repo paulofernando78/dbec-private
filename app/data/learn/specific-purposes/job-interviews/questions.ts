@@ -1,5 +1,6 @@
 export type InterviewAnswer = {
   profession: string;
+  subtitle?: string;
   text: string;
   note: string;
 };
@@ -24,8 +25,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "I’m a software developer with four years of experience building web applications. I work mainly with JavaScript and React, and I enjoy turning complex problems into simple solutions. I’m now looking for a product team where I can keep learning and deliver features that people actually use.",
-        note: "Tecnologia principal, tempo de experiência, tipo de problema que gosta de resolver e objetivo profissional.",
+        subtitle: "Frontend",
+        text: "I’m a frontend developer with four years of experience building interfaces for web applications. I work mainly with React and TypeScript, and I care about accessibility, performance and clean components. I’m now looking for a product team where I can keep improving the user experience.",
+        note: "Tecnologias de interface, cuidado com acessibilidade e performance, e foco na experiência do usuário.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "I’m a backend developer with four years of experience building APIs and services. I work mainly with Node.js and PostgreSQL, and I enjoy designing systems that stay reliable as they grow. I’m now looking for a team where I can work on more complex architecture.",
+        note: "Tecnologias de servidor, bancos de dados, preocupação com escalabilidade e objetivo profissional.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "I’m a full-stack developer with four years of experience building complete web applications. I work across React on the frontend and Node.js on the backend, and I enjoy understanding a feature from the database to the screen. I’m now looking for a product team where I can own features end to end.",
+        note: "Domínio do frontend e do backend, visão completa do produto e objetivo profissional.",
       },
       {
         profession: "Cozinheiro",
@@ -64,8 +78,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "I’ve used your app for years and I like how quickly your team ships new features without losing quality. This role would let me work on a product with real users and learn from engineers who care about clean code.",
-        note: "Conecta o uso do produto, o estilo de engenharia da empresa e a vontade de aprender.",
+        subtitle: "Frontend",
+        text: "I’ve used your app for years and I love how simple it feels even with so many features. This role would let me work on the interface of a product with real users and learn from designers and engineers who care about accessibility.",
+        note: "Conecta o uso do produto, a qualidade da interface e a vontade de aprender com designers.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "I’ve used your app for years and I’m impressed by how stable it stays during peak hours. This role would let me work on the services behind a product with real users and learn from engineers who care about scalable systems.",
+        note: "Elogia a estabilidade do produto e o estilo de engenharia da empresa.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "I’ve used your app for years and I admire how quickly your team ships new features from the database to the interface. This role would let me own features end to end and learn from engineers who care about clean code and good products.",
+        note: "Conecta o uso do produto, a velocidade do time e a vontade de trabalhar de ponta a ponta.",
       },
       {
         profession: "Cozinheiro",
@@ -105,8 +132,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "I’m good at breaking big problems into smaller steps. In my last job I led the migration of a legacy system, and we finished two weeks early with no major downtime.",
-        note: "Força técnica com exemplo de prazo e resultado.",
+        subtitle: "Frontend",
+        text: "I’m good at turning designs into responsive interfaces. In my last job I rebuilt our checkout page, and we reduced load time by almost half while making it easier to use on mobile.",
+        note: "Habilidade de interface com exemplo de performance e uso no celular.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "I’m good at designing APIs that are easy to maintain. In my last job I split a legacy system into smaller services, and we reduced deployment failures by half.",
+        note: "Habilidade de arquitetura com exemplo de estabilidade e resultado.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "I’m good at connecting the database, the API and the interface in a single flow. In my last job I led a new onboarding feature end to end, and we doubled the number of users who completed sign-up.",
+        note: "Visão completa do produto com exemplo de impacto no negócio.",
       },
       {
         profession: "Cozinheiro",
@@ -146,8 +186,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "I used to spend too long trying to make code perfect before asking for feedback. Now I share smaller changes earlier and ask for a review, which helps the team move faster.",
-        note: "Perfeccionismo técnico e ação prática: revisões menores e mais cedo.",
+        subtitle: "Frontend",
+        text: "I used to spend too long adjusting small visual details before sharing the screen. Now I show prototypes earlier and ask the designer for feedback, which saves time for the whole team.",
+        note: "Perfeccionismo visual e ação prática: protótipos e feedback mais cedo.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "I used to focus only on making the code work and postponed documentation. I’ve started writing short notes and diagrams with each feature, so the team can understand and maintain my work.",
+        note: "Documentação técnica e evolução para o trabalho em equipe.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "I used to agree to do every part of a feature by myself instead of asking for help. I’ve learned to split the work with other developers, and now deliveries are faster and safer.",
+        note: "Dificuldade de delegar e evolução para a colaboração.",
       },
       {
         profession: "Cozinheiro",
@@ -187,8 +240,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "I had learned a lot at my last company, but the projects were becoming very similar. I’m looking for a role with more complex products and a team that reviews code and shares knowledge.",
-        note: "Falta de desafio técnico e busca de aprendizado.",
+        subtitle: "Frontend",
+        text: "I had learned a lot at my last company, but I was working on the same screens and components every month. I’m looking for a role with more complex products and a team that cares about design systems and accessibility.",
+        note: "Falta de desafio na interface e busca por produtos mais complexos.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "I had learned a lot at my last company, but most of my work was fixing the same old systems. I’m looking for a role with more complex architecture and a team that reviews code and shares knowledge.",
+        note: "Falta de desafio técnico e busca de aprendizado em arquitetura.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "I had learned a lot at my last company, but by the end I was working only on small frontend tasks. I’m looking for a role where I can own features end to end and keep growing on both sides of the stack.",
+        note: "Trabalho limitado a uma parte do produto e busca de visão completa.",
       },
       {
         profession: "Cozinheiro",
@@ -228,8 +294,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "In five years I’d like to be a senior developer and mentor junior engineers. I want to understand the product deeply and help the team make better technical decisions.",
-        note: "Progressão técnica e mentoria.",
+        subtitle: "Frontend",
+        text: "In five years I’d like to be a senior frontend developer and mentor junior engineers. I want to help define our design system and make accessibility a natural part of every feature.",
+        note: "Progressão técnica em interface, mentoria e design system.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "In five years I’d like to be a senior backend developer and mentor junior engineers. I want to understand our architecture deeply and help the team make better decisions about scaling and security.",
+        note: "Progressão técnica em servidor, mentoria e decisões de arquitetura.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "In five years I’d like to be a senior full-stack developer and mentor junior engineers. I want to understand the product deeply and help the team deliver features from idea to production.",
+        note: "Progressão técnica completa, mentoria e entrega de ponta a ponta.",
       },
       {
         profession: "Cozinheiro",
@@ -269,8 +348,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "You need someone who can build features and work well with designers and product managers. I’ve done that for four years, and I can start contributing to your codebase in the first weeks.",
-        note: "Conecta habilidades técnicas às necessidades da vaga.",
+        subtitle: "Frontend",
+        text: "You need someone who can turn designs into fast, accessible interfaces and work well with designers and product managers. I’ve done that for four years, and I can start contributing to your codebase in the first weeks.",
+        note: "Conecta as habilidades de interface às necessidades da vaga.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "You need someone who can build reliable APIs and keep the system stable as the product grows. I’ve done that for four years, and I can start contributing to your codebase in the first weeks.",
+        note: "Conecta a experiência com APIs e estabilidade às necessidades da vaga.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "You need someone who can build a feature from the database to the interface without waiting for another team. I’ve done that for four years, and I can start contributing to your codebase in the first weeks.",
+        note: "Conecta a visão de ponta a ponta às necessidades da vaga.",
       },
       {
         profession: "Cozinheiro",
@@ -310,8 +402,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "A release caused a bug that affected payments on a Friday afternoon. I stopped the deployment, told the team immediately, found the cause and wrote a fix. We restored the service in two hours and added a test to prevent the same problem.",
-        note: "Incidente técnico, comunicação e prevenção.",
+        subtitle: "Frontend",
+        text: "A bug broke the layout of our checkout page on mobile on a Friday afternoon. I stopped the release, told the team immediately, found the CSS issue and shipped a fix. We restored the page in two hours and added a visual test to prevent the same problem.",
+        note: "Incidente de interface, comunicação e prevenção.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "A release caused an outage in our payment service on a Friday afternoon. I rolled back the deployment, told the team immediately, found the cause in the database and wrote a fix. We restored the service in two hours and added a test to prevent the same problem.",
+        note: "Incidente de servidor, comunicação e prevenção.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "A new feature worked in development but broke the sign-up flow in production on a Friday afternoon. I stopped the release, told the team immediately, traced the problem from the browser to the API and shipped a fix. We restored the flow in two hours and added a test to prevent the same problem.",
+        note: "Incidente de ponta a ponta, comunicação e prevenção.",
       },
       {
         profession: "Cozinheiro",
@@ -351,7 +456,20 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
-        text: "Based on my experience with React and Node and the responsibilities of this role, I’m looking for a salary in the range of X to Y. I’m open to discussing the complete package, including remote work and training.",
+        subtitle: "Frontend",
+        text: "Based on my experience with React and TypeScript and the responsibilities of this role, I’m looking for a salary in the range of X to Y. I’m open to discussing the complete package, including remote work and training.",
+        note: "Faixa salarial e pacote completo (trabalho remoto e treinamento).",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
+        text: "Based on my experience with Node.js and PostgreSQL and the responsibilities of this role, I’m looking for a salary in the range of X to Y. I’m open to discussing the complete package, including remote work and training.",
+        note: "Faixa salarial e pacote completo (trabalho remoto e treinamento).",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "Based on my experience with React and Node.js and the responsibilities of this role, I’m looking for a salary in the range of X to Y. I’m open to discussing the complete package, including remote work and training.",
         note: "Faixa salarial e pacote completo (trabalho remoto e treinamento).",
       },
       {
@@ -392,8 +510,21 @@ export const jobInterviewQuestions: JobInterviewQuestion[] = [
     answers: [
       {
         profession: "Desenvolvedor de software",
+        subtitle: "Frontend",
+        text: "Yes. How do designers and developers work together on new features? And how do you keep accessibility and performance in mind as the product grows?",
+        note: "Perguntas sobre colaboração com design, acessibilidade e performance.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Backend",
         text: "Yes. What does the team’s code review process look like? And how do you decide which technical improvements to prioritize?",
         note: "Perguntas sobre processo técnico e prioridades.",
+      },
+      {
+        profession: "Desenvolvedor de software",
+        subtitle: "Fullstack",
+        text: "Yes. How is work divided between frontend and backend developers? And how much ownership does a full-stack developer have over a feature?",
+        note: "Perguntas sobre divisão do trabalho e autonomia de ponta a ponta.",
       },
       {
         profession: "Cozinheiro",

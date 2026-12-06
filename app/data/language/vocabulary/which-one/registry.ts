@@ -17,6 +17,7 @@ import { sinkVsDrown } from "./sink-vs-drown";
 import { seeVsWatch } from "./see-vs-watch";
 import { storyVsHistory } from "./story-vs-history";
 import { whoVsWhom } from "./who-vs-whom";
+import { kingdomVsReign } from "./kingdom-vs-reign";
 
 export const vocabularyTopics = [
   hearVsListen,
@@ -38,6 +39,7 @@ export const vocabularyTopics = [
   mostVsMostOf,
   storyVsHistory,
   whoVsWhom,
+  kingdomVsReign,
 ] as const;
 
 export type VocabularyTopicId = (typeof vocabularyTopics)[number]["id"];
