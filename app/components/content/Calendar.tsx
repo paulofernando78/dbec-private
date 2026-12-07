@@ -8,6 +8,7 @@ import {
   getCalendarStatusColor as getStatusColor,
 } from "@/utils/calendar-status";
 import { isHoliday } from "../../../shared/school-calendar.mjs";
+import { formatLessonPrice } from "@/utils/students";
 
 const months = [
   "January",
@@ -91,6 +92,8 @@ const StatusSelect = ({
 type CalendarProps = {
   studentId?: string;
   schedule?: string | null;
+  /** Preço por hora/aula usado no total em reais do mês. */
+  lessonPrice?: number;
   statuses?: CalendarStatusMap;
   replacementDates?: Record<string, string>;
   readOnly?: boolean;
@@ -104,6 +107,7 @@ type CalendarProps = {
 export const Calendar = ({
   studentId,
   schedule,
+  lessonPrice = 0,
   statuses = {},
   replacementDates = {},
   readOnly = false,
@@ -234,14 +238,23 @@ export const Calendar = ({
                   title={month}
                   className="w-max! shrink-0 bg-(--background)"
                 >
-                  <p
-                    className="
-                  mb-2
-                  font-bold"
-                    title="OK + ROK lessons shown in this month"
-                  >
-                    Total: <span className="font-normal">{totalClasses}</span>
-                  </p>
+                  <div className="mb-2">
+                    <p
+                      className="font-bold"
+                      title="OK + ROK lessons shown in this month"
+                    >
+                      Total: <span className="font-normal">{totalClasses}</span>
+                    </p>
+                    <p
+                      className="font-bold"
+                      title="Aulas do mês × Hora/Aula"
+                    >
+                      Total:{" "}
+                      <span className="font-normal">
+                        {formatLessonPrice(totalClasses * lessonPrice)}
+                      </span>
+                    </p>
+                  </div>
 
                   <ol className="space-y-1">
                     {visibleDates.map(({ day, weekday, status }, index) => {

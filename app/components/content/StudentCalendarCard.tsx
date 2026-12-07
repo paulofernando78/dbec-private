@@ -281,7 +281,6 @@ export const StudentCalendarCard = ({
     lessonsByDay.set(lesson.lessonDate, dayLessons);
   }
 
-  const hasLessons = lessonsByDay.size > 0;
   const weekLabel = weekStart
     ? formatWeekRange(weekStart, addDaysToKey(weekStart, 4))
     : "";
@@ -343,118 +342,126 @@ export const StudentCalendarCard = ({
 
         {isLessonLoading ? (
           <p className="text-center text-gray-500">…</p>
-        ) : hasLessons ? (
-          <div className="overflow-x-auto pb-1">
-            <ul className="grid min-w-277 grid-cols-5 gap-2">
-              {days.map((day) => {
-                const dayLessons = lessonsByDay.get(day.key) ?? [];
-                const isToday = day.key === today;
-
-                return (
-                  <li
-                    key={day.key}
-                    className={`min-w-0 rounded-lg border bg-(--background) px-1.5 py-1 ${
-                      isToday ? "border-2 border-red-300 shadow-sm shadow-amber-600" : "border-transparent"
-                    }`}
-                  >
-                    <span
-                      className={`mt-2 block text-center text-[.65rem] font-bold uppercase tracking-wide mb-4 ${
-                        isToday
-                          ? "text-gray-700 dark:text-gray-100"
-                          : "text-gray-500"
-                      }`}
-                      title={day.full}
-                    >
-                      {day.label}
-                      <span className="ml-1 font-normal tabular-nums opacity-70">
-                        {day.number}
-                      </span>
-                    </span>
-
-                    <ul className="grid gap-3">
-                      {dayLessons.map((lesson) => (
-                        <li
-                          key={lesson.key}
-                          className={`flex min-w-0 flex-col leading-tight mx-2 border-b border-gray-400 last:border-0 ${
-                            lesson.isPast ? "opacity-60" : ""
-                          }`}
-                        >
-                          <div className="flex items-center gap-2">
-                            {/* eye button */}
-                            <span
-                              className="inline-flex shrink-0 self-start"
-                              onMouseEnter={() =>
-                                prefetchDashboard(lesson.studentId)
-                              }
-                              onFocus={() =>
-                                prefetchDashboard(lesson.studentId)
-                              }
-                            >
-                              <IconAction
-                                icon={<Eye />}
-                                label={`View ${lesson.name}`}
-                                onClick={() =>
-                                  openStudentDashboard(lesson.studentId)
-                                }
-                              />
-                            </span>
-                            <div className="min-w-0 flex-1">
-                              {/* legend + time */}
-                              <span className="flex items-center gap-1 mb-1">
-                                {/* legend */}
-                                <span
-                                  className={`inline-flex h-4 w-7 shrink-0 items-center justify-center rounded-md text-[.6rem] font-bold leading-none ${lesson.statusColor}`}
-                                  title={lesson.statusTitle}
-                                >
-                                  {lesson.statusLabel}
-                                </span>
-
-                                {/* time */}
-                                <span className="text-[.7rem] font-semibold tabular-nums">
-                                  {lesson.time ?? "—"}
-                                </span>
-                              </span>
-
-                              {/* cap + student  */}
-                              <span
-                                className="flex w-full items-center gap-1 mb-3"
-                                title={lesson.name}
-                              >
-                                {/* cap */}
-                                <span
-                                  className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
-                                    lesson.online
-                                      ? `${onlineAvatarClasses.student.container} ${onlineAvatarClasses.student.icon}`
-                                      : `${offlineAvatarClasses.container} ${offlineAvatarClasses.icon}`
-                                  }`}
-                                  title={lesson.online ? "Online" : "Offline"}
-                                  aria-label={
-                                    lesson.online ? "Online" : "Offline"
-                                  }
-                                >
-                                  <GraduationCap
-                                    className="size-3"
-                                    aria-hidden="true"
-                                  />
-                                </span>
-
-                                {/* student */}
-                                <span className="min-w-0 break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300">
-                                  {lesson.name}
-                                </span>
-                              </span>
-                            </div>
-                          </div>
-                        </li>
-                      ))}
-                    </ul>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
         ) : (
-          <p className="text-center text-gray-500">no lessons this week</p>
+          <>
+            <div className="overflow-x-auto pb-1">
+              <ul className="grid min-w-277 grid-cols-5 gap-2">
+                {days.map((day) => {
+                  const dayLessons = lessonsByDay.get(day.key) ?? [];
+                  const isToday = day.key === today;
+
+                  return (
+                    <li
+                      key={day.key}
+                      className={`min-w-0 rounded-lg border bg-(--background) px-1.5 py-1 ${
+                        isToday
+                          ? "border-2 border-red-300 shadow-sm shadow-amber-600"
+                          : "border-transparent"
+                      }`}
+                    >
+                      <span
+                        className={`mt-2 block text-center text-[.65rem] font-bold uppercase tracking-wide mb-4 ${
+                          isToday
+                            ? "text-gray-700 dark:text-gray-100"
+                            : "text-gray-500"
+                        }`}
+                        title={day.full}
+                      >
+                        {day.label}
+                        <span className="ml-1 font-normal tabular-nums opacity-70">
+                          {day.number}
+                        </span>
+                      </span>
+
+                      <ul className="grid gap-3">
+                        {dayLessons.map((lesson) => (
+                          <li
+                            key={lesson.key}
+                            className={`flex min-w-0 flex-col leading-tight mx-2 border-b border-gray-400 last:border-0 ${
+                              lesson.isPast ? "opacity-60" : ""
+                            }`}
+                          >
+                            <div className="flex items-center gap-2">
+                              {/* eye button */}
+                              <span
+                                className="inline-flex shrink-0 self-start"
+                                onMouseEnter={() =>
+                                  prefetchDashboard(lesson.studentId)
+                                }
+                                onFocus={() =>
+                                  prefetchDashboard(lesson.studentId)
+                                }
+                              >
+                                <IconAction
+                                  icon={<Eye />}
+                                  label={`View ${lesson.name}`}
+                                  onClick={() =>
+                                    openStudentDashboard(lesson.studentId)
+                                  }
+                                />
+                              </span>
+                              <div className="min-w-0 flex-1">
+                                {/* legend + time */}
+                                <span className="flex items-center gap-1 mb-1">
+                                  {/* legend */}
+                                  <span
+                                    className={`inline-flex h-4 w-7 shrink-0 items-center justify-center rounded-md text-[.6rem] font-bold leading-none ${lesson.statusColor}`}
+                                    title={lesson.statusTitle}
+                                  >
+                                    {lesson.statusLabel}
+                                  </span>
+
+                                  {/* time */}
+                                  <span className="text-[.7rem] font-semibold tabular-nums">
+                                    {lesson.time ?? "—"}
+                                  </span>
+                                </span>
+
+                                {/* cap + student  */}
+                                <span
+                                  className="flex w-full items-center gap-1 mb-3"
+                                  title={lesson.name}
+                                >
+                                  {/* cap */}
+                                  <span
+                                    className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
+                                      lesson.online
+                                        ? `${onlineAvatarClasses.student.container} ${onlineAvatarClasses.student.icon}`
+                                        : `${offlineAvatarClasses.container} ${offlineAvatarClasses.icon}`
+                                    }`}
+                                    title={lesson.online ? "Online" : "Offline"}
+                                    aria-label={
+                                      lesson.online ? "Online" : "Offline"
+                                    }
+                                  >
+                                    <GraduationCap
+                                      className="size-3"
+                                      aria-hidden="true"
+                                    />
+                                  </span>
+
+                                  {/* student */}
+                                  <span className="min-w-0 break-words text-center text-[.7rem] text-gray-600 dark:text-gray-300">
+                                    {lesson.name}
+                                  </span>
+                                </span>
+                              </div>
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            {lessonsByDay.size === 0 && (
+              <p className="mt-2 text-center text-sm text-gray-500">
+                no lessons this week
+              </p>
+            )}
+          </>
         )}
       </div>
     </details>

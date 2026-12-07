@@ -53,6 +53,7 @@ type Student = {
   phone: string;
   schedule: string;
   time: string;
+  lessonPrice: number;
   plan: StudentPlan;
   teacherId?: number | null;
   lastSeenMs?: number;
@@ -66,6 +67,7 @@ type StudentFormState = {
   password: string;
   schedule: string;
   time: string;
+  lessonPrice: string;
   plan: StudentPlan;
 };
 
@@ -77,6 +79,7 @@ const initialForm: StudentFormState = {
   password: "",
   schedule: "",
   time: "",
+  lessonPrice: "",
   plan: "free",
 };
 
@@ -216,6 +219,7 @@ export const StudentForm = ({
         },
         body: JSON.stringify({
           ...form,
+          lessonPrice: Number(form.lessonPrice) || 0,
           studentId: selectedStudentId,
         }),
       });
@@ -350,7 +354,7 @@ export const StudentForm = ({
           </label>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 max-[300px]:grid-cols-1">
+        <div className="grid grid-cols-3 gap-4 max-[420px]:grid-cols-1">
           {/* Schedule */}
           <label className="grid min-w-0 gap-1">
             <span className="text-sm font-semibold">Schedule</span>
@@ -405,6 +409,26 @@ export const StudentForm = ({
               </select>
               <ChevronDown className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-slate-500" />
             </div>
+          </label>
+
+          {/* Hora/Aula */}
+          <label className="grid min-w-0 gap-1">
+            <span className="text-sm font-semibold">Hora/Aula</span>
+            <input
+              type="number"
+              value={form.lessonPrice}
+              onChange={(event) =>
+                setForm((current) => ({
+                  ...current,
+                  lessonPrice: event.target.value,
+                }))
+              }
+              min={0}
+              step="0.01"
+              inputMode="decimal"
+              placeholder="R$ 0,00"
+              className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2"
+            />
           </label>
         </div>
 

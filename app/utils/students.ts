@@ -7,9 +7,17 @@ export type RosterStudent = {
   username: string;
   schedule: string;
   time: string;
+  lessonPrice: number;
   plan: "free" | "plus";
   teacherId?: number | null;
 };
+
+/** Preço por hora/aula formatado em reais (pt-BR). */
+export const formatLessonPrice = (value: number) =>
+  new Intl.NumberFormat("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  }).format(Number.isFinite(value) ? value : 0);
 
 export const matchesStudent = (
   student: RosterStudent,

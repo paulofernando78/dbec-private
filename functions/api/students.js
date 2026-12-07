@@ -24,6 +24,7 @@ const studentColumns = `
       COALESCE(phone, '') AS phone,
       schedule,
       class_time AS time,
+      COALESCE(lesson_price, 0) AS lessonPrice,
       plan,
       active,
       teacher_id AS teacherId,
@@ -88,6 +89,12 @@ const validateStudentInput = (input) => {
 
   if (typeof time !== "string" || !time) {
     return "Selecione o horário das aulas.";
+  }
+
+  const lessonPrice = Number(input.lessonPrice ?? 0);
+
+  if (!Number.isFinite(lessonPrice) || lessonPrice < 0) {
+    return "Informe um valor válido para hora/aula.";
   }
 
   if (plan !== "free" && plan !== "plus") {
@@ -185,6 +192,7 @@ export async function onRequestPost(context) {
   const phone = input.phone.trim();
   const username = input.username.trim().toLowerCase();
   const studentId = createStudentSlug(name);
+  const lessonPrice = Number(input.lessonPrice ?? 0);
   const { hash, salt } = await createPassword(input.password);
   const ownerId = teacher.userId ?? null;
 
@@ -209,13 +217,14 @@ export async function onRequestPost(context) {
         phone,
         schedule,
         class_time,
+        lesson_price,
         plan,
         password_hash,
         password_salt,
         role,
         teacher_id
       )
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'student', ?)`,
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'student', ?)`,
     )
       .bind(
         username,
@@ -225,6 +234,7 @@ export async function onRequestPost(context) {
         phone,
         input.schedule,
         input.time,
+        lessonPrice,
         input.plan,
         hash,
         salt,
@@ -250,6 +260,7 @@ export async function onRequestPost(context) {
           phone,
           schedule: input.schedule,
           time: input.time,
+          lessonPrice,
           plan: input.plan,
         },
       },
@@ -301,6 +312,7 @@ export async function onRequestPut(context) {
   const password = input?.password;
   const schedule = input?.schedule;
   const time = input?.time;
+  const lessonPrice = input?.lessonPrice === undefined ? 0 : Number(input.lessonPrice);
   const plan = input?.plan;
 
   if (
@@ -311,6 +323,8 @@ export async function onRequestPut(context) {
     typeof phone !== "string" ||
     !schedule ||
     !time ||
+    !Number.isFinite(lessonPrice) ||
+    lessonPrice < 0 ||
     (plan !== "free" && plan !== "plus")
   ) {
     return Response.json(
@@ -370,19 +384,19 @@ export async function onRequestPut(context) {
 
       result = await context.env.DB.prepare(
         `UPDATE users
-         SET display_name = ?, username = ?, email = ?, phone = ?, schedule = ?, class_time = ?, plan = ?,
+         SET display_name = ?, username = ?, email = ?, phone = ?, schedule = ?, class_time = ?, lesson_price = ?, plan = ?,
              password_hash = ?, password_salt = ?
          WHERE student_slug = ? AND role = 'student'`,
       )
-        .bind(name, username, email, phone, schedule, time, plan, hash, salt, studentId)
+        .bind(name, username, email, phone, schedule, time, lessonPrice, plan, hash, salt, studentId)
         .run();
     } else {
       result = await context.env.DB.prepare(
         `UPDATE users
-         SET display_name = ?, username = ?, email = ?, phone = ?, schedule = ?, class_time = ?, plan = ?
+         SET display_name = ?, username = ?, email = ?, phone = ?, schedule = ?, class_time = ?, lesson_price = ?, plan = ?
          WHERE student_slug = ? AND role = 'student'`,
       )
-        .bind(name, username, email, phone, schedule, time, plan, studentId)
+        .bind(name, username, email, phone, schedule, time, lessonPrice, plan, studentId)
         .run();
     }
   } catch (error) {

@@ -100,6 +100,8 @@ export default function TeacherDashboard() {
   const modalStudentName = rosterStudent?.name ?? student?.name;
   const modalStudentSchedule = rosterStudent?.schedule ?? student?.schedule;
   const modalStudentTime = rosterStudent?.time ?? student?.time;
+  const modalStudentLessonPrice =
+    rosterStudent?.lessonPrice ?? student?.lessonPrice ?? 0;
   // Alunos sem professor ficam numa fila de reatribuição; os demais pertencem a
   // alguém (o próprio professor logado ou, no caso do admin, a outro professor).
   const unassignedStudents = students.filter(
@@ -574,6 +576,7 @@ export default function TeacherDashboard() {
                   key={studentId}
                   studentId={studentId}
                   schedule={modalStudentSchedule ?? student.schedule}
+                  lessonPrice={modalStudentLessonPrice}
                   statuses={calendar}
                   replacementDates={replacementDates}
                   onStatusChange={saveCalendar}

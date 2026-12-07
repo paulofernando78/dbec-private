@@ -7,6 +7,8 @@ CREATE TABLE IF NOT EXISTS users (
   phone TEXT,
   schedule TEXT,
   class_time TEXT,
+  lesson_price REAL NOT NULL DEFAULT 0
+    CHECK (lesson_price >= 0),
   password_hash TEXT,
   password_salt TEXT,
   active INTEGER NOT NULL DEFAULT 1

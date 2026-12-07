@@ -17,6 +17,7 @@ export type StudentEditRecord = {
   phone?: string;
   schedule: string;
   time: string;
+  lessonPrice: number;
   plan: "free" | "plus";
 };
 
@@ -28,6 +29,7 @@ type StudentEditState = {
   password: string;
   schedule: string;
   time: string;
+  lessonPrice: string;
   plan: "free" | "plus";
 };
 
@@ -51,6 +53,7 @@ export const StudentEditFields = ({
     password: "",
     schedule: student.schedule,
     time: student.time,
+    lessonPrice: String(student.lessonPrice ?? 0),
     plan: student.plan,
   });
   const [message, setMessage] = useState("");
@@ -73,7 +76,11 @@ export const StudentEditFields = ({
       const response = await fetch("/api/students", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ studentId: student.studentId, ...form }),
+        body: JSON.stringify({
+          studentId: student.studentId,
+          ...form,
+          lessonPrice: Number(form.lessonPrice) || 0,
+        }),
       });
 
       const result = (await response.json().catch(() => ({}))) as {
@@ -172,7 +179,7 @@ export const StudentEditFields = ({
         </label>
       </div>
 
-      <div className="grid grid-cols-2 gap-4 max-[420px]:grid-cols-1">
+      <div className="grid grid-cols-3 gap-4 max-[420px]:grid-cols-1">
         <label className="grid min-w-0 gap-1">
           <span className="text-sm font-semibold">Schedule</span>
           <div className="relative min-w-0">
@@ -213,6 +220,20 @@ export const StudentEditFields = ({
             </select>
             <ChevronDown className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-slate-500" />
           </div>
+        </label>
+
+        <label className="grid min-w-0 gap-1">
+          <span className="text-sm font-semibold">Hora/Aula</span>
+          <input
+            type="number"
+            value={form.lessonPrice}
+            onChange={(event) => update({ lessonPrice: event.target.value })}
+            min={0}
+            step="0.01"
+            inputMode="decimal"
+            placeholder="R$ 0,00"
+            className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2"
+          />
         </label>
       </div>
 
