@@ -252,27 +252,29 @@ function AppContent() {
             </div>
           </Card>
         )}
-        <Card className="flex items-center justify-between gap-3">
-          <div className="flex min-w-0 items-center gap-3">
-            {!isPresentationPage && (
-              <Button
-                ariaLabel="Menu"
-                icon={<Menu />}
-                onClick={toggleNav}
-                className="size-10! p-0.75! min-[920px]:hidden!"
-              />
-            )}
-            {!isPresentationPage && (
-              <Button
-                ariaLabel={isAuthenticated ? "Log out" : "Log in"}
-                icon={isAuthenticated ? <LogOut /> : <LogIn />}
-                onClick={handleAuthentication}
-              />
-            )}
-            <AccountBar className="self-start translate-y-px" />
-          </div>
-          {/* {!isTeacher && <DateTimeCard className="ml-auto" />} */}
-        </Card>
+        {(!isPresentationPage || isAuthenticated) && (
+          <Card className="flex items-center justify-between gap-3">
+            <div className="flex min-w-0 items-center gap-3">
+              {!isPresentationPage && (
+                <Button
+                  ariaLabel="Menu"
+                  icon={<Menu />}
+                  onClick={toggleNav}
+                  className="size-10! p-0.75! min-[920px]:hidden!"
+                />
+              )}
+              {!isPresentationPage && (
+                <Button
+                  ariaLabel={isAuthenticated ? "Log out" : "Log in"}
+                  icon={isAuthenticated ? <LogOut /> : <LogIn />}
+                  onClick={handleAuthentication}
+                />
+              )}
+              <AccountBar className="self-start translate-y-px" />
+            </div>
+            {/* {!isTeacher && <DateTimeCard className="ml-auto" />} */}
+          </Card>
+        )}
         {isTeacher && (
           <Card>
             <StudentCalendarCard />
