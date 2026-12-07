@@ -272,7 +272,6 @@ function AppContent() {
               )}
               <AccountBar className="self-start translate-y-px" />
             </div>
-            {/* {!isTeacher && <DateTimeCard className="ml-auto" />} */}
           </Card>
         )}
         {isTeacher && (

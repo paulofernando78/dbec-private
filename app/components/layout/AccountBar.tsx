@@ -140,6 +140,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
                 <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
                   {session.displayName}
                 </p>
+                <div className="w-[0.1rem] h-8 mx-2 bg-gray-400"></div>
                 {session.role === "teacher" && (
                   <span className="inline-flex items-center gap-1.5">
                     <PresenceAvatar role="teacher" count={connectedTeacherCount} />
@@ -199,19 +200,20 @@ const PresenceAvatar = ({
       : `${count} student${count === 1 ? "" : "s"} online`;
 
   return (
-    <span className="inline-flex items-center gap-1" title={label}>
+    <span className="inline-flex items-center" title={label}>
       <span
-        className={`flex size-10 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
+        className={`relative flex size-10 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
         aria-hidden="true"
       >
-        {role === "teacher" ? (
-          <TeacherAvatarIcon className="size-5" />
-        ) : (
-          <GraduationCap className="size-5" />
-        )}
-      </span>
-      <span className={`text-xs font-bold tabular-nums ${colors.icon}`}>
-        {count}
+        {/* Ícone ao fundo, bem apagado, para o número continuar legível. */}
+        <span className="absolute inset-0 flex items-center justify-center opacity-30">
+          {role === "teacher" ? (
+            <TeacherAvatarIcon className="size-5" />
+          ) : (
+            <GraduationCap className="size-5" />
+          )}
+        </span>
+        <span className="relative text-xs font-bold tabular-nums">{count}</span>
       </span>
       <span className="sr-only">{label}</span>
     </span>
