@@ -1,3 +1,4 @@
+import { Banknote, GraduationCap } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { useState } from "react";
@@ -238,22 +239,35 @@ export const Calendar = ({
                   title={month}
                   className="w-max! shrink-0 bg-(--background)"
                 >
-                  <div className="mb-2">
-                    <p
-                      className="font-bold"
+                  <div className="flex flex-col gap-2 mb-4">
+                    <span
+                      className="flex items-center gap-2"
                       title="OK + ROK lessons shown in this month"
                     >
-                      Total: <span className="font-normal">{totalClasses}</span>
-                    </p>
-                    <p
-                      className="font-bold"
+                      <span
+                        className="flex size-10 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600"
+                        aria-hidden="true"
+                      >
+                        <GraduationCap className="size-5" />
+                      </span>
+                      <span className="text-sm font-semibold">
+                        {totalClasses}
+                      </span>
+                    </span>
+                    <span
+                      className="flex items-center gap-2"
                       title="Aulas do mês × Hora/Aula"
                     >
-                      Total:{" "}
-                      <span className="font-normal">
+                      <span
+                        className="flex size-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-600"
+                        aria-hidden="true"
+                      >
+                        <Banknote className="size-5" />
+                      </span>
+                      <span className="text-sm font-semibold">
                         {formatLessonPrice(totalClasses * lessonPrice)}
                       </span>
-                    </p>
+                    </span>
                   </div>
 
                   <ol className="space-y-1">

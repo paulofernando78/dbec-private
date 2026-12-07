@@ -71,7 +71,7 @@ export default function Home() {
       clearInterval(interval);
       clearTimeout(timeout);
     };
-  });
+  }, []);
 
   return (
     <div className="flex min-h-full flex-col">
