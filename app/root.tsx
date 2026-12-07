@@ -199,12 +199,12 @@ function AppContent() {
       <div className="app-container">
         {showTopBar && (
           <Card className="flex min-h-10.25 items-center justify-between gap-2">
+            {/* Fora das páginas de apresentação, a Home é a volta ao deck. */}
             {!isPresentationPage && (
               <Button
-                ariaLabel="Menu"
-                icon={<Menu />}
-                onClick={toggleNav}
-                className="size-10! p-0.75! min-[920px]:hidden!"
+                ariaLabel="Home"
+                icon={<House />}
+                onClick={() => navigate("/")}
               />
             )}
             {isPresentationPage && (
@@ -256,6 +256,14 @@ function AppContent() {
           <div className="flex min-w-0 items-center gap-3">
             {!isPresentationPage && (
               <Button
+                ariaLabel="Menu"
+                icon={<Menu />}
+                onClick={toggleNav}
+                className="size-10! p-0.75! min-[920px]:hidden!"
+              />
+            )}
+            {!isPresentationPage && (
+              <Button
                 ariaLabel={isAuthenticated ? "Log out" : "Log in"}
                 icon={isAuthenticated ? <LogOut /> : <LogIn />}
                 onClick={handleAuthentication}
@@ -263,7 +271,7 @@ function AppContent() {
             )}
             <AccountBar className="self-start translate-y-px" />
           </div>
-          {!isTeacher && <DateTimeCard className="ml-auto" />}
+          {/* {!isTeacher && <DateTimeCard className="ml-auto" />} */}
         </Card>
         {isTeacher && (
           <Card>

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, MapPin } from "lucide-react";
 import { Link, useLocation } from "react-router";
 
 type TrailEntry = { pathname: string; href: string; title: string };
@@ -73,6 +73,12 @@ export function NavigationTrail({
       aria-label="Breadcrumb"
       className="mt-2 flex min-w-0 items-center gap-1.5 overflow-x-auto whitespace-nowrap text-xs text-gray-600 dark:text-gray-300"
     >
+      <span
+        aria-hidden="true"
+        className="flex size-5 shrink-0 items-center justify-center rounded-full bg-gray-100 text-gray-500 dark:bg-gray-800 dark:text-gray-400"
+      >
+        <MapPin className="size-3" />
+      </span>
       {explicitTrail
         ? explicitTrail.map((crumb, index) => (
             <span

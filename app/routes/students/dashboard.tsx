@@ -129,7 +129,7 @@ export default function Dashboard() {
   if (!studentId) {
     return (
       <>
-        <PageHeader title="Welcome!" />
+        <PageHeader title="Welcome!" showNavigationTrail={false} />
         <div className="grid gap-4">
           <Emojis />
         </div>

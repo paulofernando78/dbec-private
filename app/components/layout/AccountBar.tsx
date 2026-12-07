@@ -134,6 +134,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
             >
               {session.role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap className="size-5" />}
             </span>
+            
             <div className="leading-tight whitespace-nowrap">
               <div className="flex items-center gap-2">
                 <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
@@ -182,8 +183,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
   );
 };
 
-// Contagem de quem está logado, com o avatar do papel: azul para professores
-// e verde para alunos quando há alguém; cinza quando a contagem é zero.
+// Contagem de quem está logado, com o avatar do papel: azul para professores e verde para alunos quando há alguém; cinza quando a contagem é zero.
 const PresenceAvatar = ({
   role,
   count,
