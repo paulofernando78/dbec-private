@@ -59,6 +59,13 @@ export const listeningLevels: readonly ListeningLevel[] = [
         duration: "--",
       },
       {
+        slug: "the-big-bag-mistake",
+        title: "The Big Bag Mistake",
+        description:
+          "A thief takes the wrong travel bag when two passengers arrive in Rio.",
+        duration: "01:22",
+      },
+      {
         slug: "the-fireboy",
         title: "The Fireboy",
         description: "A poor boy makes a gold necklace for Queen Cleopatra.",

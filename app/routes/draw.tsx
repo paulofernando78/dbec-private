@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import { Brush, ChevronDown, Copy, Eraser, PaintBucket, LogIn, Plus, Send, Users, X } from "lucide-react";
+import { Brush, ChevronDown, Copy, Eraser, PaintBucket, LogIn, Plus, Redo2, Send, Undo2, Users, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
-import { CANVAS_HEIGHT, CANVAS_WIDTH, renderDrawing, type DrawOperation, type Point } from "@/components/games/drawing-operations";
+import { CANVAS_HEIGHT, CANVAS_WIDTH, compactStrokePoints, renderDrawing, type DrawOperation, type Point } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
@@ -24,11 +24,26 @@ type Room = {
   themeId: string; difficulty: Difficulty; hostId: string; players: Player[]; round: number;
   drawerId: string | null; word: string | null; wordLength: number; hint: string | null;
   strokes: DrawOperation[]; guesses: { playerId: string; name: string; guess: string; correct: boolean }[];
+  draft: DrawOperation | null;
+  canUndo: boolean; canRedo: boolean;
   revealedWord: string | null;
 };
 type Session = { username: string; displayName: string; role: "teacher" | "student"; studentId?: string };
 
-const colors = ["#1e293b", "#ef4444", "#f97316", "#eab308", "#22c55e", "#3b82f6", "#a855f7"];
+const colors = [
+  "#1e293b",
+  "#6b7280",
+  "#ef4444",
+  "#f97316",
+  "#eab308",
+  "#84cc16",
+  "#22c55e",
+  "#14b8a6",
+  "#3b82f6",
+  "#a855f7",
+  "#ec4899",
+  "#92400e",
+];
 
 const toolCursor = (tool: "brush" | "eraser" | "bucket") => {
   const icon = tool === "brush"
@@ -62,15 +77,10 @@ export default function DrawAndGuess() {
   const [width, setWidth] = useState(5);
   const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
   const [draft, setDraft] = useState<Stroke | null>(null);
-
-  useEffect(() => {
-    if (canvasRef.current) renderDrawing(canvasRef.current, [...(room?.strokes ?? []), ...(draft ? [draft] : [])]);
-  }, [room?.strokes, draft, room?.status]);
-
-  useEffect(() => {
-    fetch("/api/session").then((response) => response.ok ? response.json() : null).then(setSession).catch(() => setError("Sign in to play."));
-    return () => socketRef.current?.close();
-  }, []);
+  // Quantos pontos do traço atual já foram enviados e quando foi o último envio
+  // do preview ao vivo.
+  const sentPointsRef = useRef(0);
+  const lastDraftSendRef = useRef(0);
 
   const myId = session?.role === "teacher" ? `teacher:${session.username}` : `student:${session?.studentId}`;
   const isHost = room?.hostId === myId;
@@ -78,6 +88,18 @@ export default function DrawAndGuess() {
   const drawerName = room?.players.find((player) => player.id === room.drawerId)?.name ?? "Player";
   const selectedTheme = themes.find((theme) => theme.id === (room?.themeId ?? themeId));
   const selectedDifficulty = difficulties.find((level) => level.id === (room?.difficulty ?? difficulty));
+  // Quem desenha usa o traço local (mais recente); os demais usam o preview
+  // transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
+  const liveDraft = isDrawer ? draft : (room?.draft ?? null);
+
+  useEffect(() => {
+    if (canvasRef.current) renderDrawing(canvasRef.current, [...(room?.strokes ?? []), ...(liveDraft ? [liveDraft] : [])]);
+  }, [room?.strokes, liveDraft, room?.status]);
+
+  useEffect(() => {
+    fetch("/api/session").then((response) => response.ok ? response.json() : null).then(setSession).catch(() => setError("Sign in to play."));
+    return () => socketRef.current?.close();
+  }, []);
 
   function send(message: object) {
     if (socketRef.current?.readyState === WebSocket.OPEN) socketRef.current.send(JSON.stringify(message));
@@ -141,18 +163,43 @@ export default function DrawAndGuess() {
     const point = pointFromEvent(event);
     drawingRef.current = { tool, points: [point, point], color, width: tool === "eraser" ? 24 : width };
     setDraft({ ...drawingRef.current });
+    sentPointsRef.current = drawingRef.current.points.length;
+    lastDraftSendRef.current = performance.now();
+    send({ type: "draw:draft-start", stroke: drawingRef.current });
   }
 
   function moveStroke(event: React.PointerEvent<HTMLCanvasElement>) {
-    if (!drawingRef.current) return;
-    drawingRef.current.points.push(pointFromEvent(event));
-    setDraft({ ...drawingRef.current, points: [...drawingRef.current.points] });
+    const stroke = drawingRef.current;
+    if (!stroke) return;
+    stroke.points.push(pointFromEvent(event));
+    setDraft({ ...stroke, points: [...stroke.points] });
+
+    // Envia o preview em lotes: o outro lado vê o traço crescer enquanto o
+    // dedo/mouse ainda está na tela, sem uma mensagem por pixel.
+    const now = performance.now();
+    if (now - lastDraftSendRef.current < 60) return;
+    lastDraftSendRef.current = now;
+    const unsent = stroke.points.slice(sentPointsRef.current);
+    if (!unsent.length) return;
+    sentPointsRef.current = stroke.points.length;
+    send({ type: "draw:draft-points", points: unsent });
   }
 
   function finishStroke() {
-    if (!drawingRef.current) return;
-    send({ type: "draw:stroke", stroke: drawingRef.current });
+    const stroke = drawingRef.current;
+    if (!stroke) return;
+    const unsent = stroke.points.slice(sentPointsRef.current);
+    if (unsent.length) send({ type: "draw:draft-points", points: unsent });
+    send({
+      type: "draw:stroke",
+      stroke: {
+        ...stroke,
+        points: compactStrokePoints(stroke.points),
+      },
+    });
     drawingRef.current = null;
+    sentPointsRef.current = 0;
+    lastDraftSendRef.current = 0;
     setDraft(null);
   }
 
@@ -204,6 +251,8 @@ export default function DrawAndGuess() {
                       <Button ariaLabel="Brush" icon={<Brush />} pressed={tool === "brush"} onClick={() => setTool("brush")} />
                       <Button ariaLabel="Erase where you drag" icon={<Eraser />} pressed={tool === "eraser"} onClick={() => setTool("eraser")} />
                       <Button ariaLabel="Fill an area with color" icon={<PaintBucket />} pressed={tool === "bucket"} onClick={() => setTool("bucket")} />
+                      <Button ariaLabel="Undo last stroke" icon={<Undo2 />} disabled={!room.canUndo} onClick={() => send({ type: "draw:undo" })} />
+                      <Button ariaLabel="Redo last stroke" icon={<Redo2 />} disabled={!room.canRedo} onClick={() => send({ type: "draw:redo" })} />
                       {colors.map((item) => <button key={item} type="button" aria-label={`Select ${item} color`} aria-pressed={color === item} onClick={() => setColor(item)} className={`size-8 rounded-full border-2 ${color === item ? "border-slate-900 ring-2 ring-blue-400" : "border-white"}`} style={{ backgroundColor: item }} />)}
                       <div className="relative">
                         <select aria-label="Brush width" value={width} onChange={(event) => setWidth(Number(event.target.value))} className="appearance-none rounded-lg border border-slate-300 bg-white py-2 pr-10 pl-3 text-slate-900"><option value={3}>Thin</option><option value={5}>Medium</option><option value={10}>Thick</option></select>
@@ -212,7 +261,7 @@ export default function DrawAndGuess() {
                       <Button ariaLabel="Clear entire drawing" icon={<X />} onClick={() => send({ type: "draw:clear" })} />
                     </div>
                   )}
-                  <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
+                  <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} onLostPointerCapture={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
                   {room.status === "playing" && !isDrawer && <form onSubmit={(event) => { event.preventDefault(); send({ type: "guess:submit", guess }); setGuess(""); }} className="flex gap-2 rounded-xl bg-blue-50 p-3"><input value={guess} onChange={(event) => setGuess(event.target.value)} maxLength={60} placeholder="Write your guess in English" aria-label="Your guess" className="min-w-0 flex-1 rounded-lg border border-blue-300 bg-white p-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-blue-500" /><Button type="submit" icon={<Send />} disabled={!guess.trim()}>Guess</Button></form>}
                   <ul aria-live="polite" className="max-h-40 space-y-1 overflow-y-auto text-sm">{room.guesses.map((item, index) => <li key={index} className={item.correct ? "font-bold text-green-700" : "text-slate-600"}>{item.name}: {item.guess}</li>)}</ul>
                 </div>}

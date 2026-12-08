@@ -715,7 +715,13 @@ function SingleMediaStopsPlayer({
     const handlePlay = () => setIsPlaying(true);
     const handlePause = () => setIsPlaying(false);
     const handleTime = () => setCurrentTime(element.currentTime);
-    const handleEnded = () => setIsPlaying(false);
+    const handleEnded = () => {
+      setIsPlaying(false);
+      // Repetição do último trecho vai até o fim da mídia: ao terminar, solta o destaque.
+      setIsReplaying(false);
+      setReplayingStopIndex(null);
+      replayEndRef.current = null;
+    };
     const handleError = () => setError(true);
 
     element.addEventListener("loadedmetadata", handleLoaded);
@@ -831,18 +837,30 @@ function SingleMediaStopsPlayer({
   };
 
   const replay = () => {
-    if (activeIndex < 0) {
+    // Antes do primeiro stop a mídia ainda não tem trecho ativo. Nos players
+    // cujo stop marca o início do trecho (frases do audiobook), repetir usa o
+    // primeiro stop; nos demais, toca desde o começo como antes.
+    const index = activeIndex >= 0 ? activeIndex : 0;
+    const stop = sortedStops[index];
+    if (!stop) {
+      seekAndPlay(0);
+      return;
+    }
+    if (activeIndex < 0 && stop.replayStart === undefined) {
       seekAndPlay(0);
       return;
     }
 
-    const stop = sortedStops[activeIndex];
-    const previousStopTime = sortedStops[activeIndex - 1]
-      ? sortedStops[activeIndex - 1].time + 0.1
+    const previousStopTime = sortedStops[index - 1]
+      ? sortedStops[index - 1].time + 0.1
       : 0;
+    // Stops que marcam o começo de um trecho (frases do audiobook) trazem
+    // `replayStart`; sem `replayEnd`, o trecho vai até o fim da mídia.
     const start = stop.replayStart ?? previousStopTime;
-    const end = stop.replayEnd ?? stop.time;
-    setReplayingStopIndex(activeIndex);
+    const end =
+      stop.replayEnd ??
+      (stop.replayStart !== undefined ? readDuration() : stop.time);
+    setReplayingStopIndex(index);
     setIsReplaying(true);
     replayEndRef.current = end;
     seekAndPlay(Math.max(0, Math.min(start, end - 0.1)));

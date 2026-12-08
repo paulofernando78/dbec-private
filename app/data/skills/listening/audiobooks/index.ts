@@ -85,6 +85,7 @@ import { marcelAndTheMonaLisa } from "./starter/marcel-and-the-mona-lisa";
 import { marcelAndTheWhiteStar } from "./starter/marcel-and-the-white-star";
 import { newspaperChase } from "./starter/newspaper-chase";
 import { simonAndTheSpy } from "./starter/simon-and-the-spy";
+import { theBigBagMistake } from "./starter/the-big-bag-mistake";
 import { theFireboy } from "./starter/the-fireboy";
 import { theLastPhoto } from "./starter/the-last-photo";
 import { theLeopardAndTheLighthouse } from "./starter/the-leopard-and-the-lighthouse";
@@ -165,6 +166,7 @@ export const audiobooks = {
   [marcelAndTheWhiteStar.slug]: withSectionAudioPaths(marcelAndTheWhiteStar),
   [newspaperChase.slug]: withSectionAudioPaths(newspaperChase),
   [simonAndTheSpy.slug]: withSectionAudioPaths(simonAndTheSpy),
+  [theBigBagMistake.slug]: withSectionAudioPaths(theBigBagMistake),
   [theFireboy.slug]: withSectionAudioPaths(theFireboy),
   [theLastPhoto.slug]: withSectionAudioPaths(theLastPhoto),
   [theLeopardAndTheLighthouse.slug]: withSectionAudioPaths(
@@ -214,6 +216,7 @@ export const availableAudiobookSlugs: ReadonlySet<AudiobookSlug> = new Set([
   "marcel-and-the-white-star",
   "newspaper-chase",
   "simon-and-the-spy",
+  "the-big-bag-mistake",
   "the-fireboy",
   "the-last-photo",
   "the-leopard-and-the-lighthouse",

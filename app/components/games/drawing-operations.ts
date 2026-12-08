@@ -1,3 +1,5 @@
+import { MAX_STROKE_POINTS } from "../../../shared/draw.mjs";
+
 export type Point = [number, number];
 export type DrawOperation =
   | { tool: "brush" | "eraser"; points: Point[]; color: string; width: number }
@@ -5,6 +7,66 @@ export type DrawOperation =
 
 export const CANVAS_WIDTH = 1000;
 export const CANVAS_HEIGHT = 600;
+
+// Distância (em coordenadas normalizadas) que ainda conta como parte do traço.
+// Abaixo disso o ponto é redundante e só ocuparia espaço na mensagem.
+const SIMPLIFY_EPSILON = 0.0015;
+
+const distanceToLine = (point: Point, start: Point, end: Point) => {
+  const dx = end[0] - start[0];
+  const dy = end[1] - start[1];
+  const length = Math.hypot(dx, dy);
+
+  if (length === 0) return Math.hypot(point[0] - start[0], point[1] - start[1]);
+
+  return (
+    Math.abs(dy * point[0] - dx * point[1] + end[0] * start[1] - end[1] * start[0]) /
+    length
+  );
+};
+
+// Ramer–Douglas–Peucker: mantém os extremos e os pontos que realmente mudam a
+// direção do traço. Um traço longo e rápido chega com centenas de pontos, mas a
+// forma continua a mesma com poucos.
+const simplifyPoints = (points: Point[], epsilon: number): Point[] => {
+  if (points.length <= 2) return points;
+
+  const start = points[0];
+  const end = points[points.length - 1];
+  let farthestIndex = 0;
+  let farthestDistance = 0;
+
+  for (let index = 1; index < points.length - 1; index += 1) {
+    const distance = distanceToLine(points[index], start, end);
+    if (distance > farthestDistance) {
+      farthestDistance = distance;
+      farthestIndex = index;
+    }
+  }
+
+  if (farthestDistance <= epsilon) return [start, end];
+
+  const left = simplifyPoints(points.slice(0, farthestIndex + 1), epsilon);
+  const right = simplifyPoints(points.slice(farthestIndex), epsilon);
+  return [...left.slice(0, -1), ...right];
+};
+
+// O servidor recusa traços com mais de MAX_STROKE_POINTS. Compactar aqui evita
+// que um traço longo seja descartado em silêncio e nunca apareça para os outros.
+export function compactStrokePoints(points: Point[]): Point[] {
+  if (points.length <= MAX_STROKE_POINTS) return points;
+
+  let compacted = simplifyPoints(points, SIMPLIFY_EPSILON);
+  if (compacted.length <= MAX_STROKE_POINTS) return compacted;
+
+  // Caso extremo: mantém início e fim e distribui o restante por igual.
+  const step = (compacted.length - 1) / (MAX_STROKE_POINTS - 1);
+  compacted = Array.from(
+    { length: MAX_STROKE_POINTS },
+    (_, index) => compacted[Math.round(index * step)],
+  );
+  return compacted;
+}
 
 function fillRegion(context: CanvasRenderingContext2D, point: Point, color: string) {
   const image = context.getImageData(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);

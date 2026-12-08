@@ -1,11 +1,12 @@
 import { useSession } from "@/hooks/useSession";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
-import { LoaderCircle, LogIn, X } from "lucide-react";
+import { GraduationCap, LoaderCircle, LogIn, X } from "lucide-react";
 import { useLocation } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { AiTutor } from "@/components/content/AiTutor";
 import { NoteAuthorLegend } from "@/components/content/NoteAuthorLegend";
 import { RichTextArea } from "@/components/ui/RichTextArea";
@@ -19,7 +20,22 @@ type Notes = {
   student: string;
 };
 
+type StudentOption = {
+  studentId: string;
+  name: string;
+  schedule: string;
+  time: string;
+};
+
 const emptyNotes: Notes = { teacher: "", student: "" };
+
+// O aluno aberto na URL (/teacher/dashboard/:id ou /dashboard/:id) tem
+// prioridade sobre a última seleção guardada: o painel sempre mostra o aluno
+// que está na tela, mesmo quando ele foi aberto sem passar pelo dashboard.
+const studentIdFromPath = (pathname: string) => {
+  const match = pathname.match(/^\/(?:teacher\/)?dashboard\/([^/]+)/);
+  return match ? decodeURIComponent(match[1]) : "";
+};
 
 type StudentNotesPanelProps = {
   activePanel: SidePanel | null;
@@ -38,8 +54,14 @@ export function StudentNotesPanel({
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
   const [panelHost, setPanelHost] = useState<HTMLElement | null>(null);
+  const [students, setStudents] = useState<StudentOption[]>([]);
+  const [areStudentsLoading, setAreStudentsLoading] = useState(false);
   const isNotesOpen = activePanel === "notes";
   const isDashboardPanel = activePanel === "dashboard";
+  const routeStudentId = useMemo(
+    () => studentIdFromPath(location.pathname),
+    [location.pathname],
+  );
   const panelTitle = isDashboardPanel
     ? "Dashboard"
     : isNotesOpen
@@ -67,16 +89,62 @@ export function StudentNotesPanel({
       session?.role === "student"
         ? (session.studentId ?? "")
         : session?.role === "teacher"
-          ? (localStorage.getItem(SELECTED_STUDENT_STORAGE_KEY) ?? "")
+          ? (routeStudentId ||
+              localStorage.getItem(SELECTED_STUDENT_STORAGE_KEY) ||
+              "")
           : "",
     );
-  }, [location.pathname, session?.role, session?.studentId]);
+  }, [routeStudentId, session?.role, session?.studentId]);
+
+  // Sem aluno escolhido, o painel lista os alunos do professor para que ele
+  // abra uma nota dali mesmo, sem precisar ir até o dashboard do aluno.
+  const needsStudent = isNotesOpen && session?.role === "teacher" && !studentId;
+
+  useEffect(() => {
+    if (!needsStudent) return;
+
+    let isCurrent = true;
+    setAreStudentsLoading(true);
+    setError("");
+
+    fetch("/api/students", { headers: { Accept: "application/json" } })
+      .then(async (response) => {
+        if (!response.ok) {
+          throw new Error("Não foi possível carregar os alunos.");
+        }
+        return (await response.json()) as { students?: StudentOption[] };
+      })
+      .then((result) => {
+        if (isCurrent) setStudents(result.students ?? []);
+      })
+      .catch((requestError) => {
+        if (isCurrent) {
+          setError(
+            requestError instanceof Error
+              ? requestError.message
+              : "Não foi possível carregar os alunos.",
+          );
+        }
+      })
+      .finally(() => {
+        if (isCurrent) setAreStudentsLoading(false);
+      });
+
+    return () => {
+      isCurrent = false;
+    };
+  }, [needsStudent]);
+
+  const selectStudent = (nextStudentId: string) => {
+    localStorage.setItem(SELECTED_STUDENT_STORAGE_KEY, nextStudentId);
+    setNotes(emptyNotes);
+    setStudentName("");
+    setError("");
+    setStudentId(nextStudentId);
+  };
 
   const loadNotes = useCallback(async () => {
-    if (!studentId) {
-      setError("Select a student in the Teacher's Dashboard first.");
-      return;
-    }
+    if (!studentId) return;
 
     setIsLoading(true);
     setError("");
@@ -168,7 +236,7 @@ export function StudentNotesPanel({
           {isNotesOpen && session && studentName && (
             <p className="text-sm text-slate-500">{studentName}</p>
           )}
-          {isNotesOpen && session && (
+          {isNotesOpen && session && studentId && (
             <p className="text-xs text-slate-400">
               {connectionState === "connected"
                 ? "Live"
@@ -234,6 +302,56 @@ export function StudentNotesPanel({
               className="min-h-0 max-h-none flex-1"
             />
           </Card>
+        ) : session.role === "teacher" ? (
+          <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto">
+            <p className="text-sm text-slate-500">
+              Choose a student to read and write their notes.
+            </p>
+            {areStudentsLoading ? (
+              <LoaderCircle className="animate-spin text-slate-400" />
+            ) : students.length > 0 ? (
+              <ol className="grid gap-3">
+                {students.map((student) => (
+                  <li
+                    key={student.studentId}
+                    className="rounded-xl bg-(--background) p-4"
+                  >
+                    <ActionTextRow
+                      as="div"
+                      textAtTop
+                      action={
+                        <Button
+                          ariaLabel={`Open notes for ${student.name}`}
+                          icon={<GraduationCap aria-hidden="true" />}
+                          onClick={() => selectStudent(student.studentId)}
+                        />
+                      }
+                    >
+                      <span
+                        className="block truncate text-sm font-semibold"
+                        title={student.name}
+                      >
+                        {student.name}
+                      </span>
+                      {student.schedule || student.time ? (
+                        <span className="block truncate text-xs text-slate-500">
+                          {[student.schedule, student.time]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </span>
+                      ) : null}
+                    </ActionTextRow>
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              !error && (
+                <p className="text-sm text-slate-500">
+                  No students in your list yet.
+                </p>
+              )
+            )}
+          </div>
         ) : null
       ) : isDashboardPanel ? null : (
         <AiTutor

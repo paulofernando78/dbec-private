@@ -18,6 +18,8 @@
     "media:upload": "bash ./scripts/upload-media.sh",
     "media:diff": "node ./scripts/media-diff.mjs",
     "media:delete": "node ./scripts/media-delete.mjs",
+    "ocr:manual-search": "node ./tools/pdf-ocr/generate-kq4-manual-search.mjs",
+    "pdf:manual-reorder": "node ./tools/pdf-ocr/reorder-kq4-manual.mjs",
     "deploy": "git add . && git commit -m \"wip\" && git push"
   },
   "dependencies": {
@@ -50,9 +52,7 @@
     "@types/node": "^22",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "pdf-lib": "^1.17.1",
     "tailwindcss": "^4.2.2",
-    "tesseract.js": "^7.0.0",
     "typescript": "^5.9.3",
     "vite": "^8.0.3"
   }

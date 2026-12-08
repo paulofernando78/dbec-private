@@ -67,19 +67,53 @@ export function AudioSequencePlayer({
   if (!sentence) return null;
 
   const segments = sentence.segments ?? [];
-  const stops = segments.map((segment) => ({
-    time: segment.start,
-    label: segment.text,
-  }));
+  // Cada segmento começa no seu `start` e termina no `start` do próximo (ou no
+  // fim do MP3). Declaramos o trecho de repetição explicitamente: sem isso o
+  // botão de repetir tocaria o segmento anterior ao que está ativo.
+  // O primeiro começa em 0 para já ficar destacado assim que o áudio inicia.
+  const stops = segments.map((segment, index) => {
+    const start = index === 0 ? 0 : segment.start;
+
+    return {
+      time: start,
+      label: segment.text,
+      replayStart: start,
+      replayEnd: segments[index + 1]?.start,
+    };
+  });
   const goToSentence = (index: number) => {
     if (index < 0 || index >= sentences.length) return;
     setDirection(index >= sentenceIndex ? "next" : "previous");
     setSentenceIndex(index);
   };
 
+  const sentenceNav = (
+    <nav
+      aria-label="Sentence navigation"
+      className="mb-2 grid grid-cols-[auto_1fr_auto] items-center gap-3"
+    >
+      <Button
+        ariaLabel="Previous sentence"
+        icon={<ChevronLeft />}
+        onClick={() => goToSentence(sentenceIndex - 1)}
+        disabled={sentenceIndex === 0}
+      />
+      <p aria-live="polite" className="text-center text-sm font-bold">
+        Sentence {sentenceIndex + 1} of {sentences.length}
+      </p>
+      <Button
+        ariaLabel="Next sentence"
+        icon={<ChevronRight />}
+        onClick={() => goToSentence(sentenceIndex + 1)}
+        disabled={sentenceIndex === sentences.length - 1}
+      />
+    </nav>
+  );
+
   return (
     <Card className={`mt-3 bg-(--background) ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
+      {sentenceNav}
       {segments.length > 0 && (
         <div className="mb-2">
           <StopsPlayer
@@ -160,27 +194,6 @@ export function AudioSequencePlayer({
                   })
                 : sentence.text}
             </div>
-
-            <nav
-              aria-label="Sentence navigation"
-              className="mt-3 grid grid-cols-[auto_1fr_auto] items-center gap-3"
-            >
-              <Button
-                ariaLabel="Previous sentence"
-                icon={<ChevronLeft />}
-                onClick={() => goToSentence(sentenceIndex - 1)}
-                disabled={sentenceIndex === 0}
-              />
-              <p aria-live="polite" className="text-center text-sm font-bold">
-                Sentence {sentenceIndex + 1} of {sentences.length}
-              </p>
-              <Button
-                ariaLabel="Next sentence"
-                icon={<ChevronRight />}
-                onClick={() => goToSentence(sentenceIndex + 1)}
-                disabled={sentenceIndex === sentences.length - 1}
-              />
-            </nav>
           </div>
         )}
       />

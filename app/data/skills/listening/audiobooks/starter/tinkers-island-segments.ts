@@ -5,9 +5,9 @@ export const tinkersIslandSegments: Partial<
 > = {
   "paragraph-1": [
     [
-      { text: "London", start: 0 },
+      { text: "London,", start: 0 },
       { text: "November", start: 1 },
-      { text: "1798.", start: 1.75 },
+      { text: "1798", start: 1.75 },
     ],
     [
       { text: "Jenny Tinker", start: 0 },

@@ -33,3 +33,7 @@
 
 # Local preview screenshots
 /.preview/
+
+# Isolated PDF/OCR toolchain
+/tools/pdf-ocr/node_modules/
+/tools/pdf-ocr/eng.traineddata

@@ -1,4 +1,5 @@
 import themes from "../../../app/data/content/games/draw-and-guess/themes.json";
+import { MAX_STROKE_POINTS } from "../../../shared/draw.mjs";
 
 export class NotesRoom {
   constructor(state) {
@@ -511,17 +512,35 @@ export default {
 };
 const drawThemes = new Map(themes.map((theme) => [theme.id, theme]));
 
+const isValidDrawPoint = (point) =>
+  Array.isArray(point) &&
+  point.length === 2 &&
+  point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1);
+
+const isValidDrawColor = (color) =>
+  typeof color === "string" && /^#[0-9a-f]{6}$/i.test(color);
+
+// O traço em andamento pode ficar bem maior que o traço final (que chega
+// compactado). Este teto só evita mensagens absurdas.
+const MAX_DRAFT_POINTS = 4000;
+
+
 export class DrawRoom {
   constructor(state) {
     this.state = state;
   }
 
   async getRoom() {
-    return (await this.state.storage.get("room")) ?? null;
+    const room = (await this.state.storage.get("room")) ?? null;
+    if (room) room.draft = (await this.state.storage.get("draft")) ?? null;
+    return room;
   }
 
   async saveRoom(room) {
-    await this.state.storage.put("room", room);
+    // O traço em andamento fica numa chave separada: o preview ao vivo é
+    // reescrito a cada lote de pontos sem gravar a sala inteira.
+    const { draft, ...persisted } = room;
+    await this.state.storage.put("room", persisted);
   }
 
   async fetch(request) {
@@ -539,7 +558,7 @@ export class DrawRoom {
       if (!drawThemes.has(themeId)) return Response.json({ error: "Choose a theme." }, { status: 400 });
       if (!["beginner", "intermediate", "advanced"].includes(difficulty)) return Response.json({ error: "Choose a level." }, { status: 400 });
       if (await this.getRoom()) return Response.json({ error: "Room code already in use." }, { status: 409 });
-      await this.saveRoom({ status: "lobby", themeId, difficulty, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], guesses: [], usedWords: [] });
+      await this.saveRoom({ status: "lobby", themeId, difficulty, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
       return Response.json({ ok: true });
     }
     if (request.headers.get("Upgrade") !== "websocket") return new Response("WebSocket upgrade required.", { status: 426 });
@@ -574,6 +593,9 @@ export class DrawRoom {
         ? room.word.split(" ").map((part) => part[0]?.toUpperCase() + "_".repeat(Math.max(0, part.length - 1))).join("  ")
         : null,
       strokes: room.strokes, guesses: room.guesses,
+      draft: room.draft ?? null,
+      canUndo: room.strokes.length > 0,
+      canRedo: (room.redo?.length ?? 0) > 0,
       revealedWord: room.status === "round-end" || room.status === "finished" ? room.word : null,
     };
   }
@@ -598,6 +620,8 @@ export class DrawRoom {
     room.round += 1;
     room.status = "playing";
     room.strokes = [];
+    room.redo = [];
+    room.draft = null;
     room.guesses = [];
   }
 
@@ -607,24 +631,67 @@ export class DrawRoom {
     if (!room || !playerId) return;
     try {
       const message = JSON.parse(rawMessage);
+      // Draft messages are only for the live preview: they broadcast but do not
+      // touch storage, so a long stroke does not rewrite the room on every move.
+      let persist = true;
       if (message.type === "game:start" || message.type === "game:next") {
         if (playerId !== room.hostId) throw new Error("Only the host can start a round.");
         if (message.type === "game:start" && room.status !== "lobby" || message.type === "game:next" && room.status !== "round-end") throw new Error("The round cannot start yet.");
         this.nextRound(room);
+      } else if (message.type === "draw:draft-start") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
+        const stroke = message.stroke;
+        const validStroke = ["brush", "eraser"].includes(stroke?.tool)
+          && isValidDrawColor(stroke.color)
+          && Array.isArray(stroke.points) && stroke.points.length >= 2
+          && stroke.points.every(isValidDrawPoint)
+          && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
+        if (!validStroke) throw new Error("Invalid drawing action.");
+        room.draft = {
+          tool: stroke.tool,
+          points: stroke.points.slice(0, MAX_DRAFT_POINTS),
+          color: stroke.color,
+          width: stroke.width,
+        };
+        persist = false;
+      } else if (message.type === "draw:draft-points") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
+        if (!room.draft) throw new Error("No stroke in progress.");
+        const points = Array.isArray(message.points) ? message.points : [];
+        if (!points.length || !points.every(isValidDrawPoint)) throw new Error("Invalid drawing action.");
+        room.draft.points.push(...points);
+        if (room.draft.points.length > MAX_DRAFT_POINTS) room.draft.points.length = MAX_DRAFT_POINTS;
+        persist = false;
       } else if (message.type === "draw:stroke") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
         const stroke = message.stroke;
-        const validPoint = (point) => Array.isArray(point) && point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1);
-        const validColor = stroke && /^#[0-9a-f]{6}$/i.test(stroke.color);
         const validStroke = stroke?.tool === "bucket"
-          ? validPoint(stroke.point) && validColor
-          : ["brush", "eraser"].includes(stroke?.tool) && validColor && Array.isArray(stroke.points) && stroke.points.length >= 2 && stroke.points.length <= 400 && stroke.points.every(validPoint) && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
+          ? isValidDrawPoint(stroke.point) && isValidDrawColor(stroke.color)
+          : ["brush", "eraser"].includes(stroke?.tool) && isValidDrawColor(stroke.color) && Array.isArray(stroke.points) && stroke.points.length >= 2 && stroke.points.length <= MAX_STROKE_POINTS && stroke.points.every(isValidDrawPoint) && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
         if (!validStroke) throw new Error("Invalid drawing action.");
         room.strokes.push(stroke);
+        // Qualquer traço novo começa uma nova linha do tempo: o que foi desfeito
+        // não pode mais ser refeito.
+        room.redo = [];
+        room.draft = null;
         if (room.strokes.length > 400) room.strokes.shift();
+      } else if (message.type === "draw:undo" || message.type === "draw:redo") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can edit the drawing.");
+        room.draft = null;
+        room.redo ??= [];
+        if (message.type === "draw:undo") {
+          if (!room.strokes.length) throw new Error("There is nothing to undo.");
+          room.redo.push(room.strokes.pop());
+          if (room.redo.length > 400) room.redo.shift();
+        } else {
+          if (!room.redo.length) throw new Error("There is nothing to redo.");
+          room.strokes.push(room.redo.pop());
+        }
       } else if (message.type === "draw:clear") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can clear the canvas.");
         room.strokes = [];
+        room.redo = [];
+        room.draft = null;
       } else if (message.type === "guess:submit") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id === playerId) throw new Error("Wait for your turn to guess.");
         const guess = String(message.guess ?? "").trim().slice(0, 60);
@@ -643,7 +710,13 @@ export class DrawRoom {
         if (playerId !== room.hostId || room.status !== "playing") throw new Error("Only the host can skip a round.");
         room.status = "round-end";
       } else throw new Error("Unknown action.");
-      await this.saveRoom(room);
+      if (persist) {
+        if (room.draft) await this.state.storage.put("draft", room.draft);
+        else await this.state.storage.delete("draft");
+        await this.saveRoom(room);
+      } else {
+        await this.state.storage.put("draft", room.draft);
+      }
       await this.broadcast(room);
     } catch (error) {
       socket.send(JSON.stringify({ type: "error", error: error instanceof Error ? error.message : "Invalid action." }));
@@ -663,7 +736,10 @@ export class DrawRoom {
           }
           await this.state.storage.delete("room");
         } else {
-          if (room.status === "playing" && room.players[room.drawerIndex]?.id === playerId) room.status = "round-end";
+          if (room.status === "playing" && room.players[room.drawerIndex]?.id === playerId) {
+            room.status = "round-end";
+            room.draft = null;
+          }
           await this.saveRoom(room);
           await this.broadcast(room);
         }
