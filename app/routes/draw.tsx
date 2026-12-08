@@ -292,7 +292,7 @@ export default function DrawAndGuess() {
                       {!isDrawer && <p className="mt-2 text-sm text-slate-500">Watch the drawing and type your answer in English below.</p>}
                     </div>
                   )}
-                  {room.status === "round-end" && <div className="rounded-xl bg-green-50 p-4 text-center text-green-950"><p className="text-sm font-bold uppercase tracking-widest">The word was</p><p className="mt-2 text-3xl font-black">{room.revealedWord}</p><p className="mt-2 text-sm font-bold" aria-live="polite">{room.nextRoundAt ? `Next word in ${nextRoundInSeconds}s…` : "Waiting for players…"}</p></div>}
+                  {room.status === "round-end" && <div className="rounded-xl bg-green-50 p-4 text-center text-green-950"><p className="text-sm font-bold uppercase tracking-widest">The word was</p><p className="mt-2 text-3xl font-black">{room.revealedWord}</p></div>}
                   {isDrawer && room.status === "playing" && (
                     <div className="flex flex-wrap items-center gap-2">
                       <Button ariaLabel="Brush" icon={<Brush />} pressed={tool === "brush"} onClick={() => setTool("brush")} />
@@ -308,7 +308,18 @@ export default function DrawAndGuess() {
                       <Button ariaLabel="Clear entire drawing" icon={<X />} onClick={() => send({ type: "draw:clear" })} />
                     </div>
                   )}
-                  <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} onLostPointerCapture={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
+                  <div className="relative">
+                    <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} onLostPointerCapture={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
+                    {room.status === "round-end" && (
+                      <div className="absolute inset-0 grid place-items-center rounded-xl bg-white/70">
+                        {room.nextRoundAt ? (
+                          <span key={nextRoundInSeconds} aria-hidden="true" className="font-luckiest-guy text-8xl leading-none text-green-600 [text-shadow:0_6px_0_rgba(22,101,52,0.22),0_14px_26px_rgba(15,23,42,0.25)] sm:text-9xl">{nextRoundInSeconds}</span>
+                        ) : (
+                          <span className="rounded-full bg-slate-900/70 px-6 py-3 text-lg font-black text-white shadow-lg">Waiting for players…</span>
+                        )}
+                      </div>
+                    )}
+                  </div>
                   {room.status === "playing" && room.roundEndsAt && room.timerSeconds > 0 && (
                     <div className="flex items-center gap-3">
                       <div className="h-2.5 min-w-0 flex-1 overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-label="Time left" aria-valuemin={0} aria-valuemax={room.timerSeconds} aria-valuenow={roundSecondsLeft}>
