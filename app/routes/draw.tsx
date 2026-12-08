@@ -643,14 +643,6 @@ export default function DrawAndGuess() {
                         >
                           Copy code
                         </Button>
-                        {isHost && (
-                          <Button
-                            disabled={onlineCount < 2}
-                            onClick={() => send({ type: "game:start" })}
-                          >
-                            Start game
-                          </Button>
-                        )}
                       </div>
                       <p className="mt-5 text-xs font-black uppercase tracking-widest text-slate-400">
                         {roomDetails}
@@ -658,6 +650,14 @@ export default function DrawAndGuess() {
                       <p className="mt-2 text-slate-500">
                         Start with two or more players.
                       </p>
+                      {isHost && (
+                        <Button
+                          disabled={onlineCount < 2}
+                          onClick={() => send({ type: "game:start" })}
+                        >
+                          Start game
+                        </Button>
+                      )}
                     </div>
                   </div>
                 ) : (
