@@ -522,8 +522,12 @@ const LEGACY_DRAW_LEVELS = {
   advanced: "c1",
 };
 
-const drawLevelFor = (room) =>
-  LEGACY_DRAW_LEVELS[room.difficulty] ?? (drawLevels.has(room.difficulty) ? room.difficulty : DEFAULT_DRAW_LEVEL);
+// Aceita tanto os níveis CEFR atuais quanto os nomes antigos, para que uma
+// versão antiga do site consiga criar salas depois de uma atualização do Worker.
+const normalizeDrawLevel = (value) =>
+  LEGACY_DRAW_LEVELS[value] ?? (drawLevels.has(value) ? value : null);
+
+const drawLevelFor = (room) => normalizeDrawLevel(room.difficulty) ?? DEFAULT_DRAW_LEVEL;
 
 
 const isValidDrawPoint = (point) =>
@@ -569,10 +573,11 @@ export class DrawRoom {
     }
     if (request.method === "POST" && url.pathname === "/create") {
       const { themeId, difficulty = DEFAULT_DRAW_LEVEL } = await request.json().catch(() => ({}));
+      const level = normalizeDrawLevel(difficulty);
       if (!drawThemes.has(themeId)) return Response.json({ error: "Choose a theme." }, { status: 400 });
-      if (!drawLevels.has(difficulty)) return Response.json({ error: "Choose a level." }, { status: 400 });
+      if (!level) return Response.json({ error: "Choose a level." }, { status: 400 });
       if (await this.getRoom()) return Response.json({ error: "Room code already in use." }, { status: 409 });
-      await this.saveRoom({ status: "lobby", themeId, difficulty, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
+      await this.saveRoom({ status: "lobby", themeId, difficulty: level, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
       return Response.json({ ok: true });
     }
     if (request.headers.get("Upgrade") !== "websocket") return new Response("WebSocket upgrade required.", { status: 426 });

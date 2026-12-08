@@ -13,12 +13,12 @@ import { leaveGame } from "@/utils/game-navigation";
 
 type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
 type Difficulty = "a1" | "a2" | "b1" | "b2" | "c1";
-const difficulties: { id: Difficulty; label: string }[] = [
-  { id: "a1", label: "A1 - Beginner" },
-  { id: "a2", label: "A2 - Elementary" },
-  { id: "b1", label: "B1 - Intermediate" },
-  { id: "b2", label: "B2 - Upper Intermediate" },
-  { id: "c1", label: "C1 - Advanced" },
+const difficulties: { id: Difficulty; label: string; colorClassName: string }[] = [
+  { id: "a1", label: "A1 - Beginner", colorClassName: "[--button-border:#c2410c] [--button-outer-start:#fbbf24] [--button-outer-end:#f97316] [--button-inner-start:#f59e0b] [--button-inner-end:#fbbf24] [--button-text:#000]" },
+  { id: "a2", label: "A2 - Elementary", colorClassName: "[--button-border:#991b1b] [--button-outer-start:#ef4444] [--button-outer-end:#b91c1c] [--button-inner-start:#dc2626] [--button-inner-end:#ef4444] [--button-text:#fff]" },
+  { id: "b1", label: "B1 - Intermediate", colorClassName: "[--button-border:#166534] [--button-outer-start:#10b981] [--button-outer-end:#15803d] [--button-inner-start:#059669] [--button-inner-end:#10b981] [--button-text:#fff]" },
+  { id: "b2", label: "B2 - Upper Intermediate", colorClassName: "[--button-border:#6b21a8] [--button-outer-start:#d946ef] [--button-outer-end:#7e22ce] [--button-inner-start:#c026d3] [--button-inner-end:#d946ef] [--button-text:#fff]" },
+  { id: "c1", label: "C1 - Advanced", colorClassName: "[--button-border:#4c1d95] [--button-outer-start:#6366f1] [--button-outer-end:#5b21b6] [--button-inner-start:#4f46e5] [--button-inner-end:#6366f1] [--button-text:#fff]" },
 ];
 type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
@@ -223,7 +223,7 @@ export default function DrawAndGuess() {
             <p className="mb-2 font-bold">Level</p>
             <div className="mb-4 grid grid-cols-2 gap-2 max-[420px]:grid-cols-1" role="group" aria-label="Word level">
               {difficulties.map((level) => (
-                <Button key={level.id} fullWidth pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={`${difficulty === level.id ? "outline-2 outline-offset-2 outline-green-600" : ""} ${level.id === "c1" ? "col-span-2 max-[420px]:col-span-1" : ""}`}>
+                <Button key={level.id} fullWidth pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={`${level.colorClassName} ${difficulty === level.id ? "ring-2 ring-blue-500 ring-offset-2" : ""} ${level.id === "c1" ? "col-span-2 max-[420px]:col-span-1" : ""}`}>
                   {level.label}
                 </Button>
               ))}
