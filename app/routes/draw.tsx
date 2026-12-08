@@ -580,21 +580,11 @@ export default function DrawAndGuess() {
             )}
             <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
               <Card className="bg-(--surface) shadow-sm">
-                <div className="mb-4 flex items-start justify-between gap-2">
-                  <div>
-                    <h2 className="text-lg font-bold">Players</h2>
-                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                      {onlineCount} online
-                    </p>
-                  </div>
-                  {isHost && room.status === "lobby" && (
-                    <Button
-                      disabled={onlineCount < 2}
-                      onClick={() => send({ type: "game:start" })}
-                    >
-                      Start game
-                    </Button>
-                  )}
+                <div className="mb-4 flex items-baseline justify-between gap-2">
+                  <h2 className="text-lg font-bold">Players</h2>
+                  <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+                    {onlineCount} online
+                  </p>
                 </div>
                 <ul className="space-y-2">
                   {room.players.map((player) => (
@@ -618,13 +608,18 @@ export default function DrawAndGuess() {
                     </li>
                   ))}
                 </ul>
+                {room.status === "lobby" && (
+                  <p className="mt-3 text-sm text-slate-500">
+                    Waiting for players…
+                  </p>
+                )}
               </Card>
               <Card
                 title={
-                  room.status === "lobby"
-                    ? "Waiting for players"
-                    : room.status === "playing"
-                      ? `Round ${room.round} · ${drawerName} is drawing`
+                  room.status === "playing"
+                    ? `Round ${room.round} · ${drawerName} is drawing`
+                    : room.status === "lobby"
+                      ? undefined
                       : "Round complete"
                 }
                 className="min-h-112 bg-(--surface) shadow-sm"
@@ -639,15 +634,24 @@ export default function DrawAndGuess() {
                       <p className="mt-2 text-6xl font-black tracking-widest tabular-nums">
                         {roomCode}
                       </p>
-                      <Button
-                        className="mt-5"
-                        icon={<Copy />}
-                        onClick={() =>
-                          void navigator.clipboard.writeText(roomCode)
-                        }
-                      >
-                        Copy code
-                      </Button>
+                      <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                        <Button
+                          icon={<Copy />}
+                          onClick={() =>
+                            void navigator.clipboard.writeText(roomCode)
+                          }
+                        >
+                          Copy code
+                        </Button>
+                        {isHost && (
+                          <Button
+                            disabled={onlineCount < 2}
+                            onClick={() => send({ type: "game:start" })}
+                          >
+                            Start game
+                          </Button>
+                        )}
+                      </div>
                       <p className="mt-5 text-xs font-black uppercase tracking-widest text-slate-400">
                         {roomDetails}
                       </p>

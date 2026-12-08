@@ -380,14 +380,9 @@ export default function Uno() {
 
           <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
             <Card className="bg-(--surface) shadow-sm">
-              <div className="mb-4 flex items-start justify-between gap-2">
-                <div>
-                  <h2 className="text-lg font-bold">Players</h2>
-                  <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{connectedPlayerCount} online</p>
-                </div>
-                {isHost && room.status === "lobby" && (
-                  <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>
-                )}
+              <div className="mb-4 flex items-baseline justify-between gap-2">
+                <h2 className="text-lg font-bold">Players</h2>
+                <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{connectedPlayerCount} online</p>
               </div>
               <ul className="space-y-2">
                 {room.players.map((player) => (
@@ -412,11 +407,14 @@ export default function Uno() {
                   </li>
                 ))}
               </ul>
+              {room.status === "lobby" && (
+                <p className="mt-3 text-sm text-slate-500">Waiting for players…</p>
+              )}
             </Card>
 
             <Card
               title={
-                room.status === "lobby" ? "Waiting for players" :
+                room.status === "lobby" ? undefined :
                 room.status === "finished" ? "Game over" :
                 isMyTurn ? <span className="uno-turn-attention">Your turn</span> :
                 `${room.players.find((player) => player.isCurrent)?.name ?? "Player"}'s turn`
@@ -429,7 +427,10 @@ export default function Uno() {
                     <Users className="mx-auto mb-4 size-12" />
                     <p className="text-xs font-black uppercase tracking-widest text-emerald-200">Share this code</p>
                     <p className="mt-2 text-6xl font-black tracking-[0.2em] tabular-nums">{roomCode}</p>
-                    <Button className="mt-5" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)}>Copy code</Button>
+                    <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                      <Button icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)}>Copy code</Button>
+                      {isHost && <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}
+                    </div>
                     <p className="mt-4 text-emerald-100">{hostName} can start with two or more players.</p>
                   </div>
                 </div>
