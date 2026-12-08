@@ -578,7 +578,7 @@ export default function DrawAndGuess() {
                 </div>
               </Card>
             )}
-            <div className="grid gap-4 md:grid-cols-[15rem_1fr]">
+            <div className="grid gap-4 sm:grid-cols-[15rem_1fr]">
               <Card className="bg-(--surface) shadow-sm">
                 <div className="mb-4 flex items-baseline justify-between gap-2">
                   <h2 className="text-lg font-bold">Players</h2>
