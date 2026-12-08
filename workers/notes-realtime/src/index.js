@@ -735,6 +735,7 @@ export class DrawRoom {
             if (peer !== socket) { try { peer.send(JSON.stringify({ type: "room:closed" })); peer.close(1000, "Host left"); } catch {} }
           }
           await this.state.storage.delete("room");
+          await this.state.storage.delete("draft");
         } else {
           if (room.status === "playing" && room.players[room.drawerIndex]?.id === playerId) {
             room.status = "round-end";
