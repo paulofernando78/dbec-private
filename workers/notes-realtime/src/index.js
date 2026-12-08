@@ -512,6 +512,20 @@ export default {
 };
 const drawThemes = new Map(themes.map((theme) => [theme.id, theme]));
 
+// Níveis CEFR usados pelos botões do jogo, do mais fácil ao mais difícil.
+const drawLevels = new Set(["a1", "a2", "b1", "b2", "c1"]);
+const DEFAULT_DRAW_LEVEL = "a1";
+// Salas criadas antes dos níveis CEFR guardaram estes nomes no storage.
+const LEGACY_DRAW_LEVELS = {
+  beginner: "a1",
+  intermediate: "b1",
+  advanced: "c1",
+};
+
+const drawLevelFor = (room) =>
+  LEGACY_DRAW_LEVELS[room.difficulty] ?? (drawLevels.has(room.difficulty) ? room.difficulty : DEFAULT_DRAW_LEVEL);
+
+
 const isValidDrawPoint = (point) =>
   Array.isArray(point) &&
   point.length === 2 &&
@@ -554,9 +568,9 @@ export class DrawRoom {
       return new Response("Unauthorized.", { status: 401 });
     }
     if (request.method === "POST" && url.pathname === "/create") {
-      const { themeId, difficulty = "beginner" } = await request.json().catch(() => ({}));
+      const { themeId, difficulty = DEFAULT_DRAW_LEVEL } = await request.json().catch(() => ({}));
       if (!drawThemes.has(themeId)) return Response.json({ error: "Choose a theme." }, { status: 400 });
-      if (!["beginner", "intermediate", "advanced"].includes(difficulty)) return Response.json({ error: "Choose a level." }, { status: 400 });
+      if (!drawLevels.has(difficulty)) return Response.json({ error: "Choose a level." }, { status: 400 });
       if (await this.getRoom()) return Response.json({ error: "Room code already in use." }, { status: 409 });
       await this.saveRoom({ status: "lobby", themeId, difficulty, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
       return Response.json({ ok: true });
@@ -584,7 +598,7 @@ export class DrawRoom {
 
   viewFor(room, playerId) {
     return {
-      type: "room:state", status: room.status, themeId: room.themeId, difficulty: room.difficulty ?? "beginner", hostId: room.hostId,
+      type: "room:state", status: room.status, themeId: room.themeId, difficulty: drawLevelFor(room), hostId: room.hostId,
       players: room.players.map(({ id, name, role, connected, score }) => ({ id, name, role, connected, score })),
       round: room.round, drawerId: room.players[room.drawerIndex]?.id ?? null,
       word: room.status === "playing" && room.players[room.drawerIndex]?.id === playerId ? room.word : null,
@@ -609,7 +623,7 @@ export class DrawRoom {
   nextRound(room) {
     const connected = room.players.filter((player) => player.connected);
     if (connected.length < 2) throw new Error("At least two connected players are required.");
-    const words = drawThemes.get(room.themeId).words[room.difficulty ?? "beginner"];
+    const words = drawThemes.get(room.themeId).words[drawLevelFor(room)];
     const available = words.filter((word) => !room.usedWords.includes(word));
     if (!available.length) room.usedWords = [];
     const pool = available.length ? available : words;

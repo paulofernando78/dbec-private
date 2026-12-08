@@ -12,11 +12,13 @@ import { notifySessionActivity, useSession } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
 
 type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
-type Difficulty = "beginner" | "intermediate" | "advanced";
+type Difficulty = "a1" | "a2" | "b1" | "b2" | "c1";
 const difficulties: { id: Difficulty; label: string }[] = [
-  { id: "beginner", label: "Beginner" },
-  { id: "intermediate", label: "Intermediate" },
-  { id: "advanced", label: "Advanced" },
+  { id: "a1", label: "A1 - Beginner" },
+  { id: "a2", label: "A2 - Elementary" },
+  { id: "b1", label: "B1 - Intermediate" },
+  { id: "b2", label: "B2 - Upper Intermediate" },
+  { id: "c1", label: "C1 - Advanced" },
 ];
 type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
@@ -68,7 +70,7 @@ export default function DrawAndGuess() {
   const [session, setSession] = useState<Session | null>(null);
   const [roomCode, setRoomCode] = useState("");
   const [themeId, setThemeId] = useState(themes[0].id);
-  const [difficulty, setDifficulty] = useState<Difficulty>("beginner");
+  const [difficulty, setDifficulty] = useState<Difficulty>("a1");
   const [room, setRoom] = useState<Room | null>(null);
   const [connection, setConnection] = useState("idle");
   const [error, setError] = useState("");
@@ -219,9 +221,9 @@ export default function DrawAndGuess() {
               <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700" />
             </div>
             <p className="mb-2 font-bold">Level</p>
-            <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="Word level">
+            <div className="mb-4 grid grid-cols-2 gap-2 max-[420px]:grid-cols-1" role="group" aria-label="Word level">
               {difficulties.map((level) => (
-                <Button key={level.id} pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={difficulty === level.id ? "outline-2 outline-offset-2 outline-green-600" : ""}>
+                <Button key={level.id} fullWidth pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={`${difficulty === level.id ? "outline-2 outline-offset-2 outline-green-600" : ""} ${level.id === "c1" ? "col-span-2 max-[420px]:col-span-1" : ""}`}>
                   {level.label}
                 </Button>
               ))}
