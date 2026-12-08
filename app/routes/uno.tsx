@@ -365,10 +365,14 @@ export default function Uno() {
             <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 min-[420px]:items-start lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <p className="text-xs font-black uppercase text-slate-400">Room</p>
-                <div className="flex items-center gap-2">
-                  <span className="text-3xl font-black tracking-[0.2em]">{roomCode}</span>
-                  <Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} className="size-9! p-1!" />
-                </div>
+                {/* No lobby o código aparece grande no painel de espera; aqui
+                    ele só é repetido depois que a partida começa. */}
+                {room.status !== "lobby" && (
+                  <div className="flex items-center gap-2">
+                    <span className="text-3xl font-black tracking-[0.2em]">{roomCode}</span>
+                    <Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} className="size-9! p-1!" />
+                  </div>
+                )}
               </div>
               <div className="flex flex-col items-start gap-3 min-[420px]:items-end lg:flex-row lg:items-center">
                 <div className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"><Users className="size-4" /> {room.players.length} players · {connection}</div>
@@ -414,7 +418,17 @@ export default function Uno() {
               }
               className="flex min-h-[28rem] flex-col bg-emerald-800 text-white shadow-sm"
             >
-              {room.status === "lobby" && <div className="grid min-h-80 place-items-center text-center"><div><Users className="mx-auto mb-3 size-12" /><p className="text-xl font-bold">Share code {roomCode}</p><p className="mt-2 text-emerald-100">{hostName} can start with two or more players.</p></div></div>}
+              {room.status === "lobby" && (
+                <div className="grid min-h-80 place-items-center text-center">
+                  <div>
+                    <Users className="mx-auto mb-4 size-12" />
+                    <p className="text-xs font-black uppercase tracking-widest text-emerald-200">Share this code</p>
+                    <p className="mt-2 text-6xl font-black tracking-[0.2em] tabular-nums">{roomCode}</p>
+                    <Button className="mt-5" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)}>Copy code</Button>
+                    <p className="mt-4 text-emerald-100">{hostName} can start with two or more players.</p>
+                  </div>
+                </div>
+              )}
               {room.game && (
                 <>
                   <div className="flex min-h-52 items-center justify-center gap-8">

@@ -546,18 +546,22 @@ export default function DrawAndGuess() {
                       ? `${room.timerSeconds}s`
                       : "No time"}
                   </p>
-                  <div className="flex items-center gap-2">
-                    <span className="text-3xl font-black tracking-widest">
-                      {roomCode}
-                    </span>
-                    <Button
-                      ariaLabel="Copy room code"
-                      icon={<Copy />}
-                      onClick={() =>
-                        void navigator.clipboard.writeText(roomCode)
-                      }
-                    />
-                  </div>
+                  {/* No lobby o código aparece grande no painel de espera; aqui
+                      ele só é repetido depois que a partida começa. */}
+                  {room.status !== "lobby" && (
+                    <div className="mt-1 flex items-center gap-2">
+                      <span className="text-3xl font-black tracking-widest">
+                        {roomCode}
+                      </span>
+                      <Button
+                        ariaLabel="Copy room code"
+                        icon={<Copy />}
+                        onClick={() =>
+                          void navigator.clipboard.writeText(roomCode)
+                        }
+                      />
+                    </div>
+                  )}
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="flex items-center gap-2 text-sm font-bold">
@@ -629,9 +633,23 @@ export default function DrawAndGuess() {
                 {room.status === "lobby" ? (
                   <div className="grid min-h-80 place-items-center text-center">
                     <div>
-                      <Users className="mx-auto mb-3 size-12" />
-                      <p className="text-xl font-bold">Share code {roomCode}</p>
-                      <p className="mt-2 text-slate-500">
+                      <Users className="mx-auto mb-4 size-12" />
+                      <p className="text-xs font-black uppercase tracking-widest text-slate-400">
+                        Share this code
+                      </p>
+                      <p className="mt-2 text-6xl font-black tracking-widest tabular-nums">
+                        {roomCode}
+                      </p>
+                      <Button
+                        className="mt-5"
+                        icon={<Copy />}
+                        onClick={() =>
+                          void navigator.clipboard.writeText(roomCode)
+                        }
+                      >
+                        Copy code
+                      </Button>
+                      <p className="mt-4 text-slate-500">
                         {selectedTheme?.label} · Start with two or more players.
                       </p>
                     </div>
