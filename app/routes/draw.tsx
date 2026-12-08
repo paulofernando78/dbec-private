@@ -187,6 +187,8 @@ export default function DrawAndGuess() {
   }`;
   // Quem desenha usa o traço local (mais recente); os demais usam o preview transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
   const liveDraft = isDrawer ? draft : (room?.draft ?? null);
+  const onlineCount =
+    room?.players.filter((player) => player.connected).length ?? 0;
 
   useEffect(() => {
     if (canvasRef.current)
@@ -541,11 +543,9 @@ export default function DrawAndGuess() {
           </GameRoomEntryCard>
         ) : (
           <div className="space-y-4">
-            <Card className="bg-(--surface) shadow-sm">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                {/* No lobby esta coluna fica vazia: tema, nível, tempo e código
-                    já aparecem no card de espera. */}
-                {room.status !== "lobby" && (
+            {room.status !== "lobby" && (
+              <Card className="bg-(--surface) shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <p className="text-xs font-black uppercase text-slate-400">
                       {roomDetails}
@@ -563,43 +563,39 @@ export default function DrawAndGuess() {
                       />
                     </div>
                   </div>
-                )}
-                <div
-                  className={`flex items-center gap-3 ${room.status === "lobby" ? "w-full justify-between" : ""}`}
-                >
-                  <span className="flex items-center gap-2 text-sm font-bold">
-                    <Users className="size-4" />
-                    {
-                      room.players.filter((player) => player.connected).length
-                    }{" "}
-                    players
-                  </span>
+                  <div className="flex items-center gap-3">
+                    {isHost && room.status === "playing" && (
+                      <Button onClick={() => send({ type: "game:skip" })}>
+                        Skip word
+                      </Button>
+                    )}
+                    {isHost && room.status === "round-end" && (
+                      <Button onClick={() => send({ type: "game:next" })}>
+                        Next word
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              </Card>
+            )}
+            <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
+              <Card className="bg-(--surface) shadow-sm">
+                <div className="mb-4 flex items-start justify-between gap-2">
+                  <div>
+                    <h2 className="text-lg font-bold">Players</h2>
+                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+                      {onlineCount} online
+                    </p>
+                  </div>
                   {isHost && room.status === "lobby" && (
                     <Button
-                      disabled={
-                        room.players.filter((player) => player.connected)
-                          .length < 2
-                      }
+                      disabled={onlineCount < 2}
                       onClick={() => send({ type: "game:start" })}
                     >
                       Start game
                     </Button>
                   )}
-                  {isHost && room.status === "playing" && (
-                    <Button onClick={() => send({ type: "game:skip" })}>
-                      Skip word
-                    </Button>
-                  )}
-                  {isHost && room.status === "round-end" && (
-                    <Button onClick={() => send({ type: "game:next" })}>
-                      Next word
-                    </Button>
-                  )}
                 </div>
-              </div>
-            </Card>
-            <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
-              <Card title="Players" className="bg-(--surface) shadow-sm">
                 <ul className="space-y-2">
                   {room.players.map((player) => (
                     <li

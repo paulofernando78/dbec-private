@@ -361,11 +361,9 @@ export default function Uno() {
         </GameRoomEntryCard>
       ) : (
         <div className="space-y-4">
-          <Card className="bg-(--surface) shadow-sm">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              {/* No lobby esta coluna fica vazia: o código já aparece grande no
-                  card de espera. */}
-              {room.status !== "lobby" && (
+          {room.status !== "lobby" && (
+            <Card className="bg-(--surface) shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <p className="text-xs font-black uppercase text-slate-400">Room</p>
                   <div className="flex items-center gap-2">
@@ -373,17 +371,24 @@ export default function Uno() {
                     <Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} className="size-9! p-1!" />
                   </div>
                 </div>
-              )}
-              <div className={`flex items-center gap-3 ${room.status === "lobby" ? "w-full justify-between" : ""}`}>
-                <div className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"><Users className="size-4" /> {room.players.length} players · {connection}</div>
-                {isHost && room.status === "lobby" && <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}
-                {isHost && room.status === "finished" && <Button icon={<RefreshCw />} onClick={() => send({ type: "game:restart" })}>Play again</Button>}
+                <div className="flex items-center gap-3">
+                  {isHost && room.status === "finished" && <Button icon={<RefreshCw />} onClick={() => send({ type: "game:restart" })}>Play again</Button>}
+                </div>
               </div>
-            </div>
-          </Card>
+            </Card>
+          )}
 
           <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
-            <Card title="Players" className="bg-(--surface) shadow-sm">
+            <Card className="bg-(--surface) shadow-sm">
+              <div className="mb-4 flex items-start justify-between gap-2">
+                <div>
+                  <h2 className="text-lg font-bold">Players</h2>
+                  <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{connectedPlayerCount} online</p>
+                </div>
+                {isHost && room.status === "lobby" && (
+                  <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>
+                )}
+              </div>
               <ul className="space-y-2">
                 {room.players.map((player) => (
                   <li key={player.id} className={`rounded-lg p-2 ${player.isCurrent ? "bg-amber-100 text-slate-900 ring-2 ring-amber-400" : "bg-(--background)"}`}>
