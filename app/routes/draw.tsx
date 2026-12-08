@@ -20,6 +20,9 @@ const difficulties: { id: Difficulty; label: string; colorClassName: string }[] 
   { id: "b2", label: "B2 - Upper Intermediate", colorClassName: "[--button-border:#6b21a8] [--button-outer-start:#d946ef] [--button-outer-end:#7e22ce] [--button-inner-start:#c026d3] [--button-inner-end:#d946ef] [--button-text:#fff]" },
   { id: "c1", label: "C1 - Advanced", colorClassName: "[--button-border:#4c1d95] [--button-outer-start:#6366f1] [--button-outer-end:#5b21b6] [--button-inner-start:#4f46e5] [--button-inner-end:#6366f1] [--button-text:#fff]" },
 ];
+// 60 segundos é o padrão do Gartic.
+const timerOptions = [30, 45, 60, 90, 120];
+const defaultTimerSeconds = 60;
 type Player = { id: string; name: string; connected: boolean; score: number };
 type Room = {
   type: "room:state"; status: "lobby" | "playing" | "round-end" | "finished";
@@ -29,6 +32,7 @@ type Room = {
   draft: DrawOperation | null;
   canUndo: boolean; canRedo: boolean;
   revealedWord: string | null;
+  timerSeconds: number; roundEndsAt: number | null; nextRoundAt: number | null; now: number;
 };
 type Session = { username: string; displayName: string; role: "teacher" | "student"; studentId?: string };
 
@@ -71,7 +75,11 @@ export default function DrawAndGuess() {
   const [roomCode, setRoomCode] = useState("");
   const [themeId, setThemeId] = useState(themes[0].id);
   const [difficulty, setDifficulty] = useState<Difficulty>("a1");
+  const [timed, setTimed] = useState(true);
+  const [timerSeconds, setTimerSeconds] = useState(defaultTimerSeconds);
   const [room, setRoom] = useState<Room | null>(null);
+  const [clock, setClock] = useState(() => Date.now());
+  const serverOffsetRef = useRef(0);
   const [connection, setConnection] = useState("idle");
   const [error, setError] = useState("");
   const [guess, setGuess] = useState("");
@@ -90,8 +98,7 @@ export default function DrawAndGuess() {
   const drawerName = room?.players.find((player) => player.id === room.drawerId)?.name ?? "Player";
   const selectedTheme = themes.find((theme) => theme.id === (room?.themeId ?? themeId));
   const selectedDifficulty = difficulties.find((level) => level.id === (room?.difficulty ?? difficulty));
-  // Quem desenha usa o traço local (mais recente); os demais usam o preview
-  // transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
+  // Quem desenha usa o traço local (mais recente); os demais usam o preview transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
   const liveDraft = isDrawer ? draft : (room?.draft ?? null);
 
   useEffect(() => {
@@ -102,6 +109,32 @@ export default function DrawAndGuess() {
     fetch("/api/session").then((response) => response.ok ? response.json() : null).then(setSession).catch(() => setError("Sign in to play."));
     return () => socketRef.current?.close();
   }, []);
+
+  // O servidor manda o próprio relógio em cada estado; assim a barra continua
+  // certa mesmo com o relógio do navegador alguns segundos adiantado/atrasado.
+  useEffect(() => {
+    if (room?.now) serverOffsetRef.current = room.now - Date.now();
+  }, [room?.now]);
+
+  useEffect(() => {
+    if (!room?.roundEndsAt && !room?.nextRoundAt) return;
+    setClock(Date.now());
+    const interval = window.setInterval(() => setClock(Date.now()), 250);
+    return () => window.clearInterval(interval);
+  }, [room?.roundEndsAt, room?.nextRoundAt]);
+
+  const roundRemainingMs = room?.roundEndsAt
+    ? Math.max(0, room.roundEndsAt - (clock + serverOffsetRef.current))
+    : 0;
+  const roundSecondsLeft = Math.ceil(roundRemainingMs / 1000);
+  const roundProgress = room?.timerSeconds
+    ? Math.max(0, Math.min(100, (roundRemainingMs / (room.timerSeconds * 1000)) * 100))
+    : 0;
+  const timerColor = roundProgress > 50 ? "bg-green-500" : roundProgress > 20 ? "bg-amber-400" : "bg-red-500";
+  const nextRoundInMs = room?.nextRoundAt
+    ? Math.max(0, room.nextRoundAt - (clock + serverOffsetRef.current))
+    : 0;
+  const nextRoundInSeconds = Math.ceil(nextRoundInMs / 1000);
 
   function send(message: object) {
     if (socketRef.current?.readyState === WebSocket.OPEN) socketRef.current.send(JSON.stringify(message));
@@ -143,7 +176,7 @@ export default function DrawAndGuess() {
   async function createRoom() {
     setError("");
     try {
-      const response = await fetch("/api/draw", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ themeId, difficulty }) });
+      const response = await fetch("/api/draw", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ themeId, difficulty, timerSeconds: timed ? timerSeconds : 0 }) });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error ?? "The room could not be created.");
       connect(result.code);
@@ -176,8 +209,7 @@ export default function DrawAndGuess() {
     stroke.points.push(pointFromEvent(event));
     setDraft({ ...stroke, points: [...stroke.points] });
 
-    // Envia o preview em lotes: o outro lado vê o traço crescer enquanto o
-    // dedo/mouse ainda está na tela, sem uma mensagem por pixel.
+    // Envia o preview em lotes: o outro lado vê o traço crescer enquanto o dedo/mouse ainda está na tela, sem uma mensagem por pixel.
     const now = performance.now();
     if (now - lastDraftSendRef.current < 60) return;
     lastDraftSendRef.current = now;
@@ -221,13 +253,26 @@ export default function DrawAndGuess() {
               <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700" />
             </div>
             <p className="mb-2 font-bold">Level</p>
-            <div className="mb-4 grid grid-cols-2 gap-2 max-[420px]:grid-cols-1" role="group" aria-label="Word level">
+            <div className="mb-4 space-y-4" role="group" aria-label="Word level">
               {difficulties.map((level) => (
                 <Button key={level.id} fullWidth pressed={difficulty === level.id} onClick={() => setDifficulty(level.id)} className={`${level.colorClassName} ${difficulty === level.id ? "ring-2 ring-blue-500 ring-offset-2" : ""} ${level.id === "c1" ? "col-span-2 max-[420px]:col-span-1" : ""}`}>
                   {level.label}
                 </Button>
               ))}
             </div>
+            <p className="mb-2 font-bold">Time</p>
+            <div className="mb-4 grid grid-cols-2 gap-2 max-[420px]:grid-cols-1" role="group" aria-label="Round timer">
+              <Button fullWidth pressed={timed} onClick={() => setTimed(true)} className={timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}>Timed</Button>
+              <Button fullWidth pressed={!timed} onClick={() => setTimed(false)} className={!timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}>No time</Button>
+            </div>
+            {timed && (
+              <div className="relative mb-4">
+                <select id="draw-timer" aria-label="Round time" value={timerSeconds} onChange={(event) => setTimerSeconds(Number(event.target.value))} className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500">
+                  {timerOptions.map((seconds) => <option key={seconds} value={seconds}>{seconds} seconds</option>)}
+                </select>
+                <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700" />
+              </div>
+            )}
             {session && <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>}
             <div className="flex gap-2"><input value={roomCode} onChange={(event) => setRoomCode(event.target.value.replace(/\D/g, "").slice(0, 5))} onKeyDown={(event) => { if (event.key === "Enter") connect(roomCode); }} placeholder="ROOM CODE" aria-label="Room code" inputMode="numeric" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-center text-xl font-black tracking-widest text-slate-900" /><Button onClick={() => connect(roomCode)} icon={<LogIn />}>Join</Button></div>
             {connection === "connecting" && <p className="mt-3 text-slate-500">Connecting…</p>}
@@ -235,7 +280,7 @@ export default function DrawAndGuess() {
           </GameRoomEntryCard>
         ) : (
           <div className="space-y-4">
-            <Card className="bg-(--surface) shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-black uppercase text-slate-400">Room · {selectedTheme?.label} · {selectedDifficulty?.label}</p><div className="flex items-center gap-2"><span className="text-3xl font-black tracking-widest">{roomCode}</span><Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} /></div></div><div className="flex items-center gap-3"><span className="flex items-center gap-2 text-sm font-bold"><Users className="size-4" />{room.players.filter((player) => player.connected).length} players</span>{isHost && room.status === "lobby" && <Button disabled={room.players.filter((player) => player.connected).length < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}{isHost && room.status === "playing" && <Button onClick={() => send({ type: "game:skip" })}>Skip word</Button>}{isHost && room.status === "round-end" && <Button onClick={() => send({ type: "game:next" })}>Next word</Button>}</div></div></Card>
+            <Card className="bg-(--surface) shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-black uppercase text-slate-400">Room · {selectedTheme?.label} · {selectedDifficulty?.label} · {room.timerSeconds > 0 ? `${room.timerSeconds}s` : "No time"}</p><div className="flex items-center gap-2"><span className="text-3xl font-black tracking-widest">{roomCode}</span><Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} /></div></div><div className="flex items-center gap-3"><span className="flex items-center gap-2 text-sm font-bold"><Users className="size-4" />{room.players.filter((player) => player.connected).length} players</span>{isHost && room.status === "lobby" && <Button disabled={room.players.filter((player) => player.connected).length < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}{isHost && room.status === "playing" && <Button onClick={() => send({ type: "game:skip" })}>Skip word</Button>}{isHost && room.status === "round-end" && <Button onClick={() => send({ type: "game:next" })}>Next word</Button>}</div></div></Card>
             <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
               <Card title="Players" className="bg-(--surface) shadow-sm"><ul className="space-y-2">{room.players.map((player) => <li key={player.id} className="rounded-lg bg-(--background) p-2"><div className="flex items-center gap-2"><span className={`size-2 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} /><strong className="min-w-0 flex-1 truncate">{player.name}{player.id === myId ? " (you)" : ""}</strong></div><p className="text-xs text-slate-500">{player.score} points{player.id === room.drawerId ? " · drawing" : ""}</p></li>)}</ul></Card>
               <Card title={room.status === "lobby" ? "Waiting for players" : room.status === "playing" ? `Round ${room.round} · ${drawerName} is drawing` : "Round complete"} className="min-h-112 bg-(--surface) shadow-sm">
@@ -247,7 +292,7 @@ export default function DrawAndGuess() {
                       {!isDrawer && <p className="mt-2 text-sm text-slate-500">Watch the drawing and type your answer in English below.</p>}
                     </div>
                   )}
-                  {room.status === "round-end" && <div className="rounded-xl bg-green-50 p-4 text-center text-green-950"><p className="text-sm font-bold uppercase tracking-widest">The word was</p><p className="mt-2 text-3xl font-black">{room.revealedWord}</p></div>}
+                  {room.status === "round-end" && <div className="rounded-xl bg-green-50 p-4 text-center text-green-950"><p className="text-sm font-bold uppercase tracking-widest">The word was</p><p className="mt-2 text-3xl font-black">{room.revealedWord}</p><p className="mt-2 text-sm font-bold" aria-live="polite">{room.nextRoundAt ? `Next word in ${nextRoundInSeconds}s…` : "Waiting for players…"}</p></div>}
                   {isDrawer && room.status === "playing" && (
                     <div className="flex flex-wrap items-center gap-2">
                       <Button ariaLabel="Brush" icon={<Brush />} pressed={tool === "brush"} onClick={() => setTool("brush")} />
@@ -264,6 +309,14 @@ export default function DrawAndGuess() {
                     </div>
                   )}
                   <canvas ref={canvasRef} width={CANVAS_WIDTH} height={CANVAS_HEIGHT} role="img" aria-label="Shared drawing canvas" onPointerDown={startStroke} onPointerMove={moveStroke} onPointerUp={finishStroke} onPointerCancel={finishStroke} onLostPointerCapture={finishStroke} style={{ cursor: isDrawer && room.status === "playing" ? toolCursor(tool) : undefined }} className={`aspect-5/3 w-full rounded-xl border border-slate-200 bg-white ${isDrawer && room.status === "playing" ? "touch-none" : ""}`} />
+                  {room.status === "playing" && room.roundEndsAt && room.timerSeconds > 0 && (
+                    <div className="flex items-center gap-3">
+                      <div className="h-2.5 min-w-0 flex-1 overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-label="Time left" aria-valuemin={0} aria-valuemax={room.timerSeconds} aria-valuenow={roundSecondsLeft}>
+                        <div className={`h-full rounded-full transition-[width] duration-200 ease-linear ${timerColor}`} style={{ width: `${roundProgress}%` }} />
+                      </div>
+                      <span className="w-8 text-right text-xs font-black tabular-nums text-slate-500" aria-hidden="true">{roundSecondsLeft}s</span>
+                    </div>
+                  )}
                   {room.status === "playing" && !isDrawer && <form onSubmit={(event) => { event.preventDefault(); send({ type: "guess:submit", guess }); setGuess(""); }} className="flex gap-2 rounded-xl bg-blue-50 p-3"><input value={guess} onChange={(event) => setGuess(event.target.value)} maxLength={60} placeholder="Write your guess in English" aria-label="Your guess" className="min-w-0 flex-1 rounded-lg border border-blue-300 bg-white p-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-blue-500" /><Button type="submit" icon={<Send />} disabled={!guess.trim()}>Guess</Button></form>}
                   <ul aria-live="polite" className="max-h-40 space-y-1 overflow-y-auto text-sm">{room.guesses.map((item, index) => <li key={index} className={item.correct ? "font-bold text-green-700" : "text-slate-600"}>{item.name}: {item.guess}</li>)}</ul>
                 </div>}

@@ -529,6 +529,18 @@ const normalizeDrawLevel = (value) =>
 
 const drawLevelFor = (room) => normalizeDrawLevel(room.difficulty) ?? DEFAULT_DRAW_LEVEL;
 
+// Tempo de cada rodada. 60 segundos é o padrão do Gartic; 0 desliga o relógio.
+const DEFAULT_DRAW_TIMER_SECONDS = 60;
+const MAX_DRAW_TIMER_SECONDS = 600;
+// Pausa curta mostrando a palavra antes da próxima rodada, como no Gartic.
+const DRAW_INTERMISSION_SECONDS = 5;
+const normalizeDrawTimer = (value) => {
+  if (value === undefined || value === null || value === "") return DEFAULT_DRAW_TIMER_SECONDS;
+  const seconds = Number(value);
+  if (!Number.isFinite(seconds)) return DEFAULT_DRAW_TIMER_SECONDS;
+  return Math.min(MAX_DRAW_TIMER_SECONDS, Math.max(0, Math.round(seconds)));
+};
+
 
 const isValidDrawPoint = (point) =>
   Array.isArray(point) &&
@@ -572,12 +584,12 @@ export class DrawRoom {
       return new Response("Unauthorized.", { status: 401 });
     }
     if (request.method === "POST" && url.pathname === "/create") {
-      const { themeId, difficulty = DEFAULT_DRAW_LEVEL } = await request.json().catch(() => ({}));
+      const { themeId, difficulty = DEFAULT_DRAW_LEVEL, timerSeconds } = await request.json().catch(() => ({}));
       const level = normalizeDrawLevel(difficulty);
       if (!drawThemes.has(themeId)) return Response.json({ error: "Choose a theme." }, { status: 400 });
       if (!level) return Response.json({ error: "Choose a level." }, { status: 400 });
       if (await this.getRoom()) return Response.json({ error: "Room code already in use." }, { status: 409 });
-      await this.saveRoom({ status: "lobby", themeId, difficulty: level, hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
+      await this.saveRoom({ status: "lobby", themeId, difficulty: level, timerSeconds: normalizeDrawTimer(timerSeconds), hostId: player.id, players: [{ ...player, connected: false, score: 0 }], round: 0, drawerIndex: 0, word: null, strokes: [], redo: [], guesses: [], usedWords: [] });
       return Response.json({ ok: true });
     }
     if (request.headers.get("Upgrade") !== "websocket") return new Response("WebSocket upgrade required.", { status: 426 });
@@ -602,6 +614,7 @@ export class DrawRoom {
   }
 
   viewFor(room, playerId) {
+    const now = Date.now();
     return {
       type: "room:state", status: room.status, themeId: room.themeId, difficulty: drawLevelFor(room), hostId: room.hostId,
       players: room.players.map(({ id, name, role, connected, score }) => ({ id, name, role, connected, score })),
@@ -616,7 +629,59 @@ export class DrawRoom {
       canUndo: room.strokes.length > 0,
       canRedo: (room.redo?.length ?? 0) > 0,
       revealedWord: room.status === "round-end" || room.status === "finished" ? room.word : null,
+      timerSeconds: room.timerSeconds ?? DEFAULT_DRAW_TIMER_SECONDS,
+      roundEndsAt: room.status === "playing" ? room.roundEndsAt ?? null : null,
+      nextRoundAt: room.status === "round-end" ? room.nextRoundAt ?? null : null,
+      now,
     };
+  }
+
+  async scheduleAlarm(room) {
+    const due = room.status === "playing"
+      ? room.roundEndsAt ?? null
+      : room.status === "round-end"
+        ? room.nextRoundAt ?? null
+        : null;
+    if (due) await this.state.storage.setAlarm(due);
+    else await this.state.storage.deleteAlarm();
+  }
+
+  // Encerra a rodada atual e agenda a próxima. Vale para acerto, tempo
+  // esgotado e "skip", então todos veem a palavra por alguns segundos.
+  endRound(room, now = Date.now()) {
+    room.status = "round-end";
+    room.roundEndsAt = null;
+    room.nextRoundAt = now + DRAW_INTERMISSION_SECONDS * 1000;
+    room.draft = null;
+  }
+
+  async alarm() {
+    const room = await this.getRoom();
+    if (!room) return;
+    const now = Date.now();
+    if (room.status === "playing" && room.roundEndsAt && room.roundEndsAt <= now) {
+      this.endRound(room, now);
+      await this.state.storage.delete("draft");
+      await this.saveRoom(room);
+      await this.scheduleAlarm(room);
+      await this.broadcast(room);
+      return;
+    }
+    if (room.status === "round-end" && room.nextRoundAt && room.nextRoundAt <= now) {
+      // Sem dois jogadores conectados o jogo fica parado na revelação; o host
+      // retoma quando alguém voltar.
+      if (room.players.filter((player) => player.connected).length >= 2) {
+        this.nextRound(room);
+      } else {
+        room.nextRoundAt = null;
+      }
+      await this.saveRoom(room);
+      await this.scheduleAlarm(room);
+      await this.broadcast(room);
+      return;
+    }
+    // Alarme disparado um pouco antes do horário: reagenda em vez de travar.
+    await this.scheduleAlarm(room);
   }
 
   async broadcast(room) {
@@ -642,6 +707,10 @@ export class DrawRoom {
     room.redo = [];
     room.draft = null;
     room.guesses = [];
+    room.roundStartedAt = Date.now();
+    room.timerSeconds = normalizeDrawTimer(room.timerSeconds);
+    room.roundEndsAt = room.timerSeconds > 0 ? room.roundStartedAt + room.timerSeconds * 1000 : null;
+    room.nextRoundAt = null;
   }
 
   async webSocketMessage(socket, rawMessage) {
@@ -723,16 +792,17 @@ export class DrawRoom {
         if (correct) {
           player.score += 10;
           room.players[room.drawerIndex].score += 5;
-          room.status = "round-end";
+          this.endRound(room);
         }
       } else if (message.type === "game:skip") {
         if (playerId !== room.hostId || room.status !== "playing") throw new Error("Only the host can skip a round.");
-        room.status = "round-end";
+        this.endRound(room);
       } else throw new Error("Unknown action.");
       if (persist) {
         if (room.draft) await this.state.storage.put("draft", room.draft);
         else await this.state.storage.delete("draft");
         await this.saveRoom(room);
+        await this.scheduleAlarm(room);
       } else {
         await this.state.storage.put("draft", room.draft);
       }
@@ -755,12 +825,13 @@ export class DrawRoom {
           }
           await this.state.storage.delete("room");
           await this.state.storage.delete("draft");
+          await this.state.storage.deleteAlarm();
         } else {
           if (room.status === "playing" && room.players[room.drawerIndex]?.id === playerId) {
-            room.status = "round-end";
-            room.draft = null;
+            this.endRound(room);
           }
           await this.saveRoom(room);
+          await this.scheduleAlarm(room);
           await this.broadcast(room);
         }
       }

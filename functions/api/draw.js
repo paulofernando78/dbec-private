@@ -4,7 +4,7 @@ export async function onRequestPost(context) {
   const session = await verifySession(readCookie(context.request, "dbec_session"), context.env.SESSION_SECRET);
   if (!session) return Response.json({ error: "Unauthorized." }, { status: 401 });
   if (!context.env.DRAW_REALTIME) return Response.json({ error: "DRAW_REALTIME binding is not configured." }, { status: 503 });
-  const { themeId, difficulty } = await context.request.json().catch(() => ({}));
+  const { themeId, difficulty, timerSeconds } = await context.request.json().catch(() => ({}));
   const playerId = session.role === "teacher" ? `teacher:${session.username}` : `student:${session.studentId}`;
   let playerName = session.username;
   if (session.role === "student" && context.env.DB) {
@@ -18,7 +18,7 @@ export async function onRequestPost(context) {
     const response = await room.fetch("https://draw.internal/create", {
       method: "POST",
       headers: { "X-DBEC-Player-Id": playerId, "X-DBEC-Player-Name": playerName, "X-DBEC-Role": session.role, "Content-Type": "application/json" },
-      body: JSON.stringify({ themeId, difficulty }),
+      body: JSON.stringify({ themeId, difficulty, timerSeconds }),
     });
     if (response.ok) return Response.json({ code });
     if (response.status !== 409) return Response.json({ error: (await response.json().catch(() => null))?.error ?? "The room could not be created." }, { status: response.status });
