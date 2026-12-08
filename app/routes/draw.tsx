@@ -180,6 +180,11 @@ export default function DrawAndGuess() {
   const selectedDifficulty = difficulties.find(
     (level) => level.id === (room?.difficulty ?? difficulty),
   );
+  // Tema, nível e tempo aparecem no card de espera durante o lobby e no
+  // cabeçalho da sala quando a partida começa.
+  const roomDetails = `Room · ${selectedTheme?.label} · ${selectedDifficulty?.label} · ${
+    (room?.timerSeconds ?? 0) > 0 ? `${room?.timerSeconds}s` : "No time"
+  }`;
   // Quem desenha usa o traço local (mais recente); os demais usam o preview transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
   const liveDraft = isDrawer ? draft : (room?.draft ?? null);
 
@@ -538,17 +543,13 @@ export default function DrawAndGuess() {
           <div className="space-y-4">
             <Card className="bg-(--surface) shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <p className="text-xs font-black uppercase text-slate-400">
-                    Room · {selectedTheme?.label} · {selectedDifficulty?.label}{" "}
-                    ·{" "}
-                    {room.timerSeconds > 0
-                      ? `${room.timerSeconds}s`
-                      : "No time"}
-                  </p>
-                  {/* No lobby o código aparece grande no painel de espera; aqui
-                      ele só é repetido depois que a partida começa. */}
-                  {room.status !== "lobby" && (
+                {/* No lobby esta coluna fica vazia: tema, nível, tempo e código
+                    já aparecem no card de espera. */}
+                {room.status !== "lobby" && (
+                  <div>
+                    <p className="text-xs font-black uppercase text-slate-400">
+                      {roomDetails}
+                    </p>
                     <div className="mt-1 flex items-center gap-2">
                       <span className="text-3xl font-black tracking-widest">
                         {roomCode}
@@ -561,9 +562,11 @@ export default function DrawAndGuess() {
                         }
                       />
                     </div>
-                  )}
-                </div>
-                <div className="flex items-center gap-3">
+                  </div>
+                )}
+                <div
+                  className={`flex items-center gap-3 ${room.status === "lobby" ? "w-full justify-between" : ""}`}
+                >
                   <span className="flex items-center gap-2 text-sm font-bold">
                     <Users className="size-4" />
                     {
@@ -649,8 +652,11 @@ export default function DrawAndGuess() {
                       >
                         Copy code
                       </Button>
-                      <p className="mt-4 text-slate-500">
-                        {selectedTheme?.label} · Start with two or more players.
+                      <p className="mt-5 text-xs font-black uppercase tracking-widest text-slate-400">
+                        {roomDetails}
+                      </p>
+                      <p className="mt-2 text-slate-500">
+                        Start with two or more players.
                       </p>
                     </div>
                   </div>
