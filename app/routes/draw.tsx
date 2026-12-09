@@ -30,6 +30,7 @@ import { Card } from "@/components/ui/Card";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
 import { notifySessionActivity, useSession } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
+import { DateTimeCard } from "@/components/content/DateTimeCard";
 
 type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
 type Difficulty = "a1" | "a2" | "b1" | "b2" | "c1";
@@ -412,6 +413,7 @@ export default function DrawAndGuess() {
               online
               subtitle={session.role === "student" ? "Full access" : "Teacher"}
             />
+            <DateTimeCard />
           </Card>
         )}
         {!room ? (
