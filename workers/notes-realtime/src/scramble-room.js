@@ -196,6 +196,9 @@ export class ScrambleRoom {
 
   async runBotTurnsUnlocked(room) {
     let turns = 0;
+    // Um humano desconectado joga uma vez para o jogo não travar; se o turno
+    // voltar para ele, esperamos a reconexão em vez de encher o tabuleiro.
+    const autoPlayedHumans = new Set();
 
     while (
       room.status === ROOM_STATUS.PLAYING &&
@@ -206,6 +209,14 @@ export class ScrambleRoom {
       if (!player || !isBotControlled(room, player.id)) break;
 
       const seat = findSeat(room, player.id);
+      const isDisconnectedHuman =
+        seat?.kind === "human" && !seat.connected;
+
+      if (isDisconnectedHuman) {
+        if (autoPlayedHumans.has(player.id)) break;
+        autoPlayedHumans.add(player.id);
+      }
+
       const level =
         seat?.kind === "bot"
           ? seat.botLevel ?? room.botLevel

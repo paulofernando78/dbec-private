@@ -59,6 +59,11 @@ export function useScrambleRoom(
         return;
       }
 
+      // Toda conexão resolve a sala da URL; sem esta marca, a renovação da
+      // sessão abria uma segunda conexão e o servidor entendia que o host
+      // havia saído (fechando a sala ou jogando turnos por ele).
+      autoConnectRef.current = true;
+
       socketRef.current?.close();
       setError("");
       setRoom(null);
@@ -128,8 +133,12 @@ export function useScrambleRoom(
     [myId],
   );
 
+  // A identidade do objeto de sessão muda a cada renovação (a cada ~45s e ao
+  // voltar para a aba). Só o fato de haver sessão deve disparar o autoconnect.
+  const hasSession = Boolean(session);
+
   useEffect(() => {
-    if (autoConnectRef.current || !session) return;
+    if (autoConnectRef.current || !hasSession) return;
     if (typeof window === "undefined") return;
 
     const code = new URLSearchParams(window.location.search).get("room");
@@ -137,7 +146,7 @@ export function useScrambleRoom(
       autoConnectRef.current = true;
       connect(code);
     }
-  }, [connect, session]);
+  }, [connect, hasSession]);
 
   const createRoom = useCallback(async () => {
     if (!myId) {

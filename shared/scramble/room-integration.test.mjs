@@ -172,3 +172,38 @@ test("a sala cria, configura bots, inicia e roda turnos automáticos", async () 
   );
   assert.equal(storage.has("room"), true);
 });
+
+test("um humano desconectado joga no máximo um turno por rodada automática", async () => {
+  const { state, sockets } = createState();
+  const room = new ScrambleRoom(state);
+  await room.fetch(createRequest());
+
+  const messages = [];
+  const hostSocket = createSocket("teacher:host", messages);
+  sockets.push(hostSocket);
+
+  await room.webSocketMessage(
+    hostSocket,
+    JSON.stringify({ type: "game:start" }),
+  );
+
+  const started = await room.getRoom();
+  assert.equal(started.status, "playing");
+  assert.equal(started.game.currentPlayerIndex, 0);
+  assert.equal(started.game.turnNumber, 1);
+
+  const disconnected = {
+    ...started,
+    seats: started.seats.map((seat) =>
+      seat.id === "teacher:host" ? { ...seat, connected: false } : seat,
+    ),
+  };
+
+  await room.runBotTurns(disconnected);
+
+  // O host desconectado joga uma vez, o bot joga, e o loop para quando o
+  // turno volta para o host em vez de continuar enchendo o tabuleiro.
+  assert.equal(disconnected.game.currentPlayerIndex, 0);
+  assert.equal(disconnected.game.turnNumber, 3);
+  assert.equal(disconnected.status, "playing");
+});
