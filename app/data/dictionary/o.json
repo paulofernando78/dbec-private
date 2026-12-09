@@ -29,9 +29,20 @@
             "ptExample": "Trabalhar remotamente oferece aos funcionários a opção de evitar um deslocamento longo."
           }
         ],
-        "synonyms": ["choice", "alternative", "possibility"],
-        "antonyms": ["necessity", "obligation"],
-        "seeAlso": ["choose", "decision", "preference"],
+        "synonyms": [
+          "choice",
+          "alternative",
+          "possibility"
+        ],
+        "antonyms": [
+          "necessity",
+          "obligation"
+        ],
+        "seeAlso": [
+          "choose",
+          "decision",
+          "preference"
+        ],
         "notes": [
           {
             "enNote": "Use the option of before an -ing form and the option to before a verb.",
@@ -61,9 +72,24 @@
             "ptExample": "As conquistas dela foram ofuscadas pelo sucesso do irmão."
           }
         ],
-        "synonyms": ["eclipse", "outshine", "diminish", "overwhelm"],
-        "antonyms": ["highlight", "emphasize", "promote", "spotlight"],
-        "seeAlso": ["outshine", "steal the spotlight", "eclipse", "dominate"],
+        "synonyms": [
+          "eclipse",
+          "outshine",
+          "diminish",
+          "overwhelm"
+        ],
+        "antonyms": [
+          "highlight",
+          "emphasize",
+          "promote",
+          "spotlight"
+        ],
+        "seeAlso": [
+          "outshine",
+          "steal the spotlight",
+          "eclipse",
+          "dominate"
+        ],
         "notes": [
           {
             "enNote": "Overshadow is often used when an important event becomes less significant because another event attracts more attention, usually something negative or more dramatic.",
@@ -93,9 +119,21 @@
             "ptExample": "Satélites são colocados em órbita para coletar informações."
           }
         ],
-        "synonyms": ["trajectory", "path", "rotation"],
-        "antonyms": ["collision", "crash"],
-        "seeAlso": ["planet", "gravity", "axis", "satellite"],
+        "synonyms": [
+          "trajectory",
+          "path",
+          "rotation"
+        ],
+        "antonyms": [
+          "collision",
+          "crash"
+        ],
+        "seeAlso": [
+          "planet",
+          "gravity",
+          "axis",
+          "satellite"
+        ],
         "notes": [
           {
             "enNote": "Objects remain in orbit because gravity pulls them toward another object while they continue moving forward.",
@@ -124,9 +162,22 @@
             "ptExample": "Os efeitos especiais do filme estavam extraordinários."
           }
         ],
-        "synonyms": ["amazing", "fantastic", "incredible", "outstanding"],
-        "antonyms": ["terrible", "awful", "ordinary"],
-        "seeAlso": ["amazing", "blow someone's mind", "incredible"],
+        "synonyms": [
+          "amazing",
+          "fantastic",
+          "incredible",
+          "outstanding"
+        ],
+        "antonyms": [
+          "terrible",
+          "awful",
+          "ordinary"
+        ],
+        "seeAlso": [
+          "amazing",
+          "blow someone's mind",
+          "incredible"
+        ],
         "notes": [
           {
             "enNote": "Informal expression often used to strongly praise food, experiences, or performances.",
@@ -150,9 +201,22 @@
             "ptExample": "O barulho irritante nos manteve acordados a noite toda."
           }
         ],
-        "synonyms": ["annoying", "offensive", "irritating", "unpleasant"],
-        "antonyms": ["pleasant", "agreeable", "likeable"],
-        "seeAlso": ["annoying", "irritating", "rude"],
+        "synonyms": [
+          "annoying",
+          "offensive",
+          "irritating",
+          "unpleasant"
+        ],
+        "antonyms": [
+          "pleasant",
+          "agreeable",
+          "likeable"
+        ],
+        "seeAlso": [
+          "annoying",
+          "irritating",
+          "rude"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe people, behavior, or sounds that strongly annoy others.",
@@ -184,7 +248,11 @@
           "too complex",
           "hard to understand"
         ],
-        "antonyms": ["easy to understand", "clear", "simple"],
+        "antonyms": [
+          "easy to understand",
+          "clear",
+          "simple"
+        ],
         "seeAlso": [
           "out of one's depth",
           "fly over someone's head",
@@ -212,9 +280,20 @@
             "ptExample": "A casa é linda, mas está fora da faixa de preço deles."
           }
         ],
-        "synonyms": ["beyond capability", "too expensive", "not affordable"],
-        "antonyms": ["within reach", "affordable", "manageable"],
-        "seeAlso": ["beyond one’s means", "out of budget"],
+        "synonyms": [
+          "beyond capability",
+          "too expensive",
+          "not affordable"
+        ],
+        "antonyms": [
+          "within reach",
+          "affordable",
+          "manageable"
+        ],
+        "seeAlso": [
+          "beyond one’s means",
+          "out of budget"
+        ],
         "notes": [
           {
             "enNote": "Can refer to skills, knowledge, or financial limits depending on context.",
@@ -242,8 +321,14 @@
           "growth opportunities",
           "improvement zones"
         ],
-        "antonyms": ["threat areas", "problem areas"],
-        "seeAlso": ["business opportunities", "growth areas"],
+        "antonyms": [
+          "threat areas",
+          "problem areas"
+        ],
+        "seeAlso": [
+          "business opportunities",
+          "growth areas"
+        ],
         "notes": [
           {
             "enNote": "Often used in business and strategy contexts.",
@@ -266,8 +351,12 @@
             "ptExample": "Na política, algumas pessoas agem apenas em benefício próprio."
           }
         ],
-        "synonyms": ["selfish, self-centered, egotistic"],
-        "antonyms": ["selfless, altruistic, considerate"],
+        "synonyms": [
+          "selfish, self-centered, egotistic"
+        ],
+        "antonyms": [
+          "selfless, altruistic, considerate"
+        ],
         "seeAlso": "look out for number one, put oneself first",
         "notes": [
           {
@@ -292,9 +381,20 @@
             "ptExample": "A loja está aberta das 9h às 21h."
           }
         ],
-        "synonyms": ["unlocked", "accessible", "clear"],
-        "antonyms": ["closed", "shut", "blocked"],
-        "seeAlso": ["accessible", "unlocked"],
+        "synonyms": [
+          "unlocked",
+          "accessible",
+          "clear"
+        ],
+        "antonyms": [
+          "closed",
+          "shut",
+          "blocked"
+        ],
+        "seeAlso": [
+          "accessible",
+          "unlocked"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe accessibility or availability.",
@@ -318,9 +418,21 @@
             "ptExample": "Ele abriu o livro para ler o primeiro capítulo."
           }
         ],
-        "synonyms": ["unseal", "uncover", "unfasten"],
-        "antonyms": ["close", "shut", "seal"],
-        "seeAlso": ["unbolt", "unlock", "reveal"],
+        "synonyms": [
+          "unseal",
+          "uncover",
+          "unfasten"
+        ],
+        "antonyms": [
+          "close",
+          "shut",
+          "seal"
+        ],
+        "seeAlso": [
+          "unbolt",
+          "unlock",
+          "reveal"
+        ],
         "notes": [
           {
             "enNote": "Can refer to physical or metaphorical actions.",
@@ -344,9 +456,21 @@
             "ptExample": "Eles acamparam ao ar livre sob as estrelas."
           }
         ],
-        "synonyms": ["outdoors", "open air", "clear space"],
-        "antonyms": ["enclosed", "confined", "indoor"],
-        "seeAlso": ["nature", "wilderness", "exterior"],
+        "synonyms": [
+          "outdoors",
+          "open air",
+          "clear space"
+        ],
+        "antonyms": [
+          "enclosed",
+          "confined",
+          "indoor"
+        ],
+        "seeAlso": [
+          "nature",
+          "wilderness",
+          "exterior"
+        ],
         "notes": [
           {
             "enNote": "Often associated with outdoor or unrestricted environments.",
@@ -366,7 +490,9 @@
             "ptExample": "O noticiário no rádio relatou quedas de energia afetando 50 casas."
           }
         ],
-        "synonyms": ["blackout"]
+        "synonyms": [
+          "blackout"
+        ]
       },
       {
         "word": "on the same wavelength",
@@ -374,8 +500,14 @@
         "enDefinition": "to have similar thoughts, feelings, or opinions",
         "ptDefinition": "ter pensamentos, sentimentos ou opiniões semelhantes",
         "examples": [
-          { "enExample": "My business partner and I are on the same wavelength.", "ptExample": "Meu sócio e eu estamos em sintonia." },
-          { "enExample": "We work well together because we're on the same wavelength.", "ptExample": "Trabalhamos bem juntos porque pensamos da mesma forma." }
+          {
+            "enExample": "My business partner and I are on the same wavelength.",
+            "ptExample": "Meu sócio e eu estamos em sintonia."
+          },
+          {
+            "enExample": "We work well together because we're on the same wavelength.",
+            "ptExample": "Trabalhamos bem juntos porque pensamos da mesma forma."
+          }
         ]
       }
     ]
@@ -411,29 +543,57 @@
         "ptDefinition": "Exagerado ou excessivo."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "open-door policy", "partOfSpeech": "noun phrase", "enDefinition": "A policy of making yourself available for people to discuss problems or questions.", "ptDefinition": "Política de manter-se disponível para ouvir problemas ou perguntas." }
+      {
+        "word": "open-door policy",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A policy of making yourself available for people to discuss problems or questions.",
+        "ptDefinition": "Política de manter-se disponível para ouvir problemas ou perguntas."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "out of pocket", "partOfSpeech": "idiom", "enDefinition": "Temporarily unavailable, especially because one is away from work.", "ptDefinition": "Temporariamente indisponível, especialmente por estar fora do trabalho." }
-  ] }
-,
-  { "definitions": [
-    { "word": "old-boy network", "partOfSpeech": "noun phrase", "enDefinition": "An informal network that helps certain people through shared background or connections.", "ptDefinition": "Rede informal que favorece pessoas por origem ou conexões em comum." }
-  ] }
-,
-  { "definitions": [
-    { "word": "on the fence", "partOfSpeech": "idiom", "enDefinition": "Unable to decide or unwilling to choose a side.", "ptDefinition": "Indeciso ou sem querer escolher um lado." }
-  ] }
-,
-  { "definitions": [
-    { "word": "on top of things", "partOfSpeech": "idiom", "enDefinition": "In control of tasks and aware of what is happening.", "ptDefinition": "No controle das tarefas e ciente do que está acontecendo." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "out of pocket",
+        "partOfSpeech": "idiom",
+        "enDefinition": "Temporarily unavailable, especially because one is away from work.",
+        "ptDefinition": "Temporariamente indisponível, especialmente por estar fora do trabalho."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "old-boy network",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "An informal network that helps certain people through shared background or connections.",
+        "ptDefinition": "Rede informal que favorece pessoas por origem ou conexões em comum."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "on the fence",
+        "partOfSpeech": "idiom",
+        "enDefinition": "Unable to decide or unwilling to choose a side.",
+        "ptDefinition": "Indeciso ou sem querer escolher um lado."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "on top of things",
+        "partOfSpeech": "idiom",
+        "enDefinition": "In control of tasks and aware of what is happening.",
+        "ptDefinition": "No controle das tarefas e ciente do que está acontecendo."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -451,7 +611,9 @@
             "ptExample": "Eles começaram o negócio com pouquíssimo dinheiro."
           }
         ],
-        "seeAlso": ["on a tight budget"],
+        "seeAlso": [
+          "on a tight budget"
+        ],
         "notes": [
           {
             "enNote": "You can also say 'on a shoestring budget'.",
@@ -492,6 +654,62 @@
       {
         "word": "one-track mind",
         "enDefinition": "Having all thoughts directed to just one thing or activity; focused on just one thing."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "October",
+        "phonetics": "/ɑːkˈtoʊ.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the tenth month of the year, after September and before November",
+        "ptDefinition": "outubro",
+        "examples": [
+          {
+            "enExample": "The leaves change color in October.",
+            "ptExample": "As folhas mudam de cor em outubro."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "autumn"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
+          }
+        ]
+      },
+      {
+        "word": "OK",
+        "phonetics": "/ˌoʊˈkeɪ/",
+        "partOfSpeech": "abbreviation",
+        "enDefinition": "used to say that something is fine, acceptable, or agreed",
+        "ptDefinition": "OK; está bem; tudo bem",
+        "examples": [
+          {
+            "enExample": "Is it OK if I open the window?",
+            "ptExample": "Está tudo bem se eu abrir a janela?"
+          }
+        ],
+        "synonyms": [
+          "okay",
+          "all right",
+          "fine"
+        ],
+        "seeAlso": [
+          "yes",
+          "sure"
+        ],
+        "notes": [
+          {
+            "enNote": "OK is also written okay, and both spellings are common in American English.",
+            "ptNote": "OK também pode ser escrito okay, e as duas grafias são comuns no inglês americano."
+          }
+        ]
       }
     ]
   }

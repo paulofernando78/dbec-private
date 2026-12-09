@@ -7,15 +7,24 @@ import { ScrambleRoom } from "../../workers/notes-realtime/src/scramble-room.js"
 const createState = () => {
   const storage = new Map();
   const sockets = [];
+  let alarmAt = null;
 
   return {
     storage,
     sockets,
+    getAlarm: () => alarmAt,
     state: {
       storage: {
         get: async (key) => storage.get(key) ?? null,
         put: async (key, value) => storage.set(key, value),
         delete: async (key) => storage.delete(key),
+        setAlarm: async (time) => {
+          alarmAt = time;
+        },
+        deleteAlarm: async () => {
+          alarmAt = null;
+        },
+        getAlarm: async () => alarmAt,
       },
       getWebSockets: () => sockets,
       acceptWebSocket: (socket) => sockets.push(socket),
@@ -171,6 +180,73 @@ test("a sala cria, configura bots, inicia e roda turnos automáticos", async () 
     0,
   );
   assert.equal(storage.has("room"), true);
+});
+
+test("um reload agenda o turno automático em vez de jogar na hora", async () => {
+  const { state, sockets, getAlarm } = createState();
+  const room = new ScrambleRoom(state);
+  await room.fetch(createRequest());
+
+  const messages = [];
+  const hostSocket = createSocket("teacher:host", messages);
+  sockets.push(hostSocket);
+
+  await room.webSocketMessage(
+    hostSocket,
+    JSON.stringify({ type: "game:start" }),
+  );
+
+  const started = await room.getRoom();
+  assert.equal(started.status, "playing");
+  assert.equal(started.game.turnNumber, 1);
+  assert.equal(started.game.moveLog.length, 0);
+
+  // Reload: o WebSocket fecha sem o jogador ter jogado.
+  await room.webSocketClose(hostSocket, 1006, "reload");
+
+  const afterReload = await room.getRoom();
+  assert.equal(afterReload.game.turnNumber, 1);
+  assert.equal(afterReload.game.moveLog.length, 0);
+  assert.ok(getAlarm() > Date.now());
+
+  // Passada a carência sem reconexão, o turno automático roda.
+  await room.alarm();
+
+  const afterAlarm = await room.getRoom();
+  assert.equal(afterAlarm.status, "playing");
+  assert.equal(afterAlarm.game.turnNumber, 3);
+});
+
+test("uma reconexão dentro da carência impede a jogada automática", async () => {
+  const { state, sockets } = createState();
+  const room = new ScrambleRoom(state);
+  await room.fetch(createRequest());
+
+  const messages = [];
+  const hostSocket = createSocket("teacher:host", messages);
+  sockets.push(hostSocket);
+
+  await room.webSocketMessage(
+    hostSocket,
+    JSON.stringify({ type: "game:start" }),
+  );
+  await room.webSocketClose(hostSocket, 1006, "reload");
+
+  // O jogador voltou antes de a carência terminar.
+  const afterReload = await room.getRoom();
+  await room.saveRoom({
+    ...afterReload,
+    seats: afterReload.seats.map((seat) =>
+      seat.id === "teacher:host" ? { ...seat, connected: true } : seat,
+    ),
+  });
+
+  await room.alarm();
+
+  const afterAlarm = await room.getRoom();
+  assert.equal(afterAlarm.status, "playing");
+  assert.equal(afterAlarm.game.turnNumber, 1);
+  assert.equal(afterAlarm.game.moveLog.length, 0);
 });
 
 test("um humano desconectado joga no máximo um turno por rodada automática", async () => {

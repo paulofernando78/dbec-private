@@ -29,9 +29,25 @@
             "ptExample": "O pão é feito com farinha de grãos integrais, que é rica em fibras."
           }
         ],
-        "synonyms": ["seed", "cereal", "kernel", "particle", "granule"],
-        "antonyms": ["chunk", "clump"],
-        "seeAlso": ["wheat", "rice", "corn", "barley", "oats", "whole grain"],
+        "synonyms": [
+          "seed",
+          "cereal",
+          "kernel",
+          "particle",
+          "granule"
+        ],
+        "antonyms": [
+          "chunk",
+          "clump"
+        ],
+        "seeAlso": [
+          "wheat",
+          "rice",
+          "corn",
+          "barley",
+          "oats",
+          "whole grain"
+        ],
         "notes": [
           {
             "enNote": "The word 'grain' has several meanings. It most commonly refers to cereal seeds used as food, but it can also describe a tiny particle (e.g. a grain of sand) or the natural pattern of wood (e.g. wood grain).",
@@ -61,9 +77,19 @@
             "ptExample": "Os turistas atravessaram a geleira com um guia local."
           }
         ],
-        "synonyms": ["ice field", "ice mass"],
-        "antonyms": ["desert", "dry land"],
-        "seeAlso": ["iceberg", "ice age", "climate change"],
+        "synonyms": [
+          "ice field",
+          "ice mass"
+        ],
+        "antonyms": [
+          "desert",
+          "dry land"
+        ],
+        "seeAlso": [
+          "iceberg",
+          "ice age",
+          "climate change"
+        ],
         "notes": [
           {
             "enNote": "Glaciers form over many years from compacted snow and are important indicators of climate change.",
@@ -92,9 +118,19 @@
             "ptExample": "Meus filhos ficam super animados quando veem sorvete."
           }
         ],
-        "synonyms": ["go crazy", "go wild", "lose control"],
-        "antonyms": ["stay calm", "keep cool"],
-        "seeAlso": ["go crazy", "lose it"],
+        "synonyms": [
+          "go crazy",
+          "go wild",
+          "lose control"
+        ],
+        "antonyms": [
+          "stay calm",
+          "keep cool"
+        ],
+        "seeAlso": [
+          "go crazy",
+          "lose it"
+        ],
         "notes": [
           {
             "enNote": "Informal expression. Depending on context, it can mean becoming very excited or becoming very angry.",
@@ -123,8 +159,16 @@
           "notice",
           "give someone a hearing"
         ],
-        "antonyms": ["ignore", "snub", "brush off"],
-        "seeAlso": ["cold shoulder", "brush off", "acknowledge"],
+        "antonyms": [
+          "ignore",
+          "snub",
+          "brush off"
+        ],
+        "seeAlso": [
+          "cold shoulder",
+          "brush off",
+          "acknowledge"
+        ],
         "notes": [
           {
             "enNote": "Often used in negative form (e.g. 'won’t give him the time of day') to emphasize deliberate ignoring.",
@@ -147,9 +191,22 @@
             "ptExample": "Ela não gosta de ficar perto de pessoas certinhas que julgam os outros o tempo todo."
           }
         ],
-        "synonyms": ["do-gooders", "goody-two-shoes", "saints", "moralists"],
-        "antonyms": ["rebels", "rule-breakers", "troublemakers"],
-        "seeAlso": ["goody-two-shoes", "brown-nosers", "self-righteous"],
+        "synonyms": [
+          "do-gooders",
+          "goody-two-shoes",
+          "saints",
+          "moralists"
+        ],
+        "antonyms": [
+          "rebels",
+          "rule-breakers",
+          "troublemakers"
+        ],
+        "seeAlso": [
+          "goody-two-shoes",
+          "brown-nosers",
+          "self-righteous"
+        ],
         "notes": [
           {
             "enNote": "This term is informal and often slightly negative or sarcastic. It is usually used to criticize people who act morally superior.",
@@ -172,9 +229,21 @@
             "ptExample": "A palavra dela vale ouro; ela sempre cumpre seus compromissos."
           }
         ],
-        "synonyms": ["reliable", "trustworthy", "dependable", "honorable"],
-        "antonyms": ["unreliable", "untrustworthy", "dishonest"],
-        "seeAlso": ["keep one's word", "true blue"],
+        "synonyms": [
+          "reliable",
+          "trustworthy",
+          "dependable",
+          "honorable"
+        ],
+        "antonyms": [
+          "unreliable",
+          "untrustworthy",
+          "dishonest"
+        ],
+        "seeAlso": [
+          "keep one's word",
+          "true blue"
+        ],
         "notes": [
           {
             "enNote": "This idiom uses the metaphor of gold, which is valuable and unchanging, to describe someone's character or reliability.",
@@ -197,9 +266,20 @@
             "ptExample": "O time voltou para casa animado depois da vitória."
           }
         ],
-        "synonyms": ["good mood", "high spirits", "cheerfulness"],
-        "antonyms": ["bad mood", "low spirits", "discouragement"],
-        "seeAlso": ["high spirits", "keep one’s chin up"],
+        "synonyms": [
+          "good mood",
+          "high spirits",
+          "cheerfulness"
+        ],
+        "antonyms": [
+          "bad mood",
+          "low spirits",
+          "discouragement"
+        ],
+        "seeAlso": [
+          "high spirits",
+          "keep one’s chin up"
+        ],
         "notes": [
           {
             "enNote": "Most commonly used with the preposition 'in' (e.g. 'in good spirits').",
@@ -228,8 +308,16 @@
           "wake up",
           "come to your senses"
         ],
-        "antonyms": ["daydream", "be unrealistic", "fantasize"],
-        "seeAlso": ["come on!", "be practical", "face the facts"],
+        "antonyms": [
+          "daydream",
+          "be unrealistic",
+          "fantasize"
+        ],
+        "seeAlso": [
+          "come on!",
+          "be practical",
+          "face the facts"
+        ],
         "notes": [
           {
             "enNote": "Often said in informal conversations to express disbelief or to urge someone to be more realistic.",
@@ -256,9 +344,24 @@
             "ptExample": "Ela terminou com o namorado depois de descobrir que ele estava mentindo para ela."
           }
         ],
-        "synonyms": ["fire", "dismiss", "lay off", "sack", "terminate"],
-        "antonyms": ["hire", "employ", "promote", "retain"],
-        "seeAlso": ["give someone their walking papers", "let go", "cut ties"],
+        "synonyms": [
+          "fire",
+          "dismiss",
+          "lay off",
+          "sack",
+          "terminate"
+        ],
+        "antonyms": [
+          "hire",
+          "employ",
+          "promote",
+          "retain"
+        ],
+        "seeAlso": [
+          "give someone their walking papers",
+          "let go",
+          "cut ties"
+        ],
         "notes": [
           {
             "enNote": "An informal expression often used both for job dismissals and the end of personal relationships.",
@@ -289,8 +392,17 @@
             "ptExample": "Aranhas dão arrepios nela, especialmente as grandes."
           }
         ],
-        "synonyms": ["creep out", "make uneasy", "spook", "scare"],
-        "antonyms": ["comfort", "reassure", "calm"],
+        "synonyms": [
+          "creep out",
+          "make uneasy",
+          "spook",
+          "scare"
+        ],
+        "antonyms": [
+          "comfort",
+          "reassure",
+          "calm"
+        ],
         "seeAlso": [
           "send shivers down one’s spine",
           "freak out",
@@ -305,7 +417,7 @@
       },
       {
         "word": "gondola",
-        "phonetics": "/ˈɡɑːn.dəl.ə/ US /ˈɡɒn.dələ/ UK",
+        "phonetics": "/ˈɡɑːn.dəl.ə/ (US), /ˈɡɒn.dəl.ə/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "a long, narrow, flat-bottomed boat with a high prow and stern, used especially in Venice and propelled by a person standing at the stern using a single oar; also, a compartment suspended from an airship or a cable car",
         "ptDefinition": "um barco longo, estreito e de fundo chato, com proa e popa altas, usado especialmente em Veneza e movido por uma pessoa em pé na popa com um único remo; também, compartimento suspenso de um dirigível ou teleférico",
@@ -319,9 +431,23 @@
             "ptExample": "A gôndola da montanha levou turistas até a estação de esqui."
           }
         ],
-        "synonyms": ["boat", "barge", "cable car", "carriage"],
-        "antonyms": ["raft", "canoe", "submarine"],
-        "seeAlso": ["Venice", "canal", "cable car", "airship"],
+        "synonyms": [
+          "boat",
+          "barge",
+          "cable car",
+          "carriage"
+        ],
+        "antonyms": [
+          "raft",
+          "canoe",
+          "submarine"
+        ],
+        "seeAlso": [
+          "Venice",
+          "canal",
+          "cable car",
+          "airship"
+        ],
         "notes": [
           {
             "enNote": "The gondola is a symbol of Venice and is traditionally painted black. In transportation, 'gondola' can also refer to the passenger compartment of a cable car or airship.",
@@ -345,9 +471,22 @@
             "ptExample": "Eles cuidam do jardim juntos toda primavera, plantando novas flores."
           }
         ],
-        "synonyms": ["yard", "plot", "park", "cultivate", "grow"],
-        "antonyms": ["wasteland", "neglect"],
-        "seeAlso": ["gardener", "greenhouse", "landscape"],
+        "synonyms": [
+          "yard",
+          "plot",
+          "park",
+          "cultivate",
+          "grow"
+        ],
+        "antonyms": [
+          "wasteland",
+          "neglect"
+        ],
+        "seeAlso": [
+          "gardener",
+          "greenhouse",
+          "landscape"
+        ],
         "notes": [
           {
             "enNote": "Gardens can be ornamental or used for growing food. The verb 'to garden' means to engage in gardening activities.",
@@ -444,9 +583,20 @@
             "ptExample": "As ideias dela acabaram sendo cruciais para o sucesso da empresa."
           }
         ],
-        "synonyms": ["breakthrough", "revolution", "milestone"],
-        "antonyms": ["minor detail", "nonfactor", "status quo"],
-        "seeAlso": ["turning point", "paradigm shift"],
+        "synonyms": [
+          "breakthrough",
+          "revolution",
+          "milestone"
+        ],
+        "antonyms": [
+          "minor detail",
+          "nonfactor",
+          "status quo"
+        ],
+        "seeAlso": [
+          "turning point",
+          "paradigm shift"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business, sports, and technology to describe something that changes the rules or dynamics completely.",
@@ -469,9 +619,20 @@
             "ptExample": "O protótipo não funcionou, então os engenheiros tiveram que começar do zero novamente."
           }
         ],
-        "synonyms": ["start over", "rethink", "begin again"],
-        "antonyms": ["move forward", "finalize", "complete"],
-        "seeAlso": ["back to square one", "start from scratch"],
+        "synonyms": [
+          "start over",
+          "rethink",
+          "begin again"
+        ],
+        "antonyms": [
+          "move forward",
+          "finalize",
+          "complete"
+        ],
+        "seeAlso": [
+          "back to square one",
+          "start from scratch"
+        ],
         "notes": [
           {
             "enNote": "This idiom is commonly used in business, design, and problem-solving contexts.",
@@ -494,9 +655,20 @@
             "ptExample": "Precisamos de alguém para dar o pontapé inicial no projeto."
           }
         ],
-        "synonyms": ["start", "initiate", "kick off"],
-        "antonyms": ["stop", "halt", "delay"],
-        "seeAlso": ["kick off", "set in motion"],
+        "synonyms": [
+          "start",
+          "initiate",
+          "kick off"
+        ],
+        "antonyms": [
+          "stop",
+          "halt",
+          "delay"
+        ],
+        "seeAlso": [
+          "kick off",
+          "set in motion"
+        ],
         "notes": [
           {
             "enNote": "Commonly used to encourage starting something important or long-awaited.",
@@ -519,9 +691,21 @@
             "ptExample": "Pode chorar se quiser, para aliviar o que está sentindo."
           }
         ],
-        "synonyms": ["let it out", "release emotions", "get it off your chest"],
-        "antonyms": ["bottle up", "suppress", "hold in"],
-        "seeAlso": ["get something off one’s chest", "vent", "blow off steam"],
+        "synonyms": [
+          "let it out",
+          "release emotions",
+          "get it off your chest"
+        ],
+        "antonyms": [
+          "bottle up",
+          "suppress",
+          "hold in"
+        ],
+        "seeAlso": [
+          "get something off one’s chest",
+          "vent",
+          "blow off steam"
+        ],
         "notes": [
           {
             "enNote": "Often used to encourage someone to act on a strong emotion or urge so they can move on.",
@@ -544,9 +728,19 @@
             "ptExample": "Ele conseguiu uma chance inicial ao fazer trabalho voluntário na empresa."
           }
         ],
-        "synonyms": ["gain entry", "open doors", "secure an opportunity"],
-        "antonyms": ["be locked out", "miss the chance"],
-        "seeAlso": ["break into", "get started"],
+        "synonyms": [
+          "gain entry",
+          "open doors",
+          "secure an opportunity"
+        ],
+        "antonyms": [
+          "be locked out",
+          "miss the chance"
+        ],
+        "seeAlso": [
+          "break into",
+          "get started"
+        ],
         "notes": [
           {
             "enNote": "Often used in career and business contexts to describe initial breakthroughs.",
@@ -570,9 +764,20 @@
             "ptExample": "Precisamos de alguém proativo para levar esse projeto ao sucesso."
           }
         ],
-        "synonyms": ["high achiever", "self-starter", "ambitious person"],
-        "antonyms": ["slacker", "underachiever", "lazy person"],
-        "seeAlso": ["self-starter", "driven"],
+        "synonyms": [
+          "high achiever",
+          "self-starter",
+          "ambitious person"
+        ],
+        "antonyms": [
+          "slacker",
+          "underachiever",
+          "lazy person"
+        ],
+        "seeAlso": [
+          "self-starter",
+          "driven"
+        ],
         "notes": [
           {
             "enNote": "Often used positively in business or career contexts.",
@@ -595,9 +800,20 @@
             "ptExample": "A empresa demitiu vários funcionários durante a reestruturação."
           }
         ],
-        "synonyms": ["fire", "dismiss", "let go"],
-        "antonyms": ["hire", "employ", "promote"],
-        "seeAlso": ["give someone the sack", "lay off"],
+        "synonyms": [
+          "fire",
+          "dismiss",
+          "let go"
+        ],
+        "antonyms": [
+          "hire",
+          "employ",
+          "promote"
+        ],
+        "seeAlso": [
+          "give someone the sack",
+          "lay off"
+        ],
         "notes": [
           {
             "enNote": "Mainly used in informal or workplace contexts.",
@@ -620,9 +836,17 @@
             "ptExample": "A equipe de atendimento ao cliente fez um esforço extra para resolver o problema."
           }
         ],
-        "synonyms": ["go above and beyond", "make an extra effort"],
-        "antonyms": ["do the bare minimum", "cut corners"],
-        "seeAlso": ["go above and beyond"],
+        "synonyms": [
+          "go above and beyond",
+          "make an extra effort"
+        ],
+        "antonyms": [
+          "do the bare minimum",
+          "cut corners"
+        ],
+        "seeAlso": [
+          "go above and beyond"
+        ],
         "notes": [
           {
             "enNote": "Used to describe dedication, especially in work or service contexts.",
@@ -645,8 +869,15 @@
             "ptExample": "Vamos nos reunir antes de o projeto começar para você ficar por dentro."
           }
         ],
-        "synonyms": ["catch up", "get informed", "get updated"],
-        "antonyms": ["fall behind", "be out of touch"],
+        "synonyms": [
+          "catch up",
+          "get informed",
+          "get updated"
+        ],
+        "antonyms": [
+          "fall behind",
+          "be out of touch"
+        ],
         "seeAlso": "bring up to speed",
         "notes": [
           {
@@ -670,7 +901,9 @@
             "ptExample": "Está circulando algo que está deixando todo mundo cansado."
           }
         ],
-        "synonyms": ["spreading illness, epidemic, going viral"],
+        "synonyms": [
+          "spreading illness, epidemic, going viral"
+        ],
         "seeAlso": "catch something, come down with",
         "notes": [
           {
@@ -681,7 +914,7 @@
       },
       {
         "word": "get ahead",
-        "phonetics": "ɡet əˈhed",
+        "phonetics": "/ɡet əˈhed/",
         "partOfSpeech": "expression",
         "enDefinition": "to make progress or succeed, especially in one’s career or life",
         "ptDefinition": "fazer progresso ou ter sucesso, especialmente na carreira ou na vida",
@@ -695,8 +928,12 @@
             "ptExample": "Se você quer progredir, precisa correr mais riscos."
           }
         ],
-        "synonyms": ["advance, succeed, progress"],
-        "antonyms": ["fall behind, fail, regress"],
+        "synonyms": [
+          "advance, succeed, progress"
+        ],
+        "antonyms": [
+          "fall behind, fail, regress"
+        ],
         "seeAlso": "get ahead of, move up, climb the ladder",
         "notes": [
           {
@@ -720,8 +957,12 @@
             "ptExample": "Quando o chefe deu trabalho extra a ele, ele apenas suportou sem reclamar."
           }
         ],
-        "synonyms": ["endure, tolerate, put up with it, bite the bullet"],
-        "antonyms": ["complain, protest, give up"],
+        "synonyms": [
+          "endure, tolerate, put up with it, bite the bullet"
+        ],
+        "antonyms": [
+          "complain, protest, give up"
+        ],
         "seeAlso": "suck it up, keep a stiff upper lip, swallow one's pride",
         "notes": [
           {
@@ -745,9 +986,21 @@
             "ptExample": "Ela enganou os amigos, mas acabou perdendo a confiança deles. O que vai, volta."
           }
         ],
-        "synonyms": ["karma", "you reap what you sow", "just deserts"],
-        "antonyms": ["no consequences", "unpunished", "unrewarded"],
-        "seeAlso": ["tit for tat", "reap what you sow", "cause and effect"]
+        "synonyms": [
+          "karma",
+          "you reap what you sow",
+          "just deserts"
+        ],
+        "antonyms": [
+          "no consequences",
+          "unpunished",
+          "unrewarded"
+        ],
+        "seeAlso": [
+          "tit for tat",
+          "reap what you sow",
+          "cause and effect"
+        ]
       },
       {
         "word": "get out of Dodge",
@@ -760,7 +1013,10 @@
             "ptExample": "Essa festa está saindo do controle. Vamos cair fora."
           }
         ],
-        "synonyms": ["get out of here", "make a quick exit"],
+        "synonyms": [
+          "get out of here",
+          "make a quick exit"
+        ],
         "notes": [
           {
             "enNote": "Dodge refers to Dodge City, Kansas. In this idiom, you can be talking about leaving any place.",
@@ -783,9 +1039,19 @@
             "ptExample": "Ela acha que pode enganar as pessoas e sair impune, mas vai receber o que merece no final."
           }
         ],
-        "synonyms": ["get what's coming", "face consequences", "pay the price"],
-        "antonyms": ["get away with", "escape punishment"],
-        "seeAlso": ["just deserts", "what goes around comes around"],
+        "synonyms": [
+          "get what's coming",
+          "face consequences",
+          "pay the price"
+        ],
+        "antonyms": [
+          "get away with",
+          "escape punishment"
+        ],
+        "seeAlso": [
+          "just deserts",
+          "what goes around comes around"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to reassure someone that justice or karma will eventually catch up with a wrongdoer.",
@@ -808,8 +1074,16 @@
             "ptExample": "Precisamos entender de fato por que as vendas têm diminuído nos últimos meses."
           }
         ],
-        "synonyms": ["investigate", "uncover", "figure out"],
-        "antonyms": ["ignore", "neglect", "overlook"],
+        "synonyms": [
+          "investigate",
+          "uncover",
+          "figure out"
+        ],
+        "antonyms": [
+          "ignore",
+          "neglect",
+          "overlook"
+        ],
         "seeAlso": [],
         "notes": [
           {
@@ -833,9 +1107,21 @@
             "ptExample": "Parar de consumir cafeína abruptamente pode causar dores de cabeça."
           }
         ],
-        "synonyms": ["quit abruptly", "stop suddenly", "withdraw completely"],
-        "antonyms": ["wean off", "gradually reduce", "taper off"],
-        "seeAlso": ["withdrawal", "addiction", "quit"],
+        "synonyms": [
+          "quit abruptly",
+          "stop suddenly",
+          "withdraw completely"
+        ],
+        "antonyms": [
+          "wean off",
+          "gradually reduce",
+          "taper off"
+        ],
+        "seeAlso": [
+          "withdrawal",
+          "addiction",
+          "quit"
+        ],
         "notes": [
           {
             "enNote": "This phrase originated in the early 20th century, possibly referring to the cold, clammy skin during drug withdrawal.",
@@ -859,9 +1145,20 @@
             "ptExample": "Ela pode falar sobre seu programa de TV favorito por muito tempo."
           }
         ],
-        "synonyms": ["ramble", "drone on", "talk endlessly"],
-        "antonyms": ["be concise", "summarize", "be brief"],
-        "seeAlso": ["rant", "babble"],
+        "synonyms": [
+          "ramble",
+          "drone on",
+          "talk endlessly"
+        ],
+        "antonyms": [
+          "be concise",
+          "summarize",
+          "be brief"
+        ],
+        "seeAlso": [
+          "rant",
+          "babble"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to describe someone who is speaking in a way that others find tedious.",
@@ -884,9 +1181,20 @@
             "ptExample": "É fácil se desviar quando há tantas distrações ao redor."
           }
         ],
-        "synonyms": ["lose focus", "get distracted", "stray"],
-        "antonyms": ["stay focused", "remain on track", "stay on course"],
-        "seeAlso": ["lose sight of", "wander off"],
+        "synonyms": [
+          "lose focus",
+          "get distracted",
+          "stray"
+        ],
+        "antonyms": [
+          "stay focused",
+          "remain on track",
+          "stay on course"
+        ],
+        "seeAlso": [
+          "lose sight of",
+          "wander off"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe situations where someone or something deviates from the intended path or goal.",
@@ -910,9 +1218,21 @@
             "ptExample": "Ela vai para o trabalho de ônibus todos os dias."
           }
         ],
-        "synonyms": ["move", "travel", "proceed"],
-        "antonyms": ["stay", "remain", "stop"],
-        "seeAlso": ["depart", "leave", "advance"]
+        "synonyms": [
+          "move",
+          "travel",
+          "proceed"
+        ],
+        "antonyms": [
+          "stay",
+          "remain",
+          "stop"
+        ],
+        "seeAlso": [
+          "depart",
+          "leave",
+          "advance"
+        ]
       },
       {
         "word": "grateful",
@@ -930,9 +1250,20 @@
             "ptExample": "Estou grato pelo seu apoio durante este momento difícil."
           }
         ],
-        "synonyms": ["thankful", "appreciative", "obliged"],
-        "antonyms": ["ungrateful", "thankless", "unappreciative"],
-        "seeAlso": ["thankful", "appreciative"],
+        "synonyms": [
+          "thankful",
+          "appreciative",
+          "obliged"
+        ],
+        "antonyms": [
+          "ungrateful",
+          "thankless",
+          "unappreciative"
+        ],
+        "seeAlso": [
+          "thankful",
+          "appreciative"
+        ],
         "notes": [
           {
             "enNote": "Being grateful often involves recognizing the positive impact others have had on your life.",
@@ -956,9 +1287,21 @@
             "ptExample": "Seu senso de humor bobo sempre melhora o clima."
           }
         ],
-        "synonyms": ["silly", "ridiculous", "absurd"],
-        "antonyms": ["serious", "sensible", "solemn"],
-        "seeAlso": ["funny", "comical", "whimsical"],
+        "synonyms": [
+          "silly",
+          "ridiculous",
+          "absurd"
+        ],
+        "antonyms": [
+          "serious",
+          "sensible",
+          "solemn"
+        ],
+        "seeAlso": [
+          "funny",
+          "comical",
+          "whimsical"
+        ],
         "notes": [
           {
             "enNote": "The term 'goofy' is often used affectionately to describe someone who is playfully silly.",
@@ -982,9 +1325,21 @@
             "ptExample": "Ela ficou feliz em ouvir as boas notícias."
           }
         ],
-        "synonyms": ["happy", "pleased", "delighted"],
-        "antonyms": ["sad", "unhappy", "displeased"],
-        "seeAlso": ["joyful", "content", "cheerful"],
+        "synonyms": [
+          "happy",
+          "pleased",
+          "delighted"
+        ],
+        "antonyms": [
+          "sad",
+          "unhappy",
+          "displeased"
+        ],
+        "seeAlso": [
+          "joyful",
+          "content",
+          "cheerful"
+        ],
         "notes": [
           {
             "enNote": "The word 'glad' is often used to express a positive emotional response to something.",
@@ -1007,9 +1362,22 @@
             "ptExample": "Vamos nos concentrar no trabalho e descobrir como resolver esse problema o mais rápido possível."
           }
         ],
-        "synonyms": ["get to the point", "focus", "begin", "start working"],
-        "antonyms": ["procrastinate", "waste time", "delay"],
-        "seeAlso": ["business discussion", "focus", "priority tasks"],
+        "synonyms": [
+          "get to the point",
+          "focus",
+          "begin",
+          "start working"
+        ],
+        "antonyms": [
+          "procrastinate",
+          "waste time",
+          "delay"
+        ],
+        "seeAlso": [
+          "business discussion",
+          "focus",
+          "priority tasks"
+        ],
         "notes": [
           {
             "enNote": "This phrase is commonly used to indicate that it's time to stop small talk or distractions and begin the main, serious part of a conversation or activity.",
@@ -1033,8 +1401,15 @@
             "ptExample": "O gerente trabalhou duro para obter a aprovação dos envolvidos para a nova iniciativa."
           }
         ],
-        "synonyms": ["gain support", "win approval", "get agreement"],
-        "antonyms": ["face opposition", "be rejected"]
+        "synonyms": [
+          "gain support",
+          "win approval",
+          "get agreement"
+        ],
+        "antonyms": [
+          "face opposition",
+          "be rejected"
+        ]
       },
       {
         "word": "get right on something",
@@ -1051,8 +1426,16 @@
             "ptExample": "Precisamos começar este projeto imediatamente para cumprir o prazo."
           }
         ],
-        "synonyms": ["get started", "tackle", "dive into"],
-        "antonyms": ["delay", "procrastinate", "put off"],
+        "synonyms": [
+          "get started",
+          "tackle",
+          "dive into"
+        ],
+        "antonyms": [
+          "delay",
+          "procrastinate",
+          "put off"
+        ],
         "notes": [
           {
             "enNote": "This idiom emphasizes urgency and prioritization, suggesting that the task at hand should be dealt with right away.",
@@ -1075,8 +1458,16 @@
             "ptExample": "Pare de resistir à mudança e se atualize — é assim que as coisas funcionam agora."
           }
         ],
-        "synonyms": ["get on board", "get in line", "accept the reality"],
-        "antonyms": ["resist change", "be left behind", "not adapt"],
+        "synonyms": [
+          "get on board",
+          "get in line",
+          "accept the reality"
+        ],
+        "antonyms": [
+          "resist change",
+          "be left behind",
+          "not adapt"
+        ],
         "notes": [
           {
             "note": "This phrase is often used to encourage someone to adapt to new ideas, technologies, or approaches."
@@ -1101,8 +1492,16 @@
             "ptExample": "Não importa quão difícil seja, ela sempre encontra uma maneira de realizar a tarefa."
           }
         ],
-        "synonyms": ["accomplish the task", "make it happen", "see it through"],
-        "antonyms": ["fail to complete", "leave unfinished", "fall short"],
+        "synonyms": [
+          "accomplish the task",
+          "make it happen",
+          "see it through"
+        ],
+        "antonyms": [
+          "fail to complete",
+          "leave unfinished",
+          "fall short"
+        ],
         "notes": [
           {
             "enNote": "This phrase emphasizes determination and reliability, often in professional or practical contexts."
@@ -1128,7 +1527,11 @@
           "stir up interest",
           "spark attention"
         ],
-        "antonyms": ["go unnoticed", "lack interest", "be ignored"],
+        "antonyms": [
+          "go unnoticed",
+          "lack interest",
+          "be ignored"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in marketing and media to describe how something quickly becomes a topic of conversation."
@@ -1152,7 +1555,7 @@
       },
       {
         "word": "gene",
-        "phonetics": "dʒiːn",
+        "phonetics": "/dʒiːn/",
         "partOfSpeech": "noun",
         "enDefinition": "a unit of heredity in a living organism, typically a segment of DNA or RNA, that determines specific traits or functions",
         "ptDefinition": "uma unidade de hereditariedade em um organismo vivo, tipicamente um segmento de DNA ou RNA, que determina características ou funções específicas",
@@ -1170,9 +1573,19 @@
             "ptExample": "Os genes são transmitidos dos pais para seus descendentes."
           }
         ],
-        "synonyms": ["hereditary unit", "DNA segment", "genetic material"],
-        "antonyms": ["non-genetic factor"],
-        "seeAlso": ["genetics", "genome", "chromosome"],
+        "synonyms": [
+          "hereditary unit",
+          "DNA segment",
+          "genetic material"
+        ],
+        "antonyms": [
+          "non-genetic factor"
+        ],
+        "seeAlso": [
+          "genetics",
+          "genome",
+          "chromosome"
+        ],
         "notes": [
           {
             "enNote": "Genes play a fundamental role in the inheritance of traits and biological diversity.",
@@ -1206,32 +1619,6 @@
         ]
       },
       {
-        "word": "get to the bottom of something",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to find out the real cause or reason for something, often by thoroughly investigating",
-        "ptDefinition": "descobrir a verdadeira causa ou razão de algo, geralmente por meio de uma investigação detalhada",
-        "examples": [
-          {
-            "enExample": "The manager is determined to get to the bottom of the issue with the delayed shipments.",
-            "ptExample": "O gerente está determinado a descobrir a causa do problema com os atrasos nas entregas."
-          },
-          {
-            "enExample": "We need to get to the bottom of why sales have been declining over the past few months.",
-            "ptExample": "Precisamos entender de fato por que as vendas têm diminuído nos últimos meses."
-          }
-        ],
-        "synonyms": ["investigate", "uncover", "figure out"],
-        "antonyms": ["ignore", "neglect", "overlook"],
-        "notes": [
-          {
-            "enNote": "This idiom is often used in problem-solving contexts where understanding the root cause is essential."
-          },
-          {
-            "ptNote": "Este idiom é frequentemente usado em contextos de resolução de problemas, onde entender a causa raiz é essencial."
-          }
-        ]
-      },
-      {
         "word": "get wind of",
         "partOfSpeech": "idiom",
         "enDefinition": "to find out about something, often sensitive information",
@@ -1245,7 +1632,7 @@
       },
       {
         "word": "give a run for one's money",
-        "phonetics": "",
+        "phonetics": "/ɡɪv ə ˌrʌn fər wʌnz ˈmʌn.i/",
         "partOfSpeech": "idiom",
         "enDefinition": "to challenge someone, providing strong competition or resistance; to make it difficult for someone to succeed or achieve something easily",
         "ptDefinition": "desafiar alguém, proporcionando forte competição ou resistência; dificultar para que alguém alcance algo facilmente",
@@ -1259,9 +1646,20 @@
             "ptExample": "Se você contratá-la, ela vai dar trabalho para todos os outros funcionários."
           }
         ],
-        "synonyms": ["challenge", "compete with", "rival"],
-        "antonyms": ["yield", "concede", "surrender"],
-        "seeAlso": ["give someone a hard time", "hold one's own"]
+        "synonyms": [
+          "challenge",
+          "compete with",
+          "rival"
+        ],
+        "antonyms": [
+          "yield",
+          "concede",
+          "surrender"
+        ],
+        "seeAlso": [
+          "give someone a hard time",
+          "hold one's own"
+        ]
       },
       {
         "word": "give it one's best shot",
@@ -1282,9 +1680,20 @@
             "ptExample": "Não tenho certeza se consigo fazer, mas vou dar o meu melhor."
           }
         ],
-        "synonyms": ["try hard", "give one's all", "do one's best"],
-        "antonyms": ["give up", "half-hearted attempt", "slack off"],
-        "seeAlso": ["put in effort", "give one's all"],
+        "synonyms": [
+          "try hard",
+          "give one's all",
+          "do one's best"
+        ],
+        "antonyms": [
+          "give up",
+          "half-hearted attempt",
+          "slack off"
+        ],
+        "seeAlso": [
+          "put in effort",
+          "give one's all"
+        ],
         "notes": [
           {
             "enNote": "This idiom emphasizes putting in maximum effort, regardless of the outcome.",
@@ -1307,9 +1716,20 @@
             "ptExample": "Assim que recebermos o sinal verde do conselho, podemos prosseguir com a construção."
           }
         ],
-        "synonyms": ["approve", "authorize", "permit"],
-        "antonyms": ["deny", "block", "refuse"],
-        "seeAlso": ["give the go-ahead", "grant permission"]
+        "synonyms": [
+          "approve",
+          "authorize",
+          "permit"
+        ],
+        "antonyms": [
+          "deny",
+          "block",
+          "refuse"
+        ],
+        "seeAlso": [
+          "give the go-ahead",
+          "grant permission"
+        ]
       },
       {
         "word": "good",
@@ -1368,8 +1788,16 @@
             "ptExample": "Foi uma boa decisão adiar o evento até o tempo melhorar."
           }
         ],
-        "synonyms": ["wise decision", "smart move", "good judgment"],
-        "antonyms": ["bad decision", "poor judgment", "mistake"],
+        "synonyms": [
+          "wise decision",
+          "smart move",
+          "good judgment"
+        ],
+        "antonyms": [
+          "bad decision",
+          "poor judgment",
+          "mistake"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to praise someone for making a smart or appropriate choice.",
@@ -1397,7 +1825,11 @@
           "go the extra mile",
           "spare no expense"
         ],
-        "antonyms": ["hold back", "take it easy", "go easy"],
+        "antonyms": [
+          "hold back",
+          "take it easy",
+          "go easy"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe situations where someone is fully committed to achieving a goal.",
@@ -1438,7 +1870,10 @@
           "creative advertising",
           "grassroots marketing"
         ],
-        "antonyms": ["traditional marketing", "conventional advertising"],
+        "antonyms": [
+          "traditional marketing",
+          "conventional advertising"
+        ],
         "seeAlso": "",
         "notes": [
           {
@@ -1455,8 +1890,14 @@
         "enDefinition": "to believe someone when there is not enough evidence against them",
         "ptDefinition": "acreditar na pessoa quando não há provas suficientes contra ela",
         "examples": [
-          { "enExample": "I'll give him the benefit of the doubt this time.", "ptExample": "Vou dar a ele o benefício da dúvida desta vez." },
-          { "enExample": "She was late, but let's give her the benefit of the doubt.", "ptExample": "Ela se atrasou, mas vamos presumir que teve um bom motivo." }
+          {
+            "enExample": "I'll give him the benefit of the doubt this time.",
+            "ptExample": "Vou dar a ele o benefício da dúvida desta vez."
+          },
+          {
+            "enExample": "She was late, but let's give her the benefit of the doubt.",
+            "ptExample": "Ela se atrasou, mas vamos presumir que teve um bom motivo."
+          }
         ]
       }
     ]
@@ -1512,45 +1953,112 @@
             "ptExample": "Recebemos autorização para começar o projeto na segunda-feira."
           }
         ],
-        "seeAlso": ["go ahead"]
+        "seeAlso": [
+          "go ahead"
+        ]
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "going forward", "partOfSpeech": "adverbial phrase", "enDefinition": "From this point onward.", "ptDefinition": "Daqui para frente." }
+      {
+        "word": "going forward",
+        "partOfSpeech": "adverbial phrase",
+        "enDefinition": "From this point onward.",
+        "ptDefinition": "Daqui para frente."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "good fit", "partOfSpeech": "noun phrase", "enDefinition": "A person or thing that is well suited to a role or situation.", "ptDefinition": "Pessoa ou coisa adequada a uma função ou situação." },
-    { "word": "opportunities for growth", "partOfSpeech": "noun phrase", "enDefinition": "Chances to develop professionally or take on greater responsibility.", "ptDefinition": "Oportunidades de desenvolvimento profissional ou de assumir mais responsabilidades." }
-  ] }
-,
-  { "definitions": [
-    { "word": "give notice", "partOfSpeech": "verb phrase", "enDefinition": "To formally tell an employer that you are leaving your job.", "ptDefinition": "Informar formalmente ao empregador que você vai deixar o emprego." },
-    { "word": "ground floor", "partOfSpeech": "idiom", "enDefinition": "The earliest stage of a project or business, when it is being started.", "ptDefinition": "A fase inicial de um projeto ou negócio." }
-  ] }
-,
-  { "definitions": [
-    { "word": "gaining traction", "partOfSpeech": "idiom", "enDefinition": "Beginning to become successful or accepted.", "ptDefinition": "Começando a alcançar sucesso ou aceitação." },
-    { "word": "generate awareness", "partOfSpeech": "verb phrase", "enDefinition": "To make more people know about a product, issue, or idea.", "ptDefinition": "Fazer mais pessoas conhecerem um produto, assunto ou ideia." }
-  ] }
-,
-  { "definitions": [
-    { "word": "get in on the act", "partOfSpeech": "idiom", "enDefinition": "To become involved in an activity or opportunity.", "ptDefinition": "Participar de uma atividade ou oportunidade." }
-  ] }
-,
-  { "definitions": [
-    { "word": "great lengths", "partOfSpeech": "noun phrase", "enDefinition": "A lot of effort or extreme measures.", "ptDefinition": "Muito esforço ou medidas extremas." },
-    { "word": "grounds that", "partOfSpeech": "noun phrase", "enDefinition": "The reasons or basis for an argument or legal action.", "ptDefinition": "Os motivos ou fundamentos de um argumento ou ação judicial." }
-  ] }
-,
-  { "definitions": [
-    { "word": "go up against", "partOfSpeech": "phrasal verb", "enDefinition": "To compete against someone or something.", "ptDefinition": "Competir contra alguém ou algo." },
-    { "word": "grab a slice of the market", "partOfSpeech": "idiom", "enDefinition": "To gain part of the customers or sales in a market.", "ptDefinition": "Conquistar parte dos clientes ou das vendas de um mercado." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "good fit",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A person or thing that is well suited to a role or situation.",
+        "ptDefinition": "Pessoa ou coisa adequada a uma função ou situação."
+      },
+      {
+        "word": "opportunities for growth",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "Chances to develop professionally or take on greater responsibility.",
+        "ptDefinition": "Oportunidades de desenvolvimento profissional ou de assumir mais responsabilidades."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "give notice",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To formally tell an employer that you are leaving your job.",
+        "ptDefinition": "Informar formalmente ao empregador que você vai deixar o emprego."
+      },
+      {
+        "word": "ground floor",
+        "partOfSpeech": "idiom",
+        "enDefinition": "The earliest stage of a project or business, when it is being started.",
+        "ptDefinition": "A fase inicial de um projeto ou negócio."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "gaining traction",
+        "partOfSpeech": "idiom",
+        "enDefinition": "Beginning to become successful or accepted.",
+        "ptDefinition": "Começando a alcançar sucesso ou aceitação."
+      },
+      {
+        "word": "generate awareness",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To make more people know about a product, issue, or idea.",
+        "ptDefinition": "Fazer mais pessoas conhecerem um produto, assunto ou ideia."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "get in on the act",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To become involved in an activity or opportunity.",
+        "ptDefinition": "Participar de uma atividade ou oportunidade."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "great lengths",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A lot of effort or extreme measures.",
+        "ptDefinition": "Muito esforço ou medidas extremas."
+      },
+      {
+        "word": "grounds that",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "The reasons or basis for an argument or legal action.",
+        "ptDefinition": "Os motivos ou fundamentos de um argumento ou ação judicial."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "go up against",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "To compete against someone or something.",
+        "ptDefinition": "Competir contra alguém ou algo."
+      },
+      {
+        "word": "grab a slice of the market",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To gain part of the customers or sales in a market.",
+        "ptDefinition": "Conquistar parte dos clientes ou das vendas de um mercado."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -1620,7 +2128,9 @@
             "ptExample": "Posso abrir a janela? Claro, pode abrir."
           }
         ],
-        "seeAlso": ["get the go-ahead"]
+        "seeAlso": [
+          "get the go-ahead"
+        ]
       },
       {
         "word": "get rid of",

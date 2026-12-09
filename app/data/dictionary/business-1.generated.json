@@ -581,31 +581,6 @@
         ]
       },
       {
-        "word": "can't afford to",
-        "partOfSpeech": "modal verb phrase",
-        "enDefinition": "to not have enough money or resources to do something; to not be able to risk or allow something to happen, often due to serious consequences or limitations",
-        "ptDefinition": "não ter dinheiro ou recursos suficientes para fazer algo; não poder correr o risco ou permitir que algo aconteça, frequentemente por causa de consequências sérias ou limitações",
-        "examples": [
-          {
-            "enExample": "I can’t afford to buy a new car right now.",
-            "ptExample": "Eu não posso comprar um carro novo agora."
-          },
-          {
-            "enExample": "She can’t afford to take a vacation this year.",
-            "ptExample": "Ela não pode tirar férias este ano."
-          },
-          {
-            "enExample": "She can’t afford to lose this client.",
-            "ptExample": "Ela não pode se dar ao luxo de perder este cliente."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 22."
-          }
-        ]
-      },
-      {
         "word": "carved out a niche",
         "partOfSpeech": "idiom",
         "enDefinition": "created a specialized and successful position",
@@ -902,27 +877,6 @@
         ]
       },
       {
-        "word": "cutting it a little close",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to leave very little time or margin for error when completing a task or reaching a deadline",
-        "ptDefinition": "deixar muito pouco tempo ou margem para erros ao concluir uma tarefa ou cumprir um prazo",
-        "examples": [
-          {
-            "enExample": "We’re cutting it a little close, but I think we’ll finish the project on time.",
-            "ptExample": "Estamos no limite, mas acho que vamos terminar o projeto a tempo."
-          },
-          {
-            "enExample": "If we don’t leave now, we’ll be cutting it too close to catch the train.",
-            "ptExample": "Se não sairmos agora, vamos arriscar perder o trem por pouco."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 4."
-          }
-        ]
-      },
-      {
         "word": "did a 180",
         "partOfSpeech": "idiom",
         "enDefinition": "changed completely in the opposite direction",
@@ -960,65 +914,23 @@
         ]
       },
       {
-        "word": "don't push your luck",
-        "partOfSpeech": "idiom",
-        "enDefinition": "a warning not to take unnecessary risks or rely too much on good fortune",
-        "ptDefinition": "um aviso para não correr riscos desnecessários ou depender demais da sorte",
-        "examples": [
-          {
-            "enExample": "You’ve already won twice today, don’t push your luck.",
-            "ptExample": "Você já ganhou duas vezes hoje, não force a sorte."
-          },
-          {
-            "enExample": "I fixed the car, but don’t push your luck by driving too fast.",
-            "ptExample": "Eu consertei o carro, mas não force a sorte dirigindo rápido demais."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 26."
-          }
-        ]
-      },
-      {
         "word": "don't see eye-to-eye",
         "partOfSpeech": "idiom",
         "enDefinition": "do not agree",
-        "ptDefinition": "de nada; não há de quê; usado como resposta educada quando alguém agradece",
+        "ptDefinition": "não concordar; ter opiniões diferentes",
         "examples": [
           {
-            "enExample": "“Thanks for helping me with my homework.” — “Don’t mention it.”",
-            "ptExample": "“Obrigado por me ajudar com a lição.” — “De nada.”"
+            "enExample": "My boss and I don’t see eye-to-eye on the new schedule.",
+            "ptExample": "Meu chefe e eu não concordamos sobre o novo horário."
           },
           {
-            "enExample": "“I really appreciate your help.” — “Don’t mention it, happy to help.”",
-            "ptExample": "“Eu realmente agradeço sua ajuda.” — “Não há de quê, foi um prazer ajudar.”"
+            "enExample": "They don’t see eye-to-eye about the budget.",
+            "ptExample": "Eles não concordam sobre o orçamento."
           }
         ],
         "notes": [
           {
             "enNote": "Used in Business 1, Lesson 12, Lesson 16."
-          }
-        ]
-      },
-      {
-        "word": "don't waste your breath",
-        "partOfSpeech": "idiom",
-        "enDefinition": "used to tell someone not to bother trying to persuade or explain something to someone else because it will have no effect",
-        "ptDefinition": "usado para dizer a alguém que não adianta tentar convencer ou explicar algo para outra pessoa porque não terá efeito",
-        "examples": [
-          {
-            "enExample": "Don’t waste your breath trying to change his mind—he never listens.",
-            "ptExample": "Não perca seu tempo tentando convencê-lo — ele nunca escuta."
-          },
-          {
-            "enExample": "She told me not to waste my breath arguing with the manager.",
-            "ptExample": "Ela me disse para não perder tempo discutindo com o gerente."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 17."
           }
         ]
       },
@@ -1310,9 +1222,9 @@
       },
       {
         "word": "figure",
-        "partOfSpeech": "idiom",
+        "partOfSpeech": "noun",
         "enDefinition": "a number or amount, especially one used in business calculations",
-        "ptDefinition": "estimativa aproximada; valor aproximado, não exato",
+        "ptDefinition": "número; valor; cifra",
         "examples": [
           {
             "enExample": "Can you give me a ballpark figure for the total cost?",
@@ -1726,7 +1638,7 @@
       {
         "word": "give it our best shot",
         "partOfSpeech": "idiom",
-        "enDefinition": "To try something.",
+        "enDefinition": "to make the greatest effort we can",
         "ptDefinition": "tentar o máximo possível ou dar o melhor de si para ter sucesso",
         "notes": [
           {
@@ -1735,7 +1647,12 @@
         ],
         "examples": [
           {
-            "enExample": "Let’s roll up our sleeves and give it our best shot. Nothing ventured, nothing gained."
+            "enExample": "We may not win, but let’s give it our best shot.",
+            "ptExample": "Talvez não vençamos, mas vamos dar o nosso melhor."
+          },
+          {
+            "enExample": "The team gave it their best shot.",
+            "ptExample": "A equipe deu o seu melhor."
           }
         ]
       },
@@ -1985,16 +1902,16 @@
       {
         "word": "great new products to market",
         "partOfSpeech": "idiom",
-        "enDefinition": "successful new products available for sale",
-        "ptDefinition": "lançar ou introduzir um novo produto ou serviço para venda ao público",
+        "enDefinition": "to launch or introduce successful new products for sale",
+        "ptDefinition": "lançar ou introduzir novos produtos de sucesso para venda",
         "examples": [
           {
-            "enExample": "The company worked hard to bring their new smartphone to the market before the holiday season.",
-            "ptExample": "A empresa trabalhou arduamente para lançar seu novo smartphone no mercado antes da temporada de festas."
+            "enExample": "The company brought great new products to market this year.",
+            "ptExample": "A empresa lançou novos produtos de sucesso este ano."
           },
           {
-            "enExample": "They are planning to bring a line of eco-friendly products to the market next year.",
-            "ptExample": "Eles estão planejando lançar uma linha de produtos ecológicos no mercado no próximo ano."
+            "enExample": "They plan to bring great new products to market next quarter.",
+            "ptExample": "Eles planejam lançar novos produtos de sucesso no próximo trimestre."
           }
         ],
         "notes": [
@@ -2080,7 +1997,7 @@
       },
       {
         "word": "he does have issues",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "phrase",
         "enDefinition": "he has personal or behavioral problems",
         "ptDefinition": "ele tem problemas de comportamento",
         "notes": [
@@ -2254,27 +2171,6 @@
         ]
       },
       {
-        "word": "i don't know whether i'm coming or going",
-        "partOfSpeech": "idiom / expression",
-        "enDefinition": "used to say that you're very confused or overwhelmed, often because of being very busy or stressed",
-        "ptDefinition": "usado para dizer que você está muito confuso ou sobrecarregado, geralmente por estar muito ocupado ou estressado",
-        "examples": [
-          {
-            "enExample": "There’s so much going on at work—I don’t know whether I’m coming or going.",
-            "ptExample": "Tem tanta coisa acontecendo no trabalho que eu não sei se estou indo ou vindo."
-          },
-          {
-            "enExample": "After moving to a new city and starting a new job, she didn’t know whether she was coming or going.",
-            "ptExample": "Depois de se mudar para uma nova cidade e começar um novo emprego, ela não sabia se estava indo ou vindo."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 21."
-          }
-        ]
-      },
-      {
         "word": "i hear what you're saying",
         "partOfSpeech": "idiom",
         "enDefinition": "I understand your point",
@@ -2336,15 +2232,15 @@
         "word": "it's a deal",
         "partOfSpeech": "idiom",
         "enDefinition": "I accept the agreement",
-        "ptDefinition": "uma pergunta usada para pedir explicação ou esclarecimento sobre uma situação, evento ou comportamento de alguém; também pode expressar curiosidade, confusão ou ceticismo",
+        "ptDefinition": "aceito o acordo; está fechado",
         "examples": [
           {
-            "enExample": "What’s the deal with all the noise next door?",
-            "ptExample": "Qual é o motivo de tanto barulho ao lado?"
+            "enExample": "“I’ll give you ten percent off.” — “It’s a deal!”",
+            "ptExample": "“Eu te dou dez por cento de desconto.” — “Está fechado!”"
           },
           {
-            "enExample": "You’ve been acting strange lately — what’s the deal?",
-            "ptExample": "Você tem agido estranho ultimamente—o que está acontecendo?"
+            "enExample": "We shook hands and said, “It’s a deal.”",
+            "ptExample": "Apertamos as mãos e dissemos: “Está fechado.”"
           }
         ],
         "notes": [
@@ -2376,7 +2272,7 @@
       },
       {
         "word": "it's time for a reality check",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "phrase",
         "enDefinition": "it is time to consider the situation realistically",
         "ptDefinition": "um momento ou evento que força alguém a reconhecer a realidade de uma situação, especialmente quando suas expectativas são irreais",
         "examples": [
@@ -2409,23 +2305,6 @@
         "notes": [
           {
             "enNote": "Used in Business 1, Lesson 12."
-          }
-        ]
-      },
-      {
-        "word": "just for the record",
-        "partOfSpeech": "idiom",
-        "enDefinition": "let me make my opinion clear",
-        "ptDefinition": "usado para esclarecer ou enfatizar um fato, geralmente para evitar mal-entendidos",
-        "examples": [
-          {
-            "enExample": "I know that everybody else likes the idea of using a bear for a mascot, but, just for the record, I think it’s a lousy idea.",
-            "ptExample": "Eu sei que todo mundo gosta da ideia de usar um urso como mascote, mas, só para constar, acho que é uma péssima ideia."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 4."
           }
         ]
       },
@@ -2600,7 +2479,7 @@
       {
         "word": "kicked off",
         "partOfSpeech": "phrasal verb",
-        "enDefinition": "to begin or start something, such as an event or activityt",
+        "enDefinition": "to begin or start something, such as an event or activity",
         "ptDefinition": "começar ou iniciar algo, como um evento ou atividade",
         "examples": [
           {
@@ -2622,11 +2501,15 @@
         "word": "killing me",
         "partOfSpeech": "idiom",
         "enDefinition": "causing me severe pain or distress",
-        "ptDefinition": "ganhar muito dinheiro",
+        "ptDefinition": "me causando dor ou sofrimento intenso",
         "examples": [
           {
-            "enExample": "Suzanne made a killing on her Google stock and retired at 40.",
-            "ptExample": "Suzanne ganhou uma fortuna com suas ações do Google e se aposentou aos 40 anos."
+            "enExample": "My back is killing me after the move.",
+            "ptExample": "Minhas costas estão me matando depois da mudança."
+          },
+          {
+            "enExample": "This headache is killing me.",
+            "ptExample": "Esta dor de cabeça está me matando."
           }
         ],
         "notes": [
@@ -2695,7 +2578,7 @@
       },
       {
         "word": "kudos to",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "phrase",
         "enDefinition": "praise, recognition, or respect given for an achievement or good work",
         "ptDefinition": "elogios, reconhecimento ou respeito dado por uma conquista ou bom trabalho",
         "examples": [
@@ -2880,45 +2763,20 @@
         "word": "let's run with it",
         "partOfSpeech": "idiom / phrasal expression",
         "enDefinition": "let's accept the idea and proceed with it",
-        "ptDefinition": "usado para dizer a alguém que aceite uma verdade desagradável ou difícil; reconhecer a realidade mesmo que seja desconfortável",
+        "ptDefinition": "vamos aceitar a ideia e seguir com ela",
         "examples": [
           {
-            "enExample": "Face it, you’re never going to finish that project on time.",
-            "ptExample": "Admita, você nunca vai terminar esse projeto a tempo."
+            "enExample": "The plan sounds good. Let’s run with it.",
+            "ptExample": "O plano parece bom. Vamos seguir com ele."
           },
           {
-            "enExample": "We have to face it — our plan just didn’t work.",
-            "ptExample": "Temos que encarar — nosso plano simplesmente não funcionou."
-          },
-          {
-            "enExample": "Face it, she’s not coming back.",
-            "ptExample": "Aceite, ela não vai voltar."
+            "enExample": "We liked the idea, so we decided to run with it.",
+            "ptExample": "Gostamos da ideia, então decidimos seguir com ela."
           }
         ],
         "notes": [
           {
             "enNote": "Used in Business 1, Lesson 3."
-          }
-        ]
-      },
-      {
-        "word": "likely story. i wasn't born yesterday",
-        "partOfSpeech": "idiom",
-        "enDefinition": "used to say that you're not easily fooled because you're not naive or inexperienced",
-        "ptDefinition": "usado para dizer que você não é facilmente enganado porque não é ingênuo ou inexperiente",
-        "examples": [
-          {
-            "enExample": "You expect me to believe that? I wasn’t born yesterday.",
-            "ptExample": "Você espera que eu acredite nisso? Eu não nasci ontem."
-          },
-          {
-            "enExample": "Don’t try to trick me – I wasn’t born yesterday.",
-            "ptExample": "Não tente me enganar – eu não nasci ontem."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 20."
           }
         ]
       },
@@ -3073,16 +2931,16 @@
       {
         "word": "make heads or tails of",
         "partOfSpeech": "idiom",
-        "enDefinition": "understand",
-        "ptDefinition": "não conseguir entender algo de jeito nenhum",
+        "enDefinition": "to be able to understand something (usually used in the negative)",
+        "ptDefinition": "conseguir entender algo (geralmente usado na negativa)",
         "examples": [
           {
             "enExample": "I couldn’t make heads or tails of the instructions.",
-            "ptExample": "Eu não consegui entender as instruções de jeito nenhum."
+            "ptExample": "Não consegui entender as instruções de jeito nenhum."
           },
           {
             "enExample": "She wasn’t able to make heads or tails of the confusing report.",
-            "ptExample": "Ela não conseguiu entender o relatório confuso."
+            "ptExample": "Ela não conseguiu entender o relatório confuso de jeito nenhum."
           }
         ],
         "notes": [
@@ -3094,7 +2952,7 @@
       {
         "word": "make you an offer",
         "partOfSpeech": "verb phrase",
-        "enDefinition": "to propose a price or terms for buying or agreeing on something; fazer uma proposta",
+        "enDefinition": "to propose a price or terms for buying or agreeing on something",
         "ptDefinition": "propor um preço ou condições para comprar ou concordar com algo",
         "examples": [
           {
@@ -3295,12 +3153,16 @@
       {
         "word": "not jump the gun",
         "partOfSpeech": "idiom",
-        "enDefinition": "to do something too soon, especially without thinking carefully about it",
-        "ptDefinition": "agir precipitadamente",
+        "enDefinition": "to not do something too soon, especially without thinking carefully",
+        "ptDefinition": "não agir precipitadamente; não se apressar",
         "examples": [
           {
-            "enExample": "They’ve only just met - isn’t it jumping the gun to be talking about marriage already?",
-            "ptExample": "Eles acabaram de se conhecer - não é precipitado já estarem falando sobre casamento?"
+            "enExample": "Let’s not jump the gun; we still need more information.",
+            "ptExample": "Não vamos nos precipitar; ainda precisamos de mais informações."
+          },
+          {
+            "enExample": "Don’t jump the gun before the contract is signed.",
+            "ptExample": "Não se precipite antes de o contrato ser assinado."
           }
         ],
         "notes": [
@@ -3343,7 +3205,7 @@
       },
       {
         "word": "on board with",
-        "partOfSpeech": "adjective,",
+        "partOfSpeech": "adjective / preposition",
         "enDefinition": "1. being a member of a team or group 2. to agree or support a plan or idea.",
         "ptDefinition": "1. ser membro de uma equipe ou grupo 2. concordar ou apoiar um plano ou ideia.",
         "examples": [
@@ -3880,13 +3742,17 @@
       },
       {
         "word": "put our minds to it",
-        "partOfSpeech": "irregular verb",
+        "partOfSpeech": "idiom",
         "enDefinition": "focus our effort and determination on it",
-        "ptDefinition": "mover ou colocar algo em uma posição ou local específico",
+        "ptDefinition": "concentrar nosso esforço e determinação nisso",
         "examples": [
           {
-            "enExample": "Can you put the book on the table?",
-            "ptExample": "Você pode colocar o livro na mesa?"
+            "enExample": "If we put our minds to it, we can finish by Friday.",
+            "ptExample": "Se nos concentrarmos, podemos terminar até sexta-feira."
+          },
+          {
+            "enExample": "We put our minds to it and solved the problem.",
+            "ptExample": "Concentramo-nos e resolvemos o problema."
           }
         ],
         "notes": [
@@ -3897,13 +3763,17 @@
       },
       {
         "word": "put your mind to it",
-        "partOfSpeech": "irregular verb",
-        "enDefinition": "to move or place something in a particular position or location",
-        "ptDefinition": "mover ou colocar algo em uma posição ou local específico",
+        "partOfSpeech": "idiom",
+        "enDefinition": "to focus your effort and determination on something",
+        "ptDefinition": "concentrar seu esforço e determinação em algo",
         "examples": [
           {
-            "enExample": "Can you put the book on the table?",
-            "ptExample": "Você pode colocar o livro na mesa?"
+            "enExample": "You can do anything if you put your mind to it.",
+            "ptExample": "Você pode fazer qualquer coisa se se dedicar a isso."
+          },
+          {
+            "enExample": "She put her mind to it and passed the exam.",
+            "ptExample": "Ela se dedicou e passou no exame."
           }
         ],
         "notes": [
@@ -3977,7 +3847,7 @@
       },
       {
         "word": "review our offer",
-        "partOfSpeech": "noun phrase",
+        "partOfSpeech": "verb phrase",
         "enDefinition": "to carefully examine a proposal or offer before making a decision",
         "ptDefinition": "analisar cuidadosamente uma proposta antes de tomar uma decisão",
         "examples": [
@@ -3998,7 +3868,7 @@
       },
       {
         "word": "review your offer",
-        "partOfSpeech": "noun phrase",
+        "partOfSpeech": "verb phrase",
         "enDefinition": "to carefully examine a proposal or offer before making a decision",
         "ptDefinition": "analisar cuidadosamente uma proposta antes de tomar uma decisão",
         "examples": [
@@ -4129,15 +3999,15 @@
         "word": "run some ideas by",
         "partOfSpeech": "idiom",
         "enDefinition": "present some ideas to someone for feedback",
-        "ptDefinition": "pegar uma ideia e desenvolvê-la, geralmente com entusiasmo e energia, ou seguir com ela sem hesitação",
+        "ptDefinition": "apresentar algumas ideias a alguém para receber feedback",
         "examples": [
           {
-            "enExample": "Once the team heard the new proposal, they were eager to run with the idea and start working on it right away.",
-            "ptExample": "Assim que a equipe ouviu a nova proposta, ficaram animados para desenvolver a ideia e começar a trabalhar nela imediatamente."
+            "enExample": "Let me run some ideas by you before the meeting.",
+            "ptExample": "Deixe-me apresentar algumas ideias a você antes da reunião."
           },
           {
-            "enExample": "She came up with a creative concept, and we decided to run with the idea for our next marketing campaign.",
-            "ptExample": "Ela teve uma ideia criativa, e decidimos desenvolvê-la para nossa próxima campanha de marketing."
+            "enExample": "She ran some ideas by her manager.",
+            "ptExample": "Ela apresentou algumas ideias ao gerente."
           }
         ],
         "notes": [
@@ -4190,17 +4060,17 @@
       },
       {
         "word": "running in place",
-        "partOfSpeech": "phrasal verb",
+        "partOfSpeech": "idiom",
         "enDefinition": "working without making progress",
-        "ptDefinition": "estabelecer ou implementar algo, como um sistema, regra ou medida",
+        "ptDefinition": "trabalhar sem fazer progresso",
         "examples": [
           {
-            "enExample": "The new safety measures were put in place after the accident.",
-            "ptExample": "As novas medidas de segurança foram implementadas após o acidente."
+            "enExample": "The team is working hard but running in place.",
+            "ptExample": "A equipe está trabalhando duro, mas sem sair do lugar."
           },
           {
-            "enExample": "She put him in his place after he interrupted her presentation.",
-            "ptExample": "Ela colocou ele no lugar dele depois que ele a interrompeu na apresentação."
+            "enExample": "Without new clients, the business is just running in place.",
+            "ptExample": "Sem novos clientes, o negócio está apenas girando em falso."
           }
         ],
         "notes": [
@@ -4538,7 +4408,7 @@
       },
       {
         "word": "stand my ground",
-        "partOfSpeech": "noun phrase",
+        "partOfSpeech": "idiom",
         "enDefinition": "refuse to change my position",
         "ptDefinition": "recusar-se a mudar de posição, opinião ou decisão mesmo diante de oposição",
         "notes": [
@@ -4554,9 +4424,9 @@
       },
       {
         "word": "stand your ground",
-        "partOfSpeech": "noun phrase",
-        "enDefinition": "The reasons or basis for an argument or legal action.",
-        "ptDefinition": "recusar-se a mudar de posição, opinião ou decisão mesmo diante de oposição",
+        "partOfSpeech": "idiom",
+        "enDefinition": "to refuse to change your position or opinion even when others oppose you",
+        "ptDefinition": "recusar-se a mudar de posição ou opinião mesmo diante de oposição",
         "notes": [
           {
             "enNote": "Used in Business 1, Lesson 30."
@@ -4564,7 +4434,12 @@
         ],
         "examples": [
           {
-            "enExample": "If you stand your ground regarding the salary, we’re not going to be able to reach an agreement."
+            "enExample": "She stood her ground during the negotiation.",
+            "ptExample": "Ela manteve sua posição durante a negociação."
+          },
+          {
+            "enExample": "If you stand your ground, they may accept your terms.",
+            "ptExample": "Se você mantiver sua posição, eles podem aceitar seus termos."
           }
         ]
       },
@@ -4978,27 +4853,6 @@
         ]
       },
       {
-        "word": "there's something going around",
-        "partOfSpeech": "idiom / expression",
-        "enDefinition": "an illness or problem that is spreading among people",
-        "ptDefinition": "uma doença ou problema que está se espalhando entre as pessoas",
-        "examples": [
-          {
-            "enExample": "I think there’s something going around because several people at work are sick.",
-            "ptExample": "Eu acho que tem alguma coisa rolando porque várias pessoas no trabalho estão doentes."
-          },
-          {
-            "enExample": "There’s something going around that’s making everyone tired.",
-            "ptExample": "Está circulando algo que está deixando todo mundo cansado."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 22."
-          }
-        ]
-      },
-      {
         "word": "thinking outside the box",
         "partOfSpeech": "idiom",
         "enDefinition": "to think creatively and consider ideas that are not confined by traditional or conventional boundaries",
@@ -5016,39 +4870,18 @@
         ]
       },
       {
-        "word": "throw cold water on",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to discourage or dampen enthusiasm, ideas, or plans, often by highlighting potential problems or obstacles",
-        "ptDefinition": "desanimar ou esfriar o entusiasmo de alguém, geralmente ao apontar dificuldades ou problemas que podem surgir",
-        "examples": [
-          {
-            "enExample": "While some team members were excited about the new project, one manager threw cold water on it by pointing out the risks.",
-            "ptExample": "Embora alguns membros da equipe estivessem empolgados com o novo projeto, um gerente acabou desmotivando a todos ao destacar os riscos envolvidos."
-          },
-          {
-            "enExample": "It’s important to consider feedback, but you don’t want to throw cold water on every new idea.",
-            "ptExample": "É importante levar em conta o feedback, mas não se deve desmotivar todas as novas ideias que surgem."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ]
-      },
-      {
         "word": "throw that in at no extra charge",
         "partOfSpeech": "idiom",
-        "enDefinition": "without requiring additional payment; free of extra cost",
-        "ptDefinition": "sem custo adicional; gratuitamente",
+        "enDefinition": "to include something in a deal without asking for more money",
+        "ptDefinition": "incluir algo no negócio sem cobrar a mais",
         "examples": [
           {
-            "enExample": "The delivery is available at no extra charge.",
-            "ptExample": "A entrega está disponível sem custo adicional."
+            "enExample": "If you buy the car today, we’ll throw that in at no extra charge.",
+            "ptExample": "Se você comprar o carro hoje, incluímos isso sem custo adicional."
           },
           {
-            "enExample": "You can get an extra blanket at no extra charge.",
-            "ptExample": "Você pode pegar um cobertor extra sem custo adicional."
+            "enExample": "They threw in free delivery at no extra charge.",
+            "ptExample": "Eles incluíram a entrega grátis sem custo adicional."
           }
         ],
         "notes": [
@@ -5418,15 +5251,15 @@
         "word": "weigh in on the issue at hand",
         "partOfSpeech": "idiom",
         "enDefinition": "give an opinion about the current issue",
-        "ptDefinition": "o tópico ou problema atual sendo discutido ou considerado",
+        "ptDefinition": "dar uma opinião sobre o assunto em questão",
         "examples": [
           {
-            "enExample": "Let’s focus on the issue at hand and not get distracted by other matters.",
-            "ptExample": "Vamos nos concentrar no problema atual e não nos distrair com outras questões."
+            "enExample": "The director asked everyone to weigh in on the issue at hand.",
+            "ptExample": "O diretor pediu que todos dessem sua opinião sobre o assunto em questão."
           },
           {
-            "enExample": "The meeting was called to address the issue at hand, which is the budget deficit.",
-            "ptExample": "A reunião foi convocada para tratar do problema atual, que é o déficit orçamentário."
+            "enExample": "She weighed in on the issue at hand during the meeting.",
+            "ptExample": "Ela deu sua opinião sobre o assunto em questão durante a reunião."
           }
         ],
         "notes": [
@@ -5495,69 +5328,6 @@
         "notes": [
           {
             "enNote": "Used in Business 1, Lesson 29."
-          }
-        ]
-      },
-      {
-        "word": "what goes around comes around. one day, he'll get his",
-        "partOfSpeech": "idiom",
-        "enDefinition": "bad actions eventually bring bad consequences",
-        "ptDefinition": "a ideia de que as ações de uma pessoa, sejam boas ou ruins, eventualmente terão consequências para ela; semelhante ao conceito de carma",
-        "examples": [
-          {
-            "enExample": "He was always kind to others, and now people are helping him—what goes around comes around.",
-            "ptExample": "Ele sempre foi gentil com os outros, e agora as pessoas estão ajudando ele—o que vai, volta."
-          },
-          {
-            "enExample": "She cheated her friends, but eventually lost their trust. What goes around comes around.",
-            "ptExample": "Ela enganou os amigos, mas acabou perdendo a confiança deles. O que vai, volta."
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 18."
-          }
-        ]
-      },
-      {
-        "word": "what's the deal",
-        "partOfSpeech": "idiom",
-        "enDefinition": "a question used to ask for an explanation or clarification about a situation, event, or someone's behavior; can also express curiosity, confusion, or skepticism",
-        "ptDefinition": "uma pergunta usada para pedir explicação ou esclarecimento sobre uma situação, evento ou comportamento de alguém; também pode expressar curiosidade, confusão ou ceticismo",
-        "examples": [
-          {
-            "enExample": "What’s the deal with all the noise next door?",
-            "ptExample": "Qual é o motivo de tanto barulho ao lado?"
-          },
-          {
-            "enExample": "You’ve been acting strange lately — what’s the deal?",
-            "ptExample": "Você tem agido estranho ultimamente—o que está acontecendo?"
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 17."
-          }
-        ]
-      },
-      {
-        "word": "what's up",
-        "partOfSpeech": "idiom / informal greeting",
-        "enDefinition": "used as an informal greeting to ask how someone is or what is happening",
-        "ptDefinition": "e aí?; o que está acontecendo?; tudo bem? (cumprimento informal)",
-        "examples": [
-          {
-            "enExample": "Hey, what’s up?",
-            "ptExample": "E aí?"
-          },
-          {
-            "enExample": "You look worried. What’s up?",
-            "ptExample": "Você parece preocupado. O que houve?"
-          }
-        ],
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 22."
           }
         ]
       },

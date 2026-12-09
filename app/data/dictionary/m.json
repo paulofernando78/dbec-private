@@ -16,8 +16,16 @@
             "ptExample": "O gerente enviou uma mensagem formal à equipe."
           }
         ],
-        "synonyms": ["letter", "message", "communication"],
-        "seeAlso": ["letter", "correspondence", "message"],
+        "synonyms": [
+          "letter",
+          "message",
+          "communication"
+        ],
+        "seeAlso": [
+          "letter",
+          "correspondence",
+          "message"
+        ],
         "notes": [
           {
             "enNote": "Missive is more formal or literary than letter or message.",
@@ -41,9 +49,20 @@
             "ptExample": "Mantenha o recipiente fechado para impedir a entrada de umidade."
           }
         ],
-        "synonyms": ["dampness", "humidity", "wetness"],
-        "antonyms": ["dryness", "aridity"],
-        "seeAlso": ["moist", "humidity", "hydration"],
+        "synonyms": [
+          "dampness",
+          "humidity",
+          "wetness"
+        ],
+        "antonyms": [
+          "dryness",
+          "aridity"
+        ],
+        "seeAlso": [
+          "moist",
+          "humidity",
+          "hydration"
+        ],
         "notes": [
           {
             "enNote": "Moisture is an uncountable noun and usually refers to a relatively small amount of liquid.",
@@ -73,9 +92,21 @@
             "ptExample": "Há dez fileiras de assentos neste cinema."
           }
         ],
-        "synonyms": ["cinema", "picture house", "movie house"],
-        "antonyms": [""],
-        "seeAlso": ["movie", "screen", "seat", "popcorn", "ticket"],
+        "synonyms": [
+          "cinema",
+          "picture house",
+          "movie house"
+        ],
+        "antonyms": [
+          ""
+        ],
+        "seeAlso": [
+          "movie",
+          "screen",
+          "seat",
+          "popcorn",
+          "ticket"
+        ],
         "notes": [
           {
             "enNote": "\"Movie theater\" is the most common term in American English. In British English, people usually say \"cinema.\"",
@@ -105,9 +136,20 @@
             "ptExample": "A cervejaria utiliza malte de cevada de alta qualidade para produzir suas ales."
           }
         ],
-        "synonyms": ["barley malt", "malted grain", "brewing malt"],
+        "synonyms": [
+          "barley malt",
+          "malted grain",
+          "brewing malt"
+        ],
         "antonyms": [],
-        "seeAlso": ["barley", "grain", "brew", "beer", "fermentation", "wort"],
+        "seeAlso": [
+          "barley",
+          "grain",
+          "brew",
+          "beer",
+          "fermentation",
+          "wort"
+        ],
         "notes": [
           {
             "enNote": "Malt is one of the four main ingredients in most beers, along with water, hops, and yeast. During malting, grains are allowed to germinate before being dried, creating enzymes that convert starch into fermentable sugars.",
@@ -137,9 +179,23 @@
             "ptExample": "Reservar alguns minutos para meditar pode ajudar a reduzir o estresse."
           }
         ],
-        "synonyms": ["reflect", "contemplate", "practice mindfulness", "focus"],
-        "antonyms": ["distract oneself", "panic", "worry"],
-        "seeAlso": ["meditation", "mindfulness", "relax", "breathe"],
+        "synonyms": [
+          "reflect",
+          "contemplate",
+          "practice mindfulness",
+          "focus"
+        ],
+        "antonyms": [
+          "distract oneself",
+          "panic",
+          "worry"
+        ],
+        "seeAlso": [
+          "meditation",
+          "mindfulness",
+          "relax",
+          "breathe"
+        ],
         "notes": [
           {
             "enNote": "Meditating usually involves focusing on your breathing, thoughts, or a particular object to calm the mind and improve awareness.",
@@ -169,9 +225,21 @@
             "ptExample": "A prática regular pode melhorar sua memória."
           }
         ],
-        "synonyms": ["recall", "remembrance", "recollection"],
-        "antonyms": ["forgetfulness", "amnesia"],
-        "seeAlso": ["remember", "forget", "recall", "memorize"],
+        "synonyms": [
+          "recall",
+          "remembrance",
+          "recollection"
+        ],
+        "antonyms": [
+          "forgetfulness",
+          "amnesia"
+        ],
+        "seeAlso": [
+          "remember",
+          "forget",
+          "recall",
+          "memorize"
+        ],
         "notes": [
           {
             "enNote": "Memory is commonly divided into short-term memory and long-term memory.",
@@ -200,9 +268,19 @@
             "ptExample": "Ele comeu demais na festa e passou mal depois."
           }
         ],
-        "synonyms": ["overeat", "stuff oneself", "pig out"],
-        "antonyms": ["eat moderately", "control oneself"],
-        "seeAlso": ["pig out", "overeat"],
+        "synonyms": [
+          "overeat",
+          "stuff oneself",
+          "pig out"
+        ],
+        "antonyms": [
+          "eat moderately",
+          "control oneself"
+        ],
+        "seeAlso": [
+          "pig out",
+          "overeat"
+        ],
         "notes": [
           {
             "enNote": "Informal expression often used humorously to admit eating too much.",
@@ -225,9 +303,21 @@
             "ptExample": "Você deveria arranjar tempo para se exercitar durante a semana."
           }
         ],
-        "synonyms": ["find time for", "set aside time for", "take time for"],
-        "antonyms": ["neglect", "ignore", "have no time for"],
-        "seeAlso": ["make time", "fit someone in", "set aside"],
+        "synonyms": [
+          "find time for",
+          "set aside time for",
+          "take time for"
+        ],
+        "antonyms": [
+          "neglect",
+          "ignore",
+          "have no time for"
+        ],
+        "seeAlso": [
+          "make time",
+          "fit someone in",
+          "set aside"
+        ],
         "notes": [
           {
             "enNote": "Commonly used when emphasizing effort or intention to prioritize something or someone.",
@@ -250,9 +340,24 @@
             "ptExample": "O romance de estreia dela chamou muita atenção no mundo literário."
           }
         ],
-        "synonyms": ["cause a sensation", "create a buzz", "make waves"],
-        "antonyms": ["go unnoticed", "pass unnoticed", "fly under the radar"],
-        "seeAlso": ["make waves", "take (something) by storm", "cause a stir"],
+        "synonyms": [
+          "cause a sensation",
+          "create a buzz",
+          "make waves",
+          "cause a stir",
+          "attract attention"
+        ],
+        "antonyms": [
+          "go unnoticed",
+          "pass unnoticed",
+          "fly under the radar"
+        ],
+        "seeAlso": [
+          "make waves",
+          "take (something) by storm",
+          "cause a stir",
+          "create a buzz"
+        ],
         "notes": [
           {
             "enNote": "Often used in media, marketing, and entertainment to describe a successful or attention-grabbing launch.",
@@ -275,9 +380,21 @@
             "ptExample": "Você acha que eu sou rico?"
           }
         ],
-        "synonyms": ["be rich", "have plenty of money", "have money to burn"],
-        "antonyms": ["be broke", "be short of money", "be on a tight budget"],
-        "seeAlso": ["money to burn", "tight budget", "shell out"],
+        "synonyms": [
+          "be rich",
+          "have plenty of money",
+          "have money to burn"
+        ],
+        "antonyms": [
+          "be broke",
+          "be short of money",
+          "be on a tight budget"
+        ],
+        "seeAlso": [
+          "money to burn",
+          "tight budget",
+          "shell out"
+        ],
         "notes": [
           {
             "enNote": "Very often used in the negative form ('not made of money') to express frustration about spending.",
@@ -337,8 +454,17 @@
             "ptExample": "Decida-se antes que seja tarde demais."
           }
         ],
-        "synonyms": ["decide", "choose", "determine", "resolve"],
-        "antonyms": ["hesitate", "waver", "be undecided"],
+        "synonyms": [
+          "decide",
+          "choose",
+          "determine",
+          "resolve"
+        ],
+        "antonyms": [
+          "hesitate",
+          "waver",
+          "be undecided"
+        ],
         "seeAlso": [
           "make a decision",
           "come to a conclusion",
@@ -367,9 +493,20 @@
             "ptExample": "O artigo foi publicado em uma revista científica conhecida."
           }
         ],
-        "synonyms": ["periodical", "journal", "publication"],
-        "antonyms": ["book", "newspaper"],
-        "seeAlso": ["newspaper", "journal", "catalog"],
+        "synonyms": [
+          "periodical",
+          "journal",
+          "publication"
+        ],
+        "antonyms": [
+          "book",
+          "newspaper"
+        ],
+        "seeAlso": [
+          "newspaper",
+          "journal",
+          "catalog"
+        ],
         "notes": [
           {
             "enNote": "Magazines can be printed or digital and cover a wide range of interests, such as fashion, science, sports, and news.",
@@ -393,8 +530,15 @@
             "ptExample": "O museu tem uma grande coleção de artefatos antigos."
           }
         ],
-        "synonyms": ["gallery", "exhibition hall", "collection"],
-        "antonyms": ["private collection", "archive (not open to public)"],
+        "synonyms": [
+          "gallery",
+          "exhibition hall",
+          "collection"
+        ],
+        "antonyms": [
+          "private collection",
+          "archive (not open to public)"
+        ],
         "notes": [
           {
             "enNote": "Museums can be dedicated to art, history, science, or other subjects and are usually open to the public.",
@@ -454,7 +598,7 @@
       },
       {
         "word": "mobile phone",
-        "phonetics": "/ˈmoʊ.bəl fəʊn/ (US), /ˈməʊ.baɪl fəʊn/ (UK)",
+        "phonetics": "/ˈmoʊ.bəl foʊn/ (US), /ˈməʊ.baɪl fəʊn/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "a portable electronic device used for making and receiving calls, sending messages, and accessing the internet",
         "ptDefinition": "um dispositivo eletrônico portátil usado para fazer e receber chamadas, enviar mensagens e acessar a internet",
@@ -468,9 +612,16 @@
             "ptExample": "Esqueci meu celular em casa e não consegui contatar ninguém."
           }
         ],
-        "synonyms": ["cell phone", "smartphone", "cellular phone"],
+        "synonyms": [
+          "cell phone",
+          "smartphone",
+          "cellular phone"
+        ],
         "antonyms": [],
-        "seeAlso": ["telephone", "smart device"],
+        "seeAlso": [
+          "telephone",
+          "smart device"
+        ],
         "notes": [
           {
             "enNote": "Mobile phones can vary from simple devices for calls and texts to advanced smartphones with apps and internet access.",
@@ -503,7 +654,6 @@
             "ptNote": "‘Meanwhile’ muitas vezes é intercambiável com ‘in the meantime’, embora ‘meanwhile’ seja um pouco mais formal na escrita."
           }
         ],
-
         "videoPlayer": {
           "sticky": false,
           "src": "https://www.youtube.com/embed/SDIxknWzT9w?rel=0"
@@ -655,9 +805,23 @@
             "ptExample": "Ela sente falta da família quando viaja."
           }
         ],
-        "synonyms": ["fail", "lose", "long for", "yearn for"],
-        "antonyms": ["hit", "reach", "find", "meet"],
-        "seeAlso": ["fail", "absence", "nostalgia"],
+        "synonyms": [
+          "fail",
+          "lose",
+          "long for",
+          "yearn for"
+        ],
+        "antonyms": [
+          "hit",
+          "reach",
+          "find",
+          "meet"
+        ],
+        "seeAlso": [
+          "fail",
+          "absence",
+          "nostalgia"
+        ],
         "notes": [
           {
             "enNote": "‘Miss’ can describe both a physical failure (like missing a target) and an emotional feeling (like missing someone).",
@@ -665,7 +829,6 @@
           }
         ]
       },
-
       {
         "word": "miss the point",
         "partOfSpeech": "idiom",
@@ -681,9 +844,20 @@
             "ptExample": "Ele continuou discutindo, mas não entendeu o verdadeiro objetivo."
           }
         ],
-        "synonyms": ["misunderstand", "misinterpret", "get it wrong"],
-        "antonyms": ["understand", "grasp", "get the idea"],
-        "seeAlso": ["miss the mark", "take out of context"],
+        "synonyms": [
+          "misunderstand",
+          "misinterpret",
+          "get it wrong"
+        ],
+        "antonyms": [
+          "understand",
+          "grasp",
+          "get the idea"
+        ],
+        "seeAlso": [
+          "miss the mark",
+          "take out of context"
+        ],
         "notes": [
           {
             "enNote": "Used when someone misunderstands the core meaning or intent of something.",
@@ -695,7 +869,7 @@
         "word": "make an offer",
         "phonetics": "/meɪk ən ˈɒfər/",
         "partOfSpeech": "verb phrase",
-        "enDefinition": "to propose a price or terms for buying or agreeing on something; fazer uma proposta",
+        "enDefinition": "to propose a price or terms for buying or agreeing on something",
         "ptDefinition": "propor um preço ou condições para comprar ou concordar com algo",
         "examples": [
           {
@@ -707,9 +881,20 @@
             "ptExample": "Ela decidiu fazer uma proposta depois de ver o carro."
           }
         ],
-        "synonyms": ["propose", "bid", "submit an offer"],
-        "antonyms": ["reject", "decline", "refuse"],
-        "seeAlso": ["accept an offer", "counteroffer"],
+        "synonyms": [
+          "propose",
+          "bid",
+          "submit an offer"
+        ],
+        "antonyms": [
+          "reject",
+          "decline",
+          "refuse"
+        ],
+        "seeAlso": [
+          "accept an offer",
+          "counteroffer"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in buying, selling, and negotiation contexts.",
@@ -732,9 +917,20 @@
             "ptExample": "Durante o boom imobiliário, ela ganhou dinheiro sem parar."
           }
         ],
-        "synonyms": ["rake in money", "get rich quickly", "earn a fortune"],
-        "antonyms": ["lose money", "go broke", "struggle financially"],
-        "seeAlso": ["cash in", "strike it rich"],
+        "synonyms": [
+          "rake in money",
+          "get rich quickly",
+          "earn a fortune"
+        ],
+        "antonyms": [
+          "lose money",
+          "go broke",
+          "struggle financially"
+        ],
+        "seeAlso": [
+          "cash in",
+          "strike it rich"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe sudden or large financial success.",
@@ -758,9 +954,20 @@
             "ptExample": "Bons líderes delegam tarefas em vez de microgerenciar."
           }
         ],
-        "synonyms": ["oversee excessively", "control", "hover"],
-        "antonyms": ["delegate", "trust", "empower"],
-        "seeAlso": ["hands-off", "control freak"],
+        "synonyms": [
+          "oversee excessively",
+          "control",
+          "hover"
+        ],
+        "antonyms": [
+          "delegate",
+          "trust",
+          "empower"
+        ],
+        "seeAlso": [
+          "hands-off",
+          "control freak"
+        ],
         "notes": [
           {
             "enNote": "Often seen as a negative leadership style.",
@@ -783,38 +990,24 @@
             "ptExample": "Ele conseguiu alcançar o nível de músico profissional."
           }
         ],
-        "synonyms": ["succeed", "measure up", "qualify"],
-        "antonyms": ["fall short", "fail", "not measure up"],
-        "seeAlso": ["meet the standard", "pass the test"],
+        "synonyms": [
+          "succeed",
+          "measure up",
+          "qualify"
+        ],
+        "antonyms": [
+          "fall short",
+          "fail",
+          "not measure up"
+        ],
+        "seeAlso": [
+          "meet the standard",
+          "pass the test"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in academic, professional, or competitive contexts.",
             "ptNote": "Comumente usado em contextos acadêmicos, profissionais ou competitivos."
-          }
-        ]
-      },
-      {
-        "word": "make a splash",
-        "partOfSpeech": "idiom / verb phrase",
-        "enDefinition": "to get a lot of public attention or make a strong impression",
-        "ptDefinition": "chamar muita atenção ou causar uma forte impressão",
-        "examples": [
-          {
-            "enExample": "The young designer made a splash with her first fashion show.",
-            "ptExample": "A jovem estilista chamou atenção com seu primeiro desfile de moda."
-          },
-          {
-            "enExample": "The company made a splash when it launched its innovative product.",
-            "ptExample": "A empresa causou impacto ao lançar seu produto inovador."
-          }
-        ],
-        "synonyms": ["cause a stir", "make waves", "attract attention"],
-        "antonyms": ["go unnoticed", "fly under the radar"],
-        "seeAlso": ["make waves", "create a buzz"],
-        "notes": [
-          {
-            "enNote": "Often used when someone or something quickly becomes popular or successful.",
-            "ptNote": "Frequentemente usado quando alguém ou algo se torna popular ou bem-sucedido rapidamente."
           }
         ]
       },
@@ -833,8 +1026,12 @@
             "ptExample": "Minha cabeça está doendo muito por causa de todo o barulho."
           }
         ],
-        "synonyms": ["be in pain, hurt badly, ache"],
-        "antonyms": ["feel fine, be comfortable"],
+        "synonyms": [
+          "be in pain, hurt badly, ache"
+        ],
+        "antonyms": [
+          "feel fine, be comfortable"
+        ],
         "seeAlso": "have a headache, be in agony",
         "notes": [
           {
@@ -862,8 +1059,16 @@
             "ptExample": "Você está fora de si se acha que esse plano vai funcionar."
           }
         ],
-        "synonyms": ["crazy", "irrational", "insane"],
-        "antonyms": ["rational", "sane", "calm"],
+        "synonyms": [
+          "crazy",
+          "irrational",
+          "insane"
+        ],
+        "antonyms": [
+          "rational",
+          "sane",
+          "calm"
+        ],
         "notes": [
           {
             "enNote": "This idiom can describe both temporary emotional states and more permanent irrational behaviors.",
@@ -886,8 +1091,16 @@
             "ptExample": "Ela está indecisa em relação aos planos de férias; quer ir, mas está preocupada com o custo."
           }
         ],
-        "synonyms": ["undecided", "torn between", "conflicted"],
-        "antonyms": ["certain", "sure", "decided"]
+        "synonyms": [
+          "undecided",
+          "torn between",
+          "conflicted"
+        ],
+        "antonyms": [
+          "certain",
+          "sure",
+          "decided"
+        ]
       },
       {
         "word": "on the make",
@@ -904,9 +1117,20 @@
             "ptExample": "Algumas pessoas achavam que ela só queria se dar bem, interessada apenas em pessoas que pudessem ajudar em sua carreira."
           }
         ],
-        "synonyms": ["ambitious", "opportunistic", "self-seeking"],
-        "antonyms": ["content", "selfless", "unambitious"],
-        "seeAlso": ["climbing the ladder", "go-getter"],
+        "synonyms": [
+          "ambitious",
+          "opportunistic",
+          "self-seeking"
+        ],
+        "antonyms": [
+          "content",
+          "selfless",
+          "unambitious"
+        ],
+        "seeAlso": [
+          "climbing the ladder",
+          "go-getter"
+        ],
         "notes": [
           {
             "enNote": "This idiom often has a negative connotation, implying selfish or unscrupulous motives.",
@@ -929,9 +1153,20 @@
             "ptExample": "Ela ficou surpresa quando o amigo deu em cima dela durante a festa."
           }
         ],
-        "synonyms": ["flirt", "hit on", "come on to"],
-        "antonyms": ["ignore", "avoid", "rebuff"],
-        "seeAlso": ["come on to", "hit on"],
+        "synonyms": [
+          "flirt",
+          "hit on",
+          "come on to"
+        ],
+        "antonyms": [
+          "ignore",
+          "avoid",
+          "rebuff"
+        ],
+        "seeAlso": [
+          "come on to",
+          "hit on"
+        ],
         "notes": [
           {
             "enNote": "This idiom is informal and can sometimes imply unwanted or inappropriate advances.",
@@ -954,9 +1189,20 @@
             "ptExample": "Não faça uma tempestade em copo d'água; é apenas um pequeno erro."
           }
         ],
-        "synonyms": ["exaggerate", "overreact", "blow out of proportion"],
-        "antonyms": ["downplay", "minimize", "understate"],
-        "seeAlso": ["overreact", "make a big deal"],
+        "synonyms": [
+          "exaggerate",
+          "overreact",
+          "blow out of proportion"
+        ],
+        "antonyms": [
+          "downplay",
+          "minimize",
+          "understate"
+        ],
+        "seeAlso": [
+          "overreact",
+          "make a big deal"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to advise someone to keep things in perspective and not overreact to minor issues.",
@@ -980,9 +1226,20 @@
             "ptExample": "É hora de seguir em frente deste trabalho e encontrar algo mais gratificante."
           }
         ],
-        "synonyms": ["progress", "advance", "proceed"],
-        "antonyms": ["stay", "remain", "linger"],
-        "seeAlso": ["move forward", "let go"],
+        "synonyms": [
+          "progress",
+          "advance",
+          "proceed"
+        ],
+        "antonyms": [
+          "stay",
+          "remain",
+          "linger"
+        ],
+        "seeAlso": [
+          "move forward",
+          "let go"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to encourage someone to stop dwelling on the past and look towards the future.",
@@ -1006,9 +1263,20 @@
             "ptExample": "A cozinha estava bagunçada depois de cozinhar o jantar."
           }
         ],
-        "synonyms": ["untidy", "disorganized", "cluttered"],
-        "antonyms": ["tidy", "organized", "neat"],
-        "seeAlso": ["disorderly", "chaotic"],
+        "synonyms": [
+          "untidy",
+          "disorganized",
+          "cluttered"
+        ],
+        "antonyms": [
+          "tidy",
+          "organized",
+          "neat"
+        ],
+        "seeAlso": [
+          "disorderly",
+          "chaotic"
+        ],
         "notes": [
           {
             "enNote": "The word 'messy' is often used to describe a place or situation that is not neat or orderly.",
@@ -1032,9 +1300,20 @@
             "ptExample": "Ele fez uma bagunça no projeto por não seguir as instruções."
           }
         ],
-        "synonyms": ["disorder", "chaos", "clutter"],
-        "antonyms": ["order", "tidiness", "organization"],
-        "seeAlso": ["disarray", "jumble"],
+        "synonyms": [
+          "disorder",
+          "chaos",
+          "clutter"
+        ],
+        "antonyms": [
+          "order",
+          "tidiness",
+          "organization"
+        ],
+        "seeAlso": [
+          "disarray",
+          "jumble"
+        ],
         "notes": [
           {
             "enNote": "The word 'mess' can also be used as a verb meaning to make something untidy or disorganized.",
@@ -1058,8 +1337,16 @@
             "ptExample": "Ele fica zangado quando as pessoas não o escutam."
           }
         ],
-        "synonyms": ["angry", "furious", "irate"],
-        "antonyms": ["calm", "happy", "pleased"],
+        "synonyms": [
+          "angry",
+          "furious",
+          "irate"
+        ],
+        "antonyms": [
+          "calm",
+          "happy",
+          "pleased"
+        ],
         "notes": [
           {
             "enNote": "In British English, 'mad' can also mean 'mentally ill' or 'insane'.",
@@ -1082,8 +1369,16 @@
             "ptExample": "Ela prometeu compensá-lo depois de esquecer o aniversário deles."
           }
         ],
-        "synonyms": ["apologize", "atone", "compensate"],
-        "antonyms": ["ignore", "neglect", "disregard"],
+        "synonyms": [
+          "apologize",
+          "atone",
+          "compensate"
+        ],
+        "antonyms": [
+          "ignore",
+          "neglect",
+          "disregard"
+        ],
         "notes": [
           {
             "enNote": "This phrase is typically used when trying to repair a relationship or situation caused by a mistake or oversight.",
@@ -1093,7 +1388,7 @@
       },
       {
         "word": "mess around",
-        "phonetics": "mɛs əˈraʊnd",
+        "phonetics": "/mes əˈraʊnd/",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to waste time, engage in playful or unproductive behavior, or handle something carelessly",
         "ptDefinition": "perder tempo, envolver-se em comportamentos brincalhões ou improdutivos, ou lidar com algo de forma descuidada",
@@ -1107,8 +1402,16 @@
             "ptExample": "Ele estava apenas brincando com os amigos quando deveria estar estudando."
           }
         ],
-        "synonyms": ["fool around", "play around", "waste time"],
-        "antonyms": ["focus", "get serious", "concentrate"],
+        "synonyms": [
+          "fool around",
+          "play around",
+          "waste time"
+        ],
+        "antonyms": [
+          "focus",
+          "get serious",
+          "concentrate"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in informal settings and can imply a lack of seriousness or a focus on leisure rather than work.",
@@ -1131,8 +1434,14 @@
             "ptExample": "Ele foi indireto ao falar sobre o tópico sensível."
           }
         ],
-        "synonyms": ["sugarcoat", "beat around the bush"],
-        "antonyms": ["speak plainly", "speak directly"],
+        "synonyms": [
+          "sugarcoat",
+          "beat around the bush"
+        ],
+        "antonyms": [
+          "speak plainly",
+          "speak directly"
+        ],
         "notes": [
           {
             "enNote": "This idiom often implies a lack of transparency or honesty in speech.",
@@ -1156,7 +1465,11 @@
             "ptExample": "Não consigo explicar, mas meu instinto me diz que ele não está sendo honesto."
           }
         ],
-        "synonyms": ["instinct says", "feeling tells me", "intuition"],
+        "synonyms": [
+          "instinct says",
+          "feeling tells me",
+          "intuition"
+        ],
         "antonyms": [
           "reasoned judgment",
           "logical decision",
@@ -1181,8 +1494,15 @@
             "ptExample": "A empresa lançou um produto semelhante para competir com a marca mais vendida do mercado."
           }
         ],
-        "synonyms": ["copycat products", "knock-offs", "imitations"],
-        "antonyms": ["innovative products", "original products"],
+        "synonyms": [
+          "copycat products",
+          "knock-offs",
+          "imitations"
+        ],
+        "antonyms": [
+          "innovative products",
+          "original products"
+        ],
         "notes": [
           {
             "enNote": "This term often implies a lack of originality or creativity."
@@ -1220,8 +1540,16 @@
             "ptExample": "Eles estão focados na retenção de clientes para manter sua participação no mercado na indústria."
           }
         ],
-        "synonyms": ["market portion", "market percentage", "customer base"],
-        "antonyms": ["market loss", "reduced influence", "decreased share"],
+        "synonyms": [
+          "market portion",
+          "market percentage",
+          "customer base"
+        ],
+        "antonyms": [
+          "market loss",
+          "reduced influence",
+          "decreased share"
+        ],
         "notes": [
           {
             "enNote": "Market share is often used as a key performance indicator in business strategies."
@@ -1233,7 +1561,7 @@
       },
       {
         "word": "menopause",
-        "phonetics": "/ˈmen.ə.pɑːz/ (US)",
+        "phonetics": "/ˈmen.ə.pɔːz/ (US)",
         "partOfSpeech": "noun",
         "enDefinition": "the time in a woman's life, typically around the age of 45–55, when menstruation permanently ceases",
         "ptDefinition": "o período na vida de uma mulher, geralmente entre 45 e 55 anos, em que a menstruação cessa permanentemente",
@@ -1243,7 +1571,10 @@
             "ptExample": "Muitas mulheres experimentam ondas de calor durante a menopausa."
           }
         ],
-        "synonyms": ["climacteric", "change of life"]
+        "synonyms": [
+          "climacteric",
+          "change of life"
+        ]
       },
       {
         "word": "moderate",
@@ -1257,8 +1588,15 @@
             "ptExample": "Ela se exercita com intensidade moderada para melhorar a saúde."
           }
         ],
-        "synonyms": ["average", "medium", "mild"],
-        "antonyms": ["extreme", "intense"]
+        "synonyms": [
+          "average",
+          "medium",
+          "mild"
+        ],
+        "antonyms": [
+          "extreme",
+          "intense"
+        ]
       },
       {
         "word": "miscarriage",
@@ -1285,8 +1623,15 @@
             "ptExample": "O professor moderou a discussão para mantê-la no tema."
           }
         ],
-        "synonyms": ["temper", "control", "adjust"],
-        "antonyms": ["intensify", "escalate"]
+        "synonyms": [
+          "temper",
+          "control",
+          "adjust"
+        ],
+        "antonyms": [
+          "intensify",
+          "escalate"
+        ]
       },
       {
         "word": "mum's the word",
@@ -1307,13 +1652,31 @@
         "enDefinition": "The community of microorganisms living in a particular environment, such as the human skin.",
         "ptDefinition": "Microbioma; comunidade de microrganismos que vive em um ambiente, como a pele humana.",
         "examples": [
-          { "enExample": "Each person's skin microbiome helps create a distinctive odor.", "ptExample": "O microbioma da pele de cada pessoa ajuda a criar um odor distinto." },
-          { "enExample": "Diet can influence the gut microbiome.", "ptExample": "A alimentação pode influenciar o microbioma intestinal." }
+          {
+            "enExample": "Each person's skin microbiome helps create a distinctive odor.",
+            "ptExample": "O microbioma da pele de cada pessoa ajuda a criar um odor distinto."
+          },
+          {
+            "enExample": "Diet can influence the gut microbiome.",
+            "ptExample": "A alimentação pode influenciar o microbioma intestinal."
+          }
         ],
-        "synonyms": ["microbial community", "microbiota"],
+        "synonyms": [
+          "microbial community",
+          "microbiota"
+        ],
         "antonyms": [],
-        "seeAlso": ["microbe", "bacteria", "microorganism"],
-        "imgs": [{ "src": "microbiome.avif", "alt": "A magnified view of diverse microorganisms living on human skin." }]
+        "seeAlso": [
+          "microbe",
+          "bacteria",
+          "microorganism"
+        ],
+        "imgs": [
+          {
+            "src": "microbiome.avif",
+            "alt": "A magnified view of diverse microorganisms living on human skin."
+          }
+        ]
       },
       {
         "word": "materialize",
@@ -1322,13 +1685,36 @@
         "enDefinition": "To appear, become real, or begin to exist, often unexpectedly.",
         "ptDefinition": "Materializar-se ou surgir; aparecer ou começar a existir.",
         "examples": [
-          { "enExample": "Hundreds of new recipes materialized as the snack spread.", "ptExample": "Centenas de novas receitas surgiram à medida que o lanche se espalhou." },
-          { "enExample": "The expected difficulties never materialized.", "ptExample": "As dificuldades esperadas nunca se concretizaram." }
+          {
+            "enExample": "Hundreds of new recipes materialized as the snack spread.",
+            "ptExample": "Centenas de novas receitas surgiram à medida que o lanche se espalhou."
+          },
+          {
+            "enExample": "The expected difficulties never materialized.",
+            "ptExample": "As dificuldades esperadas nunca se concretizaram."
+          }
         ],
-        "synonyms": ["appear", "emerge", "develop"],
-        "antonyms": ["disappear", "vanish", "dissolve"],
-        "seeAlso": ["emerge", "manifest", "arise"],
-        "imgs": [{ "src": "materialize.avif", "alt": "Several new recipe ideas visibly emerging around a simple bowl of food." }]
+        "synonyms": [
+          "appear",
+          "emerge",
+          "develop"
+        ],
+        "antonyms": [
+          "disappear",
+          "vanish",
+          "dissolve"
+        ],
+        "seeAlso": [
+          "emerge",
+          "manifest",
+          "arise"
+        ],
+        "imgs": [
+          {
+            "src": "materialize.avif",
+            "alt": "Several new recipe ideas visibly emerging around a simple bowl of food."
+          }
+        ]
       },
       {
         "word": "mainstay",
@@ -1337,13 +1723,35 @@
         "enDefinition": "A person or thing that is essential, dependable, or consistently important in a place or activity.",
         "ptDefinition": "Elemento fundamental; algo essencial, confiável ou constantemente importante.",
         "examples": [
-          { "enExample": "The inexpensive snack became a mainstay at public events.", "ptExample": "O lanche barato tornou-se presença constante em eventos públicos." },
-          { "enExample": "Tourism is a mainstay of the local economy.", "ptExample": "O turismo é um pilar da economia local." }
+          {
+            "enExample": "The inexpensive snack became a mainstay at public events.",
+            "ptExample": "O lanche barato tornou-se presença constante em eventos públicos."
+          },
+          {
+            "enExample": "Tourism is a mainstay of the local economy.",
+            "ptExample": "O turismo é um pilar da economia local."
+          }
         ],
-        "synonyms": ["staple", "pillar", "foundation"],
-        "antonyms": ["nonessential", "rarity"],
-        "seeAlso": ["essential", "staple", "institution"],
-        "imgs": [{ "src": "mainstay.avif", "alt": "A familiar snack standing as the central pillar of a lively public event." }]
+        "synonyms": [
+          "staple",
+          "pillar",
+          "foundation"
+        ],
+        "antonyms": [
+          "nonessential",
+          "rarity"
+        ],
+        "seeAlso": [
+          "essential",
+          "staple",
+          "institution"
+        ],
+        "imgs": [
+          {
+            "src": "mainstay.avif",
+            "alt": "A familiar snack standing as the central pillar of a lively public event."
+          }
+        ]
       },
       {
         "word": "markup",
@@ -1352,21 +1760,48 @@
         "enDefinition": "The amount or percentage added to a product's cost to determine its selling price.",
         "ptDefinition": "Margem de acréscimo; valor ou porcentagem adicionada ao custo para definir o preço de venda.",
         "examples": [
-          { "enExample": "The theater charges a large markup on concessions.", "ptExample": "O cinema aplica uma grande margem de acréscimo aos produtos da bomboniere." },
-          { "enExample": "The retailer reduced its usual markup during the sale.", "ptExample": "O varejista reduziu sua margem habitual durante a promoção." }
+          {
+            "enExample": "The theater charges a large markup on concessions.",
+            "ptExample": "O cinema aplica uma grande margem de acréscimo aos produtos da bomboniere."
+          },
+          {
+            "enExample": "The retailer reduced its usual markup during the sale.",
+            "ptExample": "O varejista reduziu sua margem habitual durante a promoção."
+          }
         ],
-        "synonyms": ["price increase", "margin", "surcharge"],
-        "antonyms": ["discount", "markdown"],
-        "seeAlso": ["profit", "retail price", "cost"],
-        "imgs": [{ "src": "markup.avif", "alt": "A low production cost growing into a much higher retail price at a concession counter." }]
-      }
-      ,{
+        "synonyms": [
+          "price increase",
+          "margin",
+          "surcharge"
+        ],
+        "antonyms": [
+          "discount",
+          "markdown"
+        ],
+        "seeAlso": [
+          "profit",
+          "retail price",
+          "cost"
+        ],
+        "imgs": [
+          {
+            "src": "markup.avif",
+            "alt": "A low production cost growing into a much higher retail price at a concession counter."
+          }
+        ]
+      },
+      {
         "word": "mammal",
         "phonetics": "/ˈmæm.əl/",
         "partOfSpeech": "noun",
         "enDefinition": "A warm-blooded animal whose females produce milk to feed their young.",
         "ptDefinition": "Mamífero; animal de sangue quente cujas fêmeas produzem leite para alimentar os filhotes.",
-        "imgs": [{ "src": "mammal.avif", "alt": "A dog, bat, fox, and raccoon representing mammals" }]
+        "imgs": [
+          {
+            "src": "mammal.avif",
+            "alt": "A dog, bat, fox, and raccoon representing mammals"
+          }
+        ]
       }
     ]
   },
@@ -1379,20 +1814,43 @@
         "ptDefinition": "Ordens ou instruções sobre o que você deve fazer."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "make your case", "partOfSpeech": "idiom", "enDefinition": "To present reasons or evidence supporting your position.", "ptDefinition": "Apresentar razões ou provas que apoiem sua posição." }
-  ] }
-,
-  { "definitions": [
-    { "word": "marketing mix", "partOfSpeech": "noun phrase", "enDefinition": "The combination of methods a company uses to market a product.", "ptDefinition": "A combinação de métodos usados por uma empresa para divulgar um produto." }
-  ] }
-,
-  { "definitions": [
-    { "word": "make do with", "partOfSpeech": "idiom", "enDefinition": "To manage with what is available.", "ptDefinition": "Dar um jeito com o que está disponível." },
-    { "word": "move some product", "partOfSpeech": "idiom", "enDefinition": "To sell or distribute some goods.", "ptDefinition": "Vender ou distribuir alguns produtos." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "make your case",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To present reasons or evidence supporting your position.",
+        "ptDefinition": "Apresentar razões ou provas que apoiem sua posição."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "marketing mix",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "The combination of methods a company uses to market a product.",
+        "ptDefinition": "A combinação de métodos usados por uma empresa para divulgar um produto."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "make do with",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To manage with what is available.",
+        "ptDefinition": "Dar um jeito com o que está disponível."
+      },
+      {
+        "word": "move some product",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To sell or distribute some goods.",
+        "ptDefinition": "Vender ou distribuir alguns produtos."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -1552,6 +2010,162 @@
           {
             "src": "magnetize.avif",
             "alt": "A magnet makes an iron needle attract paper clips."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "March",
+        "phonetics": "/mɑːrtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the third month of the year, after February and before April",
+        "ptDefinition": "março",
+        "examples": [
+          {
+            "enExample": "The festival takes place in March.",
+            "ptExample": "O festival acontece em março."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "spring"
+        ],
+        "notes": [
+          {
+            "enNote": "The month March is capitalized; the verb march, meaning to walk with regular steps, is not.",
+            "ptNote": "O mês March é escrito com maiúscula; o verbo march, que significa marchar, não é."
+          }
+        ]
+      },
+      {
+        "word": "May",
+        "phonetics": "/meɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fifth month of the year, after April and before June",
+        "ptDefinition": "maio",
+        "examples": [
+          {
+            "enExample": "Our vacation starts in May.",
+            "ptExample": "Nossas férias começam em maio."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "spring"
+        ],
+        "notes": [
+          {
+            "enNote": "The month May is capitalized, but the modal verb may, meaning to be possible, is not.",
+            "ptNote": "O mês May é escrito com maiúscula, mas o verbo modal may, que indica possibilidade, não é."
+          }
+        ]
+      },
+      {
+        "word": "Monday",
+        "phonetics": "/ˈmʌn.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Sunday and before Tuesday",
+        "ptDefinition": "segunda-feira",
+        "examples": [
+          {
+            "enExample": "The meeting is on Monday morning.",
+            "ptExample": "A reunião é na segunda-feira de manhã."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekend"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
+          }
+        ]
+      },
+      {
+        "word": "Mr",
+        "phonetics": "/ˈmɪs.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a title used before the family name of a man",
+        "ptDefinition": "Sr. (senhor)",
+        "examples": [
+          {
+            "enExample": "Mr. Silva is waiting for you in the office.",
+            "ptExample": "O Sr. Silva está esperando por você no escritório."
+          }
+        ],
+        "synonyms": [
+          "sir",
+          "mister"
+        ],
+        "seeAlso": [
+          "Mrs",
+          "Ms",
+          "Miss"
+        ],
+        "notes": [
+          {
+            "enNote": "Use Mr only with a family name, not a first name, and American English usually writes it as Mr. with a period.",
+            "ptNote": "Mr é usado apenas com o sobrenome, nunca com o primeiro nome, e o inglês americano costuma escrevê-lo como Mr., com ponto."
+          }
+        ]
+      },
+      {
+        "word": "Mrs",
+        "phonetics": "/ˈmɪs.ɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a title used before the family name of a married woman",
+        "ptDefinition": "Sra. (senhora, mulher casada)",
+        "examples": [
+          {
+            "enExample": "Mrs. Costa teaches history at our school.",
+            "ptExample": "A Sra. Costa ensina história na nossa escola."
+          }
+        ],
+        "synonyms": [
+          "madam"
+        ],
+        "seeAlso": [
+          "Mr",
+          "Ms",
+          "Miss"
+        ],
+        "notes": [
+          {
+            "enNote": "Mrs shows that a woman is married; use Ms when you do not want to say whether she is married.",
+            "ptNote": "Mrs indica que a mulher é casada; use Ms quando você não quiser dizer se ela é casada."
+          }
+        ]
+      },
+      {
+        "word": "Ms",
+        "phonetics": "/mɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a title used before the family name of a woman, married or not",
+        "ptDefinition": "Sra. (senhora, sem indicar estado civil)",
+        "examples": [
+          {
+            "enExample": "Ms. Ferreira will lead the meeting today.",
+            "ptExample": "A Sra. Ferreira vai conduzir a reunião hoje."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "Mr",
+          "Mrs",
+          "Miss"
+        ],
+        "notes": [
+          {
+            "enNote": "Ms is pronounced like miz and does not tell you whether the woman is married.",
+            "ptNote": "Ms é pronunciado como miz e não informa se a mulher é casada."
           }
         ]
       }

@@ -39,9 +39,20 @@
             "ptExample": "Ele fez uma piada não politicamente correta que ofendeu algumas pessoas na plateia."
           }
         ],
-        "synonyms": ["politically incorrect", "insensitive", "offensive"],
-        "antonyms": ["PC", "politically correct", "sensitive"],
-        "seeAlso": ["taboo", "controversial"],
+        "synonyms": [
+          "politically incorrect",
+          "insensitive",
+          "offensive"
+        ],
+        "antonyms": [
+          "PC",
+          "politically correct",
+          "sensitive"
+        ],
+        "seeAlso": [
+          "taboo",
+          "controversial"
+        ],
         "notes": [
           {
             "enNote": "Often used informally to describe language or behavior that does not conform to socially accepted standards of sensitivity.",
@@ -60,9 +71,19 @@
             "ptExample": "Não confie nele — ele está aprontando de novo."
           }
         ],
-        "synonyms": ["misbehaving", "acting up", "being mischievous"],
-        "antonyms": ["behaving", "reformed"],
-        "seeAlso": ["fall back into old habits", "same old story"],
+        "synonyms": [
+          "misbehaving",
+          "acting up",
+          "being mischievous"
+        ],
+        "antonyms": [
+          "behaving",
+          "reformed"
+        ],
+        "seeAlso": [
+          "fall back into old habits",
+          "same old story"
+        ],
         "notes": [
           {
             "enNote": "Often used when someone resumes a pattern of negative or mischievous behavior.",
@@ -92,9 +113,19 @@
           "sticky": false,
           "src": "https://www.youtube.com/embed/c9POdfpqURQ?rel=0"
         },
-        "synonyms": ["accomplished", "achieved", "experienced"],
-        "antonyms": ["inexperienced", "unaccomplished"],
-        "seeAlso": ["notch up", "gain experience"],
+        "synonyms": [
+          "accomplished",
+          "achieved",
+          "experienced"
+        ],
+        "antonyms": [
+          "inexperienced",
+          "unaccomplished"
+        ],
+        "seeAlso": [
+          "notch up",
+          "gain experience"
+        ],
         "notes": [
           {
             "enNote": "This idiom often refers to achievements or experiences that contribute to someone's qualifications.",
@@ -113,9 +144,19 @@
             "ptExample": "Você pode argumentar até ficar roxo, mas não vou mudar de ideia."
           }
         ],
-        "synonyms": ["repeatedly", "persistently", "endlessly"],
-        "antonyms": ["briefly", "momentarily"],
-        "seeAlso": ["beat a dead horse", "waste one's breath"],
+        "synonyms": [
+          "repeatedly",
+          "persistently",
+          "endlessly"
+        ],
+        "antonyms": [
+          "briefly",
+          "momentarily"
+        ],
+        "seeAlso": [
+          "beat a dead horse",
+          "waste one's breath"
+        ],
         "notes": [
           {
             "enNote": "This idiom refers to the blue-ish color someone's face might turn when they're out of breath from talking too much.",
@@ -134,9 +175,20 @@
             "ptExample": "O trabalho dele não estava à altura, então pediram para ele refazê-lo."
           }
         ],
-        "synonyms": ["adequate", "satisfactory", "acceptable"],
-        "antonyms": ["inadequate", "unsatisfactory", "unacceptable"],
-        "seeAlso": ["up to par", "up to standard"],
+        "synonyms": [
+          "adequate",
+          "satisfactory",
+          "acceptable"
+        ],
+        "antonyms": [
+          "inadequate",
+          "unsatisfactory",
+          "unacceptable"
+        ],
+        "seeAlso": [
+          "up to par",
+          "up to standard"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe performance or quality.",
@@ -156,9 +208,22 @@
             "ptExample": "Ela estava infeliz com os resultados do teste."
           }
         ],
-        "synonyms": ["sad", "miserable", "depressed", "downcast"],
-        "antonyms": ["happy", "joyful", "content", "cheerful"],
-        "seeAlso": ["sadness", "misery"],
+        "synonyms": [
+          "sad",
+          "miserable",
+          "depressed",
+          "downcast"
+        ],
+        "antonyms": [
+          "happy",
+          "joyful",
+          "content",
+          "cheerful"
+        ],
+        "seeAlso": [
+          "sadness",
+          "misery"
+        ],
         "notes": [
           {
             "enNote": "Unhappy is often used to describe a temporary state of mind.",
@@ -178,7 +243,9 @@
             "ptExample": "Concepção é o momento em que um ovo fertilizado se implanta no útero da mulher."
           }
         ],
-        "synonyms": ["womb"]
+        "synonyms": [
+          "womb"
+        ]
       },
       {
         "word": "upgrade",
@@ -192,8 +259,19 @@
             "ptExample": "Nós fomos atualizados e voamos de classe executiva."
           }
         ],
-        "synonyms": ["boost", "enhance", "increase", "promote", "raise"],
-        "antonyms": ["decrease", "diminish", "lower", "reduce"]
+        "synonyms": [
+          "boost",
+          "enhance",
+          "increase",
+          "promote",
+          "raise"
+        ],
+        "antonyms": [
+          "decrease",
+          "diminish",
+          "lower",
+          "reduce"
+        ]
       }
     ]
   },
@@ -222,11 +300,17 @@
         "ptDefinition": "Pessoa em ascensão e com potencial para ir mais longe."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "uptick", "partOfSpeech": "noun", "enDefinition": "A small increase in activity, sales, or another measure.", "ptDefinition": "Pequeno aumento na atividade, nas vendas ou em outra medida." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "uptick",
+        "partOfSpeech": "noun",
+        "enDefinition": "A small increase in activity, sales, or another measure.",
+        "ptDefinition": "Pequeno aumento na atividade, nas vendas ou em outra medida."
+      }
+    ]
+  },
   {
     "definitions": [
       {

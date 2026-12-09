@@ -224,7 +224,7 @@ export function ScrambleLobby({
             </div>
 
             {isHost && (
-              <div className="mx-auto mt-6 grid w-full max-w-sm gap-3 text-left">
+              <div className="mx-auto mt-6 grid w-10 max-w-sm gap-3 text-left">
                 <label className="grid gap-1 text-sm font-bold text-emerald-100">
                   Bots in this room
                   <select

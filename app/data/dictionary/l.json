@@ -17,9 +17,21 @@
             "ptExample": "A vegetação cobre mais da metade da área territorial de Singapura."
           }
         ],
-        "synonyms": ["continent", "mainland", "territory"],
-        "antonyms": ["ocean", "sea"],
-        "seeAlso": ["island", "continent", "terrain", "geography"],
+        "synonyms": [
+          "continent",
+          "mainland",
+          "territory"
+        ],
+        "antonyms": [
+          "ocean",
+          "sea"
+        ],
+        "seeAlso": [
+          "island",
+          "continent",
+          "terrain",
+          "geography"
+        ],
         "notes": [
           {
             "enNote": "Landmass is commonly used in geography to compare how much physical land an area contains.",
@@ -49,9 +61,20 @@
             "ptExample": "A saliva ajuda a lubrificar o alimento antes que ele seja engolido."
           }
         ],
-        "synonyms": ["oil", "grease", "moisten"],
-        "antonyms": ["dry", "degrease"],
-        "seeAlso": ["lubricant", "friction", "moisture"],
+        "synonyms": [
+          "oil",
+          "grease",
+          "moisten"
+        ],
+        "antonyms": [
+          "dry",
+          "degrease"
+        ],
+        "seeAlso": [
+          "lubricant",
+          "friction",
+          "moisture"
+        ],
         "notes": [
           {
             "enNote": "Lubricate can describe machines as well as biological processes that reduce friction.",
@@ -92,7 +115,12 @@
           "focus on the negative",
           "expect the worst"
         ],
-        "seeAlso": ["optimism", "silver lining", "hope", "positive thinking"],
+        "seeAlso": [
+          "optimism",
+          "silver lining",
+          "hope",
+          "positive thinking"
+        ],
         "notes": [
           {
             "enNote": "This idiom encourages someone to focus on the good aspects of a difficult situation. It does not mean ignoring problems, but choosing a more optimistic perspective.",
@@ -122,9 +150,23 @@
             "ptExample": "O cachorro avançou em direção ao portão quando viu o carteiro."
           }
         ],
-        "synonyms": ["rush", "leap", "charge", "spring"],
-        "antonyms": ["retreat", "withdraw", "back away"],
-        "seeAlso": ["pounce", "dash", "jump", "attack"],
+        "synonyms": [
+          "rush",
+          "leap",
+          "charge",
+          "spring"
+        ],
+        "antonyms": [
+          "retreat",
+          "withdraw",
+          "back away"
+        ],
+        "seeAlso": [
+          "pounce",
+          "dash",
+          "jump",
+          "attack"
+        ],
         "notes": [
           {
             "enNote": "Lunge often suggests a sudden, aggressive, or uncontrolled movement toward something.",
@@ -161,8 +203,17 @@
           "knowledge acquisition",
           "instruction"
         ],
-        "antonyms": ["ignorance", "unawareness"],
-        "seeAlso": ["learn", "education", "teaching", "knowledge", "memory"],
+        "antonyms": [
+          "ignorance",
+          "unawareness"
+        ],
+        "seeAlso": [
+          "learn",
+          "education",
+          "teaching",
+          "knowledge",
+          "memory"
+        ],
         "notes": [
           {
             "enNote": "Learning can refer both to the process of acquiring knowledge and to the knowledge that has been acquired.",
@@ -209,7 +260,12 @@
           "getting on with it",
           "acting promptly"
         ],
-        "seeAlso": ["dilly-dally", "procrastinate", "kill time", "loiter"],
+        "seeAlso": [
+          "dilly-dally",
+          "procrastinate",
+          "kill time",
+          "loiter"
+        ],
         "notes": [
           {
             "enNote": "Informal, chiefly American; often used to scold someone for wasting time or not being decisive.",
@@ -236,9 +292,22 @@
             "ptExample": "Algumas pessoas acham que aprender gramática é uma causa perdida, mas na verdade é possível com prática."
           }
         ],
-        "synonyms": ["hopeless case", "failure", "no hope", "dead end"],
-        "antonyms": ["success", "hopeful case", "achievable goal"],
-        "seeAlso": ["give up", "waste of time", "beyond help"],
+        "synonyms": [
+          "hopeless case",
+          "failure",
+          "no hope",
+          "dead end"
+        ],
+        "antonyms": [
+          "success",
+          "hopeful case",
+          "achievable goal"
+        ],
+        "seeAlso": [
+          "give up",
+          "waste of time",
+          "beyond help"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe efforts or people that seem impossible to change or improve.",
@@ -271,8 +340,16 @@
           "fly off the handle",
           "lose control"
         ],
-        "antonyms": ["stay calm", "keep one’s cool", "control oneself"],
-        "seeAlso": ["lose it", "blow one’s top", "hit the roof"],
+        "antonyms": [
+          "stay calm",
+          "keep one’s cool",
+          "control oneself"
+        ],
+        "seeAlso": [
+          "lose it",
+          "blow one’s top",
+          "hit the roof"
+        ],
         "notes": [
           {
             "enNote": "Commonly used when someone reacts emotionally or angrily, often without thinking.",
@@ -300,9 +377,16 @@
             "ptExample": "Você deve renovar sua placa todos os anos."
           }
         ],
-        "synonyms": ["number plate", "registration plate", "tag"],
+        "synonyms": [
+          "number plate",
+          "registration plate",
+          "tag"
+        ],
         "antonyms": [],
-        "seeAlso": ["vehicle registration", "car plate"],
+        "seeAlso": [
+          "vehicle registration",
+          "car plate"
+        ],
         "notes": [
           {
             "enNote": "In British English, 'number plate' is more commonly used.",
@@ -330,9 +414,24 @@
             "ptExample": "A empresa teve que demitir vários funcionários devido a cortes no orçamento."
           }
         ],
-        "synonyms": ["release", "free", "dismiss", "give up", "move on"],
-        "antonyms": ["hold on", "retain", "keep", "cling to"],
-        "seeAlso": ["move on", "set free", "dismiss"],
+        "synonyms": [
+          "release",
+          "free",
+          "dismiss",
+          "give up",
+          "move on"
+        ],
+        "antonyms": [
+          "hold on",
+          "retain",
+          "keep",
+          "cling to"
+        ],
+        "seeAlso": [
+          "move on",
+          "set free",
+          "dismiss"
+        ],
         "notes": [
           {
             "enNote": "Can be used literally (physically releasing something) or figuratively (emotionally or professionally).",
@@ -356,9 +455,25 @@
             "ptExample": "Eles compraram um terreno para construir a casa."
           }
         ],
-        "synonyms": ["ground", "soil", "earth", "touch down", "arrive"],
-        "antonyms": ["sea", "water", "take off", "depart"],
-        "seeAlso": ["terrain", "territory", "property", "touch down"],
+        "synonyms": [
+          "ground",
+          "soil",
+          "earth",
+          "touch down",
+          "arrive"
+        ],
+        "antonyms": [
+          "sea",
+          "water",
+          "take off",
+          "depart"
+        ],
+        "seeAlso": [
+          "terrain",
+          "territory",
+          "property",
+          "touch down"
+        ],
         "notes": [
           {
             "enNote": "As a verb, 'land' is often used in aviation and travel. As a noun, it refers to physical ground or property.",
@@ -381,9 +496,20 @@
             "ptExample": "Muitas pessoas perderam tudo durante a crise financeira."
           }
         ],
-        "synonyms": ["go broke", "lose a fortune", "take a big loss"],
-        "antonyms": ["make a profit", "earn money", "gain wealth"],
-        "seeAlso": ["break even", "financial loss"],
+        "synonyms": [
+          "go broke",
+          "lose a fortune",
+          "take a big loss"
+        ],
+        "antonyms": [
+          "make a profit",
+          "earn money",
+          "gain wealth"
+        ],
+        "seeAlso": [
+          "break even",
+          "financial loss"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in financial contexts to describe severe losses.",
@@ -394,7 +520,7 @@
       {
         "word": "let",
         "phonetics": "/let/",
-        "partOfSpeech": "irregular verb (past nad participle: let)",
+        "partOfSpeech": "irregular verb (past and participle: let)",
         "enDefinition": "to allow or permit someone to do something",
         "ptDefinition": "permitir que alguém faça algo",
         "examples": [
@@ -407,9 +533,19 @@
             "ptExample": "Os pais dela deixam que ela fique fora até tarde nos fins de semana."
           }
         ],
-        "synonyms": ["allow", "permit", "authorize"],
-        "antonyms": ["forbid", "prohibit", "deny"],
-        "seeAlso": ["give permission"],
+        "synonyms": [
+          "allow",
+          "permit",
+          "authorize"
+        ],
+        "antonyms": [
+          "forbid",
+          "prohibit",
+          "deny"
+        ],
+        "seeAlso": [
+          "give permission"
+        ],
         "notes": [
           {
             "ptNote": "‘Let’ é seguido pelo verbo no infinitivo sem ‘to’: ‘Let him go’, e não ‘Let him to go’."
@@ -431,9 +567,20 @@
             "ptExample": "Ela espera que os outros façam tudo por ela e nunca move um dedo."
           }
         ],
-        "synonyms": ["do nothing", "make no effort", "stay idle"],
-        "antonyms": ["go out of one's way", "make an effort", "help out"],
-        "seeAlso": ["sit back", "hands-off"],
+        "synonyms": [
+          "do nothing",
+          "make no effort",
+          "stay idle"
+        ],
+        "antonyms": [
+          "go out of one's way",
+          "make an effort",
+          "help out"
+        ],
+        "seeAlso": [
+          "sit back",
+          "hands-off"
+        ],
         "notes": [
           {
             "enNote": "Often used to criticize someone's lack of help or effort.",
@@ -456,8 +603,12 @@
             "ptExample": "Ele disse que não comeu o bolo? Sei... bem provável!"
           }
         ],
-        "synonyms": ["yeah, right; sure thing (sarcastic)"],
-        "antonyms": ["I believe you, sounds legit"],
+        "synonyms": [
+          "yeah, right; sure thing (sarcastic)"
+        ],
+        "antonyms": [
+          "I believe you, sounds legit"
+        ],
         "seeAlso": "pulling my leg, sounds fishy",
         "notes": [
           {
@@ -481,8 +632,12 @@
             "ptExample": "Ela precisava se olhar no espelho e reconhecer seus erros."
           }
         ],
-        "synonyms": ["self-reflect, introspect, examine oneself"],
-        "antonyms": ["ignore, avoid self-reflection"],
+        "synonyms": [
+          "self-reflect, introspect, examine oneself"
+        ],
+        "antonyms": [
+          "ignore, avoid self-reflection"
+        ],
         "seeAlso": "self-awareness, introspection",
         "notes": [
           {
@@ -493,7 +648,7 @@
       },
       {
         "word": "out of the loop",
-        "phonetics": "",
+        "phonetics": "/ˌaʊt əv ðə ˈluːp/",
         "partOfSpeech": "idiom",
         "enDefinition": "not informed or not involved in something, especially information or decisions that others are aware of",
         "ptDefinition": "não estar informado ou envolvido em algo, especialmente informações ou decisões que outros conhecem",
@@ -507,9 +662,20 @@
             "ptExample": "Se você não verificar seus e-mails, ficará por fora."
           }
         ],
-        "synonyms": ["uninformed", "excluded", "not in the know"],
-        "antonyms": ["informed", "in the loop", "aware"],
-        "seeAlso": ["in the loop", "left out"],
+        "synonyms": [
+          "uninformed",
+          "excluded",
+          "not in the know"
+        ],
+        "antonyms": [
+          "informed",
+          "in the loop",
+          "aware"
+        ],
+        "seeAlso": [
+          "in the loop",
+          "left out"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in workplaces or groups to describe someone who is not updated or included in communication.",
@@ -533,9 +699,21 @@
             "ptExample": "O barulho constante já era ruim, mas o elevador quebrado foi a gota d'água."
           }
         ],
-        "synonyms": ["breaking point", "final straw", "limit", "tipping point"],
-        "antonyms": ["tolerance", "patience", "endurance"],
-        "seeAlso": ["breaking point", "the straw that broke the camel's back"],
+        "synonyms": [
+          "breaking point",
+          "final straw",
+          "limit",
+          "tipping point"
+        ],
+        "antonyms": [
+          "tolerance",
+          "patience",
+          "endurance"
+        ],
+        "seeAlso": [
+          "breaking point",
+          "the straw that broke the camel's back"
+        ],
         "notes": [
           {
             "enNote": "Often used in the phrase 'the last straw' or 'the straw that broke the camel's back' to indicate a final, small burden that causes a collapse.",
@@ -566,8 +744,17 @@
           "tolerance",
           "indulgence"
         ],
-        "antonyms": ["harshness", "severity", "strictness", "rigor"],
-        "seeAlso": ["clemency", "forgiveness", "tolerance"],
+        "antonyms": [
+          "harshness",
+          "severity",
+          "strictness",
+          "rigor"
+        ],
+        "seeAlso": [
+          "clemency",
+          "forgiveness",
+          "tolerance"
+        ],
         "notes": [
           {
             "enNote": "Leniency is often discussed in legal or disciplinary contexts, where it refers to a decision to be less severe than the norm.",
@@ -590,8 +777,14 @@
             "ptExample": "Depois de debater por horas, eles decidiram concordar em discordar sobre a melhor abordagem."
           }
         ],
-        "synonyms": ["agree to differ", "accept our differences"],
-        "antonyms": ["insist on agreement", "force consensus"],
+        "synonyms": [
+          "agree to differ",
+          "accept our differences"
+        ],
+        "antonyms": [
+          "insist on agreement",
+          "force consensus"
+        ],
         "notes": [
           {
             "enNote": "This phrase is used to maintain respect and civility when two parties have irreconcilable views",
@@ -614,8 +807,16 @@
             "ptExample": "A falência foi seu último recurso depois de tentar tudo para salvar o negócio."
           }
         ],
-        "synonyms": ["final option", "last choice", "final alternative"],
-        "antonyms": ["first choice", "preferred option", "primary solution"],
+        "synonyms": [
+          "final option",
+          "last choice",
+          "final alternative"
+        ],
+        "antonyms": [
+          "first choice",
+          "preferred option",
+          "primary solution"
+        ],
         "notes": [
           {
             "enNote": "The phrase implies that this option should only be considered when all other possibilities have been exhausted",
@@ -661,7 +862,11 @@
           "inspect",
           "view"
         ],
-        "antonyms": ["ignore", "overlook", "be blind to"],
+        "antonyms": [
+          "ignore",
+          "overlook",
+          "be blind to"
+        ],
         "notes": [
           {
             "enNote": "Often followed by prepositions like 'at', 'into', 'through'.",
@@ -685,7 +890,13 @@
             "ptExample": "Essa sopa parece deliciosa."
           }
         ],
-        "synonyms": ["seem", "appear", "come across as", "sound", "feel"],
+        "synonyms": [
+          "seem",
+          "appear",
+          "come across as",
+          "sound",
+          "feel"
+        ],
         "antonyms": [],
         "notes": [
           {
@@ -710,7 +921,13 @@
             "ptExample": "Ela tem um visual único."
           }
         ],
-        "synonyms": ["glance", "gaze", "stare", "appearance", "expression"],
+        "synonyms": [
+          "glance",
+          "gaze",
+          "stare",
+          "appearance",
+          "expression"
+        ],
         "antonyms": [],
         "seeAlso": "get a look, take a look"
       },
@@ -730,8 +947,16 @@
             "ptExample": "Ela se sentiu decepcionada quando seus amigos não apareceram na festa."
           }
         ],
-        "synonyms": ["disappoint", "fail", "betray"],
-        "antonyms": ["support", "uplift", "encourage"],
+        "synonyms": [
+          "disappoint",
+          "fail",
+          "betray"
+        ],
+        "antonyms": [
+          "support",
+          "uplift",
+          "encourage"
+        ],
         "notes": [
           {
             "enNote": "This phrasal verb is often used when someone does not meet expectations or fulfill a promise.",
@@ -754,8 +979,16 @@
             "ptExample": "Você pode se arrepender dessa decisão se não dedicar um tempo para considerar todas as opções."
           }
         ],
-        "synonyms": ["regret later", "feel sorry", "pay the price"],
-        "antonyms": ["make the right choice", "have no regrets", "be satisfied"]
+        "synonyms": [
+          "regret later",
+          "feel sorry",
+          "pay the price"
+        ],
+        "antonyms": [
+          "make the right choice",
+          "have no regrets",
+          "be satisfied"
+        ]
       },
       {
         "word": "leapfrog one's competitors",
@@ -768,8 +1001,16 @@
             "ptExample": "A empresa conseguiu superar seus concorrentes ao lançar uma tecnologia revolucionária."
           }
         ],
-        "synonyms": ["outpace", "surpass", "outstrip"],
-        "antonyms": ["lag behind", "fall short", "trail"],
+        "synonyms": [
+          "outpace",
+          "surpass",
+          "outstrip"
+        ],
+        "antonyms": [
+          "lag behind",
+          "fall short",
+          "trail"
+        ],
         "notes": [
           {
             "enNote": "The term comes from the idea of one person leaping over another in a race, symbolizing a major leap forward. It's also a popular children's game in which one child bends down and another jumps over him or her."
@@ -786,13 +1027,32 @@
         "enDefinition": "A line of descent or evolutionary development from an ancestor.",
         "ptDefinition": "Linhagem; linha de descendência ou desenvolvimento evolutivo a partir de um ancestral.",
         "examples": [
-          { "enExample": "Several mosquito lineages evolved a preference for humans.", "ptExample": "Várias linhagens de mosquitos desenvolveram preferência por humanos." },
-          { "enExample": "Scientists traced the species' lineage through genetic evidence.", "ptExample": "Cientistas rastrearam a linhagem da espécie por evidências genéticas." }
+          {
+            "enExample": "Several mosquito lineages evolved a preference for humans.",
+            "ptExample": "Várias linhagens de mosquitos desenvolveram preferência por humanos."
+          },
+          {
+            "enExample": "Scientists traced the species' lineage through genetic evidence.",
+            "ptExample": "Cientistas rastrearam a linhagem da espécie por evidências genéticas."
+          }
         ],
-        "synonyms": ["descent", "ancestry", "family line"],
+        "synonyms": [
+          "descent",
+          "ancestry",
+          "family line"
+        ],
         "antonyms": [],
-        "seeAlso": ["ancestor", "evolution", "heredity"],
-        "imgs": [{ "src": "lineage.avif", "alt": "Branching generations of mosquitoes illustrating an evolutionary lineage." }]
+        "seeAlso": [
+          "ancestor",
+          "evolution",
+          "heredity"
+        ],
+        "imgs": [
+          {
+            "src": "lineage.avif",
+            "alt": "Branching generations of mosquitoes illustrating an evolutionary lineage."
+          }
+        ]
       },
       {
         "word": "low-brow",
@@ -801,13 +1061,36 @@
         "enDefinition": "Intended for popular taste and considered unsophisticated or lacking intellectual refinement.",
         "ptDefinition": "Popular ou pouco sofisticado; considerado sem refinamento intelectual ou cultural.",
         "examples": [
-          { "enExample": "Early cinema operators viewed the snack as low-brow street food.", "ptExample": "Os primeiros administradores de cinema viam o lanche como comida de rua pouco sofisticada." },
-          { "enExample": "The critic unfairly dismissed the comedy as low-brow entertainment.", "ptExample": "O crítico descartou injustamente a comédia como entretenimento pouco sofisticado." }
+          {
+            "enExample": "Early cinema operators viewed the snack as low-brow street food.",
+            "ptExample": "Os primeiros administradores de cinema viam o lanche como comida de rua pouco sofisticada."
+          },
+          {
+            "enExample": "The critic unfairly dismissed the comedy as low-brow entertainment.",
+            "ptExample": "O crítico descartou injustamente a comédia como entretenimento pouco sofisticado."
+          }
         ],
-        "synonyms": ["unsophisticated", "popular", "unrefined"],
-        "antonyms": ["highbrow", "refined", "intellectual"],
-        "seeAlso": ["highbrow", "prestige", "popular culture"],
-        "imgs": [{ "src": "low-brow.avif", "alt": "An elegant theater entrance contrasting with a humble street-food cart outside." }]
+        "synonyms": [
+          "unsophisticated",
+          "popular",
+          "unrefined"
+        ],
+        "antonyms": [
+          "highbrow",
+          "refined",
+          "intellectual"
+        ],
+        "seeAlso": [
+          "highbrow",
+          "prestige",
+          "popular culture"
+        ],
+        "imgs": [
+          {
+            "src": "low-brow.avif",
+            "alt": "An elegant theater entrance contrasting with a humble street-food cart outside."
+          }
+        ]
       },
       {
         "word": "learn the ropes",
@@ -815,8 +1098,14 @@
         "enDefinition": "to learn how a job or activity works",
         "ptDefinition": "aprender como um trabalho ou atividade funciona",
         "examples": [
-          { "enExample": "It took me a few weeks to learn the ropes.", "ptExample": "Levei algumas semanas para aprender como tudo funcionava." },
-          { "enExample": "Maria will help you learn the ropes.", "ptExample": "A Maria ajudará você a pegar o jeito do trabalho." }
+          {
+            "enExample": "It took me a few weeks to learn the ropes.",
+            "ptExample": "Levei algumas semanas para aprender como tudo funcionava."
+          },
+          {
+            "enExample": "Maria will help you learn the ropes.",
+            "ptExample": "A Maria ajudará você a pegar o jeito do trabalho."
+          }
         ]
       }
     ]
@@ -830,19 +1119,37 @@
         "ptDefinition": "A pessoa de menor nível na hierarquia."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "leeway", "partOfSpeech": "noun", "enDefinition": "Freedom to make decisions or change arrangements.", "ptDefinition": "Liberdade para tomar decisões ou alterar acordos." }
-  ] }
-,
-  { "definitions": [
-    { "word": "leverage", "partOfSpeech": "verb", "enDefinition": "To use something to achieve a desired result.", "ptDefinition": "Usar algo para alcançar um resultado desejado." }
-  ] }
-,
-  { "definitions": [
-    { "word": "leg to stand on", "partOfSpeech": "idiom", "enDefinition": "A valid basis or convincing support for an argument or claim.", "ptDefinition": "Base válida ou argumento convincente para uma alegação." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "leeway",
+        "partOfSpeech": "noun",
+        "enDefinition": "Freedom to make decisions or change arrangements.",
+        "ptDefinition": "Liberdade para tomar decisões ou alterar acordos."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "leverage",
+        "partOfSpeech": "verb",
+        "enDefinition": "To use something to achieve a desired result.",
+        "ptDefinition": "Usar algo para alcançar um resultado desejado."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "leg to stand on",
+        "partOfSpeech": "idiom",
+        "enDefinition": "A valid basis or convincing support for an argument or claim.",
+        "ptDefinition": "Base válida ou argumento convincente para uma alegação."
+      }
+    ]
+  },
   {
     "definitions": [
       {

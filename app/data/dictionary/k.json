@@ -16,9 +16,19 @@
             "ptExample": "Eles estavam apenas brincando durante a reunião."
           }
         ],
-        "synonyms": ["joke", "mess around", "fool around"],
-        "antonyms": ["be serious", "focus"],
-        "seeAlso": ["just kidding", "mess around"],
+        "synonyms": [
+          "joke",
+          "mess around",
+          "fool around"
+        ],
+        "antonyms": [
+          "be serious",
+          "focus"
+        ],
+        "seeAlso": [
+          "just kidding",
+          "mess around"
+        ],
         "notes": [
           {
             "enNote": "Informal expression commonly used when someone is not taking a situation seriously.",
@@ -41,9 +51,19 @@
             "ptExample": "Eu falei sério por um momento, mas depois disse que estava brincando."
           }
         ],
-        "synonyms": ["just joking", "only joking", "I'm joking"],
-        "antonyms": ["seriously", "I'm serious"],
-        "seeAlso": ["just joking", "kidding aside"],
+        "synonyms": [
+          "just joking",
+          "only joking",
+          "I'm joking"
+        ],
+        "antonyms": [
+          "seriously",
+          "I'm serious"
+        ],
+        "seeAlso": [
+          "just joking",
+          "kidding aside"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in informal conversation to avoid misunderstandings after saying something humorous or exaggerated.",
@@ -76,8 +96,16 @@
           "stay strong",
           "remain hopeful"
         ],
-        "antonyms": ["give up", "lose hope", "feel discouraged"],
-        "seeAlso": ["chin up", "stay positive", "look on the bright side"],
+        "antonyms": [
+          "give up",
+          "lose hope",
+          "feel discouraged"
+        ],
+        "seeAlso": [
+          "chin up",
+          "stay positive",
+          "look on the bright side"
+        ],
         "notes": [
           {
             "enNote": "Often used as encouragement. It is very common in spoken English and informal writing.",
@@ -101,8 +129,16 @@
             "ptExample": "Carregar uma faca sem motivo pode ser ilegal."
           }
         ],
-        "synonyms": ["blade", "cutter", "dagger"],
-        "seeAlso": ["scissors", "blade", "dagger"],
+        "synonyms": [
+          "blade",
+          "cutter",
+          "dagger"
+        ],
+        "seeAlso": [
+          "scissors",
+          "blade",
+          "dagger"
+        ],
         "notes": [
           {
             "enNote": "The plural of 'knife' is 'knives'.",
@@ -126,8 +162,16 @@
             "ptExample": "A família dela prepara quibe assado em ocasiões especiais."
           }
         ],
-        "synonyms": ["kibbe", "kibbi", "kubbeh"],
-        "seeAlso": ["bulgur", "Middle Eastern cuisine", "ground meat"],
+        "synonyms": [
+          "kibbe",
+          "kibbi",
+          "kubbeh"
+        ],
+        "seeAlso": [
+          "bulgur",
+          "Middle Eastern cuisine",
+          "ground meat"
+        ],
         "notes": [
           {
             "enNote": "The spelling and preparation vary by region. In Brazilian Portuguese, the dish is commonly called 'quibe'.",
@@ -151,9 +195,22 @@
             "ptExample": "A comunicação é fundamental para um relacionamento bem-sucedido."
           }
         ],
-        "synonyms": ["crucial", "essential", "important", "lock opener"],
-        "antonyms": ["unimportant", "irrelevant"],
-        "seeAlso": ["lock", "crucial", "essential", "password"],
+        "synonyms": [
+          "crucial",
+          "essential",
+          "important",
+          "lock opener"
+        ],
+        "antonyms": [
+          "unimportant",
+          "irrelevant"
+        ],
+        "seeAlso": [
+          "lock",
+          "crucial",
+          "essential",
+          "password"
+        ],
         "notes": [
           {
             "enNote": "‘Key’ can refer to both a physical object and something of great importance.",
@@ -177,9 +234,21 @@
             "ptExample": "Ele foi coroado rei após a morte de seu pai."
           }
         ],
-        "synonyms": ["monarch", "sovereign", "ruler"],
-        "antonyms": ["queen", "subject", "commoner"],
-        "seeAlso": ["queen", "monarchy", "emperor"],
+        "synonyms": [
+          "monarch",
+          "sovereign",
+          "ruler"
+        ],
+        "antonyms": [
+          "queen",
+          "subject",
+          "commoner"
+        ],
+        "seeAlso": [
+          "queen",
+          "monarchy",
+          "emperor"
+        ],
         "notes": [
           {
             "enNote": "In chess, the king is the most important piece but the weakest in terms of movement.",
@@ -209,8 +278,16 @@
           "be aware of",
           "be familiar with"
         ],
-        "antonyms": ["ignore", "forget", "not know"],
-        "seeAlso": ["learn", "understand", "recognize"],
+        "antonyms": [
+          "ignore",
+          "forget",
+          "not know"
+        ],
+        "seeAlso": [
+          "learn",
+          "understand",
+          "recognize"
+        ],
         "notes": [
           {
             "enNote": "‘Know’ is an irregular verb: know – knew – known.",
@@ -233,9 +310,19 @@
             "ptExample": "Você precisa conhecer o produto profundamente antes de tentar vendê-lo."
           }
         ],
-        "synonyms": ["be well-versed in", "be an expert in", "master"],
-        "antonyms": ["be unfamiliar with", "be new to"],
-        "seeAlso": ["know like the back of one's hand", "be an expert"],
+        "synonyms": [
+          "be well-versed in",
+          "be an expert in",
+          "master"
+        ],
+        "antonyms": [
+          "be unfamiliar with",
+          "be new to"
+        ],
+        "seeAlso": [
+          "know like the back of one's hand",
+          "be an expert"
+        ],
         "notes": [
           {
             "enNote": "Often used in professional or technical contexts to describe deep expertise.",
@@ -258,9 +345,18 @@
             "ptExample": "O gerente disse à equipe para continuar com o bom trabalho durante o projeto."
           }
         ],
-        "synonyms": ["continue performing well", "maintain effort"],
-        "antonyms": ["slack off", "give up"],
-        "seeAlso": ["well done", "good job"],
+        "synonyms": [
+          "continue performing well",
+          "maintain effort"
+        ],
+        "antonyms": [
+          "slack off",
+          "give up"
+        ],
+        "seeAlso": [
+          "well done",
+          "good job"
+        ],
         "notes": [
           {
             "enNote": "Often used to encourage or praise continued effort.",
@@ -283,9 +379,19 @@
             "ptExample": "Precisamos manter o cliente informado durante todo o projeto."
           }
         ],
-        "synonyms": ["keep informed", "update", "notify"],
-        "antonyms": ["leave out", "exclude"],
-        "seeAlso": ["bring someone up to speed", "loop someone in"],
+        "synonyms": [
+          "keep informed",
+          "update",
+          "notify"
+        ],
+        "antonyms": [
+          "leave out",
+          "exclude"
+        ],
+        "seeAlso": [
+          "bring someone up to speed",
+          "loop someone in"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business and communication contexts.",
@@ -308,8 +414,12 @@
             "ptExample": "Ela trabalhou duro para passar em todas as provas."
           }
         ],
-        "synonyms": ["work hard, stay focused, persevere"],
-        "antonyms": ["slack off, procrastinate, get distracted"],
+        "synonyms": [
+          "work hard, stay focused, persevere"
+        ],
+        "antonyms": [
+          "slack off, procrastinate, get distracted"
+        ],
         "seeAlso": "hang in there, keep going",
         "notes": [
           {
@@ -333,8 +443,12 @@
             "ptExample": "Durante os tempos difíceis, ela apenas tenta se manter."
           }
         ],
-        "synonyms": ["manage, survive, cope"],
-        "antonyms": ["struggle, drown, fail"],
+        "synonyms": [
+          "manage, survive, cope"
+        ],
+        "antonyms": [
+          "struggle, drown, fail"
+        ],
         "seeAlso": "stay afloat, hold on",
         "notes": [
           {
@@ -358,8 +472,12 @@
             "ptExample": "Pare de bajular e apenas faça seu trabalho."
           }
         ],
-        "synonyms": ["brown-nose, suck up, flatter"],
-        "antonyms": ["be independent, speak honestly"],
+        "synonyms": [
+          "brown-nose, suck up, flatter"
+        ],
+        "antonyms": [
+          "be independent, speak honestly"
+        ],
         "seeAlso": "brown noser, yes man, bootlicker",
         "notes": [
           {
@@ -370,7 +488,7 @@
       },
       {
         "word": "kick off",
-        "phonetics": "kɪk ɔf",
+        "phonetics": "/kɪk ɒf/",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to begin or start something, such as an event or activityt",
         "ptDefinition": "começar ou iniciar algo, como um evento ou atividade",
@@ -384,8 +502,16 @@
             "ptExample": "O jogo de futebol começará ao meio-dia."
           }
         ],
-        "synonyms": ["begin", "start", "initiate"],
-        "antonyms": ["end", "finish", "conclude"]
+        "synonyms": [
+          "begin",
+          "start",
+          "initiate"
+        ],
+        "antonyms": [
+          "end",
+          "finish",
+          "conclude"
+        ]
       },
       {
         "word": "keep an open mind",
@@ -398,8 +524,16 @@
             "ptExample": "Líderes de sucesso mantêm a mente aberta ao receber feedback de sua equipe."
           }
         ],
-        "synonyms": ["be receptive", "stay flexible", "remain unbiased"],
-        "antonyms": ["be close-minded", "reject ideas", "be inflexible"],
+        "synonyms": [
+          "be receptive",
+          "stay flexible",
+          "remain unbiased"
+        ],
+        "antonyms": [
+          "be close-minded",
+          "reject ideas",
+          "be inflexible"
+        ],
         "seeAlso": [
           "embrace change",
           "think outside the box",
@@ -408,7 +542,7 @@
       },
       {
         "word": "keep something under wraps",
-        "phonetics": "",
+        "phonetics": "/ˌkiːp ˈsʌm.θɪŋ ˈʌn.dər ˈræps/",
         "partOfSpeech": "idiom",
         "enDefinition": "to keep something secret or hidden from others; to not reveal information.",
         "ptDefinition": "manter algo em segredo ou escondido dos outros; não revelar informações.",
@@ -422,9 +556,21 @@
             "ptExample": "A empresa está mantendo os detalhes da fusão em segredo."
           }
         ],
-        "synonyms": ["keep secret", "conceal", "hide"],
-        "antonyms": ["reveal", "disclose", "make public"],
-        "seeAlso": ["keep quiet", "hush up", "cover up"],
+        "synonyms": [
+          "keep secret",
+          "conceal",
+          "hide"
+        ],
+        "antonyms": [
+          "reveal",
+          "disclose",
+          "make public"
+        ],
+        "seeAlso": [
+          "keep quiet",
+          "hush up",
+          "cover up"
+        ],
         "notes": [
           {
             "enNote": "Often used when referring to confidential information or surprises.",
@@ -448,8 +594,16 @@
             "ptExample": "Ela recebeu elogios dos colegas por suas ideias inovadoras."
           }
         ],
-        "synonyms": ["praise", "acclaim", "commendation"],
-        "antonyms": ["criticism", "disapproval", "reproach"],
+        "synonyms": [
+          "praise",
+          "acclaim",
+          "commendation"
+        ],
+        "antonyms": [
+          "criticism",
+          "disapproval",
+          "reproach"
+        ],
         "notes": [
           {
             "enNote": "Kudos is the Greek word for \"praise.\""

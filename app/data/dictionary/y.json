@@ -29,9 +29,20 @@
             "ptExample": "Sem levedura, a cerveja não fermentaria."
           }
         ],
-        "synonyms": ["brewer's yeast", "baker's yeast", "fungus"],
+        "synonyms": [
+          "brewer's yeast",
+          "baker's yeast",
+          "fungus"
+        ],
         "antonyms": [],
-        "seeAlso": ["fermentation", "malt", "hops", "wort", "brew", "beer"],
+        "seeAlso": [
+          "fermentation",
+          "malt",
+          "hops",
+          "wort",
+          "brew",
+          "beer"
+        ],
         "notes": [
           {
             "enNote": "Yeast is one of the four main ingredients in most beers, along with water, malt, and hops. During fermentation, it consumes sugars from the wort and produces alcohol, carbon dioxide, and many of the flavors and aromas found in beer.",
@@ -67,8 +78,17 @@
           "within a year",
           "a year from now"
         ],
-        "antonyms": ["now", "immediately", "at once"],
-        "seeAlso": ["in no time", "in time", "a month's time", "from now"],
+        "antonyms": [
+          "now",
+          "immediately",
+          "at once"
+        ],
+        "seeAlso": [
+          "in no time",
+          "in time",
+          "a month's time",
+          "from now"
+        ],
         "notes": [
           {
             "enNote": "Often used after 'in': 'in a year's time'. Common in British and general English.",
@@ -97,9 +117,21 @@
             "ptExample": "“Está muito quente hoje.” — “Pode apostar.”"
           }
         ],
-        "synonyms": ["absolutely", "exactly", "I agree", "tell me about it"],
-        "antonyms": ["I disagree", "not really"],
-        "seeAlso": ["I couldn't agree more", "exactly", "tell me about it"],
+        "synonyms": [
+          "absolutely",
+          "exactly",
+          "I agree",
+          "tell me about it"
+        ],
+        "antonyms": [
+          "I disagree",
+          "not really"
+        ],
+        "seeAlso": [
+          "I couldn't agree more",
+          "exactly",
+          "tell me about it"
+        ],
         "notes": [
           {
             "enNote": "Common in informal conversation to emphasize strong agreement.",
@@ -109,7 +141,7 @@
       },
       {
         "word": "yes man",
-        "phonetics": "ˈjɛs mæn",
+        "phonetics": "/ˈjes mæn/",
         "partOfSpeech": "noun",
         "enDefinition": "a person who agrees with everything their superior says, often without questioning or thinking independently",
         "ptDefinition": "pessoa que concorda com tudo que seu superior diz, geralmente sem questionar ou pensar de forma independente",
@@ -123,8 +155,12 @@
             "ptExample": "Não seja um puxa-saco; compartilhe suas próprias ideias e opiniões."
           }
         ],
-        "synonyms": ["sycophant, follower, toady"],
-        "antonyms": ["rebel, critic, independent thinker"],
+        "synonyms": [
+          "sycophant, follower, toady"
+        ],
+        "antonyms": [
+          "rebel, critic, independent thinker"
+        ],
         "seeAlso": "brown-noser, bootlicker, suck-up",
         "notes": [
           {
@@ -134,11 +170,15 @@
         ]
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "your all", "partOfSpeech": "noun phrase", "enDefinition": "Your greatest effort.", "ptDefinition": "Todo o seu esforço." }
+      {
+        "word": "your all",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "Your greatest effort.",
+        "ptDefinition": "Todo o seu esforço."
+      }
     ]
   },
   {

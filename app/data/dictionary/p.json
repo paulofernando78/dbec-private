@@ -16,9 +16,21 @@
             "ptExample": "O pagamento está atrasado há duas semanas."
           }
         ],
-        "synonyms": ["overdue", "late", "unpaid"],
-        "antonyms": ["current", "paid", "on time"],
-        "seeAlso": ["due date", "overdue", "payment"],
+        "synonyms": [
+          "overdue",
+          "late",
+          "unpaid"
+        ],
+        "antonyms": [
+          "current",
+          "paid",
+          "on time"
+        ],
+        "seeAlso": [
+          "due date",
+          "overdue",
+          "payment"
+        ],
         "notes": [
           {
             "enNote": "Past due is common on bills and payment notices. The illustrations play on 'nag' (a horse or repeated reminders) and 'bugging' (bothering someone or an insect).",
@@ -28,11 +40,11 @@
         "imgs": [
           {
             "src": "past-due-nag.avif?v=1",
-            "alt": "Aviso ilustrado de conta vencida com um cavalo e o trocadilho 'We hate to nag'."
+            "alt": "An illustrated overdue bill notice with a horse and the pun “We hate to nag”."
           },
           {
             "src": "past-due-bugging.avif?v=2",
-            "alt": "Aviso ilustrado de conta vencida com um inseto e o trocadilho 'bugging you'."
+            "alt": "An illustrated overdue bill notice with an insect and the pun “bugging you”."
           }
         ]
       },
@@ -82,9 +94,21 @@
             "ptExample": "Muitos medicamentos patenteados eram promovidos com alegações exageradas."
           }
         ],
-        "synonyms": ["license", "exclusive right", "protection"],
-        "antonyms": ["public domain", "unprotected invention"],
-        "seeAlso": ["invention", "trademark", "copyright", "patent medicine"],
+        "synonyms": [
+          "license",
+          "exclusive right",
+          "protection"
+        ],
+        "antonyms": [
+          "public domain",
+          "unprotected invention"
+        ],
+        "seeAlso": [
+          "invention",
+          "trademark",
+          "copyright",
+          "patent medicine"
+        ],
         "notes": [
           {
             "enNote": "Historically, the expression “patent medicine” referred to commercially promoted remedies with secret or proprietary formulas. Many were not protected by actual patents.",
@@ -114,9 +138,21 @@
             "ptExample": "As fábricas devem reduzir os poluentes que liberam na atmosfera."
           }
         ],
-        "synonyms": ["contaminants", "toxins", "impurities"],
-        "antonyms": ["clean air", "purity"],
-        "seeAlso": ["pollution", "carbon dioxide", "smog", "emissions"],
+        "synonyms": [
+          "contaminants",
+          "toxins",
+          "impurities"
+        ],
+        "antonyms": [
+          "clean air",
+          "purity"
+        ],
+        "seeAlso": [
+          "pollution",
+          "carbon dioxide",
+          "smog",
+          "emissions"
+        ],
         "notes": [
           {
             "enNote": "Pollutants may be gases, particles, chemicals, or waste materials that damage the environment or health.",
@@ -146,9 +182,19 @@
             "ptExample": "O cheiro de pipoca fresca tomou conta do cinema."
           }
         ],
-        "synonyms": ["popped corn"],
-        "antonyms": [""],
-        "seeAlso": ["soda", "movie theater", "snack", "bucket", "seat"],
+        "synonyms": [
+          "popped corn"
+        ],
+        "antonyms": [
+          ""
+        ],
+        "seeAlso": [
+          "soda",
+          "movie theater",
+          "snack",
+          "bucket",
+          "seat"
+        ],
         "notes": [
           {
             "enNote": "Popcorn is one of the most popular snacks at movie theaters around the world and is often served with butter and salt.",
@@ -177,9 +223,21 @@
             "ptExample": "Sem financiamento, o projeto continua sendo apenas um sonho distante."
           }
         ],
-        "synonyms": ["fantasy", "wishful thinking", "unrealistic plan"],
-        "antonyms": ["realistic goal", "practical plan", "achievable idea"],
-        "seeAlso": ["wishful thinking", "when pigs fly", "pie in the sky"],
+        "synonyms": [
+          "fantasy",
+          "wishful thinking",
+          "unrealistic plan"
+        ],
+        "antonyms": [
+          "realistic goal",
+          "practical plan",
+          "achievable idea"
+        ],
+        "seeAlso": [
+          "wishful thinking",
+          "when pigs fly",
+          "pie in the sky"
+        ],
         "notes": [
           {
             "enNote": "Often used to criticize ideas that sound attractive but lack realism or practicality.",
@@ -189,7 +247,7 @@
       },
       {
         "word": "perk",
-        "phonetics": "US /pɝːk/, UK /pɜːk/",
+        "phonetics": "/pɝːk/ (US), /pɜːk/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "a benefit or advantage offered as part of an employment package or membership",
         "ptDefinition": "um benefício ou vantagem oferecido como parte de um pacote de emprego ou associação",
@@ -203,9 +261,20 @@
             "ptExample": "Seguro de saúde é um benefício comum oferecido pelas empresas."
           }
         ],
-        "synonyms": ["benefit", "advantage", "privilege"],
-        "antonyms": ["disadvantage", "burden"],
-        "seeAlso": ["benefit", "bonus", "incentive"],
+        "synonyms": [
+          "benefit",
+          "advantage",
+          "privilege"
+        ],
+        "antonyms": [
+          "disadvantage",
+          "burden"
+        ],
+        "seeAlso": [
+          "benefit",
+          "bonus",
+          "incentive"
+        ],
         "notes": [
           {
             "enNote": "Perks are often used as incentives to attract and retain employees.",
@@ -232,9 +301,22 @@
             "ptExample": "Como você aguenta as piadas ruins dele?"
           }
         ],
-        "synonyms": ["tolerate", "endure", "bear", "stand"],
-        "antonyms": ["reject", "refuse", "protest"],
-        "seeAlso": ["deal with", "live with", "grin and bear it"],
+        "synonyms": [
+          "tolerate",
+          "endure",
+          "bear",
+          "stand"
+        ],
+        "antonyms": [
+          "reject",
+          "refuse",
+          "protest"
+        ],
+        "seeAlso": [
+          "deal with",
+          "live with",
+          "grin and bear it"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe situations where someone tolerates discomfort, inconvenience, or irritating behavior.",
@@ -244,7 +326,7 @@
       },
       {
         "word": "perfume",
-        "phonetics": "US /pɝːˈfjuːm/, UK /ˈpɜː.fjuːm/",
+        "phonetics": "/ˈpɝː.fjuːm/ (noun, US), /ˈpɜː.fjuːm/ (noun, UK)",
         "partOfSpeech": "noun",
         "enDefinition": "A liquid with a pleasant smell that you put on your skin or clothes to make yourself smell nice.",
         "ptDefinition": "Líquido com um cheiro agradável que você coloca na pele ou nas roupas para ficar cheiroso.",
@@ -284,8 +366,17 @@
             "ptExample": "Ela gosta de pintar paisagens em seu tempo livre."
           }
         ],
-        "synonyms": ["artwork", "picture", "canvas"],
-        "seeAlso": ["drawing", "sketch", "art", "painter"],
+        "synonyms": [
+          "artwork",
+          "picture",
+          "canvas"
+        ],
+        "seeAlso": [
+          "drawing",
+          "sketch",
+          "art",
+          "painter"
+        ],
         "notes": [
           {
             "enNote": "Painting can refer to both the finished work and the process of creating it.",
@@ -295,7 +386,7 @@
       },
       {
         "word": "pocket",
-        "phonetics": "/ˈpɑː.kɪt/ US /ˈpɒk.ɪt/ UK",
+        "phonetics": "/ˈpɑː.kɪt/ (US), /ˈpɒk.ɪt/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "a small pouch sewn into or on clothing, used for carrying small items; a small bag or compartment in something",
         "ptDefinition": "um pequeno bolso costurado em ou sobre uma peça de roupa, usado para carregar pequenos objetos; compartimento pequeno em algo",
@@ -309,8 +400,16 @@
             "ptExample": "O casaco dela tem dois bolsos grandes."
           }
         ],
-        "synonyms": ["compartment", "pouch", "slot"],
-        "seeAlso": ["wallet", "purse", "bag"],
+        "synonyms": [
+          "compartment",
+          "pouch",
+          "slot"
+        ],
+        "seeAlso": [
+          "wallet",
+          "purse",
+          "bag"
+        ],
         "notes": [
           {
             "enNote": "The word 'pocket' can also be used figuratively, as in 'deep pockets' (meaning wealth) or 'out of pocket' (meaning having spent money or unavailable).",
@@ -359,9 +458,15 @@
             "ptExample": "A delegacia está localizada no centro, perto da prefeitura."
           }
         ],
-        "synonyms": ["station house", "cop shop"],
+        "synonyms": [
+          "station house",
+          "cop shop"
+        ],
         "antonyms": [],
-        "seeAlso": ["law enforcement", "sheriff office"],
+        "seeAlso": [
+          "law enforcement",
+          "sheriff office"
+        ],
         "notes": [
           {
             "enNote": "A police station serves as both a workplace for officers and a public point of contact for citizens needing assistance.",
@@ -445,9 +550,21 @@
             "ptExample": "Ela se casou com um príncipe de um país distante."
           }
         ],
-        "synonyms": ["royal", "heir", "nobleman"],
-        "antonyms": ["commoner", "subject"],
-        "seeAlso": ["princess", "king", "queen", "duke"],
+        "synonyms": [
+          "royal",
+          "heir",
+          "nobleman"
+        ],
+        "antonyms": [
+          "commoner",
+          "subject"
+        ],
+        "seeAlso": [
+          "princess",
+          "king",
+          "queen",
+          "duke"
+        ],
         "notes": [
           {
             "enNote": "The title 'prince' is used in various cultures and may have different meanings depending on the country.",
@@ -471,9 +588,20 @@
             "ptExample": "Ela talvez venha à festa."
           }
         ],
-        "synonyms": ["maybe", "possibly", "conceivably"],
-        "antonyms": ["certainly", "definitely"],
-        "seeAlso": ["maybe", "possibly", "might"],
+        "synonyms": [
+          "maybe",
+          "possibly",
+          "conceivably"
+        ],
+        "antonyms": [
+          "certainly",
+          "definitely"
+        ],
+        "seeAlso": [
+          "maybe",
+          "possibly",
+          "might"
+        ],
         "notes": [
           {
             "enNote": "‘Perhaps’ is more formal than ‘maybe’ and often used in written or polite speech.",
@@ -589,8 +717,17 @@
             "ptExample": "A montanha-russa me deu vontade de vomitar."
           }
         ],
-        "synonyms": ["vomit", "throw up", "barf", "upchuck"],
-        "seeAlso": ["retch", "nausea", "queasy"],
+        "synonyms": [
+          "vomit",
+          "throw up",
+          "barf",
+          "upchuck"
+        ],
+        "seeAlso": [
+          "retch",
+          "nausea",
+          "queasy"
+        ],
         "notes": [
           {
             "enNote": "‘Puke’ is informal and often used in casual conversation.",
@@ -613,9 +750,19 @@
             "ptExample": "Aquele trailer realmente instigou minha curiosidade sobre o filme."
           }
         ],
-        "synonyms": ["spark interest", "arouse curiosity", "intrigue"],
-        "antonyms": ["bore", "disinterest"],
-        "seeAlso": ["catch someone’s attention", "spark one’s interest"],
+        "synonyms": [
+          "spark interest",
+          "arouse curiosity",
+          "intrigue"
+        ],
+        "antonyms": [
+          "bore",
+          "disinterest"
+        ],
+        "seeAlso": [
+          "catch someone’s attention",
+          "spark one’s interest"
+        ],
         "notes": [
           {
             "enNote": "The verb 'pique' here is used in the sense of stimulating or provoking.",
@@ -639,9 +786,20 @@
             "ptExample": "Ela colocou ele no lugar dele depois que ele a interrompeu na apresentação."
           }
         ],
-        "synonyms": ["implement", "enforce", "establish"],
-        "antonyms": ["remove", "abolish", "revoke"],
-        "seeAlso": ["put into effect", "set up"],
+        "synonyms": [
+          "implement",
+          "enforce",
+          "establish"
+        ],
+        "antonyms": [
+          "remove",
+          "abolish",
+          "revoke"
+        ],
+        "seeAlso": [
+          "put into effect",
+          "set up"
+        ],
         "notes": [
           {
             "enNote": "Can be used literally or figuratively depending on the context.",
@@ -664,9 +822,20 @@
             "ptExample": "Ele é realmente uma pessoa sociável — todo mundo no escritório gosta dele."
           }
         ],
-        "synonyms": ["extrovert", "social butterfly", "friendly person"],
-        "antonyms": ["introvert", "loner", "reserved person"],
-        "seeAlso": ["team player", "social skills"],
+        "synonyms": [
+          "extrovert",
+          "social butterfly",
+          "friendly person"
+        ],
+        "antonyms": [
+          "introvert",
+          "loner",
+          "reserved person"
+        ],
+        "seeAlso": [
+          "team player",
+          "social skills"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe qualities useful in customer service, leadership, or teamwork.",
@@ -689,9 +858,19 @@
             "ptExample": "Ela soube agir estrategicamente e fechou o negócio."
           }
         ],
-        "synonyms": ["be strategic", "act wisely", "make the right moves"],
-        "antonyms": ["make mistakes", "act carelessly"],
-        "seeAlso": ["play it safe", "hold your cards close"],
+        "synonyms": [
+          "be strategic",
+          "act wisely",
+          "make the right moves"
+        ],
+        "antonyms": [
+          "make mistakes",
+          "act carelessly"
+        ],
+        "seeAlso": [
+          "play it safe",
+          "hold your cards close"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe careful or strategic behavior.",
@@ -714,9 +893,19 @@
             "ptExample": "Eu consertei o carro, mas não force a sorte dirigindo rápido demais."
           }
         ],
-        "synonyms": ["be cautious", "don't overdo it", "play it safe"],
-        "antonyms": ["take risks", "gamble"],
-        "seeAlso": ["knock on wood", "fingers crossed"],
+        "synonyms": [
+          "be cautious",
+          "don't overdo it",
+          "play it safe"
+        ],
+        "antonyms": [
+          "take risks",
+          "gamble"
+        ],
+        "seeAlso": [
+          "knock on wood",
+          "fingers crossed"
+        ],
         "notes": [
           {
             "enNote": "Commonly used to advise prudence and avoid tempting fate.",
@@ -739,9 +928,20 @@
             "ptExample": "Ela é uma profissional de alto nível — inteligente, eficiente e sempre entrega resultados."
           }
         ],
-        "synonyms": ["top performer", "high achiever", "standout"],
-        "antonyms": ["underperformer", "B player", "average worker"],
-        "seeAlso": ["rockstar employee", "go-getter"],
+        "synonyms": [
+          "top performer",
+          "high achiever",
+          "standout"
+        ],
+        "antonyms": [
+          "underperformer",
+          "B player",
+          "average worker"
+        ],
+        "seeAlso": [
+          "rockstar employee",
+          "go-getter"
+        ],
         "notes": [
           {
             "enNote": "Often used in recruitment and team-building contexts.",
@@ -764,9 +964,19 @@
             "ptExample": "A empresa se orgulha de seu excelente atendimento ao cliente."
           }
         ],
-        "synonyms": ["take pride in", "be proud of", "boast about"],
-        "antonyms": ["be ashamed of", "discredit"],
-        "seeAlso": ["take pride in", "boast"],
+        "synonyms": [
+          "take pride in",
+          "be proud of",
+          "boast about"
+        ],
+        "antonyms": [
+          "be ashamed of",
+          "discredit"
+        ],
+        "seeAlso": [
+          "take pride in",
+          "boast"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in formal and informal contexts to express pride.",
@@ -789,9 +999,21 @@
             "ptExample": "Ele lembrou sua equipe de manter o foco e não se distrair com pequenos contratempos."
           }
         ],
-        "synonyms": ["stay focused", "remain determined", "stay on track"],
-        "antonyms": ["lose focus", "get distracted", "waver"],
-        "seeAlso": ["stay the course", "keep going", "persevere"],
+        "synonyms": [
+          "stay focused",
+          "remain determined",
+          "stay on track"
+        ],
+        "antonyms": [
+          "lose focus",
+          "get distracted",
+          "waver"
+        ],
+        "seeAlso": [
+          "stay the course",
+          "keep going",
+          "persevere"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to encourage persistence and determination.",
@@ -815,9 +1037,21 @@
             "ptExample": "Algumas pessoas criticam atitudes politicamente corretas como excessivas ou restritivas."
           }
         ],
-        "synonyms": ["inclusive", "non-offensive", "sensitive"],
-        "antonyms": ["offensive", "insensitive", "discriminatory"],
-        "seeAlso": ["inclusive language", "social justice", "woke"],
+        "synonyms": [
+          "inclusive",
+          "non-offensive",
+          "sensitive"
+        ],
+        "antonyms": [
+          "offensive",
+          "insensitive",
+          "discriminatory"
+        ],
+        "seeAlso": [
+          "inclusive language",
+          "social justice",
+          "woke"
+        ],
         "notes": [
           {
             "enNote": "The term 'politically correct' is sometimes used pejoratively to criticize efforts to avoid offense.",
@@ -840,9 +1074,20 @@
             "ptExample": "Ela não estava fazendo sua parte, então a equipe teve dificuldades para cumprir o prazo."
           }
         ],
-        "synonyms": ["do one's part", "contribute", "carry one's share"],
-        "antonyms": ["slack off", "avoid responsibility", "let others down"],
-        "seeAlso": ["pitch in", "carry one's weight"],
+        "synonyms": [
+          "do one's part",
+          "contribute",
+          "carry one's share"
+        ],
+        "antonyms": [
+          "slack off",
+          "avoid responsibility",
+          "let others down"
+        ],
+        "seeAlso": [
+          "pitch in",
+          "carry one's weight"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in teamwork or group settings to emphasize the importance of equal effort.",
@@ -865,9 +1110,20 @@
             "ptExample": "Em vez de resolver o problema, ela passou a responsabilidade para sua colega."
           }
         ],
-        "synonyms": ["shift blame", "evade responsibility", "delegate"],
-        "antonyms": ["take responsibility", "own up", "accept blame"],
-        "seeAlso": ["blame game", "finger-pointing"],
+        "synonyms": [
+          "shift blame",
+          "evade responsibility",
+          "delegate"
+        ],
+        "antonyms": [
+          "take responsibility",
+          "own up",
+          "accept blame"
+        ],
+        "seeAlso": [
+          "blame game",
+          "finger-pointing"
+        ],
         "notes": [
           {
             "enNote": "This idiom originated from poker, where a marker called a 'buck' was used to indicate the person whose turn it was to deal. Passing the buck meant passing the responsibility of dealing to the next player.",
@@ -891,9 +1147,20 @@
             "ptExample": "Se todos nós ajudarmos, podemos terminar o projeto até o final do dia."
           }
         ],
-        "synonyms": ["contribute", "help", "assist"],
-        "antonyms": ["neglect", "ignore", "withhold"],
-        "seeAlso": ["chip in", "lend a hand"],
+        "synonyms": [
+          "contribute",
+          "help",
+          "assist"
+        ],
+        "antonyms": [
+          "neglect",
+          "ignore",
+          "withhold"
+        ],
+        "seeAlso": [
+          "chip in",
+          "lend a hand"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in the context of group efforts or community activities.",
@@ -916,9 +1183,20 @@
             "ptExample": "Ela conseguiu uma performance brilhante apesar dos desafios."
           }
         ],
-        "synonyms": ["succeed", "accomplish", "achieve"],
-        "antonyms": ["fail", "flop", "fall short"],
-        "seeAlso": ["carry out", "bring off"],
+        "synonyms": [
+          "succeed",
+          "accomplish",
+          "achieve"
+        ],
+        "antonyms": [
+          "fail",
+          "flop",
+          "fall short"
+        ],
+        "seeAlso": [
+          "carry out",
+          "bring off"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to describe achieving something that seemed unlikely or required significant effort.",
@@ -941,9 +1219,19 @@
             "ptExample": "Ela sempre dá sua opinião, mesmo quando ninguém pede."
           }
         ],
-        "synonyms": ["offer an opinion", "weigh in", "chime in"],
-        "antonyms": ["stay silent", "keep quiet"],
-        "seeAlso": ["give one's opinion", "speak up"],
+        "synonyms": [
+          "offer an opinion",
+          "weigh in",
+          "chime in"
+        ],
+        "antonyms": [
+          "stay silent",
+          "keep quiet"
+        ],
+        "seeAlso": [
+          "give one's opinion",
+          "speak up"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to preface a statement that may be seen as unnecessary or unsolicited.",
@@ -967,9 +1255,20 @@
             "ptExample": "Ela lhe deu uma piscadela brincalhona."
           }
         ],
-        "synonyms": ["fun-loving", "frisky", "lively"],
-        "antonyms": ["serious", "solemn", "grave"],
-        "seeAlso": ["mischievous", "jovial"],
+        "synonyms": [
+          "fun-loving",
+          "frisky",
+          "lively"
+        ],
+        "antonyms": [
+          "serious",
+          "solemn",
+          "grave"
+        ],
+        "seeAlso": [
+          "mischievous",
+          "jovial"
+        ],
         "notes": [
           {
             "enNote": "The word 'playful' often describes behavior that is light-hearted and intended to amuse.",
@@ -993,9 +1292,20 @@
             "ptExample": "A peça foi bem recebida pelo público."
           }
         ],
-        "synonyms": ["drama", "performance", "production"],
-        "antonyms": ["reality", "truth"],
-        "seeAlso": ["theater", "stage", "script"],
+        "synonyms": [
+          "drama",
+          "performance",
+          "production"
+        ],
+        "antonyms": [
+          "reality",
+          "truth"
+        ],
+        "seeAlso": [
+          "theater",
+          "stage",
+          "script"
+        ],
         "notes": [
           {
             "enNote": "The term 'play' can also refer to a recreational activity, but in this context, it refers to a theatrical production.",
@@ -1019,9 +1329,21 @@
             "ptExample": "Ele toca guitarra lindamente."
           }
         ],
-        "synonyms": ["engage", "participate", "perform"],
-        "antonyms": ["work", "labor", "toil"],
-        "seeAlso": ["game", "recreation", "sport"],
+        "synonyms": [
+          "engage",
+          "participate",
+          "perform"
+        ],
+        "antonyms": [
+          "work",
+          "labor",
+          "toil"
+        ],
+        "seeAlso": [
+          "game",
+          "recreation",
+          "sport"
+        ],
         "notes": [
           {
             "enNote": "The word 'play' can also refer to performing a role in a theatrical production.",
@@ -1045,9 +1367,20 @@
             "ptExample": "Ela se sentiu tranquila após meditar."
           }
         ],
-        "synonyms": ["calm", "serene", "tranquil"],
-        "antonyms": ["chaotic", "noisy", "disturbed"],
-        "seeAlso": ["quiet", "restful"],
+        "synonyms": [
+          "calm",
+          "serene",
+          "tranquil"
+        ],
+        "antonyms": [
+          "chaotic",
+          "noisy",
+          "disturbed"
+        ],
+        "seeAlso": [
+          "quiet",
+          "restful"
+        ],
         "notes": [
           {
             "enNote": "The word 'peaceful' is often used to describe environments or situations that promote a sense of calm and relaxation.",
@@ -1071,9 +1404,20 @@
             "ptExample": "O que mais a irrita é quando as pessoas deixam louça suja na pia."
           }
         ],
-        "synonyms": ["annoyance", "irritation", "bother"],
-        "antonyms": ["pleasure", "delight", "satisfaction"],
-        "seeAlso": ["grievance", "complaint"]
+        "synonyms": [
+          "annoyance",
+          "irritation",
+          "bother"
+        ],
+        "antonyms": [
+          "pleasure",
+          "delight",
+          "satisfaction"
+        ],
+        "seeAlso": [
+          "grievance",
+          "complaint"
+        ]
       },
       {
         "word": "private-label products",
@@ -1096,8 +1440,14 @@
           "generic brand",
           "own-brand product"
         ],
-        "antonyms": ["national brand", "name-brand product"],
-        "seeAlso": ["brand equity", "white-label products"],
+        "antonyms": [
+          "national brand",
+          "name-brand product"
+        ],
+        "seeAlso": [
+          "brand equity",
+          "white-label products"
+        ],
         "notes": [
           {
             "enNote": "Private-label products are often sold at a lower price point compared to national brands, while still offering similar quality.",
@@ -1120,9 +1470,20 @@
             "ptExample": "Ela se concentrou em resolver o problema e encontrou uma solução rapidamente."
           }
         ],
-        "synonyms": ["focus", "concentrate", "commit to"],
-        "antonyms": ["distract", "neglect", "ignore"],
-        "seeAlso": ["set one's mind to", "give one's all"],
+        "synonyms": [
+          "focus",
+          "concentrate",
+          "commit to"
+        ],
+        "antonyms": [
+          "distract",
+          "neglect",
+          "ignore"
+        ],
+        "seeAlso": [
+          "set one's mind to",
+          "give one's all"
+        ],
         "notes": [
           {
             "enNote": "This phrase emphasizes the power of determination and mental focus when tackling challenges.",
@@ -1145,8 +1506,16 @@
             "ptExample": "O vendedor a enganou, convencendo-a a comprar o item caro."
           }
         ],
-        "synonyms": ["deceive", "trick", "mislead"],
-        "antonyms": ["be honest", "tell the truth", "be straightforward"],
+        "synonyms": [
+          "deceive",
+          "trick",
+          "mislead"
+        ],
+        "antonyms": [
+          "be honest",
+          "tell the truth",
+          "be straightforward"
+        ],
         "notes": [
           {
             "enNote": "In the 17th and 18th centuries, men sometimes wore wigs. The \"wool\" refers to the wig (made of wool). Pulling th wool over th eyes made it impossible to see.",
@@ -1174,7 +1543,11 @@
           "spare no expense",
           "give it all you've got"
         ],
-        "antonyms": ["hold back", "take it easy", "not try"],
+        "antonyms": [
+          "hold back",
+          "take it easy",
+          "not try"
+        ],
         "notes": [
           {
             "enNote": "This expression comes from the world of music. To increase the volume of a pipe organ, organists \"pull out stops\" (levers that control the volume.)",
@@ -1197,8 +1570,16 @@
             "ptExample": "Os gastos com o casamento foram altos."
           }
         ],
-        "synonyms": ["a lot of money", "fortune", "small fortune"],
-        "antonyms": ["bargain", "cheap", "inexpensive"],
+        "synonyms": [
+          "a lot of money",
+          "fortune",
+          "small fortune"
+        ],
+        "antonyms": [
+          "bargain",
+          "cheap",
+          "inexpensive"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe something expensive or requiring a significant financial investment.",
@@ -1221,8 +1602,16 @@
             "ptExample": "Ao lançar este produto, eles estão estabelecendo sua posição no mercado competitivo."
           }
         ],
-        "synonyms": ["take a stand", "set a benchmark", "draw a line"],
-        "antonyms": ["remain neutral", "stay indecisive", "avoid commitment"],
+        "synonyms": [
+          "take a stand",
+          "set a benchmark",
+          "draw a line"
+        ],
+        "antonyms": [
+          "remain neutral",
+          "stay indecisive",
+          "avoid commitment"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in business or leadership contexts to signify a clear decision or boundary being set.",
@@ -1255,8 +1644,8 @@
         "word": "pan out",
         "phonetics": "/pæn aʊt/",
         "partOfSpeech": "phrasal verb",
-        "enDefinition": "to develop or unfold in a particular way, usually with a positive or successful outcome",
-        "ptDefinition": "se desenrolar ou se desenvolver de uma maneira específica, geralmente com um resultado positivo ou bem-sucedido",
+        "enDefinition": "to develop or unfold in a particular way, usually with a successful result; to succeed",
+        "ptDefinition": "se desenrolar ou se desenvolver de uma maneira específica, geralmente com um resultado positivo ou bem-sucedido; dar certo",
         "examples": [
           {
             "enExample": "The project didn't pan out as expected, but we learned a lot from the experience.",
@@ -1265,10 +1654,22 @@
           {
             "enExample": "Their plan to expand the business really panned out, and they saw significant growth.",
             "ptExample": "O plano de expandir os negócios realmente deu certo, e eles viram um crescimento significativo."
+          },
+          {
+            "enExample": "When Steve's career in acting didn't pan out, he decided to go to business school.",
+            "ptExample": "Quando a carreira de Steve na atuação não deu certo, ele decidiu ingressar na escola de negócios."
           }
         ],
-        "synonyms": ["work out", "succeed", "unfold"],
-        "antonyms": ["fail", "flop", "go wrong"]
+        "synonyms": [
+          "work out",
+          "succeed",
+          "unfold"
+        ],
+        "antonyms": [
+          "fail",
+          "flop",
+          "go wrong"
+        ]
       },
       {
         "word": "a pat on the back",
@@ -1285,8 +1686,16 @@
             "ptExample": "O treinador elogiou o time após a vitória."
           }
         ],
-        "synonyms": ["compliment", "praise", "recognition"],
-        "antonyms": ["criticism", "reprimand", "disapproval"],
+        "synonyms": [
+          "compliment",
+          "praise",
+          "recognition"
+        ],
+        "antonyms": [
+          "criticism",
+          "reprimand",
+          "disapproval"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to express appreciation informally, either literally or figuratively."
@@ -1311,18 +1720,16 @@
             "ptExample": "Precisamos promover nosso produto no evento para chamar mais atenção e atrair clientes em potencial."
           }
         ],
-        "synonyms": ["promote", "advertise", "market", "push"],
-        "antonyms": ["hide", "ignore", "downplay"]
-      },
-      {
-        "word": "pan out",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to succeed; to bring the desired results",
-        "examples": [
-          {
-            "enExample": "When Steve's career in acting didn't pan out, he decided to go to business school.",
-            "ptExample": "Quando a carreira de Steve na atuação não deu certo, ele decidiu ingressar na escola de negócios."
-          }
+        "synonyms": [
+          "promote",
+          "advertise",
+          "market",
+          "push"
+        ],
+        "antonyms": [
+          "hide",
+          "ignore",
+          "downplay"
         ]
       },
       {
@@ -1366,7 +1773,11 @@
           "insignificant",
           "narrow-minded"
         ],
-        "antonyms": ["greater", "major", "serious"]
+        "antonyms": [
+          "greater",
+          "major",
+          "serious"
+        ]
       },
       {
         "word": "plantain",
@@ -1389,7 +1800,7 @@
       },
       {
         "word": "portmanteau",
-        "phonetics": " /pɔːrtˈmæn.toʊ/",
+        "phonetics": "/pɔːrtˈmæn.toʊ/",
         "partOfSpeech": "noun",
         "enDefinition": "a word formed by combining two other words",
         "ptDefinition": "palavra formada pela união de dois ou mais radicais",
@@ -1516,19 +1927,22 @@
             "ptExample": "A maioria das mulheres sente-se mal pela manhã durante os primeiros meses de gravidez."
           }
         ],
-        "synonyms": ["gestation"]
+        "synonyms": [
+          "gestation"
+        ]
       },
       {
-        "word": "word",
+        "word": "productivity",
         "phonetics": "/ˌproʊ.dəkˈtɪv.ə.t̬i/",
         "partOfSpeech": "noun",
         "ptDefinition": "produtividade",
         "examples": [
           {
             "enExample": "Studies show that if a working environment is pleasant, productivity increases.",
-            "ptExample": "Estudos demonstram que, se um ambiente de trabalho é agradável, a produtividade aumenta."
+            "ptExample": "Estudos mostram que, se o ambiente de trabalho é agradável, a produtividade aumenta."
           }
-        ]
+        ],
+        "enDefinition": "the rate at which a person, company, or country produces work, goods, or services"
       },
       {
         "word": "publicly",
@@ -1541,7 +1955,9 @@
             "ptExample": "A empresa pediu desculpas publicamente e concordou em contribuir com uma quantia para caridade."
           }
         ],
-        "synonyms": ["honestly, openly, plainly"]
+        "synonyms": [
+          "honestly, openly, plainly"
+        ]
       },
       {
         "word": "publish",
@@ -1559,12 +1975,16 @@
             "ptExample": "Ela tinha apenas 19 anos quando seu primeiro romance foi publicado."
           }
         ],
-        "synonyms": ["issue"],
-        "antonyms": ["reject"]
+        "synonyms": [
+          "issue"
+        ],
+        "antonyms": [
+          "reject"
+        ]
       },
       {
         "word": "pull the plug",
-        "phonetics": "",
+        "phonetics": "/ˌpʊl ðə ˈplʌɡ/",
         "partOfSpeech": "idiom",
         "enDefinition": "to stop or end something abruptly, especially a project, plan, or activity",
         "ptDefinition": "interromper ou encerrar algo abruptamente, especialmente um projeto, plano ou atividade",
@@ -1578,9 +1998,20 @@
             "ptExample": "Após meses de atrasos, eles finalmente interromperam o projeto de construção."
           }
         ],
-        "synonyms": ["cancel", "terminate", "end"],
-        "antonyms": ["continue", "proceed", "carry on"],
-        "seeAlso": ["call it quits", "shut down"]
+        "synonyms": [
+          "cancel",
+          "terminate",
+          "end"
+        ],
+        "antonyms": [
+          "continue",
+          "proceed",
+          "carry on"
+        ],
+        "seeAlso": [
+          "call it quits",
+          "shut down"
+        ]
       },
       {
         "word": "put",
@@ -1594,8 +2025,15 @@
             "ptExample": "Você pode colocar o livro na mesa?"
           }
         ],
-        "synonyms": ["place", "set", "position"],
-        "antonyms": ["remove", "take away"]
+        "synonyms": [
+          "place",
+          "set",
+          "position"
+        ],
+        "antonyms": [
+          "remove",
+          "take away"
+        ]
       },
       {
         "word": "put a spoke in someone's wheel",
@@ -1608,7 +2046,9 @@
             "ptExample": "A carta dele realmente atrapalhou nossos planos."
           }
         ],
-        "synonyms": ["hinder"]
+        "synonyms": [
+          "hinder"
+        ]
       },
       {
         "word": "put in a good word",
@@ -1629,13 +2069,35 @@
         "enDefinition": "A strong preference or special liking for something.",
         "ptDefinition": "Predileção; preferência ou gosto especial por algo.",
         "examples": [
-          { "enExample": "Some mosquito species developed a predilection for human hosts.", "ptExample": "Algumas espécies de mosquito desenvolveram predileção por hospedeiros humanos." },
-          { "enExample": "She has a predilection for quiet places.", "ptExample": "Ela tem predileção por lugares tranquilos." }
+          {
+            "enExample": "Some mosquito species developed a predilection for human hosts.",
+            "ptExample": "Algumas espécies de mosquito desenvolveram predileção por hospedeiros humanos."
+          },
+          {
+            "enExample": "She has a predilection for quiet places.",
+            "ptExample": "Ela tem predileção por lugares tranquilos."
+          }
         ],
-        "synonyms": ["preference", "liking", "inclination"],
-        "antonyms": ["aversion", "dislike"],
-        "seeAlso": ["prefer", "inclination", "partiality"],
-        "imgs": [{ "src": "predilection.avif", "alt": "A mosquito choosing a human silhouette among several possible animal hosts." }]
+        "synonyms": [
+          "preference",
+          "liking",
+          "inclination"
+        ],
+        "antonyms": [
+          "aversion",
+          "dislike"
+        ],
+        "seeAlso": [
+          "prefer",
+          "inclination",
+          "partiality"
+        ],
+        "imgs": [
+          {
+            "src": "predilection.avif",
+            "alt": "A mosquito choosing a human silhouette among several possible animal hosts."
+          }
+        ]
       },
       {
         "word": "pericarp",
@@ -1644,21 +2106,48 @@
         "enDefinition": "The outer wall or covering of a fruit or grain, including the hard shell of a popcorn kernel.",
         "ptDefinition": "Pericarpo; parede ou revestimento externo de um fruto ou grão, incluindo a casca dura do milho de pipoca.",
         "examples": [
-          { "enExample": "Steam pressure eventually breaks the kernel's pericarp.", "ptExample": "A pressão do vapor acaba rompendo o pericarpo do grão." },
-          { "enExample": "The pericarp keeps water and starch sealed inside.", "ptExample": "O pericarpo mantém a água e o amido selados no interior." }
+          {
+            "enExample": "Steam pressure eventually breaks the kernel's pericarp.",
+            "ptExample": "A pressão do vapor acaba rompendo o pericarpo do grão."
+          },
+          {
+            "enExample": "The pericarp keeps water and starch sealed inside.",
+            "ptExample": "O pericarpo mantém a água e o amido selados no interior."
+          }
         ],
-        "synonyms": ["outer shell", "fruit wall", "husk"],
-        "antonyms": ["interior", "core"],
-        "seeAlso": ["kernel", "shell", "starch"],
-        "imgs": [{ "src": "pericarp.avif", "alt": "A scientific cutaway of a popcorn kernel emphasizing its hard outer pericarp." }]
-      }
-      ,{
+        "synonyms": [
+          "outer shell",
+          "fruit wall",
+          "husk"
+        ],
+        "antonyms": [
+          "interior",
+          "core"
+        ],
+        "seeAlso": [
+          "kernel",
+          "shell",
+          "starch"
+        ],
+        "imgs": [
+          {
+            "src": "pericarp.avif",
+            "alt": "A scientific cutaway of a popcorn kernel emphasizing its hard outer pericarp."
+          }
+        ]
+      },
+      {
         "word": "paralysis",
         "phonetics": "/pəˈræl.ə.sɪs/",
         "partOfSpeech": "noun",
         "enDefinition": "The loss of the ability to move part or all of the body.",
         "ptDefinition": "Paralisia; perda da capacidade de movimentar parte ou todo o corpo.",
-        "imgs": [{ "src": "paralysis.avif", "alt": "A person using a wheelchair in a rehabilitation clinic" }]
+        "imgs": [
+          {
+            "src": "paralysis.avif",
+            "alt": "A person using a wheelchair in a rehabilitation clinic"
+          }
+        ]
       },
       {
         "word": "prophylaxis",
@@ -1666,7 +2155,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "Medical treatment or action taken to prevent a disease.",
         "ptDefinition": "Profilaxia; tratamento ou medida médica adotada para prevenir uma doença.",
-        "imgs": [{ "src": "prophylaxis.avif", "alt": "A healthcare professional administering a preventive vaccine" }]
+        "imgs": [
+          {
+            "src": "prophylaxis.avif",
+            "alt": "A healthcare professional administering a preventive vaccine"
+          }
+        ]
       }
     ]
   },
@@ -1733,40 +2227,95 @@
         "ptDefinition": "Favorecer algumas pessoas por preferência pessoal."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "plum assignment", "partOfSpeech": "noun phrase", "enDefinition": "A desirable and valuable task or position.", "ptDefinition": "Tarefa ou posição especialmente desejável e valorizada." }
+      {
+        "word": "plum assignment",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A desirable and valuable task or position.",
+        "ptDefinition": "Tarefa ou posição especialmente desejável e valorizada."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "play by the rules", "partOfSpeech": "idiom", "enDefinition": "To follow the rules or accepted standards.", "ptDefinition": "Seguir as regras ou os padrões aceitos." }
-  ] }
-,
-  { "definitions": [
-    { "word": "pass up the opportunity", "partOfSpeech": "verb phrase", "enDefinition": "To fail to take an opportunity.", "ptDefinition": "Deixar passar uma oportunidade." }
-  ] }
-,
-  { "definitions": [
-    { "word": "pitch an idea", "partOfSpeech": "verb phrase", "enDefinition": "To present an idea in order to persuade someone to support it.", "ptDefinition": "Apresentar uma ideia para convencer alguém a apoiá-la." }
-  ] }
-,
-  { "definitions": [
-    { "word": "peddle", "partOfSpeech": "verb", "enDefinition": "To promote or sell something, sometimes aggressively.", "ptDefinition": "Promover ou vender algo, às vezes de forma insistente." }
-  ] }
-,
-  { "definitions": [
-    { "word": "plaintiff", "partOfSpeech": "noun", "enDefinition": "The person who brings a lawsuit to court.", "ptDefinition": "A pessoa que leva uma ação judicial ao tribunal." }
-  ] }
-,
-  { "definitions": [
-    { "word": "pay a premium", "partOfSpeech": "idiom", "enDefinition": "To pay more than the usual price.", "ptDefinition": "Pagar mais do que o preço usual." },
-    { "word": "pinch pennies", "partOfSpeech": "idiom", "enDefinition": "To be very careful about spending money.", "ptDefinition": "Ser muito cuidadoso ao gastar dinheiro." },
-    { "word": "plow money into", "partOfSpeech": "idiom", "enDefinition": "To invest a lot of money in something.", "ptDefinition": "Investir muito dinheiro em algo." },
-    { "word": "put your heads together", "partOfSpeech": "idiom", "enDefinition": "To work together to solve a problem or create an idea.", "ptDefinition": "Trabalhar juntos para resolver um problema ou criar uma ideia." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "play by the rules",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To follow the rules or accepted standards.",
+        "ptDefinition": "Seguir as regras ou os padrões aceitos."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "pass up the opportunity",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To fail to take an opportunity.",
+        "ptDefinition": "Deixar passar uma oportunidade."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "pitch an idea",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To present an idea in order to persuade someone to support it.",
+        "ptDefinition": "Apresentar uma ideia para convencer alguém a apoiá-la."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "peddle",
+        "partOfSpeech": "verb",
+        "enDefinition": "To promote or sell something, sometimes aggressively.",
+        "ptDefinition": "Promover ou vender algo, às vezes de forma insistente."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "plaintiff",
+        "partOfSpeech": "noun",
+        "enDefinition": "The person who brings a lawsuit to court.",
+        "ptDefinition": "A pessoa que leva uma ação judicial ao tribunal."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "pay a premium",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To pay more than the usual price.",
+        "ptDefinition": "Pagar mais do que o preço usual."
+      },
+      {
+        "word": "pinch pennies",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To be very careful about spending money.",
+        "ptDefinition": "Ser muito cuidadoso ao gastar dinheiro."
+      },
+      {
+        "word": "plow money into",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To invest a lot of money in something.",
+        "ptDefinition": "Investir muito dinheiro em algo."
+      },
+      {
+        "word": "put your heads together",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To work together to solve a problem or create an idea.",
+        "ptDefinition": "Trabalhar juntos para resolver um problema ou criar uma ideia."
+      }
+    ]
+  },
   {
     "definitions": [
       {

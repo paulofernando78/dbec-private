@@ -16,8 +16,14 @@
             "ptExample": "Em retrospecto, os sinais de alerta eram óbvios."
           }
         ],
-        "synonyms": ["retrospection", "looking back"],
-        "seeAlso": ["retrospect", "foresight"],
+        "synonyms": [
+          "retrospection",
+          "looking back"
+        ],
+        "seeAlso": [
+          "retrospect",
+          "foresight"
+        ],
         "notes": [
           {
             "enNote": "The expression 'hindsight is 20/20' means that past events are easier to judge after you know what happened.",
@@ -41,9 +47,19 @@
             "ptExample": "Diferentes variedades de lúpulo criam sabores diferentes na cerveja final."
           }
         ],
-        "synonyms": ["hop flowers", "brewing hops"],
+        "synonyms": [
+          "hop flowers",
+          "brewing hops"
+        ],
         "antonyms": [],
-        "seeAlso": ["beer", "brew", "malt", "yeast", "fermentation", "wort"],
+        "seeAlso": [
+          "beer",
+          "brew",
+          "malt",
+          "yeast",
+          "fermentation",
+          "wort"
+        ],
         "notes": [
           {
             "enNote": "Hops are one of the four main ingredients in most beers, along with water, malt, and yeast. They balance the sweetness of malt while adding bitterness, aroma, and flavor. Different hop varieties can produce floral, citrus, fruity, piney, spicy, or herbal notes.",
@@ -73,9 +89,22 @@
             "ptExample": "Todos nós esperamos que as coisas melhorem em breve."
           }
         ],
-        "synonyms": ["optimism", "expectation", "confidence", "faith"],
-        "antonyms": ["despair", "hopelessness", "pessimism"],
-        "seeAlso": ["optimism", "encouragement", "confidence"],
+        "synonyms": [
+          "optimism",
+          "expectation",
+          "confidence",
+          "faith"
+        ],
+        "antonyms": [
+          "despair",
+          "hopelessness",
+          "pessimism"
+        ],
+        "seeAlso": [
+          "optimism",
+          "encouragement",
+          "confidence"
+        ],
         "notes": [
           {
             "enNote": "Hope is the belief or expectation that something positive can happen in the future. It is often associated with resilience and emotional well-being.",
@@ -104,9 +133,21 @@
             "ptExample": "Ela apoiou seus amigos durante seus momentos difíceis."
           }
         ],
-        "synonyms": ["difficult times", "tough times", "rough times"],
-        "antonyms": ["good times", "prosperity", "easy times"],
-        "seeAlso": ["tough times", "hardship", "financial difficulty"],
+        "synonyms": [
+          "difficult times",
+          "tough times",
+          "rough times"
+        ],
+        "antonyms": [
+          "good times",
+          "prosperity",
+          "easy times"
+        ],
+        "seeAlso": [
+          "tough times",
+          "hardship",
+          "financial difficulty"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe financial or emotional difficulty affecting individuals or society.",
@@ -134,9 +175,20 @@
             "ptExample": "Todos riram alto das piadas bobas dele."
           }
         ],
-        "synonyms": ["toot", "honk", "laugh", "chuckle"],
-        "antonyms": ["silence", "quiet"],
-        "seeAlso": ["hoot with laughter", "not give a hoot"],
+        "synonyms": [
+          "toot",
+          "honk",
+          "laugh",
+          "chuckle"
+        ],
+        "antonyms": [
+          "silence",
+          "quiet"
+        ],
+        "seeAlso": [
+          "hoot with laughter",
+          "not give a hoot"
+        ],
         "notes": [
           {
             "enNote": "As a noun, 'hoot' often refers to a short sound made by owls or horns. As a verb, it can also mean to laugh loudly or to make a noise as a signal.",
@@ -170,8 +222,17 @@
           "not mind",
           "be indifferent"
         ],
-        "antonyms": ["care", "worry about", "be concerned", "take interest"],
-        "seeAlso": ["couldn’t care less", "not give a toss", "not bat an eye"],
+        "antonyms": [
+          "care",
+          "worry about",
+          "be concerned",
+          "take interest"
+        ],
+        "seeAlso": [
+          "couldn’t care less",
+          "not give a toss",
+          "not bat an eye"
+        ],
         "notes": [
           {
             "enNote": "Informal and often humorous way to express indifference. Variations include 'not give a damn' or 'not give a fig'.",
@@ -198,8 +259,17 @@
             "ptExample": "Se você quer passar na prova, é melhor começar a estudar agora."
           }
         ],
-        "synonyms": ["study hard", "cram", "review", "prepare for exams"],
-        "antonyms": ["slack off", "procrastinate", "goof off"],
+        "synonyms": [
+          "study hard",
+          "cram",
+          "review",
+          "prepare for exams"
+        ],
+        "antonyms": [
+          "slack off",
+          "procrastinate",
+          "goof off"
+        ],
         "seeAlso": [
           "burn the midnight oil",
           "study session",
@@ -237,8 +307,16 @@
           "long for",
           "yearn for"
         ],
-        "antonyms": ["lose interest", "give up on", "be indifferent"],
-        "seeAlso": ["set your sights on", "dream of", "aim for"],
+        "antonyms": [
+          "lose interest",
+          "give up on",
+          "be indifferent"
+        ],
+        "seeAlso": [
+          "set your sights on",
+          "dream of",
+          "aim for"
+        ],
         "notes": [
           {
             "enNote": "This idiom emphasizes strong desire or emotional investment in achieving a goal.",
@@ -262,9 +340,21 @@
             "ptExample": "Ela negociou com o vendedor de rua até que o preço fosse pela metade."
           }
         ],
-        "synonyms": ["bargain", "negotiate", "barter"],
-        "antonyms": ["agree", "accept", "comply"],
-        "seeAlso": ["drive a bargain", "deal", "trade"],
+        "synonyms": [
+          "bargain",
+          "negotiate",
+          "barter"
+        ],
+        "antonyms": [
+          "agree",
+          "accept",
+          "comply"
+        ],
+        "seeAlso": [
+          "drive a bargain",
+          "deal",
+          "trade"
+        ],
         "notes": [
           {
             "enNote": "Haggling is common in markets and informal shops, especially in some cultures.",
@@ -288,9 +378,22 @@
             "ptExample": "Sua falta de experiência pode atrapalhar suas chances de conseguir o emprego."
           }
         ],
-        "synonyms": ["impede", "obstruct", "block", "hamper"],
-        "antonyms": ["help", "assist", "facilitate", "aid"],
-        "seeAlso": ["prevent", "delay"],
+        "synonyms": [
+          "impede",
+          "obstruct",
+          "block",
+          "hamper"
+        ],
+        "antonyms": [
+          "help",
+          "assist",
+          "facilitate",
+          "aid"
+        ],
+        "seeAlso": [
+          "prevent",
+          "delay"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in both formal and everyday contexts to describe obstacles or difficulties.",
@@ -337,9 +440,19 @@
             "ptExample": "Você tem algum restaurante específico em mente para o jantar?"
           }
         ],
-        "synonyms": ["consider", "plan", "think about"],
-        "antonyms": ["ignore", "overlook"],
-        "seeAlso": ["keep in mind", "bear in mind"],
+        "synonyms": [
+          "consider",
+          "plan",
+          "think about"
+        ],
+        "antonyms": [
+          "ignore",
+          "overlook"
+        ],
+        "seeAlso": [
+          "keep in mind",
+          "bear in mind"
+        ],
         "notes": [
           {
             "enNote": "Often used when discussing intentions or plans.",
@@ -362,9 +475,20 @@
             "ptExample": "O professor adotou uma postura de não interferência e deixou os alunos conduzirem a discussão."
           }
         ],
-        "synonyms": ["non-interfering", "laissez-faire", "uninvolved"],
-        "antonyms": ["hands-on", "controlling", "involved"],
-        "seeAlso": ["hands-on", "laissez-faire"],
+        "synonyms": [
+          "non-interfering",
+          "laissez-faire",
+          "uninvolved"
+        ],
+        "antonyms": [
+          "hands-on",
+          "controlling",
+          "involved"
+        ],
+        "seeAlso": [
+          "hands-on",
+          "laissez-faire"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in leadership and parenting styles.",
@@ -387,9 +511,20 @@
             "ptExample": "Eles estão planejando reduzir o quadro de funcionários em 10% no próximo ano."
           }
         ],
-        "synonyms": ["lay off", "downsize", "cut staff"],
-        "antonyms": ["hire", "expand workforce", "increase staff"],
-        "seeAlso": ["restructuring", "staff reduction"],
+        "synonyms": [
+          "lay off",
+          "downsize",
+          "cut staff"
+        ],
+        "antonyms": [
+          "hire",
+          "expand workforce",
+          "increase staff"
+        ],
+        "seeAlso": [
+          "restructuring",
+          "staff reduction"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business contexts related to layoffs or company restructuring.",
@@ -412,9 +547,20 @@
             "ptExample": "Ela queria aprovar o pedido, mas a política da empresa não permitia."
           }
         ],
-        "synonyms": ["powerless", "unable to act", "restricted"],
-        "antonyms": ["free to act", "unrestricted", "in control"],
-        "seeAlso": ["out of my hands", "have no say"],
+        "synonyms": [
+          "powerless",
+          "unable to act",
+          "restricted"
+        ],
+        "antonyms": [
+          "free to act",
+          "unrestricted",
+          "in control"
+        ],
+        "seeAlso": [
+          "out of my hands",
+          "have no say"
+        ],
         "notes": [
           {
             "enNote": "Often used to express frustration with limitations imposed by authority or external factors.",
@@ -437,9 +583,17 @@
             "ptExample": "Precisamos de alguém que consiga começar com tudo, com o mínimo de treinamento."
           }
         ],
-        "synonyms": ["start strong", "get off to a fast start"],
-        "antonyms": ["start slowly", "struggle to begin"],
-        "seeAlso": ["off to a flying start"],
+        "synonyms": [
+          "start strong",
+          "get off to a fast start"
+        ],
+        "antonyms": [
+          "start slowly",
+          "struggle to begin"
+        ],
+        "seeAlso": [
+          "off to a flying start"
+        ],
         "notes": [
           {
             "enNote": "Common in business and work-related contexts.",
@@ -462,8 +616,15 @@
             "ptExample": "Ele realmente tem jeito para consertar coisas em casa."
           }
         ],
-        "synonyms": ["be talented at", "have a gift for", "be good at"],
-        "antonyms": ["lack skill", "struggle with"],
+        "synonyms": [
+          "be talented at",
+          "have a gift for",
+          "be good at"
+        ],
+        "antonyms": [
+          "lack skill",
+          "struggle with"
+        ],
         "seeAlso": "have a talent for",
         "notes": [
           {
@@ -487,8 +648,16 @@
             "ptExample": "Não estou me sentindo muito bem hoje. Acho que estou ficando doente."
           }
         ],
-        "synonyms": ["so-so", "mediocre", "not great"],
-        "antonyms": ["great", "excellent", "impressive"],
+        "synonyms": [
+          "so-so",
+          "mediocre",
+          "not great"
+        ],
+        "antonyms": [
+          "great",
+          "excellent",
+          "impressive"
+        ],
         "seeAlso": "under the weather",
         "notes": [
           {
@@ -513,9 +682,19 @@
             "ptExample": "O designer encontrou um equilíbrio entre elegância e funcionalidade."
           }
         ],
-        "synonyms": ["middle ground", "compromise", "balance"],
-        "antonyms": ["extreme", "polarization"],
-        "seeAlso": ["middle of the road", "meet halfway"],
+        "synonyms": [
+          "middle ground",
+          "compromise",
+          "balance"
+        ],
+        "antonyms": [
+          "extreme",
+          "polarization"
+        ],
+        "seeAlso": [
+          "middle of the road",
+          "meet halfway"
+        ],
         "notes": [
           {
             "enNote": "Often used when two opposing options are too extreme.",
@@ -539,9 +718,18 @@
             "ptExample": "A campanha publicitária foi muito agressiva e afastou muitos clientes."
           }
         ],
-        "synonyms": ["aggressive selling", "pushy tactics"],
-        "antonyms": ["soft sell", "subtle approach"],
-        "seeAlso": ["sales pitch", "soft sell"],
+        "synonyms": [
+          "aggressive selling",
+          "pushy tactics"
+        ],
+        "antonyms": [
+          "soft sell",
+          "subtle approach"
+        ],
+        "seeAlso": [
+          "sales pitch",
+          "soft sell"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe overly forceful sales tactics.",
@@ -564,8 +752,12 @@
             "ptExample": "Aguente firme durante a reta final do projeto."
           }
         ],
-        "synonyms": ["persevere, endure, keep going"],
-        "antonyms": ["give up, quit, surrender"],
+        "synonyms": [
+          "persevere, endure, keep going"
+        ],
+        "antonyms": [
+          "give up, quit, surrender"
+        ],
         "seeAlso": "keep going, stay strong",
         "notes": [
           {
@@ -589,8 +781,12 @@
             "ptExample": "Não posso assumir mais projetos; já tenho muitas responsabilidades."
           }
         ],
-        "synonyms": ["be busy, have many responsibilities, be overloaded"],
-        "antonyms": ["be free, have little to do"],
+        "synonyms": [
+          "be busy, have many responsibilities, be overloaded"
+        ],
+        "antonyms": [
+          "be free, have little to do"
+        ],
         "seeAlso": "overwhelmed, swamped",
         "notes": [
           {
@@ -614,8 +810,12 @@
             "ptExample": "Não fique se achando superior — todos nós cometemos erros."
           }
         ],
-        "synonyms": ["act superior, be condescending, be self-righteous"],
-        "antonyms": ["be humble, act modestly"],
+        "synonyms": [
+          "act superior, be condescending, be self-righteous"
+        ],
+        "antonyms": [
+          "be humble, act modestly"
+        ],
         "seeAlso": "holier-than-thou, arrogant, condescending",
         "notes": [
           {
@@ -640,9 +840,21 @@
             "ptExample": "Tente não ser cabeça-quente durante as negociações."
           }
         ],
-        "synonyms": ["quick-tempered person", "firebrand", "irascible person"],
-        "antonyms": ["calm person", "level-headed person", "peacemaker"],
-        "seeAlso": ["short fuse", "lose one's temper", "impulsive"],
+        "synonyms": [
+          "quick-tempered person",
+          "firebrand",
+          "irascible person"
+        ],
+        "antonyms": [
+          "calm person",
+          "level-headed person",
+          "peacemaker"
+        ],
+        "seeAlso": [
+          "short fuse",
+          "lose one's temper",
+          "impulsive"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe someone who reacts emotionally or impulsively, especially in stressful situations.",
@@ -665,9 +877,20 @@
             "ptExample": "Se não abordarmos o problema agora, ele pode sair do controle."
           }
         ],
-        "synonyms": ["uncontrollable", "chaotic", "unmanageable"],
-        "antonyms": ["manageable", "controlled", "under control"],
-        "seeAlso": ["out of control", "run wild"],
+        "synonyms": [
+          "uncontrollable",
+          "chaotic",
+          "unmanageable"
+        ],
+        "antonyms": [
+          "manageable",
+          "controlled",
+          "under control"
+        ],
+        "seeAlso": [
+          "out of control",
+          "run wild"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe situations that escalate quickly and become difficult to manage.",
@@ -690,9 +913,20 @@
             "ptExample": "Ela parecia cansada porque teve uma noite difícil com o bebê."
           }
         ],
-        "synonyms": ["bad night", "sleepless night", "tough night"],
-        "antonyms": ["good night", "restful night", "peaceful night"],
-        "seeAlso": ["restless night", "tough day"]
+        "synonyms": [
+          "bad night",
+          "sleepless night",
+          "tough night"
+        ],
+        "antonyms": [
+          "good night",
+          "restful night",
+          "peaceful night"
+        ],
+        "seeAlso": [
+          "restless night",
+          "tough day"
+        ]
       },
       {
         "word": "hunker down",
@@ -710,9 +944,19 @@
             "ptExample": "Os soldados se agacharam em suas trincheiras."
           }
         ],
-        "synonyms": ["settle in", "bunker down", "take cover"],
-        "antonyms": ["move out", "evacuate"],
-        "seeAlso": ["shelter", "stay put"],
+        "synonyms": [
+          "settle in",
+          "bunker down",
+          "take cover"
+        ],
+        "antonyms": [
+          "move out",
+          "evacuate"
+        ],
+        "seeAlso": [
+          "shelter",
+          "stay put"
+        ],
         "notes": [
           {
             "enNote": "Often used in the context of preparing for a difficult or dangerous situation.",
@@ -722,7 +966,7 @@
       },
       {
         "word": "house",
-        "phonetics": "haʊs",
+        "phonetics": "/haʊs/",
         "partOfSpeech": "noun",
         "enDefinition": "a building for human habitation, especially one that is lived in by a family or small group of people",
         "ptDefinition": "um edifício para habitação humana, especialmente um que é habitado por uma família ou pequeno grupo de pessoas",
@@ -732,9 +976,20 @@
             "ptExample": "A casa tem três quartos e dois banheiros."
           }
         ],
-        "synonyms": ["home", "residence", "dwelling"],
-        "antonyms": ["apartment", "condominium"],
-        "seeAlso": ["building", "home", "residence"],
+        "synonyms": [
+          "home",
+          "residence",
+          "dwelling"
+        ],
+        "antonyms": [
+          "apartment",
+          "condominium"
+        ],
+        "seeAlso": [
+          "building",
+          "home",
+          "residence"
+        ],
         "notes": [
           {
             "enNote": "A house can be a single-family home, a townhouse, or a row house.",
@@ -763,11 +1018,15 @@
           "polished solutions",
           "concrete plans"
         ],
-        "seeAlso": ["brainstorming", "creative process", "idea development"]
+        "seeAlso": [
+          "brainstorming",
+          "creative process",
+          "idea development"
+        ]
       },
       {
         "word": "happy",
-        "phonetics": "ˈhæpi",
+        "phonetics": "/ˈhæp.i/",
         "partOfSpeech": "adjective",
         "enDefinition": "feeling or showing pleasure, contentment, or joy",
         "ptDefinition": "sentindo ou demonstrando prazer, satisfação ou alegria",
@@ -785,12 +1044,20 @@
             "ptExample": "Ele ficou feliz com os resultados de seu trabalho árduo."
           }
         ],
-        "synonyms": ["joyful", "cheerful", "content"],
-        "antonyms": ["sad", "unhappy", "miserable"]
+        "synonyms": [
+          "joyful",
+          "cheerful",
+          "content"
+        ],
+        "antonyms": [
+          "sad",
+          "unhappy",
+          "miserable"
+        ]
       },
       {
         "word": "hard stop",
-        "phonetics": "hɑrd stɑp",
+        "phonetics": "/hɑːrd stɑːp/",
         "partOfSpeech": "noun",
         "enDefinition": "a firm and non-negotiable deadline or ending time",
         "ptDefinition": "um prazo ou horário de término firme e inegociável",
@@ -808,8 +1075,15 @@
             "ptExample": "A equipe concordou em um prazo final para manter o projeto dentro do cronograma."
           }
         ],
-        "synonyms": ["deadline", "cutoff", "endpoint"],
-        "antonyms": ["flexible timing", "open-ended"],
+        "synonyms": [
+          "deadline",
+          "cutoff",
+          "endpoint"
+        ],
+        "antonyms": [
+          "flexible timing",
+          "open-ended"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business or scheduling contexts to emphasize strict time management.",
@@ -836,16 +1110,29 @@
             "ptNote": "Uma \"tábua de cortar\" é um pedaço de madeira onde alimentos ou madeira são cortados. Ter sua cabeça na tábua sugeriria que ela seria cortada. Felizmente, o significado aqui não é literal. Se sua cabeça estiver na tábua de cortar, você pode perder seu emprego, mas pelo menos ainda terá sua cabeça!"
           }
         ],
-        "synonyms": ["at risk", "on the line", "under threat", "in jeopardy"],
-        "antonyms": ["safe", "out of harm's way"]
-      }
-      ,{
+        "synonyms": [
+          "at risk",
+          "on the line",
+          "under threat",
+          "in jeopardy"
+        ],
+        "antonyms": [
+          "safe",
+          "out of harm's way"
+        ]
+      },
+      {
         "word": "hydrophobia",
         "phonetics": "/ˌhaɪ.drəˈfoʊ.bi.ə/",
         "partOfSpeech": "noun",
         "enDefinition": "An intense difficulty or fear associated with swallowing water, especially as a symptom of rabies.",
         "ptDefinition": "Hidrofobia; dificuldade intensa ou medo associado a engolir água, especialmente como sintoma da raiva.",
-        "imgs": [{ "src": "hydrophobia.avif", "alt": "A person experiencing difficulty when reaching for a glass of water" }]
+        "imgs": [
+          {
+            "src": "hydrophobia.avif",
+            "alt": "A person experiencing difficulty when reaching for a glass of water"
+          }
+        ]
       }
     ]
   },
@@ -900,25 +1187,47 @@
         "ptDefinition": "Assunto ou comportamento que provoca uma reação emocional forte."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "have a thick skin", "partOfSpeech": "idiom", "enDefinition": "To be able to accept criticism or unpleasant comments without becoming upset.", "ptDefinition": "Saber lidar com críticas ou comentários desagradáveis sem se abalar." }
+      {
+        "word": "have a thick skin",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To be able to accept criticism or unpleasant comments without becoming upset.",
+        "ptDefinition": "Saber lidar com críticas ou comentários desagradáveis sem se abalar."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "hit the glass ceiling", "partOfSpeech": "idiom", "enDefinition": "To reach an invisible barrier that prevents further advancement, especially at work.", "ptDefinition": "Encontrar uma barreira invisível que impede maior avanço, especialmente no trabalho." }
-  ] }
-,
-  { "definitions": [
-    { "word": "higher-ups", "partOfSpeech": "noun", "enDefinition": "People with more authority or a higher position in an organization.", "ptDefinition": "Pessoas com mais autoridade ou posição superior em uma organização." }
-  ] }
-,
-  { "definitions": [
-    { "word": "have legs", "partOfSpeech": "idiom", "enDefinition": "To have the potential to continue or succeed.", "ptDefinition": "Ter potencial para continuar ou ser bem-sucedido." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "hit the glass ceiling",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To reach an invisible barrier that prevents further advancement, especially at work.",
+        "ptDefinition": "Encontrar uma barreira invisível que impede maior avanço, especialmente no trabalho."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "higher-ups",
+        "partOfSpeech": "noun",
+        "enDefinition": "People with more authority or a higher position in an organization.",
+        "ptDefinition": "Pessoas com mais autoridade ou posição superior em uma organização."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "have legs",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To have the potential to continue or succeed.",
+        "ptDefinition": "Ter potencial para continuar ou ser bem-sucedido."
+      }
+    ]
+  },
   {
     "definitions": [
       {

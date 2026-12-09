@@ -16,8 +16,16 @@
             "ptExample": "As duas empresas entraram em uma disputa de retaliações sobre preços."
           }
         ],
-        "synonyms": ["retaliation", "payback", "reprisal"],
-        "seeAlso": ["retaliate", "revenge", "payback"]
+        "synonyms": [
+          "retaliation",
+          "payback",
+          "reprisal"
+        ],
+        "seeAlso": [
+          "retaliate",
+          "revenge",
+          "payback"
+        ]
       },
       {
         "word": "trade",
@@ -44,7 +52,10 @@
           "deal",
           "swap"
         ],
-        "antonyms": ["keep", "hold"],
+        "antonyms": [
+          "keep",
+          "hold"
+        ],
         "seeAlso": [
           "commodity",
           "market",
@@ -61,16 +72,11 @@
         ],
         "imgs": [
           {
-            "src": "trade-0.avif",
-            "alt": "..."
-          },
-          {
             "src": "trade-1.avif",
-            "alt": "..."
+            "alt": "An illustrated scene of goods being exchanged at a frontier trading post"
           }
         ]
       },
-
       {
         "word": "tribute",
         "phonetics": "/ˈtrɪb.juːt/",
@@ -87,9 +93,23 @@
             "ptExample": "O documentário é uma homenagem aos cientistas que mudaram o mundo."
           }
         ],
-        "synonyms": ["homage", "honor", "recognition", "salute"],
-        "antonyms": ["disrespect", "dishonor", "criticism"],
-        "seeAlso": ["memorial", "commemoration", "dedication", "respect"],
+        "synonyms": [
+          "homage",
+          "honor",
+          "recognition",
+          "salute"
+        ],
+        "antonyms": [
+          "disrespect",
+          "dishonor",
+          "criticism"
+        ],
+        "seeAlso": [
+          "memorial",
+          "commemoration",
+          "dedication",
+          "respect"
+        ],
         "notes": [
           {
             "enNote": "A tribute is usually a public expression of admiration, respect, or thanks for a person's achievements or contributions.",
@@ -105,7 +125,7 @@
       },
       {
         "word": "tournament",
-        "phonetics": "/ˈtɝː.nə.mənt/, /ˈtʊr.nə.mənt/",
+        "phonetics": "/ˈtɝː.nə.mənt/ (US), /ˈtʊə.nə.mənt/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "A series of contests in which competitors play against each other to determine a winner.",
         "ptDefinition": "Uma série de competições em que participantes disputam entre si para determinar um vencedor.",
@@ -119,9 +139,22 @@
             "ptExample": "Eles se inscreveram no torneio de xadrez da escola esperando ganhar."
           }
         ],
-        "synonyms": ["competition", "contest", "championship"],
-        "antonyms": ["practice", "exhibition", "friendly match"],
-        "seeAlso": ["bracket", "match", "champion", "season"],
+        "synonyms": [
+          "competition",
+          "contest",
+          "championship"
+        ],
+        "antonyms": [
+          "practice",
+          "exhibition",
+          "friendly match"
+        ],
+        "seeAlso": [
+          "bracket",
+          "match",
+          "champion",
+          "season"
+        ],
         "notes": [
           {
             "enNote": "Often used for sports events but can also refer to competitions in games or other skills.",
@@ -151,9 +184,22 @@
             "ptExample": "Precisamos enfrentar o problema antes que ele se torne maior."
           }
         ],
-        "synonyms": ["challenge", "deal with", "address"],
-        "antonyms": ["avoid", "ignore", "retreat"],
-        "seeAlso": ["slide tackle", "foul", "defender", "challenge"],
+        "synonyms": [
+          "challenge",
+          "deal with",
+          "address"
+        ],
+        "antonyms": [
+          "avoid",
+          "ignore",
+          "retreat"
+        ],
+        "seeAlso": [
+          "slide tackle",
+          "foul",
+          "defender",
+          "challenge"
+        ],
         "imgs": [
           {
             "src": "tackle.avif",
@@ -177,21 +223,24 @@
             "ptExample": "A velha cidade do faroeste parecia abandonada, com ervas-do-vento passando pelas ruas."
           }
         ],
-        "synonyms": ["Russian thistle", "windblown plant"],
+        "synonyms": [
+          "Russian thistle",
+          "windblown plant"
+        ],
         "antonyms": [],
-        "seeAlso": ["desert", "weed", "prairie", "western"],
+        "seeAlso": [
+          "desert",
+          "weed",
+          "prairie",
+          "western"
+        ],
         "notes": [
           {
             "enNote": "Tumbleweeds are strongly associated with American Western movies and ghost towns.",
             "ptNote": "As tumbleweeds são fortemente associadas aos filmes de faroeste americanos e às cidades fantasmas."
           }
         ],
-        "imgs": [
-          {
-            "src": "tumbleweed.avif",
-            "alt": "A tumbleweed rolling across a desert road"
-          }
-        ]
+        "imgs": []
       },
       {
         "word": "temperature",
@@ -209,9 +258,21 @@
             "ptExample": "Os cientistas estão estudando mudanças na temperatura global."
           }
         ],
-        "synonyms": ["heat", "warmth", "climate"],
-        "antonyms": ["cold", "coolness"],
-        "seeAlso": ["climate", "weather", "thermometer", "heat"],
+        "synonyms": [
+          "heat",
+          "warmth",
+          "climate"
+        ],
+        "antonyms": [
+          "cold",
+          "coolness"
+        ],
+        "seeAlso": [
+          "climate",
+          "weather",
+          "thermometer",
+          "heat"
+        ],
         "notes": [
           {
             "enNote": "Temperature is usually measured in degrees Celsius or Fahrenheit.",
@@ -240,13 +301,21 @@
             "ptExample": "Às vezes você ganha, às vezes perde — são as regras do jogo."
           }
         ],
-        "synonyms": ["that’s life", "it can’t be helped", "such is life"],
+        "synonyms": [
+          "that’s life",
+          "it can’t be helped",
+          "such is life"
+        ],
         "antonyms": [
           "that’s unfair",
           "something can be done",
           "there’s a solution"
         ],
-        "seeAlso": ["that’s life", "when pigs fly", "it is what it is"],
+        "seeAlso": [
+          "that’s life",
+          "when pigs fly",
+          "it is what it is"
+        ],
         "notes": [
           {
             "enNote": "Often used to express resignation or acceptance, sometimes with a tone of mild disappointment.",
@@ -283,7 +352,11 @@
           "fail to gain attention",
           "fade into obscurity"
         ],
-        "seeAlso": ["overnight success", "hit the big time", "make waves"],
+        "seeAlso": [
+          "overnight success",
+          "hit the big time",
+          "make waves"
+        ],
         "notes": [
           {
             "enNote": "The object between parentheses changes depending on the context (e.g. 'the world', 'the internet', 'the music scene').",
@@ -293,7 +366,7 @@
       },
       {
         "word": "tell someone off",
-        "phonetics": " (US) /tɛl ˈsʌmwən ɔːf/ , (UK) /tɛl ˈsʌmwən ɒf/",
+        "phonetics": "/tel ˈsʌm.wʌn ɔːf/ (US), /tel ˈsʌm.wʌn ɒf/ (UK)",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to angrily scold or reprimand someone for doing something wrong or inappropriate",
         "ptDefinition": "repreender alguém com raiva por fazer algo errado ou inapropriado; dar uma bronca",
@@ -311,9 +384,23 @@
             "ptExample": "Fui repreendido pelo meu gerente depois que o cliente reclamou."
           }
         ],
-        "synonyms": ["scold", "reprimand", "berate", "chew out"],
-        "antonyms": ["praise", "commend", "forgive"],
-        "seeAlso": ["reprimand", "scold", "chew out", "tell off for"],
+        "synonyms": [
+          "scold",
+          "reprimand",
+          "berate",
+          "chew out"
+        ],
+        "antonyms": [
+          "praise",
+          "commend",
+          "forgive"
+        ],
+        "seeAlso": [
+          "reprimand",
+          "scold",
+          "chew out",
+          "tell off for"
+        ],
         "notes": [
           {
             "enNote": "Informal expression commonly used in spoken English; more frequent in British English than formal alternatives like 'reprimand'.",
@@ -323,7 +410,7 @@
       },
       {
         "word": "talk over",
-        "phonetics": "/tɑːk ˈoʊ.vɚ/ US, /tɔːk ˈoʊ.vər/ UK",
+        "phonetics": "/tɑːk ˈoʊ.vɚ/ (US), /tɔːk ˈəʊ.və/ (UK)",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to discuss something carefully in order to make a decision or understand it better",
         "ptDefinition": "discutir algo cuidadosamente para tomar uma decisão ou compreendê-lo melhor",
@@ -341,9 +428,22 @@
             "ptExample": "Vamos conversar sobre isso depois do almoço."
           }
         ],
-        "synonyms": ["discuss", "debate", "go over", "consider"],
-        "antonyms": ["ignore", "avoid", "disregard"],
-        "seeAlso": ["talk about", "go over", "think through"],
+        "synonyms": [
+          "discuss",
+          "debate",
+          "go over",
+          "consider"
+        ],
+        "antonyms": [
+          "ignore",
+          "avoid",
+          "disregard"
+        ],
+        "seeAlso": [
+          "talk about",
+          "go over",
+          "think through"
+        ],
         "notes": [
           {
             "enNote": "Used when people discuss a matter thoroughly before making a decision or taking action.",
@@ -370,9 +470,20 @@
             "ptExample": "Se você quiser um serviço de qualidade, terá que pagar caro."
           }
         ],
-        "synonyms": ["a high price", "premium price", "expensive cost"],
-        "antonyms": ["bargain", "cheap deal", "low price"],
-        "seeAlso": ["cost an arm and a leg", "pay through the nose"],
+        "synonyms": [
+          "a high price",
+          "premium price",
+          "expensive cost"
+        ],
+        "antonyms": [
+          "bargain",
+          "cheap deal",
+          "low price"
+        ],
+        "seeAlso": [
+          "cost an arm and a leg",
+          "pay through the nose"
+        ],
         "notes": [
           {
             "enNote": "Often used in informal contexts to emphasize that something is very expensive or that someone paid a lot for it.",
@@ -400,8 +511,16 @@
             "ptExample": "A estação de trem estava lotada durante a temporada de férias."
           }
         ],
-        "synonyms": ["railway station", "depot", "terminal"],
-        "seeAlso": ["platform", "bus station", "subway station"],
+        "synonyms": [
+          "railway station",
+          "depot",
+          "terminal"
+        ],
+        "seeAlso": [
+          "platform",
+          "bus station",
+          "subway station"
+        ],
         "notes": [
           {
             "enNote": "In British English, 'railway station' is commonly used.",
@@ -425,9 +544,21 @@
             "ptExample": "Um ladrão habilidoso pode roubar sem ser notado."
           }
         ],
-        "synonyms": ["robber", "burglar", "pickpocket", "shoplifter"],
-        "antonyms": ["victim", "law-abider"],
-        "seeAlso": ["robbery", "steal", "burglar"],
+        "synonyms": [
+          "robber",
+          "burglar",
+          "pickpocket",
+          "shoplifter"
+        ],
+        "antonyms": [
+          "victim",
+          "law-abider"
+        ],
+        "seeAlso": [
+          "robbery",
+          "steal",
+          "burglar"
+        ],
         "notes": [
           {
             "enNote": "A thief usually acts secretly and avoids confrontation, unlike a robber who may use force.",
@@ -451,9 +582,19 @@
             "ptExample": "Depois de alguns ajustes, o programa funcionou perfeitamente."
           }
         ],
-        "synonyms": ["adjust", "modify", "fine-tune"],
-        "antonyms": ["damage", "worsen"],
-        "seeAlso": ["adjustment", "modification"],
+        "synonyms": [
+          "adjust",
+          "modify",
+          "fine-tune"
+        ],
+        "antonyms": [
+          "damage",
+          "worsen"
+        ],
+        "seeAlso": [
+          "adjustment",
+          "modification"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in contexts of software, design, or mechanics when small improvements are made.",
@@ -477,8 +618,13 @@
             "ptExample": "Ela chamou um táxi para ir à estação de trem."
           }
         ],
-        "synonyms": ["cab (US)"],
-        "seeAlso": ["bus", "train"],
+        "synonyms": [
+          "cab (US)"
+        ],
+        "seeAlso": [
+          "bus",
+          "train"
+        ],
         "notes": [
           {
             "enNote": "In some countries, taxis can be hailed on the street or booked in advance via phone or app.",
@@ -506,9 +652,21 @@
             "ptExample": "A polícia emitiu uma multa para ele por estacionar ilegalmente."
           }
         ],
-        "synonyms": ["pass", "admission", "fine", "citation"],
-        "antonyms": ["exemption", "release"],
-        "seeAlso": ["boarding pass", "train ticket", "plane ticket"],
+        "synonyms": [
+          "pass",
+          "admission",
+          "fine",
+          "citation"
+        ],
+        "antonyms": [
+          "exemption",
+          "release"
+        ],
+        "seeAlso": [
+          "boarding pass",
+          "train ticket",
+          "plane ticket"
+        ],
         "notes": [
           {
             "enNote": "Tickets can refer to either entry to events or fines/penalties, depending on context.",
@@ -556,7 +714,7 @@
       },
       {
         "word": "troll",
-        "phonetics": "/trəʊl/ (UK), /troʊl/ (US)",
+        "phonetics": "/troʊl/ (US), /trəʊl/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "in folklore, a giant or dwarf-like creature that lives in caves or mountains and is often unfriendly or dangerous",
         "ptDefinition": "em contos populares, uma criatura gigante ou semelhante a um anão que vive em cavernas ou montanhas e costuma ser hostil ou perigosa",
@@ -591,9 +749,21 @@
             "ptExample": "Ela fez teste para a peça da escola e conseguiu o papel principal."
           }
         ],
-        "synonyms": ["test", "experiment", "evaluate", "assess"],
-        "antonyms": ["ignore", "neglect"],
-        "seeAlso": ["try", "experiment", "test"],
+        "synonyms": [
+          "test",
+          "experiment",
+          "evaluate",
+          "assess"
+        ],
+        "antonyms": [
+          "ignore",
+          "neglect"
+        ],
+        "seeAlso": [
+          "try",
+          "experiment",
+          "test"
+        ],
         "notes": [
           {
             "enNote": "Used for testing clothes, equipment, strategies, or skills. Not commonly used for tasting food; use 'try' instead.",
@@ -617,9 +787,22 @@
             "ptExample": "Ela tentou abrir a porta, mas estava trancada."
           }
         ],
-        "synonyms": ["attempt", "endeavor", "strive", "seek"],
-        "antonyms": ["give up", "quit", "abandon"],
-        "seeAlso": ["attempt", "experiment", "practice"],
+        "synonyms": [
+          "attempt",
+          "endeavor",
+          "strive",
+          "seek"
+        ],
+        "antonyms": [
+          "give up",
+          "quit",
+          "abandon"
+        ],
+        "seeAlso": [
+          "attempt",
+          "experiment",
+          "practice"
+        ],
         "notes": [
           {
             "enNote": "Can also refer to tasting or testing something (e.g., 'try the cake').",
@@ -668,9 +851,20 @@
             "ptExample": "Quando você tiver a ideia, assuma e leve adiante."
           }
         ],
-        "synonyms": ["take initiative", "seize the opportunity", "carry on"],
-        "antonyms": ["hold back", "hesitate", "delay"],
-        "seeAlso": ["take charge", "step up"],
+        "synonyms": [
+          "take initiative",
+          "seize the opportunity",
+          "carry on"
+        ],
+        "antonyms": [
+          "hold back",
+          "hesitate",
+          "delay"
+        ],
+        "seeAlso": [
+          "take charge",
+          "step up"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business or teamwork to encourage proactivity.",
@@ -711,9 +905,20 @@
             "ptExample": "A: Estou tão cansado do trabalho. B: Nem me fale!"
           }
         ],
-        "synonyms": ["I know!", "You can say that again!", "Exactly!"],
-        "antonyms": ["I disagree", "Not really", "No way"],
-        "seeAlso": ["You bet!", "Absolutely!"],
+        "synonyms": [
+          "I know!",
+          "You can say that again!",
+          "Exactly!"
+        ],
+        "antonyms": [
+          "I disagree",
+          "Not really",
+          "No way"
+        ],
+        "seeAlso": [
+          "You bet!",
+          "Absolutely!"
+        ],
         "notes": [
           {
             "enNote": "Often used in informal conversations to express empathy or shared experience.",
@@ -736,9 +941,18 @@
             "ptExample": "Ela não quis assumir todo o crédito pelo sucesso sozinha."
           }
         ],
-        "synonyms": ["claim responsibility", "accept praise"],
-        "antonyms": ["deny credit", "reject praise"],
-        "seeAlso": ["give credit where it’s due", "take the blame"],
+        "synonyms": [
+          "claim responsibility",
+          "accept praise"
+        ],
+        "antonyms": [
+          "deny credit",
+          "reject praise"
+        ],
+        "seeAlso": [
+          "give credit where it’s due",
+          "take the blame"
+        ],
         "notes": [
           {
             "enNote": "Often used when someone is recognized for achievements.",
@@ -761,9 +975,19 @@
             "ptExample": "Para ter sucesso nessa indústria, você precisa estar no auge do seu desempenho."
           }
         ],
-        "synonyms": ["performing well", "at peak performance", "in top form"],
-        "antonyms": ["underperforming", "off one’s game"],
-        "seeAlso": ["at one's best", "peak performance"]
+        "synonyms": [
+          "performing well",
+          "at peak performance",
+          "in top form"
+        ],
+        "antonyms": [
+          "underperforming",
+          "off one’s game"
+        ],
+        "seeAlso": [
+          "at one's best",
+          "peak performance"
+        ]
       },
       {
         "word": "take someone into one’s confidence",
@@ -780,9 +1004,17 @@
             "ptExample": "Ela raramente confia seus segredos a alguém."
           }
         ],
-        "synonyms": ["confide in", "trust with a secret"],
-        "antonyms": ["keep something to oneself", "withhold information"],
-        "seeAlso": ["confide in"],
+        "synonyms": [
+          "confide in",
+          "trust with a secret"
+        ],
+        "antonyms": [
+          "keep something to oneself",
+          "withhold information"
+        ],
+        "seeAlso": [
+          "confide in"
+        ],
         "notes": [
           {
             "enNote": "Often used in formal or literary contexts to imply trust or secrecy.",
@@ -805,9 +1037,19 @@
             "ptExample": "Vamos começar o plano hoje e seguir em frente a partir daí."
           }
         ],
-        "synonyms": ["continue", "proceed", "carry on"],
-        "antonyms": ["stop", "pause", "give up"],
-        "seeAlso": ["pick up where someone left off"],
+        "synonyms": [
+          "continue",
+          "proceed",
+          "carry on"
+        ],
+        "antonyms": [
+          "stop",
+          "pause",
+          "give up"
+        ],
+        "seeAlso": [
+          "pick up where someone left off"
+        ],
         "notes": [
           {
             "enNote": "Often used in work or project contexts to indicate progress after an initial step.",
@@ -830,9 +1072,15 @@
             "ptExample": "O hotel incluiu café da manhã gratuito na nossa estadia."
           }
         ],
-        "synonyms": ["include for free", "add as a bonus"],
+        "synonyms": [
+          "include for free",
+          "add as a bonus"
+        ],
         "antonyms": [],
-        "seeAlso": ["throw in the towel", "sweeten the deal"],
+        "seeAlso": [
+          "throw in the towel",
+          "sweeten the deal"
+        ],
         "notes": [
           {
             "enNote": "Common in marketing and sales contexts.",
@@ -851,8 +1099,12 @@
             "ptExample": "Depois de meses de treino, ela está em excelente forma para a competição."
           }
         ],
-        "synonyms": ["in great shape, very fit, in peak condition"],
-        "antonyms": ["out of shape, unfit, unhealthy"],
+        "synonyms": [
+          "in great shape, very fit, in peak condition"
+        ],
+        "antonyms": [
+          "out of shape, unfit, unhealthy"
+        ],
         "seeAlso": "",
         "notes": [
           {
@@ -876,8 +1128,12 @@
             "ptExample": "Ele pensou duas vezes antes de investir todas as economias em um único lugar."
           }
         ],
-        "synonyms": ["reconsider, pause, reflect"],
-        "antonyms": ["act impulsively, rush"],
+        "synonyms": [
+          "reconsider, pause, reflect"
+        ],
+        "antonyms": [
+          "act impulsively, rush"
+        ],
         "seeAlso": "second thoughts, weigh the pros and cons"
       },
       {
@@ -895,8 +1151,12 @@
             "ptExample": "Ela se sentiu traída quando descobriu que suas amigas falaram pelas costas dela."
           }
         ],
-        "synonyms": ["gossip, badmouth, slander"],
-        "antonyms": ["speak openly, confront directly"],
+        "synonyms": [
+          "gossip, badmouth, slander"
+        ],
+        "antonyms": [
+          "speak openly, confront directly"
+        ],
         "seeAlso": "stab in the back, two-faced",
         "notes": [
           {
@@ -940,8 +1200,16 @@
           "disconnected from reality",
           "detached from reality"
         ],
-        "antonyms": ["informed", "aware", "grounded", "realistic"],
-        "seeAlso": ["out of one's mind", "living in a dream world"],
+        "antonyms": [
+          "informed",
+          "aware",
+          "grounded",
+          "realistic"
+        ],
+        "seeAlso": [
+          "out of one's mind",
+          "living in a dream world"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to describe someone who has unrealistic expectations or is not aligned with the practical world.",
@@ -969,7 +1237,11 @@
           "heading in the right direction",
           "on the correct path"
         ],
-        "antonyms": ["going off course", "lost", "on the wrong track"]
+        "antonyms": [
+          "going off course",
+          "lost",
+          "on the wrong track"
+        ]
       },
       {
         "word": "on top of trends",
@@ -986,8 +1258,16 @@
             "ptExample": "Para se manter competitivo, é importante que os designers estejam atentos às tendências da indústria da moda."
           }
         ],
-        "synonyms": ["stay current", "stay updated", "follow trends"],
-        "antonyms": ["fall behind", "ignore changes", "be outdated"],
+        "synonyms": [
+          "stay current",
+          "stay updated",
+          "follow trends"
+        ],
+        "antonyms": [
+          "fall behind",
+          "ignore changes",
+          "be outdated"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in professional or creative contexts where being updated is crucial for success."
@@ -1012,9 +1292,20 @@
             "ptExample": "O atendimento foi ruim, mas o gerente grosseiro foi o pior de tudo."
           }
         ],
-        "synonyms": ["top it all", "beat all", "stand out", "surpass"],
-        "antonyms": ["be ordinary", "be unremarkable"],
-        "seeAlso": ["take the biscuit", "top it off"],
+        "synonyms": [
+          "top it all",
+          "beat all",
+          "stand out",
+          "surpass"
+        ],
+        "antonyms": [
+          "be ordinary",
+          "be unremarkable"
+        ],
+        "seeAlso": [
+          "take the biscuit",
+          "top it off"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to express disbelief or annoyance at something that is the most extreme or outrageous example.",
@@ -1037,9 +1328,22 @@
             "ptExample": "Muitos governos fazem vista grossa para violações ambientais."
           }
         ],
-        "synonyms": ["ignore", "overlook", "disregard", "look the other way"],
-        "antonyms": ["address", "confront", "acknowledge", "take action"],
-        "seeAlso": ["look the other way", "let slide"],
+        "synonyms": [
+          "ignore",
+          "overlook",
+          "disregard",
+          "look the other way"
+        ],
+        "antonyms": [
+          "address",
+          "confront",
+          "acknowledge",
+          "take action"
+        ],
+        "seeAlso": [
+          "look the other way",
+          "let slide"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used when someone chooses not to notice or deal with a problem.",
@@ -1062,9 +1366,19 @@
             "ptExample": "Velocidade é o que mais importa nesta competição."
           }
         ],
-        "synonyms": ["main point", "key aspect", "crucial element"],
-        "antonyms": ["minor detail", "secondary aspect"],
-        "seeAlso": ["bottom line", "key factor"],
+        "synonyms": [
+          "main point",
+          "key aspect",
+          "crucial element"
+        ],
+        "antonyms": [
+          "minor detail",
+          "secondary aspect"
+        ],
+        "seeAlso": [
+          "bottom line",
+          "key factor"
+        ],
         "notes": [
           {
             "enNote": "This idiom emphasizes what is most essential or crucial in a particular situation.",
@@ -1087,9 +1401,19 @@
             "ptExample": "Tomar o caminho mais longo era o menor dos males comparado a ficar preso no trânsito por horas."
           }
         ],
-        "synonyms": ["better option", "better choice", "better alternative"],
-        "antonyms": ["win-win situation", "ideal choice"],
-        "seeAlso": ["catch-22", "dilemma"],
+        "synonyms": [
+          "better option",
+          "better choice",
+          "better alternative"
+        ],
+        "antonyms": [
+          "win-win situation",
+          "ideal choice"
+        ],
+        "seeAlso": [
+          "catch-22",
+          "dilemma"
+        ],
         "notes": [
           {
             "enNote": "This idiom is used when someone must choose between two undesirable options.",
@@ -1113,9 +1437,20 @@
             "ptExample": "A polícia conseguiu localizar o suspeito após uma longa investigação."
           }
         ],
-        "synonyms": ["locate", "find", "discover"],
-        "antonyms": ["lose", "miss", "overlook"],
-        "seeAlso": ["hunt down", "search for"],
+        "synonyms": [
+          "locate",
+          "find",
+          "discover"
+        ],
+        "antonyms": [
+          "lose",
+          "miss",
+          "overlook"
+        ],
+        "seeAlso": [
+          "hunt down",
+          "search for"
+        ],
         "notes": [
           {
             "enNote": "This phrasal verb is often used when the search is challenging or requires significant effort.",
@@ -1138,9 +1473,20 @@
             "ptExample": "Eles o convenceram a entrar para o time, apesar de sua relutância inicial."
           }
         ],
-        "synonyms": ["persuade", "convince", "coax"],
-        "antonyms": ["dissuade", "discourage", "talk out of"],
-        "seeAlso": ["coax", "convince"],
+        "synonyms": [
+          "persuade",
+          "convince",
+          "coax"
+        ],
+        "antonyms": [
+          "dissuade",
+          "discourage",
+          "talk out of"
+        ],
+        "seeAlso": [
+          "coax",
+          "convince"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used when someone is convinced to do something they were initially hesitant about.",
@@ -1164,9 +1510,20 @@
             "ptExample": "Ser um jogador de equipe é essencial para o sucesso nesta empresa."
           }
         ],
-        "synonyms": ["collaborator", "cooperator", "team member"],
-        "antonyms": ["individualist", "lone wolf", "soloist"],
-        "seeAlso": ["teamwork", "collaboration"],
+        "synonyms": [
+          "collaborator",
+          "cooperator",
+          "team member"
+        ],
+        "antonyms": [
+          "individualist",
+          "lone wolf",
+          "soloist"
+        ],
+        "seeAlso": [
+          "teamwork",
+          "collaboration"
+        ],
         "notes": [
           {
             "enNote": "A team player is often valued for their ability to work harmoniously with others and contribute to the group's success.",
@@ -1189,9 +1546,19 @@
             "ptExample": "A reunião foi convocada para tratar do problema atual, que é o déficit orçamentário."
           }
         ],
-        "synonyms": ["current issue", "present matter", "topic of discussion"],
-        "antonyms": ["irrelevant issue", "unrelated matter"],
-        "seeAlso": ["current topic", "focus"],
+        "synonyms": [
+          "current issue",
+          "present matter",
+          "topic of discussion"
+        ],
+        "antonyms": [
+          "irrelevant issue",
+          "unrelated matter"
+        ],
+        "seeAlso": [
+          "current topic",
+          "focus"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to bring attention back to the main subject of discussion.",
@@ -1214,9 +1581,20 @@
             "ptExample": "Chamar o projeto de desafiador é um eufemismo; foi quase impossível de completar."
           }
         ],
-        "synonyms": ["understatement", "downplay", "minimize"],
-        "antonyms": ["exaggerate", "overstate", "amplify"],
-        "seeAlso": ["understate", "soft-pedal"],
+        "synonyms": [
+          "understatement",
+          "downplay",
+          "minimize"
+        ],
+        "antonyms": [
+          "exaggerate",
+          "overstate",
+          "amplify"
+        ],
+        "seeAlso": [
+          "understate",
+          "soft-pedal"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to emphasize that the actual situation is much more intense or serious than described.",
@@ -1240,8 +1618,16 @@
             "ptExample": "Ela foi à loja."
           }
         ],
-        "synonyms": ["this", "that", "these", "those"],
-        "seeAlso": ["a", "an"],
+        "synonyms": [
+          "this",
+          "that",
+          "these",
+          "those"
+        ],
+        "seeAlso": [
+          "a",
+          "an"
+        ],
         "notes": [
           {
             "enNote": "The definite article 'the' is used before singular and plural nouns when the noun is specific or particular.",
@@ -1265,9 +1651,20 @@
             "ptExample": "Estamos agradecidos pela oportunidade de estar aqui."
           }
         ],
-        "synonyms": ["grateful", "appreciative", "obliged"],
-        "antonyms": ["ungrateful", "thankless", "unappreciative"],
-        "seeAlso": ["gratitude", "appreciation"],
+        "synonyms": [
+          "grateful",
+          "appreciative",
+          "obliged"
+        ],
+        "antonyms": [
+          "ungrateful",
+          "thankless",
+          "unappreciative"
+        ],
+        "seeAlso": [
+          "gratitude",
+          "appreciation"
+        ],
         "notes": [
           {
             "enNote": "Being thankful often involves recognizing and appreciating the positive aspects of one's life.",
@@ -1291,9 +1688,20 @@
             "ptExample": "Ele se cansa facilmente após a doença."
           }
         ],
-        "synonyms": ["weary", "exhaust", "fatigue"],
-        "antonyms": ["energize", "refresh", "invigorate"],
-        "seeAlso": ["fatigue", "wear out"],
+        "synonyms": [
+          "weary",
+          "exhaust",
+          "fatigue"
+        ],
+        "antonyms": [
+          "energize",
+          "refresh",
+          "invigorate"
+        ],
+        "seeAlso": [
+          "fatigue",
+          "wear out"
+        ],
         "notes": [
           {
             "enNote": "The verb 'tire' is often used to describe the process of becoming physically or mentally exhausted.",
@@ -1317,9 +1725,21 @@
             "ptExample": "Sua expressão pensativa indicava que ela estava considerando todas as opções."
           }
         ],
-        "synonyms": ["reflective", "pensive", "contemplative", "meditative"],
-        "antonyms": ["unreflective", "thoughtless", "careless"],
-        "seeAlso": ["reflection", "meditation"],
+        "synonyms": [
+          "reflective",
+          "pensive",
+          "contemplative",
+          "meditative"
+        ],
+        "antonyms": [
+          "unreflective",
+          "thoughtless",
+          "careless"
+        ],
+        "seeAlso": [
+          "reflection",
+          "meditation"
+        ],
         "notes": [
           {
             "enNote": "Being thoughtful often involves taking time to consider various aspects of a situation.",
@@ -1343,9 +1763,21 @@
             "ptExample": "Seus comentários atenciosos foram apreciados por todos."
           }
         ],
-        "synonyms": ["considerate", "attentive", "kind", "caring"],
-        "antonyms": ["thoughtless", "inconsiderate", "selfish"],
-        "seeAlso": ["consideration", "kindness"],
+        "synonyms": [
+          "considerate",
+          "attentive",
+          "kind",
+          "caring"
+        ],
+        "antonyms": [
+          "thoughtless",
+          "inconsiderate",
+          "selfish"
+        ],
+        "seeAlso": [
+          "consideration",
+          "kindness"
+        ],
         "notes": [
           {
             "enNote": "Being thoughtful often involves empathy and understanding of others' feelings.",
@@ -1369,9 +1801,21 @@
             "ptExample": "Ele estava muito cansado para continuar a caminhada."
           }
         ],
-        "synonyms": ["weary", "exhausted", "fatigued", "sleepy"],
-        "antonyms": ["energetic", "rested", "alert"],
-        "seeAlso": ["weariness", "exhaustion"],
+        "synonyms": [
+          "weary",
+          "exhausted",
+          "fatigued",
+          "sleepy"
+        ],
+        "antonyms": [
+          "energetic",
+          "rested",
+          "alert"
+        ],
+        "seeAlso": [
+          "weariness",
+          "exhaustion"
+        ],
         "notes": [
           {
             "enNote": "Feeling tired can be a result of physical exertion, lack of sleep, or mental stress.",
@@ -1395,9 +1839,22 @@
             "ptExample": "Um bom espírito de equipe é essencial para alcançar o sucesso a longo prazo em qualquer organização."
           }
         ],
-        "synonyms": ["collaboration", "camaraderie", "unity", "solidarity"],
-        "antonyms": ["individualism", "selfishness", "discord"],
-        "seeAlso": ["teamwork", "cooperation", "group dynamics"],
+        "synonyms": [
+          "collaboration",
+          "camaraderie",
+          "unity",
+          "solidarity"
+        ],
+        "antonyms": [
+          "individualism",
+          "selfishness",
+          "discord"
+        ],
+        "seeAlso": [
+          "teamwork",
+          "cooperation",
+          "group dynamics"
+        ],
         "notes": [
           {
             "enNote": "Team spirit is often considered a key factor in achieving success within teams and organizations, as it encourages cooperation and mutual support.",
@@ -1427,7 +1884,12 @@
           "recover",
           "bounce back"
         ],
-        "antonyms": ["decline", "deteriorate", "fail", "struggle"],
+        "antonyms": [
+          "decline",
+          "deteriorate",
+          "fail",
+          "struggle"
+        ],
         "seeAlso": [
           "business turnaround",
           "business recovery",
@@ -1463,8 +1925,15 @@
           "record",
           "reputation"
         ],
-        "antonyms": ["inexperience", "lack of history"],
-        "seeAlso": ["reputation", "credentials", "achievements"],
+        "antonyms": [
+          "inexperience",
+          "lack of history"
+        ],
+        "seeAlso": [
+          "reputation",
+          "credentials",
+          "achievements"
+        ],
         "notes": [
           {
             "enNote": "A good track record is often a key factor in decision-making for hiring, investments, or partnerships.",
@@ -1487,9 +1956,21 @@
             "ptExample": "Ela não queria desistir, mas o projeto era muito complicado."
           }
         ],
-        "synonyms": ["give up", "quit", "surrender", "throw up one's hands"],
-        "antonyms": ["persevere", "persist", "carry on"],
-        "seeAlso": ["call it a day", "wave the white flag"],
+        "synonyms": [
+          "give up",
+          "quit",
+          "surrender",
+          "throw up one's hands"
+        ],
+        "antonyms": [
+          "persevere",
+          "persist",
+          "carry on"
+        ],
+        "seeAlso": [
+          "call it a day",
+          "wave the white flag"
+        ],
         "notes": [
           {
             "enNote": "This expression originated from boxing, where a trainer would throw a towel into the ring to stop the fight, signaling defeat.",
@@ -1512,9 +1993,20 @@
             "ptExample": "Ele decidiu tentar pintar, mesmo sem experiência."
           }
         ],
-        "synonyms": ["attempt", "try", "have a go at"],
-        "antonyms": ["avoid", "refuse", "neglect"],
-        "seeAlso": ["give it a shot", "try out"],
+        "synonyms": [
+          "attempt",
+          "try",
+          "have a go at"
+        ],
+        "antonyms": [
+          "avoid",
+          "refuse",
+          "neglect"
+        ],
+        "seeAlso": [
+          "give it a shot",
+          "try out"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in informal contexts, emphasizing the act of making an effort or attempt, usually without certainty of success.",
@@ -1542,7 +2034,11 @@
           "all the advantages",
           "the ideal situation"
         ],
-        "antonyms": ["compromise", "trade-off", "sacrifice"],
+        "antonyms": [
+          "compromise",
+          "trade-off",
+          "sacrifice"
+        ],
         "notes": [
           {
             "enNote": "This idiom is used to describe a scenario where one benefits from two different things without having to give up either.",
@@ -1565,8 +2061,16 @@
             "ptExample": "Estamos testando o mercado oferecendo uma versão de teste gratuita para ver se os clientes têm interesse em nosso serviço."
           }
         ],
-        "synonyms": ["try out", "dip a toe in", "sample"],
-        "antonyms": ["commit", "dive in", "jump in"]
+        "synonyms": [
+          "try out",
+          "dip a toe in",
+          "sample"
+        ],
+        "antonyms": [
+          "commit",
+          "dive in",
+          "jump in"
+        ]
       },
       {
         "word": "tough call",
@@ -1583,14 +2087,22 @@
             "ptExample": "É uma decisão difícil decidir se devemos expandir para novos mercados ou focar em melhorar nossos produtos atuais."
           }
         ],
-        "synonyms": ["difficult decision", "hard choice", "close call"],
-        "antonyms": ["easy decision", "clear choice", "no-brainer"]
+        "synonyms": [
+          "difficult decision",
+          "hard choice",
+          "close call"
+        ],
+        "antonyms": [
+          "easy decision",
+          "clear choice",
+          "no-brainer"
+        ]
       },
       {
         "word": "through the roof",
         "partOfSpeech": "idiom",
-        "enDefinition": "to increase dramatically or to reach an extremely high level",
-        "ptDefinition": "aumentar drasticamente ou atingir um nível extremamente alto",
+        "enDefinition": "to increase or rise very quickly to an extremely high level",
+        "ptDefinition": "aumentar ou subir muito rapidamente para um nível extremamente alto",
         "examples": [
           {
             "enExample": "Demand for the product went through the roof after the advertisement aired.",
@@ -1599,17 +2111,33 @@
           {
             "enExample": "Housing prices have gone through the roof in the last year due to high demand.",
             "ptExample": "Os preços das casas dispararam no último ano devido à alta demanda."
-          }
-        ],
-        "synonyms": ["skyrocket", "surge", "escalate"],
-        "antonyms": ["drop", "decrease", "plummet"],
-        "notes": [
-          {
-            "enNote": "This phrase is often used to describe sharp increases in prices, emotions, or demand."
           },
           {
-            "ptNote": "Esta expressão é frequentemente usada para descrever aumentos acentuados em preços, emoções ou demanda."
+            "enExample": "During the holiday season, sales went through the roof.",
+            "ptExample": "Durante a temporada de festas, as vendas dispararam."
           }
+        ],
+        "synonyms": [
+          "skyrocket",
+          "surge",
+          "escalate",
+          "soar"
+        ],
+        "antonyms": [
+          "drop",
+          "decrease",
+          "plummet",
+          "decline"
+        ],
+        "notes": [
+          {
+            "enNote": "This idiom is commonly used to describe sudden increases in prices, emotions, or demand.",
+            "ptNote": "Este idioma é comumente usado para descrever aumentos repentinos em preços, emoções ou demanda."
+          }
+        ],
+        "seeAlso": [
+          "hit the ceiling",
+          "go through the ceiling"
         ]
       },
       {
@@ -1627,8 +2155,16 @@
             "ptExample": "Alguns negócios funcionam 24/7 para atender às demandas dos clientes."
           }
         ],
-        "synonyms": ["around the clock", "all day every day", "nonstop"],
-        "antonyms": ["limited hours", "part-time", "closed"]
+        "synonyms": [
+          "around the clock",
+          "all day every day",
+          "nonstop"
+        ],
+        "antonyms": [
+          "limited hours",
+          "part-time",
+          "closed"
+        ]
       },
       {
         "word": "touch base with someone",
@@ -1645,8 +2181,17 @@
             "ptExample": "Devemos entrar em contato com o cliente na próxima semana para garantir que o projeto esteja no caminho certo."
           }
         ],
-        "synonyms": ["contact", "check in", "reach out", "communicate"],
-        "antonyms": ["ignore", "avoid", "neglect"]
+        "synonyms": [
+          "contact",
+          "check in",
+          "reach out",
+          "communicate"
+        ],
+        "antonyms": [
+          "ignore",
+          "avoid",
+          "neglect"
+        ]
       },
       {
         "word": "twist one's arm",
@@ -1663,8 +2208,17 @@
             "ptExample": "Demorou um pouco para convencê-lo, mas ele finalmente concordou em ajudar com o projeto."
           }
         ],
-        "synonyms": ["persuade", "pressure", "convince", "talk into"],
-        "antonyms": ["dissuade", "discourage", "talk out of"]
+        "synonyms": [
+          "persuade",
+          "pressure",
+          "convince",
+          "talk into"
+        ],
+        "antonyms": [
+          "dissuade",
+          "discourage",
+          "talk out of"
+        ]
       },
       {
         "word": "throw cold water (on)",
@@ -1687,7 +2241,12 @@
           "dampen enthusiasm",
           "rain on someone's parade"
         ],
-        "antonyms": ["encourage", "support", "inspire", "fuel enthusiasm"],
+        "antonyms": [
+          "encourage",
+          "support",
+          "inspire",
+          "fuel enthusiasm"
+        ],
         "notes": [
           {
             "enNote": "Although it's important to be cautious, excessive criticism can discourage innovation and creativity."
@@ -1699,7 +2258,7 @@
       },
       {
         "word": "tagline",
-        "phonetics": "ˈtæɡˌlaɪn",
+        "phonetics": "/ˈtæɡ.laɪn/",
         "partOfSpeech": "noun",
         "enDefinition": "a short, memorable phrase or slogan used to convey the essence of a brand, product, or company, often used in marketing and advertising",
         "ptDefinition": "uma frase curta e memorável usada para transmitir a essência de uma marca, produto ou empresa, frequentemente utilizada em marketing e publicidade",
@@ -1713,9 +2272,23 @@
             "ptExample": "Uma boa tagline pode capturar a essência de um negócio e deixar uma impressão duradoura nos clientes."
           }
         ],
-        "synonyms": ["slogan", "catchphrase", "motto", "strapline"],
-        "antonyms": ["content", "narrative", "description"],
-        "seeAlso": ["branding", "marketing", "advertising", "identity"],
+        "synonyms": [
+          "slogan",
+          "catchphrase",
+          "motto",
+          "strapline"
+        ],
+        "antonyms": [
+          "content",
+          "narrative",
+          "description"
+        ],
+        "seeAlso": [
+          "branding",
+          "marketing",
+          "advertising",
+          "identity"
+        ],
         "notes": [
           {
             "enNote": "A memorable tagline plays a crucial role in reinforcing a brand's message and creating emotional connections with consumers."
@@ -1736,37 +2309,19 @@
             "ptExample": "A equipe foi incentivada a pensar fora da caixa para resolver o problema complexo."
           }
         ],
-        "synonyms": ["be creative", "think unconventionally", "innovate"],
+        "synonyms": [
+          "be creative",
+          "think unconventionally",
+          "innovate"
+        ],
         "antonyms": [
           "think traditionally",
           "follow conventions",
           "stay conventional"
         ],
-        "seeAlso": ["brainstorm", "blue-sky thinking"]
-      },
-      {
-        "word": "through the roof",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to increase or rise very quickly to an extremely high level",
-        "ptDefinition": "aumentar ou subir muito rapidamente para um nível extremamente alto",
-        "examples": [
-          {
-            "enExample": "During the holiday season, sales went through the roof.",
-            "ptExample": "Durante a temporada de férias, as vendas dispararam."
-          },
-          {
-            "enExample": "Her excitement went through the roof when she heard the news.",
-            "ptExample": "A empolgação dela foi às alturas quando ouviu a notícia."
-          }
-        ],
-        "synonyms": ["skyrocket", "soar", "escalate"],
-        "antonyms": ["drop", "plummet", "decline"],
-        "seeAlso": ["hit the ceiling", "go through the ceiling"],
-        "notes": [
-          {
-            "enNote": "This idiom is commonly used to describe sudden increases in prices, emotions, or demand.",
-            "ptNote": "Este idioma é comumente usado para descrever aumentos repentinos em preços, emoções ou demanda."
-          }
+        "seeAlso": [
+          "brainstorm",
+          "blue-sky thinking"
         ]
       },
       {
@@ -1784,9 +2339,20 @@
             "ptExample": "Ele executou a tarefa à risca, garantindo que tudo fosse feito conforme solicitado."
           }
         ],
-        "synonyms": ["exactly", "precisely", "accurately"],
-        "antonyms": ["roughly", "loosely", "imprecisely"],
-        "seeAlso": ["by the book", "verbatim"],
+        "synonyms": [
+          "exactly",
+          "precisely",
+          "accurately"
+        ],
+        "antonyms": [
+          "roughly",
+          "loosely",
+          "imprecisely"
+        ],
+        "seeAlso": [
+          "by the book",
+          "verbatim"
+        ],
         "notes": [
           {
             "enNote": "This phrase is used when something is done with great precision or when instructions are followed exactly as given.",
@@ -1810,8 +2376,16 @@
             "ptExample": "Eles arrecadaram fundos na ordem de $500.000 para o evento beneficente."
           }
         ],
-        "synonyms": ["amounting to", "totaling", "in the ballpark of"],
-        "antonyms": ["insignificant", "minimal", "small-scale"],
+        "synonyms": [
+          "amounting to",
+          "totaling",
+          "in the ballpark of"
+        ],
+        "antonyms": [
+          "insignificant",
+          "minimal",
+          "small-scale"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to emphasize the magnitude of something, particularly in financial contexts."
@@ -1825,7 +2399,7 @@
         "word": "track",
         "phonetics": "/træk/",
         "partOfSpeech": "noun",
-        "ptDefinition": "pista, trilho; trilha; faixa (music); ",
+        "ptDefinition": "pista, trilho; trilha; faixa (música)",
         "examples": [
           {
             "enExample": "a horse track",
@@ -1844,7 +2418,8 @@
             "ptExample": "O álbum inclui quatro faixas inéditas."
           }
         ],
-        "seeAlso": "soundtrack"
+        "seeAlso": "soundtrack",
+        "enDefinition": "a path or set of rails for vehicles or animals; a song on an album"
       },
       {
         "word": "track",
@@ -1860,7 +2435,8 @@
             "enExample": "It is her job to track the cost of various products.",
             "ptExample": "É o trabalho dela acompanhar os preços de diferentes produtos."
           }
-        ]
+        ],
+        "enDefinition": "to follow or monitor the progress of someone or something"
       },
       {
         "word": "translate",
@@ -1882,13 +2458,35 @@
         "enDefinition": "The process by which a disease passes from one person or organism to another.",
         "ptDefinition": "Transmissão; processo pelo qual uma doença passa de uma pessoa ou organismo para outro.",
         "examples": [
-          { "enExample": "Bed nets can reduce malaria transmission.", "ptExample": "Mosquiteiros podem reduzir a transmissão da malária." },
-          { "enExample": "Vaccination helps interrupt disease transmission.", "ptExample": "A vacinação ajuda a interromper a transmissão de doenças." }
+          {
+            "enExample": "Bed nets can reduce malaria transmission.",
+            "ptExample": "Mosquiteiros podem reduzir a transmissão da malária."
+          },
+          {
+            "enExample": "Vaccination helps interrupt disease transmission.",
+            "ptExample": "A vacinação ajuda a interromper a transmissão de doenças."
+          }
         ],
-        "synonyms": ["spread", "transfer", "passing"],
-        "antonyms": ["containment", "prevention"],
-        "seeAlso": ["transmit", "infection", "vector"],
-        "imgs": [{ "src": "transmission.avif", "alt": "A mosquito vector linking an infected person to another person in a disease transmission cycle." }]
+        "synonyms": [
+          "spread",
+          "transfer",
+          "passing"
+        ],
+        "antonyms": [
+          "containment",
+          "prevention"
+        ],
+        "seeAlso": [
+          "transmit",
+          "infection",
+          "vector"
+        ],
+        "imgs": [
+          {
+            "src": "transmission.avif",
+            "alt": "A mosquito vector linking an infected person to another person in a disease transmission cycle."
+          }
+        ]
       },
       {
         "word": "teosinte",
@@ -1897,13 +2495,31 @@
         "enDefinition": "A wild grass native to Mexico and Central America from which modern maize was domesticated.",
         "ptDefinition": "Teosinto; gramínea silvestre do México e da América Central da qual o milho moderno foi domesticado.",
         "examples": [
-          { "enExample": "Indigenous farmers selectively bred teosinte thousands of years ago.", "ptExample": "Agricultores indígenas selecionaram o teosinto milhares de anos atrás." },
-          { "enExample": "Teosinte looks very different from modern corn.", "ptExample": "O teosinto parece muito diferente do milho moderno." }
+          {
+            "enExample": "Indigenous farmers selectively bred teosinte thousands of years ago.",
+            "ptExample": "Agricultores indígenas selecionaram o teosinto milhares de anos atrás."
+          },
+          {
+            "enExample": "Teosinte looks very different from modern corn.",
+            "ptExample": "O teosinto parece muito diferente do milho moderno."
+          }
         ],
-        "synonyms": ["wild maize", "Mexican grass"],
+        "synonyms": [
+          "wild maize",
+          "Mexican grass"
+        ],
         "antonyms": [],
-        "seeAlso": ["maize", "domestication", "selective breeding"],
-        "imgs": [{ "src": "teosinte.avif", "alt": "A teosinte plant beside modern maize showing their evolutionary relationship." }]
+        "seeAlso": [
+          "maize",
+          "domestication",
+          "selective breeding"
+        ],
+        "imgs": [
+          {
+            "src": "teosinte.avif",
+            "alt": "A teosinte plant beside modern maize showing their evolutionary relationship."
+          }
+        ]
       },
       {
         "word": "to each their own",
@@ -1911,8 +2527,14 @@
         "enDefinition": "each person has their own tastes and preferences",
         "ptDefinition": "cada pessoa tem seus próprios gostos e preferências",
         "examples": [
-          { "enExample": "I don't enjoy camping, but to each their own.", "ptExample": "Não gosto de acampar, mas cada um com seu gosto." },
-          { "enExample": "She loves working at night. To each their own.", "ptExample": "Ela adora trabalhar à noite. Cada um sabe de si." }
+          {
+            "enExample": "I don't enjoy camping, but to each their own.",
+            "ptExample": "Não gosto de acampar, mas cada um com seu gosto."
+          },
+          {
+            "enExample": "She loves working at night. To each their own.",
+            "ptExample": "Ela adora trabalhar à noite. Cada um sabe de si."
+          }
         ]
       }
     ]
@@ -1946,33 +2568,67 @@
         "ptDefinition": "Há uma linha tênue entre duas coisas difíceis de distinguir."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "touchy-feely", "partOfSpeech": "adjective", "enDefinition": "Very openly emotional, affectionate, or focused on feelings.", "ptDefinition": "Muito emotivo, afetivo ou focado em sentimentos." }
+      {
+        "word": "touchy-feely",
+        "partOfSpeech": "adjective",
+        "enDefinition": "Very openly emotional, affectionate, or focused on feelings.",
+        "ptDefinition": "Muito emotivo, afetivo ou focado em sentimentos."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "turf war", "partOfSpeech": "noun phrase", "enDefinition": "A conflict between groups over control of an area or responsibility.", "ptDefinition": "Conflito entre grupos pelo controle de uma área ou responsabilidade." }
-  ] }
-,
-  { "definitions": [
-    { "word": "take the plunge", "partOfSpeech": "idiom", "enDefinition": "To make a difficult or risky decision and begin doing something.", "ptDefinition": "Tomar uma decisão difícil ou arriscada e começar a agir." }
-  ] }
-,
-  { "definitions": [
-    { "word": "tried-and-true", "partOfSpeech": "adjective", "enDefinition": "Proven to work well through repeated use or experience.", "ptDefinition": "Comprovadamente eficaz por uso ou experiência repetida." }
-  ] }
-,
-  { "definitions": [
-    { "word": "tapped out", "partOfSpeech": "adjective", "enDefinition": "Used up or exhausted, with no more available.", "ptDefinition": "Esgotado, sem mais disponibilidade." }
-  ] }
-,
-  { "definitions": [
-    { "word": "trade down", "partOfSpeech": "phrasal verb", "enDefinition": "To choose a cheaper product or service.", "ptDefinition": "Escolher um produto ou serviço mais barato." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "turf war",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A conflict between groups over control of an area or responsibility.",
+        "ptDefinition": "Conflito entre grupos pelo controle de uma área ou responsabilidade."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "take the plunge",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To make a difficult or risky decision and begin doing something.",
+        "ptDefinition": "Tomar uma decisão difícil ou arriscada e começar a agir."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "tried-and-true",
+        "partOfSpeech": "adjective",
+        "enDefinition": "Proven to work well through repeated use or experience.",
+        "ptDefinition": "Comprovadamente eficaz por uso ou experiência repetida."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "tapped out",
+        "partOfSpeech": "adjective",
+        "enDefinition": "Used up or exhausted, with no more available.",
+        "ptDefinition": "Esgotado, sem mais disponibilidade."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "trade down",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "To choose a cheaper product or service.",
+        "ptDefinition": "Escolher um produto ou serviço mais barato."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -2067,6 +2723,80 @@
       {
         "word": "twist someone's arm",
         "enDefinition": "To persuade someone; to convince someone."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "Thursday",
+        "phonetics": "/ˈθɝːz.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Wednesday and before Friday",
+        "ptDefinition": "quinta-feira",
+        "examples": [
+          {
+            "enExample": "The class is on Thursday afternoon.",
+            "ptExample": "A aula é na quinta-feira à tarde."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekday"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
+          }
+        ]
+      },
+      {
+        "word": "Tuesday",
+        "phonetics": "/ˈtuːz.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Monday and before Wednesday",
+        "ptDefinition": "terça-feira",
+        "examples": [
+          {
+            "enExample": "She has a doctor’s appointment on Tuesday.",
+            "ptExample": "Ela tem uma consulta médica na terça-feira."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekday"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
+          }
+        ]
+      },
+      {
+        "word": "TV",
+        "phonetics": "/ˌtiːˈviː/",
+        "partOfSpeech": "abbreviation",
+        "enDefinition": "television, or a set used for watching programs",
+        "ptDefinition": "TV; televisão",
+        "examples": [
+          {
+            "enExample": "The children are watching TV in the living room.",
+            "ptExample": "As crianças estão assistindo à TV na sala."
+          }
+        ],
+        "synonyms": [
+          "television",
+          "telly"
+        ],
+        "seeAlso": [
+          "CD",
+          "DVD",
+          "program"
+        ]
       }
     ]
   }

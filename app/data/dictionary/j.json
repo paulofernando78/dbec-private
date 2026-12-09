@@ -78,9 +78,19 @@
             "alt": "A picture of an employee jumping through the hoops."
           }
         ],
-        "synonyms": ["go through red tape", "struggle", "make an effort"],
-        "antonyms": ["have it easy", "breeze through"],
-        "seeAlso": ["red tape", "hurdles"],
+        "synonyms": [
+          "go through red tape",
+          "struggle",
+          "make an effort"
+        ],
+        "antonyms": [
+          "have it easy",
+          "breeze through"
+        ],
+        "seeAlso": [
+          "red tape",
+          "hurdles"
+        ],
         "notes": [
           {
             "enNote": "Often used to criticize overly complex procedures or requirements.",
@@ -103,9 +113,21 @@
             "ptExample": "Ele deixou o emprego para trabalhar em um concorrente que oferecia um salário melhor."
           }
         ],
-        "synonyms": ["quit", "leave abruptly", "bail out"],
-        "antonyms": ["stay loyal", "stick with", "remain committed"],
-        "seeAlso": ["bail out", "abandon ship", "walk away"],
+        "synonyms": [
+          "quit",
+          "leave abruptly",
+          "bail out"
+        ],
+        "antonyms": [
+          "stay loyal",
+          "stick with",
+          "remain committed"
+        ],
+        "seeAlso": [
+          "bail out",
+          "abandon ship",
+          "walk away"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business contexts, but also in any group or project setting.",
@@ -128,9 +150,20 @@
             "ptExample": "Estar entre empregos pode ser estressante, mas também é uma oportunidade para repensar a carreira."
           }
         ],
-        "synonyms": ["unemployed", "jobless", "out of work"],
-        "antonyms": ["employed", "working", "hired"],
-        "seeAlso": ["looking for work", "job hunting"],
+        "synonyms": [
+          "unemployed",
+          "jobless",
+          "out of work"
+        ],
+        "antonyms": [
+          "employed",
+          "working",
+          "hired"
+        ],
+        "seeAlso": [
+          "looking for work",
+          "job hunting"
+        ],
         "notes": [
           {
             "enNote": "Commonly used as a polite or softer way to say someone is unemployed.",
@@ -149,9 +182,17 @@
             "ptExample": "Eles acabaram de se conhecer - não é precipitado já estarem falando sobre casamento?"
           }
         ],
-        "synonyms": ["act prematurely"],
-        "antonyms": ["wait", "be patient"],
-        "seeAlso": ["rush", "hurry"],
+        "synonyms": [
+          "act prematurely"
+        ],
+        "antonyms": [
+          "wait",
+          "be patient"
+        ],
+        "seeAlso": [
+          "rush",
+          "hurry"
+        ],
         "notes": [
           {
             "enNote": "This idiom comes from track and field races, where starting before the gun is fired results in a false start.",
@@ -179,7 +220,9 @@
             "ptExample": "Eu não suporto assistir as porcarias que estão passando na TV hoje em dia."
           }
         ],
-        "synonyms": ["trash"]
+        "synonyms": [
+          "trash"
+        ]
       },
       {
         "word": "(just) for the record",
@@ -204,16 +247,99 @@
         "ptDefinition": "Repreender alguém de forma brusca e exagerada."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "jump-start sales", "partOfSpeech": "verb phrase", "enDefinition": "To give sales a quick boost or strong beginning.", "ptDefinition": "Dar um impulso rápido ou forte início às vendas." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "jump-start sales",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To give sales a quick boost or strong beginning.",
+        "ptDefinition": "Dar um impulso rápido ou forte início às vendas."
+      }
+    ]
+  },
   {
     "definitions": [
       {
         "word": "just what the doctor ordered",
         "enDefinition": "Exactly what was needed."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "January",
+        "phonetics": "/ˈdʒæn.ju.er.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the first month of the year, before February",
+        "ptDefinition": "janeiro",
+        "examples": [
+          {
+            "enExample": "The new semester begins in January.",
+            "ptExample": "O novo semestre começa em janeiro."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "winter",
+          "New Year"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
+          }
+        ]
+      },
+      {
+        "word": "July",
+        "phonetics": "/dʒuˈlaɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the seventh month of the year, after June and before August",
+        "ptDefinition": "julho",
+        "examples": [
+          {
+            "enExample": "It is very hot here in July.",
+            "ptExample": "Faz muito calor aqui em julho."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "summer"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
+          }
+        ]
+      },
+      {
+        "word": "June",
+        "phonetics": "/dʒuːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sixth month of the year, after May and before July",
+        "ptDefinition": "junho",
+        "examples": [
+          {
+            "enExample": "They got married in June.",
+            "ptExample": "Eles se casaram em junho."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "summer"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
+          }
+        ]
       }
     ]
   }

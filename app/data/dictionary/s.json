@@ -29,7 +29,9 @@
             "ptExample": "Cozinhar bem as aves ajuda a reduzir o risco de infecção por salmonela."
           }
         ],
-        "synonyms": ["Salmonella bacteria"],
+        "synonyms": [
+          "Salmonella bacteria"
+        ],
         "antonyms": [],
         "seeAlso": [
           "bacteria",
@@ -61,9 +63,21 @@
             "ptExample": "As árvores fazem sombra na calçada durante a parte mais quente do dia."
           }
         ],
-        "synonyms": ["shadow", "shelter", "cover"],
-        "antonyms": ["sunlight", "exposure"],
-        "seeAlso": ["shadow", "sunlight", "cool", "tree"],
+        "synonyms": [
+          "shadow",
+          "shelter",
+          "cover"
+        ],
+        "antonyms": [
+          "sunlight",
+          "exposure"
+        ],
+        "seeAlso": [
+          "shadow",
+          "sunlight",
+          "cool",
+          "tree"
+        ],
         "notes": [
           {
             "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
@@ -93,9 +107,22 @@
             "ptExample": "O governo incentivou os colonos a se mudarem para o oeste oferecendo terras baratas."
           }
         ],
-        "synonyms": ["pioneer", "colonist", "immigrant", "pilgrim"],
-        "antonyms": ["native", "indigenous", "nomad"],
-        "seeAlso": ["homestead", "frontier", "colonization"],
+        "synonyms": [
+          "pioneer",
+          "colonist",
+          "immigrant",
+          "pilgrim"
+        ],
+        "antonyms": [
+          "native",
+          "indigenous",
+          "nomad"
+        ],
+        "seeAlso": [
+          "homestead",
+          "frontier",
+          "colonization"
+        ],
         "notes": [
           {
             "enNote": "The term is often used in the context of Western expansion in the US or colonial history globally.",
@@ -103,10 +130,6 @@
           }
         ],
         "imgs": [
-          {
-            "src": "settler.avif",
-            "alt": "..."
-          },
           {
             "src": "settler-old.avif",
             "alt": "A family of settlers on the American prairie standing among log cabins, a covered wagon, expedition supply crates"
@@ -129,8 +152,16 @@
             "ptExample": "As antigas farmácias costumavam ter um balcão de refrigerantes onde os clientes podiam desfrutar de uma bebida gelada."
           }
         ],
-        "synonyms": ["soda counter", "malt shop"],
-        "seeAlso": ["drugstore", "ice cream parlor", "milkshake", "diner"],
+        "synonyms": [
+          "soda counter",
+          "malt shop"
+        ],
+        "seeAlso": [
+          "drugstore",
+          "ice cream parlor",
+          "milkshake",
+          "diner"
+        ],
         "notes": [
           {
             "enNote": "Soda fountains were an important social hub in the United States from the late 19th century until the 1950s.",
@@ -164,8 +195,18 @@
             "ptExample": "Você gostaria de pipoca e um refrigerante?"
           }
         ],
-        "synonyms": ["soft drink", "pop", "fizzy drink"],
-        "seeAlso": ["movie theater", "popcorn", "snack", "cup", "drink"],
+        "synonyms": [
+          "soft drink",
+          "pop",
+          "fizzy drink"
+        ],
+        "seeAlso": [
+          "movie theater",
+          "popcorn",
+          "snack",
+          "cup",
+          "drink"
+        ],
         "notes": [
           {
             "enNote": "\"Soda\" is the most common term in many parts of the United States. Other regions may use \"pop\" or simply \"soft drink.\"",
@@ -195,9 +236,26 @@
             "ptExample": "Ter uma boa rede de apoio pode melhorar sua saúde mental."
           }
         ],
-        "synonyms": ["help", "assist", "encourage", "back", "aid"],
-        "antonyms": ["oppose", "discourage", "abandon", "hinder"],
-        "seeAlso": ["support system", "encourage", "assist", "help", "back"],
+        "synonyms": [
+          "help",
+          "assist",
+          "encourage",
+          "back",
+          "aid"
+        ],
+        "antonyms": [
+          "oppose",
+          "discourage",
+          "abandon",
+          "hinder"
+        ],
+        "seeAlso": [
+          "support system",
+          "encourage",
+          "assist",
+          "help",
+          "back"
+        ],
         "notes": [
           {
             "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as 'support system', 'support someone', and 'show support'.",
@@ -227,9 +285,26 @@
             "ptExample": "A opinião pública mudou depois que as novas evidências foram apresentadas"
           }
         ],
-        "synonyms": ["move", "change", "switch", "redirect", "transfer"],
-        "antonyms": ["stay", "remain", "keep", "maintain"],
-        "seeAlso": ["switch", "change", "move", "redirect", "attention"],
+        "synonyms": [
+          "move",
+          "change",
+          "switch",
+          "redirect",
+          "transfer"
+        ],
+        "antonyms": [
+          "stay",
+          "remain",
+          "keep",
+          "maintain"
+        ],
+        "seeAlso": [
+          "switch",
+          "change",
+          "move",
+          "redirect",
+          "attention"
+        ],
         "notes": [
           {
             "enNote": "Shift is commonly used with words like 'attention', 'focus', 'blame', 'responsibility', and 'gears'. It can describe both physical movement and mental or emotional changes.",
@@ -259,9 +334,21 @@
             "ptExample": "Os paramédicos colocaram o paciente em uma maca e o levaram para a ambulância."
           }
         ],
-        "synonyms": ["gurney", "litter", "hospital bed"],
-        "antonyms": ["walking", "standing"],
-        "seeAlso": ["ambulance", "paramedic", "wheelchair", "hospital"],
+        "synonyms": [
+          "gurney",
+          "litter",
+          "hospital bed"
+        ],
+        "antonyms": [
+          "walking",
+          "standing"
+        ],
+        "seeAlso": [
+          "ambulance",
+          "paramedic",
+          "wheelchair",
+          "hospital"
+        ],
         "notes": [
           {
             "enNote": "In American English, 'gurney' is often used for a wheeled hospital stretcher, while 'stretcher' is the more general term.",
@@ -291,9 +378,24 @@
             "ptExample": "O armazenamento em nuvem permite que os usuários acessem seus arquivos de qualquer lugar."
           }
         ],
-        "synonyms": ["keeping", "warehousing", "retention", "preservation"],
-        "antonyms": ["disposal", "removal", "deletion"],
-        "seeAlso": ["memory", "information", "data", "archive", "store"],
+        "synonyms": [
+          "keeping",
+          "warehousing",
+          "retention",
+          "preservation"
+        ],
+        "antonyms": [
+          "disposal",
+          "removal",
+          "deletion"
+        ],
+        "seeAlso": [
+          "memory",
+          "information",
+          "data",
+          "archive",
+          "store"
+        ],
         "notes": [
           {
             "enNote": "Storage can refer to physical storage (boxes, warehouses) or digital storage (hard drives, cloud services). In psychology, it refers to the retention of information in memory.",
@@ -323,8 +425,15 @@
             "ptExample": "Ele se sentou em um banquinho de madeira na cozinha."
           }
         ],
-        "synonyms": ["feces", "poop", "excrement"],
-        "seeAlso": ["bowel movement", "constipation"],
+        "synonyms": [
+          "feces",
+          "poop",
+          "excrement"
+        ],
+        "seeAlso": [
+          "bowel movement",
+          "constipation"
+        ],
         "notes": [
           {
             "enNote": "In medical contexts, 'stool' commonly means feces. In everyday conversation, people often say 'poop'. It can also mean a small backless chair.",
@@ -358,9 +467,23 @@
             "ptExample": "As longas horas de trabalho colocaram pressão na saúde dele."
           }
         ],
-        "synonyms": ["stress", "pressure", "overexert", "tension"],
-        "antonyms": ["relax", "ease", "comfort"],
-        "seeAlso": ["stress", "sprain", "effort", "pressure"],
+        "synonyms": [
+          "stress",
+          "pressure",
+          "overexert",
+          "tension"
+        ],
+        "antonyms": [
+          "relax",
+          "ease",
+          "comfort"
+        ],
+        "seeAlso": [
+          "stress",
+          "sprain",
+          "effort",
+          "pressure"
+        ],
         "notes": [
           {
             "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
@@ -394,9 +517,21 @@
             "ptExample": "Dor de cabeça pode ser um sintoma de desidratação."
           }
         ],
-        "synonyms": ["sign", "indication", "manifestation"],
-        "antonyms": ["health", "wellness"],
-        "seeAlso": ["disease", "condition", "diagnosis", "illness"],
+        "synonyms": [
+          "sign",
+          "indication",
+          "manifestation"
+        ],
+        "antonyms": [
+          "health",
+          "wellness"
+        ],
+        "seeAlso": [
+          "disease",
+          "condition",
+          "diagnosis",
+          "illness"
+        ],
         "notes": [
           {
             "enNote": "A symptom is usually noticed by the person, while a sign may be observed by others or by a doctor.",
@@ -425,9 +560,21 @@
             "ptExample": "Fomos instruídos a aguardar até novas instruções."
           }
         ],
-        "synonyms": ["wait patiently", "hold on", "stay put"],
-        "antonyms": ["take action", "move", "rush"],
-        "seeAlso": ["hold tight", "hang on", "wait"],
+        "synonyms": [
+          "wait patiently",
+          "hold on",
+          "stay put"
+        ],
+        "antonyms": [
+          "take action",
+          "move",
+          "rush"
+        ],
+        "seeAlso": [
+          "hold tight",
+          "hang on",
+          "wait"
+        ],
         "notes": [
           {
             "enNote": "Common in informal spoken English when asking someone to wait calmly.",
@@ -461,7 +608,11 @@
           "selfless act",
           "no strings attached"
         ],
-        "seeAlso": ["quid pro quo", "tit for tat", "return the favor"],
+        "seeAlso": [
+          "quid pro quo",
+          "tit for tat",
+          "return the favor"
+        ],
         "notes": [
           {
             "enNote": "Often used informally and can sometimes carry a slightly negative or cynical tone, especially in politics or business.",
@@ -489,9 +640,18 @@
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": ["stutter"],
-        "antonyms": ["speak fluently", "articulate"],
-        "seeAlso": ["stutter", "speech therapy", "fluency"],
+        "synonyms": [
+          "stutter"
+        ],
+        "antonyms": [
+          "speak fluently",
+          "articulate"
+        ],
+        "seeAlso": [
+          "stutter",
+          "speech therapy",
+          "fluency"
+        ],
         "notes": [
           {
             "enNote": "Stammering can be developmental (beginning in childhood) or acquired; treatment often includes speech therapy and strategies to manage anxiety and fluency.",
@@ -519,9 +679,18 @@
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": ["stammer"],
-        "antonyms": ["speak fluently", "articulate"],
-        "seeAlso": ["stammer", "speech therapy", "fluency"],
+        "synonyms": [
+          "stammer"
+        ],
+        "antonyms": [
+          "speak fluently",
+          "articulate"
+        ],
+        "seeAlso": [
+          "stammer",
+          "speech therapy",
+          "fluency"
+        ],
         "notes": [
           {
             "enNote": "Stuttering can be developmental (beginning in childhood) or acquired; environmental and emotional factors influence severity and treatment.",
@@ -549,9 +718,23 @@
             "ptExample": "Ele se sentiu traído quando seu sócio o apunhalou pelas costas e assinou o contrato sem ele."
           }
         ],
-        "synonyms": ["betray", "backstab", "double-cross", "sell out"],
-        "antonyms": ["support", "stand by", "be loyal", "have someone's back"],
-        "seeAlso": ["backstab", "betrayal", "sell someone's trust"],
+        "synonyms": [
+          "betray",
+          "backstab",
+          "double-cross",
+          "sell out"
+        ],
+        "antonyms": [
+          "support",
+          "stand by",
+          "be loyal",
+          "have someone's back"
+        ],
+        "seeAlso": [
+          "backstab",
+          "betrayal",
+          "sell someone's trust"
+        ],
         "notes": [
           {
             "enNote": "Common informal idiom used figuratively to describe acts of betrayal; not a literal reference to physical stabbing.",
@@ -579,9 +762,22 @@
             "ptExample": "A luta deles por melhores condições de trabalho durou meses."
           }
         ],
-        "synonyms": ["fight", "strive", "battle", "work hard"],
-        "antonyms": ["succeed easily", "coast", "give up"],
-        "seeAlso": ["strive", "battle", "cope"],
+        "synonyms": [
+          "fight",
+          "strive",
+          "battle",
+          "work hard"
+        ],
+        "antonyms": [
+          "succeed easily",
+          "coast",
+          "give up"
+        ],
+        "seeAlso": [
+          "strive",
+          "battle",
+          "cope"
+        ],
         "notes": [
           {
             "enNote": "Used in physical, emotional, financial, and political contexts; can be transitive or intransitive as a verb.",
@@ -609,9 +805,21 @@
             "ptExample": "Ele não teve chance alguma depois que as provas foram apresentadas."
           }
         ],
-        "synonyms": ["have a shot", "have a hope", "be likely to succeed"],
-        "antonyms": ["have no chance", "be hopeless", "be unlikely to succeed"],
-        "seeAlso": ["stand no chance", "have a shot at", "be in the running"],
+        "synonyms": [
+          "have a shot",
+          "have a hope",
+          "be likely to succeed"
+        ],
+        "antonyms": [
+          "have no chance",
+          "be hopeless",
+          "be unlikely to succeed"
+        ],
+        "seeAlso": [
+          "stand no chance",
+          "have a shot at",
+          "be in the running"
+        ],
         "notes": [
           {
             "enNote": "Often used in both positive and negative forms, e.g. 'stand a chance' or 'not stand a chance'.",
@@ -621,7 +829,7 @@
       },
       {
         "word": "slack off",
-        "phonetics": "US /slæk ɑːf/, UK /slæk ɑːf/",
+        "phonetics": "/slæk ɑːf/ (US), /slæk ɒf/ (UK)",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to work less hard than usual or to become lazy or careless in doing something",
         "ptDefinition": "trabalhar com menos empenho do que o normal; tornar-se preguiçoso ou negligente em alguma tarefa",
@@ -639,9 +847,23 @@
             "ptExample": "A equipe começou a relaxar depois que o gerente saiu da sala."
           }
         ],
-        "synonyms": ["be lazy", "loaf around", "waste time", "take it easy"],
-        "antonyms": ["work hard", "focus", "put effort", "buckle down"],
-        "seeAlso": ["procrastinate", "goof off", "fall behind"],
+        "synonyms": [
+          "be lazy",
+          "loaf around",
+          "waste time",
+          "take it easy"
+        ],
+        "antonyms": [
+          "work hard",
+          "focus",
+          "put effort",
+          "buckle down"
+        ],
+        "seeAlso": [
+          "procrastinate",
+          "goof off",
+          "fall behind"
+        ],
         "notes": [
           {
             "enNote": "Used informally to describe when someone reduces their effort or productivity.",
@@ -694,9 +916,22 @@
             "ptExample": "Ele pode parecer quieto, mas é muito sagaz nas reuniões de negócios."
           }
         ],
-        "synonyms": ["clever", "bright", "quick-witted", "intelligent"],
-        "antonyms": ["slow", "dull", "absent-minded"],
-        "seeAlso": ["smart cookie", "quick on the uptake", "sharp-minded"],
+        "synonyms": [
+          "clever",
+          "bright",
+          "quick-witted",
+          "intelligent"
+        ],
+        "antonyms": [
+          "slow",
+          "dull",
+          "absent-minded"
+        ],
+        "seeAlso": [
+          "smart cookie",
+          "quick on the uptake",
+          "sharp-minded"
+        ],
         "notes": [
           {
             "enNote": "An informal and positive expression used to praise someone’s intelligence or mental sharpness.",
@@ -724,8 +959,17 @@
             "ptExample": "Se você continuar faltando ao trabalho, eles vão te demitir."
           }
         ],
-        "synonyms": ["fire", "dismiss", "give someone the ax", "let go"],
-        "antonyms": ["hire", "employ", "promote"],
+        "synonyms": [
+          "fire",
+          "dismiss",
+          "give someone the ax",
+          "let go"
+        ],
+        "antonyms": [
+          "hire",
+          "employ",
+          "promote"
+        ],
         "seeAlso": [
           "get the sack",
           "lay off",
@@ -762,8 +1006,15 @@
           "come to the rescue",
           "turn things around"
         ],
-        "antonyms": ["make things worse", "fail to help"],
-        "seeAlso": ["come to the rescue", "bail out", "step in"],
+        "antonyms": [
+          "make things worse",
+          "fail to help"
+        ],
+        "seeAlso": [
+          "come to the rescue",
+          "bail out",
+          "step in"
+        ],
         "notes": [
           {
             "enNote": "Often used when someone or something prevents a disaster at the last moment.",
@@ -803,7 +1054,7 @@
       },
       {
         "word": "soap",
-        "phonetics": "US /soʊp/ UK /səʊp/",
+        "phonetics": "/soʊp/ (US), /səʊp/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "A substance used with water for washing and cleaning, made of natural oils or fats mixed with sodium or potassium compounds.",
         "ptDefinition": "Substância usada com água para lavar e limpar, feita de óleos ou gorduras naturais misturados com compostos de sódio ou potássio.",
@@ -843,9 +1094,21 @@
             "ptExample": "Não se esqueça dos óculos de sol — está muito claro lá fora."
           }
         ],
-        "synonyms": ["shades", "dark glasses", "eyewear"],
-        "antonyms": ["none", "clear glasses"],
-        "seeAlso": ["glasses", "eyewear", "visor", "hat"],
+        "synonyms": [
+          "shades",
+          "dark glasses",
+          "eyewear"
+        ],
+        "antonyms": [
+          "none",
+          "clear glasses"
+        ],
+        "seeAlso": [
+          "glasses",
+          "eyewear",
+          "visor",
+          "hat"
+        ],
         "notes": [
           {
             "enNote": "Sunglasses are often used for fashion as well as eye protection.",
@@ -869,9 +1132,23 @@
             "ptExample": "Essa bolsa de grife foi uma pechincha por apenas 20 dólares."
           }
         ],
-        "synonyms": ["take", "rob", "snatch", "bargain (noun)"],
-        "antonyms": ["return", "give", "pay full price"],
-        "seeAlso": ["theft", "rob", "burglar", "bargain"],
+        "synonyms": [
+          "take",
+          "rob",
+          "snatch",
+          "bargain (noun)"
+        ],
+        "antonyms": [
+          "return",
+          "give",
+          "pay full price"
+        ],
+        "seeAlso": [
+          "theft",
+          "rob",
+          "burglar",
+          "bargain"
+        ],
         "notes": [
           {
             "enNote": "As a verb, 'steal' refers to taking without permission. As a noun (informal), it means something is a great bargain.",
@@ -895,9 +1172,21 @@
             "ptExample": "O saree é frequentemente escolhido para festivais e ocasiões formais."
           }
         ],
-        "synonyms": ["sari", "traditional dress", "garment"],
-        "antonyms": ["western dress", "pants", "skirt"],
-        "seeAlso": ["sari", "lehenga", "salwar kameez"],
+        "synonyms": [
+          "sari",
+          "traditional dress",
+          "garment"
+        ],
+        "antonyms": [
+          "western dress",
+          "pants",
+          "skirt"
+        ],
+        "seeAlso": [
+          "sari",
+          "lehenga",
+          "salwar kameez"
+        ],
         "notes": [
           {
             "enNote": "Sarees are made from various fabrics such as cotton, silk, and synthetic materials, and are worn in different styles depending on the region.",
@@ -921,9 +1210,25 @@
             "ptExample": "Ela ouviu um barulho estranho vindo do porão."
           }
         ],
-        "synonyms": ["unusual", "odd", "peculiar", "weird", "bizarre"],
-        "antonyms": ["normal", "usual", "ordinary", "familiar"],
-        "seeAlso": ["odd", "peculiar", "unfamiliar", "weird"],
+        "synonyms": [
+          "unusual",
+          "odd",
+          "peculiar",
+          "weird",
+          "bizarre"
+        ],
+        "antonyms": [
+          "normal",
+          "usual",
+          "ordinary",
+          "familiar"
+        ],
+        "seeAlso": [
+          "odd",
+          "peculiar",
+          "unfamiliar",
+          "weird"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe things, people, or situations that are out of the ordinary.",
@@ -947,8 +1252,15 @@
             "ptExample": "A mãe dela a repreendeu por não ter limpado o quarto."
           }
         ],
-        "synonyms": ["reprimand", "rebuke", "chide"],
-        "antonyms": ["praise", "compliment"],
+        "synonyms": [
+          "reprimand",
+          "rebuke",
+          "chide"
+        ],
+        "antonyms": [
+          "praise",
+          "compliment"
+        ],
         "notes": [
           {
             "enNote": "Often used when talking about how parents or teachers discipline children.",
@@ -1183,9 +1495,21 @@
             "ptExample": "A polícia está examinando as provas para encontrar pistas."
           }
         ],
-        "synonyms": ["filter", "screen", "examine", "scrutinize"],
-        "antonyms": ["ignore", "overlook", "neglect"],
-        "seeAlso": ["sieve", "filter"],
+        "synonyms": [
+          "filter",
+          "screen",
+          "examine",
+          "scrutinize"
+        ],
+        "antonyms": [
+          "ignore",
+          "overlook",
+          "neglect"
+        ],
+        "seeAlso": [
+          "sieve",
+          "filter"
+        ],
         "notes": [
           {
             "enNote": "Used literally in cooking, and figuratively when analyzing information or evidence.",
@@ -1209,9 +1533,21 @@
             "ptExample": "Não há um fiapo de evidência contra ele."
           }
         ],
-        "synonyms": ["tear", "rip", "fragment", "slice"],
-        "antonyms": ["assemble", "unite", "mend"],
-        "seeAlso": ["shredder", "fragment"],
+        "synonyms": [
+          "tear",
+          "rip",
+          "fragment",
+          "slice"
+        ],
+        "antonyms": [
+          "assemble",
+          "unite",
+          "mend"
+        ],
+        "seeAlso": [
+          "shredder",
+          "fragment"
+        ],
         "notes": [
           {
             "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean 'a very small amount'.",
@@ -1235,9 +1571,21 @@
             "ptExample": "A espada é frequentemente vista como símbolo de bravura."
           }
         ],
-        "synonyms": ["blade", "saber", "cutlass", "rapier"],
-        "antonyms": ["shield", "armor"],
-        "seeAlso": ["dagger", "knife", "weapon"],
+        "synonyms": [
+          "blade",
+          "saber",
+          "cutlass",
+          "rapier"
+        ],
+        "antonyms": [
+          "shield",
+          "armor"
+        ],
+        "seeAlso": [
+          "dagger",
+          "knife",
+          "weapon"
+        ],
         "notes": [
           {
             "enNote": "Swords have been used throughout history in warfare, ceremonies, and as symbols of honor.",
@@ -1287,42 +1635,24 @@
             "ptExample": "Ela foi eleita xerife do condado no ano passado."
           }
         ],
-        "synonyms": ["law enforcement officer", "marshal", "constable"],
-        "antonyms": ["civilian", "outlaw"],
-        "seeAlso": ["deputy", "police", "marshal"],
+        "synonyms": [
+          "law enforcement officer",
+          "marshal",
+          "constable"
+        ],
+        "antonyms": [
+          "civilian",
+          "outlaw"
+        ],
+        "seeAlso": [
+          "deputy",
+          "police",
+          "marshal"
+        ],
         "notes": [
           {
             "enNote": "The role and powers of a sheriff vary by country and region; in the US, sheriffs are often elected and have broad law enforcement duties.",
             "ptNote": "O papel e os poderes de um xerife variam conforme o país e a região; nos EUA, xerifes geralmente são eleitos e têm funções amplas de aplicação da lei."
-          }
-        ]
-      },
-      {
-        "word": "one’s work has slipped",
-        "partOfSpeech": "idiom",
-        "enDefinition": "used to describe a situation where the quality or quantity of someone's work has declined, often due to distraction, stress, or other issues",
-        "ptDefinition": "usado para descrever quando a qualidade ou quantidade do trabalho de alguém diminuiu, geralmente por distração, estresse ou outros motivos",
-        "examples": [
-          {
-            "enExample": "Since the pandemic started, many people feel their work has slipped.",
-            "ptExample": "Desde que a pandemia começou, muitas pessoas sentem que seu trabalho piorou."
-          },
-          {
-            "enExample": "Her manager noticed that her work had slipped after she took on extra responsibilities.",
-            "ptExample": "O gerente percebeu que o trabalho dela piorou depois que ela assumiu mais responsabilidades."
-          }
-        ],
-        "synonyms": [
-          "decline in performance",
-          "fall behind",
-          "drop in quality"
-        ],
-        "antonyms": ["improve", "excel", "maintain standards"],
-        "seeAlso": ["slip one's mind", "fall short", "underperform"],
-        "notes": [
-          {
-            "enNote": "Often used in professional contexts to discuss a decrease in productivity or attention to detail.",
-            "ptNote": "Frequentemente usado em contextos profissionais para falar sobre queda de produtividade ou atenção aos detalhes."
           }
         ]
       },
@@ -1441,8 +1771,14 @@
             "ptExample": "O médico receitou medicamentos para aliviar a dor do herpes zoster."
           }
         ],
-        "synonyms": ["herpes zoster"],
-        "seeAlso": ["chickenpox", "nerve pain", "rash"],
+        "synonyms": [
+          "herpes zoster"
+        ],
+        "seeAlso": [
+          "chickenpox",
+          "nerve pain",
+          "rash"
+        ],
         "notes": [
           {
             "enNote": "Shingles is more common in older adults and can cause nerve pain that persists even after the rash disappears.",
@@ -1465,8 +1801,16 @@
             "ptExample": "Ela decidiu abrir seu próprio negócio como designer gráfica freelancer."
           }
         ],
-        "synonyms": ["start a business", "go independent", "set up shop"],
-        "seeAlso": ["shingle", "freelance", "self-employed"],
+        "synonyms": [
+          "start a business",
+          "go independent",
+          "set up shop"
+        ],
+        "seeAlso": [
+          "shingle",
+          "freelance",
+          "self-employed"
+        ],
         "notes": [
           {
             "enNote": "This idiom comes from the traditional practice of hanging a small sign (shingle) to announce a professional service.",
@@ -1490,8 +1834,16 @@
             "ptExample": "Após se formar, ela colocou sua placa como advogada."
           }
         ],
-        "synonyms": ["tile", "slate", "signboard"],
-        "seeAlso": ["roof", "practice", "office"]
+        "synonyms": [
+          "tile",
+          "slate",
+          "signboard"
+        ],
+        "seeAlso": [
+          "roof",
+          "practice",
+          "office"
+        ]
       },
       {
         "word": "nothing to sneeze at",
@@ -1509,9 +1861,20 @@
             "ptExample": "A experiência dela em marketing não é pouca coisa."
           }
         ],
-        "synonyms": ["significant", "noteworthy", "worth considering"],
-        "antonyms": ["trivial", "insignificant", "minor"],
-        "seeAlso": ["take seriously", "have merit"],
+        "synonyms": [
+          "significant",
+          "noteworthy",
+          "worth considering"
+        ],
+        "antonyms": [
+          "trivial",
+          "insignificant",
+          "minor"
+        ],
+        "seeAlso": [
+          "take seriously",
+          "have merit"
+        ],
         "notes": [
           {
             "enNote": "Used to emphasize that something should not be dismissed or underestimated.",
@@ -1535,9 +1898,21 @@
             "ptExample": "É melhor a gente dar o fora antes da tempestade chegar."
           }
         ],
-        "synonyms": ["run off", "flee", "bolt", "scram"],
-        "antonyms": ["stay", "linger", "remain"],
-        "seeAlso": ["make a run for it", "beat it"],
+        "synonyms": [
+          "run off",
+          "flee",
+          "bolt",
+          "scram"
+        ],
+        "antonyms": [
+          "stay",
+          "linger",
+          "remain"
+        ],
+        "seeAlso": [
+          "make a run for it",
+          "beat it"
+        ],
         "notes": [
           {
             "enNote": "Informal and playful; often used humorously or with children.",
@@ -1560,9 +1935,21 @@
             "ptExample": "Mesmo sendo criticado, ele não cedeu."
           }
         ],
-        "synonyms": ["hold firm", "stand firm", "resist", "not back down"],
-        "antonyms": ["give in", "back down", "surrender"],
-        "seeAlso": ["stand firm", "stick to your guns"],
+        "synonyms": [
+          "hold firm",
+          "stand firm",
+          "resist",
+          "not back down"
+        ],
+        "antonyms": [
+          "give in",
+          "back down",
+          "surrender"
+        ],
+        "seeAlso": [
+          "stand firm",
+          "stick to your guns"
+        ],
         "notes": [
           {
             "enNote": "Often used to show strength or confidence in one’s beliefs.",
@@ -1585,9 +1972,19 @@
             "ptExample": "Você deveria dormir sobre isso antes de dar uma resposta."
           }
         ],
-        "synonyms": ["think it over", "consider", "reflect"],
-        "antonyms": ["decide immediately", "act hastily"],
-        "seeAlso": ["take time", "ponder"],
+        "synonyms": [
+          "think it over",
+          "consider",
+          "reflect"
+        ],
+        "antonyms": [
+          "decide immediately",
+          "act hastily"
+        ],
+        "seeAlso": [
+          "take time",
+          "ponder"
+        ],
         "notes": [
           {
             "enNote": "Often used to suggest postponing decisions to avoid impulsiveness.",
@@ -1610,9 +2007,19 @@
             "ptExample": "Se você quer 100 dólares e eu quero 80, vamos dividir a diferença e ficar em 90."
           }
         ],
-        "synonyms": ["compromise", "meet halfway", "find a middle ground"],
-        "antonyms": ["hold firm", "refuse to compromise"],
-        "seeAlso": ["meet halfway", "compromise"],
+        "synonyms": [
+          "compromise",
+          "meet halfway",
+          "find a middle ground"
+        ],
+        "antonyms": [
+          "hold firm",
+          "refuse to compromise"
+        ],
+        "seeAlso": [
+          "meet halfway",
+          "compromise"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in negotiations to find a fair middle point.",
@@ -1635,9 +2042,21 @@
             "ptExample": "Eles se mudaram para a Califórnia na esperança de enriquecer durante a corrida do ouro."
           }
         ],
-        "synonyms": ["hit the jackpot", "make a fortune", "get lucky"],
-        "antonyms": ["go broke", "lose everything", "stay poor"],
-        "seeAlso": ["windfall", "rags to riches", "cash in"],
+        "synonyms": [
+          "hit the jackpot",
+          "make a fortune",
+          "get lucky"
+        ],
+        "antonyms": [
+          "go broke",
+          "lose everything",
+          "stay poor"
+        ],
+        "seeAlso": [
+          "windfall",
+          "rags to riches",
+          "cash in"
+        ],
         "notes": [
           {
             "enNote": "Commonly used when someone gains wealth suddenly and unexpectedly.",
@@ -1661,9 +2080,21 @@
             "ptExample": "Muitas start-ups enfrentam dificuldades para sobreviver após o primeiro ano."
           }
         ],
-        "synonyms": ["new business", "young company", "emerging company"],
-        "antonyms": ["established company", "corporation", "legacy business"],
-        "seeAlso": ["entrepreneur", "venture capital", "scale-up"],
+        "synonyms": [
+          "new business",
+          "young company",
+          "emerging company"
+        ],
+        "antonyms": [
+          "established company",
+          "corporation",
+          "legacy business"
+        ],
+        "seeAlso": [
+          "entrepreneur",
+          "venture capital",
+          "scale-up"
+        ],
         "notes": [
           {
             "enNote": "The term 'start-up' is often associated with tech companies but applies to any early-stage business.",
@@ -1686,9 +2117,21 @@
             "ptExample": "Ele não precisou que dissessem que seria substituído — ele percebeu os sinais."
           }
         ],
-        "synonyms": ["sense danger", "predict trouble", "read the signs"],
-        "antonyms": ["be caught off guard", "be oblivious", "ignore the signs"],
-        "seeAlso": ["foresee", "expect", "brace for impact"],
+        "synonyms": [
+          "sense danger",
+          "predict trouble",
+          "read the signs"
+        ],
+        "antonyms": [
+          "be caught off guard",
+          "be oblivious",
+          "ignore the signs"
+        ],
+        "seeAlso": [
+          "foresee",
+          "expect",
+          "brace for impact"
+        ],
         "notes": [
           {
             "enNote": "This idiom comes from a biblical story in the Book of Daniel.",
@@ -1716,8 +2159,16 @@
           "for next to nothing",
           "at a bargain price"
         ],
-        "antonyms": ["at full price", "for a fortune", "expensively"],
-        "seeAlso": ["bargain", "steal", "dirt cheap"],
+        "antonyms": [
+          "at full price",
+          "for a fortune",
+          "expensively"
+        ],
+        "seeAlso": [
+          "bargain",
+          "steal",
+          "dirt cheap"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to highlight how cheap something was in contrast to its usual value.",
@@ -1741,9 +2192,21 @@
             "ptExample": "Ela aproveitou e comprou rapidamente um par de sapatos de grife na promoção."
           }
         ],
-        "synonyms": ["grab", "seize", "buy quickly", "pounce on"],
-        "antonyms": ["miss out on", "pass up", "ignore"],
-        "seeAlso": ["snatch up", "scoop up"],
+        "synonyms": [
+          "grab",
+          "seize",
+          "buy quickly",
+          "pounce on"
+        ],
+        "antonyms": [
+          "miss out on",
+          "pass up",
+          "ignore"
+        ],
+        "seeAlso": [
+          "snatch up",
+          "scoop up"
+        ],
         "notes": [
           {
             "enNote": "Often used when talking about bargains, job offers, or popular items.",
@@ -1767,9 +2230,21 @@
             "ptExample": "Aprender inglês foi um passo importante para estudar no exterior."
           }
         ],
-        "synonyms": ["launchpad", "gateway", "milestone", "bridge"],
-        "antonyms": ["obstacle", "setback", "dead end"],
-        "seeAlso": ["springboard", "milestone"],
+        "synonyms": [
+          "launchpad",
+          "gateway",
+          "milestone",
+          "bridge"
+        ],
+        "antonyms": [
+          "obstacle",
+          "setback",
+          "dead end"
+        ],
+        "seeAlso": [
+          "springboard",
+          "milestone"
+        ],
         "notes": [
           {
             "enNote": "Used metaphorically to describe progress or career advancement.",
@@ -1797,8 +2272,16 @@
           "ignite interest",
           "get someone interested"
         ],
-        "antonyms": ["bore", "turn off", "discourage"],
-        "seeAlso": ["catch one’s eye", "stimulate", "draw attention"],
+        "antonyms": [
+          "bore",
+          "turn off",
+          "discourage"
+        ],
+        "seeAlso": [
+          "catch one’s eye",
+          "stimulate",
+          "draw attention"
+        ],
         "notes": [
           {
             "enNote": "Often used when something new or unexpected makes someone curious or excited.",
@@ -1821,9 +2304,20 @@
             "ptExample": "Dar um presente pequeno pode ajudar a amenizar a notícia decepcionante."
           }
         ],
-        "synonyms": ["ease the impact", "lessen the effect", "mitigate"],
-        "antonyms": ["make worse", "exacerbate", "intensify"],
-        "seeAlso": ["take it easy", "cushion the blow"],
+        "synonyms": [
+          "ease the impact",
+          "lessen the effect",
+          "mitigate"
+        ],
+        "antonyms": [
+          "make worse",
+          "exacerbate",
+          "intensify"
+        ],
+        "seeAlso": [
+          "take it easy",
+          "cushion the blow"
+        ],
         "notes": [
           {
             "enNote": "Frequently used in contexts of delivering bad news or handling difficult situations.",
@@ -1851,8 +2345,14 @@
           "in the end",
           "at the critical moment"
         ],
-        "antonyms": ["when things are easy", "in calm times"],
-        "seeAlso": ["time of truth", "moment of reckoning"],
+        "antonyms": [
+          "when things are easy",
+          "in calm times"
+        ],
+        "seeAlso": [
+          "time of truth",
+          "moment of reckoning"
+        ],
         "notes": [
           {
             "enNote": "Used to describe moments requiring urgent or serious action.",
@@ -1876,8 +2376,16 @@
             "ptExample": "Apesar das críticas, ele se manteve firme em suas crenças."
           }
         ],
-        "synonyms": ["hold one's ground", "remain steadfast", "be resolute"],
-        "antonyms": ["give in", "back down", "yield"],
+        "synonyms": [
+          "hold one's ground",
+          "remain steadfast",
+          "be resolute"
+        ],
+        "antonyms": [
+          "give in",
+          "back down",
+          "yield"
+        ],
         "seeAlso": "stick to your guns",
         "notes": [
           {
@@ -1902,8 +2410,12 @@
             "ptExample": "As crianças finalmente se acalmaram depois da longa viagem de carro."
           }
         ],
-        "synonyms": ["calm down, relax, establish oneself"],
-        "antonyms": ["get restless, become unsettled"],
+        "synonyms": [
+          "calm down, relax, establish oneself"
+        ],
+        "antonyms": [
+          "get restless, become unsettled"
+        ],
         "seeAlso": "calm down, settle in",
         "notes": [
           {
@@ -2053,8 +2565,17 @@
             "ptExample": "Ele tenta evitar discussões no trabalho."
           }
         ],
-        "synonyms": ["avoid", "keep away from", "shun", "eschew"],
-        "antonyms": ["approach", "confront", "face"],
+        "synonyms": [
+          "avoid",
+          "keep away from",
+          "shun",
+          "eschew"
+        ],
+        "antonyms": [
+          "approach",
+          "confront",
+          "face"
+        ],
         "seeAlso": [
           "stay away from",
           "give a wide berth",
@@ -2082,9 +2603,22 @@
             "ptExample": "Ela ficou muito chateada quando descobriu que sua reunião foi remarcada."
           }
         ],
-        "synonyms": ["upset", "angry", "worked up", "overreact"],
-        "antonyms": ["calm", "unbothered", "relaxed"],
-        "seeAlso": ["lose your temper", "fly off the handle", "overreact"],
+        "synonyms": [
+          "upset",
+          "angry",
+          "worked up",
+          "overreact"
+        ],
+        "antonyms": [
+          "calm",
+          "unbothered",
+          "relaxed"
+        ],
+        "seeAlso": [
+          "lose your temper",
+          "fly off the handle",
+          "overreact"
+        ],
         "notes": [
           {
             "enNote": "This idiom is informal and often used to tell someone not to overreact.",
@@ -2099,13 +2633,35 @@
         "enDefinition": "Food or nourishment needed to stay alive and healthy.",
         "ptDefinition": "Sustento ou alimento necessário para permanecer vivo e saudável.",
         "examples": [
-          { "enExample": "Male mosquitoes obtain sustenance from nectar.", "ptExample": "Mosquitos machos obtêm sustento do néctar." },
-          { "enExample": "The travelers carried enough sustenance for three days.", "ptExample": "Os viajantes levaram alimento suficiente para três dias." }
+          {
+            "enExample": "Male mosquitoes obtain sustenance from nectar.",
+            "ptExample": "Mosquitos machos obtêm sustento do néctar."
+          },
+          {
+            "enExample": "The travelers carried enough sustenance for three days.",
+            "ptExample": "Os viajantes levaram alimento suficiente para três dias."
+          }
         ],
-        "synonyms": ["nourishment", "food", "nutrition"],
-        "antonyms": ["starvation", "deprivation"],
-        "seeAlso": ["sustain", "nourish", "nutrition"],
-        "imgs": [{ "src": "sustenance.avif", "alt": "A butterfly and a male mosquito feeding on flower nectar for sustenance." }]
+        "synonyms": [
+          "nourishment",
+          "food",
+          "nutrition"
+        ],
+        "antonyms": [
+          "starvation",
+          "deprivation"
+        ],
+        "seeAlso": [
+          "sustain",
+          "nourish",
+          "nutrition"
+        ],
+        "imgs": [
+          {
+            "src": "sustenance.avif",
+            "alt": "A butterfly and a male mosquito feeding on flower nectar for sustenance."
+          }
+        ]
       },
       {
         "word": "so far, so good",
@@ -2113,8 +2669,14 @@
         "enDefinition": "everything has been going well up to this point",
         "ptDefinition": "até agora, tudo está indo bem",
         "examples": [
-          { "enExample": "How is your new job? So far, so good.", "ptExample": "Como está seu novo emprego? Até agora, tudo bem." },
-          { "enExample": "We've finished half the project. So far, so good.", "ptExample": "Terminamos metade do projeto. Até agora, tudo está indo bem." }
+          {
+            "enExample": "How is your new job? So far, so good.",
+            "ptExample": "Como está seu novo emprego? Até agora, tudo bem."
+          },
+          {
+            "enExample": "We've finished half the project. So far, so good.",
+            "ptExample": "Terminamos metade do projeto. Até agora, tudo está indo bem."
+          }
         ]
       },
       {
@@ -2123,17 +2685,28 @@
         "enDefinition": "said when the person you were just talking about appears",
         "ptDefinition": "usada quando a pessoa de quem você estava falando aparece",
         "examples": [
-          { "enExample": "We were just talking about you. Speak of the devil!", "ptExample": "Estávamos falando de você agora mesmo. Falando no diabo!" },
-          { "enExample": "Speak of the devil—here comes Lucas now.", "ptExample": "Falando nele—o Lucas está chegando agora." }
+          {
+            "enExample": "We were just talking about you. Speak of the devil!",
+            "ptExample": "Estávamos falando de você agora mesmo. Falando no diabo!"
+          },
+          {
+            "enExample": "Speak of the devil—here comes Lucas now.",
+            "ptExample": "Falando nele—o Lucas está chegando agora."
+          }
         ]
-      }
-      ,{
+      },
+      {
         "word": "saliva",
         "phonetics": "/səˈlaɪ.və/",
         "partOfSpeech": "noun",
         "enDefinition": "The clear liquid produced in the mouth that helps with swallowing and digestion.",
         "ptDefinition": "Saliva; líquido transparente produzido na boca que ajuda a engolir e digerir alimentos.",
-        "imgs": [{ "src": "saliva.avif", "alt": "A close-up illustrating saliva at the mouth" }]
+        "imgs": [
+          {
+            "src": "saliva.avif",
+            "alt": "A close-up illustrating saliva at the mouth"
+          }
+        ]
       }
     ]
   },
@@ -2157,8 +2730,15 @@
             "ptExample": "Ela poderia jurar que o viu na festa."
           }
         ],
-        "synonyms": ["I was sure", "I believed", "I thought"],
-        "antonyms": ["I doubted", "I was unsure"],
+        "synonyms": [
+          "I was sure",
+          "I believed",
+          "I thought"
+        ],
+        "antonyms": [
+          "I doubted",
+          "I was unsure"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used when someone is surprised to find out that their memory or perception was incorrect.",
@@ -2181,8 +2761,16 @@
             "ptExample": "É importante garantir que todos estejam alinhados antes de começar o novo projeto."
           }
         ],
-        "synonyms": ["in agreement", "aligned", "on track"],
-        "antonyms": ["misunderstood", "out of sync", "confused"],
+        "synonyms": [
+          "in agreement",
+          "aligned",
+          "on track"
+        ],
+        "antonyms": [
+          "misunderstood",
+          "out of sync",
+          "confused"
+        ],
         "notes": [
           {
             "enNote": "The phrase is commonly used in both professional and casual contexts to ensure clarity and alignment."
@@ -2208,9 +2796,22 @@
             "ptExample": "Não fique irritado por um erro tão trivial."
           }
         ],
-        "synonyms": ["in a huff", "upset", "annoyed", "sulking"],
-        "antonyms": ["content", "cheerful", "unbothered"],
-        "seeAlso": ["in a huff", "throw a fit", "sulk"],
+        "synonyms": [
+          "in a huff",
+          "upset",
+          "annoyed",
+          "sulking"
+        ],
+        "antonyms": [
+          "content",
+          "cheerful",
+          "unbothered"
+        ],
+        "seeAlso": [
+          "in a huff",
+          "throw a fit",
+          "sulk"
+        ],
         "notes": [
           {
             "enNote": "This phrase is informal and often used to describe someone who is visibly annoyed or sulking.",
@@ -2234,9 +2835,19 @@
             "ptExample": "O treinador era um explorador, levando o time ao limite."
           }
         ],
-        "synonyms": ["taskmaster", "tyrant", "martinet"],
-        "antonyms": ["easygoing boss", "lenient supervisor"],
-        "seeAlso": ["drill sergeant", "disciplinarian"],
+        "synonyms": [
+          "taskmaster",
+          "tyrant",
+          "martinet"
+        ],
+        "antonyms": [
+          "easygoing boss",
+          "lenient supervisor"
+        ],
+        "seeAlso": [
+          "drill sergeant",
+          "disciplinarian"
+        ],
         "notes": [
           {
             "enNote": "This term is often used informally and can be considered offensive if used literally.",
@@ -2264,8 +2875,15 @@
           "get your act together",
           "pull your socks up"
         ],
-        "antonyms": ["stay as you are", "remain unchanged"],
-        "seeAlso": ["pull your weight", "step up", "get your act together"],
+        "antonyms": [
+          "stay as you are",
+          "remain unchanged"
+        ],
+        "seeAlso": [
+          "pull your weight",
+          "step up",
+          "get your act together"
+        ],
         "notes": [
           {
             "enNote": "Often used in workplaces or teams to demand better performance or discipline.",
@@ -2288,9 +2906,22 @@
             "ptExample": "Ela estava cansada de esperar que ele mudasse."
           }
         ],
-        "synonyms": ["fed up with", "had enough of", "weary of", "bored with"],
-        "antonyms": ["tolerant of", "patient with", "accepting of"],
-        "seeAlso": ["fed up", "can't stand", "had enough"],
+        "synonyms": [
+          "fed up with",
+          "had enough of",
+          "weary of",
+          "bored with"
+        ],
+        "antonyms": [
+          "tolerant of",
+          "patient with",
+          "accepting of"
+        ],
+        "seeAlso": [
+          "fed up",
+          "can't stand",
+          "had enough"
+        ],
         "notes": [
           {
             "enNote": "This idiom is commonly used to express frustration or impatience with a repeated situation.",
@@ -2318,8 +2949,15 @@
           "save the drama",
           "don't play the victim"
         ],
-        "antonyms": ["show sympathy", "listen patiently"],
-        "seeAlso": ["cry me a river", "play the victim", "make excuses"],
+        "antonyms": [
+          "show sympathy",
+          "listen patiently"
+        ],
+        "seeAlso": [
+          "cry me a river",
+          "play the victim",
+          "make excuses"
+        ],
         "notes": [
           {
             "enNote": "Often used in informal or slightly impatient contexts when someone is perceived as exaggerating their problems.",
@@ -2342,9 +2980,19 @@
             "ptExample": "Você pode economizar muito se comprar durante as promoções."
           }
         ],
-        "synonyms": ["save a lot", "save big", "save plenty"],
-        "antonyms": ["spend a fortune", "pay full price"],
-        "seeAlso": ["bargain", "discount"],
+        "synonyms": [
+          "save a lot",
+          "save big",
+          "save plenty"
+        ],
+        "antonyms": [
+          "spend a fortune",
+          "pay full price"
+        ],
+        "seeAlso": [
+          "bargain",
+          "discount"
+        ],
         "notes": [
           {
             "enNote": "Informal expression commonly used in contexts of shopping and financial decisions",
@@ -2356,17 +3004,38 @@
         "word": "short by",
         "phonetics": "/ʃɔrt baɪ/",
         "partOfSpeech": "phrasal verb",
-        "enDefinition": "to lack or be deficient in a specified amount",
-        "ptDefinition": "faltar ou estar em falta de uma quantidade específica",
+        "enDefinition": "to be lacking or deficient in a certain amount or number",
+        "ptDefinition": "faltar ou estar em falta de uma certa quantidade ou número",
         "examples": [
           {
             "enExample": "We are short by $100 to pay the bill.",
-            "ptExample": "Estamos com $100 a menos para pagar a conta."
+            "ptExample": "Estamos com 100 dólares a menos para pagar a conta."
+          },
+          {
+            "enExample": "We are short by two people for the team.",
+            "ptExample": "Estamos com falta de duas pessoas para a equipe."
+          },
+          {
+            "enExample": "The project budget is short by $500.",
+            "ptExample": "O orçamento do projeto está 500 dólares abaixo do necessário."
           }
         ],
-        "synonyms": ["lacking", "deficient", "missing"],
-        "antonyms": ["have enough", "sufficient"],
-        "seeAlso": ["shortage", "deficit"],
+        "synonyms": [
+          "lacking",
+          "deficient",
+          "missing"
+        ],
+        "antonyms": [
+          "have enough",
+          "sufficient",
+          "adequate",
+          "enough"
+        ],
+        "seeAlso": [
+          "shortage",
+          "deficit",
+          "shortfall"
+        ],
         "notes": [
           {
             "enNote": "Used when there is a specific numerical or quantifiable shortage",
@@ -2374,7 +3043,6 @@
           }
         ]
       },
-
       {
         "word": "scrutinize",
         "phonetics": "/ˈskruːtəˌnaɪz/",
@@ -2391,9 +3059,21 @@
             "ptExample": "Os investidores escrutinaram os registros financeiros da empresa."
           }
         ],
-        "synonyms": ["examine", "inspect", "analyze", "study"],
-        "antonyms": ["overlook", "ignore", "disregard"],
-        "seeAlso": ["investigate", "review"],
+        "synonyms": [
+          "examine",
+          "inspect",
+          "analyze",
+          "study"
+        ],
+        "antonyms": [
+          "overlook",
+          "ignore",
+          "disregard"
+        ],
+        "seeAlso": [
+          "investigate",
+          "review"
+        ],
         "notes": [
           {
             "enNote": "Often used in contexts involving detailed analysis or investigation",
@@ -2416,9 +3096,20 @@
             "ptExample": "A startup encontrou ouro com seu aplicativo inovador."
           }
         ],
-        "synonyms": ["hit the jackpot", "find a treasure", "hit pay dirt"],
-        "antonyms": ["miss out", "fail", "lose"],
-        "seeAlso": ["hit the jackpot", "come across"],
+        "synonyms": [
+          "hit the jackpot",
+          "find a treasure",
+          "hit pay dirt"
+        ],
+        "antonyms": [
+          "miss out",
+          "fail",
+          "lose"
+        ],
+        "seeAlso": [
+          "hit the jackpot",
+          "come across"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe a significant and unexpected success.",
@@ -2442,39 +3133,23 @@
             "ptExample": "Eles desembolsaram muito dinheiro para as férias."
           }
         ],
-        "synonyms": ["pay", "spend", "disburse"],
-        "antonyms": ["save", "hoard"],
-        "seeAlso": ["fork out", "cough up"],
+        "synonyms": [
+          "pay",
+          "spend",
+          "disburse"
+        ],
+        "antonyms": [
+          "save",
+          "hoard"
+        ],
+        "seeAlso": [
+          "fork out",
+          "cough up"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to emphasize the high cost or reluctance in spending money.",
             "ptNote": "Esta expressão é frequentemente usada para enfatizar o alto custo ou a relutância em gastar dinheiro."
-          }
-        ]
-      },
-      {
-        "word": "short by",
-        "phonetics": "/ʃɔrt baɪ/",
-        "partOfSpeech": "phrasal verb",
-        "enDefinition": "to be lacking or deficient in a certain amount or number",
-        "ptDefinition": "estar em falta ou deficiente em uma certa quantidade ou número",
-        "examples": [
-          {
-            "enExample": "We are short by two people for the team.",
-            "ptExample": "Estamos com falta de duas pessoas para a equipe."
-          },
-          {
-            "enExample": "The project budget is short by $500.",
-            "ptExample": "O orçamento do projeto está faltando $500."
-          }
-        ],
-        "synonyms": ["lacking", "deficient", "missing"],
-        "antonyms": ["sufficient", "adequate", "enough"],
-        "seeAlso": ["shortfall", "deficit"],
-        "notes": [
-          {
-            "enNote": "This phrase is often used to indicate a shortage or insufficiency in various contexts.",
-            "ptNote": "Esta expressão é frequentemente usada para indicar uma escassez ou insuficiência em vários contextos."
           }
         ]
       },
@@ -2494,9 +3169,20 @@
             "ptExample": "A empresa teve um ano de sucesso com lucros recordes."
           }
         ],
-        "synonyms": ["prosperous", "triumphant", "victorious"],
-        "antonyms": ["unsuccessful", "failing", "defeated"],
-        "seeAlso": ["accomplished", "achieved"],
+        "synonyms": [
+          "prosperous",
+          "triumphant",
+          "victorious"
+        ],
+        "antonyms": [
+          "unsuccessful",
+          "failing",
+          "defeated"
+        ],
+        "seeAlso": [
+          "accomplished",
+          "achieved"
+        ],
         "notes": [
           {
             "enNote": "Being successful can mean different things to different people, including personal satisfaction, financial gain, or recognition.",
@@ -2520,9 +3206,20 @@
             "ptExample": "O projeto foi um grande sucesso."
           }
         ],
-        "synonyms": ["achievement", "triumph", "victory"],
-        "antonyms": ["failure", "defeat", "loss"],
-        "seeAlso": ["accomplishment", "prosperity"],
+        "synonyms": [
+          "achievement",
+          "triumph",
+          "victory"
+        ],
+        "antonyms": [
+          "failure",
+          "defeat",
+          "loss"
+        ],
+        "seeAlso": [
+          "accomplishment",
+          "prosperity"
+        ],
         "notes": [
           {
             "enNote": "Success can be measured in various ways, including personal satisfaction, financial gain, or recognition.",
@@ -2546,8 +3243,15 @@
             "ptExample": "A doença se espalhou rapidamente pela comunidade."
           }
         ],
-        "synonyms": ["illness", "disease", "ailment"],
-        "antonyms": ["health", "wellness"],
+        "synonyms": [
+          "illness",
+          "disease",
+          "ailment"
+        ],
+        "antonyms": [
+          "health",
+          "wellness"
+        ],
         "notes": [
           {
             "enNote": "The term 'sickness' can refer to both physical and mental health conditions.",
@@ -2571,9 +3275,20 @@
             "ptExample": "Ele está doente com gripe há uma semana."
           }
         ],
-        "synonyms": ["ill", "unwell", "ailing"],
-        "antonyms": ["healthy", "well", "fit"],
-        "seeAlso": ["ill", "unwell"],
+        "synonyms": [
+          "ill",
+          "unwell",
+          "ailing"
+        ],
+        "antonyms": [
+          "healthy",
+          "well",
+          "fit"
+        ],
+        "seeAlso": [
+          "ill",
+          "unwell"
+        ],
         "notes": [
           {
             "enNote": "The word 'sick' can also be used informally to mean 'cool' or 'awesome' in slang.",
@@ -2597,9 +3312,20 @@
             "ptExample": "O bebê parecia sonolento e pronto para dormir."
           }
         ],
-        "synonyms": ["drowsy", "tired", "lethargic"],
-        "antonyms": ["alert", "awake", "energetic"],
-        "seeAlso": ["drowsy", "sluggish"]
+        "synonyms": [
+          "drowsy",
+          "tired",
+          "lethargic"
+        ],
+        "antonyms": [
+          "alert",
+          "awake",
+          "energetic"
+        ],
+        "seeAlso": [
+          "drowsy",
+          "sluggish"
+        ]
       },
       {
         "word": "scared",
@@ -2617,9 +3343,20 @@
             "ptExample": "Ela se sentiu assustada andando sozinha à noite."
           }
         ],
-        "synonyms": ["frightened", "afraid", "terrified"],
-        "antonyms": ["calm", "brave", "confident"],
-        "seeAlso": ["afraid", "terrified"],
+        "synonyms": [
+          "frightened",
+          "afraid",
+          "terrified"
+        ],
+        "antonyms": [
+          "calm",
+          "brave",
+          "confident"
+        ],
+        "seeAlso": [
+          "afraid",
+          "terrified"
+        ],
         "notes": [
           {
             "enNote": "The word 'scared' is often used to describe a temporary feeling of fear.",
@@ -2643,9 +3380,19 @@
             "ptExample": "Ela ficou assustada com o filme de terror."
           }
         ],
-        "synonyms": ["frighten", "alarm", "terrify"],
-        "antonyms": ["calm", "reassure"],
-        "seeAlso": ["frighten", "startle"],
+        "synonyms": [
+          "frighten",
+          "alarm",
+          "terrify"
+        ],
+        "antonyms": [
+          "calm",
+          "reassure"
+        ],
+        "seeAlso": [
+          "frighten",
+          "startle"
+        ],
         "notes": [
           {
             "enNote": "The word 'scare' can be used both as a verb and a noun.",
@@ -2669,9 +3416,20 @@
             "ptExample": "Ela cometeu um erro bobo no teste."
           }
         ],
-        "synonyms": ["foolish", "absurd", "ridiculous"],
-        "antonyms": ["sensible", "serious", "wise"],
-        "seeAlso": ["foolish", "childish"],
+        "synonyms": [
+          "foolish",
+          "absurd",
+          "ridiculous"
+        ],
+        "antonyms": [
+          "sensible",
+          "serious",
+          "wise"
+        ],
+        "seeAlso": [
+          "foolish",
+          "childish"
+        ],
         "notes": [
           {
             "enNote": "The word 'silly' is often used in a light-hearted or playful manner.",
@@ -2695,9 +3453,20 @@
             "ptExample": "Ela enviou uma carta para sua amiga."
           }
         ],
-        "synonyms": ["dispatch", "forward", "transmit"],
-        "antonyms": ["receive", "retain"],
-        "seeAlso": ["mail", "deliver", "transmit"],
+        "synonyms": [
+          "dispatch",
+          "forward",
+          "transmit"
+        ],
+        "antonyms": [
+          "receive",
+          "retain"
+        ],
+        "seeAlso": [
+          "mail",
+          "deliver",
+          "transmit"
+        ],
         "notes": [
           {
             "enNote": "The verb 'send' is commonly used in the context of communication and delivery.",
@@ -2717,8 +3486,15 @@
             "ptExample": "A cadeira de escritório gira 360 graus para facilitar o movimento."
           }
         ],
-        "synonyms": ["spin", "rotate", "turn"],
-        "antonyms": ["stay still", "remain stationary"]
+        "synonyms": [
+          "spin",
+          "rotate",
+          "turn"
+        ],
+        "antonyms": [
+          "stay still",
+          "remain stationary"
+        ]
       },
       {
         "word": "share the credit",
@@ -2755,7 +3531,7 @@
         ]
       },
       {
-        "word": "sign on new customers (or members)",
+        "word": "sign on new customers or members",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to acquire new customers or members, usually through contracts, subscriptions, or agreements",
         "ptDefinition": "adquirir novos clientes ou membros, geralmente por meio de contratos, assinaturas ou acordos",
@@ -2767,9 +3543,17 @@
           {
             "enExample": "They worked hard to sign on new members for the gym by offering special deals.",
             "ptExample": "Eles se esforçaram para atrair novos membros para a academia oferecendo promoções especiais."
+          },
+          {
+            "enExample": "The fitness center was able to sign on 300 new members in May thanks to their successful advertising campaign.",
+            "ptExample": "O centro de fitness conseguiu conquistar 300 novos membros em maio graças à sua bem-sucedida campanha publicitária."
           }
         ],
-        "synonyms": ["acquire customers", "recruit members", "gain clients"],
+        "synonyms": [
+          "acquire customers",
+          "recruit members",
+          "gain clients"
+        ],
         "antonyms": [
           "lose customers",
           "cancel memberships",
@@ -2777,9 +3561,7 @@
         ],
         "notes": [
           {
-            "enNote": "This phrase is often used in marketing, sales, and membership-driven businesses."
-          },
-          {
+            "enNote": "This phrase is often used in marketing, sales, and membership-driven businesses.",
             "ptNote": "Esta expressão é frequentemente usada em marketing, vendas e negócios baseados em adesão."
           }
         ]
@@ -2804,7 +3586,11 @@
           "rise to the occasion",
           "take charge"
         ],
-        "antonyms": ["avoid responsibility", "back down", "pass the buck"],
+        "antonyms": [
+          "avoid responsibility",
+          "back down",
+          "pass the buck"
+        ],
         "notes": [
           {
             "enNote": "This expression originates from baseball but is commonly used in business and everyday situations to describe taking initiative."
@@ -2830,8 +3616,18 @@
             "ptExample": "Foi uma história triste que comoveu todos."
           }
         ],
-        "synonyms": ["unhappy", "sorrowful", "downcast", "melancholy"],
-        "antonyms": ["happy", "joyful", "cheerful", "content"]
+        "synonyms": [
+          "unhappy",
+          "sorrowful",
+          "downcast",
+          "melancholy"
+        ],
+        "antonyms": [
+          "happy",
+          "joyful",
+          "cheerful",
+          "content"
+        ]
       },
       {
         "word": "saturated fat",
@@ -2845,8 +3641,14 @@
             "ptExample": "A manteiga é rica em gordura saturada, o que pode aumentar os níveis de colesterol."
           }
         ],
-        "synonyms": ["animal fat", "solid fat"],
-        "antonyms": ["unsaturated fat", "healthy fat"]
+        "synonyms": [
+          "animal fat",
+          "solid fat"
+        ],
+        "antonyms": [
+          "unsaturated fat",
+          "healthy fat"
+        ]
       },
       {
         "word": "screen",
@@ -2860,7 +3662,11 @@
             "ptExample": "Eu passo muito tempo olhando para a tela do meu celular."
           }
         ],
-        "synonyms": ["display", "monitor", "panel"]
+        "synonyms": [
+          "display",
+          "monitor",
+          "panel"
+        ]
       },
       {
         "word": "screen",
@@ -2878,7 +3684,11 @@
             "ptExample": "Todos os passageiros são examinados no aeroporto por motivos de segurança."
           }
         ],
-        "synonyms": ["examine", "filter", "display"]
+        "synonyms": [
+          "examine",
+          "filter",
+          "display"
+        ]
       },
       {
         "word": "seem",
@@ -2908,8 +3718,15 @@
             "ptExample": "As coisas raramente são como/o que parecem."
           }
         ],
-        "synonyms": ["look", "sound", "suggest", "imply"],
-        "antonyms": ["be real"]
+        "synonyms": [
+          "look",
+          "sound",
+          "suggest",
+          "imply"
+        ],
+        "antonyms": [
+          "be real"
+        ]
       },
       {
         "word": "seemed",
@@ -2961,7 +3778,6 @@
         "word": "seeming",
         "phonetics": "/ˈsiː.mɪŋ/",
         "partOfSpeech": "adjective",
-
         "ptDefinition": "aparente",
         "examples": [
           {
@@ -2984,7 +3800,7 @@
       },
       {
         "word": "several",
-        "phonetics": " /ˈsev.ɚ.əl/",
+        "phonetics": "/ˈsev.ɚ.əl/",
         "partOfSpeech": "adjective",
         "enDefinition": "more than a few, but not many",
         "ptDefinition": "alguns/-umas, vários/-ias, diversos/-sas",
@@ -3004,19 +3820,8 @@
         ]
       },
       {
-        "word": "sign on new customers or members",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to enlist new customers; to get customers to open an account or take a membership",
-        "examples": [
-          {
-            "enExample": "The fitness center was able to sign on 300 new members in May thanks to their successful advertising campaign.",
-            "ptExample": "O centro de fitness conseguiu conquistar 300 novos membros em maio graças à sua bem-sucedida campanha publicitária."
-          }
-        ]
-      },
-      {
         "word": "slippery slope",
-        "phonetics": "ˈslɪpəri sloʊp",
+        "phonetics": "/ˈslɪp.ər.i sloʊp/",
         "partOfSpeech": "noun",
         "enDefinition": "a situation or course of action that is difficult to stop once started and tends to lead to worse or more extreme outcomes",
         "ptDefinition": "uma situação ou curso de ação difícil de parar uma vez iniciado e que tende a levar a piores ou mais extremos resultados",
@@ -3034,9 +3839,20 @@
             "ptExample": "Permitir exceções à regra cria um declive perigoso que compromete seu propósito."
           }
         ],
-        "synonyms": ["domino effect", "chain reaction", "downward spiral"],
-        "antonyms": ["stable path", "firm ground", "safe course"],
-        "seeAlso": ["snowball effect", "cascade"],
+        "synonyms": [
+          "domino effect",
+          "chain reaction",
+          "downward spiral"
+        ],
+        "antonyms": [
+          "stable path",
+          "firm ground",
+          "safe course"
+        ],
+        "seeAlso": [
+          "snowball effect",
+          "cascade"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in arguments to warn against the potential dangers of a seemingly small decision.",
@@ -3060,7 +3876,12 @@
             "ptExample": "O artesão usou um fuso para criar fios finos."
           }
         ],
-        "synonyms": ["rod", "shaft", "axle", "pin"]
+        "synonyms": [
+          "rod",
+          "shaft",
+          "axle",
+          "pin"
+        ]
       },
       {
         "word": "stem cell",
@@ -3105,9 +3926,19 @@
             "ptExample": "O carro parou de repente, evitando uma colisão."
           }
         ],
-        "synonyms": ["abruptly", "unexpectedly", "instantaneously"],
-        "antonyms": ["gradually", "slowly"],
-        "seeAlso": ["immediately", "abruptly"],
+        "synonyms": [
+          "abruptly",
+          "unexpectedly",
+          "instantaneously"
+        ],
+        "antonyms": [
+          "gradually",
+          "slowly"
+        ],
+        "seeAlso": [
+          "immediately",
+          "abruptly"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe an action that occurs without warning.",
@@ -3117,7 +3948,7 @@
       },
       {
         "word": "swamped",
-        "phonetics": "swɑmpt",
+        "phonetics": "/swɒmpt/",
         "partOfSpeech": "adjective",
         "enDefinition": "overwhelmed with tasks, responsibilities, or work, often to the point of being unable to manage everything",
         "ptDefinition": "sobrecarregado com tarefas, responsabilidades ou trabalho, frequentemente a ponto de não conseguir administrar tudo",
@@ -3131,8 +3962,16 @@
             "ptExample": "Ela está sobrecarregada com reuniões esta semana, então não pode comparecer à conferência."
           }
         ],
-        "synonyms": ["overwhelmed", "buried", "flooded"],
-        "antonyms": ["unoccupied", "free", "relaxed"],
+        "synonyms": [
+          "overwhelmed",
+          "buried",
+          "flooded"
+        ],
+        "antonyms": [
+          "unoccupied",
+          "free",
+          "relaxed"
+        ],
         "notes": [
           {
             "enNote": "This term is often used in professional or work contexts to describe a situation where someone has too much to do.",
@@ -3228,46 +4067,123 @@
         "ptDefinition": "Suavizar ou dourar a pílula ao falar de algo desagradável."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "sales territory", "partOfSpeech": "noun phrase", "enDefinition": "The customers assigned to a particular salesperson.", "ptDefinition": "Os clientes atribuídos a um determinado vendedor." },
-    { "word": "straight shooter", "partOfSpeech": "noun", "enDefinition": "A direct and honest person.", "ptDefinition": "Pessoa direta e honesta." }
-  ] }
-,
-  { "definitions": [
-    { "word": "speak up", "partOfSpeech": "phrasal verb", "enDefinition": "To express an opinion or say something that needs to be said.", "ptDefinition": "Expressar uma opinião ou dizer algo que precisa ser dito." },
-    { "word": "show your stuff", "partOfSpeech": "idiom", "enDefinition": "To demonstrate your abilities or what you can do.", "ptDefinition": "Demonstrar suas habilidades ou sua capacidade." },
-    { "word": "skill set", "partOfSpeech": "noun", "enDefinition": "The range of skills a person has.", "ptDefinition": "O conjunto de habilidades que uma pessoa possui." }
-  ] }
-,
-  { "definitions": [
-    { "word": "stealth mode", "partOfSpeech": "noun phrase", "enDefinition": "A period when a new company or product is kept secret while being developed.", "ptDefinition": "Período em que uma empresa ou produto novo é mantido em segredo durante o desenvolvimento." }
-  ] }
-,
-  { "definitions": [
-    { "word": "spread the word", "partOfSpeech": "idiom", "enDefinition": "To tell many people about something.", "ptDefinition": "Contar algo para muitas pessoas." },
-    { "word": "sank money into", "partOfSpeech": "verb phrase", "enDefinition": "Invested a large amount of money in something.", "ptDefinition": "Investiu uma grande quantia de dinheiro em algo." }
-  ] }
-,
-  { "definitions": [
-    { "word": "shoot down an idea", "partOfSpeech": "idiom", "enDefinition": "To reject or criticize an idea.", "ptDefinition": "Rejeitar ou criticar uma ideia." },
-    { "word": "step up your efforts", "partOfSpeech": "verb phrase", "enDefinition": "To increase the amount or intensity of your effort.", "ptDefinition": "Aumentar a quantidade ou intensidade do seu esforço." }
-  ] }
-,
-  { "definitions": [
-    { "word": "suffer a blow", "partOfSpeech": "idiom", "enDefinition": "To experience a serious setback or loss.", "ptDefinition": "Sofrer um revés ou perda significativa." },
-    { "word": "skyrocket", "partOfSpeech": "verb", "enDefinition": "To increase very quickly and dramatically.", "ptDefinition": "Aumentar muito rapidamente e de forma expressiva." }
-  ] }
-,
-  { "definitions": [
-    { "word": "synergy", "partOfSpeech": "noun", "enDefinition": "The extra effectiveness created when people or things work well together.", "ptDefinition": "Eficácia adicional criada quando pessoas ou coisas trabalham bem juntas." }
-  ] }
-,
-  { "definitions": [
-    { "word": "step up your game", "partOfSpeech": "idiom", "enDefinition": "To improve your performance or effort.", "ptDefinition": "Melhorar seu desempenho ou esforço." },
-    { "word": "sluggish", "partOfSpeech": "adjective", "enDefinition": "Slow or lacking energy and activity.", "ptDefinition": "Lento ou com pouca energia e atividade." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "sales territory",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "The customers assigned to a particular salesperson.",
+        "ptDefinition": "Os clientes atribuídos a um determinado vendedor."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "speak up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "To express an opinion or say something that needs to be said.",
+        "ptDefinition": "Expressar uma opinião ou dizer algo que precisa ser dito."
+      },
+      {
+        "word": "show your stuff",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To demonstrate your abilities or what you can do.",
+        "ptDefinition": "Demonstrar suas habilidades ou sua capacidade."
+      },
+      {
+        "word": "skill set",
+        "partOfSpeech": "noun",
+        "enDefinition": "The range of skills a person has.",
+        "ptDefinition": "O conjunto de habilidades que uma pessoa possui."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "stealth mode",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A period when a new company or product is kept secret while being developed.",
+        "ptDefinition": "Período em que uma empresa ou produto novo é mantido em segredo durante o desenvolvimento."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "spread the word",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To tell many people about something.",
+        "ptDefinition": "Contar algo para muitas pessoas."
+      },
+      {
+        "word": "sank money into",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "Invested a large amount of money in something.",
+        "ptDefinition": "Investiu uma grande quantia de dinheiro em algo."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "shoot down an idea",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To reject or criticize an idea.",
+        "ptDefinition": "Rejeitar ou criticar uma ideia."
+      },
+      {
+        "word": "step up your efforts",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "To increase the amount or intensity of your effort.",
+        "ptDefinition": "Aumentar a quantidade ou intensidade do seu esforço."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "suffer a blow",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To experience a serious setback or loss.",
+        "ptDefinition": "Sofrer um revés ou perda significativa."
+      },
+      {
+        "word": "skyrocket",
+        "partOfSpeech": "verb",
+        "enDefinition": "To increase very quickly and dramatically.",
+        "ptDefinition": "Aumentar muito rapidamente e de forma expressiva."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "synergy",
+        "partOfSpeech": "noun",
+        "enDefinition": "The extra effectiveness created when people or things work well together.",
+        "ptDefinition": "Eficácia adicional criada quando pessoas ou coisas trabalham bem juntas."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "step up your game",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To improve your performance or effort.",
+        "ptDefinition": "Melhorar seu desempenho ou esforço."
+      },
+      {
+        "word": "sluggish",
+        "partOfSpeech": "adjective",
+        "enDefinition": "Slow or lacking energy and activity.",
+        "ptDefinition": "Lento ou com pouca energia e atividade."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -3457,6 +4373,82 @@
           {
             "enNote": "In British English, subsidise is the usual spelling; American English uses subsidize.",
             "ptNote": "No inglês britânico, subsidise é a grafia mais comum; no inglês americano, usa-se subsidize."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "September",
+        "phonetics": "/sepˈtem.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ninth month of the year, after August and before October",
+        "ptDefinition": "setembro",
+        "examples": [
+          {
+            "enExample": "School starts again in September.",
+            "ptExample": "As aulas recomeçam em setembro."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "autumn"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
+          }
+        ]
+      },
+      {
+        "word": "Saturday",
+        "phonetics": "/ˈsæt̬.ɚ.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Friday and before Sunday",
+        "ptDefinition": "sábado",
+        "examples": [
+          {
+            "enExample": "We play soccer every Saturday.",
+            "ptExample": "Nós jogamos futebol todo sábado."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekend"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
+          }
+        ]
+      },
+      {
+        "word": "Sunday",
+        "phonetics": "/ˈsʌn.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Saturday and before Monday",
+        "ptDefinition": "domingo",
+        "examples": [
+          {
+            "enExample": "I visit my parents on Sunday.",
+            "ptExample": "Eu visito meus pais no domingo."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekend"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
           }
         ]
       }

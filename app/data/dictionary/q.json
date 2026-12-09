@@ -22,7 +22,11 @@
           "mutual favor",
           "you scratch my back and I'll scratch yours"
         ],
-        "antonyms": ["selfless act", "charity", "no strings attached"],
+        "antonyms": [
+          "selfless act",
+          "charity",
+          "no strings attached"
+        ],
         "seeAlso": [
           "you scratch my back and I'll scratch yours",
           "give and take",
@@ -77,9 +81,20 @@
             "ptExample": "Sua busca por conhecimento nunca acaba."
           }
         ],
-        "synonyms": ["search", "pursuit", "mission", "journey"],
-        "antonyms": ["idleness", "inaction"],
-        "seeAlso": ["adventure", "expedition"],
+        "synonyms": [
+          "search",
+          "pursuit",
+          "mission",
+          "journey"
+        ],
+        "antonyms": [
+          "idleness",
+          "inaction"
+        ],
+        "seeAlso": [
+          "adventure",
+          "expedition"
+        ],
         "notes": [
           {
             "enNote": "Often used in literature, fantasy, or gaming contexts to describe a heroic or challenging mission.",
@@ -102,9 +117,20 @@
             "ptExample": "Fazer hora extra está fora de questão, preciso buscar meus filhos na escola."
           }
         ],
-        "synonyms": ["impossible", "unthinkable", "not possible"],
-        "antonyms": ["possible", "feasible", "doable"],
-        "seeAlso": ["no way", "impossible"],
+        "synonyms": [
+          "impossible",
+          "unthinkable",
+          "not possible"
+        ],
+        "antonyms": [
+          "possible",
+          "feasible",
+          "doable"
+        ],
+        "seeAlso": [
+          "no way",
+          "impossible"
+        ],
         "notes": [
           {
             "enNote": "Used to express that something is absolutely impossible or cannot be considered as an option.",

@@ -16,8 +16,16 @@
             "ptExample": "Ele continuou insistindo para que o irmão limpasse o quarto."
           }
         ],
-        "synonyms": ["pester", "bother", "keep reminding"],
-        "seeAlso": ["past due", "pester", "remind"]
+        "synonyms": [
+          "pester",
+          "bother",
+          "keep reminding"
+        ],
+        "seeAlso": [
+          "past due",
+          "pester",
+          "remind"
+        ]
       },
       {
         "word": "nag",
@@ -30,7 +38,10 @@
             "ptExample": "O desenho mostra um cavalo ao lado de um aviso de cobrança vencida."
           }
         ],
-        "seeAlso": ["horse", "past due"],
+        "seeAlso": [
+          "horse",
+          "past due"
+        ],
         "notes": [
           {
             "enNote": "The past-due illustration plays on the two meanings: a horse and the verb meaning to keep reminding someone.",
@@ -54,9 +65,21 @@
             "ptExample": "O solo precisa nutrir as plantas jovens enquanto elas crescem."
           }
         ],
-        "synonyms": ["feed", "sustain", "nurture"],
-        "antonyms": ["starve", "deprive", "neglect"],
-        "seeAlso": ["nutrition", "nutrient", "replenish"],
+        "synonyms": [
+          "feed",
+          "sustain",
+          "nurture"
+        ],
+        "antonyms": [
+          "starve",
+          "deprive",
+          "neglect"
+        ],
+        "seeAlso": [
+          "nutrition",
+          "nutrient",
+          "replenish"
+        ],
         "notes": [
           {
             "enNote": "Nourish may also be used figuratively for supporting an idea, relationship, or feeling.",
@@ -86,9 +109,17 @@
             "ptExample": "Aprender novas habilidades pode fortalecer as conexões entre os neurônios."
           }
         ],
-        "synonyms": ["nerve cell"],
+        "synonyms": [
+          "nerve cell"
+        ],
         "antonyms": [],
-        "seeAlso": ["brain", "memory", "nervous system", "synapse", "nerve"],
+        "seeAlso": [
+          "brain",
+          "memory",
+          "nervous system",
+          "synapse",
+          "nerve"
+        ],
         "notes": [
           {
             "enNote": "Neurons are the basic functional units of the nervous system and are responsible for transmitting information throughout the body.",
@@ -118,9 +149,21 @@
             "ptExample": "No começo, trabalhar de casa era uma novidade."
           }
         ],
-        "synonyms": ["newness", "originality", "curiosity"],
-        "antonyms": ["familiarity", "routine", "monotony"],
-        "seeAlso": ["novel", "innovation", "fad"],
+        "synonyms": [
+          "newness",
+          "originality",
+          "curiosity"
+        ],
+        "antonyms": [
+          "familiarity",
+          "routine",
+          "monotony"
+        ],
+        "seeAlso": [
+          "novel",
+          "innovation",
+          "fad"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe something that is exciting at first but may lose its appeal over time.",
@@ -144,9 +187,20 @@
             "ptExample": "Esse romance se tornou um best-seller mundial."
           }
         ],
-        "synonyms": ["book", "fiction", "story"],
-        "antonyms": ["nonfiction", "textbook"],
-        "seeAlso": ["short story", "novella", "fiction"],
+        "synonyms": [
+          "book",
+          "fiction",
+          "story"
+        ],
+        "antonyms": [
+          "nonfiction",
+          "textbook"
+        ],
+        "seeAlso": [
+          "short story",
+          "novella",
+          "fiction"
+        ],
         "notes": [
           {
             "enNote": "A novel is usually longer and more complex than a short story or a novella.",
@@ -178,8 +232,16 @@
           "there’s no sense in",
           "it’s pointless to"
         ],
-        "antonyms": ["worth doing", "makes sense to", "useful to"],
-        "seeAlso": ["what’s the use", "a waste of time", "no use"],
+        "antonyms": [
+          "worth doing",
+          "makes sense to",
+          "useful to"
+        ],
+        "seeAlso": [
+          "what’s the use",
+          "a waste of time",
+          "no use"
+        ],
         "notes": [
           {
             "enNote": "Commonly followed by a verb in the -ing form (e.g., 'no point in waiting').",
@@ -203,9 +265,17 @@
             "ptExample": "A garrafa tem um gargalo longo."
           }
         ],
-        "synonyms": ["cervix", "nape", "throat (in some contexts)"],
+        "synonyms": [
+          "cervix",
+          "nape",
+          "throat (in some contexts)"
+        ],
         "antonyms": [],
-        "seeAlso": ["throat", "nape", "neckline"],
+        "seeAlso": [
+          "throat",
+          "nape",
+          "neckline"
+        ],
         "notes": [
           {
             "enNote": "In anatomy, 'neck' refers specifically to the region between the head and shoulders. In objects, it can refer to any narrow connecting part.",
@@ -215,7 +285,7 @@
       },
       {
         "word": "newspaper",
-        "phonetics": "/ˈnuːzˌpeɪpər/ (US), /ˈnjuːzˌpeɪpə/ (UK)",
+        "phonetics": "/ˈnuːzˌpeɪ.pər/ (US), /ˈnjuːzˌpeɪ.pə/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "a printed publication (usually issued daily or weekly) containing news, articles, advertisements, and other items of general interest",
         "ptDefinition": "publicação impressa (geralmente diária ou semanal) que contém notícias, artigos, anúncios e outros itens de interesse geral",
@@ -399,8 +469,15 @@
           "Is negotiation possible?",
           "Any flexibility?"
         ],
-        "antonyms": ["Take it or leave it", "Non-negotiable"],
-        "seeAlso": ["negotiation", "bargaining", "compromise"],
+        "antonyms": [
+          "Take it or leave it",
+          "Non-negotiable"
+        ],
+        "seeAlso": [
+          "negotiation",
+          "bargaining",
+          "compromise"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business, sales, and contract discussions.",
@@ -424,9 +501,21 @@
             "ptExample": "A reunião focou nos detalhes essenciais dos termos do contrato."
           }
         ],
-        "synonyms": ["essentials", "basics", "core details", "fundamentals"],
-        "antonyms": ["superficial details", "frills", "extras"],
-        "seeAlso": ["get down to business", "bottom line"],
+        "synonyms": [
+          "essentials",
+          "basics",
+          "core details",
+          "fundamentals"
+        ],
+        "antonyms": [
+          "superficial details",
+          "frills",
+          "extras"
+        ],
+        "seeAlso": [
+          "get down to business",
+          "bottom line"
+        ],
         "notes": [
           {
             "enNote": "Often used to emphasize the practical or fundamental parts of a discussion.",
@@ -450,8 +539,16 @@
             "ptExample": "Estou cansado de todas essas despesas pequenas se acumulando."
           }
         ],
-        "synonyms": ["petty", "trivial", "insignificant"],
-        "antonyms": ["major", "significant", "substantial"],
+        "synonyms": [
+          "petty",
+          "trivial",
+          "insignificant"
+        ],
+        "antonyms": [
+          "major",
+          "significant",
+          "substantial"
+        ],
         "seeAlso": "penny-pinching",
         "notes": [
           {
@@ -461,33 +558,8 @@
         ]
       },
       {
-        "word": "in a nutshell",
-        "partOfSpeech": "expression",
-        "enDefinition": "used to introduce a short summary of something",
-        "ptDefinition": "usado para introduzir um resumo breve de algo",
-        "examples": [
-          {
-            "enExample": "In a nutshell, we lost the contract because of budget issues.",
-            "ptExample": "Resumidamente, perdemos o contrato por causa de questões orçamentárias."
-          },
-          {
-            "enExample": "He explained the whole process in a nutshell.",
-            "ptExample": "Ele explicou todo o processo em poucas palavras."
-          }
-        ],
-        "synonyms": ["briefly", "in short", "to sum up"],
-        "antonyms": ["in detail", "at length"],
-        "seeAlso": ["to make a long story short", "in brief"],
-        "notes": [
-          {
-            "enNote": "Commonly used before summarizing a complex explanation.",
-            "ptNote": "Usado com frequência antes de resumir uma explicação complexa."
-          }
-        ]
-      },
-      {
         "word": "brown noser",
-        "phonetics": "ˈbraʊn ˌnoʊzər",
+        "phonetics": "/ˈbraʊn ˌnoʊ.zər/",
         "partOfSpeech": "noun",
         "enDefinition": "a person who tries to gain favor with someone, especially a superior, by excessive flattery or sycophantic behavior",
         "ptDefinition": "pessoa que tenta ganhar favores de alguém, especialmente um superior, por meio de elogios excessivos ou comportamento bajulador",
@@ -501,8 +573,12 @@
             "ptExample": "Ninguém gosta de um puxa-saco no escritório."
           }
         ],
-        "synonyms": ["yes man, sycophant, toady"],
-        "antonyms": ["independent thinker, critic"],
+        "synonyms": [
+          "yes man, sycophant, toady"
+        ],
+        "antonyms": [
+          "independent thinker, critic"
+        ],
         "seeAlso": "bootlicker, suck-up, flatterer",
         "notes": [
           {
@@ -523,9 +599,19 @@
             "ptExample": "Não se preocupe por ter quebrado o copo, não é nada demais."
           }
         ],
-        "synonyms": ["not important", "no problem", "no worries"],
-        "antonyms": ["big deal", "major issue"],
-        "seeAlso": ["no problem", "don't worry about it"],
+        "synonyms": [
+          "not important",
+          "no problem",
+          "no worries"
+        ],
+        "antonyms": [
+          "big deal",
+          "major issue"
+        ],
+        "seeAlso": [
+          "no problem",
+          "don't worry about it"
+        ],
         "notes": [
           {
             "enNote": "A casual expression used to minimize concerns",
@@ -548,9 +634,20 @@
             "ptExample": "Raramente concordamos sobre como criar os filhos."
           }
         ],
-        "synonyms": ["disagree", "differ", "clash"],
-        "antonyms": ["agree", "concur", "see things the same way"],
-        "seeAlso": ["dispute", "conflict"],
+        "synonyms": [
+          "disagree",
+          "differ",
+          "clash"
+        ],
+        "antonyms": [
+          "agree",
+          "concur",
+          "see things the same way"
+        ],
+        "seeAlso": [
+          "dispute",
+          "conflict"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe a situation where two people have different opinions or perspectives.",
@@ -574,9 +671,20 @@
             "ptExample": "Ele deu uma risada nervosa."
           }
         ],
-        "synonyms": ["anxious", "apprehensive", "tense"],
-        "antonyms": ["calm", "relaxed", "confident"],
-        "seeAlso": ["anxiety", "stress"],
+        "synonyms": [
+          "anxious",
+          "apprehensive",
+          "tense"
+        ],
+        "antonyms": [
+          "calm",
+          "relaxed",
+          "confident"
+        ],
+        "seeAlso": [
+          "anxiety",
+          "stress"
+        ],
         "notes": [
           {
             "enNote": "The word 'nervous' can describe both a temporary state of anxiety and a more general tendency to be anxious.",
@@ -604,8 +712,14 @@
           "no risk, no reward",
           "step out of one's comfort zone"
         ],
-        "antonyms": ["play it safe", "avoid risk"],
-        "seeAlso": ["take risks", "dare to try"],
+        "antonyms": [
+          "play it safe",
+          "avoid risk"
+        ],
+        "seeAlso": [
+          "take risks",
+          "dare to try"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to encourage someone to take chances or embrace new opportunities.",
@@ -628,8 +742,16 @@
             "ptExample": "Ele diz que precisa de mais uma reunião \"como de um buraco na cabeça.\""
           }
         ],
-        "synonyms": ["not want", "unnecessary", "undesirable"],
-        "antonyms": ["welcome", "necessary", "desirable"],
+        "synonyms": [
+          "not want",
+          "unnecessary",
+          "undesirable"
+        ],
+        "antonyms": [
+          "welcome",
+          "necessary",
+          "desirable"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used sarcastically to stress how unwanted or unnecessary something is.",
@@ -658,7 +780,11 @@
           "no compromises",
           "absolutely"
         ],
-        "antonyms": ["with exceptions", "with conditions", "negotiable"],
+        "antonyms": [
+          "with exceptions",
+          "with conditions",
+          "negotiable"
+        ],
         "notes": [
           {
             "enNote": "This expression is often used to establish firm boundaries or emphasize strict adherence to a rule or decision."
@@ -680,9 +806,18 @@
             "ptExample": "O trem se aproximou da estação."
           }
         ],
-        "synonyms": ["approach", "advance"],
-        "antonyms": ["recede", "withdraw"],
-        "seeAlso": ["come closer", "draw near"]
+        "synonyms": [
+          "approach",
+          "advance"
+        ],
+        "antonyms": [
+          "recede",
+          "withdraw"
+        ],
+        "seeAlso": [
+          "come closer",
+          "draw near"
+        ]
       },
       {
         "word": "near",
@@ -696,9 +831,18 @@
             "ptExample": "O hospital mais próximo fica a apenas um quilômetro."
           }
         ],
-        "synonyms": ["close", "neighboring"],
-        "antonyms": ["distant", "remote"],
-        "seeAlso": ["proximal", "nearby"]
+        "synonyms": [
+          "close",
+          "neighboring"
+        ],
+        "antonyms": [
+          "distant",
+          "remote"
+        ],
+        "seeAlso": [
+          "proximal",
+          "nearby"
+        ]
       },
       {
         "word": "near",
@@ -712,9 +856,18 @@
             "ptExample": "Nós nos movemos mais perto do palco."
           }
         ],
-        "synonyms": ["closely", "nearby"],
-        "antonyms": ["far", "distantly"],
-        "seeAlso": ["close", "approximately"]
+        "synonyms": [
+          "closely",
+          "nearby"
+        ],
+        "antonyms": [
+          "far",
+          "distantly"
+        ],
+        "seeAlso": [
+          "close",
+          "approximately"
+        ]
       },
       {
         "word": "near",
@@ -728,9 +881,19 @@
             "ptExample": "Ela se sentou perto da janela."
           }
         ],
-        "synonyms": ["by", "beside", "next to"],
-        "antonyms": ["far from", "away from"],
-        "seeAlso": ["adjacent", "alongside"]
+        "synonyms": [
+          "by",
+          "beside",
+          "next to"
+        ],
+        "antonyms": [
+          "far from",
+          "away from"
+        ],
+        "seeAlso": [
+          "adjacent",
+          "alongside"
+        ]
       },
       {
         "word": "new blood",
@@ -747,8 +910,16 @@
             "ptExample": "A equipe está procurando por novas pessoas para trazer perspectivas frescas para o projeto."
           }
         ],
-        "synonyms": ["fresh talent", "new faces", "new recruits"],
-        "antonyms": ["old guard", "stagnation", "status quo"],
+        "synonyms": [
+          "fresh talent",
+          "new faces",
+          "new recruits"
+        ],
+        "antonyms": [
+          "old guard",
+          "stagnation",
+          "status quo"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in professional contexts to refer to the infusion of new talent or ideas into a group."
@@ -765,8 +936,8 @@
         "ptDefinition": "Nova Zelândia"
       },
       {
-        "word": "nip ",
-        "phonetics": " /nɪp/",
+        "word": "nip",
+        "phonetics": "/nɪp/",
         "partOfSpeech": "verb",
         "enDefinition": "bite sharply",
         "ptDefinition": "abocanhar, morder",
@@ -776,11 +947,15 @@
             "ptExample": "O cachorrinho me mordeu na perna."
           }
         ],
-        "synonyms": ["bite", "pinch", "snap"]
+        "synonyms": [
+          "bite",
+          "pinch",
+          "snap"
+        ]
       },
       {
-        "word": "nip ",
-        "phonetics": " /nɪp/",
+        "word": "nip",
+        "phonetics": "/nɪp/",
         "partOfSpeech": "verb",
         "enDefinition": "frost",
         "ptDefinition": "congelar",
@@ -792,8 +967,8 @@
         ]
       },
       {
-        "word": "nip ",
-        "phonetics": " /nɪp/",
+        "word": "nip",
+        "phonetics": "/nɪp/",
         "partOfSpeech": "verb",
         "enDefinition": "[UK informal] to go somewhere quickly or be somewhere for only a short time",
         "ptDefinition": "dar uma saída rápida",
@@ -803,7 +978,12 @@
             "ptExample": "Você pode ir rapidinho na loja para mim?"
           }
         ],
-        "synonyms": ["go", "rush", "dash", "stop by"]
+        "synonyms": [
+          "go",
+          "rush",
+          "dash",
+          "stop by"
+        ]
       },
       {
         "word": "nip off",
@@ -816,7 +996,11 @@
             "ptExample": "Ele cortou um pedaço de arame com o alicate."
           }
         ],
-        "synonyms": ["cut off", "trim", "remove"]
+        "synonyms": [
+          "cut off",
+          "trim",
+          "remove"
+        ]
       },
       {
         "word": "nip and tuck",
@@ -829,7 +1013,13 @@
             "ptExample": "Tessa consultou um cirurgião plástico sobre fazer uma cirurgia plástica."
           }
         ],
-        "synonyms": ["neck and neck", "even", "drawn", "tied", "balanced"],
+        "synonyms": [
+          "neck and neck",
+          "even",
+          "drawn",
+          "tied",
+          "balanced"
+        ],
         "antonyms": []
       },
       {
@@ -847,7 +1037,13 @@
             "ptExample": "Aquela corrida foi tão acirrada que eu não tinha ideia de quem venceria até o final."
           }
         ],
-        "synonyms": ["neck and neck", "even", "drawn", "tied", "balanced"],
+        "synonyms": [
+          "neck and neck",
+          "even",
+          "drawn",
+          "tied",
+          "balanced"
+        ],
         "antonyms": []
       },
       {
@@ -861,8 +1057,13 @@
             "ptExample": "Os dirigentes cortaram a greve pela raiz."
           }
         ],
-        "synonyms": ["abort"],
-        "antonyms": ["cut off", "cut short"]
+        "synonyms": [
+          "abort"
+        ],
+        "antonyms": [
+          "cut off",
+          "cut short"
+        ]
       }
     ]
   },
@@ -1007,6 +1208,34 @@
           {
             "src": "nuclear-magnetic-resonance.avif",
             "alt": "A patient enters an MRI scanner in a medical imaging room."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "November",
+        "phonetics": "/noʊˈvem.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the eleventh month of the year, after October and before December",
+        "ptDefinition": "novembro",
+        "examples": [
+          {
+            "enExample": "The weather turns cold in November.",
+            "ptExample": "O tempo fica frio em novembro."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "autumn"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, even in the middle of a sentence.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
           }
         ]
       }

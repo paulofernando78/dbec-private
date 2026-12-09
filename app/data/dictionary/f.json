@@ -17,9 +17,19 @@
             "ptExample": "O cervejeiro controlou cuidadosamente a temperatura da fermentação para melhorar o sabor da cerveja."
           }
         ],
-        "synonyms": ["brewing process", "fermenting"],
+        "synonyms": [
+          "brewing process",
+          "fermenting"
+        ],
         "antonyms": [],
-        "seeAlso": ["yeast", "malt", "wort", "brew", "beer", "alcohol"],
+        "seeAlso": [
+          "yeast",
+          "malt",
+          "wort",
+          "brew",
+          "beer",
+          "alcohol"
+        ],
         "notes": [
           {
             "enNote": "Fermentation is one of the most important stages of brewing. During this process, yeast consumes sugars from the wort and produces alcohol, carbon dioxide, and many of the flavors and aromas found in beer.",
@@ -49,9 +59,23 @@
             "ptExample": "Não se esqueça de trancar a porta antes de sair."
           }
         ],
-        "synonyms": ["overlook", "fail to remember", "leave out"],
-        "antonyms": ["remember", "recall", "recollect"],
-        "seeAlso": ["memory", "remember", "recall", "memorize", "forgetful"],
+        "synonyms": [
+          "overlook",
+          "fail to remember",
+          "leave out"
+        ],
+        "antonyms": [
+          "remember",
+          "recall",
+          "recollect"
+        ],
+        "seeAlso": [
+          "memory",
+          "remember",
+          "recall",
+          "memorize",
+          "forgetful"
+        ],
         "notes": [
           {
             "enNote": "Forget is an irregular verb: forget → forgot → forgotten.",
@@ -81,9 +105,20 @@
             "ptExample": "O museu exibiu um fóssil com milhões de anos."
           }
         ],
-        "synonyms": ["remains", "impression", "trace"],
-        "antonyms": ["living organism"],
-        "seeAlso": ["dinosaur", "skeleton", "extinct", "prehistoric"],
+        "synonyms": [
+          "remains",
+          "impression",
+          "trace"
+        ],
+        "antonyms": [
+          "living organism"
+        ],
+        "seeAlso": [
+          "dinosaur",
+          "skeleton",
+          "extinct",
+          "prehistoric"
+        ],
         "notes": [
           {
             "enNote": "Fossils help scientists learn about prehistoric life and Earth's history.",
@@ -120,7 +155,9 @@
           "character",
           "optic fiber"
         ],
-        "antonyms": [""],
+        "antonyms": [
+          ""
+        ],
         "seeAlso": [
           "dietary fiber",
           "optical fiber",
@@ -137,7 +174,7 @@
         "imgs": [
           {
             "src": "fiber-food.avif",
-            "alt": ""
+            "alt": "A bowl of high-fiber foods such as beans, oats, and vegetables."
           }
         ]
       },
@@ -156,9 +193,18 @@
             "ptExample": "Tivemos que construir o sistema do zero depois que os dados foram perdidos."
           }
         ],
-        "synonyms": ["from the beginning", "from the ground up"],
-        "antonyms": ["pre-made", "ready-made"],
-        "seeAlso": ["start from scratch", "make from scratch"],
+        "synonyms": [
+          "from the beginning",
+          "from the ground up"
+        ],
+        "antonyms": [
+          "pre-made",
+          "ready-made"
+        ],
+        "seeAlso": [
+          "start from scratch",
+          "make from scratch"
+        ],
         "notes": [
           {
             "enNote": "Often used when emphasizing that something was made or created without using pre-prepared materials.",
@@ -182,9 +228,22 @@
             "ptExample": "Ela soou convencida quando falou sobre suas conquistas."
           }
         ],
-        "synonyms": ["conceited", "self-important", "arrogant", "egotistical"],
-        "antonyms": ["humble", "modest", "down-to-earth"],
-        "seeAlso": ["big-headed", "ego", "self-centered"],
+        "synonyms": [
+          "conceited",
+          "self-important",
+          "arrogant",
+          "egotistical"
+        ],
+        "antonyms": [
+          "humble",
+          "modest",
+          "down-to-earth"
+        ],
+        "seeAlso": [
+          "big-headed",
+          "ego",
+          "self-centered"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in informal contexts to criticize someone for being overly proud or self-absorbed.",
@@ -194,7 +253,7 @@
       },
       {
         "word": "forgo",
-        "phonetics": "US /fɔːrˈɡoʊ/, UK /fɔːˈɡəʊ/",
+        "phonetics": "/fɔːrˈɡoʊ/ (US), /fɔːˈɡəʊ/ (UK)",
         "partOfSpeech": "verb",
         "enDefinition": "To choose not to have or do something that you want or have the right to.",
         "ptDefinition": "Optar por não ter ou não fazer algo que se deseja ou a que se tem direito.",
@@ -237,9 +296,21 @@
             "ptExample": "Aceite, ela não vai voltar."
           }
         ],
-        "synonyms": ["accept the truth", "admit", "acknowledge reality"],
-        "antonyms": ["deny", "ignore", "avoid"],
-        "seeAlso": ["get real", "accept it", "deal with it"],
+        "synonyms": [
+          "accept the truth",
+          "admit",
+          "acknowledge reality"
+        ],
+        "antonyms": [
+          "deny",
+          "ignore",
+          "avoid"
+        ],
+        "seeAlso": [
+          "get real",
+          "accept it",
+          "deal with it"
+        ],
         "notes": [
           {
             "enNote": "Often used in informal speech to push someone to accept reality.",
@@ -267,8 +338,17 @@
             "ptExample": "Ele não vacilou em sua determinação de ter sucesso."
           }
         ],
-        "synonyms": ["hesitate", "waver", "stumble", "flinch"],
-        "antonyms": ["persist", "continue", "advance"],
+        "synonyms": [
+          "hesitate",
+          "waver",
+          "stumble",
+          "flinch"
+        ],
+        "antonyms": [
+          "persist",
+          "continue",
+          "advance"
+        ],
         "seeAlso": "hesitate, waver",
         "notes": [
           {
@@ -477,9 +557,15 @@
             "ptExample": "Ficamos boquiabertos quando vimos quanto custava o conserto."
           }
         ],
-        "synonyms": ["astonished, amazed, stunned, shocked"],
-        "antonyms": ["unimpressed, indifferent, unsurprised"],
-        "seeAlso": ["dumbfounded, speechless, astounded"],
+        "synonyms": [
+          "astonished, amazed, stunned, shocked"
+        ],
+        "antonyms": [
+          "unimpressed, indifferent, unsurprised"
+        ],
+        "seeAlso": [
+          "dumbfounded, speechless, astounded"
+        ],
         "notes": [
           {
             "enNote": "This word is informal and emphasizes a strong emotional reaction of surprise.",
@@ -502,9 +588,20 @@
             "ptExample": "Foi só um mal-entendido; sem ressentimentos entre nós."
           }
         ],
-        "synonyms": ["no resentment", "no bitterness", "all is forgiven"],
-        "antonyms": ["resentment", "bitterness", "grudge"],
-        "seeAlso": ["let bygones be bygones", "bury the hatchet"],
+        "synonyms": [
+          "no resentment",
+          "no bitterness",
+          "all is forgiven"
+        ],
+        "antonyms": [
+          "resentment",
+          "bitterness",
+          "grudge"
+        ],
+        "seeAlso": [
+          "let bygones be bygones",
+          "bury the hatchet"
+        ],
         "notes": [
           {
             "enNote": "Commonly used to ease tension after conflicts or mistakes.",
@@ -527,8 +624,12 @@
             "ptExample": "Ela não está se sentindo bem depois de comer aqueles frutos do mar."
           }
         ],
-        "synonyms": ["feel ill, feel sick, feel unwell"],
-        "antonyms": ["feel good, feel well, be healthy"],
+        "synonyms": [
+          "feel ill, feel sick, feel unwell"
+        ],
+        "antonyms": [
+          "feel good, feel well, be healthy"
+        ],
         "seeAlso": "under the weather, feeling off",
         "notes": [
           {
@@ -552,9 +653,20 @@
             "ptExample": "Em vez de encontrar uma solução, eles apenas culparam uns aos outros."
           }
         ],
-        "synonyms": ["blame", "accuse", "fault"],
-        "antonyms": ["praise", "commend", "applaud"],
-        "seeAlso": ["blame game", "scapegoat"],
+        "synonyms": [
+          "blame",
+          "accuse",
+          "fault"
+        ],
+        "antonyms": [
+          "praise",
+          "commend",
+          "applaud"
+        ],
+        "seeAlso": [
+          "blame game",
+          "scapegoat"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in situations where people are trying to avoid responsibility by blaming others.",
@@ -578,8 +690,15 @@
             "ptExample": "Eles precisavam de um bode expiatório para levar a culpa pelo projeto fracassado."
           }
         ],
-        "synonyms": ["scapegoat", "patsy", "victim"],
-        "antonyms": ["culprit", "perpetrator"],
+        "synonyms": [
+          "scapegoat",
+          "patsy",
+          "victim"
+        ],
+        "antonyms": [
+          "culprit",
+          "perpetrator"
+        ],
         "notes": [
           {
             "enNote": "The term 'fall guy' is often used in contexts where someone is unfairly blamed for the mistakes or wrongdoings of others.",
@@ -603,8 +722,15 @@
             "ptExample": "Ela descobriu uma maneira de fazer o projeto funcionar."
           }
         ],
-        "synonyms": ["solve", "understand", "comprehend"],
-        "antonyms": ["misunderstand", "confuse"],
+        "synonyms": [
+          "solve",
+          "understand",
+          "comprehend"
+        ],
+        "antonyms": [
+          "misunderstand",
+          "confuse"
+        ],
         "seeAlso": "work out",
         "notes": [
           {
@@ -629,8 +755,16 @@
             "ptExample": "Ela estava frustrada com a conexão lenta da internet."
           }
         ],
-        "synonyms": ["annoyed", "disappointed", "disheartened"],
-        "antonyms": ["content", "satisfied", "pleased"],
+        "synonyms": [
+          "annoyed",
+          "disappointed",
+          "disheartened"
+        ],
+        "antonyms": [
+          "content",
+          "satisfied",
+          "pleased"
+        ],
         "seeAlso": "frustrate",
         "notes": [
           {
@@ -655,8 +789,16 @@
             "ptExample": "Ela estava frustrada por sua incapacidade de encontrar um emprego."
           }
         ],
-        "synonyms": ["annoy", "irritate", "exasperate"],
-        "antonyms": ["satisfy", "please", "delight"],
+        "synonyms": [
+          "annoy",
+          "irritate",
+          "exasperate"
+        ],
+        "antonyms": [
+          "satisfy",
+          "please",
+          "delight"
+        ],
         "seeAlso": "frustration",
         "notes": [
           {
@@ -681,8 +823,15 @@
             "ptExample": "Ela aprendeu a pilotar um avião."
           }
         ],
-        "synonyms": ["soar", "glide", "hover"],
-        "antonyms": ["land", "fall"],
+        "synonyms": [
+          "soar",
+          "glide",
+          "hover"
+        ],
+        "antonyms": [
+          "land",
+          "fall"
+        ],
         "seeAlso": "flight"
       },
       {
@@ -701,8 +850,15 @@
             "ptExample": "Ela encontrou suas chaves na cozinha."
           }
         ],
-        "synonyms": ["discover", "locate", "uncover"],
-        "antonyms": ["lose", "misplace"],
+        "synonyms": [
+          "discover",
+          "locate",
+          "uncover"
+        ],
+        "antonyms": [
+          "lose",
+          "misplace"
+        ],
         "seeAlso": "discover",
         "notes": [
           {
@@ -726,8 +882,16 @@
             "ptExample": "Os funcionários sabiam que teriam que lidar com as consequências por não cumprirem o prazo."
           }
         ],
-        "synonyms": ["accept consequences", "take responsibility", "own up"],
-        "antonyms": ["avoid blame", "escape responsibility", "deny"],
+        "synonyms": [
+          "accept consequences",
+          "take responsibility",
+          "own up"
+        ],
+        "antonyms": [
+          "avoid blame",
+          "escape responsibility",
+          "deny"
+        ],
         "seeAlso": "",
         "notes": [
           {
@@ -754,8 +918,16 @@
             "ptExample": "Muitos sites oferecem brindes para atrair novos usuários ou assinantes."
           }
         ],
-        "synonyms": ["gift", "giveaway", "promotional item"],
-        "antonyms": ["purchase", "buy", "charge"]
+        "synonyms": [
+          "gift",
+          "giveaway",
+          "promotional item"
+        ],
+        "antonyms": [
+          "purchase",
+          "buy",
+          "charge"
+        ]
       },
       {
         "word": "for starters",
@@ -768,13 +940,14 @@
             "ptExample": "Para começar, precisamos resolver a questão do orçamento antes de passar para outros tópicos."
           }
         ],
-        "synonyms": ["first of all", "to begin with"],
+        "synonyms": [
+          "first of all",
+          "to begin with"
+        ],
         "notes": [
           {
-            "ptNote": "The phrase is often used when listing reasons or steps in an argument or plan."
-          },
-          {
-            "enNote": "A expressão é frequentemente usada ao listar razões ou etapas em um argumento ou plano."
+            "enNote": "The phrase is often used when listing reasons or steps in an argument or plan.",
+            "ptNote": "A expressão é frequentemente usada ao listar razões ou etapas em um argumento ou plano."
           }
         ]
       },
@@ -793,8 +966,15 @@
             "ptExample": "A indústria da moda está cheia de seguidoras rápidas, trazendo novas tendências para o mercado depois de serem popularizadas por influenciadores."
           }
         ],
-        "synonyms": ["copycats", "imitators", "trend followers"],
-        "antonyms": ["early adopters", "innovators"],
+        "synonyms": [
+          "copycats",
+          "imitators",
+          "trend followers"
+        ],
+        "antonyms": [
+          "early adopters",
+          "innovators"
+        ],
         "notes": [
           {
             "enNote": "The term \"fast follower\" often carries a connotation of being reactive rather than proactive in adopting new ideas."
@@ -819,8 +999,16 @@
             "ptExample": "Só para constar, o prazo do projeto é na próxima sexta, não nesta."
           }
         ],
-        "synonyms": ["for clarity", "to be clear", "let it be known"],
-        "antonyms": ["ambiguous", "unclear", "uncertain"],
+        "synonyms": [
+          "for clarity",
+          "to be clear",
+          "let it be known"
+        ],
+        "antonyms": [
+          "ambiguous",
+          "unclear",
+          "uncertain"
+        ],
         "notes": [
           {
             "enNote": "Also used as 'just for the record'.",
@@ -844,9 +1032,22 @@
             "ptExample": "O engenheiro passou horas ajustando a máquina para garantir que operasse com eficiência máxima."
           }
         ],
-        "synonyms": ["adjust", "refine", "tweak", "optimize"],
-        "antonyms": ["neglect", "worsen", "overlook"],
-        "seeAlso": ["adjust", "refine", "optimize"],
+        "synonyms": [
+          "adjust",
+          "refine",
+          "tweak",
+          "optimize"
+        ],
+        "antonyms": [
+          "neglect",
+          "worsen",
+          "overlook"
+        ],
+        "seeAlso": [
+          "adjust",
+          "refine",
+          "optimize"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in technical, creative, or professional contexts when precision is essential.",
@@ -871,8 +1072,18 @@
             "ptExample": "A proposta inicial era apenas um esboço, mas precisamos detalhá-la antes de apresentá-la ao cliente."
           }
         ],
-        "synonyms": ["develop", "expand", "elaborate", "refine"],
-        "antonyms": ["simplify", "abbreviate", "shorten", "condense"],
+        "synonyms": [
+          "develop",
+          "expand",
+          "elaborate",
+          "refine"
+        ],
+        "antonyms": [
+          "simplify",
+          "abbreviate",
+          "shorten",
+          "condense"
+        ],
         "notes": [
           {
             "enNote": "This phrase is commonly used when referring to developing a concept, project, or plan further, especially in creative or business contexts."
@@ -894,7 +1105,10 @@
             "ptExample": "Fiz um comentário sobre a família da esposa dele e, em seguida, percebi que cometi uma gafe séria."
           }
         ],
-        "synonyms": ["gaffe", "slip"]
+        "synonyms": [
+          "gaffe",
+          "slip"
+        ]
       },
       {
         "word": "fast track a project",
@@ -965,12 +1179,13 @@
           "center",
           "spotlight",
           "limelight"
-        ]
+        ],
+        "enDefinition": "the center of interest or attention"
       },
       {
         "word": "focus",
         "phonetics": "/ˈfoʊ.kəs/",
-        "partOfSpeech": "regular verb",
+        "partOfSpeech": "verb",
         "ptDefinition": "focar, focalizar, concentrar",
         "examples": [
           {
@@ -982,7 +1197,11 @@
             "ptExample": "Concentre sua atenção no que é importante."
           }
         ],
-        "synonyms": ["adjust, concentrate"]
+        "synonyms": [
+          "concentrate",
+          "adjust"
+        ],
+        "enDefinition": "to give your attention to something, or to adjust a device so that you can see clearly"
       },
       {
         "word": "fuel",
@@ -1000,9 +1219,22 @@
             "ptExample": "O anúncio alimentou rumores sobre a fusão."
           }
         ],
-        "synonyms": ["energy source", "power", "feed", "intensify"],
-        "antonyms": ["extinguish", "weaken", "discourage"],
-        "seeAlso": ["fossil fuel", "gasoline", "energy"]
+        "synonyms": [
+          "energy source",
+          "power",
+          "feed",
+          "intensify"
+        ],
+        "antonyms": [
+          "extinguish",
+          "weaken",
+          "discourage"
+        ],
+        "seeAlso": [
+          "fossil fuel",
+          "gasoline",
+          "energy"
+        ]
       }
     ]
   },
@@ -1015,21 +1247,37 @@
         "ptDefinition": "Desde o início."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "feedback", "partOfSpeech": "noun", "enDefinition": "Comments about how well someone is doing and how they can improve.", "ptDefinition": "Comentários sobre o desempenho de alguém e como melhorar." }
+      {
+        "word": "feedback",
+        "partOfSpeech": "noun",
+        "enDefinition": "Comments about how well someone is doing and how they can improve.",
+        "ptDefinition": "Comentários sobre o desempenho de alguém e como melhorar."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "far from it", "partOfSpeech": "expression", "enDefinition": "Used to say that something is very different from what was just suggested.", "ptDefinition": "Usado para dizer que algo é muito diferente do que foi sugerido." }
-  ] }
-,
-  { "definitions": [
-    { "word": "fledgling", "partOfSpeech": "adjective", "enDefinition": "New and still developing.", "ptDefinition": "Novo e ainda em desenvolvimento." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "far from it",
+        "partOfSpeech": "expression",
+        "enDefinition": "Used to say that something is very different from what was just suggested.",
+        "ptDefinition": "Usado para dizer que algo é muito diferente do que foi sugerido."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "fledgling",
+        "partOfSpeech": "adjective",
+        "enDefinition": "New and still developing.",
+        "ptDefinition": "Novo e ainda em desenvolvimento."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -1075,6 +1323,58 @@
       {
         "word": "first things first",
         "enDefinition": "Deal with the most important thing first."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "February",
+        "phonetics": "/ˈfeb.ju.er.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the second month of the year, after January and before March",
+        "ptDefinition": "fevereiro",
+        "examples": [
+          {
+            "enExample": "The course starts in February.",
+            "ptExample": "O curso começa em fevereiro."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "month",
+          "winter"
+        ],
+        "notes": [
+          {
+            "enNote": "Months are always capitalized in English, and the first r in February is usually pronounced.",
+            "ptNote": "Os meses são sempre escritos com maiúscula em inglês, e o primeiro r de February costuma ser pronunciado."
+          }
+        ]
+      },
+      {
+        "word": "Friday",
+        "phonetics": "/ˈfraɪ.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Thursday and before Saturday",
+        "ptDefinition": "sexta-feira",
+        "examples": [
+          {
+            "enExample": "We usually eat pizza on Friday.",
+            "ptExample": "Nós geralmente comemos pizza na sexta-feira."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekend"
+        ],
+        "notes": [
+          {
+            "enNote": "Days of the week are always capitalized in English.",
+            "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
+          }
+        ]
       }
     ]
   }

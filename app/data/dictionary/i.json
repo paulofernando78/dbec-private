@@ -33,9 +33,21 @@
             "ptExample": "A desidratação grave pode causar comprometimento cognitivo temporário."
           }
         ],
-        "synonyms": ["limitation", "dysfunction", "disability"],
-        "antonyms": ["ability", "health", "full functioning"],
-        "seeAlso": ["impaired", "disability", "cognitive function"],
+        "synonyms": [
+          "limitation",
+          "dysfunction",
+          "disability"
+        ],
+        "antonyms": [
+          "ability",
+          "health",
+          "full functioning"
+        ],
+        "seeAlso": [
+          "impaired",
+          "disability",
+          "cognitive function"
+        ],
         "notes": [
           {
             "enNote": "Impairment commonly refers to reduced physical, sensory, or cognitive functioning and should be used respectfully when describing people.",
@@ -65,9 +77,21 @@
             "ptExample": "A universidade aumentou a admissão anual de novos alunos."
           }
         ],
-        "synonyms": ["consumption", "ingestion", "admission"],
-        "antonyms": ["output", "release", "expulsion"],
-        "seeAlso": ["consume", "diet", "admission"],
+        "synonyms": [
+          "consumption",
+          "ingestion",
+          "admission"
+        ],
+        "antonyms": [
+          "output",
+          "release",
+          "expulsion"
+        ],
+        "seeAlso": [
+          "consume",
+          "diet",
+          "admission"
+        ],
         "notes": [
           {
             "enNote": "In health contexts, intake commonly refers to the quantity consumed during a particular period.",
@@ -97,9 +121,24 @@
             "ptExample": "Ela não pôde trabalhar por duas semanas por causa de sua lesão nas costas."
           }
         ],
-        "synonyms": ["wound", "hurt", "damage", "trauma"],
-        "antonyms": ["health", "wellness", "recovery"],
-        "seeAlso": ["hurt", "wound", "illness", "pain", "accident"],
+        "synonyms": [
+          "wound",
+          "hurt",
+          "damage",
+          "trauma"
+        ],
+        "antonyms": [
+          "health",
+          "wellness",
+          "recovery"
+        ],
+        "seeAlso": [
+          "hurt",
+          "wound",
+          "illness",
+          "pain",
+          "accident"
+        ],
         "notes": [
           {
             "enNote": "An injury usually refers to physical damage to the body, while an illness refers to a disease or sickness.",
@@ -129,9 +168,23 @@
             "ptExample": "Os cientistas coletam informações para compreender melhor o mundo."
           }
         ],
-        "synonyms": ["data", "details", "knowledge", "facts"],
-        "antonyms": ["misinformation", "ignorance"],
-        "seeAlso": ["knowledge", "data", "fact", "evidence", "memory"],
+        "synonyms": [
+          "data",
+          "details",
+          "knowledge",
+          "facts"
+        ],
+        "antonyms": [
+          "misinformation",
+          "ignorance"
+        ],
+        "seeAlso": [
+          "knowledge",
+          "data",
+          "fact",
+          "evidence",
+          "memory"
+        ],
         "notes": [
           {
             "enNote": "Information is usually uncountable in English. We say 'some information' or 'a piece of information', not 'an information' or 'informations'.",
@@ -161,9 +214,19 @@
             "ptExample": "Os cientistas estudam fósseis para aprender mais sobre a era do gelo."
           }
         ],
-        "synonyms": ["glacial period", "glaciation"],
-        "antonyms": ["warm period"],
-        "seeAlso": ["glacier", "climate change", "fossil", "temperature"],
+        "synonyms": [
+          "glacial period",
+          "glaciation"
+        ],
+        "antonyms": [
+          "warm period"
+        ],
+        "seeAlso": [
+          "glacier",
+          "climate change",
+          "fossil",
+          "temperature"
+        ],
         "notes": [
           {
             "enNote": "Several ice ages have occurred throughout Earth's history, with the most recent one ending about 11,700 years ago.",
@@ -193,7 +256,11 @@
             "ptExample": "O intestino absorve nutrientes importantes dos alimentos."
           }
         ],
-        "synonyms": ["bowel", "gut", "intestinal tract"],
+        "synonyms": [
+          "bowel",
+          "gut",
+          "intestinal tract"
+        ],
         "seeAlso": [
           "stomach",
           "colon",
@@ -260,7 +327,10 @@
             "ptExample": "Ela viajou para a Índia para conhecer sua culinária."
           }
         ],
-        "synonyms": ["Republic of India", "Bharat"],
+        "synonyms": [
+          "Republic of India",
+          "Bharat"
+        ],
         "seeAlso": "Indian, South Asia, New Delhi",
         "notes": [
           {
@@ -296,7 +366,7 @@
       },
       {
         "word": "have (some) issues",
-        "phonetics": "hæv (sʌm) ˈɪʃuːz",
+        "phonetics": "/hæv (sʌm) ˈɪʃ.uːz/",
         "partOfSpeech": "verb phrase",
         "enDefinition": "to experience problems or difficulties, often emotional or psychological, but can also refer to practical or technical troubles",
         "ptDefinition": "ter problemas ou dificuldades, frequentemente de natureza emocional ou psicológica, mas também pode se referir a questões práticas ou técnicas",
@@ -310,8 +380,12 @@
             "ptExample": "O software tem alguns problemas que precisam ser corrigidos antes do lançamento."
           }
         ],
-        "synonyms": ["have problems, face difficulties, struggle with"],
-        "antonyms": ["be fine, have no problems, be well"],
+        "synonyms": [
+          "have problems, face difficulties, struggle with"
+        ],
+        "antonyms": [
+          "be fine, have no problems, be well"
+        ],
         "seeAlso": "issue, problem, difficulty",
         "notes": [
           {
@@ -336,8 +410,17 @@
             "ptExample": "A doença progrediu de maneira insidiosa, mostrando poucos sintomas iniciais."
           }
         ],
-        "synonyms": ["treacherous", "sneaky", "subtle", "harmful"],
-        "antonyms": ["obvious", "apparent", "harmless"],
+        "synonyms": [
+          "treacherous",
+          "sneaky",
+          "subtle",
+          "harmful"
+        ],
+        "antonyms": [
+          "obvious",
+          "apparent",
+          "harmless"
+        ],
         "seeAlso": "subtle",
         "notes": [
           {
@@ -361,8 +444,15 @@
             "ptExample": "Com todo o respeito, eu discordo desse ponto."
           }
         ],
-        "synonyms": ["disagree", "differ", "take issue"],
-        "antonyms": ["agree", "concur"],
+        "synonyms": [
+          "disagree",
+          "differ",
+          "take issue"
+        ],
+        "antonyms": [
+          "agree",
+          "concur"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in formal or polite conversations to express disagreement without causing offense.",
@@ -385,9 +475,18 @@
             "ptExample": "Resumindo, o projeto foi um sucesso."
           }
         ],
-        "synonyms": ["briefly", "in short", "summarized"],
-        "antonyms": ["in detail", "at length"],
-        "seeAlso": "to sum up",
+        "synonyms": [
+          "briefly",
+          "in short",
+          "summarized"
+        ],
+        "antonyms": [
+          "in detail",
+          "at length"
+        ],
+        "seeAlso": [
+          "to sum up"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to summarize complex information in a simple and concise manner.",
@@ -411,8 +510,17 @@
             "ptExample": "A doença o deixou fraco e cansado."
           }
         ],
-        "synonyms": ["sickness", "disease", "ailment", "disorder"],
-        "antonyms": ["health", "wellness", "fitness"],
+        "synonyms": [
+          "sickness",
+          "disease",
+          "ailment",
+          "disorder"
+        ],
+        "antonyms": [
+          "health",
+          "wellness",
+          "fitness"
+        ],
         "notes": [
           {
             "enNote": "Illness can refer to both a specific disease and a general state of poor health.",
@@ -436,8 +544,17 @@
             "ptExample": "Ele estava muito doente para comparecer à reunião."
           }
         ],
-        "synonyms": ["sick", "unwell", "ailing", "indisposed"],
-        "antonyms": ["healthy", "well", "fit"],
+        "synonyms": [
+          "sick",
+          "unwell",
+          "ailing",
+          "indisposed"
+        ],
+        "antonyms": [
+          "healthy",
+          "well",
+          "fit"
+        ],
         "seeAlso": "sick",
         "notes": [
           {
@@ -466,8 +583,17 @@
             "ptExample": "Seus comentários controversos despertaram a ira da comunidade."
           }
         ],
-        "synonyms": ["anger", "rage", "fury", "wrath"],
-        "antonyms": ["calm", "peace", "contentment"],
+        "synonyms": [
+          "anger",
+          "rage",
+          "fury",
+          "wrath"
+        ],
+        "antonyms": [
+          "calm",
+          "peace",
+          "contentment"
+        ],
         "seeAlso": "anger",
         "notes": [
           {
@@ -492,8 +618,17 @@
             "ptExample": "Suas ideias foram consideradas insanas por seus colegas."
           }
         ],
-        "synonyms": ["mad", "crazy", "deranged", "mentally ill"],
-        "antonyms": ["sane", "rational", "sound"],
+        "synonyms": [
+          "mad",
+          "crazy",
+          "deranged",
+          "mentally ill"
+        ],
+        "antonyms": [
+          "sane",
+          "rational",
+          "sound"
+        ],
         "seeAlso": "madness",
         "notes": [
           {
@@ -513,8 +648,15 @@
             "ptExample": "As férias foram incríveis, e o upgrade para uma suíte de luxo foi o toque final perfeito."
           }
         ],
-        "synonyms": ["final touch", "finishing touch"],
-        "antonyms": ["a letdown", "a disappointment", "a setback"]
+        "synonyms": [
+          "final touch",
+          "finishing touch"
+        ],
+        "antonyms": [
+          "a letdown",
+          "a disappointment",
+          "a setback"
+        ]
       },
       {
         "word": "intent",
@@ -546,7 +688,12 @@
           "objective",
           "target (aim)"
         ],
-        "antonyms": ["accident", "chance", "luck", "fortune"],
+        "antonyms": [
+          "accident",
+          "chance",
+          "luck",
+          "fortune"
+        ],
         "note": [
           {
             "enNote": "Intention and intent are synonyms, but with a subtle difference. Intention implies a general desire or plan to accomplish something, while intent is a little stronger, indicating a firm resolve to get it done. Intent can be used as a noun or adjective."
@@ -564,8 +711,16 @@
             "ptExample": "Ele estava em apuros depois de perder a reunião importante."
           }
         ],
-        "synonyms": ["in trouble", "in a jam", "in difficulty"],
-        "antonyms": ["in the clear", "safe", "out of trouble"],
+        "synonyms": [
+          "in trouble",
+          "in a jam",
+          "in difficulty"
+        ],
+        "antonyms": [
+          "in the clear",
+          "safe",
+          "out of trouble"
+        ],
         "seeAlso": "get into trouble"
       },
       {
@@ -583,8 +738,16 @@
             "ptExample": "A empresa se viu em sérios problemas após o recall do produto."
           }
         ],
-        "synonyms": ["in hot water", "in a bind", "in a tough spot"],
-        "antonyms": ["in a good position", "trouble-free", "safe"],
+        "synonyms": [
+          "in hot water",
+          "in a bind",
+          "in a tough spot"
+        ],
+        "antonyms": [
+          "in a good position",
+          "trouble-free",
+          "safe"
+        ],
         "notes": [
           {
             "enNote": "This phrase is commonly used in both personal and professional contexts to emphasize the gravity of a problem."
@@ -614,7 +777,11 @@
           "financially struggling",
           "operating at a loss"
         ],
-        "antonyms": ["in the black", "profitable", "financially stable"],
+        "antonyms": [
+          "in the black",
+          "profitable",
+          "financially stable"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used in financial contexts to describe a negative cash flow or balance."
@@ -644,24 +811,20 @@
       {
         "word": "if the shoe fits, wear it",
         "partOfSpeech": "idiom",
-        "enDefinition": "Used to suggest that someone should accept a criticism if it applies to them.",
-        "ptDefinition": "Se a carapuça serviu, vista-a. Usa-se quando uma crítica parece se aplicar à pessoa que a ouviu.",
+        "enDefinition": "used to suggest that someone should accept a criticism if it applies to them",
+        "ptDefinition": "se a carapuça serviu, vista-a; usa-se quando uma crítica parece se aplicar à pessoa que a ouviu",
         "examples": [
           {
-            "enExample": "‘Are you saying I always turn up late?’ ‘Well, if the showe fits, wear it.’",
-            "ptExample": "'Você está dizendo que eu sempre chego atrasado?' 'Bom, se a carapuça serviu, vista-a.'"
+            "enExample": "“Are you saying I always turn up late?” “Well, if the shoe fits, wear it.”",
+            "ptExample": "“Você está dizendo que eu sempre chego atrasado?” “Bom, se a carapuça serviu, vista-a.”"
+          },
+          {
+            "enExample": "Are you saying I’m impatient? If the shoe fits, wear it.",
+            "ptExample": "Você está dizendo que sou impaciente? Se a carapuça serve, vista-a."
           }
         ],
-        "seeAlso": ["if the cap fits, wear it (British English)"]
-      },
-      {
-        "word": "if the shoe fits, wear it",
-        "partOfSpeech": "idiom",
-        "enDefinition": "if a criticism or description applies to you, accept it",
-        "ptDefinition": "se uma crítica ou descrição se aplica a você, aceite-a",
-        "examples": [
-          { "enExample": "Are you saying I'm impatient? If the shoe fits, wear it.", "ptExample": "Você está dizendo que sou impaciente? Se a carapuça serve, vista-a." },
-          { "enExample": "I didn't mention anyone, but if the shoe fits...", "ptExample": "Eu não mencionei ninguém, mas se a carapuça serviu..." }
+        "seeAlso": [
+          "if the cap fits, wear it (British English)"
         ]
       },
       {
@@ -670,8 +833,14 @@
         "enDefinition": "the problem is not as serious as it seems",
         "ptDefinition": "o problema não é tão grave quanto parece",
         "examples": [
-          { "enExample": "You made a mistake, but it's not the end of the world.", "ptExample": "Você cometeu um erro, mas não é o fim do mundo." },
-          { "enExample": "If we miss this bus, it's not the end of the world.", "ptExample": "Se perdermos este ônibus, não será o fim do mundo." }
+          {
+            "enExample": "You made a mistake, but it's not the end of the world.",
+            "ptExample": "Você cometeu um erro, mas não é o fim do mundo."
+          },
+          {
+            "enExample": "If we miss this bus, it's not the end of the world.",
+            "ptExample": "Se perdermos este ônibus, não será o fim do mundo."
+          }
         ]
       }
     ]
@@ -705,21 +874,37 @@
         "ptDefinition": "Chefe direto ou superior imediato."
       }
     ]
-  }
-,
+  },
   {
     "definitions": [
-      { "word": "issues", "partOfSpeech": "noun", "enDefinition": "Problems or matters that need to be discussed.", "ptDefinition": "Problemas ou assuntos que precisam ser discutidos." }
+      {
+        "word": "issues",
+        "partOfSpeech": "noun",
+        "enDefinition": "Problems or matters that need to be discussed.",
+        "ptDefinition": "Problemas ou assuntos que precisam ser discutidos."
+      }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "infighting", "partOfSpeech": "noun", "enDefinition": "Conflict or competition between people in the same group.", "ptDefinition": "Conflito ou competição entre pessoas do mesmo grupo." }
-  ] }
-,
-  { "definitions": [
-    { "word": "iron out", "partOfSpeech": "phrasal verb", "enDefinition": "To resolve problems or details through discussion.", "ptDefinition": "Resolver problemas ou detalhes por meio de discussão." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "infighting",
+        "partOfSpeech": "noun",
+        "enDefinition": "Conflict or competition between people in the same group.",
+        "ptDefinition": "Conflito ou competição entre pessoas do mesmo grupo."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "iron out",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "To resolve problems or details through discussion.",
+        "ptDefinition": "Resolver problemas ou detalhes por meio de discussão."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -777,6 +962,63 @@
       {
         "word": "I'll say",
         "enDefinition": "Yes, definitely!"
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "I",
+        "phonetics": "/aɪ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the person who is speaking or writing",
+        "ptDefinition": "eu",
+        "examples": [
+          {
+            "enExample": "I work in a small office near the station.",
+            "ptExample": "Eu trabalho num escritório pequeno perto da estação."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "me",
+          "my",
+          "you"
+        ],
+        "notes": [
+          {
+            "enNote": "I is always written with a capital letter, even in the middle of a sentence.",
+            "ptNote": "I é sempre escrito com maiúscula, mesmo no meio da frase."
+          }
+        ]
+      },
+      {
+        "word": "Internet",
+        "phonetics": "/ˈɪn.t̬ɚ.net/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the worldwide system that connects computers and lets people share information",
+        "ptDefinition": "internet",
+        "examples": [
+          {
+            "enExample": "I looked up the address on the Internet.",
+            "ptExample": "Eu procurei o endereço na internet."
+          }
+        ],
+        "synonyms": [
+          "the net",
+          "the web"
+        ],
+        "seeAlso": [
+          "website",
+          "online",
+          "email"
+        ],
+        "notes": [
+          {
+            "enNote": "American English usually writes Internet with a capital I, while Portuguese writes internet in lowercase.",
+            "ptNote": "O inglês americano costuma escrever Internet com I maiúsculo, enquanto o português escreve internet em minúscula."
+          }
+        ]
       }
     ]
   }

@@ -24,17 +24,6 @@
         "enDefinition": "very large and powerful competitors that dominate a market"
       },
       {
-        "word": "a",
-        "partOfSpeech": "expression",
-        "ptDefinition": "um; uma",
-        "examples": [
-          {
-            "enExample": "It’s not surprising that Jim was surrounded by women at his high school reunion. He’s always been a ladies’ man."
-          }
-        ],
-        "enDefinition": "indefinite article used before a singular noun"
-      },
-      {
         "word": "a feather in Rita’s cap",
         "partOfSpeech": "expression",
         "ptDefinition": "uma conquista da qual Rita pode se orgulhar",
@@ -618,15 +607,15 @@
         "enDefinition": "faithful to one particular brand"
       },
       {
-        "word": "bread and",
+        "word": "bread and butter",
         "partOfSpeech": "expression",
-        "ptDefinition": "pão e",
+        "ptDefinition": "ganha-pão; principal fonte de renda",
         "examples": [
           {
-            "enExample": "You can’t blame her for not wanting to sell her recipes. Those recipes are her bread and butter."
+            "enExample": "We do sell greeting cards and magazines in our bookstore, but books are still our bread and butter."
           }
         ],
-        "enDefinition": "part of bread and butter, meaning a main source of income"
+        "enDefinition": "a main source of income"
       },
       {
         "word": "break my date",
@@ -682,17 +671,6 @@
           }
         ],
         "enDefinition": "watching and pressuring me constantly"
-      },
-      {
-        "word": "bridge",
-        "partOfSpeech": "expression",
-        "ptDefinition": "não movem moinhos",
-        "examples": [
-          {
-            "enExample": "I’ve had some disagreements with my brother-in-law over the years, but that’s all water under the bridge. These days, we get along great."
-          }
-        ],
-        "enDefinition": "part of water under the bridge, meaning a past problem that no longer matters"
       },
       {
         "word": "broke my date",
@@ -761,17 +739,6 @@
         "enDefinition": "a person who interferes in other people’s private matters"
       },
       {
-        "word": "butter",
-        "partOfSpeech": "expression",
-        "ptDefinition": "manteiga",
-        "examples": [
-          {
-            "enExample": "You can’t blame her for not wanting to sell her recipes. Those recipes are her bread and butter."
-          }
-        ],
-        "enDefinition": "part of bread and butter, meaning a main source of income"
-      },
-      {
         "word": "buzz out there",
         "partOfSpeech": "expression",
         "ptDefinition": "interesse e comentários em circulação",
@@ -792,28 +759,6 @@
           }
         ],
         "enDefinition": "by a great amount"
-      },
-      {
-        "word": "by crook",
-        "partOfSpeech": "expression",
-        "ptDefinition": "por outro; até por meios desonestos",
-        "examples": [
-          {
-            "enExample": "Call her back and see what else she can tell us. We need to get this information by hook or by crook."
-          }
-        ],
-        "enDefinition": "by dishonest means, in the phrase by hook or by crook"
-      },
-      {
-        "word": "by hook or",
-        "partOfSpeech": "expression",
-        "ptDefinition": "por um meio ou",
-        "examples": [
-          {
-            "enExample": "Call her back and see what else she can tell us. We need to get this information by hook or by crook."
-          }
-        ],
-        "enDefinition": "by any possible means, in the phrase by hook or by crook"
       },
       {
         "word": "by hook or by crook",
@@ -858,17 +803,6 @@
           }
         ],
         "enDefinition": "cannot stop looking at her because she is attractive"
-      },
-      {
-        "word": "cards",
-        "partOfSpeech": "expression",
-        "ptDefinition": "planos; possibilidades",
-        "examples": [
-          {
-            "enExample": "I wish we could bring Madame Chu back to California with us, but that’s probably not in the cards."
-          }
-        ],
-        "enDefinition": "possibilities or plans, as in not in the cards"
       },
       {
         "word": "careless",
@@ -1643,7 +1577,7 @@
       {
         "word": "doesn’t belong",
         "partOfSpeech": "expression",
-        "ptDefinition": "não deve",
+        "ptDefinition": "não pertence; não é apropriado",
         "examples": [
           {
             "enExample": "Tara’s mother-in-law keeps telling her how to raise her kids. She’s always sticking her nose where it doesn’t belong."
@@ -1982,17 +1916,6 @@
         "enDefinition": "decorated with a raised design pressed into the surface"
       },
       {
-        "word": "empty-",
-        "partOfSpeech": "expression",
-        "ptDefinition": "de mãos",
-        "examples": [
-          {
-            "enExample": "Well, we have to get her to fork over the recipes. We can’t return to the office empty- handed."
-          }
-        ],
-        "enDefinition": "with nothing in your hands, having brought nothing"
-      },
-      {
         "word": "empty-handed",
         "partOfSpeech": "expression",
         "ptDefinition": "de mãos vazias",
@@ -2090,17 +2013,6 @@
             "enExample": "The FDA reviewed the new drug."
           }
         ]
-      },
-      {
-        "word": "feather in",
-        "partOfSpeech": "expression",
-        "ptDefinition": "uma conquista",
-        "examples": [
-          {
-            "enExample": "Yes, Madame Chu’s dumplings are flying off the shelves! Their success is a real feather in your cap."
-          }
-        ],
-        "enDefinition": "an achievement that brings credit and pride"
       },
       {
         "word": "fiddled with",
@@ -2479,7 +2391,7 @@
       {
         "word": "get on",
         "partOfSpeech": "expression",
-        "ptDefinition": "ficar; entrar em",
+        "ptDefinition": "cair no desagrado de alguém; ficar mal com alguém",
         "examples": [
           {
             "enExample": "Please don’t tell him I told you! He didn’t see me at the restaurant. I don’t want to get on his bad side."
@@ -2939,17 +2851,6 @@
         "enDefinition": "obtained exclusive news or inside details"
       },
       {
-        "word": "got up",
-        "partOfSpeech": "expression",
-        "ptDefinition": "conseguiu",
-        "examples": [
-          {
-            "enExample": "Our president says he’s going to surprise us at the holiday party this year. I wonder what he’s got up his sleeve!"
-          }
-        ],
-        "enDefinition": "has secretly planned something to surprise others"
-      },
-      {
         "word": "got your number",
         "partOfSpeech": "expression",
         "ptDefinition": "percebeu suas intenções; sabe como você é",
@@ -3159,17 +3060,6 @@
         "enDefinition": "is strongly attracted to someone romantically"
       },
       {
-        "word": "has up",
-        "partOfSpeech": "expression",
-        "ptDefinition": "tem algo",
-        "examples": [
-          {
-            "enExample": "Let’s go buy some frozen dinners from Fu Dong so we can see what Grand Foods has up their sleeve."
-          }
-        ],
-        "enDefinition": "keeps something secret planned and ready"
-      },
-      {
         "word": "have a change of heart",
         "partOfSpeech": "expression",
         "ptDefinition": "mudar de ideia",
@@ -3201,17 +3091,6 @@
           }
         ],
         "enDefinition": "can spoil the fun and lower everyone’s mood"
-      },
-      {
-        "word": "He must’ve woken up on the wrong side of the",
-        "partOfSpeech": "expression",
-        "ptDefinition": "Ele deve ter acordado de mau humor",
-        "examples": [
-          {
-            "enExample": "Larry just came in my office and started yelling at me. He must’ve woken up on the wrong side of the bed."
-          }
-        ],
-        "enDefinition": "must have started the day in a bad mood"
       },
       {
         "word": "He’s booked solid",
@@ -3278,17 +3157,6 @@
           }
         ],
         "enDefinition": "extra fat around someone’s waist"
-      },
-      {
-        "word": "his sleeve",
-        "partOfSpeech": "expression",
-        "ptDefinition": "na manga dele",
-        "examples": [
-          {
-            "enExample": "Our president says he’s going to surprise us at the holiday party this year. I wonder what he’s got up his sleeve!"
-          }
-        ],
-        "enDefinition": "the hidden place where someone keeps surprise plans, in an idiom"
       },
       {
         "word": "hit a snag",
@@ -3652,17 +3520,6 @@
           }
         ],
         "enDefinition": "holding discussions in order to reach an agreement"
-      },
-      {
-        "word": "in the",
-        "partOfSpeech": "expression",
-        "ptDefinition": "no; na",
-        "examples": [
-          {
-            "enExample": "I wish we could bring Madame Chu back to California with us, but that’s probably not in the cards."
-          }
-        ],
-        "enDefinition": "part of fixed phrases such as in the cards, meaning likely to happen"
       },
       {
         "word": "in the doghouse with",
@@ -4666,17 +4523,6 @@
         "enDefinition": "used to say something is private and not your concern"
       },
       {
-        "word": "not",
-        "partOfSpeech": "expression",
-        "ptDefinition": "não",
-        "examples": [
-          {
-            "enExample": "Well, it’s not going to break the bank."
-          }
-        ],
-        "enDefinition": "used to make a word or statement negative"
-      },
-      {
         "word": "Not a chance",
         "partOfSpeech": "expression",
         "ptDefinition": "de jeito nenhum!",
@@ -4785,17 +4631,6 @@
           }
         ],
         "enDefinition": "leaving for or heading towards a place"
-      },
-      {
-        "word": "on",
-        "partOfSpeech": "expression",
-        "ptDefinition": "disso",
-        "examples": [
-          {
-            "enExample": "We have a proposal for you. Instead of slaving away here day in, day out, you could cash in on your delicious dumplings."
-          }
-        ],
-        "enDefinition": "used after a verb to name the thing involved, as in cash in on"
       },
       {
         "word": "on my case",
@@ -4919,17 +4754,6 @@
         "enDefinition": "certain to happen soon"
       },
       {
-        "word": "open a can of",
-        "partOfSpeech": "expression",
-        "ptDefinition": "abrir uma lata de",
-        "examples": [
-          {
-            "enExample": "She’s off her rocker, and I think she still has the hots for me. I don’t want to open a can of worms!"
-          }
-        ],
-        "enDefinition": "to start a great deal of trouble"
-      },
-      {
         "word": "org chart",
         "partOfSpeech": "expression",
         "ptDefinition": "organograma",
@@ -4939,17 +4763,6 @@
           }
         ],
         "enDefinition": "a diagram showing a company’s structure and roles"
-      },
-      {
-        "word": "our bread and butter",
-        "partOfSpeech": "expression",
-        "ptDefinition": "nosso ganha-pão",
-        "examples": [
-          {
-            "enExample": "We do sell greeting cards and magazines in our bookstore, but books are still our bread and butter."
-          }
-        ],
-        "enDefinition": "our main source of income"
       },
       {
         "word": "ousted",
@@ -5214,17 +5027,6 @@
           }
         ],
         "enDefinition": "paying the bill for everyone"
-      },
-      {
-        "word": "picture",
-        "partOfSpeech": "expression",
-        "ptDefinition": "situação geral",
-        "examples": [
-          {
-            "enExample": "Everybody’s feeling the pinch in this downturn. I know it’s not a pretty picture out there."
-          }
-        ],
-        "enDefinition": "the overall situation as it appears"
       },
       {
         "word": "piece of the pie",
@@ -6041,17 +5843,6 @@
         "enDefinition": "show something to someone to get their opinion"
       },
       {
-        "word": "run-of-",
-        "partOfSpeech": "expression",
-        "ptDefinition": "comum; sem nada especial",
-        "examples": [
-          {
-            "enExample": "Maybe all the dumplings in China are this delicious. Maybe Madame Chu’s are just run-of- the-mill Chinese dumplings."
-          }
-        ],
-        "enDefinition": "ordinary and not special"
-      },
-      {
         "word": "run-of-the-mill",
         "partOfSpeech": "expression",
         "ptDefinition": "comum; corriqueiro",
@@ -6613,17 +6404,6 @@
         "enDefinition": "take on too many things at once"
       },
       {
-        "word": "spreading ourselves too",
-        "partOfSpeech": "expression",
-        "ptDefinition": "assumindo tarefas demais",
-        "examples": [
-          {
-            "enExample": "Let’s wait until next year to expand our business into Russia. I’m afraid we’re spreading ourselves too thin right now."
-          }
-        ],
-        "enDefinition": "taking on too many tasks at once"
-      },
-      {
         "word": "stabbed me in the back",
         "partOfSpeech": "expression",
         "ptDefinition": "me traiu",
@@ -6820,17 +6600,6 @@
           }
         ],
         "enDefinition": "surprise at how expensive something is"
-      },
-      {
-        "word": "sticking her nose where it",
-        "partOfSpeech": "expression",
-        "ptDefinition": "metendo o nariz onde",
-        "examples": [
-          {
-            "enExample": "Tara’s mother-in-law keeps telling her how to raise her kids. She’s always sticking her nose where it doesn’t belong."
-          }
-        ],
-        "enDefinition": "interfering in things that are not her business"
       },
       {
         "word": "sticking to my guns",
@@ -7152,17 +6921,6 @@
         "enDefinition": "buyers who know and use technology well"
       },
       {
-        "word": "that",
-        "partOfSpeech": "expression",
-        "ptDefinition": "disso",
-        "examples": [
-          {
-            "enExample": "Right. We also need more information on what Grand Foods is planning. Mark, get right on that!"
-          }
-        ],
-        "enDefinition": "that matter or task just mentioned"
-      },
-      {
         "word": "That makes my blood boil",
         "partOfSpeech": "expression",
         "ptDefinition": "isso me deixa furioso!",
@@ -7172,28 +6930,6 @@
           }
         ],
         "enDefinition": "that makes me extremely angry"
-      },
-      {
-        "word": "That’s the $64,000 question",
-        "partOfSpeech": "expression",
-        "ptDefinition": "essa é a grande questão",
-        "examples": [
-          {
-            "enExample": "When will the economy improve? That’s the $64,000 question."
-          }
-        ],
-        "enDefinition": "that is the big question that nobody can answer"
-      },
-      {
-        "word": "that’s the furthest thing from my mind",
-        "partOfSpeech": "expression",
-        "ptDefinition": "isso é a última coisa em que estou pensando",
-        "examples": [
-          {
-            "enExample": "No, that’s the furthest thing from my mind!"
-          }
-        ],
-        "enDefinition": "not giving that any thought at all"
       },
       {
         "word": "That’s not going to cut it",
@@ -7216,6 +6952,28 @@
           }
         ],
         "enDefinition": "that kind of behaviour is typical of him"
+      },
+      {
+        "word": "That’s the $64,000 question",
+        "partOfSpeech": "expression",
+        "ptDefinition": "essa é a grande questão",
+        "examples": [
+          {
+            "enExample": "When will the economy improve? That’s the $64,000 question."
+          }
+        ],
+        "enDefinition": "that is the big question that nobody can answer"
+      },
+      {
+        "word": "that’s the furthest thing from my mind",
+        "partOfSpeech": "expression",
+        "ptDefinition": "isso é a última coisa em que estou pensando",
+        "examples": [
+          {
+            "enExample": "No, that’s the furthest thing from my mind!"
+          }
+        ],
+        "enDefinition": "not giving that any thought at all"
       },
       {
         "word": "The ball’s in your court",
@@ -7264,7 +7022,7 @@
       {
         "word": "the picture",
         "partOfSpeech": "expression",
-        "ptDefinition": "entende a situação",
+        "ptDefinition": "a situação geral; o quadro geral",
         "examples": [
           {
             "enExample": "To make a long story short, I’ve dated a lot of losers* lately: stuffed shirts, two-timers — you get the picture."
@@ -7284,28 +7042,6 @@
         "enDefinition": "financial hardship caused by a shortage of money"
       },
       {
-        "word": "the-mill",
-        "partOfSpeech": "expression",
-        "ptDefinition": "comum",
-        "examples": [
-          {
-            "enExample": "Maybe all the dumplings in China are this delicious. Maybe Madame Chu’s are just run-of- the-mill Chinese dumplings."
-          }
-        ],
-        "enDefinition": "ordinary and not special in any way"
-      },
-      {
-        "word": "their sleeve",
-        "partOfSpeech": "expression",
-        "ptDefinition": "na manga",
-        "examples": [
-          {
-            "enExample": "Let’s go buy some frozen dinners from Fu Dong so we can see what Grand Foods has up their sleeve."
-          }
-        ],
-        "enDefinition": "hidden plans or tricks kept ready to use"
-      },
-      {
         "word": "thick skin",
         "partOfSpeech": "expression",
         "ptDefinition": "resistência a críticas",
@@ -7315,17 +7051,6 @@
           }
         ],
         "enDefinition": "the ability to accept criticism without getting upset"
-      },
-      {
-        "word": "thin",
-        "partOfSpeech": "expression",
-        "ptDefinition": "e sem foco",
-        "examples": [
-          {
-            "enExample": "Let’s wait until next year to expand our business into Russia. I’m afraid we’re spreading ourselves too thin right now."
-          }
-        ],
-        "enDefinition": "spread with too little time or effort for each thing"
       },
       {
         "word": "This is not in my job description",
@@ -7988,17 +7713,6 @@
         "enDefinition": "being careful not to gain weight"
       },
       {
-        "word": "water under the",
-        "partOfSpeech": "expression",
-        "ptDefinition": "águas passadas",
-        "examples": [
-          {
-            "enExample": "I’ve had some disagreements with my brother-in-law over the years, but that’s all water under the bridge. These days, we get along great."
-          }
-        ],
-        "enDefinition": "something in the past that no longer matters"
-      },
-      {
         "word": "water under the bridge",
         "partOfSpeech": "expression",
         "ptDefinition": "assunto do passado",
@@ -8142,17 +7856,6 @@
         "enDefinition": "to have a very good effect"
       },
       {
-        "word": "worms",
-        "partOfSpeech": "expression",
-        "ptDefinition": "problemas difíceis de resolver",
-        "examples": [
-          {
-            "enExample": "She’s off her rocker, and I think she still has the hots for me. I don’t want to open a can of worms!"
-          }
-        ],
-        "enDefinition": "difficult problems that are hard to solve"
-      },
-      {
         "word": "write-off",
         "partOfSpeech": "expression",
         "ptDefinition": "baixa contábil",
@@ -8162,28 +7865,6 @@
           }
         ],
         "enDefinition": "an official record of a loss or worthless asset"
-      },
-      {
-        "word": "yet",
-        "partOfSpeech": "expression",
-        "ptDefinition": "ainda; porém",
-        "examples": [
-          {
-            "enExample": "Our best salesperson just announced he’s leaving the company, but let’s not push the panic button yet."
-          }
-        ],
-        "enDefinition": "up to now, used mainly in negative sentences"
-      },
-      {
-        "word": "you get",
-        "partOfSpeech": "expression",
-        "ptDefinition": "você entende",
-        "examples": [
-          {
-            "enExample": "To make a long story short, I’ve dated a lot of losers* lately: stuffed shirts, two-timers — you get the picture."
-          }
-        ],
-        "enDefinition": "you understand what is being described"
       },
       {
         "word": "You must be pulling my leg",
@@ -8217,17 +7898,6 @@
           }
         ],
         "enDefinition": "a younger group of customers"
-      },
-      {
-        "word": "your cap",
-        "partOfSpeech": "expression",
-        "ptDefinition": "para se orgulhar",
-        "examples": [
-          {
-            "enExample": "Yes, Madame Chu’s dumplings are flying off the shelves! Their success is a real feather in your cap."
-          }
-        ],
-        "enDefinition": "a personal achievement you can be proud of"
       },
       {
         "word": "your sales target",

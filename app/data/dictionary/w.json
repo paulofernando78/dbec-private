@@ -16,9 +16,16 @@
             "ptExample": "Você parece preocupado. O que houve?"
           }
         ],
-        "synonyms": ["what’s going on", "how’s it going", "what’s new"],
+        "synonyms": [
+          "what’s going on",
+          "how’s it going",
+          "what’s new"
+        ],
         "antonyms": [],
-        "seeAlso": ["how’s it going", "what’s going on"],
+        "seeAlso": [
+          "how’s it going",
+          "what’s going on"
+        ],
         "notes": [
           {
             "enNote": "Very common in informal spoken English as a casual greeting or to ask what is happening.",
@@ -41,9 +48,20 @@
             "ptExample": "Ele fez um comentário sarcástico durante a reunião."
           }
         ],
-        "synonyms": ["smart-aleck", "know-it-all", "smartass"],
-        "antonyms": ["humble person", "respectful person"],
-        "seeAlso": ["smart-aleck", "know-it-all", "sarcastic"],
+        "synonyms": [
+          "smart-aleck",
+          "know-it-all",
+          "smartass"
+        ],
+        "antonyms": [
+          "humble person",
+          "respectful person"
+        ],
+        "seeAlso": [
+          "smart-aleck",
+          "know-it-all",
+          "sarcastic"
+        ],
         "notes": [
           {
             "enNote": "Usually used negatively to criticize someone who is sarcastic or shows off their knowledge.",
@@ -66,9 +84,21 @@
             "ptExample": "Você acha que ela vai concordar com isso? Nunca!"
           }
         ],
-        "synonyms": ["never", "no chance", "not in a million years"],
-        "antonyms": ["definitely", "for sure", "certainly"],
-        "seeAlso": ["not a chance", "over my dead body", "in your dreams"],
+        "synonyms": [
+          "never",
+          "no chance",
+          "not in a million years"
+        ],
+        "antonyms": [
+          "definitely",
+          "for sure",
+          "certainly"
+        ],
+        "seeAlso": [
+          "not a chance",
+          "over my dead body",
+          "in your dreams"
+        ],
         "notes": [
           {
             "enNote": "Very informal and often humorous. Common in spoken English to express strong disbelief.",
@@ -104,7 +134,7 @@
       },
       {
         "word": "waiver",
-        "phonetics": "US /ˈweɪ.vɚ/, UK /ˈweɪ.vər",
+        "phonetics": "/ˈweɪ.vɚ/ (US), /ˈweɪ.vər/ (UK)",
         "partOfSpeech": "noun",
         "enDefinition": "An official decision stating that a rule, requirement, or right can be ignored or not applied.",
         "ptDefinition": "dispensa oficial que permite não seguir uma regra, requisito ou obrigação; renúncia, declaração de renúncia",
@@ -148,9 +178,23 @@
             "ptExample": "O guarda ficou de vigia a noite toda."
           }
         ],
-        "synonyms": ["observe", "monitor", "look at", "timepiece"],
-        "antonyms": ["ignore", "neglect", "overlook"],
-        "seeAlso": ["look", "see", "view", "clock"],
+        "synonyms": [
+          "observe",
+          "monitor",
+          "look at",
+          "timepiece"
+        ],
+        "antonyms": [
+          "ignore",
+          "neglect",
+          "overlook"
+        ],
+        "seeAlso": [
+          "look",
+          "see",
+          "view",
+          "clock"
+        ],
         "notes": [
           {
             "enNote": "As a verb, 'watch' often implies paying close attention for a period of time. As a noun, it refers to a device for telling time or the act of keeping guard.",
@@ -181,8 +225,12 @@
             "alt": "A picture of a whale"
           }
         ],
-        "synonyms": ["cetacean, leviathan"],
-        "seeAlso": ["dolphin, porpoise"],
+        "synonyms": [
+          "cetacean, leviathan"
+        ],
+        "seeAlso": [
+          "dolphin, porpoise"
+        ],
         "notes": [
           {
             "enNote": "Whales are among the largest animals on Earth and include species such as the blue whale and humpback whale",
@@ -205,9 +253,20 @@
             "ptExample": "Como mãe, ela exerce muitos papéis: cozinheira, professora, enfermeira e outros."
           }
         ],
-        "synonyms": ["multitask", "juggle roles", "be versatile"],
-        "antonyms": ["specialize", "focus on one role"],
-        "seeAlso": ["jack of all trades", "multitasking", "versatile"],
+        "synonyms": [
+          "multitask",
+          "juggle roles",
+          "be versatile"
+        ],
+        "antonyms": [
+          "specialize",
+          "focus on one role"
+        ],
+        "seeAlso": [
+          "jack of all trades",
+          "multitasking",
+          "versatile"
+        ],
         "notes": [
           {
             "enNote": "This idiom is commonly used in workplaces or situations where people must handle a variety of tasks.",
@@ -231,9 +290,22 @@
             "ptExample": "Cuidado com lobos em pele de cordeiro ao fazer negócios."
           }
         ],
-        "synonyms": ["deceiver", "impostor", "pretender", "fraud"],
-        "antonyms": ["honest person", "straightforward", "genuine"],
-        "seeAlso": ["snake in the grass", "double-faced", "two-faced"],
+        "synonyms": [
+          "deceiver",
+          "impostor",
+          "pretender",
+          "fraud"
+        ],
+        "antonyms": [
+          "honest person",
+          "straightforward",
+          "genuine"
+        ],
+        "seeAlso": [
+          "snake in the grass",
+          "double-faced",
+          "two-faced"
+        ],
         "notes": [
           {
             "enNote": "This idiom comes from an ancient fable and is often used to warn against people who are not what they seem.",
@@ -265,8 +337,12 @@
             "ptExample": "A empresa de software lançou uma atualização para corrigir o bug de segurança."
           }
         ],
-        "synonyms": ["mend, repair, fix, piece, area"],
-        "antonyms": ["tear, damage, break"],
+        "synonyms": [
+          "mend, repair, fix, piece, area"
+        ],
+        "antonyms": [
+          "tear, damage, break"
+        ],
         "seeAlso": "mend, fix, repair",
         "notes": [
           {
@@ -299,8 +375,12 @@
             "ptExample": "Às vezes gosto de passear pela floresta para clarear a mente."
           }
         ],
-        "synonyms": ["roam, drift, meander, stray"],
-        "antonyms": ["stay, remain, focus"],
+        "synonyms": [
+          "roam, drift, meander, stray"
+        ],
+        "antonyms": [
+          "stay, remain, focus"
+        ],
         "seeAlso": "roam, drift, meander",
         "notes": [
           {
@@ -329,8 +409,12 @@
             "ptExample": "Assisti a um walkthrough do jogo no YouTube para descobrir como derrotar o chefe final."
           }
         ],
-        "synonyms": ["guide, tutorial, rehearsal, run-through, demonstration"],
-        "seeAlso": ["walk somebody through, tutorial, run-through, demo"],
+        "synonyms": [
+          "guide, tutorial, rehearsal, run-through, demonstration"
+        ],
+        "seeAlso": [
+          "walk somebody through, tutorial, run-through, demo"
+        ],
         "notes": [
           {
             "enNote": "Common in video games, where 'walkthroughs' explain how to complete levels or challenges.",
@@ -362,8 +446,12 @@
             "ptExample": "Ele a orientou passo a passo sobre o contrato antes que ela o assinasse."
           }
         ],
-        "synonyms": ["guide, explain, demonstrate, instruct"],
-        "antonyms": ["confuse, mislead"],
+        "synonyms": [
+          "guide, explain, demonstrate, instruct"
+        ],
+        "antonyms": [
+          "confuse, mislead"
+        ],
         "seeAlso": "talk someone through, show someone the ropes, go over",
         "notes": [
           {
@@ -392,8 +480,12 @@
             "ptExample": "Eles acharam a experiência válida apesar das dificuldades."
           }
         ],
-        "synonyms": ["valuable, rewarding, beneficial, profitable"],
-        "antonyms": ["worthless, pointless, futile"],
+        "synonyms": [
+          "valuable, rewarding, beneficial, profitable"
+        ],
+        "antonyms": [
+          "worthless, pointless, futile"
+        ],
         "seeAlso": "while, worthwhile investment",
         "notes": [
           {
@@ -422,8 +514,12 @@
             "ptExample": "Ele passou a tarde ouvindo música."
           }
         ],
-        "synonyms": ["during, although, whereas, time, moment"],
-        "seeAlso": ["meanwhile, worthwhile, awhile"],
+        "synonyms": [
+          "during, although, whereas, time, moment"
+        ],
+        "seeAlso": [
+          "meanwhile, worthwhile, awhile"
+        ],
         "notes": [
           {
             "enNote": "‘While’ as a conjunction is very common in both spoken and written English. The noun form usually appears with 'a' (e.g., 'a while').",
@@ -447,9 +543,15 @@
             "ptExample": "Histórias sobre bruxas e sua magia vêm sendo contadas há séculos."
           }
         ],
-        "synonyms": ["sorceress, enchantress, hag"],
-        "antonyms": ["priestess, fairy"],
-        "seeAlso": ["sorcerer, wizard"]
+        "synonyms": [
+          "sorceress, enchantress, hag"
+        ],
+        "antonyms": [
+          "priestess, fairy"
+        ],
+        "seeAlso": [
+          "sorcerer, wizard"
+        ]
       },
       {
         "word": "weigh another offer",
@@ -467,12 +569,25 @@
           }
         ],
         "synonyms": [
-          ["consider another proposal"],
-          ["evaluate alternative offer"],
-          ["review options"]
+          [
+            "consider another proposal"
+          ],
+          [
+            "evaluate alternative offer"
+          ],
+          [
+            "review options"
+          ]
         ],
-        "antonyms": ["accept immediately", "ignore alternatives"],
-        "seeAlso": ["consider", "evaluate", "compare offers"],
+        "antonyms": [
+          "accept immediately",
+          "ignore alternatives"
+        ],
+        "seeAlso": [
+          "consider",
+          "evaluate",
+          "compare offers"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business and job negotiation contexts.",
@@ -495,9 +610,20 @@
             "ptExample": "O gerente percebeu que o trabalho dela havia piorado nos últimos meses."
           }
         ],
-        "synonyms": ["decline in performance", "drop in quality", "slack off"],
-        "antonyms": ["improve", "excel", "perform well"],
-        "seeAlso": ["fall behind", "lose focus"],
+        "synonyms": [
+          "decline in performance",
+          "drop in quality",
+          "slack off"
+        ],
+        "antonyms": [
+          "improve",
+          "excel",
+          "perform well"
+        ],
+        "seeAlso": [
+          "fall behind",
+          "lose focus"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in workplace evaluations or feedback.",
@@ -520,9 +646,15 @@
             "ptExample": "Ela estava indisposta e não pôde ir trabalhar."
           }
         ],
-        "synonyms": ["ill, sick, unwell"],
-        "antonyms": ["healthy, well, fit"],
-        "seeAlso": ["feeling off, out of sorts"],
+        "synonyms": [
+          "ill, sick, unwell"
+        ],
+        "antonyms": [
+          "healthy, well, fit"
+        ],
+        "seeAlso": [
+          "feeling off, out of sorts"
+        ],
         "notes": [
           {
             "enNote": "Common informal expression to describe mild illness.",
@@ -532,7 +664,7 @@
       },
       {
         "word": "wiped out",
-        "phonetics": "waɪpt aʊt",
+        "phonetics": "/waɪpt aʊt/",
         "partOfSpeech": "adjective / phrasal verb",
         "enDefinition": "extremely tired or exhausted; completely destroyed or defeated",
         "ptDefinition": "extremamente cansado ou exausto; completamente destruído ou derrotado",
@@ -546,9 +678,15 @@
             "ptExample": "Os lucros da empresa foram completamente eliminados pela recente crise."
           }
         ],
-        "synonyms": ["exhausted, drained, defeated"],
-        "antonyms": ["energized, refreshed, victorious"],
-        "seeAlso": ["burned out, worn out"],
+        "synonyms": [
+          "exhausted, drained, defeated"
+        ],
+        "antonyms": [
+          "energized, refreshed, victorious"
+        ],
+        "seeAlso": [
+          "burned out, worn out"
+        ],
         "notes": [
           {
             "enNote": "Used informally to express extreme fatigue or total loss.",
@@ -601,8 +739,15 @@
           "what's up?",
           "what's the matter?"
         ],
-        "antonyms": ["all is clear", "everything is fine"],
-        "seeAlso": ["what's up?", "what gives?", "what's the story?"],
+        "antonyms": [
+          "all is clear",
+          "everything is fine"
+        ],
+        "seeAlso": [
+          "what's up?",
+          "what gives?",
+          "what's the story?"
+        ],
         "notes": [
           {
             "enNote": "This phrase is informal and commonly used in conversational English to seek clarification or express surprise.",
@@ -625,9 +770,21 @@
             "ptExample": "Ela lavou as mãos do projeto depois que ele se tornou muito complicado."
           }
         ],
-        "synonyms": ["disown", "disassociate", "abandon"],
-        "antonyms": ["engage", "involve", "commit"],
-        "seeAlso": ["cut ties", "walk away", "step back"],
+        "synonyms": [
+          "disown",
+          "disassociate",
+          "abandon"
+        ],
+        "antonyms": [
+          "engage",
+          "involve",
+          "commit"
+        ],
+        "seeAlso": [
+          "cut ties",
+          "walk away",
+          "step back"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used when someone wants to distance themselves from a problematic or controversial situation.",
@@ -651,9 +808,20 @@
             "ptExample": "Ela decidiu entrar na conversa com sua própria perspectiva."
           }
         ],
-        "synonyms": ["contribute", "participate", "comment"],
-        "antonyms": ["stay silent", "withhold opinion"],
-        "seeAlso": ["chime in", "join in", "speak up"],
+        "synonyms": [
+          "contribute",
+          "participate",
+          "comment"
+        ],
+        "antonyms": [
+          "stay silent",
+          "withhold opinion"
+        ],
+        "seeAlso": [
+          "chime in",
+          "join in",
+          "speak up"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used in contexts where someone is asked to provide their input or opinion on a matter.",
@@ -677,9 +845,20 @@
             "ptExample": "Ele escreveu uma carta para seu amigo."
           }
         ],
-        "synonyms": ["compose", "inscribe", "pen"],
-        "antonyms": ["erase", "delete"],
-        "seeAlso": ["scribble", "note", "record"],
+        "synonyms": [
+          "compose",
+          "inscribe",
+          "pen"
+        ],
+        "antonyms": [
+          "erase",
+          "delete"
+        ],
+        "seeAlso": [
+          "scribble",
+          "note",
+          "record"
+        ],
         "notes": [
           {
             "enNote": "The act of writing can be both a physical and a creative process.",
@@ -703,9 +882,20 @@
             "ptExample": "A escrita dele é muito clara e concisa."
           }
         ],
-        "synonyms": ["composing", "penning", "scribing"],
-        "antonyms": ["erasing", "deleting"],
-        "seeAlso": ["authoring", "drafting", "typing"],
+        "synonyms": [
+          "composing",
+          "penning",
+          "scribing"
+        ],
+        "antonyms": [
+          "erasing",
+          "deleting"
+        ],
+        "seeAlso": [
+          "authoring",
+          "drafting",
+          "typing"
+        ],
         "notes": [
           {
             "enNote": "Writing can be a form of communication, expression, and creativity.",
@@ -729,9 +919,21 @@
             "ptExample": "O trabalho dela como professora é muito gratificante."
           }
         ],
-        "synonyms": ["employment", "job", "task"],
-        "antonyms": ["leisure", "rest", "relaxation"],
-        "seeAlso": ["labor", "occupation", "profession"],
+        "synonyms": [
+          "employment",
+          "job",
+          "task"
+        ],
+        "antonyms": [
+          "leisure",
+          "rest",
+          "relaxation"
+        ],
+        "seeAlso": [
+          "labor",
+          "occupation",
+          "profession"
+        ],
         "notes": [
           {
             "enNote": "The term 'work' can refer to both the place where one is employed and the tasks one performs.",
@@ -755,9 +957,21 @@
             "ptExample": "Ele trabalhou a noite toda para terminar o relatório."
           }
         ],
-        "synonyms": ["labor", "toil", "perform"],
-        "antonyms": ["rest", "relax", "idle"],
-        "seeAlso": ["job", "task", "employment"],
+        "synonyms": [
+          "labor",
+          "toil",
+          "perform"
+        ],
+        "antonyms": [
+          "rest",
+          "relax",
+          "idle"
+        ],
+        "seeAlso": [
+          "job",
+          "task",
+          "employment"
+        ],
         "notes": [
           {
             "enNote": "The term 'work' can also be used as a noun to refer to a place of employment or the tasks one performs.",
@@ -792,15 +1006,28 @@
             "ptExample": "A ideia dela para reorganizar o departamento nunca funcionará na prática."
           }
         ],
-        "synonyms": ["succeed", "function", "achieve"],
-        "antonyms": ["fail", "flop", "break down"],
-        "seeAlso": ["operate", "perform", "execute"],
+        "synonyms": [
+          "succeed",
+          "function",
+          "achieve"
+        ],
+        "antonyms": [
+          "fail",
+          "flop",
+          "break down"
+        ],
+        "seeAlso": [
+          "operate",
+          "perform",
+          "execute"
+        ],
         "notes": [
           {
             "enNote": "In this context, 'work' means to achieve the desired result or to function as intended.",
             "ptNote": "Neste contexto, 'work' significa alcançar o resultado desejado ou funcionar como pretendido."
           }
-        ]
+        ],
+        "partOfSpeech": "verb"
       },
       {
         "word": "wacky",
@@ -818,9 +1045,20 @@
             "ptExample": "Seu senso de humor estranho sempre nos faz rir."
           }
         ],
-        "synonyms": ["zany", "quirky", "eccentric"],
-        "antonyms": ["normal", "conventional", "serious"],
-        "seeAlso": ["bizarre", "odd"],
+        "synonyms": [
+          "zany",
+          "quirky",
+          "eccentric"
+        ],
+        "antonyms": [
+          "normal",
+          "conventional",
+          "serious"
+        ],
+        "seeAlso": [
+          "bizarre",
+          "odd"
+        ],
         "notes": [
           {
             "enNote": "The term 'wacky' is often used in a light-hearted or affectionate way to describe someone or something that is unconventional or amusingly strange.",
@@ -844,9 +1082,20 @@
             "ptExample": "Ele fala inglês muito bem."
           }
         ],
-        "synonyms": ["successfully", "admirably", "excellently"],
-        "antonyms": ["badly", "poorly", "unsatisfactorily"],
-        "seeAlso": ["good", "fine"],
+        "synonyms": [
+          "successfully",
+          "admirably",
+          "excellently"
+        ],
+        "antonyms": [
+          "badly",
+          "poorly",
+          "unsatisfactorily"
+        ],
+        "seeAlso": [
+          "good",
+          "fine"
+        ],
         "notes": [
           {
             "enNote": "The word 'well' can also be used as an adjective, noun, interjection, and verb, depending on the context.",
@@ -869,9 +1118,19 @@
             "ptExample": "Ele tem trabalhado muito a semana toda para se destacar no trabalho."
           }
         ],
-        "synonyms": ["bust one's hump", "put in a lot of effort", "work hard"],
-        "antonyms": ["slack off", "take it easy"],
-        "seeAlso": ["burn the midnight oil", "break a sweat"],
+        "synonyms": [
+          "bust one's hump",
+          "put in a lot of effort",
+          "work hard"
+        ],
+        "antonyms": [
+          "slack off",
+          "take it easy"
+        ],
+        "seeAlso": [
+          "burn the midnight oil",
+          "break a sweat"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used informally to describe someone who is putting in a lot of effort, especially in a demanding or tiring task.",
@@ -894,7 +1153,11 @@
             "ptExample": "Com tantas tarefas na minha lista, não sei por onde começar."
           }
         ],
-        "synonyms": ["how to start", "where to start", "where do I even begin"],
+        "synonyms": [
+          "how to start",
+          "where to start",
+          "where do I even begin"
+        ],
         "antonyms": [
           "clear starting point",
           "easy beginning",
@@ -923,8 +1186,16 @@
             "ptExample": "A resposta indecisa do gerente à situação deixou a equipe insegura sobre os próximos passos."
           }
         ],
-        "synonyms": ["indecisive", "uncertain", "weak-willed"],
-        "antonyms": ["decisive", "strong-willed", "confident"],
+        "synonyms": [
+          "indecisive",
+          "uncertain",
+          "weak-willed"
+        ],
+        "antonyms": [
+          "decisive",
+          "strong-willed",
+          "confident"
+        ],
         "notes": [
           {
             "enNote": "This term is often used in a negative sense to describe someone who is unable to make firm decisions or take clear positions."
@@ -945,8 +1216,14 @@
             "ptExample": "O projeto está indo muito bem, então por que mexer no que já está funcionando?"
           }
         ],
-        "synonyms": ["don’t rock the boat"],
-        "antonyms": ["take risks", "try something new", "innovate"]
+        "synonyms": [
+          "don’t rock the boat"
+        ],
+        "antonyms": [
+          "take risks",
+          "try something new",
+          "innovate"
+        ]
       },
       {
         "word": "work down to the wire",
@@ -997,8 +1274,17 @@
             "ptExample": "A equipe passou o fim de semana ajustando os detalhes do plano do projeto para evitar problemas durante a implementação."
           }
         ],
-        "synonyms": ["fix problems", "iron out issues", "resolve", "refine"],
-        "antonyms": ["complicate", "overlook", "neglect"],
+        "synonyms": [
+          "fix problems",
+          "iron out issues",
+          "resolve",
+          "refine"
+        ],
+        "antonyms": [
+          "complicate",
+          "overlook",
+          "neglect"
+        ],
         "notes": [
           {
             "note": "This phrase is often used in contexts where something is in progress and requires minor fixes or refinements before completion."
@@ -1021,9 +1307,21 @@
             "ptExample": "O filme foi realmente estranho, com muitos reviravoltas inesperadas."
           }
         ],
-        "synonyms": ["strange", "bizarre", "unusual"],
-        "antonyms": ["normal", "ordinary", "common"],
-        "seeAlso": ["odd", "peculiar", "eerie"],
+        "synonyms": [
+          "strange",
+          "bizarre",
+          "unusual"
+        ],
+        "antonyms": [
+          "normal",
+          "ordinary",
+          "common"
+        ],
+        "seeAlso": [
+          "odd",
+          "peculiar",
+          "eerie"
+        ],
         "notes": [
           {
             "enNote": "The term 'weird' can have both positive and negative connotations, depending on the context.",
@@ -1047,9 +1345,21 @@
             "ptExample": "Ela se sentiu uma esquisita na festa porque não conhecia ninguém."
           }
         ],
-        "synonyms": ["eccentric", "oddball", "freak"],
-        "antonyms": ["normal", "conventional", "ordinary"],
-        "seeAlso": ["oddity", "peculiar", "strange"],
+        "synonyms": [
+          "eccentric",
+          "oddball",
+          "freak"
+        ],
+        "antonyms": [
+          "normal",
+          "conventional",
+          "ordinary"
+        ],
+        "seeAlso": [
+          "oddity",
+          "peculiar",
+          "strange"
+        ],
         "notes": [
           {
             "enNote": "The term 'weirdo' is often used informally and can be considered pejorative.",
@@ -1064,13 +1374,36 @@
         "enDefinition": "Playfully unusual, imaginative, or charming in an unexpected way.",
         "ptDefinition": "Caprichoso ou fantasioso; incomum de maneira divertida e imaginativa.",
         "examples": [
-          { "enExample": "The animation presents the food's history in a whimsical style.", "ptExample": "A animação apresenta a história do alimento em um estilo fantasioso." },
-          { "enExample": "The café has whimsical decorations shaped like clouds.", "ptExample": "O café tem decorações peculiares em forma de nuvens." }
+          {
+            "enExample": "The animation presents the food's history in a whimsical style.",
+            "ptExample": "A animação apresenta a história do alimento em um estilo fantasioso."
+          },
+          {
+            "enExample": "The café has whimsical decorations shaped like clouds.",
+            "ptExample": "O café tem decorações peculiares em forma de nuvens."
+          }
         ],
-        "synonyms": ["playful", "fanciful", "quirky"],
-        "antonyms": ["serious", "conventional", "practical"],
-        "seeAlso": ["whim", "imaginative", "eccentric"],
-        "imgs": [{ "src": "whimsical.avif", "alt": "A playful cloud-like snack transformation in an imaginative educational scene." }]
+        "synonyms": [
+          "playful",
+          "fanciful",
+          "quirky"
+        ],
+        "antonyms": [
+          "serious",
+          "conventional",
+          "practical"
+        ],
+        "seeAlso": [
+          "whim",
+          "imaginative",
+          "eccentric"
+        ],
+        "imgs": [
+          {
+            "src": "whimsical.avif",
+            "alt": "A playful cloud-like snack transformation in an imaginative educational scene."
+          }
+        ]
       }
     ]
   },
@@ -1093,19 +1426,37 @@
         "ptDefinition": "Escola de negócios da Universidade da Pensilvânia."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "walk all over someone", "partOfSpeech": "idiom", "enDefinition": "To treat someone badly because they do not resist or assert themselves.", "ptDefinition": "Tratar alguém mal por essa pessoa não resistir ou se impor." }
-  ] }
-,
-  { "definitions": [
-    { "word": "wiggle room", "partOfSpeech": "noun", "enDefinition": "A small amount of freedom to change an arrangement or decision.", "ptDefinition": "Pequena margem para alterar um acordo ou decisão." }
-  ] }
-,
-  { "definitions": [
-    { "word": "wave of the future", "partOfSpeech": "noun phrase", "enDefinition": "A development expected to become common or important in the future.", "ptDefinition": "Uma tendência que deverá se tornar comum ou importante no futuro." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "walk all over someone",
+        "partOfSpeech": "idiom",
+        "enDefinition": "To treat someone badly because they do not resist or assert themselves.",
+        "ptDefinition": "Tratar alguém mal por essa pessoa não resistir ou se impor."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "wiggle room",
+        "partOfSpeech": "noun",
+        "enDefinition": "A small amount of freedom to change an arrangement or decision.",
+        "ptDefinition": "Pequena margem para alterar um acordo ou decisão."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "wave of the future",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "A development expected to become common or important in the future.",
+        "ptDefinition": "Uma tendência que deverá se tornar comum ou importante no futuro."
+      }
+    ]
+  },
   {
     "definitions": [
       {
@@ -1139,6 +1490,34 @@
       {
         "word": "winning streak",
         "enDefinition": "A series of wins."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "Wednesday",
+        "phonetics": "/ˈwenz.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the day of the week after Tuesday and before Thursday",
+        "ptDefinition": "quarta-feira",
+        "examples": [
+          {
+            "enExample": "We have a team meeting on Wednesday.",
+            "ptExample": "Nós temos uma reunião de equipe na quarta-feira."
+          }
+        ],
+        "synonyms": [],
+        "seeAlso": [
+          "week",
+          "weekday"
+        ],
+        "notes": [
+          {
+            "enNote": "The first d in Wednesday is silent, so it is pronounced like Wenz-day.",
+            "ptNote": "O primeiro d de Wednesday é mudo, por isso a pronúncia soa como Wenz-day."
+          }
+        ]
       }
     ]
   }

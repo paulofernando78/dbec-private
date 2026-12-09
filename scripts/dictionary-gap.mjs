@@ -1,0 +1,94 @@
+#!/usr/bin/env node
+// Recalcula quantas palavras da lista Oxford 3000 ainda faltam no dicionário.
+// Uso: node scripts/dictionary-gap.mjs [--check]
+//
+// A lista de faltantes vive em docs/dictionary-gap/oxford-3000-missing.txt.
+// O script remove dela o que já foi adicionado (considerando formas americanas
+// equivalentes às britânicas da lista) e imprime o recorte por letra.
+
+import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+
+const dictionaryDir = "app/data/dictionary";
+const gapPath = "docs/dictionary-gap/oxford-3000-missing.txt";
+const checkOnly = process.argv.includes("--check");
+
+const normalize = (word) =>
+  word
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+const key = (word) => normalize(word).replace(/\s[12]$/, "").replace(/ /g, "");
+
+// Grafias britânicas da lista precisam casar com a entrada americana.
+const explicitVariants = {
+  cheque: "check",
+  grey: "gray",
+  kerb: "curb",
+  tyre: "tire",
+  plough: "plow",
+  storey: "story",
+  gaol: "jail",
+  moustache: "mustache",
+  pyjamas: "pajamas",
+  aluminium: "aluminum",
+  programme: "program",
+  judgement: "judgment",
+  acknowledgement: "acknowledgment",
+  ageing: "aging",
+};
+
+const americanVariants = (word) => {
+  const variants = new Set();
+  const add = (value) => variants.add(key(value));
+
+  add(word);
+  add(word.replace(/our/g, "or"));
+  add(word.replace(/re\b/g, "er"));
+  add(word.replace(/ise\b/g, "ize"));
+  add(word.replace(/isation\b/g, "ization"));
+  add(word.replace(/yse\b/g, "yze"));
+  add(word.replace(/ce\b/g, "se"));
+  add(word.replace(/ogue\b/g, "og"));
+  add(word.replace(/amme\b/g, "am"));
+  add(word.replace(/ll(?=(ing|ed|er|ers)\b)/g, "l"));
+  add(word.replace(/ae/g, "e").replace(/oe/g, "e"));
+  const explicit = explicitVariants[normalize(word)];
+  if (explicit) add(explicit);
+  return variants;
+};
+
+const covered = new Set();
+for (const file of readdirSync(dictionaryDir).filter((name) => name.endsWith(".json"))) {
+  const entries = JSON.parse(readFileSync(`${dictionaryDir}/${file}`, "utf8"));
+  for (const entry of entries) {
+    for (const definition of entry.definitions || []) {
+      if (!definition.word) continue;
+      covered.add(key(definition.word));
+      covered.add(normalize(definition.word));
+    }
+  }
+}
+
+const pending = readFileSync(gapPath, "utf8").split("\n").map((line) => line.trim()).filter(Boolean);
+const isCovered = (word) => [...americanVariants(word)].some((variant) => covered.has(variant));
+const remaining = pending.filter((word) => !isCovered(word));
+
+const byLetter = new Map();
+for (const word of remaining) {
+  const letter = word[0].toLowerCase();
+  byLetter.set(letter, (byLetter.get(letter) || 0) + 1);
+}
+
+console.log(`faltando: ${remaining.length} de ${pending.length}`);
+console.log(
+  [...byLetter.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([letter, count]) => `${letter}:${count}`)
+    .join(" "),
+);
+
+if (!checkOnly) {
+  writeFileSync(gapPath, `${remaining.join("\n")}\n`);
+  console.log(`lista atualizada em ${gapPath}`);
+}

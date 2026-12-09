@@ -17,8 +17,18 @@
             "ptExample": "Ela tentou se colocar no lugar da amiga depois de ouvir sobre a perda."
           }
         ],
-        "synonyms": ["understand", "relate to", "sympathize", "identify with"],
-        "antonyms": ["ignore", "misunderstand", "dismiss", "disregard"],
+        "synonyms": [
+          "understand",
+          "relate to",
+          "sympathize",
+          "identify with"
+        ],
+        "antonyms": [
+          "ignore",
+          "misunderstand",
+          "dismiss",
+          "disregard"
+        ],
         "seeAlso": [
           "empathy",
           "sympathize",
@@ -55,8 +65,17 @@
             "ptExample": "Ela não conseguiu esconder suas emoções depois de ouvir a boa notícia."
           }
         ],
-        "synonyms": ["feelings", "sentiments", "emotional states", "reactions"],
-        "antonyms": ["logic", "reason", "detachment"],
+        "synonyms": [
+          "feelings",
+          "sentiments",
+          "emotional states",
+          "reactions"
+        ],
+        "antonyms": [
+          "logic",
+          "reason",
+          "detachment"
+        ],
         "seeAlso": [
           "emotion",
           "feeling",
@@ -94,9 +113,19 @@
             "ptExample": "A inclinação do eixo da Terra afeta as estações do ano."
           }
         ],
-        "synonyms": ["rotational axis", "planetary axis"],
-        "antonyms": [""],
-        "seeAlso": ["orbit", "rotation", "North Pole", "South Pole"],
+        "synonyms": [
+          "rotational axis",
+          "planetary axis"
+        ],
+        "antonyms": [
+          ""
+        ],
+        "seeAlso": [
+          "orbit",
+          "rotation",
+          "North Pole",
+          "South Pole"
+        ],
         "notes": [
           {
             "enNote": "Earth's axis is tilted about 23.5 degrees, which is one reason why Earth has seasons.",
@@ -125,9 +154,19 @@
             "ptExample": "Nesta empresa, você precisa justificar sua presença mostrando resultados reais."
           }
         ],
-        "synonyms": ["pull one’s weight", "contribute", "justify one’s role"],
-        "antonyms": ["be a burden", "freeload"],
-        "seeAlso": ["pull one’s weight", "pay one’s way"],
+        "synonyms": [
+          "pull one’s weight",
+          "contribute",
+          "justify one’s role"
+        ],
+        "antonyms": [
+          "be a burden",
+          "freeload"
+        ],
+        "seeAlso": [
+          "pull one’s weight",
+          "pay one’s way"
+        ],
         "notes": [
           {
             "enNote": "Often used both literally (working for food/shelter) and figuratively (justifying one’s role or usefulness).",
@@ -184,8 +223,12 @@
             "ptExample": "Ela está atolada de trabalho preparando para o grande evento."
           }
         ],
-        "synonyms": ["overloaded, swamped, very busy"],
-        "antonyms": ["free, relaxed, unoccupied"],
+        "synonyms": [
+          "overloaded, swamped, very busy"
+        ],
+        "antonyms": [
+          "free, relaxed, unoccupied"
+        ],
         "seeAlso": "busy, overwhelmed",
         "notes": [
           {
@@ -196,7 +239,7 @@
       },
       {
         "word": "80/20 rule",
-        "phonetics": "ˈeɪti ˈtwɛnti ruːl",
+        "phonetics": "/ˌeɪ.ti ˈtwen.ti ruːl/",
         "partOfSpeech": "noun phrase",
         "enDefinition": "the principle that 80% of results come from 20% of efforts or causes",
         "ptDefinition": "o princípio de que 80% dos resultados vêm de 20% dos esforços ou causas",
@@ -210,8 +253,12 @@
             "ptExample": "Concentre-se nas poucas tarefas vitais que seguem a regra 80/20 para maximizar a produtividade."
           }
         ],
-        "synonyms": ["Pareto principle, law of the vital few"],
-        "seeAlso": ["efficiency, prioritization"],
+        "synonyms": [
+          "Pareto principle, law of the vital few"
+        ],
+        "seeAlso": [
+          "efficiency, prioritization"
+        ],
         "notes": [
           {
             "enNote": "Widely used in business and productivity contexts.",
@@ -234,8 +281,12 @@
             "ptExample": "Ele sussurrou porque sabia que as paredes tinham ouvidos."
           }
         ],
-        "synonyms": ["be discreet, speak cautiously"],
-        "antonyms": ["speak freely, talk openly"],
+        "synonyms": [
+          "be discreet, speak cautiously"
+        ],
+        "antonyms": [
+          "speak freely, talk openly"
+        ],
         "seeAlso": "watch your mouth, loose lips sink ships",
         "notes": [
           {
@@ -259,8 +310,12 @@
             "ptExample": "A empresa lucrou às custas dos funcionários."
           }
         ],
-        "synonyms": ["at someone's cost, to someone's detriment"],
-        "antonyms": ["to someone's benefit, for someone's gain"],
+        "synonyms": [
+          "at someone's cost, to someone's detriment"
+        ],
+        "antonyms": [
+          "to someone's benefit, for someone's gain"
+        ],
         "seeAlso": "make fun of, laugh at",
         "notes": [
           {
@@ -284,8 +339,17 @@
             "ptExample": "O chefe deu uma bronca na equipe depois que o projeto fracassou."
           }
         ],
-        "synonyms": ["scold", "reprimand", "lecture", "berate"],
-        "antonyms": ["praise", "compliment", "commend"],
+        "synonyms": [
+          "scold",
+          "reprimand",
+          "lecture",
+          "berate"
+        ],
+        "antonyms": [
+          "praise",
+          "compliment",
+          "commend"
+        ],
         "seeAlso": [
           "tell off",
           "chew out",
@@ -305,13 +369,36 @@
         "enDefinition": "To escape or avoid someone or something, especially through skill or speed.",
         "ptDefinition": "Escapar ou evitar alguém ou algo, especialmente com habilidade ou rapidez.",
         "examples": [
-          { "enExample": "The mosquito evaded the person's hand.", "ptExample": "O mosquito escapou da mão da pessoa." },
-          { "enExample": "The cyclist swerved to evade the obstacle.", "ptExample": "O ciclista desviou para evitar o obstáculo." }
+          {
+            "enExample": "The mosquito evaded the person's hand.",
+            "ptExample": "O mosquito escapou da mão da pessoa."
+          },
+          {
+            "enExample": "The cyclist swerved to evade the obstacle.",
+            "ptExample": "O ciclista desviou para evitar o obstáculo."
+          }
         ],
-        "synonyms": ["avoid", "escape", "elude"],
-        "antonyms": ["confront", "face", "meet"],
-        "seeAlso": ["dodge", "avoid", "escape"],
-        "imgs": [{ "src": "evade.avif", "alt": "A mosquito quickly evading a hand trying to swat it." }]
+        "synonyms": [
+          "avoid",
+          "escape",
+          "elude"
+        ],
+        "antonyms": [
+          "confront",
+          "face",
+          "meet"
+        ],
+        "seeAlso": [
+          "dodge",
+          "avoid",
+          "escape"
+        ],
+        "imgs": [
+          {
+            "src": "evade.avif",
+            "alt": "A mosquito quickly evading a hand trying to swat it."
+          }
+        ]
       }
     ]
   },
@@ -332,9 +419,20 @@
             "ptExample": "O diretor foi além dos limites com seu último filme, explorando temas novos e controversos."
           }
         ],
-        "synonyms": ["innovate", "break new ground", "go beyond"],
-        "antonyms": ["conform", "stick to the norm", "play it safe"],
-        "seeAlso": ["think outside the box", "break the mold"],
+        "synonyms": [
+          "innovate",
+          "break new ground",
+          "go beyond"
+        ],
+        "antonyms": [
+          "conform",
+          "stick to the norm",
+          "play it safe"
+        ],
+        "seeAlso": [
+          "think outside the box",
+          "break the mold"
+        ],
         "notes": [
           {
             "enNote": "This idiom originated from the field of aviation, where 'envelope' refers to the performance limits of an aircraft.",
@@ -357,8 +455,15 @@
             "ptExample": "Eu não posso acreditar no que ouvi! Ele realmente disse isso?"
           }
         ],
-        "synonyms": ["astonished", "shocked", "amazed"],
-        "antonyms": ["unsurprised", "unimpressed"],
+        "synonyms": [
+          "astonished",
+          "shocked",
+          "amazed"
+        ],
+        "antonyms": [
+          "unsurprised",
+          "unimpressed"
+        ],
         "seeAlso": "I can't believe my eyes",
         "notes": [
           {
@@ -379,9 +484,21 @@
             "ptExample": "A apresentação do mágico encantou a plateia."
           }
         ],
-        "synonyms": ["captivate", "fascinate", "spellbind", "enchant"],
-        "antonyms": ["bore", "repel", "disinterest"],
-        "seeAlso": ["charm", "mesmerize"],
+        "synonyms": [
+          "captivate",
+          "fascinate",
+          "spellbind",
+          "enchant"
+        ],
+        "antonyms": [
+          "bore",
+          "repel",
+          "disinterest"
+        ],
+        "seeAlso": [
+          "charm",
+          "mesmerize"
+        ],
         "notes": [
           {
             "enNote": "British spelling variant of 'enthrall'",
@@ -404,9 +521,19 @@
             "ptExample": "Mal me viro e meus filhos já estão pedindo algo novo."
           }
         ],
-        "synonyms": ["constantly", "frequently", "repeatedly"],
-        "antonyms": ["rarely", "seldom"],
-        "seeAlso": ["all the time", "at every turn"],
+        "synonyms": [
+          "constantly",
+          "frequently",
+          "repeatedly"
+        ],
+        "antonyms": [
+          "rarely",
+          "seldom"
+        ],
+        "seeAlso": [
+          "all the time",
+          "at every turn"
+        ],
         "notes": [
           {
             "enNote": "Often used to express frustration with the frequency of occurrences.",
@@ -430,9 +557,20 @@
             "ptExample": "Foi embaraçoso admitir que eu tinha esquecido o nome dela."
           }
         ],
-        "synonyms": ["awkward", "humiliating", "uncomfortable"],
-        "antonyms": ["comfortable", "reassuring", "pleasant"],
-        "seeAlso": ["mortifying", "shameful"],
+        "synonyms": [
+          "awkward",
+          "humiliating",
+          "uncomfortable"
+        ],
+        "antonyms": [
+          "comfortable",
+          "reassuring",
+          "pleasant"
+        ],
+        "seeAlso": [
+          "mortifying",
+          "shameful"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe situations that cause social discomfort.",
@@ -456,9 +594,20 @@
             "ptExample": "Ele ficou constrangido com a atenção inesperada."
           }
         ],
-        "synonyms": ["ashamed", "self-conscious", "humiliated"],
-        "antonyms": ["confident", "assured", "unashamed"],
-        "seeAlso": ["abashed", "flustered"],
+        "synonyms": [
+          "ashamed",
+          "self-conscious",
+          "humiliated"
+        ],
+        "antonyms": [
+          "confident",
+          "assured",
+          "unashamed"
+        ],
+        "seeAlso": [
+          "abashed",
+          "flustered"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe a feeling of discomfort in social situations.",
@@ -482,9 +631,20 @@
             "ptExample": "Ela ficou envergonhada pelo seu erro."
           }
         ],
-        "synonyms": ["humiliate", "shame", "mortify"],
-        "antonyms": ["comfort", "reassure", "encourage"],
-        "seeAlso": ["abash", "disconcert"],
+        "synonyms": [
+          "humiliate",
+          "shame",
+          "mortify"
+        ],
+        "antonyms": [
+          "comfort",
+          "reassure",
+          "encourage"
+        ],
+        "seeAlso": [
+          "abash",
+          "disconcert"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe situations where someone feels socially awkward or self-conscious.",
@@ -504,9 +664,20 @@
             "ptExample": "A longa viagem exauriu as crianças."
           }
         ],
-        "synonyms": ["tire out", "wear out", "fatigue"],
-        "antonyms": ["energize", "refresh", "invigorate"],
-        "seeAlso": ["drain", "deplete"],
+        "synonyms": [
+          "tire out",
+          "wear out",
+          "fatigue"
+        ],
+        "antonyms": [
+          "energize",
+          "refresh",
+          "invigorate"
+        ],
+        "seeAlso": [
+          "drain",
+          "deplete"
+        ],
         "notes": [
           {
             "enNote": "Often used to describe a state of extreme physical or mental fatigue.",
@@ -530,9 +701,20 @@
             "ptExample": "Ele se sentiu exausto depois de trabalhar a noite toda."
           }
         ],
-        "synonyms": ["tired", "fatigued", "worn out"],
-        "antonyms": ["energetic", "rested", "refreshed"],
-        "seeAlso": ["weary", "drained"]
+        "synonyms": [
+          "tired",
+          "fatigued",
+          "worn out"
+        ],
+        "antonyms": [
+          "energetic",
+          "rested",
+          "refreshed"
+        ],
+        "seeAlso": [
+          "weary",
+          "drained"
+        ]
       },
       {
         "word": "eating one's lunch",
@@ -549,8 +731,16 @@
             "ptExample": "Se não inovarmos, empresas menores vão começar a nos superar neste mercado."
           }
         ],
-        "synonyms": ["outperform", "surpass", "dominate"],
-        "antonyms": ["fall behind", "ose to", "be outdone"]
+        "synonyms": [
+          "outperform",
+          "surpass",
+          "dominate"
+        ],
+        "antonyms": [
+          "fall behind",
+          "ose to",
+          "be outdone"
+        ]
       },
       {
         "word": "educated guess",
@@ -563,9 +753,17 @@
             "ptExample": "Após revisar os dados, fiz uma suposição sobre o crescimento futuro da empresa."
           }
         ],
-        "synonyms": ["informed guess", "reasoned guess"],
-        "antonyms": ["wild guess", "shot in the dark"],
-        "seeAlso": ["hypothesis"]
+        "synonyms": [
+          "informed guess",
+          "reasoned guess"
+        ],
+        "antonyms": [
+          "wild guess",
+          "shot in the dark"
+        ],
+        "seeAlso": [
+          "hypothesis"
+        ]
       },
       {
         "word": "escarole",
@@ -592,12 +790,23 @@
             "ptExample": "Assegurar / Garantir a confidencialidade do paciente é uma parte fundamental da conduta ética na medicina."
           }
         ],
-        "synonyms": ["honest", "honoroble", "humane", "proper"],
-        "antonyms": ["dishonest", "immoral", "corrupt", "improper", "unjust"]
+        "synonyms": [
+          "honest",
+          "honoroble",
+          "humane",
+          "proper"
+        ],
+        "antonyms": [
+          "dishonest",
+          "immoral",
+          "corrupt",
+          "improper",
+          "unjust"
+        ]
       },
       {
         "word": "everyone",
-        "phonetics": "ˈɛvrɪwʌn",
+        "phonetics": "/ˈev.ri.wʌn/",
         "partOfSpeech": "pronoun",
         "enDefinition": "every person; all people",
         "ptDefinition": "toda pessoa; todas as pessoas",
@@ -611,9 +820,19 @@
             "ptExample": "Todos concordaram com a decisão."
           }
         ],
-        "synonyms": ["everybody", "all"],
-        "antonyms": ["nobody", "no one"],
-        "seeAlso": ["all", "anyone", "somebody"],
+        "synonyms": [
+          "everybody",
+          "all"
+        ],
+        "antonyms": [
+          "nobody",
+          "no one"
+        ],
+        "seeAlso": [
+          "all",
+          "anyone",
+          "somebody"
+        ],
         "notes": [
           {
             "enNote": "Used to refer to all individuals collectively.",
@@ -637,9 +856,23 @@
             "ptExample": "A descoberta entusiasmou a comunidade científica."
           }
         ],
-        "synonyms": ["thrill", "elate", "stimulate", "energize"],
-        "antonyms": ["bore", "depress", "calm", "discourage"],
-        "seeAlso": ["arouse", "inspire", "provoke"]
+        "synonyms": [
+          "thrill",
+          "elate",
+          "stimulate",
+          "energize"
+        ],
+        "antonyms": [
+          "bore",
+          "depress",
+          "calm",
+          "discourage"
+        ],
+        "seeAlso": [
+          "arouse",
+          "inspire",
+          "provoke"
+        ]
       }
     ]
   },

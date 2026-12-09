@@ -17,9 +17,23 @@
             "ptExample": "Nossa empresa está avaliando um novo fornecedor de software."
           }
         ],
-        "synonyms": ["seller", "supplier", "dealer", "merchant"],
-        "antonyms": ["buyer", "customer", "purchaser", "consumer"],
-        "seeAlso": ["vend", "vending machine", "supplier"],
+        "synonyms": [
+          "seller",
+          "supplier",
+          "dealer",
+          "merchant"
+        ],
+        "antonyms": [
+          "buyer",
+          "customer",
+          "purchaser",
+          "consumer"
+        ],
+        "seeAlso": [
+          "vend",
+          "vending machine",
+          "supplier"
+        ],
         "notes": [
           {
             "enNote": "In corporate settings, 'vendor' is commonly used to describe a third-party supplier of goods, software, or services.",
@@ -49,9 +63,19 @@
             "ptExample": "Jardins verticais podem trazer mais verde para cidades lotadas."
           }
         ],
-        "synonyms": ["living wall", "green wall"],
-        "antonyms": ["bare wall"],
-        "seeAlso": ["plants", "facade", "urban greening", "biodiversity"],
+        "synonyms": [
+          "living wall",
+          "green wall"
+        ],
+        "antonyms": [
+          "bare wall"
+        ],
+        "seeAlso": [
+          "plants",
+          "facade",
+          "urban greening",
+          "biodiversity"
+        ],
         "notes": [
           {
             "enNote": "Vertical gardens are often used in cities to save space while adding vegetation to buildings.",
@@ -81,8 +105,16 @@
             "ptExample": "O debate foi marcado por argumentos vigorosos de ambos os lados."
           }
         ],
-        "synonyms": ["energetic", "forceful", "robust"],
-        "antonyms": ["weak", "sluggish", "feeble"]
+        "synonyms": [
+          "energetic",
+          "forceful",
+          "robust"
+        ],
+        "antonyms": [
+          "weak",
+          "sluggish",
+          "feeble"
+        ]
       },
       {
         "word": "volatile compound",
@@ -91,34 +123,77 @@
         "enDefinition": "A chemical substance that easily becomes a gas and can travel through the air.",
         "ptDefinition": "Composto volátil; substância química que se transforma facilmente em gás e pode se espalhar pelo ar.",
         "examples": [
-          { "enExample": "Skin microbes produce volatile compounds that mosquitoes can detect.", "ptExample": "Micróbios da pele produzem compostos voláteis que os mosquitos conseguem detectar." },
-          { "enExample": "The flower releases volatile compounds into the air.", "ptExample": "A flor libera compostos voláteis no ar." }
+          {
+            "enExample": "Skin microbes produce volatile compounds that mosquitoes can detect.",
+            "ptExample": "Micróbios da pele produzem compostos voláteis que os mosquitos conseguem detectar."
+          },
+          {
+            "enExample": "The flower releases volatile compounds into the air.",
+            "ptExample": "A flor libera compostos voláteis no ar."
+          }
         ],
-        "synonyms": ["airborne chemical", "volatile substance"],
-        "antonyms": ["nonvolatile compound"],
-        "seeAlso": ["odor", "molecule", "evaporate"],
-        "imgs": [{ "src": "volatile-compound.avif", "alt": "Invisible odor molecules drifting from human skin toward a mosquito." }]
-      }
-      ,{
+        "synonyms": [
+          "airborne chemical",
+          "volatile substance"
+        ],
+        "antonyms": [
+          "nonvolatile compound"
+        ],
+        "seeAlso": [
+          "odor",
+          "molecule",
+          "evaporate"
+        ],
+        "imgs": [
+          {
+            "src": "volatile-compound.avif",
+            "alt": "Invisible odor molecules drifting from human skin toward a mosquito."
+          }
+        ]
+      },
+      {
         "word": "virion",
         "phonetics": "/ˈvɪr.i.ɑːn/",
         "partOfSpeech": "noun",
         "enDefinition": "A complete virus particle capable of infecting a cell.",
         "ptDefinition": "Vírion; partícula viral completa capaz de infectar uma célula.",
-        "imgs": [{ "src": "virion.avif", "alt": "A detailed educational illustration of a virus particle" }]
+        "imgs": [
+          {
+            "src": "virion.avif",
+            "alt": "A detailed educational illustration of a virus particle"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "venture funding",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "Money invested in a new business with high growth potential.",
+        "ptDefinition": "Capital investido em um novo negócio com alto potencial de crescimento."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "viral marketing",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "Marketing that encourages people to share information about a product with others.",
+        "ptDefinition": "Marketing que incentiva as pessoas a compartilhar informações sobre um produto."
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "value proposition",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "The benefit a product promises to provide to customers.",
+        "ptDefinition": "O benefício que um produto promete oferecer aos clientes."
       }
     ]
   }
-,
-  { "definitions": [
-    { "word": "venture funding", "partOfSpeech": "noun phrase", "enDefinition": "Money invested in a new business with high growth potential.", "ptDefinition": "Capital investido em um novo negócio com alto potencial de crescimento." }
-  ] }
-,
-  { "definitions": [
-    { "word": "viral marketing", "partOfSpeech": "noun phrase", "enDefinition": "Marketing that encourages people to share information about a product with others.", "ptDefinition": "Marketing que incentiva as pessoas a compartilhar informações sobre um produto." }
-  ] }
-,
-  { "definitions": [
-    { "word": "value proposition", "partOfSpeech": "noun phrase", "enDefinition": "The benefit a product promises to provide to customers.", "ptDefinition": "O benefício que um produto promete oferecer aos clientes." }
-  ] }
 ]

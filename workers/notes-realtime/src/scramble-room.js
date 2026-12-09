@@ -18,6 +18,9 @@ import {
 import { createStandardWordIndex } from "../../../shared/scramble/standard-lexicon.mjs";
 
 const MAX_AUTOMATED_TURNS = 24;
+// Um reload (ou uma queda curta de rede) fecha o WebSocket por alguns segundos.
+// Sem carência, o turno automático jogava pelo humano antes de ele reconectar.
+const DISCONNECTED_HUMAN_GRACE_MS = 30_000;
 
 let wordIndex = null;
 const getWordIndex = () => {
@@ -181,6 +184,19 @@ export class ScrambleRoom {
     });
     room.status = ROOM_STATUS.PLAYING;
     room.updatedAt = Date.now();
+  }
+
+  // Disparado quando a carência de um humano desconectado termina. Se ele
+  // reconectou nesse meio-tempo, `runBotTurns` para no primeiro humano
+  // conectado e nada muda no tabuleiro.
+  async alarm() {
+    const room = await this.getRoom();
+    if (!room || room.status !== ROOM_STATUS.PLAYING || !room.game) return;
+
+    await this.runBotTurns(room);
+    room.updatedAt = Date.now();
+    await this.saveRoom(room);
+    await this.broadcast(room);
   }
 
   async runBotTurns(room) {
@@ -479,9 +495,10 @@ export class ScrambleRoom {
       room.game &&
       room.game.players[room.game.currentPlayerIndex]?.id === playerId
     ) {
-      await this.runBotTurns(room);
-      await this.saveRoom(room);
-      await this.broadcast(room);
+      // Espera a reconexão: um reload não deve virar uma jogada automática.
+      await this.state.storage.setAlarm(
+        Date.now() + DISCONNECTED_HUMAN_GRACE_MS,
+      );
     }
 
     socket.close(code, reason);

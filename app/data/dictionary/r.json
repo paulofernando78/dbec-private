@@ -49,9 +49,21 @@
             "ptExample": "A equipe reabasteceu as prateleiras antes de a loja abrir."
           }
         ],
-        "synonyms": ["refill", "restock", "restore"],
-        "antonyms": ["deplete", "drain", "exhaust"],
-        "seeAlso": ["replenishment", "hydrate", "supply"],
+        "synonyms": [
+          "refill",
+          "restock",
+          "restore"
+        ],
+        "antonyms": [
+          "deplete",
+          "drain",
+          "exhaust"
+        ],
+        "seeAlso": [
+          "replenishment",
+          "hydrate",
+          "supply"
+        ],
         "notes": [
           {
             "enNote": "Replenish emphasizes replacing what has been used, lost, or removed.",
@@ -81,9 +93,22 @@
             "ptExample": "Ela demonstrou resiliência depois de perder o emprego e recomeçar."
           }
         ],
-        "synonyms": ["strength", "adaptability", "toughness"],
-        "antonyms": ["fragility", "weakness", "vulnerability"],
-        "seeAlso": ["recover", "adapt", "endurance", "stability"],
+        "synonyms": [
+          "strength",
+          "adaptability",
+          "toughness"
+        ],
+        "antonyms": [
+          "fragility",
+          "weakness",
+          "vulnerability"
+        ],
+        "seeAlso": [
+          "recover",
+          "adapt",
+          "endurance",
+          "stability"
+        ],
         "notes": [
           {
             "enNote": "Resilience can describe people, communities, ecosystems, or systems that recover after disruption.",
@@ -113,9 +138,21 @@
             "ptExample": "Fazer anotações me ajuda a reter novas informações."
           }
         ],
-        "synonyms": ["keep", "preserve", "remember"],
-        "antonyms": ["lose", "release", "forget"],
-        "seeAlso": ["retention", "maintain", "preserve"],
+        "synonyms": [
+          "keep",
+          "preserve",
+          "remember"
+        ],
+        "antonyms": [
+          "lose",
+          "release",
+          "forget"
+        ],
+        "seeAlso": [
+          "retention",
+          "maintain",
+          "preserve"
+        ],
         "notes": [
           {
             "enNote": "Retain is common in formal contexts and can refer to possessions, information, qualities, or substances.",
@@ -145,9 +182,19 @@
             "ptExample": "As raízes da planta se espalham profundamente pelo solo."
           }
         ],
-        "synonyms": ["root system"],
-        "antonyms": ["branch", "leaf"],
-        "seeAlso": ["soil", "tree", "erosion", "plant"],
+        "synonyms": [
+          "root system"
+        ],
+        "antonyms": [
+          "branch",
+          "leaf"
+        ],
+        "seeAlso": [
+          "soil",
+          "tree",
+          "erosion",
+          "plant"
+        ],
         "notes": [
           {
             "enNote": "Roots anchor plants and are essential for absorbing water and nutrients.",
@@ -177,9 +224,20 @@
             "ptExample": "O forte escoamento levou terra e lixo para o bueiro."
           }
         ],
-        "synonyms": ["surface flow", "drainage flow"],
-        "antonyms": ["absorption", "infiltration"],
-        "seeAlso": ["flood", "storm drain", "rainwater", "erosion"],
+        "synonyms": [
+          "surface flow",
+          "drainage flow"
+        ],
+        "antonyms": [
+          "absorption",
+          "infiltration"
+        ],
+        "seeAlso": [
+          "flood",
+          "storm drain",
+          "rainwater",
+          "erosion"
+        ],
         "notes": [
           {
             "enNote": "Runoff often increases in cities because concrete and asphalt prevent water from soaking into the ground.",
@@ -209,9 +267,21 @@
             "ptExample": "A empresa avaliou os riscos financeiros antes de lançar o projeto."
           }
         ],
-        "synonyms": ["danger", "hazard", "threat"],
-        "antonyms": ["safety", "security", "certainty"],
-        "seeAlso": ["at risk", "take a risk", "risky"],
+        "synonyms": [
+          "danger",
+          "hazard",
+          "threat"
+        ],
+        "antonyms": [
+          "safety",
+          "security",
+          "certainty"
+        ],
+        "seeAlso": [
+          "at risk",
+          "take a risk",
+          "risky"
+        ],
         "notes": [
           {
             "enNote": "Risk can also be a verb. It is followed by a noun or an -ing form.",
@@ -241,8 +311,15 @@
             "ptExample": "Antes da refrigeração mecânica, as pessoas armazenavam alimentos com blocos de gelo."
           }
         ],
-        "synonyms": ["cooling", "chilling", "cold storage"],
-        "antonyms": ["heating", "warming"],
+        "synonyms": [
+          "cooling",
+          "chilling",
+          "cold storage"
+        ],
+        "antonyms": [
+          "heating",
+          "warming"
+        ],
         "seeAlso": [
           "refrigerator",
           "refrigerate",
@@ -278,9 +355,18 @@
             "ptExample": "Você tem uma boa receita de lasanha?"
           }
         ],
-        "synonyms": ["formula", "instructions", "method", "prescription"],
+        "synonyms": [
+          "formula",
+          "instructions",
+          "method",
+          "prescription"
+        ],
         "antonyms": [],
-        "seeAlso": ["cookbook", "ingredients", "cuisine"],
+        "seeAlso": [
+          "cookbook",
+          "ingredients",
+          "cuisine"
+        ],
         "notes": [
           {
             "enNote": "The word is sometimes used figuratively to mean a set of conditions that will produce a particular result, e.g., 'a recipe for disaster'.",
@@ -288,10 +374,6 @@
           }
         ],
         "imgs": [
-          {
-            "src": "recipe-0.avif",
-            "alt": "An illustrated recipe page"
-          },
           {
             "src": "recipe-1.avif",
             "alt": "An illustrated vintage frontier-style recipe page"
@@ -314,9 +396,20 @@
             "ptExample": "A primeira fileira de assentos estava completamente vazia."
           }
         ],
-        "synonyms": ["seat row", "line of seats"],
-        "antonyms": [""],
-        "seeAlso": ["movie theater", "seat", "auditorium", "ticket", "screen"],
+        "synonyms": [
+          "seat row",
+          "line of seats"
+        ],
+        "antonyms": [
+          ""
+        ],
+        "seeAlso": [
+          "movie theater",
+          "seat",
+          "auditorium",
+          "ticket",
+          "screen"
+        ],
         "notes": [
           {
             "enNote": "\"Row of seats\" is commonly used to describe seating arrangements in theaters, cinemas, airplanes, and sports venues.",
@@ -352,8 +445,17 @@
           "recuperation",
           "bounce-back"
         ],
-        "antonyms": ["decline", "deterioration", "loss"],
-        "seeAlso": ["restore", "rehabilitate", "recuperate", "healing"],
+        "antonyms": [
+          "decline",
+          "deterioration",
+          "loss"
+        ],
+        "seeAlso": [
+          "restore",
+          "rehabilitate",
+          "recuperate",
+          "healing"
+        ],
         "notes": [
           {
             "enNote": "Used in medical, economic, and general contexts to describe improvement after a setback.",
@@ -383,9 +485,24 @@
             "ptExample": "A testemunha não conseguiu se lembrar dos detalhes do incidente."
           }
         ],
-        "synonyms": ["remember", "recollect", "reminisce", "retrieve"],
-        "antonyms": ["forget", "overlook", "misremember"],
-        "seeAlso": ["memory", "remember", "recollection", "forget", "memorize"],
+        "synonyms": [
+          "remember",
+          "recollect",
+          "reminisce",
+          "retrieve"
+        ],
+        "antonyms": [
+          "forget",
+          "overlook",
+          "misremember"
+        ],
+        "seeAlso": [
+          "memory",
+          "remember",
+          "recollection",
+          "forget",
+          "memorize"
+        ],
         "notes": [
           {
             "enNote": "Recall is often used in psychology and education to describe the ability to retrieve information from memory. As a noun, it refers to the act or power of remembering.",
@@ -420,8 +537,16 @@
           "deputy",
           "lieutenant"
         ],
-        "antonyms": ["rival", "opponent", "outsider"],
-        "seeAlso": ["second-in-command", "go-to person", "lieutenant"],
+        "antonyms": [
+          "rival",
+          "opponent",
+          "outsider"
+        ],
+        "seeAlso": [
+          "second-in-command",
+          "go-to person",
+          "lieutenant"
+        ],
         "notes": [
           {
             "enNote": "Although the expression uses the word 'man', it is commonly used for people of any gender. In more neutral contexts, 'right-hand person' may be preferred.",
@@ -448,9 +573,22 @@
             "ptExample": "O show foi um verdadeiro fracasso porque quase ninguém apareceu."
           }
         ],
-        "synonyms": ["failure", "disaster", "fiasco", "bomb"],
-        "antonyms": ["success", "hit", "triumph"],
-        "seeAlso": ["big failure", "go wrong", "fall flat"],
+        "synonyms": [
+          "failure",
+          "disaster",
+          "fiasco",
+          "bomb"
+        ],
+        "antonyms": [
+          "success",
+          "hit",
+          "triumph"
+        ],
+        "seeAlso": [
+          "big failure",
+          "go wrong",
+          "fall flat"
+        ],
         "notes": [
           {
             "enNote": "Used informally to describe events, projects, or performances that fail to meet expectations.",
@@ -478,9 +616,23 @@
             "ptExample": "Eu vou te ligar mais tarde para discutir os detalhes."
           }
         ],
-        "synonyms": ["band", "circle", "call", "chime", "sound"],
-        "antonyms": ["silence", "mute"],
-        "seeAlso": ["circle", "jewelry", "call", "bell"]
+        "synonyms": [
+          "band",
+          "circle",
+          "call",
+          "chime",
+          "sound"
+        ],
+        "antonyms": [
+          "silence",
+          "mute"
+        ],
+        "seeAlso": [
+          "circle",
+          "jewelry",
+          "call",
+          "bell"
+        ]
       },
       {
         "word": "rabbit",
@@ -498,9 +650,19 @@
             "ptExample": "Ela tem um coelho de estimação."
           }
         ],
-        "synonyms": ["hare", "bunny", "coney"],
-        "antonyms": ["predator"],
-        "seeAlso": ["hare", "rodent", "burrow"],
+        "synonyms": [
+          "hare",
+          "bunny",
+          "coney"
+        ],
+        "antonyms": [
+          "predator"
+        ],
+        "seeAlso": [
+          "hare",
+          "rodent",
+          "burrow"
+        ],
         "notes": [
           {
             "enNote": "Rabbits are herbivores and are often associated with speed and fertility in folklore.",
@@ -528,9 +690,22 @@
             "ptExample": "Os cervos andam livremente pela floresta."
           }
         ],
-        "synonyms": ["variety", "scope", "extent", "span", "assortment"],
-        "antonyms": ["limitation", "restriction"],
-        "seeAlso": ["scope", "extent", "spectrum"],
+        "synonyms": [
+          "variety",
+          "scope",
+          "extent",
+          "span",
+          "assortment"
+        ],
+        "antonyms": [
+          "limitation",
+          "restriction"
+        ],
+        "seeAlso": [
+          "scope",
+          "extent",
+          "spectrum"
+        ],
         "notes": [
           {
             "enNote": "As a noun, 'range' can refer to products, distances, mountains, or even a cooking stove. As a verb, it means to vary or to roam.",
@@ -579,9 +754,22 @@
             "ptExample": "Passamos a tarde caminhando sem rumo pelas colinas."
           }
         ],
-        "synonyms": ["wander", "drift", "meander", "digress"],
-        "antonyms": ["focus", "concentrate", "stick to the point"],
-        "seeAlso": ["digress", "meander", "stray"],
+        "synonyms": [
+          "wander",
+          "drift",
+          "meander",
+          "digress"
+        ],
+        "antonyms": [
+          "focus",
+          "concentrate",
+          "stick to the point"
+        ],
+        "seeAlso": [
+          "digress",
+          "meander",
+          "stray"
+        ],
         "notes": [
           {
             "enNote": "As a verb, 'ramble' can refer to both speech and walking; context determines the meaning.",
@@ -665,9 +853,19 @@
             "ptExample": "Tire seu tempo para analisar a proposta antes de assinar o contrato."
           }
         ],
-        "synonyms": ["examine", "consider", "evaluate"],
-        "antonyms": ["ignore", "reject without thought"],
-        "seeAlso": ["make an offer", "accept an offer"],
+        "synonyms": [
+          "examine",
+          "consider",
+          "evaluate"
+        ],
+        "antonyms": [
+          "ignore",
+          "reject without thought"
+        ],
+        "seeAlso": [
+          "make an offer",
+          "accept an offer"
+        ],
         "notes": [
           {
             "enNote": "Commonly used in business and job offer contexts.",
@@ -690,9 +888,20 @@
             "ptExample": "Ele gosta de controlar tudo e tomar todas as decisões sozinho."
           }
         ],
-        "synonyms": ["be independent", "manage oneself", "be in charge"],
-        "antonyms": ["depend on others", "be controlled", "follow orders"],
-        "seeAlso": ["call the shots", "be your own boss"],
+        "synonyms": [
+          "be independent",
+          "manage oneself",
+          "be in charge"
+        ],
+        "antonyms": [
+          "depend on others",
+          "be controlled",
+          "follow orders"
+        ],
+        "seeAlso": [
+          "call the shots",
+          "be your own boss"
+        ],
         "notes": [
           {
             "enNote": "Often used in business or personal independence contexts.",
@@ -715,9 +924,19 @@
             "ptExample": "Lendo nas entrelinhas, parece que a empresa está planejando demissões."
           }
         ],
-        "synonyms": ["infer", "deduce", "perceive"],
-        "antonyms": ["take literally", "misunderstand"],
-        "seeAlso": ["read the room", "pick up on"],
+        "synonyms": [
+          "infer",
+          "deduce",
+          "perceive"
+        ],
+        "antonyms": [
+          "take literally",
+          "misunderstand"
+        ],
+        "seeAlso": [
+          "read the room",
+          "pick up on"
+        ],
         "notes": [
           {
             "enNote": "Often used when interpreting emotions or intentions not stated directly.",
@@ -740,9 +959,19 @@
             "ptExample": "Posso dizer algo em off?"
           }
         ],
-        "synonyms": ["confidentially", "in confidence", "unofficially"],
-        "antonyms": ["on the record", "officially"],
-        "seeAlso": ["in confidence", "on the record"],
+        "synonyms": [
+          "confidentially",
+          "in confidence",
+          "unofficially"
+        ],
+        "antonyms": [
+          "on the record",
+          "officially"
+        ],
+        "seeAlso": [
+          "in confidence",
+          "on the record"
+        ],
         "notes": [
           {
             "enNote": "Often used in journalism and politics to indicate information not meant for publication.",
@@ -811,8 +1040,12 @@
             "ptExample": "Ela trabalhou duro e colheu as recompensas de sua dedicação."
           }
         ],
-        "synonyms": ["harvest, collect, gain"],
-        "antonyms": ["sow, plant, invest"],
+        "synonyms": [
+          "harvest, collect, gain"
+        ],
+        "antonyms": [
+          "sow, plant, invest"
+        ],
         "seeAlso": "reap the benefits",
         "notes": [
           {
@@ -836,9 +1069,22 @@
             "ptExample": "O projeto está atrasado devido a problemas técnicos inesperados."
           }
         ],
-        "synonyms": ["be late", "fall behind", "lag behind", "be delayed"],
-        "antonyms": ["be on time", "be ahead of schedule", "be early"],
-        "seeAlso": ["fall behind", "behind schedule", "delay"],
+        "synonyms": [
+          "be late",
+          "fall behind",
+          "lag behind",
+          "be delayed"
+        ],
+        "antonyms": [
+          "be on time",
+          "be ahead of schedule",
+          "be early"
+        ],
+        "seeAlso": [
+          "fall behind",
+          "behind schedule",
+          "delay"
+        ],
         "notes": [
           {
             "enNote": "This idiom is commonly used in both personal and professional contexts to indicate being late or not meeting expected progress.",
@@ -867,7 +1113,11 @@
           "maintain order",
           "be efficient"
         ],
-        "antonyms": ["be lax", "be disorganized", "be lenient"],
+        "antonyms": [
+          "be lax",
+          "be disorganized",
+          "be lenient"
+        ],
         "seeAlso": [
           "keep things in order",
           "run efficiently",
@@ -896,9 +1146,21 @@
             "ptExample": "O tratamento de spa rejuvenesceu sua pele."
           }
         ],
-        "synonyms": ["revitalize", "refresh", "renew"],
-        "antonyms": ["age", "wither", "deteriorate"],
-        "seeAlso": ["revive", "restore", "invigorate"],
+        "synonyms": [
+          "revitalize",
+          "refresh",
+          "renew"
+        ],
+        "antonyms": [
+          "age",
+          "wither",
+          "deteriorate"
+        ],
+        "seeAlso": [
+          "revive",
+          "restore",
+          "invigorate"
+        ],
         "notes": [
           {
             "enNote": "Rejuvenation can refer to both physical and mental renewal.",
@@ -922,9 +1184,21 @@
             "ptExample": "Eles foram para a praia para um pouco de descanso e relaxamento no fim de semana."
           }
         ],
-        "synonyms": ["rest", "relaxation", "downtime"],
-        "antonyms": ["work", "stress", "strain"],
-        "seeAlso": ["vacation", "break", "time off"],
+        "synonyms": [
+          "rest",
+          "relaxation",
+          "downtime"
+        ],
+        "antonyms": [
+          "work",
+          "stress",
+          "strain"
+        ],
+        "seeAlso": [
+          "vacation",
+          "break",
+          "time off"
+        ],
         "notes": [
           {
             "enNote": "R&R is often used to describe a break from work or stressful activities to rejuvenate.",
@@ -948,9 +1222,20 @@
             "ptExample": "Ela usava um colete refletivo para garantir que fosse visível aos motoristas à noite."
           }
         ],
-        "synonyms": ["mirroring", "shiny", "gleaming"],
-        "antonyms": ["dull", "matte", "non-reflective"],
-        "seeAlso": ["mirror-like", "glossy"],
+        "synonyms": [
+          "mirroring",
+          "shiny",
+          "gleaming"
+        ],
+        "antonyms": [
+          "dull",
+          "matte",
+          "non-reflective"
+        ],
+        "seeAlso": [
+          "mirror-like",
+          "glossy"
+        ],
         "notes": [
           {
             "enNote": "Reflective materials are often used in safety equipment to enhance visibility.",
@@ -974,9 +1259,19 @@
             "ptExample": "Ele leu as instruções cuidadosamente antes de montar os móveis."
           }
         ],
-        "synonyms": ["scan", "study", "peruse"],
-        "antonyms": ["ignore", "overlook"],
-        "seeAlso": ["comprehend", "interpret"],
+        "synonyms": [
+          "scan",
+          "study",
+          "peruse"
+        ],
+        "antonyms": [
+          "ignore",
+          "overlook"
+        ],
+        "seeAlso": [
+          "comprehend",
+          "interpret"
+        ],
         "notes": [
           {
             "enNote": "Reading is a fundamental skill that is essential for learning and communication.",
@@ -1000,9 +1295,23 @@
             "ptExample": "Ele respirou fundo para relaxar antes de fazer seu discurso."
           }
         ],
-        "synonyms": ["unwind", "rest", "take it easy", "calm down"],
-        "antonyms": ["stress", "tense", "worry", "strain"],
-        "seeAlso": ["unwind", "chill", "repose"],
+        "synonyms": [
+          "unwind",
+          "rest",
+          "take it easy",
+          "calm down"
+        ],
+        "antonyms": [
+          "stress",
+          "tense",
+          "worry",
+          "strain"
+        ],
+        "seeAlso": [
+          "unwind",
+          "chill",
+          "repose"
+        ],
         "notes": [
           {
             "enNote": "Relaxing is important for mental and physical health, helping to reduce stress and improve overall well-being.",
@@ -1026,9 +1335,21 @@
             "ptExample": "Ele parecia relaxado e confiante durante a entrevista."
           }
         ],
-        "synonyms": ["calm", "at ease", "untroubled"],
-        "antonyms": ["tense", "anxious", "stressed"],
-        "seeAlso": ["calm", "peaceful", "serene"]
+        "synonyms": [
+          "calm",
+          "at ease",
+          "untroubled"
+        ],
+        "antonyms": [
+          "tense",
+          "anxious",
+          "stressed"
+        ],
+        "seeAlso": [
+          "calm",
+          "peaceful",
+          "serene"
+        ]
       },
       {
         "word": "rally the troops",
@@ -1056,7 +1377,11 @@
           "demoralize the group",
           "dishearten the crew"
         ],
-        "seeAlso": ["team building", "leadership", "encouragement"],
+        "seeAlso": [
+          "team building",
+          "leadership",
+          "encouragement"
+        ],
         "notes": [
           {
             "enNote": "'Rally the troops' is often used metaphorically and is associated with leadership, particularly in motivating teams or groups to overcome adversity and work toward a shared objective.",
@@ -1085,8 +1410,16 @@
           "stop trying",
           "be content"
         ],
-        "antonyms": ["keep striving", "continue working hard", "push forward"],
-        "seeAlso": ["complacency", "self-satisfaction", "laziness"],
+        "antonyms": [
+          "keep striving",
+          "continue working hard",
+          "push forward"
+        ],
+        "seeAlso": [
+          "complacency",
+          "self-satisfaction",
+          "laziness"
+        ],
         "notes": [
           {
             "enNote": "This expression is derived from the ancient tradition of rewarding victory with a laurel wreath, but it has a negative connotation when used in modern context.",
@@ -1109,9 +1442,20 @@
             "ptExample": "É hora de arregaçar as mangas e terminar isso antes do prazo."
           }
         ],
-        "synonyms": ["prepare to work", "get to work", "take action"],
-        "antonyms": ["procrastinate", "avoid work", "relax"],
-        "seeAlso": ["get one's hands dirty", "dive in"],
+        "synonyms": [
+          "prepare to work",
+          "get to work",
+          "take action"
+        ],
+        "antonyms": [
+          "procrastinate",
+          "avoid work",
+          "relax"
+        ],
+        "seeAlso": [
+          "get one's hands dirty",
+          "dive in"
+        ],
         "notes": [
           {
             "enNote": "This idiom is often used to describe someone who is ready to work hard or take on a challenging task.",
@@ -1121,10 +1465,10 @@
       },
       {
         "word": "record-breaking",
-        "phonetics": "/ˈrɛkɔːd ˌbreɪkɪŋ/",
+        "phonetics": "/ˈrek.ɚd ˌbreɪ.kɪŋ/",
         "partOfSpeech": "adjective",
-        "enDefinition": "surpassing previous achievements or setting a new standard",
-        "ptDefinition": "superando realizações anteriores ou estabelecendo um novo padrão",
+        "enDefinition": "surpassing previous records or achievements; setting a new standard",
+        "ptDefinition": "que supera recordes ou conquistas anteriores; que estabelece um novo padrão",
         "examples": [
           {
             "enExample": "The athlete achieved a record-breaking performance in the 100-meter dash.",
@@ -1133,10 +1477,24 @@
           {
             "enExample": "The movie had a record-breaking opening weekend, earning millions at the box office.",
             "ptExample": "O filme teve um fim de semana de estreia recorde, arrecadando milhões nas bilheterias."
+          },
+          {
+            "enExample": "The company posted record-breaking profits this quarter.",
+            "ptExample": "A empresa registrou lucros recordes neste trimestre."
           }
         ],
-        "synonyms": ["unprecedented", "groundbreaking", "historic"],
-        "antonyms": ["ordinary", "typical", "average"],
+        "synonyms": [
+          "unprecedented",
+          "groundbreaking",
+          "historic",
+          "unmatched"
+        ],
+        "antonyms": [
+          "ordinary",
+          "typical",
+          "average",
+          "unremarkable"
+        ],
         "notes": [
           {
             "enNote": "This term is often used in sports, entertainment, and other fields where exceptional achievements are celebrated."
@@ -1144,6 +1502,10 @@
           {
             "ptNote": "Este termo é frequentemente usado em esportes, entretenimento e outros campos onde conquistas excepcionais são celebradas."
           }
+        ],
+        "seeAlso": [
+          "milestone",
+          "groundbreaking"
         ]
       },
       {
@@ -1157,8 +1519,15 @@
             "ptExample": "Aquele filme foi um verdadeiro fracasso, eu não consegui assistir até o final."
           }
         ],
-        "synonyms": ["flop", "dud", "failure"],
-        "antonyms": ["hit", "success"]
+        "synonyms": [
+          "flop",
+          "dud",
+          "failure"
+        ],
+        "antonyms": [
+          "hit",
+          "success"
+        ]
       },
       {
         "word": "reality check",
@@ -1175,8 +1544,16 @@
             "ptExample": "Reprovar no exame foi um choque de realidade que mostrou que ela precisava estudar mais."
           }
         ],
-        "synonyms": ["wake-up call", "dose of reality", "moment of truth"],
-        "antonyms": ["illusion", "fantasy", "unrealistic expectation"],
+        "synonyms": [
+          "wake-up call",
+          "dose of reality",
+          "moment of truth"
+        ],
+        "antonyms": [
+          "illusion",
+          "fantasy",
+          "unrealistic expectation"
+        ],
         "notes": [
           {
             "enNote": "This phrase is often used to describe moments of clarity or realization, especially when someone's perception is far from reality.",
@@ -1199,37 +1576,17 @@
             "ptExample": "Ela teve uma ideia criativa, e decidimos desenvolvê-la para nossa próxima campanha de marketing."
           }
         ],
-        "synonyms": ["develop", "pursue", "follow through", "act on"],
-        "antonyms": ["abandon", "discard", "ignore", "dismiss"]
-      },
-      {
-        "word": "record-breaking",
-        "phonetics": "ˈrek.ɚd ˌbreɪkɪŋ",
-        "partOfSpeech": "adjective",
-        "enDefinition": "surpassing previous records or achievements",
-        "ptDefinition": "superando recordes ou conquistas anteriores",
-        "examples": [
-          {
-            "enExample": "The athlete achieved a record-breaking time in the marathon.",
-            "ptExample": "O atleta alcançou um tempo recorde na maratona."
-          },
-          {
-            "enExample": "The movie had a record-breaking opening weekend at the box office.",
-            "ptExample": "O filme teve um fim de semana de estreia recorde nas bilheterias."
-          },
-          {
-            "enExample": "The company posted record-breaking profits this quarter.",
-            "ptExample": "A empresa registrou lucros recordes neste trimestre."
-          }
+        "synonyms": [
+          "develop",
+          "pursue",
+          "follow through",
+          "act on"
         ],
-        "synonyms": ["unprecedented", "historic", "unmatched"],
-        "antonyms": ["average", "typical", "unremarkable"],
-        "seeAlso": ["milestone", "groundbreaking"],
-        "notes": [
-          {
-            "enNote": "This term is often used to highlight extraordinary achievements in various fields.",
-            "ptNote": "Este termo é frequentemente usado para destacar conquistas extraordinárias em diversos campos."
-          }
+        "antonyms": [
+          "abandon",
+          "discard",
+          "ignore",
+          "dismiss"
         ]
       },
       {
@@ -1248,8 +1605,14 @@
             "ptExample": "Ela optou pela dispensa voluntária."
           }
         ],
-        "synonyms": ["repetition"],
-        "antonyms": ["lack", "need", "want"]
+        "synonyms": [
+          "repetition"
+        ],
+        "antonyms": [
+          "lack",
+          "need",
+          "want"
+        ]
       },
       {
         "word": "rip off",
@@ -1278,8 +1641,16 @@
             "ptExample": "Apesar dos esforços, a empresa parece estar estagnada, sem crescimento significativo nas vendas."
           }
         ],
-        "synonyms": ["stagnate", "make no progress", "go in circles"],
-        "antonyms": ["advance", "move forward", "progress"]
+        "synonyms": [
+          "stagnate",
+          "make no progress",
+          "go in circles"
+        ],
+        "antonyms": [
+          "advance",
+          "move forward",
+          "progress"
+        ]
       },
       {
         "word": "run the numbers",
@@ -1292,8 +1663,15 @@
             "ptExample": "Antes de finalizarmos o projeto, vamos verificar os números para garantir que ele seja financeiramente viável."
           }
         ],
-        "synonyms": ["crunch the numbers", "analyze the data", "calculate"],
-        "antonyms": ["ignore the numbers", "skip the analysis"]
+        "synonyms": [
+          "crunch the numbers",
+          "analyze the data",
+          "calculate"
+        ],
+        "antonyms": [
+          "ignore the numbers",
+          "skip the analysis"
+        ]
       },
       {
         "word": "repellent",
@@ -1302,13 +1680,34 @@
         "enDefinition": "A substance that discourages insects or other animals from approaching.",
         "ptDefinition": "Repelente; substância que impede ou desencoraja a aproximação de insetos ou outros animais.",
         "examples": [
-          { "enExample": "She applied insect repellent before going outside.", "ptExample": "Ela aplicou repelente antes de sair." },
-          { "enExample": "Researchers hope to develop more effective repellents.", "ptExample": "Pesquisadores esperam desenvolver repelentes mais eficazes." }
+          {
+            "enExample": "She applied insect repellent before going outside.",
+            "ptExample": "Ela aplicou repelente antes de sair."
+          },
+          {
+            "enExample": "Researchers hope to develop more effective repellents.",
+            "ptExample": "Pesquisadores esperam desenvolver repelentes mais eficazes."
+          }
         ],
-        "synonyms": ["deterrent", "insect spray"],
-        "antonyms": ["attractant", "lure"],
-        "seeAlso": ["repel", "protect", "deterrent"],
-        "imgs": [{ "src": "repellent.avif", "alt": "A person applying mosquito repellent to an exposed forearm outdoors." }]
+        "synonyms": [
+          "deterrent",
+          "insect spray"
+        ],
+        "antonyms": [
+          "attractant",
+          "lure"
+        ],
+        "seeAlso": [
+          "repel",
+          "protect",
+          "deterrent"
+        ],
+        "imgs": [
+          {
+            "src": "repellent.avif",
+            "alt": "A person applying mosquito repellent to an exposed forearm outdoors."
+          }
+        ]
       },
       {
         "word": "roving",
@@ -1317,13 +1716,36 @@
         "enDefinition": "Traveling from place to place rather than remaining in one fixed location.",
         "ptDefinition": "Itinerante; que se desloca de um lugar para outro sem permanecer em um local fixo.",
         "examples": [
-          { "enExample": "Roving vendors sold snacks from mobile machines.", "ptExample": "Vendedores itinerantes vendiam lanches em máquinas móveis." },
-          { "enExample": "A roving reporter interviewed people across the city.", "ptExample": "Um repórter itinerante entrevistou pessoas por toda a cidade." }
+          {
+            "enExample": "Roving vendors sold snacks from mobile machines.",
+            "ptExample": "Vendedores itinerantes vendiam lanches em máquinas móveis."
+          },
+          {
+            "enExample": "A roving reporter interviewed people across the city.",
+            "ptExample": "Um repórter itinerante entrevistou pessoas por toda a cidade."
+          }
         ],
-        "synonyms": ["traveling", "wandering", "mobile"],
-        "antonyms": ["stationary", "fixed", "settled"],
-        "seeAlso": ["roam", "wander", "itinerant"],
-        "imgs": [{ "src": "roving.avif", "alt": "A traveling street vendor pushing a mobile popcorn machine through a city." }]
+        "synonyms": [
+          "traveling",
+          "wandering",
+          "mobile"
+        ],
+        "antonyms": [
+          "stationary",
+          "fixed",
+          "settled"
+        ],
+        "seeAlso": [
+          "roam",
+          "wander",
+          "itinerant"
+        ],
+        "imgs": [
+          {
+            "src": "roving.avif",
+            "alt": "A traveling street vendor pushing a mobile popcorn machine through a city."
+          }
+        ]
       }
     ]
   },
@@ -1368,11 +1790,17 @@
         "ptDefinition": "Levantar uma questão para discussão."
       }
     ]
-  }
-,
-  { "definitions": [
-    { "word": "rich media", "partOfSpeech": "noun", "enDefinition": "Online advertising that uses interactive graphics, video, or audio.", "ptDefinition": "Publicidade online que usa gráficos interativos, vídeo ou áudio." }
-  ] },
+  },
+  {
+    "definitions": [
+      {
+        "word": "rich media",
+        "partOfSpeech": "noun",
+        "enDefinition": "Online advertising that uses interactive graphics, video, or audio.",
+        "ptDefinition": "Publicidade online que usa gráficos interativos, vídeo ou áudio."
+      }
+    ]
+  },
   {
     "definitions": [
       {
