@@ -139,37 +139,34 @@ export function useScrambleRoom(
     }
   }, [connect, session]);
 
-  const createRoom = useCallback(
-    async (botCount: number, botLevel: string) => {
-      if (!myId) {
-        setError("Sign in to play Scramble.");
-        return;
-      }
+  const createRoom = useCallback(async () => {
+    if (!myId) {
+      setError("Sign in to play Scramble.");
+      return;
+    }
 
-      setError("");
-      try {
-        const response = await fetch("/api/scramble", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ botCount, botLevel }),
-        });
-        const result = await response.json();
-        if (!response.ok) {
-          throw new Error(
-            result.error ?? "The room could not be created.",
-          );
-        }
-        connect(result.code);
-      } catch (cause) {
-        setError(
-          cause instanceof Error
-            ? cause.message
-            : "The room could not be created.",
+    setError("");
+    try {
+      const response = await fetch("/api/scramble", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ botCount: 0, botLevel: "medium" }),
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        throw new Error(
+          result.error ?? "The room could not be created.",
         );
       }
-    },
-    [connect, myId],
-  );
+      connect(result.code);
+    } catch (cause) {
+      setError(
+        cause instanceof Error
+          ? cause.message
+          : "The room could not be created.",
+      );
+    }
+  }, [connect, myId]);
 
   const send = useCallback((message: object) => {
     if (socketRef.current?.readyState === WebSocket.OPEN) {

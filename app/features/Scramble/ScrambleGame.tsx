@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { RotateCcw, Sparkles } from "lucide-react";
+import { Flag, RotateCcw, Sparkles } from "lucide-react";
 
 import type {
   AnalyzePlayResult,
@@ -72,6 +72,7 @@ export function ScrambleGame({
   const [exchangeSelection, setExchangeSelection] = useState<Set<string>>(
     new Set(),
   );
+  const [isPassConfirmOpen, setIsPassConfirmOpen] = useState(false);
   const [rackView, setRackView] = useState<TileView[]>(game?.myRack ?? []);
 
   const isMyTurn =
@@ -89,6 +90,7 @@ export function ScrambleGame({
     setBlankTarget(null);
     setExchangeMode(false);
     setExchangeSelection(new Set());
+    setIsPassConfirmOpen(false);
   }, [game?.turnNumber, game?.currentPlayerId]);
 
   const previewState = useMemo(
@@ -192,9 +194,12 @@ export function ScrambleGame({
 
   const handlePass = () => {
     if (!isMyTurn || placements.length > 0) return;
-    if (window.confirm("Pass your turn without playing?")) {
-      send({ type: "pass", turnNumber: game.turnNumber });
-    }
+    setIsPassConfirmOpen(true);
+  };
+
+  const confirmPass = () => {
+    send({ type: "pass", turnNumber: game.turnNumber });
+    setIsPassConfirmOpen(false);
   };
 
   const handleExchange = () => {
@@ -423,6 +428,24 @@ export function ScrambleGame({
           </p>
         )}
       </aside>
+
+      {isPassConfirmOpen && (
+        <Modal
+          title="Pass your turn?"
+          subtitle="You will skip this turn without playing a word."
+          onClose={() => setIsPassConfirmOpen(false)}
+          className="max-w-sm"
+        >
+          <div className="grid grid-cols-2 gap-3">
+            <Button fullWidth onClick={() => setIsPassConfirmOpen(false)}>
+              Cancel
+            </Button>
+            <Button fullWidth icon={<Flag />} onClick={confirmPass}>
+              Pass turn
+            </Button>
+          </div>
+        </Modal>
+      )}
 
       {blankTarget && (
         <Modal

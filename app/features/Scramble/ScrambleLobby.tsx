@@ -25,7 +25,7 @@ type ScrambleLobbyProps = {
   connection: ScrambleConnection;
   error: string;
   isHost: boolean;
-  createRoom: (botCount: number, botLevel: string) => Promise<void>;
+  createRoom: () => Promise<void>;
   connect: (code: string) => void;
   send: (message: object) => void;
   leave: () => void;
@@ -53,55 +53,22 @@ export function ScrambleLobby({
   leave,
 }: ScrambleLobbyProps) {
   const [joinCode, setJoinCode] = useState("");
-  const [botCount, setBotCount] = useState(1);
-  const [botLevel, setBotLevel] = useState("medium");
 
   if (!room) {
     return (
       <div className="mx-auto grid w-full max-w-5xl gap-4 lg:grid-cols-2">
         <GameRoomEntryCard>
           <p className="mb-4 text-sm text-slate-500">
-            Create a room, choose how many bots join and share the
-            five-digit code with your class.
+            Create a room and share the five-digit code with your class. Add
+            bots to the room after the students arrive.
           </p>
-
-          <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <label className="grid gap-1 text-sm font-bold text-slate-700">
-              Bots
-              <select
-                className={selectClassName}
-                value={botCount}
-                onChange={(event) => setBotCount(Number(event.target.value))}
-              >
-                {[0, 1, 2, 3].map((count) => (
-                  <option key={count} value={count}>
-                    {count}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label className="grid gap-1 text-sm font-bold text-slate-700">
-              Bot level
-              <select
-                className={selectClassName}
-                value={botLevel}
-                onChange={(event) => setBotLevel(event.target.value)}
-              >
-                {levelOptions.map((option) => (
-                  <option key={option.value} value={option.value}>
-                    {option.label}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
 
           <Button
             className="mt-4 w-full!"
             fullWidth
             icon={<Plus />}
             disabled={!session}
-            onClick={() => void createRoom(botCount, botLevel)}
+            onClick={() => void createRoom()}
           >
             Create room
           </Button>
@@ -155,9 +122,9 @@ export function ScrambleLobby({
             </div>
           </div>
           <ul className="mt-4 space-y-2 text-sm text-slate-600">
-            <li>1. The host creates the room and chooses the bots.</li>
+            <li>1. The host creates the room and shares the code.</li>
             <li>2. Students join with the five-digit code.</li>
-            <li>3. The host starts when at least two seats are filled.</li>
+            <li>3. The host adds bots to fill the empty seats.</li>
             <li>4. Words are validated against the competitive word list.</li>
           </ul>
         </Card>
