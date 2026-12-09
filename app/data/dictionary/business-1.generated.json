@@ -341,7 +341,8 @@
           {
             "enNote": "Used in Business 1, Lesson 10."
           }
-        ]
+        ],
+        "phonetics": "/ˈbɪɡ.wɪɡz/"
       },
       {
         "word": "blow your mind",
@@ -403,7 +404,7 @@
       },
       {
         "word": "brainstorming",
-        "partOfSpeech": "idiom",
+        "partOfSpeech": "noun",
         "enDefinition": "generating many possible ideas",
         "ptDefinition": "levantamento de ideias em grupo",
         "notes": [
@@ -415,7 +416,8 @@
           {
             "enExample": "Please keep an open mind. Remember that nothing is set in stone yet. We’re still just brainstorming."
           }
-        ]
+        ],
+        "phonetics": "/ˈbreɪnˌstɔːr.mɪŋ/"
       },
       {
         "word": "brand equity",
@@ -952,7 +954,7 @@
       },
       {
         "word": "double-check",
-        "partOfSpeech": "business term",
+        "partOfSpeech": "verb",
         "enDefinition": "check something again to make sure it is correct",
         "ptDefinition": "conferir novamente",
         "notes": [
@@ -964,7 +966,8 @@
           {
             "enExample": "Please double-check the figures before sending the report."
           }
-        ]
+        ],
+        "phonetics": "/ˌdʌb.əlˈtʃek/"
       },
       {
         "word": "down to business",
@@ -1189,7 +1192,7 @@
       },
       {
         "word": "endorsement",
-        "partOfSpeech": "business term",
+        "partOfSpeech": "noun",
         "enDefinition": "public approval or support for a product, person, or organization",
         "ptDefinition": "apoio ou recomendação pública",
         "notes": [
@@ -1201,7 +1204,8 @@
           {
             "enExample": "The athlete’s endorsement helped promote the shoes."
           }
-        ]
+        ],
+        "phonetics": "/ɪnˈdɔːrs.mənt/"
       },
       {
         "word": "fast track this project",
@@ -1239,7 +1243,8 @@
           {
             "enNote": "Used in Business 1, Lesson 2."
           }
-        ]
+        ],
+        "phonetics": "/ˈfɪɡ.jər/"
       },
       {
         "word": "first thing in the morning",
@@ -1293,7 +1298,7 @@
       },
       {
         "word": "forecasts",
-        "partOfSpeech": "business term",
+        "partOfSpeech": "noun",
         "enDefinition": "predictions about future business conditions or results",
         "ptDefinition": "previsões de resultados futuros",
         "notes": [
@@ -1305,7 +1310,8 @@
           {
             "enExample": "The sales forecasts predict growth next year."
           }
-        ]
+        ],
+        "phonetics": "/ˈfɔːr.kæsts/"
       },
       {
         "word": "from the ground up",
@@ -2620,7 +2626,7 @@
       },
       {
         "word": "launch",
-        "partOfSpeech": "business term",
+        "partOfSpeech": "noun",
         "enDefinition": "the introduction of a new product, service, or project",
         "ptDefinition": "lançamento de produto ou projeto",
         "notes": [
@@ -2632,7 +2638,8 @@
           {
             "enExample": "The company will launch its new app in June."
           }
-        ]
+        ],
+        "phonetics": "/lɔːntʃ/"
       },
       {
         "word": "leapfrog our competitors",
@@ -3009,7 +3016,7 @@
       },
       {
         "word": "mascot",
-        "partOfSpeech": "business term",
+        "partOfSpeech": "noun",
         "enDefinition": "a person, animal, or character used to represent an organization or brand",
         "ptDefinition": "mascote de marca ou organização",
         "notes": [
@@ -3021,7 +3028,8 @@
           {
             "enExample": "The team’s mascot greeted the crowd."
           }
-        ]
+        ],
+        "phonetics": "/ˈmæs.kɑːt/"
       },
       {
         "word": "messed around",
@@ -3057,7 +3065,7 @@
       },
       {
         "word": "micro-managed",
-        "partOfSpeech": "idiom",
+        "partOfSpeech": "adjective",
         "enDefinition": "controlled in excessive detail",
         "ptDefinition": "controlou cada detalhe em excesso",
         "notes": [
@@ -3069,7 +3077,8 @@
           {
             "enExample": "I work well with all different types of people. But I guess my ideal boss would be hands-off. I prefer to work independently and not to be micro-managed."
           }
-        ]
+        ],
+        "phonetics": "/ˌmaɪ.kroʊˈmæn.ɪdʒd/"
       },
       {
         "word": "missing the point",
@@ -4297,7 +4306,7 @@
       },
       {
         "word": "slipped",
-        "partOfSpeech": "idiom",
+        "partOfSpeech": "verb",
         "enDefinition": "declined in quality or performance",
         "ptDefinition": "piorou em qualidade ou desempenho",
         "notes": [
@@ -4309,7 +4318,8 @@
           {
             "enExample": "Pam isn’t doing so well. In fact, over the past year her work has really slipped."
           }
-        ]
+        ],
+        "phonetics": "/slɪpt/"
       },
       {
         "word": "slipped my mind",
@@ -4483,7 +4493,8 @@
           {
             "enNote": "Used in Business 1, Lesson 29."
           }
-        ]
+        ],
+        "phonetics": "/ˈstɑːrt.ʌps/"
       },
       {
         "word": "steer clear of her",

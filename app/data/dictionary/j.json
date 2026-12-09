@@ -262,7 +262,9 @@
     "definitions": [
       {
         "word": "just what the doctor ordered",
-        "enDefinition": "Exactly what was needed."
+        "enDefinition": "Exactly what was needed.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "exatamente o que era preciso"
       }
     ]
   },

@@ -3741,7 +3741,9 @@
             "enExample": "The children seemed (<u>as if</u>/<u>as though</u>/<u>like</u> they were) tired.",
             "ptExample": "As crianças pareciam (como se / estivessem) cansadas."
           }
-        ]
+        ],
+        "enDefinition": "past tense of seem",
+        "ptDefinition": "passado de seem: pareceu"
       },
       {
         "word": "seems",
@@ -3772,7 +3774,9 @@
             "enExample": "Do whatever seems best to you.",
             "ptExample": "Faça o que achar melhor."
           }
-        ]
+        ],
+        "enDefinition": "third-person singular of seem",
+        "ptDefinition": "terceira pessoa do singular de seem: parece"
       },
       {
         "word": "seeming",
@@ -3784,7 +3788,8 @@
             "enExample": "He said, with seeming embarrassment, that he would have to cancel the meeting.",
             "ptExample": "Ele disse, com aparente constrangimento, que teria que cancelar a reunião."
           }
-        ]
+        ],
+        "enDefinition": "appearing to be something, especially when that may not be true"
       },
       {
         "word": "seemingly",
@@ -3796,7 +3801,8 @@
             "enExample": "The factory closure is seemingly i<u>ne</u>vitable.",
             "ptExample": "Aparentemente o fechamento da fábrica é inevitável."
           }
-        ]
+        ],
+        "enDefinition": "as it appears; apparently"
       },
       {
         "word": "several",
@@ -4016,7 +4022,8 @@
         "word": "staffer",
         "partOfSpeech": "noun",
         "enDefinition": "A member of an organization’s staff.",
-        "ptDefinition": "Funcionário ou integrante da equipe."
+        "ptDefinition": "Funcionário ou integrante da equipe.",
+        "phonetics": "/ˈstæf.ər/"
       },
       {
         "word": "sell yourself short",
@@ -4064,7 +4071,8 @@
         "word": "sugarcoat",
         "partOfSpeech": "verb",
         "enDefinition": "To make something unpleasant sound better than it is.",
-        "ptDefinition": "Suavizar ou dourar a pílula ao falar de algo desagradável."
+        "ptDefinition": "Suavizar ou dourar a pílula ao falar de algo desagradável.",
+        "phonetics": "/ˈʃʊɡ.ərˌkoʊt/"
       }
     ]
   },
@@ -4154,7 +4162,8 @@
         "word": "skyrocket",
         "partOfSpeech": "verb",
         "enDefinition": "To increase very quickly and dramatically.",
-        "ptDefinition": "Aumentar muito rapidamente e de forma expressiva."
+        "ptDefinition": "Aumentar muito rapidamente e de forma expressiva.",
+        "phonetics": "/ˈskaɪˌrɑː.kɪt/"
       }
     ]
   },
@@ -4164,7 +4173,8 @@
         "word": "synergy",
         "partOfSpeech": "noun",
         "enDefinition": "The extra effectiveness created when people or things work well together.",
-        "ptDefinition": "Eficácia adicional criada quando pessoas ou coisas trabalham bem juntas."
+        "ptDefinition": "Eficácia adicional criada quando pessoas ou coisas trabalham bem juntas.",
+        "phonetics": "/ˈsɪn.ər.dʒi/"
       }
     ]
   },
@@ -4180,7 +4190,8 @@
         "word": "sluggish",
         "partOfSpeech": "adjective",
         "enDefinition": "Slow or lacking energy and activity.",
-        "ptDefinition": "Lento ou com pouca energia e atividade."
+        "ptDefinition": "Lento ou com pouca energia e atividade.",
+        "phonetics": "/ˈslʌɡ.ɪʃ/"
       }
     ]
   },
@@ -4188,59 +4199,87 @@
     "definitions": [
       {
         "word": "small fortune",
-        "enDefinition": "A good amount of money."
+        "enDefinition": "A good amount of money.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "uma boa quantia de dinheiro; uma fortuna"
       },
       {
         "word": "second nature",
-        "enDefinition": "A skill or habit that feels automatic after repeated practice."
+        "enDefinition": "A skill or habit that feels automatic after repeated practice.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "segunda natureza; algo automático"
       },
       {
         "word": "sold out",
-        "enDefinition": "Completely sold."
+        "enDefinition": "Completely sold.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "esgotado"
       },
       {
         "word": "sell like hotcakes",
-        "enDefinition": "To sell fast; to be a popular item."
+        "enDefinition": "To sell fast; to be a popular item.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "vender como água; vender muito rápido"
       },
       {
         "word": "spending money",
-        "enDefinition": "Money for minor expenses."
+        "enDefinition": "Money for minor expenses.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "dinheiro para despesas pequenas; dinheiro de bolso"
       },
       {
         "word": "set eyes on",
-        "enDefinition": "To look at; to see for the first time."
+        "enDefinition": "To look at; to see for the first time.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "pôr os olhos em; ver pela primeira vez"
       },
       {
         "word": "set the record straight",
-        "enDefinition": "To correct an inaccurate account."
+        "enDefinition": "To correct an inaccurate account.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "esclarecer os fatos; corrigir a versão"
       },
       {
         "word": "shake in one's shoes",
-        "enDefinition": "To tremble with fear; to be afraid."
+        "enDefinition": "To tremble with fear; to be afraid.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "tremer de medo"
       },
       {
         "word": "stay up",
-        "enDefinition": "Not to go to bed; to stay awake."
+        "enDefinition": "Not to go to bed; to stay awake.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "ficar acordado; não ir dormir"
       },
       {
         "word": "stop by",
-        "enDefinition": "To pay a quick visit."
+        "enDefinition": "To pay a quick visit.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "passar rapidamente; dar uma passadinha"
       },
       {
         "word": "shut up",
-        "enDefinition": "An informal, often rude way to tell someone to stop talking."
+        "enDefinition": "An informal, often rude way to tell someone to stop talking.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "calar a boca (informal e rude)"
       },
       {
         "word": "sure thing",
-        "enDefinition": "An outcome that is assured."
+        "enDefinition": "An outcome that is assured.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "coisa certa; resultado garantido"
       },
       {
         "word": "sweep something under the rug",
-        "enDefinition": "To hide or ignore a problem instead of addressing it."
+        "enDefinition": "To hide or ignore a problem instead of addressing it.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "esconder um problema para debaixo do tapete"
       },
       {
         "word": "sitting pretty",
-        "enDefinition": "In a good position (often financially)."
+        "enDefinition": "In a good position (often financially).",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em boa situação (geralmente financeira)"
       },
       {
         "word": "sweet tooth",
@@ -4256,7 +4295,9 @@
       },
       {
         "word": "sweeten the deal",
-        "enDefinition": "To make an offer more attractive."
+        "enDefinition": "To make an offer more attractive.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "tornar a oferta mais atraente"
       }
     ]
   },

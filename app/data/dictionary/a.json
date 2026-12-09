@@ -968,24 +968,18 @@
         "antonyms": [
           "please",
           "gratify"
-        ]
+        ],
+        "enDefinition": "to make someone feel slightly angry or irritated"
       },
       {
         "word": "annoyed",
         "phonetics": "/əˈnɔɪd/",
-        "partOfSpeech": "past of annoy",
+        "partOfSpeech": "past and past participle",
         "examples": [
           {
             "enExample": "Tina really annoyed me in the meeting this morning.",
             "ptExample": "Tina realmente me chateou na reunião esta manhã."
-          }
-        ]
-      },
-      {
-        "word": "annoyed",
-        "phonetics": "/əˈnɔɪd/",
-        "partOfSpeech": "past participle of annoy",
-        "examples": [
+          },
           {
             "enExample": "The loud music has annoyed the neighbors for weeks.",
             "ptExample": "A música alta tem incomodado os vizinhos há semanas."
@@ -994,7 +988,9 @@
             "enExample": "The ongoing construction work has annoyed residents in the area.",
             "ptExample": "As obras em andamento incomodaram/tem incomodado os moradores da região."
           }
-        ]
+        ],
+        "enDefinition": "past tense and past participle of annoy",
+        "ptDefinition": "passado e particípio passado de annoy: aborreceu, aborrecido"
       },
       {
         "word": "annoying",
@@ -1005,7 +1001,9 @@
             "enExample": "I'm sorry - is my cough annoying you?",
             "ptExample": "Sinto muito - minha tosse está incomodando você?"
           }
-        ]
+        ],
+        "enDefinition": "present participle of annoy",
+        "ptDefinition": "gerúndio de annoy: aborrecendo, incomodando"
       },
       {
         "word": "annoys",
@@ -1016,7 +1014,9 @@
             "enExample": "It really annoys me when people cut in line.",
             "ptExample": "Realmente me irrita quando as pessoas furam a fila."
           }
-        ]
+        ],
+        "enDefinition": "third-person singular of annoy",
+        "ptDefinition": "terceira pessoa do singular de annoy: aborrece, incomoda"
       },
       {
         "word": "annoying",
@@ -1031,7 +1031,9 @@
             "enExample": "He's got a really annoying laugh.",
             "ptExample": "Ele tem mesmo uma risada irritante."
           }
-        ]
+        ],
+        "enDefinition": "making you feel slightly angry or irritated",
+        "ptDefinition": "irritante; chato"
       },
       {
         "word": "annoyed",
@@ -1046,7 +1048,9 @@
             "enExample": "He felt annoyed when his plans were suddenly changed.",
             "ptExample": "Ele se sentiu irritado quando seus planos foram subitamente alterados."
           }
-        ]
+        ],
+        "enDefinition": "slightly angry or irritated",
+        "ptDefinition": "aborrecido; irritado; incomodado"
       },
       {
         "word": "anticipate",
@@ -1097,7 +1101,8 @@
         ],
         "antonyms": [
           "remember"
-        ]
+        ],
+        "enDefinition": "to expect something to happen and prepare for it"
       },
       {
         "word": "anxiety",
@@ -1109,7 +1114,8 @@
             "enExample": "Children normally feel a lot of anxiety about their first day at school.",
             "ptExample": "As crianças normalmente sentem muita ansiedade no seu primeiro dia na escola."
           }
-        ]
+        ],
+        "enDefinition": "a feeling of worry or nervousness about something that may happen"
       },
       {
         "word": "apple",
@@ -1121,7 +1127,8 @@
             "enExample": "an apple tree",
             "ptExample": "uma macieira"
           }
-        ]
+        ],
+        "enDefinition": "a round fruit with red, green, or yellow skin and firm white flesh"
       },
       {
         "word": "aerobic",
@@ -1219,12 +1226,14 @@
             "enExample": "George always asks his parents for advice whenever he's in trouble.",
             "ptExample": "George sempre pede conselhos aos pais sempre que está com problemas."
           }
-        ]
+        ],
+        "enDefinition": "third-person singular of ask",
+        "ptDefinition": "terceira pessoa do singular de ask: pergunta"
       },
       {
         "word": "asked",
         "phonetics": "/æskt/",
-        "partOfSpeech": "past of ask",
+        "partOfSpeech": "past and past participle",
         "examples": [
           {
             "enExample": "She asked about Brazil history.",
@@ -1233,14 +1242,7 @@
           {
             "enExample": "He asked if he could come with us.",
             "ptExample": "Ele perguntou se ele podia vir conosco."
-          }
-        ]
-      },
-      {
-        "word": "asked",
-        "phonetics": "/æskt/",
-        "partOfSpeech": "past participle of ask",
-        "examples": [
+          },
           {
             "enExample": "I've asked David to come to the party.",
             "ptExample": "Convidei o David para vir à festa."
@@ -1249,7 +1251,9 @@
             "enExample": "John has asked us over for dinner next Friday.",
             "ptExample": "John nos convidou para jantar na próxima sexta-feira."
           }
-        ]
+        ],
+        "enDefinition": "past tense and past participle of ask",
+        "ptDefinition": "passado e particípio passado de ask: perguntou, perguntado"
       },
       {
         "word": "asking",
@@ -1268,7 +1272,9 @@
             "enExample": "It's asking a lot when your boss wants you to work weekends as well as evenings.",
             "ptExample": "É pedir muito quando seu chefe quer que você trabalhe nos finais de semana e também à noite."
           }
-        ]
+        ],
+        "enDefinition": "present participle of ask",
+        "ptDefinition": "gerúndio de ask: perguntando"
       },
       {
         "word": "axon",
@@ -1348,7 +1354,8 @@
           "good job",
           "well done",
           "way to go"
-        ]
+        ],
+        "phonetics": "/ˈæt.ə.bɔɪ/"
       }
     ]
   },
@@ -1356,27 +1363,39 @@
     "definitions": [
       {
         "word": "all the rage",
-        "enDefinition": "The latest fashion; popular right now."
+        "enDefinition": "The latest fashion; popular right now.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "a última moda; muito popular no momento"
       },
       {
         "word": "as a matter of fact",
-        "enDefinition": "In fact; actually."
+        "enDefinition": "In fact; actually.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "na verdade; de fato"
       },
       {
         "word": "all along",
-        "enDefinition": "Throughout; from beginning to end."
+        "enDefinition": "Throughout; from beginning to end.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "o tempo todo; desde o início"
       },
       {
         "word": "at first",
-        "enDefinition": "In the beginning."
+        "enDefinition": "In the beginning.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "no início; a princípio"
       },
       {
         "word": "all better",
-        "enDefinition": "Completely cured."
+        "enDefinition": "Completely cured.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "totalmente curado"
       },
       {
         "word": "all over",
-        "enDefinition": "Throughout; everywhere."
+        "enDefinition": "Throughout; everywhere.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "por toda parte; em toda parte"
       }
     ]
   },

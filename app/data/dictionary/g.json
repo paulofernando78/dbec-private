@@ -212,7 +212,8 @@
             "enNote": "This term is informal and often slightly negative or sarcastic. It is usually used to criticize people who act morally superior.",
             "ptNote": "Este termo é informal e geralmente tem um tom levemente negativo ou sarcástico. Costuma ser usado para criticar pessoas que agem como se fossem moralmente superiores."
           }
-        ]
+        ],
+        "phonetics": "/ˈɡʊd.iˈɡʊd.i/"
       },
       {
         "word": "good as gold",
@@ -1936,7 +1937,8 @@
         "word": "GPA",
         "partOfSpeech": "abbreviation",
         "enDefinition": "Grade point average, a numerical measure of academic performance.",
-        "ptDefinition": "Média de notas, uma medida numérica do desempenho acadêmico."
+        "ptDefinition": "Média de notas, uma medida numérica do desempenho acadêmico.",
+        "phonetics": "/ˌdʒiː.piːˈeɪ/"
       }
     ]
   },
@@ -2063,55 +2065,81 @@
     "definitions": [
       {
         "word": "get a handle on",
-        "enDefinition": "To gain an understanding of."
+        "enDefinition": "To gain an understanding of.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "entender; conseguir controlar"
       },
       {
         "word": "give me a break",
-        "enDefinition": "That’s ridiculous; that’s outrageous."
+        "enDefinition": "That’s ridiculous; that’s outrageous.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "não me venha com essa; que absurdo"
       },
       {
         "word": "get canned",
-        "enDefinition": "To lose one’s job; to get fired."
+        "enDefinition": "To lose one’s job; to get fired.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "ser demitido"
       },
       {
         "word": "give one the creeps",
-        "enDefinition": "To create a feeling of disgust or horror."
+        "enDefinition": "To create a feeling of disgust or horror.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "dar arrepios; causar medo ou repulsa"
       },
       {
         "word": "give someone a ring",
-        "enDefinition": "To telephone someone."
+        "enDefinition": "To telephone someone.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "ligar para alguém"
       },
       {
         "word": "get going",
-        "enDefinition": "To get started on something; to set off for a destination; to leave."
+        "enDefinition": "To get started on something; to set off for a destination; to leave.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "começar; pôr-se a caminho; ir embora"
       },
       {
         "word": "give someone a run for his money",
-        "enDefinition": "To be strong competition."
+        "enDefinition": "To be strong competition.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ser um concorrente forte; dar trabalho a alguém"
       },
       {
         "word": "get it",
-        "enDefinition": "To understand."
+        "enDefinition": "To understand.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "entender"
       },
       {
         "word": "get on one's nerves",
-        "enDefinition": "To annoy or irritate someone."
+        "enDefinition": "To annoy or irritate someone.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "irritar alguém; dar nos nervos"
       },
       {
         "word": "get one's act together",
-        "enDefinition": "To get organized and start acting effectively."
+        "enDefinition": "To get organized and start acting effectively.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "organizar-se; começar a agir com eficiência"
       },
       {
         "word": "get out of the way",
-        "enDefinition": "To move out of the way; to stop interfering with someone’s plans or activities."
+        "enDefinition": "To move out of the way; to stop interfering with someone’s plans or activities.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "sair do caminho; parar de atrapalhar"
       },
       {
         "word": "give up",
-        "enDefinition": "To admit defeat; to surrender."
+        "enDefinition": "To admit defeat; to surrender.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "desistir; render-se"
       },
       {
         "word": "get plastered",
-        "enDefinition": "To get drunk."
+        "enDefinition": "To get drunk.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ficar bêbado"
       },
       {
         "word": "go ahead",
@@ -2134,63 +2162,93 @@
       },
       {
         "word": "get rid of",
-        "enDefinition": "To free oneself of; to throw out."
+        "enDefinition": "To free oneself of; to throw out.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "livrar-se de; jogar fora"
       },
       {
         "word": "get something straight",
-        "enDefinition": "To clarify; to understand."
+        "enDefinition": "To clarify; to understand.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "esclarecer algo; entender direito"
       },
       {
         "word": "go into",
-        "enDefinition": "To enter a profession."
+        "enDefinition": "To enter a profession.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "entrar em uma profissão"
       },
       {
         "word": "go into business",
-        "enDefinition": "To start a business."
+        "enDefinition": "To start a business.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "montar um negócio; começar um negócio"
       },
       {
         "word": "get the hang of something",
-        "enDefinition": "To learn how to do something; to acquire an effective technique."
+        "enDefinition": "To learn how to do something; to acquire an effective technique.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "pegar o jeito de algo"
       },
       {
         "word": "get the show on the road",
-        "enDefinition": "To start working; to begin an undertaking."
+        "enDefinition": "To start working; to begin an undertaking.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "começar; pôr a mão na massa"
       },
       {
         "word": "go wrong",
-        "enDefinition": "To make a mistake; to go astray; to malfunction; to work incorrectly."
+        "enDefinition": "To make a mistake; to go astray; to malfunction; to work incorrectly.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "errar; dar errado; funcionar mal"
       },
       {
         "word": "get under one's belt",
-        "enDefinition": "To have or to get experience."
+        "enDefinition": "To have or to get experience.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "adquirir experiência"
       },
       {
         "word": "good for you",
-        "enDefinition": "Good job! Well done!"
+        "enDefinition": "Good job! Well done!",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "muito bem!; parabéns"
       },
       {
         "word": "give someone credit",
-        "enDefinition": "To acknowledge someone’s contribution; to recognize a positive trait in someone."
+        "enDefinition": "To acknowledge someone’s contribution; to recognize a positive trait in someone.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "reconhecer o mérito de alguém"
       },
       {
         "word": "good thinking",
-        "enDefinition": "Good idea; smart planning."
+        "enDefinition": "Good idea; smart planning.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "boa ideia; pensamento inteligente"
       },
       {
         "word": "give credit where credit is due",
-        "enDefinition": "To give thanks or acknowledgement to the person who deserves it."
+        "enDefinition": "To give thanks or acknowledgement to the person who deserves it.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "dar o mérito a quem merece"
       },
       {
         "word": "give it a shot",
-        "enDefinition": "To try something."
+        "enDefinition": "To try something.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "tentar; dar uma chance"
       },
       {
         "word": "green with envy",
-        "enDefinition": "Desiring another’s advantages or things."
+        "enDefinition": "Desiring another’s advantages or things.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "verde de inveja"
       },
       {
         "word": "gung ho",
-        "enDefinition": "Very enthusiastic; very excited (about something)."
+        "enDefinition": "Very enthusiastic; very excited (about something).",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "muito entusiasmado; empolgado"
       }
     ]
   },

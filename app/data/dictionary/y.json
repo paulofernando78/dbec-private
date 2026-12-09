@@ -185,7 +185,9 @@
     "definitions": [
       {
         "word": "your guess is as good as mine",
-        "enDefinition": "I don't know any more about it than you do."
+        "enDefinition": "I don't know any more about it than you do.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "não sei mais do que você; estou tão perdido quanto você"
       }
     ]
   }

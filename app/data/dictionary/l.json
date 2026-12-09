@@ -833,7 +833,9 @@
             "enNote": "Originally built as a fortress in the 12th century, later served as a royal residence before becoming a museum in 1793.",
             "ptNote": "Originalmente construído como uma fortaleza no século XII, posteriormente serviu como residência real antes de se tornar um museu em 1793."
           }
-        ]
+        ],
+        "partOfSpeech": "proper noun",
+        "phonetics": "/ˈluːv.rə/"
       },
       {
         "word": "look",
@@ -1126,7 +1128,8 @@
         "word": "leeway",
         "partOfSpeech": "noun",
         "enDefinition": "Freedom to make decisions or change arrangements.",
-        "ptDefinition": "Liberdade para tomar decisões ou alterar acordos."
+        "ptDefinition": "Liberdade para tomar decisões ou alterar acordos.",
+        "phonetics": "/ˈliː.weɪ/"
       }
     ]
   },
@@ -1136,7 +1139,8 @@
         "word": "leverage",
         "partOfSpeech": "verb",
         "enDefinition": "To use something to achieve a desired result.",
-        "ptDefinition": "Usar algo para alcançar um resultado desejado."
+        "ptDefinition": "Usar algo para alcançar um resultado desejado.",
+        "phonetics": "/ˈlev.ər.ɪdʒ/"
       }
     ]
   },
@@ -1154,64 +1158,93 @@
     "definitions": [
       {
         "word": "live with it",
-        "enDefinition": "To accept a difficult reality."
+        "enDefinition": "To accept a difficult reality.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "aceitar a situação; conviver com isso"
       },
       {
         "word": "load off one's mind",
-        "enDefinition": "A relief."
+        "enDefinition": "A relief.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "alívio; peso tirado das costas"
       },
       {
         "word": "lend a hand",
-        "enDefinition": "To help."
+        "enDefinition": "To help.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "dar uma mão; ajudar"
       },
       {
         "word": "look forward to",
-        "enDefinition": "To anticipate eagerly."
+        "enDefinition": "To anticipate eagerly.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "aguardar com expectativa; estar ansioso por"
       },
       {
         "word": "let someone go",
-        "enDefinition": "To fire; dismiss employees."
+        "enDefinition": "To fire; dismiss employees.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "demitir alguém"
       },
       {
         "word": "look like",
-        "enDefinition": "Have the appearance of."
+        "enDefinition": "Have the appearance of.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "parecer; ter a aparência de"
       },
       {
         "word": "level with someone",
-        "enDefinition": "To speak openly and honestly with someone."
+        "enDefinition": "To speak openly and honestly with someone.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "falar com franqueza com alguém"
       },
       {
         "word": "lighten up",
-        "enDefinition": "To stop taking things so seriously."
+        "enDefinition": "To stop taking things so seriously.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "relaxar; levar as coisas menos a sério"
       },
       {
         "word": "lose one's head",
-        "enDefinition": "To lose control of one’s behavior; to not know what one is doing."
+        "enDefinition": "To lose control of one’s behavior; to not know what one is doing.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "perder a cabeça; perder o controle"
       },
       {
         "word": "like a chicken with its head cut off",
-        "enDefinition": "In a hysterical manner; in a frenzy; in a very nervous way."
+        "enDefinition": "In a hysterical manner; in a frenzy; in a very nervous way.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "como uma barata tonta; de forma histérica"
       },
       {
         "word": "like crazy",
-        "enDefinition": "With great speed or enthusiasm."
+        "enDefinition": "With great speed or enthusiasm.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "como louco; com muita intensidade"
       },
       {
         "word": "lose one's touch",
-        "enDefinition": "To no longer be able to do something well."
+        "enDefinition": "To no longer be able to do something well.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "perder o jeito; perder a habilidade"
       },
       {
         "word": "like pulling teeth",
-        "enDefinition": "Very difficult."
+        "enDefinition": "Very difficult.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "muito difícil; sofrível"
       },
       {
         "word": "live from hand to mouth",
         "enDefinition": "To barely have enough money to survive.",
-        "ptDefinition": "viver com o dinheiro contado, tendo apenas o suficiente para sobreviver"
+        "ptDefinition": "viver com o dinheiro contado, tendo apenas o suficiente para sobreviver",
+        "partOfSpeech": "idiom"
       },
       {
         "word": "love at first sight",
-        "enDefinition": "An immediate attraction."
+        "enDefinition": "An immediate attraction.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "amor à primeira vista"
       }
     ]
   }

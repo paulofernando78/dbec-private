@@ -624,36 +624,50 @@
       {
         "word": "out of it",
         "enDefinition": "Not aware of what is happening; in “get out of it”, to avoid an obligation or commitment.",
-        "ptDefinition": "desligado; por fora do que está acontecendo. Em “get out of it”, escapar de uma obrigação ou compromisso"
+        "ptDefinition": "desligado; por fora do que está acontecendo. Em “get out of it”, escapar de uma obrigação ou compromisso",
+        "partOfSpeech": "adjective"
       },
       {
         "word": "on edge",
-        "enDefinition": "Nervous; irritable."
+        "enDefinition": "Nervous; irritable.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "nervoso; irritado; tenso"
       },
       {
         "word": "out of practice",
-        "enDefinition": "Less skilled at something because you have not done it recently."
+        "enDefinition": "Less skilled at something because you have not done it recently.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "enferrujado; sem prática"
       },
       {
         "word": "on the job",
-        "enDefinition": "At work."
+        "enDefinition": "At work.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "no trabalho; durante o expediente"
       },
       {
         "word": "on thin ice with someone",
-        "enDefinition": "To be in a dangerous position; to be temporarily on somebody’s bad side."
+        "enDefinition": "To be in a dangerous position; to be temporarily on somebody’s bad side.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em uma situação delicada com alguém; por um fio"
       },
       {
         "word": "one's heart goes out to someone",
-        "enDefinition": "To feel sorry for someone."
+        "enDefinition": "To feel sorry for someone.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "sentir muito por alguém; compadecer-se"
       },
       {
         "word": "out of work",
         "enDefinition": "Unemployed; not working.",
-        "ptDefinition": "desempregado; sem trabalho"
+        "ptDefinition": "desempregado; sem trabalho",
+        "partOfSpeech": "adjective"
       },
       {
         "word": "one-track mind",
-        "enDefinition": "Having all thoughts directed to just one thing or activity; focused on just one thing."
+        "enDefinition": "Having all thoughts directed to just one thing or activity; focused on just one thing.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "mente fixada em uma só coisa"
       }
     ]
   },

@@ -29,7 +29,8 @@
           "lodge",
           "loose",
           "remove"
-        ]
+        ],
+        "phonetics": "/dɪsˈlɑːdʒ/"
       },
       {
         "word": "detour",
@@ -50,7 +51,8 @@
           "route",
           "road",
           "diversion"
-        ]
+        ],
+        "phonetics": "/ˈdiː.tʊr/"
       },
       {
         "word": "detour",
@@ -70,7 +72,8 @@
         "seeAlso": [
           "route",
           "diversion"
-        ]
+        ],
+        "phonetics": "/ˈdiː.tʊr/"
       },
       {
         "word": "devastate",
@@ -1438,7 +1441,8 @@
             "enExample": "The bubonic plague, or Black Death, was one of the deadliest pandemics, killing an estimated 25 million people in 14th-century Europe.",
             "ptExample": "A peste bubônica, ou Peste Negra, foi uma das pandemias mais mortais, matando cerca de 25 milhões de pessoas na Europa do século XIV."
           }
-        ]
+        ],
+        "enDefinition": "most likely to cause death"
       },
       {
         "word": "debris",
@@ -1518,7 +1522,8 @@
             "enExample": "The dessert was a dulce de leche and vanilla ice cream.",
             "ptExample": "A sobremesa era doce de leite e sorvete de baunilha."
           }
-        ]
+        ],
+        "ptDefinition": "doce de leite"
       }
     ]
   },
@@ -1528,7 +1533,8 @@
         "word": "downsize",
         "partOfSpeech": "verb",
         "enDefinition": "To reduce the size of a business or team, often by cutting jobs.",
-        "ptDefinition": "Reduzir o tamanho de uma empresa ou equipe, muitas vezes cortando postos de trabalho."
+        "ptDefinition": "Reduzir o tamanho de uma empresa ou equipe, muitas vezes cortando postos de trabalho.",
+        "phonetics": "/ˈdaʊn.saɪz/"
       }
     ]
   },
@@ -1538,7 +1544,8 @@
         "word": "detail-oriented",
         "partOfSpeech": "adjective",
         "enDefinition": "Someone who is detail-oriented pays close attention to small details.",
-        "ptDefinition": "Atento aos detalhes."
+        "ptDefinition": "Atento aos detalhes.",
+        "phonetics": "/ˈdiː.teɪlˌɔː.ri.en.tɪd/"
       }
     ]
   },
@@ -1558,7 +1565,8 @@
         "word": "downplay",
         "partOfSpeech": "verb",
         "enDefinition": "To make something seem less important or serious than it is.",
-        "ptDefinition": "Fazer algo parecer menos importante ou grave do que é."
+        "ptDefinition": "Fazer algo parecer menos importante ou grave do que é.",
+        "phonetics": "/ˌdaʊnˈpleɪ/"
       }
     ]
   },
@@ -1576,35 +1584,51 @@
     "definitions": [
       {
         "word": "down in the dumps",
-        "enDefinition": "To feel sad; to be depressed."
+        "enDefinition": "To feel sad; to be depressed.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "para baixo; deprimido"
       },
       {
         "word": "deliver the goods",
-        "enDefinition": "To meet expectations; to do what’s required."
+        "enDefinition": "To meet expectations; to do what’s required.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "cumprir o que se espera; entregar o resultado"
       },
       {
         "word": "dragon lady",
-        "enDefinition": "A nasty woman who misuses her power."
+        "enDefinition": "A nasty woman who misuses her power.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "mulher autoritária e desagradável que abusa do poder"
       },
       {
         "word": "dime a dozen",
-        "enDefinition": "So plentiful as to be nothing special; common."
+        "enDefinition": "So plentiful as to be nothing special; common.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "comum; muito fácil de encontrar"
       },
       {
         "word": "do one's best",
-        "enDefinition": "To try as hard as possible."
+        "enDefinition": "To try as hard as possible.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fazer o possível; dar o melhor de si"
       },
       {
         "word": "drive one crazy",
-        "enDefinition": "To annoy someone very much."
+        "enDefinition": "To annoy someone very much.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "deixar alguém louco; irritar muito"
       },
       {
         "word": "do the trick",
-        "enDefinition": "To achieve the desired results."
+        "enDefinition": "To achieve the desired results.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "resolver o problema; dar o resultado desejado"
       },
       {
         "word": "drop by",
-        "enDefinition": "To pay a short, often unannounced visit."
+        "enDefinition": "To pay a short, often unannounced visit.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "passar rapidamente; fazer uma visita curta"
       }
     ]
   },

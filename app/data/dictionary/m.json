@@ -31,7 +31,8 @@
             "enNote": "Missive is more formal or literary than letter or message.",
             "ptNote": "Missive é mais formal ou literário do que letter ou message."
           }
-        ]
+        ],
+        "phonetics": "/ˈmɪs.ɪv/"
       },
       {
         "word": "moisture",
@@ -1856,39 +1857,56 @@
       {
         "word": "make ends meet",
         "enDefinition": "To manage one’s money so as to have enough to live on; to be okay financially.",
-        "ptDefinition": "conseguir pagar as despesas; fazer o dinheiro chegar até o fim do mês"
+        "ptDefinition": "conseguir pagar as despesas; fazer o dinheiro chegar até o fim do mês",
+        "partOfSpeech": "idiom"
       },
       {
         "word": "make a bundle",
-        "enDefinition": "To make a lot of money."
+        "enDefinition": "To make a lot of money.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ganhar muito dinheiro"
       },
       {
         "word": "make one's day",
-        "enDefinition": "To give one great satisfaction."
+        "enDefinition": "To give one great satisfaction.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "alegrar o dia de alguém"
       },
       {
         "word": "make a fool of oneself",
-        "enDefinition": "To cause oneself to look stupid."
+        "enDefinition": "To cause oneself to look stupid.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fazer papel de bobo"
       },
       {
         "word": "make out",
-        "enDefinition": "To kiss with much passion."
+        "enDefinition": "To kiss with much passion.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "beijar com paixão"
       },
       {
         "word": "make a fortune",
-        "enDefinition": "To make a lot of money."
+        "enDefinition": "To make a lot of money.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fazer fortuna; ganhar muito dinheiro"
       },
       {
         "word": "make a living",
-        "enDefinition": "To earn enough money to support oneself."
+        "enDefinition": "To earn enough money to support oneself.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ganhar a vida"
       },
       {
         "word": "mess up",
-        "enDefinition": "To make a mistake; to spoil an opportunity."
+        "enDefinition": "To make a mistake; to spoil an opportunity.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "errar; estragar uma oportunidade"
       },
       {
         "word": "mixed feelings",
-        "enDefinition": "To feel positive about one aspect of something and negative about another."
+        "enDefinition": "To feel positive about one aspect of something and negative about another.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "sentimentos contraditórios"
       }
     ]
   },

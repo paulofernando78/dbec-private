@@ -896,7 +896,9 @@
     "definitions": [
       {
         "word": "easier said than done",
-        "enDefinition": "More difficult than you think."
+        "enDefinition": "More difficult than you think.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "mais fácil falar do que fazer"
       }
     ]
   }

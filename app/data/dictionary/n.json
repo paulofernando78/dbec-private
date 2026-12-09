@@ -25,7 +25,8 @@
           "past due",
           "pester",
           "remind"
-        ]
+        ],
+        "phonetics": "/næɡ/"
       },
       {
         "word": "nag",
@@ -47,7 +48,8 @@
             "enNote": "The past-due illustration plays on the two meanings: a horse and the verb meaning to keep reminding someone.",
             "ptNote": "A imagem de past due brinca com os dois sentidos: cavalo e o verbo de insistir com lembretes."
           }
-        ]
+        ],
+        "phonetics": "/næɡ/"
       },
       {
         "word": "nourish",
@@ -1083,13 +1085,15 @@
         "word": "nitpicker",
         "partOfSpeech": "noun",
         "enDefinition": "Someone who frequently criticizes minor details.",
-        "ptDefinition": "Pessoa que costuma apontar defeitos insignificantes."
+        "ptDefinition": "Pessoa que costuma apontar defeitos insignificantes.",
+        "phonetics": "/ˈnɪtˌpɪk.ər/"
       },
       {
         "word": "nitpick",
         "partOfSpeech": "verb",
         "enDefinition": "To criticize small details that do not matter much.",
-        "ptDefinition": "Implicar com detalhes sem importância."
+        "ptDefinition": "Implicar com detalhes sem importância.",
+        "phonetics": "/ˈnɪt.pɪk/"
       }
     ]
   },
@@ -1099,7 +1103,8 @@
         "word": "no-nonsense",
         "partOfSpeech": "adjective",
         "enDefinition": "Practical and direct, with little patience for distractions.",
-        "ptDefinition": "Prático e direto, com pouca paciência para distrações."
+        "ptDefinition": "Prático e direto, com pouca paciência para distrações.",
+        "phonetics": "/ˌnoʊˈnɑːn.sens/"
       }
     ]
   },
@@ -1107,68 +1112,99 @@
     "definitions": [
       {
         "word": "needless to say",
-        "enDefinition": "Obviously."
+        "enDefinition": "Obviously.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "obviamente; escusado dizer"
       },
       {
         "word": "not sleep a wink",
-        "enDefinition": "To be awake all night."
+        "enDefinition": "To be awake all night.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "não pregar o olho"
       },
       {
         "word": "nervous wreck",
-        "enDefinition": "A person feeling very worried."
+        "enDefinition": "A person feeling very worried.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "pessoa muito nervosa; fiapo de nervos"
       },
       {
         "word": "never mind",
-        "enDefinition": "Don’t worry about something; forget it; it doesn’t matter."
+        "enDefinition": "Don’t worry about something; forget it; it doesn’t matter.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "deixa pra lá; não se preocupe"
       },
       {
         "word": "no use crying over spilt milk",
-        "enDefinition": "There’s no point in regretting something that’s too late to change."
+        "enDefinition": "There’s no point in regretting something that’s too late to change.",
+        "partOfSpeech": "proverb",
+        "ptDefinition": "não adianta chorar sobre o leite derramado"
       },
       {
         "word": "night owl",
-        "enDefinition": "A person who enjoys being active late at night."
+        "enDefinition": "A person who enjoys being active late at night.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "pessoa que gosta de ficar acordada até tarde; coruja"
       },
       {
         "word": "not on your life!",
-        "enDefinition": "Definitely not."
+        "enDefinition": "Definitely not.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "de jeito nenhum!"
       },
       {
         "word": "nothing doing!",
-        "enDefinition": "Not a chance!"
+        "enDefinition": "Not a chance!",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "nem pensar!; de jeito nenhum!"
       },
       {
         "word": "no laughing matter",
-        "enDefinition": "Nothing to joke about; something serious."
+        "enDefinition": "Nothing to joke about; something serious.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "não é brincadeira; assunto sério"
       },
       {
         "word": "nothing to do with",
-        "enDefinition": "To have no connection with something."
+        "enDefinition": "To have no connection with something.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "não ter nada a ver com"
       },
       {
         "word": "no point in",
         "enDefinition": "No reason to; it’s not worth (doing something).",
-        "ptDefinition": "não adianta; não vale a pena fazer algo"
+        "ptDefinition": "não adianta; não vale a pena fazer algo",
+        "partOfSpeech": "phrase"
       },
       {
         "word": "now you're talking",
-        "enDefinition": "You're saying the right thing."
+        "enDefinition": "You're saying the right thing.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "agora sim!; é disso que eu estou falando"
       },
       {
         "word": "nuts about",
-        "enDefinition": "To like very much."
+        "enDefinition": "To like very much.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "louco por; gostar muito de"
       },
       {
         "word": "not give someone the time of day",
-        "enDefinition": "To ignore someone; to refuse to pay any attention to someone."
+        "enDefinition": "To ignore someone; to refuse to pay any attention to someone.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ignorar alguém; não dar a mínima"
       },
       {
         "word": "nuts and bolts",
-        "enDefinition": "Details; basic components of something."
+        "enDefinition": "Details; basic components of something.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "detalhes práticos; fundamentos"
       },
       {
         "word": "not have a clue",
-        "enDefinition": "To know nothing about."
+        "enDefinition": "To know nothing about.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "não ter a menor ideia"
       }
     ]
   },

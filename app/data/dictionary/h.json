@@ -29,7 +29,8 @@
             "enNote": "The expression 'hindsight is 20/20' means that past events are easier to judge after you know what happened.",
             "ptNote": "A expressão 'hindsight is 20/20' indica que é mais fácil avaliar os fatos depois de saber o que aconteceu."
           }
-        ]
+        ],
+        "phonetics": "/ˈhaɪnd.saɪt/"
       },
       {
         "word": "hops",
@@ -494,7 +495,8 @@
             "enNote": "Commonly used in leadership and parenting styles.",
             "ptNote": "Comumente usado para descrever estilos de liderança e educação."
           }
-        ]
+        ],
+        "phonetics": "/ˌhændzˈɑːf/"
       },
       {
         "word": "reduce headcount",
@@ -1214,7 +1216,8 @@
         "word": "higher-ups",
         "partOfSpeech": "noun",
         "enDefinition": "People with more authority or a higher position in an organization.",
-        "ptDefinition": "Pessoas com mais autoridade ou posição superior em uma organização."
+        "ptDefinition": "Pessoas com mais autoridade ou posição superior em uma organização.",
+        "phonetics": "/ˈhaɪ.ər.ʌps/"
       }
     ]
   },
@@ -1232,55 +1235,81 @@
     "definitions": [
       {
         "word": "hang around",
-        "enDefinition": "To spend time idly; to linger."
+        "enDefinition": "To spend time idly; to linger.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "ficar por aí; passar o tempo"
       },
       {
         "word": "head and shoulders above",
-        "enDefinition": "Far superior to."
+        "enDefinition": "Far superior to.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "muito superior a"
       },
       {
         "word": "head over heels in love",
-        "enDefinition": "Very much in love."
+        "enDefinition": "Very much in love.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "perdidamente apaixonado"
       },
       {
         "word": "hang out",
-        "enDefinition": "To spend time (often doing nothing)."
+        "enDefinition": "To spend time (often doing nothing).",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "passar o tempo; sair com amigos"
       },
       {
         "word": "have a heart of gold",
-        "enDefinition": "To be very kind and giving."
+        "enDefinition": "To be very kind and giving.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ter um coração de ouro"
       },
       {
         "word": "happy camper",
-        "enDefinition": "A happy person; a satisfied participant."
+        "enDefinition": "A happy person; a satisfied participant.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "pessoa feliz e satisfeita"
       },
       {
         "word": "help out",
-        "enDefinition": "To give assistance; to help."
+        "enDefinition": "To give assistance; to help.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "ajudar; dar uma mão"
       },
       {
         "word": "help yourself",
-        "enDefinition": "Serve yourself."
+        "enDefinition": "Serve yourself.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "sirva-se"
       },
       {
         "word": "have a blast",
-        "enDefinition": "To enjoy oneself very much."
+        "enDefinition": "To enjoy oneself very much.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "divertir-se muito"
       },
       {
         "word": "have a good time",
-        "enDefinition": "To enjoy oneself."
+        "enDefinition": "To enjoy oneself.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "divertir-se; passar um bom momento"
       },
       {
         "word": "hit the nail on the head",
-        "enDefinition": "To be right."
+        "enDefinition": "To be right.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "acertar na mosca"
       },
       {
         "word": "hold a grudge against someone",
-        "enDefinition": "To stay angry with someone about a past offense."
+        "enDefinition": "To stay angry with someone about a past offense.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "guardar rancor de alguém"
       },
       {
         "word": "how's it going?",
-        "enDefinition": "How are you?"
+        "enDefinition": "How are you?",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "como vai?; tudo bem?"
       }
     ]
   }

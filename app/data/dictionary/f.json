@@ -1147,7 +1147,8 @@
             "enExample": "[+ing] Do you feel like going to the movies?",
             "ptExample": "Você está a fim de ir ao cinema?"
           }
-        ]
+        ],
+        "enDefinition": "to want to do something or have something; to seem like"
       },
       {
         "word": "fetus",
@@ -1254,7 +1255,8 @@
         "word": "feedback",
         "partOfSpeech": "noun",
         "enDefinition": "Comments about how well someone is doing and how they can improve.",
-        "ptDefinition": "Comentários sobre o desempenho de alguém e como melhorar."
+        "ptDefinition": "Comentários sobre o desempenho de alguém e como melhorar.",
+        "phonetics": "/ˈfiːd.bæk/"
       }
     ]
   },
@@ -1274,7 +1276,8 @@
         "word": "fledgling",
         "partOfSpeech": "adjective",
         "enDefinition": "New and still developing.",
-        "ptDefinition": "Novo e ainda em desenvolvimento."
+        "ptDefinition": "Novo e ainda em desenvolvimento.",
+        "phonetics": "/ˈfledʒ.lɪŋ/"
       }
     ]
   },
@@ -1282,47 +1285,69 @@
     "definitions": [
       {
         "word": "face it",
-        "enDefinition": "Accept a difficult reality."
+        "enDefinition": "Accept a difficult reality.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "encarar a realidade; admitir"
       },
       {
         "word": "fool around",
-        "enDefinition": "To waste time, or spend it in a silly way."
+        "enDefinition": "To waste time, or spend it in a silly way.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "perder tempo; fazer bobagem"
       },
       {
         "word": "fair and square",
-        "enDefinition": "Honestly."
+        "enDefinition": "Honestly.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "honestamente; de forma justa"
       },
       {
         "word": "foot the bill",
-        "enDefinition": "To pay."
+        "enDefinition": "To pay.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "pagar a conta"
       },
       {
         "word": "fat chance",
-        "enDefinition": "Definitely not."
+        "enDefinition": "Definitely not.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "nem pensar; nenhuma chance"
       },
       {
         "word": "for heaven's sake",
-        "enDefinition": "A way of expressing emotions such as surprise, outrage, or impatience."
+        "enDefinition": "A way of expressing emotions such as surprise, outrage, or impatience.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "pelo amor de Deus"
       },
       {
         "word": "feel free",
-        "enDefinition": "Go ahead and do something; don't hesitate (to do something)."
+        "enDefinition": "Go ahead and do something; don't hesitate (to do something).",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fique à vontade; não hesite"
       },
       {
         "word": "for sure",
-        "enDefinition": "Definitely."
+        "enDefinition": "Definitely.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "com certeza; sem dúvida"
       },
       {
         "word": "freak out",
-        "enDefinition": "To respond to something irrationally."
+        "enDefinition": "To respond to something irrationally.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "entrar em pânico; surtar"
       },
       {
         "word": "find out",
-        "enDefinition": "To learn; to discover."
+        "enDefinition": "To learn; to discover.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "descobrir; ficar sabendo"
       },
       {
         "word": "first things first",
-        "enDefinition": "Deal with the most important thing first."
+        "enDefinition": "Deal with the most important thing first.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "primeiro o mais importante; uma coisa de cada vez"
       }
     ]
   },

@@ -2676,7 +2676,8 @@
             "enExample": "The male bird displays several characteristics which distinguish him from the female.",
             "ptExample": "O macho desse pássaro apresenta várias características que o distinguem da fêmea."
           }
-        ]
+        ],
+        "enDefinition": "a typical quality or feature of someone or something"
       },
       {
         "word": "chimpanzee",
@@ -2688,7 +2689,8 @@
             "enExample": "Chimpanzees are known for their ability to use tools, such as sticks to extract termites from holes.",
             "ptExample": "Os chimpanzés são conhecidos por sua habilidade de usar ferramentas, como gravetos para extrair cupins de buracos."
           }
-        ]
+        ],
+        "enDefinition": "a small African ape with dark hair that is closely related to humans"
       },
       {
         "word": "clean house",
@@ -2835,13 +2837,15 @@
         "word": "cherry-pick",
         "partOfSpeech": "verb",
         "enDefinition": "To choose only the best or most desirable items.",
-        "ptDefinition": "Escolher apenas os itens melhores ou mais desejáveis."
+        "ptDefinition": "Escolher apenas os itens melhores ou mais desejáveis.",
+        "phonetics": "/ˈtʃer.iˌpɪk/"
       },
       {
         "word": "cut-and-dried",
         "partOfSpeech": "adjective",
         "enDefinition": "Clear and already decided, with little room for disagreement.",
-        "ptDefinition": "Claro e já definido, com pouca margem para discordância."
+        "ptDefinition": "Claro e já definido, com pouca margem para discordância.",
+        "phonetics": "/ˌkʌt.ənˈdraɪd/"
       }
     ]
   },
@@ -2917,59 +2921,88 @@
     "definitions": [
       {
         "word": "call it a night",
-        "enDefinition": "To stop an activity for the rest of the night."
+        "enDefinition": "To stop an activity for the rest of the night.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "encerrar o programa por hoje; ir dormir"
       },
       {
         "word": "can't complain",
-        "enDefinition": "Things are going well; I'm fine."
+        "enDefinition": "Things are going well; I'm fine.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "não tenho do que me queixar; está tudo bem"
       },
       {
         "word": "crank out",
-        "enDefinition": "To produce rapidly or in a routine manner."
+        "enDefinition": "To produce rapidly or in a routine manner.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "produzir rapidamente; fabricar em série"
       },
       {
         "word": "crash course",
-        "enDefinition": "Short and intensive instruction."
+        "enDefinition": "Short and intensive instruction.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "curso intensivo e rápido"
       },
       {
         "word": "cheer someone up",
-        "enDefinition": "To make someone happy."
+        "enDefinition": "To make someone happy.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "animar alguém; levantar o astral de alguém"
       },
       {
         "word": "crazy about",
-        "enDefinition": "To like very much."
+        "enDefinition": "To like very much.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "louco por; gostar muito de"
       },
       {
         "word": "cream of the crop",
-        "enDefinition": "The best of a group."
+        "enDefinition": "The best of a group.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "o melhor do grupo; a nata"
       },
       {
         "word": "chitchat",
-        "enDefinition": "Casual conversation; gossip."
+        "enDefinition": "Casual conversation; gossip.",
+        "partOfSpeech": "verb / noun",
+        "ptDefinition": "bate-papo; conversa informal",
+        "phonetics": "/ˈtʃɪt.tʃæt/"
       },
       {
         "word": "crunch numbers",
-        "enDefinition": "To perform calculations (especially financial calculations)."
+        "enDefinition": "To perform calculations (especially financial calculations).",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fazer cálculos; analisar números"
       },
       {
         "word": "come on in",
-        "enDefinition": "Enter."
+        "enDefinition": "Enter.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "entre; pode entrar"
       },
       {
         "word": "cup of tea",
-        "enDefinition": "The type of person or thing that one generally likes."
+        "enDefinition": "The type of person or thing that one generally likes.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "o tipo de pessoa ou coisa de que alguém gosta"
       },
       {
         "word": "come to an agreement",
-        "enDefinition": "To reach an agreement."
+        "enDefinition": "To reach an agreement.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "chegar a um acordo"
       },
       {
         "word": "conventional wisdom",
-        "enDefinition": "A widely held belief."
+        "enDefinition": "A widely held belief.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "sabedoria popular; crença amplamente aceita"
       },
       {
         "word": "cut it out",
-        "enDefinition": "Stop it; stop the annoying behavior."
+        "enDefinition": "Stop it; stop the annoying behavior.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "pare com isso"
       }
     ]
   },

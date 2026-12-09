@@ -698,7 +698,8 @@
           {
             "enNote": "Intention and intent are synonyms, but with a subtle difference. Intention implies a general desire or plan to accomplish something, while intent is a little stronger, indicating a firm resolve to get it done. Intent can be used as a noun or adjective."
           }
-        ]
+        ],
+        "enDefinition": "a strong purpose or determination to do something"
       },
       {
         "word": "in hot water",
@@ -881,7 +882,8 @@
         "word": "issues",
         "partOfSpeech": "noun",
         "enDefinition": "Problems or matters that need to be discussed.",
-        "ptDefinition": "Problemas ou assuntos que precisam ser discutidos."
+        "ptDefinition": "Problemas ou assuntos que precisam ser discutidos.",
+        "phonetics": "/ˈɪʃ.uːz/"
       }
     ]
   },
@@ -891,7 +893,8 @@
         "word": "infighting",
         "partOfSpeech": "noun",
         "enDefinition": "Conflict or competition between people in the same group.",
-        "ptDefinition": "Conflito ou competição entre pessoas do mesmo grupo."
+        "ptDefinition": "Conflito ou competição entre pessoas do mesmo grupo.",
+        "phonetics": "/ˈɪnˌfaɪ.tɪŋ/"
       }
     ]
   },
@@ -909,51 +912,75 @@
     "definitions": [
       {
         "word": "if worst comes to worst",
-        "enDefinition": "In the worst case; if absolutely necessary."
+        "enDefinition": "In the worst case; if absolutely necessary.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "na pior das hipóteses"
       },
       {
         "word": "in person",
-        "enDefinition": "Personally; in one’s physical presence."
+        "enDefinition": "Personally; in one’s physical presence.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "pessoalmente; em pessoa"
       },
       {
         "word": "in progress",
-        "enDefinition": "Happening; under way; going on now."
+        "enDefinition": "Happening; under way; going on now.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em andamento; acontecendo"
       },
       {
         "word": "in a bad mood",
-        "enDefinition": "Unhappy; depressed; irritable."
+        "enDefinition": "Unhappy; depressed; irritable.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "de mau humor"
       },
       {
         "word": "in reality",
-        "enDefinition": "In fact; actually."
+        "enDefinition": "In fact; actually.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "na realidade; de fato"
       },
       {
         "word": "in any case",
-        "enDefinition": "Whatever the fact is; certainly."
+        "enDefinition": "Whatever the fact is; certainly.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "de qualquer forma; em todo caso"
       },
       {
         "word": "in that case",
-        "enDefinition": "Under that circumstance."
+        "enDefinition": "Under that circumstance.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "nesse caso"
       },
       {
         "word": "in charge of",
-        "enDefinition": "Having responsibility for."
+        "enDefinition": "Having responsibility for.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "responsável por; encarregado de"
       },
       {
         "word": "in touch with",
-        "enDefinition": "To be or to get in contact with (someone)."
+        "enDefinition": "To be or to get in contact with (someone).",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em contato com"
       },
       {
         "word": "in good hands",
-        "enDefinition": "In good, competent care."
+        "enDefinition": "In good, competent care.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em boas mãos"
       },
       {
         "word": "it looks like",
-        "enDefinition": "It’s likely that."
+        "enDefinition": "It’s likely that.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "parece que"
       },
       {
         "word": "in good spirits",
-        "enDefinition": "Happy; in a good mood."
+        "enDefinition": "Happy; in a good mood.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "de bom humor; animado"
       }
     ]
   },
@@ -961,7 +988,9 @@
     "definitions": [
       {
         "word": "I'll say",
-        "enDefinition": "Yes, definitely!"
+        "enDefinition": "Yes, definitely!",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "com certeza!; sem dúvida!"
       }
     ]
   },

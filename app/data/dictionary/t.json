@@ -25,7 +25,8 @@
           "retaliate",
           "revenge",
           "payback"
-        ]
+        ],
+        "phonetics": "/ˌtɪt.fərˈtæt/"
       },
       {
         "word": "trade",
@@ -1173,7 +1174,9 @@
             "enExample": "Sharon told everybody that Carla was having an affair with her boss. Talk about spreading nasty rumors!",
             "ptExample": "A Sharon contou para todo mundo que a Carla estava tendo um caso com o chefe dela. Fala sério, que jeito de espalhar boatos desagradáveis!"
           }
-        ]
+        ],
+        "partOfSpeech": "phrase",
+        "ptDefinition": "olha só isso; que exemplo de..."
       },
       {
         "word": "out of touch with reality",
@@ -2449,7 +2452,8 @@
             "ptExample": "Ela trabalha para a ONU, traduzindo do inglês para o francês."
           }
         ],
-        "seeAlso": "interpret"
+        "seeAlso": "interpret",
+        "enDefinition": "to change words from one language into another"
       },
       {
         "word": "transmission",
@@ -2555,7 +2559,8 @@
         "word": "twentysomething",
         "partOfSpeech": "noun",
         "enDefinition": "A person between the ages of 20 and 29.",
-        "ptDefinition": "Pessoa na faixa dos vinte anos."
+        "ptDefinition": "Pessoa na faixa dos vinte anos.",
+        "phonetics": "/ˈtwen.tiˌsʌm.θɪŋ/"
       }
     ]
   },
@@ -2575,7 +2580,8 @@
         "word": "touchy-feely",
         "partOfSpeech": "adjective",
         "enDefinition": "Very openly emotional, affectionate, or focused on feelings.",
-        "ptDefinition": "Muito emotivo, afetivo ou focado em sentimentos."
+        "ptDefinition": "Muito emotivo, afetivo ou focado em sentimentos.",
+        "phonetics": "/ˌtʌtʃ.iˈfiː.li/"
       }
     ]
   },
@@ -2605,7 +2611,8 @@
         "word": "tried-and-true",
         "partOfSpeech": "adjective",
         "enDefinition": "Proven to work well through repeated use or experience.",
-        "ptDefinition": "Comprovadamente eficaz por uso ou experiência repetida."
+        "ptDefinition": "Comprovadamente eficaz por uso ou experiência repetida.",
+        "phonetics": "/ˌtraɪd.ənˈtruː/"
       }
     ]
   },
@@ -2633,96 +2640,141 @@
     "definitions": [
       {
         "word": "take a break",
-        "enDefinition": "To stop and rest from an activity."
+        "enDefinition": "To stop and rest from an activity.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "fazer uma pausa; descansar"
       },
       {
         "word": "those are the breaks",
-        "enDefinition": "When something bad happens and you can’t do anything about it."
+        "enDefinition": "When something bad happens and you can’t do anything about it.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "é assim que as coisas são; faz parte"
       },
       {
         "word": "there's no accounting for taste",
-        "enDefinition": "It’s impossible to explain individual likes and dislikes."
+        "enDefinition": "It’s impossible to explain individual likes and dislikes.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "gosto não se discute"
       },
       {
         "word": "take it or leave it",
-        "enDefinition": "Accept or reject an offer, usually a final one."
+        "enDefinition": "Accept or reject an offer, usually a final one.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "é pegar ou largar"
       },
       {
         "word": "things are looking up",
-        "enDefinition": "Things are improving."
+        "enDefinition": "Things are improving.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "as coisas estão melhorando"
       },
       {
         "word": "take off",
-        "enDefinition": "To become popular; to grow suddenly."
+        "enDefinition": "To become popular; to grow suddenly.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "tornar-se popular; crescer de repente"
       },
       {
         "word": "think big",
-        "enDefinition": "To set high goals."
+        "enDefinition": "To set high goals.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "pensar grande; ter metas ambiciosas"
       },
       {
         "word": "take over",
-        "enDefinition": "To assume control."
+        "enDefinition": "To assume control.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "assumir o controle"
       },
       {
         "word": "three sheets to the wind",
-        "enDefinition": "Drunk."
+        "enDefinition": "Drunk.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "bêbado; alto"
       },
       {
         "word": "throw the book at someone",
-        "enDefinition": "To punish or chide severely."
+        "enDefinition": "To punish or chide severely.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "punir severamente alguém"
       },
       {
         "word": "take something the wrong way",
-        "enDefinition": "To take offense."
+        "enDefinition": "To take offense.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ofender-se com algo; interpretar mal"
       },
       {
         "word": "to tell you the truth",
-        "enDefinition": "To speak openly; to admit."
+        "enDefinition": "To speak openly; to admit.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "para falar a verdade"
       },
       {
         "word": "taken aback",
-        "enDefinition": "Surprised (almost always in a negative sense)."
+        "enDefinition": "Surprised (almost always in a negative sense).",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "surpreso; pego de surpresa"
       },
       {
         "word": "too many cooks spoil the broth",
-        "enDefinition": "Too many people involved in an activity can ruin it."
+        "enDefinition": "Too many people involved in an activity can ruin it.",
+        "partOfSpeech": "proverb",
+        "ptDefinition": "muita gente atrapalha; panela demais queima a comida"
       },
       {
         "word": "talk into",
-        "enDefinition": "To persuade; to convince."
+        "enDefinition": "To persuade; to convince.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "convencer alguém a fazer algo"
       },
       {
         "word": "tall order",
-        "enDefinition": "A task or goal that is difficult to achieve."
+        "enDefinition": "A task or goal that is difficult to achieve.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "tarefa difícil; pedido exigente"
       },
       {
         "word": "treat someone like dirt",
-        "enDefinition": "To behave in a nasty way towards someone; to treat someone poorly."
+        "enDefinition": "To behave in a nasty way towards someone; to treat someone poorly.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "tratar alguém mal; tratar como lixo"
       },
       {
         "word": "tell off",
-        "enDefinition": "To scold; to tell someone in strong words what one really thinks."
+        "enDefinition": "To scold; to tell someone in strong words what one really thinks.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "dar uma bronca em alguém"
       },
       {
         "word": "tricks of the trade",
-        "enDefinition": "Clever shortcuts gained by experience."
+        "enDefinition": "Clever shortcuts gained by experience.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "macetes da profissão"
       },
       {
         "word": "thank goodness",
         "enDefinition": "I’m grateful; I’m relieved.",
-        "ptDefinition": "ainda bem; graças a Deus, usado para expressar alívio"
+        "ptDefinition": "ainda bem; graças a Deus, usado para expressar alívio",
+        "partOfSpeech": "phrase"
       },
       {
         "word": "turn off",
-        "enDefinition": "To cause to feel dislike or revulsion."
+        "enDefinition": "To cause to feel dislike or revulsion.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "causar aversão; desanimar"
       },
       {
         "word": "that's the way the cookie crumbles",
-        "enDefinition": "That’s the way things go sometimes and there’s nothing you can do about it."
+        "enDefinition": "That’s the way things go sometimes and there’s nothing you can do about it.",
+        "partOfSpeech": "proverb",
+        "ptDefinition": "é assim que as coisas são; não há o que fazer"
       },
       {
         "word": "twist someone's arm",
-        "enDefinition": "To persuade someone; to convince someone."
+        "enDefinition": "To persuade someone; to convince someone.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "convencer alguém; pressionar alguém"
       }
     ]
   },

@@ -999,7 +999,9 @@
             "enNote": "‘Built’ is the regular past form of the irregular verb ‘build’.",
             "ptNote": "‘Built’ é a forma no passado e particípio do verbo irregular ‘build’."
           }
-        ]
+        ],
+        "enDefinition": "past tense and past participle of build",
+        "ptDefinition": "passado e particípio passado de build: construiu, construído"
       },
       {
         "word": "build",
@@ -1323,7 +1325,7 @@
       {
         "word": "began",
         "phonetics": "/bɪˈɡæn/",
-        "partOfSpeech": "irregular verb (past of begin) ",
+        "partOfSpeech": "irregular verb (past of begin)",
         "examples": [
           {
             "enExample": "She began working at the company last year.",
@@ -1333,7 +1335,9 @@
             "enExample": "The movie began at exactly 8 p.m.",
             "ptExample": "O filme começou exatamente às 20h."
           }
-        ]
+        ],
+        "enDefinition": "past tense of begin",
+        "ptDefinition": "passado de begin: começou"
       },
       {
         "word": "begin",
@@ -2214,11 +2218,13 @@
       },
       {
         "word": "bladder stones",
-        "ptDefinition": "cálculos na bexiga"
+        "ptDefinition": "cálculos na bexiga",
+        "partOfSpeech": "noun",
+        "enDefinition": "hard masses that form in the bladder"
       },
       {
         "word": "blockbuster",
-        "partOfSpeech": "idiom",
+        "partOfSpeech": "noun",
         "enDefinition": "a big success, something or someone that is forcefully or overwhelmingly impressive, effective or influential",
         "ptDefinition": "um grande sucesso, algo ou alguém que é impressionante, eficaz ou influente de forma esmagadora",
         "examples": [
@@ -2234,7 +2240,8 @@
           {
             "ptNote": "Este termo vem das bombas \"blockbuster\" usadas durante a Segunda Guerra Mundial pela Força Aérea Real Britânica. Elas eram enormes e criavam uma força explosiva. Ideias \"blockbuster\", de forma similar, criam um grande impacto — e esperançosamente não causam destruição como as bombas blockbuster!"
           }
-        ]
+        ],
+        "phonetics": "/ˈblɑːkˌbʌs.tər/"
       },
       {
         "word": "blow one's mind",
@@ -2418,7 +2425,8 @@
         "word": "BBA",
         "partOfSpeech": "abbreviation",
         "enDefinition": "Bachelor of Business Administration, an undergraduate business degree.",
-        "ptDefinition": "Bacharelado em Administração de Empresas."
+        "ptDefinition": "Bacharelado em Administração de Empresas.",
+        "phonetics": "/ˌbiː.biːˈeɪ/"
       }
     ]
   },
@@ -2484,63 +2492,93 @@
     "definitions": [
       {
         "word": "basket case",
-        "enDefinition": "Someone or something in a useless or hopeless condition."
+        "enDefinition": "Someone or something in a useless or hopeless condition.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "pessoa ou coisa em situação desesperadora; caso perdido"
       },
       {
         "word": "break up with someone",
-        "enDefinition": "To end a relationship with a romantic partner."
+        "enDefinition": "To end a relationship with a romantic partner.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "terminar um relacionamento com alguém"
       },
       {
         "word": "beside the point",
-        "enDefinition": "Not relevant; not important."
+        "enDefinition": "Not relevant; not important.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "irrelevante; fora de propósito"
       },
       {
         "word": "bright and early",
-        "enDefinition": "Early in the morning."
+        "enDefinition": "Early in the morning.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "bem cedo; de manhã cedo"
       },
       {
         "word": "better off",
-        "enDefinition": "In a more fortunate position."
+        "enDefinition": "In a more fortunate position.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "em situação melhor; em posição mais vantajosa"
       },
       {
         "word": "big deal!",
-        "enDefinition": "So what? That doesn’t really matter."
+        "enDefinition": "So what? That doesn’t really matter.",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "e daí?; não é grande coisa"
       },
       {
         "word": "burn someone up",
-        "enDefinition": "To make someone angry."
+        "enDefinition": "To make someone angry.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "deixar alguém muito irritado"
       },
       {
         "word": "big head",
-        "enDefinition": "An exaggerated sense of one's own importance."
+        "enDefinition": "An exaggerated sense of one's own importance.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "arrogância; ideia exagerada da própria importância"
       },
       {
         "word": "big shot",
-        "enDefinition": "A powerful or important person."
+        "enDefinition": "A powerful or important person.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "figurão; pessoa importante ou poderosa"
       },
       {
         "word": "butt in",
-        "enDefinition": "To interrupt; to interfere."
+        "enDefinition": "To interrupt; to interfere.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "intrometer-se; interromper"
       },
       {
         "word": "bite off more than one can chew",
-        "enDefinition": "To take on more than one is capable of; to take on too much."
+        "enDefinition": "To take on more than one is capable of; to take on too much.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "assumir mais do que se consegue fazer"
       },
       {
         "word": "blow it",
-        "enDefinition": "To spoil an opportunity."
+        "enDefinition": "To spoil an opportunity.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "perder uma oportunidade; estragar tudo"
       },
       {
         "word": "buy time",
-        "enDefinition": "To make more time available (in order to achieve a certain purpose)."
+        "enDefinition": "To make more time available (in order to achieve a certain purpose).",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "ganhar tempo"
       },
       {
         "word": "by a hair",
-        "enDefinition": "Just barely; very narrowly; by a small amount."
+        "enDefinition": "Just barely; very narrowly; by a small amount.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "por um fio; por muito pouco"
       },
       {
         "word": "break into",
-        "enDefinition": "To enter or be let into a profession."
+        "enDefinition": "To enter or be let into a profession.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "entrar em uma profissão; começar a atuar em uma área"
       }
     ]
   },

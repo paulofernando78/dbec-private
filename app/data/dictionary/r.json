@@ -1755,7 +1755,8 @@
         "word": "reference",
         "partOfSpeech": "noun",
         "enDefinition": "A recommendation about a job applicant, or a person who can give one.",
-        "ptDefinition": "Referência profissional, ou a pessoa que pode recomendar um candidato a emprego."
+        "ptDefinition": "Referência profissional, ou a pessoa que pode recomendar um candidato a emprego.",
+        "phonetics": "/ˈref.ər.əns/"
       }
     ]
   },
@@ -1805,31 +1806,45 @@
     "definitions": [
       {
         "word": "rant and rave",
-        "enDefinition": "To talk loudly, often in anger."
+        "enDefinition": "To talk loudly, often in anger.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "esbravejar; falar alto e com raiva"
       },
       {
         "word": "rolling in dough",
-        "enDefinition": "Very rich."
+        "enDefinition": "Very rich.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "podre de rico"
       },
       {
         "word": "rest assured",
-        "enDefinition": "Be sure."
+        "enDefinition": "Be sure.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "pode ficar tranquilo; tenha certeza"
       },
       {
         "word": "round up",
-        "enDefinition": "To gather people together."
+        "enDefinition": "To gather people together.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "reunir pessoas; juntar"
       },
       {
         "word": "right away",
-        "enDefinition": "Immediately."
+        "enDefinition": "Immediately.",
+        "partOfSpeech": "adverb",
+        "ptDefinition": "imediatamente; agora mesmo"
       },
       {
         "word": "rule of thumb",
-        "enDefinition": "A useful principle."
+        "enDefinition": "A useful principle.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "regra geral; princípio prático"
       },
       {
         "word": "run around",
-        "enDefinition": "To move about quickly."
+        "enDefinition": "To move about quickly.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "correr de um lado para o outro"
       }
     ]
   },

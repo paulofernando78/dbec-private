@@ -1423,7 +1423,8 @@
         "word": "Wharton",
         "partOfSpeech": "proper noun",
         "enDefinition": "The business school of the University of Pennsylvania.",
-        "ptDefinition": "Escola de negócios da Universidade da Pensilvânia."
+        "ptDefinition": "Escola de negócios da Universidade da Pensilvânia.",
+        "phonetics": "/ˈhwɔːr.tən/"
       }
     ]
   },
@@ -1461,35 +1462,51 @@
     "definitions": [
       {
         "word": "way to go!",
-        "enDefinition": "Good work!"
+        "enDefinition": "Good work!",
+        "partOfSpeech": "phrase",
+        "ptDefinition": "muito bem!; é isso aí!"
       },
       {
         "word": "well off",
-        "enDefinition": "Wealthy; financially secure."
+        "enDefinition": "Wealthy; financially secure.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "rico; financeiramente seguro"
       },
       {
         "word": "work like a dog",
-        "enDefinition": "To work very hard."
+        "enDefinition": "To work very hard.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "trabalhar como um burro de carga"
       },
       {
         "word": "work out",
-        "enDefinition": "To find a solution; to resolve."
+        "enDefinition": "To find a solution; to resolve.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "resolver; encontrar uma solução"
       },
       {
         "word": "worth one's while",
-        "enDefinition": "Worthy of one’s effort or time."
+        "enDefinition": "Worthy of one’s effort or time.",
+        "partOfSpeech": "adjective",
+        "ptDefinition": "que vale o esforço ou o tempo"
       },
       {
         "word": "wine and dine",
-        "enDefinition": "To take someone out for an evening or an expensive meal."
+        "enDefinition": "To take someone out for an evening or an expensive meal.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "levar alguém para jantar e beber; mimar alguém"
       },
       {
         "word": "wrap up",
-        "enDefinition": "To finish."
+        "enDefinition": "To finish.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "encerrar; terminar"
       },
       {
         "word": "winning streak",
-        "enDefinition": "A series of wins."
+        "enDefinition": "A series of wins.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "sequência de vitórias"
       }
     ]
   },

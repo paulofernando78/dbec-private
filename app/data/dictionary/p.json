@@ -1957,7 +1957,8 @@
         ],
         "synonyms": [
           "honestly, openly, plainly"
-        ]
+        ],
+        "enDefinition": "in a way that is open for everyone to see or know"
       },
       {
         "word": "publish",
@@ -2274,7 +2275,8 @@
         "word": "peddle",
         "partOfSpeech": "verb",
         "enDefinition": "To promote or sell something, sometimes aggressively.",
-        "ptDefinition": "Promover ou vender algo, às vezes de forma insistente."
+        "ptDefinition": "Promover ou vender algo, às vezes de forma insistente.",
+        "phonetics": "/ˈped.əl/"
       }
     ]
   },
@@ -2284,7 +2286,8 @@
         "word": "plaintiff",
         "partOfSpeech": "noun",
         "enDefinition": "The person who brings a lawsuit to court.",
-        "ptDefinition": "A pessoa que leva uma ação judicial ao tribunal."
+        "ptDefinition": "A pessoa que leva uma ação judicial ao tribunal.",
+        "phonetics": "/ˈpleɪn.tɪf/"
       }
     ]
   },
@@ -2320,40 +2323,57 @@
     "definitions": [
       {
         "word": "pain in the neck",
-        "enDefinition": "An annoyance."
+        "enDefinition": "An annoyance.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "chato; incômodo; dor de cabeça"
       },
       {
         "word": "pay someone back",
-        "enDefinition": "To repay a loan or debt."
+        "enDefinition": "To repay a loan or debt.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "pagar alguém de volta; reembolsar"
       },
       {
         "word": "pay someone a compliment",
-        "enDefinition": "To give someone a compliment; to offer someone an admiring comment."
+        "enDefinition": "To give someone a compliment; to offer someone an admiring comment.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "elogiar alguém"
       },
       {
         "word": "plug away",
-        "enDefinition": "To proceed with a boring or routine task; to keep trying."
+        "enDefinition": "To proceed with a boring or routine task; to keep trying.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "continuar tentando; trabalhar com persistência"
       },
       {
         "word": "pick up",
         "enDefinition": "To acquire or learn something; also, to increase or improve, as with sales or orders.",
-        "ptDefinition": "pegar; adquirir; aprender informalmente. Para vendas ou pedidos, aumentar ou melhorar"
+        "ptDefinition": "pegar; adquirir; aprender informalmente. Para vendas ou pedidos, aumentar ou melhorar",
+        "partOfSpeech": "phrasal verb"
       },
       {
         "word": "pull an all-nighter",
-        "enDefinition": "To stay up all night to do work."
+        "enDefinition": "To stay up all night to do work.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "passar a noite em claro estudando ou trabalhando"
       },
       {
         "word": "piece of cake",
-        "enDefinition": "Very easy."
+        "enDefinition": "Very easy.",
+        "partOfSpeech": "noun",
+        "ptDefinition": "moleza; muito fácil"
       },
       {
         "word": "put the blame on someone",
-        "enDefinition": "To name somebody else as responsible for a misdeed or misfortune."
+        "enDefinition": "To name somebody else as responsible for a misdeed or misfortune.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "culpar alguém"
       },
       {
         "word": "pig out",
-        "enDefinition": "To eat greedily; to stuff oneself."
+        "enDefinition": "To eat greedily; to stuff oneself.",
+        "partOfSpeech": "phrasal verb",
+        "ptDefinition": "comer demais; empanturrar-se"
       }
     ]
   },

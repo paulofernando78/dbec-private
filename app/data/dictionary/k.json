@@ -619,15 +619,21 @@
     "definitions": [
       {
         "word": "knock oneself out",
-        "enDefinition": "To work very hard at something."
+        "enDefinition": "To work very hard at something.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "esforçar-se muito; trabalhar duro"
       },
       {
         "word": "keep posted",
-        "enDefinition": "To provide up-to-date information."
+        "enDefinition": "To provide up-to-date information.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "manter informado"
       },
       {
         "word": "know one's stuff",
-        "enDefinition": "To have an expertise in a field."
+        "enDefinition": "To have an expertise in a field.",
+        "partOfSpeech": "idiom",
+        "ptDefinition": "entender do assunto; ser expert"
       }
     ]
   }

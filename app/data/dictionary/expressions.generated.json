@@ -113,14 +113,15 @@
       },
       {
         "word": "allegation",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "a charge; a statement of what has happened that then must be proved true",
         "ptDefinition": "alegação ou acusação ainda não comprovada",
         "examples": [
           {
             "enExample": "The board investigated the allegation before making a decision."
           }
-        ]
+        ],
+        "phonetics": "/ˌæl.əˈɡeɪ.ʃən/"
       },
       {
         "word": "an offer you can’t refuse",
@@ -223,25 +224,27 @@
       },
       {
         "word": "auditor",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "one who inspects accounting records",
         "ptDefinition": "profissional que examina registros contábeis",
         "examples": [
           {
             "enExample": "The auditor checked the company’s financial records."
           }
-        ]
+        ],
+        "phonetics": "/ˈɔː.dɪ.tər/"
       },
       {
         "word": "auditors",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "auditores",
         "examples": [
           {
             "enExample": "I don’t like this funny business. I’m sure it’ll raise some eyebrows with your auditors too."
           }
         ],
-        "enDefinition": "people who officially examine a company’s financial records"
+        "enDefinition": "people who officially examine a company’s financial records",
+        "phonetics": "/ˈɔː.dɪ.tərz/"
       },
       {
         "word": "back out",
@@ -267,25 +270,27 @@
       },
       {
         "word": "bad-mouth",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "falar mal de",
         "examples": [
           {
             "enExample": "I know the two of you had some problems in the past, but please don’t bad-mouth her around the office."
           }
         ],
-        "enDefinition": "to speak badly about someone"
+        "enDefinition": "to speak badly about someone",
+        "phonetics": "/ˈbædˌmaʊθ/"
       },
       {
         "word": "bad-mouthing",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "falando mal de",
         "examples": [
           {
             "enExample": "I heard that you were bad-mouthing me around town!"
           }
         ],
-        "enDefinition": "speaking badly about someone"
+        "enDefinition": "speaking badly about someone",
+        "phonetics": "/ˈbædˌmaʊ.θɪŋ/"
       },
       {
         "word": "bank on",
@@ -377,14 +382,15 @@
       },
       {
         "word": "bed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "cama",
         "examples": [
           {
             "enExample": "Larry just came in my office and started yelling at me. He must’ve woken up on the wrong side of the bed."
           }
         ],
-        "enDefinition": "the piece of furniture you sleep on"
+        "enDefinition": "the piece of furniture you sleep on",
+        "phonetics": "/bed/"
       },
       {
         "word": "been around the block a few times",
@@ -520,14 +526,15 @@
       },
       {
         "word": "bogus",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "falso; fraudulento",
         "examples": [
           {
             "enExample": "These bogus phones have been a problem for years now, but their models used to lag behind ours by six months."
           }
         ],
-        "enDefinition": "not genuine or real; fake"
+        "enDefinition": "not genuine or real; fake",
+        "phonetics": "/ˈboʊ.ɡəs/"
       },
       {
         "word": "boning up on",
@@ -553,25 +560,27 @@
       },
       {
         "word": "books",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "accounting records",
         "ptDefinition": "registros contábeis de uma empresa",
         "examples": [
           {
             "enExample": "The accountant reviewed the company’s books."
           }
-        ]
+        ],
+        "phonetics": "/bʊks/"
       },
       {
         "word": "Botox",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "a popular treatment for wrinkles that is taken by injection",
         "ptDefinition": "tratamento injetável usado para reduzir rugas",
         "examples": [
           {
             "enExample": "She asked a doctor about Botox injections."
           }
-        ]
+        ],
+        "phonetics": "/ˈboʊ.tɑːks/"
       },
       {
         "word": "bottomed out",
@@ -586,25 +595,27 @@
       },
       {
         "word": "brainchild",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "ideia original de alguém",
         "examples": [
           {
             "enExample": "These dumplings are your brainchild. The ball’s in your court."
           }
         ],
-        "enDefinition": "an idea or project created by a particular person"
+        "enDefinition": "an idea or project created by a particular person",
+        "phonetics": "/ˈbreɪn.tʃaɪld/"
       },
       {
         "word": "brand-loyal",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "fiel à marca",
         "examples": [
           {
             "enExample": "There are plenty of brand-loyal people out there who’d love to know what we’re up to every day."
           }
         ],
-        "enDefinition": "faithful to one particular brand"
+        "enDefinition": "faithful to one particular brand",
+        "phonetics": "/ˌbrændˈlɔɪ.əl/"
       },
       {
         "word": "bread and butter",
@@ -729,14 +740,15 @@
       },
       {
         "word": "busybody",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "intrometido",
         "examples": [
           {
             "enExample": "Yes, because some busybody told her that I was out with another woman on Saturday night."
           }
         ],
-        "enDefinition": "a person who interferes in other people’s private matters"
+        "enDefinition": "a person who interferes in other people’s private matters",
+        "phonetics": "/ˈbɪz.iˌbɑː.di/"
       },
       {
         "word": "buzz out there",
@@ -806,14 +818,15 @@
       },
       {
         "word": "careless",
-        "partOfSpeech": "term",
+        "partOfSpeech": "adjective",
         "enDefinition": "sloppy; done without care or attention",
         "ptDefinition": "descuidado; feito sem atenção",
         "examples": [
           {
             "enExample": "A careless mistake delayed the report."
           }
-        ]
+        ],
+        "phonetics": "/ˈker.ləs/"
       },
       {
         "word": "carries clout",
@@ -850,14 +863,15 @@
       },
       {
         "word": "catch",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "problema escondido; ressalva",
         "examples": [
           {
             "enExample": "There’s the catch. Madame Chu wouldn’t give us her recipes. She wouldn’t even sell them to us for 500 bucks."
           }
         ],
-        "enDefinition": "a hidden problem or disadvantage"
+        "enDefinition": "a hidden problem or disadvantage",
+        "phonetics": "/kætʃ/"
       },
       {
         "word": "catch up on",
@@ -894,14 +908,15 @@
       },
       {
         "word": "challenging",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "desafiador",
         "examples": [
           {
             "enExample": "She doesn’t give you challenging assignments?"
           }
         ],
-        "enDefinition": "difficult in an interesting or demanding way"
+        "enDefinition": "difficult in an interesting or demanding way",
+        "phonetics": "/ˈtʃæl.ɪn.dʒɪŋ/"
       },
       {
         "word": "change his mind",
@@ -960,14 +975,15 @@
       },
       {
         "word": "cherry-picked",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective / verb",
         "ptDefinition": "selecionados a dedo",
         "examples": [
           {
             "enExample": "Len, I’m having a hard time working with Keith. He’s cherry-picked all the best accounts."
           }
         ],
-        "enDefinition": "selected the best ones for oneself"
+        "enDefinition": "selected the best ones for oneself",
+        "phonetics": "/ˈtʃer.iˌpɪkt/"
       },
       {
         "word": "chugging along",
@@ -1180,25 +1196,27 @@
       },
       {
         "word": "concentrated",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "concentrado",
         "examples": [
           {
             "enExample": "Why don’t we make a more concentrated formula?"
           }
         ],
-        "enDefinition": "made stronger by reducing the water content"
+        "enDefinition": "made stronger by reducing the water content",
+        "phonetics": "/ˈkɑːn.sən.treɪ.tɪd/"
       },
       {
         "word": "conflict",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "conflito",
         "examples": [
           {
             "enExample": "I don’t get in the middle of employee turf wars. My approach to managing conflict is to let the two sides work it out directly."
           }
         ],
-        "enDefinition": "a serious disagreement between people"
+        "enDefinition": "a serious disagreement between people",
+        "phonetics": "/ˈkɑːn.flɪkt/"
       },
       {
         "word": "connect with our customers",
@@ -1213,25 +1231,27 @@
       },
       {
         "word": "contaminated",
-        "partOfSpeech": "term",
+        "partOfSpeech": "adjective",
         "enDefinition": "containing substances that do not belong; mixed with something unclean",
         "ptDefinition": "contaminado; misturado com substâncias indesejadas",
         "examples": [
           {
             "enExample": "The company recalled the contaminated food."
           }
-        ]
+        ],
+        "phonetics": "/kənˈtæm.ə.neɪ.tɪd/"
       },
       {
         "word": "contends",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "sustenta; afirma",
         "examples": [
           {
             "enExample": "The lawsuit contends that the warning information on our packaging was not clear enough. They say we downplayed the risks."
           }
         ],
-        "enDefinition": "claims or argues that something is true"
+        "enDefinition": "claims or argues that something is true",
+        "phonetics": "/kənˈtendz/"
       },
       {
         "word": "control freak",
@@ -1257,14 +1277,15 @@
       },
       {
         "word": "cool",
-        "partOfSpeech": "term",
+        "partOfSpeech": "adjective",
         "enDefinition": "appealing; attractive (often said of a new product or concept)",
         "ptDefinition": "atraente; interessante, em uso informal",
         "examples": [
           {
             "enExample": "That new design looks cool."
           }
-        ]
+        ],
+        "phonetics": "/kuːl/"
       },
       {
         "word": "cost a small fortune",
@@ -1422,14 +1443,15 @@
       },
       {
         "word": "deadbeats",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "pessoas que não pagam suas dívidas",
         "examples": [
           {
             "enExample": "Well, those deadbeats are now 90 days past due. We’d better get on the stick and get our money."
           }
         ],
-        "enDefinition": "people who avoid paying their debts"
+        "enDefinition": "people who avoid paying their debts",
+        "phonetics": "/ˈded.biːts/"
       },
       {
         "word": "deal breaker",
@@ -1466,14 +1488,15 @@
       },
       {
         "word": "deep-six",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "descartar; cancelar",
         "examples": [
           {
             "enExample": "I’m glad we decided not to launch the meal kits. Grand Foods is going to deep-six their meal kits. Sales have been terrible."
           }
         ],
-        "enDefinition": "to get rid of or cancel something"
+        "enDefinition": "to get rid of or cancel something",
+        "phonetics": "/ˌdiːpˈsɪks/"
       },
       {
         "word": "deliver a sales pitch",
@@ -1532,25 +1555,27 @@
       },
       {
         "word": "ditch",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "abandonar; descartar",
         "examples": [
           {
             "enExample": "Do you think we should ditch our Internet advertising campaign?"
           }
         ],
-        "enDefinition": "to abandon or get rid of something"
+        "enDefinition": "to abandon or get rid of something",
+        "phonetics": "/dɪtʃ/"
       },
       {
         "word": "ditching",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "abandonando; descartando",
         "examples": [
           {
             "enExample": "That’s not going to cut it. I’m thinking of ditching your product line completely. Ever since your company fiddled with the recipes last year, your cookies don’t even taste good."
           }
         ],
-        "enDefinition": "abandoning or getting rid of something"
+        "enDefinition": "abandoning or getting rid of something",
+        "phonetics": "/ˈdɪtʃ.ɪŋ/"
       },
       {
         "word": "Do I have to spell it out for you",
@@ -1653,36 +1678,39 @@
       },
       {
         "word": "downplayed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "minimizou a importância de",
         "examples": [
           {
             "enExample": "The lawsuit contends that the warning information on our packaging was not clear enough. They say we downplayed the risks."
           }
         ],
-        "enDefinition": "made something seem less important or serious than it was"
+        "enDefinition": "made something seem less important or serious than it was",
+        "phonetics": "/ˌdaʊnˈpleɪd/"
       },
       {
         "word": "downsizing",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun / verb",
         "ptDefinition": "reduzindo o quadro de funcionários",
         "examples": [
           {
             "enExample": "Yes, I heard we’ll be downsizing."
           }
         ],
-        "enDefinition": "reducing the number of employees in a company"
+        "enDefinition": "reducing the number of employees in a company",
+        "phonetics": "/ˈdaʊn.saɪ.zɪŋ/"
       },
       {
         "word": "downturn",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "retração econômica",
         "examples": [
           {
             "enExample": "Everybody’s feeling the pinch in this downturn. I know it’s not a pretty picture out there."
           }
         ],
-        "enDefinition": "a period when business and the economy get worse"
+        "enDefinition": "a period when business and the economy get worse",
+        "phonetics": "/ˈdaʊn.tɝːn/"
       },
       {
         "word": "drag their heels",
@@ -1708,14 +1736,15 @@
       },
       {
         "word": "dragged",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "arrastou",
         "examples": [
           {
             "enExample": "Even though I was exhausted, Sara dragged me to the Great Wall when we got there. It turned out to be a blessing in disguise."
           }
         ],
-        "enDefinition": "pulled someone somewhere they did not really want to go"
+        "enDefinition": "pulled someone somewhere they did not really want to go",
+        "phonetics": "/dræɡd/"
       },
       {
         "word": "dragging his feet",
@@ -1774,14 +1803,15 @@
       },
       {
         "word": "drop-off",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "queda; redução",
         "examples": [
           {
             "enExample": "We were hit hard by the economy. Companies have slashed their IT budgets. Computer sales were down 50 percent versus a year ago. That’s a huge drop-off."
           }
         ],
-        "enDefinition": "a sharp fall or decrease in amount"
+        "enDefinition": "a sharp fall or decrease in amount",
+        "phonetics": "/ˈdrɑːp.ɑːf/"
       },
       {
         "word": "dropped off the face of the earth",
@@ -1829,14 +1859,15 @@
       },
       {
         "word": "e-learning",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "instruction delivered electronically, such as by Internet, computer-based learning, CD-ROMs, and video conferencing",
         "ptDefinition": "ensino realizado por meios eletrônicos",
         "examples": [
           {
             "enExample": "The company introduced e-learning for new employees."
           }
-        ]
+        ],
+        "phonetics": "/ˈiːˌlɝː.nɪŋ/"
       },
       {
         "word": "earned his stripes",
@@ -1906,25 +1937,27 @@
       },
       {
         "word": "embossed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "em relevo",
         "examples": [
           {
             "enExample": "For that price, I need our logo embossed on the snaps."
           }
         ],
-        "enDefinition": "decorated with a raised design pressed into the surface"
+        "enDefinition": "decorated with a raised design pressed into the surface",
+        "phonetics": "/ɪmˈbɑːst/"
       },
       {
         "word": "empty-handed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "de mãos vazias",
         "examples": [
           {
             "enExample": "Rob and Sue arrived at our dinner party empty-handed."
           }
         ],
-        "enDefinition": "arriving with nothing to give or show"
+        "enDefinition": "arriving with nothing to give or show",
+        "phonetics": "/ˌemp.tiˈhæn.dɪd/"
       },
       {
         "word": "engaged in fraud",
@@ -1961,14 +1994,15 @@
       },
       {
         "word": "eye-opener",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "revelação importante",
         "examples": [
           {
             "enExample": "This whole experience has been an eye-opener. You and I are not on the same wavelength."
           }
         ],
-        "enDefinition": "something that makes you understand a situation in a new way"
+        "enDefinition": "something that makes you understand a situation in a new way",
+        "phonetics": "/ˈaɪˌoʊ.pən.ər/"
       },
       {
         "word": "face headwinds",
@@ -2005,14 +2039,15 @@
       },
       {
         "word": "FDA",
-        "partOfSpeech": "term",
+        "partOfSpeech": "abbreviation",
         "enDefinition": "Food and Drug Administration",
         "ptDefinition": "agência dos Estados Unidos que regula alimentos e medicamentos",
         "examples": [
           {
             "enExample": "The FDA reviewed the new drug."
           }
-        ]
+        ],
+        "phonetics": "/ˌef.diːˈeɪ/"
       },
       {
         "word": "fiddled with",
@@ -2093,14 +2128,15 @@
       },
       {
         "word": "flak",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "críticas duras",
         "examples": [
           {
             "enExample": "Please do. I’m already getting flak from angry customers."
           }
         ],
-        "enDefinition": "strong criticism or complaints"
+        "enDefinition": "strong criticism or complaints",
+        "phonetics": "/flæk/"
       },
       {
         "word": "flocking to",
@@ -2181,14 +2217,15 @@
       },
       {
         "word": "fulfill",
-        "partOfSpeech": "term",
+        "partOfSpeech": "verb",
         "enDefinition": "carry out the processing of an order",
         "ptDefinition": "processar e entregar um pedido",
         "examples": [
           {
             "enExample": "The supplier couldn’t fulfill the order on time."
           }
-        ]
+        ],
+        "phonetics": "/fʊlˈfɪl/"
       },
       {
         "word": "funny business",
@@ -2258,14 +2295,15 @@
       },
       {
         "word": "get",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "conseguir; obter",
         "examples": [
           {
             "enExample": "Well, I’m sorry to back out on you at the eleventh hour, but something came up. I can’t get out of it."
           }
         ],
-        "enDefinition": "to obtain, receive, or manage to do something"
+        "enDefinition": "to obtain, receive, or manage to do something",
+        "phonetics": "/ɡet/"
       },
       {
         "word": "get a leg up on",
@@ -2621,14 +2659,15 @@
       },
       {
         "word": "globetrotting",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective / noun",
         "ptDefinition": "viajando pelo mundo",
         "examples": [
           {
             "enExample": "Right. We need to stop all this globetrotting."
           }
         ],
-        "enDefinition": "travelling widely around the world"
+        "enDefinition": "travelling widely around the world",
+        "phonetics": "/ˈɡloʊbˌtrɑː.tɪŋ/"
       },
       {
         "word": "go along with it",
@@ -2764,14 +2803,15 @@
       },
       {
         "word": "goodies",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "brindes; coisas boas",
         "examples": [
           {
             "enExample": "Yes, it’s state of the art. They’ve really upped the ante. It’s got lots of goodies."
           }
         ],
-        "enDefinition": "attractive extra features or small free gifts"
+        "enDefinition": "attractive extra features or small free gifts",
+        "phonetics": "/ˈɡʊd.iz/"
       },
       {
         "word": "got a few screws loose",
@@ -2973,25 +3013,15 @@
       },
       {
         "word": "hammered",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "muito afetado",
         "examples": [
           {
             "enExample": "We’ve also gotten hammered by higher coffee bean prices. That’s eaten into our profits too."
           }
         ],
-        "enDefinition": "seriously hurt or damaged by something bad"
-      },
-      {
-        "word": "handed",
-        "partOfSpeech": "expression",
-        "ptDefinition": "vazias",
-        "examples": [
-          {
-            "enExample": "Well, we have to get her to fork over the recipes. We can’t return to the office empty- handed."
-          }
-        ],
-        "enDefinition": "with nothing gained or brought back after an attempt"
+        "enDefinition": "seriously hurt or damaged by something bad",
+        "phonetics": "/ˈhæm.ɚd/"
       },
       {
         "word": "hang onto",
@@ -3303,14 +3333,15 @@
       },
       {
         "word": "hush-hush",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "sigiloso; secreto",
         "examples": [
           {
             "enExample": "Our plan to keep the pizza problem hush-hush has come back to haunt us. The media picked up on the story of people getting sick from our pizzas."
           }
         ],
-        "enDefinition": "kept secret and not talked about publicly"
+        "enDefinition": "kept secret and not talked about publicly",
+        "phonetics": "/ˌhʌʃˈhʌʃ/"
       },
       {
         "word": "hyping it",
@@ -3578,36 +3609,39 @@
       },
       {
         "word": "incorporate",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "incorporar; incluir",
         "examples": [
           {
             "enExample": "I agree. We should incorporate some of its best features into our next generation Smart-Tel phone. Then we’ll undercut them on price."
           }
         ],
-        "enDefinition": "to include something as part of a larger whole"
+        "enDefinition": "to include something as part of a larger whole",
+        "phonetics": "/ɪnˈkɔːr.pə.reɪt/"
       },
       {
         "word": "injection",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "putting medicine or other liquids into the body with a syringe",
         "ptDefinition": "aplicação de líquido no corpo por seringa",
         "examples": [
           {
             "enExample": "The nurse gave him an injection."
           }
-        ]
+        ],
+        "phonetics": "/ɪnˈdʒek.ʃən/"
       },
       {
         "word": "inquiry",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "request for more information; question",
         "ptDefinition": "pedido de informação; consulta",
         "examples": [
           {
             "enExample": "The company received an inquiry about its prices."
           }
-        ]
+        ],
+        "phonetics": "/ɪnˈkwaɪ.ri/"
       },
       {
         "word": "inside information",
@@ -3633,14 +3667,15 @@
       },
       {
         "word": "irregularities",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "incorrect information in accounting or financial records",
         "ptDefinition": "irregularidades em registros ou procedimentos",
         "examples": [
           {
             "enExample": "The audit revealed irregularities in the accounts."
           }
-        ]
+        ],
+        "phonetics": "/ɪˌreɡ.jəˈler.ə.tiz/"
       },
       {
         "word": "it pays to",
@@ -3864,25 +3899,27 @@
       },
       {
         "word": "knockoffs",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "imitações; cópias baratas",
         "examples": [
           {
             "enExample": "They buy chips and all the other parts from suppliers in China on the cheap. Factories produce for a big company during the day. Then they manufacture the knockoffs during the graveyard shift."
           }
         ],
-        "enDefinition": "cheap copies of a well-known product"
+        "enDefinition": "cheap copies of a well-known product",
+        "phonetics": "/ˈnɑːk.ɑːfs/"
       },
       {
         "word": "knockout",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun / adjective",
         "ptDefinition": "pessoa muito atraente",
         "examples": [
           {
             "enExample": "She’s a knockout! If you’re not dating her anymore, can you set me up with her?"
           }
         ],
-        "enDefinition": "a very attractive person"
+        "enDefinition": "a very attractive person",
+        "phonetics": "/ˈnɑːk.aʊt/"
       },
       {
         "word": "ladies’ man",
@@ -3930,14 +3967,15 @@
       },
       {
         "word": "last-minute",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "feito na última hora",
         "examples": [
           {
             "enExample": "I’m in Beijing. It was a last-minute business trip. Cindy You went to China on the spur of the moment?"
           }
         ],
-        "enDefinition": "done at the very latest possible moment"
+        "enDefinition": "done at the very latest possible moment",
+        "phonetics": "/ˌlæstˈmɪn.ɪt/"
       },
       {
         "word": "learned your lesson",
@@ -3996,14 +4034,15 @@
       },
       {
         "word": "leveraging",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "aproveitando recursos para obter vantagem",
         "examples": [
           {
             "enExample": "We need to start leveraging Twitter as part of our advertising strategy."
           }
         ],
-        "enDefinition": "using something as a resource to gain an advantage"
+        "enDefinition": "using something as a resource to gain an advantage",
+        "phonetics": "/ˈlev.ər.ɪdʒ.ɪŋ/"
       },
       {
         "word": "light a fire under",
@@ -4403,25 +4442,27 @@
       },
       {
         "word": "naysayer",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "pessoa que sempre diz não",
         "examples": [
           {
             "enExample": "Not to be a naysayer, but do you think Madame Chu will really go along with it? You said before that she didn’t want to work with us."
           }
         ],
-        "enDefinition": "a person who doubts or objects to a plan"
+        "enDefinition": "a person who doubts or objects to a plan",
+        "phonetics": "/ˈneɪˌseɪ.ər/"
       },
       {
         "word": "newfangled",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "moderno de forma estranha; novo e complicado",
         "examples": [
           {
             "enExample": "We’ve always been known for our tasteful look. Now you come up with this newfangled jacket!"
           }
         ],
-        "enDefinition": "new and complicated in an unfamiliar, unwelcome way"
+        "enDefinition": "new and complicated in an unfamiliar, unwelcome way",
+        "phonetics": "/ˌnuːˈfæŋ.ɡəld/"
       },
       {
         "word": "next generation",
@@ -4469,14 +4510,15 @@
       },
       {
         "word": "nitpicks",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "implica com detalhes pequenos",
         "examples": [
           {
             "enExample": "Laura, you’ve got to do something about your new product manager, Amanda. She’s pissing off a lot of people in the finance department. She nitpicks all our work."
           }
         ],
-        "enDefinition": "complains about small, unimportant details"
+        "enDefinition": "complains about small, unimportant details",
+        "phonetics": "/ˈnɪt.pɪks/"
       },
       {
         "word": "no conflict of interest",
@@ -4733,14 +4775,15 @@
       },
       {
         "word": "once-in-a-lifetime",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "que acontece uma vez na vida",
         "examples": [
           {
             "enExample": "Don’t be a couch potato! This is a once-in-a-lifetime opportunity."
           }
         ],
-        "enDefinition": "happening only once during a person’s life"
+        "enDefinition": "happening only once during a person’s life",
+        "phonetics": "/ˌwʌns.ɪn.əˈlaɪf.taɪm/"
       },
       {
         "word": "only a matter of time before",
@@ -4784,7 +4827,8 @@
             "enExample": "Is he being ousted, or did he choose to resign?",
             "ptExample": "Ele está sendo destituído ou decidiu renunciar?"
           }
-        ]
+        ],
+        "phonetics": "/ˈaʊ.stɪd/"
       },
       {
         "word": "out of the woods",
@@ -4964,14 +5008,15 @@
       },
       {
         "word": "peddling",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "vendendo de forma insistente",
         "examples": [
           {
             "enExample": "I’m still on the fence. I’m afraid it’ll just look like we’re peddling our product. What do you think, Nick?"
           }
         ],
-        "enDefinition": "selling something in a persistent, pushy way"
+        "enDefinition": "selling something in a persistent, pushy way",
+        "phonetics": "/ˈped.lɪŋ/"
       },
       {
         "word": "pent-up demand",
@@ -5074,14 +5119,15 @@
       },
       {
         "word": "pinpoint",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "identificar com precisão",
         "examples": [
           {
             "enExample": "Have we been able to pinpoint the source of the problem?"
           }
         ],
-        "enDefinition": "to identify something exactly"
+        "enDefinition": "to identify something exactly",
+        "phonetics": "/ˈpɪn.pɔɪnt/"
       },
       {
         "word": "pissing off",
@@ -5129,14 +5175,15 @@
       },
       {
         "word": "plaintiffs",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "requerentes de uma ação judicial",
         "examples": [
           {
             "enExample": "The warning information on that product is very clear. We did everything in accordance with the regulations. The plaintiffs don’t have a leg to stand on. What’s new with you, Brad?"
           }
         ],
-        "enDefinition": "the people who bring a case to court"
+        "enDefinition": "the people who bring a case to court",
+        "phonetics": "/ˈpleɪn.tɪfs/"
       },
       {
         "word": "Plan B",
@@ -5239,25 +5286,27 @@
       },
       {
         "word": "plum",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun / adjective",
         "ptDefinition": "cargo ou oportunidade muito desejável",
         "examples": [
           {
             "enExample": "You’re so lucky with your new position in new product development. That’s a plum assignment!"
           }
         ],
-        "enDefinition": "a highly desirable job or opportunity"
+        "enDefinition": "a highly desirable job or opportunity",
+        "phonetics": "/plʌm/"
       },
       {
         "word": "PO’ed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "irritado; furioso",
         "examples": [
           {
             "enExample": "Well, I’m still PO’ed about Saturday. But, okay, I’ll take you up on your offer."
           }
         ],
-        "enDefinition": "angry or annoyed about something unfair"
+        "enDefinition": "angry or annoyed about something unfair",
+        "phonetics": "/ˌpiːˈoʊd/"
       },
       {
         "word": "pony up",
@@ -5283,14 +5332,15 @@
       },
       {
         "word": "PR",
-        "partOfSpeech": "term",
+        "partOfSpeech": "abbreviation",
         "enDefinition": "public relations",
         "ptDefinition": "relações públicas",
         "examples": [
           {
             "enExample": "The company hired a PR team to manage the announcement."
           }
-        ]
+        ],
+        "phonetics": "/ˌpiːˈɑːr/"
       },
       {
         "word": "PR campaign",
@@ -5305,25 +5355,27 @@
       },
       {
         "word": "preserve",
-        "partOfSpeech": "term",
+        "partOfSpeech": "verb",
         "enDefinition": "to conserve; to save",
         "ptDefinition": "preservar; conservar",
         "examples": [
           {
             "enExample": "The museum works to preserve historic objects."
           }
-        ]
+        ],
+        "phonetics": "/prɪˈzɝːv/"
       },
       {
         "word": "preserving",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "preservando",
         "examples": [
           {
             "enExample": "We should focus on cutting expenses and preserving our cash reserves. It’s time to batten down the hatches."
           }
         ],
-        "enDefinition": "keeping something safe or in good condition"
+        "enDefinition": "keeping something safe or in good condition",
+        "phonetics": "/prɪˈzɝː.vɪŋ/"
       },
       {
         "word": "price break",
@@ -5349,25 +5401,27 @@
       },
       {
         "word": "proactive",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "que age antecipadamente",
         "examples": [
           {
             "enExample": "I hope you’re being proactive now about increasing sales."
           }
         ],
-        "enDefinition": "acting in advance to prevent problems or create opportunities"
+        "enDefinition": "acting in advance to prevent problems or create opportunities",
+        "phonetics": "/ˌproʊˈæk.tɪv/"
       },
       {
         "word": "procurement",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "the purchasing department of a company",
         "ptDefinition": "setor de compras de uma empresa",
         "examples": [
           {
             "enExample": "She works in procurement and negotiates with suppliers."
           }
-        ]
+        ],
+        "phonetics": "/prəˈkjʊr.mənt/"
       },
       {
         "word": "product recall",
@@ -5690,14 +5744,15 @@
       },
       {
         "word": "regulations",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "rules; laws",
         "ptDefinition": "regras; normas; regulamentos",
         "examples": [
           {
             "enExample": "The factory must follow safety regulations."
           }
-        ]
+        ],
+        "phonetics": "/ˌreɡ.jəˈleɪ.ʃənz/"
       },
       {
         "word": "rein her in",
@@ -5712,14 +5767,15 @@
       },
       {
         "word": "rep",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "short for representative",
         "ptDefinition": "abreviação de representante",
         "examples": [
           {
             "enExample": "A sales rep called to discuss the new contract."
           }
-        ]
+        ],
+        "phonetics": "/rep/"
       },
       {
         "word": "right on the money",
@@ -5844,14 +5900,15 @@
       },
       {
         "word": "run-of-the-mill",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "comum; corriqueiro",
         "examples": [
           {
             "enExample": "With amusement park rides and thousands of shops, the Mall of America is not your run-of-the-mill shopping mall."
           }
         ],
-        "enDefinition": "ordinary and not special"
+        "enDefinition": "ordinary and not special",
+        "phonetics": "/ˌrʌn.əv.ðəˈmɪl/"
       },
       {
         "word": "rush into",
@@ -5943,14 +6000,15 @@
       },
       {
         "word": "schmooze",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "conversar de forma interessada para criar contatos",
         "examples": [
           {
             "enExample": "It’s hard to schmooze clients through a computer screen. You can’t even buy them a drink!"
           }
         ],
-        "enDefinition": "chat in a friendly way to build useful contacts"
+        "enDefinition": "chat in a friendly way to build useful contacts",
+        "phonetics": "/ʃmuːz/"
       },
       {
         "word": "scouting out",
@@ -5976,14 +6034,15 @@
       },
       {
         "word": "scuttlebutt",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "boatos; conversa de bastidores",
         "examples": [
           {
             "enExample": "The scuttlebutt is that they’re looking outside the ranks."
           }
         ],
-        "enDefinition": "informal gossip or rumors"
+        "enDefinition": "informal gossip or rumors",
+        "phonetics": "/ˈskʌt.əl.bʌt/"
       },
       {
         "word": "seal the deal",
@@ -6163,25 +6222,27 @@
       },
       {
         "word": "skeptical",
-        "partOfSpeech": "term",
+        "partOfSpeech": "adjective",
         "enDefinition": "having doubt; questioning; not convinced of something",
         "ptDefinition": "cético; que tem dúvidas",
         "examples": [
           {
             "enExample": "I’m skeptical that the plan will work."
           }
-        ]
+        ],
+        "phonetics": "/ˈskep.tɪ.kəl/"
       },
       {
         "word": "skyrocketed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "subiu vertiginosamente",
         "examples": [
           {
             "enExample": "Yes, Dr. Daniel Drake. He carries a lot of clout among heart specialists. Sales have skyrocketed since he started working for us."
           }
         ],
-        "enDefinition": "rose very quickly to a high level"
+        "enDefinition": "rose very quickly to a high level",
+        "phonetics": "/ˈskaɪˌrɑː.kɪ.tɪd/"
       },
       {
         "word": "slap on the wrist",
@@ -6196,14 +6257,15 @@
       },
       {
         "word": "slashed",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "reduziu drasticamente",
         "examples": [
           {
             "enExample": "We were hit hard by the economy. Companies have slashed their IT budgets. Computer sales were down 50 percent versus a year ago. That’s a huge drop-off."
           }
         ],
-        "enDefinition": "reduced something by a large amount"
+        "enDefinition": "reduced something by a large amount",
+        "phonetics": "/slæʃt/"
       },
       {
         "word": "slaving away",
@@ -6218,25 +6280,27 @@
       },
       {
         "word": "sleazy",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "sem escrúpulos",
         "examples": [
           {
             "enExample": "How are we going to stop these sleazy companies from stealing our technology and designs?"
           }
         ],
-        "enDefinition": "dishonest and without moral principles"
+        "enDefinition": "dishonest and without moral principles",
+        "phonetics": "/ˈsliː.zi/"
       },
       {
         "word": "slipshod",
-        "partOfSpeech": "term",
+        "partOfSpeech": "adjective",
         "enDefinition": "not well done; careless",
         "ptDefinition": "malfeito; descuidado",
         "examples": [
           {
             "enExample": "The report was rejected because of its slipshod research."
           }
-        ]
+        ],
+        "phonetics": "/ˈslɪp.ʃɑːd/"
       },
       {
         "word": "small talk",
@@ -6284,14 +6348,15 @@
       },
       {
         "word": "soft",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "fraco; abaixo do esperado",
         "examples": [
           {
             "enExample": "I was hoping our new cell phone would help turn around our business, but sales are soft. We’re behind projections by 60 percent."
           }
         ],
-        "enDefinition": "weak or lower than expected"
+        "enDefinition": "weak or lower than expected",
+        "phonetics": "/sɑːft/"
       },
       {
         "word": "something came up",
@@ -6361,14 +6426,15 @@
       },
       {
         "word": "split",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "separar-se",
         "examples": [
           {
             "enExample": "Sara, I don’t want to stick my nose where it doesn’t belong, but did you and Mark split up?"
           }
         ],
-        "enDefinition": "separate from a romantic partner"
+        "enDefinition": "separate from a romantic partner",
+        "phonetics": "/splɪt/"
       },
       {
         "word": "split up",
@@ -6383,14 +6449,15 @@
       },
       {
         "word": "splurging",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "esbanjando",
         "examples": [
           {
             "enExample": "Our customers have started to tighten their purse strings. They’re no longer splurging for $5 cappuccinos. Now they’re ordering plain coffee for a buck fifty a cup."
           }
         ],
-        "enDefinition": "spending a lot of money on something enjoyable"
+        "enDefinition": "spending a lot of money on something enjoyable",
+        "phonetics": "/ˈsplɝː.dʒɪŋ/"
       },
       {
         "word": "spread ourselves too thin",
@@ -6416,14 +6483,15 @@
       },
       {
         "word": "staffers",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "funcionários",
         "examples": [
           {
             "enExample": "I’m under the gun to cut the division by 200 staffers."
           }
         ],
-        "enDefinition": "employees working for an organization"
+        "enDefinition": "employees working for an organization",
+        "phonetics": "/ˈstæf.ərz/"
       },
       {
         "word": "staked our reputation on",
@@ -6724,14 +6792,15 @@
       },
       {
         "word": "sugarcoating",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "suavizando a notícia",
         "examples": [
           {
             "enExample": "I have some news for you, and I’m afraid I’m not very good at sugarcoating things."
           }
         ],
-        "enDefinition": "making bad news seem less unpleasant than it is"
+        "enDefinition": "making bad news seem less unpleasant than it is",
+        "phonetics": "/ˈʃʊɡ.ərˌkoʊ.tɪŋ/"
       },
       {
         "word": "suit yourself",
@@ -6889,14 +6958,15 @@
       },
       {
         "word": "tasteful",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "de bom gosto",
         "examples": [
           {
             "enExample": "We’ve always been known for our tasteful look. Now you come up with this newfangled jacket!"
           }
         ],
-        "enDefinition": "showing good style and good judgement"
+        "enDefinition": "showing good style and good judgement",
+        "phonetics": "/ˈteɪst.fəl/"
       },
       {
         "word": "teamed up with",
@@ -7153,14 +7223,15 @@
       },
       {
         "word": "tight-lipped",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "discreto; que não revela informações",
         "examples": [
           {
             "enExample": "Don’t worry. I can be tight-lipped. What is it?"
           }
         ],
-        "enDefinition": "unwilling to reveal information; keeping quiet"
+        "enDefinition": "unwilling to reveal information; keeping quiet",
+        "phonetics": "/ˌtaɪtˈlɪpt/"
       },
       {
         "word": "tighten their purse strings",
@@ -7186,14 +7257,15 @@
       },
       {
         "word": "time-crunched",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "com muito pouco tempo disponível",
         "examples": [
           {
             "enExample": "It seems to me these meal kits are just the ticket for today’s time-crunched consumer!"
           }
         ],
-        "enDefinition": "having very little free time"
+        "enDefinition": "having very little free time",
+        "phonetics": "/ˈtaɪmˌkrʌntʃt/"
       },
       {
         "word": "To add insult to injury",
@@ -7241,14 +7313,15 @@
       },
       {
         "word": "tongue-tied",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adjective",
         "ptDefinition": "sem conseguir falar por nervosismo",
         "examples": [
           {
             "enExample": "I think you should do the talking. I’m afraid I’ll get tongue-tied."
           }
         ],
-        "enDefinition": "unable to speak because of nervousness"
+        "enDefinition": "unable to speak because of nervousness",
+        "phonetics": "/ˈtʌŋ.taɪd/"
       },
       {
         "word": "took a hit",
@@ -7362,14 +7435,15 @@
       },
       {
         "word": "troubleshoot",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "identificar e resolver problemas",
         "examples": [
           {
             "enExample": "You know we stand by all our products. Send back a couple of cases. I’ll have manufacturing take a look. They’ll be able to troubleshoot any problems."
           }
         ],
-        "enDefinition": "to find and fix problems"
+        "enDefinition": "to find and fix problems",
+        "phonetics": "/ˈtrʌb.əlˌʃuːt/"
       },
       {
         "word": "turn around",
@@ -7439,25 +7513,27 @@
       },
       {
         "word": "twentysomethings",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "jovens na faixa dos vinte anos",
         "examples": [
           {
             "enExample": "This is par for the course with today’s twentysomethings. They come in here wanting to do it all from the get-go."
           }
         ],
-        "enDefinition": "people in their twenties"
+        "enDefinition": "people in their twenties",
+        "phonetics": "/ˈtwen.tiˌsʌm.θɪŋz/"
       },
       {
         "word": "two-timers",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "pessoas infiéis em relacionamentos",
         "examples": [
           {
             "enExample": "To make a long story short, I’ve dated a lot of losers* lately: stuffed shirts, two-timers — you get the picture."
           }
         ],
-        "enDefinition": "people who are unfaithful in relationships"
+        "enDefinition": "people who are unfaithful in relationships",
+        "phonetics": "/ˈtuːˌtaɪ.mərz/"
       },
       {
         "word": "tying the knot",
@@ -7483,14 +7559,15 @@
       },
       {
         "word": "undercut",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "verb",
         "ptDefinition": "vender por um preço menor que o concorrente",
         "examples": [
           {
             "enExample": "I’m also in talks with Snapco Industries for these snaps. They promised to undercut your price by 10 percent."
           }
         ],
-        "enDefinition": "to sell at a lower price than a competitor"
+        "enDefinition": "to sell at a lower price than a competitor",
+        "phonetics": "/ˌʌn.dərˈkʌt/"
       },
       {
         "word": "undercut them on price",
@@ -7505,25 +7582,27 @@
       },
       {
         "word": "underperformers",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "funcionários com desempenho abaixo do esperado",
         "examples": [
           {
             "enExample": "It’s time to part ways with some of them. The slump in our business is a golden opportunity for you to weed out the underperformers. Get rid of the dead weight."
           }
         ],
-        "enDefinition": "employees who do less well than expected"
+        "enDefinition": "employees who do less well than expected",
+        "phonetics": "/ˌʌn.dər.pərˈfɔːr.mərz/"
       },
       {
         "word": "up",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "adverb / particle",
         "ptDefinition": "para cima; parte de verbo frasal",
         "examples": [
           {
             "enExample": "Sara, I don’t want to stick my nose where it doesn’t belong, but did you and Mark split up?"
           }
         ],
-        "enDefinition": "a particle meaning upward, complete or apart in phrasal verbs"
+        "enDefinition": "a particle meaning upward, complete or apart in phrasal verbs",
+        "phonetics": "/ʌp/"
       },
       {
         "word": "up for",
@@ -7593,14 +7672,15 @@
       },
       {
         "word": "upcharge",
-        "partOfSpeech": "term",
+        "partOfSpeech": "noun",
         "enDefinition": "an additional charge",
         "ptDefinition": "cobrança adicional; acréscimo no preço",
         "examples": [
           {
             "enExample": "The hotel added an upcharge for a room with a view."
           }
-        ]
+        ],
+        "phonetics": "/ˈʌp.tʃɑːrdʒ/"
       },
       {
         "word": "upped the ante",
@@ -7681,14 +7761,15 @@
       },
       {
         "word": "wannabe",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "aspirante; pessoa que quer ser algo",
         "examples": [
           {
             "enExample": "Those kits for wannabe cooks where the ingredients come in separate pouches* and then you put them all together?"
           }
         ],
-        "enDefinition": "someone who wants to be something they are not yet"
+        "enDefinition": "someone who wants to be something they are not yet",
+        "phonetics": "/ˈwɑː.nə.bi/"
       },
       {
         "word": "warm up to",
@@ -7802,14 +7883,15 @@
       },
       {
         "word": "whistleblower",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "denunciante de irregularidades",
         "examples": [
           {
             "enExample": "I don’t mean to be a whistleblower. Perhaps these were honest mistakes."
           }
         ],
-        "enDefinition": "a person who reports wrongdoing inside an organisation"
+        "enDefinition": "a person who reports wrongdoing inside an organisation",
+        "phonetics": "/ˈwɪs.əlˌbloʊ.ər/"
       },
       {
         "word": "white lie",
@@ -7857,14 +7939,15 @@
       },
       {
         "word": "write-off",
-        "partOfSpeech": "expression",
+        "partOfSpeech": "noun",
         "ptDefinition": "baixa contábil",
         "examples": [
           {
             "enExample": "These old textbooks aren’t selling. Should we take a write-off on them?"
           }
         ],
-        "enDefinition": "an official record of a loss or worthless asset"
+        "enDefinition": "an official record of a loss or worthless asset",
+        "phonetics": "/ˈraɪt.ɑːf/"
       },
       {
         "word": "You must be pulling my leg",
