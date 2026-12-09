@@ -8,7 +8,6 @@ import {
   Users,
 } from "lucide-react";
 
-import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -65,15 +64,6 @@ export function ScrambleLobby({
             Create a room, choose how many bots join and share the
             five-digit code with your class.
           </p>
-
-          {session && (
-            <AccountSummary
-              name={session.displayName}
-              role={session.role}
-              online
-              subtitle={session.role === "student" ? "Full access" : "Teacher"}
-            />
-          )}
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <label className="grid gap-1 text-sm font-bold text-slate-700">

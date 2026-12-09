@@ -8,6 +8,7 @@ export type ScrambleSession = {
   role: "teacher" | "student";
   studentId?: string;
   displayName: string;
+  dashboardPath?: string;
 };
 
 export type TileView = {
