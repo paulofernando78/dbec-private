@@ -12,6 +12,7 @@ import {
   createPreviewState,
   toPlacedTile,
 } from "../../../shared/scramble/index.mjs";
+import { GlobalSearch } from "@/components/layout/GlobalSearch";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Modal } from "@/components/ui/Modal";
@@ -383,7 +384,11 @@ export function ScrambleGame({
         </aside>
       </div>
 
-      <div className="order-2 min-w-0 xl:order-none">
+      <div className="order-2 min-w-0 space-y-4 xl:order-none">
+        <Card className="bg-(--surface) shadow-sm">
+          <GlobalSearch closeNavBar={() => {}} />
+        </Card>
+
         <Card className="bg-(--surface) shadow-sm">
           <ScrambleBoard
             board={game.board}
