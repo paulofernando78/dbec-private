@@ -1,0 +1,54 @@
+<mxfile host="65bd71144e">
+    <diagram id="dbec-keys-map" name="Chaves — origem e uso">
+        <mxGraphModel dx="698" dy="549" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="680" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fillStyle=auto;dashed=1;dashPattern=8 8;gradientColor=none;multiple=0;glass=0;strokeWidth=1;perimeterSpacing=0;roundedPerimeter=1;arcSize=4;" value="" vertex="1">
+                    <mxGeometry height="270" width="280" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-17" edge="1" parent="1" source="k1" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZjRtt5XBYCftKEMIESl5-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="k1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#CC99FF;fontSize=13;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;OPENCODE_API_KEY&lt;/b&gt;&lt;br&gt;&lt;/font&gt;sk-or-v1-ff3…da3" vertex="1">
+                    <mxGeometry height="81" width="240" x="60" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-19" edge="1" parent="1" source="ZjRtt5XBYCftKEMIESl5-4" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="400" y="250.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;CLOUDFLARE_DBEC_API_KEY&lt;/b&gt;&lt;br&gt;&lt;/font&gt;sk-or-v1-ecl…bf7" vertex="1">
+                    <mxGeometry height="81" width="240" x="60" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontColor=#333333;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Opencode&lt;/b&gt;&lt;/font&gt;&lt;div&gt;Usa modelos...&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="81" width="240" x="400" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="credits" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#5b8def;align=left;spacingLeft=12;fontSize=13;roundedPerimeter=1;" value="&lt;b&gt;Créditos são da conta, não da chave.&lt;/b&gt; Você adiciona saldo uma vez no OpenRouter e as três chaves usam o mesmo saldo. Modelos terminados em :free não consomem saldo." vertex="1">
+                    <mxGeometry height="70" width="860" x="40" y="525" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="k1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent;&quot;&gt;OPENROUTER&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;openrouter.ai/keys&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent;&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent;&quot;&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="100" x="60" y="51" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontColor=#333333;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Cloudflare Pages -&amp;gt; AI Tutor&lt;/b&gt;&lt;/font&gt;&lt;div&gt;...&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="81" width="240" x="400" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-25" edge="1" parent="1" source="ZjRtt5XBYCftKEMIESl5-23" style="edgeStyle=none;rounded=1;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZjRtt5XBYCftKEMIESl5-24">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;ELEVENLABS_API_KEY&lt;/b&gt;&lt;br&gt;&lt;/font&gt;..." vertex="1">
+                    <mxGeometry height="81" width="240" x="60" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRtt5XBYCftKEMIESl5-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontColor=#333333;roundedPerimeter=1;arcSize=4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Cloudflare Pages -&amp;gt; ...&lt;/b&gt;&lt;/font&gt;&lt;div&gt;...&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="81" width="240" x="400" y="350" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

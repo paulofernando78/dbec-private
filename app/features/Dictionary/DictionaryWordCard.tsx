@@ -62,7 +62,11 @@ export function DictionaryWordCard({
             asButton
             src={
               session
-                ? ttsAudioUrl(entry.word, { folder: ttsFolder, name: ttsName })
+                ? ttsAudioUrl(entry.word, {
+                    folder: ttsFolder,
+                    name: ttsName,
+                    kind: "word",
+                  })
                 : ""
             }
             fallbackText={entry.word}
@@ -109,6 +113,7 @@ export function DictionaryWordCard({
                       ? ttsAudioUrl(example.enExample, {
                           folder: ttsFolder,
                           name: `${ttsName}-example${index === 0 ? "" : `-${index + 1}`}`,
+                          kind: "example",
                         })
                       : ""
                   }

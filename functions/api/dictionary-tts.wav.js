@@ -41,6 +41,9 @@ const normalizeTextHash = (value) => {
   return /^[0-9a-f]{8,64}$/.test(hash) ? hash : null;
 };
 
+// O tipo muda a estabilidade do áudio; ausente ou inválido cai em palavra.
+const normalizeKind = (value) => (value === "example" ? "example" : "word");
+
 const extensionFor = (contentType) => {
   const type = (contentType || "").split(";")[0].trim().toLowerCase();
   if (type === "audio/mpeg" || type === "audio/mp3") return "mp3";
@@ -199,7 +202,7 @@ export async function onRequestGet(context) {
     return Response.json({ error: "Invalid text." }, { status: 400 });
   }
 
-  const hasProvider = Boolean(context.env.GEMINI_API_KEY);
+  const hasProvider = Boolean(context.env.ELEVENLABS_API_KEY);
   if (!hasProvider) {
     return Response.json(
       { error: "Dictionary TTS is not configured." },
@@ -218,11 +221,12 @@ export async function onRequestGet(context) {
   const name = normalizeName(url.searchParams.get("name"));
   const namedPath = folder && name ? `audio/${folder}/${name}` : null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));
+  const kind = normalizeKind(url.searchParams.get("kind"));
 
   // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
   // chave do cache e o textHash gravado no R2, então o áudio antigo é
   // descartado em vez de continuar sendo servido com outra voz.
-  const voiceTag = ttsVoiceTag(context.env, { folder });
+  const voiceTag = ttsVoiceTag(context.env, { folder, kind });
   const withVoice = (value) => `${value}:${voiceTag}`;
   const cacheKeyUrl = new URL(context.request.url);
   cacheKeyUrl.searchParams.set("ttsVoice", voiceTag);
@@ -300,7 +304,7 @@ export async function onRequestGet(context) {
       isCoolingDown,
       markCooldown,
     },
-    { folder },
+    { folder, kind },
   );
 
   if (!result) {

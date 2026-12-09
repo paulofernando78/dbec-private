@@ -18,8 +18,6 @@
     "media:upload": "bash ./scripts/upload-media.sh",
     "media:diff": "node ./scripts/media-diff.mjs",
     "media:delete": "node ./scripts/media-delete.mjs",
-    "ocr:manual-search": "node ./tools/pdf-ocr/generate-kq4-manual-search.mjs",
-    "pdf:manual-reorder": "node ./tools/pdf-ocr/reorder-kq4-manual.mjs",
     "deploy": "git add . && git commit -m \"wip\" && git push"
   },
   "dependencies": {

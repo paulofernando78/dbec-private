@@ -1,13 +1,19 @@
 export const maxTtsTextLength = 500;
 // A versão faz parte da URL: suba o número quando a voz ou o formato do áudio
 // mudar, para navegadores e CDN descartarem o áudio sintetizado anterior.
-export const ttsAudioVersion = 11;
+// v12: dicionário passou a ser sintetizado pelo ElevenLabs.
+export const ttsAudioVersion = 12;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
   folder?: string;
   /** Nome do arquivo; quando ausente, vem do texto falado. */
   name?: string;
+  /**
+   * Tipo de texto falado. Palavra isolada e frase de exemplo usam
+   * estabilidades diferentes, então a distinção vai na URL.
+   */
+  kind?: "word" | "example";
 };
 
 // Hash curto e estável (FNV-1a). Serve só para invalidar cache quando o texto
@@ -87,6 +93,7 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
 
   if (options.folder) params.set("folder", options.folder);
   if (options.name) params.set("name", options.name);
+  params.set("kind", options.kind ?? "word");
 
   return `/api/dictionary-tts.wav?${params.toString()}`;
 };

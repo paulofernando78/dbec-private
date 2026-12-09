@@ -2,9 +2,12 @@ import {
   audiobookLanguage,
   audiobookStyle,
   defaultAudiobookVoice,
-  defaultDictionaryVoice,
   dictionaryGemini,
 } from "./_dictionary-gemini.mjs";
+import {
+  defaultModel as defaultElevenLabsModel,
+  dictionaryElevenLabs,
+} from "./_dictionary-elevenlabs.mjs";
 
 export const defaultCooldownSeconds = 300;
 
@@ -12,9 +15,11 @@ export const defaultCooldownSeconds = 300;
 // without touching the neutral dictionary voice.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
-// One provider only. A fallback provider would switch the voice mid-site; if
-// Gemini is unavailable the caller falls back to the browser voice instead.
-export const providerOrder = () => ["gemini"];
+// One provider per folder. A fallback provider would switch the voice mid-site;
+// when the provider is unavailable the caller falls back to the browser voice.
+// O dicionário fala com o ElevenLabs; a narração dos livros continua no Gemini.
+export const providerOrder = (options = {}) =>
+  isAudiobookFolder(options.folder) ? ["gemini"] : ["elevenlabs"];
 
 export const isAudiobookFolder = (folder) =>
   Boolean(folder?.startsWith(audiobookFolderPrefix));
@@ -38,18 +43,18 @@ export const resolveAudiobookModel = (env) =>
   firstModel(env?.GEMINI_TTS_MODELS);
 
 /**
- * Modelo fixo do dicionário. Trocar de modelo no meio também muda o timbre,
- * então só o primeiro modelo configurado é usado.
+ * Modelo fixo do dicionário no ElevenLabs. Trocar de modelo no meio também
+ * muda o timbre, então só um modelo é usado.
  *
  * @param {Record<string, string | undefined>} env
  */
 export const resolveDictionaryModel = (env) =>
-  env?.GEMINI_TTS_MODEL?.trim() || firstModel(env?.GEMINI_TTS_MODELS);
+  env?.ELEVENLABS_MODEL_ID?.trim() || defaultElevenLabsModel;
 
 
 /**
- * Voz e estilo usados na síntese. Dicionário e páginas seguem com a voz neutra;
- * audiobooks usam uma voz de narrador.
+ * Voz e estilo usados na síntese. O dicionário usa a voz do ElevenLabs
+ * (`ELEVENLABS_VOICE_ID`); os audiobooks seguem com a voz de narrador do Gemini.
  *
  * @param {Record<string, string | undefined>} env
  * @param {{ folder?: string | null }} [options]
@@ -57,7 +62,9 @@ export const resolveDictionaryModel = (env) =>
 export const resolveTtsVoice = (env, options = {}) => {
   if (!isAudiobookFolder(options.folder)) {
     return {
-      voice: env?.GEMINI_TTS_VOICE?.trim() || defaultDictionaryVoice,
+      // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
+      // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
+      voice: env?.ELEVENLABS_VOICE_ID?.trim() || undefined,
       style: undefined,
       language: undefined,
     };
@@ -92,7 +99,13 @@ export const ttsVoiceTag = (env, options = {}) => {
     ? resolveAudiobookModel(env)
     : resolveDictionaryModel(env);
 
-  return shortHash(`${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}`);
+  // O tipo de texto entra na identidade porque muda a estabilidade usada: a
+  // mesma string como palavra e como exemplo não soa igual.
+  const kind = isAudiobookFolder(options.folder) ? "" : options.kind ?? "word";
+
+  return shortHash(
+    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}`,
+  );
 };
 
 /**
@@ -106,32 +119,42 @@ export const ttsVoiceTag = (env, options = {}) => {
  */
 export async function synthesizeDictionaryTts(text, env, hooks = {}, options = {}) {
   const { voice, style, language } = resolveTtsVoice(env, options);
-  const audiobook = isAudiobookFolder(options.folder);
-  const providers = ["gemini"];
 
-  for (const provider of providers) {
-    // O cooldown nasce do tráfego do dicionário; ele não deve bloquear a
-    // narração do livro, que só tem essa voz como opção.
-    if (!audiobook && hooks.isCoolingDown && (await hooks.isCoolingDown(provider))) {
-      continue;
-    }
-
+  // Audiobook: narração sempre pelo Gemini, com voz de narrador e idioma fixo.
+  // O cooldown nasce do tráfego do dicionário e não deve bloquear o livro, que
+  // só tem essa voz como opção.
+  if (isAudiobookFolder(options.folder)) {
     const result = await dictionaryGemini(
       text,
       env.GEMINI_API_KEY,
-      // Um único modelo para o dicionário inteiro: sem troca de voz no meio.
-      audiobook ? resolveAudiobookModel(env) : resolveDictionaryModel(env),
+      resolveAudiobookModel(env),
       voice,
-      audiobook ? style : undefined,
-      // Só o audiobook fixa o idioma; o dicionário continua livre.
-      audiobook ? language : undefined,
+      style,
+      language,
     );
 
     if (result && "audio" in result) return result;
+    return null;
+  }
 
-    if (result && result.cooldown && hooks.markCooldown) {
-      await hooks.markCooldown(provider, result.seconds ?? defaultCooldownSeconds);
-    }
+  // Dicionário: ElevenLabs, um modelo e uma voz para o site inteiro.
+  if (hooks.isCoolingDown && (await hooks.isCoolingDown("elevenlabs"))) {
+    return null;
+  }
+
+  const result = await dictionaryElevenLabs(
+    text,
+    env.ELEVENLABS_API_KEY,
+    voice,
+    resolveDictionaryModel(env),
+    env.ELEVENLABS_OUTPUT_FORMAT,
+    options.kind ?? "word",
+  );
+
+  if (result && "audio" in result) return result;
+
+  if (result && result.cooldown && hooks.markCooldown) {
+    await hooks.markCooldown("elevenlabs", result.seconds ?? defaultCooldownSeconds);
   }
 
   return null;

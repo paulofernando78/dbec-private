@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import {
+  BookOpen,
   Brush,
   ChevronDown,
   Copy,
@@ -27,8 +28,14 @@ import {
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { Modal } from "@/components/ui/Modal";
+import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
 import { notifySessionActivity, useSession } from "@/hooks/useSession";
+import {
+  loadDictionaryWord,
+  type DictionaryDefinition,
+} from "@/utils/loadDictionaryWord";
 import { leaveGame } from "@/utils/game-navigation";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 
@@ -161,6 +168,13 @@ export default function DrawAndGuess() {
   const [width, setWidth] = useState(5);
   const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
   const [draft, setDraft] = useState<Stroke | null>(null);
+  // Dicionário aberto pelo desenhista: a palavra em foco, o estado da busca e a
+  // entrada encontrada (ou null quando a palavra não está no banco).
+  const [dictionaryLookup, setDictionaryLookup] = useState<{
+    word: string;
+    status: "loading" | "ready" | "missing";
+    entry: DictionaryDefinition | null;
+  } | null>(null);
   // Quantos pontos do traço atual já foram enviados e quando foi o último envio
   // do preview ao vivo.
   const sentPointsRef = useRef(0);
@@ -357,6 +371,26 @@ export default function DrawAndGuess() {
     if (!unsent.length) return;
     sentPointsRef.current = stroke.points.length;
     send({ type: "draw:draft-points", points: unsent });
+  }
+
+  function openDictionary(word: string | null) {
+    if (!word) return;
+    setDictionaryLookup({ word, status: "loading", entry: null });
+    loadDictionaryWord(word)
+      .then((entry) => {
+        setDictionaryLookup((current) =>
+          current?.word === word
+            ? { word, status: entry ? "ready" : "missing", entry }
+            : current,
+        );
+      })
+      .catch(() => {
+        setDictionaryLookup((current) =>
+          current?.word === word
+            ? { word, status: "missing", entry: null }
+            : current,
+        );
+      });
   }
 
   function finishStroke() {
@@ -622,7 +656,9 @@ export default function DrawAndGuess() {
                     ? `Round ${room.round} · ${drawerName} is drawing`
                     : room.status === "lobby"
                       ? undefined
-                      : "Round complete"
+                      : room.status === "finished"
+                        ? "Game over"
+                        : "Round complete"
                 }
                 className="min-h-112 bg-(--surface) shadow-sm"
               >
@@ -666,24 +702,59 @@ export default function DrawAndGuess() {
                   <div className="space-y-3">
                     {room.status === "playing" && (
                       <div
-                        className={`rounded-xl border p-4 text-center ${isDrawer ? "border-blue-300 bg-blue-50 text-blue-950" : "border-slate-200 bg-slate-50 text-slate-900"}`}
+                        className={`flex items-center gap-3 rounded-xl border p-4 ${isDrawer ? "border-blue-300 bg-blue-50 text-blue-950" : "border-slate-200 bg-slate-50 text-slate-900"}`}
                       >
-                        <p className="text-sm font-bold uppercase tracking-widest">
-                          {isDrawer
-                            ? "Your word — draw this"
-                            : `Guess the word · ${room.wordLength} letters`}
-                        </p>
-                        <p
-                          className="mt-2 text-3xl font-black tracking-wider"
-                          aria-live="polite"
-                        >
-                          {isDrawer ? room.word : (room.hint ?? "_")}
-                        </p>
-                        {!isDrawer && (
-                          <p className="mt-2 text-sm text-slate-500">
-                            Watch the drawing and type your answer in English
-                            below.
+                        <div className="min-w-0 flex-1 text-center">
+                          <p className="text-sm font-bold uppercase tracking-widest">
+                            {isDrawer
+                              ? "Your word — draw this"
+                              : `Guess the word · ${room.wordLength} letters`}
                           </p>
+                          <p
+                            className="mt-2 text-3xl font-black tracking-wider"
+                            aria-live="polite"
+                          >
+                            {isDrawer ? room.word : (room.hint ?? "_")}
+                          </p>
+                          {!isDrawer && (
+                            <p className="mt-2 text-sm text-slate-500">
+                              Watch the drawing and type your answer in English
+                              below.
+                            </p>
+                          )}
+                        </div>
+                        {isDrawer && room.word && (
+                          <Button
+                            icon={<BookOpen />}
+                            ariaLabel="Open the dictionary for this word"
+                            onClick={() => openDictionary(room.word)}
+                            className="shrink-0"
+                          >
+                            Dictionary
+                          </Button>
+                        )}
+                      </div>
+                    )}
+                    {room.status === "finished" && (
+                      <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-center text-amber-950">
+                        <p className="text-sm font-bold uppercase tracking-widest">
+                          Game over
+                        </p>
+                        <p className="mt-2 text-2xl font-black">
+                          All the words have been used!
+                        </p>
+                        <p className="mt-2 text-sm text-slate-600">
+                          {isHost
+                            ? "Play again to reuse this theme from the first word."
+                            : "The host can start a new game."}
+                        </p>
+                        {isHost && (
+                          <Button
+                            className="mt-4"
+                            onClick={() => send({ type: "game:restart" })}
+                          >
+                            Play again
+                          </Button>
                         )}
                       </div>
                     )}
@@ -883,6 +954,26 @@ export default function DrawAndGuess() {
           </div>
         )}
       </div>
+      {dictionaryLookup && (
+        <Modal
+          title={dictionaryLookup.entry?.word ?? dictionaryLookup.word}
+          subtitle="Dictionary · pronunciation and how to draw it"
+          onClose={() => setDictionaryLookup(null)}
+          className="max-w-xl"
+        >
+          {dictionaryLookup.status === "loading" && (
+            <p className="text-slate-500">Loading the dictionary…</p>
+          )}
+          {dictionaryLookup.status === "missing" && (
+            <p className="text-slate-600">
+              “{dictionaryLookup.word}” is not in the dictionary yet.
+            </p>
+          )}
+          {dictionaryLookup.entry && (
+            <DictionaryWordCard entry={dictionaryLookup.entry} />
+          )}
+        </Modal>
+      )}
     </div>
   );
 }

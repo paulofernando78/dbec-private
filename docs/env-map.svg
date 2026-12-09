@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="620" viewBox="0 0 940 620" font-family="-apple-system, system-ui, sans-serif">
+  <rect width="940" height="620" fill="#ffffff"/>
+  <text x="40" y="42" font-size="19" font-weight="700" fill="#111">As três chaves nascem no MESMO lugar</text>
+  <text x="40" y="66" font-size="13" fill="#666">O nome de cada uma é só um rótulo. O que muda é onde ela é usada.</text>
+
+  <!-- origem única -->
+  <rect x="40" y="95" width="340" height="400" rx="10" fill="#f7f7f7" stroke="#999" stroke-dasharray="6 4"/>
+  <text x="60" y="122" font-size="13" font-weight="700" fill="#333">CONTA OPENROUTER</text>
+  <text x="60" y="141" font-size="12" fill="#777">openrouter.ai/keys</text>
+
+  <rect x="60" y="160" width="300" height="72" fill="#e1d5e7" stroke="#9673a6"/>
+  <text x="210" y="190" font-size="14" font-weight="700" text-anchor="middle" fill="#222">OPENCODE_API_KEY</text>
+  <text x="210" y="212" font-size="12" text-anchor="middle" fill="#444">sk-or-v1-ff3…da3</text>
+
+  <rect x="60" y="270" width="300" height="72" fill="#d5e8d4" stroke="#82b366"/>
+  <text x="210" y="300" font-size="14" font-weight="700" text-anchor="middle" fill="#222">OPENROUTER-API-KEY</text>
+  <text x="210" y="322" font-size="12" text-anchor="middle" fill="#444">sk-or-v1-fba…ef8</text>
+
+  <rect x="60" y="380" width="300" height="72" fill="#fff2cc" stroke="#d6b656"/>
+  <text x="210" y="410" font-size="14" font-weight="700" text-anchor="middle" fill="#222">CLOUDFLARE_DBEC_API_KEY</text>
+  <text x="210" y="432" font-size="12" text-anchor="middle" fill="#444">sk-or-v1-ecl…bf7</text>
+
+  <text x="60" y="478" font-size="12" fill="#777">As três têm o mesmo formato sk-or-v1-…</text>
+
+  <!-- usados em -->
+  <rect x="560" y="160" width="340" height="72" fill="#e1d5e7" stroke="#9673a6"/>
+  <text x="730" y="188" font-size="14" font-weight="700" text-anchor="middle" fill="#222">OpenCode (o app)</text>
+  <text x="730" y="208" font-size="12" text-anchor="middle" fill="#444">usa os modelos DeepSeek via API</text>
+
+  <rect x="560" y="270" width="340" height="72" fill="#f8cecc" stroke="#b85450"/>
+  <text x="730" y="298" font-size="14" font-weight="700" text-anchor="middle" fill="#222">.dev.vars → AI Tutor (dev)</text>
+  <text x="730" y="318" font-size="12" text-anchor="middle" fill="#b85450" font-weight="700">401 User not found — chave morta</text>
+
+  <rect x="560" y="380" width="340" height="72" fill="#fff2cc" stroke="#d6b656"/>
+  <text x="730" y="408" font-size="14" font-weight="700" text-anchor="middle" fill="#222">Cloudflare Pages → AI Tutor (prod)</text>
+  <text x="730" y="428" font-size="12" text-anchor="middle" fill="#888">ainda não testada</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#555"/>
+    </marker>
+  </defs>
+  <g stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M360,196 L560,196"/>
+    <path d="M360,306 L560,306"/>
+    <path d="M360,416 L560,416"/>
+  </g>
+
+  <!-- créditos -->
+  <rect x="40" y="525" width="860" height="70" rx="6" fill="#eef4ff" stroke="#5b8def"/>
+  <text x="60" y="552" font-size="14" font-weight="700" fill="#1c3f7a">Créditos são da conta, não da chave.</text>
+  <text x="60" y="574" font-size="13" fill="#345">Você adiciona saldo uma vez no OpenRouter e as três chaves usam o mesmo saldo. Modelos terminados em :free não consomem saldo.</text>
+</svg>

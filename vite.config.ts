@@ -20,6 +20,7 @@ import { defineConfig, type Plugin } from "vite";
 import { synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tts.mjs";
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
+import { parseTutorModels, tutorModelsError } from "./shared/ai-tutor-models.mjs";
 import { rosterSignature } from "./shared/roster-version.mjs";
 import { addDaysToKey, lessonDateKeys, todayDateKey, weekStartKey } from "./shared/school-calendar.mjs";
 
@@ -762,6 +763,8 @@ const localAuth = (): Plugin => ({
 
           const name = normalizeTtsName(url.searchParams.get("name"));
           const textHash = normalizeTtsTextHash(url.searchParams.get("h"));
+          // A palavra isolada e o exemplo usam estabilidades diferentes.
+          const kind = url.searchParams.get("kind") === "example" ? "example" : "word";
           const named = folder && name ? { folder, name } : null;
 
           // Audiobooks usam uma voz de narrador. A voz entra na identidade do
@@ -776,6 +779,10 @@ const localAuth = (): Plugin => ({
             variables.match(new RegExp(`^${name}=(.*)$`, "m"))?.[1]?.trim();
 
           const env = {
+            ELEVENLABS_API_KEY: readVariable("ELEVENLABS_API_KEY"),
+            ELEVENLABS_VOICE_ID: readVariable("ELEVENLABS_VOICE_ID"),
+            ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
+            ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
@@ -785,7 +792,7 @@ const localAuth = (): Plugin => ({
             GEMINI_TTS_AUDIOBOOK_MODELS: readVariable("GEMINI_TTS_AUDIOBOOK_MODELS"),
           };
 
-          const voiceTag = ttsVoiceTag(env, { folder });
+          const voiceTag = ttsVoiceTag(env, { folder, kind });
           const withVoice = (value: string) => `${value}:${voiceTag}`;
 
           const hash = createHash("sha256").update(text).digest("hex");
@@ -815,7 +822,7 @@ const localAuth = (): Plugin => ({
           }
 
           if (!entry) {
-            if (!env.GEMINI_API_KEY) {
+            if (!env.ELEVENLABS_API_KEY) {
               response.statusCode = 503;
               response.end(
                 JSON.stringify({ error: "Dictionary TTS is not configured." }),
@@ -823,7 +830,7 @@ const localAuth = (): Plugin => ({
               return;
             }
 
-            const result = await synthesizeDictionaryTts(text, env, {}, { folder });
+            const result = await synthesizeDictionaryTts(text, env, {}, { folder, kind });
             if (!result) {
               response.statusCode = 503;
               response.end(
@@ -946,15 +953,8 @@ const localAuth = (): Plugin => ({
         const apiKey = variables
           .match(/^OPENROUTER_API_KEY=(.*)$/m)?.[1]
           ?.trim();
-        const configuredModels =
-          variables.match(/^OPENROUTER_MODELS=(.*)$/m)?.[1]?.trim() ||
-          "openrouter/free";
-        const models = configuredModels
-          .split(",")
-          .map((model) => model.trim())
-          .filter(
-            (model) => model === "openrouter/free" || model.endsWith(":free"),
-          );
+        const configuredModels = variables.match(/^OPENROUTER_MODELS=(.*)$/m)?.[1]?.trim();
+        const models = parseTutorModels(configuredModels);
         if (!apiKey) {
           response.statusCode = 503;
           response.end(
@@ -966,12 +966,7 @@ const localAuth = (): Plugin => ({
         }
         if (models.length === 0) {
           response.statusCode = 503;
-          response.end(
-            JSON.stringify({
-              error:
-                "OPENROUTER_MODELS deve conter apenas openrouter/free ou modelos terminados em :free.",
-            }),
-          );
+          response.end(JSON.stringify({ error: tutorModelsError }));
           return;
         }
 
@@ -1101,7 +1096,11 @@ const localAuth = (): Plugin => ({
             openRouterResponse.status,
             candidateResult?.error?.message,
           );
+          // 402: modelo sem crédito; 404: modelo removido. O próximo da lista
+          // ainda pode responder, então tenta em vez de derrubar o tutor.
           if (
+            openRouterResponse.status === 402 ||
+            openRouterResponse.status === 404 ||
             openRouterResponse.status === 429 ||
             openRouterResponse.status >= 500
           ) {

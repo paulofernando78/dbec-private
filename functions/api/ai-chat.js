@@ -1,4 +1,5 @@
 import { readCookie, verifySession } from "../_auth.js";
+import { parseTutorModels, tutorModelsError } from "../../shared/ai-tutor-models.mjs";
 
 const MAX_MESSAGES = 12;
 const MAX_MESSAGE_LENGTH = 2_000;
@@ -225,21 +226,10 @@ export async function onRequestPost(context) {
     );
   }
 
-  const models = (context.env.OPENROUTER_MODELS || "openrouter/free")
-    .split(",")
-    .map((model) => model.trim())
-    .filter(
-      (model) => model === "openrouter/free" || model.endsWith(":free"),
-    );
+  const models = parseTutorModels(context.env.OPENROUTER_MODELS);
   if (models.length === 0) {
     await releaseRequest(context.env.DB, reservation.id);
-    return json(
-      {
-        error:
-          "OPENROUTER_MODELS deve conter apenas openrouter/free ou modelos terminados em :free.",
-      },
-      503,
-    );
+    return json({ error: tutorModelsError }, 503);
   }
 
   let result = null;
@@ -293,7 +283,12 @@ export async function onRequestPost(context) {
       candidateResult?.error?.message,
     );
 
+    // 402: o modelo escolhido (ex.: DeepSeek) está sem crédito; 404: o modelo
+    // deixou de existir. Nos dois casos o próximo da lista ainda pode responder,
+    // então o tutor continua funcionando em vez de devolver 503.
     if (
+      openRouterResponse.status === 402 ||
+      openRouterResponse.status === 404 ||
       openRouterResponse.status === 429 ||
       openRouterResponse.status >= 500
     ) {

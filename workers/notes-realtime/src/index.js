@@ -690,15 +690,36 @@ export class DrawRoom {
     }
   }
 
+  // Sorteia uma palavra que ainda não saiu nesta sala. Devolve null quando o
+  // nível inteiro já foi usado: o jogo termina, nunca repete.
+  nextWord(room) {
+    const words = drawThemes.get(room.themeId).words[drawLevelFor(room)];
+    const used = Array.isArray(room.usedWords) ? room.usedWords : [];
+    const available = words.filter((word) => !used.includes(word));
+    if (!available.length) return null;
+    const word = available[Math.floor(Math.random() * available.length)];
+    room.usedWords = [...used, word];
+    return word;
+  }
+
+  // Fim de jogo: todas as palavras do nível foram usadas. Só o host reinicia,
+  // zerando o placar e o histórico de palavras.
+  finishGame(room) {
+    room.status = "finished";
+    room.roundEndsAt = null;
+    room.nextRoundAt = null;
+    room.draft = null;
+  }
+
   nextRound(room) {
     const connected = room.players.filter((player) => player.connected);
     if (connected.length < 2) throw new Error("At least two connected players are required.");
-    const words = drawThemes.get(room.themeId).words[drawLevelFor(room)];
-    const available = words.filter((word) => !room.usedWords.includes(word));
-    if (!available.length) room.usedWords = [];
-    const pool = available.length ? available : words;
-    room.word = pool[Math.floor(Math.random() * pool.length)];
-    room.usedWords.push(room.word);
+    const word = this.nextWord(room);
+    if (!word) {
+      this.finishGame(room);
+      return;
+    }
+    room.word = word;
     room.drawerIndex = room.round === 0 ? room.players.findIndex((player) => player.connected) : (room.drawerIndex + 1) % room.players.length;
     while (!room.players[room.drawerIndex].connected) room.drawerIndex = (room.drawerIndex + 1) % room.players.length;
     room.round += 1;
@@ -725,6 +746,15 @@ export class DrawRoom {
       if (message.type === "game:start" || message.type === "game:next") {
         if (playerId !== room.hostId) throw new Error("Only the host can start a round.");
         if (message.type === "game:start" && room.status !== "lobby" || message.type === "game:next" && room.status !== "round-end") throw new Error("The round cannot start yet.");
+        this.nextRound(room);
+      } else if (message.type === "game:restart") {
+        if (playerId !== room.hostId) throw new Error("Only the host can restart the game.");
+        if (room.status !== "finished") throw new Error("The game is still running.");
+        room.usedWords = [];
+        room.round = 0;
+        room.drawerIndex = 0;
+        room.word = null;
+        for (const player of room.players) player.score = 0;
         this.nextRound(room);
       } else if (message.type === "draw:draft-start") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");

@@ -1,4 +1,4 @@
-export type DictionaryTtsProvider = "openrouter" | "gemini";
+export type DictionaryTtsProvider = "openrouter" | "gemini" | "elevenlabs";
 
 export type DictionaryTtsResult = {
   audio: ArrayBuffer | Uint8Array;
@@ -15,13 +15,15 @@ export type DictionaryTtsHooks = {
 export type DictionaryTtsOptions = {
   /** Pasta do áudio; audiobooks usam voz de narrador. */
   folder?: string | null;
+  /** Tipo de texto falado: palavra isolada ou frase de exemplo. */
+  kind?: "word" | "example";
 };
 
 export const defaultCooldownSeconds: number;
 
 export const audiobookFolderPrefix: string;
 
-export function providerOrder(): DictionaryTtsProvider[];
+export function providerOrder(options?: DictionaryTtsOptions): DictionaryTtsProvider[];
 
 export function isAudiobookFolder(folder?: string | null): boolean;
 

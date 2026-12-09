@@ -366,6 +366,7 @@ const getAudioSource = (word: string) => {
   return ttsAudioUrl(speechText, {
     folder: dictionaryTtsFolder(speechText),
     name: ttsAudioName(speechText),
+    kind: "word",
   });
 };
 
