@@ -1,6 +1,8 @@
 import themes from "../../../app/data/content/games/draw-and-guess/themes.json";
 import { MAX_STROKE_POINTS } from "../../../shared/draw.mjs";
 
+export { ScrambleRoom } from "./scramble-room.js";
+
 export class NotesRoom {
   constructor(state) {
     this.state = state;

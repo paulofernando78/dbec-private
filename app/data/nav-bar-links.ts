@@ -3,6 +3,7 @@ import {
   CircleUserRound,
   BookOpenCheck,
   Gamepad2,
+  Grid3x3,
   Monitor,
   Plane,
   ListTodo,
@@ -372,6 +373,7 @@ export const links: NavItem[] = [
         children: [
           { href: "/games/uno", label: "UNO", icon: Gamepad2 },
           { href: "/games/draw", label: "Draw & Guess", icon: Gamepad2 },
+          { href: "/games/scramble", label: "Scramble", icon: Grid3x3 },
           { href: "/games", label: "old PC games", icon: Monitor },
         ],
       },

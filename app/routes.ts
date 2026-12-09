@@ -109,6 +109,7 @@ export default [
 
     route("/games/uno", "routes/uno.tsx"),
     route("/games/draw", "routes/draw.tsx"),
+    route("/games/scramble", "routes/scramble.tsx"),
 
   ]),
 ] satisfies RouteConfig;

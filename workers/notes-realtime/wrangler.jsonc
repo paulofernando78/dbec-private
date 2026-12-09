@@ -16,6 +16,10 @@
       {
         "name": "DRAW_REALTIME",
         "class_name": "DrawRoom"
+      },
+      {
+        "name": "SCRAMBLE_REALTIME",
+        "class_name": "ScrambleRoom"
       }
     ]
   },
@@ -31,6 +35,10 @@
     {
       "tag": "v3",
       "new_sqlite_classes": ["DrawRoom"]
+    },
+    {
+      "tag": "v4",
+      "new_sqlite_classes": ["ScrambleRoom"]
     }
   ]
 }
