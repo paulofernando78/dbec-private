@@ -24,7 +24,7 @@ export function ScrambleHud({
 
   return (
     <Card className="bg-(--surface) shadow-sm">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex items-start justify-between gap-2">
         <div>
           <p className="text-xs font-black uppercase tracking-widest text-slate-400">
             Room
@@ -42,22 +42,6 @@ export function ScrambleHud({
           </div>
         </div>
 
-        <div className="text-right">
-          <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-            Turn
-          </p>
-          <p className="text-lg font-black">
-            {room.game?.status === "finished"
-              ? "Game over"
-              : currentPlayer?.id === myId
-                ? "Your turn"
-                : `${currentPlayer?.name ?? "Player"}'s turn`}
-          </p>
-          <p className="text-xs text-slate-500">
-            Bag: {room.game?.bagCount ?? 0} tiles
-          </p>
-        </div>
-
         <Button
           ariaLabel="Leave game"
           icon={<LogOut />}
@@ -66,7 +50,23 @@ export function ScrambleHud({
         />
       </div>
 
-      <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-4">
+        <p className="text-xs font-black uppercase tracking-widest text-slate-400">
+          Turn
+        </p>
+        <p className="text-lg font-black">
+          {room.game?.status === "finished"
+            ? "Game over"
+            : currentPlayer?.id === myId
+              ? "Your turn"
+              : `${currentPlayer?.name ?? "Player"}'s turn`}
+        </p>
+        <p className="text-xs text-slate-500">
+          Bag: {room.game?.bagCount ?? 0} tiles
+        </p>
+      </div>
+
+      <div className="mt-4 grid gap-2 sm:grid-cols-2 xl:grid-cols-1">
         {room.players.map((player: ScramblePlayerView) => (
           <div
             key={player.id}

@@ -231,70 +231,23 @@ export function ScrambleGame({
       .join(", ") ?? "";
 
   return (
-    <div className="mx-auto grid w-full max-w-7xl gap-4 xl:grid-cols-[1fr_22rem]">
-      <div className="min-w-0 space-y-4">
-        <ScrambleHud
-          room={room}
-          myId={myId}
-          roomCode={roomCode}
-          onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
-          onLeave={onLeave}
-        />
-
-        <Card className="bg-(--surface) shadow-sm">
-          <ScrambleBoard
-            board={game.board}
-            placements={placements}
-            lastMove={lastMove}
-            disabled={!isMyTurn || exchangeMode}
-            invalid={Boolean(preview && !preview.ok)}
-            onCellClick={handleCellClick}
+    <div className="mx-auto grid w-full max-w-7xl gap-4 xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] xl:items-start">
+      <div className="contents xl:block xl:min-w-0 xl:space-y-4">
+        <div className="order-1 min-w-0 xl:order-none">
+          <ScrambleHud
+            room={room}
+            myId={myId}
+            roomCode={roomCode}
+            onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
+            onLeave={onLeave}
           />
+        </div>
 
-          <div className="mt-3">
-            <ScrambleRack
-              rack={rackView}
-              placements={placements}
-              selectedTileId={selectedTileId}
-              isMyTurn={isMyTurn}
-              exchangeMode={exchangeMode}
-              exchangeSelection={exchangeSelection}
-              previewScore={previewScore}
-              canPlay={canPlay}
-              canExchange={canExchange}
-              onSelectTile={handleSelectTile}
-              onToggleExchangeTile={handleToggleExchangeTile}
-              onShuffle={handleShuffle}
-              onRecall={handleRecall}
-              onToggleExchange={() => {
-                setExchangeMode((current) => !current);
-                setExchangeSelection(new Set());
-                setSelectedTileId(null);
-              }}
-              onConfirmExchange={handleExchange}
-              onPass={handlePass}
-              onPlay={handlePlay}
-            />
-          </div>
-
-          {error && (
-            <p className="mt-3 rounded-lg bg-red-50 p-3 font-semibold text-red-700">
-              {error}
-            </p>
-          )}
-          {lexiconError && (
-            <p className="mt-3 rounded-lg bg-amber-50 p-3 font-semibold text-amber-800">
-              {lexiconError}
-            </p>
-          )}
-        </Card>
-      </div>
-
-      <aside className="min-w-0 space-y-4">
-        <Card
-          title="Your move"
-          className="bg-(--surface) shadow-sm"
-        >
+        <aside className="order-3 min-w-0 space-y-4 xl:order-none">
+          <Card
+            title="Your move"
+            className="bg-(--surface) shadow-sm"
+          >
           {!lexicon ? (
             <p className="text-sm text-slate-500">
               Loading the competitive word list…
@@ -427,7 +380,58 @@ export function ScrambleGame({
             …
           </p>
         )}
-      </aside>
+        </aside>
+      </div>
+
+      <div className="order-2 min-w-0 xl:order-none">
+        <Card className="bg-(--surface) shadow-sm">
+          <ScrambleBoard
+            board={game.board}
+            placements={placements}
+            lastMove={lastMove}
+            disabled={!isMyTurn || exchangeMode}
+            invalid={Boolean(preview && !preview.ok)}
+            onCellClick={handleCellClick}
+          />
+
+          <div className="mt-3">
+            <ScrambleRack
+              rack={rackView}
+              placements={placements}
+              selectedTileId={selectedTileId}
+              isMyTurn={isMyTurn}
+              exchangeMode={exchangeMode}
+              exchangeSelection={exchangeSelection}
+              previewScore={previewScore}
+              canPlay={canPlay}
+              canExchange={canExchange}
+              onSelectTile={handleSelectTile}
+              onToggleExchangeTile={handleToggleExchangeTile}
+              onShuffle={handleShuffle}
+              onRecall={handleRecall}
+              onToggleExchange={() => {
+                setExchangeMode((current) => !current);
+                setExchangeSelection(new Set());
+                setSelectedTileId(null);
+              }}
+              onConfirmExchange={handleExchange}
+              onPass={handlePass}
+              onPlay={handlePlay}
+            />
+          </div>
+
+          {error && (
+            <p className="mt-3 rounded-lg bg-red-50 p-3 font-semibold text-red-700">
+              {error}
+            </p>
+          )}
+          {lexiconError && (
+            <p className="mt-3 rounded-lg bg-amber-50 p-3 font-semibold text-amber-800">
+              {lexiconError}
+            </p>
+          )}
+        </Card>
+      </div>
 
       {isPassConfirmOpen && (
         <Modal
