@@ -80,6 +80,11 @@ function AppContent() {
   const navigate = useNavigate();
   const isPresentationPage =
     location.pathname === "/" || location.pathname === "/about";
+  // Os jogos online já mostram a conta no próprio cabeçalho (AccountSummary),
+  // então o cartão global de conta não se repete nessas telas.
+  const isGamePage = /^\/games\/(uno|draw|scramble)\/?$/.test(
+    location.pathname,
+  );
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
   const [openPanel, setOpenPanel] = useState<SidePanel | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -252,7 +257,7 @@ function AppContent() {
             </div>
           </Card>
         )}
-        {(!isPresentationPage || isAuthenticated) && (
+        {(!isPresentationPage || isAuthenticated) && !isGamePage && (
           <Card className="flex items-center justify-between gap-3">
             <div className="flex min-w-0 items-center gap-3">
               {!isPresentationPage && (
