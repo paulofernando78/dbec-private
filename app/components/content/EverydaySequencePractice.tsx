@@ -22,7 +22,22 @@ import { Button } from "@/components/ui/Button";
 
 type SequenceStep = { id: string; image: string; alt: string };
 
-const initialOrder = [3, 0, 5, 1, 6, 2, 4];
+/**
+ * Ordem inicial embaralhada de forma determinística: intercala a segunda
+ * metade com a primeira e começa pela segunda metade, para nunca coincidir
+ * com a ordem correta.
+ */
+const buildInitialOrder = (length: number) => {
+  const mid = Math.ceil(length / 2);
+  const order: number[] = [];
+
+  for (let index = 0; index < mid; index += 1) {
+    if (mid + index < length) order.push(mid + index);
+    order.push(index);
+  }
+
+  return order;
+};
 
 function SortableStep({ step }: { step: SequenceStep }) {
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } =
@@ -49,8 +64,16 @@ function SortableStep({ step }: { step: SequenceStep }) {
   );
 }
 
-export function EverydaySequencePractice({ steps }: { steps: readonly SequenceStep[] }) {
-  const [order, setOrder] = useState(() => initialOrder.map((index) => steps[index].id));
+export function EverydaySequencePractice({
+  steps,
+  onCompletionChange,
+}: {
+  steps: readonly SequenceStep[];
+  onCompletionChange?: (complete: boolean) => void;
+}) {
+  const [order, setOrder] = useState(() =>
+    buildInitialOrder(steps.length).map((index) => steps[index].id),
+  );
   const [checked, setChecked] = useState(false);
   const sensors = useSensors(
     useSensor(PointerSensor),
@@ -67,6 +90,7 @@ export function EverydaySequencePractice({ steps }: { steps: readonly SequenceSt
       return from < 0 || to < 0 ? current : arrayMove(current, from, to);
     });
     setChecked(false);
+    onCompletionChange?.(false);
   };
 
   return (
@@ -83,7 +107,14 @@ export function EverydaySequencePractice({ steps }: { steps: readonly SequenceSt
         </SortableContext>
       </DndContext>
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <Button onClick={() => setChecked(true)}>Check order</Button>
+        <Button
+          onClick={() => {
+            setChecked(true);
+            onCompletionChange?.(isCorrect);
+          }}
+        >
+          Check order
+        </Button>
         {checked && (
           <p role="status" className={isCorrect ? "font-semibold text-green-700" : "font-semibold text-red-700"}>
             {isCorrect ? "That’s the correct order!" : "Not yet. Try moving the pictures again."}

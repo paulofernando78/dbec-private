@@ -14,10 +14,12 @@ import {
 } from "@/components/content/EverydayLanguageControls";
 import {
   gettingDressedVocabulary,
+  lauraDressingVerbBlanks,
   lauraOtherOutfitSteps,
   lauraDressingSteps,
   lauraPartySteps,
 } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-woman";
+import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function GettingDressedAWoman() {
   const language = useEverydayLanguage();
@@ -232,6 +234,12 @@ export default function GettingDressedAWoman() {
           </p>
         </div>
       </section>
+      <EverydayPractice
+        unitHref="/everyday-activities/getting-dressed-a-woman"
+        steps={lauraDressingSteps}
+        verbs={lauraDressingVerbBlanks}
+        sequenceTitle="Put the work outfit routine in order"
+      />
       <EverydayLessonNavigation currentHref="/everyday-activities/getting-dressed-a-woman" />
     </PageContainer>
   );

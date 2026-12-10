@@ -110,3 +110,79 @@ export const showerSteps = [
     alt: "Eric applies deodorant under his arm.",
   },
 ];
+
+/** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
+export const showerVerbBlanks = {
+  instruction: "Complete the shower routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Eric " },
+        { blank: "turns" },
+        { text: " on the water." },
+      ],
+    },
+    {
+      block: [{ text: "He " }, { blank: "takes" }, { text: " a shower." }],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "washes" },
+        { text: " his hair with shampoo." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "washes" },
+        { text: " his body with soap." },
+      ],
+    },
+    {
+      block: [{ text: "He " }, { blank: "rinses" }, { text: " off." }],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "turns" },
+        { text: " off the water." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "steps" },
+        { text: " out of the shower." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "dries" },
+        { text: " himself with a towel." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "dries" },
+        { text: " his hair with a hair dryer." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "brushes" },
+        { text: " his hair." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "puts" },
+        { text: " on deodorant." },
+      ],
+    },
+  ],
+};

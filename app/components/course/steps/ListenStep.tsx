@@ -9,7 +9,13 @@ import type { ListenData } from "@/data/learn/course/lesson-step-types";
 import { Dialogue } from "@/features/Dialogue";
 import { Radio } from "@/features/exercises/Radio";
 
-export function ListenStep({ data }: { data: ListenData }) {
+export function ListenStep({
+  data,
+  onCompletionChange,
+}: {
+  data: ListenData;
+  onCompletionChange?: (complete: boolean) => void;
+}) {
   const [showAnswers, setShowAnswers] = useState(false);
   const [showExtraConversation, setShowExtraConversation] = useState(false);
   const followUp = data.followUp ?? [];
@@ -54,6 +60,7 @@ export function ListenStep({ data }: { data: ListenData }) {
         <Radio
           instruction={data.questionInstruction}
           score={false}
+          onCompletionChange={onCompletionChange}
           exercise={{
             questions: [
               {

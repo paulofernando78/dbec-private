@@ -12,7 +12,8 @@ import {
   everydaySentenceContent,
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
-import { brushingSteps } from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
+import { brushingSteps, brushingVerbBlanks } from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
+import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function BrushingYourTeethFlossing() {
   const language = useEverydayLanguage();
@@ -95,6 +96,12 @@ export default function BrushingYourTeethFlossing() {
           </p>
         </div>
       </section>
+      <EverydayPractice
+        unitHref="/everyday-activities/brushing-your-teeth-flossing"
+        steps={brushingSteps}
+        verbs={brushingVerbBlanks}
+        sequenceTitle="Put the brushing routine in order"
+      />
       <EverydayLessonNavigation currentHref="/everyday-activities/brushing-your-teeth-flossing" />
     </PageContainer>
   );

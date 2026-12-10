@@ -120,3 +120,86 @@ export const gettingDressedSteps = [
     alt: "Eric tucks his shirt into his trousers.",
   },
 ];
+
+/** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
+export const gettingDressedVerbBlanks = {
+  instruction: "Complete the dressing routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Eric " },
+        { blank: "puts" },
+        { text: " on his underwear." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "puts" },
+        { text: " on a T-shirt." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "puts" },
+        { text: " on a pair of socks." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "steps" },
+        { text: " into his pants." },
+      ],
+    },
+    {
+      block: [{ text: "He " }, { blank: "pulls" }, { text: " them up." }],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "zips" },
+        { text: " up his pants." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "slips" },
+        { text: " a belt through the belt loops." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "buckles" },
+        { text: " the belt." },
+      ],
+    },
+    {
+      block: [{ text: "He " }, { blank: "puts" }, { text: " on a shirt." }],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "buttons" },
+        { text: " his shirt." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "straightens" },
+        { text: " his collar." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "tucks" },
+        { text: " his shirt into his pants." },
+      ],
+    },
+  ],
+};

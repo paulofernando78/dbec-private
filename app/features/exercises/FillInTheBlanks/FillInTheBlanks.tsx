@@ -76,7 +76,8 @@ const buildDescription = (
     return typeof descriptionText === "string" ? descriptionText : "";
   }
 
-  return shuffleItems(items).join(" • ");
+  // Palavras repetidas aparecem uma vez só no banco.
+  return shuffleItems([...new Set(items)]).join(" • ");
 };
 
 export const FillInTheBlanks = ({

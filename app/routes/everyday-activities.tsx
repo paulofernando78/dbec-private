@@ -1,12 +1,27 @@
-import { BookOpenText } from "lucide-react";
+import { useEffect, useState } from "react";
+import { BookOpenText, Check } from "lucide-react";
 
 import { everydaySections } from "@/data/learn/specific-purposes/everyday-activities";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
+import {
+  everydayUnitSlug,
+  isEverydayUnitCompleted,
+  subscribeToEverydayProgress,
+} from "@/utils/everyday-progress";
 
 export default function EverydayActivities() {
+  const [, setProgressVersion] = useState(0);
+
+  useEffect(
+    () =>
+      subscribeToEverydayProgress(() =>
+        setProgressVersion((version) => version + 1),
+      ),
+    [],
+  );
   return (
     <PageContainer>
       <PageHeader
@@ -49,8 +64,19 @@ export default function EverydayActivities() {
                       <Button
                         href={unit.href}
                         disabled={!unit.href}
-                        ariaLabel={unit.href ? `Open Unit ${unit.number}: ${unit.title}` : `Unit ${unit.number}: ${unit.title} is not available yet`}
-                        icon={<BookOpenText aria-hidden="true" />}
+                        ariaLabel={
+                          unit.href
+                            ? `${isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? "Completed" : "Open"} Unit ${unit.number}: ${unit.title}`
+                            : `Unit ${unit.number}: ${unit.title} is not available yet`
+                        }
+                        icon={
+                          unit.href &&
+                          isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? (
+                            <Check aria-hidden="true" />
+                          ) : (
+                            <BookOpenText aria-hidden="true" />
+                          )
+                        }
                       />
                     }
                   >

@@ -9,7 +9,10 @@ import { StepRenderer } from "@/components/course/steps/StepRenderer";
 import { levels } from "@/data/learn/course";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
 import { travel } from "@/data/learn/specific-purposes/travel";
-import { completeLesson } from "@/utils/course-progress";
+import { completeLesson, completeLessonStep, isLessonStepCompleted } from "@/utils/course-progress";
+
+/** Steps com exercícios que contam para concluir a lição. */
+const EXERCISE_STEP_TYPES = new Set(["listen", "concept-check", "try-it", "can-you"]);
 
 export function meta() {
   return [
@@ -34,9 +37,9 @@ export default function LessonPage() {
     lessonRegistry[`${level}/${unit}/${lesson}` as keyof typeof lessonRegistry];
   const levelData = isTravel ? travel : levels[level as keyof typeof levels];
   const isFreeLesson = level === "a1" && Number(unit) <= 3;
-  const [completedChecklistKey, setCompletedChecklistKey] = useState<
-    string | null
-  >(null);
+  const [stepCompletion, setStepCompletion] = useState<Record<string, boolean>>(
+    {},
+  );
   const session = useSession();
   const isAuthenticated = session === undefined ? null : Boolean(session);
 
@@ -48,8 +51,32 @@ export default function LessonPage() {
   }, [isAuthenticated, isFreeLesson, navigate, sectionPath]);
 
   useEffect(() => {
-    setCompletedChecklistKey(null);
-  }, [location.key]);
+    if (!lessonData) return;
+
+    const stored: Record<string, boolean> = {};
+    lessonData.steps.forEach((item) => {
+      stored[item.slug] = isLessonStepCompleted(level, unit, lesson, item.slug);
+    });
+    setStepCompletion(stored);
+  }, [level, unit, lesson, lessonData]);
+
+  // Uma lição só conta como concluída com todos os exercícios e o Can You feitos.
+  const requiredStepSlugs =
+    lessonData && !lessonData.isCheckpoint
+      ? lessonData.steps
+          .filter((item) => EXERCISE_STEP_TYPES.has(item.type))
+          .map((item) => item.slug)
+      : [];
+  const allRequiredStepsComplete =
+    requiredStepSlugs.length > 0 &&
+    requiredStepSlugs.every((slug) => stepCompletion[slug]);
+
+  useEffect(() => {
+    if (!lessonData || lessonData.isCheckpoint) return;
+    if (!allRequiredStepsComplete) return;
+
+    completeLesson(level, unit, lesson);
+  }, [allRequiredStepsComplete, level, unit, lesson, lessonData]);
 
   if (!lessonData || !levelData) return <p>Lesson not found.</p>;
   if (!isFreeLesson && isAuthenticated !== true) return null;
@@ -59,12 +86,28 @@ export default function LessonPage() {
     lessonData.steps.findIndex((item) => item.slug === step),
   );
   const current = lessonData.steps[stepIndex];
-  const nextDisabled =
-    current.type === "can-you" &&
-    current.checks.length > 0 &&
-    completedChecklistKey !== location.key;
   const previous = lessonData.steps[stepIndex - 1];
   const next = lessonData.steps[stepIndex + 1];
+  const isLastStep = !next;
+
+  const reportStepCompletion = (complete: boolean) => {
+    const slug = current.slug;
+
+    if (complete && !stepCompletion[slug]) {
+      completeLessonStep(level, unit, lesson, slug);
+    }
+
+    setStepCompletion((previousCompletion) =>
+      previousCompletion[slug] === complete
+        ? previousCompletion
+        : { ...previousCompletion, [slug]: complete },
+    );
+  };
+
+  // O último passo só libera quando todos os exercícios e o Can You estão feitos.
+  const nextDisabled =
+    isLastStep && !lessonData.isCheckpoint && !allRequiredStepsComplete;
+
   const basePath = `${sectionPath}/unit/${unit}/lesson/${lesson}`;
   const go = (slug: string) => navigate(`${basePath}/${slug}`);
   const finish = () => {
@@ -73,7 +116,7 @@ export default function LessonPage() {
       return;
     }
 
-    completeLesson(level, unit, lesson);
+    if (requiredStepSlugs.length === 0) completeLesson(level, unit, lesson);
     navigate(sectionPath);
   };
 
@@ -150,10 +193,15 @@ export default function LessonPage() {
         onReviewComplete={() => {
           if (lessonData.isCheckpoint) completeLesson(level, unit, lesson);
         }}
-        onChecklistCompletionChange={(complete) =>
-          setCompletedChecklistKey(complete ? location.key : null)
-        }
+        onStepCompletionChange={reportStepCompletion}
       />
+
+      {nextDisabled && (
+        <p className="mt-4 text-sm font-semibold text-slate-500" role="status">
+          Finish every exercise in this lesson and check all the Can You items to
+          complete it.
+        </p>
+      )}
 
       <SequenceNavigation
         previousLabel={previous?.label ?? "Table of Contents"}

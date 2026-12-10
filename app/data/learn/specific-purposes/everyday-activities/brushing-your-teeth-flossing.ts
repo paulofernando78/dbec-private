@@ -120,3 +120,94 @@ export const brushingSteps = [
     alt: "Eric moves dental floss up and down between his teeth.",
   },
 ];
+
+/** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
+export const brushingVerbBlanks = {
+  instruction: "Complete the brushing routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Eric " },
+        { blank: "wets" },
+        { text: " his toothbrush." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "puts" },
+        { text: " toothpaste on the toothbrush." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "brushes" },
+        { text: " his teeth up and down." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "brushes" },
+        { text: " them back and forth." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "takes" },
+        { text: " some water to rinse his mouth." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "swishes" },
+        { text: " the water around in his mouth." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "spits" },
+        { text: " it into the sink." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "rinses" },
+        { text: " his toothbrush." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "puts" },
+        { text: " his toothbrush away." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "pulls" },
+        { text: " out a piece of dental floss." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "slides" },
+        { text: " the floss between his teeth." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "moves" },
+        { text: " the floss gently up and down." },
+      ],
+    },
+  ],
+};

@@ -10,11 +10,11 @@ import { UseItStep } from "./UseItStep";
 
 export function StepRenderer({
   data,
-  onChecklistCompletionChange,
+  onStepCompletionChange,
   onReviewComplete,
 }: {
   data: LessonStepData;
-  onChecklistCompletionChange: (complete: boolean) => void;
+  onStepCompletionChange: (complete: boolean) => void;
   onReviewComplete: () => void;
 }) {
   const Component = data.component;
@@ -25,22 +25,22 @@ export function StepRenderer({
       step = <GetReadyStep data={data} />;
       break;
     case "listen":
-      step = <ListenStep data={data} />;
+      step = <ListenStep data={data} onCompletionChange={onStepCompletionChange} />;
       break;
     case "language-focus":
       step = <LanguageFocusStep data={data} />;
       break;
     case "concept-check":
-      step = <ConceptCheckStep data={data} />;
+      step = <ConceptCheckStep data={data} onCompletionChange={onStepCompletionChange} />;
       break;
     case "try-it":
-      step = <TryItStep data={data} />;
+      step = <TryItStep data={data} onCompletionChange={onStepCompletionChange} />;
       break;
     case "use-it":
       step = <UseItStep data={data} />;
       break;
     case "can-you":
-      step = <CanYouStep data={data} onCompletionChange={onChecklistCompletionChange} />;
+      step = <CanYouStep data={data} onCompletionChange={onStepCompletionChange} />;
       break;
     case "review":
       step = <ReviewStep data={data} onComplete={onReviewComplete} />;

@@ -147,6 +147,54 @@ export const lauraOtherOutfitSteps = [
   },
 ];
 
+/** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
+export const lauraDressingVerbBlanks = {
+  instruction: "Complete the dressing routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Laura " },
+        { blank: "puts" },
+        { text: " on some panties." },
+      ],
+    },
+    {
+      block: [{ text: "Laura " }, { blank: "puts" }, { text: " on a bra." }],
+    },
+    {
+      block: [{ text: "Laura " }, { blank: "puts" }, { text: " on a skirt." }],
+    },
+    {
+      block: [
+        { text: "Laura " },
+        { blank: "puts" },
+        { text: " on a blouse." },
+      ],
+    },
+    {
+      block: [
+        { text: "Laura " },
+        { blank: "puts" },
+        { text: " on a pair of tights." },
+      ],
+    },
+    {
+      block: [
+        { text: "Laura " },
+        { blank: "puts" },
+        { text: " on her shoes." },
+      ],
+    },
+    {
+      block: [
+        { text: "Now she is " },
+        { blank: "wearing" },
+        { text: " her clothes." },
+      ],
+    },
+  ],
+};
+
 export const gettingDressedVocabulary = {
   verbs: ["puts on", "is wearing"],
   nouns: [

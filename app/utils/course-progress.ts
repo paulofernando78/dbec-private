@@ -8,6 +8,15 @@ export function lessonProgressKey(
   return `dbec_course_${level}_unit_${unit}_lesson_${lesson}_completed`;
 }
 
+export function lessonStepProgressKey(
+  level: string,
+  unit: number | string,
+  lesson: number | string,
+  step: string,
+) {
+  return `dbec_course_${level}_unit_${unit}_lesson_${lesson}_step_${step}_completed`;
+}
+
 export const XP_BY_LEVEL = {
   a1: 20,
   a2: 25,
@@ -84,6 +93,25 @@ export function isLessonCompleted(
   return localStorage.getItem(lessonProgressKey(level, unit, lesson)) === "1";
 }
 
+export function isLessonStepCompleted(
+  level: string,
+  unit: number | string,
+  lesson: number | string,
+  step: string,
+) {
+  return localStorage.getItem(lessonStepProgressKey(level, unit, lesson, step)) === "1";
+}
+
+/** Marca um step de exercícios como 100% concluído. */
+export function completeLessonStep(
+  level: string,
+  unit: number | string,
+  lesson: number | string,
+  step: string,
+) {
+  localStorage.setItem(lessonStepProgressKey(level, unit, lesson, step), "1");
+}
+
 export function completeLesson(
   level: string,
   unit: number | string,
@@ -102,8 +130,11 @@ export function resetLesson(
   unit: number | string,
   lesson: number | string,
 ) {
-  localStorage.removeItem(lessonProgressKey(level, unit, lesson));
-  localStorage.removeItem(lessonCompletionDateKey(level, unit, lesson));
+  // Remove a conclusão da lição, a data e a conclusão de todos os steps.
+  const prefix = `dbec_course_${level}_unit_${unit}_lesson_${lesson}_`;
+  Object.keys(localStorage)
+    .filter((key) => key.startsWith(prefix))
+    .forEach((key) => localStorage.removeItem(key));
 }
 
 export type CourseProgressSummary = {

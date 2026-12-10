@@ -79,3 +79,64 @@ export const morningSteps = [
     alt: "Eric shaves in front of a mirror.",
   },
 ];
+
+/**
+ * Fill in the blanks: só os verbos de cada passo ficam em lacuna.
+ * As frases seguem exatamente as mesmas de `morningSteps`.
+ */
+export const morningVerbBlanks = {
+  instruction: "Complete the routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Eric’s alarm clock " },
+        { blank: "rings" },
+        { text: "." },
+      ],
+    },
+    {
+      block: [
+        { text: "...and he " },
+        { blank: "wakes" },
+        { text: " up" },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "gets" },
+        { text: " out of bed." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "goes" },
+        { text: " into the bathroom." },
+      ],
+    },
+    {
+      block: [
+        { text: "After " },
+        { blank: "using" },
+        { text: " the toilet and " },
+        { blank: "flushing" },
+        { text: " it,..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...he " },
+        { blank: "washes" },
+        { text: " his hands." },
+      ],
+    },
+    {
+      block: [
+        { text: "Then, he " },
+        { blank: "shaves" },
+        { text: "." },
+      ],
+    },
+  ],
+};

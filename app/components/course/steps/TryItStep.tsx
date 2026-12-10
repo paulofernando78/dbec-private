@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, Eye, RotateCcw } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
@@ -243,7 +243,41 @@ export function SentenceBuilder({
   );
 }
 
-export function TryItStep({ data }: { data: TryItData }) {
+export function TryItStep({
+  data,
+  onCompletionChange,
+}: {
+  data: TryItData;
+  onCompletionChange?: (complete: boolean) => void;
+}) {
+  const [completed, setCompleted] = useState<Record<string, boolean>>({});
+  const reportedRef = useRef(false);
+
+  // Uma chave por exercício: `${taskIndex}-${itemIndex}` ou `${taskIndex}`.
+  const expectedKeys = useMemo(() => {
+    if (!("tasks" in data)) return data.items.map((_, index) => `${index}`);
+
+    return data.tasks.flatMap((task, taskIndex) =>
+      task.exercise === "unscramble"
+        ? task.items.map((_, itemIndex) => `${taskIndex}-${itemIndex}`)
+        : [`${taskIndex}`],
+    );
+  }, [data]);
+
+  const allComplete =
+    expectedKeys.length > 0 && expectedKeys.every((key) => completed[key]);
+
+  useEffect(() => {
+    if (!allComplete || reportedRef.current) return;
+    reportedRef.current = true;
+    onCompletionChange?.(true);
+  }, [allComplete, onCompletionChange]);
+
+  const mark = (key: string, complete: boolean) =>
+    setCompleted((current) =>
+      current[key] === complete ? current : { ...current, [key]: complete },
+    );
+
   if ("tasks" in data) {
     return (
       <div className="rounded-2xl bg-(--surface) p-4">
@@ -258,6 +292,7 @@ export function TryItStep({ data }: { data: TryItData }) {
                 <FillInTheBlanks
                   instruction="Complete each sentence with the target language."
                   showWordBank={task.showWordBank ?? false}
+                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
                   exercise={{
                     blocks: task.blocks,
                     ...(task.description
@@ -269,11 +304,13 @@ export function TryItStep({ data }: { data: TryItData }) {
                 <SentenceTransformation
                   instruction="Rewrite each sentence using the cue."
                   items={task.items}
+                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
                 />
               ) : task.exercise === "correct" ? (
                 <ErrorCorrection
                   instruction="Find and correct the error."
                   items={task.items}
+                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
                 />
               ) : (
                 <>
@@ -287,6 +324,9 @@ export function TryItStep({ data }: { data: TryItData }) {
                         number={index + 1}
                         words={item.words}
                         correctAnswer={item.answer}
+                        onCompletionChange={(complete) =>
+                          mark(`${taskIndex}-${index}`, complete)
+                        }
                       />
                     ))}
                   </div>
@@ -309,6 +349,7 @@ export function TryItStep({ data }: { data: TryItData }) {
             number={index + 1}
             words={item.words}
             correctAnswer={item.answer}
+            onCompletionChange={(complete) => mark(`${index}`, complete)}
           />
         ))}
       </div>

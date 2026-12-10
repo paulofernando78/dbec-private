@@ -12,8 +12,9 @@ import {
   everydaySentenceContent,
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
-import { gettingDressedSteps } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-man";
+import { gettingDressedSteps, gettingDressedVerbBlanks } from "@/data/learn/specific-purposes/everyday-activities/getting-dressed-a-man";
 import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/fasteners";
+import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function GettingDressedAMan() {
   const language = useEverydayLanguage();
@@ -135,6 +136,12 @@ export default function GettingDressedAMan() {
           </p>
         </div>
       </section>
+      <EverydayPractice
+        unitHref="/everyday-activities/getting-dressed-a-man"
+        steps={gettingDressedSteps}
+        verbs={gettingDressedVerbBlanks}
+        sequenceTitle="Put the dressing routine in order"
+      />
       <EverydayLessonNavigation currentHref="/everyday-activities/getting-dressed-a-man" />
     </PageContainer>
   );

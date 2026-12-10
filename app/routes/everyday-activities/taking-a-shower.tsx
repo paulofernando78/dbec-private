@@ -12,7 +12,8 @@ import {
   everydaySentenceContent,
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
-import { showerSteps } from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
+import { showerSteps, showerVerbBlanks } from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
+import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function TakingAShower() {
   const language = useEverydayLanguage();
@@ -83,6 +84,12 @@ export default function TakingAShower() {
           ))}
         </ol>
       </section>
+      <EverydayPractice
+        unitHref="/everyday-activities/taking-a-shower"
+        steps={showerSteps}
+        verbs={showerVerbBlanks}
+        sequenceTitle="Put the shower routine in order"
+      />
       <EverydayLessonNavigation currentHref="/everyday-activities/taking-a-shower" />
     </PageContainer>
   );
