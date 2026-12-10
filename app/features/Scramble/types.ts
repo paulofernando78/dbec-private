@@ -92,4 +92,5 @@ export type ScrambleRoomView = {
 export type ScrambleConnection =
   | "idle"
   | "connecting"
+  | "reconnecting"
   | "connected";

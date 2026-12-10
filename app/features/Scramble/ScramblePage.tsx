@@ -101,6 +101,14 @@ export function ScramblePage({ session }: ScramblePageProps) {
           </Card>
         )}
 
+        {room && connection === "reconnecting" && (
+          <Card className="mb-4 bg-amber-50 text-center shadow-sm">
+            <p role="status" className="text-sm font-bold text-amber-900">
+              Connection lost. Reconnecting…
+            </p>
+          </Card>
+        )}
+
         {isRoomClosed || wasRemoved ? (
           <Card className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
             <h2 className="text-2xl font-black">
