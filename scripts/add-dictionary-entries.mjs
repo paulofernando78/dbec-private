@@ -3,8 +3,9 @@
 // Uso: node scripts/add-dictionary-entries.mjs --letter a --file payload.json
 //
 // O payload é um array de definições (formato DictionaryDefinition). O script
-// valida o mínimo, recusa palavras que já existem e grava como um novo grupo
-// no fim do arquivo, sem reformatar o conteúdo existente.
+// valida o mínimo, recusa a mesma definição duas vezes (mas aceita outro
+// sentido para uma palavra que já existe) e grava como um novo grupo no fim do
+// arquivo, sem reformatar o conteúdo existente.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -33,16 +34,20 @@ const normalize = (word) =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
-const existing = new Set();
+const existing = new Map();
 for (const entry of JSON.parse(readFileSync(dictionaryPath, "utf8"))) {
   for (const definition of entry.definitions || []) {
-    if (definition.word) existing.add(normalize(definition.word));
+    if (!definition.word) continue;
+    const key = normalize(definition.word);
+    if (!existing.has(key)) existing.set(key, new Set());
+    existing.get(key).add(normalize(definition.enDefinition || ""));
   }
 }
 
 const errors = [];
 const accepted = [];
 const seen = new Set();
+let extraSenses = 0;
 
 for (const definition of payload) {
   const word = definition.word;
@@ -58,10 +63,16 @@ for (const definition of payload) {
   if (!word.toLowerCase().startsWith(letter)) {
     errors.push(`${word}: não começa com "${letter}"`);
   }
+
   const key = normalize(word);
-  if (existing.has(key)) errors.push(`${word}: já existe no dicionário`);
-  if (seen.has(key)) errors.push(`${word}: repetido no payload`);
-  seen.add(key);
+  const senseKey = `${key}|${normalize(definition.enDefinition || "")}`;
+
+  if (existing.get(key)?.has(normalize(definition.enDefinition || ""))) {
+    errors.push(`${word}: já existe com esta definição`);
+  }
+  if (seen.has(senseKey)) errors.push(`${word}: definição repetida no payload`);
+  seen.add(senseKey);
+  if (existing.has(key)) extraSenses += 1;
   accepted.push(definition);
 }
 
@@ -113,4 +124,7 @@ const nextBody = body + separator + serialize({ definitions: accepted }, 1) + "\
 
 JSON.parse(nextBody);
 writeFileSync(dictionaryPath, nextBody);
-console.log(`${accepted.length} definições adicionadas a ${letter}.json`);
+console.log(
+  `${accepted.length} definições adicionadas a ${letter}.json` +
+    (extraSenses ? ` (${extraSenses} como novo sentido de palavra existente)` : ""),
+);

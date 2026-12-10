@@ -281,7 +281,13 @@
         "word": "under the gun",
         "partOfSpeech": "idiom",
         "enDefinition": "Under pressure to do something quickly.",
-        "ptDefinition": "Sob pressão para fazer algo rapidamente."
+        "ptDefinition": "Sob pressão para fazer algo rapidamente.",
+        "examples": [
+          {
+            "enExample": "The team is under the gun to finish the report.",
+            "ptExample": "A equipe está sob pressão para terminar o relatório."
+          }
+        ]
       }
     ]
   },
@@ -291,14 +297,26 @@
         "word": "upset the apple cart",
         "partOfSpeech": "idiom",
         "enDefinition": "To disrupt an existing arrangement or the usual way things work.",
-        "ptDefinition": "Perturbar a ordem das coisas ou causar transtorno."
+        "ptDefinition": "Perturbar a ordem das coisas ou causar transtorno.",
+        "examples": [
+          {
+            "enExample": "The new policy upset the apple cart.",
+            "ptExample": "A nova política bagunçou a forma habitual de trabalhar."
+          }
+        ]
       },
       {
         "word": "up-and-comer",
         "partOfSpeech": "noun",
         "enDefinition": "Someone who is starting to succeed and shows potential to go further.",
         "ptDefinition": "Pessoa em ascensão e com potencial para ir mais longe.",
-        "phonetics": "/ˈʌp.ənˌkʌm.ər/"
+        "phonetics": "/ˈʌp.ənˌkʌm.ər/",
+        "examples": [
+          {
+            "enExample": "She’s an up-and-comer in the fashion industry.",
+            "ptExample": "Ela é uma promessa em ascensão na indústria da moda."
+          }
+        ]
       }
     ]
   },
@@ -309,7 +327,13 @@
         "partOfSpeech": "noun",
         "enDefinition": "A small increase in activity, sales, or another measure.",
         "ptDefinition": "Pequeno aumento na atividade, nas vendas ou em outra medida.",
-        "phonetics": "/ˈʌp.tɪk/"
+        "phonetics": "/ˈʌp.tɪk/",
+        "examples": [
+          {
+            "enExample": "There was a small uptick in sales last month.",
+            "ptExample": "Houve um pequeno aumento nas vendas no mês passado."
+          }
+        ]
       }
     ]
   },
@@ -319,13 +343,25 @@
         "word": "under one's breath",
         "enDefinition": "Quietly; in a whisper.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "em voz baixa; sussurrando"
+        "ptDefinition": "em voz baixa; sussurrando",
+        "examples": [
+          {
+            "enExample": "He muttered something under his breath.",
+            "ptExample": "Ele murmurou algo em voz baixa."
+          }
+        ]
       },
       {
         "word": "up in the air",
         "enDefinition": "Not yet determined; uncertain.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "indefinido; incerto"
+        "ptDefinition": "indefinido; incerto",
+        "examples": [
+          {
+            "enExample": "The date of the meeting is still up in the air.",
+            "ptExample": "A data da reunião ainda está indefinida."
+          }
+        ]
       }
     ]
   },
@@ -359,6 +395,1288 @@
           {
             "src": "unpaired.avif",
             "alt": "One electron sits alone beside several electron pairs."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "ugly",
+        "phonetics": "/ˈʌɡ.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unpleasant to look at",
+        "ptDefinition": "feio",
+        "examples": [
+          {
+            "enExample": "The old sofa was ugly, but it was very comfortable.",
+            "ptExample": "O sofá velho era feio, mas era muito confortável."
+          }
+        ],
+        "synonyms": ["unattractive", "unsightly"],
+        "antonyms": ["beautiful", "pretty"]
+      },
+      {
+        "word": "ultimate",
+        "phonetics": "/ˈʌl.tə.mət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "final, or the greatest and best of its kind",
+        "ptDefinition": "final; último; máximo",
+        "examples": [
+          {
+            "enExample": "Our ultimate goal is to open a second shop next year.",
+            "ptExample": "Nosso objetivo final é abrir uma segunda loja no ano que vem."
+          }
+        ],
+        "synonyms": ["final", "supreme", "greatest"]
+      },
+      {
+        "word": "ultimately",
+        "phonetics": "/ˈʌl.tə.mət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the end, after everything else has happened",
+        "ptDefinition": "no fim; em última análise",
+        "examples": [
+          {
+            "enExample": "Ultimately, the decision about the trip is yours.",
+            "ptExample": "No fim, a decisão sobre a viagem é sua."
+          }
+        ],
+        "synonyms": ["finally", "eventually", "in the end"]
+      },
+      {
+        "word": "umbrella",
+        "phonetics": "/ʌmˈbrel.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thing you hold over you to keep off rain or sun",
+        "ptDefinition": "guarda-chuva",
+        "examples": [
+          {
+            "enExample": "Take an umbrella — it always rains here in the afternoon.",
+            "ptExample": "Leve um guarda-chuva — sempre chove aqui à tarde."
+          }
+        ],
+        "seeAlso": ["rain", "coat"]
+      },
+      {
+        "word": "unable",
+        "phonetics": "/ʌnˈeɪ.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not able to do something",
+        "ptDefinition": "incapaz; que não consegue",
+        "examples": [
+          {
+            "enExample": "He was unable to answer the last question.",
+            "ptExample": "Ele não conseguiu responder à última pergunta."
+          }
+        ],
+        "synonyms": ["incapable", "powerless"],
+        "antonyms": ["able"],
+        "notes": [
+          {
+            "enNote": "Use “unable to do”: “unable to come”, not “unable coming”.",
+            "ptNote": "Use “unable to do”: “unable to come”, não “unable coming”."
+          }
+        ]
+      },
+      {
+        "word": "unacceptable",
+        "phonetics": "/ˌʌn.əkˈsep.tə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "so bad that people will not allow or accept it",
+        "ptDefinition": "inaceitável",
+        "examples": [
+          {
+            "enExample": "Arriving two hours late is unacceptable for a job interview.",
+            "ptExample": "Chegar duas horas atrasado é inaceitável numa entrevista de emprego."
+          }
+        ],
+        "synonyms": ["intolerable", "unsatisfactory"],
+        "antonyms": ["acceptable"]
+      },
+      {
+        "word": "uncertain",
+        "phonetics": "/ʌnˈsɝː.tən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not sure about something, or not yet known",
+        "ptDefinition": "incerto; inseguro",
+        "examples": [
+          {
+            "enExample": "The date of the trip is still uncertain.",
+            "ptExample": "A data da viagem ainda está incerta."
+          }
+        ],
+        "synonyms": ["unsure", "unclear", "doubtful"],
+        "antonyms": ["certain", "sure"],
+        "notes": [
+          {
+            "enNote": "Use “uncertain about” before a subject: “uncertain about the plan”.",
+            "ptNote": "Use “uncertain about” antes do assunto: “uncertain about the plan”."
+          }
+        ]
+      },
+      {
+        "word": "uncle",
+        "phonetics": "/ˈʌŋ.kəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the brother of your mother or father",
+        "ptDefinition": "tio",
+        "examples": [
+          {
+            "enExample": "My uncle lives on a small farm outside Goiânia.",
+            "ptExample": "Meu tio mora numa fazenda pequena perto de Goiânia."
+          }
+        ],
+        "seeAlso": ["aunt", "cousin"]
+      },
+      {
+        "word": "uncomfortable",
+        "phonetics": "/ʌnˈkʌm.fɚ.tə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not pleasant to wear or sit in, or slightly worried",
+        "ptDefinition": "desconfortável; incomodado",
+        "examples": [
+          {
+            "enExample": "These shoes are uncomfortable for long walks.",
+            "ptExample": "Estes sapatos são desconfortáveis para caminhadas longas."
+          }
+        ],
+        "synonyms": ["awkward", "uneasy"],
+        "antonyms": ["comfortable"]
+      },
+      {
+        "word": "unconscious",
+        "phonetics": "/ʌnˈkɑːn.ʃəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in a deep state like sleep after an accident or injury",
+        "ptDefinition": "inconsciente; desacordado",
+        "examples": [
+          {
+            "enExample": "The cyclist was unconscious when the ambulance arrived.",
+            "ptExample": "O ciclista estava inconsciente quando a ambulância chegou."
+          }
+        ],
+        "antonyms": ["conscious", "awake"]
+      },
+      {
+        "word": "uncontrolled",
+        "phonetics": "/ˌʌn.kənˈtroʊld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not managed or stopped by anyone",
+        "ptDefinition": "descontrolado; sem controle",
+        "examples": [
+          {
+            "enExample": "Uncontrolled spending left the city without money for repairs.",
+            "ptExample": "Os gastos descontrolados deixaram a cidade sem dinheiro para obras."
+          }
+        ],
+        "synonyms": ["unchecked", "wild"],
+        "antonyms": ["controlled"]
+      },
+      {
+        "word": "under",
+        "phonetics": "/ˈʌn.dɚ/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "below or covered by something",
+        "ptDefinition": "embaixo de; sob",
+        "examples": [
+          {
+            "enExample": "The cat is sleeping under the kitchen table.",
+            "ptExample": "O gato está dormindo embaixo da mesa da cozinha."
+          }
+        ],
+        "antonyms": ["over", "above"]
+      },
+      {
+        "word": "underground",
+        "phonetics": "/ˈʌn.dɚ.ɡraʊnd/",
+        "partOfSpeech": "adjective, noun",
+        "enDefinition": "below the surface of the ground, or a railway under a city",
+        "ptDefinition": "subterrâneo; metrô",
+        "examples": [
+          {
+            "enExample": "Most of the cables in this neighborhood are underground.",
+            "ptExample": "A maioria dos cabos neste bairro é subterrânea."
+          },
+          {
+            "enExample": "We took the underground from the station to the museum.",
+            "ptExample": "Pegamos o metrô da estação até o museu."
+          }
+        ],
+        "seeAlso": ["subway", "tunnel"],
+        "notes": [
+          {
+            "enNote": "In London the city railway is “the underground”; Americans call it “the subway”.",
+            "ptNote": "Em Londres o metrô é “the underground”; nos Estados Unidos é “the subway”."
+          }
+        ]
+      },
+      {
+        "word": "underneath",
+        "phonetics": "/ˌʌn.dɚˈniːθ/",
+        "partOfSpeech": "preposition, adverb",
+        "enDefinition": "directly below something, often hidden by it",
+        "ptDefinition": "embaixo; por baixo",
+        "examples": [
+          {
+            "enExample": "I found my keys underneath a pile of papers.",
+            "ptExample": "Achei minhas chaves embaixo de uma pilha de papéis."
+          }
+        ],
+        "synonyms": ["beneath", "below"]
+      },
+      {
+        "word": "understand",
+        "phonetics": "/ˌʌn.dɚˈstænd/",
+        "partOfSpeech": "irregular verb (past: understood / participle: understood)",
+        "enDefinition": "to know what something means or how it works",
+        "ptDefinition": "entender; compreender",
+        "examples": [
+          {
+            "enExample": "I didn’t understand the instructions on the form.",
+            "ptExample": "Não entendi as instruções do formulário."
+          }
+        ],
+        "synonyms": ["get", "grasp", "follow"],
+        "notes": [
+          {
+            "enNote": "“Understand” is a state verb: say “I understand”, not “I am understanding”.",
+            "ptNote": "“Understand” é verbo de estado: diga “I understand”, não “I am understanding”."
+          }
+        ]
+      },
+      {
+        "word": "understanding",
+        "phonetics": "/ˌʌn.dɚˈstæn.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "knowledge about a subject, or kindness towards other people",
+        "ptDefinition": "compreensão; entendimento",
+        "examples": [
+          {
+            "enExample": "The course gave me a better understanding of local history.",
+            "ptExample": "O curso me deu uma compreensão melhor da história local."
+          }
+        ],
+        "synonyms": ["knowledge", "grasp", "sympathy"]
+      },
+      {
+        "word": "underwater",
+        "phonetics": "/ˌʌn.dɚˈwɑː.t̬ɚ/",
+        "partOfSpeech": "adjective, adverb",
+        "enDefinition": "below the surface of the water",
+        "ptDefinition": "submerso; debaixo d’água",
+        "examples": [
+          {
+            "enExample": "This camera works underwater down to ten meters.",
+            "ptExample": "Esta câmera funciona debaixo d’água até dez metros."
+          }
+        ],
+        "seeAlso": ["dive", "swim"]
+      },
+      {
+        "word": "underwear",
+        "phonetics": "/ˈʌn.dɚ.wer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "clothes you wear next to your skin under other clothes",
+        "ptDefinition": "roupa íntima; cueca; calcinha",
+        "examples": [
+          {
+            "enExample": "Pack extra underwear for the weekend.",
+            "ptExample": "Leve roupa íntima extra para o fim de semana."
+          }
+        ],
+        "seeAlso": ["sock", "pyjamas"],
+        "notes": [
+          {
+            "enNote": "“Underwear” is uncountable: say “a pair of underwear”, not “an underwear”.",
+            "ptNote": "“Underwear” é incontável: diga “a pair of underwear”, não “an underwear”."
+          }
+        ]
+      },
+      {
+        "word": "undo",
+        "phonetics": "/ʌnˈduː/",
+        "partOfSpeech": "irregular verb (past: undid / participle: undone)",
+        "enDefinition": "to unfasten something, or to cancel the effect of an action",
+        "ptDefinition": "desfazer; abrir; desabotoar",
+        "examples": [
+          {
+            "enExample": "He undid the top button of his shirt.",
+            "ptExample": "Ele abriu o botão de cima da camisa."
+          },
+          {
+            "enExample": "Press this key to undo the last change.",
+            "ptExample": "Aperte esta tecla para desfazer a última mudança."
+          }
+        ],
+        "synonyms": ["reverse", "cancel", "unfasten"]
+      },
+      {
+        "word": "unemployed",
+        "phonetics": "/ˌʌn.ɪmˈplɔɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "without a job",
+        "ptDefinition": "desempregado",
+        "examples": [
+          {
+            "enExample": "She has been unemployed since the factory closed.",
+            "ptExample": "Ela está desempregada desde que a fábrica fechou."
+          }
+        ],
+        "synonyms": ["jobless", "out of work"],
+        "antonyms": ["employed"]
+      },
+      {
+        "word": "unemployment",
+        "phonetics": "/ˌʌn.ɪmˈplɔɪ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the situation of having no job, or the number of jobless people",
+        "ptDefinition": "desemprego",
+        "examples": [
+          {
+            "enExample": "Unemployment rose sharply after the crisis.",
+            "ptExample": "O desemprego subiu muito depois da crise."
+          }
+        ],
+        "seeAlso": ["unemployed", "job"],
+        "notes": [
+          {
+            "enNote": "“Unemployment” is uncountable: say “high unemployment”, not “a high unemployment”.",
+            "ptNote": "“Unemployment” é incontável: diga “high unemployment”, não “a high unemployment”."
+          }
+        ]
+      },
+      {
+        "word": "unexpected",
+        "phonetics": "/ˌʌn.ɪkˈspek.tɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "surprising because you did not think it would happen",
+        "ptDefinition": "inesperado",
+        "examples": [
+          {
+            "enExample": "We had an unexpected visit from my cousin on Sunday.",
+            "ptExample": "Tivemos uma visita inesperada do meu primo no domingo."
+          }
+        ],
+        "synonyms": ["surprising", "sudden"],
+        "antonyms": ["expected"]
+      },
+      {
+        "word": "unexpectedly",
+        "phonetics": "/ˌʌn.ɪkˈspek.tɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is surprising",
+        "ptDefinition": "inesperadamente",
+        "examples": [
+          {
+            "enExample": "The meeting ended unexpectedly early.",
+            "ptExample": "A reunião terminou inesperadamente cedo."
+          }
+        ],
+        "synonyms": ["surprisingly", "suddenly"],
+        "antonyms": ["predictably"]
+      },
+      {
+        "word": "unfair",
+        "phonetics": "/ˌʌnˈfer/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not treating people in the same way, or not just",
+        "ptDefinition": "injusto",
+        "examples": [
+          {
+            "enExample": "It’s unfair that only some students got the extra help.",
+            "ptExample": "É injusto que só alguns alunos tenham recebido a ajuda extra."
+          }
+        ],
+        "synonyms": ["unjust", "biased"],
+        "antonyms": ["fair"],
+        "notes": [
+          {
+            "enNote": "Use “unfair to somebody”: “unfair to the workers”.",
+            "ptNote": "Use “unfair to somebody”: “unfair to the workers”."
+          }
+        ]
+      },
+      {
+        "word": "unfairly",
+        "phonetics": "/ˌʌnˈfer.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is not fair",
+        "ptDefinition": "injustamente",
+        "examples": [
+          {
+            "enExample": "He was unfairly blamed for the delay.",
+            "ptExample": "Ele foi culpado injustamente pelo atraso."
+          }
+        ],
+        "antonyms": ["fairly"]
+      },
+      {
+        "word": "unfortunate",
+        "phonetics": "/ʌnˈfɔːr.tʃə.nət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unlucky, or causing sadness and difficulty",
+        "ptDefinition": "infeliz; azarado; lamentável",
+        "examples": [
+          {
+            "enExample": "It was unfortunate that the game was cancelled.",
+            "ptExample": "Foi uma pena que o jogo tenha sido cancelado."
+          }
+        ],
+        "synonyms": ["unlucky", "regrettable"],
+        "antonyms": ["fortunate", "lucky"]
+      },
+      {
+        "word": "unfortunately",
+        "phonetics": "/ʌnˈfɔːr.tʃə.nət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something is sad or disappointing",
+        "ptDefinition": "infelizmente",
+        "examples": [
+          {
+            "enExample": "Unfortunately, all the tickets were sold out.",
+            "ptExample": "Infelizmente, todos os ingressos estavam esgotados."
+          }
+        ],
+        "synonyms": ["sadly", "regrettably"],
+        "antonyms": ["fortunately"]
+      },
+      {
+        "word": "unfriendly",
+        "phonetics": "/ʌnˈfrend.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not kind or pleasant to other people",
+        "ptDefinition": "antipático; pouco amigável",
+        "examples": [
+          {
+            "enExample": "The waiter was unfriendly and never smiled.",
+            "ptExample": "O garçom foi antipático e nunca sorriu."
+          }
+        ],
+        "synonyms": ["cold", "hostile"],
+        "antonyms": ["friendly"]
+      },
+      {
+        "word": "uniform",
+        "phonetics": "/ˈjuː.nə.fɔːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "special clothes worn by all members of a group or job",
+        "ptDefinition": "uniforme",
+        "examples": [
+          {
+            "enExample": "Students here wear a blue uniform.",
+            "ptExample": "Os alunos daqui usam uniforme azul."
+          }
+        ],
+        "seeAlso": ["clothes", "dress code"]
+      },
+      {
+        "word": "unimportant",
+        "phonetics": "/ˌʌn.ɪmˈpɔːr.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "small and not worth worrying about",
+        "ptDefinition": "sem importância",
+        "examples": [
+          {
+            "enExample": "Don’t argue about unimportant details.",
+            "ptExample": "Não discuta por detalhes sem importância."
+          }
+        ],
+        "synonyms": ["minor", "trivial"],
+        "antonyms": ["important"]
+      },
+      {
+        "word": "union",
+        "phonetics": "/ˈjuː.njən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an organization that protects workers, or the joining of groups",
+        "ptDefinition": "sindicato; união",
+        "examples": [
+          {
+            "enExample": "The union asked for a higher minimum wage.",
+            "ptExample": "O sindicato pediu um salário mínimo maior."
+          }
+        ],
+        "synonyms": ["association", "alliance"]
+      },
+      {
+        "word": "unique",
+        "phonetics": "/juˈniːk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "being the only one of its kind",
+        "ptDefinition": "único",
+        "examples": [
+          {
+            "enExample": "Every fingerprint is unique, even in identical twins.",
+            "ptExample": "Cada impressão digital é única, até em gêmeos idênticos."
+          }
+        ],
+        "synonyms": ["one-of-a-kind", "singular"],
+        "notes": [
+          {
+            "enNote": "“Unique” already means “the only one”, so avoid “very unique”.",
+            "ptNote": "“Unique” já significa “o único”, então evite “very unique”."
+          }
+        ]
+      },
+      {
+        "word": "unit",
+        "phonetics": "/ˈjuː.nɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a single part of a larger thing, or a standard measure",
+        "ptDefinition": "unidade; seção",
+        "examples": [
+          {
+            "enExample": "The hospital opened a new unit for children.",
+            "ptExample": "O hospital abriu uma nova unidade infantil."
+          },
+          {
+            "enExample": "The meter is a unit of length.",
+            "ptExample": "O metro é uma unidade de comprimento."
+          }
+        ],
+        "synonyms": ["section", "item", "module"]
+      },
+      {
+        "word": "unite",
+        "phonetics": "/juˈnaɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to join together for a shared purpose",
+        "ptDefinition": "unir",
+        "examples": [
+          {
+            "enExample": "The flood united the whole neighborhood.",
+            "ptExample": "A enchente uniu o bairro inteiro."
+          }
+        ],
+        "synonyms": ["join", "combine"],
+        "antonyms": ["divide", "separate"]
+      },
+      {
+        "word": "united",
+        "phonetics": "/juˈnaɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "joined together and acting as one group",
+        "ptDefinition": "unido",
+        "examples": [
+          {
+            "enExample": "The family stayed united during that difficult year.",
+            "ptExample": "A família ficou unida durante aquele ano difícil."
+          }
+        ],
+        "synonyms": ["joined", "combined"],
+        "antonyms": ["divided"]
+      },
+      {
+        "word": "universe",
+        "phonetics": "/ˈjuː.nə.vɝːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all of space and everything in it",
+        "ptDefinition": "universo",
+        "examples": [
+          {
+            "enExample": "Scientists study how the universe began.",
+            "ptExample": "Os cientistas estudam como o universo começou."
+          }
+        ],
+        "seeAlso": ["space", "planet", "galaxy"]
+      },
+      {
+        "word": "university",
+        "phonetics": "/ˌjuː.nəˈvɝː.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where you study for a degree after school",
+        "ptDefinition": "universidade",
+        "examples": [
+          {
+            "enExample": "She starts university in March.",
+            "ptExample": "Ela começa a universidade em março."
+          }
+        ],
+        "seeAlso": ["college", "degree"],
+        "notes": [
+          {
+            "enNote": "In British English, say “go to university” without “the”.",
+            "ptNote": "No inglês britânico, diga “go to university” sem “the”."
+          }
+        ]
+      },
+      {
+        "word": "unkind",
+        "phonetics": "/ˌʌnˈkaɪnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not nice to other people; slightly cruel",
+        "ptDefinition": "grosseiro; cruel",
+        "examples": [
+          {
+            "enExample": "That was an unkind thing to say about her hair.",
+            "ptExample": "Foi cruel falar assim do cabelo dela."
+          }
+        ],
+        "synonyms": ["cruel", "mean"],
+        "antonyms": ["kind"]
+      },
+      {
+        "word": "unknown",
+        "phonetics": "/ˌʌnˈnoʊn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not known by people, or not famous",
+        "ptDefinition": "desconhecido",
+        "examples": [
+          {
+            "enExample": "The cause of the fire is still unknown.",
+            "ptExample": "A causa do incêndio ainda é desconhecida."
+          }
+        ],
+        "synonyms": ["unidentified", "obscure"],
+        "antonyms": ["known", "famous"]
+      },
+      {
+        "word": "unless",
+        "phonetics": "/ənˈles/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "except if",
+        "ptDefinition": "a menos que; se não",
+        "examples": [
+          {
+            "enExample": "We’ll walk unless it rains.",
+            "ptExample": "Vamos a pé, a menos que chova."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Don’t use “will” after “unless”: say “unless it rains”, not “unless it will rain”.",
+            "ptNote": "Não use “will” depois de “unless”: diga “unless it rains”, não “unless it will rain”."
+          }
+        ]
+      },
+      {
+        "word": "unlike",
+        "phonetics": "/ˌʌnˈlaɪk/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "different from something, or not typical of someone",
+        "ptDefinition": "diferente de; ao contrário de",
+        "examples": [
+          {
+            "enExample": "Unlike her brother, she loves cold weather.",
+            "ptExample": "Diferente do irmão, ela adora frio."
+          }
+        ],
+        "synonyms": ["different from", "in contrast to"]
+      },
+      {
+        "word": "unlikely",
+        "phonetics": "/ʌnˈlaɪ.kli/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not probable",
+        "ptDefinition": "improvável",
+        "examples": [
+          {
+            "enExample": "It’s unlikely that the shop is still open.",
+            "ptExample": "É improvável que a loja ainda esteja aberta."
+          }
+        ],
+        "synonyms": ["improbable", "doubtful"],
+        "antonyms": ["likely", "probable"],
+        "notes": [
+          {
+            "enNote": "Use “unlikely to do”: “She is unlikely to come”.",
+            "ptNote": "Use “unlikely to do”: “She is unlikely to come”."
+          }
+        ]
+      },
+      {
+        "word": "unload",
+        "phonetics": "/ˌʌnˈloʊd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take things off a vehicle or out of a container",
+        "ptDefinition": "descarregar",
+        "examples": [
+          {
+            "enExample": "Two workers helped us unload the van.",
+            "ptExample": "Dois funcionários nos ajudaram a descarregar a van."
+          }
+        ],
+        "antonyms": ["load"],
+        "seeAlso": ["load", "delivery"]
+      },
+      {
+        "word": "unlucky",
+        "phonetics": "/ʌnˈlʌk.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having bad luck",
+        "ptDefinition": "azarado",
+        "examples": [
+          {
+            "enExample": "He was unlucky to miss the last train.",
+            "ptExample": "Ele teve azar e perdeu o último trem."
+          }
+        ],
+        "synonyms": ["unfortunate", "jinxed"],
+        "antonyms": ["lucky"]
+      },
+      {
+        "word": "unnecessary",
+        "phonetics": "/ʌnˈnes.ə.ser.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not needed",
+        "ptDefinition": "desnecessário",
+        "examples": [
+          {
+            "enExample": "Don’t take unnecessary risks on the road.",
+            "ptExample": "Não corra riscos desnecessários na estrada."
+          }
+        ],
+        "synonyms": ["needless", "pointless"],
+        "antonyms": ["necessary"]
+      },
+      {
+        "word": "unpleasant",
+        "phonetics": "/ʌnˈplez.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not nice or enjoyable",
+        "ptDefinition": "desagradável",
+        "examples": [
+          {
+            "enExample": "There was an unpleasant smell in the lift.",
+            "ptExample": "Havia um cheiro desagradável no elevador."
+          }
+        ],
+        "synonyms": ["nasty", "horrible"],
+        "antonyms": ["pleasant", "nice"]
+      },
+      {
+        "word": "unreasonable",
+        "phonetics": "/ʌnˈriː.zən.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not fair or sensible as a demand or a person",
+        "ptDefinition": "exagerado; sem razão; injusto",
+        "examples": [
+          {
+            "enExample": "It’s unreasonable to expect an answer in one hour.",
+            "ptExample": "É exagero esperar uma resposta em uma hora."
+          }
+        ],
+        "synonyms": ["unfair", "excessive"],
+        "antonyms": ["reasonable"]
+      },
+      {
+        "word": "unsteady",
+        "phonetics": "/ˌʌnˈsted.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not firm or stable, and likely to fall or shake",
+        "ptDefinition": "instável; trêmulo",
+        "examples": [
+          {
+            "enExample": "He felt unsteady after standing up too fast.",
+            "ptExample": "Ele ficou instável depois de se levantar rápido demais."
+          }
+        ],
+        "synonyms": ["shaky", "wobbly"],
+        "antonyms": ["steady"]
+      },
+      {
+        "word": "unsuccessful",
+        "phonetics": "/ˌʌn.səkˈses.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not achieving what you wanted",
+        "ptDefinition": "mal-sucedido; sem sucesso",
+        "examples": [
+          {
+            "enExample": "His first attempt to fix the bike was unsuccessful.",
+            "ptExample": "A primeira tentativa dele de consertar a bicicleta não deu certo."
+          }
+        ],
+        "antonyms": ["successful"]
+      },
+      {
+        "word": "untidy",
+        "phonetics": "/ʌnˈtaɪ.di/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not neat, with things in the wrong places",
+        "ptDefinition": "bagunçado; desarrumado",
+        "examples": [
+          {
+            "enExample": "Her desk is untidy, but she knows where everything is.",
+            "ptExample": "A mesa dela é bagunçada, mas ela sabe onde está tudo."
+          }
+        ],
+        "synonyms": ["messy", "disorderly"],
+        "antonyms": ["tidy", "neat"],
+        "notes": [
+          {
+            "enNote": "“Untidy” is common in British English; Americans often say “messy”.",
+            "ptNote": "“Untidy” é comum no inglês britânico; nos Estados Unidos costumam dizer “messy”."
+          }
+        ]
+      },
+      {
+        "word": "until",
+        "phonetics": "/ənˈtɪl/",
+        "partOfSpeech": "preposition, conjunction",
+        "enDefinition": "up to a time, or before a time",
+        "ptDefinition": "até",
+        "examples": [
+          {
+            "enExample": "The shop is open until eight on weekdays.",
+            "ptExample": "A loja fica aberta até as oito nos dias de semana."
+          },
+          {
+            "enExample": "Wait here until I come back.",
+            "ptExample": "Espere aqui até eu voltar."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Until” is one word; the short form is “till”, never “untill”.",
+            "ptNote": "“Until” é uma palavra só; a forma curta é “till”, nunca “untill”."
+          }
+        ]
+      },
+      {
+        "word": "unusual",
+        "phonetics": "/ʌnˈjuː.ʒu.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not common or normal",
+        "ptDefinition": "incomum; diferente",
+        "examples": [
+          {
+            "enExample": "It’s unusual to see snow in this city.",
+            "ptExample": "É incomum ver neve nesta cidade."
+          }
+        ],
+        "synonyms": ["uncommon", "strange", "rare"],
+        "antonyms": ["usual", "normal"]
+      },
+      {
+        "word": "unusually",
+        "phonetics": "/ʌnˈjuː.ʒu.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is not common, or more than usual",
+        "ptDefinition": "incomumente; mais que o normal",
+        "examples": [
+          {
+            "enExample": "The bus was unusually late this morning.",
+            "ptExample": "O ônibus atrasou mais que o normal esta manhã."
+          }
+        ],
+        "synonyms": ["exceptionally", "remarkably"],
+        "antonyms": ["normally"]
+      },
+      {
+        "word": "unwilling",
+        "phonetics": "/ʌnˈwɪl.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not wanting to do something",
+        "ptDefinition": "relutante; sem vontade",
+        "examples": [
+          {
+            "enExample": "She was unwilling to lend her car again.",
+            "ptExample": "Ela não estava disposta a emprestar o carro de novo."
+          }
+        ],
+        "synonyms": ["reluctant", "hesitant"],
+        "antonyms": ["willing", "eager"],
+        "notes": [
+          {
+            "enNote": "Use “unwilling to do”: “unwilling to help”.",
+            "ptNote": "Use “unwilling to do”: “unwilling to help”."
+          }
+        ]
+      },
+      {
+        "word": "unwillingly",
+        "phonetics": "/ʌnˈwɪl.ɪŋ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that shows you do not want to do something",
+        "ptDefinition": "de má vontade; a contragosto",
+        "examples": [
+          {
+            "enExample": "He unwillingly agreed to work on Saturday.",
+            "ptExample": "Ele concordou a contragosto em trabalhar no sábado."
+          }
+        ],
+        "synonyms": ["reluctantly"],
+        "antonyms": ["willingly"]
+      },
+      {
+        "word": "upon",
+        "phonetics": "/əˈpɑːn/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "on, or immediately after something happens",
+        "ptDefinition": "sobre; ao; após",
+        "examples": [
+          {
+            "enExample": "Upon arriving home, she called her mother.",
+            "ptExample": "Ao chegar em casa, ela ligou para a mãe."
+          }
+        ],
+        "synonyms": ["on", "after"],
+        "notes": [
+          {
+            "enNote": "“Upon” is more formal than “on”; prefer “on” in everyday speech.",
+            "ptNote": "“Upon” é mais formal que “on”; prefira “on” na fala do dia a dia."
+          }
+        ]
+      },
+      {
+        "word": "upper",
+        "phonetics": "/ˈʌp.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "higher in position",
+        "ptDefinition": "superior; de cima",
+        "examples": [
+          {
+            "enExample": "The kitchen is on the upper floor.",
+            "ptExample": "A cozinha fica no andar de cima."
+          }
+        ],
+        "antonyms": ["lower"]
+      },
+      {
+        "word": "upset",
+        "phonetics": "/ʌpˈset/",
+        "partOfSpeech": "adjective, verb",
+        "enDefinition": "unhappy or worried, or to make someone feel that way",
+        "ptDefinition": "chateado; chatear",
+        "examples": [
+          {
+            "enExample": "She was upset about the letter from the bank.",
+            "ptExample": "Ela ficou chateada com a carta do banco."
+          },
+          {
+            "enExample": "Don’t upset your sister before the exam.",
+            "ptExample": "Não chateie sua irmã antes da prova."
+          }
+        ],
+        "synonyms": ["sad", "worried", "distressed"],
+        "notes": [
+          {
+            "enNote": "The past form is “upset”, not “upsetted”: “The news upset him”.",
+            "ptNote": "O passado é “upset”, não “upsetted”: “The news upset him”."
+          }
+        ]
+      },
+      {
+        "word": "upsetting",
+        "phonetics": "/ʌpˈset̬.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel sad, worried or angry",
+        "ptDefinition": "perturbador; chocante",
+        "examples": [
+          {
+            "enExample": "The news about the accident was very upsetting.",
+            "ptExample": "A notícia do acidente foi muito perturbadora."
+          }
+        ],
+        "synonyms": ["disturbing", "distressing"]
+      },
+      {
+        "word": "upside down",
+        "partOfSpeech": "adverb",
+        "enDefinition": "with the top part at the bottom",
+        "ptDefinition": "de cabeça para baixo; invertido",
+        "examples": [
+          {
+            "enExample": "He hung the map upside down by mistake.",
+            "ptExample": "Ele pendurou o mapa de cabeça para baixo por engano."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Write it as two words: “upside down”, never “upsidedown”.",
+            "ptNote": "Escreva em duas palavras: “upside down”, nunca “upsidedown”."
+          }
+        ]
+      },
+      {
+        "word": "upstairs",
+        "phonetics": "/ˌʌpˈsterz/",
+        "partOfSpeech": "adverb, adjective",
+        "enDefinition": "on or to a higher floor of a building",
+        "ptDefinition": "lá em cima; no andar de cima",
+        "examples": [
+          {
+            "enExample": "The bathroom is upstairs, next to the bedroom.",
+            "ptExample": "O banheiro fica lá em cima, ao lado do quarto."
+          }
+        ],
+        "antonyms": ["downstairs"]
+      },
+      {
+        "word": "upward",
+        "phonetics": "/ˈʌp.wɚd/",
+        "partOfSpeech": "adjective, adverb",
+        "enDefinition": "moving or pointing towards a higher place or level",
+        "ptDefinition": "para cima; ascendente",
+        "examples": [
+          {
+            "enExample": "Prices show an upward trend this month.",
+            "ptExample": "Os preços mostram uma tendência de alta este mês."
+          }
+        ],
+        "antonyms": ["downward"],
+        "notes": [
+          {
+            "enNote": "Americans write “upward”; British English often adds “s”: “upwards”.",
+            "ptNote": "Nos Estados Unidos se escreve “upward”; o inglês britânico costuma usar “upwards”."
+          }
+        ]
+      },
+      {
+        "word": "upwards",
+        "phonetics": "/ˈʌp.wɚdz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "towards a higher place or level",
+        "ptDefinition": "para cima",
+        "examples": [
+          {
+            "enExample": "The path climbs upwards behind the church.",
+            "ptExample": "A trilha sobe atrás da igreja."
+          }
+        ],
+        "antonyms": ["downwards"]
+      },
+      {
+        "word": "urban",
+        "phonetics": "/ˈɝː.bən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with a town or city",
+        "ptDefinition": "urbano",
+        "examples": [
+          {
+            "enExample": "Urban traffic is worse during the school year.",
+            "ptExample": "O trânsito urbano é pior durante o ano escolar."
+          }
+        ],
+        "antonyms": ["rural"],
+        "seeAlso": ["city", "suburb"]
+      },
+      {
+        "word": "urge",
+        "phonetics": "/ɝːdʒ/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to advise someone strongly, or a strong wish to do something",
+        "ptDefinition": "pedir com insistência; impulso",
+        "examples": [
+          {
+            "enExample": "Doctors urge people to drink more water in the heat.",
+            "ptExample": "Médicos pedem que as pessoas bebam mais água no calor."
+          },
+          {
+            "enExample": "She felt a sudden urge to laugh.",
+            "ptExample": "Ela sentiu um impulso súbito de rir."
+          }
+        ],
+        "synonyms": ["encourage", "press", "impulse"],
+        "notes": [
+          {
+            "enNote": "Use “urge somebody to do”: “They urged us to stay”.",
+            "ptNote": "Use “urge somebody to do”: “They urged us to stay”."
+          }
+        ]
+      },
+      {
+        "word": "urgent",
+        "phonetics": "/ˈɝː.dʒənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "needing attention very soon",
+        "ptDefinition": "urgente",
+        "examples": [
+          {
+            "enExample": "I need to make an urgent call to the office.",
+            "ptExample": "Preciso fazer uma ligação urgente para o escritório."
+          }
+        ],
+        "synonyms": ["pressing", "immediate"],
+        "seeAlso": ["emergency", "hurry"]
+      },
+      {
+        "word": "us",
+        "phonetics": "/ʌs/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the object form of we",
+        "ptDefinition": "nós; nos",
+        "examples": [
+          {
+            "enExample": "The teacher gave us an extra week to finish.",
+            "ptExample": "O professor nos deu uma semana extra para terminar."
+          }
+        ]
+      },
+      {
+        "word": "use",
+        "phonetics": "/juːz/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to do something with a thing for a purpose",
+        "ptDefinition": "usar; uso",
+        "examples": [
+          {
+            "enExample": "May I use your phone for a minute?",
+            "ptExample": "Posso usar seu telefone por um minuto?"
+          },
+          {
+            "enExample": "This tool has many uses in the kitchen.",
+            "ptExample": "Esta ferramenta tem muitos usos na cozinha."
+          }
+        ],
+        "synonyms": ["employ", "apply"],
+        "notes": [
+          {
+            "enNote": "The verb ends with a /z/ sound; the noun ends with /s/: “to use” /juːz/, “a use” /juːs/.",
+            "ptNote": "O verbo termina com som de /z/; o substantivo com /s/: “to use” /juːz/, “a use” /juːs/."
+          }
+        ]
+      },
+      {
+        "word": "used",
+        "phonetics": "/juːzd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "already owned or worn by someone else",
+        "ptDefinition": "usado; de segunda mão",
+        "examples": [
+          {
+            "enExample": "I bought a used bike for half the price.",
+            "ptExample": "Comprei uma bicicleta usada pela metade do preço."
+          }
+        ],
+        "synonyms": ["second-hand", "pre-owned"],
+        "antonyms": ["new"]
+      },
+      {
+        "word": "used",
+        "phonetics": "/juːst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "familiar with something because you do it often",
+        "ptDefinition": "acostumado",
+        "examples": [
+          {
+            "enExample": "She is used to waking up at five.",
+            "ptExample": "Ela está acostumada a acordar às cinco."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Be used to” takes a noun or an -ing verb: “used to living here”.",
+            "ptNote": "“Be used to” pede substantivo ou verbo com -ing: “used to living here”."
+          }
+        ]
+      },
+      {
+        "word": "used to",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "did something regularly in the past but does not now",
+        "ptDefinition": "costumava",
+        "examples": [
+          {
+            "enExample": "I used to walk to school when I was a child.",
+            "ptExample": "Eu costumava ir a pé para a escola quando era criança."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "For a past habit use “used to + verb”: “I used to smoke”, not “I use to smoke”.",
+            "ptNote": "Para um hábito passado use “used to + verbo”: “I used to smoke”, não “I use to smoke”."
+          }
+        ]
+      },
+      {
+        "word": "useful",
+        "phonetics": "/ˈjuːs.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "helping you do something or get what you need",
+        "ptDefinition": "útil",
+        "examples": [
+          {
+            "enExample": "This app is useful for learning new words.",
+            "ptExample": "Este aplicativo é útil para aprender palavras novas."
+          }
+        ],
+        "synonyms": ["helpful", "handy", "practical"],
+        "antonyms": ["useless"]
+      },
+      {
+        "word": "useless",
+        "phonetics": "/ˈjuːs.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not helping at all, or of very bad quality",
+        "ptDefinition": "inútil",
+        "examples": [
+          {
+            "enExample": "My old phone is useless without a charger.",
+            "ptExample": "Meu celular velho é inútil sem carregador."
+          }
+        ],
+        "synonyms": ["pointless", "worthless"],
+        "antonyms": ["useful"]
+      },
+      {
+        "word": "user",
+        "phonetics": "/ˈjuː.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who uses a product, service or machine",
+        "ptDefinition": "usuário",
+        "examples": [
+          {
+            "enExample": "The website has more than a million users.",
+            "ptExample": "O site tem mais de um milhão de usuários."
+          }
+        ],
+        "seeAlso": ["account", "password"]
+      },
+      {
+        "word": "use up",
+        "partOfSpeech": "verb",
+        "enDefinition": "to finish all of something so nothing is left",
+        "ptDefinition": "usar tudo; esgotar",
+        "examples": [
+          {
+            "enExample": "We used up all the milk at breakfast.",
+            "ptExample": "Usamos todo o leite no café da manhã."
+          }
+        ],
+        "synonyms": ["finish", "consume", "exhaust"]
+      },
+      {
+        "word": "usual",
+        "phonetics": "/ˈjuː.ʒu.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening most of the time; normal",
+        "ptDefinition": "habitual; de sempre",
+        "examples": [
+          {
+            "enExample": "I’ll meet you at the usual place at six.",
+            "ptExample": "Encontro você no lugar de sempre às seis."
+          }
+        ],
+        "synonyms": ["normal", "regular", "customary"],
+        "antonyms": ["unusual"],
+        "notes": [
+          {
+            "enNote": "Say “than usual”, not “than usually”: “busier than usual”.",
+            "ptNote": "Diga “than usual”, não “than usually”: “busier than usual”."
+          }
+        ]
+      },
+      {
+        "word": "usually",
+        "phonetics": "/ˈjuː.ʒu.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "most of the time",
+        "ptDefinition": "geralmente; normalmente",
+        "examples": [
+          {
+            "enExample": "I usually have lunch at noon.",
+            "ptExample": "Eu geralmente almoço ao meio-dia."
+          }
+        ],
+        "synonyms": ["generally", "normally", "typically"],
+        "antonyms": ["rarely", "seldom"],
+        "notes": [
+          {
+            "enNote": "“Usually” goes before the main verb: “I usually work late”.",
+            "ptNote": "“Usually” vem antes do verbo principal: “I usually work late”."
           }
         ]
       }

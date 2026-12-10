@@ -1372,7 +1372,7 @@ export const lessonEighteenLines = [
   { speaker: "Steve", line: ["Two years ago he ", mark("got nailed"), " for organizing a company offsite* to a strip joint*!"] },
   { speaker: "Cindy", line: ["Oh, that really ", mark("takes the cake."), " That's so ", mark("un-PC!"), ""] },
   { speaker: "Steve", line: ["Bill is definitely not ", mark("politically correct!"), ""] },
-  { speaker: "Cindy", line: [mark("What goes around comes around. One day, he'll get his."), ""] },
+  { speaker: "Cindy", line: [mark("What goes around comes around."), " One day, he'll get his.", ""] },
 ];
 
 export const lessonNineteenLines = [
@@ -1403,7 +1403,7 @@ export const lessonTwentyLines = [
   { speaker: "Mitch", line: ["Well, ", mark("the walls have ears."), " ", mark("Think twice"), " before you insult me again!"] },
   { speaker: "Nancy", line: [mark("Chill out!"), " We were talking about a different Mitch, not you."] },
   { speaker: "Tony", line: ["That's right. We were talking about Mitch Schneider, over in the accounting department."] },
-  { speaker: "Mitch", line: [mark("Likely story. I wasn't born yesterday!"), ""] },
+  { speaker: "Mitch", line: ["Likely story. ", mark("I wasn't born yesterday!"), ""] },
 ];
 
 export const lessonTwentyOneLines = [

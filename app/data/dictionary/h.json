@@ -1134,6 +1134,12 @@
             "src": "hydrophobia.avif",
             "alt": "A person experiencing difficulty when reaching for a glass of water"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "The patient’s hydrophobia made drinking water difficult.",
+            "ptExample": "A hidrofobia do paciente tornava difícil beber água."
+          }
         ]
       }
     ]
@@ -1144,7 +1150,13 @@
         "word": "have your work cut out for you",
         "partOfSpeech": "idiom",
         "enDefinition": "To face a task that will take considerable effort.",
-        "ptDefinition": "Ter pela frente uma tarefa difícil que vai exigir bastante esforço."
+        "ptDefinition": "Ter pela frente uma tarefa difícil que vai exigir bastante esforço.",
+        "examples": [
+          {
+            "enExample": "With this deadline, you have your work cut out for you.",
+            "ptExample": "Com esse prazo, você tem uma tarefa difícil pela frente."
+          }
+        ]
       }
     ]
   },
@@ -1154,19 +1166,37 @@
         "word": "head up",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To lead or be in charge of a team, department, or project.",
-        "ptDefinition": "Liderar ou chefiar uma equipe, departamento ou projeto."
+        "ptDefinition": "Liderar ou chefiar uma equipe, departamento ou projeto.",
+        "examples": [
+          {
+            "enExample": "She will head up the new department.",
+            "ptExample": "Ela vai chefiar o novo departamento."
+          }
+        ]
       },
       {
         "word": "have issues with",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To have problems or difficulties with someone or something.",
-        "ptDefinition": "Ter problemas ou dificuldades com alguém ou algo."
+        "ptDefinition": "Ter problemas ou dificuldades com alguém ou algo.",
+        "examples": [
+          {
+            "enExample": "The team has issues with the new schedule.",
+            "ptExample": "A equipe tem problemas com o novo horário."
+          }
+        ]
       },
       {
         "word": "have an attitude",
         "partOfSpeech": "idiom",
         "enDefinition": "To behave in a disrespectful, defiant, or uncooperative way.",
-        "ptDefinition": "Ter uma postura desrespeitosa, desafiadora ou pouco colaborativa."
+        "ptDefinition": "Ter uma postura desrespeitosa, desafiadora ou pouco colaborativa.",
+        "examples": [
+          {
+            "enExample": "He has an attitude whenever he’s asked to help.",
+            "ptExample": "Ele se comporta mal sempre que pedem ajuda."
+          }
+        ]
       }
     ]
   },
@@ -1176,7 +1206,13 @@
         "word": "have a word with",
         "partOfSpeech": "idiom",
         "enDefinition": "To speak briefly with someone, often in private about a concern.",
-        "ptDefinition": "Ter uma conversa breve com alguém, muitas vezes em particular sobre um problema."
+        "ptDefinition": "Ter uma conversa breve com alguém, muitas vezes em particular sobre um problema.",
+        "examples": [
+          {
+            "enExample": "I need to have a word with you about the report.",
+            "ptExample": "Preciso falar rapidamente com você sobre o relatório."
+          }
+        ]
       }
     ]
   },
@@ -1186,7 +1222,13 @@
         "word": "hot button",
         "partOfSpeech": "noun",
         "enDefinition": "A topic or behavior that provokes a strong emotional reaction.",
-        "ptDefinition": "Assunto ou comportamento que provoca uma reação emocional forte."
+        "ptDefinition": "Assunto ou comportamento que provoca uma reação emocional forte.",
+        "examples": [
+          {
+            "enExample": "Taxes are a hot button in this election.",
+            "ptExample": "Impostos são um tema que provoca forte reação nesta eleição."
+          }
+        ]
       }
     ]
   },
@@ -1196,7 +1238,13 @@
         "word": "have a thick skin",
         "partOfSpeech": "idiom",
         "enDefinition": "To be able to accept criticism or unpleasant comments without becoming upset.",
-        "ptDefinition": "Saber lidar com críticas ou comentários desagradáveis sem se abalar."
+        "ptDefinition": "Saber lidar com críticas ou comentários desagradáveis sem se abalar.",
+        "examples": [
+          {
+            "enExample": "You need a thick skin to work in politics.",
+            "ptExample": "Você precisa de resistência a críticas para trabalhar na política."
+          }
+        ]
       }
     ]
   },
@@ -1206,7 +1254,13 @@
         "word": "hit the glass ceiling",
         "partOfSpeech": "idiom",
         "enDefinition": "To reach an invisible barrier that prevents further advancement, especially at work.",
-        "ptDefinition": "Encontrar uma barreira invisível que impede maior avanço, especialmente no trabalho."
+        "ptDefinition": "Encontrar uma barreira invisível que impede maior avanço, especialmente no trabalho.",
+        "examples": [
+          {
+            "enExample": "Many women hit the glass ceiling in this industry.",
+            "ptExample": "Muitas mulheres atingem a barreira invisível nesta indústria."
+          }
+        ]
       }
     ]
   },
@@ -1217,7 +1271,13 @@
         "partOfSpeech": "noun",
         "enDefinition": "People with more authority or a higher position in an organization.",
         "ptDefinition": "Pessoas com mais autoridade ou posição superior em uma organização.",
-        "phonetics": "/ˈhaɪ.ər.ʌps/"
+        "phonetics": "/ˈhaɪ.ər.ʌps/",
+        "examples": [
+          {
+            "enExample": "The higher-ups approved the budget.",
+            "ptExample": "A cúpula aprovou o orçamento."
+          }
+        ]
       }
     ]
   },
@@ -1227,7 +1287,13 @@
         "word": "have legs",
         "partOfSpeech": "idiom",
         "enDefinition": "To have the potential to continue or succeed.",
-        "ptDefinition": "Ter potencial para continuar ou ser bem-sucedido."
+        "ptDefinition": "Ter potencial para continuar ou ser bem-sucedido.",
+        "examples": [
+          {
+            "enExample": "The idea has legs and could become a real product.",
+            "ptExample": "A ideia tem potencial para continuar e virar um produto real."
+          }
+        ]
       }
     ]
   },
@@ -1237,79 +1303,2305 @@
         "word": "hang around",
         "enDefinition": "To spend time idly; to linger.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "ficar por aí; passar o tempo"
+        "ptDefinition": "ficar por aí; passar o tempo",
+        "examples": [
+          {
+            "enExample": "We hung around the park after lunch.",
+            "ptExample": "Ficamos pelo parque depois do almoço."
+          }
+        ]
       },
       {
         "word": "head and shoulders above",
         "enDefinition": "Far superior to.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "muito superior a"
+        "ptDefinition": "muito superior a",
+        "examples": [
+          {
+            "enExample": "Her work is head and shoulders above the rest.",
+            "ptExample": "O trabalho dela é muito superior ao dos demais."
+          }
+        ]
       },
       {
         "word": "head over heels in love",
         "enDefinition": "Very much in love.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "perdidamente apaixonado"
+        "ptDefinition": "perdidamente apaixonado",
+        "examples": [
+          {
+            "enExample": "They’re head over heels in love.",
+            "ptExample": "Eles estão perdidamente apaixonados."
+          }
+        ]
       },
       {
         "word": "hang out",
         "enDefinition": "To spend time (often doing nothing).",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "passar o tempo; sair com amigos"
+        "ptDefinition": "passar o tempo; sair com amigos",
+        "examples": [
+          {
+            "enExample": "We’re going to hang out at the beach tomorrow.",
+            "ptExample": "Vamos passar o dia na praia amanhã."
+          }
+        ]
       },
       {
         "word": "have a heart of gold",
         "enDefinition": "To be very kind and giving.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ter um coração de ouro"
+        "ptDefinition": "ter um coração de ouro",
+        "examples": [
+          {
+            "enExample": "She has a heart of gold and helps everyone.",
+            "ptExample": "Ela tem um coração de ouro e ajuda todo mundo."
+          }
+        ]
       },
       {
         "word": "happy camper",
         "enDefinition": "A happy person; a satisfied participant.",
         "partOfSpeech": "noun",
-        "ptDefinition": "pessoa feliz e satisfeita"
+        "ptDefinition": "pessoa feliz e satisfeita",
+        "examples": [
+          {
+            "enExample": "He wasn’t a happy camper after the meeting.",
+            "ptExample": "Ele não ficou nada satisfeito depois da reunião."
+          }
+        ]
       },
       {
         "word": "help out",
         "enDefinition": "To give assistance; to help.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "ajudar; dar uma mão"
+        "ptDefinition": "ajudar; dar uma mão",
+        "examples": [
+          {
+            "enExample": "Can you help out at the event on Saturday?",
+            "ptExample": "Você pode ajudar no evento no sábado?"
+          }
+        ]
       },
       {
         "word": "help yourself",
         "enDefinition": "Serve yourself.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "sirva-se"
+        "ptDefinition": "sirva-se",
+        "examples": [
+          {
+            "enExample": "Help yourself to some coffee.",
+            "ptExample": "Sirva-se de café."
+          }
+        ]
       },
       {
         "word": "have a blast",
         "enDefinition": "To enjoy oneself very much.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "divertir-se muito"
+        "ptDefinition": "divertir-se muito",
+        "examples": [
+          {
+            "enExample": "We had a blast at the concert.",
+            "ptExample": "Nos divertimos muito no show."
+          }
+        ]
       },
       {
         "word": "have a good time",
         "enDefinition": "To enjoy oneself.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "divertir-se; passar um bom momento"
+        "ptDefinition": "divertir-se; passar um bom momento",
+        "examples": [
+          {
+            "enExample": "Did you have a good time at the party?",
+            "ptExample": "Você se divertiu na festa?"
+          }
+        ]
       },
       {
         "word": "hit the nail on the head",
         "enDefinition": "To be right.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "acertar na mosca"
+        "ptDefinition": "acertar na mosca",
+        "examples": [
+          {
+            "enExample": "You hit the nail on the head with that analysis.",
+            "ptExample": "Você acertou na mosca com essa análise."
+          }
+        ]
       },
       {
         "word": "hold a grudge against someone",
         "enDefinition": "To stay angry with someone about a past offense.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "guardar rancor de alguém"
+        "ptDefinition": "guardar rancor de alguém",
+        "examples": [
+          {
+            "enExample": "He still holds a grudge against his old boss.",
+            "ptExample": "Ele ainda guarda rancor do antigo chefe."
+          }
+        ]
       },
       {
         "word": "how's it going?",
         "enDefinition": "How are you?",
         "partOfSpeech": "phrase",
-        "ptDefinition": "como vai?; tudo bem?"
+        "ptDefinition": "como vai?; tudo bem?",
+        "examples": [
+          {
+            "enExample": "Hey, how’s it going?",
+            "ptExample": "Ei, como vai?"
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "habit",
+        "phonetics": "/ˈhæb.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you do often, almost without thinking about it",
+        "ptDefinition": "hábito",
+        "examples": [
+          {
+            "enExample": "Reading before bed is a habit I started last year.",
+            "ptExample": "Ler antes de dormir é um hábito que comecei no ano passado."
+          }
+        ],
+        "synonyms": ["routine", "custom", "practice"],
+        "seeAlso": ["routine"]
+      },
+      {
+        "word": "hair",
+        "phonetics": "/her/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the thin threads that grow on your head and body",
+        "ptDefinition": "cabelo; pelo",
+        "examples": [
+          {
+            "enExample": "She cut her hair short before the trip.",
+            "ptExample": "Ela cortou o cabelo curto antes da viagem."
+          }
+        ],
+        "seeAlso": ["hairdresser", "brush"],
+        "notes": [
+          {
+            "enNote": "“Hair” is uncountable for all of it: say “her hair is long”, not “her hairs are long”.",
+            "ptNote": "“Hair” é incontável quando fala do conjunto: diga “her hair is long”, não “her hairs are long”."
+          }
+        ]
+      },
+      {
+        "word": "hairdresser",
+        "phonetics": "/ˈherˌdres.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to cut and style people’s hair",
+        "ptDefinition": "cabeleireiro",
+        "examples": [
+          {
+            "enExample": "I have an appointment with the hairdresser on Friday.",
+            "ptExample": "Tenho hora com o cabeleireiro na sexta."
+          }
+        ],
+        "synonyms": ["stylist", "barber"],
+        "seeAlso": ["salon", "haircut"]
+      },
+      {
+        "word": "half",
+        "phonetics": "/hæf/",
+        "partOfSpeech": "noun, determiner",
+        "enDefinition": "one of two equal parts of something",
+        "ptDefinition": "metade",
+        "examples": [
+          {
+            "enExample": "Half of the class was absent because of the rain.",
+            "ptExample": "Metade da turma faltou por causa da chuva."
+          }
+        ],
+        "seeAlso": ["quarter", "whole"],
+        "notes": [
+          {
+            "enNote": "Use “half of” before pronouns and determiners: “half of them”, “half of the cake”.",
+            "ptNote": "Use “half of” antes de pronomes e determinantes: “half of them”, “half of the cake”."
+          }
+        ]
+      },
+      {
+        "word": "hall",
+        "phonetics": "/hɔːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a passage inside a building, or a large room for events",
+        "ptDefinition": "corredor; salão",
+        "examples": [
+          {
+            "enExample": "Her office is at the end of the hall on the left.",
+            "ptExample": "O escritório dela fica no fim do corredor, à esquerda."
+          },
+          {
+            "enExample": "The village hall hosts concerts and weddings.",
+            "ptExample": "O salão da vila recebe concertos e casamentos."
+          }
+        ],
+        "synonyms": ["corridor", "hallway"],
+        "seeAlso": ["entrance", "room"]
+      },
+      {
+        "word": "hammer",
+        "phonetics": "/ˈhæm.ɚ/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a tool with a heavy metal head, used for hitting nails",
+        "ptDefinition": "martelo; martelar",
+        "examples": [
+          {
+            "enExample": "He borrowed a hammer to fix the shelf.",
+            "ptExample": "Ele pegou um martelo emprestado para consertar a prateleira."
+          },
+          {
+            "enExample": "She hammered the nail into the wall.",
+            "ptExample": "Ela martelou o prego na parede."
+          }
+        ],
+        "seeAlso": ["nail", "tool"]
+      },
+      {
+        "word": "hand",
+        "phonetics": "/hænd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part at the end of your arm with fingers and a thumb",
+        "ptDefinition": "mão",
+        "examples": [
+          {
+            "enExample": "He raised his hand to ask a question.",
+            "ptExample": "Ele levantou a mão para fazer uma pergunta."
+          }
+        ],
+        "seeAlso": ["finger", "arm", "palm"]
+      },
+      {
+        "word": "hand back",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give something back to the person it belongs to",
+        "ptDefinition": "devolver",
+        "examples": [
+          {
+            "enExample": "The teacher handed back our tests on Monday.",
+            "ptExample": "A professora devolveu nossas provas na segunda-feira."
+          }
+        ],
+        "synonyms": ["return", "give back"]
+      },
+      {
+        "word": "hand down",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give something to a younger person, often in a family",
+        "ptDefinition": "passar adiante; deixar de herança",
+        "examples": [
+          {
+            "enExample": "This ring was handed down from my grandmother.",
+            "ptExample": "Este anel foi passado pela minha avó para a família."
+          }
+        ],
+        "synonyms": ["pass on", "bequeath"]
+      },
+      {
+        "word": "hand in",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give a piece of work to a teacher or a boss",
+        "ptDefinition": "entregar",
+        "examples": [
+          {
+            "enExample": "Please hand in your essays by Friday.",
+            "ptExample": "Entreguem as redações até sexta-feira."
+          }
+        ],
+        "synonyms": ["submit", "deliver"]
+      },
+      {
+        "word": "handle",
+        "phonetics": "/ˈhæn.dəl/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to deal with a situation, or the part you hold",
+        "ptDefinition": "lidar com; cabo",
+        "examples": [
+          {
+            "enExample": "She handled the complaint calmly and solved the problem.",
+            "ptExample": "Ela lidou com a reclamação com calma e resolveu o problema."
+          },
+          {
+            "enExample": "The handle of the pan gets very hot.",
+            "ptExample": "O cabo da panela fica muito quente."
+          }
+        ],
+        "synonyms": ["manage", "deal with", "cope with"],
+        "seeAlso": ["grip"]
+      },
+      {
+        "word": "hand out",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give things to several people in a group",
+        "ptDefinition": "distribuir",
+        "examples": [
+          {
+            "enExample": "Volunteers handed out water to the runners.",
+            "ptExample": "Voluntários distribuíram água para os corredores."
+          }
+        ],
+        "synonyms": ["distribute", "give out"]
+      },
+      {
+        "word": "hand over",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give something to someone else, often officially",
+        "ptDefinition": "entregar; passar para outra pessoa",
+        "examples": [
+          {
+            "enExample": "He handed over the keys when the lease ended.",
+            "ptExample": "Ele entregou as chaves quando o contrato terminou."
+          }
+        ],
+        "synonyms": ["give", "surrender", "deliver"]
+      },
+      {
+        "word": "hand round",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pass something to each person in a group",
+        "ptDefinition": "passar de mão em mão",
+        "examples": [
+          {
+            "enExample": "She handed round a plate of biscuits.",
+            "ptExample": "Ela passou um prato de biscoitos para todos."
+          }
+        ],
+        "synonyms": ["pass around", "share out"],
+        "notes": [
+          {
+            "enNote": "“Hand round” is British; Americans usually say “pass around”.",
+            "ptNote": "“Hand round” é britânico; nos Estados Unidos costuma-se dizer “pass around”."
+          }
+        ]
+      },
+      {
+        "word": "hang",
+        "phonetics": "/hæŋ/",
+        "partOfSpeech": "irregular verb (past: hung / participle: hung)",
+        "enDefinition": "to fix something at the top so the lower part is free",
+        "ptDefinition": "pendurar",
+        "examples": [
+          {
+            "enExample": "We hung the picture above the sofa.",
+            "ptExample": "Penduramos o quadro acima do sofá."
+          }
+        ],
+        "synonyms": ["suspend", "drape"],
+        "notes": [
+          {
+            "enNote": "For killing a person with a rope, the past form is “hanged”: “He was hanged in 1850”.",
+            "ptNote": "Para enforcar uma pessoa, o passado é “hanged”: “He was hanged in 1850”."
+          }
+        ]
+      },
+      {
+        "word": "hang about",
+        "partOfSpeech": "verb",
+        "enDefinition": "to spend time somewhere doing nothing in particular",
+        "ptDefinition": "ficar à toa; rondar",
+        "examples": [
+          {
+            "enExample": "Teenagers were hanging about outside the shop.",
+            "ptExample": "Uns adolescentes estavam rondando a porta da loja."
+          }
+        ],
+        "synonyms": ["loiter", "hang around"],
+        "notes": [
+          {
+            "enNote": "“Hang about” is British and informal; in the US people say “hang around”.",
+            "ptNote": "“Hang about” é britânico e informal; nos Estados Unidos dizem “hang around”."
+          }
+        ]
+      },
+      {
+        "word": "hang about with",
+        "partOfSpeech": "verb",
+        "enDefinition": "to spend your free time with a person or group in a relaxed way",
+        "ptDefinition": "andar com; passar tempo com",
+        "examples": [
+          {
+            "enExample": "He hangs about with a group from the football team.",
+            "ptExample": "Ele anda com um grupo do time de futebol."
+          }
+        ],
+        "synonyms": ["spend time with", "go around with"]
+      },
+      {
+        "word": "hang around with",
+        "partOfSpeech": "verb",
+        "enDefinition": "to spend time with people, often without a clear plan",
+        "ptDefinition": "andar com; ficar junto de",
+        "examples": [
+          {
+            "enExample": "She hangs around with her cousins on weekends.",
+            "ptExample": "Ela anda com os primos nos fins de semana."
+          }
+        ],
+        "synonyms": ["spend time with", "go around with"]
+      },
+      {
+        "word": "hang on",
+        "partOfSpeech": "verb",
+        "enDefinition": "to wait for a short time, especially on the phone",
+        "ptDefinition": "esperar um pouco",
+        "examples": [
+          {
+            "enExample": "Hang on a moment while I find my keys.",
+            "ptExample": "Espera um pouco enquanto eu acho minhas chaves."
+          }
+        ],
+        "synonyms": ["wait", "hold on"]
+      },
+      {
+        "word": "hang up",
+        "partOfSpeech": "verb",
+        "enDefinition": "to end a phone call, or to put clothes on a hook",
+        "ptDefinition": "desligar o telefone; pendurar",
+        "examples": [
+          {
+            "enExample": "Don’t hang up — I need to tell you something.",
+            "ptExample": "Não desliga — preciso te contar uma coisa."
+          },
+          {
+            "enExample": "Hang up your coat behind the door.",
+            "ptExample": "Pendure seu casaco atrás da porta."
+          }
+        ]
+      },
+      {
+        "word": "happen",
+        "phonetics": "/ˈhæp.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take place, especially without being planned",
+        "ptDefinition": "acontecer",
+        "examples": [
+          {
+            "enExample": "The accident happened at the corner of my street.",
+            "ptExample": "O acidente aconteceu na esquina da minha rua."
+          }
+        ],
+        "synonyms": ["occur", "take place"]
+      },
+      {
+        "word": "happen to",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be the experience of someone, often something bad",
+        "ptDefinition": "acontecer com",
+        "examples": [
+          {
+            "enExample": "Something strange happened to me on the bus today.",
+            "ptExample": "Aconteceu algo estranho comigo no ônibus hoje."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use “happen to” with a person: “What happened to your car?”",
+            "ptNote": "Use “happen to” com uma pessoa: “What happened to your car?”"
+          }
+        ]
+      },
+      {
+        "word": "happily",
+        "phonetics": "/ˈhæp.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a happy way, or willingly",
+        "ptDefinition": "alegremente; de bom grado",
+        "examples": [
+          {
+            "enExample": "The children played happily in the garden.",
+            "ptExample": "As crianças brincaram alegremente no jardim."
+          }
+        ],
+        "synonyms": ["cheerfully", "gladly"],
+        "antonyms": ["sadly"]
+      },
+      {
+        "word": "happiness",
+        "phonetics": "/ˈhæp.i.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling of being happy",
+        "ptDefinition": "felicidade",
+        "examples": [
+          {
+            "enExample": "Her happiness was clear from the way she smiled.",
+            "ptExample": "A felicidade dela era evidente pelo jeito que sorria."
+          }
+        ],
+        "synonyms": ["joy", "delight"],
+        "antonyms": ["sadness"],
+        "notes": [
+          {
+            "enNote": "“Happiness” is uncountable: say “a feeling of happiness”, not “a happiness”.",
+            "ptNote": "“Happiness” é incontável: diga “a feeling of happiness”, não “a happiness”."
+          }
+        ]
+      },
+      {
+        "word": "hard",
+        "phonetics": "/hɑːrd/",
+        "partOfSpeech": "adjective, adverb",
+        "enDefinition": "difficult, or using a lot of effort",
+        "ptDefinition": "difícil; duro; com esforço",
+        "examples": [
+          {
+            "enExample": "The exam was harder than I expected.",
+            "ptExample": "A prova foi mais difícil do que eu esperava."
+          },
+          {
+            "enExample": "She works hard to support her family.",
+            "ptExample": "Ela trabalha duro para sustentar a família."
+          }
+        ],
+        "synonyms": ["difficult", "tough"],
+        "antonyms": ["easy", "soft"],
+        "notes": [
+          {
+            "enNote": "“Hard” is both adjective and adverb; “hardly” means “almost not”.",
+            "ptNote": "“Hard” é adjetivo e advérbio; “hardly” significa “quase não”."
+          }
+        ]
+      },
+      {
+        "word": "hardly",
+        "phonetics": "/ˈhɑːrd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "almost not at all",
+        "ptDefinition": "quase não; dificilmente",
+        "examples": [
+          {
+            "enExample": "I could hardly hear him over the music.",
+            "ptExample": "Eu quase não conseguia ouvi-lo por causa da música."
+          }
+        ],
+        "synonyms": ["barely", "scarcely"],
+        "notes": [
+          {
+            "enNote": "“Hardly” is already negative, so say “I hardly ate anything”, not “I hardly ate nothing”.",
+            "ptNote": "“Hardly” já é negativo: diga “I hardly ate anything”, não “I hardly ate nothing”."
+          }
+        ]
+      },
+      {
+        "word": "harm",
+        "phonetics": "/hɑːrm/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "damage or injury caused to someone or something",
+        "ptDefinition": "dano; prejudicar",
+        "examples": [
+          {
+            "enExample": "Too much sun can harm your skin.",
+            "ptExample": "Sol demais pode prejudicar sua pele."
+          }
+        ],
+        "synonyms": ["damage", "hurt", "injure"],
+        "notes": [
+          {
+            "enNote": "“Harm” is uncountable in this sense: say “do harm”, not “do a harm”.",
+            "ptNote": "“Harm” é incontável neste sentido: diga “do harm”, não “do a harm”."
+          }
+        ]
+      },
+      {
+        "word": "harmful",
+        "phonetics": "/ˈhɑːrm.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing damage or injury to people or things",
+        "ptDefinition": "prejudicial; nocivo",
+        "examples": [
+          {
+            "enExample": "Some cleaning products are harmful to children.",
+            "ptExample": "Alguns produtos de limpeza são prejudiciais às crianças."
+          }
+        ],
+        "synonyms": ["damaging", "dangerous"],
+        "antonyms": ["harmless", "safe"],
+        "notes": [
+          {
+            "enNote": "Use “harmful to” before the person or thing: “harmful to health”.",
+            "ptNote": "Use “harmful to” antes da pessoa ou coisa: “harmful to health”."
+          }
+        ]
+      },
+      {
+        "word": "harmless",
+        "phonetics": "/ˈhɑːrm.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not able to cause damage or injury",
+        "ptDefinition": "inofensivo",
+        "examples": [
+          {
+            "enExample": "The spider looks scary but is completely harmless.",
+            "ptExample": "A aranha parece assustadora, mas é totalmente inofensiva."
+          }
+        ],
+        "synonyms": ["safe", "innocent"],
+        "antonyms": ["harmful"]
+      },
+      {
+        "word": "hat",
+        "phonetics": "/hæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing that you wear on your head",
+        "ptDefinition": "chapéu",
+        "examples": [
+          {
+            "enExample": "Wear a hat — the sun is very strong today.",
+            "ptExample": "Use um chapéu — o sol está muito forte hoje."
+          }
+        ],
+        "seeAlso": ["cap", "helmet"]
+      },
+      {
+        "word": "hate",
+        "phonetics": "/heɪt/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to dislike someone or something very much",
+        "ptDefinition": "odiar; ódio",
+        "examples": [
+          {
+            "enExample": "I hate waiting in long queues at the bank.",
+            "ptExample": "Eu odeio esperar em filas longas no banco."
+          }
+        ],
+        "synonyms": ["dislike", "detest", "can’t stand"],
+        "antonyms": ["love", "like"]
+      },
+      {
+        "word": "hatred",
+        "phonetics": "/ˈheɪ.trɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very strong feeling of dislike for someone",
+        "ptDefinition": "ódio",
+        "examples": [
+          {
+            "enExample": "His speech was full of hatred toward outsiders.",
+            "ptExample": "O discurso dele estava cheio de ódio contra estrangeiros."
+          }
+        ],
+        "synonyms": ["hate", "hostility"],
+        "notes": [
+          {
+            "enNote": "“Hatred” is uncountable: say “a feeling of hatred”, not “a hatred”.",
+            "ptNote": "“Hatred” é incontável: diga “a feeling of hatred”, não “a hatred”."
+          }
+        ]
+      },
+      {
+        "word": "have",
+        "phonetics": "/hæv/",
+        "partOfSpeech": "irregular verb (past: had / participle: had)",
+        "enDefinition": "to own something, or to eat and drink something",
+        "ptDefinition": "ter; tomar; comer",
+        "examples": [
+          {
+            "enExample": "They have two dogs and a small garden.",
+            "ptExample": "Eles têm dois cachorros e um jardim pequeno."
+          },
+          {
+            "enExample": "We had coffee on the balcony before work.",
+            "ptExample": "Tomamos café na varanda antes do trabalho."
+          }
+        ],
+        "synonyms": ["own", "possess"],
+        "notes": [
+          {
+            "enNote": "In questions and negatives, use “do”: “Do you have a pen?”",
+            "ptNote": "Em perguntas e negativas, use “do”: “Do you have a pen?”"
+          }
+        ]
+      },
+      {
+        "word": "have back",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get something returned to you after lending it",
+        "ptDefinition": "receber de volta",
+        "examples": [
+          {
+            "enExample": "Can I have my book back when you finish it?",
+            "ptExample": "Posso receber meu livro de volta quando você terminar?"
+          }
+        ]
+      },
+      {
+        "word": "have on",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be wearing a piece of clothing",
+        "ptDefinition": "estar usando; estar com",
+        "examples": [
+          {
+            "enExample": "She had on a red dress and white shoes.",
+            "ptExample": "Ela estava usando um vestido vermelho e sapatos brancos."
+          }
+        ],
+        "synonyms": ["wear", "be dressed in"]
+      },
+      {
+        "word": "have to",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to say that something is necessary",
+        "ptDefinition": "ter que; precisar",
+        "examples": [
+          {
+            "enExample": "I have to leave early to catch the last bus.",
+            "ptExample": "Tenho que sair cedo para pegar o último ônibus."
+          }
+        ],
+        "synonyms": ["must", "need to"],
+        "notes": [
+          {
+            "enNote": "“Don’t have to” means it is not necessary; “must not” means it is forbidden.",
+            "ptNote": "“Don’t have to” significa que não é necessário; “must not” significa que é proibido."
+          }
+        ]
+      },
+      {
+        "word": "he",
+        "phonetics": "/hiː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the male person or animal already mentioned",
+        "ptDefinition": "ele",
+        "examples": [
+          {
+            "enExample": "He works at the hospital near my house.",
+            "ptExample": "Ele trabalha no hospital perto da minha casa."
+          }
+        ]
+      },
+      {
+        "word": "head",
+        "phonetics": "/hed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the top part of your body with eyes, mouth and brain",
+        "ptDefinition": "cabeça",
+        "examples": [
+          {
+            "enExample": "He hit his head on the low door.",
+            "ptExample": "Ele bateu a cabeça na porta baixa."
+          }
+        ],
+        "seeAlso": ["face", "neck", "brain"]
+      },
+      {
+        "word": "headache",
+        "phonetics": "/ˈhed.eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pain in your head",
+        "ptDefinition": "dor de cabeça",
+        "examples": [
+          {
+            "enExample": "I had a terrible headache after the meeting.",
+            "ptExample": "Tive uma dor de cabeça terrível depois da reunião."
+          }
+        ],
+        "seeAlso": ["pain", "migraine"],
+        "notes": [
+          {
+            "enNote": "It is countable with “a”: “I have a headache”, not “I have headache”.",
+            "ptNote": "É contável com “a”: “I have a headache”, não “I have headache”."
+          }
+        ]
+      },
+      {
+        "word": "heal",
+        "phonetics": "/hiːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become healthy again after an injury or illness",
+        "ptDefinition": "sarar; curar",
+        "examples": [
+          {
+            "enExample": "The cut on my hand healed in a week.",
+            "ptExample": "O corte na minha mão sarou em uma semana."
+          }
+        ],
+        "synonyms": ["recover", "get better", "cure"],
+        "notes": [
+          {
+            "enNote": "“Heal” sounds like “heel”; the spelling with “ea” is about health.",
+            "ptNote": "“Heal” soa como “heel”; a grafia com “ea” tem relação com saúde."
+          }
+        ]
+      },
+      {
+        "word": "health",
+        "phonetics": "/helθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the condition of your body and mind",
+        "ptDefinition": "saúde",
+        "examples": [
+          {
+            "enExample": "Walking every day improved his health.",
+            "ptExample": "Caminhar todos os dias melhorou a saúde dele."
+          }
+        ],
+        "seeAlso": ["healthy", "illness"],
+        "notes": [
+          {
+            "enNote": "“Health” is uncountable: say “good health”, not “a good health”.",
+            "ptNote": "“Health” é incontável: diga “good health”, não “a good health”."
+          }
+        ]
+      },
+      {
+        "word": "healthy",
+        "phonetics": "/ˈhel.θi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "well and strong, or good for your health",
+        "ptDefinition": "saudável",
+        "examples": [
+          {
+            "enExample": "She stays healthy by swimming twice a week.",
+            "ptExample": "Ela se mantém saudável nadando duas vezes por semana."
+          },
+          {
+            "enExample": "A healthy breakfast includes fruit and protein.",
+            "ptExample": "Um café da manhã saudável inclui frutas e proteínas."
+          }
+        ],
+        "synonyms": ["fit", "well"],
+        "antonyms": ["unhealthy", "ill"],
+        "notes": [
+          {
+            "enNote": "People are “healthy”; food is “healthy” too, but “healthful” is more formal.",
+            "ptNote": "Pessoas são “healthy”; comida também, mas “healthful” é mais formal."
+          }
+        ]
+      },
+      {
+        "word": "hear",
+        "phonetics": "/hɪr/",
+        "partOfSpeech": "irregular verb (past: heard / participle: heard)",
+        "enDefinition": "to notice sounds with your ears",
+        "ptDefinition": "ouvir",
+        "examples": [
+          {
+            "enExample": "I could hear the rain on the roof.",
+            "ptExample": "Eu conseguia ouvir a chuva no telhado."
+          }
+        ],
+        "synonyms": ["listen to", "catch"],
+        "notes": [
+          {
+            "enNote": "Use “hear” for sounds that reach you, and “listen to” when you pay attention.",
+            "ptNote": "Use “hear” para sons que chegam até você, e “listen to” quando presta atenção."
+          }
+        ]
+      },
+      {
+        "word": "hear from",
+        "partOfSpeech": "verb",
+        "enDefinition": "to receive a letter, call or message from someone",
+        "ptDefinition": "ter notícias de; receber contato de",
+        "examples": [
+          {
+            "enExample": "I haven’t heard from my brother since March.",
+            "ptExample": "Não tenho notícias do meu irmão desde março."
+          }
+        ]
+      },
+      {
+        "word": "hearing",
+        "phonetics": "/ˈhɪr.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to hear, or an official meeting",
+        "ptDefinition": "audição; audiência",
+        "examples": [
+          {
+            "enExample": "Loud music at concerts can damage your hearing.",
+            "ptExample": "Música alta em shows pode prejudicar sua audição."
+          }
+        ],
+        "seeAlso": ["ear", "deaf"]
+      },
+      {
+        "word": "hear of",
+        "partOfSpeech": "verb",
+        "enDefinition": "to know that someone or something exists",
+        "ptDefinition": "ouvir falar de",
+        "examples": [
+          {
+            "enExample": "I had never heard of that singer before last night.",
+            "ptExample": "Eu nunca tinha ouvido falar dessa cantora antes de ontem à noite."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Hear of” is about knowing something exists; “hear from” is about contact.",
+            "ptNote": "“Hear of” é saber que algo existe; “hear from” é receber contato."
+          }
+        ]
+      },
+      {
+        "word": "heart",
+        "phonetics": "/hɑːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the organ in your chest that pumps blood",
+        "ptDefinition": "coração",
+        "examples": [
+          {
+            "enExample": "My heart was beating fast after the stairs.",
+            "ptExample": "Meu coração estava batendo rápido depois da escada."
+          }
+        ],
+        "seeAlso": ["blood", "chest", "lungs"]
+      },
+      {
+        "word": "heat",
+        "phonetics": "/hiːt/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "the quality of being hot, or to make something hot",
+        "ptDefinition": "calor; aquecer",
+        "examples": [
+          {
+            "enExample": "The heat in the kitchen was unbearable.",
+            "ptExample": "O calor na cozinha estava insuportável."
+          },
+          {
+            "enExample": "Heat the soup for three minutes.",
+            "ptExample": "Aqueça a sopa por três minutos."
+          }
+        ],
+        "synonyms": ["warmth", "warm up"],
+        "antonyms": ["cold"]
+      },
+      {
+        "word": "heating",
+        "phonetics": "/ˈhiː.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the system that warms a building",
+        "ptDefinition": "aquecimento",
+        "examples": [
+          {
+            "enExample": "The heating comes on at six every morning.",
+            "ptExample": "O aquecimento liga às seis todas as manhãs."
+          }
+        ],
+        "seeAlso": ["radiator", "boiler"],
+        "notes": [
+          {
+            "enNote": "“Heating” is uncountable: say “turn on the heating”, not “a heating”.",
+            "ptNote": "“Heating” é incontável: diga “turn on the heating”, não “a heating”."
+          }
+        ]
+      },
+      {
+        "word": "heat up",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become hotter, or to make something hotter",
+        "ptDefinition": "esquentar; aquecer",
+        "examples": [
+          {
+            "enExample": "The room heats up quickly when the sun comes in.",
+            "ptExample": "O quarto esquenta rápido quando o sol entra."
+          }
+        ],
+        "synonyms": ["warm up"],
+        "antonyms": ["cool down"]
+      },
+      {
+        "word": "heaven",
+        "phonetics": "/ˈhev.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where God is said to live after death",
+        "ptDefinition": "céu; paraíso",
+        "examples": [
+          {
+            "enExample": "Many religions describe heaven as a place of peace.",
+            "ptExample": "Muitas religiões descrevem o céu como um lugar de paz."
+          }
+        ],
+        "antonyms": ["hell"]
+      },
+      {
+        "word": "heavily",
+        "phonetics": "/ˈhev.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in large amounts, or with great force",
+        "ptDefinition": "fortemente; muito",
+        "examples": [
+          {
+            "enExample": "It rained heavily all night in Recife.",
+            "ptExample": "Choveu forte a noite toda no Recife."
+          }
+        ],
+        "synonyms": ["strongly", "hard"],
+        "antonyms": ["lightly"]
+      },
+      {
+        "word": "heavy",
+        "phonetics": "/ˈhev.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "weighing a lot and difficult to lift or move",
+        "ptDefinition": "pesado",
+        "examples": [
+          {
+            "enExample": "This box is too heavy for one person to carry.",
+            "ptExample": "Esta caixa é pesada demais para uma pessoa carregar."
+          }
+        ],
+        "antonyms": ["light"],
+        "seeAlso": ["weight", "heavily"]
+      },
+      {
+        "word": "heel",
+        "phonetics": "/hiːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the back part of your foot or of a shoe",
+        "ptDefinition": "calcanhar",
+        "examples": [
+          {
+            "enExample": "My new boots gave me a blister on my heel.",
+            "ptExample": "Minhas botas novas fizeram uma bolha no meu calcanhar."
+          }
+        ],
+        "seeAlso": ["sole", "toe", "ankle"]
+      },
+      {
+        "word": "height",
+        "phonetics": "/haɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how tall or high a person or thing is",
+        "ptDefinition": "altura",
+        "examples": [
+          {
+            "enExample": "What is the height of that building?",
+            "ptExample": "Qual é a altura daquele prédio?"
+          }
+        ],
+        "synonyms": ["altitude", "tallness"],
+        "seeAlso": ["high", "tall"],
+        "notes": [
+          {
+            "enNote": "The “gh” is silent: /haɪt/, so it rhymes with “night”.",
+            "ptNote": "O “gh” é mudo: /haɪt/, então rima com “night”."
+          }
+        ]
+      },
+      {
+        "word": "hell",
+        "phonetics": "/hel/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place of punishment after death, or a very bad situation",
+        "ptDefinition": "inferno",
+        "examples": [
+          {
+            "enExample": "The traffic was absolute hell this morning.",
+            "ptExample": "O trânsito foi um inferno esta manhã."
+          }
+        ],
+        "antonyms": ["heaven"]
+      },
+      {
+        "word": "hello",
+        "phonetics": "/həˈloʊ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used when you meet someone or answer the phone",
+        "ptDefinition": "olá; alô",
+        "examples": [
+          {
+            "enExample": "Hello, I’m calling about the flat for rent.",
+            "ptExample": "Alô, estou ligando sobre o apartamento para alugar."
+          }
+        ],
+        "synonyms": ["hi", "hey"],
+        "antonyms": ["goodbye"]
+      },
+      {
+        "word": "help",
+        "phonetics": "/help/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to make it easier for someone to do something",
+        "ptDefinition": "ajudar; ajuda",
+        "examples": [
+          {
+            "enExample": "Can you help me carry these bags upstairs?",
+            "ptExample": "Você pode me ajudar a levar estas sacolas para cima?"
+          },
+          {
+            "enExample": "Thank you for all your help with the move.",
+            "ptExample": "Obrigado por toda a sua ajuda com a mudança."
+          }
+        ],
+        "synonyms": ["assist", "support", "aid"],
+        "notes": [
+          {
+            "enNote": "“Help” is uncountable: say “some help” or “a lot of help”, not “a help”.",
+            "ptNote": "“Help” é incontável: diga “some help” ou “a lot of help”, não “a help”."
+          }
+        ]
+      },
+      {
+        "word": "helpful",
+        "phonetics": "/ˈhelp.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "giving useful information or assistance",
+        "ptDefinition": "prestativo; útil",
+        "examples": [
+          {
+            "enExample": "The staff at the station were very helpful.",
+            "ptExample": "A equipe da estação foi muito prestativa."
+          }
+        ],
+        "synonyms": ["useful", "kind", "supportive"],
+        "antonyms": ["unhelpful"]
+      },
+      {
+        "word": "hence",
+        "phonetics": "/hens/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "for this reason; as a result",
+        "ptDefinition": "por isso; portanto",
+        "examples": [
+          {
+            "enExample": "The road is closed; hence the long detour.",
+            "ptExample": "A estrada está fechada; daí o desvio longo."
+          }
+        ],
+        "synonyms": ["therefore", "thus", "so"],
+        "notes": [
+          {
+            "enNote": "“Hence” is formal and mostly written; in speech, use “so” or “that’s why”.",
+            "ptNote": "“Hence” é formal e mais escrito; na fala, use “so” ou “that’s why”."
+          }
+        ]
+      },
+      {
+        "word": "her",
+        "phonetics": "/hɝː/",
+        "partOfSpeech": "determiner, pronoun",
+        "enDefinition": "belonging to a woman or girl, or the object form of she",
+        "ptDefinition": "dela; a ela; a",
+        "examples": [
+          {
+            "enExample": "I called her twice, but she didn’t answer.",
+            "ptExample": "Liguei para ela duas vezes, mas ela não atendeu."
+          }
+        ]
+      },
+      {
+        "word": "here",
+        "phonetics": "/hɪr/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to this place, near the speaker",
+        "ptDefinition": "aqui; cá",
+        "examples": [
+          {
+            "enExample": "Come here and look at this photo.",
+            "ptExample": "Venha aqui e olhe esta foto."
+          }
+        ],
+        "antonyms": ["there"]
+      },
+      {
+        "word": "hero",
+        "phonetics": "/ˈhɪr.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person admired for brave or good actions",
+        "ptDefinition": "herói",
+        "examples": [
+          {
+            "enExample": "The firefighter became a hero in the neighborhood.",
+            "ptExample": "O bombeiro virou herói no bairro."
+          }
+        ],
+        "synonyms": ["champion", "idol"],
+        "antonyms": ["villain"]
+      },
+      {
+        "word": "hers",
+        "phonetics": "/hɝːz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the thing or things that belong to her",
+        "ptDefinition": "dela",
+        "examples": [
+          {
+            "enExample": "That blue umbrella is hers, not mine.",
+            "ptExample": "Aquele guarda-chuva azul é dela, não meu."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "There is no apostrophe: write “hers”, never “her’s”.",
+            "ptNote": "Não tem apóstrofo: escreva “hers”, nunca “her’s”."
+          }
+        ]
+      },
+      {
+        "word": "herself",
+        "phonetics": "/hɚˈself/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "her own self, used to refer back to a woman or girl",
+        "ptDefinition": "ela mesma; se",
+        "examples": [
+          {
+            "enExample": "She taught herself to play the guitar.",
+            "ptExample": "Ela aprendeu a tocar violão sozinha."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“By herself” means alone; “herself” alone only adds emphasis.",
+            "ptNote": "“By herself” significa sozinha; “herself” sozinho apenas dá ênfase."
+          }
+        ]
+      },
+      {
+        "word": "hesitate",
+        "phonetics": "/ˈhez.ə.teɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pause before doing something because you are unsure",
+        "ptDefinition": "hesitar",
+        "examples": [
+          {
+            "enExample": "Don’t hesitate to ask if you need help.",
+            "ptExample": "Não hesite em pedir ajuda se precisar."
+          }
+        ],
+        "synonyms": ["pause", "wait"],
+        "notes": [
+          {
+            "enNote": "Use “hesitate to do” or “hesitate about doing”: “Don’t hesitate to call”.",
+            "ptNote": "Use “hesitate to do” ou “hesitate about doing”: “Don’t hesitate to call”."
+          }
+        ]
+      },
+      {
+        "word": "hi",
+        "phonetics": "/haɪ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "a friendly, informal way to say hello",
+        "ptDefinition": "oi",
+        "examples": [
+          {
+            "enExample": "Hi, is this seat free?",
+            "ptExample": "Oi, este lugar está livre?"
+          }
+        ],
+        "synonyms": ["hello", "hey"]
+      },
+      {
+        "word": "high",
+        "phonetics": "/haɪ/",
+        "partOfSpeech": "adjective, adverb",
+        "enDefinition": "far above the ground, or great in amount",
+        "ptDefinition": "alto; elevado",
+        "examples": [
+          {
+            "enExample": "The plane flew high above the clouds.",
+            "ptExample": "O avião voou alto acima das nuvens."
+          }
+        ],
+        "synonyms": ["tall", "elevated"],
+        "antonyms": ["low"],
+        "notes": [
+          {
+            "enNote": "Use “high” for things and “tall” for people: “a tall man”, “a high wall”.",
+            "ptNote": "Use “high” para coisas e “tall” para pessoas: “a tall man”, “a high wall”."
+          }
+        ]
+      },
+      {
+        "word": "highlight",
+        "phonetics": "/ˈhaɪ.laɪt/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to draw attention to something important",
+        "ptDefinition": "destacar; ponto alto",
+        "examples": [
+          {
+            "enExample": "The report highlights the need for better schools.",
+            "ptExample": "O relatório destaca a necessidade de escolas melhores."
+          }
+        ],
+        "synonyms": ["emphasize", "stress", "underline"]
+      },
+      {
+        "word": "highly",
+        "phonetics": "/ˈhaɪ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "very, or to a great degree",
+        "ptDefinition": "muito; altamente",
+        "examples": [
+          {
+            "enExample": "She is highly respected by her colleagues.",
+            "ptExample": "Ela é muito respeitada pelos colegas."
+          }
+        ],
+        "synonyms": ["very", "extremely"],
+        "notes": [
+          {
+            "enNote": "“Highly” means “very”; for height use “high”: “fly high”, not “fly highly”.",
+            "ptNote": "“Highly” significa “muito”; para altura use “high”: “fly high”, não “fly highly”."
+          }
+        ]
+      },
+      {
+        "word": "highway",
+        "phonetics": "/ˈhaɪ.weɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wide main road, especially in the United States",
+        "ptDefinition": "rodovia",
+        "examples": [
+          {
+            "enExample": "We drove north on the highway for two hours.",
+            "ptExample": "Dirigimos para o norte pela rodovia por duas horas."
+          }
+        ],
+        "synonyms": ["motorway", "freeway"],
+        "notes": [
+          {
+            "enNote": "“Highway” is the usual US word; British English prefers “motorway”.",
+            "ptNote": "“Highway” é o termo comum nos EUA; o inglês britânico prefere “motorway”."
+          }
+        ]
+      },
+      {
+        "word": "hill",
+        "phonetics": "/hɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of land that is higher than the land around it",
+        "ptDefinition": "colina; morro",
+        "examples": [
+          {
+            "enExample": "Their house sits on a hill above the river.",
+            "ptExample": "A casa deles fica numa colina acima do rio."
+          }
+        ],
+        "synonyms": ["slope", "mound"],
+        "seeAlso": ["mountain", "valley"]
+      },
+      {
+        "word": "him",
+        "phonetics": "/hɪm/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the object form of he",
+        "ptDefinition": "ele; o; lhe",
+        "examples": [
+          {
+            "enExample": "I saw him at the gym this morning.",
+            "ptExample": "Eu o vi na academia esta manhã."
+          }
+        ]
+      },
+      {
+        "word": "himself",
+        "phonetics": "/hɪmˈself/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "his own self, used to refer back to a man or boy",
+        "ptDefinition": "ele mesmo; se",
+        "examples": [
+          {
+            "enExample": "He built the whole shelf himself.",
+            "ptExample": "Ele mesmo construiu toda a prateleira."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“By himself” means alone; “himself” alone only adds emphasis.",
+            "ptNote": "“By himself” significa sozinho; “himself” sozinho apenas dá ênfase."
+          }
+        ]
+      },
+      {
+        "word": "hip",
+        "phonetics": "/hɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of your body between your waist and your leg",
+        "ptDefinition": "quadril",
+        "examples": [
+          {
+            "enExample": "She broke her hip after a fall on the ice.",
+            "ptExample": "Ela quebrou o quadril depois de cair no gelo."
+          }
+        ],
+        "seeAlso": ["waist", "thigh"]
+      },
+      {
+        "word": "hire",
+        "phonetics": "/haɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pay to use something, or to give someone a job",
+        "ptDefinition": "alugar; contratar",
+        "examples": [
+          {
+            "enExample": "We hired a car for the weekend.",
+            "ptExample": "Alugamos um carro para o fim de semana."
+          },
+          {
+            "enExample": "The company hired three new engineers.",
+            "ptExample": "A empresa contratou três novos engenheiros."
+          }
+        ],
+        "synonyms": ["rent", "employ", "recruit"],
+        "antonyms": ["fire"],
+        "notes": [
+          {
+            "enNote": "In British English you “hire” a car; in American English you usually “rent” one.",
+            "ptNote": "No inglês britânico você “hire” um carro; no americano, normalmente “rent”."
+          }
+        ]
+      },
+      {
+        "word": "hire out",
+        "partOfSpeech": "verb",
+        "enDefinition": "to let someone use something in exchange for money",
+        "ptDefinition": "alugar",
+        "examples": [
+          {
+            "enExample": "They hire out bicycles near the beach.",
+            "ptExample": "Eles alugam bicicletas perto da praia."
+          }
+        ],
+        "synonyms": ["rent out", "let"]
+      },
+      {
+        "word": "his",
+        "phonetics": "/hɪz/",
+        "partOfSpeech": "determiner, pronoun",
+        "enDefinition": "belonging to a man or boy",
+        "ptDefinition": "dele",
+        "examples": [
+          {
+            "enExample": "His office is on the second floor.",
+            "ptExample": "O escritório dele fica no segundo andar."
+          }
+        ]
+      },
+      {
+        "word": "historical",
+        "phonetics": "/hɪˈstɔːr.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with the past or with the study of history",
+        "ptDefinition": "histórico",
+        "examples": [
+          {
+            "enExample": "The museum keeps historical documents from the 1800s.",
+            "ptExample": "O museu guarda documentos históricos do século XIX."
+          }
+        ],
+        "synonyms": ["past", "documented"],
+        "notes": [
+          {
+            "enNote": "“Historical” means about history; “historic” means important in history.",
+            "ptNote": "“Historical” significa relativo à história; “historic” significa importante na história."
+          }
+        ]
+      },
+      {
+        "word": "history",
+        "phonetics": "/ˈhɪs.tɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the study of things that happened in the past",
+        "ptDefinition": "história",
+        "examples": [
+          {
+            "enExample": "She studied history at university in São Paulo.",
+            "ptExample": "Ela estudou história na universidade em São Paulo."
+          }
+        ],
+        "seeAlso": ["historical", "past"],
+        "notes": [
+          {
+            "enNote": "“History” is uncountable: say “a piece of history”, not “a history”.",
+            "ptNote": "“History” é incontável: diga “a piece of history”, não “a history”."
+          }
+        ]
+      },
+      {
+        "word": "hit",
+        "phonetics": "/hɪt/",
+        "partOfSpeech": "irregular verb (past: hit / participle: hit), noun",
+        "enDefinition": "to touch something with force, or a popular success",
+        "ptDefinition": "bater; sucesso",
+        "examples": [
+          {
+            "enExample": "The ball hit the window and broke it.",
+            "ptExample": "A bola bateu na janela e quebrou."
+          },
+          {
+            "enExample": "Their new song became a hit in Brazil.",
+            "ptExample": "A nova música deles virou sucesso no Brasil."
+          }
+        ],
+        "synonyms": ["strike", "beat", "knock"]
+      },
+      {
+        "word": "hobby",
+        "phonetics": "/ˈhɑː.bi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an activity you enjoy doing in your free time",
+        "ptDefinition": "passatempo; hobby",
+        "examples": [
+          {
+            "enExample": "Photography has been my hobby since school.",
+            "ptExample": "Fotografia é meu passatempo desde a escola."
+          }
+        ],
+        "synonyms": ["pastime", "interest"]
+      },
+      {
+        "word": "hold",
+        "phonetics": "/hoʊld/",
+        "partOfSpeech": "irregular verb (past: held / participle: held)",
+        "enDefinition": "to keep something in your hands or arms",
+        "ptDefinition": "segurar; manter",
+        "examples": [
+          {
+            "enExample": "Hold the baby while I open the door.",
+            "ptExample": "Segure o bebê enquanto eu abro a porta."
+          }
+        ],
+        "synonyms": ["grip", "grasp", "carry"],
+        "antonyms": ["drop"]
+      },
+      {
+        "word": "hold back",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop yourself from showing a feeling, or to block someone",
+        "ptDefinition": "conter; segurar",
+        "examples": [
+          {
+            "enExample": "She held back her tears until the ceremony ended.",
+            "ptExample": "Ela segurou as lágrimas até o fim da cerimônia."
+          }
+        ],
+        "synonyms": ["restrain", "contain"]
+      },
+      {
+        "word": "hold on",
+        "partOfSpeech": "verb",
+        "enDefinition": "to wait for a short time, or to grip something",
+        "ptDefinition": "esperar; segurar firme",
+        "examples": [
+          {
+            "enExample": "Hold on — I’ll check the schedule for you.",
+            "ptExample": "Calma — vou verificar a agenda para você."
+          }
+        ],
+        "synonyms": ["wait", "hang on"]
+      },
+      {
+        "word": "hold on to",
+        "partOfSpeech": "verb",
+        "enDefinition": "to keep something and not give it away or lose it",
+        "ptDefinition": "guardar; segurar",
+        "examples": [
+          {
+            "enExample": "Hold on to your ticket until the end of the show.",
+            "ptExample": "Guarde seu ingresso até o fim do show."
+          }
+        ],
+        "synonyms": ["keep", "cling to"]
+      },
+      {
+        "word": "hold out",
+        "partOfSpeech": "verb",
+        "enDefinition": "to continue to resist or to last for a period",
+        "ptDefinition": "resistir; aguentar",
+        "examples": [
+          {
+            "enExample": "The team held out until the final minute.",
+            "ptExample": "O time resistiu até o último minuto."
+          }
+        ],
+        "synonyms": ["resist", "last"]
+      },
+      {
+        "word": "hold up",
+        "partOfSpeech": "verb",
+        "enDefinition": "to delay someone, or to rob a place with a weapon",
+        "ptDefinition": "atrasar; assaltar",
+        "examples": [
+          {
+            "enExample": "Sorry I’m late — the traffic held me up.",
+            "ptExample": "Desculpe o atraso — o trânsito me atrasou."
+          },
+          {
+            "enExample": "Two men held up the bank on Friday.",
+            "ptExample": "Dois homens assaltaram o banco na sexta-feira."
+          }
+        ],
+        "synonyms": ["delay", "rob"]
+      },
+      {
+        "word": "hole",
+        "phonetics": "/hoʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an empty space or opening in something",
+        "ptDefinition": "buraco; furo",
+        "examples": [
+          {
+            "enExample": "There is a hole in my sock near the toe.",
+            "ptExample": "Tem um buraco na minha meia perto do dedão."
+          }
+        ],
+        "synonyms": ["gap", "opening", "hollow"]
+      },
+      {
+        "word": "holiday",
+        "phonetics": "/ˈhɑː.lə.deɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a time when you do not work or study, or a special day",
+        "ptDefinition": "férias; feriado",
+        "examples": [
+          {
+            "enExample": "We spent the holiday at my aunt’s house in Bahia.",
+            "ptExample": "Passamos as férias na casa da minha tia na Bahia."
+          }
+        ],
+        "synonyms": ["vacation", "break"],
+        "notes": [
+          {
+            "enNote": "In British English a “holiday” is a vacation; in the US it is usually a public holiday.",
+            "ptNote": "No inglês britânico “holiday” são férias; nos EUA costuma ser um feriado."
+          }
+        ]
+      },
+      {
+        "word": "hollow",
+        "phonetics": "/ˈhɑː.loʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "empty inside, or without real meaning",
+        "ptDefinition": "oco; vazio",
+        "examples": [
+          {
+            "enExample": "The tree trunk was hollow and full of insects.",
+            "ptExample": "O tronco da árvore era oco e cheio de insetos."
+          }
+        ],
+        "antonyms": ["solid"]
+      },
+      {
+        "word": "holy",
+        "phonetics": "/ˈhoʊ.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with God or religion and treated with respect",
+        "ptDefinition": "sagrado",
+        "examples": [
+          {
+            "enExample": "The temple is a holy place for millions of people.",
+            "ptExample": "O templo é um lugar sagrado para milhões de pessoas."
+          }
+        ],
+        "synonyms": ["sacred", "blessed"],
+        "antonyms": ["secular"]
+      },
+      {
+        "word": "home",
+        "phonetics": "/hoʊm/",
+        "partOfSpeech": "noun, adverb",
+        "enDefinition": "the place where you live",
+        "ptDefinition": "casa; lar",
+        "examples": [
+          {
+            "enExample": "I usually get home around seven.",
+            "ptExample": "Costumo chegar em casa por volta das sete."
+          }
+        ],
+        "synonyms": ["house", "residence"],
+        "seeAlso": ["house", "household"],
+        "notes": [
+          {
+            "enNote": "Go home without “to”: “I went home”, not “I went to home”.",
+            "ptNote": "Diga “go home” sem “to”: “I went home”, não “I went to home”."
+          }
+        ]
+      },
+      {
+        "word": "homework",
+        "phonetics": "/ˈhoʊm.wɝːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "school work that a teacher gives you to do at home",
+        "ptDefinition": "lição de casa; dever de casa",
+        "examples": [
+          {
+            "enExample": "He finished his homework before dinner.",
+            "ptExample": "Ele terminou a lição de casa antes do jantar."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Homework” is uncountable: say “a piece of homework”, not “a homework”.",
+            "ptNote": "“Homework” é incontável: diga “a piece of homework”, não “a homework”."
+          }
+        ]
+      },
+      {
+        "word": "honest",
+        "phonetics": "/ˈɑː.nɪst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "telling the truth and not stealing or cheating",
+        "ptDefinition": "honesto; sincero",
+        "examples": [
+          {
+            "enExample": "She was honest about the mistake she made.",
+            "ptExample": "Ela foi honesta sobre o erro que cometeu."
+          }
+        ],
+        "synonyms": ["truthful", "sincere"],
+        "antonyms": ["dishonest"],
+        "notes": [
+          {
+            "enNote": "The “h” is silent: /ˈɑː.nɪst/, and it takes “an”: “an honest answer”.",
+            "ptNote": "O “h” é mudo: /ˈɑː.nɪst/, e usa-se “an”: “an honest answer”."
+          }
+        ]
+      },
+      {
+        "word": "honestly",
+        "phonetics": "/ˈɑː.nɪst.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a truthful way, or used to stress what you think",
+        "ptDefinition": "honestamente; sinceramente",
+        "examples": [
+          {
+            "enExample": "Honestly, I don’t think that plan will work.",
+            "ptExample": "Sinceramente, não acho que esse plano vá funcionar."
+          }
+        ],
+        "synonyms": ["truthfully", "really"]
+      },
+      {
+        "word": "honour",
+        "phonetics": "/ˈɑː.nɚ/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "respect that people give you, or to show respect",
+        "ptDefinition": "honra; honrar",
+        "examples": [
+          {
+            "enExample": "It was an honour to meet the author.",
+            "ptExample": "Foi uma honra conhecer o autor."
+          }
+        ],
+        "synonyms": ["respect", "privilege"],
+        "antonyms": ["dishonour"],
+        "notes": [
+          {
+            "enNote": "British spelling “honour”; American “honor”. The “h” is silent.",
+            "ptNote": "Grafia britânica “honour”; americana “honor”. O “h” é mudo."
+          }
+        ]
+      },
+      {
+        "word": "hook",
+        "phonetics": "/hʊk/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a curved piece of metal or plastic used to hang things",
+        "ptDefinition": "gancho; pendurar",
+        "examples": [
+          {
+            "enExample": "Hang your bag on the hook by the door.",
+            "ptExample": "Pendure sua bolsa no gancho perto da porta."
+          }
+        ],
+        "synonyms": ["hanger", "fastener"],
+        "seeAlso": ["hanger"]
+      },
+      {
+        "word": "horizontal",
+        "phonetics": "/ˌhɔːr.əˈzɑːn.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "flat and level, going from side to side",
+        "ptDefinition": "horizontal",
+        "examples": [
+          {
+            "enExample": "Draw a horizontal line across the page.",
+            "ptExample": "Desenhe uma linha horizontal na página."
+          }
+        ],
+        "antonyms": ["vertical"]
+      },
+      {
+        "word": "horn",
+        "phonetics": "/hɔːrn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard pointed growth on an animal’s head, or a car’s warning sound",
+        "ptDefinition": "chifre; buzina",
+        "examples": [
+          {
+            "enExample": "The bull lowered its horns and charged.",
+            "ptExample": "O touro abaixou os chifres e avançou."
+          },
+          {
+            "enExample": "She sounded the horn to warn the cyclist.",
+            "ptExample": "Ela apertou a buzina para avisar o ciclista."
+          }
+        ],
+        "seeAlso": ["bull", "traffic"]
+      },
+      {
+        "word": "horror",
+        "phonetics": "/ˈhɔːr.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling of fear or shock",
+        "ptDefinition": "horror; pavor",
+        "examples": [
+          {
+            "enExample": "We watched in horror as the fire spread.",
+            "ptExample": "Assistimos em pavor enquanto o fogo se espalhava."
+          }
+        ],
+        "synonyms": ["terror", "fear", "shock"],
+        "seeAlso": ["horrible", "scary"]
+      },
+      {
+        "word": "horse",
+        "phonetics": "/hɔːrs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large animal that people ride",
+        "ptDefinition": "cavalo",
+        "examples": [
+          {
+            "enExample": "They keep two horses on the farm.",
+            "ptExample": "Eles criam dois cavalos na fazenda."
+          }
+        ],
+        "seeAlso": ["rider", "stable", "pony"]
+      },
+      {
+        "word": "hospital",
+        "phonetics": "/ˈhɑː.spɪ.t̬əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where sick or injured people are treated",
+        "ptDefinition": "hospital",
+        "examples": [
+          {
+            "enExample": "She works nights at the city hospital.",
+            "ptExample": "Ela trabalha à noite no hospital municipal."
+          }
+        ],
+        "seeAlso": ["doctor", "nurse", "clinic"],
+        "notes": [
+          {
+            "enNote": "British English often drops “the”: “in hospital”; American English keeps it: “in the hospital”.",
+            "ptNote": "O inglês britânico costuma omitir “the”: “in hospital”; o americano mantém: “in the hospital”."
+          }
+        ]
+      },
+      {
+        "word": "host",
+        "phonetics": "/hoʊst/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a person who invites guests, or to organize an event",
+        "ptDefinition": "anfitrião; sediar",
+        "examples": [
+          {
+            "enExample": "Our host made dinner for all the guests.",
+            "ptExample": "Nosso anfitrião fez o jantar para todos os convidados."
+          },
+          {
+            "enExample": "The city hosted the conference last year.",
+            "ptExample": "A cidade sediou a conferência no ano passado."
+          }
+        ],
+        "synonyms": ["organizer", "presenter"],
+        "antonyms": ["guest"],
+        "seeAlso": ["guest", "event"]
+      },
+      {
+        "word": "hot",
+        "phonetics": "/hɑːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a high temperature",
+        "ptDefinition": "quente",
+        "examples": [
+          {
+            "enExample": "Be careful — the plate is very hot.",
+            "ptExample": "Cuidado — o prato está muito quente."
+          }
+        ],
+        "antonyms": ["cold", "cool"],
+        "notes": [
+          {
+            "enNote": "For food with chili, use “spicy”; “hot” usually means high temperature.",
+            "ptNote": "Para comida com pimenta, use “spicy”; “hot” geralmente significa alta temperatura."
+          }
+        ]
+      },
+      {
+        "word": "hotel",
+        "phonetics": "/hoʊˈtel/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building where you pay to sleep and eat",
+        "ptDefinition": "hotel",
+        "examples": [
+          {
+            "enExample": "We booked a hotel near the beach for three nights.",
+            "ptExample": "Reservamos um hotel perto da praia por três noites."
+          }
+        ],
+        "seeAlso": ["room", "booking", "guest"]
+      },
+      {
+        "word": "hour",
+        "phonetics": "/aʊr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of sixty minutes",
+        "ptDefinition": "hora",
+        "examples": [
+          {
+            "enExample": "The trip takes about an hour by car.",
+            "ptExample": "A viagem leva cerca de uma hora de carro."
+          }
+        ],
+        "synonyms": ["sixty minutes"],
+        "notes": [
+          {
+            "enNote": "The “h” is silent: say “an hour”, not “a hour”.",
+            "ptNote": "O “h” é mudo: diga “an hour”, não “a hour”."
+          }
+        ]
+      },
+      {
+        "word": "household",
+        "phonetics": "/ˈhaʊs.hoʊld/",
+        "partOfSpeech": "noun, adjective",
+        "enDefinition": "all the people who live together in one house",
+        "ptDefinition": "família; domicílio",
+        "examples": [
+          {
+            "enExample": "Most households in the area recycle paper.",
+            "ptExample": "A maioria das famílias da região recicla papel."
+          }
+        ],
+        "synonyms": ["family", "home"],
+        "seeAlso": ["house", "housing"]
+      },
+      {
+        "word": "housing",
+        "phonetics": "/ˈhaʊ.zɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "houses and flats where people live",
+        "ptDefinition": "moradia; habitação",
+        "examples": [
+          {
+            "enExample": "The city needs cheaper housing for young families.",
+            "ptExample": "A cidade precisa de moradia mais barata para famílias jovens."
+          }
+        ],
+        "synonyms": ["accommodation", "homes"],
+        "seeAlso": ["house", "rent"],
+        "notes": [
+          {
+            "enNote": "“Housing” is uncountable: say “housing is expensive”, not “housings are expensive”.",
+            "ptNote": "“Housing” é incontável: diga “housing is expensive”, não “housings are expensive”."
+          }
+        ]
+      },
+      {
+        "word": "how",
+        "phonetics": "/haʊ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in what way, or by what method",
+        "ptDefinition": "como",
+        "examples": [
+          {
+            "enExample": "How do you get to work every day?",
+            "ptExample": "Como você vai ao trabalho todos os dias?"
+          }
+        ],
+        "seeAlso": ["what", "why"]
+      },
+      {
+        "word": "however",
+        "phonetics": "/haʊˈev.ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to add a fact that contrasts with what was said",
+        "ptDefinition": "no entanto; porém",
+        "examples": [
+          {
+            "enExample": "The flat is small; however, the view is wonderful.",
+            "ptExample": "O apartamento é pequeno; no entanto, a vista é maravilhosa."
+          }
+        ],
+        "synonyms": ["nevertheless", "yet"],
+        "notes": [
+          {
+            "enNote": "Put a comma after “however” at the start, and a full stop or semicolon before it.",
+            "ptNote": "Use vírgula depois de “however” no início, e ponto ou ponto e vírgula antes dele."
+          }
+        ]
+      },
+      {
+        "word": "huge",
+        "phonetics": "/hjuːdʒ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely large in size or amount",
+        "ptDefinition": "enorme; gigante",
+        "examples": [
+          {
+            "enExample": "A huge crowd waited outside the stadium.",
+            "ptExample": "Uma multidão enorme esperava do lado de fora do estádio."
+          }
+        ],
+        "synonyms": ["enormous", "massive", "giant"],
+        "antonyms": ["tiny", "small"]
+      },
+      {
+        "word": "human",
+        "phonetics": "/ˈhjuː.mən/",
+        "partOfSpeech": "adjective, noun",
+        "enDefinition": "relating to people, or a person",
+        "ptDefinition": "humano",
+        "examples": [
+          {
+            "enExample": "The virus can pass from animals to humans.",
+            "ptExample": "O vírus pode passar de animais para humanos."
+          }
+        ],
+        "synonyms": ["person", "human being"],
+        "seeAlso": ["person", "people"]
+      },
+      {
+        "word": "humorous",
+        "phonetics": "/ˈhjuː.mɚ.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "funny and entertaining",
+        "ptDefinition": "engraçado; bem-humorado",
+        "examples": [
+          {
+            "enExample": "His humorous stories kept the table laughing.",
+            "ptExample": "As histórias engraçadas dele mantiveram a mesa rindo."
+          }
+        ],
+        "synonyms": ["funny", "amusing", "witty"],
+        "antonyms": ["serious"]
+      },
+      {
+        "word": "humour",
+        "phonetics": "/ˈhjuː.mɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being funny, or the ability to see jokes",
+        "ptDefinition": "humor",
+        "examples": [
+          {
+            "enExample": "She has a dry sense of humour.",
+            "ptExample": "Ela tem um senso de humor seco."
+          }
+        ],
+        "synonyms": ["comedy", "wit"],
+        "notes": [
+          {
+            "enNote": "British spelling “humour”; American “humor”. It is uncountable: “a sense of humour”.",
+            "ptNote": "Grafia britânica “humour”; americana “humor”. É incontável: “a sense of humour”."
+          }
+        ]
+      },
+      {
+        "word": "hundred",
+        "phonetics": "/ˈhʌn.drəd/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 100",
+        "ptDefinition": "cem; cento",
+        "examples": [
+          {
+            "enExample": "There were about two hundred people at the party.",
+            "ptExample": "Havia cerca de duzentas pessoas na festa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "No plural after a number: “two hundred people”, not “two hundreds people”.",
+            "ptNote": "Sem plural depois de um número: “two hundred people”, não “two hundreds people”."
+          }
+        ]
+      },
+      {
+        "word": "hundredth",
+        "phonetics": "/ˈhʌn.drədθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the ninety-ninth in a series",
+        "ptDefinition": "centésimo",
+        "examples": [
+          {
+            "enExample": "This is the hundredth time I’ve told you to lock the door.",
+            "ptExample": "Esta é a centésima vez que eu digo para trancar a porta."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Write “100th” and say “the hundredth”, with “th” at the end.",
+            "ptNote": "Escreva “100th” e diga “the hundredth”, com “th” no final."
+          }
+        ]
+      },
+      {
+        "word": "hungry",
+        "phonetics": "/ˈhʌŋ.ɡri/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "needing or wanting food",
+        "ptDefinition": "com fome; faminto",
+        "examples": [
+          {
+            "enExample": "I’m hungry — is dinner almost ready?",
+            "ptExample": "Estou com fome — o jantar está quase pronto?"
+          }
+        ],
+        "synonyms": ["starving", "famished"],
+        "antonyms": ["full"],
+        "notes": [
+          {
+            "enNote": "In English you “are hungry”, not “have hungry”: “I am hungry”.",
+            "ptNote": "Em inglês você “is hungry”, não “has hungry”: “I am hungry”."
+          }
+        ]
+      },
+      {
+        "word": "hunt",
+        "phonetics": "/hʌnt/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to chase animals for food or sport, or to search",
+        "ptDefinition": "caçar; procurar",
+        "examples": [
+          {
+            "enExample": "Foxes hunt small animals at night.",
+            "ptExample": "As raposas caçam pequenos animais à noite."
+          },
+          {
+            "enExample": "She hunted through her bag for the receipt.",
+            "ptExample": "Ela vasculhou a bolsa atrás do recibo."
+          }
+        ],
+        "synonyms": ["chase", "search"],
+        "seeAlso": ["hunting", "prey"]
+      },
+      {
+        "word": "hunting",
+        "phonetics": "/ˈhʌn.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of chasing animals to kill them",
+        "ptDefinition": "caça",
+        "examples": [
+          {
+            "enExample": "Hunting is controlled by strict laws in this country.",
+            "ptExample": "A caça é controlada por leis rígidas neste país."
+          }
+        ],
+        "seeAlso": ["hunt", "animal"],
+        "notes": [
+          {
+            "enNote": "“Hunting” is uncountable: say “go hunting”, not “go to a hunting”.",
+            "ptNote": "“Hunting” é incontável: diga “go hunting”, não “go to a hunting”."
+          }
+        ]
+      },
+      {
+        "word": "hurry",
+        "phonetics": "/ˈhɝː.i/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to move or do something more quickly",
+        "ptDefinition": "apressar-se; pressa",
+        "examples": [
+          {
+            "enExample": "We hurried to the station and caught the train.",
+            "ptExample": "Corremos para a estação e pegamos o trem."
+          }
+        ],
+        "synonyms": ["rush", "dash"],
+        "notes": [
+          {
+            "enNote": "Use “in a hurry” for being short of time: “I’m in a hurry”.",
+            "ptNote": "Use “in a hurry” para falta de tempo: “I’m in a hurry”."
+          }
+        ]
+      },
+      {
+        "word": "hurry up",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do something more quickly",
+        "ptDefinition": "apressar-se; andar logo",
+        "examples": [
+          {
+            "enExample": "Hurry up or we’ll miss the beginning of the film.",
+            "ptExample": "Anda logo, senão perdemos o começo do filme."
+          }
+        ],
+        "synonyms": ["speed up", "get a move on"]
+      },
+      {
+        "word": "hurt",
+        "phonetics": "/hɝːt/",
+        "partOfSpeech": "irregular verb (past: hurt / participle: hurt), adjective",
+        "enDefinition": "to cause pain or injury, or to feel pain",
+        "ptDefinition": "machucar; doer; ferido",
+        "examples": [
+          {
+            "enExample": "I hurt my knee playing football last Saturday.",
+            "ptExample": "Machuquei meu joelho jogando futebol no sábado passado."
+          },
+          {
+            "enExample": "My throat hurts when I swallow.",
+            "ptExample": "Minha garganta dói quando engulo."
+          }
+        ],
+        "synonyms": ["injure", "wound"],
+        "seeAlso": ["pain", "injury"],
+        "notes": [
+          {
+            "enNote": "The past is also “hurt”: “I hurt my back yesterday”, not “I hurted”.",
+            "ptNote": "O passado também é “hurt”: “I hurt my back yesterday”, não “I hurted”."
+          }
+        ]
+      },
+      {
+        "word": "husband",
+        "phonetics": "/ˈhʌz.bənd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the man that a woman is married to",
+        "ptDefinition": "marido",
+        "examples": [
+          {
+            "enExample": "Her husband cooks dinner every Sunday.",
+            "ptExample": "O marido dela faz o jantar todo domingo."
+          }
+        ],
+        "seeAlso": ["wife", "marriage"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "hey",
+        "phonetics": "/heɪ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to get someone’s attention or to greet them informally",
+        "ptDefinition": "ei; oi",
+        "examples": [
+          {
+            "enExample": "Hey, wait for me at the corner!",
+            "ptExample": "Ei, espere por mim na esquina!"
+          }
+        ],
+        "seeAlso": ["hi", "hello"]
+      },
+      {
+        "word": "hardworking",
+        "phonetics": "/ˌhɑːrdˈwɝː.kɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working with a lot of effort and care",
+        "ptDefinition": "trabalhador; esforçado",
+        "examples": [
+          {
+            "enExample": "She is a hardworking student who never misses a class.",
+            "ptExample": "Ela é uma aluna esforçada que nunca falta à aula."
+          }
+        ],
+        "synonyms": ["diligent", "industrious"],
+        "antonyms": ["lazy"],
+        "notes": [
+          {
+            "enNote": "British English often writes “hard-working” with a hyphen; both forms are correct.",
+            "ptNote": "O inglês britânico costuma escrever “hard-working” com hífen; as duas formas estão corretas."
+          }
+        ]
       }
     ]
   }

@@ -244,7 +244,13 @@
         "word": "jump down someone’s throat",
         "partOfSpeech": "idiom",
         "enDefinition": "To react with sudden, harsh criticism.",
-        "ptDefinition": "Repreender alguém de forma brusca e exagerada."
+        "ptDefinition": "Repreender alguém de forma brusca e exagerada.",
+        "examples": [
+          {
+            "enExample": "He jumped down my throat for asking a simple question.",
+            "ptExample": "Ele reagiu de forma agressiva comigo por eu fazer uma pergunta simples."
+          }
+        ]
       }
     ]
   },
@@ -254,7 +260,13 @@
         "word": "jump-start sales",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To give sales a quick boost or strong beginning.",
-        "ptDefinition": "Dar um impulso rápido ou forte início às vendas."
+        "ptDefinition": "Dar um impulso rápido ou forte início às vendas.",
+        "examples": [
+          {
+            "enExample": "The discount helped jump-start sales.",
+            "ptExample": "O desconto ajudou a dar um impulso às vendas."
+          }
+        ]
       }
     ]
   },
@@ -264,7 +276,13 @@
         "word": "just what the doctor ordered",
         "enDefinition": "Exactly what was needed.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "exatamente o que era preciso"
+        "ptDefinition": "exatamente o que era preciso",
+        "examples": [
+          {
+            "enExample": "A quiet weekend is just what the doctor ordered.",
+            "ptExample": "Um fim de semana tranquilo é exatamente o que era preciso."
+          }
+        ]
       }
     ]
   },
@@ -342,6 +360,439 @@
             "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
           }
         ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "jacket",
+        "phonetics": "/ˈdʒæk.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short coat that covers the top half of your body",
+        "ptDefinition": "jaqueta; casaco curto",
+        "examples": [
+          {
+            "enExample": "He put on a light jacket before leaving for work.",
+            "ptExample": "Ele vestiu uma jaqueta leve antes de sair para o trabalho."
+          }
+        ],
+        "synonyms": ["coat", "blazer"],
+        "seeAlso": ["coat", "sleeve"]
+      },
+      {
+        "word": "jealous",
+        "phonetics": "/ˈdʒel.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "angry or sad because someone has something you want",
+        "ptDefinition": "com ciúmes; invejoso",
+        "examples": [
+          {
+            "enExample": "She felt jealous when her brother got a new bike.",
+            "ptExample": "Ela ficou com ciúmes quando o irmão ganhou uma bicicleta nova."
+          },
+          {
+            "enExample": "My boyfriend is jealous of my new coworker.",
+            "ptExample": "Meu namorado tem ciúmes do meu novo colega de trabalho."
+          }
+        ],
+        "synonyms": ["envious", "resentful"],
+        "antonyms": ["content"],
+        "notes": [
+          {
+            "enNote": "“Jealous” takes “of”: “jealous of her friend”, not “jealous from her friend”.",
+            "ptNote": "“Jealous” pede “of”: “jealous of her friend”, não “jealous from her friend”."
+          }
+        ]
+      },
+      {
+        "word": "jeans",
+        "phonetics": "/dʒiːnz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "trousers made of strong cotton cloth, usually blue",
+        "ptDefinition": "calça jeans",
+        "examples": [
+          {
+            "enExample": "These jeans are too tight for me.",
+            "ptExample": "Esta calça jeans está apertada demais para mim."
+          }
+        ],
+        "synonyms": ["denim", "trousers"],
+        "notes": [
+          {
+            "enNote": "“Jeans” is always plural. Say “a pair of jeans”, not “a jean”.",
+            "ptNote": "“Jeans” é sempre plural. Diga “a pair of jeans”, não “a jean”."
+          }
+        ]
+      },
+      {
+        "word": "jelly",
+        "phonetics": "/ˈdʒel.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft sweet food made from fruit juice, sugar and water",
+        "ptDefinition": "gelatina",
+        "examples": [
+          {
+            "enExample": "The children ate jelly with cream for dessert.",
+            "ptExample": "As crianças comeram gelatina com creme de sobremesa."
+          }
+        ],
+        "synonyms": ["gelatin", "jello"],
+        "notes": [
+          {
+            "enNote": "In the UK “jelly” is the dessert; in the US it is a fruit spread like jam.",
+            "ptNote": "No Reino Unido “jelly” é a gelatina; nos EUA é uma pasta de fruta parecida com geleia."
+          }
+        ]
+      },
+      {
+        "word": "jewellery",
+        "phonetics": "/ˈdʒuː.əl.ri/",
+        "partOfSpeech": "noun",
+        "enDefinition": "rings, necklaces and other pretty objects that people wear",
+        "ptDefinition": "joias; bijuterias",
+        "examples": [
+          {
+            "enExample": "She keeps her jewellery in a small wooden box.",
+            "ptExample": "Ela guarda as joias numa caixinha de madeira."
+          }
+        ],
+        "synonyms": ["jewels", "ornaments"],
+        "notes": [
+          {
+            "enNote": "It is uncountable, and American English spells it “jewelry”.",
+            "ptNote": "É incontável, e o inglês americano escreve “jewelry”."
+          }
+        ]
+      },
+      {
+        "word": "job",
+        "phonetics": "/dʒɑːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work someone does to earn money",
+        "ptDefinition": "trabalho; emprego",
+        "examples": [
+          {
+            "enExample": "He found a new job at a hotel near the beach.",
+            "ptExample": "Ele encontrou um novo emprego num hotel perto da praia."
+          },
+          {
+            "enExample": "Your job is to check the tickets at the door.",
+            "ptExample": "Seu trabalho é conferir os ingressos na porta."
+          }
+        ],
+        "synonyms": ["work", "position", "employment"],
+        "seeAlso": ["career", "salary"],
+        "notes": [
+          {
+            "enNote": "“Job” is countable, but “work” is not: say “a job” or “some work”.",
+            "ptNote": "“Job” é contável, mas “work” não: diga “a job” ou “some work”."
+          }
+        ]
+      },
+      {
+        "word": "join",
+        "phonetics": "/dʒɔɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become a member of a group, or to connect two things",
+        "ptDefinition": "entrar em; juntar-se a; unir",
+        "examples": [
+          {
+            "enExample": "I want to join the swimming club this year.",
+            "ptExample": "Eu quero entrar no clube de natação este ano."
+          },
+          {
+            "enExample": "Join the two pieces of wood with glue.",
+            "ptExample": "Junte as duas peças de madeira com cola."
+          }
+        ],
+        "synonyms": ["enter", "connect", "unite"],
+        "antonyms": ["leave", "separate"],
+        "seeAlso": ["join in", "member"]
+      },
+      {
+        "word": "join in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to take part in an activity that other people are doing",
+        "ptDefinition": "participar; entrar na brincadeira",
+        "examples": [
+          {
+            "enExample": "Everyone was singing, so I joined in.",
+            "ptExample": "Todos estavam cantando, então eu participei."
+          }
+        ],
+        "synonyms": ["take part", "participate"],
+        "seeAlso": ["join"]
+      },
+      {
+        "word": "joint",
+        "phonetics": "/dʒɔɪnt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done or shared by two or more people or groups",
+        "ptDefinition": "conjunto; em comum",
+        "examples": [
+          {
+            "enExample": "The two schools have a joint science project this term.",
+            "ptExample": "As duas escolas têm um projeto de ciências conjunto neste semestre."
+          }
+        ],
+        "synonyms": ["shared", "combined", "common"],
+        "antonyms": ["separate", "individual"],
+        "seeAlso": ["jointly"]
+      },
+      {
+        "word": "jointly",
+        "phonetics": "/ˈdʒɔɪnt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "together with another person or group",
+        "ptDefinition": "conjuntamente; em conjunto",
+        "examples": [
+          {
+            "enExample": "The two companies paid for the event jointly.",
+            "ptExample": "As duas empresas pagaram o evento em conjunto."
+          }
+        ],
+        "synonyms": ["together", "collectively"],
+        "antonyms": ["separately"],
+        "seeAlso": ["joint"]
+      },
+      {
+        "word": "joke",
+        "phonetics": "/dʒoʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you say or do to make people laugh",
+        "ptDefinition": "piada; brincadeira",
+        "examples": [
+          {
+            "enExample": "She made a joke about the rain and everyone laughed.",
+            "ptExample": "Ela fez uma piada sobre a chuva e todos riram."
+          },
+          {
+            "enExample": "The boys played a joke on their teacher.",
+            "ptExample": "Os meninos fizeram uma brincadeira com a professora."
+          }
+        ],
+        "synonyms": ["gag", "jest"],
+        "seeAlso": ["laugh", "funny"]
+      },
+      {
+        "word": "journalist",
+        "phonetics": "/ˈdʒɝː.nəl.ɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who writes news stories for a newspaper, website or TV",
+        "ptDefinition": "jornalista",
+        "examples": [
+          {
+            "enExample": "The journalist interviewed the mayor after the meeting.",
+            "ptExample": "A jornalista entrevistou o prefeito depois da reunião."
+          }
+        ],
+        "synonyms": ["reporter", "writer"],
+        "seeAlso": ["news", "interview"]
+      },
+      {
+        "word": "journey",
+        "phonetics": "/ˈdʒɝː.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of travelling from one place to another",
+        "ptDefinition": "viagem; percurso",
+        "examples": [
+          {
+            "enExample": "The journey from São Paulo to Rio takes about six hours.",
+            "ptExample": "A viagem de São Paulo ao Rio leva cerca de seis horas."
+          }
+        ],
+        "synonyms": ["trip", "travel", "route"],
+        "seeAlso": ["travel", "arrive"],
+        "notes": [
+          {
+            "enNote": "“Journey” is countable: say “a long journey”, not “a long travel”.",
+            "ptNote": "“Journey” é contável: diga “a long journey”, não “a long travel”."
+          }
+        ]
+      },
+      {
+        "word": "joy",
+        "phonetics": "/dʒɔɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of great happiness",
+        "ptDefinition": "alegria; felicidade",
+        "examples": [
+          {
+            "enExample": "The children jumped with joy when they saw the snow.",
+            "ptExample": "As crianças pularam de alegria quando viram a neve."
+          }
+        ],
+        "synonyms": ["happiness", "delight", "pleasure"],
+        "antonyms": ["sadness", "sorrow"],
+        "seeAlso": ["happy"]
+      },
+      {
+        "word": "judge",
+        "phonetics": "/dʒʌdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person in a court who decides how a case ends",
+        "ptDefinition": "juiz, juíza; também verbo: julgar",
+        "examples": [
+          {
+            "enExample": "The judge asked the witness to speak more slowly.",
+            "ptExample": "O juiz pediu à testemunha que falasse mais devagar."
+          },
+          {
+            "enExample": "A former player will judge the final match.",
+            "ptExample": "Um ex-jogador vai julgar a partida final."
+          }
+        ],
+        "synonyms": ["magistrate", "referee"],
+        "seeAlso": ["court", "justice"]
+      },
+      {
+        "word": "judgement",
+        "phonetics": "/ˈdʒʌdʒ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to make good decisions, or an opinion you form",
+        "ptDefinition": "julgamento; discernimento",
+        "examples": [
+          {
+            "enExample": "She showed good judgement when she chose the cheaper plan.",
+            "ptExample": "Ela mostrou bom discernimento ao escolher o plano mais barato."
+          }
+        ],
+        "synonyms": ["sense", "opinion", "decision"],
+        "seeAlso": ["judge"],
+        "notes": [
+          {
+            "enNote": "British English writes “judgement”; American English usually writes “judgment”.",
+            "ptNote": "O inglês britânico escreve “judgement”; o americano geralmente escreve “judgment”."
+          }
+        ]
+      },
+      {
+        "word": "juice",
+        "phonetics": "/dʒuːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the liquid that comes from fruit or vegetables",
+        "ptDefinition": "suco; sumo",
+        "examples": [
+          {
+            "enExample": "Would you like a glass of orange juice?",
+            "ptExample": "Você quer um copo de suco de laranja?"
+          }
+        ],
+        "synonyms": ["drink", "nectar"],
+        "seeAlso": ["fruit", "water"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: say “some juice” or “a glass of juice”.",
+            "ptNote": "É incontável: diga “some juice” ou “a glass of juice”."
+          }
+        ]
+      },
+      {
+        "word": "jump",
+        "phonetics": "/dʒʌmp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push yourself into the air using your legs",
+        "ptDefinition": "pular; saltar",
+        "examples": [
+          {
+            "enExample": "The cat jumped onto the table and knocked over a cup.",
+            "ptExample": "O gato pulou na mesa e derrubou uma xícara."
+          },
+          {
+            "enExample": "He jumped over the fence to catch the ball.",
+            "ptExample": "Ele pulou a cerca para pegar a bola."
+          }
+        ],
+        "synonyms": ["leap", "hop", "spring"],
+        "seeAlso": ["run", "fall"]
+      },
+      {
+        "word": "junior",
+        "phonetics": "/ˈdʒuː.njɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a lower position in a company or organization",
+        "ptDefinition": "júnior; de nível inferior",
+        "examples": [
+          {
+            "enExample": "She started as a junior designer at a small studio.",
+            "ptExample": "Ela começou como designer júnior num estúdio pequeno."
+          }
+        ],
+        "synonyms": ["younger", "lower-ranking"],
+        "antonyms": ["senior"],
+        "seeAlso": ["senior", "manager"]
+      },
+      {
+        "word": "just",
+        "phonetics": "/dʒʌst/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "a very short time ago, or only and nothing more",
+        "ptDefinition": "agora mesmo; há pouco; apenas",
+        "examples": [
+          {
+            "enExample": "I’ve just finished my homework, so I can go out.",
+            "ptExample": "Acabei de terminar a lição de casa, então posso sair."
+          },
+          {
+            "enExample": "It’s just a small problem, so don’t worry.",
+            "ptExample": "É apenas um probleminha, então não se preocupe."
+          }
+        ],
+        "synonyms": ["only", "simply", "recently"],
+        "notes": [
+          {
+            "enNote": "With the present perfect, “just” goes after “have”: “I have just arrived”.",
+            "ptNote": "Com o present perfect, “just” vem depois de “have”: “I have just arrived”."
+          }
+        ]
+      },
+      {
+        "word": "justice",
+        "phonetics": "/ˈdʒʌs.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "fair treatment of people, or the system that punishes crimes",
+        "ptDefinition": "justiça",
+        "examples": [
+          {
+            "enExample": "The family waited many years for justice.",
+            "ptExample": "A família esperou muitos anos por justiça."
+          }
+        ],
+        "synonyms": ["fairness", "equality"],
+        "antonyms": ["injustice"],
+        "seeAlso": ["judge", "court"]
+      },
+      {
+        "word": "justified",
+        "phonetics": "/ˈdʒʌs.tə.faɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a good reason, so it is fair or right",
+        "ptDefinition": "justificado; com razão",
+        "examples": [
+          {
+            "enExample": "Her anger was justified because nobody told her the truth.",
+            "ptExample": "A raiva dela era justificada porque ninguém lhe contou a verdade."
+          }
+        ],
+        "synonyms": ["reasonable", "fair", "valid"],
+        "antonyms": ["unjustified", "unreasonable"],
+        "seeAlso": ["justify"]
+      },
+      {
+        "word": "justify",
+        "phonetics": "/ˈdʒʌs.tə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give a good reason for something you did or decided",
+        "ptDefinition": "justificar",
+        "examples": [
+          {
+            "enExample": "How can you justify spending so much money on shoes?",
+            "ptExample": "Como você pode justificar gastar tanto dinheiro em sapatos?"
+          }
+        ],
+        "synonyms": ["explain", "defend"],
+        "seeAlso": ["justified", "reason"]
       }
     ]
   }

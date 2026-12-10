@@ -2148,6 +2148,12 @@
             "src": "paralysis.avif",
             "alt": "A person using a wheelchair in a rehabilitation clinic"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "The accident caused paralysis in his legs.",
+            "ptExample": "O acidente causou paralisia nas pernas dele."
+          }
         ]
       },
       {
@@ -2161,6 +2167,12 @@
             "src": "prophylaxis.avif",
             "alt": "A healthcare professional administering a preventive vaccine"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "The doctor prescribed prophylaxis for the infection.",
+            "ptExample": "O médico prescreveu profilaxia para a infecção."
+          }
         ]
       }
     ]
@@ -2171,19 +2183,37 @@
         "word": "part ways with",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To end a working relationship or association with someone.",
-        "ptDefinition": "Encerrar uma parceria ou deixar de trabalhar com alguém."
+        "ptDefinition": "Encerrar uma parceria ou deixar de trabalhar com alguém.",
+        "examples": [
+          {
+            "enExample": "The company decided to part ways with its old supplier.",
+            "ptExample": "A empresa decidiu encerrar a parceria com o antigo fornecedor."
+          }
+        ]
       },
       {
         "word": "pink slip",
         "partOfSpeech": "noun",
         "enDefinition": "An informal term for a notice that someone has been fired.",
-        "ptDefinition": "Aviso de demissão."
+        "ptDefinition": "Aviso de demissão.",
+        "examples": [
+          {
+            "enExample": "He got a pink slip after the merger.",
+            "ptExample": "Ele foi demitido depois da fusão."
+          }
+        ]
       },
       {
         "word": "put a positive spin on",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To present a difficult situation in a way that emphasizes its positive aspects.",
-        "ptDefinition": "Apresentar uma situação difícil sob uma ótica positiva."
+        "ptDefinition": "Apresentar uma situação difícil sob uma ótica positiva.",
+        "examples": [
+          {
+            "enExample": "She tried to put a positive spin on the bad results.",
+            "ptExample": "Ela tentou dar uma interpretação positiva aos resultados ruins."
+          }
+        ]
       }
     ]
   },
@@ -2193,19 +2223,37 @@
         "word": "prove yourself",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To show through your actions that you have the ability to do something well.",
-        "ptDefinition": "Demonstrar sua capacidade na prática."
+        "ptDefinition": "Demonstrar sua capacidade na prática.",
+        "examples": [
+          {
+            "enExample": "You’ll have three months to prove yourself in the new role.",
+            "ptExample": "Você terá três meses para provar sua capacidade no novo cargo."
+          }
+        ]
       },
       {
         "word": "pay your dues",
         "partOfSpeech": "idiom",
         "enDefinition": "To gain experience and earn advancement by doing the work expected of you over time.",
-        "ptDefinition": "Passar pelas etapas e adquirir experiência antes de avançar na carreira."
+        "ptDefinition": "Passar pelas etapas e adquirir experiência antes de avançar na carreira.",
+        "examples": [
+          {
+            "enExample": "He paid his dues working nights for years.",
+            "ptExample": "Ele conquistou seu espaço trabalhando à noite por anos."
+          }
+        ]
       },
       {
         "word": "par for the course",
         "partOfSpeech": "idiom",
         "enDefinition": "Typical of a person or situation and therefore unsurprising.",
-        "ptDefinition": "Algo típico ou esperado naquela situação."
+        "ptDefinition": "Algo típico ou esperado naquela situação.",
+        "examples": [
+          {
+            "enExample": "Traffic delays are par for the course in this city.",
+            "ptExample": "Atrasos no trânsito são típicos nesta cidade."
+          }
+        ]
       }
     ]
   },
@@ -2215,7 +2263,13 @@
         "word": "piss off",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To make someone angry or very annoyed. This use is vulgar.",
-        "ptDefinition": "Irritar ou deixar alguém muito bravo. Uso vulgar."
+        "ptDefinition": "Irritar ou deixar alguém muito bravo. Uso vulgar.",
+        "examples": [
+          {
+            "enExample": "His comments really pissed me off.",
+            "ptExample": "Os comentários dele realmente me irritaram."
+          }
+        ]
       }
     ]
   },
@@ -2225,7 +2279,13 @@
         "word": "play favorites",
         "partOfSpeech": "idiom",
         "enDefinition": "To give some people better treatment because you like them more.",
-        "ptDefinition": "Favorecer algumas pessoas por preferência pessoal."
+        "ptDefinition": "Favorecer algumas pessoas por preferência pessoal.",
+        "examples": [
+          {
+            "enExample": "A good manager never plays favorites.",
+            "ptExample": "Um bom gerente nunca favorece alguns."
+          }
+        ]
       }
     ]
   },
@@ -2235,7 +2295,13 @@
         "word": "plum assignment",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A desirable and valuable task or position.",
-        "ptDefinition": "Tarefa ou posição especialmente desejável e valorizada."
+        "ptDefinition": "Tarefa ou posição especialmente desejável e valorizada.",
+        "examples": [
+          {
+            "enExample": "The Paris project is a plum assignment.",
+            "ptExample": "O projeto de Paris é uma tarefa muito desejável."
+          }
+        ]
       }
     ]
   },
@@ -2245,7 +2311,13 @@
         "word": "play by the rules",
         "partOfSpeech": "idiom",
         "enDefinition": "To follow the rules or accepted standards.",
-        "ptDefinition": "Seguir as regras ou os padrões aceitos."
+        "ptDefinition": "Seguir as regras ou os padrões aceitos.",
+        "examples": [
+          {
+            "enExample": "You have to play by the rules to keep your license.",
+            "ptExample": "Você tem que seguir as regras para manter sua licença."
+          }
+        ]
       }
     ]
   },
@@ -2255,7 +2327,13 @@
         "word": "pass up the opportunity",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To fail to take an opportunity.",
-        "ptDefinition": "Deixar passar uma oportunidade."
+        "ptDefinition": "Deixar passar uma oportunidade.",
+        "examples": [
+          {
+            "enExample": "Don’t pass up the opportunity to study abroad.",
+            "ptExample": "Não deixe de aproveitar a oportunidade de estudar no exterior."
+          }
+        ]
       }
     ]
   },
@@ -2265,7 +2343,13 @@
         "word": "pitch an idea",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To present an idea in order to persuade someone to support it.",
-        "ptDefinition": "Apresentar uma ideia para convencer alguém a apoiá-la."
+        "ptDefinition": "Apresentar uma ideia para convencer alguém a apoiá-la.",
+        "examples": [
+          {
+            "enExample": "She pitched an idea to the marketing team.",
+            "ptExample": "Ela apresentou uma ideia à equipe de marketing."
+          }
+        ]
       }
     ]
   },
@@ -2276,7 +2360,13 @@
         "partOfSpeech": "verb",
         "enDefinition": "To promote or sell something, sometimes aggressively.",
         "ptDefinition": "Promover ou vender algo, às vezes de forma insistente.",
-        "phonetics": "/ˈped.əl/"
+        "phonetics": "/ˈped.əl/",
+        "examples": [
+          {
+            "enExample": "He was peddling fake watches on the street.",
+            "ptExample": "Ele estava vendendo relógios falsos na rua."
+          }
+        ]
       }
     ]
   },
@@ -2287,7 +2377,13 @@
         "partOfSpeech": "noun",
         "enDefinition": "The person who brings a lawsuit to court.",
         "ptDefinition": "A pessoa que leva uma ação judicial ao tribunal.",
-        "phonetics": "/ˈpleɪn.tɪf/"
+        "phonetics": "/ˈpleɪn.tɪf/",
+        "examples": [
+          {
+            "enExample": "The plaintiff is asking for compensation.",
+            "ptExample": "O requerente está pedindo indenização."
+          }
+        ]
       }
     ]
   },
@@ -2297,25 +2393,49 @@
         "word": "pay a premium",
         "partOfSpeech": "idiom",
         "enDefinition": "To pay more than the usual price.",
-        "ptDefinition": "Pagar mais do que o preço usual."
+        "ptDefinition": "Pagar mais do que o preço usual.",
+        "examples": [
+          {
+            "enExample": "Customers pay a premium for organic food.",
+            "ptExample": "Os clientes pagam mais caro por comida orgânica."
+          }
+        ]
       },
       {
         "word": "pinch pennies",
         "partOfSpeech": "idiom",
         "enDefinition": "To be very careful about spending money.",
-        "ptDefinition": "Ser muito cuidadoso ao gastar dinheiro."
+        "ptDefinition": "Ser muito cuidadoso ao gastar dinheiro.",
+        "examples": [
+          {
+            "enExample": "We’re pinching pennies until sales improve.",
+            "ptExample": "Estamos economizando cada centavo até as vendas melhorarem."
+          }
+        ]
       },
       {
         "word": "plow money into",
         "partOfSpeech": "idiom",
         "enDefinition": "To invest a lot of money in something.",
-        "ptDefinition": "Investir muito dinheiro em algo."
+        "ptDefinition": "Investir muito dinheiro em algo.",
+        "examples": [
+          {
+            "enExample": "They plowed money into a new factory.",
+            "ptExample": "Eles investiram muito dinheiro em uma nova fábrica."
+          }
+        ]
       },
       {
         "word": "put your heads together",
         "partOfSpeech": "idiom",
         "enDefinition": "To work together to solve a problem or create an idea.",
-        "ptDefinition": "Trabalhar juntos para resolver um problema ou criar uma ideia."
+        "ptDefinition": "Trabalhar juntos para resolver um problema ou criar uma ideia.",
+        "examples": [
+          {
+            "enExample": "Let’s put our heads together and find a solution.",
+            "ptExample": "Vamos pensar juntos e encontrar uma solução."
+          }
+        ]
       }
     ]
   },
@@ -2325,55 +2445,109 @@
         "word": "pain in the neck",
         "enDefinition": "An annoyance.",
         "partOfSpeech": "noun",
-        "ptDefinition": "chato; incômodo; dor de cabeça"
+        "ptDefinition": "chato; incômodo; dor de cabeça",
+        "examples": [
+          {
+            "enExample": "This paperwork is a real pain in the neck.",
+            "ptExample": "Esta papelada é um verdadeiro incômodo."
+          }
+        ]
       },
       {
         "word": "pay someone back",
         "enDefinition": "To repay a loan or debt.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "pagar alguém de volta; reembolsar"
+        "ptDefinition": "pagar alguém de volta; reembolsar",
+        "examples": [
+          {
+            "enExample": "I’ll pay you back on Friday.",
+            "ptExample": "Vou te pagar de volta na sexta-feira."
+          }
+        ]
       },
       {
         "word": "pay someone a compliment",
         "enDefinition": "To give someone a compliment; to offer someone an admiring comment.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "elogiar alguém"
+        "ptDefinition": "elogiar alguém",
+        "examples": [
+          {
+            "enExample": "He paid her a compliment on her presentation.",
+            "ptExample": "Ele elogiou a apresentação dela."
+          }
+        ]
       },
       {
         "word": "plug away",
         "enDefinition": "To proceed with a boring or routine task; to keep trying.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "continuar tentando; trabalhar com persistência"
+        "ptDefinition": "continuar tentando; trabalhar com persistência",
+        "examples": [
+          {
+            "enExample": "She kept plugging away at the report all night.",
+            "ptExample": "Ela continuou trabalhando no relatório a noite toda."
+          }
+        ]
       },
       {
         "word": "pick up",
         "enDefinition": "To acquire or learn something; also, to increase or improve, as with sales or orders.",
         "ptDefinition": "pegar; adquirir; aprender informalmente. Para vendas ou pedidos, aumentar ou melhorar",
-        "partOfSpeech": "phrasal verb"
+        "partOfSpeech": "phrasal verb",
+        "examples": [
+          {
+            "enExample": "Sales picked up after the ad campaign.",
+            "ptExample": "As vendas melhoraram depois da campanha publicitária."
+          }
+        ]
       },
       {
         "word": "pull an all-nighter",
         "enDefinition": "To stay up all night to do work.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "passar a noite em claro estudando ou trabalhando"
+        "ptDefinition": "passar a noite em claro estudando ou trabalhando",
+        "examples": [
+          {
+            "enExample": "I had to pull an all-nighter to finish the proposal.",
+            "ptExample": "Tive que passar a noite em claro para terminar a proposta."
+          }
+        ]
       },
       {
         "word": "piece of cake",
         "enDefinition": "Very easy.",
         "partOfSpeech": "noun",
-        "ptDefinition": "moleza; muito fácil"
+        "ptDefinition": "moleza; muito fácil",
+        "examples": [
+          {
+            "enExample": "The exam was a piece of cake.",
+            "ptExample": "A prova foi moleza."
+          }
+        ]
       },
       {
         "word": "put the blame on someone",
         "enDefinition": "To name somebody else as responsible for a misdeed or misfortune.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "culpar alguém"
+        "ptDefinition": "culpar alguém",
+        "examples": [
+          {
+            "enExample": "Don’t put the blame on the new intern.",
+            "ptExample": "Não coloque a culpa no novo estagiário."
+          }
+        ]
       },
       {
         "word": "pig out",
         "enDefinition": "To eat greedily; to stuff oneself.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "comer demais; empanturrar-se"
+        "ptDefinition": "comer demais; empanturrar-se",
+        "examples": [
+          {
+            "enExample": "We pigged out on pizza after the game.",
+            "ptExample": "Nós nos empanturramos de pizza depois do jogo."
+          }
+        ]
       }
     ]
   },
@@ -2489,6 +2663,4842 @@
             "alt": "Iron filings gather around opposite magnetic poles."
           }
         ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "pace",
+        "phonetics": "/peɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the speed at which someone or something moves, happens or develops",
+        "ptDefinition": "ritmo; velocidade",
+        "examples": [
+          {
+            "enExample": "She walked at a fast pace to catch the bus.",
+            "ptExample": "Ela andou em ritmo rápido para pegar o ônibus."
+          },
+          {
+            "enExample": "The pace of life here is much slower than in the city.",
+            "ptExample": "O ritmo de vida aqui é muito mais lento do que na cidade."
+          }
+        ],
+        "synonyms": ["speed", "rate", "tempo"],
+        "seeAlso": ["speed"]
+      },
+      {
+        "word": "pack",
+        "phonetics": "/pæk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put things into a bag or box so you can carry or send them",
+        "ptDefinition": "arrumar; empacotar",
+        "examples": [
+          {
+            "enExample": "I need to pack my suitcase before the flight tonight.",
+            "ptExample": "Preciso arrumar minha mala antes do voo hoje à noite."
+          }
+        ],
+        "synonyms": ["fill", "load", "wrap"],
+        "seeAlso": ["package", "packaging"]
+      },
+      {
+        "word": "package",
+        "phonetics": "/ˈpæk.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something wrapped in paper or plastic and sold or sent together",
+        "ptDefinition": "pacote; encomenda",
+        "examples": [
+          {
+            "enExample": "A package arrived for you while you were at work.",
+            "ptExample": "Chegou um pacote para você enquanto estava no trabalho."
+          }
+        ],
+        "synonyms": ["parcel", "packet"],
+        "seeAlso": ["pack", "packaging"]
+      },
+      {
+        "word": "packaging",
+        "phonetics": "/ˈpæk.ɪ.dʒɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the paper, plastic or boxes used to protect products for sale",
+        "ptDefinition": "embalagem",
+        "examples": [
+          {
+            "enExample": "The shop uses less packaging to reduce plastic waste.",
+            "ptExample": "A loja usa menos embalagem para reduzir o lixo plástico."
+          }
+        ],
+        "synonyms": ["wrapping", "packing"],
+        "seeAlso": ["package"]
+      },
+      {
+        "word": "packet",
+        "phonetics": "/ˈpæk.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small paper or plastic container that holds a small amount of food",
+        "ptDefinition": "pacote; saquinho",
+        "examples": [
+          {
+            "enExample": "He opened a packet of biscuits during the break.",
+            "ptExample": "Ele abriu um pacote de biscoitos durante o intervalo."
+          }
+        ],
+        "synonyms": ["pack", "sachet"]
+      },
+      {
+        "word": "pack up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to put your things in bags and get ready to leave a place",
+        "ptDefinition": "arrumar as coisas; fazer as malas",
+        "examples": [
+          {
+            "enExample": "We packed up the tent and drove home on Sunday.",
+            "ptExample": "Guardamos a barraca e voltamos para casa de carro no domingo."
+          }
+        ],
+        "synonyms": ["pack", "gather up"]
+      },
+      {
+        "word": "page",
+        "phonetics": "/peɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one side of a sheet of paper in a book or document",
+        "ptDefinition": "página",
+        "examples": [
+          {
+            "enExample": "She wrote her phone number on the last page.",
+            "ptExample": "Ela escreveu o número de telefone na última página."
+          }
+        ],
+        "synonyms": ["sheet", "leaf", "side"]
+      },
+      {
+        "word": "pain",
+        "phonetics": "/peɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an unpleasant feeling in your body caused by injury or illness",
+        "ptDefinition": "dor",
+        "examples": [
+          {
+            "enExample": "He felt a sharp pain in his knee after the run.",
+            "ptExample": "Ele sentiu uma dor aguda no joelho depois da corrida."
+          }
+        ],
+        "synonyms": ["ache", "hurt", "soreness"],
+        "seeAlso": ["painful"]
+      },
+      {
+        "word": "painful",
+        "phonetics": "/ˈpeɪn.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing physical or emotional pain",
+        "ptDefinition": "doloroso",
+        "examples": [
+          {
+            "enExample": "The injection was quick but quite painful.",
+            "ptExample": "A injeção foi rápida, mas bastante dolorosa."
+          }
+        ],
+        "synonyms": ["sore", "aching", "hurtful"],
+        "antonyms": ["painless"],
+        "seeAlso": ["pain"]
+      },
+      {
+        "word": "paint",
+        "phonetics": "/peɪnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put colour on something, or to make a picture with colours",
+        "ptDefinition": "pintar",
+        "examples": [
+          {
+            "enExample": "We painted the kitchen a light yellow last weekend.",
+            "ptExample": "Pintamos a cozinha de amarelo-claro no fim de semana passado."
+          },
+          {
+            "enExample": "My sister paints small pictures of the beach.",
+            "ptExample": "Minha irmã pinta quadros pequenos da praia."
+          }
+        ],
+        "synonyms": ["colour", "decorate", "coat"],
+        "seeAlso": ["painter"]
+      },
+      {
+        "word": "painter",
+        "phonetics": "/ˈpeɪn.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who paints pictures or paints buildings",
+        "ptDefinition": "pintor",
+        "examples": [
+          {
+            "enExample": "A local painter sold three of her landscapes at the fair.",
+            "ptExample": "Uma pintora local vendeu três de suas paisagens na feira."
+          }
+        ],
+        "synonyms": ["artist", "decorator"],
+        "seeAlso": ["paint"]
+      },
+      {
+        "word": "pair",
+        "phonetics": "/per/",
+        "partOfSpeech": "noun",
+        "enDefinition": "two things of the same type that are used together",
+        "ptDefinition": "par",
+        "examples": [
+          {
+            "enExample": "I bought a new pair of shoes for the wedding.",
+            "ptExample": "Comprei um par de sapatos novo para o casamento."
+          }
+        ],
+        "synonyms": ["couple", "duo"],
+        "notes": [
+          {
+            "enNote": "Use “a pair of” for things in twos: “a pair of glasses”, “a pair of socks”.",
+            "ptNote": "Use “a pair of” para coisas em pares: “a pair of glasses”, “a pair of socks”."
+          }
+        ]
+      },
+      {
+        "word": "palace",
+        "phonetics": "/ˈpæl.ɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large house where a king or queen lives",
+        "ptDefinition": "palácio",
+        "examples": [
+          {
+            "enExample": "Tourists wait in line to visit the old royal palace.",
+            "ptExample": "Turistas esperam na fila para visitar o antigo palácio real."
+          }
+        ],
+        "synonyms": ["castle", "mansion"]
+      },
+      {
+        "word": "pale",
+        "phonetics": "/peɪl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "light in colour, or having a face that looks white and ill",
+        "ptDefinition": "pálido; claro",
+        "examples": [
+          {
+            "enExample": "She looked pale and tired after the long journey.",
+            "ptExample": "Ela parecia pálida e cansada depois da longa viagem."
+          }
+        ],
+        "synonyms": ["light", "faint", "white"],
+        "antonyms": ["dark", "deep"]
+      },
+      {
+        "word": "pan",
+        "phonetics": "/pæn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal container with a handle, used for cooking food",
+        "ptDefinition": "panela; frigideira",
+        "examples": [
+          {
+            "enExample": "Heat some oil in a large pan before adding the onions.",
+            "ptExample": "Aqueça um pouco de óleo em uma panela grande antes de acrescentar a cebola."
+          }
+        ],
+        "synonyms": ["pot", "skillet"]
+      },
+      {
+        "word": "panel",
+        "phonetics": "/ˈpæn.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat board on a wall or door, or a group of experts",
+        "ptDefinition": "painel; grupo de especialistas",
+        "examples": [
+          {
+            "enExample": "A panel of teachers chose the winner of the contest.",
+            "ptExample": "Um painel de professores escolheu o vencedor do concurso."
+          }
+        ],
+        "synonyms": ["board", "committee"]
+      },
+      {
+        "word": "pants",
+        "phonetics": "/pænts/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing that covers your legs and hips",
+        "ptDefinition": "calça",
+        "examples": [
+          {
+            "enExample": "He wore black pants and a white shirt to the party.",
+            "ptExample": "Ele usou calça preta e camisa branca na festa."
+          }
+        ],
+        "synonyms": ["trousers", "slacks"],
+        "notes": [
+          {
+            "enNote": "In American English “pants” are trousers; in British English “pants” means underwear.",
+            "ptNote": "No inglês americano “pants” é calça; no inglês britânico “pants” significa cueca."
+          }
+        ]
+      },
+      {
+        "word": "paper",
+        "phonetics": "/ˈpeɪ.pɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "thin material used for writing, printing or wrapping",
+        "ptDefinition": "papel",
+        "examples": [
+          {
+            "enExample": "Could you give me some paper to write this down?",
+            "ptExample": "Você poderia me dar um pouco de papel para anotar isso?"
+          }
+        ],
+        "synonyms": ["sheet", "document"],
+        "notes": [
+          {
+            "enNote": "“Paper” is uncountable as a material: say “a piece of paper”, not “a paper”.",
+            "ptNote": "“Paper” é incontável como material: diga “a piece of paper”, não “a paper”."
+          }
+        ]
+      },
+      {
+        "word": "parallel",
+        "phonetics": "/ˈper.ə.lel/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "always the same distance apart, like the two sides of a road",
+        "ptDefinition": "paralelo",
+        "examples": [
+          {
+            "enExample": "The two streets run parallel to each other.",
+            "ptExample": "As duas ruas correm paralelas uma à outra."
+          }
+        ],
+        "synonyms": ["aligned", "side by side"]
+      },
+      {
+        "word": "parent",
+        "phonetics": "/ˈper.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mother or father of a child",
+        "ptDefinition": "pai ou mãe; responsável",
+        "examples": [
+          {
+            "enExample": "Every parent received a letter about the school trip.",
+            "ptExample": "Todos os pais receberam uma carta sobre a excursão da escola."
+          }
+        ],
+        "synonyms": ["mother", "father", "guardian"]
+      },
+      {
+        "word": "park",
+        "phonetics": "/pɑːrk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an open public area with grass and trees where people relax",
+        "ptDefinition": "parque",
+        "examples": [
+          {
+            "enExample": "We had a picnic in the park on Sunday afternoon.",
+            "ptExample": "Fizemos um piquenique no parque no domingo à tarde."
+          }
+        ],
+        "synonyms": ["garden", "green"]
+      },
+      {
+        "word": "parliament",
+        "phonetics": "/ˈpɑːr.lə.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the group of people who make the laws of a country",
+        "ptDefinition": "parlamento",
+        "examples": [
+          {
+            "enExample": "The new law was debated in parliament for months.",
+            "ptExample": "A nova lei foi debatida no parlamento por meses."
+          }
+        ],
+        "synonyms": ["legislature", "congress"]
+      },
+      {
+        "word": "part",
+        "phonetics": "/pɑːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the pieces or areas that something is made of",
+        "ptDefinition": "parte",
+        "examples": [
+          {
+            "enExample": "This is the oldest part of the city.",
+            "ptExample": "Esta é a parte mais antiga da cidade."
+          }
+        ],
+        "synonyms": ["piece", "section", "portion"],
+        "antonyms": ["whole"],
+        "seeAlso": ["partly"]
+      },
+      {
+        "word": "particular",
+        "phonetics": "/pɚˈtɪk.jə.lɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "used to talk about one specific person or thing, not any other",
+        "ptDefinition": "específico; determinado",
+        "examples": [
+          {
+            "enExample": "Is there a particular book you want for your birthday?",
+            "ptExample": "Tem algum livro específico que você quer de aniversário?"
+          }
+        ],
+        "synonyms": ["specific", "certain", "special"]
+      },
+      {
+        "word": "particularly",
+        "phonetics": "/pɚˈtɪk.jə.lɚ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "more than usual, or especially",
+        "ptDefinition": "particularmente; especialmente",
+        "examples": [
+          {
+            "enExample": "The traffic was particularly bad this morning.",
+            "ptExample": "O trânsito estava particularmente ruim hoje de manhã."
+          }
+        ],
+        "synonyms": ["especially", "specially", "notably"]
+      },
+      {
+        "word": "partly",
+        "phonetics": "/ˈpɑːrt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "to some degree, but not completely",
+        "ptDefinition": "em parte",
+        "examples": [
+          {
+            "enExample": "The road was partly closed because of the accident.",
+            "ptExample": "A estrada ficou parcialmente fechada por causa do acidente."
+          }
+        ],
+        "synonyms": ["partially", "somewhat"],
+        "antonyms": ["completely", "fully"]
+      },
+      {
+        "word": "partner",
+        "phonetics": "/ˈpɑːrt.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person you live with or work with in a business",
+        "ptDefinition": "parceiro; sócio",
+        "examples": [
+          {
+            "enExample": "She started the company with a partner from university.",
+            "ptExample": "Ela abriu a empresa com um sócio da universidade."
+          }
+        ],
+        "synonyms": ["colleague", "associate", "companion"],
+        "seeAlso": ["partnership"]
+      },
+      {
+        "word": "partnership",
+        "phonetics": "/ˈpɑːrt.nɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a business owned by two or more people, or working together",
+        "ptDefinition": "parceria; sociedade",
+        "examples": [
+          {
+            "enExample": "The two schools formed a partnership to share teachers.",
+            "ptExample": "As duas escolas firmaram uma parceria para compartilhar professores."
+          }
+        ],
+        "synonyms": ["cooperation", "alliance"],
+        "seeAlso": ["partner"]
+      },
+      {
+        "word": "party",
+        "phonetics": "/ˈpɑːr.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a social event where people eat, drink and enjoy themselves",
+        "ptDefinition": "festa",
+        "examples": [
+          {
+            "enExample": "We are having a party for my daughter’s birthday.",
+            "ptExample": "Vamos fazer uma festa para o aniversário da minha filha."
+          }
+        ],
+        "synonyms": ["celebration", "gathering"]
+      },
+      {
+        "word": "pass",
+        "phonetics": "/pæs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go past something, or to give something to another person",
+        "ptDefinition": "passar",
+        "examples": [
+          {
+            "enExample": "The bus passes our house every twenty minutes.",
+            "ptExample": "O ônibus passa na nossa casa a cada vinte minutos."
+          },
+          {
+            "enExample": "Could you pass me the salt, please?",
+            "ptExample": "Você poderia me passar o sal, por favor?"
+          }
+        ],
+        "synonyms": ["go by", "hand", "overtake"]
+      },
+      {
+        "word": "passage",
+        "phonetics": "/ˈpæs.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short part of a book, or a narrow way through a building",
+        "ptDefinition": "passagem; trecho",
+        "examples": [
+          {
+            "enExample": "Read the passage and answer the three questions below.",
+            "ptExample": "Leia o trecho e responda às três perguntas abaixo."
+          }
+        ],
+        "synonyms": ["extract", "corridor"],
+        "seeAlso": ["pass"]
+      },
+      {
+        "word": "pass away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to die, used as a polite way to say it",
+        "ptDefinition": "falecer",
+        "examples": [
+          {
+            "enExample": "Her grandfather passed away peacefully at the age of ninety.",
+            "ptExample": "O avô dela faleceu em paz aos noventa anos."
+          }
+        ],
+        "synonyms": ["die", "pass on"],
+        "seeAlso": ["pass on"]
+      },
+      {
+        "word": "pass by",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to go past a person or place without stopping",
+        "ptDefinition": "passar por",
+        "examples": [
+          {
+            "enExample": "A parade passed by our window this afternoon.",
+            "ptExample": "Um desfile passou pela nossa janela hoje à tarde."
+          }
+        ],
+        "synonyms": ["go past", "walk past"]
+      },
+      {
+        "word": "passenger",
+        "phonetics": "/ˈpæs.ən.dʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person travelling in a car, bus, train or plane",
+        "ptDefinition": "passageiro",
+        "examples": [
+          {
+            "enExample": "All passengers must wear a seat belt during the trip.",
+            "ptExample": "Todos os passageiros devem usar cinto de segurança durante a viagem."
+          }
+        ],
+        "synonyms": ["traveller", "rider"]
+      },
+      {
+        "word": "passing",
+        "phonetics": "/ˈpæs.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting only a short time, or happening while you go past",
+        "ptDefinition": "passageiro; breve",
+        "examples": [
+          {
+            "enExample": "She had a passing interest in chess but soon stopped.",
+            "ptExample": "Ela teve um interesse passageiro por xadrez, mas logo parou."
+          }
+        ],
+        "synonyms": ["brief", "temporary", "short-lived"],
+        "antonyms": ["lasting", "permanent"]
+      },
+      {
+        "word": "pass on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to give something to another person, or to die",
+        "ptDefinition": "transmitir; repassar",
+        "examples": [
+          {
+            "enExample": "Please pass on my thanks to your parents.",
+            "ptExample": "Por favor, transmita meus agradecimentos aos seus pais."
+          }
+        ],
+        "synonyms": ["hand on", "pass"]
+      },
+      {
+        "word": "pass out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become unconscious for a short time",
+        "ptDefinition": "desmaiar",
+        "examples": [
+          {
+            "enExample": "He felt dizzy and nearly passed out in the heat.",
+            "ptExample": "Ele sentiu tontura e quase desmaiou no calor."
+          }
+        ],
+        "synonyms": ["faint", "collapse"]
+      },
+      {
+        "word": "passport",
+        "phonetics": "/ˈpæs.pɔːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document that lets you travel to other countries",
+        "ptDefinition": "passaporte",
+        "examples": [
+          {
+            "enExample": "Check that your passport is still valid before booking.",
+            "ptExample": "Verifique se seu passaporte ainda é válido antes de reservar."
+          }
+        ],
+        "synonyms": ["travel document", "document"]
+      },
+      {
+        "word": "pass round",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to give something to each person in a group",
+        "ptDefinition": "passar de mão em mão",
+        "examples": [
+          {
+            "enExample": "She passed round a box of chocolates during the meeting.",
+            "ptExample": "Ela passou uma caixa de chocolates para todos durante a reunião."
+          }
+        ],
+        "synonyms": ["hand round", "share"]
+      },
+      {
+        "word": "pass through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to travel across or through a place on your way somewhere",
+        "ptDefinition": "passar por; atravessar",
+        "examples": [
+          {
+            "enExample": "We passed through three small towns on the way to the coast.",
+            "ptExample": "Passamos por três cidades pequenas no caminho para o litoral."
+          }
+        ],
+        "synonyms": ["cross", "go through"]
+      },
+      {
+        "word": "past",
+        "phonetics": "/pæst/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "further than a place, or later than a time",
+        "ptDefinition": "além de; depois de",
+        "examples": [
+          {
+            "enExample": "The shop is just past the bank on your left.",
+            "ptExample": "A loja fica logo depois do banco, à sua esquerda."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Past” is a preposition or adjective; “passed” is the past form of the verb “pass”.",
+            "ptNote": "“Past” é preposição ou adjetivo; “passed” é o passado do verbo “pass”."
+          }
+        ]
+      },
+      {
+        "word": "path",
+        "phonetics": "/pæθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a narrow way for walking, often through a field or garden",
+        "ptDefinition": "caminho; trilha",
+        "examples": [
+          {
+            "enExample": "Follow the path through the trees to reach the lake.",
+            "ptExample": "Siga a trilha entre as árvores para chegar ao lago."
+          }
+        ],
+        "synonyms": ["track", "trail", "way"]
+      },
+      {
+        "word": "patience",
+        "phonetics": "/ˈpeɪ.ʃəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to wait calmly without getting angry",
+        "ptDefinition": "paciência",
+        "examples": [
+          {
+            "enExample": "Learning a language takes patience and daily practice.",
+            "ptExample": "Aprender um idioma exige paciência e prática diária."
+          }
+        ],
+        "synonyms": ["calm", "tolerance"],
+        "seeAlso": ["patient"],
+        "notes": [
+          {
+            "enNote": "Don’t confuse “patience” (calm waiting) with “patients” (people in hospital).",
+            "ptNote": "Não confunda “patience” (paciência) com “patients” (pacientes)."
+          }
+        ]
+      },
+      {
+        "word": "patient",
+        "phonetics": "/ˈpeɪ.ʃənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is receiving medical treatment",
+        "ptDefinition": "paciente",
+        "examples": [
+          {
+            "enExample": "The doctor saw six patients before lunch.",
+            "ptExample": "O médico atendeu seis pacientes antes do almoço."
+          }
+        ],
+        "synonyms": ["sick person", "client"],
+        "seeAlso": ["patience"]
+      },
+      {
+        "word": "pattern",
+        "phonetics": "/ˈpæt.ɚn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a repeated design, or a regular way that something happens",
+        "ptDefinition": "padrão; estampa",
+        "examples": [
+          {
+            "enExample": "The curtains have a pattern of small blue flowers.",
+            "ptExample": "As cortinas têm um padrão de flores azuis pequenas."
+          }
+        ],
+        "synonyms": ["design", "model", "routine"]
+      },
+      {
+        "word": "pause",
+        "phonetics": "/pɑːz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop speaking or doing something for a short time",
+        "ptDefinition": "pausar; fazer uma pausa",
+        "examples": [
+          {
+            "enExample": "She paused for a moment before answering the question.",
+            "ptExample": "Ela fez uma pausa por um momento antes de responder à pergunta."
+          }
+        ],
+        "synonyms": ["stop", "hesitate", "break"]
+      },
+      {
+        "word": "pay",
+        "phonetics": "/peɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give money for something you buy or for work done",
+        "ptDefinition": "pagar",
+        "examples": [
+          {
+            "enExample": "We paid for the tickets by card at the door.",
+            "ptExample": "Pagamos os ingressos com cartão na porta."
+          }
+        ],
+        "synonyms": ["settle", "spend"],
+        "seeAlso": ["payment"]
+      },
+      {
+        "word": "pay back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return money that you borrowed from someone",
+        "ptDefinition": "devolver; pagar de volta",
+        "examples": [
+          {
+            "enExample": "I will pay you back the twenty reais next week.",
+            "ptExample": "Vou te devolver os vinte reais na semana que vem."
+          }
+        ],
+        "synonyms": ["repay", "return"]
+      },
+      {
+        "word": "payment",
+        "phonetics": "/ˈpeɪ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money that you pay, or the act of paying",
+        "ptDefinition": "pagamento",
+        "examples": [
+          {
+            "enExample": "The first payment is due at the end of the month.",
+            "ptExample": "O primeiro pagamento vence no fim do mês."
+          }
+        ],
+        "synonyms": ["fee", "installment"],
+        "seeAlso": ["pay"]
+      },
+      {
+        "word": "pay out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to give a large amount of money for something",
+        "ptDefinition": "desembolsar; pagar",
+        "examples": [
+          {
+            "enExample": "The company paid out thousands in compensation.",
+            "ptExample": "A empresa desembolsou milhares em indenização."
+          }
+        ],
+        "synonyms": ["spend", "pay"]
+      },
+      {
+        "word": "pay up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to pay all the money you owe, often unwillingly",
+        "ptDefinition": "quitar; pagar o que deve",
+        "examples": [
+          {
+            "enExample": "He finally paid up after three reminders from the bank.",
+            "ptExample": "Ele finalmente quitou depois de três lembretes do banco."
+          }
+        ],
+        "synonyms": ["settle", "pay"]
+      },
+      {
+        "word": "peace",
+        "phonetics": "/piːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a time without war, or a calm feeling without worry",
+        "ptDefinition": "paz",
+        "examples": [
+          {
+            "enExample": "The two countries have lived in peace for fifty years.",
+            "ptExample": "Os dois países vivem em paz há cinquenta anos."
+          }
+        ],
+        "synonyms": ["calm", "quiet", "harmony"],
+        "antonyms": ["war", "conflict"]
+      },
+      {
+        "word": "peak",
+        "phonetics": "/piːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the top of a mountain, or the highest point of something",
+        "ptDefinition": "pico; auge",
+        "examples": [
+          {
+            "enExample": "We reached the peak after six hours of walking.",
+            "ptExample": "Chegamos ao pico depois de seis horas de caminhada."
+          }
+        ],
+        "synonyms": ["top", "summit", "height"],
+        "antonyms": ["bottom", "base"]
+      },
+      {
+        "word": "pen",
+        "phonetics": "/pen/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small tool that you use for writing with ink",
+        "ptDefinition": "caneta",
+        "examples": [
+          {
+            "enExample": "Sign your name at the bottom with a blue pen.",
+            "ptExample": "Assine seu nome no final com uma caneta azul."
+          }
+        ],
+        "synonyms": ["ballpoint", "marker"]
+      },
+      {
+        "word": "pencil",
+        "phonetics": "/ˈpen.səl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin wooden tool with grey material inside for writing",
+        "ptDefinition": "lápis",
+        "examples": [
+          {
+            "enExample": "Draw the map in pencil so you can correct mistakes.",
+            "ptExample": "Desenhe o mapa a lápis para poder corrigir os erros."
+          }
+        ]
+      },
+      {
+        "word": "penny",
+        "phonetics": "/ˈpen.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small coin used in Britain, or a cent in the US",
+        "ptDefinition": "moeda de um centavo",
+        "examples": [
+          {
+            "enExample": "He found an old penny under the sofa.",
+            "ptExample": "Ele encontrou uma moeda antiga de um centavo embaixo do sofá."
+          }
+        ],
+        "synonyms": ["coin", "cent"]
+      },
+      {
+        "word": "pension",
+        "phonetics": "/ˈpen.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid regularly to someone who has stopped working",
+        "ptDefinition": "aposentadoria; pensão",
+        "examples": [
+          {
+            "enExample": "My grandmother lives on a small pension from the government.",
+            "ptExample": "Minha avó vive com uma aposentadoria pequena do governo."
+          }
+        ],
+        "synonyms": ["benefit", "allowance"]
+      },
+      {
+        "word": "people",
+        "phonetics": "/ˈpiː.pəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "more than one person, or human beings in general",
+        "ptDefinition": "pessoas; gente",
+        "examples": [
+          {
+            "enExample": "Many people prefer to work from home these days.",
+            "ptExample": "Muitas pessoas preferem trabalhar em casa hoje em dia."
+          }
+        ],
+        "synonyms": ["persons", "folk"],
+        "seeAlso": ["person"],
+        "notes": [
+          {
+            "enNote": "“People” is already plural: say “three people”, not “three peoples”.",
+            "ptNote": "“People” já é plural: diga “three people”, não “three peoples”."
+          }
+        ]
+      },
+      {
+        "word": "pepper",
+        "phonetics": "/ˈpep.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hot or sweet vegetable, or a spice used to flavour food",
+        "ptDefinition": "pimenta; pimentão",
+        "examples": [
+          {
+            "enExample": "Add a little salt and pepper to the soup.",
+            "ptExample": "Acrescente um pouco de sal e pimenta à sopa."
+          }
+        ],
+        "synonyms": ["spice", "seasoning"],
+        "notes": [
+          {
+            "enNote": "In Brazil, “pepper” can be “pimenta” (the spice) or “pimentão” (the vegetable).",
+            "ptNote": "No Brasil, “pepper” pode ser “pimenta” (o tempero) ou “pimentão” (o legume)."
+          }
+        ]
+      },
+      {
+        "word": "per",
+        "phonetics": "/pɚ/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "for each person or thing",
+        "ptDefinition": "por",
+        "examples": [
+          {
+            "enExample": "The room costs eighty reais per night.",
+            "ptExample": "O quarto custa oitenta reais por noite."
+          }
+        ],
+        "seeAlso": ["each"]
+      },
+      {
+        "word": "per cent",
+        "partOfSpeech": "phrase",
+        "enDefinition": "in each hundred, used to show an amount out of a hundred",
+        "ptDefinition": "por cento",
+        "examples": [
+          {
+            "enExample": "Prices rose by three per cent last month.",
+            "ptExample": "Os preços subiram três por cento no mês passado."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "British English writes “per cent”; American English writes “percent” as one word.",
+            "ptNote": "O inglês britânico escreve “per cent”; o americano escreve “percent” junto."
+          }
+        ]
+      },
+      {
+        "word": "perfect",
+        "phonetics": "/ˈpɚ.fɪkt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "as good as it is possible to be, with no mistakes",
+        "ptDefinition": "perfeito",
+        "examples": [
+          {
+            "enExample": "The weather was perfect for a walk along the beach.",
+            "ptExample": "O tempo estava perfeito para uma caminhada na praia."
+          }
+        ],
+        "synonyms": ["ideal", "flawless", "excellent"],
+        "antonyms": ["imperfect", "bad"]
+      },
+      {
+        "word": "perfectly",
+        "phonetics": "/ˈpɚ.fɪkt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely, or in a way that has no mistakes",
+        "ptDefinition": "perfeitamente",
+        "examples": [
+          {
+            "enExample": "The dress fits perfectly, so I will buy it.",
+            "ptExample": "O vestido serve perfeitamente, então vou comprá-lo."
+          }
+        ],
+        "synonyms": ["completely", "exactly", "flawlessly"]
+      },
+      {
+        "word": "perform",
+        "phonetics": "/pɚˈfɔːrm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do something in front of people, like singing or acting",
+        "ptDefinition": "apresentar-se; executar",
+        "examples": [
+          {
+            "enExample": "The band will perform at the festival on Saturday.",
+            "ptExample": "A banda vai se apresentar no festival no sábado."
+          }
+        ],
+        "synonyms": ["act", "play", "carry out"],
+        "seeAlso": ["performance", "performer"]
+      },
+      {
+        "word": "performance",
+        "phonetics": "/pɚˈfɔːr.məns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an occasion when someone performs, or how well someone does something",
+        "ptDefinition": "apresentação; desempenho",
+        "examples": [
+          {
+            "enExample": "Her performance in the school play surprised everyone.",
+            "ptExample": "A atuação dela na peça da escola surpreendeu todos."
+          }
+        ],
+        "synonyms": ["show", "act", "display"],
+        "seeAlso": ["perform", "performer"]
+      },
+      {
+        "word": "performer",
+        "phonetics": "/pɚˈfɔːr.mɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who sings, dances or acts for an audience",
+        "ptDefinition": "artista; intérprete",
+        "examples": [
+          {
+            "enExample": "The young performer received loud applause from the crowd.",
+            "ptExample": "O jovem artista recebeu aplausos calorosos da plateia."
+          }
+        ],
+        "synonyms": ["artist", "actor", "musician"],
+        "seeAlso": ["perform"]
+      },
+      {
+        "word": "period",
+        "phonetics": "/ˈpɪr.i.əd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a length of time, or the punctuation mark at the end of a sentence",
+        "ptDefinition": "período; ponto final",
+        "examples": [
+          {
+            "enExample": "We stayed in Lisbon for a short period last summer.",
+            "ptExample": "Ficamos em Lisboa por um curto período no verão passado."
+          }
+        ],
+        "synonyms": ["time", "span", "stage"],
+        "notes": [
+          {
+            "enNote": "In British English the punctuation mark is usually called a “full stop”.",
+            "ptNote": "No inglês britânico, o sinal gráfico geralmente se chama “full stop”."
+          }
+        ]
+      },
+      {
+        "word": "permanent",
+        "phonetics": "/ˈpɚ.mə.nənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting for a long time or for ever, and not temporary",
+        "ptDefinition": "permanente",
+        "examples": [
+          {
+            "enExample": "She is looking for a permanent job in the city.",
+            "ptExample": "Ela está procurando um emprego permanente na cidade."
+          }
+        ],
+        "synonyms": ["lasting", "long-term", "fixed"],
+        "antonyms": ["temporary", "short-term"]
+      },
+      {
+        "word": "permanently",
+        "phonetics": "/ˈpɚ.mə.nənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "for ever, or for a very long time",
+        "ptDefinition": "permanentemente; definitivamente",
+        "examples": [
+          {
+            "enExample": "They moved to Canada permanently in 2020.",
+            "ptExample": "Eles se mudaram para o Canadá definitivamente em 2020."
+          }
+        ],
+        "synonyms": ["for ever", "always"],
+        "antonyms": ["temporarily"]
+      },
+      {
+        "word": "permission",
+        "phonetics": "/pɚˈmɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "when someone allows you to do something",
+        "ptDefinition": "permissão",
+        "examples": [
+          {
+            "enExample": "You need permission from your parents to join the trip.",
+            "ptExample": "Você precisa de permissão dos seus pais para participar da viagem."
+          }
+        ],
+        "synonyms": ["authorization", "consent", "approval"],
+        "seeAlso": ["permit"],
+        "notes": [
+          {
+            "enNote": "Say “permission to do something”, not “permission for do”.",
+            "ptNote": "Diga “permission to do something”, não “permission for do”."
+          }
+        ]
+      },
+      {
+        "word": "permit",
+        "phonetics": "/pɚˈmɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to officially allow someone to do something",
+        "ptDefinition": "permitir; autorizar",
+        "examples": [
+          {
+            "enExample": "The museum does not permit visitors to take photos.",
+            "ptExample": "O museu não permite que visitantes tirem fotos."
+          }
+        ],
+        "synonyms": ["allow", "let", "authorize"],
+        "antonyms": ["forbid", "ban"],
+        "seeAlso": ["permission"],
+        "notes": [
+          {
+            "enNote": "The verb is stressed at the end (/pɚˈmɪt/); the noun is stressed first (/ˈpɚ.mɪt/).",
+            "ptNote": "O verbo tem acento no fim (/pɚˈmɪt/); o substantivo tem acento no início (/ˈpɚ.mɪt/)."
+          }
+        ]
+      },
+      {
+        "word": "person",
+        "phonetics": "/ˈpɚ.sən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a man, woman or child; a human being",
+        "ptDefinition": "pessoa",
+        "examples": [
+          {
+            "enExample": "Only one person was waiting at the bus stop.",
+            "ptExample": "Apenas uma pessoa esperava no ponto de ônibus."
+          }
+        ],
+        "synonyms": ["individual", "human"],
+        "seeAlso": ["people"],
+        "notes": [
+          {
+            "enNote": "The plural of “person” is usually “people”, not “persons”.",
+            "ptNote": "O plural de “person” geralmente é “people”, não “persons”."
+          }
+        ]
+      },
+      {
+        "word": "personal",
+        "phonetics": "/ˈpɚ.sən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "belonging to one person, or about private things",
+        "ptDefinition": "pessoal",
+        "examples": [
+          {
+            "enExample": "Please keep your personal documents in a safe place.",
+            "ptExample": "Por favor, guarde seus documentos pessoais em um lugar seguro."
+          }
+        ],
+        "synonyms": ["private", "own", "individual"],
+        "antonyms": ["public", "shared"]
+      },
+      {
+        "word": "personality",
+        "phonetics": "/ˌpɚ.sənˈæl.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way someone behaves, feels and thinks; their character",
+        "ptDefinition": "personalidade",
+        "examples": [
+          {
+            "enExample": "He has a friendly personality and makes friends easily.",
+            "ptExample": "Ele tem uma personalidade amigável e faz amigos com facilidade."
+          }
+        ],
+        "synonyms": ["character", "nature", "temperament"]
+      },
+      {
+        "word": "personally",
+        "phonetics": "/ˈpɚ.sən.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "speaking for yourself, or in person and not through someone else",
+        "ptDefinition": "pessoalmente",
+        "examples": [
+          {
+            "enExample": "Personally, I prefer tea to coffee in the morning.",
+            "ptExample": "Pessoalmente, prefiro chá a café pela manhã."
+          }
+        ],
+        "synonyms": ["privately", "directly"]
+      },
+      {
+        "word": "persuade",
+        "phonetics": "/pɚˈsweɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone agree to do something by talking to them",
+        "ptDefinition": "persuadir; convencer",
+        "examples": [
+          {
+            "enExample": "I persuaded my brother to help me move the furniture.",
+            "ptExample": "Convenci meu irmão a me ajudar a mudar os móveis."
+          }
+        ],
+        "synonyms": ["convince", "talk into", "urge"],
+        "antonyms": ["dissuade"],
+        "notes": [
+          {
+            "enNote": "Use “persuade someone to do something”, with “to” before the verb.",
+            "ptNote": "Use “persuade someone to do something”, com “to” antes do verbo."
+          }
+        ]
+      },
+      {
+        "word": "pet",
+        "phonetics": "/pet/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an animal that you keep at home for company",
+        "ptDefinition": "animal de estimação",
+        "examples": [
+          {
+            "enExample": "Their pet dog sleeps at the end of the bed.",
+            "ptExample": "O cachorro de estimação deles dorme no pé da cama."
+          }
+        ],
+        "synonyms": ["animal", "companion"]
+      },
+      {
+        "word": "petrol",
+        "phonetics": "/ˈpet.rəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a liquid fuel used in cars; called gas in the US",
+        "ptDefinition": "gasolina",
+        "examples": [
+          {
+            "enExample": "We stopped at the station to buy petrol.",
+            "ptExample": "Paramos no posto para comprar gasolina."
+          }
+        ],
+        "synonyms": ["fuel", "gas"],
+        "notes": [
+          {
+            "enNote": "British English says “petrol”; American English says “gas” or “gasoline”.",
+            "ptNote": "O inglês britânico diz “petrol”; o americano diz “gas” ou “gasoline”."
+          }
+        ]
+      },
+      {
+        "word": "phase",
+        "phonetics": "/feɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a stage in a process or in someone’s life",
+        "ptDefinition": "fase",
+        "examples": [
+          {
+            "enExample": "The first phase of the project ends in June.",
+            "ptExample": "A primeira fase do projeto termina em junho."
+          }
+        ],
+        "synonyms": ["stage", "step", "period"]
+      },
+      {
+        "word": "philosophy",
+        "phonetics": "/fɪˈlɑː.sə.fi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the study of ideas about life, or a set of beliefs",
+        "ptDefinition": "filosofia",
+        "examples": [
+          {
+            "enExample": "She studied philosophy at university for four years.",
+            "ptExample": "Ela estudou filosofia na universidade por quatro anos."
+          }
+        ],
+        "synonyms": ["thought", "beliefs", "thinking"]
+      },
+      {
+        "word": "phone",
+        "phonetics": "/foʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device you use to talk to someone far away",
+        "ptDefinition": "telefone",
+        "examples": [
+          {
+            "enExample": "My phone rang during the film, which was embarrassing.",
+            "ptExample": "Meu telefone tocou durante o filme, o que foi constrangedor."
+          }
+        ],
+        "synonyms": ["telephone", "mobile", "cellphone"]
+      },
+      {
+        "word": "photo",
+        "phonetics": "/ˈfoʊ.toʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a picture made with a camera",
+        "ptDefinition": "foto",
+        "examples": [
+          {
+            "enExample": "We took a photo of the whole family at the beach.",
+            "ptExample": "Tiramos uma foto da família toda na praia."
+          }
+        ],
+        "synonyms": ["picture", "snapshot", "image"],
+        "seeAlso": ["photograph", "photographer"],
+        "notes": [
+          {
+            "enNote": "The plural is “photos”, not “photoes”.",
+            "ptNote": "O plural é “photos”, não “photoes”."
+          }
+        ]
+      },
+      {
+        "word": "photocopy",
+        "phonetics": "/ˈfoʊ.toʊˌkɑː.pi/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a copy of a document using a machine",
+        "ptDefinition": "tirar cópia; fotocopiar",
+        "examples": [
+          {
+            "enExample": "Could you photocopy these pages for the students?",
+            "ptExample": "Você poderia tirar cópia destas páginas para os alunos?"
+          }
+        ],
+        "synonyms": ["copy", "reproduce"]
+      },
+      {
+        "word": "photograph",
+        "phonetics": "/ˈfoʊ.tə.ɡræf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a picture of someone or something taken with a camera",
+        "ptDefinition": "fotografia",
+        "examples": [
+          {
+            "enExample": "An old photograph of her grandparents hangs in the hall.",
+            "ptExample": "Uma fotografia antiga dos avós dela está pendurada no corredor."
+          }
+        ],
+        "synonyms": ["picture", "image", "snapshot"],
+        "seeAlso": ["photo", "photographer"]
+      },
+      {
+        "word": "photographer",
+        "phonetics": "/fəˈtɑː.ɡrə.fɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who takes photos, often as a job",
+        "ptDefinition": "fotógrafo",
+        "examples": [
+          {
+            "enExample": "A photographer took pictures of the wedding guests.",
+            "ptExample": "Um fotógrafo tirou fotos dos convidados do casamento."
+          }
+        ],
+        "synonyms": ["cameraman", "photojournalist"],
+        "seeAlso": ["photography"]
+      },
+      {
+        "word": "photography",
+        "phonetics": "/fəˈtɑː.ɡrə.fi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the art or job of taking photos",
+        "ptDefinition": "fotografia",
+        "examples": [
+          {
+            "enExample": "He teaches photography at a school in São Paulo.",
+            "ptExample": "Ele ensina fotografia em uma escola em São Paulo."
+          }
+        ],
+        "seeAlso": ["photographer", "photo"]
+      },
+      {
+        "word": "phrase",
+        "phonetics": "/freɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of words that go together with a meaning",
+        "ptDefinition": "expressão; frase",
+        "examples": [
+          {
+            "enExample": "The phrase “a piece of cake” means something very easy.",
+            "ptExample": "A expressão “a piece of cake” significa algo muito fácil."
+          }
+        ],
+        "synonyms": ["expression", "saying", "term"]
+      },
+      {
+        "word": "physical",
+        "phonetics": "/ˈfɪz.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with the body, or with real things you can touch",
+        "ptDefinition": "físico",
+        "examples": [
+          {
+            "enExample": "Regular physical activity helps you sleep better.",
+            "ptExample": "Atividade física regular ajuda você a dormir melhor."
+          }
+        ],
+        "synonyms": ["bodily", "material", "real"],
+        "antonyms": ["mental", "spiritual"]
+      },
+      {
+        "word": "physically",
+        "phonetics": "/ˈfɪz.ɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that relates to the body",
+        "ptDefinition": "fisicamente",
+        "examples": [
+          {
+            "enExample": "The job is physically hard but well paid.",
+            "ptExample": "O trabalho é fisicamente pesado, mas bem pago."
+          }
+        ],
+        "seeAlso": ["physical"]
+      },
+      {
+        "word": "physics",
+        "phonetics": "/ˈfɪz.ɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the science that studies energy, forces and matter",
+        "ptDefinition": "física",
+        "examples": [
+          {
+            "enExample": "She wants to study physics at university next year.",
+            "ptExample": "Ela quer estudar física na universidade no ano que vem."
+          }
+        ],
+        "seeAlso": ["physical"]
+      },
+      {
+        "word": "piano",
+        "phonetics": "/piˈæn.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large musical instrument with black and white keys",
+        "ptDefinition": "piano",
+        "examples": [
+          {
+            "enExample": "He plays the piano for an hour every evening.",
+            "ptExample": "Ele toca piano por uma hora todas as noites."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "We say “play the piano”, with “the” before the instrument.",
+            "ptNote": "Dizemos “play the piano”, com “the” antes do instrumento."
+          }
+        ]
+      },
+      {
+        "word": "pick",
+        "phonetics": "/pɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to choose someone or something, or to take a flower or fruit",
+        "ptDefinition": "escolher; colher",
+        "examples": [
+          {
+            "enExample": "Pick a card from the table and show it to me.",
+            "ptExample": "Escolha uma carta da mesa e mostre para mim."
+          },
+          {
+            "enExample": "We picked fresh oranges in the garden.",
+            "ptExample": "Colhemos laranjas frescas no quintal."
+          }
+        ],
+        "synonyms": ["choose", "select", "gather"]
+      },
+      {
+        "word": "piece",
+        "phonetics": "/piːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of something, or a single item of a group",
+        "ptDefinition": "pedaço; peça",
+        "examples": [
+          {
+            "enExample": "Would you like a piece of chocolate cake?",
+            "ptExample": "Você quer um pedaço de bolo de chocolate?"
+          }
+        ],
+        "synonyms": ["part", "bit", "section"],
+        "antonyms": ["whole"]
+      },
+      {
+        "word": "pig",
+        "phonetics": "/pɪɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a farm animal with a fat body and a flat nose",
+        "ptDefinition": "porco",
+        "examples": [
+          {
+            "enExample": "The farmer keeps pigs and chickens behind the house.",
+            "ptExample": "O fazendeiro cria porcos e galinhas atrás da casa."
+          }
+        ],
+        "synonyms": ["hog", "swine"]
+      },
+      {
+        "word": "pile",
+        "phonetics": "/paɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a number of things placed on top of each other",
+        "ptDefinition": "pilha; monte",
+        "examples": [
+          {
+            "enExample": "There was a pile of books next to the bed.",
+            "ptExample": "Havia uma pilha de livros ao lado da cama."
+          }
+        ],
+        "synonyms": ["heap", "stack", "mound"],
+        "seeAlso": ["pile up"]
+      },
+      {
+        "word": "pile up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to form a large amount or group over time",
+        "ptDefinition": "acumular",
+        "examples": [
+          {
+            "enExample": "The bills piled up while he was out of work.",
+            "ptExample": "As contas se acumularam enquanto ele estava desempregado."
+          }
+        ],
+        "synonyms": ["accumulate", "gather", "stack up"],
+        "seeAlso": ["pile"]
+      },
+      {
+        "word": "pill",
+        "phonetics": "/pɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round piece of medicine that you swallow",
+        "ptDefinition": "comprimido; pílula",
+        "examples": [
+          {
+            "enExample": "Take one pill with water after breakfast.",
+            "ptExample": "Tome um comprimido com água depois do café da manhã."
+          }
+        ],
+        "synonyms": ["tablet", "capsule", "medicine"]
+      },
+      {
+        "word": "pilot",
+        "phonetics": "/ˈpaɪ.lət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who flies a plane",
+        "ptDefinition": "piloto",
+        "examples": [
+          {
+            "enExample": "The pilot told us the flight would take two hours.",
+            "ptExample": "O piloto nos disse que o voo levaria duas horas."
+          }
+        ],
+        "synonyms": ["aviator", "flyer"]
+      },
+      {
+        "word": "pin",
+        "phonetics": "/pɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short thin piece of metal used to fasten cloth or paper",
+        "ptDefinition": "alfinete",
+        "examples": [
+          {
+            "enExample": "She fixed the note to the board with a pin.",
+            "ptExample": "Ela prendeu o recado no quadro com um alfinete."
+          }
+        ],
+        "synonyms": ["tack", "fastener"]
+      },
+      {
+        "word": "pink",
+        "phonetics": "/pɪŋk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a light red colour, like a rose",
+        "ptDefinition": "rosa; cor-de-rosa",
+        "examples": [
+          {
+            "enExample": "She wore a pink dress to her cousin’s wedding.",
+            "ptExample": "Ela usou um vestido rosa no casamento da prima."
+          }
+        ],
+        "synonyms": ["rose", "rosy", "salmon"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "pint",
+        "phonetics": "/paɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit for measuring liquid, about half a litre",
+        "ptDefinition": "pinta; medida de líquido de cerca de meio litro",
+        "examples": [
+          {
+            "enExample": "He ordered a pint of beer after the match.",
+            "ptExample": "Ele pediu uma pinta de cerveja depois do jogo."
+          }
+        ],
+        "seeAlso": ["liter", "glass"]
+      },
+      {
+        "word": "pipe",
+        "phonetics": "/paɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tube that carries water, gas or oil from one place to another",
+        "ptDefinition": "cano; tubo",
+        "examples": [
+          {
+            "enExample": "A pipe under the kitchen sink is leaking.",
+            "ptExample": "Um cano embaixo da pia da cozinha está vazando."
+          }
+        ],
+        "synonyms": ["tube", "duct", "hose"],
+        "seeAlso": ["plumber", "tap"]
+      },
+      {
+        "word": "pitch",
+        "phonetics": "/pɪtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a field with lines and goals where football or other sports are played",
+        "ptDefinition": "campo (de futebol, de esporte)",
+        "examples": [
+          {
+            "enExample": "The players walked onto the pitch before the match.",
+            "ptExample": "Os jogadores entraram no campo antes da partida."
+          }
+        ],
+        "synonyms": ["field", "ground"],
+        "seeAlso": ["stadium", "match"],
+        "notes": [
+          {
+            "enNote": "British English uses “pitch” for football; Americans usually say “field”.",
+            "ptNote": "O inglês britânico usa “pitch” para futebol; os americanos costumam dizer “field”."
+          }
+        ]
+      },
+      {
+        "word": "pity",
+        "phonetics": "/ˈpɪt̬.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of sadness for someone’s problems, or something disappointing",
+        "ptDefinition": "pena; compaixão",
+        "examples": [
+          {
+            "enExample": "She felt pity for the thin dog in the rain.",
+            "ptExample": "Ela sentiu pena do cachorro magro na chuva."
+          },
+          {
+            "enExample": "It’s a pity the concert was canceled.",
+            "ptExample": "É uma pena que o show tenha sido cancelado."
+          }
+        ],
+        "synonyms": ["sympathy", "compassion"],
+        "notes": [
+          {
+            "enNote": "Say “What a pity!” or “It’s a pity”, not “It’s pity”.",
+            "ptNote": "Diga “What a pity!” ou “It’s a pity”, não “It’s pity”."
+          }
+        ]
+      },
+      {
+        "word": "place",
+        "phonetics": "/pleɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a particular area, building or position",
+        "ptDefinition": "lugar; local",
+        "examples": [
+          {
+            "enExample": "This is a quiet place to read in the afternoon.",
+            "ptExample": "Este é um lugar tranquilo para ler à tarde."
+          },
+          {
+            "enExample": "We visited some beautiful places in Minas Gerais.",
+            "ptExample": "Visitamos alguns lugares lindos em Minas Gerais."
+          }
+        ],
+        "synonyms": ["spot", "location", "site"],
+        "seeAlso": ["room", "space"]
+      },
+      {
+        "word": "plain",
+        "phonetics": "/pleɪn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "simple, with no decoration, pattern or extra details",
+        "ptDefinition": "simples; liso; sem estampa",
+        "examples": [
+          {
+            "enExample": "She wore a plain white shirt to the interview.",
+            "ptExample": "Ela usou uma camisa branca lisa para a entrevista."
+          }
+        ],
+        "synonyms": ["simple", "basic", "unadorned"],
+        "antonyms": ["fancy"],
+        "seeAlso": ["pattern"]
+      },
+      {
+        "word": "plan",
+        "phonetics": "/plæn/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a set of things you will do to reach a goal, or to decide them",
+        "ptDefinition": "plano; planejar",
+        "examples": [
+          {
+            "enExample": "Our plan is to leave before six in the morning.",
+            "ptExample": "Nosso plano é sair antes das seis da manhã."
+          },
+          {
+            "enExample": "They plan to open a small café next year.",
+            "ptExample": "Eles planejam abrir um pequeno café no ano que vem."
+          }
+        ],
+        "synonyms": ["scheme", "strategy", "program"],
+        "seeAlso": ["planning"]
+      },
+      {
+        "word": "planet",
+        "phonetics": "/ˈplæn.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round object in space that moves around a star",
+        "ptDefinition": "planeta",
+        "examples": [
+          {
+            "enExample": "Mars is the fourth planet from the sun.",
+            "ptExample": "Marte é o quarto planeta a partir do sol."
+          }
+        ],
+        "seeAlso": ["Earth", "space", "moon"]
+      },
+      {
+        "word": "planning",
+        "phonetics": "/ˈplæn.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of deciding what to do and how to do it",
+        "ptDefinition": "planejamento",
+        "examples": [
+          {
+            "enExample": "Careful planning made the trip cheap and relaxed.",
+            "ptExample": "Um planejamento cuidadoso deixou a viagem barata e tranquila."
+          }
+        ],
+        "seeAlso": ["plan", "prepare"],
+        "notes": [
+          {
+            "enNote": "“Planning” is uncountable: “good planning”, not “a good planning”.",
+            "ptNote": "“Planning” é incontável: “good planning”, não “a good planning”."
+          }
+        ]
+      },
+      {
+        "word": "plant",
+        "phonetics": "/plænt/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a living thing that grows in soil, or to put a seed in the ground",
+        "ptDefinition": "planta; plantar",
+        "examples": [
+          {
+            "enExample": "I water the plants on the balcony every morning.",
+            "ptExample": "Eu rego as plantas da varanda toda manhã."
+          },
+          {
+            "enExample": "They planted a mango tree behind the house.",
+            "ptExample": "Eles plantaram um pé de manga atrás da casa."
+          }
+        ],
+        "synonyms": ["flower", "vegetation"],
+        "seeAlso": ["tree", "garden"]
+      },
+      {
+        "word": "plastic",
+        "phonetics": "/ˈplæs.tɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light artificial material used to make bottles, bags and toys",
+        "ptDefinition": "plástico",
+        "examples": [
+          {
+            "enExample": "Please put plastic bottles in the blue bin.",
+            "ptExample": "Por favor, coloque as garrafas de plástico na lixeira azul."
+          }
+        ],
+        "seeAlso": ["recycling", "bottle"],
+        "notes": [
+          {
+            "enNote": "“Plastic” is uncountable: “made of plastic”, not “made of a plastic”.",
+            "ptNote": "“Plastic” é incontável: “made of plastic”, não “made of a plastic”."
+          }
+        ]
+      },
+      {
+        "word": "plate",
+        "phonetics": "/pleɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat round dish that you put food on",
+        "ptDefinition": "prato",
+        "examples": [
+          {
+            "enExample": "He put the rice and beans on a large plate.",
+            "ptExample": "Ele colocou o arroz e o feijão num prato grande."
+          }
+        ],
+        "seeAlso": ["dish", "bowl"]
+      },
+      {
+        "word": "platform",
+        "phonetics": "/ˈplæt.fɔːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the raised area next to a railway track where you get on a train",
+        "ptDefinition": "plataforma",
+        "examples": [
+          {
+            "enExample": "The train to São Paulo leaves from platform two.",
+            "ptExample": "O trem para São Paulo sai da plataforma dois."
+          }
+        ],
+        "seeAlso": ["train", "station"]
+      },
+      {
+        "word": "play about",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to spend time doing things for fun instead of working",
+        "ptDefinition": "brincar; divertir-se; fazer bagunça",
+        "examples": [
+          {
+            "enExample": "The kids were playing about in the pool all afternoon.",
+            "ptExample": "As crianças ficaram brincando na piscina a tarde toda."
+          }
+        ],
+        "seeAlso": ["play", "have fun"],
+        "notes": [
+          {
+            "enNote": "“Play about” is common in British English; Americans usually say “play around”.",
+            "ptNote": "“Play about” é comum no inglês britânico; os americanos costumam dizer “play around”."
+          }
+        ]
+      },
+      {
+        "word": "player",
+        "phonetics": "/ˈpleɪ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who takes part in a game or sport",
+        "ptDefinition": "jogador; jogadora",
+        "examples": [
+          {
+            "enExample": "He is the best player on our team.",
+            "ptExample": "Ele é o melhor jogador do nosso time."
+          }
+        ],
+        "synonyms": ["athlete", "competitor", "participant"],
+        "seeAlso": ["team", "match"]
+      },
+      {
+        "word": "play with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to use something for fun, or to keep touching something you should not",
+        "ptDefinition": "brincar com; mexer em",
+        "examples": [
+          {
+            "enExample": "The cat was playing with a ball of wool.",
+            "ptExample": "O gato estava brincando com um novelo de lã."
+          },
+          {
+            "enExample": "Stop playing with your food and eat.",
+            "ptExample": "Pare de mexer na comida e coma."
+          }
+        ]
+      },
+      {
+        "word": "pleasant",
+        "phonetics": "/ˈplez.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "enjoyable, nice or easy to be with",
+        "ptDefinition": "agradável",
+        "examples": [
+          {
+            "enExample": "We had a pleasant evening at the beach.",
+            "ptExample": "Passamos uma noite agradável na praia."
+          }
+        ],
+        "synonyms": ["nice", "enjoyable", "lovely"],
+        "antonyms": ["unpleasant"],
+        "seeAlso": ["pleasantly", "pleasure"]
+      },
+      {
+        "word": "pleasantly",
+        "phonetics": "/ˈplez.ənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a nice, enjoyable or friendly way",
+        "ptDefinition": "agradavelmente",
+        "examples": [
+          {
+            "enExample": "The afternoon passed pleasantly, with coffee and talk.",
+            "ptExample": "A tarde passou agradavelmente, com café e conversa."
+          }
+        ],
+        "seeAlso": ["pleasant"]
+      },
+      {
+        "word": "please",
+        "phonetics": "/pliːz/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to ask for something in a polite way",
+        "ptDefinition": "por favor",
+        "examples": [
+          {
+            "enExample": "Two coffees, please.",
+            "ptExample": "Dois cafés, por favor."
+          },
+          {
+            "enExample": "Please close the window; it’s cold in here.",
+            "ptExample": "Por favor, feche a janela; está frio aqui."
+          }
+        ],
+        "seeAlso": ["polite", "thanks"],
+        "notes": [
+          {
+            "enNote": "“Please” can go at the start or the end: “Please sit down” or “Sit down, please”.",
+            "ptNote": "“Please” pode ir no começo ou no fim: “Please sit down” ou “Sit down, please”."
+          }
+        ]
+      },
+      {
+        "word": "pleased",
+        "phonetics": "/pliːzd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happy or satisfied about something",
+        "ptDefinition": "contente; satisfeito",
+        "examples": [
+          {
+            "enExample": "She was pleased with her exam results.",
+            "ptExample": "Ela ficou contente com o resultado da prova."
+          }
+        ],
+        "synonyms": ["happy", "glad", "satisfied"],
+        "antonyms": ["displeased"],
+        "seeAlso": ["pleasure"],
+        "notes": [
+          {
+            "enNote": "Say “pleased with” or “pleased about”, not “pleased for”.",
+            "ptNote": "Diga “pleased with” ou “pleased about”, não “pleased for”."
+          }
+        ]
+      },
+      {
+        "word": "pleasing",
+        "phonetics": "/ˈpliː.zɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pleasant to look at, hear or experience",
+        "ptDefinition": "agradável; aprazível",
+        "examples": [
+          {
+            "enExample": "The garden has a pleasing mix of colors and shade.",
+            "ptExample": "O jardim tem uma combinação agradável de cores e sombra."
+          }
+        ],
+        "synonyms": ["attractive", "agreeable", "lovely"]
+      },
+      {
+        "word": "pleasure",
+        "phonetics": "/ˈpleʒ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of happiness or enjoyment",
+        "ptDefinition": "prazer",
+        "examples": [
+          {
+            "enExample": "It’s a pleasure to work with such a kind team.",
+            "ptExample": "É um prazer trabalhar com uma equipe tão gentil."
+          },
+          {
+            "enExample": "He gets great pleasure from cooking for friends.",
+            "ptExample": "Ele sente muito prazer em cozinhar para os amigos."
+          }
+        ],
+        "synonyms": ["enjoyment", "delight", "joy"],
+        "antonyms": ["pain"],
+        "notes": [
+          {
+            "enNote": "“Pleasure” is usually uncountable: “with pleasure”, not “with a pleasure”.",
+            "ptNote": "“Pleasure” geralmente é incontável: “with pleasure”, não “with a pleasure”."
+          }
+        ]
+      },
+      {
+        "word": "plenty",
+        "phonetics": "/ˈplen.t̬i/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "a large amount, more than enough",
+        "ptDefinition": "bastante; abundância",
+        "examples": [
+          {
+            "enExample": "Don’t rush; we have plenty of time before the bus.",
+            "ptExample": "Não corra; temos bastante tempo antes do ônibus."
+          }
+        ],
+        "synonyms": ["lots", "enough", "abundance"],
+        "notes": [
+          {
+            "enNote": "Use “plenty of” before a noun: “plenty of time”, not “plenty time”.",
+            "ptNote": "Use “plenty of” antes de um substantivo: “plenty of time”, não “plenty time”."
+          }
+        ]
+      },
+      {
+        "word": "plot",
+        "phonetics": "/plɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the story of a book or film, or a small piece of land",
+        "ptDefinition": "enredo; terreno",
+        "examples": [
+          {
+            "enExample": "The plot of the film was easy to follow.",
+            "ptExample": "O enredo do filme era fácil de acompanhar."
+          },
+          {
+            "enExample": "They grow vegetables on a small plot behind the house.",
+            "ptExample": "Eles cultivam verduras num pequeno terreno atrás da casa."
+          }
+        ],
+        "synonyms": ["storyline", "land", "patch"],
+        "seeAlso": ["story", "land"]
+      },
+      {
+        "word": "plug",
+        "phonetics": "/plʌɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part at the end of a wire that fits into an electric socket",
+        "ptDefinition": "plugue; peça que liga o aparelho à tomada",
+        "examples": [
+          {
+            "enExample": "This plug doesn’t fit the socket in the kitchen.",
+            "ptExample": "Este plugue não encaixa na tomada da cozinha."
+          }
+        ],
+        "seeAlso": ["socket", "wire", "electricity"]
+      },
+      {
+        "word": "plug in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to connect a machine to electricity with a plug",
+        "ptDefinition": "ligar na tomada",
+        "examples": [
+          {
+            "enExample": "Plug in your phone before the battery dies.",
+            "ptExample": "Ligue o celular na tomada antes que a bateria acabe."
+          }
+        ],
+        "seeAlso": ["socket", "charge"],
+        "notes": [
+          {
+            "enNote": "“Plug in” is separable: say “plug it in”, not “plug in it”.",
+            "ptNote": "“Plug in” é separável: diga “plug it in”, não “plug in it”."
+          }
+        ]
+      },
+      {
+        "word": "plus",
+        "phonetics": "/plʌs/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "used to add numbers or amounts, or to mean “and also”",
+        "ptDefinition": "mais; além de",
+        "examples": [
+          {
+            "enExample": "Two plus three is five.",
+            "ptExample": "Dois mais três é cinco."
+          },
+          {
+            "enExample": "The room has a balcony plus free breakfast.",
+            "ptExample": "O quarto tem varanda e café da manhã grátis."
+          }
+        ],
+        "seeAlso": ["minus", "addition"]
+      },
+      {
+        "word": "p.m.",
+        "partOfSpeech": "abbreviation",
+        "enDefinition": "after noon and before midnight, used with times",
+        "ptDefinition": "da tarde; da noite (horário)",
+        "examples": [
+          {
+            "enExample": "The meeting starts at three p.m.",
+            "ptExample": "A reunião começa às três da tarde."
+          }
+        ],
+        "seeAlso": ["a.m.", "noon"],
+        "notes": [
+          {
+            "enNote": "Use “a.m.” for the morning and “p.m.” for the afternoon and evening.",
+            "ptNote": "Use “a.m.” para a manhã e “p.m.” para a tarde e a noite."
+          }
+        ]
+      },
+      {
+        "word": "poem",
+        "phonetics": "/ˈpoʊ.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of writing in short lines, often with rhythm",
+        "ptDefinition": "poema",
+        "examples": [
+          {
+            "enExample": "She wrote a poem about her grandmother’s garden.",
+            "ptExample": "Ela escreveu um poema sobre o jardim da avó."
+          }
+        ],
+        "synonyms": ["verse"],
+        "seeAlso": ["poetry", "poet"],
+        "notes": [
+          {
+            "enNote": "“Poem” has two syllables: /ˈpoʊ.əm/, not “pome”.",
+            "ptNote": "“Poem” tem duas sílabas: /ˈpoʊ.əm/, não “pome”."
+          }
+        ]
+      },
+      {
+        "word": "poetry",
+        "phonetics": "/ˈpoʊ.ə.tri/",
+        "partOfSpeech": "noun",
+        "enDefinition": "poems as a form of literature",
+        "ptDefinition": "poesia",
+        "examples": [
+          {
+            "enExample": "He reads poetry in bed before sleeping.",
+            "ptExample": "Ele lê poesia na cama antes de dormir."
+          }
+        ],
+        "seeAlso": ["poem", "poet"],
+        "notes": [
+          {
+            "enNote": "“Poetry” is uncountable: say “a poem”, not “a poetry”.",
+            "ptNote": "“Poetry” é incontável: diga “a poem”, não “a poetry”."
+          }
+        ]
+      },
+      {
+        "word": "point",
+        "phonetics": "/pɔɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an idea or opinion in a discussion, or a unit in a game",
+        "ptDefinition": "ponto; ideia; unidade de pontuação",
+        "examples": [
+          {
+            "enExample": "That’s a good point; I hadn’t thought of it.",
+            "ptExample": "É um bom ponto; eu não tinha pensado nisso."
+          },
+          {
+            "enExample": "Our team won the match by two points.",
+            "ptExample": "Nosso time ganhou a partida por dois pontos."
+          }
+        ],
+        "synonyms": ["idea", "detail", "score"],
+        "seeAlso": ["point out", "score"]
+      },
+      {
+        "word": "pointed",
+        "phonetics": "/ˈpɔɪn.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a sharp end",
+        "ptDefinition": "pontudo; pontiagudo",
+        "examples": [
+          {
+            "enExample": "She used a pointed stick to make holes in the soil.",
+            "ptExample": "Ela usou um graveto pontudo para fazer buracos na terra."
+          }
+        ],
+        "synonyms": ["sharp", "spiky"],
+        "seeAlso": ["point"]
+      },
+      {
+        "word": "point out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to show something to someone or tell them an important fact",
+        "ptDefinition": "apontar; chamar a atenção para",
+        "examples": [
+          {
+            "enExample": "The guide pointed out the oldest church in the city.",
+            "ptExample": "O guia apontou a igreja mais antiga da cidade."
+          }
+        ],
+        "synonyms": ["show", "mention"],
+        "notes": [
+          {
+            "enNote": "“Point out” is separable: “point it out”, not “point out it”.",
+            "ptNote": "“Point out” é separável: “point it out”, não “point out it”."
+          }
+        ]
+      },
+      {
+        "word": "poison",
+        "phonetics": "/ˈpɔɪ.zən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance that can kill you or make you very ill",
+        "ptDefinition": "veneno",
+        "examples": [
+          {
+            "enExample": "Some wild mushrooms contain a dangerous poison.",
+            "ptExample": "Alguns cogumelos silvestres contêm um veneno perigoso."
+          }
+        ],
+        "synonyms": ["toxin", "venom"],
+        "seeAlso": ["poisonous", "danger"]
+      },
+      {
+        "word": "poisonous",
+        "phonetics": "/ˈpɔɪ.zən.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "containing poison and able to harm or kill you",
+        "ptDefinition": "venenoso",
+        "examples": [
+          {
+            "enExample": "That snake is poisonous, so don’t go near it.",
+            "ptExample": "Essa cobra é venenosa, então não chegue perto."
+          }
+        ],
+        "synonyms": ["toxic", "deadly"],
+        "seeAlso": ["poison"],
+        "notes": [
+          {
+            "enNote": "“Poisonous” is for things you eat or touch; a snake that bites is “venomous”.",
+            "ptNote": "“Poisonous” é para coisas que você come ou toca; uma cobra que morde é “venomous”."
+          }
+        ]
+      },
+      {
+        "word": "police",
+        "phonetics": "/pəˈliːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the official group that protects people and catches criminals",
+        "ptDefinition": "polícia",
+        "examples": [
+          {
+            "enExample": "The police are looking for the missing car.",
+            "ptExample": "A polícia está procurando o carro desaparecido."
+          }
+        ],
+        "seeAlso": ["officer", "crime"],
+        "notes": [
+          {
+            "enNote": "“Police” takes a plural verb: “The police are here”, not “is here”.",
+            "ptNote": "“Police” pede verbo no plural: “The police are here”, não “is here”."
+          }
+        ]
+      },
+      {
+        "word": "policy",
+        "phonetics": "/ˈpɑː.lə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plan or set of rules agreed by a government or company",
+        "ptDefinition": "política; diretriz; regra",
+        "examples": [
+          {
+            "enExample": "The company has a strict policy about holidays.",
+            "ptExample": "A empresa tem uma política rígida sobre férias."
+          }
+        ],
+        "synonyms": ["rule", "guideline", "plan"],
+        "seeAlso": ["politics", "government"],
+        "notes": [
+          {
+            "enNote": "“Policy” means rules or a plan; “politics” means political activity.",
+            "ptNote": "“Policy” significa regras ou um plano; “politics” significa atividade política."
+          }
+        ]
+      },
+      {
+        "word": "polish",
+        "phonetics": "/ˈpɑː.lɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to rub something until it is clean and shiny",
+        "ptDefinition": "polir; lustrar",
+        "examples": [
+          {
+            "enExample": "He polished his shoes before the interview.",
+            "ptExample": "Ele lustrou os sapatos antes da entrevista."
+          }
+        ],
+        "synonyms": ["shine", "buff", "clean"],
+        "seeAlso": ["shiny"],
+        "notes": [
+          {
+            "enNote": "The verb “polish” is /ˈpɑː.lɪʃ/; “Polish” (from Poland) is /ˈpoʊ.lɪʃ/.",
+            "ptNote": "O verbo “polish” é /ˈpɑː.lɪʃ/; “Polish” (da Polônia) é /ˈpoʊ.lɪʃ/."
+          }
+        ]
+      },
+      {
+        "word": "polite",
+        "phonetics": "/pəˈlaɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "behaving in a kind and respectful way",
+        "ptDefinition": "educado; gentil",
+        "examples": [
+          {
+            "enExample": "The waiter was polite and quick with our order.",
+            "ptExample": "O garçom foi educado e rápido com o nosso pedido."
+          }
+        ],
+        "synonyms": ["courteous", "respectful", "well-mannered"],
+        "antonyms": ["rude"],
+        "seeAlso": ["politely"]
+      },
+      {
+        "word": "politely",
+        "phonetics": "/pəˈlaɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a kind and respectful way",
+        "ptDefinition": "educadamente",
+        "examples": [
+          {
+            "enExample": "She politely asked the neighbors to turn the music down.",
+            "ptExample": "Ela pediu educadamente que os vizinhos baixassem a música."
+          }
+        ],
+        "seeAlso": ["polite"]
+      },
+      {
+        "word": "political",
+        "phonetics": "/pəˈlɪt̬.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with government, parties and public power",
+        "ptDefinition": "político",
+        "examples": [
+          {
+            "enExample": "The country is going through a difficult political moment.",
+            "ptExample": "O país está passando por um momento político difícil."
+          }
+        ],
+        "synonyms": ["governmental", "civic"],
+        "seeAlso": ["politics", "politician"]
+      },
+      {
+        "word": "politically",
+        "phonetics": "/pəˈlɪt̬.ɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that relates to government or public power",
+        "ptDefinition": "politicamente",
+        "examples": [
+          {
+            "enExample": "The decision was politically difficult for the mayor.",
+            "ptExample": "A decisão foi politicamente difícil para o prefeito."
+          }
+        ],
+        "seeAlso": ["political"]
+      },
+      {
+        "word": "politician",
+        "phonetics": "/ˌpɑː.ləˈtɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who works in politics, especially in government",
+        "ptDefinition": "político (pessoa); político profissional",
+        "examples": [
+          {
+            "enExample": "The politician promised more schools and better roads.",
+            "ptExample": "O político prometeu mais escolas e estradas melhores."
+          }
+        ],
+        "synonyms": ["lawmaker", "leader"],
+        "seeAlso": ["politics", "election"]
+      },
+      {
+        "word": "politics",
+        "phonetics": "/ˈpɑː.lə.tɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activities of government and the people who work in it",
+        "ptDefinition": "política (atividade); vida política",
+        "examples": [
+          {
+            "enExample": "She studied politics and now works in Brasília.",
+            "ptExample": "Ela estudou política e agora trabalha em Brasília."
+          }
+        ],
+        "seeAlso": ["political", "government"],
+        "notes": [
+          {
+            "enNote": "“Politics” takes a singular verb: “Politics is a hard subject”.",
+            "ptNote": "“Politics” pede verbo no singular: “Politics is a hard subject”."
+          }
+        ]
+      },
+      {
+        "word": "pollution",
+        "phonetics": "/pəˈluː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "damage to air, water or land caused by harmful substances",
+        "ptDefinition": "poluição",
+        "examples": [
+          {
+            "enExample": "Air pollution in big cities is getting worse.",
+            "ptExample": "A poluição do ar nas grandes cidades está piorando."
+          }
+        ],
+        "seeAlso": ["pollute", "environment"],
+        "notes": [
+          {
+            "enNote": "“Pollution” is uncountable: “a lot of pollution”, not “many pollutions”.",
+            "ptNote": "“Pollution” é incontável: “a lot of pollution”, não “many pollutions”."
+          }
+        ]
+      },
+      {
+        "word": "pool",
+        "phonetics": "/puːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place filled with water for swimming, or a small area of liquid",
+        "ptDefinition": "piscina; poça",
+        "examples": [
+          {
+            "enExample": "The children swam in the hotel pool all morning.",
+            "ptExample": "As crianças nadaram na piscina do hotel a manhã toda."
+          },
+          {
+            "enExample": "A pool of water formed under the leaking pipe.",
+            "ptExample": "Uma poça de água se formou embaixo do cano furado."
+          }
+        ],
+        "synonyms": ["swimming pool", "puddle"],
+        "seeAlso": ["swim", "water"]
+      },
+      {
+        "word": "poor",
+        "phonetics": "/pʊr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having very little money, or of low quality",
+        "ptDefinition": "pobre; ruim; fraco",
+        "examples": [
+          {
+            "enExample": "The family was too poor to buy new books.",
+            "ptExample": "A família era pobre demais para comprar livros novos."
+          },
+          {
+            "enExample": "He gave a poor excuse for being late.",
+            "ptExample": "Ele deu uma desculpa fraca por ter chegado atrasado."
+          }
+        ],
+        "synonyms": ["needy", "weak", "bad"],
+        "antonyms": ["rich"],
+        "seeAlso": ["poverty"]
+      },
+      {
+        "word": "pop",
+        "phonetics": "/pɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "modern popular music with a strong beat",
+        "ptDefinition": "pop; música pop",
+        "examples": [
+          {
+            "enExample": "She listens to pop and samba on the bus.",
+            "ptExample": "Ela ouve pop e samba no ônibus."
+          }
+        ],
+        "seeAlso": ["music", "song"]
+      },
+      {
+        "word": "popular",
+        "phonetics": "/ˈpɑː.pjə.lɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "liked or enjoyed by many people",
+        "ptDefinition": "popular; querido",
+        "examples": [
+          {
+            "enExample": "This beach is popular with families in summer.",
+            "ptExample": "Esta praia é popular entre as famílias no verão."
+          }
+        ],
+        "synonyms": ["well-liked", "favorite", "common"],
+        "antonyms": ["unpopular"],
+        "notes": [
+          {
+            "enNote": "Say “popular with” people: “popular with students”, not “popular between students”.",
+            "ptNote": "Diga “popular with” para pessoas: “popular with students”, não “popular between students”."
+          }
+        ]
+      },
+      {
+        "word": "population",
+        "phonetics": "/ˌpɑː.pjəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the number of people who live in a place",
+        "ptDefinition": "população",
+        "examples": [
+          {
+            "enExample": "The population of the town has grown quickly.",
+            "ptExample": "A população da cidade cresceu rápido."
+          }
+        ],
+        "seeAlso": ["people", "city"]
+      },
+      {
+        "word": "port",
+        "phonetics": "/pɔːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where ships stop to load and unload goods",
+        "ptDefinition": "porto",
+        "examples": [
+          {
+            "enExample": "The ship reached the port before sunrise.",
+            "ptExample": "O navio chegou ao porto antes do nascer do sol."
+          }
+        ],
+        "synonyms": ["harbor", "dock"],
+        "seeAlso": ["ship", "cargo"]
+      },
+      {
+        "word": "pose",
+        "phonetics": "/poʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stay still for a photo, or to create a problem or danger",
+        "ptDefinition": "posar; representar (risco)",
+        "examples": [
+          {
+            "enExample": "The family posed for a photo in front of the church.",
+            "ptExample": "A família posou para uma foto na frente da igreja."
+          },
+          {
+            "enExample": "Heavy rain poses a risk to the small bridge.",
+            "ptExample": "A chuva forte representa um risco para a ponte pequena."
+          }
+        ],
+        "synonyms": ["model", "present", "create"],
+        "seeAlso": ["photo", "risk"]
+      },
+      {
+        "word": "position",
+        "phonetics": "/pəˈzɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where someone or something is, or a job",
+        "ptDefinition": "posição; lugar; cargo",
+        "examples": [
+          {
+            "enExample": "Put the chair back in its position by the window.",
+            "ptExample": "Coloque a cadeira de volta no lugar dela perto da janela."
+          },
+          {
+            "enExample": "She applied for a position at the hospital.",
+            "ptExample": "Ela se candidatou a um cargo no hospital."
+          }
+        ],
+        "synonyms": ["place", "location", "job"],
+        "seeAlso": ["place"]
+      },
+      {
+        "word": "positive",
+        "phonetics": "/ˈpɑː.zə.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "hopeful and confident, or good and useful",
+        "ptDefinition": "positivo; otimista",
+        "examples": [
+          {
+            "enExample": "She has a positive attitude about the new job.",
+            "ptExample": "Ela tem uma atitude positiva em relação ao novo trabalho."
+          }
+        ],
+        "synonyms": ["hopeful", "optimistic", "constructive"],
+        "antonyms": ["negative"],
+        "seeAlso": ["negative"]
+      },
+      {
+        "word": "possess",
+        "phonetics": "/pəˈzes/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to own or have something",
+        "ptDefinition": "possuir; ter",
+        "examples": [
+          {
+            "enExample": "He possesses a rare talent for teaching children.",
+            "ptExample": "Ele possui um talento raro para ensinar crianças."
+          }
+        ],
+        "synonyms": ["own", "have", "hold"],
+        "seeAlso": ["possession"],
+        "notes": [
+          {
+            "enNote": "“Possess” is formal; in everyday speech use “have” or “own”.",
+            "ptNote": "“Possess” é formal; na fala do dia a dia use “have” ou “own”."
+          }
+        ]
+      },
+      {
+        "word": "possession",
+        "phonetics": "/pəˈzeʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that you own, or the fact of owning it",
+        "ptDefinition": "posse; bem material",
+        "examples": [
+          {
+            "enExample": "Keep your personal possessions close on the beach.",
+            "ptExample": "Mantenha seus objetos pessoais por perto na praia."
+          }
+        ],
+        "synonyms": ["belongings", "property", "things"],
+        "seeAlso": ["possess"]
+      },
+      {
+        "word": "possibility",
+        "phonetics": "/ˌpɑː.səˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that may happen or may be true",
+        "ptDefinition": "possibilidade",
+        "examples": [
+          {
+            "enExample": "There is a possibility of rain later this afternoon.",
+            "ptExample": "Há possibilidade de chuva mais tarde."
+          }
+        ],
+        "seeAlso": ["possible", "chance"],
+        "notes": [
+          {
+            "enNote": "Use “the possibility of” + -ing: “the possibility of winning”.",
+            "ptNote": "Use “the possibility of” + verbo em -ing: “the possibility of winning”."
+          }
+        ]
+      },
+      {
+        "word": "possible",
+        "phonetics": "/ˈpɑː.sə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to happen or be done",
+        "ptDefinition": "possível",
+        "examples": [
+          {
+            "enExample": "It is possible to see the whole city from here.",
+            "ptExample": "É possível ver a cidade inteira daqui."
+          }
+        ],
+        "synonyms": ["feasible", "achievable"],
+        "antonyms": ["impossible"],
+        "seeAlso": ["possibly", "possibility"]
+      },
+      {
+        "word": "possibly",
+        "phonetics": "/ˈpɑː.sə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say something may happen or may be true",
+        "ptDefinition": "possivelmente; talvez",
+        "examples": [
+          {
+            "enExample": "The train will possibly be late because of the rain.",
+            "ptExample": "O trem possivelmente vai atrasar por causa da chuva."
+          }
+        ],
+        "synonyms": ["maybe", "perhaps", "conceivably"],
+        "seeAlso": ["possible"]
+      },
+      {
+        "word": "post",
+        "phonetics": "/poʊst/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "letters and packages sent by mail, or to put something online",
+        "ptDefinition": "correio; correspondência; postar",
+        "examples": [
+          {
+            "enExample": "The post arrives at our street before ten.",
+            "ptExample": "A correspondência chega à nossa rua antes das dez."
+          },
+          {
+            "enExample": "She posted the photos on her profile.",
+            "ptExample": "Ela postou as fotos no perfil dela."
+          }
+        ],
+        "synonyms": ["mail", "publish"],
+        "seeAlso": ["post office", "letter"],
+        "notes": [
+          {
+            "enNote": "British English uses “post” for mail; American English usually says “mail”.",
+            "ptNote": "O inglês britânico usa “post” para correspondência; o americano costuma dizer “mail”."
+          }
+        ]
+      },
+      {
+        "word": "post office",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where you buy stamps and send letters or packages",
+        "ptDefinition": "correio; agência dos correios",
+        "examples": [
+          {
+            "enExample": "I need to go to the post office to send this parcel.",
+            "ptExample": "Preciso ir ao correio para enviar este pacote."
+          }
+        ],
+        "seeAlso": ["stamp", "letter", "parcel"]
+      },
+      {
+        "word": "pot",
+        "phonetics": "/pɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a deep round container for cooking or for growing plants",
+        "ptDefinition": "panela; vaso",
+        "examples": [
+          {
+            "enExample": "Boil the water in a large pot.",
+            "ptExample": "Ferva a água numa panela grande."
+          },
+          {
+            "enExample": "She moved the plant to a bigger pot.",
+            "ptExample": "Ela mudou a planta para um vaso maior."
+          }
+        ],
+        "synonyms": ["pan", "container"],
+        "seeAlso": ["pan", "plant"]
+      },
+      {
+        "word": "potato",
+        "phonetics": "/pəˈteɪ.t̬oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round vegetable that grows under the ground",
+        "ptDefinition": "batata",
+        "examples": [
+          {
+            "enExample": "She peeled the potatoes while the water boiled.",
+            "ptExample": "Ela descascou as batatas enquanto a água fervia."
+          }
+        ],
+        "seeAlso": ["vegetable", "rice"],
+        "notes": [
+          {
+            "enNote": "The plural is “potatoes” with -es: one potato, two potatoes.",
+            "ptNote": "O plural é “potatoes” com -es: one potato, two potatoes."
+          }
+        ]
+      },
+      {
+        "word": "potential",
+        "phonetics": "/pəˈten.ʃəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to develop or succeed in the future",
+        "ptDefinition": "potencial",
+        "examples": [
+          {
+            "enExample": "The young singer has great potential.",
+            "ptExample": "A jovem cantora tem um grande potencial."
+          }
+        ],
+        "synonyms": ["ability", "promise", "capacity"],
+        "seeAlso": ["possible"]
+      },
+      {
+        "word": "potentially",
+        "phonetics": "/pəˈten.ʃə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that may happen or may be dangerous",
+        "ptDefinition": "potencialmente",
+        "examples": [
+          {
+            "enExample": "The storm could potentially damage the roof.",
+            "ptExample": "A tempestade poderia potencialmente danificar o telhado."
+          }
+        ],
+        "seeAlso": ["potential"]
+      },
+      {
+        "word": "pound",
+        "phonetics": "/paʊnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of money in Britain, or a unit of weight",
+        "ptDefinition": "libra (moeda britânica ou unidade de peso)",
+        "examples": [
+          {
+            "enExample": "The ticket cost twenty pounds.",
+            "ptExample": "O ingresso custou vinte libras."
+          },
+          {
+            "enExample": "The baby weighed seven pounds at birth.",
+            "ptExample": "O bebê pesou sete libras ao nascer."
+          }
+        ],
+        "seeAlso": ["kilo", "money"],
+        "notes": [
+          {
+            "enNote": "The money sign is £; the abbreviation for the weight is “lb”.",
+            "ptNote": "O símbolo da moeda é £; a abreviação do peso é “lb”."
+          }
+        ]
+      },
+      {
+        "word": "pour",
+        "phonetics": "/pɔːr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a liquid flow from a container",
+        "ptDefinition": "derramar; servir (líquido)",
+        "examples": [
+          {
+            "enExample": "She poured orange juice into three glasses.",
+            "ptExample": "Ela serviu suco de laranja em três copos."
+          }
+        ],
+        "synonyms": ["serve", "spill"],
+        "seeAlso": ["glass", "bottle"]
+      },
+      {
+        "word": "powder",
+        "phonetics": "/ˈpaʊ.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dry substance made of very small grains",
+        "ptDefinition": "pó",
+        "examples": [
+          {
+            "enExample": "Mix the cocoa powder with a little warm milk.",
+            "ptExample": "Misture o pó de cacau com um pouco de leite morno."
+          }
+        ],
+        "synonyms": ["dust", "grains"],
+        "seeAlso": ["milk", "soap"],
+        "notes": [
+          {
+            "enNote": "“Powder” is uncountable: “a spoon of powder”, not “a powder”.",
+            "ptNote": "“Powder” é incontável: “a spoon of powder”, não “a powder”."
+          }
+        ]
+      },
+      {
+        "word": "power",
+        "phonetics": "/ˈpaʊ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to control people or events, or energy such as electricity",
+        "ptDefinition": "poder; energia",
+        "examples": [
+          {
+            "enExample": "The president has the power to change the law.",
+            "ptExample": "O presidente tem o poder de mudar a lei."
+          },
+          {
+            "enExample": "The storm cut the power to the whole street.",
+            "ptExample": "A tempestade cortou a energia da rua inteira."
+          }
+        ],
+        "synonyms": ["strength", "control", "energy"],
+        "seeAlso": ["powerful"]
+      },
+      {
+        "word": "powerful",
+        "phonetics": "/ˈpaʊ.ɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a lot of strength, control or effect",
+        "ptDefinition": "poderoso; potente",
+        "examples": [
+          {
+            "enExample": "The car has a powerful engine but uses a lot of fuel.",
+            "ptExample": "O carro tem um motor potente, mas gasta muito combustível."
+          }
+        ],
+        "synonyms": ["strong", "influential", "mighty"],
+        "antonyms": ["weak"],
+        "seeAlso": ["power"]
+      },
+      {
+        "word": "practical",
+        "phonetics": "/ˈpræk.tɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "useful and suitable for real situations",
+        "ptDefinition": "prático",
+        "examples": [
+          {
+            "enExample": "A small car is more practical in heavy traffic.",
+            "ptExample": "Um carro pequeno é mais prático no trânsito pesado."
+          }
+        ],
+        "synonyms": ["useful", "sensible", "functional"],
+        "antonyms": ["impractical"],
+        "seeAlso": ["practically"]
+      },
+      {
+        "word": "practically",
+        "phonetics": "/ˈpræk.tɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "almost, or in a useful and sensible way",
+        "ptDefinition": "praticamente; quase",
+        "examples": [
+          {
+            "enExample": "The beach was practically empty at seven in the morning.",
+            "ptExample": "A praia estava praticamente vazia às sete da manhã."
+          }
+        ],
+        "synonyms": ["almost", "nearly", "virtually"],
+        "seeAlso": ["practical"]
+      },
+      {
+        "word": "practice",
+        "phonetics": "/ˈpræk.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "regular activities you do to improve a skill",
+        "ptDefinition": "prática; treino",
+        "examples": [
+          {
+            "enExample": "Daily practice is the best way to learn the guitar.",
+            "ptExample": "Praticar todos os dias é a melhor forma de aprender violão."
+          }
+        ],
+        "synonyms": ["training", "rehearsal", "exercise"],
+        "seeAlso": ["practise", "train"],
+        "notes": [
+          {
+            "enNote": "In British English “practice” is the noun; the verb is “practise”.",
+            "ptNote": "No inglês britânico, “practice” é o substantivo; o verbo é “practise”."
+          }
+        ]
+      },
+      {
+        "word": "practise",
+        "phonetics": "/ˈpræk.tɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do something regularly to become better at it",
+        "ptDefinition": "praticar; treinar",
+        "examples": [
+          {
+            "enExample": "She practises the piano for twenty minutes every day.",
+            "ptExample": "Ela pratica piano vinte minutos todos os dias."
+          }
+        ],
+        "synonyms": ["train", "rehearse", "exercise"],
+        "seeAlso": ["practice"],
+        "notes": [
+          {
+            "enNote": "“Practise” is the British verb; American English uses “practice” for both.",
+            "ptNote": "“Practise” é o verbo britânico; o inglês americano usa “practice” para os dois."
+          }
+        ]
+      },
+      {
+        "word": "praise",
+        "phonetics": "/preɪz/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to say that someone or something is good, or words that do this",
+        "ptDefinition": "elogiar; elogio",
+        "examples": [
+          {
+            "enExample": "The teacher praised her for helping the new student.",
+            "ptExample": "A professora a elogiou por ajudar o aluno novo."
+          },
+          {
+            "enExample": "Her work won praise from the whole team.",
+            "ptExample": "O trabalho dela ganhou elogios de toda a equipe."
+          }
+        ],
+        "synonyms": ["compliment", "applaud", "commend"],
+        "antonyms": ["criticize"],
+        "seeAlso": ["blame"]
+      },
+      {
+        "word": "pray",
+        "phonetics": "/preɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak to God or a god",
+        "ptDefinition": "rezar; orar",
+        "examples": [
+          {
+            "enExample": "The family prays together before dinner on Sundays.",
+            "ptExample": "A família reza junta antes do jantar aos domingos."
+          }
+        ],
+        "synonyms": ["worship"],
+        "seeAlso": ["prayer", "church"],
+        "notes": [
+          {
+            "enNote": "“Pray” has no “e”; “prey” is an animal that is hunted.",
+            "ptNote": "“Pray” não tem “e”; “prey” é um animal caçado."
+          }
+        ]
+      },
+      {
+        "word": "prayer",
+        "phonetics": "/prer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "words that you say when you speak to God",
+        "ptDefinition": "oração; reza",
+        "examples": [
+          {
+            "enExample": "She said a short prayer before the flight.",
+            "ptExample": "Ela fez uma oração curta antes do voo."
+          }
+        ],
+        "seeAlso": ["pray", "church"],
+        "notes": [
+          {
+            "enNote": "“Prayer” sounds like “chair” in American English: /prer/.",
+            "ptNote": "“Prayer” soa como “chair” no inglês americano: /prer/."
+          }
+        ]
+      },
+      {
+        "word": "precise",
+        "phonetics": "/prɪˈsaɪs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "exact and correct in every detail",
+        "ptDefinition": "preciso; exato",
+        "examples": [
+          {
+            "enExample": "The doctor asked for the precise time of the accident.",
+            "ptExample": "O médico pediu a hora exata do acidente."
+          }
+        ],
+        "synonyms": ["exact", "accurate", "specific"],
+        "antonyms": ["vague"],
+        "seeAlso": ["precisely"]
+      },
+      {
+        "word": "precisely",
+        "phonetics": "/prɪˈsaɪs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "exactly, or used to agree strongly",
+        "ptDefinition": "precisamente; exatamente",
+        "examples": [
+          {
+            "enExample": "The train left at precisely eight o’clock.",
+            "ptExample": "O trem partiu precisamente às oito horas."
+          }
+        ],
+        "synonyms": ["exactly", "just"],
+        "seeAlso": ["precise"]
+      },
+      {
+        "word": "predict",
+        "phonetics": "/prɪˈdɪkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say what you think will happen in the future",
+        "ptDefinition": "prever; predizer",
+        "examples": [
+          {
+            "enExample": "Nobody can predict the weather for next weekend.",
+            "ptExample": "Ninguém consegue prever o tempo para o próximo fim de semana."
+          }
+        ],
+        "synonyms": ["forecast", "expect", "anticipate"],
+        "seeAlso": ["prediction"]
+      },
+      {
+        "word": "prefer",
+        "phonetics": "/prɪˈfɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to like one thing more than another",
+        "ptDefinition": "preferir",
+        "examples": [
+          {
+            "enExample": "I prefer tea to coffee in the afternoon.",
+            "ptExample": "Eu prefiro chá a café à tarde."
+          }
+        ],
+        "synonyms": ["favor", "choose"],
+        "seeAlso": ["preference"],
+        "notes": [
+          {
+            "enNote": "Say “prefer A to B”, not “prefer A than B”.",
+            "ptNote": "Diga “prefer A to B”, não “prefer A than B”."
+          }
+        ]
+      },
+      {
+        "word": "preference",
+        "phonetics": "/ˈpref.ɚ.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a stronger liking for one thing than another",
+        "ptDefinition": "preferência",
+        "examples": [
+          {
+            "enExample": "Please tell us your seat preference when you book.",
+            "ptExample": "Por favor, informe sua preferência de assento na reserva."
+          }
+        ],
+        "seeAlso": ["prefer"],
+        "notes": [
+          {
+            "enNote": "Use “a preference for”: “a preference for small hotels”.",
+            "ptNote": "Use “a preference for”: “a preference for small hotels”."
+          }
+        ]
+      },
+      {
+        "word": "pregnant",
+        "phonetics": "/ˈpreɡ.nənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a baby growing inside the body",
+        "ptDefinition": "grávida",
+        "examples": [
+          {
+            "enExample": "My sister is pregnant and the baby is due in June.",
+            "ptExample": "Minha irmã está grávida e o bebê deve nascer em junho."
+          }
+        ],
+        "synonyms": ["expecting"],
+        "seeAlso": ["baby", "birth"]
+      },
+      {
+        "word": "premises",
+        "phonetics": "/ˈprem.ə.sɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the land and buildings that a business uses",
+        "ptDefinition": "instalações; dependências",
+        "examples": [
+          {
+            "enExample": "Smoking is not allowed anywhere on the premises.",
+            "ptExample": "Não é permitido fumar em nenhuma parte das instalações."
+          }
+        ],
+        "seeAlso": ["building", "office"],
+        "notes": [
+          {
+            "enNote": "“Premises” ends in -s and takes a plural verb: “the premises are closed”.",
+            "ptNote": "“Premises” termina em -s e pede verbo no plural: “the premises are closed”."
+          }
+        ]
+      },
+      {
+        "word": "preparation",
+        "phonetics": "/ˌprep.əˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of getting something or someone ready",
+        "ptDefinition": "preparação; preparo",
+        "examples": [
+          {
+            "enExample": "The wedding took months of careful preparation.",
+            "ptExample": "O casamento exigiu meses de preparação cuidadosa."
+          }
+        ],
+        "seeAlso": ["prepare", "planning"]
+      },
+      {
+        "word": "prepare",
+        "phonetics": "/prɪˈper/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something or someone ready",
+        "ptDefinition": "preparar",
+        "examples": [
+          {
+            "enExample": "He prepared a simple dinner for his friends.",
+            "ptExample": "Ele preparou um jantar simples para os amigos."
+          }
+        ],
+        "synonyms": ["get ready", "arrange", "cook"],
+        "seeAlso": ["preparation"],
+        "notes": [
+          {
+            "enNote": "When you study, say “prepare for an exam”, not “prepare an exam”.",
+            "ptNote": "Quando você estuda, diga “prepare for an exam”, não “prepare an exam”."
+          }
+        ]
+      },
+      {
+        "word": "prepared",
+        "phonetics": "/prɪˈperd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "ready for something, or willing to do it",
+        "ptDefinition": "preparado; pronto; disposto",
+        "examples": [
+          {
+            "enExample": "Are you prepared to answer a few questions?",
+            "ptExample": "Você está disposto a responder algumas perguntas?"
+          },
+          {
+            "enExample": "The meal was already prepared when we arrived.",
+            "ptExample": "A refeição já estava pronta quando chegamos."
+          }
+        ],
+        "synonyms": ["ready", "willing"],
+        "seeAlso": ["prepare"]
+      },
+      {
+        "word": "presence",
+        "phonetics": "/ˈprez.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of being in a place or situation",
+        "ptDefinition": "presença",
+        "examples": [
+          {
+            "enExample": "Her presence made the meeting calmer.",
+            "ptExample": "A presença dela deixou a reunião mais calma."
+          }
+        ],
+        "seeAlso": ["present"],
+        "notes": [
+          {
+            "enNote": "“Presence” is being there; “presents” are gifts.",
+            "ptNote": "“Presence” é estar presente; “presents” são presentes."
+          }
+        ]
+      },
+      {
+        "word": "present",
+        "phonetics": "/ˈprez.ənt/",
+        "partOfSpeech": "noun, adjective",
+        "enDefinition": "a gift, or the time that is happening now",
+        "ptDefinition": "presente (prenda); momento atual",
+        "examples": [
+          {
+            "enExample": "She gave him a book as a birthday present.",
+            "ptExample": "Ela deu a ele um livro de presente de aniversário."
+          },
+          {
+            "enExample": "At present, the shop opens at nine.",
+            "ptExample": "No momento, a loja abre às nove."
+          }
+        ],
+        "synonyms": ["gift", "current"],
+        "seeAlso": ["gift", "now"],
+        "notes": [
+          {
+            "enNote": "The verb “present” is stressed differently: /prɪˈzent/.",
+            "ptNote": "O verbo “present” tem a sílaba tônica diferente: /prɪˈzent/."
+          }
+        ]
+      },
+      {
+        "word": "presentation",
+        "phonetics": "/ˌprez.ənˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a talk in which you show and explain something to people",
+        "ptDefinition": "apresentação",
+        "examples": [
+          {
+            "enExample": "She gave a short presentation about the new project.",
+            "ptExample": "Ela fez uma apresentação curta sobre o novo projeto."
+          }
+        ],
+        "seeAlso": ["present", "meeting"]
+      },
+      {
+        "word": "president",
+        "phonetics": "/ˈprez.ə.dənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the leader of a country or an organization",
+        "ptDefinition": "presidente",
+        "examples": [
+          {
+            "enExample": "The president spoke to the nation on television.",
+            "ptExample": "O presidente falou com a nação pela televisão."
+          }
+        ],
+        "seeAlso": ["government", "election"]
+      },
+      {
+        "word": "press",
+        "phonetics": "/pres/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to push something firmly, or newspapers and journalists as a group",
+        "ptDefinition": "pressionar; imprensa",
+        "examples": [
+          {
+            "enExample": "Press this button to start the machine.",
+            "ptExample": "Aperte este botão para ligar a máquina."
+          },
+          {
+            "enExample": "The story was all over the press the next day.",
+            "ptExample": "A história estava em toda a imprensa no dia seguinte."
+          }
+        ],
+        "synonyms": ["push", "media", "newspapers"],
+        "seeAlso": ["button", "newspaper"]
+      },
+      {
+        "word": "pressure",
+        "phonetics": "/ˈpreʃ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the force of pushing on something, or a feeling of stress",
+        "ptDefinition": "pressão",
+        "examples": [
+          {
+            "enExample": "The nurse checked his blood pressure.",
+            "ptExample": "A enfermeira mediu a pressão dele."
+          },
+          {
+            "enExample": "She works well under pressure.",
+            "ptExample": "Ela trabalha bem sob pressão."
+          }
+        ],
+        "synonyms": ["force", "stress", "strain"],
+        "seeAlso": ["press"]
+      },
+      {
+        "word": "presumably",
+        "phonetics": "/prɪˈzuː.mə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something is probably true",
+        "ptDefinition": "presumivelmente; provavelmente",
+        "examples": [
+          {
+            "enExample": "The plane is late, so presumably the meeting starts later.",
+            "ptExample": "O avião está atrasado, então provavelmente a reunião começa mais tarde."
+          }
+        ],
+        "synonyms": ["probably", "likely"],
+        "seeAlso": ["assume"]
+      },
+      {
+        "word": "pretend",
+        "phonetics": "/prɪˈtend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to act as if something is true when it is not",
+        "ptDefinition": "fingir",
+        "examples": [
+          {
+            "enExample": "The children pretended to be pirates on the beach.",
+            "ptExample": "As crianças fingiram ser piratas na praia."
+          }
+        ],
+        "synonyms": ["act", "imagine", "fake"],
+        "seeAlso": ["imagination"],
+        "notes": [
+          {
+            "enNote": "Say “pretend to sleep”, not “pretend sleeping”.",
+            "ptNote": "Diga “pretend to sleep”, não “pretend sleeping”."
+          }
+        ]
+      },
+      {
+        "word": "pretty",
+        "phonetics": "/ˈprɪt̬.i/",
+        "partOfSpeech": "adjective, adverb",
+        "enDefinition": "attractive to look at, or fairly but not very",
+        "ptDefinition": "bonito; bastante (advérbio)",
+        "examples": [
+          {
+            "enExample": "They stayed in a pretty village near the mountains.",
+            "ptExample": "Eles ficaram num vilarejo bonito perto das montanhas."
+          },
+          {
+            "enExample": "The exam was pretty easy, to be honest.",
+            "ptExample": "A prova foi bastante fácil, para ser sincero."
+          }
+        ],
+        "synonyms": ["attractive", "lovely", "fairly"],
+        "antonyms": ["ugly"],
+        "seeAlso": ["beautiful"]
+      },
+      {
+        "word": "prevent",
+        "phonetics": "/prɪˈvent/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop something from happening",
+        "ptDefinition": "prevenir; impedir",
+        "examples": [
+          {
+            "enExample": "Washing your hands helps prevent infections.",
+            "ptExample": "Lavar as mãos ajuda a prevenir infecções."
+          }
+        ],
+        "synonyms": ["stop", "avoid", "block"],
+        "seeAlso": ["prevention"],
+        "notes": [
+          {
+            "enNote": "Use “prevent someone from doing”: “prevent him from leaving”.",
+            "ptNote": "Use “prevent someone from doing”: “prevent him from leaving”."
+          }
+        ]
+      },
+      {
+        "word": "previous",
+        "phonetics": "/ˈpriː.vi.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening or existing before the one you are talking about",
+        "ptDefinition": "anterior; prévio",
+        "examples": [
+          {
+            "enExample": "She had met him on a previous visit to Rio.",
+            "ptExample": "Ela já o tinha conhecido numa visita anterior ao Rio."
+          }
+        ],
+        "synonyms": ["earlier", "former", "last"],
+        "antonyms": ["next"],
+        "seeAlso": ["previously"]
+      },
+      {
+        "word": "previously",
+        "phonetics": "/ˈpriː.vi.əs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "before now or before a particular time",
+        "ptDefinition": "anteriormente; previamente",
+        "examples": [
+          {
+            "enExample": "The building was previously a small cinema.",
+            "ptExample": "O prédio era anteriormente um pequeno cinema."
+          }
+        ],
+        "synonyms": ["before", "earlier", "formerly"],
+        "antonyms": ["later"],
+        "seeAlso": ["previous"]
+      },
+      {
+        "word": "price",
+        "phonetics": "/praɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount of money you must pay for something",
+        "ptDefinition": "preço",
+        "examples": [
+          {
+            "enExample": "The price of fruit goes up in winter.",
+            "ptExample": "O preço das frutas sobe no inverno."
+          }
+        ],
+        "synonyms": ["cost", "value", "rate"],
+        "seeAlso": ["cheap", "expensive"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "pride",
+        "phonetics": "/praɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of pleasure because of your own or someone else’s success",
+        "ptDefinition": "orgulho",
+        "examples": [
+          {
+            "enExample": "She felt great pride when her daughter graduated from university.",
+            "ptExample": "Ela sentiu muito orgulho quando a filha se formou na universidade."
+          }
+        ],
+        "synonyms": ["satisfaction", "dignity"],
+        "antonyms": ["shame"],
+        "seeAlso": ["proud"]
+      },
+      {
+        "word": "priest",
+        "phonetics": "/priːst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person trained to perform religious ceremonies in a church",
+        "ptDefinition": "padre; sacerdote",
+        "examples": [
+          {
+            "enExample": "The priest spoke kindly to the family after the ceremony.",
+            "ptExample": "O padre falou com carinho com a família depois da cerimônia."
+          }
+        ],
+        "synonyms": ["clergyman", "minister"],
+        "seeAlso": ["church", "religion"]
+      },
+      {
+        "word": "primarily",
+        "phonetics": "/praɪˈmer.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "mainly; more than anything else",
+        "ptDefinition": "principalmente; sobretudo",
+        "examples": [
+          {
+            "enExample": "The course is designed primarily for students who work full time.",
+            "ptExample": "O curso foi criado principalmente para alunos que trabalham em tempo integral."
+          }
+        ],
+        "synonyms": ["mainly", "chiefly", "mostly"]
+      },
+      {
+        "word": "primary",
+        "phonetics": "/ˈpraɪ.mer.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "most important or main; also relating to school for young children",
+        "ptDefinition": "principal; primário",
+        "examples": [
+          {
+            "enExample": "Our primary goal is to keep every student safe.",
+            "ptExample": "Nosso objetivo principal é manter todos os alunos seguros."
+          },
+          {
+            "enExample": "Her son started primary school last September.",
+            "ptExample": "O filho dela começou a escola primária em setembro passado."
+          }
+        ],
+        "synonyms": ["main", "chief", "principal"],
+        "seeAlso": ["secondary"]
+      },
+      {
+        "word": "prime minister",
+        "partOfSpeech": "phrase",
+        "enDefinition": "the leader of the government in some countries",
+        "ptDefinition": "primeiro-ministro",
+        "examples": [
+          {
+            "enExample": "The prime minister announced new taxes on sugary drinks.",
+            "ptExample": "O primeiro-ministro anunciou novos impostos sobre bebidas açucaradas."
+          }
+        ],
+        "seeAlso": ["government", "minister"]
+      },
+      {
+        "word": "princess",
+        "phonetics": "/ˈprɪn.ses/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the daughter of a king or queen, or the wife of a prince",
+        "ptDefinition": "princesa",
+        "examples": [
+          {
+            "enExample": "The little princess waved at the crowd from the balcony.",
+            "ptExample": "A pequena princesa acenou para a multidão da varanda."
+          }
+        ],
+        "seeAlso": ["prince", "king", "queen"]
+      },
+      {
+        "word": "principle",
+        "phonetics": "/ˈprɪn.sə.pəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a basic rule or belief that guides how you behave",
+        "ptDefinition": "princípio",
+        "examples": [
+          {
+            "enExample": "He refused the offer because it went against his principles.",
+            "ptExample": "Ele recusou a oferta porque ia contra os princípios dele."
+          }
+        ],
+        "synonyms": ["rule", "belief", "value"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “principle” (a rule) with “principal” (the head of a school).",
+            "ptNote": "Não confunda “principle” (uma regra) com “principal” (o diretor da escola)."
+          }
+        ]
+      },
+      {
+        "word": "print",
+        "phonetics": "/prɪnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to produce words or pictures on paper using a machine",
+        "ptDefinition": "imprimir",
+        "examples": [
+          {
+            "enExample": "Could you print two copies of the report for the meeting?",
+            "ptExample": "Você poderia imprimir duas cópias do relatório para a reunião?"
+          }
+        ],
+        "synonyms": ["publish", "copy"],
+        "seeAlso": ["printer", "paper"]
+      },
+      {
+        "word": "printer",
+        "phonetics": "/ˈprɪn.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine that puts words or pictures onto paper",
+        "ptDefinition": "impressora",
+        "examples": [
+          {
+            "enExample": "The printer in the office is out of paper again.",
+            "ptExample": "A impressora do escritório está sem papel de novo."
+          }
+        ],
+        "seeAlso": ["print", "paper", "ink"]
+      },
+      {
+        "word": "printing",
+        "phonetics": "/ˈprɪn.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of producing books, papers or pictures with a machine",
+        "ptDefinition": "impressão; gráfica",
+        "examples": [
+          {
+            "enExample": "Printing the invitations took three days at the shop.",
+            "ptExample": "Imprimir os convites levou três dias na gráfica."
+          }
+        ],
+        "seeAlso": ["print", "publish"]
+      },
+      {
+        "word": "print off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to produce a copy of something from a computer on paper",
+        "ptDefinition": "imprimir; tirar uma cópia",
+        "examples": [
+          {
+            "enExample": "I’ll print off the tickets before we leave.",
+            "ptExample": "Vou imprimir os ingressos antes de sairmos."
+          }
+        ],
+        "seeAlso": ["print out"]
+      },
+      {
+        "word": "prior",
+        "phonetics": "/ˈpraɪ.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening or existing before something else",
+        "ptDefinition": "anterior; prévio",
+        "examples": [
+          {
+            "enExample": "You need prior experience to apply for this job.",
+            "ptExample": "Você precisa de experiência prévia para se candidatar a este emprego."
+          }
+        ],
+        "synonyms": ["previous", "earlier", "former"],
+        "notes": [
+          {
+            "enNote": "“Prior to” is a formal way to say “before”.",
+            "ptNote": "“Prior to” é uma forma formal de dizer “before” (antes)."
+          }
+        ]
+      },
+      {
+        "word": "priority",
+        "phonetics": "/praɪˈɔːr.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that is more important than other things and must be done first",
+        "ptDefinition": "prioridade",
+        "examples": [
+          {
+            "enExample": "Safety is our top priority during the school trip.",
+            "ptExample": "A segurança é nossa prioridade máxima durante a viagem da escola."
+          }
+        ],
+        "synonyms": ["precedence"],
+        "seeAlso": ["important"]
+      },
+      {
+        "word": "prison",
+        "phonetics": "/ˈprɪz.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building where people are kept as punishment for crimes",
+        "ptDefinition": "prisão; cadeia",
+        "examples": [
+          {
+            "enExample": "He spent two years in prison for stealing cars.",
+            "ptExample": "Ele passou dois anos na prisão por roubar carros."
+          }
+        ],
+        "synonyms": ["jail", "penitentiary"],
+        "seeAlso": ["prisoner", "crime"],
+        "notes": [
+          {
+            "enNote": "Say “in prison”, without “the”, when you mean someone is a prisoner.",
+            "ptNote": "Diga “in prison”, sem “the”, quando alguém está preso."
+          }
+        ]
+      },
+      {
+        "word": "prisoner",
+        "phonetics": "/ˈprɪz.ən.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person kept in a prison as punishment",
+        "ptDefinition": "prisioneiro; preso",
+        "examples": [
+          {
+            "enExample": "The prisoner asked to speak to a lawyer.",
+            "ptExample": "O prisioneiro pediu para falar com um advogado."
+          }
+        ],
+        "synonyms": ["inmate", "convict"],
+        "seeAlso": ["prison", "guard"]
+      },
+      {
+        "word": "private",
+        "phonetics": "/ˈpraɪ.vət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "for one person or group only, not for everyone",
+        "ptDefinition": "particular; privado",
+        "examples": [
+          {
+            "enExample": "They rented a private room for the birthday dinner.",
+            "ptExample": "Eles alugaram uma sala particular para o jantar de aniversário."
+          }
+        ],
+        "synonyms": ["personal", "exclusive"],
+        "antonyms": ["public"],
+        "seeAlso": ["privacy"]
+      },
+      {
+        "word": "privately",
+        "phonetics": "/ˈpraɪ.vət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is not public or not shared with others",
+        "ptDefinition": "em particular; privatamente",
+        "examples": [
+          {
+            "enExample": "The couple discussed the offer privately before answering.",
+            "ptExample": "O casal discutiu a proposta em particular antes de responder."
+          }
+        ],
+        "synonyms": ["secretly", "personally"],
+        "antonyms": ["publicly"]
+      },
+      {
+        "word": "prize",
+        "phonetics": "/praɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something given to the winner of a competition or game",
+        "ptDefinition": "prêmio",
+        "examples": [
+          {
+            "enExample": "She won first prize in the school writing contest.",
+            "ptExample": "Ela ganhou o primeiro prêmio no concurso de redação da escola."
+          }
+        ],
+        "synonyms": ["award", "reward", "trophy"],
+        "seeAlso": ["winner", "competition"]
+      },
+      {
+        "word": "probable",
+        "phonetics": "/ˈprɑː.bə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "likely to happen or be true",
+        "ptDefinition": "provável",
+        "examples": [
+          {
+            "enExample": "Rain is probable this afternoon, so take an umbrella.",
+            "ptExample": "A chuva é provável hoje à tarde, então leve um guarda-chuva."
+          }
+        ],
+        "synonyms": ["likely", "expected"],
+        "antonyms": ["unlikely", "improbable"]
+      },
+      {
+        "word": "probably",
+        "phonetics": "/ˈprɑː.bə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something is likely to happen or be true",
+        "ptDefinition": "provavelmente",
+        "examples": [
+          {
+            "enExample": "We’ll probably arrive around eight, after the traffic.",
+            "ptExample": "Provavelmente vamos chegar por volta das oito, depois do trânsito."
+          }
+        ],
+        "synonyms": ["likely", "perhaps"]
+      },
+      {
+        "word": "problem",
+        "phonetics": "/ˈprɑː.bləm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a difficult situation that needs to be solved",
+        "ptDefinition": "problema",
+        "examples": [
+          {
+            "enExample": "We had a small problem with the car this morning.",
+            "ptExample": "Tivemos um pequeno problema com o carro hoje de manhã."
+          }
+        ],
+        "synonyms": ["difficulty", "trouble", "issue"],
+        "antonyms": ["solution"]
+      },
+      {
+        "word": "procedure",
+        "phonetics": "/prəˈsiː.dʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of actions that must be followed in a certain way",
+        "ptDefinition": "procedimento",
+        "examples": [
+          {
+            "enExample": "Please follow the safety procedure before using the machine.",
+            "ptExample": "Siga o procedimento de segurança antes de usar a máquina."
+          }
+        ],
+        "synonyms": ["process", "method", "routine"]
+      },
+      {
+        "word": "proceed",
+        "phonetics": "/prəˈsiːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to continue doing something, or to go in a particular direction",
+        "ptDefinition": "prosseguir; continuar",
+        "examples": [
+          {
+            "enExample": "After a short break, the teacher proceeded with the lesson.",
+            "ptExample": "Depois de uma pequena pausa, a professora continuou a aula."
+          }
+        ],
+        "synonyms": ["continue", "go on", "advance"],
+        "antonyms": ["stop"],
+        "seeAlso": ["procedure"]
+      },
+      {
+        "word": "process",
+        "phonetics": "/ˈprɑː.ses/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a series of actions done to achieve a result",
+        "ptDefinition": "processo",
+        "examples": [
+          {
+            "enExample": "Learning a language is a slow process that needs patience.",
+            "ptExample": "Aprender um idioma é um processo lento que exige paciência."
+          }
+        ],
+        "synonyms": ["procedure", "method", "system"],
+        "seeAlso": ["proceed"]
+      },
+      {
+        "word": "produce",
+        "phonetics": "/prəˈduːs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make or grow something, especially in large amounts",
+        "ptDefinition": "produzir",
+        "examples": [
+          {
+            "enExample": "This region produces most of the coffee we drink.",
+            "ptExample": "Esta região produz a maior parte do café que bebemos."
+          }
+        ],
+        "synonyms": ["make", "create", "manufacture"],
+        "seeAlso": ["product", "production"],
+        "notes": [
+          {
+            "enNote": "The verb is /prəˈduːs/; the noun “produce” is /ˈproʊ.duːs/.",
+            "ptNote": "O verbo é /prəˈduːs/; o substantivo “produce” é /ˈproʊ.duːs/."
+          }
+        ]
+      },
+      {
+        "word": "producer",
+        "phonetics": "/prəˈduː.sɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that makes goods or films",
+        "ptDefinition": "produtor",
+        "examples": [
+          {
+            "enExample": "Brazil is one of the world’s biggest coffee producers.",
+            "ptExample": "O Brasil é um dos maiores produtores de café do mundo."
+          }
+        ],
+        "synonyms": ["maker", "manufacturer"],
+        "seeAlso": ["produce", "factory"]
+      },
+      {
+        "word": "product",
+        "phonetics": "/ˈprɑː.dʌkt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that is made or grown to be sold",
+        "ptDefinition": "produto",
+        "examples": [
+          {
+            "enExample": "The shop sells cleaning products at good prices.",
+            "ptExample": "A loja vende produtos de limpeza a bons preços."
+          }
+        ],
+        "synonyms": ["item", "goods"],
+        "seeAlso": ["produce", "production"]
+      },
+      {
+        "word": "production",
+        "phonetics": "/prəˈdʌk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of making goods or growing food in large amounts",
+        "ptDefinition": "produção",
+        "examples": [
+          {
+            "enExample": "Car production fell last year because of the strikes.",
+            "ptExample": "A produção de carros caiu no ano passado por causa das greves."
+          }
+        ],
+        "synonyms": ["manufacture", "output"],
+        "seeAlso": ["produce", "product"]
+      },
+      {
+        "word": "profession",
+        "phonetics": "/prəˈfeʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a job that needs special training and education",
+        "ptDefinition": "profissão",
+        "examples": [
+          {
+            "enExample": "Teaching is a profession that demands a lot of energy.",
+            "ptExample": "Ensinar é uma profissão que exige muita energia."
+          }
+        ],
+        "synonyms": ["career", "occupation", "job"],
+        "seeAlso": ["professional"]
+      },
+      {
+        "word": "professional",
+        "phonetics": "/prəˈfeʃ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "doing something as a paid job, not just for fun",
+        "ptDefinition": "profissional",
+        "examples": [
+          {
+            "enExample": "She became a professional dancer at the age of twenty.",
+            "ptExample": "Ela se tornou dançarina profissional aos vinte anos."
+          }
+        ],
+        "synonyms": ["expert", "qualified"],
+        "antonyms": ["amateur"],
+        "seeAlso": ["profession"]
+      },
+      {
+        "word": "professor",
+        "phonetics": "/prəˈfes.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a teacher at a university, especially a senior one",
+        "ptDefinition": "professor universitário",
+        "examples": [
+          {
+            "enExample": "Professor Lima will give the lecture on Monday morning.",
+            "ptExample": "O professor Lima dará a palestra na manhã de segunda-feira."
+          }
+        ],
+        "seeAlso": ["university", "lecturer"]
+      },
+      {
+        "word": "profit",
+        "phonetics": "/ˈprɑː.fɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money you gain after paying the costs of a business",
+        "ptDefinition": "lucro",
+        "examples": [
+          {
+            "enExample": "The bakery made a small profit in its first year.",
+            "ptExample": "A padaria teve um pequeno lucro no primeiro ano."
+          }
+        ],
+        "synonyms": ["earnings", "gain", "income"],
+        "antonyms": ["loss"]
+      },
+      {
+        "word": "program",
+        "phonetics": "/ˈproʊ.ɡræm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of instructions that makes a computer do a task",
+        "ptDefinition": "programa de computador",
+        "examples": [
+          {
+            "enExample": "He wrote a small program to sort the photos by date.",
+            "ptExample": "Ele escreveu um pequeno programa para organizar as fotos por data."
+          }
+        ],
+        "synonyms": ["software", "application"],
+        "seeAlso": ["computer"]
+      },
+      {
+        "word": "programme",
+        "phonetics": "/ˈproʊ.ɡræm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plan of things that will happen, or a show on TV or radio",
+        "ptDefinition": "programa; planejamento",
+        "examples": [
+          {
+            "enExample": "The programme about wild birds starts at nine.",
+            "ptExample": "O programa sobre aves selvagens começa às nove."
+          }
+        ],
+        "synonyms": ["show", "plan", "schedule"],
+        "notes": [
+          {
+            "enNote": "“Programme” is British; American English uses “program” for shows, plans and software.",
+            "ptNote": "“Programme” é britânico; o inglês americano usa “program” para programas, planos e software."
+          }
+        ]
+      },
+      {
+        "word": "progress",
+        "phonetics": "/ˈprɑː.ɡres/",
+        "partOfSpeech": "noun",
+        "enDefinition": "movement forward, or improvement over time",
+        "ptDefinition": "progresso; avanço",
+        "examples": [
+          {
+            "enExample": "Your English shows real progress since September.",
+            "ptExample": "Seu inglês mostra um progresso real desde setembro."
+          }
+        ],
+        "synonyms": ["advance", "improvement", "development"],
+        "notes": [
+          {
+            "enNote": "The noun is /ˈprɑː.ɡres/; the verb is /prəˈɡres/.",
+            "ptNote": "O substantivo é /ˈprɑː.ɡres/; o verbo é /prəˈɡres/."
+          }
+        ]
+      },
+      {
+        "word": "project",
+        "phonetics": "/ˈprɑː.dʒekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of work that needs time, planning and effort",
+        "ptDefinition": "projeto",
+        "examples": [
+          {
+            "enExample": "Our class project is about water use in the city.",
+            "ptExample": "O projeto da nossa turma é sobre o uso da água na cidade."
+          }
+        ],
+        "synonyms": ["plan", "task", "assignment"]
+      },
+      {
+        "word": "promise",
+        "phonetics": "/ˈprɑː.mɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that you will certainly do something",
+        "ptDefinition": "prometer",
+        "examples": [
+          {
+            "enExample": "He promised to call his grandmother every Sunday.",
+            "ptExample": "Ele prometeu ligar para a avó todo domingo."
+          }
+        ],
+        "synonyms": ["swear", "pledge", "vow"],
+        "seeAlso": ["agreement"]
+      },
+      {
+        "word": "promote",
+        "phonetics": "/prəˈmoʊt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone a more important job, or to help something grow",
+        "ptDefinition": "promover",
+        "examples": [
+          {
+            "enExample": "She was promoted to manager after two years.",
+            "ptExample": "Ela foi promovida a gerente depois de dois anos."
+          }
+        ],
+        "synonyms": ["advance", "upgrade"],
+        "antonyms": ["demote"],
+        "seeAlso": ["promotion"]
+      },
+      {
+        "word": "promotion",
+        "phonetics": "/prəˈmoʊ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a move to a more important job, or a special offer in a shop",
+        "ptDefinition": "promoção",
+        "examples": [
+          {
+            "enExample": "The supermarket has a promotion on coffee this week.",
+            "ptExample": "O supermercado está com uma promoção de café esta semana."
+          }
+        ],
+        "synonyms": ["advancement", "offer"],
+        "seeAlso": ["promote"]
+      },
+      {
+        "word": "prompt",
+        "phonetics": "/prɑːmpt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done quickly and without delay",
+        "ptDefinition": "rápido; imediato",
+        "examples": [
+          {
+            "enExample": "Thank you for your prompt reply to my email.",
+            "ptExample": "Obrigado pela sua resposta rápida ao meu e-mail."
+          }
+        ],
+        "synonyms": ["quick", "immediate", "swift"],
+        "antonyms": ["late", "slow"]
+      },
+      {
+        "word": "promptly",
+        "phonetics": "/ˈprɑːmpt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "immediately, or at exactly the right time",
+        "ptDefinition": "prontamente; pontualmente",
+        "examples": [
+          {
+            "enExample": "Please answer the invitation promptly so we can plan.",
+            "ptExample": "Por favor, responda ao convite prontamente para que possamos planejar."
+          }
+        ],
+        "synonyms": ["immediately", "quickly", "punctually"]
+      },
+      {
+        "word": "pronounce",
+        "phonetics": "/prəˈnaʊns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say the sounds of a word in the correct way",
+        "ptDefinition": "pronunciar",
+        "examples": [
+          {
+            "enExample": "Many students find it hard to pronounce “th” in English.",
+            "ptExample": "Muitos alunos acham difícil pronunciar o “th” em inglês."
+          }
+        ],
+        "synonyms": ["say", "articulate"],
+        "seeAlso": ["pronunciation"]
+      },
+      {
+        "word": "pronunciation",
+        "phonetics": "/prəˌnʌn.siˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way in which a word or language is spoken",
+        "ptDefinition": "pronúncia",
+        "examples": [
+          {
+            "enExample": "Her pronunciation improved after a month in Canada.",
+            "ptExample": "A pronúncia dela melhorou depois de um mês no Canadá."
+          }
+        ],
+        "seeAlso": ["pronounce", "accent"],
+        "notes": [
+          {
+            "enNote": "Write “pronunciation”, with no “o” after “pron-”, although the verb is “pronounce”.",
+            "ptNote": "Escreva “pronunciation”, sem “o” depois de “pron-”, embora o verbo seja “pronounce”."
+          }
+        ]
+      },
+      {
+        "word": "proof",
+        "phonetics": "/pruːf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "facts or evidence that show something is true",
+        "ptDefinition": "prova; comprovação",
+        "examples": [
+          {
+            "enExample": "Do you have proof that you paid the bill?",
+            "ptExample": "Você tem prova de que pagou a conta?"
+          }
+        ],
+        "synonyms": ["evidence", "confirmation"],
+        "notes": [
+          {
+            "enNote": "“Proof” means evidence; a school test is an “exam”, not a “proof”.",
+            "ptNote": "“Proof” significa evidência; uma prova escolar é um “exam”, não um “proof”."
+          }
+        ]
+      },
+      {
+        "word": "proper",
+        "phonetics": "/ˈprɑː.pɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "correct, suitable or socially acceptable",
+        "ptDefinition": "adequado; correto",
+        "examples": [
+          {
+            "enExample": "You need proper shoes for walking in the mountains.",
+            "ptExample": "Você precisa de sapatos adequados para caminhar nas montanhas."
+          }
+        ],
+        "synonyms": ["correct", "suitable", "right"],
+        "antonyms": ["improper", "wrong"]
+      },
+      {
+        "word": "properly",
+        "phonetics": "/ˈprɑː.pɚ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "correctly or in a suitable way",
+        "ptDefinition": "adequadamente; corretamente",
+        "examples": [
+          {
+            "enExample": "The door doesn’t close properly, so it lets in cold air.",
+            "ptExample": "A porta não fecha direito, então entra ar frio."
+          }
+        ],
+        "synonyms": ["correctly", "well", "suitably"],
+        "antonyms": ["badly"]
+      },
+      {
+        "word": "property",
+        "phonetics": "/ˈprɑː.pɚ.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building or land that someone owns",
+        "ptDefinition": "propriedade; imóvel",
+        "examples": [
+          {
+            "enExample": "They bought a small property near the beach last year.",
+            "ptExample": "Eles compraram uma pequena propriedade perto da praia no ano passado."
+          }
+        ],
+        "synonyms": ["land", "estate", "building"]
+      },
+      {
+        "word": "proportion",
+        "phonetics": "/prəˈpɔːr.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of a whole, or the size relationship between two things",
+        "ptDefinition": "proporção",
+        "examples": [
+          {
+            "enExample": "A large proportion of the students walk to school.",
+            "ptExample": "Uma grande proporção dos alunos vai a pé para a escola."
+          }
+        ],
+        "synonyms": ["share", "ratio", "part"]
+      },
+      {
+        "word": "proposal",
+        "phonetics": "/prəˈpoʊ.zəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal plan or suggestion for others to consider",
+        "ptDefinition": "proposta",
+        "examples": [
+          {
+            "enExample": "The council rejected the proposal for a new car park.",
+            "ptExample": "O conselho rejeitou a proposta de um novo estacionamento."
+          }
+        ],
+        "synonyms": ["plan", "suggestion", "offer"],
+        "seeAlso": ["propose"]
+      },
+      {
+        "word": "propose",
+        "phonetics": "/prəˈpoʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to suggest a plan or idea, or to ask someone to marry you",
+        "ptDefinition": "propor; pedir em casamento",
+        "examples": [
+          {
+            "enExample": "She proposed a cheaper way to heat the building.",
+            "ptExample": "Ela propôs uma forma mais barata de aquecer o prédio."
+          },
+          {
+            "enExample": "He proposed to her on the beach at sunset.",
+            "ptExample": "Ele pediu ela em casamento na praia ao pôr do sol."
+          }
+        ],
+        "synonyms": ["suggest", "recommend", "offer"],
+        "seeAlso": ["proposal"]
+      },
+      {
+        "word": "prospect",
+        "phonetics": "/ˈprɑː.spekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the possibility that something good will happen in the future",
+        "ptDefinition": "perspectiva; possibilidade",
+        "examples": [
+          {
+            "enExample": "The prospect of a long holiday made everyone happy.",
+            "ptExample": "A perspectiva de umas férias longas deixou todos felizes."
+          }
+        ],
+        "synonyms": ["possibility", "chance", "outlook"]
+      },
+      {
+        "word": "protect",
+        "phonetics": "/prəˈtekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to keep someone or something safe from harm",
+        "ptDefinition": "proteger",
+        "examples": [
+          {
+            "enExample": "This cream protects your skin from strong sunlight.",
+            "ptExample": "Este creme protege a sua pele da luz forte do sol."
+          }
+        ],
+        "synonyms": ["guard", "defend", "shield"],
+        "antonyms": ["harm", "attack"],
+        "seeAlso": ["protection"]
+      },
+      {
+        "word": "protection",
+        "phonetics": "/prəˈtek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of keeping someone or something safe from harm",
+        "ptDefinition": "proteção",
+        "examples": [
+          {
+            "enExample": "The law offers protection to workers who report problems.",
+            "ptExample": "A lei oferece proteção aos trabalhadores que denunciam problemas."
+          }
+        ],
+        "synonyms": ["safety", "defence", "care"],
+        "seeAlso": ["protect"]
+      },
+      {
+        "word": "protest",
+        "phonetics": "/prəˈtest/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say or show publicly that you disagree with something",
+        "ptDefinition": "protestar",
+        "examples": [
+          {
+            "enExample": "Hundreds of people protested against the new road.",
+            "ptExample": "Centenas de pessoas protestaram contra a nova estrada."
+          }
+        ],
+        "synonyms": ["object", "complain", "demonstrate"],
+        "seeAlso": ["demonstration"]
+      },
+      {
+        "word": "proud",
+        "phonetics": "/praʊd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling pleased about your own or someone else’s success",
+        "ptDefinition": "orgulhoso",
+        "examples": [
+          {
+            "enExample": "His parents were proud of his exam results.",
+            "ptExample": "Os pais dele ficaram orgulhosos com os resultados da prova."
+          }
+        ],
+        "synonyms": ["pleased", "satisfied"],
+        "antonyms": ["ashamed"],
+        "seeAlso": ["pride"],
+        "notes": [
+          {
+            "enNote": "Use “proud of”: “I’m proud of you”, not “proud with you”.",
+            "ptNote": "Use “proud of”: “I’m proud of you”, não “proud with you”."
+          }
+        ]
+      },
+      {
+        "word": "proudly",
+        "phonetics": "/ˈpraʊd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that shows you are pleased about something",
+        "ptDefinition": "com orgulho",
+        "examples": [
+          {
+            "enExample": "She proudly showed us the cake she had baked.",
+            "ptExample": "Ela nos mostrou com orgulho o bolo que tinha feito."
+          }
+        ],
+        "seeAlso": ["proud"]
+      },
+      {
+        "word": "prove",
+        "phonetics": "/pruːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show that something is true using facts",
+        "ptDefinition": "provar; comprovar",
+        "examples": [
+          {
+            "enExample": "The video proved that the driver was not at fault.",
+            "ptExample": "O vídeo provou que o motorista não tinha culpa."
+          }
+        ],
+        "synonyms": ["show", "demonstrate", "confirm"],
+        "antonyms": ["disprove"],
+        "seeAlso": ["proof"]
+      },
+      {
+        "word": "provide",
+        "phonetics": "/prəˈvaɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone something they need",
+        "ptDefinition": "fornecer; proporcionar",
+        "examples": [
+          {
+            "enExample": "The hotel provides free towels and a simple breakfast.",
+            "ptExample": "O hotel fornece toalhas grátis e um café da manhã simples."
+          }
+        ],
+        "synonyms": ["supply", "give", "offer"]
+      },
+      {
+        "word": "provided",
+        "phonetics": "/prəˈvaɪ.dɪd/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "only if a certain thing happens or is true",
+        "ptDefinition": "desde que; contanto que",
+        "examples": [
+          {
+            "enExample": "You can borrow the car provided you fill the tank.",
+            "ptExample": "Você pode pegar o carro emprestado desde que encha o tanque."
+          }
+        ]
+      },
+      {
+        "word": "providing",
+        "phonetics": "/prəˈvaɪ.dɪŋ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used like “provided” to mean only if",
+        "ptDefinition": "desde que; contanto que",
+        "examples": [
+          {
+            "enExample": "We’ll play outside providing the rain stops.",
+            "ptExample": "Vamos brincar lá fora desde que a chuva pare."
+          }
+        ]
+      },
+      {
+        "word": "pub",
+        "phonetics": "/pʌb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where people buy and drink beer, common in Britain",
+        "ptDefinition": "pub; bar",
+        "examples": [
+          {
+            "enExample": "We met at a quiet pub near the station.",
+            "ptExample": "Nos encontramos em um pub tranquilo perto da estação."
+          }
+        ],
+        "synonyms": ["bar", "tavern"],
+        "seeAlso": ["beer"],
+        "notes": [
+          {
+            "enNote": "“Pub” is informal British English; Americans usually say “bar”.",
+            "ptNote": "“Pub” é inglês britânico informal; os americanos costumam dizer “bar”."
+          }
+        ]
+      },
+      {
+        "word": "public",
+        "phonetics": "/ˈpʌb.lɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "available for everyone to use or see",
+        "ptDefinition": "público",
+        "examples": [
+          {
+            "enExample": "Smoking is not allowed in public buildings.",
+            "ptExample": "Não é permitido fumar em prédios públicos."
+          }
+        ],
+        "synonyms": ["open", "shared", "common"],
+        "antonyms": ["private"],
+        "seeAlso": ["publicly"]
+      },
+      {
+        "word": "publication",
+        "phonetics": "/ˌpʌb.lɪˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a book, magazine or report that has been printed",
+        "ptDefinition": "publicação",
+        "examples": [
+          {
+            "enExample": "The magazine is a monthly publication for young readers.",
+            "ptExample": "A revista é uma publicação mensal para jovens leitores."
+          }
+        ],
+        "synonyms": ["book", "magazine", "issue"]
+      },
+      {
+        "word": "publicity",
+        "phonetics": "/pʌbˈlɪs.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "attention that someone or something gets from newspapers and TV",
+        "ptDefinition": "publicidade; divulgação",
+        "examples": [
+          {
+            "enExample": "The concert got a lot of publicity on social media.",
+            "ptExample": "O show ganhou muita divulgação nas redes sociais."
+          }
+        ],
+        "synonyms": ["attention", "promotion", "exposure"]
+      },
+      {
+        "word": "publishing",
+        "phonetics": "/ˈpʌb.lɪ.ʃɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the business of producing books, magazines and newspapers",
+        "ptDefinition": "setor editorial; publicação de livros",
+        "examples": [
+          {
+            "enExample": "She has worked in publishing for almost twenty years.",
+            "ptExample": "Ela trabalha no setor editorial há quase vinte anos."
+          }
+        ],
+        "seeAlso": ["publisher", "book"]
+      },
+      {
+        "word": "pull",
+        "phonetics": "/pʊl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something towards you or after you",
+        "ptDefinition": "puxar",
+        "examples": [
+          {
+            "enExample": "Pull the handle gently to open the drawer.",
+            "ptExample": "Puxe a maçaneta com cuidado para abrir a gaveta."
+          }
+        ],
+        "synonyms": ["drag", "tug", "draw"],
+        "antonyms": ["push"],
+        "seeAlso": ["push"]
+      },
+      {
+        "word": "pull apart",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to separate something into pieces by pulling it",
+        "ptDefinition": "separar puxando; despedaçar",
+        "examples": [
+          {
+            "enExample": "The children pulled the bread apart to share it.",
+            "ptExample": "As crianças dividiram o pão puxando para compartilhar."
+          }
+        ],
+        "synonyms": ["tear", "separate"],
+        "seeAlso": ["tear"]
+      },
+      {
+        "word": "pull down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to destroy a building, or to move something lower",
+        "ptDefinition": "demolir; abaixar",
+        "examples": [
+          {
+            "enExample": "They pulled down the old factory to build flats.",
+            "ptExample": "Eles demoliram a fábrica antiga para construir apartamentos."
+          }
+        ],
+        "synonyms": ["demolish", "knock down"]
+      },
+      {
+        "word": "pull in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to drive a vehicle to the side and stop, or to arrive at a station",
+        "ptDefinition": "encostar; chegar",
+        "examples": [
+          {
+            "enExample": "The train pulled in just as we reached the platform.",
+            "ptExample": "O trem chegou exatamente quando chegamos à plataforma."
+          }
+        ],
+        "synonyms": ["stop", "arrive"],
+        "seeAlso": ["pull over"]
+      },
+      {
+        "word": "pull off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to succeed in doing something difficult",
+        "ptDefinition": "conseguir fazer algo difícil",
+        "examples": [
+          {
+            "enExample": "They pulled off a great party with almost no money.",
+            "ptExample": "Eles conseguiram fazer uma ótima festa com quase nenhum dinheiro."
+          }
+        ],
+        "synonyms": ["manage", "achieve"]
+      },
+      {
+        "word": "pull out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop taking part, or to drive out into the road",
+        "ptDefinition": "desistir; sair com o carro",
+        "examples": [
+          {
+            "enExample": "Two teams pulled out of the competition last week.",
+            "ptExample": "Duas equipes desistiram da competição na semana passada."
+          }
+        ],
+        "synonyms": ["withdraw", "leave"]
+      },
+      {
+        "word": "pull over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to drive to the side of the road and stop",
+        "ptDefinition": "encostar o carro",
+        "examples": [
+          {
+            "enExample": "The police officer asked the driver to pull over.",
+            "ptExample": "O policial pediu que o motorista encostasse o carro."
+          }
+        ],
+        "seeAlso": ["pull in"]
+      },
+      {
+        "word": "pull through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to get better after a serious illness or difficult time",
+        "ptDefinition": "superar; recuperar-se",
+        "examples": [
+          {
+            "enExample": "Everyone hoped the little boy would pull through.",
+            "ptExample": "Todos esperavam que o menino conseguisse se recuperar."
+          }
+        ],
+        "synonyms": ["recover", "survive"]
+      },
+      {
+        "word": "pull together",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to work as a team to achieve something",
+        "ptDefinition": "unir esforços",
+        "examples": [
+          {
+            "enExample": "The whole street pulled together to help the flood victims.",
+            "ptExample": "A rua inteira uniu esforços para ajudar as vítimas da enchente."
+          }
+        ],
+        "synonyms": ["cooperate", "unite"]
+      },
+      {
+        "word": "pull up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop a vehicle, or to move a chair closer",
+        "ptDefinition": "parar; aproximar a cadeira",
+        "examples": [
+          {
+            "enExample": "A taxi pulled up outside the hotel.",
+            "ptExample": "Um táxi parou em frente ao hotel."
+          }
+        ],
+        "synonyms": ["stop", "halt"]
+      },
+      {
+        "word": "punch",
+        "phonetics": "/pʌntʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit someone or something hard with your closed hand",
+        "ptDefinition": "dar um soco em; bater",
+        "examples": [
+          {
+            "enExample": "He punched the wall when he heard the news.",
+            "ptExample": "Ele deu um soco na parede quando soube da notícia."
+          }
+        ],
+        "synonyms": ["hit", "strike", "knock"]
+      },
+      {
+        "word": "punish",
+        "phonetics": "/ˈpʌn.ɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone suffer because they did something wrong",
+        "ptDefinition": "punir",
+        "examples": [
+          {
+            "enExample": "The school punishes students who arrive very late.",
+            "ptExample": "A escola pune os alunos que chegam muito atrasados."
+          }
+        ],
+        "synonyms": ["discipline", "penalize"],
+        "antonyms": ["reward"],
+        "seeAlso": ["punishment"]
+      },
+      {
+        "word": "punishment",
+        "phonetics": "/ˈpʌn.ɪʃ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something done to someone because they did something wrong",
+        "ptDefinition": "punição; castigo",
+        "examples": [
+          {
+            "enExample": "His punishment was to clean the classroom for a week.",
+            "ptExample": "O castigo dele foi limpar a sala de aula por uma semana."
+          }
+        ],
+        "synonyms": ["penalty", "discipline"],
+        "antonyms": ["reward"],
+        "seeAlso": ["punish"]
+      },
+      {
+        "word": "pupil",
+        "phonetics": "/ˈpjuː.pəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a child at school, or the dark round centre of your eye",
+        "ptDefinition": "aluno; pupila",
+        "examples": [
+          {
+            "enExample": "There are thirty pupils in her class this year.",
+            "ptExample": "Há trinta alunos na turma dela este ano."
+          },
+          {
+            "enExample": "The doctor shone a light into his pupils.",
+            "ptExample": "O médico apontou uma luz para as pupilas dele."
+          }
+        ],
+        "synonyms": ["student", "schoolchild"],
+        "seeAlso": ["teacher", "school"],
+        "notes": [
+          {
+            "enNote": "In British English “pupil” is a schoolchild; American English usually says “student”.",
+            "ptNote": "No inglês britânico, “pupil” é um aluno de escola; o inglês americano costuma dizer “student”."
+          }
+        ]
+      },
+      {
+        "word": "purchase",
+        "phonetics": "/ˈpɝː.tʃəs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to buy something, especially in a formal or business situation",
+        "ptDefinition": "comprar; adquirir",
+        "examples": [
+          {
+            "enExample": "Tickets can be purchased online or at the door.",
+            "ptExample": "Os ingressos podem ser comprados on-line ou na porta."
+          }
+        ],
+        "synonyms": ["buy", "acquire"],
+        "seeAlso": ["sale"]
+      },
+      {
+        "word": "pure",
+        "phonetics": "/pjʊr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not mixed with anything else; completely clean",
+        "ptDefinition": "puro",
+        "examples": [
+          {
+            "enExample": "This juice is pure orange, with no sugar added.",
+            "ptExample": "Este suco é de laranja pura, sem açúcar adicionado."
+          }
+        ],
+        "synonyms": ["natural", "clean"],
+        "antonyms": ["mixed", "impure"]
+      },
+      {
+        "word": "purely",
+        "phonetics": "/ˈpjʊr.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "only, and for no other reason",
+        "ptDefinition": "puramente; apenas",
+        "examples": [
+          {
+            "enExample": "I came purely to see you, not for the food.",
+            "ptExample": "Eu vim apenas para ver você, não pela comida."
+          }
+        ],
+        "synonyms": ["only", "simply", "just"]
+      },
+      {
+        "word": "purple",
+        "phonetics": "/ˈpɝː.pəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the colour you get by mixing red and blue",
+        "ptDefinition": "roxo",
+        "examples": [
+          {
+            "enExample": "She wore a purple dress to her sister’s wedding.",
+            "ptExample": "Ela usou um vestido roxo no casamento da irmã."
+          }
+        ],
+        "seeAlso": ["colour"]
+      },
+      {
+        "word": "purpose",
+        "phonetics": "/ˈpɝː.pəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the reason why something is done or exists",
+        "ptDefinition": "propósito; finalidade",
+        "examples": [
+          {
+            "enExample": "The purpose of the meeting is to plan the school trip.",
+            "ptExample": "O propósito da reunião é planejar a viagem da escola."
+          }
+        ],
+        "synonyms": ["aim", "goal", "reason"]
+      },
+      {
+        "word": "pursue",
+        "phonetics": "/pɚˈsuː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to try to achieve something over a long period",
+        "ptDefinition": "buscar; perseguir",
+        "examples": [
+          {
+            "enExample": "She moved to Canada to pursue her studies in biology.",
+            "ptExample": "Ela se mudou para o Canadá para seguir os estudos em biologia."
+          }
+        ],
+        "synonyms": ["follow", "chase", "seek"]
+      },
+      {
+        "word": "push",
+        "phonetics": "/pʊʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something away from you using your hands or body",
+        "ptDefinition": "empurrar",
+        "examples": [
+          {
+            "enExample": "Push the button twice to start the machine.",
+            "ptExample": "Aperte o botão duas vezes para ligar a máquina."
+          }
+        ],
+        "synonyms": ["shove", "press"],
+        "antonyms": ["pull"],
+        "seeAlso": ["pull"]
+      },
+      {
+        "word": "push about",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to treat someone in a rude and controlling way",
+        "ptDefinition": "tratar mal; mandar em alguém",
+        "examples": [
+          {
+            "enExample": "Stop pushing your little brother about and let him choose.",
+            "ptExample": "Pare de mandar no seu irmãozinho e deixe ele escolher."
+          }
+        ],
+        "synonyms": ["bully", "boss around"]
+      },
+      {
+        "word": "push forward",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to continue with a plan despite difficulties",
+        "ptDefinition": "seguir em frente; avançar",
+        "examples": [
+          {
+            "enExample": "The team pushed forward with the project after the delay.",
+            "ptExample": "A equipe seguiu em frente com o projeto depois do atraso."
+          }
+        ],
+        "synonyms": ["continue", "advance"]
+      },
+      {
+        "word": "put away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to put something in its usual place, or to save money",
+        "ptDefinition": "guardar; economizar",
+        "examples": [
+          {
+            "enExample": "Please put away your books before the bell rings.",
+            "ptExample": "Por favor, guarde seus livros antes do sinal tocar."
+          }
+        ],
+        "synonyms": ["store", "save"]
+      },
+      {
+        "word": "put back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return something to its place, or to delay something",
+        "ptDefinition": "devolver ao lugar; adiar",
+        "examples": [
+          {
+            "enExample": "Put the milk back in the fridge when you finish.",
+            "ptExample": "Coloque o leite de volta na geladeira quando terminar."
+          }
+        ],
+        "synonyms": ["return", "replace"]
+      },
+      {
+        "word": "put down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to place something on a surface, or to criticize someone cruelly",
+        "ptDefinition": "colocar em uma superfície; menosprezar",
+        "examples": [
+          {
+            "enExample": "She put down her bag and sat by the window.",
+            "ptExample": "Ela colocou a bolsa no chão e sentou perto da janela."
+          }
+        ],
+        "synonyms": ["set down", "criticize"]
+      },
+      {
+        "word": "put forward",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to suggest an idea, plan or person for others to consider",
+        "ptDefinition": "apresentar; propor",
+        "examples": [
+          {
+            "enExample": "He put forward a plan to reduce food waste at school.",
+            "ptExample": "Ele apresentou um plano para reduzir o desperdício de comida na escola."
+          }
+        ],
+        "synonyms": ["propose", "suggest", "nominate"]
+      },
+      {
+        "word": "put in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to spend time or effort on something, or to install equipment",
+        "ptDefinition": "dedicar tempo; instalar",
+        "examples": [
+          {
+            "enExample": "She put in long hours to finish the report on time.",
+            "ptExample": "Ela dedicou muitas horas para terminar o relatório a tempo."
+          }
+        ],
+        "synonyms": ["invest", "install"]
+      },
+      {
+        "word": "put on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to dress yourself in something, or to gain weight",
+        "ptDefinition": "vestir; ganhar peso",
+        "examples": [
+          {
+            "enExample": "Put on your coat before you go outside.",
+            "ptExample": "Coloque o casaco antes de sair."
+          }
+        ],
+        "synonyms": ["wear", "dress in"]
+      },
+      {
+        "word": "put out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop something burning, or to place something outside",
+        "ptDefinition": "apagar; colocar para fora",
+        "examples": [
+          {
+            "enExample": "The neighbours put out the fire with garden hoses.",
+            "ptExample": "Os vizinhos apagaram o fogo com mangueiras de jardim."
+          }
+        ],
+        "synonyms": ["extinguish"]
+      },
+      {
+        "word": "put through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to connect someone by phone, or to make someone experience something hard",
+        "ptDefinition": "transferir uma ligação; fazer passar por",
+        "examples": [
+          {
+            "enExample": "Could you put me through to the manager, please?",
+            "ptExample": "Você poderia me transferir para o gerente, por favor?"
+          }
+        ],
+        "synonyms": ["connect", "transfer"]
+      },
+      {
+        "word": "put together",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to build or organize something from separate parts or people",
+        "ptDefinition": "montar; juntar",
+        "examples": [
+          {
+            "enExample": "We put together the bookshelf in about an hour.",
+            "ptExample": "Montamos a estante em cerca de uma hora."
+          }
+        ],
+        "synonyms": ["assemble", "build", "organize"]
+      },
+      {
+        "word": "put up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to build something, or to let someone stay in your home",
+        "ptDefinition": "erguer; hospedar",
+        "examples": [
+          {
+            "enExample": "They put up a new fence around the garden.",
+            "ptExample": "Eles ergueram uma cerca nova em volta do jardim."
+          }
+        ],
+        "synonyms": ["build", "erect", "accommodate"]
       }
     ]
   }

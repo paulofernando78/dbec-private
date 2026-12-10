@@ -518,13 +518,25 @@
         "word": "on the line",
         "partOfSpeech": "idiom",
         "enDefinition": "At risk of being lost.",
-        "ptDefinition": "Em risco."
+        "ptDefinition": "Em risco.",
+        "examples": [
+          {
+            "enExample": "His job is on the line if the project fails.",
+            "ptExample": "O emprego dele está em risco se o projeto falhar."
+          }
+        ]
       },
       {
         "word": "on the job market",
         "partOfSpeech": "phrase",
         "enDefinition": "Available for work and looking for a job.",
-        "ptDefinition": "À procura de emprego, disponível no mercado de trabalho."
+        "ptDefinition": "À procura de emprego, disponível no mercado de trabalho.",
+        "examples": [
+          {
+            "enExample": "She’s been on the job market since March.",
+            "ptExample": "Ela está procurando emprego desde março."
+          }
+        ]
       }
     ]
   },
@@ -534,13 +546,25 @@
         "word": "once and for all",
         "partOfSpeech": "idiom",
         "enDefinition": "In a final way that settles something permanently.",
-        "ptDefinition": "De uma vez por todas."
+        "ptDefinition": "De uma vez por todas.",
+        "examples": [
+          {
+            "enExample": "Let’s settle this once and for all.",
+            "ptExample": "Vamos resolver isso de uma vez por todas."
+          }
+        ]
       },
       {
         "word": "over the top",
         "partOfSpeech": "idiom",
         "enDefinition": "Excessive or more extreme than the situation calls for.",
-        "ptDefinition": "Exagerado ou excessivo."
+        "ptDefinition": "Exagerado ou excessivo.",
+        "examples": [
+          {
+            "enExample": "His reaction was completely over the top.",
+            "ptExample": "A reação dele foi completamente exagerada."
+          }
+        ]
       }
     ]
   },
@@ -550,7 +574,13 @@
         "word": "open-door policy",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A policy of making yourself available for people to discuss problems or questions.",
-        "ptDefinition": "Política de manter-se disponível para ouvir problemas ou perguntas."
+        "ptDefinition": "Política de manter-se disponível para ouvir problemas ou perguntas.",
+        "examples": [
+          {
+            "enExample": "The manager has an open-door policy for his team.",
+            "ptExample": "O gerente tem uma política de porta aberta para a equipe."
+          }
+        ]
       }
     ]
   },
@@ -560,7 +590,13 @@
         "word": "out of pocket",
         "partOfSpeech": "idiom",
         "enDefinition": "Temporarily unavailable, especially because one is away from work.",
-        "ptDefinition": "Temporariamente indisponível, especialmente por estar fora do trabalho."
+        "ptDefinition": "Temporariamente indisponível, especialmente por estar fora do trabalho.",
+        "examples": [
+          {
+            "enExample": "I’ll be out of pocket this afternoon.",
+            "ptExample": "Estarei indisponível esta tarde."
+          }
+        ]
       }
     ]
   },
@@ -570,7 +606,13 @@
         "word": "old-boy network",
         "partOfSpeech": "noun phrase",
         "enDefinition": "An informal network that helps certain people through shared background or connections.",
-        "ptDefinition": "Rede informal que favorece pessoas por origem ou conexões em comum."
+        "ptDefinition": "Rede informal que favorece pessoas por origem ou conexões em comum.",
+        "examples": [
+          {
+            "enExample": "He got the job through the old-boy network.",
+            "ptExample": "Ele conseguiu o emprego por meio de uma rede informal de contatos."
+          }
+        ]
       }
     ]
   },
@@ -580,7 +622,13 @@
         "word": "on the fence",
         "partOfSpeech": "idiom",
         "enDefinition": "Unable to decide or unwilling to choose a side.",
-        "ptDefinition": "Indeciso ou sem querer escolher um lado."
+        "ptDefinition": "Indeciso ou sem querer escolher um lado.",
+        "examples": [
+          {
+            "enExample": "I’m still on the fence about the offer.",
+            "ptExample": "Ainda estou em dúvida sobre a oferta."
+          }
+        ]
       }
     ]
   },
@@ -590,7 +638,13 @@
         "word": "on top of things",
         "partOfSpeech": "idiom",
         "enDefinition": "In control of tasks and aware of what is happening.",
-        "ptDefinition": "No controle das tarefas e ciente do que está acontecendo."
+        "ptDefinition": "No controle das tarefas e ciente do que está acontecendo.",
+        "examples": [
+          {
+            "enExample": "She’s always on top of things at work.",
+            "ptExample": "Ela está sempre no controle das coisas no trabalho."
+          }
+        ]
       }
     ]
   },
@@ -625,49 +679,97 @@
         "word": "out of it",
         "enDefinition": "Not aware of what is happening; in “get out of it”, to avoid an obligation or commitment.",
         "ptDefinition": "desligado; por fora do que está acontecendo. Em “get out of it”, escapar de uma obrigação ou compromisso",
-        "partOfSpeech": "adjective"
+        "partOfSpeech": "adjective",
+        "examples": [
+          {
+            "enExample": "He seemed out of it during the meeting.",
+            "ptExample": "Ele parecia fora do ar durante a reunião."
+          }
+        ]
       },
       {
         "word": "on edge",
         "enDefinition": "Nervous; irritable.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "nervoso; irritado; tenso"
+        "ptDefinition": "nervoso; irritado; tenso",
+        "examples": [
+          {
+            "enExample": "Everyone was on edge before the announcement.",
+            "ptExample": "Todos estavam tensos antes do anúncio."
+          }
+        ]
       },
       {
         "word": "out of practice",
         "enDefinition": "Less skilled at something because you have not done it recently.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "enferrujado; sem prática"
+        "ptDefinition": "enferrujado; sem prática",
+        "examples": [
+          {
+            "enExample": "I’m out of practice, so my French is rusty.",
+            "ptExample": "Estou sem prática, então meu francês está enferrujado."
+          }
+        ]
       },
       {
         "word": "on the job",
         "enDefinition": "At work.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "no trabalho; durante o expediente"
+        "ptDefinition": "no trabalho; durante o expediente",
+        "examples": [
+          {
+            "enExample": "He learned the skills on the job.",
+            "ptExample": "Ele aprendeu as habilidades no trabalho."
+          }
+        ]
       },
       {
         "word": "on thin ice with someone",
         "enDefinition": "To be in a dangerous position; to be temporarily on somebody’s bad side.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "em uma situação delicada com alguém; por um fio"
+        "ptDefinition": "em uma situação delicada com alguém; por um fio",
+        "examples": [
+          {
+            "enExample": "You’re on thin ice with the boss after that mistake.",
+            "ptExample": "Você está em uma situação delicada com o chefe depois daquele erro."
+          }
+        ]
       },
       {
         "word": "one's heart goes out to someone",
         "enDefinition": "To feel sorry for someone.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "sentir muito por alguém; compadecer-se"
+        "ptDefinition": "sentir muito por alguém; compadecer-se",
+        "examples": [
+          {
+            "enExample": "My heart goes out to the families affected.",
+            "ptExample": "Sinto muito pelas famílias afetadas."
+          }
+        ]
       },
       {
         "word": "out of work",
         "enDefinition": "Unemployed; not working.",
         "ptDefinition": "desempregado; sem trabalho",
-        "partOfSpeech": "adjective"
+        "partOfSpeech": "adjective",
+        "examples": [
+          {
+            "enExample": "He’s been out of work since the factory closed.",
+            "ptExample": "Ele está desempregado desde que a fábrica fechou."
+          }
+        ]
       },
       {
         "word": "one-track mind",
         "enDefinition": "Having all thoughts directed to just one thing or activity; focused on just one thing.",
         "partOfSpeech": "noun",
-        "ptDefinition": "mente fixada em uma só coisa"
+        "ptDefinition": "mente fixada em uma só coisa",
+        "examples": [
+          {
+            "enExample": "He has a one-track mind when it comes to football.",
+            "ptExample": "Ele tem uma mente fixada em futebol."
+          }
+        ]
       }
     ]
   },
@@ -722,6 +824,1442 @@
           {
             "enNote": "OK is also written okay, and both spellings are common in American English.",
             "ptNote": "OK também pode ser escrito okay, e as duas grafias são comuns no inglês americano."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "obey",
+        "phonetics": "/əˈbeɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do what a rule, law or person in authority tells you to do",
+        "ptDefinition": "obedecer",
+        "examples": [
+          {
+            "enExample": "Drivers must obey the traffic rules at all times.",
+            "ptExample": "Os motoristas devem obedecer às regras de trânsito o tempo todo."
+          }
+        ],
+        "synonyms": ["follow", "comply with"],
+        "seeAlso": ["rule", "law"]
+      },
+      {
+        "word": "object",
+        "phonetics": "/ˈɑːb.dʒekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thing that you can see and touch",
+        "ptDefinition": "objeto",
+        "examples": [
+          {
+            "enExample": "There was a strange object on the kitchen table.",
+            "ptExample": "Havia um objeto estranho na mesa da cozinha."
+          }
+        ],
+        "synonyms": ["item", "thing"],
+        "seeAlso": ["subject"],
+        "notes": [
+          {
+            "enNote": "The noun is stressed on the first syllable: OB-ject. The verb is ob-JECT.",
+            "ptNote": "O substantivo tem a força na primeira sílaba: OB-ject. O verbo é ob-JECT."
+          }
+        ]
+      },
+      {
+        "word": "objective",
+        "phonetics": "/əbˈdʒek.tɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that you plan to achieve; a goal",
+        "ptDefinition": "objetivo; meta",
+        "examples": [
+          {
+            "enExample": "Our main objective is to finish the project by Friday.",
+            "ptExample": "Nosso objetivo principal é terminar o projeto até sexta-feira."
+          }
+        ],
+        "synonyms": ["goal", "aim", "target"],
+        "seeAlso": ["goal"]
+      },
+      {
+        "word": "observation",
+        "phonetics": "/ˌɑːb.zɚˈveɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of watching something carefully, or a comment about it",
+        "ptDefinition": "observação",
+        "examples": [
+          {
+            "enExample": "The doctor kept the patient under observation for two days.",
+            "ptExample": "O médico manteve o paciente em observação por dois dias."
+          }
+        ],
+        "synonyms": ["remark", "comment"]
+      },
+      {
+        "word": "observe",
+        "phonetics": "/əbˈzɝːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to watch something carefully",
+        "ptDefinition": "observar",
+        "examples": [
+          {
+            "enExample": "Scientists observe the birds from a hidden tent.",
+            "ptExample": "Os cientistas observam os pássaros de uma tenda escondida."
+          }
+        ],
+        "synonyms": ["watch", "notice", "study"]
+      },
+      {
+        "word": "obtain",
+        "phonetics": "/əbˈteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get something, especially with effort",
+        "ptDefinition": "obter; conseguir",
+        "examples": [
+          {
+            "enExample": "You need to obtain a visa before you travel.",
+            "ptExample": "Você precisa obter um visto antes de viajar."
+          }
+        ],
+        "synonyms": ["get", "acquire", "gain"],
+        "notes": [
+          {
+            "enNote": "“Obtain” is formal; in everyday speech people usually say “get”.",
+            "ptNote": "“Obtain” é formal; na fala do dia a dia as pessoas normalmente dizem “get”."
+          }
+        ]
+      },
+      {
+        "word": "obvious",
+        "phonetics": "/ˈɑːb.vi.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to see or understand",
+        "ptDefinition": "óbvio; evidente",
+        "examples": [
+          {
+            "enExample": "It was obvious that she was tired and wanted to go home.",
+            "ptExample": "Estava óbvio que ela estava cansada e queria ir para casa."
+          }
+        ],
+        "synonyms": ["clear", "plain", "evident"],
+        "antonyms": ["unclear"]
+      },
+      {
+        "word": "obviously",
+        "phonetics": "/ˈɑːb.vi.əs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is easy to see or understand",
+        "ptDefinition": "obviamente",
+        "examples": [
+          {
+            "enExample": "He was obviously nervous before the interview.",
+            "ptExample": "Ele estava obviamente nervoso antes da entrevista."
+          }
+        ],
+        "synonyms": ["clearly", "plainly"]
+      },
+      {
+        "word": "occasion",
+        "phonetics": "/əˈkeɪ.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a particular time when something happens",
+        "ptDefinition": "ocasião",
+        "examples": [
+          {
+            "enExample": "We only use the good plates on special occasions.",
+            "ptExample": "Nós só usamos os pratos bons em ocasiões especiais."
+          }
+        ],
+        "synonyms": ["time", "event"],
+        "notes": [
+          {
+            "enNote": "Use “on” with an occasion: “on this occasion”, not “in this occasion”.",
+            "ptNote": "Use “on” com occasion: “on this occasion”, não “in this occasion”."
+          }
+        ]
+      },
+      {
+        "word": "occasionally",
+        "phonetics": "/əˈkeɪ.ʒən.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "sometimes, but not often",
+        "ptDefinition": "ocasionalmente; de vez em quando",
+        "examples": [
+          {
+            "enExample": "We occasionally eat dinner at that Italian restaurant.",
+            "ptExample": "De vez em quando jantamos naquele restaurante italiano."
+          }
+        ],
+        "synonyms": ["sometimes", "now and then"]
+      },
+      {
+        "word": "occupied",
+        "phonetics": "/ˈɑː.kjə.paɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "being used by someone, or busy with something",
+        "ptDefinition": "ocupado; em uso",
+        "examples": [
+          {
+            "enExample": "Sorry, this seat is occupied.",
+            "ptExample": "Desculpe, este lugar está ocupado."
+          },
+          {
+            "enExample": "She is occupied with the children all morning.",
+            "ptExample": "Ela fica ocupada com as crianças a manhã toda."
+          }
+        ],
+        "synonyms": ["busy", "taken"],
+        "antonyms": ["free", "empty"]
+      },
+      {
+        "word": "occupy",
+        "phonetics": "/ˈɑː.kjə.paɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fill a place or space, or to keep someone busy",
+        "ptDefinition": "ocupar",
+        "examples": [
+          {
+            "enExample": "Books and papers occupied most of the desk.",
+            "ptExample": "Livros e papéis ocupavam a maior parte da mesa."
+          }
+        ],
+        "synonyms": ["fill", "take up"]
+      },
+      {
+        "word": "occur",
+        "phonetics": "/əˈkɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to happen, especially without being planned",
+        "ptDefinition": "ocorrer; acontecer",
+        "examples": [
+          {
+            "enExample": "The accident occurred at the corner of our street.",
+            "ptExample": "O acidente ocorreu na esquina da nossa rua."
+          }
+        ],
+        "synonyms": ["happen", "take place"],
+        "notes": [
+          {
+            "enNote": "“Occur” doubles the r: occurred, occurring, but the noun is “occurrence”.",
+            "ptNote": "“Occur” dobra o r: occurred, occurring, mas o substantivo é “occurrence”."
+          }
+        ]
+      },
+      {
+        "word": "occur to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "if an idea occurs to you, you suddenly think of it",
+        "ptDefinition": "ocorrer a; passar pela cabeça de",
+        "examples": [
+          {
+            "enExample": "It never occurred to me to ask for help.",
+            "ptExample": "Nunca me passou pela cabeça pedir ajuda."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "The idea is the subject: “It occurred to me”, never “I occurred it”.",
+            "ptNote": "A ideia é o sujeito: “It occurred to me”, nunca “I occurred it”."
+          }
+        ]
+      },
+      {
+        "word": "ocean",
+        "phonetics": "/ˈoʊ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the large area of salt water that covers most of the earth",
+        "ptDefinition": "oceano",
+        "examples": [
+          {
+            "enExample": "We watched the sun go down over the ocean.",
+            "ptExample": "Vimos o sol se pôr sobre o oceano."
+          }
+        ],
+        "synonyms": ["sea"],
+        "seeAlso": ["sea", "beach", "wave"]
+      },
+      {
+        "word": "o’clock",
+        "phonetics": "/əˈklɑːk/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used after numbers to say the exact hour",
+        "ptDefinition": "em ponto; horas",
+        "examples": [
+          {
+            "enExample": "The meeting starts at nine o’clock.",
+            "ptExample": "A reunião começa às nove horas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use “o’clock” only with the exact hour: “six o’clock”, not “six thirty o’clock”.",
+            "ptNote": "Use “o’clock” só com a hora exata: “six o’clock”, não “six thirty o’clock”."
+          }
+        ]
+      },
+      {
+        "word": "odd",
+        "phonetics": "/ɑːd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "strange or unusual",
+        "ptDefinition": "estranho; esquisito",
+        "examples": [
+          {
+            "enExample": "It’s odd that he left without saying goodbye.",
+            "ptExample": "É estranho que ele tenha saído sem se despedir."
+          }
+        ],
+        "synonyms": ["strange", "weird", "unusual"],
+        "antonyms": ["normal", "ordinary"]
+      },
+      {
+        "word": "oddly",
+        "phonetics": "/ˈɑːd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a strange or unexpected way",
+        "ptDefinition": "estranhamente",
+        "examples": [
+          {
+            "enExample": "Oddly, nobody noticed the broken window.",
+            "ptExample": "Estranhamente, ninguém notou a janela quebrada."
+          }
+        ],
+        "synonyms": ["strangely", "surprisingly"]
+      },
+      {
+        "word": "of",
+        "phonetics": "/əv/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "belonging to or connected with someone or something",
+        "ptDefinition": "de",
+        "examples": [
+          {
+            "enExample": "The colour of the walls makes the room look bigger.",
+            "ptExample": "A cor das paredes faz o quarto parecer maior."
+          }
+        ]
+      },
+      {
+        "word": "off",
+        "phonetics": "/ɑːf/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "away from a place, or not switched on",
+        "ptDefinition": "fora; desligado",
+        "examples": [
+          {
+            "enExample": "Please turn off the lights before you leave.",
+            "ptExample": "Por favor, apague as luzes antes de sair."
+          },
+          {
+            "enExample": "The dog ran off when the gate opened.",
+            "ptExample": "O cachorro fugiu quando o portão abriu."
+          }
+        ],
+        "seeAlso": ["on"]
+      },
+      {
+        "word": "offence",
+        "phonetics": "/əˈfens/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a crime, or the feeling of being upset by something",
+        "ptDefinition": "ofensa; crime",
+        "examples": [
+          {
+            "enExample": "Driving without insurance is a serious offence.",
+            "ptExample": "Dirigir sem seguro é uma infração grave."
+          }
+        ],
+        "synonyms": ["crime", "insult"],
+        "notes": [
+          {
+            "enNote": "British English writes “offence”; American English writes “offense”.",
+            "ptNote": "O inglês britânico escreve “offence”; o inglês americano escreve “offense”."
+          }
+        ]
+      },
+      {
+        "word": "offend",
+        "phonetics": "/əˈfend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel upset or angry",
+        "ptDefinition": "ofender",
+        "examples": [
+          {
+            "enExample": "I didn’t mean to offend you with that joke.",
+            "ptExample": "Não quis te ofender com aquela piada."
+          }
+        ],
+        "synonyms": ["hurt", "upset", "insult"]
+      },
+      {
+        "word": "offense",
+        "phonetics": "/əˈfens/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a crime, or something that makes someone feel upset (US spelling of “offence”)",
+        "ptDefinition": "ofensa; crime",
+        "examples": [
+          {
+            "enExample": "He was arrested for a minor offense.",
+            "ptExample": "Ele foi preso por uma infração leve."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "American English uses “offense”; British English uses “offence”.",
+            "ptNote": "O inglês americano usa “offense”; o britânico usa “offence”."
+          }
+        ]
+      },
+      {
+        "word": "offensive",
+        "phonetics": "/əˈfen.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "rude and likely to upset people",
+        "ptDefinition": "ofensivo",
+        "examples": [
+          {
+            "enExample": "That word is offensive in many countries.",
+            "ptExample": "Essa palavra é ofensiva em muitos países."
+          }
+        ],
+        "synonyms": ["rude", "insulting"],
+        "antonyms": ["polite"]
+      },
+      {
+        "word": "offer",
+        "phonetics": "/ˈɑː.fɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that you are willing to give or do something",
+        "ptDefinition": "oferecer",
+        "examples": [
+          {
+            "enExample": "She offered to drive us to the airport.",
+            "ptExample": "Ela se ofereceu para nos levar ao aeroporto."
+          },
+          {
+            "enExample": "They offered him a job in São Paulo.",
+            "ptExample": "Eles ofereceram a ele um emprego em São Paulo."
+          }
+        ],
+        "synonyms": ["give", "provide"]
+      },
+      {
+        "word": "office",
+        "phonetics": "/ˈɑː.fɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room or building where people work at desks",
+        "ptDefinition": "escritório",
+        "examples": [
+          {
+            "enExample": "Our office is on the fifth floor.",
+            "ptExample": "Nosso escritório fica no quinto andar."
+          }
+        ],
+        "seeAlso": ["work", "desk"]
+      },
+      {
+        "word": "officer",
+        "phonetics": "/ˈɑː.fə.sɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a police officer, or someone with a position of authority",
+        "ptDefinition": "oficial; policial",
+        "examples": [
+          {
+            "enExample": "A police officer stopped us and asked for the documents.",
+            "ptExample": "Um policial nos parou e pediu os documentos."
+          }
+        ],
+        "synonyms": ["official"]
+      },
+      {
+        "word": "official",
+        "phonetics": "/əˈfɪʃ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "approved by a government or an organization in authority",
+        "ptDefinition": "oficial",
+        "examples": [
+          {
+            "enExample": "The official results will be published tomorrow.",
+            "ptExample": "Os resultados oficiais serão publicados amanhã."
+          }
+        ],
+        "antonyms": ["unofficial"]
+      },
+      {
+        "word": "officially",
+        "phonetics": "/əˈfɪʃ.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is approved or announced by an authority",
+        "ptDefinition": "oficialmente",
+        "examples": [
+          {
+            "enExample": "The bridge was officially opened in May.",
+            "ptExample": "A ponte foi oficialmente inaugurada em maio."
+          }
+        ]
+      },
+      {
+        "word": "often",
+        "phonetics": "/ˈɑːf.tən/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "many times, on many occasions",
+        "ptDefinition": "frequentemente; muitas vezes",
+        "examples": [
+          {
+            "enExample": "We often walk in the park after dinner.",
+            "ptExample": "Nós frequentemente caminhamos no parque depois do jantar."
+          }
+        ],
+        "synonyms": ["frequently", "regularly"],
+        "antonyms": ["rarely", "seldom"],
+        "notes": [
+          {
+            "enNote": "Most Americans say “offen”, with no /t/ sound.",
+            "ptNote": "A maioria dos americanos diz “offen”, sem o som de /t/."
+          }
+        ]
+      },
+      {
+        "word": "oh",
+        "phonetics": "/oʊ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to show surprise, sadness or that you understand",
+        "ptDefinition": "oh",
+        "examples": [
+          {
+            "enExample": "Oh, I didn’t know you were coming today!",
+            "ptExample": "Oh, eu não sabia que você vinha hoje!"
+          }
+        ]
+      },
+      {
+        "word": "oil",
+        "phonetics": "/ɔɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick liquid used for cooking or for machines",
+        "ptDefinition": "óleo",
+        "examples": [
+          {
+            "enExample": "Heat the oil in a large pan.",
+            "ptExample": "Aqueça o óleo numa panela grande."
+          }
+        ],
+        "seeAlso": ["butter", "fuel"]
+      },
+      {
+        "word": "old",
+        "phonetics": "/oʊld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having lived or existed for a long time",
+        "ptDefinition": "velho; antigo",
+        "examples": [
+          {
+            "enExample": "My grandmother lives in an old house by the river.",
+            "ptExample": "Minha avó mora numa casa antiga perto do rio."
+          }
+        ],
+        "synonyms": ["ancient", "elderly"],
+        "antonyms": ["new", "young", "modern"]
+      },
+      {
+        "word": "old-fashioned",
+        "phonetics": "/ˌoʊldˈfæʃ.ənd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not modern; belonging to a past time",
+        "ptDefinition": "antiquado; fora de moda",
+        "examples": [
+          {
+            "enExample": "He wears old-fashioned clothes and never uses a phone.",
+            "ptExample": "Ele usa roupas antiquadas e nunca usa telefone."
+          }
+        ],
+        "synonyms": ["outdated", "dated"],
+        "antonyms": ["modern", "fashionable"]
+      },
+      {
+        "word": "once",
+        "phonetics": "/wʌns/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "one time only, or at some time in the past",
+        "ptDefinition": "uma vez; antigamente",
+        "examples": [
+          {
+            "enExample": "I have only been to Rio once.",
+            "ptExample": "Eu só estive no Rio uma vez."
+          },
+          {
+            "enExample": "She once lived in Lisbon.",
+            "ptExample": "Ela morou em Lisboa antigamente."
+          }
+        ]
+      },
+      {
+        "word": "one",
+        "phonetics": "/wʌn/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 1",
+        "ptDefinition": "um",
+        "examples": [
+          {
+            "enExample": "I have one brother and two sisters.",
+            "ptExample": "Eu tenho um irmão e duas irmãs."
+          }
+        ],
+        "seeAlso": ["first", "two"]
+      },
+      {
+        "word": "one another",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used when two or more people do something to each other",
+        "ptDefinition": "um ao outro; uns aos outros",
+        "examples": [
+          {
+            "enExample": "The children helped one another with their homework.",
+            "ptExample": "As crianças se ajudaram umas às outras com a lição de casa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Each other” is common for two people and “one another” for more, but both are accepted.",
+            "ptNote": "“Each other” é comum para duas pessoas e “one another” para mais, mas os dois são aceitos."
+          }
+        ]
+      },
+      {
+        "word": "onion",
+        "phonetics": "/ˈʌn.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round vegetable with a strong taste and many layers",
+        "ptDefinition": "cebola",
+        "examples": [
+          {
+            "enExample": "Cut the onion into small pieces before frying it.",
+            "ptExample": "Corte a cebola em pedacinhos antes de fritar."
+          }
+        ],
+        "seeAlso": ["garlic", "vegetable"]
+      },
+      {
+        "word": "online",
+        "phonetics": "/ˌɑːnˈlaɪn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected to or done using the internet",
+        "ptDefinition": "online; na internet",
+        "examples": [
+          {
+            "enExample": "Our online shop sells books in ten languages.",
+            "ptExample": "Nossa loja online vende livros em dez idiomas."
+          },
+          {
+            "enExample": "I bought the tickets online last night.",
+            "ptExample": "Comprei as passagens online ontem à noite."
+          }
+        ]
+      },
+      {
+        "word": "only",
+        "phonetics": "/ˈoʊn.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "and nothing or nobody else",
+        "ptDefinition": "só; apenas",
+        "examples": [
+          {
+            "enExample": "I only have ten reais in my wallet.",
+            "ptExample": "Eu só tenho dez reais na carteira."
+          }
+        ]
+      },
+      {
+        "word": "onto",
+        "phonetics": "/ˈɑːn.tuː/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "to a position on the surface of something",
+        "ptDefinition": "para cima de; sobre",
+        "examples": [
+          {
+            "enExample": "The cat jumped onto the table.",
+            "ptExample": "O gato pulou para cima da mesa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use “onto” for movement and “on” for position: “jumped onto”, “is on”.",
+            "ptNote": "Use “onto” para movimento e “on” para posição: “jumped onto”, “is on”."
+          }
+        ]
+      },
+      {
+        "word": "opening",
+        "phonetics": "/ˈoʊ.pə.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hole or gap that lets something pass through",
+        "ptDefinition": "abertura",
+        "examples": [
+          {
+            "enExample": "Light came in through a small opening in the roof.",
+            "ptExample": "A luz entrava por uma pequena abertura no telhado."
+          }
+        ],
+        "synonyms": ["gap", "hole"]
+      },
+      {
+        "word": "openly",
+        "phonetics": "/ˈoʊ.pən.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in an honest way, without hiding anything",
+        "ptDefinition": "abertamente",
+        "examples": [
+          {
+            "enExample": "He openly admitted that he had made a mistake.",
+            "ptExample": "Ele admitiu abertamente que tinha cometido um erro."
+          }
+        ],
+        "synonyms": ["honestly", "publicly"]
+      },
+      {
+        "word": "open up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to talk honestly about your feelings",
+        "ptDefinition": "abrir-se; desabafar",
+        "examples": [
+          {
+            "enExample": "She finally opened up about her problems at work.",
+            "ptExample": "Ela finalmente se abriu sobre os problemas no trabalho."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Say “open up to someone”, never “open up someone”.",
+            "ptNote": "Diga “open up to someone”, nunca “open up someone”."
+          }
+        ]
+      },
+      {
+        "word": "operate",
+        "phonetics": "/ˈɑː.pə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to work, or to make a machine work",
+        "ptDefinition": "operar; funcionar",
+        "examples": [
+          {
+            "enExample": "This machine operates only with cold water.",
+            "ptExample": "Esta máquina só funciona com água fria."
+          }
+        ],
+        "synonyms": ["run", "work"]
+      },
+      {
+        "word": "operation",
+        "phonetics": "/ˌɑː.pəˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medical treatment in which a doctor cuts your body",
+        "ptDefinition": "operação; cirurgia",
+        "examples": [
+          {
+            "enExample": "She had an operation on her knee last month.",
+            "ptExample": "Ela fez uma cirurgia no joelho no mês passado."
+          }
+        ],
+        "seeAlso": ["hospital", "doctor"]
+      },
+      {
+        "word": "opinion",
+        "phonetics": "/əˈpɪn.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "what you think about something or someone",
+        "ptDefinition": "opinião",
+        "examples": [
+          {
+            "enExample": "In my opinion, this book is better than the film.",
+            "ptExample": "Na minha opinião, este livro é melhor que o filme."
+          }
+        ],
+        "synonyms": ["view", "belief"],
+        "notes": [
+          {
+            "enNote": "Say “in my opinion”, not “according to my opinion”.",
+            "ptNote": "Diga “in my opinion”, não “according to my opinion”."
+          }
+        ]
+      },
+      {
+        "word": "opponent",
+        "phonetics": "/əˈpoʊ.nənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who plays or fights against you",
+        "ptDefinition": "adversário; oponente",
+        "examples": [
+          {
+            "enExample": "My opponent in the final played very well.",
+            "ptExample": "Meu adversário na final jogou muito bem."
+          }
+        ],
+        "synonyms": ["rival", "competitor"]
+      },
+      {
+        "word": "opportunity",
+        "phonetics": "/ˌɑː.pɚˈtuː.nə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a chance to do something good or useful",
+        "ptDefinition": "oportunidade",
+        "examples": [
+          {
+            "enExample": "This job is a great opportunity to learn English.",
+            "ptExample": "Este trabalho é uma ótima oportunidade para aprender inglês."
+          }
+        ],
+        "synonyms": ["chance", "opening"]
+      },
+      {
+        "word": "oppose",
+        "phonetics": "/əˈpoʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to disagree with something and try to stop it",
+        "ptDefinition": "opor-se a; ser contra",
+        "examples": [
+          {
+            "enExample": "Many residents oppose the new road through the park.",
+            "ptExample": "Muitos moradores são contra a nova estrada no parque."
+          }
+        ],
+        "synonyms": ["resist", "object to"],
+        "antonyms": ["support"]
+      },
+      {
+        "word": "opposed",
+        "phonetics": "/əˈpoʊzd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "against something, or completely different from it",
+        "ptDefinition": "contrário; oposto",
+        "examples": [
+          {
+            "enExample": "Her parents are opposed to the marriage.",
+            "ptExample": "Os pais dela são contra o casamento."
+          },
+          {
+            "enExample": "The two plans are completely opposed.",
+            "ptExample": "Os dois planos são completamente opostos."
+          }
+        ],
+        "antonyms": ["in favour of"]
+      },
+      {
+        "word": "opposing",
+        "phonetics": "/əˈpoʊ.zɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "playing against you, or completely different",
+        "ptDefinition": "adversário; oposto",
+        "examples": [
+          {
+            "enExample": "The opposing team scored in the last minute.",
+            "ptExample": "O time adversário marcou no último minuto."
+          }
+        ],
+        "synonyms": ["rival", "opposite"]
+      },
+      {
+        "word": "opposite",
+        "phonetics": "/ˈɑː.pə.zɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "as different as possible, or facing you across something",
+        "ptDefinition": "oposto; contrário",
+        "examples": [
+          {
+            "enExample": "The bank is on the opposite side of the street.",
+            "ptExample": "O banco fica do outro lado da rua."
+          }
+        ],
+        "synonyms": ["contrary", "facing"],
+        "antonyms": ["same"],
+        "seeAlso": ["across"]
+      },
+      {
+        "word": "opposition",
+        "phonetics": "/ˌɑː.pəˈzɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong disagreement, or the people who disagree",
+        "ptDefinition": "oposição",
+        "examples": [
+          {
+            "enExample": "The plan met strong opposition from local farmers.",
+            "ptExample": "O plano enfrentou forte oposição dos fazendeiros locais."
+          }
+        ],
+        "synonyms": ["resistance", "disagreement"]
+      },
+      {
+        "word": "or",
+        "phonetics": "/ɔːr/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to connect two possibilities or choices",
+        "ptDefinition": "ou",
+        "examples": [
+          {
+            "enExample": "Would you like tea or coffee?",
+            "ptExample": "Você quer chá ou café?"
+          }
+        ]
+      },
+      {
+        "word": "orange",
+        "phonetics": "/ˈɔːr.ɪndʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round juicy fruit with a thick orange skin",
+        "ptDefinition": "laranja",
+        "examples": [
+          {
+            "enExample": "She peeled an orange and shared it with us.",
+            "ptExample": "Ela descascou uma laranja e dividiu com a gente."
+          }
+        ],
+        "seeAlso": ["fruit", "juice"]
+      },
+      {
+        "word": "order",
+        "phonetics": "/ˈɔːr.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a request for food or goods, or the way things are arranged",
+        "ptDefinition": "pedido; ordem",
+        "examples": [
+          {
+            "enExample": "The waiter took our order quickly.",
+            "ptExample": "O garçom anotou nosso pedido rapidinho."
+          },
+          {
+            "enExample": "Put the files in alphabetical order.",
+            "ptExample": "Coloque os arquivos em ordem alfabética."
+          }
+        ],
+        "synonyms": ["request", "sequence"]
+      },
+      {
+        "word": "ordinary",
+        "phonetics": "/ˈɔːr.dən.er.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "normal and not special or unusual",
+        "ptDefinition": "comum; normal",
+        "examples": [
+          {
+            "enExample": "It looked like an ordinary Tuesday morning.",
+            "ptExample": "Parecia uma manhã de terça-feira comum."
+          }
+        ],
+        "synonyms": ["normal", "usual", "everyday"],
+        "antonyms": ["special", "unusual"]
+      },
+      {
+        "word": "organ",
+        "phonetics": "/ˈɔːr.ɡən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of the body with a special job, such as the heart",
+        "ptDefinition": "órgão",
+        "examples": [
+          {
+            "enExample": "The heart is the organ that pumps blood.",
+            "ptExample": "O coração é o órgão que bombeia o sangue."
+          }
+        ],
+        "seeAlso": ["heart", "body"]
+      },
+      {
+        "word": "organization",
+        "phonetics": "/ˌɔːr.ɡən.əˈzeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people who work together for a purpose",
+        "ptDefinition": "organização",
+        "examples": [
+          {
+            "enExample": "She works for a charity organization in London.",
+            "ptExample": "Ela trabalha para uma organização de caridade em Londres."
+          }
+        ],
+        "synonyms": ["group", "company", "association"]
+      },
+      {
+        "word": "organize",
+        "phonetics": "/ˈɔːr.ɡən.aɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to plan and arrange an event or activity",
+        "ptDefinition": "organizar",
+        "examples": [
+          {
+            "enExample": "They organized a party for their parents’ anniversary.",
+            "ptExample": "Eles organizaram uma festa para o aniversário dos pais."
+          }
+        ],
+        "synonyms": ["arrange", "plan"],
+        "notes": [
+          {
+            "enNote": "British English also writes “organise”, but “organize” is correct everywhere.",
+            "ptNote": "O inglês britânico também escreve “organise”, mas “organize” está correto em todo lugar."
+          }
+        ]
+      },
+      {
+        "word": "organized",
+        "phonetics": "/ˈɔːr.ɡən.aɪzd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "planned well, or good at planning things",
+        "ptDefinition": "organizado",
+        "examples": [
+          {
+            "enExample": "Her desk is always clean and organized.",
+            "ptExample": "A mesa dela está sempre limpa e organizada."
+          }
+        ],
+        "synonyms": ["tidy", "neat"],
+        "antonyms": ["messy", "disorganized"]
+      },
+      {
+        "word": "origin",
+        "phonetics": "/ˈɔːr.ə.dʒɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place or point where something began",
+        "ptDefinition": "origem",
+        "examples": [
+          {
+            "enExample": "The word has its origin in ancient Latin.",
+            "ptExample": "A palavra tem origem no latim antigo."
+          }
+        ],
+        "synonyms": ["source", "beginning"],
+        "seeAlso": ["history", "country"]
+      },
+      {
+        "word": "original",
+        "phonetics": "/əˈrɪdʒ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing first, before any copies or changes",
+        "ptDefinition": "original",
+        "examples": [
+          {
+            "enExample": "The museum keeps the original painting in a safe room.",
+            "ptExample": "O museu guarda a pintura original numa sala segura."
+          }
+        ],
+        "synonyms": ["first", "initial"]
+      },
+      {
+        "word": "originally",
+        "phonetics": "/əˈrɪdʒ.ən.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the beginning, before things changed",
+        "ptDefinition": "originalmente; no início",
+        "examples": [
+          {
+            "enExample": "The building was originally a train station.",
+            "ptExample": "O prédio era originalmente uma estação de trem."
+          }
+        ],
+        "synonyms": ["first", "initially"]
+      },
+      {
+        "word": "other",
+        "phonetics": "/ˈʌð.ɚ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "different from the one already mentioned",
+        "ptDefinition": "outro",
+        "examples": [
+          {
+            "enExample": "The other students stayed in the classroom.",
+            "ptExample": "Os outros alunos ficaram na sala de aula."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Other” comes before a noun; use “others” alone: “other people”, “the others”.",
+            "ptNote": "“Other” vem antes de um substantivo; use “others” sozinho: “other people”, “the others”."
+          }
+        ]
+      },
+      {
+        "word": "otherwise",
+        "phonetics": "/ˈʌð.ɚ.waɪz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say what will happen if something is not done",
+        "ptDefinition": "senão; caso contrário",
+        "examples": [
+          {
+            "enExample": "Leave now, otherwise you’ll miss the last bus.",
+            "ptExample": "Saia agora, senão você perde o último ônibus."
+          }
+        ]
+      },
+      {
+        "word": "ought to",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to say what is right or a good idea to do",
+        "ptDefinition": "dever (conselho)",
+        "examples": [
+          {
+            "enExample": "You ought to see a doctor about that cough.",
+            "ptExample": "Você deveria consultar um médico sobre essa tosse."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Ought to” takes the base verb and never uses “do”: “You ought to rest”.",
+            "ptNote": "“Ought to” pede o verbo base e nunca usa “do”: “You ought to rest”."
+          }
+        ]
+      },
+      {
+        "word": "our",
+        "phonetics": "/ɑːr/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "belonging to us",
+        "ptDefinition": "nosso; nossa",
+        "examples": [
+          {
+            "enExample": "Our neighbours have a very friendly dog.",
+            "ptExample": "Nossos vizinhos têm um cachorro muito simpático."
+          }
+        ],
+        "seeAlso": ["ours", "we"]
+      },
+      {
+        "word": "ours",
+        "phonetics": "/ɑːrz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the thing or things that belong to us",
+        "ptDefinition": "o nosso; o que pertence a nós",
+        "examples": [
+          {
+            "enExample": "That blue car is ours.",
+            "ptExample": "Aquele carro azul é nosso."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Ours” stands alone: say “our car”, not “ours car”.",
+            "ptNote": "“Ours” fica sozinho: diga “our car”, não “ours car”."
+          }
+        ]
+      },
+      {
+        "word": "ourselves",
+        "phonetics": "/ɑːrˈselvz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used when “we” do something and also receive the action",
+        "ptDefinition": "nós mesmos",
+        "examples": [
+          {
+            "enExample": "We painted the whole kitchen ourselves.",
+            "ptExample": "Nós mesmos pintamos a cozinha inteira."
+          }
+        ]
+      },
+      {
+        "word": "out",
+        "phonetics": "/aʊt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "away from the inside of a place",
+        "ptDefinition": "fora; para fora",
+        "examples": [
+          {
+            "enExample": "She walked out without saying a word.",
+            "ptExample": "Ela saiu sem dizer uma palavra."
+          }
+        ],
+        "antonyms": ["in"],
+        "seeAlso": ["outside"]
+      },
+      {
+        "word": "outdoor",
+        "phonetics": "/ˈaʊt.dɔːr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening or used outside a building",
+        "ptDefinition": "ao ar livre; externo",
+        "examples": [
+          {
+            "enExample": "The hotel has a lovely outdoor swimming pool.",
+            "ptExample": "O hotel tem uma linda piscina externa."
+          }
+        ],
+        "antonyms": ["indoor"]
+      },
+      {
+        "word": "outdoors",
+        "phonetics": "/ˌaʊtˈdɔːrz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "outside a building, in the open air",
+        "ptDefinition": "ao ar livre; lá fora",
+        "examples": [
+          {
+            "enExample": "The children played outdoors until it got dark.",
+            "ptExample": "As crianças brincaram ao ar livre até escurecer."
+          }
+        ],
+        "antonyms": ["indoors"]
+      },
+      {
+        "word": "outer",
+        "phonetics": "/ˈaʊ.t̬ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "on the outside of something, farthest from the centre",
+        "ptDefinition": "externo; exterior",
+        "examples": [
+          {
+            "enExample": "The outer walls of the house need new paint.",
+            "ptExample": "As paredes externas da casa precisam de tinta nova."
+          }
+        ],
+        "antonyms": ["inner"]
+      },
+      {
+        "word": "outline",
+        "phonetics": "/ˈaʊt.laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short description of the main ideas of something",
+        "ptDefinition": "esboço; resumo",
+        "examples": [
+          {
+            "enExample": "Write an outline of your essay before you start.",
+            "ptExample": "Escreva um esboço da sua redação antes de começar."
+          }
+        ],
+        "synonyms": ["summary", "plan"]
+      },
+      {
+        "word": "output",
+        "phonetics": "/ˈaʊt.pʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount of something that a person or machine produces",
+        "ptDefinition": "produção; resultado",
+        "examples": [
+          {
+            "enExample": "The factory doubled its output in two years.",
+            "ptExample": "A fábrica dobrou a produção em dois anos."
+          }
+        ],
+        "antonyms": ["input"],
+        "seeAlso": ["production"]
+      },
+      {
+        "word": "outside",
+        "phonetics": "/ˌaʊtˈsaɪd/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "not inside a building",
+        "ptDefinition": "fora; do lado de fora",
+        "examples": [
+          {
+            "enExample": "The kids are playing outside in the garden.",
+            "ptExample": "As crianças estão brincando lá fora no quintal."
+          }
+        ],
+        "antonyms": ["inside"],
+        "seeAlso": ["outdoor"]
+      },
+      {
+        "word": "outstanding",
+        "phonetics": "/ˌaʊtˈstæn.dɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good, much better than others",
+        "ptDefinition": "excelente; excepcional",
+        "examples": [
+          {
+            "enExample": "She did an outstanding job on the report.",
+            "ptExample": "Ela fez um trabalho excelente no relatório."
+          }
+        ],
+        "synonyms": ["excellent", "remarkable"],
+        "antonyms": ["ordinary"]
+      },
+      {
+        "word": "oven",
+        "phonetics": "/ˈʌv.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a closed box that you heat to cook food inside",
+        "ptDefinition": "forno",
+        "examples": [
+          {
+            "enExample": "Put the cake in the oven for thirty minutes.",
+            "ptExample": "Coloque o bolo no forno por trinta minutos."
+          }
+        ],
+        "seeAlso": ["bake", "stove"]
+      },
+      {
+        "word": "over",
+        "phonetics": "/ˈoʊ.vɚ/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "above or across something, or more than a number",
+        "ptDefinition": "sobre; por cima de; mais de",
+        "examples": [
+          {
+            "enExample": "A lamp hangs over the dining table.",
+            "ptExample": "Um lustre pende sobre a mesa de jantar."
+          },
+          {
+            "enExample": "The trip cost over two thousand reais.",
+            "ptExample": "A viagem custou mais de dois mil reais."
+          }
+        ],
+        "synonyms": ["above", "across"]
+      },
+      {
+        "word": "overall",
+        "phonetics": "/ˌoʊ.vɚˈɑːl/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "considering everything; in general",
+        "ptDefinition": "no geral; em termos gerais",
+        "examples": [
+          {
+            "enExample": "Overall, the trip was a success.",
+            "ptExample": "No geral, a viagem foi um sucesso."
+          }
+        ],
+        "synonyms": ["generally", "mostly"]
+      },
+      {
+        "word": "overcome",
+        "phonetics": "/ˌoʊ.vɚˈkʌm/",
+        "partOfSpeech": "irregular verb (past: overcame / participle: overcome)",
+        "enDefinition": "to deal with a problem successfully",
+        "ptDefinition": "superar; vencer",
+        "examples": [
+          {
+            "enExample": "She overcame her fear of flying after a year of classes.",
+            "ptExample": "Ela superou o medo de voar depois de um ano de aulas."
+          }
+        ],
+        "synonyms": ["beat", "get over"]
+      },
+      {
+        "word": "owe",
+        "phonetics": "/oʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have to pay money back to someone",
+        "ptDefinition": "dever (dinheiro)",
+        "examples": [
+          {
+            "enExample": "I still owe my brother fifty reais.",
+            "ptExample": "Eu ainda devo cinquenta reais ao meu irmão."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Don’t confuse “owe” (to have a debt) with “own” (to possess).",
+            "ptNote": "Não confunda “owe” (ter uma dívida) com “own” (possuir)."
+          }
+        ]
+      },
+      {
+        "word": "own",
+        "phonetics": "/oʊn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "belonging to a particular person",
+        "ptDefinition": "próprio",
+        "examples": [
+          {
+            "enExample": "She has her own room now.",
+            "ptExample": "Ela tem o próprio quarto agora."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Own” comes after a possessive: “my own car”, never “own car”.",
+            "ptNote": "“Own” vem depois de um possessivo: “my own car”, nunca “own car”."
+          }
+        ]
+      },
+      {
+        "word": "owner",
+        "phonetics": "/ˈoʊ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person who something belongs to",
+        "ptDefinition": "dono; proprietário",
+        "examples": [
+          {
+            "enExample": "The owner of the shop lives upstairs.",
+            "ptExample": "O dono da loja mora no andar de cima."
+          }
+        ],
+        "synonyms": ["proprietor"]
+      },
+      {
+        "word": "own up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to admit that you did something wrong",
+        "ptDefinition": "admitir; confessar",
+        "examples": [
+          {
+            "enExample": "He owned up to breaking the window.",
+            "ptExample": "Ele admitiu que quebrou a janela."
+          }
+        ],
+        "synonyms": ["confess", "admit"],
+        "notes": [
+          {
+            "enNote": "Use “own up to + -ing”: “own up to stealing the money”.",
+            "ptNote": "Use “own up to + -ing”: “own up to stealing the money”."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "on",
+        "phonetics": "/ɑːn/",
+        "partOfSpeech": "preposition / adverb",
+        "enDefinition": "touching the surface of something, or about a subject",
+        "ptDefinition": "em; sobre; ligado",
+        "examples": [
+          {
+            "enExample": "The book is on the table.",
+            "ptExample": "O livro está sobre a mesa."
+          },
+          {
+            "enExample": "We watched a programme on climate change.",
+            "ptExample": "Assistimos a um programa sobre mudanças climáticas."
+          }
+        ],
+        "seeAlso": ["in", "at"],
+        "notes": [
+          {
+            "enNote": "Use “on” for surfaces and days: on the wall, on Monday.",
+            "ptNote": "Use “on” para superfícies e dias: on the wall, on Monday."
+          }
+        ]
+      },
+      {
+        "word": "others",
+        "phonetics": "/ˈʌð.ɚz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "other people or things, used without a noun after it",
+        "ptDefinition": "outros; outras",
+        "examples": [
+          {
+            "enExample": "Some students left early, but others stayed until the end.",
+            "ptExample": "Alguns alunos saíram cedo, mas outros ficaram até o fim."
+          }
+        ],
+        "seeAlso": ["other", "another"]
+      },
+      {
+        "word": "okay",
+        "phonetics": "/ˌoʊˈkeɪ/",
+        "partOfSpeech": "adjective / adverb / exclamation",
+        "enDefinition": "fine, acceptable, or agreed",
+        "ptDefinition": "ok; tudo bem; aceitável",
+        "examples": [
+          {
+            "enExample": "Are you okay after the accident?",
+            "ptExample": "Você está bem depois do acidente?"
+          },
+          {
+            "enExample": "Okay, let’s start the meeting.",
+            "ptExample": "Tudo bem, vamos começar a reunião."
+          }
+        ],
+        "seeAlso": ["ok", "fine"],
+        "notes": [
+          {
+            "enNote": "“Okay” is the full spelling; “OK” is also common and means the same.",
+            "ptNote": "“Okay” é a grafia completa; “OK” também é comum e significa o mesmo."
           }
         ]
       }

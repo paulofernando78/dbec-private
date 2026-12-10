@@ -1,32 +1,55 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
-const sourcePath = resolve(
-  "app/data/content/games/scramble/words/enable2k.txt",
-);
+import { inflectedForms } from "../shared/scramble/inflections.mjs";
+
+// O léxico do Scramble vem do dicionário do curso: o jogo aceita a palavra da
+// entrada e as flexões regulares dela, para não bloquear “played” ou “studies”.
+// Rode este script depois de qualquer alteração em app/data/dictionary/.
+const dictionaryDir = resolve("app/data/dictionary");
 const targetPath = resolve("shared/scramble/lexicon-data.mjs");
 
-const raw = await readFile(sourcePath, "utf8");
-const words = [
-  ...new Set(
-    raw
-      .split(/\s+/)
-      .map((word) => word.trim().toLowerCase())
-      .filter((word) => /^[a-z]{2,15}$/.test(word)),
-  ),
-].sort();
+const files = (await readdir(dictionaryDir)).filter((file) =>
+  file.endsWith(".json"),
+);
 
-const body = words.join("\n");
+const entries = [];
+
+for (const file of files) {
+  const data = JSON.parse(await readFile(resolve(dictionaryDir, file), "utf8"));
+  const groups = Array.isArray(data) ? data : [data];
+
+  for (const group of groups) {
+    for (const definition of group?.definitions ?? []) {
+      const word = String(definition?.word ?? "").trim().toLowerCase();
+      if (/^[a-z]{2,15}$/.test(word)) {
+        entries.push({ word, partOfSpeech: definition?.partOfSpeech });
+      }
+    }
+  }
+}
+
+const headwords = new Set(entries.map((entry) => entry.word));
+const words = new Set(headwords);
+
+for (const { word, partOfSpeech } of entries) {
+  for (const form of inflectedForms(word, partOfSpeech, headwords)) {
+    words.add(form);
+  }
+}
+
+const sorted = [...words].sort();
+const body = sorted.join("\n");
 const output = `// Gerado por scripts/build-scramble-lexicon.mjs. Não editar à mão.
-// Fonte: ENABLE 2K (Enhanced North American Benchmark LExicon), domínio público.
-// https://github.com/BartMassey/wordlists
+// Fonte: app/data/dictionary/*.json (palavra da entrada + flexões regulares).
+// Rode \`npm run lexicon:scramble\` depois de alterar o dicionário.
 export const SCRAMBLE_WORDS = \`
 ${body}
 \`;
-export const SCRAMBLE_WORD_COUNT = ${words.length};
+export const SCRAMBLE_WORD_COUNT = ${sorted.length};
 `;
 
 await writeFile(targetPath, output, "utf8");
 console.log(
-  `Scramble lexicon: ${words.length} words written to ${targetPath}.`,
+  `Scramble lexicon: ${sorted.length} words (${headwords.size} dictionary headwords) written to ${targetPath}.`,
 );

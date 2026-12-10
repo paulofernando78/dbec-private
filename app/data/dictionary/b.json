@@ -2214,13 +2214,25 @@
         "phonetics": "/ˈblæd.ɚ/",
         "partOfSpeech": "noun",
         "enDefinition": "an organ like a bag inside the body of a person or animal, where urine is stored before it leaves the body",
-        "ptDefinition": "bexiga"
+        "ptDefinition": "bexiga",
+        "examples": [
+          {
+            "enExample": "The bladder stores urine until it is released.",
+            "ptExample": "A bexiga armazena urina até que ela seja liberada."
+          }
+        ]
       },
       {
         "word": "bladder stones",
         "ptDefinition": "cálculos na bexiga",
         "partOfSpeech": "noun",
-        "enDefinition": "hard masses that form in the bladder"
+        "enDefinition": "hard masses that form in the bladder",
+        "examples": [
+          {
+            "enExample": "The dog was treated for bladder stones at the clinic.",
+            "ptExample": "O cachorro foi tratado de cálculos na bexiga na clínica."
+          }
+        ]
       },
       {
         "word": "blockbuster",
@@ -2361,6 +2373,12 @@
             "src": "blood-brain-barrier.avif",
             "alt": "A cross-section of the protective barrier between blood and brain tissue"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "The drug cannot cross the blood-brain barrier easily.",
+            "ptExample": "O medicamento não consegue atravessar a barreira hematoencefálica facilmente."
+          }
         ]
       },
       {
@@ -2426,7 +2444,13 @@
         "partOfSpeech": "abbreviation",
         "enDefinition": "Bachelor of Business Administration, an undergraduate business degree.",
         "ptDefinition": "Bacharelado em Administração de Empresas.",
-        "phonetics": "/ˌbiː.biːˈeɪ/"
+        "phonetics": "/ˌbiː.biːˈeɪ/",
+        "examples": [
+          {
+            "enExample": "She earned a BBA before starting her own company.",
+            "ptExample": "Ela obteve um bacharelado em Administração antes de abrir a própria empresa."
+          }
+        ]
       }
     ]
   },
@@ -2436,7 +2460,13 @@
         "word": "bark orders",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To give commands in a loud or abrupt way.",
-        "ptDefinition": "Dar ordens de forma ríspida ou agressiva."
+        "ptDefinition": "Dar ordens de forma ríspida ou agressiva.",
+        "examples": [
+          {
+            "enExample": "The manager barked orders at the new staff all morning.",
+            "ptExample": "O gerente deu ordens aos berros para a equipe nova a manhã toda."
+          }
+        ]
       }
     ]
   },
@@ -2446,25 +2476,49 @@
         "word": "bad call",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A poor decision or judgment.",
-        "ptDefinition": "Uma decisão ou avaliação ruim."
+        "ptDefinition": "Uma decisão ou avaliação ruim.",
+        "examples": [
+          {
+            "enExample": "Hiring him without an interview was a bad call.",
+            "ptExample": "Contratá-lo sem entrevista foi uma decisão ruim."
+          }
+        ]
       },
       {
         "word": "best buddies",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Very close friends.",
-        "ptDefinition": "Grandes amigos."
+        "ptDefinition": "Grandes amigos.",
+        "examples": [
+          {
+            "enExample": "Tom and Leo have been best buddies since school.",
+            "ptExample": "Tom e Leo são melhores amigos desde a escola."
+          }
+        ]
       },
       {
         "word": "big mouth",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Someone who tells secrets or talks too much.",
-        "ptDefinition": "Pessoa que conta segredos ou fala demais."
+        "ptDefinition": "Pessoa que conta segredos ou fala demais.",
+        "examples": [
+          {
+            "enExample": "Don’t tell Anna; she has a big mouth.",
+            "ptExample": "Não conte à Anna; ela não guarda segredo."
+          }
+        ]
       },
       {
         "word": "boggle your mind",
         "partOfSpeech": "idiom",
         "enDefinition": "To amaze or confuse you completely.",
-        "ptDefinition": "Deixar alguém completamente surpreso ou confuso."
+        "ptDefinition": "Deixar alguém completamente surpreso ou confuso.",
+        "examples": [
+          {
+            "enExample": "The size of the universe can boggle your mind.",
+            "ptExample": "O tamanho do universo pode deixar sua mente perplexa."
+          }
+        ]
       }
     ]
   },
@@ -2474,7 +2528,13 @@
         "word": "business model",
         "partOfSpeech": "noun phrase",
         "enDefinition": "The way a company creates value and earns money.",
-        "ptDefinition": "A forma como uma empresa cria valor e ganha dinheiro."
+        "ptDefinition": "A forma como uma empresa cria valor e ganha dinheiro.",
+        "examples": [
+          {
+            "enExample": "Their business model relies on subscriptions.",
+            "ptExample": "O modelo de negócios deles depende de assinaturas."
+          }
+        ]
       }
     ]
   },
@@ -2484,7 +2544,13 @@
         "word": "branch out",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To expand into a new area or activity.",
-        "ptDefinition": "Expandir para uma nova área ou atividade."
+        "ptDefinition": "Expandir para uma nova área ou atividade.",
+        "examples": [
+          {
+            "enExample": "The bakery decided to branch out into catering.",
+            "ptExample": "A padaria decidiu expandir para o ramo de catering."
+          }
+        ]
       }
     ]
   },
@@ -2494,91 +2560,181 @@
         "word": "basket case",
         "enDefinition": "Someone or something in a useless or hopeless condition.",
         "partOfSpeech": "noun",
-        "ptDefinition": "pessoa ou coisa em situação desesperadora; caso perdido"
+        "ptDefinition": "pessoa ou coisa em situação desesperadora; caso perdido",
+        "examples": [
+          {
+            "enExample": "After the crisis, the company was a basket case.",
+            "ptExample": "Depois da crise, a empresa estava em situação desesperadora."
+          }
+        ]
       },
       {
         "word": "break up with someone",
         "enDefinition": "To end a relationship with a romantic partner.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "terminar um relacionamento com alguém"
+        "ptDefinition": "terminar um relacionamento com alguém",
+        "examples": [
+          {
+            "enExample": "He decided to break up with his girlfriend.",
+            "ptExample": "Ele decidiu terminar o relacionamento com a namorada."
+          }
+        ]
       },
       {
         "word": "beside the point",
         "enDefinition": "Not relevant; not important.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "irrelevante; fora de propósito"
+        "ptDefinition": "irrelevante; fora de propósito",
+        "examples": [
+          {
+            "enExample": "Your excuse is beside the point; we need results.",
+            "ptExample": "Sua desculpa é irrelevante; precisamos de resultados."
+          }
+        ]
       },
       {
         "word": "bright and early",
         "enDefinition": "Early in the morning.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "bem cedo; de manhã cedo"
+        "ptDefinition": "bem cedo; de manhã cedo",
+        "examples": [
+          {
+            "enExample": "We left bright and early to avoid traffic.",
+            "ptExample": "Saímos bem cedo para evitar o trânsito."
+          }
+        ]
       },
       {
         "word": "better off",
         "enDefinition": "In a more fortunate position.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "em situação melhor; em posição mais vantajosa"
+        "ptDefinition": "em situação melhor; em posição mais vantajosa",
+        "examples": [
+          {
+            "enExample": "You’d be better off taking the train.",
+            "ptExample": "Você estaria em situação melhor pegando o trem."
+          }
+        ]
       },
       {
         "word": "big deal!",
         "enDefinition": "So what? That doesn’t really matter.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "e daí?; não é grande coisa"
+        "ptDefinition": "e daí?; não é grande coisa",
+        "examples": [
+          {
+            "enExample": "So you met a famous actor. Big deal!",
+            "ptExample": "Então você conheceu um ator famoso. E daí?"
+          }
+        ]
       },
       {
         "word": "burn someone up",
         "enDefinition": "To make someone angry.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "deixar alguém muito irritado"
+        "ptDefinition": "deixar alguém muito irritado",
+        "examples": [
+          {
+            "enExample": "It burns me up when people arrive late.",
+            "ptExample": "Fico muito irritado quando as pessoas chegam atrasadas."
+          }
+        ]
       },
       {
         "word": "big head",
         "enDefinition": "An exaggerated sense of one's own importance.",
         "partOfSpeech": "noun",
-        "ptDefinition": "arrogância; ideia exagerada da própria importância"
+        "ptDefinition": "arrogância; ideia exagerada da própria importância",
+        "examples": [
+          {
+            "enExample": "Winning the award gave him a big head.",
+            "ptExample": "Ganhar o prêmio lhe deu uma ideia exagerada da própria importância."
+          }
+        ]
       },
       {
         "word": "big shot",
         "enDefinition": "A powerful or important person.",
         "partOfSpeech": "noun",
-        "ptDefinition": "figurão; pessoa importante ou poderosa"
+        "ptDefinition": "figurão; pessoa importante ou poderosa",
+        "examples": [
+          {
+            "enExample": "The big shot from headquarters is visiting today.",
+            "ptExample": "O figurão da sede está visitando hoje."
+          }
+        ]
       },
       {
         "word": "butt in",
         "enDefinition": "To interrupt; to interfere.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "intrometer-se; interromper"
+        "ptDefinition": "intrometer-se; interromper",
+        "examples": [
+          {
+            "enExample": "Please don’t butt in while I’m speaking.",
+            "ptExample": "Por favor, não interrompa enquanto estou falando."
+          }
+        ]
       },
       {
         "word": "bite off more than one can chew",
         "enDefinition": "To take on more than one is capable of; to take on too much.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "assumir mais do que se consegue fazer"
+        "ptDefinition": "assumir mais do que se consegue fazer",
+        "examples": [
+          {
+            "enExample": "She took on three projects and bit off more than she could chew.",
+            "ptExample": "Ela assumiu três projetos e assumiu mais do que conseguia fazer."
+          }
+        ]
       },
       {
         "word": "blow it",
         "enDefinition": "To spoil an opportunity.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "perder uma oportunidade; estragar tudo"
+        "ptDefinition": "perder uma oportunidade; estragar tudo",
+        "examples": [
+          {
+            "enExample": "I had one chance to impress the client and I blew it.",
+            "ptExample": "Eu tive uma chance de impressionar o cliente e estraguei tudo."
+          }
+        ]
       },
       {
         "word": "buy time",
         "enDefinition": "To make more time available (in order to achieve a certain purpose).",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ganhar tempo"
+        "ptDefinition": "ganhar tempo",
+        "examples": [
+          {
+            "enExample": "He asked another question to buy time.",
+            "ptExample": "Ele fez outra pergunta para ganhar tempo."
+          }
+        ]
       },
       {
         "word": "by a hair",
         "enDefinition": "Just barely; very narrowly; by a small amount.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "por um fio; por muito pouco"
+        "ptDefinition": "por um fio; por muito pouco",
+        "examples": [
+          {
+            "enExample": "Our team won the race by a hair.",
+            "ptExample": "Nossa equipe venceu a corrida por um fio."
+          }
+        ]
       },
       {
         "word": "break into",
         "enDefinition": "To enter or be let into a profession.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "entrar em uma profissão; começar a atuar em uma área"
+        "ptDefinition": "entrar em uma profissão; começar a atuar em uma área",
+        "examples": [
+          {
+            "enExample": "It’s hard to break into the fashion industry.",
+            "ptExample": "É difícil entrar na indústria da moda."
+          }
+        ]
       }
     ]
   },

@@ -177,5 +177,327 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "qualification",
+        "phonetics": "/ˌkwɑː.lə.fəˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an exam or course certificate that shows you are able to do a job",
+        "ptDefinition": "qualificação; diploma ou certificado de formação",
+        "examples": [
+          {
+            "enExample": "You need a teaching qualification before you can work in a school.",
+            "ptExample": "Você precisa de uma qualificação em ensino antes de poder trabalhar numa escola."
+          }
+        ],
+        "synonyms": ["certificate", "diploma", "training"],
+        "seeAlso": ["qualified", "qualify"],
+        "notes": [
+          {
+            "enNote": "Use “a qualification in” a subject: “a qualification in accounting”, not “a qualification of accounting”.",
+            "ptNote": "Use “a qualification in” com a área: “a qualification in accounting”, não “a qualification of accounting”."
+          }
+        ]
+      },
+      {
+        "word": "qualified",
+        "phonetics": "/ˈkwɑː.lə.faɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having finished the training and exams needed for a particular job",
+        "ptDefinition": "qualificado; com formação ou diploma para uma função",
+        "examples": [
+          {
+            "enExample": "She is a qualified nurse and has worked in this hospital for years.",
+            "ptExample": "Ela é uma enfermeira qualificada e trabalha neste hospital há anos."
+          },
+          {
+            "enExample": "He is not qualified to give legal advice.",
+            "ptExample": "Ele não tem qualificação para dar consultoria jurídica."
+          }
+        ],
+        "synonyms": ["trained", "certified", "skilled"],
+        "antonyms": ["unqualified"],
+        "seeAlso": ["qualification"]
+      },
+      {
+        "word": "qualify",
+        "phonetics": "/ˈkwɑː.lə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pass the exams or reach the level needed for a job or competition",
+        "ptDefinition": "qualificar-se; formar-se ou conseguir o direito de participar",
+        "examples": [
+          {
+            "enExample": "She studied for five years to qualify as a doctor.",
+            "ptExample": "Ela estudou cinco anos para se formar como médica."
+          },
+          {
+            "enExample": "Our team must win on Sunday to qualify for the final.",
+            "ptExample": "Nosso time precisa vencer no domingo para se classificar para a final."
+          }
+        ],
+        "synonyms": ["train", "certify", "graduate"],
+        "seeAlso": ["qualified", "qualification"]
+      },
+      {
+        "word": "quality",
+        "phonetics": "/ˈkwɑː.lə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how good or bad something is",
+        "ptDefinition": "qualidade",
+        "examples": [
+          {
+            "enExample": "The quality of the food in that restaurant is excellent.",
+            "ptExample": "A qualidade da comida naquele restaurante é excelente."
+          },
+          {
+            "enExample": "Customers want good quality at a low price.",
+            "ptExample": "Os clientes querem boa qualidade a um preço baixo."
+          }
+        ],
+        "synonyms": ["standard", "grade", "value"],
+        "seeAlso": ["quantity"]
+      },
+      {
+        "word": "quantity",
+        "phonetics": "/ˈkwɑːn.t̬ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount or number of something",
+        "ptDefinition": "quantidade",
+        "examples": [
+          {
+            "enExample": "We need a large quantity of water for the trip.",
+            "ptExample": "Precisamos de uma grande quantidade de água para a viagem."
+          },
+          {
+            "enExample": "Price depends on the quantity you buy.",
+            "ptExample": "O preço depende da quantidade que você compra."
+          }
+        ],
+        "synonyms": ["amount", "number", "volume"],
+        "seeAlso": ["quality"],
+        "notes": [
+          {
+            "enNote": "Use “quantity of” with uncountable things and “number of” with countable ones.",
+            "ptNote": "Use “quantity of” com incontáveis e “number of” com contáveis."
+          }
+        ]
+      },
+      {
+        "word": "quarter",
+        "phonetics": "/ˈkwɔːr.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of four equal parts of something",
+        "ptDefinition": "quarto; uma das quatro partes iguais",
+        "examples": [
+          {
+            "enExample": "I ate a quarter of the pizza and saved the rest.",
+            "ptExample": "Comi um quarto da pizza e guardei o resto."
+          },
+          {
+            "enExample": "The meeting starts at a quarter past nine.",
+            "ptExample": "A reunião começa às nove e quinze."
+          }
+        ],
+        "synonyms": ["fourth", "part", "section"],
+        "seeAlso": ["half"],
+        "notes": [
+          {
+            "enNote": "For time, “a quarter past” means fifteen minutes after, and “a quarter to” means fifteen before.",
+            "ptNote": "Nas horas, “a quarter past” é quinze minutos depois e “a quarter to” é quinze antes."
+          }
+        ]
+      },
+      {
+        "word": "queen",
+        "phonetics": "/kwiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who rules a country, or the wife of a king",
+        "ptDefinition": "rainha",
+        "examples": [
+          {
+            "enExample": "The queen visited the school and spoke with the children.",
+            "ptExample": "A rainha visitou a escola e conversou com as crianças."
+          }
+        ],
+        "synonyms": ["monarch", "ruler", "sovereign"],
+        "antonyms": ["king"],
+        "seeAlso": ["king", "prince"]
+      },
+      {
+        "word": "question",
+        "phonetics": "/ˈkwes.tʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you ask to get information",
+        "ptDefinition": "pergunta; questão",
+        "examples": [
+          {
+            "enExample": "Can I ask you a question about the homework?",
+            "ptExample": "Posso te fazer uma pergunta sobre a tarefa de casa?"
+          },
+          {
+            "enExample": "The teacher answered every question clearly.",
+            "ptExample": "A professora respondeu todas as perguntas com clareza."
+          }
+        ],
+        "synonyms": ["query", "inquiry", "doubt"],
+        "antonyms": ["answer"],
+        "seeAlso": ["ask", "answer"],
+        "notes": [
+          {
+            "enNote": "We say “ask a question”, not “make a question”, and “answer a question”, not “respond a question”.",
+            "ptNote": "Dizemos “ask a question”, não “make a question”, e “answer a question”, não “respond a question”."
+          }
+        ]
+      },
+      {
+        "word": "quick",
+        "phonetics": "/kwɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "moving fast or taking only a short time",
+        "ptDefinition": "rápido; veloz",
+        "examples": [
+          {
+            "enExample": "Let’s have a quick lunch before the film starts.",
+            "ptExample": "Vamos almoçar rápido antes de o filme começar."
+          },
+          {
+            "enExample": "She is a quick runner and often wins races.",
+            "ptExample": "Ela corre rápido e muitas vezes ganha as corridas."
+          }
+        ],
+        "synonyms": ["fast", "rapid", "swift"],
+        "antonyms": ["slow"],
+        "seeAlso": ["quickly"]
+      },
+      {
+        "word": "quickly",
+        "phonetics": "/ˈkwɪk.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at a high speed or in a short time",
+        "ptDefinition": "rapidamente; depressa",
+        "examples": [
+          {
+            "enExample": "He quickly finished his coffee and left the house.",
+            "ptExample": "Ele terminou o café rapidamente e saiu de casa."
+          }
+        ],
+        "synonyms": ["fast", "rapidly", "swiftly"],
+        "antonyms": ["slowly"],
+        "seeAlso": ["quick"]
+      },
+      {
+        "word": "quiet",
+        "phonetics": "/ˈkwaɪ.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making little or no noise",
+        "ptDefinition": "silencioso; quieto, que faz pouco barulho",
+        "examples": [
+          {
+            "enExample": "Please be quiet because the baby is sleeping.",
+            "ptExample": "Por favor, faça silêncio porque o bebê está dormindo."
+          },
+          {
+            "enExample": "We found a quiet café away from the busy street.",
+            "ptExample": "Encontramos um café tranquilo longe da rua movimentada."
+          }
+        ],
+        "synonyms": ["silent", "calm", "peaceful"],
+        "antonyms": ["noisy", "loud"],
+        "seeAlso": ["quietly"]
+      },
+      {
+        "word": "quietly",
+        "phonetics": "/ˈkwaɪ.ət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "without making much noise",
+        "ptDefinition": "silenciosamente; em silêncio, sem barulho",
+        "examples": [
+          {
+            "enExample": "She closed the door quietly so nobody would hear.",
+            "ptExample": "Ela fechou a porta em silêncio para que ninguém ouvisse."
+          }
+        ],
+        "synonyms": ["silently", "softly", "gently"],
+        "antonyms": ["loudly"],
+        "seeAlso": ["quiet"]
+      },
+      {
+        "word": "quit",
+        "phonetics": "/kwɪt/",
+        "partOfSpeech": "irregular verb (past: quit / participle: quit)",
+        "enDefinition": "to stop doing something or leave a job",
+        "ptDefinition": "parar de; largar, pedir demissão",
+        "examples": [
+          {
+            "enExample": "He quit smoking two years ago and feels much healthier.",
+            "ptExample": "Ele parou de fumar há dois anos e se sente muito mais saudável."
+          },
+          {
+            "enExample": "She quit her job to travel around South America.",
+            "ptExample": "Ela largou o emprego para viajar pela América do Sul."
+          }
+        ],
+        "synonyms": ["stop", "leave", "resign"],
+        "antonyms": ["continue", "start"],
+        "seeAlso": ["resign", "retire"],
+        "notes": [
+          {
+            "enNote": "“Quit” is followed by a verb in -ing: “quit smoking”, not “quit to smoke”.",
+            "ptNote": "“Quit” é seguido de verbo em -ing: “quit smoking”, não “quit to smoke”."
+          }
+        ]
+      },
+      {
+        "word": "quite",
+        "phonetics": "/kwaɪt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "fairly or very, depending on the sentence and the country",
+        "ptDefinition": "bastante; bem, razoavelmente",
+        "examples": [
+          {
+            "enExample": "The test was quite difficult, but I think I passed.",
+            "ptExample": "A prova foi bastante difícil, mas acho que passei."
+          },
+          {
+            "enExample": "It is quite cold outside today.",
+            "ptExample": "Está bem frio lá fora hoje."
+          }
+        ],
+        "synonyms": ["fairly", "rather", "very"],
+        "notes": [
+          {
+            "enNote": "In British English “quite good” usually means fairly good; in American English it often means very good.",
+            "ptNote": "No inglês britânico “quite good” costuma significar razoavelmente bom; no americano, muitas vezes significa muito bom."
+          }
+        ]
+      },
+      {
+        "word": "quote",
+        "phonetics": "/kwoʊt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to repeat exactly the words that someone else said or wrote",
+        "ptDefinition": "citar; repetir as palavras de alguém",
+        "examples": [
+          {
+            "enExample": "The journalist quoted the mayor’s speech in the article.",
+            "ptExample": "O jornalista citou o discurso do prefeito no artigo."
+          },
+          {
+            "enExample": "Can you quote the price for two nights?",
+            "ptExample": "Você pode informar o preço de duas diárias?"
+          }
+        ],
+        "synonyms": ["cite", "repeat", "mention"],
+        "seeAlso": ["quotation", "quotation mark"],
+        "notes": [
+          {
+            "enNote": "The noun is usually “quotation” in British English and “quote” in informal American English.",
+            "ptNote": "O substantivo costuma ser “quotation” no inglês britânico e “quote” no inglês americano informal."
+          }
+        ]
+      }
+    ]
   }
 ]

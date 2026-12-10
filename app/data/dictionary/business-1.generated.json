@@ -18,7 +18,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 4."
+            "enNote": "Used in Business 1, Lesson 4.",
+            "ptNote": "Usado em Business 1, Lição 4."
           }
         ]
       },
@@ -39,7 +40,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -48,14 +50,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "To be strong competition.",
         "ptDefinition": "desafiar alguém, proporcionando forte competição ou resistência; dificultar para que alguém alcance algo facilmente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 6."
-          }
-        ],
         "examples": [
           {
-            "enExample": "A big Ace Hardware store is opening up in town. Do you think they’ll give our local hardware store a run for their money?"
+            "enExample": "A big Ace Hardware store is opening up in town. Do you think they’ll give our local hardware store a run for their money?",
+            "ptExample": "Uma grande loja da Ace Hardware está abrindo na cidade. Você acha que eles vão dar trabalho para a nossa loja de ferragens local?"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -76,7 +80,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 4."
+            "enNote": "Used in Business 1, Lesson 4.",
+            "ptNote": "Usado em Business 1, Lição 4."
           }
         ]
       },
@@ -85,14 +90,16 @@
         "partOfSpeech": "business term",
         "enDefinition": "a coordinated series of advertisements for a product or brand",
         "ptDefinition": "campanha publicitária",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The ad campaign introduced the new product to customers."
+            "enExample": "The ad campaign introduced the new product to customers.",
+            "ptExample": "A campanha publicitária apresentou o novo produto aos clientes."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -113,7 +120,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -134,7 +142,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -143,14 +152,16 @@
         "partOfSpeech": "business term",
         "enDefinition": "connect our brand mentally with a quality, image, or idea",
         "ptDefinition": "associar nossa marca a",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "We want customers to associate our brand with quality."
+            "enExample": "We want customers to associate our brand with quality.",
+            "ptExample": "Queremos que os clientes associem nossa marca à qualidade."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -171,7 +182,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 20."
+            "enNote": "Used in Business 1, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 20."
           }
         ]
       },
@@ -192,7 +204,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -213,7 +226,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -234,7 +248,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 8."
+            "enNote": "Used in Business 1, Lesson 8.",
+            "ptNote": "Usado em Business 1, Lição 8."
           }
         ]
       },
@@ -255,7 +270,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -276,7 +292,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -297,7 +314,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -318,12 +336,14 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 5."
+            "enNote": "Used in Business 1, Lesson 5.",
+            "ptNote": "Usado em Business 1, Lição 5."
           }
         ]
       },
       {
         "word": "bigwigs",
+        "phonetics": "/ˈbɪɡ.wɪɡz/",
         "partOfSpeech": "noun",
         "enDefinition": "an important or influential person, especially in a particular organization or industry",
         "ptDefinition": "uma pessoa importante ou influente, especialmente em uma organização ou setor específico",
@@ -339,10 +359,10 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
-        ],
-        "phonetics": "/ˈbɪɡ.wɪɡz/"
+        ]
       },
       {
         "word": "blow your mind",
@@ -361,7 +381,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -382,7 +403,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -391,47 +413,53 @@
         "partOfSpeech": "idiom",
         "enDefinition": "purchased and taken over by another company",
         "ptDefinition": "foi comprada por outra empresa",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 28."
-          }
-        ],
         "examples": [
           {
-            "enExample": "They produced international trade fairs. They were bought out last month by a much larger company and all of us were let go."
+            "enExample": "They produced international trade fairs. They were bought out last month by a much larger company and all of us were let go.",
+            "ptExample": "Eles produziam feiras comerciais internacionais. Foram comprados no mês passado por uma empresa muito maior, e todos nós fomos demitidos."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
       {
         "word": "brainstorming",
+        "phonetics": "/ˈbreɪnˌstɔːr.mɪŋ/",
         "partOfSpeech": "noun",
         "enDefinition": "generating many possible ideas",
         "ptDefinition": "levantamento de ideias em grupo",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Please keep an open mind. Remember that nothing is set in stone yet. We’re still just brainstorming."
+            "enExample": "Please keep an open mind. Remember that nothing is set in stone yet. We’re still just brainstorming.",
+            "ptExample": "Por favor, mantenha a mente aberta. Lembre-se de que nada está decidido ainda. Ainda estamos apenas fazendo brainstorming."
           }
         ],
-        "phonetics": "/ˈbreɪnˌstɔːr.mɪŋ/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
+          }
+        ]
       },
       {
         "word": "brand equity",
         "partOfSpeech": "business term",
         "enDefinition": "the commercial value created by customers' perception of a brand",
         "ptDefinition": "valor comercial da marca",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Years of customer trust increased the company’s brand equity."
+            "enExample": "Years of customer trust increased the company’s brand equity.",
+            "ptExample": "Anos de confiança dos clientes aumentaram o valor da marca da empresa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -452,7 +480,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -473,7 +502,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -494,7 +524,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -515,7 +546,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -536,7 +568,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -557,7 +590,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -578,7 +612,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 22."
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -599,7 +634,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -620,7 +656,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7."
+            "enNote": "Used in Business 1, Lesson 7.",
+            "ptNote": "Usado em Business 1, Lição 7."
           }
         ]
       },
@@ -641,7 +678,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -662,7 +700,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -683,7 +722,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -704,7 +744,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -713,14 +754,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "the two things are too different to compare fairly",
         "ptDefinition": "comparar coisas muito diferentes",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 23."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Of course, I prefer Dom Pérignon champagne over a $4 bottle of sparkling wine, but comparing the two is like comparing apples to oranges."
+            "enExample": "Of course, I prefer Dom Pérignon champagne over a $4 bottle of sparkling wine, but comparing the two is like comparing apples to oranges.",
+            "ptExample": "Claro, prefiro champanhe Dom Pérignon a uma garrafa de espumante de 4 dólares, mas comparar os dois é comparar coisas completamente diferentes."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -741,7 +784,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -750,14 +794,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "protect yourself from blame or risk",
         "ptDefinition": "proteger-se de críticas ou culpa",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 15."
-          }
-        ],
         "examples": [
           {
-            "enExample": "What? I can’t believe my ears! You thought they were real. Now you’re just trying to cover yourself!"
+            "enExample": "What? I can’t believe my ears! You thought they were real. Now you’re just trying to cover yourself!",
+            "ptExample": "O quê? Não posso acreditar no que estou ouvindo! Você achou que eram reais. Agora você está só tentando se proteger!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -778,7 +824,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -795,7 +842,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -816,7 +864,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -837,7 +886,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -858,7 +908,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -867,14 +918,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "reducing spending, activity, or use",
         "ptDefinition": "reduzindo gastos ou atividades",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 16."
-          }
-        ],
         "examples": [
           {
-            "enExample": "If we’re serious about saving money, we should consider cutting back on our use of expensive consultants."
+            "enExample": "If we’re serious about saving money, we should consider cutting back on our use of expensive consultants.",
+            "ptExample": "Se estamos falando sério sobre economizar dinheiro, deveríamos considerar reduzir o uso de consultores caros."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -883,14 +936,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "changed completely in the opposite direction",
         "ptDefinition": "mudou completamente de posição",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 25."
-          }
-        ],
         "examples": [
           {
-            "enExample": "During the first half of the year, your performance was not so hot. But then you did a 180 and you started doing great."
+            "enExample": "During the first half of the year, your performance was not so hot. But then you did a 180 and you started doing great.",
+            "ptExample": "No primeiro semestre, seu desempenho não estava lá essas coisas. Mas aí você deu uma guinada e começou a ir muito bem."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -911,7 +966,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -932,7 +988,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 12, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 12, Lição 16."
           }
         ]
       },
@@ -941,33 +998,37 @@
         "partOfSpeech": "idiom",
         "enDefinition": "changed completely to the opposite position or behavior",
         "ptDefinition": "mudou completamente de posição",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 25."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Al’s attitude was bad last year, but this year he’s done a 180."
+            "enExample": "Al’s attitude was bad last year, but this year he’s done a 180.",
+            "ptExample": "A atitude do Al era ruim no ano passado, mas este ano ele mudou completamente."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
       {
         "word": "double-check",
+        "phonetics": "/ˌdʌb.əlˈtʃek/",
         "partOfSpeech": "verb",
         "enDefinition": "check something again to make sure it is correct",
         "ptDefinition": "conferir novamente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Please double-check the figures before sending the report."
+            "enExample": "Please double-check the figures before sending the report.",
+            "ptExample": "Por favor, confira os números novamente antes de enviar o relatório."
           }
         ],
-        "phonetics": "/ˌdʌb.əlˈtʃek/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
+          }
+        ]
       },
       {
         "word": "down to business",
@@ -986,7 +1047,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -1007,7 +1069,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -1028,7 +1091,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -1049,7 +1113,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -1058,14 +1123,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "made a mistake or failed a responsibility",
         "ptDefinition": "cometeu um erro; falhou com a responsabilidade",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 13."
-          }
-        ],
         "examples": [
           {
-            "enExample": "You dropped the ball. The proposal was due last Friday!"
+            "enExample": "You dropped the ball. The proposal was due last Friday!",
+            "ptExample": "Você vacilou. A proposta vencia na sexta-feira passada!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 13.",
+            "ptNote": "Usado em Business 1, Lição 13."
           }
         ]
       },
@@ -1074,14 +1141,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "negotiated very firmly to obtain favorable terms",
         "ptDefinition": "negociou com firmeza",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 30."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Tom drove a hard bargain and got the company to offer an additional $10,000."
+            "enExample": "Tom drove a hard bargain and got the company to offer an additional $10,000.",
+            "ptExample": "Tom negociou com firmeza e conseguiu que a empresa oferecesse mais 10 mil dólares."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -1102,7 +1171,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -1123,7 +1193,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -1144,7 +1215,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -1165,7 +1237,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -1186,26 +1259,29 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7."
+            "enNote": "Used in Business 1, Lesson 7.",
+            "ptNote": "Usado em Business 1, Lição 7."
           }
         ]
       },
       {
         "word": "endorsement",
+        "phonetics": "/ɪnˈdɔːrs.mənt/",
         "partOfSpeech": "noun",
         "enDefinition": "public approval or support for a product, person, or organization",
         "ptDefinition": "apoio ou recomendação pública",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The athlete’s endorsement helped promote the shoes."
+            "enExample": "The athlete’s endorsement helped promote the shoes.",
+            "ptExample": "O endosso do atleta ajudou a promover os tênis."
           }
         ],
-        "phonetics": "/ɪnˈdɔːrs.mənt/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
+          }
+        ]
       },
       {
         "word": "fast track this project",
@@ -1220,12 +1296,14 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 1."
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
       {
         "word": "figure",
+        "phonetics": "/ˈfɪɡ.jər/",
         "partOfSpeech": "noun",
         "enDefinition": "a number or amount, especially one used in business calculations",
         "ptDefinition": "número; valor; cifra",
@@ -1241,24 +1319,26 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
-        ],
-        "phonetics": "/ˈfɪɡ.jər/"
+        ]
       },
       {
         "word": "first thing in the morning",
         "partOfSpeech": "idiom",
         "enDefinition": "at the very beginning of the morning",
         "ptDefinition": "logo no começo da manhã",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 30."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Yes, but please touch base with me first thing in the morning so we can get the ball rolling. We’ve got several other candidates interested in the position."
+            "enExample": "Yes, but please touch base with me first thing in the morning so we can get the ball rolling. We’ve got several other candidates interested in the position.",
+            "ptExample": "Sim, mas por favor fale comigo logo de manhã para começarmos a trabalhar nisso. Temos vários outros candidatos interessados na vaga."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -1275,7 +1355,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -1292,26 +1373,29 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
       {
         "word": "forecasts",
+        "phonetics": "/ˈfɔːr.kæsts/",
         "partOfSpeech": "noun",
         "enDefinition": "predictions about future business conditions or results",
         "ptDefinition": "previsões de resultados futuros",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The sales forecasts predict growth next year."
+            "enExample": "The sales forecasts predict growth next year.",
+            "ptExample": "As previsões de vendas indicam crescimento no próximo ano."
           }
         ],
-        "phonetics": "/ˈfɔːr.kæsts/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
+          }
+        ]
       },
       {
         "word": "from the ground up",
@@ -1330,7 +1414,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -1339,14 +1424,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "made the greatest effort I could",
         "ptDefinition": "fiz o melhor que pude",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 10."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Sorry I couldn’t get you the financial reports by Friday. I gave it my best shot, but I just couldn’t finish on time."
+            "enExample": "Sorry I couldn’t get you the financial reports by Friday. I gave it my best shot, but I just couldn’t finish on time.",
+            "ptExample": "Desculpe por não ter conseguido os relatórios financeiros até sexta-feira. Dei o meu melhor, mas não consegui terminar a tempo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -1355,14 +1442,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "criticized or complained to me at length",
         "ptDefinition": "me criticou longamente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "He got bent out of shape over the fact that I didn’t bring him the sales forecasts. He gave me an earful about how people from the marketing department never bring him the right information."
+            "enExample": "He got bent out of shape over the fact that I didn’t bring him the sales forecasts. He gave me an earful about how people from the marketing department never bring him the right information.",
+            "ptExample": "Ele ficou todo irritado porque eu não trouxe as previsões de vendas. Ele me deu uma bronca sobre como o pessoal do marketing nunca traz as informações certas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1383,7 +1472,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 5."
+            "enNote": "Used in Business 1, Lesson 5.",
+            "ptNote": "Usado em Business 1, Lição 5."
           }
         ]
       },
@@ -1400,7 +1490,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 1."
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -1409,14 +1500,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "be caught and punished",
         "ptDefinition": "ser pego e punido",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 18."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Tiffany called in sick on Tuesday, and she showed up for work on Wednesday with a suntan. She’s going to get nailed for lying about being sick."
+            "enExample": "Tiffany called in sick on Tuesday, and she showed up for work on Wednesday with a suntan. She’s going to get nailed for lying about being sick.",
+            "ptExample": "Tiffany avisou que estava doente na terça-feira e apareceu no trabalho na quarta-feira com um bronzeado. Ela vai ser pega por mentir que estava doente."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -1437,7 +1530,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -1458,7 +1552,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -1467,14 +1562,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "gain some useful experience",
         "ptDefinition": "adquirir experiência prática",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 23."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Chris spent a year working as an intern at Chelsea Brewing Company in order to get some experience under his belt. Then he opened his own microbrewery."
+            "enExample": "Chris spent a year working as an intern at Chelsea Brewing Company in order to get some experience under his belt. Then he opened his own microbrewery.",
+            "ptExample": "Chris passou um ano trabalhando como estagiário na Chelsea Brewing Company para adquirir experiência. Depois, abriu a própria microcervejaria."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -1495,7 +1592,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7."
+            "enNote": "Used in Business 1, Lesson 7.",
+            "ptNote": "Usado em Business 1, Lição 7."
           }
         ]
       },
@@ -1516,7 +1614,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7, Lesson 18."
+            "enNote": "Used in Business 1, Lesson 7, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 7, Lição 18."
           }
         ]
       },
@@ -1537,7 +1636,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -1558,7 +1658,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -1579,7 +1680,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1600,7 +1702,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1621,7 +1724,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1630,14 +1734,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "successfully starting and developing this project",
         "ptDefinition": "iniciar o projeto com sucesso",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 1."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Right. Let’s meet again on Monday morning and discuss our game plan for getting this project off the ground!"
+            "enExample": "Right. Let’s meet again on Monday morning and discuss our game plan for getting this project off the ground!",
+            "ptExample": "Certo. Vamos nos encontrar de novo na segunda-feira de manhã e discutir nosso plano para tirar este projeto do papel!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -1645,12 +1751,7 @@
         "word": "give it our best shot",
         "partOfSpeech": "idiom",
         "enDefinition": "to make the greatest effort we can",
-        "ptDefinition": "tentar o máximo possível ou dar o melhor de si para ter sucesso",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 10."
-          }
-        ],
+        "ptDefinition": "dar o melhor de si; fazer o máximo possível",
         "examples": [
           {
             "enExample": "We may not win, but let’s give it our best shot.",
@@ -1659,6 +1760,12 @@
           {
             "enExample": "The team gave it their best shot.",
             "ptExample": "A equipe deu o seu melhor."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -1679,7 +1786,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -1688,14 +1796,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "officially approve a plan or project",
         "ptDefinition": "aprovar oficialmente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Did our CEO give the green light for the new project yet?"
+            "enExample": "Did our CEO give the green light for the new project yet?",
+            "ptExample": "Nosso CEO já deu o sinal verde para o novo projeto?"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -1704,14 +1814,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "officially approve this project",
         "ptDefinition": "aprovar oficialmente este projeto",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Our CFO won’t give this project the green light until he sees all the numbers. If it doesn’t look like we’ll make money or at least break even, he’ll pull the plug on the project."
+            "enExample": "Our CFO won’t give this project the green light until he sees all the numbers. If it doesn’t look like we’ll make money or at least break even, he’ll pull the plug on the project.",
+            "ptExample": "Nosso diretor financeiro não vai dar o sinal verde para este projeto até ver todos os números. Se não parecer que vamos lucrar ou pelo menos empatar, ele vai cancelar o projeto."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -1720,14 +1832,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "officially dismissed from his job",
         "ptDefinition": "foi demitido",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 26."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Right. I heard that Dan is going to be given his walking papers."
+            "enExample": "Right. I heard that Dan is going to be given his walking papers.",
+            "ptExample": "Certo. Ouvi dizer que o Dan vai ser demitido."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -1748,7 +1862,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 8."
+            "enNote": "Used in Business 1, Lesson 8.",
+            "ptNote": "Usado em Business 1, Lição 8."
           }
         ]
       },
@@ -1769,7 +1884,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -1790,7 +1906,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -1811,7 +1928,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -1832,7 +1950,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1841,14 +1960,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "was caught and punished",
         "ptDefinition": "foi pego e punido",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 18."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Two years ago he got nailed for organizing a company offsite* to a strip joint*!"
+            "enExample": "Two years ago he got nailed for organizing a company offsite* to a strip joint*!",
+            "ptExample": "Dois anos atrás, ele foi pego organizando um evento da empresa em uma casa de strip-tease!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -1857,14 +1978,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "satisfied an urge and no longer want to do it",
         "ptDefinition": "satisfez uma vontade e agora não sente mais necessidade",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "No, I won’t. I’d always wanted to be an entrepreneur, but I got that out of my system. I realize now that it’s not all it’s cracked up to be."
+            "enExample": "No, I won’t. I’d always wanted to be an entrepreneur, but I got that out of my system. I realize now that it’s not all it’s cracked up to be.",
+            "ptExample": "Não, não vou. Eu sempre quis ser empreendedor, mas já tirei isso do sistema. Agora percebo que não é tudo o que dizem."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -1873,14 +1996,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "learned or heard about something, often indirectly",
         "ptDefinition": "ficou sabendo por vias indiretas",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 1."
-          }
-        ],
         "examples": [
           {
-            "enExample": "When investors got wind of the fact that the pharmaceutical company’s major drug increased the risk of heart attacks, the company’s stock price fell."
+            "enExample": "When investors got wind of the fact that the pharmaceutical company’s major drug increased the risk of heart attacks, the company’s stock price fell.",
+            "ptExample": "Quando os investidores souberam que o principal medicamento da farmacêutica aumentava o risco de ataques cardíacos, as ações da empresa caíram."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -1901,7 +2026,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -1922,7 +2048,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7."
+            "enNote": "Used in Business 1, Lesson 7.",
+            "ptNote": "Usado em Business 1, Lição 7."
           }
         ]
       },
@@ -1943,7 +2070,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -1960,7 +2088,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -1969,14 +2098,16 @@
         "partOfSpeech": "verb phrase",
         "enDefinition": "has problems or difficulty with",
         "ptDefinition": "tem problemas com",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Seth has issues with Tracy."
+            "enExample": "Seth has issues with Tracy.",
+            "ptExample": "Seth tem problemas com a Tracy."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -1997,7 +2128,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -2006,14 +2138,16 @@
         "partOfSpeech": "phrase",
         "enDefinition": "he has personal or behavioral problems",
         "ptDefinition": "ele tem problemas de comportamento",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "He’s not a bad guy, but he does have issues. And he’s got a chip on his shoulder when it comes to marketing people."
+            "enExample": "He’s not a bad guy, but he does have issues. And he’s got a chip on his shoulder when it comes to marketing people.",
+            "ptExample": "Ele não é um cara mau, mas tem seus problemas. E fica na defensiva quando o assunto é o pessoal do marketing."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -2034,7 +2168,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 18."
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -2055,7 +2190,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -2076,7 +2212,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -2093,7 +2230,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -2114,7 +2252,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -2135,7 +2274,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -2156,7 +2296,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 13."
+            "enNote": "Used in Business 1, Lesson 13.",
+            "ptNote": "Usado em Business 1, Lição 13."
           }
         ]
       },
@@ -2165,14 +2306,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "I do not know how she manages all her responsibilities",
         "ptDefinition": "não sei como ela dá conta de tantas responsabilidades",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 21."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Eva is working full-time while studying for her MBA and taking care of her two small kids. I don’t know how she can keep her head above water."
+            "enExample": "Eva is working full-time while studying for her MBA and taking care of her two small kids. I don’t know how she can keep her head above water.",
+            "ptExample": "Eva trabalha em tempo integral, estuda para o MBA e cuida de dois filhos pequenos. Não sei como ela consegue dar conta de tudo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -2181,14 +2324,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "I understand your point",
         "ptDefinition": "entendo seu ponto de vista",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I hear what you’re saying. We could use somebody around here who thinks like an entrepreneur. If you’re someone who can take the ball and run with it, you’d be a great addition."
+            "enExample": "I hear what you’re saying. We could use somebody around here who thinks like an entrepreneur. If you’re someone who can take the ball and run with it, you’d be a great addition.",
+            "ptExample": "Entendo o que você está dizendo. Poderíamos usar alguém aqui que pense como um empreendedor. Se você é alguém que consegue assumir a responsabilidade e seguir em frente, seria uma ótima adição."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -2209,7 +2354,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -2230,7 +2376,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -2251,7 +2398,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -2272,7 +2420,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -2293,7 +2442,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 4."
+            "enNote": "Used in Business 1, Lesson 4.",
+            "ptNote": "Usado em Business 1, Lição 4."
           }
         ]
       },
@@ -2310,7 +2460,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -2331,7 +2482,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 1."
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -2352,7 +2504,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -2373,7 +2526,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -2394,7 +2548,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 1."
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -2415,7 +2570,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -2436,7 +2592,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -2457,7 +2614,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -2478,7 +2636,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -2499,7 +2658,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -2520,7 +2680,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 22."
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -2529,14 +2690,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "flattering someone powerful for personal advantage",
         "ptDefinition": "bajulando alguém influente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 20."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Mitch has the reputation of being a yes man and a brown noser. He’s an expert at kissing up."
+            "enExample": "Mitch has the reputation of being a yes man and a brown noser. He’s an expert at kissing up.",
+            "ptExample": "Mitch tem a reputação de ser um puxa-saco e um bajulador. Ele é especialista em bajular."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 20."
           }
         ]
       },
@@ -2557,7 +2720,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -2578,7 +2742,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -2599,7 +2764,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -2620,26 +2786,29 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
       {
         "word": "launch",
+        "phonetics": "/lɔːntʃ/",
         "partOfSpeech": "noun",
         "enDefinition": "the introduction of a new product, service, or project",
         "ptDefinition": "lançamento de produto ou projeto",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The company will launch its new app in June."
+            "enExample": "The company will launch its new app in June.",
+            "ptExample": "A empresa vai lançar seu novo aplicativo em junho."
           }
         ],
-        "phonetics": "/lɔːntʃ/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
+          }
+        ]
       },
       {
         "word": "leapfrog our competitors",
@@ -2654,7 +2823,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 5."
+            "enNote": "Used in Business 1, Lesson 5.",
+            "ptNote": "Usado em Business 1, Lição 5."
           }
         ]
       },
@@ -2663,14 +2833,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "departing from the company",
         "ptDefinition": "saindo da empresa",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 26."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Yes, he’ll be leaving us. I’ll be breaking the news to him this afternoon. But the good news is that I’m promoting you to marketing director."
+            "enExample": "Yes, he’ll be leaving us. I’ll be breaking the news to him this afternoon. But the good news is that I’m promoting you to marketing director.",
+            "ptExample": "Sim, ele vai nos deixar. Vou dar a notícia a ele esta tarde. Mas a boa notícia é que estou promovendo você a diretor de marketing."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -2691,7 +2863,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -2716,7 +2889,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -2741,7 +2915,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -2762,7 +2937,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -2783,7 +2959,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -2804,7 +2981,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 8."
+            "enNote": "Used in Business 1, Lesson 8.",
+            "ptNote": "Usado em Business 1, Lição 8."
           }
         ]
       },
@@ -2825,7 +3003,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 20."
+            "enNote": "Used in Business 1, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 20."
           }
         ]
       },
@@ -2846,7 +3025,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -2855,14 +3035,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "losing a great deal of money",
         "ptDefinition": "perdendo muito dinheiro",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Tell me about it! My best friend invested all his money in starting a company. He ended up losing his shirt!"
+            "enExample": "Tell me about it! My best friend invested all his money in starting a company. He ended up losing his shirt!",
+            "ptExample": "Nem me fale! Meu melhor amigo investiu todo o dinheiro dele abrindo uma empresa. Acabou perdendo tudo!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -2871,14 +3053,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "made a very large profit",
         "ptDefinition": "lucrou muito",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 1."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Sony has made a killing on its popular PlayStation line."
+            "enExample": "Sony has made a killing on its popular PlayStation line.",
+            "ptExample": "A Sony lucrou muito com sua popular linha PlayStation."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -2899,7 +3083,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 18."
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -2908,14 +3093,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "attracted a lot of attention or made a strong impression",
         "ptDefinition": "chamou bastante atenção",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 24."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Apple really made a splash with the introduction of the iPad."
+            "enExample": "Apple really made a splash with the introduction of the iPad.",
+            "ptExample": "A Apple chamou muita atenção com o lançamento do iPad."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -2924,14 +3111,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "met the required standard",
         "ptDefinition": "atingiu o nível exigido",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 26."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I’m going to take you into my confidence. Steve, this past year has been really challenging. Everybody hasn’t made the grade."
+            "enExample": "I’m going to take you into my confidence. Steve, this past year has been really challenging. Everybody hasn’t made the grade.",
+            "ptExample": "Vou confiar em você. Steve, este último ano foi realmente desafiador. Nem todo mundo atingiu o nível exigido."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -2952,7 +3141,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -2973,7 +3163,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -2994,7 +3185,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -3003,47 +3195,53 @@
         "partOfSpeech": "business term",
         "enDefinition": "the amount of a product or service that customers want to buy",
         "ptDefinition": "demanda de clientes no mercado",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The company increased production to meet market demand."
+            "enExample": "The company increased production to meet market demand.",
+            "ptExample": "A empresa aumentou a produção para atender à demanda do mercado."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
       {
         "word": "mascot",
+        "phonetics": "/ˈmæs.kɑːt/",
         "partOfSpeech": "noun",
         "enDefinition": "a person, animal, or character used to represent an organization or brand",
         "ptDefinition": "mascote de marca ou organização",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The team’s mascot greeted the crowd."
+            "enExample": "The team’s mascot greeted the crowd.",
+            "ptExample": "O mascote da equipe cumprimentou a multidão."
           }
         ],
-        "phonetics": "/ˈmæs.kɑːt/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
+          }
+        ]
       },
       {
         "word": "messed around",
         "partOfSpeech": "idiom",
         "enDefinition": "wasted time instead of working seriously",
         "ptDefinition": "perdeu tempo em vez de trabalhar",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 9."
-          }
-        ],
         "examples": [
           {
-            "enExample": "And you guys messed around forever getting the site done. You were three months behind schedule!"
+            "enExample": "And you guys messed around forever getting the site done. You were three months behind schedule!",
+            "ptExample": "E vocês ficaram enrolando para sempre até terminar o site. Estavam três meses atrasados!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -3052,47 +3250,53 @@
         "partOfSpeech": "idiom",
         "enDefinition": "wasting time instead of working seriously",
         "ptDefinition": "perdendo tempo em vez de trabalhar",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 9."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Let’s stop messing around. We need to get our new product launched next month."
+            "enExample": "Let’s stop messing around. We need to get our new product launched next month.",
+            "ptExample": "Vamos parar de enrolar. Precisamos lançar nosso novo produto no mês que vem."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
       {
         "word": "micro-managed",
+        "phonetics": "/ˌmaɪ.kroʊˈmæn.ɪdʒd/",
         "partOfSpeech": "adjective",
         "enDefinition": "controlled in excessive detail",
         "ptDefinition": "controlou cada detalhe em excesso",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 28."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I work well with all different types of people. But I guess my ideal boss would be hands-off. I prefer to work independently and not to be micro-managed."
+            "enExample": "I work well with all different types of people. But I guess my ideal boss would be hands-off. I prefer to work independently and not to be micro-managed.",
+            "ptExample": "Trabalho bem com todos os tipos de pessoas. Mas acho que meu chefe ideal seria alguém que não interfere. Prefiro trabalhar de forma independente e não ser microgerenciado."
           }
         ],
-        "phonetics": "/ˌmaɪ.kroʊˈmæn.ɪdʒd/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
+          }
+        ]
       },
       {
         "word": "missing the point",
         "partOfSpeech": "idiom",
         "enDefinition": "failing to understand the main idea",
         "ptDefinition": "não entendeu o ponto principal",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 23."
-          }
-        ],
         "examples": [
           {
-            "enExample": "You’re missing the point here. I’m not trying to make your life difficult. I’m just suggesting you beef up your business plan so my boss will approve your loan."
+            "enExample": "You’re missing the point here. I’m not trying to make your life difficult. I’m just suggesting you beef up your business plan so my boss will approve your loan.",
+            "ptExample": "Você não está entendendo. Não estou tentando dificultar sua vida. Só estou sugerindo que você reforce seu plano de negócios para que meu chefe aprove seu empréstimo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -3113,7 +3317,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 22."
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -3134,7 +3339,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -3155,7 +3361,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 22."
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -3176,7 +3383,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -3185,14 +3393,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "nothing has been finally decided",
         "ptDefinition": "nada foi decidido definitivamente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Please keep an open mind. Remember that nothing is set in stone yet. We’re still just brainstorming."
+            "enExample": "Please keep an open mind. Remember that nothing is set in stone yet. We’re still just brainstorming.",
+            "ptExample": "Por favor, mantenha a mente aberta. Lembre-se de que nada está decidido ainda. Ainda estamos apenas fazendo brainstorming."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -3201,14 +3411,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "nothing has been finally decided yet",
         "ptDefinition": "nada foi decidido definitivamente ainda",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The government is discussing a new proposal to raise the minimum wage, but nothing is set in stone yet."
+            "enExample": "The government is discussing a new proposal to raise the minimum wage, but nothing is set in stone yet.",
+            "ptExample": "O governo está discutindo uma nova proposta para aumentar o salário mínimo, mas nada está decidido ainda."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -3229,7 +3441,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -3238,14 +3451,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "acting as though she is morally superior to others",
         "ptDefinition": "agindo com superioridade",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "According to Seth, Tracy is always on her high horse."
+            "enExample": "According to Seth, Tracy is always on her high horse.",
+            "ptExample": "Segundo o Seth, a Tracy está sempre se achando superior."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -3254,14 +3469,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "acting morally superior or arrogant",
         "ptDefinition": "agindo com superioridade",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Joe’s always on his high horse about something."
+            "enExample": "Joe’s always on his high horse about something.",
+            "ptExample": "Joe está sempre se achando superior por algum motivo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -3278,7 +3495,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -3299,7 +3517,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 20."
+            "enNote": "Used in Business 1, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 20."
           }
         ]
       },
@@ -3320,7 +3539,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -3341,7 +3561,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -3366,7 +3587,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -3375,14 +3597,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "developed successfully",
         "ptDefinition": "teve um bom resultado",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 6."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I’m really glad my plan panned out. I thought it would, since everybody loves a freebie!"
+            "enExample": "I’m really glad my plan panned out. I thought it would, since everybody loves a freebie!",
+            "ptExample": "Estou muito feliz que meu plano deu certo. Achei que daria, já que todo mundo adora uma coisa de graça!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -3403,7 +3627,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -3424,7 +3649,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -3445,7 +3671,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -3454,14 +3681,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "advertising or promoting products",
         "ptDefinition": "promovendo produtos",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 3."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Arnold Schwarzenegger has appeared on television commercials in Japan, China, Austria, and Brazil, plugging products such as vitamin drinks and soup."
+            "enExample": "Arnold Schwarzenegger has appeared on television commercials in Japan, China, Austria, and Brazil, plugging products such as vitamin drinks and soup.",
+            "ptExample": "Arnold Schwarzenegger apareceu em comerciais de televisão no Japão, na China, na Áustria e no Brasil, divulgando produtos como bebidas vitamínicas e sopa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -3482,7 +3711,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -3503,7 +3733,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -3524,7 +3755,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -3533,14 +3765,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "takes satisfaction in her ability as a baker",
         "ptDefinition": "orgulha-se de ser uma boa confeiteira",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 25."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Susan said she’d be happy to bring chocolate chip cookies to the office. She prides herself on being a good baker."
+            "enExample": "Susan said she’d be happy to bring chocolate chip cookies to the office. She prides herself on being a good baker.",
+            "ptExample": "Susan disse que teria prazer em levar biscoitos com gotas de chocolate para o escritório. Ela se orgulha de ser uma boa confeiteira."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -3549,14 +3783,16 @@
         "partOfSpeech": "business term",
         "enDefinition": "a related group of products sold by the same company",
         "ptDefinition": "linha de produtos relacionados",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 2."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The company added a new product line of snacks."
+            "enExample": "The company added a new product line of snacks.",
+            "ptExample": "A empresa adicionou uma nova linha de produtos de lanches."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -3577,7 +3813,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 14, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 14, Lição 16."
           }
         ]
       },
@@ -3598,7 +3835,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -3619,7 +3857,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -3640,7 +3879,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -3661,7 +3901,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -3682,7 +3923,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -3703,7 +3945,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -3724,7 +3967,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -3745,7 +3989,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -3766,7 +4011,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -3787,7 +4033,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -3808,7 +4055,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -3829,7 +4077,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -3850,7 +4099,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -3871,7 +4121,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -3892,7 +4143,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -3909,7 +4161,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 1."
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -3918,14 +4171,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "stole or copied the idea from an inventor",
         "ptDefinition": "roubou ou copiou a ideia de um inventor",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 1."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Did the company think of this new product idea themselves? No, they ripped it off from an inventor."
+            "enExample": "Did the company think of this new product idea themselves? No, they ripped it off from an inventor.",
+            "ptExample": "A empresa teve a ideia deste novo produto? Não, eles roubaram a ideia de um inventor."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 1.",
+            "ptNote": "Usado em Business 1, Lição 1."
           }
         ]
       },
@@ -3946,7 +4201,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -3967,7 +4223,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -3976,14 +4233,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "strong competition",
         "ptDefinition": "desafiar alguém, proporcionando forte competição ou resistência; dificultar para que alguém alcance algo facilmente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 6."
-          }
-        ],
         "examples": [
           {
-            "enExample": "The important thing is that we’re now giving our biggest competitor, U.S. Bank, a run for their money."
+            "enExample": "The important thing is that we’re now giving our biggest competitor, U.S. Bank, a run for their money.",
+            "ptExample": "O importante é que agora estamos dando trabalho ao nosso maior concorrente, o U.S. Bank."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -4000,7 +4259,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 2."
+            "enNote": "Used in Business 1, Lesson 2.",
+            "ptNote": "Usado em Business 1, Lição 2."
           }
         ]
       },
@@ -4021,7 +4281,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -4042,7 +4303,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -4063,7 +4325,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -4084,7 +4347,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 7."
+            "enNote": "Used in Business 1, Lesson 7.",
+            "ptNote": "Usado em Business 1, Lição 7."
           }
         ]
       },
@@ -4093,14 +4357,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "managing your own business or activity",
         "ptDefinition": "gerenciando o próprio negócio",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I see from your résumé that you’re running your own show as the owner of OldOfficeChair.com."
+            "enExample": "I see from your résumé that you’re running your own show as the owner of OldOfficeChair.com.",
+            "ptExample": "Vejo pelo seu currículo que você administra o próprio negócio como dono da OldOfficeChair.com."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -4121,7 +4387,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -4142,7 +4409,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -4151,14 +4419,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "recognizing another person's contribution",
         "ptDefinition": "reconhecendo a contribuição dos outros",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 6."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Thanks for sharing the credit, Linda. But it was your idea."
+            "enExample": "Thanks for sharing the credit, Linda. But it was your idea.",
+            "ptExample": "Obrigado por dividir o mérito, Linda. Mas a ideia foi sua."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -4179,7 +4449,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 21."
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -4200,7 +4471,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -4209,14 +4481,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "she has a natural talent for graphic design",
         "ptDefinition": "ela tem talento natural para design gráfico",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 25."
-          }
-        ],
         "examples": [
           {
-            "enExample": "If you need help with your new logo, ask Molly. She’s got a knack for graphic design."
+            "enExample": "If you need help with your new logo, ask Molly. She’s got a knack for graphic design.",
+            "ptExample": "Se precisar de ajuda com seu novo logotipo, fale com a Molly. Ela tem talento natural para design gráfico."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -4237,7 +4511,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -4258,7 +4533,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -4279,7 +4555,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -4300,40 +4577,45 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
       {
         "word": "slipped",
+        "phonetics": "/slɪpt/",
         "partOfSpeech": "verb",
         "enDefinition": "declined in quality or performance",
         "ptDefinition": "piorou em qualidade ou desempenho",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 27."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Pam isn’t doing so well. In fact, over the past year her work has really slipped."
+            "enExample": "Pam isn’t doing so well. In fact, over the past year her work has really slipped.",
+            "ptExample": "A Pam não está indo muito bem. Na verdade, ao longo do último ano, o trabalho dela piorou bastante."
           }
         ],
-        "phonetics": "/slɪpt/"
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
+          }
+        ]
       },
       {
         "word": "slipped my mind",
         "partOfSpeech": "idiom",
         "enDefinition": "I forgot it",
         "ptDefinition": "me esqueci disso",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 21."
-          }
-        ],
         "examples": [
           {
-            "enExample": "You asked me to buy you a bamboo vase on my business trip to Hanoi? I’m sorry, but it slipped my mind!"
+            "enExample": "You asked me to buy you a bamboo vase on my business trip to Hanoi? I’m sorry, but it slipped my mind!",
+            "ptExample": "Você me pediu para comprar um vaso de bambu na minha viagem de negócios a Hanói? Desculpe, mas me esqueci!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 21.",
+            "ptNote": "Usado em Business 1, Lição 21."
           }
         ]
       },
@@ -4342,14 +4624,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "bought or obtained quickly",
         "ptDefinition": "comprou ou conseguiu rapidamente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "That sounds like a great business. Sam, I was making money hand over fist after the dot-com bust.* Companies were going belly up every day, and I snapped up all their chairs for a song. But these days it’s becoming harder and harder to find used chairs."
+            "enExample": "That sounds like a great business. Sam, I was making money hand over fist after the dot-com bust.* Companies were going belly up every day, and I snapped up all their chairs for a song. But these days it’s becoming harder and harder to find used chairs.",
+            "ptExample": "Parece um ótimo negócio. Sam, eu estava ganhando muito dinheiro depois do estouro da bolha da internet. As empresas estavam falindo todos os dias, e eu comprei todas as cadeiras delas por uma pechincha. Mas hoje está cada vez mais difícil encontrar cadeiras usadas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -4370,7 +4654,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -4391,7 +4676,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -4412,7 +4698,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -4421,14 +4708,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "refuse to change my position",
         "ptDefinition": "recusar-se a mudar de posição, opinião ou decisão mesmo diante de oposição",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 30."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Donna, I’ve had a chance to review your offer. I’m going to stand my ground. To accept your offer, I really need $48,000."
+            "enExample": "Donna, I’ve had a chance to review your offer. I’m going to stand my ground. To accept your offer, I really need $48,000.",
+            "ptExample": "Donna, tive a chance de analisar sua proposta. Vou manter minha posição. Para aceitar sua oferta, preciso realmente de 48 mil dólares."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -4437,11 +4726,6 @@
         "partOfSpeech": "idiom",
         "enDefinition": "to refuse to change your position or opinion even when others oppose you",
         "ptDefinition": "recusar-se a mudar de posição ou opinião mesmo diante de oposição",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 30."
-          }
-        ],
         "examples": [
           {
             "enExample": "She stood her ground during the negotiation.",
@@ -4450,6 +4734,12 @@
           {
             "enExample": "If you stand your ground, they may accept your terms.",
             "ptExample": "Se você mantiver sua posição, eles podem aceitar seus termos."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -4470,12 +4760,14 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
       {
         "word": "start-ups",
+        "phonetics": "/ˈstɑːrt.ʌps/",
         "partOfSpeech": "noun",
         "enDefinition": "a newly established business, typically in the early stages and often focused on innovation and growth",
         "ptDefinition": "uma empresa recém-criada, geralmente em estágio inicial e com foco em inovação e crescimento",
@@ -4491,10 +4783,10 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
-        ],
-        "phonetics": "/ˈstɑːrt.ʌps/"
+        ]
       },
       {
         "word": "steer clear of her",
@@ -4513,7 +4805,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 19."
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -4522,14 +4815,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "avoid him",
         "ptDefinition": "evite-o",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 19."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I’ll just have to steer clear of him now that I know he’s such a hot-head."
+            "enExample": "I’ll just have to steer clear of him now that I know he’s such a hot-head.",
+            "ptExample": "Vou ter que evitar ele agora que sei que ele é tão esquentado."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 19.",
+            "ptNote": "Usado em Business 1, Lição 19."
           }
         ]
       },
@@ -4550,7 +4845,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -4559,14 +4855,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "refused to change a position or decision",
         "ptDefinition": "manteve sua posição; não cedeu",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 24."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Linda tried to negotiate the salary offer with Donox, but the company stood firm at $90,000 a year."
+            "enExample": "Linda tried to negotiate the salary offer with Donox, but the company stood firm at $90,000 a year.",
+            "ptExample": "Linda tentou negociar a proposta salarial com a Donox, mas a empresa manteve sua posição em 90 mil dólares por ano."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -4575,14 +4873,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "found something very valuable or successful",
         "ptDefinition": "encontrou algo de grande valor ou sucesso",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 15."
-          }
-        ],
         "examples": [
           {
-            "enExample": "I think we’ve struck gold with our idea to sell content on our website instead of giving it away for free. What do you think?"
+            "enExample": "I think we’ve struck gold with our idea to sell content on our website instead of giving it away for free. What do you think?",
+            "ptExample": "Acho que acertamos em cheio com nossa ideia de vender conteúdo no nosso site em vez de dar de graça. O que você acha?"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -4591,14 +4891,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "suddenly became very wealthy",
         "ptDefinition": "ficou rico de repente",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 29."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Jesse won $5 million last month in a lawsuit. He really struck it rich."
+            "enExample": "Jesse won $5 million last month in a lawsuit. He really struck it rich.",
+            "ptExample": "Jesse ganhou 5 milhões de dólares no mês passado em um processo judicial. Ele ficou rico de repente."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -4619,7 +4921,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 10."
+            "enNote": "Used in Business 1, Lesson 10.",
+            "ptNote": "Usado em Business 1, Lição 10."
           }
         ]
       },
@@ -4640,7 +4943,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -4649,14 +4953,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "rest and avoid too much effort",
         "ptDefinition": "descanse; vá com calma",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 22."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Diana plans to take it easy today."
+            "enExample": "Diana plans to take it easy today.",
+            "ptExample": "Diana planeja descansar hoje."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -4677,7 +4983,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 26."
+            "enNote": "Used in Business 1, Lesson 26.",
+            "ptNote": "Usado em Business 1, Lição 26."
           }
         ]
       },
@@ -4698,7 +5005,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 18."
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -4707,14 +5015,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "an obvious attempt to flatter the boss",
         "ptDefinition": "tentativa evidente de bajular o chefe",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 20."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Then he said to Bill, “Other people here don’t appreciate you like I do!” Talk about trying to butter up the boss!"
+            "enExample": "Then he said to Bill, “Other people here don’t appreciate you like I do!” Talk about trying to butter up the boss!",
+            "ptExample": "Aí ele disse ao Bill: “As outras pessoas aqui não valorizam você como eu!” Olha só a tentativa de bajular o chefe!"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 20."
           }
         ]
       },
@@ -4723,14 +5033,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "persuade me to do something",
         "ptDefinition": "persuadir alguém a fazer algo, geralmente usando argumentos ou raciocínio",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 15."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Please don’t try to talk me into exhibiting at your trade show this year."
+            "enExample": "Please don’t try to talk me into exhibiting at your trade show this year.",
+            "ptExample": "Por favor, não tente me convencer a expor na sua feira comercial este ano."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -4747,7 +5059,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 5."
+            "enNote": "Used in Business 1, Lesson 5.",
+            "ptNote": "Usado em Business 1, Lição 5."
           }
         ]
       },
@@ -4768,7 +5081,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -4777,14 +5091,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "the reality is more extreme than that description",
         "ptDefinition": "isso é um eufemismo; a realidade é mais intensa",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 12."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Ha! That’s putting it lightly! Focus groups are a waste of time and…"
+            "enExample": "Ha! That’s putting it lightly! Focus groups are a waste of time and…",
+            "ptExample": "Ha! Isso é um eufemismo! Grupos de foco são perda de tempo e…"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -4805,7 +5121,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -4822,7 +5139,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -4843,7 +5161,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -4852,14 +5171,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "the newest gossip or scandal",
         "ptDefinition": "as fofocas mais recentes",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 18."
-          }
-        ],
         "examples": [
           {
-            "enExample": "Monica loves to gossip, so you can always count on her for the latest dirt."
+            "enExample": "Monica loves to gossip, so you can always count on her for the latest dirt.",
+            "ptExample": "Monica adora fofocar, então você sempre pode contar com ela para as últimas fofocas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 18.",
+            "ptNote": "Usado em Business 1, Lição 18."
           }
         ]
       },
@@ -4876,7 +5197,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 6."
+            "enNote": "Used in Business 1, Lesson 6.",
+            "ptNote": "Usado em Business 1, Lição 6."
           }
         ]
       },
@@ -4897,7 +5219,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 24."
+            "enNote": "Used in Business 1, Lesson 24.",
+            "ptNote": "Usado em Business 1, Lição 24."
           }
         ]
       },
@@ -4918,7 +5241,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       },
@@ -4939,7 +5263,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 3, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 3, Lição 30."
           }
         ]
       },
@@ -4960,7 +5285,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -4981,7 +5307,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -5002,7 +5329,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -5023,7 +5351,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -5044,7 +5373,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 17."
+            "enNote": "Used in Business 1, Lesson 17.",
+            "ptNote": "Usado em Business 1, Lição 17."
           }
         ]
       },
@@ -5065,7 +5395,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -5086,7 +5417,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 3."
+            "enNote": "Used in Business 1, Lesson 3.",
+            "ptNote": "Usado em Business 1, Lição 3."
           }
         ]
       },
@@ -5103,7 +5435,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 23."
+            "enNote": "Used in Business 1, Lesson 23.",
+            "ptNote": "Usado em Business 1, Lição 23."
           }
         ]
       },
@@ -5120,7 +5453,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -5141,7 +5475,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 22."
+            "enNote": "Used in Business 1, Lesson 22.",
+            "ptNote": "Usado em Business 1, Lição 22."
           }
         ]
       },
@@ -5158,7 +5493,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 18, Lesson 20."
+            "enNote": "Used in Business 1, Lesson 18, Lesson 20.",
+            "ptNote": "Usado em Business 1, Lição 18, Lição 20."
           }
         ]
       },
@@ -5179,7 +5515,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 15."
+            "enNote": "Used in Business 1, Lesson 15.",
+            "ptNote": "Usado em Business 1, Lição 15."
           }
         ]
       },
@@ -5200,7 +5537,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 25."
+            "enNote": "Used in Business 1, Lesson 25.",
+            "ptNote": "Usado em Business 1, Lição 25."
           }
         ]
       },
@@ -5217,7 +5555,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 16."
+            "enNote": "Used in Business 1, Lesson 16.",
+            "ptNote": "Usado em Business 1, Lição 16."
           }
         ]
       },
@@ -5226,14 +5565,16 @@
         "partOfSpeech": "idiom",
         "enDefinition": "we have faced setbacks before and recovered strongly",
         "ptDefinition": "já enfrentamos dificuldades e voltamos mais fortes",
-        "notes": [
-          {
-            "enNote": "Used in Business 1, Lesson 11."
-          }
-        ],
         "examples": [
           {
-            "enExample": "C’mon.* Let’s not throw in the towel yet. We’ve been down before, but we always come back fighting."
+            "enExample": "C’mon.* Let’s not throw in the towel yet. We’ve been down before, but we always come back fighting.",
+            "ptExample": "Vamos lá. Não vamos desistir ainda. Já enfrentamos dificuldades antes, mas sempre voltamos lutando."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -5254,7 +5595,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -5275,7 +5617,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 12."
+            "enNote": "Used in Business 1, Lesson 12.",
+            "ptNote": "Usado em Business 1, Lição 12."
           }
         ]
       },
@@ -5296,7 +5639,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 30."
+            "enNote": "Used in Business 1, Lesson 30.",
+            "ptNote": "Usado em Business 1, Lição 30."
           }
         ]
       },
@@ -5317,7 +5661,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 9."
+            "enNote": "Used in Business 1, Lesson 9.",
+            "ptNote": "Usado em Business 1, Lição 9."
           }
         ]
       },
@@ -5338,7 +5683,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 29."
+            "enNote": "Used in Business 1, Lesson 29.",
+            "ptNote": "Usado em Business 1, Lição 29."
           }
         ]
       },
@@ -5359,7 +5705,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 28."
+            "enNote": "Used in Business 1, Lesson 28.",
+            "ptNote": "Usado em Business 1, Lição 28."
           }
         ]
       },
@@ -5380,7 +5727,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 14."
+            "enNote": "Used in Business 1, Lesson 14.",
+            "ptNote": "Usado em Business 1, Lição 14."
           }
         ]
       },
@@ -5401,7 +5749,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 4."
+            "enNote": "Used in Business 1, Lesson 4.",
+            "ptNote": "Usado em Business 1, Lição 4."
           }
         ]
       },
@@ -5422,7 +5771,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 11."
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
           }
         ]
       },
@@ -5443,7 +5793,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 4."
+            "enNote": "Used in Business 1, Lesson 4.",
+            "ptNote": "Usado em Business 1, Lição 4."
           }
         ]
       },
@@ -5464,7 +5815,8 @@
         ],
         "notes": [
           {
-            "enNote": "Used in Business 1, Lesson 27."
+            "enNote": "Used in Business 1, Lesson 27.",
+            "ptNote": "Usado em Business 1, Lição 27."
           }
         ]
       }

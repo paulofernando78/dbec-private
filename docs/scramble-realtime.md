@@ -14,4 +14,4 @@ Authenticated players use `/games/scramble`. The host creates a room and shares 
 
 The server is authoritative: the client sends the placements of a move, and the Durable Object revalidates geometry, words, cross words and score with the shared engine before changing the game. Bots run in the Durable Object, including when a human seat is disconnected.
 
-The word list is ENABLE 2K, stored in `app/data/content/games/scramble/words/enable2k.txt` and generated into `shared/scramble/lexicon-data.mjs` with `npm run lexicon:scramble`.
+The word list comes from the course dictionary: every single-word entry in `app/data/dictionary/*.json` (letters only, 2 to 15 characters) is accepted. Regenerate it with `npm run lexicon:scramble` after changing the dictionary.

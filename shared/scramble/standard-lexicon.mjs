@@ -3,8 +3,8 @@ import { createWordIndex } from "./lexicon.mjs";
 
 let cachedIndex = null;
 
-// O arquivo de palavras é grande; ele é importado separadamente da engine e
-// fica em cache depois da primeira montagem.
+// A lista é gerada a partir de app/data/dictionary/, então o tabuleiro só
+// aceita palavras que o aluno encontra na página do dicionário.
 export const createStandardWordIndex = () => {
   if (!cachedIndex) {
     cachedIndex = createWordIndex(SCRAMBLE_WORDS);

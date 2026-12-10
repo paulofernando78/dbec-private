@@ -935,7 +935,13 @@
         "word": "New Zealand",
         "partOfSpeech": "noun",
         "enDefinition": "a country in the southern Pacific Ocean",
-        "ptDefinition": "Nova Zelândia"
+        "ptDefinition": "Nova Zelândia",
+        "examples": [
+          {
+            "enExample": "New Zealand is known for its stunning landscapes.",
+            "ptExample": "A Nova Zelândia é conhecida por suas paisagens deslumbrantes."
+          }
+        ]
       },
       {
         "word": "nip",
@@ -1075,7 +1081,13 @@
         "word": "nest egg",
         "partOfSpeech": "noun",
         "enDefinition": "Money saved for future use, especially for retirement.",
-        "ptDefinition": "Reserva financeira para o futuro, especialmente para a aposentadoria."
+        "ptDefinition": "Reserva financeira para o futuro, especialmente para a aposentadoria.",
+        "examples": [
+          {
+            "enExample": "They built a nest egg for their retirement.",
+            "ptExample": "Eles juntaram uma reserva para a aposentadoria."
+          }
+        ]
       }
     ]
   },
@@ -1086,14 +1098,26 @@
         "partOfSpeech": "noun",
         "enDefinition": "Someone who frequently criticizes minor details.",
         "ptDefinition": "Pessoa que costuma apontar defeitos insignificantes.",
-        "phonetics": "/ˈnɪtˌpɪk.ər/"
+        "phonetics": "/ˈnɪtˌpɪk.ər/",
+        "examples": [
+          {
+            "enExample": "He’s a nitpicker who complains about every comma.",
+            "ptExample": "Ele é um implicante que reclama de cada vírgula."
+          }
+        ]
       },
       {
         "word": "nitpick",
         "partOfSpeech": "verb",
         "enDefinition": "To criticize small details that do not matter much.",
         "ptDefinition": "Implicar com detalhes sem importância.",
-        "phonetics": "/ˈnɪt.pɪk/"
+        "phonetics": "/ˈnɪt.pɪk/",
+        "examples": [
+          {
+            "enExample": "Stop nitpicking and look at the big picture.",
+            "ptExample": "Pare de implicar com detalhes e olhe o quadro geral."
+          }
+        ]
       }
     ]
   },
@@ -1104,7 +1128,13 @@
         "partOfSpeech": "adjective",
         "enDefinition": "Practical and direct, with little patience for distractions.",
         "ptDefinition": "Prático e direto, com pouca paciência para distrações.",
-        "phonetics": "/ˌnoʊˈnɑːn.sens/"
+        "phonetics": "/ˌnoʊˈnɑːn.sens/",
+        "examples": [
+          {
+            "enExample": "She has a no-nonsense approach to management.",
+            "ptExample": "Ela tem uma abordagem prática e direta para administrar."
+          }
+        ]
       }
     ]
   },
@@ -1114,97 +1144,193 @@
         "word": "needless to say",
         "enDefinition": "Obviously.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "obviamente; escusado dizer"
+        "ptDefinition": "obviamente; escusado dizer",
+        "examples": [
+          {
+            "enExample": "Needless to say, the event was canceled.",
+            "ptExample": "Obviamente, o evento foi cancelado."
+          }
+        ]
       },
       {
         "word": "not sleep a wink",
         "enDefinition": "To be awake all night.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "não pregar o olho"
+        "ptDefinition": "não pregar o olho",
+        "examples": [
+          {
+            "enExample": "I didn’t sleep a wink last night.",
+            "ptExample": "Não preguei o olho ontem à noite."
+          }
+        ]
       },
       {
         "word": "nervous wreck",
         "enDefinition": "A person feeling very worried.",
         "partOfSpeech": "noun",
-        "ptDefinition": "pessoa muito nervosa; fiapo de nervos"
+        "ptDefinition": "pessoa muito nervosa; fiapo de nervos",
+        "examples": [
+          {
+            "enExample": "She was a nervous wreck before the interview.",
+            "ptExample": "Ela era um fiapo de nervos antes da entrevista."
+          }
+        ]
       },
       {
         "word": "never mind",
         "enDefinition": "Don’t worry about something; forget it; it doesn’t matter.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "deixa pra lá; não se preocupe"
+        "ptDefinition": "deixa pra lá; não se preocupe",
+        "examples": [
+          {
+            "enExample": "Never mind, I’ll do it myself.",
+            "ptExample": "Deixa pra lá, eu faço sozinho."
+          }
+        ]
       },
       {
         "word": "no use crying over spilt milk",
         "enDefinition": "There’s no point in regretting something that’s too late to change.",
         "partOfSpeech": "proverb",
-        "ptDefinition": "não adianta chorar sobre o leite derramado"
+        "ptDefinition": "não adianta chorar sobre o leite derramado",
+        "examples": [
+          {
+            "enExample": "The order is lost, so there’s no use crying over spilt milk.",
+            "ptExample": "O pedido está perdido, então não adianta chorar sobre o leite derramado."
+          }
+        ]
       },
       {
         "word": "night owl",
         "enDefinition": "A person who enjoys being active late at night.",
         "partOfSpeech": "noun",
-        "ptDefinition": "pessoa que gosta de ficar acordada até tarde; coruja"
+        "ptDefinition": "pessoa que gosta de ficar acordada até tarde; coruja",
+        "examples": [
+          {
+            "enExample": "As a night owl, he works best after midnight.",
+            "ptExample": "Como coruja, ele trabalha melhor depois da meia-noite."
+          }
+        ]
       },
       {
         "word": "not on your life!",
         "enDefinition": "Definitely not.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "de jeito nenhum!"
+        "ptDefinition": "de jeito nenhum!",
+        "examples": [
+          {
+            "enExample": "Would you lend him your car? Not on your life!",
+            "ptExample": "Você emprestaria seu carro a ele? De jeito nenhum!"
+          }
+        ]
       },
       {
         "word": "nothing doing!",
         "enDefinition": "Not a chance!",
         "partOfSpeech": "phrase",
-        "ptDefinition": "nem pensar!; de jeito nenhum!"
+        "ptDefinition": "nem pensar!; de jeito nenhum!",
+        "examples": [
+          {
+            "enExample": "Can I borrow your laptop? Nothing doing!",
+            "ptExample": "Posso pegar seu notebook emprestado? Nem pensar!"
+          }
+        ]
       },
       {
         "word": "no laughing matter",
         "enDefinition": "Nothing to joke about; something serious.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "não é brincadeira; assunto sério"
+        "ptDefinition": "não é brincadeira; assunto sério",
+        "examples": [
+          {
+            "enExample": "Losing that client is no laughing matter.",
+            "ptExample": "Perder aquele cliente não é brincadeira."
+          }
+        ]
       },
       {
         "word": "nothing to do with",
         "enDefinition": "To have no connection with something.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "não ter nada a ver com"
+        "ptDefinition": "não ter nada a ver com",
+        "examples": [
+          {
+            "enExample": "My decision has nothing to do with you.",
+            "ptExample": "Minha decisão não tem nada a ver com você."
+          }
+        ]
       },
       {
         "word": "no point in",
         "enDefinition": "No reason to; it’s not worth (doing something).",
         "ptDefinition": "não adianta; não vale a pena fazer algo",
-        "partOfSpeech": "phrase"
+        "partOfSpeech": "phrase",
+        "examples": [
+          {
+            "enExample": "There’s no point in arguing with him.",
+            "ptExample": "Não adianta discutir com ele."
+          }
+        ]
       },
       {
         "word": "now you're talking",
         "enDefinition": "You're saying the right thing.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "agora sim!; é disso que eu estou falando"
+        "ptDefinition": "agora sim!; é disso que eu estou falando",
+        "examples": [
+          {
+            "enExample": "You want to order pizza? Now you’re talking!",
+            "ptExample": "Você quer pedir pizza? Agora sim!"
+          }
+        ]
       },
       {
         "word": "nuts about",
         "enDefinition": "To like very much.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "louco por; gostar muito de"
+        "ptDefinition": "louco por; gostar muito de",
+        "examples": [
+          {
+            "enExample": "He’s nuts about old cars.",
+            "ptExample": "Ele é louco por carros antigos."
+          }
+        ]
       },
       {
         "word": "not give someone the time of day",
         "enDefinition": "To ignore someone; to refuse to pay any attention to someone.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ignorar alguém; não dar a mínima"
+        "ptDefinition": "ignorar alguém; não dar a mínima",
+        "examples": [
+          {
+            "enExample": "After the argument, she wouldn’t give me the time of day.",
+            "ptExample": "Depois da discussão, ela não me dava a mínima."
+          }
+        ]
       },
       {
         "word": "nuts and bolts",
         "enDefinition": "Details; basic components of something.",
         "partOfSpeech": "noun",
-        "ptDefinition": "detalhes práticos; fundamentos"
+        "ptDefinition": "detalhes práticos; fundamentos",
+        "examples": [
+          {
+            "enExample": "The training covers the nuts and bolts of the job.",
+            "ptExample": "O treinamento cobre os detalhes práticos do trabalho."
+          }
+        ]
       },
       {
         "word": "not have a clue",
         "enDefinition": "To know nothing about.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "não ter a menor ideia"
+        "ptDefinition": "não ter a menor ideia",
+        "examples": [
+          {
+            "enExample": "I don’t have a clue how to fix this.",
+            "ptExample": "Não tenho a menor ideia de como consertar isso."
+          }
+        ]
       }
     ]
   },
@@ -1274,6 +1400,1258 @@
             "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
           }
         ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "nail",
+        "phonetics": "/neɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small metal pin used to fix wood, or the hard part on a finger",
+        "ptDefinition": "prego; unha",
+        "examples": [
+          {
+            "enExample": "He hit his thumb with the hammer while fixing the nail.",
+            "ptExample": "Ele bateu o martelo no dedão enquanto fixava o prego."
+          },
+          {
+            "enExample": "She painted her nails bright red for the party.",
+            "ptExample": "Ela pintou as unhas de vermelho vivo para a festa."
+          }
+        ],
+        "synonyms": ["pin", "tack"],
+        "seeAlso": ["hammer", "screw"]
+      },
+      {
+        "word": "naked",
+        "phonetics": "/ˈneɪ.kɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not wearing any clothes",
+        "ptDefinition": "nu; sem roupa",
+        "examples": [
+          {
+            "enExample": "The little boy ran naked across the sand towards the sea.",
+            "ptExample": "O menino pequeno correu nu pela areia em direção ao mar."
+          }
+        ],
+        "synonyms": ["bare", "undressed", "nude"],
+        "antonyms": ["dressed", "clothed"],
+        "seeAlso": ["bare", "nude"]
+      },
+      {
+        "word": "name",
+        "phonetics": "/neɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the word or words that a person, place or thing is called",
+        "ptDefinition": "nome",
+        "examples": [
+          {
+            "enExample": "Please write your full name at the top of the page.",
+            "ptExample": "Por favor, escreva seu nome completo no topo da página."
+          }
+        ],
+        "synonyms": ["title", "label"],
+        "seeAlso": ["surname", "nickname"]
+      },
+      {
+        "word": "narrow",
+        "phonetics": "/ˈner.oʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "only a short distance from one side to the other",
+        "ptDefinition": "estreito; apertado",
+        "examples": [
+          {
+            "enExample": "The car could not pass through the narrow street.",
+            "ptExample": "O carro não conseguiu passar pela rua estreita."
+          }
+        ],
+        "synonyms": ["thin", "tight", "slim"],
+        "antonyms": ["wide", "broad"],
+        "seeAlso": ["wide", "thin"]
+      },
+      {
+        "word": "nation",
+        "phonetics": "/ˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a country, or all the people who live in it",
+        "ptDefinition": "nação; país",
+        "examples": [
+          {
+            "enExample": "The whole nation watched the final match on television.",
+            "ptExample": "A nação inteira assistiu à final na televisão."
+          }
+        ],
+        "synonyms": ["country", "state", "people"],
+        "seeAlso": ["national", "country"]
+      },
+      {
+        "word": "national",
+        "phonetics": "/ˈnæʃ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a whole country, not just one part of it",
+        "ptDefinition": "nacional",
+        "examples": [
+          {
+            "enExample": "The national team plays in Brasília next month.",
+            "ptExample": "A seleção nacional joga em Brasília no mês que vem."
+          }
+        ],
+        "synonyms": ["state", "public", "countrywide"],
+        "antonyms": ["local"],
+        "seeAlso": ["nation", "international"]
+      },
+      {
+        "word": "natural",
+        "phonetics": "/ˈnætʃ.ɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing in nature and not made by people",
+        "ptDefinition": "natural; da natureza",
+        "examples": [
+          {
+            "enExample": "This juice has no sugar, only natural fruit flavours.",
+            "ptExample": "Este suco não tem açúcar, só sabores naturais de fruta."
+          }
+        ],
+        "synonyms": ["pure", "organic", "wild"],
+        "antonyms": ["artificial", "man-made"],
+        "seeAlso": ["nature", "naturally"]
+      },
+      {
+        "word": "naturally",
+        "phonetics": "/ˈnætʃ.ɚ.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a natural way, or as you would expect",
+        "ptDefinition": "naturalmente; claro",
+        "examples": [
+          {
+            "enExample": "Her hair curls naturally, so she never uses a machine.",
+            "ptExample": "O cabelo dela cacheia naturalmente, então ela nunca usa aparelho."
+          }
+        ],
+        "synonyms": ["of course", "obviously", "normally"],
+        "seeAlso": ["natural", "nature"]
+      },
+      {
+        "word": "nature",
+        "phonetics": "/ˈneɪ.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "everything in the world that was not made by people, such as plants and animals",
+        "ptDefinition": "natureza",
+        "examples": [
+          {
+            "enExample": "We spent the whole weekend walking and enjoying nature.",
+            "ptExample": "Passamos o fim de semana inteiro caminhando e curtindo a natureza."
+          }
+        ],
+        "synonyms": ["environment", "wilderness"],
+        "seeAlso": ["natural", "environment"],
+        "notes": [
+          {
+            "enNote": "Don’t say “the nature” when you mean nature in general: “I love nature.”",
+            "ptNote": "Não diga “the nature” para falar da natureza em geral: “I love nature.”"
+          }
+        ]
+      },
+      {
+        "word": "navy",
+        "phonetics": "/ˈneɪ.vi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a country’s military that fights at sea, or a very dark blue colour",
+        "ptDefinition": "marinha; azul-marinho",
+        "examples": [
+          {
+            "enExample": "He joined the navy when he was eighteen.",
+            "ptExample": "Ele entrou para a marinha aos dezoito anos."
+          },
+          {
+            "enExample": "She wore a navy skirt and a white blouse.",
+            "ptExample": "Ela usava uma saia azul-marinho e uma blusa branca."
+          }
+        ],
+        "synonyms": ["dark blue", "fleet"],
+        "seeAlso": ["army", "blue"]
+      },
+      {
+        "word": "nearby",
+        "phonetics": "/ˌnɪrˈbaɪ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not far away; close to the place you are talking about",
+        "ptDefinition": "próximo; ali perto",
+        "examples": [
+          {
+            "enExample": "We had lunch at a nearby café before the meeting.",
+            "ptExample": "Almoçamos em um café próximo antes da reunião."
+          }
+        ],
+        "synonyms": ["close", "near", "neighbouring"],
+        "antonyms": ["far", "distant"],
+        "seeAlso": ["near", "close"]
+      },
+      {
+        "word": "nearly",
+        "phonetics": "/ˈnɪr.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "almost, but not completely",
+        "ptDefinition": "quase",
+        "examples": [
+          {
+            "enExample": "It took nearly two hours to drive to the airport.",
+            "ptExample": "Levou quase duas horas para chegar de carro ao aeroporto."
+          }
+        ],
+        "synonyms": ["almost", "about", "practically"],
+        "seeAlso": ["almost", "hardly"],
+        "notes": [
+          {
+            "enNote": "Use “nearly” for “almost”. “Near” is about distance: “The shop is near.”",
+            "ptNote": "Use “nearly” para “quase”. “Near” é sobre distância: “The shop is near.”"
+          }
+        ]
+      },
+      {
+        "word": "neat",
+        "phonetics": "/niːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "clean and tidy, with everything in the right place",
+        "ptDefinition": "arrumado; organizado",
+        "examples": [
+          {
+            "enExample": "Her desk is always neat, with every book in its place.",
+            "ptExample": "A mesa dela está sempre arrumada, com cada livro no seu lugar."
+          }
+        ],
+        "synonyms": ["tidy", "orderly", "clean"],
+        "antonyms": ["messy", "untidy"],
+        "seeAlso": ["neatly", "tidy"]
+      },
+      {
+        "word": "neatly",
+        "phonetics": "/ˈniːt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a clean and tidy way",
+        "ptDefinition": "arrumadamente; de forma organizada",
+        "examples": [
+          {
+            "enExample": "Fold the towels neatly and put them in the cupboard.",
+            "ptExample": "Dobre as toalhas arrumadamente e coloque-as no armário."
+          }
+        ],
+        "synonyms": ["tidily", "carefully"],
+        "seeAlso": ["neat", "tidy"]
+      },
+      {
+        "word": "necessarily",
+        "phonetics": "/ˌnes.əˈser.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in every case; used especially in the phrase “not necessarily”",
+        "ptDefinition": "necessariamente",
+        "examples": [
+          {
+            "enExample": "A cheap hotel is not necessarily a bad hotel.",
+            "ptExample": "Um hotel barato não é necessariamente um hotel ruim."
+          }
+        ],
+        "synonyms": ["inevitably", "always"],
+        "seeAlso": ["necessary", "not necessarily"]
+      },
+      {
+        "word": "necessary",
+        "phonetics": "/ˈnes.ə.ser.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "needed for a purpose; that you must have or do",
+        "ptDefinition": "necessário",
+        "examples": [
+          {
+            "enExample": "It is not necessary to book a table on weekdays.",
+            "ptExample": "Não é necessário reservar mesa durante a semana."
+          }
+        ],
+        "synonyms": ["needed", "essential", "required"],
+        "antonyms": ["unnecessary", "optional"],
+        "seeAlso": ["necessarily", "need"],
+        "notes": [
+          {
+            "enNote": "“Necessary” has one “c” and two “s”: ne-ces-sa-ry.",
+            "ptNote": "“Necessary” tem um “c” e dois “s”: ne-ces-sa-ry."
+          }
+        ]
+      },
+      {
+        "word": "need",
+        "phonetics": "/niːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to require something because it is important or useful",
+        "ptDefinition": "precisar; necessitar",
+        "examples": [
+          {
+            "enExample": "I need to buy a new pair of glasses.",
+            "ptExample": "Preciso comprar um óculos novo."
+          },
+          {
+            "enExample": "This plant needs water twice a week.",
+            "ptExample": "Esta planta precisa de água duas vezes por semana."
+          }
+        ],
+        "synonyms": ["require", "want", "demand"],
+        "seeAlso": ["necessary", "must"],
+        "notes": [
+          {
+            "enNote": "After “need”, use “to” + verb: “I need to go”, not “I need go”.",
+            "ptNote": "Depois de “need”, use “to” + verbo: “I need to go”, não “I need go”."
+          }
+        ]
+      },
+      {
+        "word": "needle",
+        "phonetics": "/ˈniː.dəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin sharp piece of metal used for sewing or in medicine",
+        "ptDefinition": "agulha",
+        "examples": [
+          {
+            "enExample": "She threaded the needle and started to repair the old shirt.",
+            "ptExample": "Ela enfiou a linha na agulha e começou a consertar a camisa velha."
+          }
+        ],
+        "synonyms": ["pin"],
+        "seeAlso": ["thread", "sew"]
+      },
+      {
+        "word": "negative",
+        "phonetics": "/ˈneɡ.ə.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "bad or harmful, or expressing “no” to an idea",
+        "ptDefinition": "negativo",
+        "examples": [
+          {
+            "enExample": "He has a very negative attitude towards any kind of change.",
+            "ptExample": "Ele tem uma atitude muito negativa em relação a qualquer mudança."
+          }
+        ],
+        "synonyms": ["bad", "harmful", "pessimistic"],
+        "antonyms": ["positive"],
+        "seeAlso": ["positive", "no"]
+      },
+      {
+        "word": "neighbour",
+        "phonetics": "/ˈneɪ.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who lives next to you or very near your home",
+        "ptDefinition": "vizinho; vizinha",
+        "examples": [
+          {
+            "enExample": "Our neighbour helped us carry the boxes upstairs.",
+            "ptExample": "Nosso vizinho nos ajudou a levar as caixas para cima."
+          }
+        ],
+        "synonyms": ["resident", "local"],
+        "seeAlso": ["neighbourhood", "next to"],
+        "notes": [
+          {
+            "enNote": "British English writes “neighbour”; American English writes “neighbor”.",
+            "ptNote": "O inglês britânico escreve “neighbour”; o americano escreve “neighbor”."
+          }
+        ]
+      },
+      {
+        "word": "neighbourhood",
+        "phonetics": "/ˈneɪ.bɚ.hʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the area of a town or city where people live",
+        "ptDefinition": "vizinhança; bairro",
+        "examples": [
+          {
+            "enExample": "There is a small park in our neighbourhood where children play.",
+            "ptExample": "Há um parque pequeno na nossa vizinhança onde as crianças brincam."
+          }
+        ],
+        "synonyms": ["area", "district", "community"],
+        "seeAlso": ["neighbour", "area"],
+        "notes": [
+          {
+            "enNote": "British English writes “neighbourhood”; American English writes “neighborhood”.",
+            "ptNote": "O inglês britânico escreve “neighbourhood”; o americano escreve “neighborhood”."
+          }
+        ]
+      },
+      {
+        "word": "neither",
+        "phonetics": "/ˈniː.ðɚ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "not one and not the other of two people or things",
+        "ptDefinition": "nenhum dos dois; nem um nem outro",
+        "examples": [
+          {
+            "enExample": "Neither answer is correct, so please try again.",
+            "ptExample": "Nenhuma das respostas está correta, então tente de novo."
+          },
+          {
+            "enExample": "I invited both sisters, but neither came to the party.",
+            "ptExample": "Convidei as duas irmãs, mas nenhuma veio à festa."
+          }
+        ],
+        "seeAlso": ["either", "nor"],
+        "notes": [
+          {
+            "enNote": "“Neither” can be said /ˈniː.ðɚ/ or /ˈnaɪ.ðɚ/; both are correct.",
+            "ptNote": "“Neither” pode ser pronunciado /ˈniː.ðɚ/ ou /ˈnaɪ.ðɚ/; as duas formas são corretas."
+          }
+        ]
+      },
+      {
+        "word": "nephew",
+        "phonetics": "/ˈnef.juː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the son of your brother or sister",
+        "ptDefinition": "sobrinho",
+        "examples": [
+          {
+            "enExample": "My nephew turns six next Saturday.",
+            "ptExample": "Meu sobrinho faz seis anos no próximo sábado."
+          }
+        ],
+        "seeAlso": ["niece", "uncle", "aunt"]
+      },
+      {
+        "word": "nerve",
+        "phonetics": "/nɝːv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin thread in the body that carries messages, or courage",
+        "ptDefinition": "nervo; coragem",
+        "examples": [
+          {
+            "enExample": "He didn’t have the nerve to ask her to dance.",
+            "ptExample": "Ele não teve coragem de chamá-la para dançar."
+          }
+        ],
+        "synonyms": ["courage", "fibre"],
+        "seeAlso": ["nervous", "nervously"]
+      },
+      {
+        "word": "nervously",
+        "phonetics": "/ˈnɝː.vəs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a worried or slightly frightened way",
+        "ptDefinition": "nervosamente; com nervosismo",
+        "examples": [
+          {
+            "enExample": "She tapped her fingers nervously while waiting for the results.",
+            "ptExample": "Ela tamborilava os dedos nervosamente enquanto esperava os resultados."
+          }
+        ],
+        "synonyms": ["anxiously", "uneasily"],
+        "seeAlso": ["nervous", "nerve"]
+      },
+      {
+        "word": "nest",
+        "phonetics": "/nest/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a home that a bird builds for its eggs",
+        "ptDefinition": "ninho",
+        "examples": [
+          {
+            "enExample": "We found a nest with three small eggs in the tree.",
+            "ptExample": "Encontramos um ninho com três ovinhos na árvore."
+          }
+        ],
+        "seeAlso": ["bird", "egg"]
+      },
+      {
+        "word": "net",
+        "phonetics": "/net/",
+        "partOfSpeech": "noun",
+        "enDefinition": "material with holes used to catch fish or stop things passing",
+        "ptDefinition": "rede",
+        "examples": [
+          {
+            "enExample": "The fisherman repaired his net before going out to sea.",
+            "ptExample": "O pescador consertou a rede antes de sair para o mar."
+          }
+        ],
+        "synonyms": ["mesh", "netting"],
+        "seeAlso": ["fishing", "internet"]
+      },
+      {
+        "word": "network",
+        "phonetics": "/ˈnet.wɝːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people or machines that are connected to each other",
+        "ptDefinition": "rede; sistema interligado",
+        "examples": [
+          {
+            "enExample": "She built a network of friends who help her find work.",
+            "ptExample": "Ela construiu uma rede de amigos que a ajudam a encontrar trabalho."
+          }
+        ],
+        "synonyms": ["system", "web", "group"],
+        "seeAlso": ["net", "internet"]
+      },
+      {
+        "word": "never",
+        "phonetics": "/ˈnev.ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "not at any time; not once",
+        "ptDefinition": "nunca; jamais",
+        "examples": [
+          {
+            "enExample": "I have never seen snow in my life.",
+            "ptExample": "Nunca vi neve na minha vida."
+          }
+        ],
+        "synonyms": ["not ever", "at no time"],
+        "antonyms": ["always"],
+        "seeAlso": ["ever", "always"],
+        "notes": [
+          {
+            "enNote": "Don’t add another negative: say “I never saw it”, not “I never didn’t see it”.",
+            "ptNote": "Não acrescente outra negativa: diga “I never saw it”, não “I never didn’t see it”."
+          }
+        ]
+      },
+      {
+        "word": "nevertheless",
+        "phonetics": "/ˌnev.ɚ.ðəˈles/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "despite what has just been said; however",
+        "ptDefinition": "mesmo assim; no entanto",
+        "examples": [
+          {
+            "enExample": "The walk was long and tiring; nevertheless, we arrived smiling.",
+            "ptExample": "A caminhada foi longa e cansativa; mesmo assim, chegamos sorrindo."
+          }
+        ],
+        "synonyms": ["however", "still", "nonetheless"],
+        "seeAlso": ["however", "although"]
+      },
+      {
+        "word": "new",
+        "phonetics": "/nuː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "recently made, bought or discovered; not existing before",
+        "ptDefinition": "novo; nova",
+        "examples": [
+          {
+            "enExample": "They moved into a new flat near the market.",
+            "ptExample": "Eles se mudaram para um apartamento novo perto do mercado."
+          }
+        ],
+        "synonyms": ["fresh", "modern", "recent"],
+        "antonyms": ["old", "used"],
+        "seeAlso": ["newly", "old"],
+        "notes": [
+          {
+            "enNote": "Use “new” for things and “young” for people: “a young teacher”, not “a new teacher”.",
+            "ptNote": "Use “new” para coisas e “young” para pessoas: “a young teacher”, não “a new teacher”."
+          }
+        ]
+      },
+      {
+        "word": "newly",
+        "phonetics": "/ˈnuː.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "recently; only a short time ago",
+        "ptDefinition": "recentemente; recém",
+        "examples": [
+          {
+            "enExample": "The newly opened bakery already has a long queue.",
+            "ptExample": "A padaria recém-aberta já tem uma fila longa."
+          }
+        ],
+        "synonyms": ["recently", "freshly", "just"],
+        "seeAlso": ["new", "recently"]
+      },
+      {
+        "word": "news",
+        "phonetics": "/nuːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "information about recent events, on television, in papers or online",
+        "ptDefinition": "notícias",
+        "examples": [
+          {
+            "enExample": "The news about the storm was on every channel.",
+            "ptExample": "A notícia da tempestade estava em todos os canais."
+          }
+        ],
+        "synonyms": ["information", "report", "bulletin"],
+        "seeAlso": ["newspaper", "notice"],
+        "notes": [
+          {
+            "enNote": "“News” is uncountable and takes a singular verb: “The news is good.”",
+            "ptNote": "“News” é incontável e pede verbo no singular: “The news is good.”"
+          }
+        ]
+      },
+      {
+        "word": "next",
+        "phonetics": "/nekst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "coming immediately after this one in time or order",
+        "ptDefinition": "próximo; seguinte",
+        "examples": [
+          {
+            "enExample": "The next train to the city leaves in ten minutes.",
+            "ptExample": "O próximo trem para a cidade sai em dez minutos."
+          }
+        ],
+        "synonyms": ["following", "coming", "subsequent"],
+        "antonyms": ["previous", "last"],
+        "seeAlso": ["next to", "following"],
+        "notes": [
+          {
+            "enNote": "Say “next Monday”, not “on next Monday”.",
+            "ptNote": "Diga “next Monday”, não “on next Monday”."
+          }
+        ]
+      },
+      {
+        "word": "next to",
+        "partOfSpeech": "preposition",
+        "enDefinition": "very close to someone or something, beside them",
+        "ptDefinition": "ao lado de; junto a",
+        "examples": [
+          {
+            "enExample": "Sit next to me so we can talk during the flight.",
+            "ptExample": "Sente-se ao meu lado para conversarmos durante o voo."
+          }
+        ],
+        "synonyms": ["beside", "near", "alongside"],
+        "seeAlso": ["near", "close"]
+      },
+      {
+        "word": "nice",
+        "phonetics": "/naɪs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pleasant, attractive or kind",
+        "ptDefinition": "agradável; simpático; bom",
+        "examples": [
+          {
+            "enExample": "We had a nice evening at the beach house.",
+            "ptExample": "Passamos uma noite agradável na casa da praia."
+          },
+          {
+            "enExample": "It was very nice of you to help my mother.",
+            "ptExample": "Foi muita gentileza sua ajudar minha mãe."
+          }
+        ],
+        "synonyms": ["pleasant", "kind", "lovely"],
+        "antonyms": ["unpleasant", "nasty"],
+        "seeAlso": ["nicely", "kind"]
+      },
+      {
+        "word": "nicely",
+        "phonetics": "/ˈnaɪs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a pleasant, attractive or polite way",
+        "ptDefinition": "bem; de forma agradável",
+        "examples": [
+          {
+            "enExample": "The table was set nicely for the birthday dinner.",
+            "ptExample": "A mesa foi posta com capricho para o jantar de aniversário."
+          }
+        ],
+        "synonyms": ["well", "pleasantly", "politely"],
+        "seeAlso": ["nice", "well"]
+      },
+      {
+        "word": "niece",
+        "phonetics": "/niːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the daughter of your brother or sister",
+        "ptDefinition": "sobrinha",
+        "examples": [
+          {
+            "enExample": "My niece is learning to play the guitar.",
+            "ptExample": "Minha sobrinha está aprendendo a tocar violão."
+          }
+        ],
+        "seeAlso": ["nephew", "aunt", "uncle"]
+      },
+      {
+        "word": "night",
+        "phonetics": "/naɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time when it is dark and most people sleep",
+        "ptDefinition": "noite",
+        "examples": [
+          {
+            "enExample": "The baby cried several times during the night.",
+            "ptExample": "O bebê chorou várias vezes durante a noite."
+          }
+        ],
+        "synonyms": ["evening", "darkness"],
+        "antonyms": ["day"],
+        "seeAlso": ["evening", "midnight"],
+        "notes": [
+          {
+            "enNote": "Say “at night” for the general time: “I work at night.”",
+            "ptNote": "Diga “at night” para o período em geral: “I work at night.”"
+          }
+        ]
+      },
+      {
+        "word": "nine",
+        "phonetics": "/naɪn/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 9",
+        "ptDefinition": "nove",
+        "examples": [
+          {
+            "enExample": "The shop opens at nine and closes at six.",
+            "ptExample": "A loja abre às nove e fecha às seis."
+          }
+        ],
+        "seeAlso": ["nineteen", "ninth"]
+      },
+      {
+        "word": "nineteen",
+        "phonetics": "/ˌnaɪnˈtiːn/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 19",
+        "ptDefinition": "dezenove",
+        "examples": [
+          {
+            "enExample": "She was nineteen when she moved to São Paulo.",
+            "ptExample": "Ela tinha dezenove anos quando se mudou para São Paulo."
+          }
+        ],
+        "seeAlso": ["nine", "ninety"]
+      },
+      {
+        "word": "nineteenth",
+        "phonetics": "/ˌnaɪnˈtiːnθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the eighteenth; number 19 in a series",
+        "ptDefinition": "décimo nono",
+        "examples": [
+          {
+            "enExample": "His birthday is on the nineteenth of March.",
+            "ptExample": "O aniversário dele é no dia dezenove de março."
+          }
+        ],
+        "seeAlso": ["nineteen", "ninth"]
+      },
+      {
+        "word": "ninetieth",
+        "phonetics": "/ˈnaɪn.t̬i.əθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the eighty-ninth; number 90 in a series",
+        "ptDefinition": "nonagésimo",
+        "examples": [
+          {
+            "enExample": "The school celebrated its ninetieth birthday last year.",
+            "ptExample": "A escola comemorou seu nonagésimo aniversário no ano passado."
+          }
+        ],
+        "seeAlso": ["ninety", "ninth"]
+      },
+      {
+        "word": "ninety",
+        "phonetics": "/ˈnaɪn.t̬i/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 90",
+        "ptDefinition": "noventa",
+        "examples": [
+          {
+            "enExample": "My grandmother is ninety and still lives alone.",
+            "ptExample": "Minha avó tem noventa anos e ainda mora sozinha."
+          }
+        ],
+        "seeAlso": ["nine", "ninetieth"],
+        "notes": [
+          {
+            "enNote": "Write “ninety”, not “ninty”: the “e” stays.",
+            "ptNote": "Escreva “ninety”, não “ninty”: o “e” permanece."
+          }
+        ]
+      },
+      {
+        "word": "ninth",
+        "phonetics": "/naɪnθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the eighth; number 9 in a series",
+        "ptDefinition": "nono",
+        "examples": [
+          {
+            "enExample": "Our team finished ninth in the state competition.",
+            "ptExample": "Nosso time terminou em nono lugar na competição estadual."
+          }
+        ],
+        "seeAlso": ["nine", "nineteen"],
+        "notes": [
+          {
+            "enNote": "Drop the “e” of “nine” before “-th”: ninth, not “nineth”.",
+            "ptNote": "Tire o “e” de “nine” antes de “-th”: ninth, não “nineth”."
+          }
+        ]
+      },
+      {
+        "word": "no",
+        "phonetics": "/noʊ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "not any; not one",
+        "ptDefinition": "nenhum; nenhuma; não",
+        "examples": [
+          {
+            "enExample": "There were no seats left, so we stood near the door.",
+            "ptExample": "Não havia lugares livres, então ficamos de pé perto da porta."
+          }
+        ],
+        "synonyms": ["none", "not any"],
+        "antonyms": ["yes"],
+        "seeAlso": ["none", "not"],
+        "notes": [
+          {
+            "enNote": "Use “no” before a noun and “none” alone: “no money”, “none of the money”.",
+            "ptNote": "Use “no” antes de substantivo e “none” sozinho: “no money”, “none of the money”."
+          }
+        ]
+      },
+      {
+        "word": "nobody",
+        "phonetics": "/ˈnoʊ.bɑː.di/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "no person; not anyone",
+        "ptDefinition": "ninguém",
+        "examples": [
+          {
+            "enExample": "Nobody answered the phone at the office this morning.",
+            "ptExample": "Ninguém atendeu o telefone no escritório hoje de manhã."
+          }
+        ],
+        "synonyms": ["no one", "not anybody"],
+        "antonyms": ["everybody", "somebody"],
+        "seeAlso": ["somebody", "anybody"],
+        "notes": [
+          {
+            "enNote": "“Nobody” takes a singular verb: “Nobody knows the answer.”",
+            "ptNote": "“Nobody” pede verbo no singular: “Nobody knows the answer.”"
+          }
+        ]
+      },
+      {
+        "word": "noisily",
+        "phonetics": "/ˈnɔɪ.zəl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that makes a lot of noise",
+        "ptDefinition": "ruidosamente; fazendo barulho",
+        "examples": [
+          {
+            "enExample": "The children ran noisily down the corridor.",
+            "ptExample": "As crianças correram fazendo barulho pelo corredor."
+          }
+        ],
+        "synonyms": ["loudly", "boisterously"],
+        "antonyms": ["quietly", "silently"],
+        "seeAlso": ["noisy", "noise"]
+      },
+      {
+        "word": "non-",
+        "phonetics": "/nɑːn/",
+        "partOfSpeech": "prefix",
+        "enDefinition": "used at the beginning of words to mean “not”",
+        "ptDefinition": "prefixo que significa “não”",
+        "examples": [
+          {
+            "enExample": "Non-members pay a higher price for the course.",
+            "ptExample": "Quem não é sócio paga um preço mais alto pelo curso."
+          }
+        ],
+        "seeAlso": ["not", "un-"],
+        "notes": [
+          {
+            "enNote": "“Non-” usually takes a hyphen: non-smoking, non-stop, non-member.",
+            "ptNote": "“Non-” geralmente leva hífen: non-smoking, non-stop, non-member."
+          }
+        ]
+      },
+      {
+        "word": "none",
+        "phonetics": "/nʌn/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "not one of a group; not any",
+        "ptDefinition": "nenhum; nada",
+        "examples": [
+          {
+            "enExample": "I wanted bread, but none was left in the shop.",
+            "ptExample": "Eu queria pão, mas não sobrou nenhum na loja."
+          }
+        ],
+        "synonyms": ["not any", "nobody"],
+        "seeAlso": ["no", "nothing"],
+        "notes": [
+          {
+            "enNote": "Say “none of the students”, never “none of students”.",
+            "ptNote": "Diga “none of the students”, nunca “none of students”."
+          }
+        ]
+      },
+      {
+        "word": "nonsense",
+        "phonetics": "/ˈnɑːn.sens/",
+        "partOfSpeech": "noun",
+        "enDefinition": "ideas or words that are silly or not true",
+        "ptDefinition": "bobagem; absurdo",
+        "examples": [
+          {
+            "enExample": "Don’t listen to that nonsense about the exam being cancelled.",
+            "ptExample": "Não dê ouvidos a essa bobagem de que a prova foi cancelada."
+          }
+        ],
+        "synonyms": ["rubbish", "garbage", "folly"],
+        "antonyms": ["sense"],
+        "seeAlso": ["silly", "sense"],
+        "notes": [
+          {
+            "enNote": "“Nonsense” is uncountable: “That’s nonsense”, not “a nonsense”.",
+            "ptNote": "“Nonsense” é incontável: “That’s nonsense”, não “a nonsense”."
+          }
+        ]
+      },
+      {
+        "word": "no one",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "not a single person; nobody",
+        "ptDefinition": "ninguém",
+        "examples": [
+          {
+            "enExample": "No one knew the answer to the last question.",
+            "ptExample": "Ninguém sabia a resposta da última pergunta."
+          }
+        ],
+        "synonyms": ["nobody", "not anyone"],
+        "antonyms": ["everyone"],
+        "seeAlso": ["nobody", "someone"],
+        "notes": [
+          {
+            "enNote": "Write “no one” as two words; “noone” is wrong.",
+            "ptNote": "Escreva “no one” em duas palavras; “noone” está errado."
+          }
+        ]
+      },
+      {
+        "word": "nor",
+        "phonetics": "/nɔːr/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used after “neither” to add another negative idea",
+        "ptDefinition": "nem",
+        "examples": [
+          {
+            "enExample": "She speaks neither Spanish nor Italian.",
+            "ptExample": "Ela não fala espanhol nem italiano."
+          }
+        ],
+        "seeAlso": ["neither", "or"],
+        "notes": [
+          {
+            "enNote": "Use “nor” after “neither”: “neither tea nor coffee”.",
+            "ptNote": "Use “nor” depois de “neither”: “neither tea nor coffee”."
+          }
+        ]
+      },
+      {
+        "word": "normal",
+        "phonetics": "/ˈnɔːr.məl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "usual, ordinary and not strange",
+        "ptDefinition": "normal; comum",
+        "examples": [
+          {
+            "enExample": "It is normal to feel tired after such a long trip.",
+            "ptExample": "É normal se sentir cansado depois de uma viagem tão longa."
+          }
+        ],
+        "synonyms": ["usual", "ordinary", "regular"],
+        "antonyms": ["strange", "unusual"],
+        "seeAlso": ["normally", "usual"]
+      },
+      {
+        "word": "normally",
+        "phonetics": "/ˈnɔːr.mə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "usually, or in the usual way",
+        "ptDefinition": "normalmente; geralmente",
+        "examples": [
+          {
+            "enExample": "I normally have breakfast at seven.",
+            "ptExample": "Eu normalmente tomo café da manhã às sete."
+          }
+        ],
+        "synonyms": ["usually", "generally", "typically"],
+        "antonyms": ["rarely", "never"],
+        "seeAlso": ["normal", "usual"]
+      },
+      {
+        "word": "north",
+        "phonetics": "/nɔːrθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the direction at the top of a map, opposite south",
+        "ptDefinition": "norte",
+        "examples": [
+          {
+            "enExample": "Their farm is in the north of the state.",
+            "ptExample": "A fazenda deles fica no norte do estado."
+          }
+        ],
+        "antonyms": ["south"],
+        "seeAlso": ["northern", "south"],
+        "notes": [
+          {
+            "enNote": "Say “in the north of Brazil”, not “in north of Brazil”.",
+            "ptNote": "Diga “in the north of Brazil”, não “in north of Brazil”."
+          }
+        ]
+      },
+      {
+        "word": "northern",
+        "phonetics": "/ˈnɔːr.ðɚn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in or from the north of a place",
+        "ptDefinition": "do norte; setentrional",
+        "examples": [
+          {
+            "enExample": "The northern coast is cooler and much quieter.",
+            "ptExample": "O litoral norte é mais fresco e muito mais tranquilo."
+          }
+        ],
+        "synonyms": ["north"],
+        "antonyms": ["southern"],
+        "seeAlso": ["north", "south"]
+      },
+      {
+        "word": "nose",
+        "phonetics": "/noʊz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of your face that you use for breathing and smelling",
+        "ptDefinition": "nariz",
+        "examples": [
+          {
+            "enExample": "The cold wind made my nose run all afternoon.",
+            "ptExample": "O vento frio fez meu nariz escorrer a tarde toda."
+          }
+        ],
+        "seeAlso": ["face", "smell"]
+      },
+      {
+        "word": "note",
+        "phonetics": "/noʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short written message, or something you write to remember",
+        "ptDefinition": "bilhete; nota; anotação",
+        "examples": [
+          {
+            "enExample": "She left a note on the table for her husband.",
+            "ptExample": "Ela deixou um bilhete na mesa para o marido."
+          },
+          {
+            "enExample": "I took notes during the whole lecture.",
+            "ptExample": "Fiz anotações durante toda a palestra."
+          }
+        ],
+        "synonyms": ["message", "memo", "record"],
+        "seeAlso": ["note down", "notice"]
+      },
+      {
+        "word": "note down",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to write something quickly so that you remember it",
+        "ptDefinition": "anotar; tomar nota de",
+        "examples": [
+          {
+            "enExample": "Note down the address before you forget it.",
+            "ptExample": "Anote o endereço antes que você esqueça."
+          }
+        ],
+        "synonyms": ["write down", "jot down", "record"],
+        "seeAlso": ["note", "write down"]
+      },
+      {
+        "word": "nothing",
+        "phonetics": "/ˈnʌθ.ɪŋ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "not anything; no single thing",
+        "ptDefinition": "nada",
+        "examples": [
+          {
+            "enExample": "There was nothing in the fridge except a bottle of water.",
+            "ptExample": "Não havia nada na geladeira além de uma garrafa de água."
+          }
+        ],
+        "synonyms": ["not anything", "zero"],
+        "antonyms": ["everything", "something"],
+        "seeAlso": ["nobody", "nowhere"],
+        "notes": [
+          {
+            "enNote": "Don’t use another negative: say “I saw nothing”, not “I didn’t see nothing”.",
+            "ptNote": "Não use outra negativa: diga “I saw nothing”, não “I didn’t see nothing”."
+          }
+        ]
+      },
+      {
+        "word": "notice",
+        "phonetics": "/ˈnoʊ.t̬ɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to see or become aware of something",
+        "ptDefinition": "notar; perceber",
+        "examples": [
+          {
+            "enExample": "Did you notice the new sign outside the station?",
+            "ptExample": "Você notou a placa nova na frente da estação?"
+          }
+        ],
+        "synonyms": ["see", "observe", "spot"],
+        "seeAlso": ["noticeable", "realise"]
+      },
+      {
+        "word": "noticeable",
+        "phonetics": "/ˈnoʊ.t̬ɪ.sə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to see or notice; clear",
+        "ptDefinition": "perceptível; notável",
+        "examples": [
+          {
+            "enExample": "There was a noticeable change in his voice after the cold.",
+            "ptExample": "Houve uma mudança perceptível na voz dele depois do resfriado."
+          }
+        ],
+        "synonyms": ["clear", "obvious", "visible"],
+        "antonyms": ["hidden", "slight"],
+        "seeAlso": ["notice", "clearly"]
+      },
+      {
+        "word": "now",
+        "phonetics": "/naʊ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at this moment or at the present time",
+        "ptDefinition": "agora",
+        "examples": [
+          {
+            "enExample": "I can’t talk now because I’m driving.",
+            "ptExample": "Não posso falar agora porque estou dirigindo."
+          }
+        ],
+        "synonyms": ["currently", "immediately", "today"],
+        "antonyms": ["then", "later"],
+        "seeAlso": ["nowhere", "today"],
+        "notes": [
+          {
+            "enNote": "“Now” means “at this moment”; “know” means to have information.",
+            "ptNote": "“Now” significa “agora”; “know” significa saber."
+          }
+        ]
+      },
+      {
+        "word": "nowhere",
+        "phonetics": "/ˈnoʊ.wer/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to no place",
+        "ptDefinition": "em nenhum lugar; lugar nenhum",
+        "examples": [
+          {
+            "enExample": "There was nowhere to sit on the crowded bus.",
+            "ptExample": "Não havia lugar nenhum para sentar no ônibus lotado."
+          }
+        ],
+        "synonyms": ["not anywhere"],
+        "antonyms": ["everywhere", "somewhere"],
+        "seeAlso": ["nothing", "nobody"],
+        "notes": [
+          {
+            "enNote": "It is one word in English: “nowhere”, not “no where”.",
+            "ptNote": "É uma só palavra em inglês: “nowhere”, não “no where”."
+          }
+        ]
+      },
+      {
+        "word": "nuclear",
+        "phonetics": "/ˈnuː.kli.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the energy produced by splitting atoms",
+        "ptDefinition": "nuclear",
+        "examples": [
+          {
+            "enExample": "The country is building a new nuclear power station.",
+            "ptExample": "O país está construindo uma nova usina nuclear."
+          }
+        ],
+        "synonyms": ["atomic"],
+        "seeAlso": ["energy", "power"],
+        "notes": [
+          {
+            "enNote": "Say “nu-clear” /ˈnuː.kli.ɚ/, not “nu-cu-lar”.",
+            "ptNote": "Diga “nu-clear” /ˈnuː.kli.ɚ/, não “nu-cu-lar”."
+          }
+        ]
+      },
+      {
+        "word": "number",
+        "phonetics": "/ˈnʌm.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a word or sign that shows how many things there are",
+        "ptDefinition": "número",
+        "examples": [
+          {
+            "enExample": "Write your phone number at the bottom of the form.",
+            "ptExample": "Escreva seu número de telefone na parte de baixo do formulário."
+          }
+        ],
+        "synonyms": ["figure", "digit", "total"],
+        "seeAlso": ["amount", "count"]
+      },
+      {
+        "word": "nurse",
+        "phonetics": "/nɝːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to care for people who are ill",
+        "ptDefinition": "enfermeiro; enfermeira",
+        "examples": [
+          {
+            "enExample": "The nurse checked my blood pressure before the doctor arrived.",
+            "ptExample": "A enfermeira mediu minha pressão antes de o médico chegar."
+          }
+        ],
+        "synonyms": ["carer", "attendant"],
+        "seeAlso": ["doctor", "hospital"]
+      },
+      {
+        "word": "nut",
+        "phonetics": "/nʌt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small hard fruit with a shell, or a metal ring for a bolt",
+        "ptDefinition": "castanha; noz; porca (de parafuso)",
+        "examples": [
+          {
+            "enExample": "He eats a handful of nuts with his morning coffee.",
+            "ptExample": "Ele come um punhado de castanhas com o café da manhã."
+          }
+        ],
+        "synonyms": ["kernel", "seed"],
+        "seeAlso": ["seed", "bolt"],
+        "notes": [
+          {
+            "enNote": "In informal British English, “nuts” means crazy: “He’s nuts!”",
+            "ptNote": "No inglês britânico informal, “nuts” significa louco: “He’s nuts!”"
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "nope",
+        "phonetics": "/noʊp/",
+        "partOfSpeech": "exclamation (informal)",
+        "enDefinition": "an informal way of saying no",
+        "ptDefinition": "não",
+        "examples": [
+          {
+            "enExample": "Nope, I don’t believe that story.",
+            "ptExample": "Não, não acredito nessa história."
+          }
+        ],
+        "seeAlso": ["no", "yep"]
       }
     ]
   }

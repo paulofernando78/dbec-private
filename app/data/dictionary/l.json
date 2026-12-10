@@ -835,7 +835,13 @@
           }
         ],
         "partOfSpeech": "proper noun",
-        "phonetics": "/ˈluːv.rə/"
+        "phonetics": "/ˈluːv.rə/",
+        "examples": [
+          {
+            "enExample": "We spent the afternoon at the Louvre.",
+            "ptExample": "Passamos a tarde no Louvre."
+          }
+        ]
       },
       {
         "word": "look",
@@ -1118,7 +1124,13 @@
         "word": "low man on the totem pole",
         "partOfSpeech": "idiom",
         "enDefinition": "The most junior person in an organization or hierarchy.",
-        "ptDefinition": "A pessoa de menor nível na hierarquia."
+        "ptDefinition": "A pessoa de menor nível na hierarquia.",
+        "examples": [
+          {
+            "enExample": "As the low man on the totem pole, he gets the worst shifts.",
+            "ptExample": "Como o mais júnior da hierarquia, ele fica com os piores turnos."
+          }
+        ]
       }
     ]
   },
@@ -1129,7 +1141,13 @@
         "partOfSpeech": "noun",
         "enDefinition": "Freedom to make decisions or change arrangements.",
         "ptDefinition": "Liberdade para tomar decisões ou alterar acordos.",
-        "phonetics": "/ˈliː.weɪ/"
+        "phonetics": "/ˈliː.weɪ/",
+        "examples": [
+          {
+            "enExample": "The manager gave us some leeway on the deadline.",
+            "ptExample": "O gerente nos deu certa liberdade com o prazo."
+          }
+        ]
       }
     ]
   },
@@ -1140,7 +1158,13 @@
         "partOfSpeech": "verb",
         "enDefinition": "To use something to achieve a desired result.",
         "ptDefinition": "Usar algo para alcançar um resultado desejado.",
-        "phonetics": "/ˈlev.ər.ɪdʒ/"
+        "phonetics": "/ˈlev.ər.ɪdʒ/",
+        "examples": [
+          {
+            "enExample": "We can leverage our experience to win the contract.",
+            "ptExample": "Podemos usar nossa experiência para ganhar o contrato."
+          }
+        ]
       }
     ]
   },
@@ -1150,7 +1174,13 @@
         "word": "leg to stand on",
         "partOfSpeech": "idiom",
         "enDefinition": "A valid basis or convincing support for an argument or claim.",
-        "ptDefinition": "Base válida ou argumento convincente para uma alegação."
+        "ptDefinition": "Base válida ou argumento convincente para uma alegação.",
+        "examples": [
+          {
+            "enExample": "With no evidence, they don’t have a leg to stand on.",
+            "ptExample": "Sem provas, eles não têm base para a ação."
+          }
+        ]
       }
     ]
   },
@@ -1160,91 +1190,2265 @@
         "word": "live with it",
         "enDefinition": "To accept a difficult reality.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "aceitar a situação; conviver com isso"
+        "ptDefinition": "aceitar a situação; conviver com isso",
+        "examples": [
+          {
+            "enExample": "The decision is final, so you’ll have to live with it.",
+            "ptExample": "A decisão é final, então você vai ter que aceitar."
+          }
+        ]
       },
       {
         "word": "load off one's mind",
         "enDefinition": "A relief.",
         "partOfSpeech": "noun",
-        "ptDefinition": "alívio; peso tirado das costas"
+        "ptDefinition": "alívio; peso tirado das costas",
+        "examples": [
+          {
+            "enExample": "Finishing the report was a load off my mind.",
+            "ptExample": "Terminar o relatório foi um alívio para mim."
+          }
+        ]
       },
       {
         "word": "lend a hand",
         "enDefinition": "To help.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "dar uma mão; ajudar"
+        "ptDefinition": "dar uma mão; ajudar",
+        "examples": [
+          {
+            "enExample": "Could you lend me a hand with these boxes?",
+            "ptExample": "Você pode me dar uma mão com estas caixas?"
+          }
+        ]
       },
       {
         "word": "look forward to",
         "enDefinition": "To anticipate eagerly.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "aguardar com expectativa; estar ansioso por"
+        "ptDefinition": "aguardar com expectativa; estar ansioso por",
+        "examples": [
+          {
+            "enExample": "I look forward to meeting you next week.",
+            "ptExample": "Estou ansioso para conhecer você na próxima semana."
+          }
+        ]
       },
       {
         "word": "let someone go",
         "enDefinition": "To fire; dismiss employees.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "demitir alguém"
+        "ptDefinition": "demitir alguém",
+        "examples": [
+          {
+            "enExample": "The company had to let 50 people go.",
+            "ptExample": "A empresa teve que demitir 50 pessoas."
+          }
+        ]
       },
       {
         "word": "look like",
         "enDefinition": "Have the appearance of.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "parecer; ter a aparência de"
+        "ptDefinition": "parecer; ter a aparência de",
+        "examples": [
+          {
+            "enExample": "It looks like a simple problem.",
+            "ptExample": "Parece um problema simples."
+          }
+        ]
       },
       {
         "word": "level with someone",
         "enDefinition": "To speak openly and honestly with someone.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "falar com franqueza com alguém"
+        "ptDefinition": "falar com franqueza com alguém",
+        "examples": [
+          {
+            "enExample": "I’ll level with you: the offer isn’t very good.",
+            "ptExample": "Vou ser franco com você: a oferta não é muito boa."
+          }
+        ]
       },
       {
         "word": "lighten up",
         "enDefinition": "To stop taking things so seriously.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "relaxar; levar as coisas menos a sério"
+        "ptDefinition": "relaxar; levar as coisas menos a sério",
+        "examples": [
+          {
+            "enExample": "Lighten up! It was just a joke.",
+            "ptExample": "Relaxe! Foi só uma brincadeira."
+          }
+        ]
       },
       {
         "word": "lose one's head",
         "enDefinition": "To lose control of one’s behavior; to not know what one is doing.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "perder a cabeça; perder o controle"
+        "ptDefinition": "perder a cabeça; perder o controle",
+        "examples": [
+          {
+            "enExample": "He lost his head and shouted at the client.",
+            "ptExample": "Ele perdeu a cabeça e gritou com o cliente."
+          }
+        ]
       },
       {
         "word": "like a chicken with its head cut off",
         "enDefinition": "In a hysterical manner; in a frenzy; in a very nervous way.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "como uma barata tonta; de forma histérica"
+        "ptDefinition": "como uma barata tonta; de forma histérica",
+        "examples": [
+          {
+            "enExample": "She ran around like a chicken with its head cut off.",
+            "ptExample": "Ela corria de um lado para o outro como uma barata tonta."
+          }
+        ]
       },
       {
         "word": "like crazy",
         "enDefinition": "With great speed or enthusiasm.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "como louco; com muita intensidade"
+        "ptDefinition": "como louco; com muita intensidade",
+        "examples": [
+          {
+            "enExample": "They’ve been working like crazy to finish on time.",
+            "ptExample": "Eles têm trabalhado como loucos para terminar a tempo."
+          }
+        ]
       },
       {
         "word": "lose one's touch",
         "enDefinition": "To no longer be able to do something well.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "perder o jeito; perder a habilidade"
+        "ptDefinition": "perder o jeito; perder a habilidade",
+        "examples": [
+          {
+            "enExample": "The chef seems to have lost his touch.",
+            "ptExample": "O chef parece ter perdido o jeito."
+          }
+        ]
       },
       {
         "word": "like pulling teeth",
         "enDefinition": "Very difficult.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "muito difícil; sofrível"
+        "ptDefinition": "muito difícil; sofrível",
+        "examples": [
+          {
+            "enExample": "Getting him to answer was like pulling teeth.",
+            "ptExample": "Conseguir uma resposta dele foi muito difícil."
+          }
+        ]
       },
       {
         "word": "live from hand to mouth",
         "enDefinition": "To barely have enough money to survive.",
         "ptDefinition": "viver com o dinheiro contado, tendo apenas o suficiente para sobreviver",
-        "partOfSpeech": "idiom"
+        "partOfSpeech": "idiom",
+        "examples": [
+          {
+            "enExample": "The family was living from hand to mouth.",
+            "ptExample": "A família vivia com o suficiente para sobreviver."
+          }
+        ]
       },
       {
         "word": "love at first sight",
         "enDefinition": "An immediate attraction.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "amor à primeira vista"
+        "ptDefinition": "amor à primeira vista",
+        "examples": [
+          {
+            "enExample": "For them, it was love at first sight.",
+            "ptExample": "Para eles, foi amor à primeira vista."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "lab",
+        "phonetics": "/læb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room with scientific equipment where experiments are done",
+        "ptDefinition": "laboratório",
+        "examples": [
+          {
+            "enExample": "The students did a simple experiment in the science lab.",
+            "ptExample": "Os alunos fizeram um experimento simples no laboratório de ciências."
+          }
+        ],
+        "synonyms": ["laboratory"],
+        "seeAlso": ["experiment", "science"]
+      },
+      {
+        "word": "label",
+        "phonetics": "/ˈleɪ.bəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of paper or plastic on something that gives information about it",
+        "ptDefinition": "etiqueta; rótulo",
+        "examples": [
+          {
+            "enExample": "Read the label before you wash that shirt.",
+            "ptExample": "Leia a etiqueta antes de lavar essa camisa."
+          },
+          {
+            "enExample": "Every box must be labelled with the owner’s name.",
+            "ptExample": "Toda caixa precisa ser etiquetada com o nome do dono."
+          }
+        ],
+        "synonyms": ["tag", "sticker"]
+      },
+      {
+        "word": "laboratory",
+        "phonetics": "/ˈlæb.rə.tɔːr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room or building used for scientific work",
+        "ptDefinition": "laboratório",
+        "examples": [
+          {
+            "enExample": "The new laboratory has modern microscopes and computers.",
+            "ptExample": "O novo laboratório tem microscópios e computadores modernos."
+          }
+        ],
+        "synonyms": ["lab"],
+        "seeAlso": ["experiment", "research"]
+      },
+      {
+        "word": "labour",
+        "phonetics": "/ˈleɪ.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "work, especially hard physical work",
+        "ptDefinition": "trabalho; mão de obra",
+        "examples": [
+          {
+            "enExample": "The farm needs more labour during the harvest.",
+            "ptExample": "A fazenda precisa de mais mão de obra durante a colheita."
+          }
+        ],
+        "synonyms": ["work", "effort"],
+        "notes": [
+          {
+            "enNote": "This is the British spelling; American English writes “labor”.",
+            "ptNote": "Esta é a grafia britânica; o inglês americano escreve “labor”."
+          }
+        ]
+      },
+      {
+        "word": "lack",
+        "phonetics": "/læk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of not having something, or not having enough of it",
+        "ptDefinition": "falta; carência",
+        "examples": [
+          {
+            "enExample": "The project failed because of a lack of money.",
+            "ptExample": "O projeto fracassou por falta de dinheiro."
+          }
+        ],
+        "synonyms": ["shortage", "absence"],
+        "notes": [
+          {
+            "enNote": "Use “lack of” before a noun: “a lack of time”.",
+            "ptNote": "Use “lack of” antes de um substantivo: “a lack of time”."
+          }
+        ]
+      },
+      {
+        "word": "lacking",
+        "phonetics": "/ˈlæk.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not having enough of something",
+        "ptDefinition": "carente; sem",
+        "examples": [
+          {
+            "enExample": "The meal was tasty but lacking in salt.",
+            "ptExample": "A refeição estava saborosa, mas faltava sal."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "It is usually followed by “in”: “lacking in confidence”.",
+            "ptNote": "Normalmente é seguido de “in”: “lacking in confidence”."
+          }
+        ]
+      },
+      {
+        "word": "lady",
+        "phonetics": "/ˈleɪ.di/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a polite word for a woman",
+        "ptDefinition": "senhora; dama",
+        "examples": [
+          {
+            "enExample": "An old lady asked me for directions to the station.",
+            "ptExample": "Uma senhora idosa me pediu informações para chegar à estação."
+          }
+        ],
+        "synonyms": ["woman"]
+      },
+      {
+        "word": "lake",
+        "phonetics": "/leɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large area of water with land around it",
+        "ptDefinition": "lago",
+        "examples": [
+          {
+            "enExample": "We swam in the lake near our hotel every morning.",
+            "ptExample": "Nadávamos no lago perto do nosso hotel todas as manhãs."
+          }
+        ],
+        "seeAlso": ["river", "sea"]
+      },
+      {
+        "word": "lamp",
+        "phonetics": "/læmp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an object that gives light, often on a table or ceiling",
+        "ptDefinition": "luminária; abajur",
+        "examples": [
+          {
+            "enExample": "Please turn on the lamp; it’s getting dark.",
+            "ptExample": "Por favor, acenda o abajur; está ficando escuro."
+          }
+        ],
+        "seeAlso": ["light", "bulb"]
+      },
+      {
+        "word": "landscape",
+        "phonetics": "/ˈlænd.skeɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the appearance of an area of countryside",
+        "ptDefinition": "paisagem",
+        "examples": [
+          {
+            "enExample": "The train journey offers beautiful mountain landscapes.",
+            "ptExample": "A viagem de trem oferece paisagens montanhosas lindas."
+          }
+        ],
+        "synonyms": ["scenery", "view"]
+      },
+      {
+        "word": "lane",
+        "phonetics": "/leɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a narrow road in the countryside, or one part of a wide road",
+        "ptDefinition": "estrada estreita; faixa",
+        "examples": [
+          {
+            "enExample": "Stay in the left lane if you want to turn.",
+            "ptExample": "Fique na faixa da esquerda se quiser virar."
+          },
+          {
+            "enExample": "Their house is at the end of a quiet country lane.",
+            "ptExample": "A casa deles fica no fim de uma estrada tranquila no campo."
+          }
+        ],
+        "seeAlso": ["road", "traffic"]
+      },
+      {
+        "word": "language",
+        "phonetics": "/ˈlæŋ.ɡwɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a system of words and grammar used by people to communicate",
+        "ptDefinition": "idioma; língua",
+        "examples": [
+          {
+            "enExample": "How many languages can she speak fluently?",
+            "ptExample": "Quantos idiomas ela fala fluentemente?"
+          }
+        ],
+        "seeAlso": ["word", "grammar"]
+      },
+      {
+        "word": "large",
+        "phonetics": "/lɑːrdʒ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "big in size or amount",
+        "ptDefinition": "grande",
+        "examples": [
+          {
+            "enExample": "They live in a large house near the park.",
+            "ptExample": "Eles moram numa casa grande perto do parque."
+          }
+        ],
+        "synonyms": ["big", "huge"],
+        "antonyms": ["small", "tiny"]
+      },
+      {
+        "word": "largely",
+        "phonetics": "/ˈlɑːrdʒ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "mostly; mainly",
+        "ptDefinition": "em grande parte; principalmente",
+        "examples": [
+          {
+            "enExample": "The audience was largely made up of young students.",
+            "ptExample": "O público era em grande parte formado por estudantes jovens."
+          }
+        ],
+        "synonyms": ["mostly", "mainly"]
+      },
+      {
+        "word": "last",
+        "phonetics": "/læst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "final, or the most recent one",
+        "ptDefinition": "último; passado",
+        "examples": [
+          {
+            "enExample": "This is the last bus tonight, so don’t miss it.",
+            "ptExample": "Este é o último ônibus hoje à noite, então não perca."
+          },
+          {
+            "enExample": "I saw her last week at the market.",
+            "ptExample": "Eu a vi na semana passada no mercado."
+          }
+        ],
+        "synonyms": ["final", "latest"],
+        "notes": [
+          {
+            "enNote": "As a verb, “last” means to continue: “The film lasts two hours.”",
+            "ptNote": "Como verbo, “last” significa durar: “The film lasts two hours.”"
+          }
+        ]
+      },
+      {
+        "word": "late",
+        "phonetics": "/leɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "arriving or happening after the expected time",
+        "ptDefinition": "atrasado; tarde",
+        "examples": [
+          {
+            "enExample": "Sorry I’m late; the traffic was terrible.",
+            "ptExample": "Desculpe o atraso; o trânsito estava terrível."
+          },
+          {
+            "enExample": "We had a late dinner after the show.",
+            "ptExample": "Jantamos tarde depois do show."
+          }
+        ],
+        "antonyms": ["early"]
+      },
+      {
+        "word": "later",
+        "phonetics": "/ˈleɪ.t̬ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "after some time in the future",
+        "ptDefinition": "mais tarde; depois",
+        "examples": [
+          {
+            "enExample": "I’ll call you later when I finish work.",
+            "ptExample": "Eu te ligo mais tarde quando terminar o trabalho."
+          }
+        ],
+        "antonyms": ["earlier"]
+      },
+      {
+        "word": "latest",
+        "phonetics": "/ˈleɪ.t̬ɪst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the most recent or newest",
+        "ptDefinition": "mais recente; último",
+        "examples": [
+          {
+            "enExample": "Have you heard the latest news about the strike?",
+            "ptExample": "Você ouviu as últimas notícias sobre a greve?"
+          }
+        ],
+        "synonyms": ["newest", "most recent"],
+        "antonyms": ["oldest"]
+      },
+      {
+        "word": "latter",
+        "phonetics": "/ˈlæt̬.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the second of two things just mentioned",
+        "ptDefinition": "o segundo; este último",
+        "examples": [
+          {
+            "enExample": "Of coffee and tea, I prefer the latter.",
+            "ptExample": "Entre café e chá, prefiro o segundo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“The latter” is formal; in speech say “the second one”.",
+            "ptNote": "“The latter” é formal; na fala diga “the second one”."
+          }
+        ]
+      },
+      {
+        "word": "laugh",
+        "phonetics": "/læf/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make sounds with your voice because something is funny",
+        "ptDefinition": "rir",
+        "examples": [
+          {
+            "enExample": "Everyone laughed when he told the joke.",
+            "ptExample": "Todo mundo riu quando ele contou a piada."
+          }
+        ],
+        "synonyms": ["giggle", "chuckle"],
+        "seeAlso": ["smile", "joke"]
+      },
+      {
+        "word": "laugh at",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to think someone or something is stupid and funny",
+        "ptDefinition": "rir de; zombar de",
+        "examples": [
+          {
+            "enExample": "Don’t laugh at his accent; he’s trying his best.",
+            "ptExample": "Não ria do sotaque dele; ele está se esforçando."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Laugh at” can be unkind; “laugh with” means to share the fun.",
+            "ptNote": "“Laugh at” pode ser maldoso; “laugh with” significa rir junto."
+          }
+        ]
+      },
+      {
+        "word": "law",
+        "phonetics": "/lɔː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rule made by a government that people must obey",
+        "ptDefinition": "lei",
+        "examples": [
+          {
+            "enExample": "It is against the law to park here.",
+            "ptExample": "É contra a lei estacionar aqui."
+          }
+        ],
+        "seeAlso": ["legal", "lawyer", "court"]
+      },
+      {
+        "word": "lawyer",
+        "phonetics": "/ˈlɔː.jɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone whose job is to advise people about the law",
+        "ptDefinition": "advogado",
+        "examples": [
+          {
+            "enExample": "You should talk to a lawyer before signing the contract.",
+            "ptExample": "Você deveria falar com um advogado antes de assinar o contrato."
+          }
+        ],
+        "seeAlso": ["law", "court"]
+      },
+      {
+        "word": "lay",
+        "phonetics": "/leɪ/",
+        "partOfSpeech": "irregular verb (past: laid / participle: laid)",
+        "enDefinition": "to put something down carefully in a flat position",
+        "ptDefinition": "colocar; pôr (algo deitado)",
+        "examples": [
+          {
+            "enExample": "She laid the baby on the bed and left the room.",
+            "ptExample": "Ela deitou o bebê na cama e saiu do quarto."
+          }
+        ],
+        "synonyms": ["place", "put"],
+        "seeAlso": ["lie down"],
+        "notes": [
+          {
+            "enNote": "“Lay” needs an object; “lie” means to be flat yourself.",
+            "ptNote": "“Lay” precisa de objeto; “lie” significa ficar deitado."
+          }
+        ]
+      },
+      {
+        "word": "layer",
+        "phonetics": "/ˈleɪ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin piece of something that covers a surface",
+        "ptDefinition": "camada",
+        "examples": [
+          {
+            "enExample": "Put a layer of cheese on top of the pasta.",
+            "ptExample": "Coloque uma camada de queijo em cima do macarrão."
+          }
+        ]
+      },
+      {
+        "word": "lazy",
+        "phonetics": "/ˈleɪ.zi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not wanting to work or make an effort",
+        "ptDefinition": "preguiçoso",
+        "examples": [
+          {
+            "enExample": "He’s too lazy to walk to the corner shop.",
+            "ptExample": "Ele é preguiçoso demais para ir a pé até a loja da esquina."
+          }
+        ],
+        "antonyms": ["hard-working"]
+      },
+      {
+        "word": "lead",
+        "phonetics": "/liːd/",
+        "partOfSpeech": "irregular verb (past: led / participle: led)",
+        "enDefinition": "to guide people, or to go in front of them",
+        "ptDefinition": "liderar; conduzir; levar",
+        "examples": [
+          {
+            "enExample": "The guide led us through the narrow streets.",
+            "ptExample": "O guia nos conduziu pelas ruas estreitas."
+          },
+          {
+            "enExample": "This road leads to the beach.",
+            "ptExample": "Esta estrada leva à praia."
+          }
+        ],
+        "synonyms": ["guide", "direct"],
+        "notes": [
+          {
+            "enNote": "The verb sounds like “leed”; the metal “lead” sounds like “led”.",
+            "ptNote": "O verbo soa como “leed”; o metal “lead” soa como “led”."
+          }
+        ]
+      },
+      {
+        "word": "leader",
+        "phonetics": "/ˈliː.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who leads a group, country or team",
+        "ptDefinition": "líder",
+        "examples": [
+          {
+            "enExample": "The team leader explained the plan to everyone.",
+            "ptExample": "O líder da equipe explicou o plano para todos."
+          }
+        ],
+        "antonyms": ["follower"]
+      },
+      {
+        "word": "leading",
+        "phonetics": "/ˈliː.dɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "most important or most successful",
+        "ptDefinition": "principal; líder",
+        "examples": [
+          {
+            "enExample": "She is a leading expert on climate change.",
+            "ptExample": "Ela é uma das principais especialistas em mudança climática."
+          }
+        ],
+        "synonyms": ["main", "top"]
+      },
+      {
+        "word": "leaf",
+        "phonetics": "/liːf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat green part that grows on a tree or plant",
+        "ptDefinition": "folha",
+        "examples": [
+          {
+            "enExample": "A yellow leaf fell onto the path.",
+            "ptExample": "Uma folha amarela caiu no caminho."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "The plural is “leaves”, not “leafs”.",
+            "ptNote": "O plural é “leaves”, não “leafs”."
+          }
+        ]
+      },
+      {
+        "word": "league",
+        "phonetics": "/liːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of teams that play against each other",
+        "ptDefinition": "liga; campeonato",
+        "examples": [
+          {
+            "enExample": "Our town’s team is top of the league.",
+            "ptExample": "O time da nossa cidade está no topo da liga."
+          }
+        ],
+        "seeAlso": ["team", "match"]
+      },
+      {
+        "word": "lean",
+        "phonetics": "/liːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move your body or something so it is not straight",
+        "ptDefinition": "inclinar-se; apoiar-se",
+        "examples": [
+          {
+            "enExample": "She leaned against the wall and closed her eyes.",
+            "ptExample": "Ela se apoiou na parede e fechou os olhos."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "British English often uses “leant” for the past; American English uses “leaned”.",
+            "ptNote": "O inglês britânico costuma usar “leant” no passado; o americano usa “leaned”."
+          }
+        ]
+      },
+      {
+        "word": "learn",
+        "phonetics": "/lɝːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get knowledge or a skill by studying or practising",
+        "ptDefinition": "aprender",
+        "examples": [
+          {
+            "enExample": "I’m learning to cook Brazilian food.",
+            "ptExample": "Estou aprendendo a cozinhar comida brasileira."
+          }
+        ],
+        "synonyms": ["study", "master"],
+        "notes": [
+          {
+            "enNote": "The British past is often “learnt”; American English uses “learned”.",
+            "ptNote": "O passado britânico costuma ser “learnt”; o americano usa “learned”."
+          }
+        ]
+      },
+      {
+        "word": "least",
+        "phonetics": "/liːst/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "the smallest amount or number",
+        "ptDefinition": "menos; mínimo",
+        "examples": [
+          {
+            "enExample": "She earns the least money in the team.",
+            "ptExample": "Ela ganha o menor salário da equipe."
+          }
+        ],
+        "antonyms": ["most"],
+        "notes": [
+          {
+            "enNote": "Use “least” with uncountable nouns and “fewest” with plural nouns.",
+            "ptNote": "Use “least” com incontáveis e “fewest” com substantivos no plural."
+          }
+        ]
+      },
+      {
+        "word": "leather",
+        "phonetics": "/ˈleð.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "material made from the skin of animals",
+        "ptDefinition": "couro",
+        "examples": [
+          {
+            "enExample": "He bought a brown leather jacket in Italy.",
+            "ptExample": "Ele comprou uma jaqueta de couro marrom na Itália."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Leather” is uncountable: say “a leather bag”, not “a leathers bag”.",
+            "ptNote": "“Leather” é incontável: diga “a leather bag”, não “a leathers bag”."
+          }
+        ]
+      },
+      {
+        "word": "leave",
+        "phonetics": "/liːv/",
+        "partOfSpeech": "irregular verb (past: left / participle: left)",
+        "enDefinition": "to go away from a place, or to let something stay",
+        "ptDefinition": "sair; partir; deixar",
+        "examples": [
+          {
+            "enExample": "The train leaves at seven in the morning.",
+            "ptExample": "O trem parte às sete da manhã."
+          },
+          {
+            "enExample": "I left my keys on the kitchen table.",
+            "ptExample": "Deixei minhas chaves na mesa da cozinha."
+          }
+        ],
+        "synonyms": ["depart", "go"],
+        "antonyms": ["arrive", "stay"]
+      },
+      {
+        "word": "leave out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to not include someone or something",
+        "ptDefinition": "deixar de fora; omitir",
+        "examples": [
+          {
+            "enExample": "Check the list again; you left out two names.",
+            "ptExample": "Confira a lista de novo; você deixou dois nomes de fora."
+          }
+        ],
+        "synonyms": ["omit", "exclude"],
+        "antonyms": ["include"]
+      },
+      {
+        "word": "lecture",
+        "phonetics": "/ˈlek.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long talk that teaches students about a subject",
+        "ptDefinition": "palestra; aula expositiva",
+        "examples": [
+          {
+            "enExample": "The lecture on volcanoes was fascinating.",
+            "ptExample": "A palestra sobre vulcões foi fascinante."
+          }
+        ],
+        "synonyms": ["talk", "presentation"],
+        "seeAlso": ["class", "university"]
+      },
+      {
+        "word": "left",
+        "phonetics": "/left/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "on the side of your body where your heart is",
+        "ptDefinition": "esquerdo",
+        "examples": [
+          {
+            "enExample": "My left hand hurts after the game.",
+            "ptExample": "Minha mão esquerda dói depois do jogo."
+          }
+        ],
+        "antonyms": ["right"],
+        "notes": [
+          {
+            "enNote": "“Left” is also the past of “leave”: “She left early.”",
+            "ptNote": "“Left” também é o passado de “leave”: “She left early.”"
+          }
+        ]
+      },
+      {
+        "word": "leg",
+        "phonetics": "/leɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the long parts of your body that you stand on",
+        "ptDefinition": "perna",
+        "examples": [
+          {
+            "enExample": "He broke his leg playing football.",
+            "ptExample": "Ele quebrou a perna jogando futebol."
+          }
+        ],
+        "seeAlso": ["knee", "foot"]
+      },
+      {
+        "word": "legal",
+        "phonetics": "/ˈliː.ɡəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowed by the law",
+        "ptDefinition": "legal; jurídico",
+        "examples": [
+          {
+            "enExample": "It is legal to ride a bike without a helmet here.",
+            "ptExample": "É legal andar de bicicleta sem capacete aqui."
+          }
+        ],
+        "antonyms": ["illegal"],
+        "seeAlso": ["law", "legally"]
+      },
+      {
+        "word": "legally",
+        "phonetics": "/ˈliː.ɡəl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is allowed by law",
+        "ptDefinition": "legalmente",
+        "examples": [
+          {
+            "enExample": "You are legally responsible for your own documents.",
+            "ptExample": "Você é legalmente responsável pelos seus próprios documentos."
+          }
+        ],
+        "antonyms": ["illegally"]
+      },
+      {
+        "word": "lemon",
+        "phonetics": "/ˈlem.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a yellow fruit with a sour taste",
+        "ptDefinition": "limão",
+        "examples": [
+          {
+            "enExample": "Add a slice of lemon to your tea.",
+            "ptExample": "Adicione uma rodela de limão ao seu chá."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "A “lemon” is yellow; the small green fruit is a “lime”.",
+            "ptNote": "“Lemon” é o limão amarelo; o limão verde pequeno é “lime”."
+          }
+        ]
+      },
+      {
+        "word": "lend",
+        "phonetics": "/lend/",
+        "partOfSpeech": "irregular verb (past: lent / participle: lent)",
+        "enDefinition": "to give something to someone for a short time",
+        "ptDefinition": "emprestar",
+        "examples": [
+          {
+            "enExample": "Can you lend me your umbrella until tomorrow?",
+            "ptExample": "Você pode me emprestar seu guarda-chuva até amanhã?"
+          }
+        ],
+        "antonyms": ["borrow"],
+        "notes": [
+          {
+            "enNote": "You “lend” something to someone; you “borrow” it from someone.",
+            "ptNote": "Você “lends” algo a alguém; você “borrows” algo de alguém."
+          }
+        ]
+      },
+      {
+        "word": "length",
+        "phonetics": "/leŋθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the size of something from one end to the other",
+        "ptDefinition": "comprimento; duração",
+        "examples": [
+          {
+            "enExample": "Measure the length of the table before you buy the cloth.",
+            "ptExample": "Meça o comprimento da mesa antes de comprar o tecido."
+          }
+        ],
+        "seeAlso": ["long", "width"]
+      },
+      {
+        "word": "less",
+        "phonetics": "/les/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "a smaller amount of something",
+        "ptDefinition": "menos",
+        "examples": [
+          {
+            "enExample": "Try to spend less time on your phone.",
+            "ptExample": "Tente passar menos tempo no celular."
+          }
+        ],
+        "antonyms": ["more"],
+        "notes": [
+          {
+            "enNote": "Use “less” with uncountable nouns and “fewer” with plural nouns.",
+            "ptNote": "Use “less” com incontáveis e “fewer” com substantivos no plural."
+          }
+        ]
+      },
+      {
+        "word": "lesson",
+        "phonetics": "/ˈles.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of time when someone is taught something",
+        "ptDefinition": "aula; lição",
+        "examples": [
+          {
+            "enExample": "Our English lesson starts at nine on Mondays.",
+            "ptExample": "Nossa aula de inglês começa às nove nas segundas."
+          }
+        ],
+        "synonyms": ["class", "session"],
+        "seeAlso": ["teacher", "student"]
+      },
+      {
+        "word": "let off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to not punish someone for something they did",
+        "ptDefinition": "deixar passar; perdoar",
+        "examples": [
+          {
+            "enExample": "The teacher let him off with a warning.",
+            "ptExample": "O professor o deixou passar com apenas um aviso."
+          }
+        ],
+        "synonyms": ["excuse", "forgive"]
+      },
+      {
+        "word": "letter",
+        "phonetics": "/ˈlet̬.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a written message you send, or a sign like A or B",
+        "ptDefinition": "carta; letra",
+        "examples": [
+          {
+            "enExample": "She wrote a long letter to her grandmother.",
+            "ptExample": "Ela escreveu uma longa carta para a avó."
+          },
+          {
+            "enExample": "The word “knife” begins with the letter K.",
+            "ptExample": "A palavra “knife” começa com a letra K."
+          }
+        ],
+        "seeAlso": ["email", "envelope"]
+      },
+      {
+        "word": "level",
+        "phonetics": "/ˈlev.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the height or amount of something at a particular time",
+        "ptDefinition": "nível",
+        "examples": [
+          {
+            "enExample": "The water level in the river is rising fast.",
+            "ptExample": "O nível da água no rio está subindo rápido."
+          }
+        ],
+        "synonyms": ["height", "standard"]
+      },
+      {
+        "word": "library",
+        "phonetics": "/ˈlaɪ.brer.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where you can borrow books",
+        "ptDefinition": "biblioteca",
+        "examples": [
+          {
+            "enExample": "I borrowed three novels from the library.",
+            "ptExample": "Peguei três romances emprestados na biblioteca."
+          }
+        ],
+        "seeAlso": ["book", "bookshop"],
+        "notes": [
+          {
+            "enNote": "A shop that sells books is a “bookshop”, not a “library”.",
+            "ptNote": "Uma loja que vende livros é “bookshop”, não “library”."
+          }
+        ]
+      },
+      {
+        "word": "licence",
+        "phonetics": "/ˈlaɪ.səns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document that allows you to do something",
+        "ptDefinition": "licença; carteira",
+        "examples": [
+          {
+            "enExample": "You need a licence to drive a taxi in this city.",
+            "ptExample": "Você precisa de uma licença para dirigir táxi nesta cidade."
+          }
+        ],
+        "synonyms": ["permit", "certificate"],
+        "notes": [
+          {
+            "enNote": "British English uses “licence” for the noun and “license” for the verb.",
+            "ptNote": "O inglês britânico usa “licence” para o substantivo e “license” para o verbo."
+          }
+        ]
+      },
+      {
+        "word": "license",
+        "phonetics": "/ˈlaɪ.səns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give official permission for something",
+        "ptDefinition": "licenciar; autorizar",
+        "examples": [
+          {
+            "enExample": "The city licenses all food trucks before they open.",
+            "ptExample": "A prefeitura licencia todos os food trucks antes de abrirem."
+          }
+        ],
+        "synonyms": ["permit", "authorize"],
+        "notes": [
+          {
+            "enNote": "In American English “license” is both the noun and the verb.",
+            "ptNote": "No inglês americano “license” é tanto o substantivo quanto o verbo."
+          }
+        ]
+      },
+      {
+        "word": "lid",
+        "phonetics": "/lɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cover that you put on a container",
+        "ptDefinition": "tampa",
+        "examples": [
+          {
+            "enExample": "Put the lid back on the pan so the water boils faster.",
+            "ptExample": "Coloque a tampa de volta na panela para a água ferver mais rápido."
+          }
+        ],
+        "seeAlso": ["cover", "pot"]
+      },
+      {
+        "word": "lie",
+        "phonetics": "/laɪ/",
+        "partOfSpeech": "irregular verb (past: lay / participle: lain)",
+        "enDefinition": "to be in a flat position on a surface",
+        "ptDefinition": "deitar-se; ficar deitado",
+        "examples": [
+          {
+            "enExample": "The dog lay in the sun all afternoon.",
+            "ptExample": "O cachorro ficou deitado no sol a tarde toda."
+          }
+        ],
+        "seeAlso": ["lie down", "lay"],
+        "notes": [
+          {
+            "enNote": "“Lie” (be flat) is irregular: lay, lain. “Lay” needs an object.",
+            "ptNote": "“Lie” (ficar deitado) é irregular: lay, lain. “Lay” precisa de objeto."
+          }
+        ]
+      },
+      {
+        "word": "lie",
+        "phonetics": "/laɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say something that you know is not true",
+        "ptDefinition": "mentir",
+        "examples": [
+          {
+            "enExample": "He lied about the missing money.",
+            "ptExample": "Ele mentiu sobre o dinheiro que faltou."
+          }
+        ],
+        "synonyms": ["fib", "deceive"],
+        "antonyms": ["tell the truth"],
+        "notes": [
+          {
+            "enNote": "This “lie” is regular: lied, lied.",
+            "ptNote": "Este “lie” é regular: lied, lied."
+          }
+        ]
+      },
+      {
+        "word": "lie around",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to be left in an untidy place, or to relax doing nothing",
+        "ptDefinition": "ficar jogado; ficar à toa",
+        "examples": [
+          {
+            "enExample": "There were dirty clothes lying around on the floor.",
+            "ptExample": "Havia roupas sujas jogadas no chão."
+          }
+        ]
+      },
+      {
+        "word": "lie down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to put your body in a flat position to rest",
+        "ptDefinition": "deitar-se",
+        "examples": [
+          {
+            "enExample": "I need to lie down for half an hour.",
+            "ptExample": "Preciso me deitar por meia hora."
+          }
+        ],
+        "seeAlso": ["rest", "sleep"]
+      },
+      {
+        "word": "life",
+        "phonetics": "/laɪf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time when someone is alive, or the way they live",
+        "ptDefinition": "vida",
+        "examples": [
+          {
+            "enExample": "She spent most of her life in the countryside.",
+            "ptExample": "Ela passou a maior parte da vida no campo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "The plural is “lives”, pronounced /laɪvz/.",
+            "ptNote": "O plural é “lives”, pronunciado /laɪvz/."
+          }
+        ]
+      },
+      {
+        "word": "lift",
+        "phonetics": "/lɪft/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something upwards",
+        "ptDefinition": "levantar; erguer",
+        "examples": [
+          {
+            "enExample": "Can you help me lift this box onto the shelf?",
+            "ptExample": "Você pode me ajudar a levantar esta caixa até a prateleira?"
+          }
+        ],
+        "synonyms": ["raise", "pick up"],
+        "antonyms": ["lower"],
+        "notes": [
+          {
+            "enNote": "In British English a “lift” is also an elevator.",
+            "ptNote": "No inglês britânico “lift” também é elevador."
+          }
+        ]
+      },
+      {
+        "word": "light",
+        "phonetics": "/laɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the brightness that lets you see things",
+        "ptDefinition": "luz",
+        "examples": [
+          {
+            "enExample": "The light in this room is too weak for reading.",
+            "ptExample": "A luz nesta sala é fraca demais para ler."
+          }
+        ],
+        "antonyms": ["darkness"],
+        "seeAlso": ["lamp", "bright"]
+      },
+      {
+        "word": "lightly",
+        "phonetics": "/ˈlaɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a gentle way, with little force",
+        "ptDefinition": "levemente; de leve",
+        "examples": [
+          {
+            "enExample": "She touched his shoulder lightly and smiled.",
+            "ptExample": "Ela tocou o ombro dele de leve e sorriu."
+          }
+        ],
+        "antonyms": ["heavily"]
+      },
+      {
+        "word": "like",
+        "phonetics": "/laɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to enjoy something or think someone is nice",
+        "ptDefinition": "gostar de",
+        "examples": [
+          {
+            "enExample": "I like walking by the river in the evening.",
+            "ptExample": "Eu gosto de caminhar à beira do rio à noite."
+          }
+        ],
+        "synonyms": ["enjoy", "love"],
+        "antonyms": ["dislike", "hate"],
+        "notes": [
+          {
+            "enNote": "As a preposition, “like” means similar to: “She looks like her mother.”",
+            "ptNote": "Como preposição, “like” significa parecido com: “She looks like her mother.”"
+          }
+        ]
+      },
+      {
+        "word": "likely",
+        "phonetics": "/ˈlaɪ.kli/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "probable; expected to happen",
+        "ptDefinition": "provável",
+        "examples": [
+          {
+            "enExample": "It’s likely to rain before the match ends.",
+            "ptExample": "É provável que chova antes de o jogo terminar."
+          }
+        ],
+        "synonyms": ["probable", "expected"],
+        "antonyms": ["unlikely"],
+        "notes": [
+          {
+            "enNote": "Say “likely to rain”, not “likely raining”.",
+            "ptNote": "Diga “likely to rain”, não “likely raining”."
+          }
+        ]
+      },
+      {
+        "word": "limit",
+        "phonetics": "/ˈlɪm.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the largest or smallest amount that is allowed",
+        "ptDefinition": "limite",
+        "examples": [
+          {
+            "enExample": "There is a speed limit of 60 kilometres here.",
+            "ptExample": "Aqui o limite de velocidade é de 60 quilômetros."
+          }
+        ],
+        "synonyms": ["maximum", "cap"],
+        "seeAlso": ["limited", "limit to"]
+      },
+      {
+        "word": "limited",
+        "phonetics": "/ˈlɪm.ɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "small in amount and not easy to get more of",
+        "ptDefinition": "limitado",
+        "examples": [
+          {
+            "enExample": "We have limited seats, so book early.",
+            "ptExample": "Temos vagas limitadas, então reserve cedo."
+          }
+        ],
+        "antonyms": ["unlimited"]
+      },
+      {
+        "word": "limit to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop something from being more than a certain amount",
+        "ptDefinition": "limitar a",
+        "examples": [
+          {
+            "enExample": "Please limit your talk to ten minutes.",
+            "ptExample": "Por favor, limite sua fala a dez minutos."
+          }
+        ],
+        "synonyms": ["restrict", "cap"]
+      },
+      {
+        "word": "line",
+        "phonetics": "/laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin mark, or a row of people or things",
+        "ptDefinition": "linha; fila",
+        "examples": [
+          {
+            "enExample": "There was a long line of people outside the bank.",
+            "ptExample": "Havia uma longa fila de pessoas na frente do banco."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "In British English a row of people is a “queue”.",
+            "ptNote": "No inglês britânico uma fila de pessoas é uma “queue”."
+          }
+        ]
+      },
+      {
+        "word": "link",
+        "phonetics": "/lɪŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a connection between two things or people",
+        "ptDefinition": "ligação; link",
+        "examples": [
+          {
+            "enExample": "There is a clear link between stress and poor sleep.",
+            "ptExample": "Há uma ligação clara entre estresse e sono ruim."
+          }
+        ],
+        "synonyms": ["connection", "tie"]
+      },
+      {
+        "word": "lip",
+        "phonetics": "/lɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two soft edges of your mouth",
+        "ptDefinition": "lábio",
+        "examples": [
+          {
+            "enExample": "Her lips were dry from the cold wind.",
+            "ptExample": "Os lábios dela estavam secos por causa do vento frio."
+          }
+        ],
+        "seeAlso": ["mouth", "tongue"]
+      },
+      {
+        "word": "liquid",
+        "phonetics": "/ˈlɪk.wɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance that flows, like water or milk",
+        "ptDefinition": "líquido",
+        "examples": [
+          {
+            "enExample": "Drink plenty of liquids when you have a fever.",
+            "ptExample": "Beba bastante líquido quando estiver com febre."
+          }
+        ],
+        "antonyms": ["solid", "gas"]
+      },
+      {
+        "word": "list",
+        "phonetics": "/lɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of names or things written one below another",
+        "ptDefinition": "lista",
+        "examples": [
+          {
+            "enExample": "I made a list of everything we need for the trip.",
+            "ptExample": "Fiz uma lista de tudo o que precisamos para a viagem."
+          }
+        ],
+        "seeAlso": ["note", "write"]
+      },
+      {
+        "word": "listen",
+        "phonetics": "/ˈlɪs.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pay attention to sounds or to someone speaking",
+        "ptDefinition": "escutar; ouvir",
+        "examples": [
+          {
+            "enExample": "Listen carefully to the instructions before you start.",
+            "ptExample": "Escute com atenção as instruções antes de começar."
+          }
+        ],
+        "synonyms": ["hear"],
+        "seeAlso": ["sound", "music"],
+        "notes": [
+          {
+            "enNote": "“Listen” needs “to” before an object: “listen to music”.",
+            "ptNote": "“Listen” precisa de “to” antes de um objeto: “listen to music”."
+          }
+        ]
+      },
+      {
+        "word": "literature",
+        "phonetics": "/ˈlɪt̬.ɚ.ə.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "books, poems and plays, especially serious ones",
+        "ptDefinition": "literatura",
+        "examples": [
+          {
+            "enExample": "She studies Brazilian literature at university.",
+            "ptExample": "Ela estuda literatura brasileira na universidade."
+          }
+        ],
+        "seeAlso": ["novel", "poetry"]
+      },
+      {
+        "word": "litre",
+        "phonetics": "/ˈliː.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit for measuring liquid, equal to 1,000 millilitres",
+        "ptDefinition": "litro",
+        "examples": [
+          {
+            "enExample": "He drinks two litres of water every day.",
+            "ptExample": "Ele bebe dois litros de água por dia."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "American English spells it “liter”.",
+            "ptNote": "O inglês americano escreve “liter”."
+          }
+        ]
+      },
+      {
+        "word": "little",
+        "phonetics": "/ˈlɪt̬.əl/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "a small amount of something",
+        "ptDefinition": "pouco; pequeno",
+        "examples": [
+          {
+            "enExample": "We have very little time before the bus leaves.",
+            "ptExample": "Temos muito pouco tempo antes de o ônibus sair."
+          }
+        ],
+        "synonyms": ["small", "tiny"],
+        "antonyms": ["much", "big"],
+        "notes": [
+          {
+            "enNote": "“A little” means some; “little” alone means almost none.",
+            "ptNote": "“A little” significa um pouco; “little” sozinho significa quase nada."
+          }
+        ]
+      },
+      {
+        "word": "live",
+        "phonetics": "/lɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have your home in a place",
+        "ptDefinition": "morar; viver",
+        "examples": [
+          {
+            "enExample": "They live in a small flat near the station.",
+            "ptExample": "Eles moram num apartamento pequeno perto da estação."
+          }
+        ],
+        "synonyms": ["reside", "stay"],
+        "notes": [
+          {
+            "enNote": "Use “live” for your home and “stay” for a short visit.",
+            "ptNote": "Use “live” para sua casa e “stay” para uma visita curta."
+          }
+        ]
+      },
+      {
+        "word": "live",
+        "phonetics": "/laɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening now and watched or heard as it happens",
+        "ptDefinition": "ao vivo",
+        "examples": [
+          {
+            "enExample": "The concert will be shown live on television.",
+            "ptExample": "O show será transmitido ao vivo na televisão."
+          }
+        ],
+        "antonyms": ["recorded"],
+        "notes": [
+          {
+            "enNote": "This adjective sounds like “laiv”; the verb sounds like “liv”.",
+            "ptNote": "Este adjetivo soa como “laiv”; o verbo soa como “liv”."
+          }
+        ]
+      },
+      {
+        "word": "lively",
+        "phonetics": "/ˈlaɪv.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of energy and activity",
+        "ptDefinition": "animado; vivo",
+        "examples": [
+          {
+            "enExample": "The market is lively on Saturday mornings.",
+            "ptExample": "O mercado fica animado nas manhãs de sábado."
+          }
+        ],
+        "synonyms": ["energetic", "busy"],
+        "antonyms": ["quiet", "dull"]
+      },
+      {
+        "word": "live on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have a particular amount of money to survive",
+        "ptDefinition": "viver de; sobreviver com",
+        "examples": [
+          {
+            "enExample": "It is hard to live on one salary in this city.",
+            "ptExample": "É difícil viver com um salário só nesta cidade."
+          }
+        ]
+      },
+      {
+        "word": "live through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to experience a difficult period and survive it",
+        "ptDefinition": "viver; passar por",
+        "examples": [
+          {
+            "enExample": "My grandparents lived through the war.",
+            "ptExample": "Meus avós viveram a guerra."
+          }
+        ],
+        "synonyms": ["survive", "experience"]
+      },
+      {
+        "word": "live together",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to share a home with someone, often a partner",
+        "ptDefinition": "morar juntos",
+        "examples": [
+          {
+            "enExample": "They lived together for two years before they married.",
+            "ptExample": "Eles moraram juntos por dois anos antes de se casar."
+          }
+        ]
+      },
+      {
+        "word": "living",
+        "phonetics": "/ˈlɪv.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money you need to buy food and a home",
+        "ptDefinition": "sustento; vida",
+        "examples": [
+          {
+            "enExample": "The cost of living has risen sharply this year.",
+            "ptExample": "O custo de vida subiu muito este ano."
+          }
+        ],
+        "synonyms": ["income", "livelihood"]
+      },
+      {
+        "word": "load",
+        "phonetics": "/loʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that something can carry, or a large quantity",
+        "ptDefinition": "carga",
+        "examples": [
+          {
+            "enExample": "The truck was carrying a heavy load of sand.",
+            "ptExample": "O caminhão carregava uma carga pesada de areia."
+          }
+        ],
+        "synonyms": ["cargo", "weight"]
+      },
+      {
+        "word": "loan",
+        "phonetics": "/loʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money that you borrow and must pay back",
+        "ptDefinition": "empréstimo",
+        "examples": [
+          {
+            "enExample": "They took out a loan to buy their first house.",
+            "ptExample": "Eles fizeram um empréstimo para comprar a primeira casa."
+          }
+        ],
+        "seeAlso": ["bank", "borrow"]
+      },
+      {
+        "word": "local",
+        "phonetics": "/ˈloʊ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with the area where you live",
+        "ptDefinition": "local",
+        "examples": [
+          {
+            "enExample": "We buy vegetables at the local market every Sunday.",
+            "ptExample": "Compramos legumes no mercado local todo domingo."
+          }
+        ],
+        "seeAlso": ["locally", "neighbourhood"]
+      },
+      {
+        "word": "locally",
+        "phonetics": "/ˈloʊ.kəl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the area nearby",
+        "ptDefinition": "localmente; na região",
+        "examples": [
+          {
+            "enExample": "The restaurant uses ingredients grown locally.",
+            "ptExample": "O restaurante usa ingredientes cultivados na região."
+          }
+        ]
+      },
+      {
+        "word": "locate",
+        "phonetics": "/ˈloʊ.keɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find the exact position of something",
+        "ptDefinition": "localizar",
+        "examples": [
+          {
+            "enExample": "Rescue teams are trying to locate the missing climbers.",
+            "ptExample": "As equipes de resgate estão tentando localizar os alpinistas desaparecidos."
+          }
+        ],
+        "synonyms": ["find", "discover"],
+        "seeAlso": ["location"]
+      },
+      {
+        "word": "located",
+        "phonetics": "/loʊˈkeɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in a particular place",
+        "ptDefinition": "localizado; situado",
+        "examples": [
+          {
+            "enExample": "The hotel is located five minutes from the beach.",
+            "ptExample": "O hotel fica a cinco minutos da praia."
+          }
+        ],
+        "synonyms": ["situated", "placed"]
+      },
+      {
+        "word": "location",
+        "phonetics": "/loʊˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where something is",
+        "ptDefinition": "localização; lugar",
+        "examples": [
+          {
+            "enExample": "The film was shot in a secret location in the mountains.",
+            "ptExample": "O filme foi gravado num local secreto nas montanhas."
+          }
+        ],
+        "synonyms": ["place", "site", "position"]
+      },
+      {
+        "word": "lock",
+        "phonetics": "/lɑːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to close something with a key or code",
+        "ptDefinition": "trancar",
+        "examples": [
+          {
+            "enExample": "Don’t forget to lock the door when you leave.",
+            "ptExample": "Não se esqueça de trancar a porta quando sair."
+          }
+        ],
+        "antonyms": ["unlock"],
+        "seeAlso": ["key", "lock up"]
+      },
+      {
+        "word": "lock up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to lock all the doors of a building",
+        "ptDefinition": "trancar tudo; fechar com chave",
+        "examples": [
+          {
+            "enExample": "The last person to leave must lock up the shop.",
+            "ptExample": "A última pessoa a sair deve trancar a loja."
+          }
+        ]
+      },
+      {
+        "word": "logic",
+        "phonetics": "/ˈlɑː.dʒɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sensible way of thinking based on clear reasons",
+        "ptDefinition": "lógica",
+        "examples": [
+          {
+            "enExample": "There is no logic in his argument.",
+            "ptExample": "Não há lógica no argumento dele."
+          }
+        ],
+        "seeAlso": ["logical", "reason"]
+      },
+      {
+        "word": "logical",
+        "phonetics": "/ˈlɑː.dʒɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sensible and based on clear thinking",
+        "ptDefinition": "lógico",
+        "examples": [
+          {
+            "enExample": "It’s logical to book tickets before the holiday.",
+            "ptExample": "É lógico reservar as passagens antes do feriado."
+          }
+        ],
+        "synonyms": ["reasonable", "sensible"],
+        "antonyms": ["illogical"]
+      },
+      {
+        "word": "lonely",
+        "phonetics": "/ˈloʊn.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sad because you are alone",
+        "ptDefinition": "solitário; sozinho",
+        "examples": [
+          {
+            "enExample": "She felt lonely during her first month abroad.",
+            "ptExample": "Ela se sentiu solitária no primeiro mês no exterior."
+          }
+        ],
+        "synonyms": ["isolated", "alone"],
+        "notes": [
+          {
+            "enNote": "“Lonely” is a feeling; “alone” just means without other people.",
+            "ptNote": "“Lonely” é um sentimento; “alone” significa apenas sem outras pessoas."
+          }
+        ]
+      },
+      {
+        "word": "long",
+        "phonetics": "/lɑːŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "measuring a lot from one end to the other",
+        "ptDefinition": "longo; comprido",
+        "examples": [
+          {
+            "enExample": "She has long dark hair and green eyes.",
+            "ptExample": "Ela tem cabelo longo e escuro e olhos verdes."
+          },
+          {
+            "enExample": "It was a long meeting, but we finally agreed.",
+            "ptExample": "Foi uma reunião longa, mas finalmente concordamos."
+          }
+        ],
+        "synonyms": ["lengthy", "extended"],
+        "antonyms": ["short"],
+        "seeAlso": ["length"]
+      },
+      {
+        "word": "look after",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to take care of someone or something",
+        "ptDefinition": "cuidar de",
+        "examples": [
+          {
+            "enExample": "Could you look after my cat while I’m away?",
+            "ptExample": "Você pode cuidar do meu gato enquanto eu estiver fora?"
+          }
+        ],
+        "synonyms": ["care for", "watch"]
+      },
+      {
+        "word": "look at",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to turn your eyes towards something",
+        "ptDefinition": "olhar para",
+        "examples": [
+          {
+            "enExample": "Look at the map before we choose a route.",
+            "ptExample": "Olhe o mapa antes de escolhermos um caminho."
+          }
+        ],
+        "synonyms": ["watch", "observe"]
+      },
+      {
+        "word": "look down on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to think you are better than other people",
+        "ptDefinition": "desprezar; menosprezar",
+        "examples": [
+          {
+            "enExample": "He looks down on people who didn’t go to university.",
+            "ptExample": "Ele menospreza quem não fez faculdade."
+          }
+        ],
+        "antonyms": ["look up to"]
+      },
+      {
+        "word": "look into",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to try to find out the facts about something",
+        "ptDefinition": "investigar; examinar",
+        "examples": [
+          {
+            "enExample": "The police are looking into the accident.",
+            "ptExample": "A polícia está investigando o acidente."
+          }
+        ],
+        "synonyms": ["investigate", "examine"]
+      },
+      {
+        "word": "look on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to watch something without taking part",
+        "ptDefinition": "observar; assistir",
+        "examples": [
+          {
+            "enExample": "The neighbours looked on as the fire spread.",
+            "ptExample": "Os vizinhos observaram enquanto o fogo se espalhava."
+          }
+        ],
+        "synonyms": ["watch", "observe"]
+      },
+      {
+        "word": "look on with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to watch something while feeling a particular emotion",
+        "ptDefinition": "assistir com; observar com",
+        "examples": [
+          {
+            "enExample": "Her parents looked on with pride as she received the prize.",
+            "ptExample": "Os pais dela assistiram com orgulho enquanto ela recebia o prêmio."
+          }
+        ]
+      },
+      {
+        "word": "look out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "used to warn someone that there is danger",
+        "ptDefinition": "cuidado!; atenção!",
+        "examples": [
+          {
+            "enExample": "Look out! There’s a car coming round the corner.",
+            "ptExample": "Cuidado! Tem um carro vindo na curva."
+          }
+        ],
+        "synonyms": ["watch out", "be careful"]
+      },
+      {
+        "word": "look out for",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to pay attention so you notice someone or something",
+        "ptDefinition": "ficar de olho em",
+        "examples": [
+          {
+            "enExample": "Look out for the sign for the motorway.",
+            "ptExample": "Fique de olho na placa da rodovia."
+          }
+        ],
+        "synonyms": ["watch for", "watch out for"]
+      },
+      {
+        "word": "look round",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to walk around a place to see what is there",
+        "ptDefinition": "dar uma olhada; visitar",
+        "examples": [
+          {
+            "enExample": "We looked round the old town for an hour.",
+            "ptExample": "Demos uma olhada na cidade velha por uma hora."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "American English usually says “look around”.",
+            "ptNote": "O inglês americano costuma dizer “look around”."
+          }
+        ]
+      },
+      {
+        "word": "look through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to read something quickly, or search inside many things",
+        "ptDefinition": "folhear; procurar em",
+        "examples": [
+          {
+            "enExample": "She looked through her notes before the exam.",
+            "ptExample": "Ela folheou as anotações antes da prova."
+          }
+        ],
+        "synonyms": ["skim", "search"]
+      },
+      {
+        "word": "look up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to find information in a book or online",
+        "ptDefinition": "procurar; consultar",
+        "examples": [
+          {
+            "enExample": "I looked up the word in an online dictionary.",
+            "ptExample": "Procurei a palavra num dicionário online."
+          }
+        ],
+        "synonyms": ["check", "search"]
+      },
+      {
+        "word": "look up to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to admire and respect someone",
+        "ptDefinition": "admirar; respeitar",
+        "examples": [
+          {
+            "enExample": "Many young players look up to the captain.",
+            "ptExample": "Muitos jogadores jovens admiram o capitão."
+          }
+        ],
+        "synonyms": ["admire", "respect"],
+        "antonyms": ["look down on"]
+      },
+      {
+        "word": "loose",
+        "phonetics": "/luːs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not firmly fixed, or not tight",
+        "ptDefinition": "solto; frouxo",
+        "examples": [
+          {
+            "enExample": "One of the screws is loose, so the shelf moves.",
+            "ptExample": "Um dos parafusos está solto, então a prateleira balança."
+          }
+        ],
+        "antonyms": ["tight", "fixed"],
+        "notes": [
+          {
+            "enNote": "“Loose” sounds like “moose”; “lose” sounds like “news”.",
+            "ptNote": "“Loose” rima com “moose”; “lose” rima com “news”."
+          }
+        ]
+      },
+      {
+        "word": "loosely",
+        "phonetics": "/ˈluːs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is not tight or not exact",
+        "ptDefinition": "frouxamente; vagamente",
+        "examples": [
+          {
+            "enExample": "The scarf was loosely tied around her neck.",
+            "ptExample": "O cachecol estava amarrado frouxamente no pescoço dela."
+          }
+        ],
+        "antonyms": ["tightly"]
+      },
+      {
+        "word": "lord",
+        "phonetics": "/lɔːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a man with a high rank in the British nobility",
+        "ptDefinition": "lorde",
+        "examples": [
+          {
+            "enExample": "The old castle belonged to a wealthy lord.",
+            "ptExample": "O castelo antigo pertencia a um lorde rico."
+          }
+        ]
+      },
+      {
+        "word": "lorry",
+        "phonetics": "/ˈlɔːr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large vehicle that carries goods by road",
+        "ptDefinition": "caminhão",
+        "examples": [
+          {
+            "enExample": "A lorry blocked the narrow road for an hour.",
+            "ptExample": "Um caminhão bloqueou a estrada estreita por uma hora."
+          }
+        ],
+        "synonyms": ["truck"],
+        "notes": [
+          {
+            "enNote": "American English says “truck”.",
+            "ptNote": "O inglês americano diz “truck”."
+          }
+        ]
+      },
+      {
+        "word": "lose",
+        "phonetics": "/luːz/",
+        "partOfSpeech": "irregular verb (past: lost / participle: lost)",
+        "enDefinition": "to stop having something because you cannot find it",
+        "ptDefinition": "perder",
+        "examples": [
+          {
+            "enExample": "I lost my wallet on the bus yesterday.",
+            "ptExample": "Perdi minha carteira no ônibus ontem."
+          }
+        ],
+        "synonyms": ["misplace"],
+        "antonyms": ["find", "win"],
+        "notes": [
+          {
+            "enNote": "Don’t confuse “lose” (one “o”) with “loose” (not tight).",
+            "ptNote": "Não confunda “lose” (um “o”) com “loose” (solto)."
+          }
+        ]
+      },
+      {
+        "word": "loss",
+        "phonetics": "/lɔːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of no longer having something, or a defeat",
+        "ptDefinition": "perda; derrota",
+        "examples": [
+          {
+            "enExample": "The loss of his job hit the family hard.",
+            "ptExample": "A perda do emprego dele afetou muito a família."
+          }
+        ],
+        "antonyms": ["gain", "win"],
+        "seeAlso": ["lose"]
+      },
+      {
+        "word": "lost",
+        "phonetics": "/lɔːst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not knowing where you are",
+        "ptDefinition": "perdido",
+        "examples": [
+          {
+            "enExample": "We took the wrong path and got completely lost.",
+            "ptExample": "Pegamos o caminho errado e nos perdemos completamente."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Lost” is also the past of “lose”: “I lost my keys.”",
+            "ptNote": "“Lost” também é o passado de “lose”: “I lost my keys.”"
+          }
+        ]
+      },
+      {
+        "word": "lot",
+        "phonetics": "/lɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large amount or number",
+        "ptDefinition": "muito; monte",
+        "examples": [
+          {
+            "enExample": "There were a lot of people waiting outside.",
+            "ptExample": "Havia muita gente esperando do lado de fora."
+          }
+        ],
+        "synonyms": ["much", "many"],
+        "notes": [
+          {
+            "enNote": "Use “a lot of” with plural and uncountable nouns; “lots of” is more informal.",
+            "ptNote": "Use “a lot of” com plurais e incontáveis; “lots of” é mais informal."
+          }
+        ]
+      },
+      {
+        "word": "loud",
+        "phonetics": "/laʊd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making a lot of noise",
+        "ptDefinition": "alto; barulhento",
+        "examples": [
+          {
+            "enExample": "The music was so loud that we couldn’t talk.",
+            "ptExample": "A música estava tão alta que não conseguíamos conversar."
+          }
+        ],
+        "synonyms": ["noisy"],
+        "antonyms": ["quiet", "soft"]
+      },
+      {
+        "word": "loudly",
+        "phonetics": "/ˈlaʊd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that makes a lot of noise",
+        "ptDefinition": "em voz alta; alto",
+        "examples": [
+          {
+            "enExample": "He laughed loudly at his own joke.",
+            "ptExample": "Ele riu alto da própria piada."
+          }
+        ],
+        "antonyms": ["quietly"]
+      },
+      {
+        "word": "love",
+        "phonetics": "/lʌv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to like someone or something very much",
+        "ptDefinition": "amar; adorar",
+        "examples": [
+          {
+            "enExample": "She loves spending weekends at the beach.",
+            "ptExample": "Ela adora passar os fins de semana na praia."
+          }
+        ],
+        "synonyms": ["adore", "like"],
+        "antonyms": ["hate"]
+      },
+      {
+        "word": "lovely",
+        "phonetics": "/ˈlʌv.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very nice or beautiful",
+        "ptDefinition": "lindo; agradável",
+        "examples": [
+          {
+            "enExample": "What a lovely garden you have!",
+            "ptExample": "Que jardim lindo você tem!"
+          }
+        ],
+        "synonyms": ["beautiful", "wonderful"],
+        "antonyms": ["ugly", "horrible"]
+      },
+      {
+        "word": "lover",
+        "phonetics": "/ˈlʌv.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who loves a person, or enjoys something a lot",
+        "ptDefinition": "amante; apreciador",
+        "examples": [
+          {
+            "enExample": "He is a great lover of jazz music.",
+            "ptExample": "Ele é um grande apreciador de jazz."
+          }
+        ]
+      },
+      {
+        "word": "low",
+        "phonetics": "/loʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not high, or small in amount",
+        "ptDefinition": "baixo",
+        "examples": [
+          {
+            "enExample": "The fence is low enough for the dog to jump over.",
+            "ptExample": "A cerca é baixa o suficiente para o cachorro pular."
+          }
+        ],
+        "antonyms": ["high", "tall"]
+      },
+      {
+        "word": "loyal",
+        "phonetics": "/ˈlɔɪ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "always supporting a person, team or idea",
+        "ptDefinition": "leal; fiel",
+        "examples": [
+          {
+            "enExample": "She has been a loyal friend for twenty years.",
+            "ptExample": "Ela é uma amiga leal há vinte anos."
+          }
+        ],
+        "synonyms": ["faithful", "devoted"],
+        "antonyms": ["disloyal"]
+      },
+      {
+        "word": "luck",
+        "phonetics": "/lʌk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "good or bad things that happen by chance",
+        "ptDefinition": "sorte; azar",
+        "examples": [
+          {
+            "enExample": "We had good luck with the weather all week.",
+            "ptExample": "Tivemos sorte com o tempo a semana toda."
+          }
+        ],
+        "synonyms": ["chance", "fortune"],
+        "notes": [
+          {
+            "enNote": "“Luck” is uncountable: say “a bit of luck” or “some luck”.",
+            "ptNote": "“Luck” é incontável: diga “a bit of luck” ou “some luck”."
+          }
+        ]
+      },
+      {
+        "word": "lucky",
+        "phonetics": "/ˈlʌk.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having good things happen by chance",
+        "ptDefinition": "sortudo; com sorte",
+        "examples": [
+          {
+            "enExample": "You’re lucky you caught the last train.",
+            "ptExample": "Você teve sorte de pegar o último trem."
+          }
+        ],
+        "synonyms": ["fortunate"],
+        "antonyms": ["unlucky"]
+      },
+      {
+        "word": "luggage",
+        "phonetics": "/ˈlʌɡ.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bags and cases you take when you travel",
+        "ptDefinition": "bagagem",
+        "examples": [
+          {
+            "enExample": "Our luggage arrived two days after we did.",
+            "ptExample": "Nossa bagagem chegou dois dias depois de nós."
+          }
+        ],
+        "synonyms": ["baggage"],
+        "notes": [
+          {
+            "enNote": "“Luggage” is uncountable: say “a piece of luggage”, not “a luggage”.",
+            "ptNote": "“Luggage” é incontável: diga “a piece of luggage”, não “a luggage”."
+          }
+        ]
+      },
+      {
+        "word": "lump",
+        "phonetics": "/lʌmp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small solid piece of something",
+        "ptDefinition": "pedaço; caroço",
+        "examples": [
+          {
+            "enExample": "He put two lumps of sugar in his coffee.",
+            "ptExample": "Ele colocou dois pedaços de açúcar no café."
+          }
+        ],
+        "synonyms": ["piece", "chunk"]
+      },
+      {
+        "word": "lunch",
+        "phonetics": "/lʌntʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meal that you eat in the middle of the day",
+        "ptDefinition": "almoço",
+        "examples": [
+          {
+            "enExample": "We had lunch at a small restaurant near the office.",
+            "ptExample": "Almoçamos num restaurante pequeno perto do escritório."
+          }
+        ],
+        "seeAlso": ["breakfast", "dinner"],
+        "notes": [
+          {
+            "enNote": "Say “have lunch”, not “have a lunch”.",
+            "ptNote": "Diga “have lunch”, não “have a lunch”."
+          }
+        ]
+      },
+      {
+        "word": "lung",
+        "phonetics": "/lʌŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two organs in your chest used for breathing",
+        "ptDefinition": "pulmão",
+        "examples": [
+          {
+            "enExample": "Smoking damages your lungs over time.",
+            "ptExample": "Fumar prejudica os pulmões com o tempo."
+          }
+        ],
+        "seeAlso": ["breathe", "heart"]
       }
     ]
   }

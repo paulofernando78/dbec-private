@@ -3,7 +3,13 @@ import path from "node:path";
 
 const root = process.cwd();
 const source = fs.readFileSync(path.join(root, "app/data/language/expressions/business-1/lessons.ts"), "utf8");
-const normalize = (value) => value.trim().replace(/^[“”'\"]+|[.!?,:;“”'\"]+$/g, "").replace(/\s+/g, " ").toLowerCase();
+const normalize = (value) => value
+  .replace(/[’‘]/g, "'")
+  .replace(/[“”]/g, '"')
+  .replace(/^["']+|[.!?,:;"']+$/g, "")
+  .replace(/\s+/g, " ")
+  .trim()
+  .toLowerCase();
 const titles = [
   "Talking About a New Project", "Talking About Financial Issues", "Discussing a New Ad Campaign", "Talking About Manufacturing", "Talking About Company Strategy",
   "Discussing Good Results", "Discussing Bad Results", "Discussing a Difficult Decision", "Dealing With a Dissatisfied Customer", "Discussing a Difficult Request",
@@ -61,15 +67,26 @@ const tokens = (value) => new Set(value
   .replace(/\b(a|an|the|my|our|your|his|her|this|that|it|to|of|me|we|i|he|she|they|you|is|are|was|were|has|have|had|been|being)\b/g, " ")
   .replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean).map((word) => word.replace(/(ing|ed|s)$/, "")));
 const closest = (term) => {
-  const left = tokens(term); let winner; let score = 0;
+  const left = tokens(term);
+  if (!left.size) return undefined;
+  let winner; let score = 0;
   for (const entry of existing) {
     const right = tokens(normalize(entry.word));
+    if (!right.size) continue;
     const intersection = [...left].filter((word) => right.has(word)).length;
+    if (!intersection) continue;
     const union = new Set([...left, ...right]).size;
-    const nextScore = union ? intersection / union : 0;
+    const nextScore = intersection / union;
+    // Only borrow meanings and examples from a genuine inflection or variant:
+    // one token set must contain the other, and a single shared word is not
+    // enough unless both phrases have the same number of words.
+    const subset = [...right].every((word) => left.has(word))
+      || [...left].every((word) => right.has(word));
+    if (!subset) continue;
+    if (intersection < 2 && left.size !== right.size) continue;
     if (nextScore > score) { score = nextScore; winner = entry; }
   }
-  return score >= 0.4 ? winner : undefined;
+  return score >= 0.5 ? winner : undefined;
 };
 
 const meanings = {
@@ -133,7 +150,7 @@ const meanings = {
   "brainstorming": "generating many possible ideas", "twisted my arm": "persuaded me despite my initial reluctance", "24/7": "all day and every day",
   "leapfrog our competitors": "move ahead of our competitors quickly", "signed on 800 new customers": "enrolled 800 new customers",
   "panned out": "developed successfully", "sharing the credit": "recognizing another person's contribution", "run for their money": "strong competition",
-  "eating our lunch": "taking our customers or business", "great new products to market": "successful new products available for sale",
+  "eating our lunch": "taking our customers or business", "great new products to market": "to launch or introduce successful new products for sale",
   "running in place": "working without making progress", "went all out": "made the greatest possible effort", "messed around": "wasted time instead of working seriously",
   "out of their minds": "behaving or thinking irrationally", "put our minds to it": "focus our effort and determination on it",
   "we've been down before, but we always come back fighting": "we have faced setbacks before and recovered strongly",
@@ -152,7 +169,7 @@ const meanings = {
   "take it easy": "rest and avoid too much effort", "under your belt": "already achieved or experienced", "know the franchise business inside and out": "know every detail of the franchise business",
   "comparing apples to oranges": "comparing things that are too different", "missing the point": "failing to understand the main idea", "break my budget": "cost more than I can afford",
   "did a 180": "changed completely in the opposite direction", "got a knack for": "has a natural talent for", "pride myself on": "take satisfaction in my ability to",
-  "make heads or tails of": "understand", "earned your keep": "proved that your work is worth what you receive", "take you into my confidence": "share private information with you",
+  "make heads or tails of": "to be able to understand something (usually used in the negative)", "earned your keep": "proved that your work is worth what you receive", "take you into my confidence": "share private information with you",
   "made the grade": "met the required standard", "given his walking papers": "officially dismissed from his job", "leaving us": "departing from the company",
   "your work has slipped": "the quality of your work has declined", "at the top of my game": "performing at my highest level", "didn't lift a finger": "made no effort to help",
   "bought out": "purchased and taken over by another company", "wore many hats": "performed many different roles", "micro-managed": "controlled in excessive detail",
@@ -160,7 +177,39 @@ const meanings = {
   "snapped up": "bought or obtained quickly", "got that out of my system": "satisfied an urge and no longer want to do it", "losing his shirt": "losing a great deal of money",
   "i hear what you're saying": "I understand your point", "out of our range": "beyond what we can afford or accept", "first thing in the morning": "at the very beginning of the morning",
   "stand my ground": "refuse to change my position", "it's a deal": "I accept the agreement",
+  "put your mind to it": "to focus your effort and determination on something",
+  "stand your ground": "to refuse to change your position or opinion even when others oppose you",
+  "give it our best shot": "to make the greatest effort we can",
+  "not jump the gun": "to not do something too soon, especially without thinking carefully",
+  "throw that in at no extra charge": "to include something in a deal without asking for more money",
 };
+
+const translations = {
+  "put our minds to it": "concentrar nosso esforço e determinação nisso",
+  "put your mind to it": "concentrar seu esforço e determinação em algo",
+  "stand your ground": "recusar-se a mudar de posição ou opinião mesmo diante de oposição",
+  "give it our best shot": "dar o melhor de si; fazer o máximo possível",
+  "not jump the gun": "não agir precipitadamente; não se apressar",
+  "make heads or tails of": "conseguir entender algo (geralmente usado na negativa)",
+  "throw that in at no extra charge": "incluir algo no negócio sem cobrar a mais",
+  "it's a deal": "aceito o acordo; está fechado",
+  "don't see eye-to-eye": "não concordar; ter opiniões diferentes",
+  "let's run with it": "vamos aceitar a ideia e seguir com ela",
+  "running in place": "trabalhar sem fazer progresso",
+  "killing me": "me causando dor ou sofrimento intenso",
+  "run some ideas by": "apresentar algumas ideias a alguém para receber feedback",
+  "weigh in on the issue at hand": "dar uma opinião sobre o assunto em questão",
+  "great new products to market": "lançar ou introduzir novos produtos de sucesso para venda",
+};
+
+// Lesson phrases already covered by a headword in the letter files. Their
+// parenthetical or sentence form does not normalize to the dictionary entry,
+// so they would otherwise be generated a second time.
+const skipTerms = new Set([
+  "cutting it a little close",
+  "just for the record",
+  "throw cold water on",
+]);
 
 const termLessons = new Map();
 for (const lesson of lessons) for (const term of lesson.terms) {
@@ -169,21 +218,24 @@ for (const lesson of lessons) for (const term of lesson.terms) {
 const generated = [];
 const missingDefinitions = [];
 for (const [term, lessonNumbers] of termLessons) {
-  if (existingByWord.has(term)) continue;
+  if (existingByWord.has(term) || skipTerms.has(term)) continue;
+  const previous = previousByWord.get(term);
   const base = closest(term);
-  const enDefinition = meanings[term] ?? base?.enDefinition;
+  const enDefinition = meanings[term] ?? previous?.enDefinition ?? base?.enDefinition;
   if (!enDefinition) {
     missingDefinitions.push(term);
     continue;
   }
+  const ptDefinition = translations[term] ?? previous?.ptDefinition ?? base?.ptDefinition;
+  const examples = previous?.examples ?? base?.examples;
   generated.push({
     word: term,
-    partOfSpeech: base?.partOfSpeech ?? termKinds.get(term) ?? "idiom",
+    ...(previous?.phonetics ? { phonetics: previous.phonetics } : {}),
+    partOfSpeech: previous?.partOfSpeech ?? base?.partOfSpeech ?? termKinds.get(term) ?? "idiom",
     enDefinition,
-    ...((previousByWord.get(term)?.ptDefinition ?? base?.ptDefinition)
-      ? { ptDefinition: previousByWord.get(term)?.ptDefinition ?? base?.ptDefinition }
-      : {}),
-    ...(base?.examples ? { examples: base.examples } : {}),
+    ...(ptDefinition ? { ptDefinition } : {}),
+    ...(examples ? { examples } : {}),
+    ...(previous?.imgs ? { imgs: previous.imgs } : {}),
     notes: [{ enNote: `Used in Business 1, ${lessonNumbers.map((number) => `Lesson ${number}`).join(", ")}.` }],
   });
 }

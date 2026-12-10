@@ -16,7 +16,7 @@ export function useScrambleLexicon(enabled = true) {
       })
       .catch(() => {
         if (active) {
-          setError("The word list could not be loaded. Try again.");
+          setError("The course dictionary could not be loaded. Try again.");
         }
       });
 

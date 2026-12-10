@@ -1285,11 +1285,7 @@
           "overlook",
           "neglect"
         ],
-        "notes": [
-          {
-            "note": "This phrase is often used in contexts where something is in progress and requires minor fixes or refinements before completion."
-          }
-        ]
+        "notes": []
       },
       {
         "word": "weird",
@@ -1413,7 +1409,13 @@
         "word": "weed out",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To remove people or things that do not meet a requirement.",
-        "ptDefinition": "Eliminar ou filtrar quem ou o que não atende aos requisitos."
+        "ptDefinition": "Eliminar ou filtrar quem ou o que não atende aos requisitos.",
+        "examples": [
+          {
+            "enExample": "The interviews help weed out unsuitable candidates.",
+            "ptExample": "As entrevistas ajudam a eliminar candidatos inadequados."
+          }
+        ]
       }
     ]
   },
@@ -1424,7 +1426,13 @@
         "partOfSpeech": "proper noun",
         "enDefinition": "The business school of the University of Pennsylvania.",
         "ptDefinition": "Escola de negócios da Universidade da Pensilvânia.",
-        "phonetics": "/ˈhwɔːr.tən/"
+        "phonetics": "/ˈhwɔːr.tən/",
+        "examples": [
+          {
+            "enExample": "He studied finance at Wharton.",
+            "ptExample": "Ele estudou finanças na Wharton."
+          }
+        ]
       }
     ]
   },
@@ -1434,7 +1442,13 @@
         "word": "walk all over someone",
         "partOfSpeech": "idiom",
         "enDefinition": "To treat someone badly because they do not resist or assert themselves.",
-        "ptDefinition": "Tratar alguém mal por essa pessoa não resistir ou se impor."
+        "ptDefinition": "Tratar alguém mal por essa pessoa não resistir ou se impor.",
+        "examples": [
+          {
+            "enExample": "Don’t let the client walk all over you.",
+            "ptExample": "Não deixe o cliente tirar vantagem de você."
+          }
+        ]
       }
     ]
   },
@@ -1444,7 +1458,13 @@
         "word": "wiggle room",
         "partOfSpeech": "noun",
         "enDefinition": "A small amount of freedom to change an arrangement or decision.",
-        "ptDefinition": "Pequena margem para alterar um acordo ou decisão."
+        "ptDefinition": "Pequena margem para alterar um acordo ou decisão.",
+        "examples": [
+          {
+            "enExample": "There’s some wiggle room on the deadline.",
+            "ptExample": "Há certa margem para negociar o prazo."
+          }
+        ]
       }
     ]
   },
@@ -1454,7 +1474,13 @@
         "word": "wave of the future",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A development expected to become common or important in the future.",
-        "ptDefinition": "Uma tendência que deverá se tornar comum ou importante no futuro."
+        "ptDefinition": "Uma tendência que deverá se tornar comum ou importante no futuro.",
+        "examples": [
+          {
+            "enExample": "Electric cars are the wave of the future.",
+            "ptExample": "Os carros elétricos são a tendência do futuro."
+          }
+        ]
       }
     ]
   },
@@ -1464,49 +1490,97 @@
         "word": "way to go!",
         "enDefinition": "Good work!",
         "partOfSpeech": "phrase",
-        "ptDefinition": "muito bem!; é isso aí!"
+        "ptDefinition": "muito bem!; é isso aí!",
+        "examples": [
+          {
+            "enExample": "You finished first? Way to go!",
+            "ptExample": "Você terminou em primeiro? Muito bem!"
+          }
+        ]
       },
       {
         "word": "well off",
         "enDefinition": "Wealthy; financially secure.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "rico; financeiramente seguro"
+        "ptDefinition": "rico; financeiramente seguro",
+        "examples": [
+          {
+            "enExample": "Her family is quite well off.",
+            "ptExample": "A família dela é bastante rica."
+          }
+        ]
       },
       {
         "word": "work like a dog",
         "enDefinition": "To work very hard.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "trabalhar como um burro de carga"
+        "ptDefinition": "trabalhar como um burro de carga",
+        "examples": [
+          {
+            "enExample": "He worked like a dog to open his own restaurant.",
+            "ptExample": "Ele trabalhou como um burro de carga para abrir o próprio restaurante."
+          }
+        ]
       },
       {
         "word": "work out",
         "enDefinition": "To find a solution; to resolve.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "resolver; encontrar uma solução"
+        "ptDefinition": "resolver; encontrar uma solução",
+        "examples": [
+          {
+            "enExample": "I hope we can work out a solution.",
+            "ptExample": "Espero que possamos encontrar uma solução."
+          }
+        ]
       },
       {
         "word": "worth one's while",
         "enDefinition": "Worthy of one’s effort or time.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "que vale o esforço ou o tempo"
+        "ptDefinition": "que vale o esforço ou o tempo",
+        "examples": [
+          {
+            "enExample": "It’s worth your while to read the contract carefully.",
+            "ptExample": "Vale a pena ler o contrato com atenção."
+          }
+        ]
       },
       {
         "word": "wine and dine",
         "enDefinition": "To take someone out for an evening or an expensive meal.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "levar alguém para jantar e beber; mimar alguém"
+        "ptDefinition": "levar alguém para jantar e beber; mimar alguém",
+        "examples": [
+          {
+            "enExample": "They wined and dined the client for a week.",
+            "ptExample": "Eles levaram o cliente para jantar e beber por uma semana."
+          }
+        ]
       },
       {
         "word": "wrap up",
         "enDefinition": "To finish.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "encerrar; terminar"
+        "ptDefinition": "encerrar; terminar",
+        "examples": [
+          {
+            "enExample": "Let’s wrap up the meeting in five minutes.",
+            "ptExample": "Vamos encerrar a reunião em cinco minutos."
+          }
+        ]
       },
       {
         "word": "winning streak",
         "enDefinition": "A series of wins.",
         "partOfSpeech": "noun",
-        "ptDefinition": "sequência de vitórias"
+        "ptDefinition": "sequência de vitórias",
+        "examples": [
+          {
+            "enExample": "The team is on a five-game winning streak.",
+            "ptExample": "A equipe está em uma sequência de cinco vitórias."
+          }
+        ]
       }
     ]
   },
@@ -1535,6 +1609,2168 @@
             "ptNote": "O primeiro d de Wednesday é mudo, por isso a pronúncia soa como Wenz-day."
           }
         ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "wage",
+        "phonetics": "/weɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid to someone for the work they do, usually every week",
+        "ptDefinition": "salário; pagamento semanal",
+        "examples": [
+          {
+            "enExample": "He earns a good wage working at the factory.",
+            "ptExample": "Ele ganha um bom salário trabalhando na fábrica."
+          }
+        ],
+        "synonyms": ["pay", "income", "earnings"],
+        "seeAlso": ["salary", "job", "income"],
+        "notes": [
+          {
+            "enNote": "A “wage” is usually paid by the hour or week; a “salary” is paid monthly.",
+            "ptNote": "“Wage” normalmente é pago por hora ou por semana; “salary” é mensal."
+          }
+        ]
+      },
+      {
+        "word": "waist",
+        "phonetics": "/weɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the narrow part of your body between your chest and your hips",
+        "ptDefinition": "cintura",
+        "examples": [
+          {
+            "enExample": "The skirt is too tight around my waist.",
+            "ptExample": "A saia está apertada demais na minha cintura."
+          }
+        ],
+        "seeAlso": ["hip", "belt"],
+        "notes": [
+          {
+            "enNote": "“Waist” sounds like “waste”, but it means a part of the body.",
+            "ptNote": "“Waist” soa como “waste”, mas significa uma parte do corpo."
+          }
+        ]
+      },
+      {
+        "word": "wait",
+        "phonetics": "/weɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stay somewhere until someone comes or something happens",
+        "ptDefinition": "esperar; aguardar",
+        "examples": [
+          {
+            "enExample": "We waited twenty minutes for the bus in the rain.",
+            "ptExample": "Esperamos vinte minutos pelo ônibus na chuva."
+          }
+        ],
+        "synonyms": ["hold on", "remain"],
+        "notes": [
+          {
+            "enNote": "Use “wait for” before a person: “I’m waiting for Ana”, not “waiting Ana”.",
+            "ptNote": "Use “wait for” antes da pessoa: “I’m waiting for Ana”, não “waiting Ana”."
+          }
+        ]
+      },
+      {
+        "word": "waiter",
+        "phonetics": "/ˈweɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a man whose job is to serve food and drinks in a restaurant",
+        "ptDefinition": "garçom",
+        "examples": [
+          {
+            "enExample": "The waiter brought us the menu and some water.",
+            "ptExample": "O garçom trouxe o cardápio e um pouco de água."
+          }
+        ],
+        "synonyms": ["server"],
+        "seeAlso": ["restaurant", "menu", "tip"]
+      },
+      {
+        "word": "wake",
+        "phonetics": "/weɪk/",
+        "partOfSpeech": "irregular verb (past: woke / participle: woken)",
+        "enDefinition": "to stop sleeping, or to make someone stop sleeping",
+        "ptDefinition": "acordar; despertar",
+        "examples": [
+          {
+            "enExample": "I wake up at six every morning during the week.",
+            "ptExample": "Eu acordo às seis todas as manhãs durante a semana."
+          }
+        ],
+        "synonyms": ["awaken", "rouse"],
+        "seeAlso": ["sleep", "alarm"],
+        "notes": [
+          {
+            "enNote": "The usual everyday form is “wake up”: “I woke up late”.",
+            "ptNote": "A forma mais comum no dia a dia é “wake up”: “I woke up late”."
+          }
+        ]
+      },
+      {
+        "word": "walk",
+        "phonetics": "/wɔːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move forward by putting one foot in front of the other",
+        "ptDefinition": "caminhar; andar",
+        "examples": [
+          {
+            "enExample": "I walk to work when the weather is nice.",
+            "ptExample": "Eu vou a pé para o trabalho quando o tempo está bom."
+          }
+        ],
+        "synonyms": ["stroll", "march"],
+        "seeAlso": ["run", "step"],
+        "notes": [
+          {
+            "enNote": "Say “walk home”, not “walk to home”; “home” needs no preposition.",
+            "ptNote": "Diga “walk home”, não “walk to home”; “home” não precisa de preposição."
+          }
+        ]
+      },
+      {
+        "word": "walking",
+        "phonetics": "/ˈwɔː.kɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of going for walks, often for exercise or pleasure",
+        "ptDefinition": "caminhada",
+        "examples": [
+          {
+            "enExample": "Walking is a cheap and easy way to stay healthy.",
+            "ptExample": "A caminhada é uma forma barata e fácil de se manter saudável."
+          }
+        ],
+        "synonyms": ["hiking"],
+        "seeAlso": ["walk", "hike", "exercise"]
+      },
+      {
+        "word": "walk out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave a place suddenly, especially because you are angry",
+        "ptDefinition": "sair de repente; ir embora",
+        "examples": [
+          {
+            "enExample": "She walked out of the meeting after ten minutes.",
+            "ptExample": "Ela saiu da reunião depois de dez minutos."
+          }
+        ],
+        "seeAlso": ["leave", "argue"],
+        "notes": [
+          {
+            "enNote": "“Walk out on someone” means to leave your partner or family for good.",
+            "ptNote": "“Walk out on someone” significa abandonar o parceiro ou a família de vez."
+          }
+        ]
+      },
+      {
+        "word": "walk up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to go towards someone or something on foot",
+        "ptDefinition": "aproximar-se a pé",
+        "examples": [
+          {
+            "enExample": "A man walked up to me and asked for directions.",
+            "ptExample": "Um homem se aproximou de mim e pediu informações."
+          }
+        ],
+        "seeAlso": ["approach", "walk"]
+      },
+      {
+        "word": "wall",
+        "phonetics": "/wɔːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat upright structure that forms the side of a room or building",
+        "ptDefinition": "parede; muro",
+        "examples": [
+          {
+            "enExample": "There is a large map on the classroom wall.",
+            "ptExample": "Há um mapa grande na parede da sala de aula."
+          }
+        ],
+        "seeAlso": ["floor", "roof", "ceiling"]
+      },
+      {
+        "word": "wallet",
+        "phonetics": "/ˈwɑː.lɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small flat case that you carry money and cards in",
+        "ptDefinition": "carteira",
+        "examples": [
+          {
+            "enExample": "He lost his wallet on the bus last night.",
+            "ptExample": "Ele perdeu a carteira no ônibus ontem à noite."
+          }
+        ],
+        "seeAlso": ["purse", "money", "card"]
+      },
+      {
+        "word": "want",
+        "phonetics": "/wɑːnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to wish to have something or to do something",
+        "ptDefinition": "querer",
+        "examples": [
+          {
+            "enExample": "I want a cold drink after this long walk.",
+            "ptExample": "Eu quero uma bebida gelada depois desta caminhada longa."
+          }
+        ],
+        "synonyms": ["wish", "desire", "need"],
+        "notes": [
+          {
+            "enNote": "Use “want to do”: “I want to go”, never “I want go”.",
+            "ptNote": "Use “want to do”: “I want to go”, nunca “I want go”."
+          }
+        ]
+      },
+      {
+        "word": "war",
+        "phonetics": "/wɔːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "fighting between countries or groups, using weapons and armies",
+        "ptDefinition": "guerra",
+        "examples": [
+          {
+            "enExample": "The war lasted for almost ten years.",
+            "ptExample": "A guerra durou quase dez anos."
+          }
+        ],
+        "synonyms": ["conflict", "battle"],
+        "antonyms": ["peace"],
+        "seeAlso": ["army", "soldier", "peace"]
+      },
+      {
+        "word": "warm",
+        "phonetics": "/wɔːrm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "slightly hot in a pleasant way",
+        "ptDefinition": "quente; morno",
+        "examples": [
+          {
+            "enExample": "The water in the pool was warm and clean.",
+            "ptExample": "A água da piscina estava quente e limpa."
+          }
+        ],
+        "synonyms": ["mild", "heated"],
+        "antonyms": ["cold", "cool"],
+        "seeAlso": ["hot", "cool"],
+        "notes": [
+          {
+            "enNote": "“Warm” is less hot than “hot”: warm water is comfortable, hot water can burn.",
+            "ptNote": "“Warm” é menos quente que “hot”: água morna é confortável, água quente pode queimar."
+          }
+        ]
+      },
+      {
+        "word": "warmth",
+        "phonetics": "/wɔːrmθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pleasant feeling of heat, or friendly kindness",
+        "ptDefinition": "calor agradável; aconchego",
+        "examples": [
+          {
+            "enExample": "We sat by the fire and enjoyed its warmth.",
+            "ptExample": "Sentamos perto do fogo e aproveitamos o calor."
+          }
+        ],
+        "synonyms": ["heat", "kindness"],
+        "seeAlso": ["warm"]
+      },
+      {
+        "word": "warm up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to do gentle exercise before a sport or heavy activity",
+        "ptDefinition": "aquecer; fazer aquecimento",
+        "examples": [
+          {
+            "enExample": "The players warmed up for ten minutes before the match.",
+            "ptExample": "Os jogadores aqueceram por dez minutos antes da partida."
+          },
+          {
+            "enExample": "She warmed up the soup in the microwave.",
+            "ptExample": "Ela esquentou a sopa no micro-ondas."
+          }
+        ],
+        "seeAlso": ["exercise", "stretch"]
+      },
+      {
+        "word": "warn",
+        "phonetics": "/wɔːrn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to tell someone about possible danger or trouble",
+        "ptDefinition": "avisar; alertar",
+        "examples": [
+          {
+            "enExample": "The guide warned us about the strong current.",
+            "ptExample": "O guia nos avisou sobre a correnteza forte."
+          }
+        ],
+        "synonyms": ["alert", "caution", "advise"],
+        "notes": [
+          {
+            "enNote": "Say “warn someone about something”, not “warn someone something”.",
+            "ptNote": "Diga “warn someone about something”, não “warn someone something”."
+          }
+        ]
+      },
+      {
+        "word": "warning",
+        "phonetics": "/ˈwɔːr.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a message that tells you about possible danger or a problem",
+        "ptDefinition": "aviso; alerta",
+        "examples": [
+          {
+            "enExample": "The weather app sent a warning about heavy rain.",
+            "ptExample": "O aplicativo do tempo enviou um alerta sobre chuva forte."
+          }
+        ],
+        "synonyms": ["alert", "caution", "notice"],
+        "seeAlso": ["warn", "danger", "safe"]
+      },
+      {
+        "word": "wash",
+        "phonetics": "/wɑːʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to clean something with water and usually soap",
+        "ptDefinition": "lavar",
+        "examples": [
+          {
+            "enExample": "Please wash your hands before you eat.",
+            "ptExample": "Por favor, lave as mãos antes de comer."
+          }
+        ],
+        "synonyms": ["clean", "rinse"],
+        "seeAlso": ["soap", "water", "clean"],
+        "notes": [
+          {
+            "enNote": "For hands and clothes use “wash”, not “wash up”: “wash your hands”.",
+            "ptNote": "Para mãos e roupas use “wash”, não “wash up”: “wash your hands”."
+          }
+        ]
+      },
+      {
+        "word": "wash away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to carry something off or remove it with water",
+        "ptDefinition": "levar embora; arrastar com água",
+        "examples": [
+          {
+            "enExample": "The flood washed away the small bridge near the farm.",
+            "ptExample": "A enchente levou a pequena ponte perto da fazenda."
+          }
+        ],
+        "seeAlso": ["flood", "rain"]
+      },
+      {
+        "word": "washing",
+        "phonetics": "/ˈwɑː.ʃɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "clothes and other things that you have washed or must wash",
+        "ptDefinition": "roupa lavada; roupa para lavar",
+        "examples": [
+          {
+            "enExample": "She hung the washing outside in the sun.",
+            "ptExample": "Ela pendurou a roupa no sol lá fora."
+          }
+        ],
+        "seeAlso": ["laundry", "clothes"],
+        "notes": [
+          {
+            "enNote": "British English uses “the washing”; Americans usually say “the laundry”.",
+            "ptNote": "O inglês britânico usa “the washing”; os americanos geralmente dizem “the laundry”."
+          }
+        ]
+      },
+      {
+        "word": "wash off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to remove dirt or a substance from something with water",
+        "ptDefinition": "lavar; tirar com água",
+        "examples": [
+          {
+            "enExample": "He washed the mud off his boots at the door.",
+            "ptExample": "Ele lavou a lama das botas na porta."
+          }
+        ],
+        "seeAlso": ["dirt", "clean"]
+      },
+      {
+        "word": "wash out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to remove a mark from cloth by washing, or to be removed",
+        "ptDefinition": "sair com a lavagem; tirar lavando",
+        "examples": [
+          {
+            "enExample": "That coffee stain on my shirt won’t wash out.",
+            "ptExample": "Aquela mancha de café na minha camisa não sai lavando."
+          }
+        ],
+        "seeAlso": ["stain", "laundry"]
+      },
+      {
+        "word": "wash up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to wash the plates, cups and pans after a meal",
+        "ptDefinition": "lavar a louça",
+        "examples": [
+          {
+            "enExample": "I’ll cook dinner if you wash up afterwards.",
+            "ptExample": "Eu faço o jantar se você lavar a louça depois."
+          }
+        ],
+        "seeAlso": ["dishes", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In American English “wash up” means to wash your hands and face.",
+            "ptNote": "No inglês americano, “wash up” significa lavar as mãos e o rosto."
+          }
+        ]
+      },
+      {
+        "word": "waste",
+        "phonetics": "/weɪst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to use more of something than you need, or to use it badly",
+        "ptDefinition": "desperdiçar; gastar à toa",
+        "examples": [
+          {
+            "enExample": "Don’t waste water while you are brushing your teeth.",
+            "ptExample": "Não desperdice água enquanto escova os dentes."
+          }
+        ],
+        "synonyms": ["squander", "throw away"],
+        "antonyms": ["save"],
+        "seeAlso": ["rubbish", "save"],
+        "notes": [
+          {
+            "enNote": "“A waste of time” is the noun: “The meeting was a waste of time”.",
+            "ptNote": "“A waste of time” é o substantivo: “The meeting was a waste of time”."
+          }
+        ]
+      },
+      {
+        "word": "watch out",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to warn someone that there is danger",
+        "ptDefinition": "cuidado!",
+        "examples": [
+          {
+            "enExample": "Watch out! There’s a car coming round the corner.",
+            "ptExample": "Cuidado! Tem um carro vindo na curva."
+          }
+        ],
+        "synonyms": ["careful", "look out"]
+      },
+      {
+        "word": "watch out for",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to be careful about something or someone dangerous",
+        "ptDefinition": "tomar cuidado com; ficar atento a",
+        "examples": [
+          {
+            "enExample": "Watch out for pickpockets in the crowded market.",
+            "ptExample": "Tome cuidado com batedores de carteira no mercado cheio."
+          }
+        ],
+        "seeAlso": ["careful", "danger"]
+      },
+      {
+        "word": "water",
+        "phonetics": "/ˈwɑː.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the clear liquid that falls as rain and that people drink",
+        "ptDefinition": "água",
+        "examples": [
+          {
+            "enExample": "Drink plenty of water on hot days.",
+            "ptExample": "Beba bastante água em dias quentes."
+          }
+        ],
+        "seeAlso": ["drink", "rain", "ice"],
+        "notes": [
+          {
+            "enNote": "“Water” is uncountable: say “a glass of water”, not “a water”.",
+            "ptNote": "“Water” é incontável: diga “a glass of water”, não “a water”."
+          }
+        ]
+      },
+      {
+        "word": "wave",
+        "phonetics": "/weɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a line of water that moves across the surface of the sea",
+        "ptDefinition": "onda",
+        "examples": [
+          {
+            "enExample": "The waves were huge after the storm.",
+            "ptExample": "As ondas estavam enormes depois da tempestade."
+          }
+        ],
+        "synonyms": ["breaker", "swell"],
+        "seeAlso": ["sea", "beach", "surf"]
+      },
+      {
+        "word": "way",
+        "phonetics": "/weɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a route from one place to another, or a method of doing something",
+        "ptDefinition": "caminho; maneira",
+        "examples": [
+          {
+            "enExample": "Could you show me the way to the station?",
+            "ptExample": "Você pode me mostrar o caminho para a estação?"
+          },
+          {
+            "enExample": "That’s not the right way to open the box.",
+            "ptExample": "Essa não é a maneira certa de abrir a caixa."
+          }
+        ],
+        "synonyms": ["route", "method", "manner"],
+        "notes": [
+          {
+            "enNote": "“On the way” means travelling; “in the way” means blocking someone.",
+            "ptNote": "“On the way” significa a caminho; “in the way” significa atrapalhando."
+          }
+        ]
+      },
+      {
+        "word": "we",
+        "phonetics": "/wiː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the person speaking together with one or more other people",
+        "ptDefinition": "nós",
+        "examples": [
+          {
+            "enExample": "We live in a small town near the mountains.",
+            "ptExample": "Nós moramos em uma cidade pequena perto das montanhas."
+          }
+        ],
+        "seeAlso": ["us", "our"]
+      },
+      {
+        "word": "weak",
+        "phonetics": "/wiːk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not strong, or not able to support much weight",
+        "ptDefinition": "fraco",
+        "examples": [
+          {
+            "enExample": "He felt weak for a few days after the operation.",
+            "ptExample": "Ele se sentiu fraco por alguns dias depois da operação."
+          }
+        ],
+        "synonyms": ["feeble", "frail"],
+        "antonyms": ["strong", "powerful"],
+        "notes": [
+          {
+            "enNote": "“Weak” sounds exactly like “week”, which means seven days.",
+            "ptNote": "“Weak” soa exatamente como “week”, que significa semana."
+          }
+        ]
+      },
+      {
+        "word": "weakness",
+        "phonetics": "/ˈwiːk.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lack of strength, or a fault in someone’s character",
+        "ptDefinition": "fraqueza; ponto fraco",
+        "examples": [
+          {
+            "enExample": "Her greatest weakness is that she trusts everyone.",
+            "ptExample": "A maior fraqueza dela é confiar em todo mundo."
+          }
+        ],
+        "synonyms": ["fault", "flaw"],
+        "antonyms": ["strength"]
+      },
+      {
+        "word": "wealth",
+        "phonetics": "/welθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large amount of money and things that someone owns",
+        "ptDefinition": "riqueza",
+        "examples": [
+          {
+            "enExample": "The family used their wealth to help the local school.",
+            "ptExample": "A família usou a riqueza para ajudar a escola local."
+          }
+        ],
+        "synonyms": ["riches", "fortune"],
+        "antonyms": ["poverty"],
+        "seeAlso": ["rich", "money"]
+      },
+      {
+        "word": "weapon",
+        "phonetics": "/ˈwep.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an object used to hurt or kill people or animals",
+        "ptDefinition": "arma",
+        "examples": [
+          {
+            "enExample": "The police found a weapon hidden in the car.",
+            "ptExample": "A polícia encontrou uma arma escondida no carro."
+          }
+        ],
+        "synonyms": ["arms", "gun"],
+        "seeAlso": ["gun", "knife", "violence"]
+      },
+      {
+        "word": "wear",
+        "phonetics": "/wer/",
+        "partOfSpeech": "irregular verb (past: wore / participle: worn)",
+        "enDefinition": "to have clothes, shoes or jewellery on your body",
+        "ptDefinition": "vestir; usar",
+        "examples": [
+          {
+            "enExample": "She was wearing a blue dress at the party.",
+            "ptExample": "Ela estava usando um vestido azul na festa."
+          }
+        ],
+        "synonyms": ["have on", "dress in"],
+        "seeAlso": ["dress", "clothes", "put on"],
+        "notes": [
+          {
+            "enNote": "“Wear” describes the state; “put on” describes the action of dressing.",
+            "ptNote": "“Wear” descreve o estado; “put on” descreve a ação de vestir."
+          }
+        ]
+      },
+      {
+        "word": "wear away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become thinner or disappear slowly through use or weather",
+        "ptDefinition": "desgastar; gastar com o uso",
+        "examples": [
+          {
+            "enExample": "The stone steps have worn away over many years.",
+            "ptExample": "Os degraus de pedra se desgastaram ao longo de muitos anos."
+          }
+        ],
+        "seeAlso": ["damage", "weather"]
+      },
+      {
+        "word": "wear off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to disappear slowly, especially a feeling or the effect of a drug",
+        "ptDefinition": "passar; perder o efeito",
+        "examples": [
+          {
+            "enExample": "The painkiller began to wear off after about four hours.",
+            "ptExample": "O analgésico começou a perder o efeito depois de umas quatro horas."
+          }
+        ],
+        "seeAlso": ["effect", "medicine"]
+      },
+      {
+        "word": "wear out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become damaged from too much use, or to make someone very tired",
+        "ptDefinition": "gastar; desgastar; cansar muito",
+        "examples": [
+          {
+            "enExample": "The children wear out their shoes in three months.",
+            "ptExample": "As crianças gastam os sapatos em três meses."
+          },
+          {
+            "enExample": "The long walk completely wore us out.",
+            "ptExample": "A caminhada longa nos deixou completamente exaustos."
+          }
+        ],
+        "seeAlso": ["tired", "damage"]
+      },
+      {
+        "word": "weather",
+        "phonetics": "/ˈweð.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the condition of the air outside, such as sun, rain or wind",
+        "ptDefinition": "tempo; clima",
+        "examples": [
+          {
+            "enExample": "The weather was perfect for a picnic in the park.",
+            "ptExample": "O tempo estava perfeito para um piquenique no parque."
+          }
+        ],
+        "seeAlso": ["climate", "rain", "forecast"],
+        "notes": [
+          {
+            "enNote": "It is uncountable (“good weather”) and means “clima”, not “tempo” as time.",
+            "ptNote": "É incontável (“good weather”) e significa “clima”, não “tempo” no sentido de horas."
+          }
+        ]
+      },
+      {
+        "word": "web",
+        "phonetics": "/web/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the internet, or the net that a spider makes",
+        "ptDefinition": "internet; teia",
+        "examples": [
+          {
+            "enExample": "I found the recipe on the web last night.",
+            "ptExample": "Encontrei a receita na internet ontem à noite."
+          }
+        ],
+        "synonyms": ["internet", "net"],
+        "seeAlso": ["website", "browser", "link"]
+      },
+      {
+        "word": "website",
+        "phonetics": "/ˈweb.saɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place on the internet with pages about a subject or company",
+        "ptDefinition": "site; website",
+        "examples": [
+          {
+            "enExample": "The school website has the full timetable.",
+            "ptExample": "O site da escola tem o horário completo."
+          }
+        ],
+        "synonyms": ["site", "page"],
+        "seeAlso": ["web", "internet", "link"]
+      },
+      {
+        "word": "wedding",
+        "phonetics": "/ˈwed.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a ceremony in which two people get married",
+        "ptDefinition": "casamento; cerimônia de casamento",
+        "examples": [
+          {
+            "enExample": "Their wedding will take place in a small church.",
+            "ptExample": "O casamento deles será em uma igreja pequena."
+          }
+        ],
+        "seeAlso": ["bride", "groom", "married"],
+        "notes": [
+          {
+            "enNote": "A “wedding” is the ceremony; a “marriage” is the relationship after it.",
+            "ptNote": "“Wedding” é a cerimônia; “marriage” é o relacionamento depois dela."
+          }
+        ]
+      },
+      {
+        "word": "week",
+        "phonetics": "/wiːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of seven days, usually counted from Monday",
+        "ptDefinition": "semana",
+        "examples": [
+          {
+            "enExample": "I’m going to São Paulo next week for work.",
+            "ptExample": "Vou a São Paulo na semana que vem a trabalho."
+          }
+        ],
+        "seeAlso": ["day", "month", "weekend"]
+      },
+      {
+        "word": "weekend",
+        "phonetics": "/ˌwiːkˈend/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the days Saturday and Sunday, when most people do not work",
+        "ptDefinition": "fim de semana",
+        "examples": [
+          {
+            "enExample": "We usually go hiking at the weekend.",
+            "ptExample": "Normalmente fazemos trilha no fim de semana."
+          }
+        ],
+        "seeAlso": ["week", "holiday", "Sunday"],
+        "notes": [
+          {
+            "enNote": "British English says “at the weekend”; American English says “on the weekend”.",
+            "ptNote": "O inglês britânico diz “at the weekend”; o americano diz “on the weekend”."
+          }
+        ]
+      },
+      {
+        "word": "weekly",
+        "phonetics": "/ˈwiːk.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening once a week or every week",
+        "ptDefinition": "semanal",
+        "examples": [
+          {
+            "enExample": "She has a weekly meeting with her team on Mondays.",
+            "ptExample": "Ela tem uma reunião semanal com a equipe às segundas."
+          }
+        ],
+        "seeAlso": ["day", "month", "week"]
+      },
+      {
+        "word": "weigh",
+        "phonetics": "/weɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to measure how heavy something or someone is",
+        "ptDefinition": "pesar; medir o peso",
+        "examples": [
+          {
+            "enExample": "The nurse weighed the baby at the clinic.",
+            "ptExample": "A enfermeira pesou o bebê na clínica."
+          }
+        ],
+        "synonyms": ["measure"],
+        "seeAlso": ["weight", "heavy", "scale"],
+        "notes": [
+          {
+            "enNote": "“Weigh” is the verb and “weight” the noun: “How much do you weigh?”",
+            "ptNote": "“Weigh” é o verbo e “weight” o substantivo: “How much do you weigh?”"
+          }
+        ]
+      },
+      {
+        "word": "weight",
+        "phonetics": "/weɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how heavy something is, or the heaviness of a person’s body",
+        "ptDefinition": "peso",
+        "examples": [
+          {
+            "enExample": "The doctor says I should lose some weight.",
+            "ptExample": "O médico diz que eu deveria perder um pouco de peso."
+          }
+        ],
+        "synonyms": ["mass", "heaviness"],
+        "seeAlso": ["weigh", "heavy", "light"]
+      },
+      {
+        "word": "welcome",
+        "phonetics": "/ˈwel.kəm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to greet someone in a friendly way when they arrive",
+        "ptDefinition": "receber bem; dar boas-vindas",
+        "examples": [
+          {
+            "enExample": "The host welcomed us with coffee and warm cake.",
+            "ptExample": "O anfitrião nos recebeu com café e bolo quentinho."
+          }
+        ],
+        "synonyms": ["greet", "receive"],
+        "seeAlso": ["hello", "guest", "arrive"]
+      },
+      {
+        "word": "well known",
+        "partOfSpeech": "adjective",
+        "enDefinition": "known by many people",
+        "ptDefinition": "conhecido; famoso",
+        "examples": [
+          {
+            "enExample": "She is well known for her work with young children.",
+            "ptExample": "Ela é conhecida pelo trabalho com crianças pequenas."
+          }
+        ],
+        "synonyms": ["famous", "renowned"],
+        "notes": [
+          {
+            "enNote": "Before a noun it takes a hyphen: “a well-known singer”.",
+            "ptNote": "Antes de um substantivo leva hífen: “a well-known singer”."
+          }
+        ]
+      },
+      {
+        "word": "west",
+        "phonetics": "/west/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the direction where the sun goes down",
+        "ptDefinition": "oeste",
+        "examples": [
+          {
+            "enExample": "The sun sets in the west every evening.",
+            "ptExample": "O sol se põe no oeste todas as tardes."
+          }
+        ],
+        "seeAlso": ["east", "north", "south"]
+      },
+      {
+        "word": "western",
+        "phonetics": "/ˈwes.tɚn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in or from the west part of a place",
+        "ptDefinition": "ocidental; do oeste",
+        "examples": [
+          {
+            "enExample": "The western part of the country is much drier.",
+            "ptExample": "A parte oeste do país é muito mais seca."
+          }
+        ],
+        "seeAlso": ["west", "east", "northern"]
+      },
+      {
+        "word": "wet",
+        "phonetics": "/wet/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "covered with water, or not yet dry",
+        "ptDefinition": "molhado",
+        "examples": [
+          {
+            "enExample": "Take an umbrella; the ground is still wet.",
+            "ptExample": "Leve um guarda-chuva; o chão ainda está molhado."
+          }
+        ],
+        "synonyms": ["damp", "soaked"],
+        "antonyms": ["dry"],
+        "seeAlso": ["rain", "dry", "water"]
+      },
+      {
+        "word": "what",
+        "phonetics": "/wʌt/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used to ask about things, or to refer to a thing",
+        "ptDefinition": "o que; que",
+        "examples": [
+          {
+            "enExample": "What did you buy at the market?",
+            "ptExample": "O que você comprou no mercado?"
+          }
+        ],
+        "seeAlso": ["which", "who"]
+      },
+      {
+        "word": "whatever",
+        "phonetics": "/wətˈev.ɚ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "anything or everything of a particular kind",
+        "ptDefinition": "qualquer coisa; o que quer que seja",
+        "examples": [
+          {
+            "enExample": "Order whatever you like; it’s on me.",
+            "ptExample": "Peça o que você quiser; a conta é minha."
+          }
+        ],
+        "synonyms": ["anything", "everything"],
+        "notes": [
+          {
+            "enNote": "As a short reply, “whatever” can sound rude and means “I don’t care”.",
+            "ptNote": "Como resposta curta, “whatever” pode soar grosseiro e significa “não estou nem aí”."
+          }
+        ]
+      },
+      {
+        "word": "wheel",
+        "phonetics": "/wiːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round object that turns and helps a vehicle move",
+        "ptDefinition": "roda",
+        "examples": [
+          {
+            "enExample": "The front wheel of my bike is flat.",
+            "ptExample": "A roda da frente da minha bicicleta está furada."
+          }
+        ],
+        "seeAlso": ["car", "bicycle", "tyre"]
+      },
+      {
+        "word": "when",
+        "phonetics": "/wen/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at what time, or at the time that something happens",
+        "ptDefinition": "quando",
+        "examples": [
+          {
+            "enExample": "When does the film start?",
+            "ptExample": "Quando o filme começa?"
+          }
+        ],
+        "seeAlso": ["while", "time"]
+      },
+      {
+        "word": "whenever",
+        "phonetics": "/wenˈev.ɚ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "every time that something happens",
+        "ptDefinition": "sempre que",
+        "examples": [
+          {
+            "enExample": "Call me whenever you need help with the project.",
+            "ptExample": "Me ligue sempre que precisar de ajuda com o projeto."
+          }
+        ],
+        "seeAlso": ["when", "always"]
+      },
+      {
+        "word": "where",
+        "phonetics": "/wer/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to what place",
+        "ptDefinition": "onde; aonde",
+        "examples": [
+          {
+            "enExample": "Where did you put the car keys?",
+            "ptExample": "Onde você colocou as chaves do carro?"
+          }
+        ],
+        "seeAlso": ["place", "here", "there"]
+      },
+      {
+        "word": "whereas",
+        "phonetics": "/werˈæz/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to compare two different facts or situations",
+        "ptDefinition": "enquanto; ao passo que",
+        "examples": [
+          {
+            "enExample": "He loves the beach, whereas his wife prefers the mountains.",
+            "ptExample": "Ele adora a praia, enquanto a esposa prefere as montanhas."
+          }
+        ],
+        "seeAlso": ["while", "but"]
+      },
+      {
+        "word": "wherever",
+        "phonetics": "/werˈev.ɚ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "in or to any place",
+        "ptDefinition": "onde quer que; aonde quer que",
+        "examples": [
+          {
+            "enExample": "You can sit wherever you like.",
+            "ptExample": "Você pode se sentar onde quiser."
+          }
+        ],
+        "seeAlso": ["where", "anywhere"]
+      },
+      {
+        "word": "whether",
+        "phonetics": "/ˈweð.ɚ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to show that two possibilities exist or to introduce a question",
+        "ptDefinition": "se; se... ou não",
+        "examples": [
+          {
+            "enExample": "I don’t know whether she will come to the party.",
+            "ptExample": "Não sei se ela vai vir à festa."
+          }
+        ],
+        "seeAlso": ["if", "choice"],
+        "notes": [
+          {
+            "enNote": "“Whether” introduces a choice; “weather” means sun, rain and wind.",
+            "ptNote": "“Whether” introduz uma escolha; “weather” significa sol, chuva e vento."
+          }
+        ]
+      },
+      {
+        "word": "which",
+        "phonetics": "/wɪtʃ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used to ask about a choice between two or more things",
+        "ptDefinition": "qual; que",
+        "examples": [
+          {
+            "enExample": "Which of these dresses do you prefer?",
+            "ptExample": "Qual destes vestidos você prefere?"
+          }
+        ],
+        "seeAlso": ["what", "who"]
+      },
+      {
+        "word": "whisper",
+        "phonetics": "/ˈwɪs.pɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak very quietly so that only one person can hear",
+        "ptDefinition": "sussurrar; cochichar",
+        "examples": [
+          {
+            "enExample": "She whispered the answer in my ear.",
+            "ptExample": "Ela sussurrou a resposta no meu ouvido."
+          }
+        ],
+        "synonyms": ["murmur", "mutter"],
+        "antonyms": ["shout", "yell"],
+        "seeAlso": ["quiet", "voice"]
+      },
+      {
+        "word": "whistle",
+        "phonetics": "/ˈwɪs.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a high sound by blowing air through your lips",
+        "ptDefinition": "assobiar",
+        "examples": [
+          {
+            "enExample": "He whistled a happy tune while he painted the wall.",
+            "ptExample": "Ele assobiou uma melodia alegre enquanto pintava a parede."
+          }
+        ],
+        "seeAlso": ["sound", "sing", "noise"]
+      },
+      {
+        "word": "white",
+        "phonetics": "/waɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the colour of milk or snow",
+        "ptDefinition": "branco",
+        "examples": [
+          {
+            "enExample": "She wore a white shirt to the interview.",
+            "ptExample": "Ela usou uma camisa branca na entrevista."
+          }
+        ],
+        "antonyms": ["black"],
+        "seeAlso": ["colour", "black", "grey"]
+      },
+      {
+        "word": "who",
+        "phonetics": "/huː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used to ask about or refer to a person",
+        "ptDefinition": "quem",
+        "examples": [
+          {
+            "enExample": "Who is that man standing at the door?",
+            "ptExample": "Quem é aquele homem parado na porta?"
+          }
+        ],
+        "seeAlso": ["whom", "whose", "which"]
+      },
+      {
+        "word": "whoever",
+        "phonetics": "/huːˈev.ɚ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "any person who does something",
+        "ptDefinition": "quem quer que; qualquer pessoa que",
+        "examples": [
+          {
+            "enExample": "Whoever finishes first can leave early today.",
+            "ptExample": "Quem terminar primeiro pode sair mais cedo hoje."
+          }
+        ],
+        "synonyms": ["anyone"],
+        "seeAlso": ["who", "anyone"]
+      },
+      {
+        "word": "whole",
+        "phonetics": "/hoʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "complete, with no part missing or left out",
+        "ptDefinition": "inteiro; todo",
+        "examples": [
+          {
+            "enExample": "He ate the whole pizza by himself.",
+            "ptExample": "Ele comeu a pizza inteira sozinho."
+          }
+        ],
+        "synonyms": ["entire", "complete"],
+        "antonyms": ["partial"],
+        "notes": [
+          {
+            "enNote": "Say “the whole day” or “all day”, never “all the day”.",
+            "ptNote": "Diga “the whole day” ou “all day”, nunca “all the day”."
+          }
+        ]
+      },
+      {
+        "word": "whom",
+        "phonetics": "/huːm/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the object form of “who”, used mainly in formal English",
+        "ptDefinition": "quem; a quem",
+        "examples": [
+          {
+            "enExample": "The man whom I met yesterday was very helpful.",
+            "ptExample": "O homem a quem conheci ontem foi muito prestativo."
+          }
+        ],
+        "seeAlso": ["who", "whose"],
+        "notes": [
+          {
+            "enNote": "In everyday speech most people say “who” instead of “whom”.",
+            "ptNote": "Na fala do dia a dia, a maioria das pessoas diz “who” em vez de “whom”."
+          }
+        ]
+      },
+      {
+        "word": "whose",
+        "phonetics": "/huːz/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used to ask which person owns something",
+        "ptDefinition": "de quem",
+        "examples": [
+          {
+            "enExample": "Whose jacket is this on the chair?",
+            "ptExample": "De quem é esta jaqueta na cadeira?"
+          }
+        ],
+        "seeAlso": ["who", "whom", "mine"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “whose” with “who’s”, which means “who is”.",
+            "ptNote": "Não confunda “whose” com “who’s”, que significa “who is”."
+          }
+        ]
+      },
+      {
+        "word": "why",
+        "phonetics": "/waɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "for what reason",
+        "ptDefinition": "por que; por quê",
+        "examples": [
+          {
+            "enExample": "Why did you cancel the trip to Salvador?",
+            "ptExample": "Por que você cancelou a viagem a Salvador?"
+          }
+        ],
+        "seeAlso": ["because", "reason"]
+      },
+      {
+        "word": "wide",
+        "phonetics": "/waɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "measuring a large distance from one side to the other",
+        "ptDefinition": "largo; amplo",
+        "examples": [
+          {
+            "enExample": "The river is too wide to swim across here.",
+            "ptExample": "O rio é largo demais para atravessar a nado aqui."
+          }
+        ],
+        "synonyms": ["broad"],
+        "antonyms": ["narrow"],
+        "seeAlso": ["width", "long", "narrow"]
+      },
+      {
+        "word": "widely",
+        "phonetics": "/ˈwaɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "by a lot of people or in many places",
+        "ptDefinition": "amplamente; largamente",
+        "examples": [
+          {
+            "enExample": "This method is widely used in language teaching.",
+            "ptExample": "Este método é amplamente usado no ensino de idiomas."
+          }
+        ],
+        "synonyms": ["commonly", "generally", "extensively"]
+      },
+      {
+        "word": "width",
+        "phonetics": "/wɪtθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the distance from one side of something to the other",
+        "ptDefinition": "largura",
+        "examples": [
+          {
+            "enExample": "Measure the width of the window before buying curtains.",
+            "ptExample": "Meça a largura da janela antes de comprar cortinas."
+          }
+        ],
+        "synonyms": ["breadth"],
+        "seeAlso": ["wide", "length", "height"]
+      },
+      {
+        "word": "wife",
+        "phonetics": "/waɪf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the woman that a man is married to",
+        "ptDefinition": "esposa",
+        "examples": [
+          {
+            "enExample": "His wife works at the hospital near our house.",
+            "ptExample": "A esposa dele trabalha no hospital perto da nossa casa."
+          }
+        ],
+        "seeAlso": ["husband", "married", "wedding"],
+        "notes": [
+          {
+            "enNote": "The plural is “wives”: one wife, two wives.",
+            "ptNote": "O plural é “wives”: one wife, two wives."
+          }
+        ]
+      },
+      {
+        "word": "wild",
+        "phonetics": "/waɪld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "living or growing in nature and not kept by people",
+        "ptDefinition": "selvagem",
+        "examples": [
+          {
+            "enExample": "We saw wild horses near the top of the mountain.",
+            "ptExample": "Vimos cavalos selvagens perto do topo da montanha."
+          }
+        ],
+        "synonyms": ["untamed", "natural"],
+        "antonyms": ["tame"],
+        "seeAlso": ["animal", "nature", "forest"]
+      },
+      {
+        "word": "wildly",
+        "phonetics": "/ˈwaɪld.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a very uncontrolled or extreme way",
+        "ptDefinition": "descontroladamente; extremamente",
+        "examples": [
+          {
+            "enExample": "The crowd cheered wildly when the team scored.",
+            "ptExample": "A torcida vibrou descontroladamente quando o time marcou."
+          }
+        ],
+        "synonyms": ["madly", "frantically"]
+      },
+      {
+        "word": "will",
+        "phonetics": "/wɪl/",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to talk about the future or to make a promise",
+        "ptDefinition": "vai; irá; usado para formar o futuro",
+        "examples": [
+          {
+            "enExample": "I will call you when I get home.",
+            "ptExample": "Eu vou te ligar quando chegar em casa."
+          }
+        ],
+        "seeAlso": ["would", "going to"],
+        "notes": [
+          {
+            "enNote": "After “will”, use the base verb: “She will come”, never “will to come”.",
+            "ptNote": "Depois de “will”, use o verbo base: “She will come”, nunca “will to come”."
+          }
+        ]
+      },
+      {
+        "word": "willing",
+        "phonetics": "/ˈwɪl.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "ready and happy to do something",
+        "ptDefinition": "disposto; que quer",
+        "examples": [
+          {
+            "enExample": "She is always willing to help new colleagues.",
+            "ptExample": "Ela está sempre disposta a ajudar colegas novos."
+          }
+        ],
+        "synonyms": ["ready", "happy"],
+        "antonyms": ["unwilling"],
+        "notes": [
+          {
+            "enNote": "Use “be willing to do something”: “I’m willing to try”.",
+            "ptNote": "Use “be willing to do something”: “I’m willing to try”."
+          }
+        ]
+      },
+      {
+        "word": "willingly",
+        "phonetics": "/ˈwɪl.ɪŋ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a happy and ready way, without being forced",
+        "ptDefinition": "de boa vontade; voluntariamente",
+        "examples": [
+          {
+            "enExample": "He willingly gave up his seat for the older woman.",
+            "ptExample": "Ele cedeu o lugar de boa vontade para a senhora idosa."
+          }
+        ],
+        "synonyms": ["gladly", "happily"],
+        "antonyms": ["reluctantly"]
+      },
+      {
+        "word": "willingness",
+        "phonetics": "/ˈwɪl.ɪŋ.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being ready and happy to do something",
+        "ptDefinition": "disposição; boa vontade",
+        "examples": [
+          {
+            "enExample": "Her willingness to learn impressed the manager.",
+            "ptExample": "A disposição dela para aprender impressionou o gerente."
+          }
+        ],
+        "synonyms": ["readiness", "eagerness"],
+        "seeAlso": ["willing", "ready"]
+      },
+      {
+        "word": "win",
+        "phonetics": "/wɪn/",
+        "partOfSpeech": "irregular verb (past: won / participle: won)",
+        "enDefinition": "to be the best or first in a game or competition",
+        "ptDefinition": "ganhar; vencer",
+        "examples": [
+          {
+            "enExample": "Our team won the match three to one.",
+            "ptExample": "Nosso time ganhou a partida por três a um."
+          }
+        ],
+        "synonyms": ["triumph", "beat"],
+        "antonyms": ["lose"],
+        "seeAlso": ["winner", "prize", "lose"],
+        "notes": [
+          {
+            "enNote": "You “win” a game or prize, but you “beat” a person or team.",
+            "ptNote": "Você “win” um jogo ou prêmio, mas “beat” uma pessoa ou time."
+          }
+        ]
+      },
+      {
+        "word": "wind",
+        "phonetics": "/wɪnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "air that moves quickly across the land or sea",
+        "ptDefinition": "vento",
+        "examples": [
+          {
+            "enExample": "A cold wind blew all night through the windows.",
+            "ptExample": "Um vento frio soprou a noite toda pelas janelas."
+          }
+        ],
+        "synonyms": ["breeze", "gust"],
+        "seeAlso": ["storm", "rain", "air"]
+      },
+      {
+        "word": "wind",
+        "phonetics": "/waɪnd/",
+        "partOfSpeech": "irregular verb (past: wound / participle: wound)",
+        "enDefinition": "to turn something around and around, or to follow a curved path",
+        "ptDefinition": "girar; enrolar; serpentear",
+        "examples": [
+          {
+            "enExample": "She wound the rope around the wooden post.",
+            "ptExample": "Ela enrolou a corda no poste de madeira."
+          }
+        ],
+        "seeAlso": ["rope", "turn"],
+        "notes": [
+          {
+            "enNote": "The verb is pronounced /waɪnd/ and the noun /wɪnd/.",
+            "ptNote": "O verbo se pronuncia /waɪnd/ e o substantivo /wɪnd/."
+          }
+        ]
+      },
+      {
+        "word": "window",
+        "phonetics": "/ˈwɪn.doʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an opening in a wall with glass that lets in light",
+        "ptDefinition": "janela",
+        "examples": [
+          {
+            "enExample": "Open the window; it’s very hot in here.",
+            "ptExample": "Abra a janela; está muito quente aqui."
+          }
+        ],
+        "seeAlso": ["door", "glass", "curtain"]
+      },
+      {
+        "word": "wine",
+        "phonetics": "/waɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an alcoholic drink made from grapes",
+        "ptDefinition": "vinho",
+        "examples": [
+          {
+            "enExample": "They had a glass of red wine with dinner.",
+            "ptExample": "Eles tomaram uma taça de vinho tinto no jantar."
+          }
+        ],
+        "seeAlso": ["beer", "grape", "drink"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: “a glass of wine”, not “a wine”.",
+            "ptNote": "É incontável: “a glass of wine”, não “a wine”."
+          }
+        ]
+      },
+      {
+        "word": "wing",
+        "phonetics": "/wɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the parts that a bird or plane uses to fly",
+        "ptDefinition": "asa",
+        "examples": [
+          {
+            "enExample": "The bird hurt its wing and could not fly.",
+            "ptExample": "O pássaro machucou a asa e não conseguiu voar."
+          }
+        ],
+        "seeAlso": ["bird", "plane", "feather"]
+      },
+      {
+        "word": "winner",
+        "phonetics": "/ˈwɪn.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person or team that wins a game or competition",
+        "ptDefinition": "vencedor",
+        "examples": [
+          {
+            "enExample": "The winner received a medal and a small trophy.",
+            "ptExample": "O vencedor recebeu uma medalha e um troféu pequeno."
+          }
+        ],
+        "synonyms": ["champion", "victor"],
+        "antonyms": ["loser"],
+        "seeAlso": ["win", "prize", "competition"]
+      },
+      {
+        "word": "winning",
+        "phonetics": "/ˈwɪn.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "that wins or has won a game or prize",
+        "ptDefinition": "vencedor; vitorioso",
+        "examples": [
+          {
+            "enExample": "She scored the winning goal in the last minute.",
+            "ptExample": "Ela marcou o gol da vitória no último minuto."
+          }
+        ],
+        "synonyms": ["successful", "victorious"],
+        "seeAlso": ["win", "winner"]
+      },
+      {
+        "word": "winter",
+        "phonetics": "/ˈwɪn.t̚ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the coldest season of the year",
+        "ptDefinition": "inverno",
+        "examples": [
+          {
+            "enExample": "It snows a lot in this city during winter.",
+            "ptExample": "Neva muito nesta cidade durante o inverno."
+          }
+        ],
+        "seeAlso": ["summer", "autumn", "season"],
+        "notes": [
+          {
+            "enNote": "Say “in winter”, without “the”, when you mean the season in general.",
+            "ptNote": "Diga “in winter”, sem “the”, quando se refere à estação em geral."
+          }
+        ]
+      },
+      {
+        "word": "wire",
+        "phonetics": "/waɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin piece of metal used to carry electricity or fasten things",
+        "ptDefinition": "fio; arame",
+        "examples": [
+          {
+            "enExample": "The electrician replaced the damaged wire in the kitchen.",
+            "ptExample": "O eletricista trocou o fio danificado na cozinha."
+          }
+        ],
+        "seeAlso": ["cable", "electricity", "plug"]
+      },
+      {
+        "word": "wise",
+        "phonetics": "/waɪz/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to make good decisions because of knowledge or experience",
+        "ptDefinition": "sábio; sensato",
+        "examples": [
+          {
+            "enExample": "Her grandmother gave her some wise advice about money.",
+            "ptExample": "A avó dela deu alguns conselhos sábios sobre dinheiro."
+          }
+        ],
+        "synonyms": ["sensible", "clever"],
+        "antonyms": ["foolish", "silly"],
+        "seeAlso": ["wisdom", "smart"]
+      },
+      {
+        "word": "wish",
+        "phonetics": "/wɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to want something that is unlikely to happen",
+        "ptDefinition": "desejar; querer",
+        "examples": [
+          {
+            "enExample": "I wish I had more free time during the week.",
+            "ptExample": "Eu queria ter mais tempo livre durante a semana."
+          }
+        ],
+        "synonyms": ["desire", "hope", "want"],
+        "notes": [
+          {
+            "enNote": "For a wish about the present use the past: “I wish I knew the answer”.",
+            "ptNote": "Para um desejo no presente use o passado: “I wish I knew the answer”."
+          }
+        ]
+      },
+      {
+        "word": "with",
+        "phonetics": "/wɪð/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "together in the company of someone or something",
+        "ptDefinition": "com",
+        "examples": [
+          {
+            "enExample": "I went to the cinema with my cousins.",
+            "ptExample": "Eu fui ao cinema com meus primos."
+          }
+        ],
+        "seeAlso": ["without", "and"]
+      },
+      {
+        "word": "withdraw",
+        "phonetics": "/wɪðˈdrɔː/",
+        "partOfSpeech": "irregular verb (past: withdrew / participle: withdrawn)",
+        "enDefinition": "to take money out of a bank account, or to move back from an activity",
+        "ptDefinition": "sacar; retirar(-se)",
+        "examples": [
+          {
+            "enExample": "I need to withdraw some cash before the trip.",
+            "ptExample": "Preciso sacar algum dinheiro antes da viagem."
+          },
+          {
+            "enExample": "The team withdrew from the competition last week.",
+            "ptExample": "A equipe se retirou da competição na semana passada."
+          }
+        ],
+        "synonyms": ["remove", "take out"],
+        "antonyms": ["deposit"],
+        "seeAlso": ["bank", "cash", "account"]
+      },
+      {
+        "word": "within",
+        "phonetics": "/wɪˈðɪn/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "inside a place, or before the end of a period of time",
+        "ptDefinition": "dentro de; em até",
+        "examples": [
+          {
+            "enExample": "Please reply within three days of receiving this email.",
+            "ptExample": "Por favor, responda em até três dias após receber este e-mail."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Within three days” means in three days or less; “in three days” usually means after three days.",
+            "ptNote": "“Within three days” significa em até três dias; “in three days” geralmente significa depois de três dias."
+          }
+        ]
+      },
+      {
+        "word": "without",
+        "phonetics": "/wɪˈðaʊt/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "not having, not using or not doing something",
+        "ptDefinition": "sem",
+        "examples": [
+          {
+            "enExample": "She left the house without her phone again.",
+            "ptExample": "Ela saiu de casa sem o celular de novo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "After “without”, use the -ing form: “without saying goodbye”.",
+            "ptNote": "Depois de “without”, use a forma -ing: “without saying goodbye”."
+          }
+        ]
+      },
+      {
+        "word": "witness",
+        "phonetics": "/ˈwɪt.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who sees an event, especially an accident or crime",
+        "ptDefinition": "testemunha",
+        "examples": [
+          {
+            "enExample": "A witness saw the man leave the building.",
+            "ptExample": "Uma testemunha viu o homem sair do prédio."
+          }
+        ],
+        "synonyms": ["observer", "onlooker"],
+        "seeAlso": ["court", "police", "crime"]
+      },
+      {
+        "word": "woman",
+        "phonetics": "/ˈwʊm.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult female person",
+        "ptDefinition": "mulher",
+        "examples": [
+          {
+            "enExample": "A young woman asked me for directions to the beach.",
+            "ptExample": "Uma jovem me pediu informações para chegar à praia."
+          }
+        ],
+        "seeAlso": ["man", "girl", "lady"],
+        "notes": [
+          {
+            "enNote": "The plural is “women”, pronounced /ˈwɪm.ɪn/.",
+            "ptNote": "O plural é “women”, pronunciado /ˈwɪm.ɪn/."
+          }
+        ]
+      },
+      {
+        "word": "wonder",
+        "phonetics": "/ˈwʌn.dɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to want to know something, or to think about something with surprise",
+        "ptDefinition": "perguntar-se; querer saber",
+        "examples": [
+          {
+            "enExample": "I wonder why she didn’t answer my message.",
+            "ptExample": "Eu me pergunto por que ela não respondeu minha mensagem."
+          }
+        ],
+        "synonyms": ["think", "question"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “wonder” (querer saber) with “wander” (caminhar sem rumo).",
+            "ptNote": "Não confunda “wonder” (querer saber) com “wander” (caminhar sem rumo)."
+          }
+        ]
+      },
+      {
+        "word": "wonderful",
+        "phonetics": "/ˈwʌn.dɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good, pleasant or enjoyable",
+        "ptDefinition": "maravilhoso; ótimo",
+        "examples": [
+          {
+            "enExample": "We had a wonderful time at the beach last weekend.",
+            "ptExample": "Nós nos divertimos muito na praia no fim de semana passado."
+          }
+        ],
+        "synonyms": ["great", "fantastic", "lovely"],
+        "antonyms": ["terrible", "awful"]
+      },
+      {
+        "word": "wood",
+        "phonetics": "/wʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the hard material that trees are made of",
+        "ptDefinition": "madeira",
+        "examples": [
+          {
+            "enExample": "The table is made of dark wood from Brazil.",
+            "ptExample": "A mesa é feita de madeira escura do Brasil."
+          }
+        ],
+        "synonyms": ["timber", "lumber"],
+        "seeAlso": ["tree", "wooden", "forest"],
+        "notes": [
+          {
+            "enNote": "“Wood” is the material; “the woods” means a small forest.",
+            "ptNote": "“Wood” é o material; “the woods” significa uma pequena floresta."
+          }
+        ]
+      },
+      {
+        "word": "wooden",
+        "phonetics": "/ˈwʊd.ən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made of wood",
+        "ptDefinition": "de madeira",
+        "examples": [
+          {
+            "enExample": "They sat on a wooden bench in the garden.",
+            "ptExample": "Eles se sentaram em um banco de madeira no jardim."
+          }
+        ],
+        "seeAlso": ["wood", "furniture"]
+      },
+      {
+        "word": "wool",
+        "phonetics": "/wʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the soft thick hair of sheep, used to make warm clothes",
+        "ptDefinition": "lã",
+        "examples": [
+          {
+            "enExample": "This sweater is made of pure wool.",
+            "ptExample": "Este suéter é feito de lã pura."
+          }
+        ],
+        "seeAlso": ["sheep", "sweater", "cotton"]
+      },
+      {
+        "word": "worker",
+        "phonetics": "/ˈwɝː.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who works, especially in a job or factory",
+        "ptDefinition": "trabalhador; operário",
+        "examples": [
+          {
+            "enExample": "The factory employs more than two hundred workers.",
+            "ptExample": "A fábrica emprega mais de duzentos trabalhadores."
+          }
+        ],
+        "synonyms": ["employee", "labourer"],
+        "seeAlso": ["work", "job", "boss"]
+      },
+      {
+        "word": "working",
+        "phonetics": "/ˈwɝː.kɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a job, or connected with work",
+        "ptDefinition": "que trabalha; de trabalho",
+        "examples": [
+          {
+            "enExample": "Most working parents need help with childcare.",
+            "ptExample": "A maioria dos pais que trabalham precisa de ajuda com os filhos."
+          }
+        ],
+        "synonyms": ["employed"],
+        "seeAlso": ["work", "job", "career"]
+      },
+      {
+        "word": "world",
+        "phonetics": "/wɝːld/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the earth and all the people and places on it",
+        "ptDefinition": "mundo",
+        "examples": [
+          {
+            "enExample": "She has travelled all over the world by herself.",
+            "ptExample": "Ela viajou pelo mundo todo sozinha."
+          }
+        ],
+        "seeAlso": ["earth", "country", "global"]
+      },
+      {
+        "word": "worried",
+        "phonetics": "/ˈwɝː.id/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unhappy because you think something bad may happen",
+        "ptDefinition": "preocupado",
+        "examples": [
+          {
+            "enExample": "My mother was worried about my flight home.",
+            "ptExample": "Minha mãe estava preocupada com o meu voo para casa."
+          }
+        ],
+        "synonyms": ["anxious", "concerned"],
+        "antonyms": ["calm", "relaxed"],
+        "seeAlso": ["worry", "nervous"]
+      },
+      {
+        "word": "worry",
+        "phonetics": "/ˈwɝː.i/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think about problems and feel unhappy or nervous",
+        "ptDefinition": "preocupar-se",
+        "examples": [
+          {
+            "enExample": "Don’t worry about the exam; you studied hard.",
+            "ptExample": "Não se preocupe com a prova; você estudou bastante."
+          }
+        ],
+        "synonyms": ["fret", "stress"],
+        "seeAlso": ["worried", "nervous", "anxious"],
+        "notes": [
+          {
+            "enNote": "Say “worry about something”, not “worry with something”.",
+            "ptNote": "Diga “worry about something”, não “worry with something”."
+          }
+        ]
+      },
+      {
+        "word": "worrying",
+        "phonetics": "/ˈwɝː.i.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel anxious or afraid",
+        "ptDefinition": "preocupante",
+        "examples": [
+          {
+            "enExample": "The number of accidents on this road is worrying.",
+            "ptExample": "O número de acidentes nesta estrada é preocupante."
+          }
+        ],
+        "synonyms": ["alarming", "concerning"],
+        "antonyms": ["reassuring"]
+      },
+      {
+        "word": "worse",
+        "phonetics": "/wɝːs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "less good or more serious than someone or something else",
+        "ptDefinition": "pior",
+        "examples": [
+          {
+            "enExample": "The traffic is much worse on Monday mornings.",
+            "ptExample": "O trânsito é muito pior nas manhãs de segunda."
+          }
+        ],
+        "antonyms": ["better"],
+        "seeAlso": ["bad", "worst"],
+        "notes": [
+          {
+            "enNote": "“Worse” is the comparative of “bad”: bad, worse, worst.",
+            "ptNote": "“Worse” é o comparativo de “bad”: bad, worse, worst."
+          }
+        ]
+      },
+      {
+        "word": "worship",
+        "phonetics": "/ˈwɝː.ʃɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show love and respect for a god, especially in a ceremony",
+        "ptDefinition": "adorar; cultuar",
+        "examples": [
+          {
+            "enExample": "Thousands of people worship at this temple every year.",
+            "ptExample": "Milhares de pessoas cultuam neste templo todos os anos."
+          }
+        ],
+        "synonyms": ["pray", "honour"],
+        "seeAlso": ["religion", "church", "prayer"]
+      },
+      {
+        "word": "worst",
+        "phonetics": "/wɝːst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the least good or the most serious of all",
+        "ptDefinition": "o pior",
+        "examples": [
+          {
+            "enExample": "That was the worst film I have ever seen.",
+            "ptExample": "Aquele foi o pior filme que já vi."
+          }
+        ],
+        "antonyms": ["best"],
+        "seeAlso": ["bad", "worse"]
+      },
+      {
+        "word": "worth",
+        "phonetics": "/wɝːθ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a certain value, or good enough to deserve something",
+        "ptDefinition": "que vale; que merece",
+        "examples": [
+          {
+            "enExample": "The museum is worth a visit if you have time.",
+            "ptExample": "O museu vale uma visita se você tiver tempo."
+          }
+        ],
+        "seeAlso": ["value", "useful"],
+        "notes": [
+          {
+            "enNote": "Use “worth” with a noun or -ing: “worth seeing”, never “worth to see”.",
+            "ptNote": "Use “worth” com substantivo ou -ing: “worth seeing”, nunca “worth to see”."
+          }
+        ]
+      },
+      {
+        "word": "would",
+        "phonetics": "/wʊd/",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used for polite requests and for situations that are not real",
+        "ptDefinition": "usado em pedidos educados; ia; faria",
+        "examples": [
+          {
+            "enExample": "Would you like some coffee?",
+            "ptExample": "Você gostaria de um café?"
+          },
+          {
+            "enExample": "If I had more time, I would learn to play the guitar.",
+            "ptExample": "Se eu tivesse mais tempo, eu aprenderia a tocar violão."
+          }
+        ],
+        "seeAlso": ["will", "should", "could"],
+        "notes": [
+          {
+            "enNote": "After “would”, use the base verb: “I would go”, never “I would to go”.",
+            "ptNote": "Depois de “would”, use o verbo base: “I would go”, nunca “I would to go”."
+          }
+        ]
+      },
+      {
+        "word": "wound",
+        "phonetics": "/wuːnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an injury that cuts or damages your skin",
+        "ptDefinition": "ferida; ferimento",
+        "examples": [
+          {
+            "enExample": "Clean the wound and cover it with a clean cloth.",
+            "ptExample": "Limpe o ferimento e cubra com um pano limpo."
+          }
+        ],
+        "synonyms": ["injury", "cut"],
+        "seeAlso": ["hurt", "blood", "scar"]
+      },
+      {
+        "word": "wounded",
+        "phonetics": "/ˈwuːn.dɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "hurt by a weapon, especially in a war",
+        "ptDefinition": "ferido",
+        "examples": [
+          {
+            "enExample": "The wounded soldiers were taken to a hospital nearby.",
+            "ptExample": "Os soldados feridos foram levados para um hospital próximo."
+          }
+        ],
+        "synonyms": ["injured", "hurt"],
+        "seeAlso": ["wound", "injury", "soldier"]
+      },
+      {
+        "word": "wrap",
+        "phonetics": "/ræp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cover something in paper or cloth",
+        "ptDefinition": "embrulhar",
+        "examples": [
+          {
+            "enExample": "She wrapped the gift in blue paper and ribbon.",
+            "ptExample": "Ela embrulhou o presente em papel azul e fita."
+          }
+        ],
+        "antonyms": ["unwrap"],
+        "seeAlso": ["paper", "present", "gift"],
+        "notes": [
+          {
+            "enNote": "“Wrap” doubles the p: “wrapped”, “wrapping”.",
+            "ptNote": "“Wrap” dobra o p: “wrapped”, “wrapping”."
+          }
+        ]
+      },
+      {
+        "word": "wrapping",
+        "phonetics": "/ˈræp.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "paper or plastic used to cover and protect something",
+        "ptDefinition": "embalagem; papel de embrulho",
+        "examples": [
+          {
+            "enExample": "He tore off the wrapping to see what was inside.",
+            "ptExample": "Ele rasgou o embrulho para ver o que havia dentro."
+          }
+        ],
+        "seeAlso": ["wrap", "paper", "package"]
+      },
+      {
+        "word": "wrist",
+        "phonetics": "/rɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the joint between your hand and your arm",
+        "ptDefinition": "pulso",
+        "examples": [
+          {
+            "enExample": "She wears a silver watch on her left wrist.",
+            "ptExample": "Ela usa um relógio de prata no pulso esquerdo."
+          }
+        ],
+        "seeAlso": ["hand", "arm", "ankle"],
+        "notes": [
+          {
+            "enNote": "The “w” is silent: “wrist” sounds like “rist”.",
+            "ptNote": "O “w” é mudo: “wrist” soa como “rist”."
+          }
+        ]
+      },
+      {
+        "word": "write back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to reply to someone by letter, email or message",
+        "ptDefinition": "responder por escrito",
+        "examples": [
+          {
+            "enExample": "I sent an email on Monday but she hasn’t written back.",
+            "ptExample": "Enviei um e-mail na segunda, mas ela não respondeu."
+          }
+        ],
+        "seeAlso": ["reply", "email"],
+        "notes": [
+          {
+            "enNote": "Say “write back to someone” or “write someone back”.",
+            "ptNote": "Diga “write back to someone” ou “write someone back”."
+          }
+        ]
+      },
+      {
+        "word": "write down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to write something on paper so that you remember it",
+        "ptDefinition": "anotar; escrever",
+        "examples": [
+          {
+            "enExample": "Write down the address before you forget it.",
+            "ptExample": "Anote o endereço antes que você esqueça."
+          }
+        ],
+        "synonyms": ["note", "record"],
+        "seeAlso": ["notebook", "remember"]
+      },
+      {
+        "word": "writer",
+        "phonetics": "/ˈraɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who writes books, articles or stories as a job",
+        "ptDefinition": "escritor",
+        "examples": [
+          {
+            "enExample": "She is a writer for a travel magazine in Rio.",
+            "ptExample": "Ela é escritora de uma revista de viagens no Rio."
+          }
+        ],
+        "synonyms": ["author", "journalist"],
+        "seeAlso": ["write", "book", "novel"]
+      },
+      {
+        "word": "written",
+        "phonetics": "/ˈrɪt.n̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "given or done in writing, not spoken",
+        "ptDefinition": "escrito",
+        "examples": [
+          {
+            "enExample": "You must send a written request to the office.",
+            "ptExample": "Você precisa enviar um pedido por escrito ao escritório."
+          }
+        ],
+        "antonyms": ["spoken"],
+        "seeAlso": ["write", "writing", "letter"]
+      },
+      {
+        "word": "wrong",
+        "phonetics": "/rɔːŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not correct, not true or not suitable",
+        "ptDefinition": "errado",
+        "examples": [
+          {
+            "enExample": "Three of your answers are wrong; please try again.",
+            "ptExample": "Três das suas respostas estão erradas; tente de novo."
+          }
+        ],
+        "synonyms": ["incorrect", "mistaken"],
+        "antonyms": ["right", "correct"],
+        "notes": [
+          {
+            "enNote": "Say “I made a mistake”, not “I did a wrong”.",
+            "ptNote": "Diga “I made a mistake”, não “I did a wrong”."
+          }
+        ]
+      },
+      {
+        "word": "wrongly",
+        "phonetics": "/ˈrɔːŋ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is not correct or not fair",
+        "ptDefinition": "erroneamente; injustamente",
+        "examples": [
+          {
+            "enExample": "He was wrongly accused of stealing the money.",
+            "ptExample": "Ele foi acusado injustamente de roubar o dinheiro."
+          }
+        ],
+        "synonyms": ["incorrectly", "mistakenly"],
+        "antonyms": ["correctly"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "whichever",
+        "phonetics": "/wɪtʃˈev.ɚ/",
+        "partOfSpeech": "determiner / pronoun",
+        "enDefinition": "any one of a group, no matter which",
+        "ptDefinition": "qualquer que seja; o que preferir",
+        "examples": [
+          {
+            "enExample": "Choose whichever colour you prefer.",
+            "ptExample": "Escolha qualquer cor que você preferir."
+          }
+        ],
+        "seeAlso": ["which", "whatever"]
       }
     ]
   }

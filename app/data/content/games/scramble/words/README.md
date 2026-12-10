@@ -1,33 +1,16 @@
 # Scramble word list
 
-The game uses the **ENABLE 2K** word list (Enhanced North American Benchmark
-LExicon), a public-domain list created as an alternative to the official
-Scrabble dictionaries. It is the second, millennial edition of ENABLE.
+The game accepts only words from the course dictionary.
 
-- Source: https://github.com/BartMassey/wordlists (`enable2k.txt.gz`)
-- Original size: 173,528 words
-- Local copy: `enable2k.txt`
-- Filter used by the game: lowercase `a-z`, 2 to 15 letters, duplicates removed
-- Result: 169,266 words
+- Source: every entry in `app/data/dictionary/*.json`
+- Filter: single words with letters `a-z` only, 2 to 15 characters, lowercased and deduplicated
 - Generated file: `shared/scramble/lexicon-data.mjs`
 - Rebuild with: `npm run lexicon:scramble`
 
-## Licence
+Regenerate the list after adding, renaming or removing dictionary entries so the
+board, the bot and the move preview all validate against the same vocabulary
+the student can look up.
 
-ENABLE was formally released into the public domain by its authors. The
-original notice asks users to credit the source:
-
-> The ENABLE master word list, WORD.LST, is herewith formally released into the
-> Public Domain. Anyone is free to use it or distribute it in any manner they
-> see fit. … Please mention the source and credit us as originators of the list.
-
-## Important
-
-ENABLE 2K is a competitive-style list, but it is **not** the official North
-American (NWL) or international (CSW) tournament list. Those lists are
-copyrighted compilations. They can only be used with a licence, and the game
-should not claim tournament validity for ENABLE words.
-
-The lexicon is isolated behind `createStandardLexicon()`. If a licensed NWL or
-CSW list becomes available, it can replace the ENABLE data without changing the
-engine or the UI.
+`enable2k.txt` is the old ENABLE 2K list (public domain, credited to its
+authors). It is no longer read by the game; it stays here only until the
+remaining references are retired.

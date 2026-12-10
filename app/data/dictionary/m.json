@@ -1802,6 +1802,12 @@
             "src": "mammal.avif",
             "alt": "A dog, bat, fox, and raccoon representing mammals"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "A whale is a mammal, not a fish.",
+            "ptExample": "A baleia é um mamífero, não um peixe."
+          }
         ]
       }
     ]
@@ -1812,7 +1818,13 @@
         "word": "marching orders",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Instructions about what you must do.",
-        "ptDefinition": "Ordens ou instruções sobre o que você deve fazer."
+        "ptDefinition": "Ordens ou instruções sobre o que você deve fazer.",
+        "examples": [
+          {
+            "enExample": "The team got their marching orders this morning.",
+            "ptExample": "A equipe recebeu suas instruções esta manhã."
+          }
+        ]
       }
     ]
   },
@@ -1822,7 +1834,13 @@
         "word": "make your case",
         "partOfSpeech": "idiom",
         "enDefinition": "To present reasons or evidence supporting your position.",
-        "ptDefinition": "Apresentar razões ou provas que apoiem sua posição."
+        "ptDefinition": "Apresentar razões ou provas que apoiem sua posição.",
+        "examples": [
+          {
+            "enExample": "You’ll have five minutes to make your case.",
+            "ptExample": "Você terá cinco minutos para apresentar seus argumentos."
+          }
+        ]
       }
     ]
   },
@@ -1832,7 +1850,13 @@
         "word": "marketing mix",
         "partOfSpeech": "noun phrase",
         "enDefinition": "The combination of methods a company uses to market a product.",
-        "ptDefinition": "A combinação de métodos usados por uma empresa para divulgar um produto."
+        "ptDefinition": "A combinação de métodos usados por uma empresa para divulgar um produto.",
+        "examples": [
+          {
+            "enExample": "The marketing mix includes product, price, place, and promotion.",
+            "ptExample": "O mix de marketing inclui produto, preço, praça e promoção."
+          }
+        ]
       }
     ]
   },
@@ -1842,13 +1866,25 @@
         "word": "make do with",
         "partOfSpeech": "idiom",
         "enDefinition": "To manage with what is available.",
-        "ptDefinition": "Dar um jeito com o que está disponível."
+        "ptDefinition": "Dar um jeito com o que está disponível.",
+        "examples": [
+          {
+            "enExample": "We’ll have to make do with what we have.",
+            "ptExample": "Vamos ter que nos virar com o que temos."
+          }
+        ]
       },
       {
         "word": "move some product",
         "partOfSpeech": "idiom",
         "enDefinition": "To sell or distribute some goods.",
-        "ptDefinition": "Vender ou distribuir alguns produtos."
+        "ptDefinition": "Vender ou distribuir alguns produtos.",
+        "examples": [
+          {
+            "enExample": "The discount helped them move some product.",
+            "ptExample": "O desconto os ajudou a vender alguns produtos."
+          }
+        ]
       }
     ]
   },
@@ -1858,55 +1894,109 @@
         "word": "make ends meet",
         "enDefinition": "To manage one’s money so as to have enough to live on; to be okay financially.",
         "ptDefinition": "conseguir pagar as despesas; fazer o dinheiro chegar até o fim do mês",
-        "partOfSpeech": "idiom"
+        "partOfSpeech": "idiom",
+        "examples": [
+          {
+            "enExample": "They work two jobs to make ends meet.",
+            "ptExample": "Eles trabalham em dois empregos para conseguir pagar as contas."
+          }
+        ]
       },
       {
         "word": "make a bundle",
         "enDefinition": "To make a lot of money.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ganhar muito dinheiro"
+        "ptDefinition": "ganhar muito dinheiro",
+        "examples": [
+          {
+            "enExample": "He made a bundle selling his startup.",
+            "ptExample": "Ele ganhou muito dinheiro vendendo sua startup."
+          }
+        ]
       },
       {
         "word": "make one's day",
         "enDefinition": "To give one great satisfaction.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "alegrar o dia de alguém"
+        "ptDefinition": "alegrar o dia de alguém",
+        "examples": [
+          {
+            "enExample": "Your message really made my day.",
+            "ptExample": "Sua mensagem realmente alegrou o meu dia."
+          }
+        ]
       },
       {
         "word": "make a fool of oneself",
         "enDefinition": "To cause oneself to look stupid.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "fazer papel de bobo"
+        "ptDefinition": "fazer papel de bobo",
+        "examples": [
+          {
+            "enExample": "He made a fool of himself at the party.",
+            "ptExample": "Ele fez papel de bobo na festa."
+          }
+        ]
       },
       {
         "word": "make out",
         "enDefinition": "To kiss with much passion.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "beijar com paixão"
+        "ptDefinition": "beijar com paixão",
+        "examples": [
+          {
+            "enExample": "The couple was making out on the bench.",
+            "ptExample": "O casal estava se beijando no banco."
+          }
+        ]
       },
       {
         "word": "make a fortune",
         "enDefinition": "To make a lot of money.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "fazer fortuna; ganhar muito dinheiro"
+        "ptDefinition": "fazer fortuna; ganhar muito dinheiro",
+        "examples": [
+          {
+            "enExample": "She made a fortune in real estate.",
+            "ptExample": "Ela fez fortuna no mercado imobiliário."
+          }
+        ]
       },
       {
         "word": "make a living",
         "enDefinition": "To earn enough money to support oneself.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ganhar a vida"
+        "ptDefinition": "ganhar a vida",
+        "examples": [
+          {
+            "enExample": "He makes a living as a photographer.",
+            "ptExample": "Ele ganha a vida como fotógrafo."
+          }
+        ]
       },
       {
         "word": "mess up",
         "enDefinition": "To make a mistake; to spoil an opportunity.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "errar; estragar uma oportunidade"
+        "ptDefinition": "errar; estragar uma oportunidade",
+        "examples": [
+          {
+            "enExample": "I messed up the order and had to apologize.",
+            "ptExample": "Eu errei o pedido e tive que pedir desculpas."
+          }
+        ]
       },
       {
         "word": "mixed feelings",
         "enDefinition": "To feel positive about one aspect of something and negative about another.",
         "partOfSpeech": "noun",
-        "ptDefinition": "sentimentos contraditórios"
+        "ptDefinition": "sentimentos contraditórios",
+        "examples": [
+          {
+            "enExample": "I have mixed feelings about moving abroad.",
+            "ptExample": "Tenho sentimentos contraditórios sobre me mudar para o exterior."
+          }
+        ]
       }
     ]
   },
@@ -2186,6 +2276,2599 @@
             "ptNote": "Ms é pronunciado como miz e não informa se a mulher é casada."
           }
         ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "machinery",
+        "phonetics": "/məˈʃiː.nɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "machines as a group, especially the machines used in a factory",
+        "ptDefinition": "maquinário; conjunto de máquinas, especialmente de uma fábrica",
+        "examples": [
+          {
+            "enExample": "The factory bought new machinery to speed up production.",
+            "ptExample": "A fábrica comprou maquinário novo para acelerar a produção."
+          }
+        ],
+        "synonyms": ["equipment", "machines", "plant"],
+        "seeAlso": ["machine", "equipment"],
+        "notes": [
+          {
+            "enNote": "“Machinery” is uncountable: say “a piece of machinery”, not “a machinery”.",
+            "ptNote": "“Machinery” é incontável: diga “a piece of machinery”, não “a machinery”."
+          }
+        ]
+      },
+      {
+        "word": "magic",
+        "phonetics": "/ˈmædʒ.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a special power that makes impossible things happen, or tricks that seem impossible",
+        "ptDefinition": "magia; truques que parecem impossíveis",
+        "examples": [
+          {
+            "enExample": "The children still believe in magic and fairy tales.",
+            "ptExample": "As crianças ainda acreditam em magia e contos de fadas."
+          },
+          {
+            "enExample": "He does magic at birthday parties on weekends.",
+            "ptExample": "Ele faz mágica em festas de aniversário nos fins de semana."
+          }
+        ],
+        "synonyms": ["sorcery", "witchcraft", "illusion"],
+        "seeAlso": ["magical", "magician"],
+        "notes": [
+          {
+            "enNote": "“Magic” is uncountable: “do magic”, not “do a magic”.",
+            "ptNote": "“Magic” é incontável: “do magic”, não “do a magic”."
+          }
+        ]
+      },
+      {
+        "word": "mail",
+        "phonetics": "/meɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "letters and packages that people send by post",
+        "ptDefinition": "correspondência; cartas e encomendas enviadas pelo correio",
+        "examples": [
+          {
+            "enExample": "The mail usually arrives before noon in our street.",
+            "ptExample": "A correspondência geralmente chega antes do meio-dia na nossa rua."
+          }
+        ],
+        "synonyms": ["post", "correspondence", "letters"],
+        "seeAlso": ["email", "post office"],
+        "notes": [
+          {
+            "enNote": "In American English “mail” is the usual word; British English prefers “post”.",
+            "ptNote": "No inglês americano “mail” é o termo comum; o britânico prefere “post”."
+          }
+        ]
+      },
+      {
+        "word": "main",
+        "phonetics": "/meɪn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "largest or most important",
+        "ptDefinition": "principal; mais importante",
+        "examples": [
+          {
+            "enExample": "The main entrance is on the other side of the building.",
+            "ptExample": "A entrada principal fica do outro lado do prédio."
+          }
+        ],
+        "synonyms": ["chief", "principal", "primary"],
+        "antonyms": ["minor", "secondary"],
+        "seeAlso": ["mainly", "main road"]
+      },
+      {
+        "word": "mainly",
+        "phonetics": "/ˈmeɪn.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "mostly; more than anything else",
+        "ptDefinition": "principalmente; sobretudo",
+        "examples": [
+          {
+            "enExample": "The course is mainly for students who work during the day.",
+            "ptExample": "O curso é principalmente para alunos que trabalham durante o dia."
+          }
+        ],
+        "synonyms": ["mostly", "chiefly", "largely"],
+        "seeAlso": ["main"]
+      },
+      {
+        "word": "maintain",
+        "phonetics": "/meɪnˈteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to keep something in good condition, or to keep something the same",
+        "ptDefinition": "manter; conservar em bom estado",
+        "examples": [
+          {
+            "enExample": "It costs a lot of money to maintain an old house.",
+            "ptExample": "Custa muito dinheiro manter uma casa antiga."
+          },
+          {
+            "enExample": "She maintained her calm during the whole interview.",
+            "ptExample": "Ela manteve a calma durante toda a entrevista."
+          }
+        ],
+        "synonyms": ["keep", "preserve", "sustain"],
+        "seeAlso": ["maintenance"]
+      },
+      {
+        "word": "major",
+        "phonetics": "/ˈmeɪ.dʒɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very large or important",
+        "ptDefinition": "importante; grande; de maior relevância",
+        "examples": [
+          {
+            "enExample": "Traffic is a major problem in this part of the city.",
+            "ptExample": "O trânsito é um problema importante nesta parte da cidade."
+          }
+        ],
+        "synonyms": ["important", "significant", "big"],
+        "antonyms": ["minor", "small"],
+        "seeAlso": ["majority"]
+      },
+      {
+        "word": "majority",
+        "phonetics": "/məˈdʒɔːr.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "more than half of the people or things in a group",
+        "ptDefinition": "maioria; mais da metade de um grupo",
+        "examples": [
+          {
+            "enExample": "The majority of students walk to school every day.",
+            "ptExample": "A maioria dos alunos vai a pé para a escola todos os dias."
+          }
+        ],
+        "synonyms": ["most", "the greater part"],
+        "antonyms": ["minority"],
+        "seeAlso": ["minority", "major"],
+        "notes": [
+          {
+            "enNote": "Use “the majority of” with a plural noun and a plural verb: “The majority of people agree.”",
+            "ptNote": "Use “the majority of” com substantivo plural e verbo plural: “The majority of people agree.”"
+          }
+        ]
+      },
+      {
+        "word": "make",
+        "phonetics": "/meɪk/",
+        "partOfSpeech": "irregular verb (past: made / participle: made)",
+        "enDefinition": "to create or produce something, or to cause something to happen",
+        "ptDefinition": "fazer; criar ou produzir algo",
+        "examples": [
+          {
+            "enExample": "She made a cake for her sister’s birthday.",
+            "ptExample": "Ela fez um bolo para o aniversário da irmã."
+          },
+          {
+            "enExample": "That film made me cry twice.",
+            "ptExample": "Aquele filme me fez chorar duas vezes."
+          }
+        ],
+        "synonyms": ["create", "produce", "build"],
+        "seeAlso": ["make up", "make into"]
+      },
+      {
+        "word": "make into",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to change something so that it becomes something else",
+        "ptDefinition": "transformar em; converter em",
+        "examples": [
+          {
+            "enExample": "They made the old factory into a museum of modern art.",
+            "ptExample": "Eles transformaram a antiga fábrica em um museu de arte moderna."
+          }
+        ],
+        "synonyms": ["turn into", "convert into"],
+        "seeAlso": ["make", "turn into"]
+      },
+      {
+        "word": "make up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to invent a story or excuse, or to become friends again after an argument",
+        "ptDefinition": "inventar; reconciliar-se depois de uma briga",
+        "examples": [
+          {
+            "enExample": "He made up an excuse for arriving so late.",
+            "ptExample": "Ele inventou uma desculpa por ter chegado tão tarde."
+          },
+          {
+            "enExample": "The sisters argued on Friday but made up on Sunday.",
+            "ptExample": "As irmãs brigaram na sexta, mas se reconciliaram no domingo."
+          }
+        ],
+        "synonyms": ["invent", "reconcile"],
+        "seeAlso": ["make-up", "make up for"]
+      },
+      {
+        "word": "make-up",
+        "phonetics": "/ˈmeɪk.ʌp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "coloured substances that people put on their face to look better",
+        "ptDefinition": "maquiagem",
+        "examples": [
+          {
+            "enExample": "She wears very little make-up when she goes to work.",
+            "ptExample": "Ela usa pouquíssima maquiagem quando vai trabalhar."
+          }
+        ],
+        "synonyms": ["cosmetics", "face paint"],
+        "seeAlso": ["make up"],
+        "notes": [
+          {
+            "enNote": "“Make-up” is uncountable here: say “some make-up”, not “a make-up”.",
+            "ptNote": "“Make-up” é incontável aqui: diga “some make-up”, não “a make-up”."
+          }
+        ]
+      },
+      {
+        "word": "make up for",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to do something good that balances a mistake or a bad situation",
+        "ptDefinition": "compensar; reparar algo ruim com algo bom",
+        "examples": [
+          {
+            "enExample": "He bought her flowers to make up for forgetting their anniversary.",
+            "ptExample": "Ele comprou flores para compensar o esquecimento do aniversário de namoro."
+          }
+        ],
+        "synonyms": ["compensate for", "offset"],
+        "seeAlso": ["make up"]
+      },
+      {
+        "word": "male",
+        "phonetics": "/meɪl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "belonging to the sex that does not give birth to babies",
+        "ptDefinition": "masculino; macho",
+        "examples": [
+          {
+            "enExample": "The male birds have much brighter feathers than the females.",
+            "ptExample": "Os pássaros machos têm penas muito mais brilhantes que as fêmeas."
+          }
+        ],
+        "synonyms": ["masculine"],
+        "antonyms": ["female"],
+        "seeAlso": ["female", "man"]
+      },
+      {
+        "word": "mall",
+        "phonetics": "/mɔːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large building with many shops, restaurants and often a cinema",
+        "ptDefinition": "shopping center; centro comercial",
+        "examples": [
+          {
+            "enExample": "We spent the afternoon at the mall looking for winter shoes.",
+            "ptExample": "Passamos a tarde no shopping procurando sapatos de inverno."
+          }
+        ],
+        "synonyms": ["shopping centre", "shopping center"],
+        "seeAlso": ["shop", "store"],
+        "notes": [
+          {
+            "enNote": "In American English “mall” is the usual word; British speakers often say “shopping centre”.",
+            "ptNote": "No inglês americano “mall” é o termo comum; no britânico costuma-se dizer “shopping centre”."
+          }
+        ]
+      },
+      {
+        "word": "man",
+        "phonetics": "/mæn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult male person",
+        "ptDefinition": "homem; pessoa adulta do sexo masculino",
+        "examples": [
+          {
+            "enExample": "A tall man was waiting for the bus with two children.",
+            "ptExample": "Um homem alto esperava o ônibus com duas crianças."
+          }
+        ],
+        "synonyms": ["gentleman", "male"],
+        "antonyms": ["woman"],
+        "seeAlso": ["woman", "male"],
+        "notes": [
+          {
+            "enNote": "The plural is irregular: one man, two men.",
+            "ptNote": "O plural é irregular: one man, two men."
+          }
+        ]
+      },
+      {
+        "word": "manner",
+        "phonetics": "/ˈmæn.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way in which something is done or the way someone behaves",
+        "ptDefinition": "maneira; modo de fazer ou de se comportar",
+        "examples": [
+          {
+            "enExample": "She answered all the questions in a calm manner.",
+            "ptExample": "Ela respondeu a todas as perguntas de maneira calma."
+          }
+        ],
+        "synonyms": ["way", "style", "method"],
+        "seeAlso": ["manners", "behaviour"],
+        "notes": [
+          {
+            "enNote": "The plural “manners” means polite social behaviour: “He has good manners.”",
+            "ptNote": "O plural “manners” significa boa educação social: “He has good manners.”"
+          }
+        ]
+      },
+      {
+        "word": "manufacture",
+        "phonetics": "/ˌmæn.jəˈfæk.tʃɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make goods in large amounts, usually in a factory",
+        "ptDefinition": "fabricar; produzir em grande quantidade",
+        "examples": [
+          {
+            "enExample": "The company manufactures parts for electric cars.",
+            "ptExample": "A empresa fabrica peças para carros elétricos."
+          }
+        ],
+        "synonyms": ["produce", "make", "build"],
+        "seeAlso": ["manufacturer", "factory"]
+      },
+      {
+        "word": "manufacturer",
+        "phonetics": "/ˌmæn.jəˈfæk.tʃɚ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company or person that makes goods in large amounts",
+        "ptDefinition": "fabricante",
+        "examples": [
+          {
+            "enExample": "The manufacturer offers a two-year guarantee on the machine.",
+            "ptExample": "O fabricante oferece dois anos de garantia para a máquina."
+          }
+        ],
+        "synonyms": ["maker", "producer", "builder"],
+        "seeAlso": ["manufacture", "factory"]
+      },
+      {
+        "word": "manufacturing",
+        "phonetics": "/ˌmæn.jəˈfæk.tʃɚ.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the business of making goods in factories",
+        "ptDefinition": "fabricação; indústria de transformação",
+        "examples": [
+          {
+            "enExample": "Many jobs in this region depend on manufacturing.",
+            "ptExample": "Muitos empregos nesta região dependem da indústria de transformação."
+          }
+        ],
+        "synonyms": ["production", "industry"],
+        "seeAlso": ["manufacture", "factory"]
+      },
+      {
+        "word": "many",
+        "phonetics": "/ˈmen.i/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used with plural nouns to talk about a large number of people or things",
+        "ptDefinition": "muitos; muitas",
+        "examples": [
+          {
+            "enExample": "Many people take the train to work in São Paulo.",
+            "ptExample": "Muitas pessoas vão de trem para o trabalho em São Paulo."
+          }
+        ],
+        "synonyms": ["a lot of", "numerous"],
+        "antonyms": ["few"],
+        "seeAlso": ["much", "a lot of"],
+        "notes": [
+          {
+            "enNote": "Use “many” with plural countable nouns and “much” with uncountable ones.",
+            "ptNote": "Use “many” com substantivos contáveis no plural e “much” com incontáveis."
+          }
+        ]
+      },
+      {
+        "word": "map",
+        "phonetics": "/mæp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a drawing of an area showing roads, rivers, cities and other places",
+        "ptDefinition": "mapa",
+        "examples": [
+          {
+            "enExample": "We checked the map before leaving the hotel.",
+            "ptExample": "Consultamos o mapa antes de sair do hotel."
+          }
+        ],
+        "synonyms": ["chart", "plan"],
+        "seeAlso": ["guide", "route"]
+      },
+      {
+        "word": "mark",
+        "phonetics": "/mɑːrk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dirty spot, or a symbol showing how good school work is",
+        "ptDefinition": "marca; nota escolar",
+        "examples": [
+          {
+            "enExample": "There was a mark on the wall where the chair hit it.",
+            "ptExample": "Havia uma marca na parede onde a cadeira bateu."
+          },
+          {
+            "enExample": "She got a good mark on her history test.",
+            "ptExample": "Ela tirou uma boa nota na prova de história."
+          }
+        ],
+        "synonyms": ["spot", "stain", "grade"],
+        "seeAlso": ["grade", "score"]
+      },
+      {
+        "word": "market",
+        "phonetics": "/ˈmɑːr.kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where people buy and sell things, or the demand for a product",
+        "ptDefinition": "mercado; feira; demanda por um produto",
+        "examples": [
+          {
+            "enExample": "We buy fresh fruit at the market every Sunday morning.",
+            "ptExample": "Compramos frutas frescas na feira todos os domingos de manhã."
+          },
+          {
+            "enExample": "The company is trying to enter the Asian market.",
+            "ptExample": "A empresa está tentando entrar no mercado asiático."
+          }
+        ],
+        "synonyms": ["fair", "marketplace", "demand"],
+        "seeAlso": ["marketing", "supermarket"]
+      },
+      {
+        "word": "marketing",
+        "phonetics": "/ˈmɑːr.kɪ.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of promoting and selling a product or service",
+        "ptDefinition": "marketing; conjunto de ações para vender um produto",
+        "examples": [
+          {
+            "enExample": "She works in marketing for a small travel company.",
+            "ptExample": "Ela trabalha no marketing de uma pequena empresa de viagens."
+          }
+        ],
+        "synonyms": ["promotion", "advertising", "sales"],
+        "seeAlso": ["market", "advertisement"]
+      },
+      {
+        "word": "marriage",
+        "phonetics": "/ˈmer.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the relationship between two people who are married",
+        "ptDefinition": "casamento; relação entre duas pessoas casadas",
+        "examples": [
+          {
+            "enExample": "Their marriage has lasted for more than thirty years.",
+            "ptExample": "O casamento deles dura mais de trinta anos."
+          }
+        ],
+        "synonyms": ["wedlock", "union"],
+        "antonyms": ["divorce"],
+        "seeAlso": ["marry", "married"]
+      },
+      {
+        "word": "married",
+        "phonetics": "/ˈmer.id/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a husband or wife",
+        "ptDefinition": "casado; casada",
+        "examples": [
+          {
+            "enExample": "My sister is married to a teacher from Recife.",
+            "ptExample": "Minha irmã é casada com um professor de Recife."
+          }
+        ],
+        "synonyms": ["wed"],
+        "antonyms": ["single", "divorced"],
+        "seeAlso": ["marry", "marriage"],
+        "notes": [
+          {
+            "enNote": "Say “married to someone”, never “married with someone”.",
+            "ptNote": "Diga “married to someone”, nunca “married with someone”."
+          }
+        ]
+      },
+      {
+        "word": "marry",
+        "phonetics": "/ˈmer.i/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become someone’s husband or wife",
+        "ptDefinition": "casar; casar-se com alguém",
+        "examples": [
+          {
+            "enExample": "They plan to marry next spring in a small ceremony.",
+            "ptExample": "Eles pretendem se casar na próxima primavera em uma cerimônia pequena."
+          }
+        ],
+        "synonyms": ["wed", "get married"],
+        "antonyms": ["divorce"],
+        "seeAlso": ["married", "marriage"],
+        "notes": [
+          {
+            "enNote": "“Marry” takes a direct object: “She married him”, not “She married with him”.",
+            "ptNote": "“Marry” pede objeto direto: “She married him”, não “She married with him”."
+          }
+        ]
+      },
+      {
+        "word": "mass",
+        "phonetics": "/mæs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large amount or number of something without a clear shape",
+        "ptDefinition": "massa; grande quantidade de algo",
+        "examples": [
+          {
+            "enExample": "A mass of dark clouds covered the sky before the storm.",
+            "ptExample": "Uma massa de nuvens escuras cobriu o céu antes da tempestade."
+          }
+        ],
+        "synonyms": ["pile", "heap", "quantity"],
+        "seeAlso": ["massive", "mass media"]
+      },
+      {
+        "word": "massive",
+        "phonetics": "/ˈmæs.ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very large, heavy and solid",
+        "ptDefinition": "enorme; muito grande e pesado",
+        "examples": [
+          {
+            "enExample": "They built a massive wall around the garden.",
+            "ptExample": "Eles construíram um muro enorme ao redor do jardim."
+          }
+        ],
+        "synonyms": ["huge", "enormous", "giant"],
+        "antonyms": ["tiny", "small"],
+        "seeAlso": ["mass"]
+      },
+      {
+        "word": "master",
+        "phonetics": "/ˈmæs.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is very skilled at doing something",
+        "ptDefinition": "mestre; especialista muito habilidoso",
+        "examples": [
+          {
+            "enExample": "He is a master of Italian cooking.",
+            "ptExample": "Ele é um mestre da culinária italiana."
+          }
+        ],
+        "synonyms": ["expert", "specialist", "genius"],
+        "antonyms": ["beginner", "novice"],
+        "seeAlso": ["expert", "skill"]
+      },
+      {
+        "word": "match",
+        "phonetics": "/mætʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small stick that makes fire, or a sports game between two teams",
+        "ptDefinition": "fósforo; partida esportiva",
+        "examples": [
+          {
+            "enExample": "He lit the candles with a single match.",
+            "ptExample": "Ele acendeu as velas com um único fósforo."
+          },
+          {
+            "enExample": "The match starts at four and the stadium is full.",
+            "ptExample": "A partida começa às quatro e o estádio está cheio."
+          }
+        ],
+        "synonyms": ["game", "fixture", "contest"],
+        "seeAlso": ["matching", "team"]
+      },
+      {
+        "word": "matching",
+        "phonetics": "/ˈmætʃ.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the same colour or design as something else",
+        "ptDefinition": "combinando; do mesmo estilo ou cor",
+        "examples": [
+          {
+            "enExample": "The twins wore matching blue jackets to the party.",
+            "ptExample": "Os gêmeos usaram jaquetas azuis combinando na festa."
+          }
+        ],
+        "synonyms": ["coordinated", "identical"],
+        "antonyms": ["mismatched"],
+        "seeAlso": ["match"]
+      },
+      {
+        "word": "match up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to be the same as something else or to fit together correctly",
+        "ptDefinition": "corresponder; bater com; combinar",
+        "examples": [
+          {
+            "enExample": "The numbers on the list don’t match up with the receipts.",
+            "ptExample": "Os números da lista não batem com os recibos."
+          }
+        ],
+        "synonyms": ["correspond", "agree", "tally"],
+        "seeAlso": ["match", "matching"]
+      },
+      {
+        "word": "mate",
+        "phonetics": "/meɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a friend, especially in British English, or an animal’s sexual partner",
+        "ptDefinition": "amigo; companheiro; parceiro de um animal",
+        "examples": [
+          {
+            "enExample": "He went to the game with a few mates from work.",
+            "ptExample": "Ele foi ao jogo com alguns amigos do trabalho."
+          }
+        ],
+        "synonyms": ["friend", "pal", "buddy"],
+        "seeAlso": ["friend", "partner"],
+        "notes": [
+          {
+            "enNote": "“Mate” is informal and very common in British and Australian English.",
+            "ptNote": "“Mate” é informal e muito comum no inglês britânico e australiano."
+          }
+        ]
+      },
+      {
+        "word": "material",
+        "phonetics": "/məˈtɪr.i.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "cloth, or a substance that things are made from",
+        "ptDefinition": "tecido; material; substância usada para fazer algo",
+        "examples": [
+          {
+            "enExample": "The curtains are made of a light cotton material.",
+            "ptExample": "As cortinas são feitas de um tecido leve de algodão."
+          },
+          {
+            "enExample": "Wood and stone were the main building materials here.",
+            "ptExample": "Madeira e pedra eram os principais materiais de construção aqui."
+          }
+        ],
+        "synonyms": ["fabric", "substance", "cloth"],
+        "seeAlso": ["fabric", "substance"]
+      },
+      {
+        "word": "mathematics",
+        "phonetics": "/ˌmæθ.əˈmæt̬.ɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the study of numbers, shapes and amounts",
+        "ptDefinition": "matemática",
+        "examples": [
+          {
+            "enExample": "She teaches mathematics at a secondary school in Curitiba.",
+            "ptExample": "Ela ensina matemática em uma escola de ensino médio em Curitiba."
+          }
+        ],
+        "synonyms": ["maths", "math"],
+        "seeAlso": ["maths", "math"],
+        "notes": [
+          {
+            "enNote": "The short forms are “maths” in British English and “math” in American English.",
+            "ptNote": "As formas curtas são “maths” no inglês britânico e “math” no americano."
+          }
+        ]
+      },
+      {
+        "word": "matter",
+        "phonetics": "/ˈmæt̬.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a subject or situation that people discuss, or physical substance",
+        "ptDefinition": "assunto; questão; matéria",
+        "examples": [
+          {
+            "enExample": "This is a private matter between the two families.",
+            "ptExample": "Este é um assunto particular entre as duas famílias."
+          }
+        ],
+        "synonyms": ["issue", "subject", "question"],
+        "seeAlso": ["What’s the matter?", "problem"]
+      },
+      {
+        "word": "maximum",
+        "phonetics": "/ˈmæk.sə.məm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the largest amount, number or level that is possible or allowed",
+        "ptDefinition": "máximo; maior possível ou permitido",
+        "examples": [
+          {
+            "enExample": "The maximum speed on this road is eighty kilometres an hour.",
+            "ptExample": "A velocidade máxima nesta estrada é oitenta quilômetros por hora."
+          }
+        ],
+        "synonyms": ["highest", "greatest", "top"],
+        "antonyms": ["minimum"],
+        "seeAlso": ["minimum"]
+      },
+      {
+        "word": "maybe",
+        "phonetics": "/ˈmeɪ.bi/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something is possible but not certain",
+        "ptDefinition": "talvez; possivelmente",
+        "examples": [
+          {
+            "enExample": "Maybe we should leave a little earlier tomorrow.",
+            "ptExample": "Talvez a gente deva sair um pouco mais cedo amanhã."
+          }
+        ],
+        "synonyms": ["perhaps", "possibly"],
+        "antonyms": ["definitely", "certainly"],
+        "seeAlso": ["perhaps", "probably"],
+        "notes": [
+          {
+            "enNote": "“Maybe” is one word. “May be” is a verb phrase: “He may be late.”",
+            "ptNote": "“Maybe” é uma só palavra. “May be” é uma locução verbal: “He may be late.”"
+          }
+        ]
+      },
+      {
+        "word": "mayor",
+        "phonetics": "/ˈmeɪ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the elected leader of a city or town",
+        "ptDefinition": "prefeito; prefeita",
+        "examples": [
+          {
+            "enExample": "The mayor opened the new hospital last month.",
+            "ptExample": "O prefeito inaugurou o novo hospital no mês passado."
+          }
+        ],
+        "synonyms": ["city leader"],
+        "seeAlso": ["council", "city hall"],
+        "notes": [
+          {
+            "enNote": "“Mayor” is pronounced like “mare” and is not the same as “major”.",
+            "ptNote": "“Mayor” pronuncia-se como “mare” e não é o mesmo que “major”."
+          }
+        ]
+      },
+      {
+        "word": "me",
+        "phonetics": "/miː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the person who is speaking, used as the object of a verb",
+        "ptDefinition": "me; mim",
+        "examples": [
+          {
+            "enExample": "Could you help me with these boxes, please?",
+            "ptExample": "Você poderia me ajudar com estas caixas, por favor?"
+          }
+        ],
+        "seeAlso": ["myself", "I"],
+        "notes": [
+          {
+            "enNote": "After a preposition, use “me”: “between you and me”, not “between you and I”.",
+            "ptNote": "Depois de preposição, use “me”: “between you and me”, não “between you and I”."
+          }
+        ]
+      },
+      {
+        "word": "meal",
+        "phonetics": "/miːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the food that you eat at one time, such as breakfast or dinner",
+        "ptDefinition": "refeição",
+        "examples": [
+          {
+            "enExample": "We had a quiet meal at home after the film.",
+            "ptExample": "Fizemos uma refeição tranquila em casa depois do filme."
+          }
+        ],
+        "synonyms": ["dish", "food"],
+        "seeAlso": ["breakfast", "lunch", "dinner"]
+      },
+      {
+        "word": "mean",
+        "phonetics": "/miːn/",
+        "partOfSpeech": "irregular verb (past: meant / participle: meant)",
+        "enDefinition": "to have a particular meaning, or to intend to do something",
+        "ptDefinition": "significar; querer dizer; ter a intenção de",
+        "examples": [
+          {
+            "enExample": "What does this word mean in Portuguese?",
+            "ptExample": "O que esta palavra significa em português?"
+          },
+          {
+            "enExample": "I didn’t mean to hurt your feelings.",
+            "ptExample": "Eu não quis magoar você."
+          }
+        ],
+        "synonyms": ["signify", "intend"],
+        "seeAlso": ["meaning", "means"]
+      },
+      {
+        "word": "meaning",
+        "phonetics": "/ˈmiː.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "what a word, sign or action expresses or represents",
+        "ptDefinition": "significado; sentido",
+        "examples": [
+          {
+            "enExample": "I looked up the meaning of the word online.",
+            "ptExample": "Procurei o significado da palavra na internet."
+          }
+        ],
+        "synonyms": ["sense", "definition"],
+        "seeAlso": ["mean", "definition"]
+      },
+      {
+        "word": "means",
+        "phonetics": "/miːnz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a method or way of doing something, or the money to do it",
+        "ptDefinition": "meio; forma de fazer algo; recursos financeiros",
+        "examples": [
+          {
+            "enExample": "The bicycle is her only means of transport.",
+            "ptExample": "A bicicleta é o único meio de transporte dela."
+          }
+        ],
+        "synonyms": ["method", "way", "resource"],
+        "seeAlso": ["way", "method"],
+        "notes": [
+          {
+            "enNote": "“Means” ends in -s but can be singular: “a means of transport”.",
+            "ptNote": "“Means” termina em -s, mas pode ser singular: “a means of transport”."
+          }
+        ]
+      },
+      {
+        "word": "measure",
+        "phonetics": "/ˈmeʒ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find the size, weight or amount of something",
+        "ptDefinition": "medir; verificar o tamanho ou a quantidade",
+        "examples": [
+          {
+            "enExample": "The tailor measured my arm before cutting the cloth.",
+            "ptExample": "O alfaiate mediu meu braço antes de cortar o tecido."
+          }
+        ],
+        "synonyms": ["calculate", "gauge"],
+        "seeAlso": ["measurement", "size"]
+      },
+      {
+        "word": "measurement",
+        "phonetics": "/ˈmeʒ.ɚ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the size or amount of something that you have measured",
+        "ptDefinition": "medida; medição",
+        "examples": [
+          {
+            "enExample": "Write down the measurements of the window before buying curtains.",
+            "ptExample": "Anote as medidas da janela antes de comprar cortinas."
+          }
+        ],
+        "synonyms": ["size", "dimension", "figure"],
+        "seeAlso": ["measure"]
+      },
+      {
+        "word": "meat",
+        "phonetics": "/miːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the flesh of animals that people eat as food",
+        "ptDefinition": "carne; carne de animais usada como alimento",
+        "examples": [
+          {
+            "enExample": "He doesn’t eat meat, but he eats fish and eggs.",
+            "ptExample": "Ele não come carne, mas come peixe e ovos."
+          }
+        ],
+        "synonyms": ["flesh"],
+        "seeAlso": ["fish", "chicken"],
+        "notes": [
+          {
+            "enNote": "“Meat” is uncountable and in English does not include fish: “meat or fish”.",
+            "ptNote": "“Meat” é incontável e, em inglês, não inclui peixe: “meat or fish”."
+          }
+        ]
+      },
+      {
+        "word": "media",
+        "phonetics": "/ˈmiː.di.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "television, radio, newspapers and the internet considered as a group",
+        "ptDefinition": "mídia; conjunto dos meios de comunicação",
+        "examples": [
+          {
+            "enExample": "The story was all over the media for a week.",
+            "ptExample": "A história ficou em toda a mídia por uma semana."
+          }
+        ],
+        "synonyms": ["press", "news"],
+        "seeAlso": ["news", "press"],
+        "notes": [
+          {
+            "enNote": "“Media” is plural, but “the media is” is now common in everyday English.",
+            "ptNote": "“Media” é plural, mas “the media is” já é comum no inglês do dia a dia."
+          }
+        ]
+      },
+      {
+        "word": "medical",
+        "phonetics": "/ˈmed.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to medicine and the treatment of illness or injury",
+        "ptDefinition": "médico; relativo à medicina",
+        "examples": [
+          {
+            "enExample": "She needs medical help immediately after that fall.",
+            "ptExample": "Ela precisa de ajuda médica imediatamente depois daquela queda."
+          }
+        ],
+        "synonyms": ["clinical", "health"],
+        "seeAlso": ["medicine", "doctor"]
+      },
+      {
+        "word": "medicine",
+        "phonetics": "/ˈmed.ɪ.sɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance you take to treat illness, or the study of treating illness",
+        "ptDefinition": "remédio; medicamento; medicina",
+        "examples": [
+          {
+            "enExample": "Take this medicine twice a day after meals.",
+            "ptExample": "Tome este remédio duas vezes ao dia depois das refeições."
+          },
+          {
+            "enExample": "Her son is studying medicine in Porto Alegre.",
+            "ptExample": "O filho dela está estudando medicina em Porto Alegre."
+          }
+        ],
+        "synonyms": ["drug", "medication"],
+        "seeAlso": ["medical", "doctor"],
+        "notes": [
+          {
+            "enNote": "“Medicine” is uncountable for the substance: “some medicine”, not “a medicine”.",
+            "ptNote": "“Medicine” é incontável como substância: “some medicine”, não “a medicine”."
+          }
+        ]
+      },
+      {
+        "word": "medium",
+        "phonetics": "/ˈmiː.di.əm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "of middle size, amount or level; not large and not small",
+        "ptDefinition": "médio; de tamanho intermediário",
+        "examples": [
+          {
+            "enExample": "I’d like a medium coffee and a cheese sandwich, please.",
+            "ptExample": "Eu queria um café médio e um sanduíche de queijo, por favor."
+          }
+        ],
+        "synonyms": ["average", "middle"],
+        "antonyms": ["large", "small"],
+        "seeAlso": ["size", "middle"]
+      },
+      {
+        "word": "meet",
+        "phonetics": "/miːt/",
+        "partOfSpeech": "irregular verb (past: met / participle: met)",
+        "enDefinition": "to come together with someone at a place or time",
+        "ptDefinition": "encontrar; encontrar-se com alguém",
+        "examples": [
+          {
+            "enExample": "Let’s meet outside the cinema at eight.",
+            "ptExample": "Vamos nos encontrar na frente do cinema às oito."
+          },
+          {
+            "enExample": "It was a pleasure to meet your parents.",
+            "ptExample": "Foi um prazer conhecer seus pais."
+          }
+        ],
+        "synonyms": ["gather", "see"],
+        "antonyms": ["leave"],
+        "seeAlso": ["meeting", "meet up"]
+      },
+      {
+        "word": "meeting",
+        "phonetics": "/ˈmiː.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an event where people come together to discuss something",
+        "ptDefinition": "reunião; encontro marcado para discutir algo",
+        "examples": [
+          {
+            "enExample": "The meeting starts at nine in the main room.",
+            "ptExample": "A reunião começa às nove na sala principal."
+          }
+        ],
+        "synonyms": ["conference", "gathering", "session"],
+        "seeAlso": ["meet", "appointment"]
+      },
+      {
+        "word": "meet up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to meet someone in order to spend time together socially",
+        "ptDefinition": "encontrar-se; reunir-se para passar um tempo juntos",
+        "examples": [
+          {
+            "enExample": "We met up for coffee after work on Friday.",
+            "ptExample": "Nos encontramos para tomar café depois do trabalho na sexta."
+          }
+        ],
+        "synonyms": ["get together", "gather"],
+        "seeAlso": ["meet", "meet with"]
+      },
+      {
+        "word": "meet with",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to have a planned or formal meeting with someone",
+        "ptDefinition": "reunir-se com; encontrar-se formalmente com alguém",
+        "examples": [
+          {
+            "enExample": "The director will meet with the parents on Thursday morning.",
+            "ptExample": "O diretor vai se reunir com os pais na quinta-feira de manhã."
+          }
+        ],
+        "synonyms": ["confer with", "consult"],
+        "seeAlso": ["meet up", "meeting"]
+      },
+      {
+        "word": "melt",
+        "phonetics": "/melt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change from a solid into a liquid because of heat",
+        "ptDefinition": "derreter",
+        "examples": [
+          {
+            "enExample": "The butter melted quickly in the hot pan.",
+            "ptExample": "A manteiga derreteu rápido na frigideira quente."
+          }
+        ],
+        "synonyms": ["thaw", "soften"],
+        "antonyms": ["freeze", "harden"],
+        "seeAlso": ["freeze", "heat"]
+      },
+      {
+        "word": "member",
+        "phonetics": "/ˈmem.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or thing that belongs to a group or team",
+        "ptDefinition": "membro; sócio",
+        "examples": [
+          {
+            "enExample": "Every member of the team wore the same blue shirt.",
+            "ptExample": "Cada membro da equipe usava a mesma camisa azul."
+          }
+        ],
+        "synonyms": ["participant", "associate"],
+        "seeAlso": ["membership", "club"]
+      },
+      {
+        "word": "membership",
+        "phonetics": "/ˈmem.bɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of belonging to a group, or the number of members it has",
+        "ptDefinition": "associação; condição de sócio; número de sócios",
+        "examples": [
+          {
+            "enExample": "Gym membership costs forty reais a month here.",
+            "ptExample": "A mensalidade da academia custa quarenta reais por mês aqui."
+          }
+        ],
+        "synonyms": ["affiliation", "subscription"],
+        "seeAlso": ["member", "club"]
+      },
+      {
+        "word": "mental",
+        "phonetics": "/ˈmen.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the mind or to thinking",
+        "ptDefinition": "mental; relativo à mente",
+        "examples": [
+          {
+            "enExample": "Sport is good for both physical and mental health.",
+            "ptExample": "O esporte é bom para a saúde física e mental."
+          }
+        ],
+        "synonyms": ["psychological"],
+        "antonyms": ["physical"],
+        "seeAlso": ["mentally", "mind"]
+      },
+      {
+        "word": "mentally",
+        "phonetics": "/ˈmen.t̬əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in your mind, or in the way your mind works",
+        "ptDefinition": "mentalmente",
+        "examples": [
+          {
+            "enExample": "She stayed mentally strong during the long recovery.",
+            "ptExample": "Ela se manteve mentalmente forte durante a longa recuperação."
+          }
+        ],
+        "synonyms": ["psychologically"],
+        "antonyms": ["physically"],
+        "seeAlso": ["mental", "mind"]
+      },
+      {
+        "word": "mention",
+        "phonetics": "/ˈmen.ʃən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak or write about something quickly, without many details",
+        "ptDefinition": "mencionar; falar brevemente sobre algo",
+        "examples": [
+          {
+            "enExample": "He mentioned that the shop closes at six on Saturdays.",
+            "ptExample": "Ele mencionou que a loja fecha às seis aos sábados."
+          }
+        ],
+        "synonyms": ["refer to", "bring up"],
+        "seeAlso": ["refer", "comment"],
+        "notes": [
+          {
+            "enNote": "“Mention” is followed by a noun or a “that” clause, not by “to”: “She mentioned the problem.”",
+            "ptNote": "“Mention” vem seguido de substantivo ou de oração com “that”, não de “to”: “She mentioned the problem.”"
+          }
+        ]
+      },
+      {
+        "word": "menu",
+        "phonetics": "/ˈmen.juː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list of the food and drinks you can order in a restaurant",
+        "ptDefinition": "cardápio; menu",
+        "examples": [
+          {
+            "enExample": "The waiter brought the menu and a bottle of water.",
+            "ptExample": "O garçom trouxe o cardápio e uma garrafa de água."
+          }
+        ],
+        "synonyms": ["list", "bill of fare"],
+        "seeAlso": ["restaurant", "order"]
+      },
+      {
+        "word": "mere",
+        "phonetics": "/mɪr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "used to emphasise that a number or amount is small or unimportant",
+        "ptDefinition": "mero; simples; apenas",
+        "examples": [
+          {
+            "enExample": "The ticket cost a mere five reais.",
+            "ptExample": "O ingresso custou meros cinco reais."
+          }
+        ],
+        "synonyms": ["only", "just"],
+        "seeAlso": ["merely"],
+        "notes": [
+          {
+            "enNote": "“Mere” always comes before a noun: “a mere child”, not “a child mere”.",
+            "ptNote": "“Mere” vem sempre antes do substantivo: “a mere child”, não “a child mere”."
+          }
+        ]
+      },
+      {
+        "word": "merely",
+        "phonetics": "/ˈmɪr.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "only; used to say that something is no more than it seems",
+        "ptDefinition": "apenas; simplesmente",
+        "examples": [
+          {
+            "enExample": "I was merely trying to help you.",
+            "ptExample": "Eu estava apenas tentando ajudar você."
+          }
+        ],
+        "synonyms": ["only", "simply", "just"],
+        "seeAlso": ["mere"]
+      },
+      {
+        "word": "message",
+        "phonetics": "/ˈmes.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short piece of information that you send or leave for someone",
+        "ptDefinition": "mensagem; recado",
+        "examples": [
+          {
+            "enExample": "She sent me a message when she arrived at the airport.",
+            "ptExample": "Ela me mandou uma mensagem quando chegou ao aeroporto."
+          }
+        ],
+        "synonyms": ["note", "text", "communication"],
+        "seeAlso": ["email", "text"]
+      },
+      {
+        "word": "metal",
+        "phonetics": "/ˈmet̬.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard shiny material such as iron, gold or steel",
+        "ptDefinition": "metal",
+        "examples": [
+          {
+            "enExample": "The gate is made of metal and thick glass.",
+            "ptExample": "O portão é feito de metal e vidro grosso."
+          }
+        ],
+        "synonyms": ["alloy"],
+        "seeAlso": ["steel", "iron"],
+        "notes": [
+          {
+            "enNote": "“Metal” is countable: “Iron is a metal.” Do not confuse it with “medal”.",
+            "ptNote": "“Metal” é contável: “Iron is a metal.” Não confunda com “medal” (medalha)."
+          }
+        ]
+      },
+      {
+        "word": "method",
+        "phonetics": "/ˈmeθ.əd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a planned way of doing something",
+        "ptDefinition": "método; maneira planejada de fazer algo",
+        "examples": [
+          {
+            "enExample": "This teaching method works well with young children.",
+            "ptExample": "Este método de ensino funciona bem com crianças pequenas."
+          }
+        ],
+        "synonyms": ["way", "approach", "technique"],
+        "seeAlso": ["way", "system"]
+      },
+      {
+        "word": "metre",
+        "phonetics": "/ˈmiː.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of length equal to one hundred centimetres",
+        "ptDefinition": "metro; unidade de comprimento",
+        "examples": [
+          {
+            "enExample": "The room is four metres long and three wide.",
+            "ptExample": "O quarto tem quatro metros de comprimento e três de largura."
+          }
+        ],
+        "synonyms": ["unit of length"],
+        "seeAlso": ["centimetre", "kilometre"],
+        "notes": [
+          {
+            "enNote": "British English writes “metre”; American English writes “meter”.",
+            "ptNote": "O inglês britânico escreve “metre”; o americano escreve “meter”."
+          }
+        ]
+      },
+      {
+        "word": "mid-",
+        "phonetics": "/mɪd/",
+        "partOfSpeech": "prefix",
+        "enDefinition": "used at the beginning of words to mean the middle of a period or place",
+        "ptDefinition": "prefixo que indica o meio de um período ou lugar",
+        "examples": [
+          {
+            "enExample": "The mid-1990s were a time of great change there.",
+            "ptExample": "Os anos meados de 1990 foram um período de grande mudança lá."
+          }
+        ],
+        "seeAlso": ["middle", "midday"],
+        "notes": [
+          {
+            "enNote": "Keep the hyphen: “mid-July”, “mid-sentence”. Words like “midday” are fixed single words.",
+            "ptNote": "Mantenha o hífen: “mid-July”, “mid-sentence”. Palavras como “midday” já são fixas sem hífen."
+          }
+        ]
+      },
+      {
+        "word": "midday",
+        "phonetics": "/ˌmɪdˈdeɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "twelve o’clock in the middle of the day",
+        "ptDefinition": "meio-dia",
+        "examples": [
+          {
+            "enExample": "We stopped for lunch at midday near the river.",
+            "ptExample": "Paramos para almoçar ao meio-dia perto do rio."
+          }
+        ],
+        "synonyms": ["noon"],
+        "antonyms": ["midnight"],
+        "seeAlso": ["noon", "midnight"]
+      },
+      {
+        "word": "middle",
+        "phonetics": "/ˈmɪd.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the central part or point of something",
+        "ptDefinition": "meio; centro",
+        "examples": [
+          {
+            "enExample": "Put the vase in the middle of the dining table.",
+            "ptExample": "Coloque o vaso no meio da mesa de jantar."
+          }
+        ],
+        "synonyms": ["centre", "center", "heart"],
+        "antonyms": ["edge", "side"],
+        "seeAlso": ["midday", "midnight"],
+        "notes": [
+          {
+            "enNote": "Use the preposition “in”: “in the middle of the room”.",
+            "ptNote": "Use a preposição “in”: “in the middle of the room”."
+          }
+        ]
+      },
+      {
+        "word": "midnight",
+        "phonetics": "/ˈmɪd.naɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "twelve o’clock at night",
+        "ptDefinition": "meia-noite",
+        "examples": [
+          {
+            "enExample": "The last train left just after midnight.",
+            "ptExample": "O último trem partiu logo depois da meia-noite."
+          }
+        ],
+        "synonyms": ["twelve at night"],
+        "antonyms": ["midday"],
+        "seeAlso": ["midday", "night"]
+      },
+      {
+        "word": "might",
+        "phonetics": "/maɪt/",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to say that something is possible, but not certain",
+        "ptDefinition": "poder; usado para indicar possibilidade",
+        "examples": [
+          {
+            "enExample": "It might rain later this afternoon.",
+            "ptExample": "Pode ser que chova mais tarde nesta tarde."
+          }
+        ],
+        "synonyms": ["may", "could"],
+        "seeAlso": ["may", "maybe"],
+        "notes": [
+          {
+            "enNote": "“Might” is followed by the base verb: “It might rain”, never “It might rains”.",
+            "ptNote": "“Might” vem seguido do verbo base: “It might rain”, nunca “It might rains”."
+          }
+        ]
+      },
+      {
+        "word": "mild",
+        "phonetics": "/maɪld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not strong, not cold and not severe",
+        "ptDefinition": "ameno; leve; suave",
+        "examples": [
+          {
+            "enExample": "The winter here is mild, with very little snow.",
+            "ptExample": "O inverno aqui é ameno, com pouquíssima neve."
+          }
+        ],
+        "synonyms": ["gentle", "slight", "soft"],
+        "antonyms": ["severe", "harsh"],
+        "seeAlso": ["gentle", "weather"]
+      },
+      {
+        "word": "mile",
+        "phonetics": "/maɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of distance equal to about 1.6 kilometres",
+        "ptDefinition": "milha; unidade de distância de cerca de 1,6 km",
+        "examples": [
+          {
+            "enExample": "The beach is only a mile from our house.",
+            "ptExample": "A praia fica a apenas uma milha da nossa casa."
+          }
+        ],
+        "seeAlso": ["kilometre", "distance"]
+      },
+      {
+        "word": "military",
+        "phonetics": "/ˈmɪl.ə.ter.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to soldiers and the armed forces",
+        "ptDefinition": "militar; relativo às forças armadas",
+        "examples": [
+          {
+            "enExample": "The country increased its military spending last year.",
+            "ptExample": "O país aumentou os gastos militares no ano passado."
+          }
+        ],
+        "synonyms": ["armed", "army"],
+        "antonyms": ["civilian"],
+        "seeAlso": ["army", "soldier"]
+      },
+      {
+        "word": "milk",
+        "phonetics": "/mɪlk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the white liquid that comes from cows, or a similar drink from plants",
+        "ptDefinition": "leite",
+        "examples": [
+          {
+            "enExample": "He drinks a glass of milk before bed every night.",
+            "ptExample": "Ele bebe um copo de leite antes de dormir todas as noites."
+          }
+        ],
+        "synonyms": ["dairy drink"],
+        "seeAlso": ["cheese", "butter"],
+        "notes": [
+          {
+            "enNote": "“Milk” is uncountable: “a glass of milk”, not “a milk”.",
+            "ptNote": "“Milk” é incontável: “a glass of milk”, não “a milk”."
+          }
+        ]
+      },
+      {
+        "word": "milligram",
+        "phonetics": "/ˈmɪl.ɪ.ɡræm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of weight equal to one thousandth of a gram",
+        "ptDefinition": "miligrama",
+        "examples": [
+          {
+            "enExample": "The tablet contains fifty milligrams of the medicine.",
+            "ptExample": "O comprimido contém cinquenta miligramas do medicamento."
+          }
+        ],
+        "seeAlso": ["gram", "millimetre"]
+      },
+      {
+        "word": "millimetre",
+        "phonetics": "/ˈmɪl.ɪˌmiː.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of length equal to one thousandth of a metre",
+        "ptDefinition": "milímetro",
+        "examples": [
+          {
+            "enExample": "The rain measured ten millimetres during the night.",
+            "ptExample": "A chuva mediu dez milímetros durante a noite."
+          }
+        ],
+        "seeAlso": ["centimetre", "metre"],
+        "notes": [
+          {
+            "enNote": "British English writes “millimetre”; American English writes “millimeter”.",
+            "ptNote": "O inglês britânico escreve “millimetre”; o americano escreve “millimeter”."
+          }
+        ]
+      },
+      {
+        "word": "million",
+        "phonetics": "/ˈmɪl.jən/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 1,000,000",
+        "ptDefinition": "milhão",
+        "examples": [
+          {
+            "enExample": "The city has more than two million inhabitants.",
+            "ptExample": "A cidade tem mais de dois milhões de habitantes."
+          }
+        ],
+        "seeAlso": ["billion", "thousand"],
+        "notes": [
+          {
+            "enNote": "Do not add -s after a number: “two million people”, but “millions of people”.",
+            "ptNote": "Não acrescente -s depois de um número: “two million people”, mas “millions of people”."
+          }
+        ]
+      },
+      {
+        "word": "millionth",
+        "phonetics": "/ˈmɪl.jənθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the 999,999th in a series; one of a million equal parts",
+        "ptDefinition": "milionésimo",
+        "examples": [
+          {
+            "enExample": "She was the millionth visitor to the museum that year.",
+            "ptExample": "Ela foi a milionésima visitante do museu naquele ano."
+          }
+        ],
+        "seeAlso": ["million", "hundredth"]
+      },
+      {
+        "word": "mind",
+        "phonetics": "/maɪnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a person that thinks, feels and remembers",
+        "ptDefinition": "mente; parte da pessoa que pensa e sente",
+        "examples": [
+          {
+            "enExample": "A short walk in the park clears my mind.",
+            "ptExample": "Uma caminhada curta no parque limpa minha mente."
+          }
+        ],
+        "synonyms": ["brain", "thoughts"],
+        "seeAlso": ["mental", "thought"],
+        "notes": [
+          {
+            "enNote": "As a verb, “mind” means to be bothered: “Do you mind if I open the window?”",
+            "ptNote": "Como verbo, “mind” significa incomodar-se: “Do you mind if I open the window?”"
+          }
+        ]
+      },
+      {
+        "word": "mine",
+        "phonetics": "/maɪn/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "belonging to me",
+        "ptDefinition": "meu; minha; o que pertence a mim",
+        "examples": [
+          {
+            "enExample": "That bag isn’t mine; it’s my sister’s.",
+            "ptExample": "Aquela bolsa não é minha; é da minha irmã."
+          }
+        ],
+        "seeAlso": ["my", "yours"],
+        "notes": [
+          {
+            "enNote": "“Mine” stands alone: “This book is mine.” Use “my” before a noun.",
+            "ptNote": "“Mine” aparece sozinho: “This book is mine.” Use “my” antes de um substantivo."
+          }
+        ]
+      },
+      {
+        "word": "mineral",
+        "phonetics": "/ˈmɪn.ɚ.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a natural substance found in the earth, such as salt, iron or calcium",
+        "ptDefinition": "mineral; substância natural encontrada na terra",
+        "examples": [
+          {
+            "enExample": "This water contains important minerals for your body.",
+            "ptExample": "Esta água contém minerais importantes para o seu corpo."
+          }
+        ],
+        "synonyms": ["substance", "nutrient"],
+        "seeAlso": ["vitamin", "metal"]
+      },
+      {
+        "word": "minimum",
+        "phonetics": "/ˈmɪn.ə.məm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the smallest amount, number or level that is possible or allowed",
+        "ptDefinition": "mínimo; menor possível ou exigido",
+        "examples": [
+          {
+            "enExample": "The minimum age for the course is sixteen.",
+            "ptExample": "A idade mínima para o curso é dezesseis anos."
+          }
+        ],
+        "synonyms": ["lowest", "smallest"],
+        "antonyms": ["maximum"],
+        "seeAlso": ["maximum"]
+      },
+      {
+        "word": "minister",
+        "phonetics": "/ˈmɪn.ɪ.stɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a senior member of a government, or a religious leader",
+        "ptDefinition": "ministro; ministra; pastor",
+        "examples": [
+          {
+            "enExample": "The finance minister spoke to journalists this morning.",
+            "ptExample": "O ministro da Fazenda falou com jornalistas nesta manhã."
+          }
+        ],
+        "synonyms": ["official", "secretary"],
+        "seeAlso": ["ministry", "government"]
+      },
+      {
+        "word": "ministry",
+        "phonetics": "/ˈmɪn.ɪ.stri/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a government department that is responsible for one area",
+        "ptDefinition": "ministério; departamento do governo",
+        "examples": [
+          {
+            "enExample": "The Ministry of Health announced new rules for hospitals.",
+            "ptExample": "O Ministério da Saúde anunciou novas regras para hospitais."
+          }
+        ],
+        "synonyms": ["department", "office"],
+        "seeAlso": ["minister", "government"]
+      },
+      {
+        "word": "minor",
+        "phonetics": "/ˈmaɪ.nɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "small and not very important",
+        "ptDefinition": "menor; pequeno; secundário",
+        "examples": [
+          {
+            "enExample": "We had a minor problem with the printer this morning.",
+            "ptExample": "Tivemos um problema pequeno com a impressora hoje de manhã."
+          }
+        ],
+        "synonyms": ["small", "slight", "unimportant"],
+        "antonyms": ["major", "serious"],
+        "seeAlso": ["major", "minority"]
+      },
+      {
+        "word": "minority",
+        "phonetics": "/maɪˈnɔːr.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "less than half of the people or things in a group",
+        "ptDefinition": "minoria; menos da metade de um grupo",
+        "examples": [
+          {
+            "enExample": "Only a minority of people voted against the plan.",
+            "ptExample": "Apenas uma minoria votou contra o plano."
+          }
+        ],
+        "synonyms": ["few", "small group"],
+        "antonyms": ["majority"],
+        "seeAlso": ["majority", "minor"]
+      },
+      {
+        "word": "minute",
+        "phonetics": "/ˈmɪn.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of sixty seconds, or a very short time",
+        "ptDefinition": "minuto; período de sessenta segundos",
+        "examples": [
+          {
+            "enExample": "The bus leaves in five minutes from platform three.",
+            "ptExample": "O ônibus parte em cinco minutos da plataforma três."
+          }
+        ],
+        "synonyms": ["moment", "second"],
+        "seeAlso": ["hour", "second"],
+        "notes": [
+          {
+            "enNote": "As an adjective meaning “very small”, “minute” is pronounced /maɪˈnuːt/.",
+            "ptNote": "Como adjetivo que significa “muito pequeno”, “minute” se pronuncia /maɪˈnuːt/."
+          }
+        ]
+      },
+      {
+        "word": "mirror",
+        "phonetics": "/ˈmɪr.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of special glass in which you can see yourself",
+        "ptDefinition": "espelho",
+        "examples": [
+          {
+            "enExample": "She checked her hair in the mirror by the door.",
+            "ptExample": "Ela conferiu o cabelo no espelho perto da porta."
+          }
+        ],
+        "seeAlso": ["glass", "reflection"]
+      },
+      {
+        "word": "missing",
+        "phonetics": "/ˈmɪs.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lost, or not in the usual place where it should be",
+        "ptDefinition": "desaparecido; faltando; perdido",
+        "examples": [
+          {
+            "enExample": "There’s a page missing from the end of this book.",
+            "ptExample": "Está faltando uma página no fim deste livro."
+          }
+        ],
+        "synonyms": ["lost", "absent"],
+        "antonyms": ["present"],
+        "seeAlso": ["lose", "miss"],
+        "notes": [
+          {
+            "enNote": "“Missing” is not the -ing form here: “My keys are missing.” means they are lost.",
+            "ptNote": "Aqui “missing” não é gerúndio: “My keys are missing.” significa que as chaves sumiram."
+          }
+        ]
+      },
+      {
+        "word": "miss out",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to lose a chance to do or have something good",
+        "ptDefinition": "perder uma oportunidade; ficar de fora",
+        "examples": [
+          {
+            "enExample": "Book now so you don’t miss out on the discount.",
+            "ptExample": "Reserve agora para não perder o desconto."
+          }
+        ],
+        "synonyms": ["lose out", "be left out"],
+        "seeAlso": ["miss", "miss the point"],
+        "notes": [
+          {
+            "enNote": "Use “miss out on” before a noun: “miss out on the fun”.",
+            "ptNote": "Use “miss out on” antes de um substantivo: “miss out on the fun”."
+          }
+        ]
+      },
+      {
+        "word": "mistake",
+        "phonetics": "/mɪˈsteɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that is done wrongly or understood wrongly",
+        "ptDefinition": "erro; engano",
+        "examples": [
+          {
+            "enExample": "I made a mistake on the last question of the test.",
+            "ptExample": "Eu cometi um erro na última questão da prova."
+          }
+        ],
+        "synonyms": ["error", "slip"],
+        "seeAlso": ["mistaken", "error"],
+        "notes": [
+          {
+            "enNote": "Say “make a mistake”, not “do a mistake”.",
+            "ptNote": "Diga “make a mistake”, não “do a mistake”."
+          }
+        ]
+      },
+      {
+        "word": "mistake for",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to think wrongly that one person or thing is another",
+        "ptDefinition": "confundir com; pensar que uma pessoa ou coisa é outra",
+        "examples": [
+          {
+            "enExample": "People often mistake him for his older brother.",
+            "ptExample": "As pessoas costumam confundi-lo com o irmão mais velho."
+          }
+        ],
+        "synonyms": ["confuse with", "mix up with"],
+        "seeAlso": ["mistake", "confuse"]
+      },
+      {
+        "word": "mistaken",
+        "phonetics": "/mɪˈsteɪ.kən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "wrong about something; having the wrong idea",
+        "ptDefinition": "enganado; errado sobre algo",
+        "examples": [
+          {
+            "enExample": "You are mistaken; the shop closed at noon today.",
+            "ptExample": "Você está enganado; a loja fechou ao meio-dia hoje."
+          }
+        ],
+        "synonyms": ["wrong", "incorrect"],
+        "antonyms": ["correct", "right"],
+        "seeAlso": ["mistake"]
+      },
+      {
+        "word": "mix",
+        "phonetics": "/mɪks/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put different things together so that they become one",
+        "ptDefinition": "misturar",
+        "examples": [
+          {
+            "enExample": "Mix the eggs and the sugar in a large bowl.",
+            "ptExample": "Misture os ovos e o açúcar em uma tigela grande."
+          }
+        ],
+        "synonyms": ["combine", "blend", "stir"],
+        "antonyms": ["separate"],
+        "seeAlso": ["mixed", "mixture"]
+      },
+      {
+        "word": "mixed",
+        "phonetics": "/mɪkst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made of different kinds, or having both good and bad feelings",
+        "ptDefinition": "misto; variado; com sentimentos contraditórios",
+        "examples": [
+          {
+            "enExample": "The film got mixed reviews from the critics.",
+            "ptExample": "O filme recebeu críticas mistas dos críticos."
+          },
+          {
+            "enExample": "She had mixed feelings about moving abroad.",
+            "ptExample": "Ela tinha sentimentos contraditórios sobre se mudar para o exterior."
+          }
+        ],
+        "synonyms": ["varied", "assorted"],
+        "seeAlso": ["mix", "mixed feelings"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "mixture",
+        "phonetics": "/ˈmɪks.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a combination of different things, or the substance made by mixing them",
+        "ptDefinition": "mistura",
+        "examples": [
+          {
+            "enExample": "Pour the cake mixture into a tin and bake it for thirty minutes.",
+            "ptExample": "Despeje a massa do bolo na forma e asse por trinta minutos."
+          },
+          {
+            "enExample": "Her music is a mixture of jazz and Brazilian rhythms.",
+            "ptExample": "A música dela é uma mistura de jazz e ritmos brasileiros."
+          }
+        ],
+        "synonyms": ["blend", "combination", "mix"],
+        "seeAlso": ["mix", "blend"]
+      },
+      {
+        "word": "mix up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to mistake one person or thing for another",
+        "ptDefinition": "confundir",
+        "examples": [
+          {
+            "enExample": "People often mix up the twins because they dress the same way.",
+            "ptExample": "As pessoas costumam confundir os gêmeos porque eles se vestem igual."
+          }
+        ],
+        "synonyms": ["confuse", "muddle"],
+        "seeAlso": ["confuse", "mistake"]
+      },
+      {
+        "word": "mobile",
+        "phonetics": "/ˈmoʊ.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to move or be moved easily",
+        "ptDefinition": "móvel; que se move com facilidade",
+        "examples": [
+          {
+            "enExample": "My grandmother is still very mobile at eighty-five.",
+            "ptExample": "Minha avó ainda se movimenta muito bem aos oitenta e cinco anos."
+          }
+        ],
+        "synonyms": ["movable", "portable"],
+        "antonyms": ["fixed", "immobile"],
+        "seeAlso": ["phone", "portable"],
+        "notes": [
+          {
+            "enNote": "In British English “mobile” is a cell phone; in the US people usually say “cell phone”.",
+            "ptNote": "No inglês britânico, “mobile” é celular; nos EUA as pessoas costumam dizer “cell phone”."
+          }
+        ]
+      },
+      {
+        "word": "model",
+        "phonetics": "/ˈmɑː.dəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small copy of something, or a person who shows clothes",
+        "ptDefinition": "modelo; miniatura ou manequim",
+        "examples": [
+          {
+            "enExample": "He builds model airplanes in his free time.",
+            "ptExample": "Ele monta aviões em miniatura no tempo livre."
+          },
+          {
+            "enExample": "She works as a model for a clothing company.",
+            "ptExample": "Ela trabalha como modelo para uma empresa de roupas."
+          }
+        ],
+        "synonyms": ["copy", "replica", "example"],
+        "seeAlso": ["fashion", "design"]
+      },
+      {
+        "word": "modern",
+        "phonetics": "/ˈmɑː.dɚn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "belonging to the present time, or new in style",
+        "ptDefinition": "moderno",
+        "examples": [
+          {
+            "enExample": "The museum has a modern wing with huge glass walls.",
+            "ptExample": "O museu tem uma ala moderna com enormes paredes de vidro."
+          }
+        ],
+        "synonyms": ["contemporary", "current", "up-to-date"],
+        "antonyms": ["old", "traditional"],
+        "seeAlso": ["contemporary", "technology"]
+      },
+      {
+        "word": "mom",
+        "phonetics": "/mɑːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "mother, used especially in informal American English",
+        "ptDefinition": "mãe; mamãe",
+        "examples": [
+          {
+            "enExample": "My mom makes the best chocolate cake in the world.",
+            "ptExample": "Minha mãe faz o melhor bolo de chocolate do mundo."
+          }
+        ],
+        "synonyms": ["mother", "mum"],
+        "seeAlso": ["mother", "family"],
+        "notes": [
+          {
+            "enNote": "“Mom” is common in the US; in British English people usually say “mum”.",
+            "ptNote": "“Mom” é comum nos EUA; no inglês britânico as pessoas geralmente dizem “mum”."
+          }
+        ]
+      },
+      {
+        "word": "moment",
+        "phonetics": "/ˈmoʊ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very short period of time",
+        "ptDefinition": "momento; instante",
+        "examples": [
+          {
+            "enExample": "Can you wait a moment? I need to grab my keys.",
+            "ptExample": "Você pode esperar um momento? Preciso pegar minhas chaves."
+          }
+        ],
+        "synonyms": ["instant", "second", "minute"],
+        "seeAlso": ["minute", "time"]
+      },
+      {
+        "word": "money",
+        "phonetics": "/ˈmʌn.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "coins and paper notes used to buy things",
+        "ptDefinition": "dinheiro",
+        "examples": [
+          {
+            "enExample": "We saved enough money to travel to Bahia in July.",
+            "ptExample": "Economizamos dinheiro suficiente para viajar para a Bahia em julho."
+          }
+        ],
+        "synonyms": ["cash", "currency", "funds"],
+        "seeAlso": ["bank", "cash"],
+        "notes": [
+          {
+            "enNote": "“Money” is uncountable: say “some money” or “a lot of money”, not “a money”.",
+            "ptNote": "“Money” é incontável: diga “some money” ou “a lot of money”, não “a money”."
+          }
+        ]
+      },
+      {
+        "word": "monitor",
+        "phonetics": "/ˈmɑː.nə.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a screen that shows information from a computer",
+        "ptDefinition": "monitor; tela de computador",
+        "examples": [
+          {
+            "enExample": "He bought a bigger monitor for his home office.",
+            "ptExample": "Ele comprou um monitor maior para o escritório em casa."
+          }
+        ],
+        "synonyms": ["screen", "display"],
+        "seeAlso": ["screen", "computer"]
+      },
+      {
+        "word": "month",
+        "phonetics": "/mʌnθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the twelve periods that a year is divided into",
+        "ptDefinition": "mês",
+        "examples": [
+          {
+            "enExample": "We’re moving to a new flat next month.",
+            "ptExample": "Vamos nos mudar para um apartamento novo no mês que vem."
+          }
+        ],
+        "synonyms": ["period"],
+        "seeAlso": ["week", "year"],
+        "notes": [
+          {
+            "enNote": "The ending sounds like /θ/ in “think”, never like /ð/ in “this”.",
+            "ptNote": "O final soa como o /θ/ de “think”, nunca como o /ð/ de “this”."
+          }
+        ]
+      },
+      {
+        "word": "mood",
+        "phonetics": "/muːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way you feel at a particular time",
+        "ptDefinition": "humor; estado de espírito",
+        "examples": [
+          {
+            "enExample": "She’s in a good mood because she passed the exam.",
+            "ptExample": "Ela está de bom humor porque passou na prova."
+          }
+        ],
+        "synonyms": ["feeling", "temper", "spirit"],
+        "seeAlso": ["feeling", "emotion"]
+      },
+      {
+        "word": "moral",
+        "phonetics": "/ˈmɔːr.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to what is right and wrong in people’s behaviour",
+        "ptDefinition": "moral; ético",
+        "examples": [
+          {
+            "enExample": "He refused to lie for moral reasons.",
+            "ptExample": "Ele se recusou a mentir por razões morais."
+          },
+          {
+            "enExample": "The moral of the story is to always tell the truth.",
+            "ptExample": "A moral da história é sempre dizer a verdade."
+          }
+        ],
+        "synonyms": ["ethical", "good", "right"],
+        "antonyms": ["immoral", "unethical"],
+        "seeAlso": ["ethic", "value"]
+      },
+      {
+        "word": "morally",
+        "phonetics": "/ˈmɔːr.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that relates to right and wrong",
+        "ptDefinition": "moralmente",
+        "examples": [
+          {
+            "enExample": "Most people think that cheating on a test is morally wrong.",
+            "ptExample": "A maioria das pessoas acha que colar em uma prova é moralmente errado."
+          }
+        ],
+        "seeAlso": ["moral", "ethics"]
+      },
+      {
+        "word": "more",
+        "phonetics": "/mɔːr/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "a larger amount or number of something",
+        "ptDefinition": "mais",
+        "examples": [
+          {
+            "enExample": "We need more chairs for the party on Saturday.",
+            "ptExample": "Precisamos de mais cadeiras para a festa de sábado."
+          }
+        ],
+        "seeAlso": ["less", "most"]
+      },
+      {
+        "word": "moreover",
+        "phonetics": "/ˌmɔːrˈoʊ.vɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to add another point to what you have just said",
+        "ptDefinition": "além disso",
+        "examples": [
+          {
+            "enExample": "The flat is cheap; moreover, it’s close to the beach.",
+            "ptExample": "O apartamento é barato; além disso, fica perto da praia."
+          }
+        ],
+        "synonyms": ["also", "furthermore", "besides"],
+        "seeAlso": ["also", "however"]
+      },
+      {
+        "word": "morning",
+        "phonetics": "/ˈmɔːr.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the early part of the day, before noon",
+        "ptDefinition": "manhã",
+        "examples": [
+          {
+            "enExample": "I drink coffee every morning before work.",
+            "ptExample": "Eu tomo café toda manhã antes do trabalho."
+          }
+        ],
+        "seeAlso": ["afternoon", "evening"]
+      },
+      {
+        "word": "most",
+        "phonetics": "/moʊst/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "the largest number or amount of something",
+        "ptDefinition": "a maioria de; a maior parte de",
+        "examples": [
+          {
+            "enExample": "Most students in the class speak two languages.",
+            "ptExample": "A maioria dos alunos da turma fala dois idiomas."
+          }
+        ],
+        "seeAlso": ["more", "least"]
+      },
+      {
+        "word": "mostly",
+        "phonetics": "/ˈmoʊst.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "mainly; in most cases",
+        "ptDefinition": "principalmente; na maioria das vezes",
+        "examples": [
+          {
+            "enExample": "The guests were mostly friends from work.",
+            "ptExample": "Os convidados eram principalmente amigos do trabalho."
+          }
+        ],
+        "synonyms": ["mainly", "largely", "chiefly"],
+        "seeAlso": ["mainly", "generally"]
+      },
+      {
+        "word": "mother",
+        "phonetics": "/ˈmʌð.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman in relation to her child",
+        "ptDefinition": "mãe",
+        "examples": [
+          {
+            "enExample": "His mother taught him to play the guitar.",
+            "ptExample": "A mãe dele o ensinou a tocar violão."
+          }
+        ],
+        "synonyms": ["mom", "mum", "parent"],
+        "seeAlso": ["father", "parent"]
+      },
+      {
+        "word": "motion",
+        "phonetics": "/ˈmoʊ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act or process of moving, or a single movement",
+        "ptDefinition": "movimento",
+        "examples": [
+          {
+            "enExample": "The gentle motion of the boat made her sleepy.",
+            "ptExample": "O movimento suave do barco deu sono nela."
+          }
+        ],
+        "synonyms": ["movement", "move"],
+        "antonyms": ["stillness"],
+        "seeAlso": ["movement", "speed"]
+      },
+      {
+        "word": "motor",
+        "phonetics": "/ˈmoʊ.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine that makes something move or work",
+        "ptDefinition": "motor",
+        "examples": [
+          {
+            "enExample": "The motor of the old fan makes a strange noise.",
+            "ptExample": "O motor do ventilador antigo faz um barulho estranho."
+          }
+        ],
+        "synonyms": ["engine", "machine"],
+        "seeAlso": ["engine", "machine"]
+      },
+      {
+        "word": "motorbike",
+        "phonetics": "/ˈmoʊ.tɚ.baɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle with two wheels and an engine",
+        "ptDefinition": "moto; motocicleta",
+        "examples": [
+          {
+            "enExample": "He rides his motorbike to work every day.",
+            "ptExample": "Ele vai de moto para o trabalho todos os dias."
+          }
+        ],
+        "synonyms": ["motorcycle", "bike"],
+        "seeAlso": ["helmet", "motorcycle"]
+      },
+      {
+        "word": "motorcycle",
+        "phonetics": "/ˈmoʊ.tɚˌsaɪ.kəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large, powerful motorbike",
+        "ptDefinition": "motocicleta",
+        "examples": [
+          {
+            "enExample": "They crossed the country on a motorcycle last summer.",
+            "ptExample": "Eles atravessaram o país de motocicleta no verão passado."
+          }
+        ],
+        "synonyms": ["motorbike", "bike"],
+        "seeAlso": ["helmet", "motorbike"]
+      },
+      {
+        "word": "mount",
+        "phonetics": "/maʊnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get on a horse or bicycle, or to increase gradually",
+        "ptDefinition": "montar; subir; aumentar",
+        "examples": [
+          {
+            "enExample": "She mounted the horse and rode toward the river.",
+            "ptExample": "Ela montou no cavalo e cavalgou em direção ao rio."
+          },
+          {
+            "enExample": "Pressure on the team mounted as the deadline approached.",
+            "ptExample": "A pressão sobre a equipe aumentou conforme o prazo se aproximava."
+          }
+        ],
+        "synonyms": ["climb", "ascend", "increase"],
+        "antonyms": ["dismount", "descend"],
+        "seeAlso": ["climb", "horse"]
+      },
+      {
+        "word": "mountain",
+        "phonetics": "/ˈmaʊn.tən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very high hill with steep sides",
+        "ptDefinition": "montanha",
+        "examples": [
+          {
+            "enExample": "We hiked to the top of the mountain at sunrise.",
+            "ptExample": "Subimos até o topo da montanha ao nascer do sol."
+          }
+        ],
+        "synonyms": ["peak", "hill"],
+        "seeAlso": ["hill", "valley"]
+      },
+      {
+        "word": "mouse",
+        "phonetics": "/maʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a long tail, or a device for a computer",
+        "ptDefinition": "camundongo; mouse",
+        "examples": [
+          {
+            "enExample": "A little mouse ran under the kitchen table.",
+            "ptExample": "Um camundongo pequeno correu para baixo da mesa da cozinha."
+          },
+          {
+            "enExample": "Click the left button on your mouse to open the file.",
+            "ptExample": "Clique com o botão esquerdo do mouse para abrir o arquivo."
+          }
+        ],
+        "seeAlso": ["keyboard", "animal"],
+        "notes": [
+          {
+            "enNote": "The plural of the animal is “mice”; for the computer device, use “mice” or “mouses”.",
+            "ptNote": "O plural do animal é “mice”; para o dispositivo do computador, use “mice” ou “mouses”."
+          }
+        ]
+      },
+      {
+        "word": "mouth",
+        "phonetics": "/maʊθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the opening in your face used for eating and speaking",
+        "ptDefinition": "boca",
+        "examples": [
+          {
+            "enExample": "Don’t talk with your mouth full.",
+            "ptExample": "Não fale com a boca cheia."
+          }
+        ],
+        "seeAlso": ["teeth", "lip"]
+      },
+      {
+        "word": "move",
+        "phonetics": "/muːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change position or go to a different place",
+        "ptDefinition": "mover; mover-se; mudar de lugar",
+        "examples": [
+          {
+            "enExample": "Could you move your chair a little closer?",
+            "ptExample": "Você poderia mover sua cadeira um pouco para perto?"
+          }
+        ],
+        "synonyms": ["shift", "relocate", "budge"],
+        "seeAlso": ["movement", "move in"]
+      },
+      {
+        "word": "move in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to start living in a new home",
+        "ptDefinition": "mudar-se para; começar a morar em",
+        "examples": [
+          {
+            "enExample": "We’re moving in on Saturday, so the flat is full of boxes.",
+            "ptExample": "Vamos nos mudar no sábado, então o apartamento está cheio de caixas."
+          }
+        ],
+        "synonyms": ["settle in", "take up residence"],
+        "seeAlso": ["move out", "rent"]
+      },
+      {
+        "word": "movement",
+        "phonetics": "/ˈmuːv.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change of position, or a group working for a shared aim",
+        "ptDefinition": "movimento",
+        "examples": [
+          {
+            "enExample": "She made a small movement with her hand.",
+            "ptExample": "Ela fez um pequeno movimento com a mão."
+          },
+          {
+            "enExample": "The environmental movement is growing fast in Brazil.",
+            "ptExample": "O movimento ambientalista está crescendo rápido no Brasil."
+          }
+        ],
+        "synonyms": ["motion", "move", "campaign"],
+        "seeAlso": ["motion", "protest"]
+      },
+      {
+        "word": "move out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop living in a place and go somewhere else",
+        "ptDefinition": "mudar-se para fora; sair de casa",
+        "examples": [
+          {
+            "enExample": "He moved out of his parents’ house last month.",
+            "ptExample": "Ele saiu da casa dos pais no mês passado."
+          }
+        ],
+        "synonyms": ["leave", "vacate", "depart"],
+        "antonyms": ["move in"],
+        "seeAlso": ["move in", "rent"]
+      },
+      {
+        "word": "move over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to change position so that someone can sit or pass",
+        "ptDefinition": "dar lugar; mudar de lugar para outro passar",
+        "examples": [
+          {
+            "enExample": "Move over a bit so I can sit next to you.",
+            "ptExample": "Dê uma chegadinha para o lado para eu sentar ao seu lado."
+          }
+        ],
+        "synonyms": ["shift over", "make room"],
+        "seeAlso": ["make room", "shift"]
+      },
+      {
+        "word": "movie",
+        "phonetics": "/ˈmuː.vi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a film",
+        "ptDefinition": "filme",
+        "examples": [
+          {
+            "enExample": "We watched a funny movie at home last night.",
+            "ptExample": "Assistimos a um filme engraçado em casa ontem à noite."
+          }
+        ],
+        "synonyms": ["film", "picture"],
+        "seeAlso": ["cinema", "film"]
+      },
+      {
+        "word": "moving",
+        "phonetics": "/ˈmuː.vɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing strong feelings, especially sadness",
+        "ptDefinition": "emocionante; comovente",
+        "examples": [
+          {
+            "enExample": "The final scene of the film was very moving.",
+            "ptExample": "A cena final do filme foi muito emocionante."
+          }
+        ],
+        "synonyms": ["touching", "emotional", "affecting"],
+        "seeAlso": ["emotion", "touching"]
+      },
+      {
+        "word": "much",
+        "phonetics": "/mʌtʃ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "a large amount of something",
+        "ptDefinition": "muito; muita",
+        "examples": [
+          {
+            "enExample": "We don’t have much time before the bus leaves.",
+            "ptExample": "Não temos muito tempo antes de o ônibus sair."
+          }
+        ],
+        "seeAlso": ["many", "little"],
+        "notes": [
+          {
+            "enNote": "Use “much” with uncountable nouns, mostly in negatives and questions; use “many” with plurals.",
+            "ptNote": "Use “much” com incontáveis, principalmente em negativas e perguntas; use “many” com plurais."
+          }
+        ]
+      },
+      {
+        "word": "mud",
+        "phonetics": "/mʌd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "wet, soft dirt",
+        "ptDefinition": "lama",
+        "examples": [
+          {
+            "enExample": "The children came home covered in mud.",
+            "ptExample": "As crianças voltaram para casa cobertas de lama."
+          }
+        ],
+        "synonyms": ["dirt", "mire", "sludge"],
+        "seeAlso": ["dirt", "rain"],
+        "notes": [
+          {
+            "enNote": "“Mud” is uncountable: say “some mud” or “a lot of mud”, not “a mud”.",
+            "ptNote": "“Mud” é incontável: diga “some mud” ou “a lot of mud”, não “a mud”."
+          }
+        ]
+      },
+      {
+        "word": "multiply",
+        "phonetics": "/ˈmʌl.tə.plaɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to add a number to itself a certain number of times",
+        "ptDefinition": "multiplicar",
+        "examples": [
+          {
+            "enExample": "If you multiply six by four, you get twenty-four.",
+            "ptExample": "Se você multiplicar seis por quatro, obtém vinte e quatro."
+          }
+        ],
+        "synonyms": ["increase", "grow"],
+        "antonyms": ["divide", "decrease"],
+        "seeAlso": ["divide", "add"]
+      },
+      {
+        "word": "mum",
+        "phonetics": "/mʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "mother, used especially in informal British English",
+        "ptDefinition": "mãe; mamãe",
+        "examples": [
+          {
+            "enExample": "My mum calls me every Sunday after lunch.",
+            "ptExample": "Minha mãe me liga todo domingo depois do almoço."
+          }
+        ],
+        "synonyms": ["mother", "mom"],
+        "seeAlso": ["mother", "family"],
+        "notes": [
+          {
+            "enNote": "“Mum” is British; in American English people say “mom”.",
+            "ptNote": "“Mum” é britânico; no inglês americano as pessoas dizem “mom”."
+          }
+        ]
+      },
+      {
+        "word": "murder",
+        "phonetics": "/ˈmɝː.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the crime of killing someone deliberately",
+        "ptDefinition": "assassinato; homicídio",
+        "examples": [
+          {
+            "enExample": "The police are investigating a murder in the old town.",
+            "ptExample": "A polícia está investigando um assassinato no centro histórico."
+          }
+        ],
+        "synonyms": ["killing", "homicide"],
+        "seeAlso": ["crime", "police"]
+      },
+      {
+        "word": "muscle",
+        "phonetics": "/ˈmʌs.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of your body that makes it move",
+        "ptDefinition": "músculo",
+        "examples": [
+          {
+            "enExample": "He pulled a muscle in his leg while running.",
+            "ptExample": "Ele distendeu um músculo da perna enquanto corria."
+          }
+        ],
+        "seeAlso": ["bone", "exercise"],
+        "notes": [
+          {
+            "enNote": "The “c” is silent: “muscle” sounds like “mussel”.",
+            "ptNote": "O “c” é mudo: “muscle” soa como “mussel”."
+          }
+        ]
+      },
+      {
+        "word": "music",
+        "phonetics": "/ˈmjuː.zɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "sounds arranged in a way that is pleasant to listen to",
+        "ptDefinition": "música",
+        "examples": [
+          {
+            "enExample": "She listens to music while she cooks dinner.",
+            "ptExample": "Ela ouve música enquanto prepara o jantar."
+          }
+        ],
+        "synonyms": ["melody", "tune"],
+        "seeAlso": ["song", "musician"],
+        "notes": [
+          {
+            "enNote": "“Music” is uncountable: say “some music” or “a piece of music”, not “a music”.",
+            "ptNote": "“Music” é incontável: diga “some music” ou “a piece of music”, não “a music”."
+          }
+        ]
+      },
+      {
+        "word": "musical",
+        "phonetics": "/ˈmjuː.zɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to music, or good at playing or understanding music",
+        "ptDefinition": "musical",
+        "examples": [
+          {
+            "enExample": "My brother is very musical and plays three instruments.",
+            "ptExample": "Meu irmão é muito musical e toca três instrumentos."
+          }
+        ],
+        "synonyms": ["melodic", "tuneful"],
+        "antonyms": ["unmusical"],
+        "seeAlso": ["music", "instrument"]
+      },
+      {
+        "word": "musician",
+        "phonetics": "/mjuːˈzɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who plays or writes music",
+        "ptDefinition": "músico; musicista",
+        "examples": [
+          {
+            "enExample": "A local musician played guitar at the café.",
+            "ptExample": "Um músico local tocou violão no café."
+          }
+        ],
+        "synonyms": ["player", "performer", "artist"],
+        "seeAlso": ["music", "band"]
+      },
+      {
+        "word": "must",
+        "phonetics": "/mʌst/",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to say that something is necessary or very important",
+        "ptDefinition": "dever; ter que",
+        "examples": [
+          {
+            "enExample": "You must wear a helmet when you ride a motorbike.",
+            "ptExample": "Você deve usar capacete quando anda de moto."
+          }
+        ],
+        "seeAlso": ["have to", "should"],
+        "notes": [
+          {
+            "enNote": "After “must”, use the verb without “to”: “You must go”, not “You must to go”.",
+            "ptNote": "Depois de “must”, use o verbo sem “to”: “You must go”, não “You must to go”."
+          }
+        ]
+      },
+      {
+        "word": "my",
+        "phonetics": "/maɪ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "belonging to me",
+        "ptDefinition": "meu; minha",
+        "examples": [
+          {
+            "enExample": "My keys are on the kitchen table.",
+            "ptExample": "Minhas chaves estão na mesa da cozinha."
+          }
+        ],
+        "seeAlso": ["mine", "myself"]
+      },
+      {
+        "word": "myself",
+        "phonetics": "/maɪˈself/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used when you do something to yourself, or to emphasize “I”",
+        "ptDefinition": "me; a mim mesmo; eu mesmo",
+        "examples": [
+          {
+            "enExample": "I cut myself while chopping onions.",
+            "ptExample": "Eu me cortei enquanto picava cebolas."
+          },
+          {
+            "enExample": "I made the whole cake myself.",
+            "ptExample": "Eu mesma fiz o bolo inteiro."
+          }
+        ],
+        "seeAlso": ["yourself", "himself"]
+      },
+      {
+        "word": "mysterious",
+        "phonetics": "/mɪˈstɪr.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "strange and difficult to explain or understand",
+        "ptDefinition": "misterioso",
+        "examples": [
+          {
+            "enExample": "A mysterious light appeared over the hills at night.",
+            "ptExample": "Uma luz misteriosa apareceu sobre as colinas à noite."
+          }
+        ],
+        "synonyms": ["strange", "puzzling", "secret"],
+        "antonyms": ["clear", "obvious"],
+        "seeAlso": ["mystery", "strange"]
+      },
+      {
+        "word": "mystery",
+        "phonetics": "/ˈmɪs.tɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that is difficult to understand or explain",
+        "ptDefinition": "mistério",
+        "examples": [
+          {
+            "enExample": "The disappearance of the ship remains a mystery.",
+            "ptExample": "O desaparecimento do navio continua um mistério."
+          }
+        ],
+        "synonyms": ["puzzle", "secret", "riddle"],
+        "seeAlso": ["mysterious", "detective"]
       }
     ]
   }

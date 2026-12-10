@@ -1534,7 +1534,13 @@
         "partOfSpeech": "verb",
         "enDefinition": "To reduce the size of a business or team, often by cutting jobs.",
         "ptDefinition": "Reduzir o tamanho de uma empresa ou equipe, muitas vezes cortando postos de trabalho.",
-        "phonetics": "/ˈdaʊn.saɪz/"
+        "phonetics": "/ˈdaʊn.saɪz/",
+        "examples": [
+          {
+            "enExample": "The company had to downsize after losing the contract.",
+            "ptExample": "A empresa teve que reduzir o quadro de funcionários depois de perder o contrato."
+          }
+        ]
       }
     ]
   },
@@ -1545,7 +1551,13 @@
         "partOfSpeech": "adjective",
         "enDefinition": "Someone who is detail-oriented pays close attention to small details.",
         "ptDefinition": "Atento aos detalhes.",
-        "phonetics": "/ˈdiː.teɪlˌɔː.ri.en.tɪd/"
+        "phonetics": "/ˈdiː.teɪlˌɔː.ri.en.tɪd/",
+        "examples": [
+          {
+            "enExample": "She’s detail-oriented and rarely misses a mistake.",
+            "ptExample": "Ela é atenta aos detalhes e raramente deixa passar um erro."
+          }
+        ]
       }
     ]
   },
@@ -1555,7 +1567,13 @@
         "word": "dash off",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To write or do something quickly.",
-        "ptDefinition": "Escrever ou fazer algo rapidamente."
+        "ptDefinition": "Escrever ou fazer algo rapidamente.",
+        "examples": [
+          {
+            "enExample": "I’ll dash off a quick email before the call.",
+            "ptExample": "Vou escrever um e-mail rápido antes da ligação."
+          }
+        ]
       }
     ]
   },
@@ -1566,7 +1584,13 @@
         "partOfSpeech": "verb",
         "enDefinition": "To make something seem less important or serious than it is.",
         "ptDefinition": "Fazer algo parecer menos importante ou grave do que é.",
-        "phonetics": "/ˌdaʊnˈpleɪ/"
+        "phonetics": "/ˌdaʊnˈpleɪ/",
+        "examples": [
+          {
+            "enExample": "The company downplayed the seriousness of the recall.",
+            "ptExample": "A empresa minimizou a gravidade do recall."
+          }
+        ]
       }
     ]
   },
@@ -1576,7 +1600,13 @@
         "word": "dip your toes into",
         "partOfSpeech": "idiom",
         "enDefinition": "To try something cautiously before becoming fully involved.",
-        "ptDefinition": "Experimentar algo com cautela antes de se envolver completamente."
+        "ptDefinition": "Experimentar algo com cautela antes de se envolver completamente.",
+        "examples": [
+          {
+            "enExample": "We’re dipping our toes into the European market.",
+            "ptExample": "Estamos entrando com cautela no mercado europeu."
+          }
+        ]
       }
     ]
   },
@@ -1586,49 +1616,97 @@
         "word": "down in the dumps",
         "enDefinition": "To feel sad; to be depressed.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "para baixo; deprimido"
+        "ptDefinition": "para baixo; deprimido",
+        "examples": [
+          {
+            "enExample": "He’s been down in the dumps since he lost his job.",
+            "ptExample": "Ele está para baixo desde que perdeu o emprego."
+          }
+        ]
       },
       {
         "word": "deliver the goods",
         "enDefinition": "To meet expectations; to do what’s required.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "cumprir o que se espera; entregar o resultado"
+        "ptDefinition": "cumprir o que se espera; entregar o resultado",
+        "examples": [
+          {
+            "enExample": "The new manager really delivered the goods this quarter.",
+            "ptExample": "O novo gerente realmente entregou o resultado neste trimestre."
+          }
+        ]
       },
       {
         "word": "dragon lady",
         "enDefinition": "A nasty woman who misuses her power.",
         "partOfSpeech": "noun",
-        "ptDefinition": "mulher autoritária e desagradável que abusa do poder"
+        "ptDefinition": "mulher autoritária e desagradável que abusa do poder",
+        "examples": [
+          {
+            "enExample": "The staff avoided her because she was a real dragon lady.",
+            "ptExample": "A equipe a evitava porque ela era uma chefe autoritária e desagradável."
+          }
+        ]
       },
       {
         "word": "dime a dozen",
         "enDefinition": "So plentiful as to be nothing special; common.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "comum; muito fácil de encontrar"
+        "ptDefinition": "comum; muito fácil de encontrar",
+        "examples": [
+          {
+            "enExample": "Cheap phone cases are a dime a dozen.",
+            "ptExample": "Capinhas de celular baratas são muito comuns."
+          }
+        ]
       },
       {
         "word": "do one's best",
         "enDefinition": "To try as hard as possible.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "fazer o possível; dar o melhor de si"
+        "ptDefinition": "fazer o possível; dar o melhor de si",
+        "examples": [
+          {
+            "enExample": "Just do your best and don’t worry about the result.",
+            "ptExample": "Só faça o possível e não se preocupe com o resultado."
+          }
+        ]
       },
       {
         "word": "drive one crazy",
         "enDefinition": "To annoy someone very much.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "deixar alguém louco; irritar muito"
+        "ptDefinition": "deixar alguém louco; irritar muito",
+        "examples": [
+          {
+            "enExample": "The noise from the construction is driving me crazy.",
+            "ptExample": "O barulho da obra está me deixando louco."
+          }
+        ]
       },
       {
         "word": "do the trick",
         "enDefinition": "To achieve the desired results.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "resolver o problema; dar o resultado desejado"
+        "ptDefinition": "resolver o problema; dar o resultado desejado",
+        "examples": [
+          {
+            "enExample": "A little salt should do the trick.",
+            "ptExample": "Um pouco de sal deve resolver."
+          }
+        ]
       },
       {
         "word": "drop by",
         "enDefinition": "To pay a short, often unannounced visit.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "passar rapidamente; fazer uma visita curta"
+        "ptDefinition": "passar rapidamente; fazer uma visita curta",
+        "examples": [
+          {
+            "enExample": "Drop by my office when you have a minute.",
+            "ptExample": "Passe no meu escritório quando tiver um minuto."
+          }
+        ]
       }
     ]
   },

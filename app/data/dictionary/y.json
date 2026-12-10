@@ -177,7 +177,13 @@
         "word": "your all",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Your greatest effort.",
-        "ptDefinition": "Todo o seu esforço."
+        "ptDefinition": "Todo o seu esforço.",
+        "examples": [
+          {
+            "enExample": "Give it your all in the final round.",
+            "ptExample": "Dê o seu melhor na rodada final."
+          }
+        ]
       }
     ]
   },
@@ -187,7 +193,321 @@
         "word": "your guess is as good as mine",
         "enDefinition": "I don't know any more about it than you do.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "não sei mais do que você; estou tão perdido quanto você"
+        "ptDefinition": "não sei mais do que você; estou tão perdido quanto você",
+        "examples": [
+          {
+            "enExample": "Where did he go? Your guess is as good as mine.",
+            "ptExample": "Onde ele foi? Não sei mais do que você."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "yard",
+        "phonetics": "/jɑːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of land next to or around a house, often with grass",
+        "ptDefinition": "quintal; pátio",
+        "examples": [
+          {
+            "enExample": "The children are playing football in the yard behind the house.",
+            "ptExample": "As crianças estão jogando futebol no quintal atrás da casa."
+          }
+        ],
+        "synonyms": ["garden", "courtyard", "lawn"],
+        "seeAlso": ["garden", "fence"],
+        "notes": [
+          {
+            "enNote": "In the US a yard is also a unit of length, about 0.91 metres.",
+            "ptNote": "Nos EUA, “yard” também é uma medida de comprimento, cerca de 0,91 metro."
+          }
+        ]
+      },
+      {
+        "word": "yawn",
+        "phonetics": "/jɑːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to open your mouth wide and breathe in deeply because you are tired or bored",
+        "ptDefinition": "bocejar",
+        "examples": [
+          {
+            "enExample": "She yawned three times during the long meeting.",
+            "ptExample": "Ela bocejou três vezes durante a longa reunião."
+          }
+        ],
+        "seeAlso": ["tired", "sleepy", "bored"]
+      },
+      {
+        "word": "yeah",
+        "phonetics": "/jeə/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "a casual way of saying yes",
+        "ptDefinition": "sim; é",
+        "examples": [
+          {
+            "enExample": "“Are you coming with us?” “Yeah, in a minute.”",
+            "ptExample": "“Você vem com a gente?” “Sim, em um minuto.”"
+          }
+        ],
+        "synonyms": ["yes", "sure", "yep"],
+        "antonyms": ["no", "nope"],
+        "notes": [
+          {
+            "enNote": "“Yeah” is informal and mostly spoken; write “yes” in exams and formal texts.",
+            "ptNote": "“Yeah” é informal e quase só falado; escreva “yes” em provas e textos formais."
+          }
+        ]
+      },
+      {
+        "word": "year",
+        "phonetics": "/jɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of twelve months, or the time from January to December",
+        "ptDefinition": "ano",
+        "examples": [
+          {
+            "enExample": "We moved to this city three years ago.",
+            "ptExample": "Nós nos mudamos para esta cidade há três anos."
+          },
+          {
+            "enExample": "My sister is starting university this year.",
+            "ptExample": "Minha irmã vai começar a faculdade este ano."
+          }
+        ],
+        "seeAlso": ["month", "annual", "birthday"],
+        "notes": [
+          {
+            "enNote": "For age say “I’m twenty years old”, not “I have twenty years”.",
+            "ptNote": "Para idade diga “I’m twenty years old”, não “I have twenty years”."
+          }
+        ]
+      },
+      {
+        "word": "yellow",
+        "phonetics": "/ˈjel.oʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the colour of lemons and the sun",
+        "ptDefinition": "amarelo",
+        "examples": [
+          {
+            "enExample": "She was wearing a bright yellow dress at the party.",
+            "ptExample": "Ela estava usando um vestido amarelo brilhante na festa."
+          }
+        ],
+        "seeAlso": ["colour", "lemon", "orange"]
+      },
+      {
+        "word": "yes",
+        "phonetics": "/jes/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to give an affirmative answer to a question",
+        "ptDefinition": "sim",
+        "examples": [
+          {
+            "enExample": "“Do you speak English?” “Yes, a little.”",
+            "ptExample": "“Você fala inglês?” “Sim, um pouco.”"
+          }
+        ],
+        "synonyms": ["yeah", "sure", "correct"],
+        "antonyms": ["no"],
+        "seeAlso": ["no", "maybe"]
+      },
+      {
+        "word": "yesterday",
+        "phonetics": "/ˈjes.tɚ.deɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "on the day before today",
+        "ptDefinition": "ontem",
+        "examples": [
+          {
+            "enExample": "I saw your brother at the market yesterday morning.",
+            "ptExample": "Eu vi seu irmão no mercado ontem de manhã."
+          }
+        ],
+        "antonyms": ["tomorrow"],
+        "seeAlso": ["today", "tomorrow"],
+        "notes": [
+          {
+            "enNote": "No preposition before it: say “I arrived yesterday”, not “I arrived in yesterday”.",
+            "ptNote": "Sem preposição antes: diga “I arrived yesterday”, não “I arrived in yesterday”."
+          }
+        ]
+      },
+      {
+        "word": "you",
+        "phonetics": "/juː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the person or people that someone is speaking or writing to",
+        "ptDefinition": "você; vocês",
+        "examples": [
+          {
+            "enExample": "Can you help me carry these bags upstairs?",
+            "ptExample": "Você pode me ajudar a levar estas sacolas lá para cima?"
+          },
+          {
+            "enExample": "In this shop you can pay by card or in cash.",
+            "ptExample": "Nesta loja você pode pagar com cartão ou em dinheiro."
+          }
+        ],
+        "seeAlso": ["your", "yours", "yourself"],
+        "notes": [
+          {
+            "enNote": "“You” is both singular and plural; for a group say “you all” or “you guys” informally.",
+            "ptNote": "“You” é singular e plural; para um grupo diga “you all” ou “you guys” informalmente."
+          }
+        ]
+      },
+      {
+        "word": "young",
+        "phonetics": "/jʌŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having lived or existed for only a short time; not old",
+        "ptDefinition": "jovem; novo",
+        "examples": [
+          {
+            "enExample": "She is too young to drive a car in this country.",
+            "ptExample": "Ela é jovem demais para dirigir um carro neste país."
+          }
+        ],
+        "synonyms": ["little", "youthful", "junior"],
+        "antonyms": ["old", "elderly"],
+        "seeAlso": ["age", "child", "youth"],
+        "notes": [
+          {
+            "enNote": "The letters “ng” make one sound /ŋ/, with no hard /g/ at the end.",
+            "ptNote": "As letras “ng” formam um só som /ŋ/, sem /g/ no final."
+          }
+        ]
+      },
+      {
+        "word": "your",
+        "phonetics": "/jʊr/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "belonging to or connected with the person you are speaking to",
+        "ptDefinition": "seu; sua; teu; tua",
+        "examples": [
+          {
+            "enExample": "Please take off your shoes before you come in.",
+            "ptExample": "Por favor, tire os sapatos antes de entrar."
+          }
+        ],
+        "seeAlso": ["you", "yours"],
+        "notes": [
+          {
+            "enNote": "Don’t confuse “your” with “you’re”, which means “you are”.",
+            "ptNote": "Não confunda “your” com “you’re”, que significa “you are”."
+          }
+        ]
+      },
+      {
+        "word": "yours",
+        "phonetics": "/jʊrz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the thing or things that belong to you",
+        "ptDefinition": "seu; sua; teu; tua",
+        "examples": [
+          {
+            "enExample": "That blue umbrella by the door is yours, not mine.",
+            "ptExample": "Aquele guarda-chuva azul perto da porta é seu, não meu."
+          }
+        ],
+        "seeAlso": ["your", "mine", "hers"],
+        "notes": [
+          {
+            "enNote": "“Yours” never takes an apostrophe: write “yours”, never “your’s”.",
+            "ptNote": "“Yours” nunca leva apóstrofo: escreva “yours”, nunca “your’s”."
+          }
+        ]
+      },
+      {
+        "word": "yourself",
+        "phonetics": "/jʊrˈself/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used when the person doing an action is also the person receiving it",
+        "ptDefinition": "se mesmo; você mesmo",
+        "examples": [
+          {
+            "enExample": "Be careful with that knife and don’t cut yourself.",
+            "ptExample": "Cuidado com essa faca e não se corte."
+          }
+        ],
+        "seeAlso": ["myself", "yourselves", "you"],
+        "notes": [
+          {
+            "enNote": "For more than one person use “yourselves”: “Help yourselves to some cake.”",
+            "ptNote": "Para mais de uma pessoa use “yourselves”: “Help yourselves to some cake.”"
+          }
+        ]
+      },
+      {
+        "word": "youth",
+        "phonetics": "/juːθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time of life when someone is young",
+        "ptDefinition": "juventude; mocidade",
+        "examples": [
+          {
+            "enExample": "He spent his youth in a small town near the sea.",
+            "ptExample": "Ele passou a juventude numa pequena cidade perto do mar."
+          },
+          {
+            "enExample": "The youth of today care a lot about the environment.",
+            "ptExample": "A juventude de hoje se preocupa muito com o meio ambiente."
+          }
+        ],
+        "synonyms": ["adolescence", "teens"],
+        "antonyms": ["old age"],
+        "seeAlso": ["young", "teenager"],
+        "notes": [
+          {
+            "enNote": "The final “th” is soft, as in “think”, not as in “this”.",
+            "ptNote": "O “th” final é surdo, como em “think”, não como em “this”."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "yet",
+        "phonetics": "/jet/",
+        "partOfSpeech": "adverb / conjunction",
+        "enDefinition": "until now, or used to contrast two ideas",
+        "ptDefinition": "ainda; já; mas; contudo",
+        "examples": [
+          {
+            "enExample": "I haven’t finished the report yet.",
+            "ptExample": "Ainda não terminei o relatório."
+          },
+          {
+            "enExample": "The flat is small, yet it feels comfortable.",
+            "ptExample": "O apartamento é pequeno, mas é aconchegante."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "In questions and negatives, “yet” usually means “until now” and goes at the end.",
+            "ptNote": "Em perguntas e negativas, “yet” geralmente significa “até agora” e vai no fim."
+          }
+        ]
+      },
+      {
+        "word": "yep",
+        "phonetics": "/jep/",
+        "partOfSpeech": "exclamation (informal)",
+        "enDefinition": "an informal way of saying yes",
+        "ptDefinition": "sim; é",
+        "examples": [
+          {
+            "enExample": "Yep, that’s the one I meant.",
+            "ptExample": "Sim, é esse mesmo que eu quis dizer."
+          }
+        ],
+        "seeAlso": ["yes", "nope"]
       }
     ]
   }

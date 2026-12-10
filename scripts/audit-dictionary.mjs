@@ -1,0 +1,84 @@
+#!/usr/bin/env node
+// Audita os dados do dicionário: campos obrigatórios, exemplos traduzidos,
+// transcrições fonéticas de palavras simples, imagens e duplicatas.
+// Uso: npm run audit:dictionary
+
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const dictionaryDir = path.join(root, "app/data/dictionary");
+const imagesDir = path.join(root, "local-media/images/dictionary");
+
+const normalize = (value) => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const isSingleWord = (word) => /^[a-z][a-z'’-]*$/i.test(String(word).trim());
+
+const files = fs.readdirSync(dictionaryDir).filter((file) => file.endsWith(".json"));
+const entries = [];
+for (const file of files) {
+  const data = JSON.parse(fs.readFileSync(path.join(dictionaryDir, file), "utf8"));
+  const definitions = Array.isArray(data) ? data.flatMap((group) => group.definitions ?? []) : [];
+  for (const definition of definitions) entries.push({ ...definition, file });
+}
+
+const errors = [];
+const warnings = [];
+
+for (const entry of entries) {
+  const label = `${entry.file}:${entry.word}`;
+
+  if (!entry.word?.trim()) errors.push(`${label}: word vazio`);
+  if (!entry.partOfSpeech?.trim()) errors.push(`${label}: partOfSpeech ausente`);
+  if (!entry.enDefinition?.trim()) errors.push(`${label}: enDefinition ausente`);
+  if (!entry.ptDefinition?.trim()) errors.push(`${label}: ptDefinition ausente`);
+
+  if (entry.word !== entry.word?.trim()) errors.push(`${label}: word com espaço nas pontas`);
+
+  for (const example of entry.examples ?? []) {
+    if (!example.enExample?.trim()) errors.push(`${label}: exemplo sem enExample`);
+    if (!example.ptExample?.trim()) errors.push(`${label}: exemplo sem ptExample`);
+  }
+
+  if (isSingleWord(entry.word) && !entry.phonetics?.trim()) {
+    errors.push(`${label}: palavra simples sem phonetics`);
+  }
+  if (entry.phonetics && !entry.phonetics.trim().startsWith("/")) {
+    errors.push(`${label}: phonetics fora do padrão /.../: ${entry.phonetics}`);
+  }
+
+  for (const image of entry.imgs ?? []) {
+    if (!image.src?.trim()) continue;
+    if (!image.alt?.trim()) errors.push(`${label}: imagem sem alt`);
+    const src = image.src.split("?")[0];
+    if (!src.endsWith(".avif")) errors.push(`${label}: imagem fora do padrão AVIF: ${src}`);
+    const letter = normalize(entry.word)[0] || "a";
+    if (!fs.existsSync(path.join(imagesDir, letter, src))) {
+      errors.push(`${label}: imagem não encontrada em local-media: ${src}`);
+    }
+  }
+}
+
+const byWord = new Map();
+for (const entry of entries) {
+  const key = normalize(entry.word);
+  if (!byWord.has(key)) byWord.set(key, []);
+  byWord.get(key).push(entry);
+}
+for (const [word, group] of byWord) {
+  if (group.length < 2) continue;
+  const meanings = new Set(group.map((entry) => normalize(entry.enDefinition)));
+  if (meanings.size === 1) {
+    warnings.push(`${word}: ${group.length} entradas com o mesmo significado (${group.map((entry) => entry.file).join(", ")})`);
+  }
+}
+
+console.log(`Dictionary audit: ${entries.length} entries in ${files.length} files`);
+for (const warning of warnings) console.warn(`warning: ${warning}`);
+for (const error of errors) console.error(`error: ${error}`);
+
+if (errors.length) {
+  console.error(`\n${errors.length} error(s), ${warnings.length} warning(s)`);
+  process.exitCode = 1;
+} else {
+  console.log(`\nNo blocking issues (${warnings.length} warning(s))`);
+}

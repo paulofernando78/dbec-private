@@ -1287,6 +1287,12 @@
             "src": "axon.avif",
             "alt": "A neuron with signals traveling along its axon"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "The axon carries electrical signals away from the nerve cell body.",
+            "ptExample": "O axônio conduz sinais elétricos para longe do corpo da célula nervosa."
+          }
         ]
       }
     ]
@@ -1297,7 +1303,13 @@
         "word": "a thorn in your side",
         "partOfSpeech": "idiom",
         "enDefinition": "A person or problem that repeatedly causes trouble or annoyance.",
-        "ptDefinition": "Pessoa ou problema que incomoda repetidamente."
+        "ptDefinition": "Pessoa ou problema que incomoda repetidamente.",
+        "examples": [
+          {
+            "enExample": "The broken printer has been a thorn in your side all week.",
+            "ptExample": "A impressora quebrada tem sido um incômodo constante para você a semana toda."
+          }
+        ]
       }
     ]
   },
@@ -1307,7 +1319,13 @@
         "word": "at your wit’s end",
         "partOfSpeech": "idiom",
         "enDefinition": "Unable to think of any more solutions to a difficult problem.",
-        "ptDefinition": "Sem saber mais o que fazer diante de um problema difícil."
+        "ptDefinition": "Sem saber mais o que fazer diante de um problema difícil.",
+        "examples": [
+          {
+            "enExample": "I was at my wit’s end trying to fix the computer.",
+            "ptExample": "Eu estava no limite da paciência tentando consertar o computador."
+          }
+        ]
       }
     ]
   },
@@ -1317,7 +1335,13 @@
         "word": "all for it",
         "partOfSpeech": "idiom",
         "enDefinition": "Completely in favor of something.",
-        "ptDefinition": "Totalmente a favor de algo."
+        "ptDefinition": "Totalmente a favor de algo.",
+        "examples": [
+          {
+            "enExample": "If you want to start the project today, I’m all for it.",
+            "ptExample": "Se você quer começar o projeto hoje, sou totalmente a favor."
+          }
+        ]
       }
     ]
   },
@@ -1327,13 +1351,25 @@
         "word": "avoid legal pitfalls",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To avoid mistakes or situations that could cause legal problems.",
-        "ptDefinition": "Evitar erros ou situações que possam causar problemas jurídicos."
+        "ptDefinition": "Evitar erros ou situações que possam causar problemas jurídicos.",
+        "examples": [
+          {
+            "enExample": "The contract review helped us avoid legal pitfalls.",
+            "ptExample": "A revisão do contrato nos ajudou a evitar problemas jurídicos."
+          }
+        ]
       },
       {
         "word": "a lot of clout",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A lot of influence or power.",
-        "ptDefinition": "Muita influência ou poder."
+        "ptDefinition": "Muita influência ou poder.",
+        "examples": [
+          {
+            "enExample": "The senator has a lot of clout in the region.",
+            "ptExample": "O senador tem muita influência na região."
+          }
+        ]
       }
     ]
   },
@@ -1365,37 +1401,73 @@
         "word": "all the rage",
         "enDefinition": "The latest fashion; popular right now.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "a última moda; muito popular no momento"
+        "ptDefinition": "a última moda; muito popular no momento",
+        "examples": [
+          {
+            "enExample": "Digital wallets are all the rage this year.",
+            "ptExample": "As carteiras digitais são a última moda este ano."
+          }
+        ]
       },
       {
         "word": "as a matter of fact",
         "enDefinition": "In fact; actually.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "na verdade; de fato"
+        "ptDefinition": "na verdade; de fato",
+        "examples": [
+          {
+            "enExample": "As a matter of fact, I’ve already finished the report.",
+            "ptExample": "Na verdade, eu já terminei o relatório."
+          }
+        ]
       },
       {
         "word": "all along",
         "enDefinition": "Throughout; from beginning to end.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "o tempo todo; desde o início"
+        "ptDefinition": "o tempo todo; desde o início",
+        "examples": [
+          {
+            "enExample": "She knew the answer all along.",
+            "ptExample": "Ela sabia a resposta o tempo todo."
+          }
+        ]
       },
       {
         "word": "at first",
         "enDefinition": "In the beginning.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "no início; a princípio"
+        "ptDefinition": "no início; a princípio",
+        "examples": [
+          {
+            "enExample": "At first, the new system seemed complicated.",
+            "ptExample": "No início, o novo sistema parecia complicado."
+          }
+        ]
       },
       {
         "word": "all better",
         "enDefinition": "Completely cured.",
         "partOfSpeech": "adjective",
-        "ptDefinition": "totalmente curado"
+        "ptDefinition": "totalmente curado",
+        "examples": [
+          {
+            "enExample": "After a good night’s sleep, the baby was all better.",
+            "ptExample": "Depois de uma boa noite de sono, o bebê estava totalmente curado."
+          }
+        ]
       },
       {
         "word": "all over",
         "enDefinition": "Throughout; everywhere.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "por toda parte; em toda parte"
+        "ptDefinition": "por toda parte; em toda parte",
+        "examples": [
+          {
+            "enExample": "There were papers all over the office.",
+            "ptExample": "Havia papéis por toda parte no escritório."
+          }
+        ]
       }
     ]
   },
@@ -7443,6 +7515,34 @@
           {
             "enNote": "August is a month and is always capitalized; the adjective august, meaning respected, is rare and not related to the month.",
             "ptNote": "August é um mês e é sempre escrito com maiúscula; não confunda com o adjetivo august, raro e sem relação com o mês."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "a",
+        "phonetics": "/ə/",
+        "partOfSpeech": "article",
+        "enDefinition": "used before a singular noun when you are not talking about one specific thing",
+        "ptDefinition": "um; uma",
+        "examples": [
+          {
+            "enExample": "She bought a car last week.",
+            "ptExample": "Ela comprou um carro na semana passada."
+          },
+          {
+            "enExample": "I need a pen to write this down.",
+            "ptExample": "Preciso de uma caneta para anotar isto."
+          }
+        ],
+        "seeAlso": ["an", "the"],
+        "notes": [
+          {
+            "enNote": "Use “a” before a consonant sound and “an” before a vowel sound: a book, an apple.",
+            "ptNote": "Use “a” antes de som de consoante e “an” antes de som de vogal: a book, an apple."
           }
         ]
       }

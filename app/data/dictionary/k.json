@@ -490,7 +490,7 @@
         "word": "kick off",
         "phonetics": "/kɪk ɒf/",
         "partOfSpeech": "phrasal verb",
-        "enDefinition": "to begin or start something, such as an event or activityt",
+        "enDefinition": "to begin or start something, such as an event or activity",
         "ptDefinition": "começar ou iniciar algo, como um evento ou atividade",
         "examples": [
           {
@@ -621,19 +621,584 @@
         "word": "knock oneself out",
         "enDefinition": "To work very hard at something.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "esforçar-se muito; trabalhar duro"
+        "ptDefinition": "esforçar-se muito; trabalhar duro",
+        "examples": [
+          {
+            "enExample": "She knocked herself out preparing for the presentation.",
+            "ptExample": "Ela se esforçou muito preparando a apresentação."
+          }
+        ]
       },
       {
         "word": "keep posted",
         "enDefinition": "To provide up-to-date information.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "manter informado"
+        "ptDefinition": "manter informado",
+        "examples": [
+          {
+            "enExample": "Please keep me posted about the delivery.",
+            "ptExample": "Por favor, mantenha-me informado sobre a entrega."
+          }
+        ]
       },
       {
         "word": "know one's stuff",
         "enDefinition": "To have an expertise in a field.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "entender do assunto; ser expert"
+        "ptDefinition": "entender do assunto; ser expert",
+        "examples": [
+          {
+            "enExample": "The mechanic really knows his stuff.",
+            "ptExample": "O mecânico realmente entende do assunto."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "keen",
+        "phonetics": "/kiːn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very interested in something or eager to do it",
+        "ptDefinition": "entusiasmado; interessado; animado para fazer algo",
+        "examples": [
+          {
+            "enExample": "She’s very keen on learning Portuguese before her trip.",
+            "ptExample": "Ela está muito animada para aprender português antes da viagem."
+          },
+          {
+            "enExample": "He was keen to start his new job.",
+            "ptExample": "Ele estava ansioso para começar o novo emprego."
+          }
+        ],
+        "synonyms": ["eager", "enthusiastic", "interested"],
+        "antonyms": ["uninterested", "reluctant"],
+        "seeAlso": ["be keen on"],
+        "notes": [
+          {
+            "enNote": "You are keen on something or keen to do something, not “keen for doing”.",
+            "ptNote": "Diga “keen on something” ou “keen to do something”, e não “keen for doing”."
+          }
+        ]
+      },
+      {
+        "word": "keep",
+        "phonetics": "/kiːp/",
+        "partOfSpeech": "irregular verb (past: kept / participle: kept)",
+        "enDefinition": "to have something and not give it away, lose it or throw it away",
+        "ptDefinition": "guardar; ficar com; manter",
+        "examples": [
+          {
+            "enExample": "You can keep the change.",
+            "ptExample": "Você pode ficar com o troco."
+          },
+          {
+            "enExample": "She keeps her passport in a drawer.",
+            "ptExample": "Ela guarda o passaporte numa gaveta."
+          }
+        ],
+        "synonyms": ["save", "hold", "retain"],
+        "antonyms": ["give away", "lose"],
+        "seeAlso": ["keep up", "keep out"]
+      },
+      {
+        "word": "keep out",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to stay outside a place, or to stop someone or something from entering",
+        "ptDefinition": "ficar de fora; não entrar; manter alguém do lado de fora",
+        "examples": [
+          {
+            "enExample": "A sign on the gate said “Keep out”.",
+            "ptExample": "Uma placa no portão dizia “Keep out”."
+          },
+          {
+            "enExample": "Close the window to keep the cold out.",
+            "ptExample": "Feche a janela para manter o frio do lado de fora."
+          }
+        ],
+        "synonyms": ["stay out", "keep away"],
+        "antonyms": ["go in", "enter"],
+        "seeAlso": ["keep out of", "keep away"]
+      },
+      {
+        "word": "keep out of",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to avoid going into a place or getting involved in something",
+        "ptDefinition": "ficar fora de; evitar entrar em; não se meter em",
+        "examples": [
+          {
+            "enExample": "Try to keep out of the sun at midday.",
+            "ptExample": "Tente ficar fora do sol ao meio-dia."
+          },
+          {
+            "enExample": "I stayed quiet to keep out of the argument.",
+            "ptExample": "Fiquei quieto para não me meter na discussão."
+          }
+        ],
+        "synonyms": ["stay away from", "avoid"],
+        "seeAlso": ["keep out"]
+      },
+      {
+        "word": "keep up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to continue at the same speed or level as someone or something",
+        "ptDefinition": "acompanhar o ritmo; manter o mesmo passo",
+        "examples": [
+          {
+            "enExample": "You’re walking too fast — I can’t keep up.",
+            "ptExample": "Você está andando rápido demais — não consigo acompanhar."
+          },
+          {
+            "enExample": "Keep up the good work!",
+            "ptExample": "Continue com o bom trabalho!"
+          }
+        ],
+        "synonyms": ["keep pace", "continue"],
+        "seeAlso": ["keep up with"]
+      },
+      {
+        "word": "keep up with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move as fast as someone, or to learn about the newest news and changes",
+        "ptDefinition": "acompanhar; manter-se atualizado sobre",
+        "examples": [
+          {
+            "enExample": "It’s hard to keep up with all the new apps.",
+            "ptExample": "É difícil acompanhar todos os aplicativos novos."
+          },
+          {
+            "enExample": "She runs so fast that nobody can keep up with her.",
+            "ptExample": "Ela corre tão rápido que ninguém consegue acompanhá-la."
+          }
+        ],
+        "synonyms": ["follow", "stay current with"],
+        "seeAlso": ["keep up", "catch up"]
+      },
+      {
+        "word": "keyboard",
+        "phonetics": "/ˈkiː.bɔːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the set of keys you press to type on a computer or play music",
+        "ptDefinition": "teclado",
+        "examples": [
+          {
+            "enExample": "My keyboard stopped working after I spilled coffee on it.",
+            "ptExample": "Meu teclado parou de funcionar depois que derramei café nele."
+          },
+          {
+            "enExample": "He learned to play the piano without looking at the keyboard.",
+            "ptExample": "Ele aprendeu a tocar piano sem olhar para o teclado."
+          }
+        ],
+        "seeAlso": ["key", "mouse"]
+      },
+      {
+        "word": "kick",
+        "phonetics": "/kɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit something with your foot",
+        "ptDefinition": "chutar; dar um pontapé em",
+        "examples": [
+          {
+            "enExample": "He kicked the ball into the goal.",
+            "ptExample": "Ele chutou a bola para o gol."
+          },
+          {
+            "enExample": "The baby kicked off the blanket in her sleep.",
+            "ptExample": "O bebê chutou o cobertor para longe enquanto dormia."
+          }
+        ],
+        "seeAlso": ["foot", "ball"]
+      },
+      {
+        "word": "kid",
+        "phonetics": "/kɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a child or young person",
+        "ptDefinition": "criança; garoto, garota",
+        "examples": [
+          {
+            "enExample": "The kids are playing football in the street.",
+            "ptExample": "As crianças estão jogando bola na rua."
+          },
+          {
+            "enExample": "Our neighbour has three kids.",
+            "ptExample": "Nosso vizinho tem três filhos."
+          }
+        ],
+        "synonyms": ["child", "youngster", "little one"],
+        "seeAlso": ["child", "teenager"],
+        "notes": [
+          {
+            "enNote": "“Kid” is informal; use “child” in formal writing.",
+            "ptNote": "“Kid” é informal; em textos formais, use “child” (criança)."
+          }
+        ]
+      },
+      {
+        "word": "kill",
+        "phonetics": "/kɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a person, animal or plant die",
+        "ptDefinition": "matar",
+        "examples": [
+          {
+            "enExample": "The cold weather killed most of the plants in the garden.",
+            "ptExample": "O frio matou a maioria das plantas do jardim."
+          },
+          {
+            "enExample": "Thousands of people are killed in road accidents every year.",
+            "ptExample": "Milhares de pessoas morrem em acidentes de trânsito todos os anos."
+          }
+        ],
+        "synonyms": ["murder", "assassinate"],
+        "antonyms": ["save", "rescue"],
+        "seeAlso": ["killing", "death"]
+      },
+      {
+        "word": "killing",
+        "phonetics": "/ˈkɪl.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of causing the death of a person or animal",
+        "ptDefinition": "assassinato; morte; matança",
+        "examples": [
+          {
+            "enExample": "The police are investigating the killing of two young men.",
+            "ptExample": "A polícia está investigando o assassinato de dois jovens."
+          },
+          {
+            "enExample": "The illegal killing of wild animals must stop.",
+            "ptExample": "A matança ilegal de animais selvagens precisa parar."
+          }
+        ],
+        "synonyms": ["murder", "slaughter"],
+        "seeAlso": ["kill", "death"]
+      },
+      {
+        "word": "kilogram",
+        "phonetics": "/ˈkɪl.ə.ɡræm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of weight equal to one thousand grams",
+        "ptDefinition": "quilograma; quilo",
+        "examples": [
+          {
+            "enExample": "The bag of rice weighs exactly one kilogram.",
+            "ptExample": "O saco de arroz pesa exatamente um quilograma."
+          },
+          {
+            "enExample": "I lost three kilograms last year.",
+            "ptExample": "Eu perdi três quilos no ano passado."
+          }
+        ],
+        "seeAlso": ["gram", "weight", "kilo"],
+        "notes": [
+          {
+            "enNote": "The short form is “kg”, and in speech people often say “kilo”.",
+            "ptNote": "A forma abreviada é “kg” e, na fala, as pessoas costumam dizer “quilo”."
+          }
+        ]
+      },
+      {
+        "word": "kilometre",
+        "phonetics": "/kɪˈlɑː.mə.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of distance equal to one thousand metres",
+        "ptDefinition": "quilômetro",
+        "examples": [
+          {
+            "enExample": "The beach is two kilometres from our hotel.",
+            "ptExample": "A praia fica a dois quilômetros do nosso hotel."
+          },
+          {
+            "enExample": "He walks five kilometres to work every day.",
+            "ptExample": "Ele caminha cinco quilômetros até o trabalho todos os dias."
+          }
+        ],
+        "seeAlso": ["metre", "mile", "distance"],
+        "notes": [
+          {
+            "enNote": "British spelling is “kilometre”; American English writes “kilometer”.",
+            "ptNote": "A grafia britânica é “kilometre”; o inglês americano escreve “kilometer”."
+          }
+        ]
+      },
+      {
+        "word": "kind",
+        "phonetics": "/kaɪnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of things or people that are similar",
+        "ptDefinition": "tipo; espécie",
+        "examples": [
+          {
+            "enExample": "What kind of music do you like?",
+            "ptExample": "Que tipo de música você gosta?"
+          },
+          {
+            "enExample": "This shop sells all kinds of fresh bread.",
+            "ptExample": "Esta loja vende todos os tipos de pão fresco."
+          }
+        ],
+        "synonyms": ["type", "sort", "variety"],
+        "seeAlso": ["type"],
+        "notes": [
+          {
+            "enNote": "As an adjective, “kind” means friendly and caring: “She is very kind”.",
+            "ptNote": "Como adjetivo, “kind” significa gentil e atencioso: “She is very kind”."
+          }
+        ]
+      },
+      {
+        "word": "kindly",
+        "phonetics": "/ˈkaɪnd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a kind, caring and helpful way",
+        "ptDefinition": "gentilmente; com gentileza; bondosamente",
+        "examples": [
+          {
+            "enExample": "She kindly offered to drive me to the airport.",
+            "ptExample": "Ela gentilmente se ofereceu para me levar ao aeroporto."
+          },
+          {
+            "enExample": "The nurse spoke kindly to the frightened child.",
+            "ptExample": "A enfermeira falou com gentileza com a criança assustada."
+          }
+        ],
+        "synonyms": ["gently", "warmly", "politely"],
+        "seeAlso": ["kind", "kindness"],
+        "notes": [
+          {
+            "enNote": "In requests, “kindly” sounds formal or slightly old-fashioned: “Kindly close the door”.",
+            "ptNote": "Em pedidos, “kindly” soa formal ou um pouco antigo: “Kindly close the door”."
+          }
+        ]
+      },
+      {
+        "word": "kindness",
+        "phonetics": "/ˈkaɪnd.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being kind, or a kind act",
+        "ptDefinition": "bondade; gentileza",
+        "examples": [
+          {
+            "enExample": "Thank you for your kindness during my stay in Brazil.",
+            "ptExample": "Obrigado pela sua gentileza durante a minha estadia no Brasil."
+          },
+          {
+            "enExample": "She did me a great kindness by lending me the money.",
+            "ptExample": "Ela me fez uma grande gentileza ao me emprestar o dinheiro."
+          }
+        ],
+        "synonyms": ["generosity", "warmth", "goodness"],
+        "antonyms": ["cruelty", "meanness"],
+        "seeAlso": ["kind", "kindly"]
+      },
+      {
+        "word": "kiss",
+        "phonetics": "/kɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to touch someone or something with your lips to show love or affection",
+        "ptDefinition": "beijar",
+        "examples": [
+          {
+            "enExample": "She kissed her daughter goodnight and turned off the light.",
+            "ptExample": "Ela beijou a filha de boa noite e apagou a luz."
+          },
+          {
+            "enExample": "They kissed on the beach at sunset.",
+            "ptExample": "Eles se beijaram na praia ao pôr do sol."
+          }
+        ],
+        "seeAlso": ["hug", "cuddle"]
+      },
+      {
+        "word": "kitchen",
+        "phonetics": "/ˈkɪtʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the room in a house where you cook food",
+        "ptDefinition": "cozinha",
+        "examples": [
+          {
+            "enExample": "The children are making a cake in the kitchen.",
+            "ptExample": "As crianças estão fazendo um bolo na cozinha."
+          },
+          {
+            "enExample": "Our kitchen is small but very bright.",
+            "ptExample": "Nossa cozinha é pequena, mas muito clara."
+          }
+        ],
+        "seeAlso": ["cook", "oven", "fridge"]
+      },
+      {
+        "word": "knee",
+        "phonetics": "/niː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the joint in the middle of your leg that bends",
+        "ptDefinition": "joelho",
+        "examples": [
+          {
+            "enExample": "He fell off his bike and hurt his knee.",
+            "ptExample": "Ele caiu da bicicleta e machucou o joelho."
+          },
+          {
+            "enExample": "She was on her knees cleaning the floor.",
+            "ptExample": "Ela estava de joelhos limpando o chão."
+          }
+        ],
+        "seeAlso": ["leg", "joint"],
+        "notes": [
+          {
+            "enNote": "The “k” is silent: “knee” has no /k/ sound at the start.",
+            "ptNote": "O “k” é mudo: “knee” não tem o som de /k/ no início."
+          }
+        ]
+      },
+      {
+        "word": "knit",
+        "phonetics": "/nɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make clothes from wool using two long needles",
+        "ptDefinition": "tricotar; fazer tricô",
+        "examples": [
+          {
+            "enExample": "My grandmother knitted this sweater for me.",
+            "ptExample": "Minha avó tricotou este suéter para mim."
+          },
+          {
+            "enExample": "He knits while he listens to the radio.",
+            "ptExample": "Ele faz tricô enquanto ouve rádio."
+          }
+        ],
+        "seeAlso": ["knitted", "knitting", "wool"],
+        "notes": [
+          {
+            "enNote": "The past is “knitted” or “knit”, and the “k” is silent, so “knit” sounds like “nit”.",
+            "ptNote": "O passado é “knitted” ou “knit”, e o “k” é mudo, então “knit” soa como “nit”."
+          }
+        ]
+      },
+      {
+        "word": "knitted",
+        "phonetics": "/ˈnɪt̬.ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made from wool using long needles",
+        "ptDefinition": "de tricô; tricotado",
+        "examples": [
+          {
+            "enExample": "He wore a warm knitted hat all winter.",
+            "ptExample": "Ele usou um gorro de tricô quentinho o inverno inteiro."
+          },
+          {
+            "enExample": "She sells knitted toys at the local market.",
+            "ptExample": "Ela vende brinquedos de tricô no mercado local."
+          }
+        ],
+        "seeAlso": ["knit", "knitting"]
+      },
+      {
+        "word": "knitting",
+        "phonetics": "/ˈnɪt̬.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of making clothes from wool, or the work you are making",
+        "ptDefinition": "tricô; a atividade de fazer tricô",
+        "examples": [
+          {
+            "enExample": "She does her knitting while watching TV.",
+            "ptExample": "Ela faz tricô enquanto assiste à TV."
+          },
+          {
+            "enExample": "My knitting is in the bag next to the sofa.",
+            "ptExample": "Meu tricô está na bolsa ao lado do sofá."
+          }
+        ],
+        "seeAlso": ["knit", "knitted", "wool"]
+      },
+      {
+        "word": "knock",
+        "phonetics": "/nɑːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit a door to be let in, or to hit something by accident",
+        "ptDefinition": "bater; bater à porta",
+        "examples": [
+          {
+            "enExample": "Someone knocked on the door at midnight.",
+            "ptExample": "Alguém bateu na porta à meia-noite."
+          },
+          {
+            "enExample": "Be careful not to knock the glasses off the table.",
+            "ptExample": "Cuidado para não esbarrar nos copos da mesa."
+          }
+        ],
+        "synonyms": ["bang", "tap", "strike"],
+        "seeAlso": ["knock down"]
+      },
+      {
+        "word": "knock down",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to hit someone or something so that it falls to the ground",
+        "ptDefinition": "derrubar; atropelar",
+        "examples": [
+          {
+            "enExample": "The car knocked down a fence on the corner.",
+            "ptExample": "O carro derrubou uma cerca na esquina."
+          },
+          {
+            "enExample": "He was knocked down by a cyclist and broke his arm.",
+            "ptExample": "Ele foi atropelado por um ciclista e quebrou o braço."
+          }
+        ],
+        "synonyms": ["knock over", "topple"],
+        "seeAlso": ["knock", "knock over"]
+      },
+      {
+        "word": "knot",
+        "phonetics": "/nɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where string, rope or cloth is tied tightly",
+        "ptDefinition": "nó",
+        "examples": [
+          {
+            "enExample": "He tied a knot in the rope to remember the place.",
+            "ptExample": "Ele deu um nó na corda para lembrar o lugar."
+          },
+          {
+            "enExample": "My shoelaces were in a tight knot.",
+            "ptExample": "Os cadarços do meu sapato estavam num nó apertado."
+          }
+        ],
+        "seeAlso": ["rope", "tie"],
+        "notes": [
+          {
+            "enNote": "The “k” is silent: “knot” sounds exactly like “not”.",
+            "ptNote": "O “k” é mudo: “knot” soa exatamente como “not”."
+          }
+        ]
+      },
+      {
+        "word": "knowledge",
+        "phonetics": "/ˈnɑː.lɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the information, facts and understanding that you have about something",
+        "ptDefinition": "conhecimento; saber",
+        "examples": [
+          {
+            "enExample": "She has a lot of knowledge about Brazilian plants.",
+            "ptExample": "Ela tem muito conhecimento sobre plantas brasileiras."
+          },
+          {
+            "enExample": "His knowledge of Spanish helped him in Argentina.",
+            "ptExample": "O conhecimento de espanhol o ajudou na Argentina."
+          }
+        ],
+        "synonyms": ["understanding", "expertise", "awareness"],
+        "seeAlso": ["know", "skill"],
+        "notes": [
+          {
+            "enNote": "“Knowledge” is uncountable: say “a lot of knowledge” or “some knowledge”, not “a knowledge”.",
+            "ptNote": "“Knowledge” é incontável: diga “a lot of knowledge” ou “some knowledge”, não “a knowledge”."
+          }
+        ]
       }
     ]
   }

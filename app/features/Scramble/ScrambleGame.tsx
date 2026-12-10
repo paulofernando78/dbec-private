@@ -251,7 +251,7 @@ export function ScrambleGame({
           >
           {!lexicon ? (
             <p className="text-sm text-slate-500">
-              Loading the competitive word list…
+              Loading the course dictionary…
             </p>
           ) : placements.length === 0 ? (
             <div className="space-y-2 text-sm text-slate-500">

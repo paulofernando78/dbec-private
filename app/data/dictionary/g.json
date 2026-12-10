@@ -1469,14 +1469,7 @@
           "be left behind",
           "not adapt"
         ],
-        "notes": [
-          {
-            "note": "This phrase is often used to encourage someone to adapt to new ideas, technologies, or approaches."
-          },
-          {
-            "note": "Esta expressão é frequentemente usada para incentivar alguém a se adaptar a novas ideias, tecnologias ou abordagens."
-          }
-        ]
+        "notes": []
       },
       {
         "word": "get the job done",
@@ -1599,13 +1592,25 @@
         "phonetics": "/ˈdʒiː.noʊm/",
         "partOfSpeech": "noun",
         "enDefinition": "the complete set of genetic material of a human, animal, plant, or other living thing",
-        "ptDefinition": "genoma"
+        "ptDefinition": "genoma",
+        "examples": [
+          {
+            "enExample": "Scientists mapped the human genome.",
+            "ptExample": "Os cientistas mapearam o genoma humano."
+          }
+        ]
       },
       {
         "word": "genetic code",
         "partOfSpeech": "noun",
         "enDefinition": "the instructions contained in a gene that tell a cell how to make a specific protein",
-        "ptDefinition": "código genético"
+        "ptDefinition": "código genético",
+        "examples": [
+          {
+            "enExample": "The genetic code determines how proteins are made.",
+            "ptExample": "O código genético determina como as proteínas são produzidas."
+          }
+        ]
       },
       {
         "word": "get something off the ground",
@@ -1909,13 +1914,25 @@
         "word": "golden opportunity",
         "partOfSpeech": "noun phrase",
         "enDefinition": "An unusually good chance to do something.",
-        "ptDefinition": "Uma excelente oportunidade."
+        "ptDefinition": "Uma excelente oportunidade.",
+        "examples": [
+          {
+            "enExample": "The conference is a golden opportunity to meet clients.",
+            "ptExample": "A conferência é uma oportunidade de ouro para conhecer clientes."
+          }
+        ]
       },
       {
         "word": "go ballistic",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To become extremely angry.",
-        "ptDefinition": "Ficar furioso ou perder a cabeça."
+        "ptDefinition": "Ficar furioso ou perder a cabeça.",
+        "examples": [
+          {
+            "enExample": "My boss went ballistic when he saw the report.",
+            "ptExample": "Meu chefe ficou furioso quando viu o relatório."
+          }
+        ]
       }
     ]
   },
@@ -1925,20 +1942,38 @@
         "word": "get something off your chest",
         "partOfSpeech": "idiom",
         "enDefinition": "To talk about something that has been bothering you so you can feel relieved.",
-        "ptDefinition": "Desabafar sobre algo que estava incomodando."
+        "ptDefinition": "Desabafar sobre algo que estava incomodando.",
+        "examples": [
+          {
+            "enExample": "I need to get something off my chest: I’m not happy with the plan.",
+            "ptExample": "Preciso desabafar uma coisa: não estou satisfeito com o plano."
+          }
+        ]
       },
       {
         "word": "grunt work",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Routine, low-level work that requires little skill or judgment.",
-        "ptDefinition": "Trabalho braçal ou rotineiro de pouca responsabilidade."
+        "ptDefinition": "Trabalho braçal ou rotineiro de pouca responsabilidade.",
+        "examples": [
+          {
+            "enExample": "Interns usually start with grunt work.",
+            "ptExample": "Estagiários normalmente começam com trabalho braçal."
+          }
+        ]
       },
       {
         "word": "GPA",
         "partOfSpeech": "abbreviation",
         "enDefinition": "Grade point average, a numerical measure of academic performance.",
         "ptDefinition": "Média de notas, uma medida numérica do desempenho acadêmico.",
-        "phonetics": "/ˌdʒiː.piːˈeɪ/"
+        "phonetics": "/ˌdʒiː.piːˈeɪ/",
+        "examples": [
+          {
+            "enExample": "She graduated with a GPA of 3.8.",
+            "ptExample": "Ela se formou com um GPA de 3,8."
+          }
+        ]
       }
     ]
   },
@@ -1967,7 +2002,13 @@
         "word": "going forward",
         "partOfSpeech": "adverbial phrase",
         "enDefinition": "From this point onward.",
-        "ptDefinition": "Daqui para frente."
+        "ptDefinition": "Daqui para frente.",
+        "examples": [
+          {
+            "enExample": "Going forward, we’ll meet every Monday.",
+            "ptExample": "Daqui em diante, vamos nos reunir toda segunda-feira."
+          }
+        ]
       }
     ]
   },
@@ -1977,13 +2018,25 @@
         "word": "good fit",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A person or thing that is well suited to a role or situation.",
-        "ptDefinition": "Pessoa ou coisa adequada a uma função ou situação."
+        "ptDefinition": "Pessoa ou coisa adequada a uma função ou situação.",
+        "examples": [
+          {
+            "enExample": "The candidate is a good fit for our team.",
+            "ptExample": "O candidato é uma boa opção para nossa equipe."
+          }
+        ]
       },
       {
         "word": "opportunities for growth",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Chances to develop professionally or take on greater responsibility.",
-        "ptDefinition": "Oportunidades de desenvolvimento profissional ou de assumir mais responsabilidades."
+        "ptDefinition": "Oportunidades de desenvolvimento profissional ou de assumir mais responsabilidades.",
+        "examples": [
+          {
+            "enExample": "The new role offers many opportunities for growth.",
+            "ptExample": "O novo cargo oferece muitas oportunidades de crescimento."
+          }
+        ]
       }
     ]
   },
@@ -1993,13 +2046,25 @@
         "word": "give notice",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To formally tell an employer that you are leaving your job.",
-        "ptDefinition": "Informar formalmente ao empregador que você vai deixar o emprego."
+        "ptDefinition": "Informar formalmente ao empregador que você vai deixar o emprego.",
+        "examples": [
+          {
+            "enExample": "He gave notice at work last Friday.",
+            "ptExample": "Ele avisou no trabalho que estava saindo na sexta-feira passada."
+          }
+        ]
       },
       {
         "word": "ground floor",
         "partOfSpeech": "idiom",
         "enDefinition": "The earliest stage of a project or business, when it is being started.",
-        "ptDefinition": "A fase inicial de um projeto ou negócio."
+        "ptDefinition": "A fase inicial de um projeto ou negócio.",
+        "examples": [
+          {
+            "enExample": "She joined the startup at the ground floor.",
+            "ptExample": "Ela entrou na startup na fase inicial."
+          }
+        ]
       }
     ]
   },
@@ -2009,13 +2074,25 @@
         "word": "gaining traction",
         "partOfSpeech": "idiom",
         "enDefinition": "Beginning to become successful or accepted.",
-        "ptDefinition": "Começando a alcançar sucesso ou aceitação."
+        "ptDefinition": "Começando a alcançar sucesso ou aceitação.",
+        "examples": [
+          {
+            "enExample": "The new product is gaining traction in Europe.",
+            "ptExample": "O novo produto está começando a ser aceito na Europa."
+          }
+        ]
       },
       {
         "word": "generate awareness",
         "partOfSpeech": "verb phrase",
         "enDefinition": "To make more people know about a product, issue, or idea.",
-        "ptDefinition": "Fazer mais pessoas conhecerem um produto, assunto ou ideia."
+        "ptDefinition": "Fazer mais pessoas conhecerem um produto, assunto ou ideia.",
+        "examples": [
+          {
+            "enExample": "The campaign helped generate awareness of the brand.",
+            "ptExample": "A campanha ajudou a divulgar a marca."
+          }
+        ]
       }
     ]
   },
@@ -2025,7 +2102,13 @@
         "word": "get in on the act",
         "partOfSpeech": "idiom",
         "enDefinition": "To become involved in an activity or opportunity.",
-        "ptDefinition": "Participar de uma atividade ou oportunidade."
+        "ptDefinition": "Participar de uma atividade ou oportunidade.",
+        "examples": [
+          {
+            "enExample": "Everyone wants to get in on the act now that sales are rising.",
+            "ptExample": "Todo mundo quer participar agora que as vendas estão subindo."
+          }
+        ]
       }
     ]
   },
@@ -2035,13 +2118,25 @@
         "word": "great lengths",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A lot of effort or extreme measures.",
-        "ptDefinition": "Muito esforço ou medidas extremas."
+        "ptDefinition": "Muito esforço ou medidas extremas.",
+        "examples": [
+          {
+            "enExample": "She went to great lengths to finish the project.",
+            "ptExample": "Ela fez um esforço enorme para terminar o projeto."
+          }
+        ]
       },
       {
         "word": "grounds that",
         "partOfSpeech": "noun phrase",
         "enDefinition": "The reasons or basis for an argument or legal action.",
-        "ptDefinition": "Os motivos ou fundamentos de um argumento ou ação judicial."
+        "ptDefinition": "Os motivos ou fundamentos de um argumento ou ação judicial.",
+        "examples": [
+          {
+            "enExample": "The lawsuit was filed on the grounds that the product was unsafe.",
+            "ptExample": "O processo foi movido com a alegação de que o produto era inseguro."
+          }
+        ]
       }
     ]
   },
@@ -2051,13 +2146,25 @@
         "word": "go up against",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To compete against someone or something.",
-        "ptDefinition": "Competir contra alguém ou algo."
+        "ptDefinition": "Competir contra alguém ou algo.",
+        "examples": [
+          {
+            "enExample": "We’ll go up against the biggest company in the market.",
+            "ptExample": "Vamos competir com a maior empresa do mercado."
+          }
+        ]
       },
       {
         "word": "grab a slice of the market",
         "partOfSpeech": "idiom",
         "enDefinition": "To gain part of the customers or sales in a market.",
-        "ptDefinition": "Conquistar parte dos clientes ou das vendas de um mercado."
+        "ptDefinition": "Conquistar parte dos clientes ou das vendas de um mercado.",
+        "examples": [
+          {
+            "enExample": "The app helped them grab a slice of the market.",
+            "ptExample": "O aplicativo os ajudou a conquistar uma parte do mercado."
+          }
+        ]
       }
     ]
   },
@@ -2067,79 +2174,157 @@
         "word": "get a handle on",
         "enDefinition": "To gain an understanding of.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "entender; conseguir controlar"
+        "ptDefinition": "entender; conseguir controlar",
+        "examples": [
+          {
+            "enExample": "I need to get a handle on these expenses.",
+            "ptExample": "Preciso entender e controlar essas despesas."
+          }
+        ]
       },
       {
         "word": "give me a break",
         "enDefinition": "That’s ridiculous; that’s outrageous.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "não me venha com essa; que absurdo"
+        "ptDefinition": "não me venha com essa; que absurdo",
+        "examples": [
+          {
+            "enExample": "You expect me to finish all this today? Give me a break!",
+            "ptExample": "Você espera que eu termine tudo isso hoje? Não me venha com essa!"
+          }
+        ]
       },
       {
         "word": "get canned",
         "enDefinition": "To lose one’s job; to get fired.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "ser demitido"
+        "ptDefinition": "ser demitido",
+        "examples": [
+          {
+            "enExample": "Three people got canned after the audit.",
+            "ptExample": "Três pessoas foram demitidas depois da auditoria."
+          }
+        ]
       },
       {
         "word": "give one the creeps",
         "enDefinition": "To create a feeling of disgust or horror.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "dar arrepios; causar medo ou repulsa"
+        "ptDefinition": "dar arrepios; causar medo ou repulsa",
+        "examples": [
+          {
+            "enExample": "That old house gives me the creeps.",
+            "ptExample": "Aquela casa antiga me dá arrepios."
+          }
+        ]
       },
       {
         "word": "give someone a ring",
         "enDefinition": "To telephone someone.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "ligar para alguém"
+        "ptDefinition": "ligar para alguém",
+        "examples": [
+          {
+            "enExample": "I’ll give you a ring tomorrow morning.",
+            "ptExample": "Vou te ligar amanhã de manhã."
+          }
+        ]
       },
       {
         "word": "get going",
         "enDefinition": "To get started on something; to set off for a destination; to leave.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "começar; pôr-se a caminho; ir embora"
+        "ptDefinition": "começar; pôr-se a caminho; ir embora",
+        "examples": [
+          {
+            "enExample": "We should get going before it gets dark.",
+            "ptExample": "Devemos ir embora antes de escurecer."
+          }
+        ]
       },
       {
         "word": "give someone a run for his money",
         "enDefinition": "To be strong competition.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ser um concorrente forte; dar trabalho a alguém"
+        "ptDefinition": "ser um concorrente forte; dar trabalho a alguém",
+        "examples": [
+          {
+            "enExample": "The small team gave the champions a run for their money.",
+            "ptExample": "A equipe pequena deu trabalho aos campeões."
+          }
+        ]
       },
       {
         "word": "get it",
         "enDefinition": "To understand.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "entender"
+        "ptDefinition": "entender",
+        "examples": [
+          {
+            "enExample": "I explained the joke twice, but she still didn’t get it.",
+            "ptExample": "Expliquei a piada duas vezes, mas ela ainda não entendeu."
+          }
+        ]
       },
       {
         "word": "get on one's nerves",
         "enDefinition": "To annoy or irritate someone.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "irritar alguém; dar nos nervos"
+        "ptDefinition": "irritar alguém; dar nos nervos",
+        "examples": [
+          {
+            "enExample": "His constant humming gets on my nerves.",
+            "ptExample": "O fato de ele ficar cantarolando o tempo todo me irrita."
+          }
+        ]
       },
       {
         "word": "get one's act together",
         "enDefinition": "To get organized and start acting effectively.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "organizar-se; começar a agir com eficiência"
+        "ptDefinition": "organizar-se; começar a agir com eficiência",
+        "examples": [
+          {
+            "enExample": "You need to get your act together before the exam.",
+            "ptExample": "Você precisa se organizar antes da prova."
+          }
+        ]
       },
       {
         "word": "get out of the way",
         "enDefinition": "To move out of the way; to stop interfering with someone’s plans or activities.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "sair do caminho; parar de atrapalhar"
+        "ptDefinition": "sair do caminho; parar de atrapalhar",
+        "examples": [
+          {
+            "enExample": "Please get out of the way; the ambulance is coming.",
+            "ptExample": "Por favor, saia do caminho; a ambulância está chegando."
+          }
+        ]
       },
       {
         "word": "give up",
         "enDefinition": "To admit defeat; to surrender.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "desistir; render-se"
+        "ptDefinition": "desistir; render-se",
+        "examples": [
+          {
+            "enExample": "Don’t give up; you’re almost there.",
+            "ptExample": "Não desista; você está quase lá."
+          }
+        ]
       },
       {
         "word": "get plastered",
         "enDefinition": "To get drunk.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ficar bêbado"
+        "ptDefinition": "ficar bêbado",
+        "examples": [
+          {
+            "enExample": "They got plastered at the office party.",
+            "ptExample": "Eles ficaram bêbados na festa do escritório."
+          }
+        ]
       },
       {
         "word": "go ahead",
@@ -2164,91 +2349,181 @@
         "word": "get rid of",
         "enDefinition": "To free oneself of; to throw out.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "livrar-se de; jogar fora"
+        "ptDefinition": "livrar-se de; jogar fora",
+        "examples": [
+          {
+            "enExample": "We need to get rid of these old files.",
+            "ptExample": "Precisamos nos livrar destes arquivos antigos."
+          }
+        ]
       },
       {
         "word": "get something straight",
         "enDefinition": "To clarify; to understand.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "esclarecer algo; entender direito"
+        "ptDefinition": "esclarecer algo; entender direito",
+        "examples": [
+          {
+            "enExample": "Let’s get something straight: I never agreed to that.",
+            "ptExample": "Vamos esclarecer uma coisa: eu nunca concordei com isso."
+          }
+        ]
       },
       {
         "word": "go into",
         "enDefinition": "To enter a profession.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "entrar em uma profissão"
+        "ptDefinition": "entrar em uma profissão",
+        "examples": [
+          {
+            "enExample": "She decided to go into teaching.",
+            "ptExample": "Ela decidiu entrar na carreira de professora."
+          }
+        ]
       },
       {
         "word": "go into business",
         "enDefinition": "To start a business.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "montar um negócio; começar um negócio"
+        "ptDefinition": "montar um negócio; começar um negócio",
+        "examples": [
+          {
+            "enExample": "He went into business with his brother.",
+            "ptExample": "Ele montou um negócio com o irmão."
+          }
+        ]
       },
       {
         "word": "get the hang of something",
         "enDefinition": "To learn how to do something; to acquire an effective technique.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "pegar o jeito de algo"
+        "ptDefinition": "pegar o jeito de algo",
+        "examples": [
+          {
+            "enExample": "It took me a week to get the hang of the new software.",
+            "ptExample": "Levei uma semana para pegar o jeito do novo software."
+          }
+        ]
       },
       {
         "word": "get the show on the road",
         "enDefinition": "To start working; to begin an undertaking.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "começar; pôr a mão na massa"
+        "ptDefinition": "começar; pôr a mão na massa",
+        "examples": [
+          {
+            "enExample": "Let’s get the show on the road; we’re already late.",
+            "ptExample": "Vamos começar; já estamos atrasados."
+          }
+        ]
       },
       {
         "word": "go wrong",
         "enDefinition": "To make a mistake; to go astray; to malfunction; to work incorrectly.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "errar; dar errado; funcionar mal"
+        "ptDefinition": "errar; dar errado; funcionar mal",
+        "examples": [
+          {
+            "enExample": "Something went wrong with the payment.",
+            "ptExample": "Algo deu errado com o pagamento."
+          }
+        ]
       },
       {
         "word": "get under one's belt",
         "enDefinition": "To have or to get experience.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "adquirir experiência"
+        "ptDefinition": "adquirir experiência",
+        "examples": [
+          {
+            "enExample": "He wants to get a few years of experience under his belt.",
+            "ptExample": "Ele quer adquirir alguns anos de experiência."
+          }
+        ]
       },
       {
         "word": "good for you",
         "enDefinition": "Good job! Well done!",
         "partOfSpeech": "phrase",
-        "ptDefinition": "muito bem!; parabéns"
+        "ptDefinition": "muito bem!; parabéns",
+        "examples": [
+          {
+            "enExample": "You passed the exam? Good for you!",
+            "ptExample": "Você passou na prova? Muito bem!"
+          }
+        ]
       },
       {
         "word": "give someone credit",
         "enDefinition": "To acknowledge someone’s contribution; to recognize a positive trait in someone.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "reconhecer o mérito de alguém"
+        "ptDefinition": "reconhecer o mérito de alguém",
+        "examples": [
+          {
+            "enExample": "You have to give her credit for handling the crisis.",
+            "ptExample": "Você tem que reconhecer o mérito dela por lidar com a crise."
+          }
+        ]
       },
       {
         "word": "good thinking",
         "enDefinition": "Good idea; smart planning.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "boa ideia; pensamento inteligente"
+        "ptDefinition": "boa ideia; pensamento inteligente",
+        "examples": [
+          {
+            "enExample": "Booking the tickets early was good thinking.",
+            "ptExample": "Comprar as passagens cedo foi uma boa ideia."
+          }
+        ]
       },
       {
         "word": "give credit where credit is due",
         "enDefinition": "To give thanks or acknowledgement to the person who deserves it.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "dar o mérito a quem merece"
+        "ptDefinition": "dar o mérito a quem merece",
+        "examples": [
+          {
+            "enExample": "Give credit where credit is due: the team did a great job.",
+            "ptExample": "Dê o mérito a quem merece: a equipe fez um ótimo trabalho."
+          }
+        ]
       },
       {
         "word": "give it a shot",
         "enDefinition": "To try something.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "tentar; dar uma chance"
+        "ptDefinition": "tentar; dar uma chance",
+        "examples": [
+          {
+            "enExample": "I’ve never tried skiing, but I’ll give it a shot.",
+            "ptExample": "Nunca esquiei, mas vou tentar."
+          }
+        ]
       },
       {
         "word": "green with envy",
         "enDefinition": "Desiring another’s advantages or things.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "verde de inveja"
+        "ptDefinition": "verde de inveja",
+        "examples": [
+          {
+            "enExample": "She was green with envy when he got the promotion.",
+            "ptExample": "Ela ficou verde de inveja quando ele foi promovido."
+          }
+        ]
       },
       {
         "word": "gung ho",
         "enDefinition": "Very enthusiastic; very excited (about something).",
         "partOfSpeech": "adjective",
-        "ptDefinition": "muito entusiasmado; empolgado"
+        "ptDefinition": "muito entusiasmado; empolgado",
+        "examples": [
+          {
+            "enExample": "The new interns are gung ho about the project.",
+            "ptExample": "Os novos estagiários estão muito empolgados com o projeto."
+          }
+        ]
       }
     ]
   },
@@ -2290,6 +2565,1939 @@
           {
             "enNote": "Image: \"Gyro sandwich\" by jeffreyw, Wikimedia Commons, CC BY 2.0.",
             "ptNote": "Imagem: \"Gyro sandwich\", de jeffreyw, Wikimedia Commons, CC BY 2.0."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "gain",
+        "phonetics": "/ɡeɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get something useful, such as money, time or an advantage",
+        "ptDefinition": "ganhar; obter, adquirir",
+        "examples": [
+          {
+            "enExample": "She gained a lot of experience during her first year at work.",
+            "ptExample": "Ela ganhou muita experiência durante o primeiro ano de trabalho."
+          },
+          {
+            "enExample": "He gained a few kilos during the holidays.",
+            "ptExample": "Ele ganhou alguns quilos durante as férias."
+          }
+        ],
+        "synonyms": ["obtain", "acquire", "earn"],
+        "antonyms": ["lose"],
+        "seeAlso": ["gain weight"]
+      },
+      {
+        "word": "gallon",
+        "phonetics": "/ˈɡæl.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit for measuring liquid, equal to about 3.8 litres in the US",
+        "ptDefinition": "galão",
+        "examples": [
+          {
+            "enExample": "The car uses about one gallon of fuel every thirty miles.",
+            "ptExample": "O carro usa cerca de um galão de combustível a cada trinta milhas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "A US gallon is about 3.8 litres; a UK gallon is about 4.5 litres.",
+            "ptNote": "Um galão americano tem cerca de 3,8 litros; um galão britânico tem cerca de 4,5 litros."
+          }
+        ]
+      },
+      {
+        "word": "gamble",
+        "phonetics": "/ˈɡæm.bəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to risk money on a game or a race in the hope of winning",
+        "ptDefinition": "apostar; jogar dinheiro em jogos de azar",
+        "examples": [
+          {
+            "enExample": "He gambled all his savings on one horse race.",
+            "ptExample": "Ele apostou todas as suas economias em uma corrida de cavalos."
+          }
+        ],
+        "synonyms": ["bet", "wager", "risk"],
+        "seeAlso": ["gambling", "bet"]
+      },
+      {
+        "word": "gambling",
+        "phonetics": "/ˈɡæm.blɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of risking money on games, cards or races",
+        "ptDefinition": "jogo de azar; apostas",
+        "examples": [
+          {
+            "enExample": "Gambling is illegal in some countries.",
+            "ptExample": "O jogo de azar é ilegal em alguns países."
+          }
+        ],
+        "seeAlso": ["gamble", "bet"],
+        "notes": [
+          {
+            "enNote": "“Gambling” is uncountable: say “gambling is dangerous”, not “a gambling”.",
+            "ptNote": "“Gambling” é incontável: diga “gambling is dangerous”, não “a gambling”."
+          }
+        ]
+      },
+      {
+        "word": "game",
+        "phonetics": "/ɡeɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an activity with rules that people play for fun or in a competition",
+        "ptDefinition": "jogo; partida",
+        "examples": [
+          {
+            "enExample": "The children played a card game after dinner.",
+            "ptExample": "As crianças jogaram um jogo de cartas depois do jantar."
+          },
+          {
+            "enExample": "Our team won the game by two goals.",
+            "ptExample": "Nosso time ganhou a partida por dois gols."
+          }
+        ],
+        "synonyms": ["match", "sport", "contest"],
+        "seeAlso": ["play", "player"]
+      },
+      {
+        "word": "gap",
+        "phonetics": "/ɡæp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a space or hole between two things, or a difference between them",
+        "ptDefinition": "vão, espaço; lacuna, diferença",
+        "examples": [
+          {
+            "enExample": "There is a small gap between the door and the floor.",
+            "ptExample": "Há um pequeno vão entre a porta e o chão."
+          },
+          {
+            "enExample": "The gap between the two salaries is very big.",
+            "ptExample": "A diferença entre os dois salários é muito grande."
+          }
+        ],
+        "synonyms": ["space", "opening", "difference"]
+      },
+      {
+        "word": "garage",
+        "phonetics": "/ɡəˈrɑːʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building where you keep your car, or a place where cars are repaired",
+        "ptDefinition": "garagem; oficina mecânica",
+        "examples": [
+          {
+            "enExample": "She parked the car in the garage and closed the door.",
+            "ptExample": "Ela estacionou o carro na garagem e fechou a porta."
+          },
+          {
+            "enExample": "The mechanic at the garage fixed the brakes.",
+            "ptExample": "O mecânico da oficina consertou os freios."
+          }
+        ],
+        "seeAlso": ["car", "mechanic"],
+        "notes": [
+          {
+            "enNote": "The last sound is like the “s” in “measure”, not a hard “g”.",
+            "ptNote": "O último som é como o “s” de “measure”, não um “g” forte."
+          }
+        ]
+      },
+      {
+        "word": "garbage",
+        "phonetics": "/ˈɡɑːr.bɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "waste food and other things you throw away from your home",
+        "ptDefinition": "lixo",
+        "examples": [
+          {
+            "enExample": "Please take the garbage out before you go to bed.",
+            "ptExample": "Por favor, leve o lixo para fora antes de ir dormir."
+          }
+        ],
+        "synonyms": ["rubbish", "trash", "waste"],
+        "seeAlso": ["trash", "recycling"],
+        "notes": [
+          {
+            "enNote": "“Garbage” is the American word; British English usually says “rubbish”.",
+            "ptNote": "“Garbage” é a palavra americana; o inglês britânico costuma dizer “rubbish”."
+          }
+        ]
+      },
+      {
+        "word": "gas",
+        "phonetics": "/ɡæs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance like air that is not solid or liquid, or fuel for cooking",
+        "ptDefinition": "gás",
+        "examples": [
+          {
+            "enExample": "We use gas to cook and to heat the house.",
+            "ptExample": "Usamos gás para cozinhar e aquecer a casa."
+          },
+          {
+            "enExample": "Oxygen is a gas that we need to breathe.",
+            "ptExample": "O oxigênio é um gás de que precisamos para respirar."
+          }
+        ],
+        "synonyms": ["fuel", "vapour"],
+        "seeAlso": ["gasoline", "gas stove"]
+      },
+      {
+        "word": "gasoline",
+        "phonetics": "/ˈɡæs.ə.liːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a liquid fuel made from oil, used in cars",
+        "ptDefinition": "gasolina",
+        "examples": [
+          {
+            "enExample": "Gasoline prices went up again last week.",
+            "ptExample": "Os preços da gasolina subiram de novo na semana passada."
+          }
+        ],
+        "synonyms": ["fuel", "petrol", "gas"],
+        "seeAlso": ["gas", "petrol station"],
+        "notes": [
+          {
+            "enNote": "Americans say “gasoline” or “gas”; British people say “petrol”.",
+            "ptNote": "Os americanos dizem “gasoline” ou “gas”; os britânicos dizem “petrol”."
+          }
+        ]
+      },
+      {
+        "word": "gate",
+        "phonetics": "/ɡeɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a door in a wall or fence that lets people enter",
+        "ptDefinition": "portão; porta de embarque",
+        "examples": [
+          {
+            "enExample": "Please close the gate so the dog cannot get out.",
+            "ptExample": "Por favor, feche o portão para o cachorro não sair."
+          },
+          {
+            "enExample": "Our plane leaves from gate twelve.",
+            "ptExample": "Nosso avião sai do portão doze."
+          }
+        ],
+        "synonyms": ["door", "entrance"],
+        "seeAlso": ["fence", "airport"]
+      },
+      {
+        "word": "gather",
+        "phonetics": "/ˈɡæð.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to come together in a group, or to collect things",
+        "ptDefinition": "reunir-se; juntar, recolher",
+        "examples": [
+          {
+            "enExample": "A crowd gathered in the square to watch the show.",
+            "ptExample": "Uma multidão se reuniu na praça para ver o show."
+          },
+          {
+            "enExample": "She gathered the papers from the table.",
+            "ptExample": "Ela juntou os papéis da mesa."
+          }
+        ],
+        "synonyms": ["collect", "assemble", "meet"],
+        "antonyms": ["scatter"]
+      },
+      {
+        "word": "gear",
+        "phonetics": "/ɡɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the equipment for an activity, or a part that controls a vehicle’s speed",
+        "ptDefinition": "equipamento; marcha (de veículo)",
+        "examples": [
+          {
+            "enExample": "We packed our camping gear into the car.",
+            "ptExample": "Colocamos nosso equipamento de camping no carro."
+          },
+          {
+            "enExample": "He changed gear before the hill.",
+            "ptExample": "Ele trocou de marcha antes da subida."
+          }
+        ],
+        "synonyms": ["equipment", "kit", "stuff"],
+        "seeAlso": ["equipment"]
+      },
+      {
+        "word": "general",
+        "phonetics": "/ˈdʒen.ɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "including the main facts but not the details",
+        "ptDefinition": "geral; genérico",
+        "examples": [
+          {
+            "enExample": "The book gives a general idea of Brazilian history.",
+            "ptExample": "O livro dá uma ideia geral da história do Brasil."
+          },
+          {
+            "enExample": "The general opinion is that the plan will work.",
+            "ptExample": "A opinião geral é que o plano vai funcionar."
+          }
+        ],
+        "synonyms": ["overall", "broad", "main"],
+        "antonyms": ["specific", "detailed"],
+        "seeAlso": ["generally", "in general"]
+      },
+      {
+        "word": "generally",
+        "phonetics": "/ˈdʒen.ɚ.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "usually, or by most people",
+        "ptDefinition": "geralmente; de modo geral",
+        "examples": [
+          {
+            "enExample": "I generally get up at six during the week.",
+            "ptExample": "Eu geralmente acordo às seis durante a semana."
+          },
+          {
+            "enExample": "The film was generally well received.",
+            "ptExample": "O filme foi de modo geral bem recebido."
+          }
+        ],
+        "synonyms": ["usually", "normally", "mostly"],
+        "seeAlso": ["general"]
+      },
+      {
+        "word": "generate",
+        "phonetics": "/ˈdʒen.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to produce something such as energy, money or ideas",
+        "ptDefinition": "gerar; produzir",
+        "examples": [
+          {
+            "enExample": "The solar panels generate electricity for the whole house.",
+            "ptExample": "Os painéis solares geram eletricidade para a casa toda."
+          },
+          {
+            "enExample": "The new shop generated a lot of interest.",
+            "ptExample": "A nova loja gerou muito interesse."
+          }
+        ],
+        "synonyms": ["produce", "create", "make"],
+        "seeAlso": ["generation"]
+      },
+      {
+        "word": "generation",
+        "phonetics": "/ˌdʒen.əˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all the people born at about the same time",
+        "ptDefinition": "geração",
+        "examples": [
+          {
+            "enExample": "My grandmother’s generation grew up without the internet.",
+            "ptExample": "A geração da minha avó cresceu sem internet."
+          }
+        ],
+        "seeAlso": ["grandparent", "generation gap"]
+      },
+      {
+        "word": "generous",
+        "phonetics": "/ˈdʒen.ɚ.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happy to give money, help or time to other people",
+        "ptDefinition": "generoso",
+        "examples": [
+          {
+            "enExample": "Our neighbours are very generous with their time.",
+            "ptExample": "Nossos vizinhos são muito generosos com o tempo deles."
+          }
+        ],
+        "synonyms": ["kind", "giving", "open-handed"],
+        "antonyms": ["mean", "selfish"],
+        "seeAlso": ["generously"],
+        "notes": [
+          {
+            "enNote": "Use “generous with” before things and “generous to” before people.",
+            "ptNote": "Use “generous with” antes de coisas e “generous to” antes de pessoas."
+          }
+        ]
+      },
+      {
+        "word": "generously",
+        "phonetics": "/ˈdʒen.ɚ.əs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a kind way that gives a lot to other people",
+        "ptDefinition": "generosamente",
+        "examples": [
+          {
+            "enExample": "She generously paid for everyone’s dinner.",
+            "ptExample": "Ela generosamente pagou o jantar de todos."
+          }
+        ],
+        "seeAlso": ["generous"]
+      },
+      {
+        "word": "gentle",
+        "phonetics": "/ˈdʒen.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "kind, calm and careful, not rough or strong",
+        "ptDefinition": "gentil, delicado; suave",
+        "examples": [
+          {
+            "enExample": "Be gentle with the baby when you pick her up.",
+            "ptExample": "Seja gentil com o bebê quando for pegá-lo no colo."
+          },
+          {
+            "enExample": "A gentle wind moved the curtains.",
+            "ptExample": "Um vento suave moveu as cortinas."
+          }
+        ],
+        "synonyms": ["soft", "mild", "kind"],
+        "antonyms": ["rough", "harsh"],
+        "seeAlso": ["gently"]
+      },
+      {
+        "word": "gentleman",
+        "phonetics": "/ˈdʒen.t̬əl.mən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a polite word for a man, or a man with good manners",
+        "ptDefinition": "cavalheiro; senhor",
+        "examples": [
+          {
+            "enExample": "A gentleman helped me carry my bags to the car.",
+            "ptExample": "Um cavalheiro me ajudou a levar as malas até o carro."
+          }
+        ],
+        "seeAlso": ["lady", "sir"],
+        "notes": [
+          {
+            "enNote": "The plural is “gentlemen”, and the word sounds quite formal.",
+            "ptNote": "O plural é “gentlemen”, e a palavra soa bastante formal."
+          }
+        ]
+      },
+      {
+        "word": "gently",
+        "phonetics": "/ˈdʒen.t̬li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a soft, calm and careful way",
+        "ptDefinition": "suavemente; com delicadeza",
+        "examples": [
+          {
+            "enExample": "She gently closed the door so she would not wake the children.",
+            "ptExample": "Ela fechou a porta suavemente para não acordar as crianças."
+          }
+        ],
+        "seeAlso": ["gentle"]
+      },
+      {
+        "word": "genuine",
+        "phonetics": "/ˈdʒen.ju.ɪn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "real and exactly what it seems to be",
+        "ptDefinition": "genuíno; verdadeiro, legítimo",
+        "examples": [
+          {
+            "enExample": "This bag is made of genuine leather.",
+            "ptExample": "Esta bolsa é feita de couro legítimo."
+          },
+          {
+            "enExample": "She showed genuine interest in his work.",
+            "ptExample": "Ela demonstrou interesse genuíno pelo trabalho dele."
+          }
+        ],
+        "synonyms": ["real", "true", "authentic"],
+        "antonyms": ["fake", "false"],
+        "seeAlso": ["genuinely"]
+      },
+      {
+        "word": "genuinely",
+        "phonetics": "/ˈdʒen.ju.ɪn.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a real and honest way",
+        "ptDefinition": "genuinamente; de verdade",
+        "examples": [
+          {
+            "enExample": "He was genuinely sorry for the mistake.",
+            "ptExample": "Ele estava genuinamente arrependido pelo erro."
+          }
+        ],
+        "seeAlso": ["genuine"]
+      },
+      {
+        "word": "geography",
+        "phonetics": "/dʒiˈɑː.ɡrə.fi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the study of the countries, rivers and mountains of the world",
+        "ptDefinition": "geografia",
+        "examples": [
+          {
+            "enExample": "We studied the geography of South America at school.",
+            "ptExample": "Estudamos a geografia da América do Sul na escola."
+          }
+        ],
+        "seeAlso": ["history", "map"]
+      },
+      {
+        "word": "get away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to escape from a place or a person",
+        "ptDefinition": "escapar, fugir; sair de férias",
+        "examples": [
+          {
+            "enExample": "The thief got away before the police arrived.",
+            "ptExample": "O ladrão fugiu antes de a polícia chegar."
+          },
+          {
+            "enExample": "We try to get away for a few days every summer.",
+            "ptExample": "Tentamos viajar uns dias todo verão."
+          }
+        ],
+        "synonyms": ["escape", "run away"],
+        "seeAlso": ["get away with"]
+      },
+      {
+        "word": "get away with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to do something wrong without being punished",
+        "ptDefinition": "sair impune; escapar sem punição",
+        "examples": [
+          {
+            "enExample": "He cheated in the test and got away with it.",
+            "ptExample": "Ele colou na prova e não foi punido."
+          }
+        ],
+        "seeAlso": ["get away"]
+      },
+      {
+        "word": "get back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return to a place, or to have something again",
+        "ptDefinition": "voltar; recuperar, ter de volta",
+        "examples": [
+          {
+            "enExample": "What time did you get back last night?",
+            "ptExample": "Que horas você voltou ontem à noite?"
+          },
+          {
+            "enExample": "I lent him my book and never got it back.",
+            "ptExample": "Emprestei meu livro para ele e nunca o recebi de volta."
+          }
+        ],
+        "synonyms": ["return", "recover"]
+      },
+      {
+        "word": "get by",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have just enough money or skill to live or work",
+        "ptDefinition": "se virar; sobreviver com pouco",
+        "examples": [
+          {
+            "enExample": "They get by on one small salary.",
+            "ptExample": "Eles se viram com um único salário pequeno."
+          }
+        ],
+        "synonyms": ["manage", "survive", "cope"]
+      },
+      {
+        "word": "get in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to enter a car, a house or a place",
+        "ptDefinition": "entrar; conseguir entrar",
+        "examples": [
+          {
+            "enExample": "She got in the taxi and told the driver her address.",
+            "ptExample": "Ela entrou no táxi e disse o endereço ao motorista."
+          }
+        ],
+        "synonyms": ["enter", "go in"],
+        "antonyms": ["get out"]
+      },
+      {
+        "word": "get into",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to enter a place, or to become involved in a situation",
+        "ptDefinition": "entrar em; se meter em",
+        "examples": [
+          {
+            "enExample": "The children got into the pool very carefully.",
+            "ptExample": "As crianças entraram na piscina com muito cuidado."
+          },
+          {
+            "enExample": "He got into trouble at school last week.",
+            "ptExample": "Ele arrumou confusão na escola na semana passada."
+          }
+        ],
+        "seeAlso": ["get in"]
+      },
+      {
+        "word": "get off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave a bus, a train or a plane",
+        "ptDefinition": "descer de (ônibus, trem, avião)",
+        "examples": [
+          {
+            "enExample": "We got off the train at the last stop.",
+            "ptExample": "Descemos do trem no último ponto."
+          }
+        ],
+        "synonyms": ["leave", "disembark"],
+        "antonyms": ["get on"]
+      },
+      {
+        "word": "get on with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have a good relationship with someone, or to continue a task",
+        "ptDefinition": "se dar bem com; continuar (uma tarefa)",
+        "examples": [
+          {
+            "enExample": "I get on well with my new colleagues.",
+            "ptExample": "Eu me dou bem com meus novos colegas."
+          },
+          {
+            "enExample": "Stop talking and get on with your homework.",
+            "ptExample": "Pare de conversar e continue fazendo a lição."
+          }
+        ],
+        "seeAlso": ["get on"]
+      },
+      {
+        "word": "get out of",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave a place, or to avoid doing something",
+        "ptDefinition": "sair de; se livrar de",
+        "examples": [
+          {
+            "enExample": "He got out of the car to check the tire.",
+            "ptExample": "Ele saiu do carro para verificar o pneu."
+          },
+          {
+            "enExample": "She tried to get out of going to the party.",
+            "ptExample": "Ela tentou se livrar de ir à festa."
+          }
+        ],
+        "seeAlso": ["get out"]
+      },
+      {
+        "word": "get over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become well again after an illness or a bad experience",
+        "ptDefinition": "superar; se recuperar de",
+        "examples": [
+          {
+            "enExample": "It took him a month to get over the flu.",
+            "ptExample": "Ele levou um mês para se recuperar da gripe."
+          }
+        ],
+        "synonyms": ["recover from", "overcome"]
+      },
+      {
+        "word": "get round",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to avoid a problem or a rule in a clever way",
+        "ptDefinition": "contornar; driblar (um problema ou regra)",
+        "examples": [
+          {
+            "enExample": "Some companies get round the tax rules.",
+            "ptExample": "Algumas empresas driblam as regras fiscais."
+          }
+        ],
+        "synonyms": ["avoid", "work around"],
+        "notes": [
+          {
+            "enNote": "British English uses “get round”; American English prefers “get around”.",
+            "ptNote": "O inglês britânico usa “get round”; o americano prefere “get around”."
+          }
+        ]
+      },
+      {
+        "word": "get round to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to finally do something you have delayed for a long time",
+        "ptDefinition": "finalmente fazer algo adiado; arrumar tempo para",
+        "examples": [
+          {
+            "enExample": "I never got round to painting the kitchen.",
+            "ptExample": "Eu nunca arrumei tempo para pintar a cozinha."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "The verb after “to” takes “-ing”: “get round to calling”, not “to call”.",
+            "ptNote": "O verbo depois de “to” vai com “-ing”: “get round to calling”, não “to call”."
+          }
+        ]
+      },
+      {
+        "word": "get through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to finish a task, or to reach someone by phone",
+        "ptDefinition": "dar conta de; conseguir falar por telefone",
+        "examples": [
+          {
+            "enExample": "I have a lot of work to get through today.",
+            "ptExample": "Tenho muito trabalho para dar conta hoje."
+          },
+          {
+            "enExample": "I called three times but could not get through.",
+            "ptExample": "Liguei três vezes, mas não consegui falar."
+          }
+        ],
+        "synonyms": ["finish", "complete", "reach"]
+      },
+      {
+        "word": "get up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave your bed in the morning",
+        "ptDefinition": "levantar-se; sair da cama",
+        "examples": [
+          {
+            "enExample": "I get up at seven every weekday.",
+            "ptExample": "Eu me levanto às sete todos os dias úteis."
+          }
+        ],
+        "synonyms": ["rise", "wake up"],
+        "antonyms": ["lie down"]
+      },
+      {
+        "word": "giant",
+        "phonetics": "/ˈdʒaɪ.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "much bigger than other things of the same type",
+        "ptDefinition": "gigante; enorme",
+        "examples": [
+          {
+            "enExample": "A giant screen stood in the middle of the square.",
+            "ptExample": "Uma tela gigante ficava no meio da praça."
+          },
+          {
+            "enExample": "The story is about a friendly giant.",
+            "ptExample": "A história é sobre um gigante amigável."
+          }
+        ],
+        "synonyms": ["huge", "enormous", "massive"],
+        "antonyms": ["tiny"]
+      },
+      {
+        "word": "gift",
+        "phonetics": "/ɡɪft/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you give to someone to please them",
+        "ptDefinition": "presente; dom (talento)",
+        "examples": [
+          {
+            "enExample": "She bought a small gift for her sister’s birthday.",
+            "ptExample": "Ela comprou um presente pequeno para o aniversário da irmã."
+          }
+        ],
+        "synonyms": ["present", "donation"],
+        "seeAlso": ["present", "gift shop"],
+        "notes": [
+          {
+            "enNote": "“Gift” is a little more formal than “present” and is common in shops.",
+            "ptNote": "“Gift” é um pouco mais formal que “present” e é comum em lojas."
+          }
+        ]
+      },
+      {
+        "word": "girl",
+        "phonetics": "/ɡɝːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female child or a young woman",
+        "ptDefinition": "menina; garota",
+        "examples": [
+          {
+            "enExample": "A little girl was playing with a red ball.",
+            "ptExample": "Uma menina pequena brincava com uma bola vermelha."
+          }
+        ],
+        "seeAlso": ["boy", "woman"]
+      },
+      {
+        "word": "girlfriend",
+        "phonetics": "/ˈɡɝːl.frend/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman or girl someone is having a romantic relationship with",
+        "ptDefinition": "namorada",
+        "examples": [
+          {
+            "enExample": "He is going to the cinema with his girlfriend tonight.",
+            "ptExample": "Ele vai ao cinema com a namorada hoje à noite."
+          }
+        ],
+        "seeAlso": ["boyfriend", "partner"]
+      },
+      {
+        "word": "give",
+        "phonetics": "/ɡɪv/",
+        "partOfSpeech": "irregular verb (past: gave / participle: given)",
+        "enDefinition": "to hand something to someone, or to offer it as a present",
+        "ptDefinition": "dar; entregar, oferecer",
+        "examples": [
+          {
+            "enExample": "Can you give me the salt, please?",
+            "ptExample": "Você pode me passar o sal, por favor?"
+          },
+          {
+            "enExample": "My parents gave me a bike for my birthday.",
+            "ptExample": "Meus pais me deram uma bicicleta de aniversário."
+          }
+        ],
+        "synonyms": ["hand", "offer", "present"],
+        "antonyms": ["take"],
+        "seeAlso": ["give away", "give back"]
+      },
+      {
+        "word": "give away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to give something you no longer want to someone else",
+        "ptDefinition": "doar; dar de graça",
+        "examples": [
+          {
+            "enExample": "We gave away our old sofa to a neighbour.",
+            "ptExample": "Demos nosso sofá velho para um vizinho."
+          }
+        ],
+        "synonyms": ["donate", "hand out"]
+      },
+      {
+        "word": "give back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return something you borrowed from someone",
+        "ptDefinition": "devolver",
+        "examples": [
+          {
+            "enExample": "Please give back the book when you finish it.",
+            "ptExample": "Por favor, devolva o livro quando terminar."
+          }
+        ],
+        "synonyms": ["return", "hand back"]
+      },
+      {
+        "word": "give in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to stop fighting or arguing and accept what the other person wants",
+        "ptDefinition": "ceder; desistir de discutir",
+        "examples": [
+          {
+            "enExample": "After an hour of arguing, he finally gave in.",
+            "ptExample": "Depois de uma hora discutindo, ele finalmente cedeu."
+          }
+        ],
+        "synonyms": ["surrender", "yield"],
+        "antonyms": ["resist"]
+      },
+      {
+        "word": "give off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to produce heat, light or a smell",
+        "ptDefinition": "emitir; soltar (cheiro, calor, luz)",
+        "examples": [
+          {
+            "enExample": "The old heater gives off a strange smell.",
+            "ptExample": "O aquecedor velho solta um cheiro estranho."
+          }
+        ],
+        "synonyms": ["emit", "release", "produce"]
+      },
+      {
+        "word": "give out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to hand things to many people, or to stop working",
+        "ptDefinition": "distribuir; acabar (bateria, energia)",
+        "examples": [
+          {
+            "enExample": "The teacher gave out the exam papers.",
+            "ptExample": "O professor distribuiu as provas."
+          },
+          {
+            "enExample": "My phone battery gave out in the middle of the call.",
+            "ptExample": "A bateria do meu celular acabou no meio da ligação."
+          }
+        ],
+        "synonyms": ["distribute", "hand out", "fail"]
+      },
+      {
+        "word": "glass",
+        "phonetics": "/ɡlæs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard clear material used in windows, or a cup made of it",
+        "ptDefinition": "vidro; copo",
+        "examples": [
+          {
+            "enExample": "The glass in the window was broken by the ball.",
+            "ptExample": "O vidro da janela foi quebrado pela bola."
+          },
+          {
+            "enExample": "Could I have a glass of water, please?",
+            "ptExample": "Eu poderia tomar um copo de água, por favor?"
+          }
+        ],
+        "seeAlso": ["cup", "bottle"],
+        "notes": [
+          {
+            "enNote": "As a material “glass” is uncountable, but a cup is “a glass”.",
+            "ptNote": "Como material, “glass” é incontável, mas um copo é “a glass”."
+          }
+        ]
+      },
+      {
+        "word": "global",
+        "phonetics": "/ˈɡloʊ.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening in or affecting the whole world",
+        "ptDefinition": "global; mundial",
+        "examples": [
+          {
+            "enExample": "Climate change is a global problem.",
+            "ptExample": "A mudança climática é um problema global."
+          }
+        ],
+        "synonyms": ["worldwide", "international"],
+        "seeAlso": ["world", "global warming"]
+      },
+      {
+        "word": "glove",
+        "phonetics": "/ɡlʌv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing that covers your hand and fingers",
+        "ptDefinition": "luva",
+        "examples": [
+          {
+            "enExample": "Put on your gloves; it is very cold outside.",
+            "ptExample": "Coloque suas luvas; está muito frio lá fora."
+          }
+        ],
+        "seeAlso": ["hat", "scarf"]
+      },
+      {
+        "word": "glue",
+        "phonetics": "/ɡluː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sticky liquid used to join things together",
+        "ptDefinition": "cola",
+        "examples": [
+          {
+            "enExample": "Use glue to fix the broken handle of the cup.",
+            "ptExample": "Use cola para consertar a alça quebrada da xícara."
+          }
+        ],
+        "synonyms": ["adhesive", "paste"],
+        "seeAlso": ["stick"]
+      },
+      {
+        "word": "goal",
+        "phonetics": "/ɡoʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you want to achieve, or a point scored in football",
+        "ptDefinition": "objetivo, meta; gol",
+        "examples": [
+          {
+            "enExample": "My goal is to speak English well by next year.",
+            "ptExample": "Meu objetivo é falar inglês bem até o ano que vem."
+          },
+          {
+            "enExample": "He scored the winning goal in the last minute.",
+            "ptExample": "Ele marcou o gol da vitória no último minuto."
+          }
+        ],
+        "synonyms": ["aim", "target", "objective"],
+        "seeAlso": ["football", "score"]
+      },
+      {
+        "word": "go away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave a place or a person",
+        "ptDefinition": "ir embora; partir",
+        "examples": [
+          {
+            "enExample": "She went away for the weekend with her family.",
+            "ptExample": "Ela viajou no fim de semana com a família."
+          }
+        ],
+        "synonyms": ["leave", "depart"],
+        "antonyms": ["come back"]
+      },
+      {
+        "word": "go back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return to a place where you were before",
+        "ptDefinition": "voltar",
+        "examples": [
+          {
+            "enExample": "I want to go back to Salvador next summer.",
+            "ptExample": "Quero voltar para Salvador no próximo verão."
+          }
+        ],
+        "synonyms": ["return", "come back"]
+      },
+      {
+        "word": "go back to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return to a place, or to start doing something again",
+        "ptDefinition": "voltar para; retomar",
+        "examples": [
+          {
+            "enExample": "After lunch, we went back to the office.",
+            "ptExample": "Depois do almoço, voltamos para o escritório."
+          },
+          {
+            "enExample": "She went back to work two months after the baby.",
+            "ptExample": "Ela voltou ao trabalho dois meses depois do bebê."
+          }
+        ],
+        "seeAlso": ["go back"]
+      },
+      {
+        "word": "go by",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to pass in front of you, or to use something as a guide",
+        "ptDefinition": "passar por; guiar-se por",
+        "examples": [
+          {
+            "enExample": "A bus went by without stopping.",
+            "ptExample": "Um ônibus passou sem parar."
+          },
+          {
+            "enExample": "You should not go by what the newspapers say.",
+            "ptExample": "Você não deveria se guiar pelo que os jornais dizem."
+          }
+        ],
+        "synonyms": ["pass", "follow"]
+      },
+      {
+        "word": "god",
+        "phonetics": "/ɡɑːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a being that people believe created the world and controls it",
+        "ptDefinition": "deus; Deus",
+        "examples": [
+          {
+            "enExample": "Many people pray to God every day.",
+            "ptExample": "Muitas pessoas rezam a Deus todos os dias."
+          }
+        ],
+        "seeAlso": ["religion", "pray"],
+        "notes": [
+          {
+            "enNote": "Write “God” with a capital letter for the god of a religion.",
+            "ptNote": "Escreva “God” com letra maiúscula para o deus de uma religião."
+          }
+        ]
+      },
+      {
+        "word": "go down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move to a lower place or level, or to become less",
+        "ptDefinition": "descer; cair, diminuir",
+        "examples": [
+          {
+            "enExample": "Prices usually go down in January.",
+            "ptExample": "Os preços normalmente caem em janeiro."
+          },
+          {
+            "enExample": "She went down the stairs slowly.",
+            "ptExample": "Ela desceu as escadas devagar."
+          }
+        ],
+        "antonyms": ["go up"]
+      },
+      {
+        "word": "gold",
+        "phonetics": "/ɡoʊld/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a valuable yellow metal used for jewellery and coins",
+        "ptDefinition": "ouro",
+        "examples": [
+          {
+            "enExample": "Her ring is made of gold.",
+            "ptExample": "O anel dela é de ouro."
+          }
+        ],
+        "seeAlso": ["silver", "jewellery"],
+        "notes": [
+          {
+            "enNote": "“Gold” is uncountable: say “made of gold”, not “made of a gold”.",
+            "ptNote": "“Gold” é incontável: diga “made of gold”, não “made of a gold”."
+          }
+        ]
+      },
+      {
+        "word": "goodbye",
+        "phonetics": "/ɡʊdˈbaɪ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used when you leave someone or end a phone call",
+        "ptDefinition": "tchau; adeus",
+        "examples": [
+          {
+            "enExample": "Goodbye, see you on Monday!",
+            "ptExample": "Tchau, até segunda!"
+          }
+        ],
+        "synonyms": ["bye", "farewell"],
+        "seeAlso": ["hello"]
+      },
+      {
+        "word": "go off",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to start making a noise, or to stop working",
+        "ptDefinition": "tocar (alarme); apagar, parar de funcionar",
+        "examples": [
+          {
+            "enExample": "My alarm goes off at half past six.",
+            "ptExample": "Meu despertador toca às seis e meia."
+          },
+          {
+            "enExample": "The lights went off during the storm.",
+            "ptExample": "As luzes apagaram durante a tempestade."
+          }
+        ],
+        "antonyms": ["go on"]
+      },
+      {
+        "word": "go on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to continue, or to happen",
+        "ptDefinition": "continuar; acontecer",
+        "examples": [
+          {
+            "enExample": "Please go on with your story.",
+            "ptExample": "Por favor, continue sua história."
+          },
+          {
+            "enExample": "What is going on outside?",
+            "ptExample": "O que está acontecendo lá fora?"
+          }
+        ],
+        "synonyms": ["continue", "carry on", "happen"]
+      },
+      {
+        "word": "go on doing",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to continue doing something without stopping",
+        "ptDefinition": "continuar fazendo algo",
+        "examples": [
+          {
+            "enExample": "He went on talking for another hour.",
+            "ptExample": "Ele continuou falando por mais uma hora."
+          }
+        ],
+        "seeAlso": ["go on"],
+        "notes": [
+          {
+            "enNote": "Use “go on doing” for one action that continues, and “go on to do” for the next action.",
+            "ptNote": "Use “go on doing” para uma ação que continua, e “go on to do” para a próxima ação."
+          }
+        ]
+      },
+      {
+        "word": "go out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to leave your home to meet people or have fun",
+        "ptDefinition": "sair (de casa); sair para se divertir",
+        "examples": [
+          {
+            "enExample": "We go out for dinner every Friday.",
+            "ptExample": "A gente sai para jantar toda sexta-feira."
+          }
+        ],
+        "antonyms": ["stay in"],
+        "seeAlso": ["go out with"]
+      },
+      {
+        "word": "go out with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have a romantic relationship with someone",
+        "ptDefinition": "namorar; sair com alguém",
+        "examples": [
+          {
+            "enExample": "She has been going out with him for two years.",
+            "ptExample": "Ela namora com ele há dois anos."
+          }
+        ],
+        "synonyms": ["date", "be with"],
+        "seeAlso": ["go out"]
+      },
+      {
+        "word": "go over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to check or explain something carefully",
+        "ptDefinition": "revisar; repassar",
+        "examples": [
+          {
+            "enExample": "Let’s go over the plan once more.",
+            "ptExample": "Vamos revisar o plano mais uma vez."
+          }
+        ],
+        "synonyms": ["review", "check", "examine"]
+      },
+      {
+        "word": "go round",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move in a circle, or to be enough for everyone",
+        "ptDefinition": "girar; dar para todos",
+        "examples": [
+          {
+            "enExample": "There was not enough cake to go round.",
+            "ptExample": "Não havia bolo suficiente para todos."
+          },
+          {
+            "enExample": "We went round the old town on foot.",
+            "ptExample": "Percorremos a cidade velha a pé."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "British English uses “go round”; American English prefers “go around”.",
+            "ptNote": "O inglês britânico usa “go round”; o americano prefere “go around”."
+          }
+        ]
+      },
+      {
+        "word": "go through",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to experience something difficult, or to examine something carefully",
+        "ptDefinition": "passar por; examinar com cuidado",
+        "examples": [
+          {
+            "enExample": "She went through a hard time after the accident.",
+            "ptExample": "Ela passou por um momento difícil depois do acidente."
+          },
+          {
+            "enExample": "I went through all the papers twice.",
+            "ptExample": "Eu examinei todos os papéis duas vezes."
+          }
+        ],
+        "synonyms": ["experience", "examine", "suffer"]
+      },
+      {
+        "word": "go through with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to do something difficult that you planned to do",
+        "ptDefinition": "levar adiante; realizar algo difícil",
+        "examples": [
+          {
+            "enExample": "They went through with the wedding in the rain.",
+            "ptExample": "Eles realizaram o casamento na chuva."
+          }
+        ],
+        "seeAlso": ["go through"]
+      },
+      {
+        "word": "go to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to travel to a place or an event",
+        "ptDefinition": "ir a, ir para",
+        "examples": [
+          {
+            "enExample": "We go to the beach every December.",
+            "ptExample": "A gente vai à praia todo dezembro."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use “go to” before a place, but “go home” without “to”.",
+            "ptNote": "Use “go to” antes de um lugar, mas “go home” sem “to”."
+          }
+        ]
+      },
+      {
+        "word": "go up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move to a higher place or level, or to increase",
+        "ptDefinition": "subir; aumentar",
+        "examples": [
+          {
+            "enExample": "The price of coffee went up again.",
+            "ptExample": "O preço do café subiu de novo."
+          },
+          {
+            "enExample": "We went up the hill to see the view.",
+            "ptExample": "Subimos a colina para ver a vista."
+          }
+        ],
+        "antonyms": ["go down"]
+      },
+      {
+        "word": "govern",
+        "phonetics": "/ˈɡʌv.ɚn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to control a country and make decisions for it",
+        "ptDefinition": "governar",
+        "examples": [
+          {
+            "enExample": "The country was governed by a small group for years.",
+            "ptExample": "O país foi governado por um pequeno grupo durante anos."
+          }
+        ],
+        "synonyms": ["rule", "lead", "control"],
+        "seeAlso": ["government", "governor"]
+      },
+      {
+        "word": "government",
+        "phonetics": "/ˈɡʌv.ɚn.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the group of people who control a country",
+        "ptDefinition": "governo",
+        "examples": [
+          {
+            "enExample": "The government announced new rules for schools.",
+            "ptExample": "O governo anunciou novas regras para as escolas."
+          }
+        ],
+        "seeAlso": ["govern", "politics"]
+      },
+      {
+        "word": "governor",
+        "phonetics": "/ˈɡʌv.ɚ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the elected leader of a state in some countries",
+        "ptDefinition": "governador",
+        "examples": [
+          {
+            "enExample": "The governor visited the flooded area yesterday.",
+            "ptExample": "O governador visitou a área alagada ontem."
+          }
+        ],
+        "seeAlso": ["government"]
+      },
+      {
+        "word": "go with",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to match something, or to go somewhere with someone",
+        "ptDefinition": "combinar com; ir com",
+        "examples": [
+          {
+            "enExample": "That shirt goes well with your blue jeans.",
+            "ptExample": "Essa camisa combina bem com seu jeans azul."
+          },
+          {
+            "enExample": "I will go with you to the station.",
+            "ptExample": "Eu vou com você até a estação."
+          }
+        ],
+        "synonyms": ["match", "suit", "accompany"]
+      },
+      {
+        "word": "go without",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to live or continue without something you need",
+        "ptDefinition": "ficar sem; passar sem",
+        "examples": [
+          {
+            "enExample": "Many families go without clean water for weeks.",
+            "ptExample": "Muitas famílias ficam sem água limpa por semanas."
+          }
+        ],
+        "synonyms": ["do without", "lack"]
+      },
+      {
+        "word": "grab",
+        "phonetics": "/ɡræb/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take something quickly with your hand",
+        "ptDefinition": "agarrar; pegar rapidamente",
+        "examples": [
+          {
+            "enExample": "He grabbed his keys and ran out of the door.",
+            "ptExample": "Ele pegou as chaves rapidamente e saiu correndo."
+          },
+          {
+            "enExample": "Let’s grab a coffee before the meeting.",
+            "ptExample": "Vamos tomar um café rápido antes da reunião."
+          }
+        ],
+        "synonyms": ["seize", "take", "catch"],
+        "antonyms": ["release"]
+      },
+      {
+        "word": "grade",
+        "phonetics": "/ɡreɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mark for school work, or a level of quality",
+        "ptDefinition": "nota (escolar); nível, grau",
+        "examples": [
+          {
+            "enExample": "She got a good grade on the math test.",
+            "ptExample": "Ela tirou uma boa nota na prova de matemática."
+          }
+        ],
+        "synonyms": ["mark", "score", "level"],
+        "seeAlso": ["exam", "school"],
+        "notes": [
+          {
+            "enNote": "In American English a school mark is a “grade”; British English usually says “mark”.",
+            "ptNote": "No inglês americano, nota escolar é “grade”; o britânico costuma dizer “mark”."
+          }
+        ]
+      },
+      {
+        "word": "gradual",
+        "phonetics": "/ˈɡrædʒ.u.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening slowly over a long period of time",
+        "ptDefinition": "gradual; lento e contínuo",
+        "examples": [
+          {
+            "enExample": "There has been a gradual change in the weather.",
+            "ptExample": "Houve uma mudança gradual no clima."
+          }
+        ],
+        "synonyms": ["slow", "steady"],
+        "antonyms": ["sudden"],
+        "seeAlso": ["gradually"]
+      },
+      {
+        "word": "gradually",
+        "phonetics": "/ˈɡrædʒ.u.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "slowly, over a long period of time",
+        "ptDefinition": "gradualmente; aos poucos",
+        "examples": [
+          {
+            "enExample": "The pain gradually disappeared after a few days.",
+            "ptExample": "A dor desapareceu gradualmente depois de alguns dias."
+          }
+        ],
+        "synonyms": ["slowly", "steadily"],
+        "antonyms": ["suddenly"],
+        "seeAlso": ["gradual"]
+      },
+      {
+        "word": "gram",
+        "phonetics": "/ɡræm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit for measuring weight, equal to 0.001 kilograms",
+        "ptDefinition": "grama (unidade de peso)",
+        "examples": [
+          {
+            "enExample": "Add two hundred grams of sugar to the mixture.",
+            "ptExample": "Adicione duzentos gramas de açúcar à mistura."
+          }
+        ],
+        "seeAlso": ["kilogram", "weight"],
+        "notes": [
+          {
+            "enNote": "In writing, the abbreviation is “g”, as in 200g.",
+            "ptNote": "Na escrita, a abreviação é “g”, como em 200g."
+          }
+        ]
+      },
+      {
+        "word": "grammar",
+        "phonetics": "/ˈɡræm.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the rules that control how words are used in a language",
+        "ptDefinition": "gramática",
+        "examples": [
+          {
+            "enExample": "His grammar is good, but his pronunciation needs work.",
+            "ptExample": "A gramática dele é boa, mas a pronúncia precisa melhorar."
+          }
+        ],
+        "seeAlso": ["vocabulary", "spelling"],
+        "notes": [
+          {
+            "enNote": "The second “a” is not pronounced: the word sounds like “gram-er”.",
+            "ptNote": "O segundo “a” não é pronunciado: a palavra soa como “gram-er”."
+          }
+        ]
+      },
+      {
+        "word": "grand",
+        "phonetics": "/ɡrænd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very large and impressive, or important and special",
+        "ptDefinition": "grandioso; imponente",
+        "examples": [
+          {
+            "enExample": "They live in a grand old house near the river.",
+            "ptExample": "Eles moram em uma casa antiga e imponente perto do rio."
+          }
+        ],
+        "synonyms": ["impressive", "magnificent", "large"],
+        "antonyms": ["humble", "modest"]
+      },
+      {
+        "word": "grandchild",
+        "phonetics": "/ˈɡrænd.tʃaɪld/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the child of your son or daughter",
+        "ptDefinition": "neto, neta",
+        "examples": [
+          {
+            "enExample": "Their first grandchild was born in March.",
+            "ptExample": "O primeiro neto deles nasceu em março."
+          }
+        ],
+        "seeAlso": ["grandson", "granddaughter"]
+      },
+      {
+        "word": "granddaughter",
+        "phonetics": "/ˈɡrænd.dɑː.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the daughter of your son or daughter",
+        "ptDefinition": "neta",
+        "examples": [
+          {
+            "enExample": "My granddaughter starts school next year.",
+            "ptExample": "Minha neta começa a escola no ano que vem."
+          }
+        ],
+        "seeAlso": ["grandson", "grandchild"]
+      },
+      {
+        "word": "grandfather",
+        "phonetics": "/ˈɡrænd.fɑː.ðɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the father of your mother or your father",
+        "ptDefinition": "avô",
+        "examples": [
+          {
+            "enExample": "My grandfather taught me how to fish.",
+            "ptExample": "Meu avô me ensinou a pescar."
+          }
+        ],
+        "seeAlso": ["grandmother", "grandparent"]
+      },
+      {
+        "word": "grandmother",
+        "phonetics": "/ˈɡrænd.mʌð.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the mother of your mother or your father",
+        "ptDefinition": "avó",
+        "examples": [
+          {
+            "enExample": "Her grandmother makes the best cakes in town.",
+            "ptExample": "A avó dela faz os melhores bolos da cidade."
+          }
+        ],
+        "seeAlso": ["grandfather", "grandparent"]
+      },
+      {
+        "word": "grandparent",
+        "phonetics": "/ˈɡrænd.per.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a grandfather or a grandmother",
+        "ptDefinition": "avô ou avó; avós",
+        "examples": [
+          {
+            "enExample": "We visit our grandparents every Sunday.",
+            "ptExample": "Visitamos nossos avós todo domingo."
+          }
+        ],
+        "seeAlso": ["grandchild", "grandfather"]
+      },
+      {
+        "word": "grandson",
+        "phonetics": "/ˈɡrænd.sʌn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the son of your son or daughter",
+        "ptDefinition": "neto",
+        "examples": [
+          {
+            "enExample": "His grandson plays football for a local team.",
+            "ptExample": "O neto dele joga futebol em um time local."
+          }
+        ],
+        "seeAlso": ["granddaughter", "grandchild"]
+      },
+      {
+        "word": "grant",
+        "phonetics": "/ɡrænt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone something they asked for, often officially",
+        "ptDefinition": "conceder; dar (permissão, dinheiro)",
+        "examples": [
+          {
+            "enExample": "The bank granted her a loan of ten thousand reais.",
+            "ptExample": "O banco concedeu a ela um empréstimo de dez mil reais."
+          },
+          {
+            "enExample": "She received a grant to study abroad.",
+            "ptExample": "Ela recebeu uma bolsa para estudar no exterior."
+          }
+        ],
+        "synonyms": ["give", "award", "allow"],
+        "antonyms": ["refuse", "deny"]
+      },
+      {
+        "word": "grass",
+        "phonetics": "/ɡræs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a green plant that covers the ground in gardens and fields",
+        "ptDefinition": "grama",
+        "examples": [
+          {
+            "enExample": "The children played on the grass in the park.",
+            "ptExample": "As crianças brincaram na grama do parque."
+          }
+        ],
+        "seeAlso": ["plant", "garden"],
+        "notes": [
+          {
+            "enNote": "“Grass” is uncountable: say “the grass is wet”, not “the grasses”.",
+            "ptNote": "“Grass” é incontável: diga “the grass is wet”, não “the grasses”."
+          }
+        ]
+      },
+      {
+        "word": "grave",
+        "phonetics": "/ɡreɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place in the ground where a dead person is buried",
+        "ptDefinition": "túmulo; sepultura",
+        "examples": [
+          {
+            "enExample": "They put flowers on their grandfather’s grave.",
+            "ptExample": "Eles colocaram flores no túmulo do avô."
+          }
+        ],
+        "seeAlso": ["cemetery", "bury"],
+        "notes": [
+          {
+            "enNote": "As an adjective “grave” means very serious, as in “a grave mistake”.",
+            "ptNote": "Como adjetivo, “grave” significa muito sério, como em “a grave mistake”."
+          }
+        ]
+      },
+      {
+        "word": "gravely",
+        "phonetics": "/ˈɡreɪv.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a very serious way",
+        "ptDefinition": "gravemente; com seriedade",
+        "examples": [
+          {
+            "enExample": "The doctor spoke gravely about the test results.",
+            "ptExample": "O médico falou gravemente sobre os resultados dos exames."
+          }
+        ],
+        "synonyms": ["seriously", "solemnly"],
+        "seeAlso": ["grave"]
+      },
+      {
+        "word": "great",
+        "phonetics": "/ɡreɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very good, or very large and important",
+        "ptDefinition": "ótimo; grande, importante",
+        "examples": [
+          {
+            "enExample": "We had a great time at the party.",
+            "ptExample": "A gente se divertiu muito na festa."
+          },
+          {
+            "enExample": "This is a great opportunity for her.",
+            "ptExample": "Esta é uma grande oportunidade para ela."
+          }
+        ],
+        "synonyms": ["excellent", "wonderful", "big"],
+        "antonyms": ["terrible", "awful"],
+        "seeAlso": ["greatly"]
+      },
+      {
+        "word": "greatly",
+        "phonetics": "/ˈɡreɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "very much",
+        "ptDefinition": "muito; consideravelmente",
+        "examples": [
+          {
+            "enExample": "Her English has improved greatly this year.",
+            "ptExample": "O inglês dela melhorou muito este ano."
+          }
+        ],
+        "synonyms": ["very much", "a lot"],
+        "seeAlso": ["great"]
+      },
+      {
+        "word": "green",
+        "phonetics": "/ɡriːn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the color of grass or leaves",
+        "ptDefinition": "verde",
+        "examples": [
+          {
+            "enExample": "The traffic light turned green and we crossed.",
+            "ptExample": "O semáforo ficou verde e nós atravessamos."
+          }
+        ],
+        "seeAlso": ["grass", "color"]
+      },
+      {
+        "word": "grey",
+        "phonetics": "/ɡreɪ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the color between black and white, like clouds on a rainy day",
+        "ptDefinition": "cinza; grisalho",
+        "examples": [
+          {
+            "enExample": "The sky was grey all morning.",
+            "ptExample": "O céu ficou cinza a manhã toda."
+          }
+        ],
+        "seeAlso": ["color", "cloud"],
+        "notes": [
+          {
+            "enNote": "British English writes “grey”; American English writes “gray”.",
+            "ptNote": "O inglês britânico escreve “grey”; o americano escreve “gray”."
+          }
+        ]
+      },
+      {
+        "word": "grocery",
+        "phonetics": "/ˈɡroʊ.sɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shop that sells food, or the food you buy there",
+        "ptDefinition": "mercearia; mantimentos",
+        "examples": [
+          {
+            "enExample": "I stopped at the grocery on my way home.",
+            "ptExample": "Passei na mercearia a caminho de casa."
+          }
+        ],
+        "synonyms": ["shop", "market", "store"],
+        "seeAlso": ["supermarket"],
+        "notes": [
+          {
+            "enNote": "In American English, “groceries” are the food items you buy at a supermarket.",
+            "ptNote": "No inglês americano, “groceries” são os alimentos que você compra no supermercado."
+          }
+        ]
+      },
+      {
+        "word": "ground",
+        "phonetics": "/ɡraʊnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the surface of the earth, or the floor of a place",
+        "ptDefinition": "chão; solo, terreno",
+        "examples": [
+          {
+            "enExample": "The children sat on the ground to eat their lunch.",
+            "ptExample": "As crianças se sentaram no chão para comer o almoço."
+          }
+        ],
+        "synonyms": ["floor", "earth", "land"],
+        "seeAlso": ["floor", "earth"]
+      },
+      {
+        "word": "group",
+        "phonetics": "/ɡruːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a number of people or things that are together",
+        "ptDefinition": "grupo",
+        "examples": [
+          {
+            "enExample": "A group of tourists waited outside the museum.",
+            "ptExample": "Um grupo de turistas esperava do lado de fora do museu."
+          }
+        ],
+        "synonyms": ["team", "set", "crowd"]
+      },
+      {
+        "word": "grow",
+        "phonetics": "/ɡroʊ/",
+        "partOfSpeech": "irregular verb (past: grew / participle: grown)",
+        "enDefinition": "to become bigger, or to make plants develop",
+        "ptDefinition": "crescer; cultivar",
+        "examples": [
+          {
+            "enExample": "Children grow very fast in their first years.",
+            "ptExample": "As crianças crescem muito rápido nos primeiros anos."
+          },
+          {
+            "enExample": "My grandparents grow coffee on their farm.",
+            "ptExample": "Meus avós cultivam café na fazenda deles."
+          }
+        ],
+        "synonyms": ["increase", "develop", "expand"],
+        "antonyms": ["shrink"],
+        "seeAlso": ["growth", "grow up"]
+      },
+      {
+        "word": "growth",
+        "phonetics": "/ɡroʊθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of becoming bigger or increasing",
+        "ptDefinition": "crescimento",
+        "examples": [
+          {
+            "enExample": "The city has seen fast growth in the last ten years.",
+            "ptExample": "A cidade teve um crescimento rápido nos últimos dez anos."
+          }
+        ],
+        "synonyms": ["increase", "expansion", "development"],
+        "antonyms": ["decline"],
+        "seeAlso": ["grow"]
+      },
+      {
+        "word": "grow up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become an adult, or to spend your childhood somewhere",
+        "ptDefinition": "crescer; tornar-se adulto",
+        "examples": [
+          {
+            "enExample": "I grew up in a small town near the coast.",
+            "ptExample": "Eu cresci em uma cidade pequena perto do litoral."
+          }
+        ],
+        "seeAlso": ["grow", "childhood"]
+      },
+      {
+        "word": "guarantee",
+        "phonetics": "/ˌɡer.ənˈtiː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to promise that something will happen or is true",
+        "ptDefinition": "garantir",
+        "examples": [
+          {
+            "enExample": "The shop guarantees all its products for one year.",
+            "ptExample": "A loja garante todos os seus produtos por um ano."
+          }
+        ],
+        "synonyms": ["promise", "ensure"],
+        "seeAlso": ["warranty"],
+        "notes": [
+          {
+            "enNote": "It starts with “guar-”, like “guard”, and ends with “-ee”.",
+            "ptNote": "Começa com “guar-”, como “guard”, e termina com “-ee”."
+          }
+        ]
+      },
+      {
+        "word": "guard",
+        "phonetics": "/ɡɑːrd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to protect a place or a person from danger",
+        "ptDefinition": "guardar; proteger, vigiar",
+        "examples": [
+          {
+            "enExample": "Two soldiers guard the entrance at night.",
+            "ptExample": "Dois soldados guardam a entrada à noite."
+          },
+          {
+            "enExample": "The guard asked to see our passports.",
+            "ptExample": "O segurança pediu para ver nossos passaportes."
+          }
+        ],
+        "synonyms": ["protect", "defend", "watch"],
+        "seeAlso": ["security", "soldier"]
+      },
+      {
+        "word": "guess",
+        "phonetics": "/ɡes/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give an answer without being sure it is right",
+        "ptDefinition": "adivinhar; chutar, supor",
+        "examples": [
+          {
+            "enExample": "I do not know the answer, so I will guess.",
+            "ptExample": "Não sei a resposta, então vou chutar."
+          },
+          {
+            "enExample": "Can you guess how old she is?",
+            "ptExample": "Você consegue adivinhar quantos anos ela tem?"
+          }
+        ],
+        "synonyms": ["suppose", "estimate", "imagine"],
+        "notes": [
+          {
+            "enNote": "In American English, “I guess” often means “I think” or “probably”.",
+            "ptNote": "No inglês americano, “I guess” muitas vezes significa “I think” ou “provavelmente”."
+          }
+        ]
+      },
+      {
+        "word": "guest",
+        "phonetics": "/ɡest/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person you invite to your home or to an event",
+        "ptDefinition": "convidado; hóspede",
+        "examples": [
+          {
+            "enExample": "We had ten guests for dinner on Saturday.",
+            "ptExample": "Tivemos dez convidados para jantar no sábado."
+          }
+        ],
+        "synonyms": ["visitor", "invitee"],
+        "antonyms": ["host"],
+        "seeAlso": ["host", "hotel"]
+      },
+      {
+        "word": "guide",
+        "phonetics": "/ɡaɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who shows you around a place, or a book with information",
+        "ptDefinition": "guia",
+        "examples": [
+          {
+            "enExample": "Our guide explained the history of the church.",
+            "ptExample": "Nosso guia explicou a história da igreja."
+          },
+          {
+            "enExample": "He guided us through the narrow streets.",
+            "ptExample": "Ele nos guiou pelas ruas estreitas."
+          }
+        ],
+        "synonyms": ["lead", "show", "direct"],
+        "seeAlso": ["tour", "tourist"]
+      },
+      {
+        "word": "guilty",
+        "phonetics": "/ˈɡɪl.ti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having done something wrong, or feeling bad about it",
+        "ptDefinition": "culpado",
+        "examples": [
+          {
+            "enExample": "The court found him guilty of the crime.",
+            "ptExample": "O tribunal o considerou culpado do crime."
+          },
+          {
+            "enExample": "I feel guilty about forgetting her birthday.",
+            "ptExample": "Eu me sinto culpado por ter esquecido o aniversário dela."
+          }
+        ],
+        "antonyms": ["innocent"],
+        "seeAlso": ["guilt", "crime"],
+        "notes": [
+          {
+            "enNote": "Use “guilty of” a crime but “guilty about” something you feel bad about.",
+            "ptNote": "Use “guilty of” para um crime, mas “guilty about” para algo que você lamenta."
+          }
+        ]
+      },
+      {
+        "word": "gun",
+        "phonetics": "/ɡʌn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a weapon that shoots bullets",
+        "ptDefinition": "arma de fogo",
+        "examples": [
+          {
+            "enExample": "The police officer kept his gun in a locked box.",
+            "ptExample": "O policial guardava a arma dele em uma caixa trancada."
+          }
+        ],
+        "synonyms": ["weapon", "firearm"],
+        "seeAlso": ["weapon", "police"]
+      },
+      {
+        "word": "guy",
+        "phonetics": "/ɡaɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an informal word for a man",
+        "ptDefinition": "cara; rapaz",
+        "examples": [
+          {
+            "enExample": "A guy at the garage fixed my car in an hour.",
+            "ptExample": "Um cara da oficina consertou meu carro em uma hora."
+          }
+        ],
+        "synonyms": ["man", "fellow", "bloke"],
+        "seeAlso": ["man", "boy"],
+        "notes": [
+          {
+            "enNote": "“Guy” is informal; use “man” in formal writing.",
+            "ptNote": "“Guy” é informal; use “man” em textos formais."
           }
         ]
       }

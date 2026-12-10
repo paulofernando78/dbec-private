@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
 import { test } from "node:test";
+import { fileURLToPath } from "node:url";
 
 import {
   SCRAMBLE_WORDS,
@@ -7,21 +10,20 @@ import {
 } from "./lexicon-data.mjs";
 import { createStandardLexicon, createStandardWordIndex } from "./standard-lexicon.mjs";
 
-test("o léxico padrão carrega a lista ENABLE filtrada", () => {
+test("o léxico padrão carrega as palavras do dicionário", () => {
   const lexicon = createStandardLexicon();
 
-  assert.equal(SCRAMBLE_WORD_COUNT, 169266);
+  // Palavras que existem no dicionário do curso.
   assert.equal(lexicon.hasWord("cat"), true);
   assert.equal(lexicon.hasWord("CAT"), true);
-  assert.equal(lexicon.hasWord("hello"), true);
+  assert.equal(lexicon.hasWord("avoid"), true);
   assert.equal(lexicon.hasWord("zzzz"), false);
   assert.equal(lexicon.hasWord("q"), false);
   assert.equal(createStandardLexicon(), lexicon);
 
   const index = createStandardWordIndex();
-  assert.equal(index.hasPrefix("scram"), true);
+  assert.equal(index.hasPrefix("cat"), true);
   assert.equal(index.hasPrefix("zzzz"), false);
-  assert.equal(index.wordsWithPrefix("scram").length > 0, true);
 
   const words = SCRAMBLE_WORDS.trim().split("\n");
   assert.equal(words.length, SCRAMBLE_WORD_COUNT);
@@ -31,4 +33,32 @@ test("o léxico padrão carrega a lista ENABLE filtrada", () => {
     true,
   );
   assert.equal(words.includes("cat"), true);
+  assert.equal(
+    index.wordsWithPrefix(words[0].slice(0, 3)).length > 0,
+    true,
+  );
+});
+
+test("o léxico inclui toda palavra do dicionário", () => {
+  const directory = fileURLToPath(
+    new URL("../../app/data/dictionary/", import.meta.url),
+  );
+  const words = new Set(SCRAMBLE_WORDS.trim().split("\n"));
+
+  for (const file of readdirSync(directory).filter((name) => name.endsWith(".json"))) {
+    const data = JSON.parse(readFileSync(path.join(directory, file), "utf8"));
+
+    for (const group of data) {
+      for (const entry of group.definitions ?? []) {
+        const word = String(entry.word ?? "").trim().toLowerCase();
+        if (!/^[a-z]{2,15}$/.test(word)) continue;
+
+        assert.equal(
+          words.has(word),
+          true,
+          `${file}: ${word} ficou fora do léxico; rode npm run lexicon:scramble`,
+        );
+      }
+    }
+  }
 });

@@ -882,13 +882,25 @@
         "word": "entry-level position",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A job intended for someone with little or no experience in the field.",
-        "ptDefinition": "Cargo de nível inicial, destinado a quem tem pouca ou nenhuma experiência na área."
+        "ptDefinition": "Cargo de nível inicial, destinado a quem tem pouca ou nenhuma experiência na área.",
+        "examples": [
+          {
+            "enExample": "He started in an entry-level position and worked his way up.",
+            "ptExample": "Ele começou em um cargo inicial e subiu aos poucos."
+          }
+        ]
       },
       {
         "word": "earn your stripes",
         "partOfSpeech": "idiom",
         "enDefinition": "To earn respect or responsibility by proving yourself over time.",
-        "ptDefinition": "Conquistar respeito ou responsabilidade ao demonstrar competência com o tempo."
+        "ptDefinition": "Conquistar respeito ou responsabilidade ao demonstrar competência com o tempo.",
+        "examples": [
+          {
+            "enExample": "She earned her stripes managing small teams first.",
+            "ptExample": "Ela provou sua capacidade administrando equipes pequenas primeiro."
+          }
+        ]
       }
     ]
   },
@@ -898,7 +910,3296 @@
         "word": "easier said than done",
         "enDefinition": "More difficult than you think.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "mais fácil falar do que fazer"
+        "ptDefinition": "mais fácil falar do que fazer",
+        "examples": [
+          {
+            "enExample": "Saving money is easier said than done.",
+            "ptExample": "Economizar dinheiro é mais fácil falar do que fazer."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "each",
+        "phonetics": "/iːtʃ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "every one of two or more people or things, thought of separately",
+        "ptDefinition": "cada",
+        "examples": [
+          {
+            "enExample": "Each student received a book and a notebook.",
+            "ptExample": "Cada aluno recebeu um livro e um caderno."
+          },
+          {
+            "enExample": "The tickets cost twenty reais each.",
+            "ptExample": "Os ingressos custam vinte reais cada."
+          }
+        ],
+        "seeAlso": ["every", "both"],
+        "notes": [
+          {
+            "enNote": "“Each” takes a singular noun and verb: “Each child is ready”, not “Each child are ready”.",
+            "ptNote": "“Each” pede substantivo e verbo no singular: “Each child is ready”, não “Each child are ready”."
+          }
+        ]
+      },
+      {
+        "word": "each other",
+        "partOfSpeech": "phrase",
+        "enDefinition": "used to say that two or more people do something to one another",
+        "ptDefinition": "um ao outro; uns aos outros",
+        "examples": [
+          {
+            "enExample": "The two sisters call each other every Sunday.",
+            "ptExample": "As duas irmãs se ligam uma para a outra todo domingo."
+          },
+          {
+            "enExample": "We should help each other with the homework.",
+            "ptExample": "Devemos nos ajudar com a lição de casa."
+          }
+        ],
+        "seeAlso": ["together", "mutual"]
+      },
+      {
+        "word": "ear",
+        "phonetics": "/ɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of the body on each side of the head that you hear with",
+        "ptDefinition": "orelha; ouvido",
+        "examples": [
+          {
+            "enExample": "The music was so loud that my ears hurt.",
+            "ptExample": "A música estava tão alta que meus ouvidos doíam."
+          }
+        ],
+        "seeAlso": ["hear", "hearing", "head"]
+      },
+      {
+        "word": "early",
+        "phonetics": "/ˈɝː.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening before the usual or expected time",
+        "ptDefinition": "cedo; cedo, antes do horário",
+        "examples": [
+          {
+            "enExample": "I usually get up early on weekdays.",
+            "ptExample": "Eu normalmente acordo cedo nos dias de semana."
+          },
+          {
+            "enExample": "We had an early lunch before the meeting.",
+            "ptExample": "Almoçamos cedo antes da reunião."
+          }
+        ],
+        "antonyms": ["late"],
+        "seeAlso": ["soon", "morning"]
+      },
+      {
+        "word": "earn",
+        "phonetics": "/ɝːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get money by working",
+        "ptDefinition": "ganhar; receber dinheiro pelo trabalho",
+        "examples": [
+          {
+            "enExample": "She earns a good salary as a nurse.",
+            "ptExample": "Ela ganha um bom salário como enfermeira."
+          },
+          {
+            "enExample": "He earns about three thousand reais a month.",
+            "ptExample": "Ele ganha cerca de três mil reais por mês."
+          }
+        ],
+        "synonyms": ["make", "receive", "gain"],
+        "antonyms": ["spend", "lose"],
+        "seeAlso": ["salary", "income", "wage"],
+        "notes": [
+          {
+            "enNote": "Use “earn” for money from work and “win” for prizes, games, or competitions.",
+            "ptNote": "Use “earn” para dinheiro do trabalho e “win” para prêmios, jogos ou competições."
+          }
+        ]
+      },
+      {
+        "word": "earth",
+        "phonetics": "/ɝːθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the planet where people live",
+        "ptDefinition": "a Terra (planeta); terra, solo",
+        "examples": [
+          {
+            "enExample": "The earth goes around the sun once a year.",
+            "ptExample": "A Terra gira em torno do sol uma vez por ano."
+          },
+          {
+            "enExample": "Water covers most of the earth’s surface.",
+            "ptExample": "A água cobre a maior parte da superfície da Terra."
+          }
+        ],
+        "synonyms": ["world", "globe"],
+        "seeAlso": ["planet", "world", "soil"],
+        "notes": [
+          {
+            "enNote": "Write “Earth” with a capital letter for the planet; “earth” also means soil.",
+            "ptNote": "Escreva “Earth” com maiúscula para o planeta; “earth” também significa terra, solo."
+          }
+        ]
+      },
+      {
+        "word": "ease",
+        "phonetics": "/iːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being simple, comfortable, or without difficulty",
+        "ptDefinition": "facilidade; à vontade",
+        "examples": [
+          {
+            "enExample": "She passed the driving test with ease.",
+            "ptExample": "Ela passou no teste de direção com facilidade."
+          },
+          {
+            "enExample": "He speaks in front of big groups with ease.",
+            "ptExample": "Ele fala diante de grupos grandes com naturalidade."
+          }
+        ],
+        "synonyms": ["simplicity", "comfort"],
+        "seeAlso": ["easy", "easily", "effort"]
+      },
+      {
+        "word": "easily",
+        "phonetics": "/ˈiː.zə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "without difficulty or effort",
+        "ptDefinition": "facilmente",
+        "examples": [
+          {
+            "enExample": "She found the address easily with her phone.",
+            "ptExample": "Ela achou o endereço facilmente com o celular."
+          }
+        ],
+        "synonyms": ["simply", "effortlessly"],
+        "antonyms": ["hard", "difficultly"],
+        "seeAlso": ["easy", "difficult"]
+      },
+      {
+        "word": "east",
+        "phonetics": "/iːst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the direction where the sun comes up",
+        "ptDefinition": "leste; oriente",
+        "examples": [
+          {
+            "enExample": "The sun rises in the east.",
+            "ptExample": "O sol nasce no leste."
+          },
+          {
+            "enExample": "They drove east for two hours to reach the coast.",
+            "ptExample": "Eles dirigiram para o leste por duas horas até a costa."
+          }
+        ],
+        "seeAlso": ["west", "north", "south"]
+      },
+      {
+        "word": "eastern",
+        "phonetics": "/ˈiː.stɚn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in or from the east part of a place",
+        "ptDefinition": "do leste; oriental",
+        "examples": [
+          {
+            "enExample": "The eastern part of the country is drier.",
+            "ptExample": "A parte leste do país é mais seca."
+          }
+        ],
+        "seeAlso": ["east", "west"]
+      },
+      {
+        "word": "easy",
+        "phonetics": "/ˈiː.zi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not difficult and needing little effort",
+        "ptDefinition": "fácil",
+        "examples": [
+          {
+            "enExample": "The test was easier than I expected.",
+            "ptExample": "A prova foi mais fácil do que eu esperava."
+          },
+          {
+            "enExample": "This recipe is easy to follow.",
+            "ptExample": "Esta receita é fácil de seguir."
+          }
+        ],
+        "synonyms": ["simple", "effortless"],
+        "antonyms": ["difficult", "hard"],
+        "seeAlso": ["easily", "difficulty"],
+        "notes": [
+          {
+            "enNote": "The comparative is “easier” and the superlative is “easiest”, not “more easy”.",
+            "ptNote": "O comparativo é “easier” e o superlativo é “easiest”, não “more easy”."
+          }
+        ]
+      },
+      {
+        "word": "eat",
+        "phonetics": "/iːt/",
+        "partOfSpeech": "irregular verb (past: ate / participle: eaten)",
+        "enDefinition": "to put food in your mouth, chew it, and swallow it",
+        "ptDefinition": "comer",
+        "examples": [
+          {
+            "enExample": "We usually eat dinner at seven.",
+            "ptExample": "Nós normalmente jantamos às sete."
+          },
+          {
+            "enExample": "She doesn’t eat meat or fish.",
+            "ptExample": "Ela não come carne nem peixe."
+          }
+        ],
+        "synonyms": ["consume", "have"],
+        "seeAlso": ["food", "drink", "meal"],
+        "notes": [
+          {
+            "enNote": "The past form “ate” sounds like “eight”, not like “at”.",
+            "ptNote": "O passado “ate” soa como “eight”, não como “at”."
+          }
+        ]
+      },
+      {
+        "word": "eat out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to eat a meal in a restaurant instead of at home",
+        "ptDefinition": "comer fora",
+        "examples": [
+          {
+            "enExample": "We eat out on Fridays because nobody wants to cook.",
+            "ptExample": "A gente come fora nas sextas porque ninguém quer cozinhar."
+          }
+        ],
+        "seeAlso": ["restaurant", "takeaway", "meal"]
+      },
+      {
+        "word": "eat up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to finish all the food on your plate",
+        "ptDefinition": "comer tudo; limpar o prato",
+        "examples": [
+          {
+            "enExample": "Eat up your vegetables before they get cold.",
+            "ptExample": "Coma todos os legumes antes que esfriem."
+          }
+        ],
+        "seeAlso": ["finish", "hungry"],
+        "notes": [
+          {
+            "enNote": "This phrasal verb is separable: “Eat it up”, not “Eat up it”.",
+            "ptNote": "Este phrasal verb é separável: “Eat it up”, não “Eat up it”."
+          }
+        ]
+      },
+      {
+        "word": "economic",
+        "phonetics": "/ˌek.əˈnɑː.mɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to money, trade, and the business of a country",
+        "ptDefinition": "econômico; relativo à economia",
+        "examples": [
+          {
+            "enExample": "The country is going through a difficult economic period.",
+            "ptExample": "O país está passando por um período econômico difícil."
+          }
+        ],
+        "synonyms": ["financial", "commercial"],
+        "seeAlso": ["economy", "economics"],
+        "notes": [
+          {
+            "enNote": "“Economic” relates to the economy; “economical” means cheap or not wasteful.",
+            "ptNote": "“Economic” se refere à economia; “economical” significa barato ou que não desperdiça."
+          }
+        ]
+      },
+      {
+        "word": "economy",
+        "phonetics": "/ɪˈkɑː.nə.mi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the system of money, trade, and business in a country",
+        "ptDefinition": "economia",
+        "examples": [
+          {
+            "enExample": "Tourism is very important for the local economy.",
+            "ptExample": "O turismo é muito importante para a economia local."
+          },
+          {
+            "enExample": "The economy grew by two percent last year.",
+            "ptExample": "A economia cresceu dois por cento no ano passado."
+          }
+        ],
+        "seeAlso": ["economic", "market", "business"]
+      },
+      {
+        "word": "edge",
+        "phonetics": "/edʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the outer part or side of something",
+        "ptDefinition": "borda; beira; extremidade",
+        "examples": [
+          {
+            "enExample": "Don’t stand too close to the edge of the platform.",
+            "ptExample": "Não fique perto demais da borda da plataforma."
+          },
+          {
+            "enExample": "There was a small café at the edge of the lake.",
+            "ptExample": "Havia um pequeno café na beira do lago."
+          }
+        ],
+        "synonyms": ["border", "side", "rim"],
+        "seeAlso": ["corner", "side", "middle"]
+      },
+      {
+        "word": "edition",
+        "phonetics": "/əˈdɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a particular version of a book or newspaper printed at one time",
+        "ptDefinition": "edição",
+        "examples": [
+          {
+            "enExample": "This is the third edition of the dictionary.",
+            "ptExample": "Esta é a terceira edição do dicionário."
+          },
+          {
+            "enExample": "The evening edition of the paper arrives at six.",
+            "ptExample": "A edição da noite do jornal chega às seis."
+          }
+        ],
+        "synonyms": ["version", "printing"],
+        "seeAlso": ["editor", "publish", "book"]
+      },
+      {
+        "word": "editor",
+        "phonetics": "/ˈed.ɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who checks and prepares texts for a newspaper, magazine, or book",
+        "ptDefinition": "editor; redator",
+        "examples": [
+          {
+            "enExample": "The editor asked me to shorten the article.",
+            "ptExample": "O editor pediu que eu encurtasse o artigo."
+          }
+        ],
+        "seeAlso": ["edition", "writer", "newspaper"],
+        "notes": [
+          {
+            "enNote": "In English an “editor” checks texts; a company that publishes books is a “publisher”.",
+            "ptNote": "Em inglês, “editor” revisa textos; a empresa que publica livros é a “publisher”."
+          }
+        ]
+      },
+      {
+        "word": "educate",
+        "phonetics": "/ˈedʒ.ə.keɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to teach someone, especially over a long period at school",
+        "ptDefinition": "educar; instruir",
+        "examples": [
+          {
+            "enExample": "The campaign tries to educate people about healthy eating.",
+            "ptExample": "A campanha tenta educar as pessoas sobre alimentação saudável."
+          }
+        ],
+        "synonyms": ["teach", "train", "instruct"],
+        "seeAlso": ["education", "teacher", "school"]
+      },
+      {
+        "word": "educated",
+        "phonetics": "/ˈedʒ.ə.keɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having learned a lot because you studied for many years",
+        "ptDefinition": "instruído; com boa formação",
+        "examples": [
+          {
+            "enExample": "She is a highly educated woman who speaks four languages.",
+            "ptExample": "Ela é uma mulher muito instruída que fala quatro línguas."
+          }
+        ],
+        "seeAlso": ["education", "educate", "clever"]
+      },
+      {
+        "word": "education",
+        "phonetics": "/ˌedʒ.əˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of teaching and learning in schools or colleges",
+        "ptDefinition": "educação; ensino",
+        "examples": [
+          {
+            "enExample": "Every child has the right to a good education.",
+            "ptExample": "Toda criança tem direito a uma boa educação."
+          }
+        ],
+        "seeAlso": ["school", "teach", "student"]
+      },
+      {
+        "word": "effect",
+        "phonetics": "/əˈfekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change that happens because of something else",
+        "ptDefinition": "efeito; consequência",
+        "examples": [
+          {
+            "enExample": "The medicine had a quick effect on my headache.",
+            "ptExample": "O remédio teve um efeito rápido na minha dor de cabeça."
+          },
+          {
+            "enExample": "Climate change has a serious effect on farming.",
+            "ptExample": "A mudança climática tem um efeito sério na agricultura."
+          }
+        ],
+        "synonyms": ["result", "impact", "influence"],
+        "seeAlso": ["affect", "result", "cause"]
+      },
+      {
+        "word": "effective",
+        "phonetics": "/əˈfek.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working well and producing the result you want",
+        "ptDefinition": "eficaz; que funciona",
+        "examples": [
+          {
+            "enExample": "This is a simple but very effective way to save water.",
+            "ptExample": "Esta é uma forma simples mas muito eficaz de economizar água."
+          }
+        ],
+        "synonyms": ["successful", "useful", "powerful"],
+        "antonyms": ["ineffective", "useless"],
+        "seeAlso": ["effect", "efficient"],
+        "notes": [
+          {
+            "enNote": "“Effective” means it works; “efficient” means it works without wasting time or money.",
+            "ptNote": "“Effective” significa que funciona; “efficient” significa que funciona sem desperdiçar tempo ou dinheiro."
+          }
+        ]
+      },
+      {
+        "word": "effectively",
+        "phonetics": "/əˈfek.tɪv.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that produces the result you want",
+        "ptDefinition": "eficazmente; de forma eficaz",
+        "examples": [
+          {
+            "enExample": "The team communicates effectively even when working remotely.",
+            "ptExample": "A equipe se comunica de forma eficaz mesmo trabalhando remotamente."
+          }
+        ],
+        "seeAlso": ["effective", "efficiently"]
+      },
+      {
+        "word": "efficient",
+        "phonetics": "/əˈfɪʃ.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working well without wasting time, money, or energy",
+        "ptDefinition": "eficiente",
+        "examples": [
+          {
+            "enExample": "The new system is faster and more efficient.",
+            "ptExample": "O novo sistema é mais rápido e mais eficiente."
+          },
+          {
+            "enExample": "She is an efficient organizer who never wastes time.",
+            "ptExample": "Ela é uma organizadora eficiente que nunca perde tempo."
+          }
+        ],
+        "synonyms": ["productive", "effective"],
+        "antonyms": ["wasteful", "inefficient"],
+        "seeAlso": ["efficiently", "economy"]
+      },
+      {
+        "word": "efficiently",
+        "phonetics": "/əˈfɪʃ.ənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that does not waste time, money, or energy",
+        "ptDefinition": "de forma eficiente; com eficiência",
+        "examples": [
+          {
+            "enExample": "The kitchen staff work efficiently during busy nights.",
+            "ptExample": "A equipe da cozinha trabalha com eficiência nas noites movimentadas."
+          }
+        ],
+        "seeAlso": ["efficient", "effectively"]
+      },
+      {
+        "word": "effort",
+        "phonetics": "/ˈef.ɚt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the energy and hard work you use to do something",
+        "ptDefinition": "esforço",
+        "examples": [
+          {
+            "enExample": "It took a lot of effort to finish the project on time.",
+            "ptExample": "Deu muito esforço terminar o projeto a tempo."
+          },
+          {
+            "enExample": "Please make an effort to arrive on time.",
+            "ptExample": "Por favor, faça um esforço para chegar na hora."
+          }
+        ],
+        "seeAlso": ["try", "hard", "work"],
+        "notes": [
+          {
+            "enNote": "Say “make an effort”, not “do an effort”.",
+            "ptNote": "Diga “make an effort”, não “do an effort”."
+          }
+        ]
+      },
+      {
+        "word": "e.g.",
+        "partOfSpeech": "abbreviation",
+        "enDefinition": "for example; used before one or more examples",
+        "ptDefinition": "por exemplo; abreviatura de “for example”",
+        "examples": [
+          {
+            "enExample": "Bring something to share, e.g. a cake or some fruit.",
+            "ptExample": "Traga algo para dividir, por exemplo um bolo ou frutas."
+          }
+        ],
+        "seeAlso": ["example"],
+        "notes": [
+          {
+            "enNote": "“e.g.” gives examples; “i.e.” restates or explains. Do not mix them up.",
+            "ptNote": "“e.g.” dá exemplos; “i.e.” reformula ou explica. Não os confunda."
+          }
+        ]
+      },
+      {
+        "word": "egg",
+        "phonetics": "/eɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small oval object with a shell that a bird lays and people eat",
+        "ptDefinition": "ovo",
+        "examples": [
+          {
+            "enExample": "I had two eggs and toast for breakfast.",
+            "ptExample": "Comi dois ovos com torrada no café da manhã."
+          },
+          {
+            "enExample": "Beat the eggs with a little salt and milk.",
+            "ptExample": "Bata os ovos com um pouco de sal e leite."
+          }
+        ],
+        "seeAlso": ["chicken", "yolk", "boil"]
+      },
+      {
+        "word": "eight",
+        "phonetics": "/eɪt/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 8",
+        "ptDefinition": "oito",
+        "examples": [
+          {
+            "enExample": "The shop opens at eight in the morning.",
+            "ptExample": "A loja abre às oito da manhã."
+          },
+          {
+            "enExample": "There are eight people in my team.",
+            "ptExample": "Há oito pessoas na minha equipe."
+          }
+        ],
+        "seeAlso": ["eighteen", "eighth", "eighty"],
+        "notes": [
+          {
+            "enNote": "“Eight” sounds exactly like “ate”, the past of “eat”.",
+            "ptNote": "“Eight” soa exatamente como “ate”, o passado de “eat”."
+          }
+        ]
+      },
+      {
+        "word": "eighteen",
+        "phonetics": "/ˌeɪˈtiːn/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 18",
+        "ptDefinition": "dezoito",
+        "examples": [
+          {
+            "enExample": "She started university at eighteen.",
+            "ptExample": "Ela começou a faculdade aos dezoito anos."
+          }
+        ],
+        "seeAlso": ["eight", "eighty"],
+        "notes": [
+          {
+            "enNote": "Say “eighteen” with the stress at the end; “eighty” has the stress at the start.",
+            "ptNote": "Diga “eighteen” com a força no final; “eighty” tem a força no início."
+          }
+        ]
+      },
+      {
+        "word": "eighteenth",
+        "phonetics": "/ˌeɪˈtiːnθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the seventeenth; number 18 in a series",
+        "ptDefinition": "décimo oitavo",
+        "examples": [
+          {
+            "enExample": "Her birthday is on the eighteenth of March.",
+            "ptExample": "O aniversário dela é no dia dezoito de março."
+          }
+        ],
+        "seeAlso": ["eighteen", "eighth"]
+      },
+      {
+        "word": "eighth",
+        "phonetics": "/eɪtθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the seventh; number 8 in a series",
+        "ptDefinition": "oitavo",
+        "examples": [
+          {
+            "enExample": "He lives on the eighth floor of that building.",
+            "ptExample": "Ele mora no oitavo andar daquele prédio."
+          }
+        ],
+        "seeAlso": ["eight", "eighteenth"]
+      },
+      {
+        "word": "eightieth",
+        "phonetics": "/ˈeɪ.t̬i.əθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the seventy-ninth; number 80 in a series",
+        "ptDefinition": "octogésimo",
+        "examples": [
+          {
+            "enExample": "They celebrated their eightieth birthday with a big party.",
+            "ptExample": "Eles comemoraram o octogésimo aniversário com uma festa grande."
+          }
+        ],
+        "seeAlso": ["eighty", "eighth"]
+      },
+      {
+        "word": "eighty",
+        "phonetics": "/ˈeɪ.t̬i/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 80",
+        "ptDefinition": "oitenta",
+        "examples": [
+          {
+            "enExample": "My grandmother is eighty and still walks every day.",
+            "ptExample": "Minha avó tem oitenta anos e ainda caminha todos os dias."
+          }
+        ],
+        "seeAlso": ["eight", "eighteen"]
+      },
+      {
+        "word": "either",
+        "phonetics": "/ˈiː.ðɚ/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "one or the other of two things or people",
+        "ptDefinition": "qualquer um dos dois; um ou outro",
+        "examples": [
+          {
+            "enExample": "You can sit on either side of the table.",
+            "ptExample": "Você pode sentar de qualquer um dos lados da mesa."
+          },
+          {
+            "enExample": "I don’t like either of those options.",
+            "ptExample": "Eu não gosto de nenhuma dessas duas opções."
+          }
+        ],
+        "seeAlso": ["neither", "both"],
+        "notes": [
+          {
+            "enNote": "“Either” can be pronounced /ˈiː.ðɚ/ or /ˈaɪ.ðɚ/; both are correct in American English.",
+            "ptNote": "“Either” pode ser pronunciado /ˈiː.ðɚ/ ou /ˈaɪ.ðɚ/; as duas formas são corretas no inglês americano."
+          }
+        ]
+      },
+      {
+        "word": "elbow",
+        "phonetics": "/ˈel.boʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the joint in the middle of your arm",
+        "ptDefinition": "cotovelo",
+        "examples": [
+          {
+            "enExample": "She hurt her elbow playing volleyball.",
+            "ptExample": "Ela machucou o cotovelo jogando vôlei."
+          }
+        ],
+        "seeAlso": ["arm", "shoulder", "knee"]
+      },
+      {
+        "word": "elderly",
+        "phonetics": "/ˈel.dɚ.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "old; used politely about people of advanced age",
+        "ptDefinition": "idoso; de idade avançada",
+        "examples": [
+          {
+            "enExample": "An elderly couple lives next door to us.",
+            "ptExample": "Um casal de idosos mora ao lado da nossa casa."
+          }
+        ],
+        "synonyms": ["old", "aged", "senior"],
+        "antonyms": ["young"],
+        "seeAlso": ["old", "retired"],
+        "notes": [
+          {
+            "enNote": "“Elderly” is more polite than “old”, which can sound rude about people.",
+            "ptNote": "“Elderly” é mais educado que “old”, que pode soar grosseiro para pessoas."
+          }
+        ]
+      },
+      {
+        "word": "elect",
+        "phonetics": "/ɪˈlekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to choose someone for an official job by voting",
+        "ptDefinition": "eleger",
+        "examples": [
+          {
+            "enExample": "They elected a new mayor last year.",
+            "ptExample": "Eles elegeram um novo prefeito no ano passado."
+          }
+        ],
+        "synonyms": ["choose", "vote for", "appoint"],
+        "seeAlso": ["election", "vote", "president"]
+      },
+      {
+        "word": "election",
+        "phonetics": "/ɪˈlek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a time when people vote to choose someone for an official job",
+        "ptDefinition": "eleição",
+        "examples": [
+          {
+            "enExample": "The election will take place in October.",
+            "ptExample": "A eleição acontecerá em outubro."
+          },
+          {
+            "enExample": "She won the election by a small number of votes.",
+            "ptExample": "Ela ganhou a eleição por um pequeno número de votos."
+          }
+        ],
+        "seeAlso": ["elect", "vote", "campaign"]
+      },
+      {
+        "word": "electric",
+        "phonetics": "/ɪˈlek.trɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "using or producing electricity",
+        "ptDefinition": "elétrico",
+        "examples": [
+          {
+            "enExample": "She bought an electric car last month.",
+            "ptExample": "Ela comprou um carro elétrico no mês passado."
+          },
+          {
+            "enExample": "Don’t touch that wire; it’s electric.",
+            "ptExample": "Não toque nesse fio; ele tem eletricidade."
+          }
+        ],
+        "seeAlso": ["electrical", "electricity", "electronic"]
+      },
+      {
+        "word": "electrical",
+        "phonetics": "/ɪˈlek.trɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to electricity or using it",
+        "ptDefinition": "elétrico; relativo à eletricidade",
+        "examples": [
+          {
+            "enExample": "We need an electrical engineer to check the building.",
+            "ptExample": "Precisamos de um engenheiro elétrico para verificar o prédio."
+          }
+        ],
+        "seeAlso": ["electric", "electrician"],
+        "notes": [
+          {
+            "enNote": "Use “electrical” for people and systems (“electrical engineer”, “electrical problem”); use “electric” for machines and devices.",
+            "ptNote": "Use “electrical” para pessoas e sistemas (“electrical engineer”, “electrical problem”); use “electric” para máquinas e aparelhos."
+          }
+        ]
+      },
+      {
+        "word": "electricity",
+        "phonetics": "/ɪˌlekˈtrɪs.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the energy that comes through wires and gives light and power",
+        "ptDefinition": "eletricidade",
+        "examples": [
+          {
+            "enExample": "The storm cut off our electricity for two hours.",
+            "ptExample": "A tempestade cortou nossa eletricidade por duas horas."
+          }
+        ],
+        "seeAlso": ["electric", "power", "wire"]
+      },
+      {
+        "word": "electronic",
+        "phonetics": "/ɪˌlekˈtrɑː.nɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "using small parts such as chips to work with information",
+        "ptDefinition": "eletrônico",
+        "examples": [
+          {
+            "enExample": "Please turn off all electronic devices during the flight.",
+            "ptExample": "Por favor, desliguem todos os aparelhos eletrônicos durante o voo."
+          }
+        ],
+        "seeAlso": ["electric", "computer", "digital"]
+      },
+      {
+        "word": "elegant",
+        "phonetics": "/ˈel.ə.ɡənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "attractive and stylish in a simple and tasteful way",
+        "ptDefinition": "elegante",
+        "examples": [
+          {
+            "enExample": "She wore an elegant black dress to the wedding.",
+            "ptExample": "Ela usou um vestido preto elegante no casamento."
+          }
+        ],
+        "synonyms": ["stylish", "graceful", "smart"],
+        "antonyms": ["scruffy", "clumsy"],
+        "seeAlso": ["style", "fashion", "expensive"]
+      },
+      {
+        "word": "element",
+        "phonetics": "/ˈel.ə.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one part of something larger",
+        "ptDefinition": "elemento",
+        "examples": [
+          {
+            "enExample": "Trust is a key element of any friendship.",
+            "ptExample": "A confiança é um elemento essencial em qualquer amizade."
+          }
+        ],
+        "synonyms": ["part", "component", "factor"],
+        "seeAlso": ["part", "detail", "whole"]
+      },
+      {
+        "word": "elevator",
+        "phonetics": "/ˈel.ə.veɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine in a building that carries people up and down",
+        "ptDefinition": "elevador",
+        "examples": [
+          {
+            "enExample": "Take the elevator to the fifth floor.",
+            "ptExample": "Pegue o elevador até o quinto andar."
+          }
+        ],
+        "seeAlso": ["escalator", "stairs", "building"],
+        "notes": [
+          {
+            "enNote": "Americans say “elevator”; British people say “lift”.",
+            "ptNote": "Os americanos dizem “elevator”; os britânicos dizem “lift”."
+          }
+        ]
+      },
+      {
+        "word": "eleven",
+        "phonetics": "/ɪˈlev.ən/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 11",
+        "ptDefinition": "onze",
+        "examples": [
+          {
+            "enExample": "The match starts at eleven o’clock.",
+            "ptExample": "A partida começa às onze horas."
+          }
+        ],
+        "seeAlso": ["eleventh", "twelve"]
+      },
+      {
+        "word": "eleventh",
+        "phonetics": "/ɪˈlev.ənθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the tenth; number 11 in a series",
+        "ptDefinition": "décimo primeiro",
+        "examples": [
+          {
+            "enExample": "The office is on the eleventh floor.",
+            "ptExample": "O escritório fica no décimo primeiro andar."
+          }
+        ],
+        "seeAlso": ["eleven", "tenth"]
+      },
+      {
+        "word": "else",
+        "phonetics": "/els/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "other or different; in addition to what is already known",
+        "ptDefinition": "mais; outro",
+        "examples": [
+          {
+            "enExample": "Would you like anything else?",
+            "ptExample": "Você gostaria de mais alguma coisa?"
+          },
+          {
+            "enExample": "Someone else took my seat.",
+            "ptExample": "Outra pessoa pegou meu lugar."
+          }
+        ],
+        "seeAlso": ["other", "another", "elsewhere"],
+        "notes": [
+          {
+            "enNote": "“Else” comes after words like “something”, “someone”, “what”, and “where”: “Where else?”",
+            "ptNote": "“Else” vem depois de palavras como “something”, “someone”, “what” e “where”: “Where else?”"
+          }
+        ]
+      },
+      {
+        "word": "elsewhere",
+        "phonetics": "/ˈels.wer/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to another place",
+        "ptDefinition": "em outro lugar",
+        "examples": [
+          {
+            "enExample": "If this shop is closed, we can look elsewhere.",
+            "ptExample": "Se esta loja estiver fechada, podemos procurar em outro lugar."
+          }
+        ],
+        "synonyms": ["somewhere else", "another place"],
+        "seeAlso": ["else", "somewhere", "place"]
+      },
+      {
+        "word": "email",
+        "phonetics": "/ˈiː.meɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a message sent from one computer or phone to another",
+        "ptDefinition": "e-mail; correio eletrônico",
+        "examples": [
+          {
+            "enExample": "I sent you an email this morning.",
+            "ptExample": "Eu te enviei um e-mail hoje de manhã."
+          },
+          {
+            "enExample": "Please email me the report before Friday.",
+            "ptExample": "Por favor, me envie o relatório por e-mail antes de sexta."
+          }
+        ],
+        "synonyms": ["message", "mail"],
+        "seeAlso": ["inbox", "internet", "send"]
+      },
+      {
+        "word": "embarrassment",
+        "phonetics": "/ɪmˈber.əs.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling of being shy or uncomfortable because of something you did",
+        "ptDefinition": "vergonha; constrangimento",
+        "examples": [
+          {
+            "enExample": "He went red with embarrassment when he forgot her name.",
+            "ptExample": "Ele ficou vermelho de vergonha quando esqueceu o nome dela."
+          }
+        ],
+        "synonyms": ["shame", "awkwardness"],
+        "seeAlso": ["embarrassed", "embarrassing", "shy"],
+        "notes": [
+          {
+            "enNote": "Spell it with two “r”s and two “s”s: “embarrassment”.",
+            "ptNote": "Escreva com dois “r” e dois “s”: “embarrassment”."
+          }
+        ]
+      },
+      {
+        "word": "emerge",
+        "phonetics": "/ɪˈmɝːdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to come out of a place or appear",
+        "ptDefinition": "emergir; surgir; aparecer",
+        "examples": [
+          {
+            "enExample": "The sun emerged from behind the clouds.",
+            "ptExample": "O sol surgiu de trás das nuvens."
+          },
+          {
+            "enExample": "New problems emerged during the discussion.",
+            "ptExample": "Novos problemas surgiram durante a discussão."
+          }
+        ],
+        "synonyms": ["appear", "come out", "rise"],
+        "antonyms": ["disappear", "vanish"],
+        "seeAlso": ["appear", "disappear"]
+      },
+      {
+        "word": "emergency",
+        "phonetics": "/ɪˈmɝː.dʒən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dangerous situation that needs action right away",
+        "ptDefinition": "emergência",
+        "examples": [
+          {
+            "enExample": "Call this number in an emergency.",
+            "ptExample": "Ligue para este número em uma emergência."
+          },
+          {
+            "enExample": "The hospital has a separate emergency entrance.",
+            "ptExample": "O hospital tem uma entrada separada para emergências."
+          }
+        ],
+        "seeAlso": ["accident", "hospital", "police"]
+      },
+      {
+        "word": "emotion",
+        "phonetics": "/ɪˈmoʊ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling such as love, anger, or fear",
+        "ptDefinition": "emoção",
+        "examples": [
+          {
+            "enExample": "She talked about her childhood with great emotion.",
+            "ptExample": "Ela falou da infância com muita emoção."
+          }
+        ],
+        "synonyms": ["feeling", "sentiment"],
+        "seeAlso": ["emotional", "feeling", "mood"]
+      },
+      {
+        "word": "emotional",
+        "phonetics": "/ɪˈmoʊ.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with feelings, or showing strong feelings",
+        "ptDefinition": "emocional",
+        "examples": [
+          {
+            "enExample": "It was an emotional day for the whole family.",
+            "ptExample": "Foi um dia emocionante para toda a família."
+          },
+          {
+            "enExample": "He gets emotional when he talks about his father.",
+            "ptExample": "Ele fica emocionado quando fala do pai."
+          }
+        ],
+        "antonyms": ["calm", "unemotional"],
+        "seeAlso": ["emotion", "emotionally"]
+      },
+      {
+        "word": "emotionally",
+        "phonetics": "/ɪˈmoʊ.ʃən.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that relates to feelings",
+        "ptDefinition": "emocionalmente",
+        "examples": [
+          {
+            "enExample": "The experience left her emotionally exhausted.",
+            "ptExample": "A experiência a deixou emocionalmente exausta."
+          }
+        ],
+        "seeAlso": ["emotional", "emotion"]
+      },
+      {
+        "word": "emphasis",
+        "phonetics": "/ˈem.fə.sɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "special importance given to something",
+        "ptDefinition": "ênfase",
+        "examples": [
+          {
+            "enExample": "Our school puts great emphasis on reading and writing.",
+            "ptExample": "Nossa escola dá muita ênfase à leitura e à escrita."
+          },
+          {
+            "enExample": "He said the word “never” with strong emphasis.",
+            "ptExample": "Ele disse a palavra “never” com forte ênfase."
+          }
+        ],
+        "synonyms": ["stress", "importance", "focus"],
+        "seeAlso": ["emphasize", "focus"],
+        "notes": [
+          {
+            "enNote": "The plural of “emphasis” is “emphases”, pronounced /ˈem.fə.siːz/.",
+            "ptNote": "O plural de “emphasis” é “emphases”, pronunciado /ˈem.fə.siːz/."
+          }
+        ]
+      },
+      {
+        "word": "emphasize",
+        "phonetics": "/ˈem.fə.saɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give special importance to something you say or do",
+        "ptDefinition": "enfatizar; dar ênfase a",
+        "examples": [
+          {
+            "enExample": "The doctor emphasized the importance of sleep.",
+            "ptExample": "O médico enfatizou a importância do sono."
+          }
+        ],
+        "synonyms": ["stress", "highlight", "underline"],
+        "seeAlso": ["emphasis", "focus"],
+        "notes": [
+          {
+            "enNote": "British English also writes “emphasise”; American English uses “emphasize”.",
+            "ptNote": "O inglês britânico também escreve “emphasise”; o americano usa “emphasize”."
+          }
+        ]
+      },
+      {
+        "word": "empire",
+        "phonetics": "/ˈem.paɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of countries ruled by one person or government",
+        "ptDefinition": "império",
+        "examples": [
+          {
+            "enExample": "The Roman Empire lasted for hundreds of years.",
+            "ptExample": "O Império Romano durou centenas de anos."
+          }
+        ],
+        "seeAlso": ["emperor", "kingdom", "colony"]
+      },
+      {
+        "word": "employ",
+        "phonetics": "/ɪmˈplɔɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pay someone to work for you",
+        "ptDefinition": "empregar; contratar",
+        "examples": [
+          {
+            "enExample": "The factory employs over three hundred people.",
+            "ptExample": "A fábrica emprega mais de trezentas pessoas."
+          }
+        ],
+        "synonyms": ["hire", "recruit"],
+        "antonyms": ["fire", "dismiss"],
+        "seeAlso": ["employee", "employer", "job"]
+      },
+      {
+        "word": "employee",
+        "phonetics": "/ɪmˈplɔɪ.iː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who is paid to work for a company",
+        "ptDefinition": "empregado; funcionário",
+        "examples": [
+          {
+            "enExample": "The company has more than fifty employees.",
+            "ptExample": "A empresa tem mais de cinquenta funcionários."
+          }
+        ],
+        "antonyms": ["employer"],
+        "seeAlso": ["employer", "employ", "staff"]
+      },
+      {
+        "word": "employer",
+        "phonetics": "/ɪmˈplɔɪ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that pays people to work",
+        "ptDefinition": "empregador",
+        "examples": [
+          {
+            "enExample": "Ask your employer about the holiday dates.",
+            "ptExample": "Pergunte ao seu empregador sobre as datas de férias."
+          }
+        ],
+        "antonyms": ["employee"],
+        "seeAlso": ["employee", "employ", "company"]
+      },
+      {
+        "word": "employment",
+        "phonetics": "/ɪmˈplɔɪ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of having a paid job",
+        "ptDefinition": "emprego; trabalho remunerado",
+        "examples": [
+          {
+            "enExample": "She is looking for full-time employment.",
+            "ptExample": "Ela está procurando emprego de tempo integral."
+          }
+        ],
+        "synonyms": ["work", "job"],
+        "antonyms": ["unemployment"],
+        "seeAlso": ["job", "unemployment", "employ"]
+      },
+      {
+        "word": "enable",
+        "phonetics": "/ɪˈneɪ.bəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make it possible for someone to do something",
+        "ptDefinition": "permitir; possibilitar",
+        "examples": [
+          {
+            "enExample": "The scholarship enabled her to study abroad.",
+            "ptExample": "A bolsa permitiu que ela estudasse no exterior."
+          }
+        ],
+        "synonyms": ["allow", "let", "permit"],
+        "antonyms": ["prevent", "block"],
+        "seeAlso": ["able", "disable", "possible"],
+        "notes": [
+          {
+            "enNote": "The pattern is “enable someone to do something”.",
+            "ptNote": "A estrutura é “enable someone to do something”."
+          }
+        ]
+      },
+      {
+        "word": "encounter",
+        "phonetics": "/ɪnˈkaʊn.t̬ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to meet someone or find something, especially by chance",
+        "ptDefinition": "encontrar; deparar-se com",
+        "examples": [
+          {
+            "enExample": "We encountered several problems during the trip.",
+            "ptExample": "Encontramos vários problemas durante a viagem."
+          },
+          {
+            "enExample": "She encountered an old friend at the airport.",
+            "ptExample": "Ela encontrou um velho amigo no aeroporto."
+          }
+        ],
+        "synonyms": ["meet", "face", "come across"],
+        "seeAlso": ["meet", "experience", "problem"]
+      },
+      {
+        "word": "encourage",
+        "phonetics": "/ɪnˈkɝː.ɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone confidence or support to do something",
+        "ptDefinition": "incentivar; encorajar",
+        "examples": [
+          {
+            "enExample": "My parents encouraged me to study music.",
+            "ptExample": "Meus pais me incentivaram a estudar música."
+          },
+          {
+            "enExample": "The teacher encourages students to ask questions.",
+            "ptExample": "A professora incentiva os alunos a fazer perguntas."
+          }
+        ],
+        "synonyms": ["support", "motivate", "inspire"],
+        "antonyms": ["discourage"],
+        "seeAlso": ["encouragement", "support", "confident"],
+        "notes": [
+          {
+            "enNote": "The pattern is “encourage someone to do something”, not “encourage someone doing”.",
+            "ptNote": "A estrutura é “encourage someone to do something”, não “encourage someone doing”."
+          }
+        ]
+      },
+      {
+        "word": "encouragement",
+        "phonetics": "/ɪnˈkɝː.ɪdʒ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "words or actions that give someone confidence to do something",
+        "ptDefinition": "incentivo; encorajamento",
+        "examples": [
+          {
+            "enExample": "With a little encouragement, he entered the competition.",
+            "ptExample": "Com um pouco de incentivo, ele entrou na competição."
+          }
+        ],
+        "antonyms": ["discouragement"],
+        "seeAlso": ["encourage", "support", "praise"]
+      },
+      {
+        "word": "end",
+        "phonetics": "/end/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the last part of something",
+        "ptDefinition": "fim; final; ponta",
+        "examples": [
+          {
+            "enExample": "The end of the film was very sad.",
+            "ptExample": "O final do filme foi muito triste."
+          },
+          {
+            "enExample": "The meeting ended at five o’clock.",
+            "ptExample": "A reunião terminou às cinco horas."
+          }
+        ],
+        "synonyms": ["finish", "close", "conclusion"],
+        "antonyms": ["beginning", "start"],
+        "seeAlso": ["finish", "begin", "ending"],
+        "notes": [
+          {
+            "enNote": "Use “at the end of” for a place or time, but “in the end” to mean finally.",
+            "ptNote": "Use “at the end of” para lugar ou tempo, mas “in the end” para dizer finalmente."
+          }
+        ]
+      },
+      {
+        "word": "end in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have something as a result or as the final part",
+        "ptDefinition": "terminar em; acabar em",
+        "examples": [
+          {
+            "enExample": "The word “child” ends in “d”.",
+            "ptExample": "A palavra “child” termina em “d”."
+          },
+          {
+            "enExample": "The match ended in a draw.",
+            "ptExample": "A partida terminou empatada."
+          }
+        ],
+        "seeAlso": ["end", "ending", "result"],
+        "notes": [
+          {
+            "enNote": "Use “end in” for results and letters; use “end with” for the last of several things.",
+            "ptNote": "Use “end in” para resultados e letras; use “end with” para o último de vários itens."
+          }
+        ]
+      },
+      {
+        "word": "ending",
+        "phonetics": "/ˈen.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the last part of a story, film, or word",
+        "ptDefinition": "final; desinência",
+        "examples": [
+          {
+            "enExample": "The book has a happy ending.",
+            "ptExample": "O livro tem um final feliz."
+          },
+          {
+            "enExample": "Put the verb in the correct ending.",
+            "ptExample": "Coloque o verbo na terminação correta."
+          }
+        ],
+        "synonyms": ["end", "conclusion", "finish"],
+        "antonyms": ["beginning"],
+        "seeAlso": ["end", "beginning", "story"]
+      },
+      {
+        "word": "end up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to finally be in a place or situation you did not plan",
+        "ptDefinition": "acabar; terminar em",
+        "examples": [
+          {
+            "enExample": "We got lost and ended up at the beach.",
+            "ptExample": "A gente se perdeu e acabou na praia."
+          },
+          {
+            "enExample": "He ended up walking home in the rain.",
+            "ptExample": "Ele acabou voltando para casa a pé na chuva."
+          }
+        ],
+        "seeAlso": ["end", "finally", "happen"],
+        "notes": [
+          {
+            "enNote": "“End up” is followed by a place or an “-ing” verb: “We ended up walking home”.",
+            "ptNote": "“End up” é seguido de um lugar ou de um verbo com “-ing”: “We ended up walking home”."
+          }
+        ]
+      },
+      {
+        "word": "enemy",
+        "phonetics": "/ˈen.ə.mi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who hates you or fights against you",
+        "ptDefinition": "inimigo",
+        "examples": [
+          {
+            "enExample": "The two countries were enemies for many years.",
+            "ptExample": "Os dois países foram inimigos por muitos anos."
+          }
+        ],
+        "antonyms": ["friend", "ally"],
+        "seeAlso": ["fight", "war", "friend"]
+      },
+      {
+        "word": "energy",
+        "phonetics": "/ˈen.ɚ.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the power and strength to be active; also power from electricity or oil",
+        "ptDefinition": "energia",
+        "examples": [
+          {
+            "enExample": "Children have a lot of energy in the morning.",
+            "ptExample": "As crianças têm muita energia de manhã."
+          },
+          {
+            "enExample": "The country needs clean energy from the sun and wind.",
+            "ptExample": "O país precisa de energia limpa do sol e do vento."
+          }
+        ],
+        "synonyms": ["power", "strength"],
+        "antonyms": ["tiredness"],
+        "seeAlso": ["power", "electricity", "tired"]
+      },
+      {
+        "word": "engage",
+        "phonetics": "/ɪnˈɡeɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to interest someone, or to take part in an activity",
+        "ptDefinition": "envolver; interessar; participar de",
+        "examples": [
+          {
+            "enExample": "The story engaged the children from the first page.",
+            "ptExample": "A história envolveu as crianças desde a primeira página."
+          },
+          {
+            "enExample": "She engages in charity work at the weekend.",
+            "ptExample": "Ela participa de trabalho voluntário nos fins de semana."
+          }
+        ],
+        "synonyms": ["attract", "involve", "participate"],
+        "seeAlso": ["engagement", "involve", "interested"]
+      },
+      {
+        "word": "engaged",
+        "phonetics": "/ɪnˈɡeɪdʒd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having agreed to marry someone; also busy doing something",
+        "ptDefinition": "noivo; noiva; ocupado",
+        "examples": [
+          {
+            "enExample": "She got engaged to her university boyfriend.",
+            "ptExample": "Ela ficou noiva do namorado da faculdade."
+          },
+          {
+            "enExample": "I tried to call, but the line was engaged.",
+            "ptExample": "Tentei ligar, mas a linha estava ocupada."
+          }
+        ],
+        "antonyms": ["single", "free"],
+        "seeAlso": ["marry", "wedding", "busy"],
+        "notes": [
+          {
+            "enNote": "Say “engaged to someone”, not “engaged with someone”, for marriage.",
+            "ptNote": "Diga “engaged to someone”, não “engaged with someone”, para casamento."
+          }
+        ]
+      },
+      {
+        "word": "engine",
+        "phonetics": "/ˈen.dʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a vehicle that produces power to make it move",
+        "ptDefinition": "motor",
+        "examples": [
+          {
+            "enExample": "The car’s engine wouldn’t start this morning.",
+            "ptExample": "O motor do carro não quis pegar hoje de manhã."
+          }
+        ],
+        "synonyms": ["motor", "machine"],
+        "seeAlso": ["motor", "car", "petrol"]
+      },
+      {
+        "word": "engineer",
+        "phonetics": "/ˌen.dʒəˈnɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who designs or builds machines, roads, or bridges",
+        "ptDefinition": "engenheiro",
+        "examples": [
+          {
+            "enExample": "My cousin is a civil engineer in São Paulo.",
+            "ptExample": "Meu primo é engenheiro civil em São Paulo."
+          }
+        ],
+        "seeAlso": ["engineering", "design", "build"]
+      },
+      {
+        "word": "engineering",
+        "phonetics": "/ˌen.dʒəˈnɪr.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of designing and building machines or structures",
+        "ptDefinition": "engenharia",
+        "examples": [
+          {
+            "enExample": "She studied engineering at university.",
+            "ptExample": "Ela estudou engenharia na faculdade."
+          }
+        ],
+        "seeAlso": ["engineer", "science", "design"]
+      },
+      {
+        "word": "enjoy",
+        "phonetics": "/ɪnˈdʒɔɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get pleasure from something",
+        "ptDefinition": "gostar de; curtir; aproveitar",
+        "examples": [
+          {
+            "enExample": "I really enjoyed the concert last night.",
+            "ptExample": "Eu gostei muito do show ontem à noite."
+          },
+          {
+            "enExample": "Enjoy your meal!",
+            "ptExample": "Bom apetite!"
+          }
+        ],
+        "synonyms": ["like", "love", "appreciate"],
+        "antonyms": ["hate", "dislike"],
+        "seeAlso": ["fun", "pleasure", "enjoyable"],
+        "notes": [
+          {
+            "enNote": "Use “enjoy” with an “-ing” verb: “I enjoy reading”, not “I enjoy to read”.",
+            "ptNote": "Use “enjoy” com verbo em “-ing”: “I enjoy reading”, não “I enjoy to read”."
+          }
+        ]
+      },
+      {
+        "word": "enjoyable",
+        "phonetics": "/ɪnˈdʒɔɪ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel happy and pleased",
+        "ptDefinition": "agradável; divertido",
+        "examples": [
+          {
+            "enExample": "It was a very enjoyable evening with friends.",
+            "ptExample": "Foi uma noite muito agradável com amigos."
+          }
+        ],
+        "synonyms": ["pleasant", "fun", "nice"],
+        "antonyms": ["boring", "unpleasant"],
+        "seeAlso": ["enjoy", "fun", "pleasant"]
+      },
+      {
+        "word": "enjoyment",
+        "phonetics": "/ɪnˈdʒɔɪ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling of pleasure you get from something",
+        "ptDefinition": "prazer; diversão",
+        "examples": [
+          {
+            "enExample": "She plays the piano for her own enjoyment.",
+            "ptExample": "Ela toca piano pelo próprio prazer."
+          }
+        ],
+        "synonyms": ["pleasure", "fun"],
+        "seeAlso": ["enjoy", "pleasure", "fun"]
+      },
+      {
+        "word": "enormous",
+        "phonetics": "/ɪˈnɔːr.məs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely large in size or amount",
+        "ptDefinition": "enorme",
+        "examples": [
+          {
+            "enExample": "They live in an enormous house near the river.",
+            "ptExample": "Eles moram numa casa enorme perto do rio."
+          },
+          {
+            "enExample": "The project was an enormous success.",
+            "ptExample": "O projeto foi um sucesso enorme."
+          }
+        ],
+        "synonyms": ["huge", "massive", "giant"],
+        "antonyms": ["tiny", "small"],
+        "seeAlso": ["big", "huge"]
+      },
+      {
+        "word": "enough",
+        "phonetics": "/ɪˈnʌf/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "as much or as many as you need",
+        "ptDefinition": "suficiente; o suficiente",
+        "examples": [
+          {
+            "enExample": "We have enough time to finish before lunch.",
+            "ptExample": "Temos tempo suficiente para terminar antes do almoço."
+          },
+          {
+            "enExample": "She isn’t old enough to drive.",
+            "ptExample": "Ela não tem idade suficiente para dirigir."
+          }
+        ],
+        "seeAlso": ["too", "plenty"],
+        "notes": [
+          {
+            "enNote": "“Enough” comes after an adjective: “big enough”, not “enough big”.",
+            "ptNote": "“Enough” vem depois do adjetivo: “big enough”, não “enough big”."
+          }
+        ]
+      },
+      {
+        "word": "enquiry",
+        "phonetics": "/ɪnˈkwaɪr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a question you ask to get information",
+        "ptDefinition": "consulta; pedido de informação",
+        "examples": [
+          {
+            "enExample": "We received an enquiry about the price of the course.",
+            "ptExample": "Recebemos uma consulta sobre o preço do curso."
+          }
+        ],
+        "synonyms": ["question", "query"],
+        "seeAlso": ["ask", "inquiry", "information"],
+        "notes": [
+          {
+            "enNote": "“Enquiry” is the British spelling; American English usually writes “inquiry”.",
+            "ptNote": "“Enquiry” é a grafia britânica; o inglês americano normalmente escreve “inquiry”."
+          }
+        ]
+      },
+      {
+        "word": "ensure",
+        "phonetics": "/ɪnˈʃʊr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make certain that something happens",
+        "ptDefinition": "garantir; assegurar",
+        "examples": [
+          {
+            "enExample": "Please ensure that the door is locked at night.",
+            "ptExample": "Por favor, garanta que a porta esteja trancada à noite."
+          }
+        ],
+        "synonyms": ["guarantee", "secure", "make sure"],
+        "seeAlso": ["insure", "assure", "certain"],
+        "notes": [
+          {
+            "enNote": "“Ensure” means make sure; “insure” is for insurance, and “assure” means tell someone confidently.",
+            "ptNote": "“Ensure” significa garantir; “insure” é para seguros, e “assure” significa afirmar com confiança."
+          }
+        ]
+      },
+      {
+        "word": "enter",
+        "phonetics": "/ˈen.t̬ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go or come into a place",
+        "ptDefinition": "entrar em",
+        "examples": [
+          {
+            "enExample": "He entered the room without knocking.",
+            "ptExample": "Ele entrou na sala sem bater."
+          },
+          {
+            "enExample": "Press this key to enter your password.",
+            "ptExample": "Aperte esta tecla para digitar sua senha."
+          }
+        ],
+        "synonyms": ["come in", "go in"],
+        "antonyms": ["leave", "exit"],
+        "seeAlso": ["entrance", "exit", "door"],
+        "notes": [
+          {
+            "enNote": "“Enter” needs no preposition: “enter the room”, not “enter in the room”.",
+            "ptNote": "“Enter” não precisa de preposição: “enter the room”, não “enter in the room”."
+          }
+        ]
+      },
+      {
+        "word": "entertain",
+        "phonetics": "/ˌen.t̬ɚˈteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to amuse people, or to have guests in your home",
+        "ptDefinition": "entreter; divertir; receber visitas",
+        "examples": [
+          {
+            "enExample": "The clown entertained the children for an hour.",
+            "ptExample": "O palhaço divertiu as crianças por uma hora."
+          },
+          {
+            "enExample": "They entertain friends at home most weekends.",
+            "ptExample": "Eles recebem amigos em casa quase todo fim de semana."
+          }
+        ],
+        "synonyms": ["amuse", "please", "interest"],
+        "antonyms": ["bore"],
+        "seeAlso": ["entertainment", "fun", "guest"]
+      },
+      {
+        "word": "entertainer",
+        "phonetics": "/ˌen.t̬ɚˈteɪ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to amuse an audience",
+        "ptDefinition": "artista; animador",
+        "examples": [
+          {
+            "enExample": "The singer is a popular entertainer in Brazil.",
+            "ptExample": "O cantor é um artista popular no Brasil."
+          }
+        ],
+        "seeAlso": ["entertain", "singer", "actor"]
+      },
+      {
+        "word": "entertaining",
+        "phonetics": "/ˌen.t̬ɚˈteɪ.nɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "funny and interesting in a way that holds your attention",
+        "ptDefinition": "divertido; entretido",
+        "examples": [
+          {
+            "enExample": "It was an entertaining film for the whole family.",
+            "ptExample": "Foi um filme divertido para toda a família."
+          }
+        ],
+        "synonyms": ["amusing", "fun", "funny"],
+        "antonyms": ["boring", "dull"],
+        "seeAlso": ["entertain", "funny", "interesting"]
+      },
+      {
+        "word": "entertainment",
+        "phonetics": "/ˌen.t̬ɚˈteɪn.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "films, music, or shows that amuse people",
+        "ptDefinition": "entretenimento",
+        "examples": [
+          {
+            "enExample": "The city has plenty of entertainment for young people.",
+            "ptExample": "A cidade tem muito entretenimento para os jovens."
+          }
+        ],
+        "seeAlso": ["entertain", "show", "fun"]
+      },
+      {
+        "word": "enthusiasm",
+        "phonetics": "/ɪnˈθuː.zi.æz.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong interest and excitement about something",
+        "ptDefinition": "entusiasmo",
+        "examples": [
+          {
+            "enExample": "She talked about the project with great enthusiasm.",
+            "ptExample": "Ela falou do projeto com muito entusiasmo."
+          }
+        ],
+        "synonyms": ["excitement", "interest", "passion"],
+        "antonyms": ["boredom", "indifference"],
+        "seeAlso": ["enthusiastic", "interest", "excited"]
+      },
+      {
+        "word": "enthusiastic",
+        "phonetics": "/ɪnˌθuː.ziˈæs.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing strong interest and excitement about something",
+        "ptDefinition": "entusiasmado",
+        "examples": [
+          {
+            "enExample": "She is very enthusiastic about her new job.",
+            "ptExample": "Ela está muito entusiasmada com o novo trabalho."
+          }
+        ],
+        "synonyms": ["excited", "keen", "eager"],
+        "antonyms": ["uninterested", "bored"],
+        "seeAlso": ["enthusiasm", "interested", "excited"],
+        "notes": [
+          {
+            "enNote": "Use “enthusiastic about” something: “enthusiastic about music”.",
+            "ptNote": "Use “enthusiastic about” algo: “enthusiastic about music”."
+          }
+        ]
+      },
+      {
+        "word": "enthusiastically",
+        "phonetics": "/ɪnˌθuː.ziˈæs.tɪk.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that shows strong interest and excitement",
+        "ptDefinition": "com entusiasmo",
+        "examples": [
+          {
+            "enExample": "The students clapped enthusiastically at the end.",
+            "ptExample": "Os alunos aplaudiram com entusiasmo no final."
+          }
+        ],
+        "seeAlso": ["enthusiastic", "enthusiasm"]
+      },
+      {
+        "word": "entire",
+        "phonetics": "/ɪnˈtaɪr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "whole or complete, with no part missing",
+        "ptDefinition": "inteiro; todo",
+        "examples": [
+          {
+            "enExample": "She spent the entire day studying for the exam.",
+            "ptExample": "Ela passou o dia inteiro estudando para a prova."
+          }
+        ],
+        "synonyms": ["whole", "complete", "full"],
+        "seeAlso": ["all", "whole", "entirely"]
+      },
+      {
+        "word": "entirely",
+        "phonetics": "/ɪnˈtaɪr.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely and in every way",
+        "ptDefinition": "inteiramente; completamente",
+        "examples": [
+          {
+            "enExample": "I agree with you entirely.",
+            "ptExample": "Concordo com você inteiramente."
+          }
+        ],
+        "synonyms": ["completely", "totally", "fully"],
+        "antonyms": ["partly"],
+        "seeAlso": ["entire", "complete"]
+      },
+      {
+        "word": "entitle",
+        "phonetics": "/ɪnˈtaɪ.t̬əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone the right to have something, or to give a title to a work",
+        "ptDefinition": "dar direito a; intitular",
+        "examples": [
+          {
+            "enExample": "This ticket entitles you to a free drink.",
+            "ptExample": "Este ingresso lhe dá direito a uma bebida grátis."
+          },
+          {
+            "enExample": "Her new book is entitled “Wild Water”.",
+            "ptExample": "O novo livro dela se chama “Wild Water”."
+          }
+        ],
+        "synonyms": ["allow", "permit", "title"],
+        "seeAlso": ["title", "right", "entitlement"],
+        "notes": [
+          {
+            "enNote": "For rights, use “be entitled to”: “You are entitled to a refund”.",
+            "ptNote": "Para direitos, use “be entitled to”: “You are entitled to a refund”."
+          }
+        ]
+      },
+      {
+        "word": "entrance",
+        "phonetics": "/ˈen.trəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the door, gate, or way where you go into a place",
+        "ptDefinition": "entrada",
+        "examples": [
+          {
+            "enExample": "Let’s meet at the main entrance of the mall.",
+            "ptExample": "Vamos nos encontrar na entrada principal do shopping."
+          },
+          {
+            "enExample": "The station has two entrances, one on each side.",
+            "ptExample": "A estação tem duas entradas, uma de cada lado."
+          }
+        ],
+        "antonyms": ["exit"],
+        "seeAlso": ["enter", "exit", "door"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "entry",
+        "phonetics": "/ˈen.tri/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of writing in a dictionary, list or diary",
+        "ptDefinition": "entrada; verbete",
+        "examples": [
+          {
+            "enExample": "I looked up the word and found three entries in the dictionary.",
+            "ptExample": "Procurei a palavra e encontrei três entradas no dicionário."
+          }
+        ],
+        "synonyms": ["item", "record", "listing"],
+        "seeAlso": ["dictionary"]
+      },
+      {
+        "word": "envelope",
+        "phonetics": "/ˈen.və.loʊp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat paper cover used for sending letters in the mail",
+        "ptDefinition": "envelope",
+        "examples": [
+          {
+            "enExample": "She wrote the address on the envelope and posted the letter.",
+            "ptExample": "Ela escreveu o endereço no envelope e postou a carta."
+          }
+        ],
+        "synonyms": ["cover", "wrapper"],
+        "seeAlso": ["letter", "stamp"]
+      },
+      {
+        "word": "environment",
+        "phonetics": "/ɪnˈvaɪ.rən.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the natural world of land, water, air, plants and animals",
+        "ptDefinition": "meio ambiente",
+        "examples": [
+          {
+            "enExample": "We should all do more to protect the environment.",
+            "ptExample": "Todos nós deveríamos fazer mais para proteger o meio ambiente."
+          }
+        ],
+        "synonyms": ["nature", "surroundings", "habitat"],
+        "seeAlso": ["pollution", "climate"],
+        "notes": [
+          {
+            "enNote": "The stress is on the second syllable: en-VY-ron-ment, not en-vi-RON-ment.",
+            "ptNote": "A tônica fica na segunda sílaba: en-VY-ron-ment, não en-vi-RON-ment."
+          }
+        ]
+      },
+      {
+        "word": "environmental",
+        "phonetics": "/ɪnˌvaɪ.rənˈmen.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the natural world and the protection of it",
+        "ptDefinition": "ambiental",
+        "examples": [
+          {
+            "enExample": "The company promised to reduce its environmental impact this year.",
+            "ptExample": "A empresa prometeu reduzir o impacto ambiental dela este ano."
+          }
+        ],
+        "synonyms": ["ecological", "green"],
+        "seeAlso": ["environment"]
+      },
+      {
+        "word": "equal",
+        "phonetics": "/ˈiː.kwəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the same in size, amount, value or level",
+        "ptDefinition": "igual",
+        "examples": [
+          {
+            "enExample": "Men and women should receive equal pay for equal work.",
+            "ptExample": "Homens e mulheres devem receber salário igual por trabalho igual."
+          }
+        ],
+        "synonyms": ["same", "identical", "even"],
+        "antonyms": ["unequal", "different"],
+        "seeAlso": ["equally"]
+      },
+      {
+        "word": "equally",
+        "phonetics": "/ˈiː.kwə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the same amount or degree; to the same extent",
+        "ptDefinition": "igualmente",
+        "examples": [
+          {
+            "enExample": "The money was divided equally between the four children.",
+            "ptExample": "O dinheiro foi dividido igualmente entre as quatro crianças."
+          }
+        ],
+        "synonyms": ["evenly", "alike"],
+        "seeAlso": ["equal"]
+      },
+      {
+        "word": "equipment",
+        "phonetics": "/ɪˈkwɪp.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the things you need for a particular activity or job",
+        "ptDefinition": "equipamento; equipamentos",
+        "examples": [
+          {
+            "enExample": "The gym has modern equipment for weight training.",
+            "ptExample": "A academia tem equipamentos modernos para musculação."
+          }
+        ],
+        "synonyms": ["gear", "tools", "machinery"],
+        "notes": [
+          {
+            "enNote": "“Equipment” is uncountable: say “a piece of equipment”, not “an equipment”.",
+            "ptNote": "“Equipment” é incontável: diga “a piece of equipment”, não “an equipment”."
+          }
+        ]
+      },
+      {
+        "word": "equivalent",
+        "phonetics": "/ɪˈkwɪv.əl.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "equal in value, meaning or importance",
+        "ptDefinition": "equivalente",
+        "examples": [
+          {
+            "enExample": "One kilometre is equivalent to about 0.62 miles.",
+            "ptExample": "Um quilômetro equivale a cerca de 0,62 milha."
+          }
+        ],
+        "synonyms": ["equal", "comparable", "same"],
+        "seeAlso": ["equal"]
+      },
+      {
+        "word": "error",
+        "phonetics": "/ˈer.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mistake, especially one that causes problems",
+        "ptDefinition": "erro",
+        "examples": [
+          {
+            "enExample": "The report was full of spelling errors.",
+            "ptExample": "O relatório estava cheio de erros de ortografia."
+          }
+        ],
+        "synonyms": ["mistake", "fault", "slip"],
+        "seeAlso": ["mistake"]
+      },
+      {
+        "word": "escape",
+        "phonetics": "/ɪˈskeɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get away from a place where you are kept",
+        "ptDefinition": "escapar; fugir",
+        "examples": [
+          {
+            "enExample": "The bird escaped from its cage this morning.",
+            "ptExample": "O pássaro escapou da gaiola hoje de manhã."
+          },
+          {
+            "enExample": "Two prisoners escaped during the night.",
+            "ptExample": "Dois prisioneiros fugiram durante a noite."
+          }
+        ],
+        "synonyms": ["run away", "get away", "flee"],
+        "seeAlso": ["prison"]
+      },
+      {
+        "word": "especially",
+        "phonetics": "/ɪˈspeʃ.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "more than usual, or more than others",
+        "ptDefinition": "especialmente; principalmente",
+        "examples": [
+          {
+            "enExample": "I love fruit, especially mangoes and papayas.",
+            "ptExample": "Eu adoro fruta, especialmente manga e mamão."
+          }
+        ],
+        "synonyms": ["particularly", "mainly", "above all"],
+        "seeAlso": ["special"]
+      },
+      {
+        "word": "essay",
+        "phonetics": "/ˈes.eɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short piece of writing about a subject, usually for school",
+        "ptDefinition": "redação; ensaio",
+        "examples": [
+          {
+            "enExample": "We have to write a two-page essay about our city.",
+            "ptExample": "Temos que escrever uma redação de duas páginas sobre a nossa cidade."
+          }
+        ],
+        "synonyms": ["composition", "paper", "article"],
+        "seeAlso": ["exam"]
+      },
+      {
+        "word": "essential",
+        "phonetics": "/ɪˈsen.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely necessary; extremely important",
+        "ptDefinition": "essencial",
+        "examples": [
+          {
+            "enExample": "Water is essential for all living things.",
+            "ptExample": "A água é essencial para todos os seres vivos."
+          }
+        ],
+        "synonyms": ["necessary", "vital", "crucial"],
+        "antonyms": ["unnecessary"],
+        "seeAlso": ["essentially"]
+      },
+      {
+        "word": "essentially",
+        "phonetics": "/ɪˈsen.ʃəl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to emphasize the most basic and important fact",
+        "ptDefinition": "essencialmente; basicamente",
+        "examples": [
+          {
+            "enExample": "The two plans are essentially the same, just with different names.",
+            "ptExample": "Os dois planos são essencialmente iguais, só com nomes diferentes."
+          }
+        ],
+        "synonyms": ["basically", "fundamentally"],
+        "seeAlso": ["essential"]
+      },
+      {
+        "word": "establish",
+        "phonetics": "/ɪˈstæb.lɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to start a company, organization or system that will last",
+        "ptDefinition": "estabelecer; fundar",
+        "examples": [
+          {
+            "enExample": "The school was established in 1952 by a group of teachers.",
+            "ptExample": "A escola foi fundada em 1952 por um grupo de professores."
+          }
+        ],
+        "synonyms": ["found", "set up", "create"],
+        "seeAlso": ["create"]
+      },
+      {
+        "word": "estate",
+        "phonetics": "/ɪˈsteɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large area of land in the country owned by one person or family",
+        "ptDefinition": "propriedade; fazenda",
+        "examples": [
+          {
+            "enExample": "They own a large estate in the mountains.",
+            "ptExample": "Eles têm uma grande propriedade na serra."
+          },
+          {
+            "enExample": "He works in real estate, selling houses and flats.",
+            "ptExample": "Ele trabalha com imóveis, vendendo casas e apartamentos."
+          }
+        ],
+        "synonyms": ["property", "land"],
+        "seeAlso": ["farm"]
+      },
+      {
+        "word": "estimate",
+        "phonetics": "/ˈes.tə.meɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to guess the size, cost or amount of something",
+        "ptDefinition": "estimar; calcular",
+        "examples": [
+          {
+            "enExample": "Experts estimate that the repairs will cost ten thousand reais.",
+            "ptExample": "Os especialistas estimam que os reparos custarão dez mil reais."
+          }
+        ],
+        "synonyms": ["calculate", "guess", "judge"],
+        "notes": [
+          {
+            "enNote": "The verb ends in /eɪt/ and the noun in /ət/: “to estimate” but “an estimate”.",
+            "ptNote": "O verbo termina em /eɪt/ e o substantivo em /ət/: “to estimate”, mas “an estimate”."
+          }
+        ]
+      },
+      {
+        "word": "etc.",
+        "partOfSpeech": "abbreviation",
+        "enDefinition": "used at the end of a list to mean “and other similar things”",
+        "ptDefinition": "etc.; e assim por diante",
+        "examples": [
+          {
+            "enExample": "Bring a pen, a notebook, your dictionary, etc.",
+            "ptExample": "Traga uma caneta, um caderno, seu dicionário etc."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Etc.” already means “and so on”, so never write “and etc.”.",
+            "ptNote": "“Etc.” já significa “e assim por diante”, então nunca escreva “and etc.”."
+          }
+        ]
+      },
+      {
+        "word": "euro",
+        "phonetics": "/ˈjʊr.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the unit of money used in many European countries",
+        "ptDefinition": "euro",
+        "examples": [
+          {
+            "enExample": "The ticket costs twenty euros.",
+            "ptExample": "O ingresso custa vinte euros."
+          }
+        ],
+        "seeAlso": ["currency", "dollar"]
+      },
+      {
+        "word": "even",
+        "phonetics": "/ˈiː.vən/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to emphasize something that is surprising or extreme",
+        "ptDefinition": "até; mesmo",
+        "examples": [
+          {
+            "enExample": "It was so cold that even the river froze.",
+            "ptExample": "Estava tanto frio que até o rio congelou."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Even” goes just before the word it emphasizes, so “Even Ana forgot” and “Ana even forgot” mean different things.",
+            "ptNote": "“Even” fica antes da palavra que enfatiza, então “Even Ana forgot” e “Ana even forgot” têm sentidos diferentes."
+          }
+        ]
+      },
+      {
+        "word": "evening",
+        "phonetics": "/ˈiːv.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of the day between the afternoon and the night",
+        "ptDefinition": "noite; fim de tarde",
+        "examples": [
+          {
+            "enExample": "We usually watch a film in the evening.",
+            "ptExample": "Nós costumamos assistir a um filme à noite."
+          }
+        ],
+        "synonyms": ["night", "dusk"],
+        "seeAlso": ["afternoon", "morning"],
+        "notes": [
+          {
+            "enNote": "Use “in the evening”, not “on the evening”; but say “on Monday evening”.",
+            "ptNote": "Use “in the evening”, não “on the evening”; mas diga “on Monday evening”."
+          }
+        ]
+      },
+      {
+        "word": "event",
+        "phonetics": "/ɪˈvent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something important or interesting that happens",
+        "ptDefinition": "evento; acontecimento",
+        "examples": [
+          {
+            "enExample": "The wedding was the biggest event of the year for our family.",
+            "ptExample": "O casamento foi o maior evento do ano para a nossa família."
+          }
+        ],
+        "synonyms": ["occasion", "happening", "incident"],
+        "seeAlso": ["festival"]
+      },
+      {
+        "word": "eventually",
+        "phonetics": "/ɪˈven.tʃu.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the end, especially after a long time or many problems",
+        "ptDefinition": "por fim; acabar por",
+        "examples": [
+          {
+            "enExample": "After three hours, the bus eventually arrived.",
+            "ptExample": "Depois de três horas, o ônibus finalmente chegou."
+          }
+        ],
+        "synonyms": ["finally", "in the end", "at last"],
+        "notes": [
+          {
+            "enNote": "“Eventually” means “in the end”, not “possibly”. It is not Portuguese “eventualmente”.",
+            "ptNote": "“Eventually” significa “por fim”, não “possivelmente”. Não é o nosso “eventualmente”."
+          }
+        ]
+      },
+      {
+        "word": "ever",
+        "phonetics": "/ˈev.ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at any time, especially in questions and negative sentences",
+        "ptDefinition": "alguma vez; jamais",
+        "examples": [
+          {
+            "enExample": "Have you ever been to the Amazon?",
+            "ptExample": "Você já esteve alguma vez na Amazônia?"
+          }
+        ],
+        "seeAlso": ["never"]
+      },
+      {
+        "word": "every",
+        "phonetics": "/ˈev.ri/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used to talk about all the members of a group, one by one",
+        "ptDefinition": "cada; todo",
+        "examples": [
+          {
+            "enExample": "She checks her email every morning before work.",
+            "ptExample": "Ela verifica o e-mail toda manhã antes do trabalho."
+          }
+        ],
+        "seeAlso": ["each", "all"],
+        "notes": [
+          {
+            "enNote": "“Every” takes a singular noun and verb: “Every student is here”, not “Every students are here”.",
+            "ptNote": "“Every” pede substantivo e verbo no singular: “Every student is here”, não “Every students are here”."
+          }
+        ]
+      },
+      {
+        "word": "everybody",
+        "phonetics": "/ˈev.riˌbɑː.di/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "every person",
+        "ptDefinition": "todo mundo; todos",
+        "examples": [
+          {
+            "enExample": "Everybody in the class passed the test.",
+            "ptExample": "Todo mundo na turma passou na prova."
+          }
+        ],
+        "synonyms": ["everyone", "all"],
+        "seeAlso": ["every"],
+        "notes": [
+          {
+            "enNote": "“Everybody” takes a singular verb: “Everybody is ready”, not “Everybody are ready”.",
+            "ptNote": "“Everybody” pede verbo no singular: “Everybody is ready”, não “Everybody are ready”."
+          }
+        ]
+      },
+      {
+        "word": "everything",
+        "phonetics": "/ˈev.riˌθɪŋ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "all things; all the things in a situation",
+        "ptDefinition": "tudo",
+        "examples": [
+          {
+            "enExample": "Everything in the shop is half price today.",
+            "ptExample": "Tudo na loja está pela metade do preço hoje."
+          }
+        ],
+        "synonyms": ["all", "the whole thing"],
+        "seeAlso": ["something", "nothing"]
+      },
+      {
+        "word": "everywhere",
+        "phonetics": "/ˈev.riˌwer/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to every place",
+        "ptDefinition": "em todo lugar; por toda parte",
+        "examples": [
+          {
+            "enExample": "There were leaves everywhere after the storm.",
+            "ptExample": "Havia folhas por toda parte depois da tempestade."
+          }
+        ],
+        "synonyms": ["all over", "all around"],
+        "antonyms": ["nowhere"],
+        "seeAlso": ["anywhere", "somewhere"]
+      },
+      {
+        "word": "evidence",
+        "phonetics": "/ˈev.ə.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "facts or signs that show something is true",
+        "ptDefinition": "evidência; prova",
+        "examples": [
+          {
+            "enExample": "The police found no evidence of a break-in.",
+            "ptExample": "A polícia não encontrou evidência de arrombamento."
+          }
+        ],
+        "synonyms": ["proof", "signs", "data"],
+        "notes": [
+          {
+            "enNote": "“Evidence” is uncountable: say “some evidence” or “a piece of evidence”.",
+            "ptNote": "“Evidence” é incontável: diga “some evidence” ou “a piece of evidence”."
+          }
+        ]
+      },
+      {
+        "word": "evil",
+        "phonetics": "/ˈiː.vəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very bad and cruel; morally wrong",
+        "ptDefinition": "mau; malvado",
+        "examples": [
+          {
+            "enExample": "In the story, an evil king takes the children’s land.",
+            "ptExample": "Na história, um rei malvado toma a terra das crianças."
+          }
+        ],
+        "synonyms": ["wicked", "cruel", "bad"],
+        "antonyms": ["good", "kind"],
+        "seeAlso": ["cruel"]
+      },
+      {
+        "word": "ex-",
+        "phonetics": "/eks/",
+        "partOfSpeech": "prefix",
+        "enDefinition": "used at the beginning of a word to mean “former”",
+        "ptDefinition": "ex-; que foi antes",
+        "examples": [
+          {
+            "enExample": "He met his ex-wife at a school meeting.",
+            "ptExample": "Ele encontrou a ex-mulher dele numa reunião da escola."
+          }
+        ],
+        "seeAlso": ["former"],
+        "notes": [
+          {
+            "enNote": "“Ex-” is joined to the next word with a hyphen: “ex-boss”, “ex-president”.",
+            "ptNote": "“Ex-” se une à palavra seguinte com hífen: “ex-boss”, “ex-president”."
+          }
+        ]
+      },
+      {
+        "word": "exact",
+        "phonetics": "/ɪɡˈzækt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely correct and accurate in every detail",
+        "ptDefinition": "exato",
+        "examples": [
+          {
+            "enExample": "Can you tell me the exact time of the meeting?",
+            "ptExample": "Você pode me dizer a hora exata da reunião?"
+          }
+        ],
+        "synonyms": ["precise", "accurate", "correct"],
+        "antonyms": ["approximate", "rough"],
+        "seeAlso": ["exactly"]
+      },
+      {
+        "word": "exactly",
+        "phonetics": "/ɪɡˈzækt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say something is completely correct or the same",
+        "ptDefinition": "exatamente",
+        "examples": [
+          {
+            "enExample": "The train left at exactly eight o’clock.",
+            "ptExample": "O trem partiu exatamente às oito horas."
+          }
+        ],
+        "synonyms": ["precisely", "just"],
+        "seeAlso": ["exact"]
+      },
+      {
+        "word": "exaggerate",
+        "phonetics": "/ɪɡˈzædʒ.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to describe something as bigger or better than it really is",
+        "ptDefinition": "exagerar",
+        "examples": [
+          {
+            "enExample": "He always exaggerates when he talks about his football games.",
+            "ptExample": "Ele sempre exagera quando fala dos jogos de futebol dele."
+          }
+        ],
+        "synonyms": ["overstate", "inflate"],
+        "seeAlso": ["exaggerated"]
+      },
+      {
+        "word": "exaggerated",
+        "phonetics": "/ɪɡˈzædʒ.ə.reɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "described as bigger or more important than it really is",
+        "ptDefinition": "exagerado",
+        "examples": [
+          {
+            "enExample": "The film shows an exaggerated picture of life in the city.",
+            "ptExample": "O filme mostra um retrato exagerado da vida na cidade."
+          }
+        ],
+        "synonyms": ["overstated", "extreme"],
+        "seeAlso": ["exaggerate"]
+      },
+      {
+        "word": "exam",
+        "phonetics": "/ɪɡˈzæm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal test of what you know or can do",
+        "ptDefinition": "prova; exame",
+        "examples": [
+          {
+            "enExample": "I have a maths exam on Friday morning.",
+            "ptExample": "Eu tenho uma prova de matemática na sexta de manhã."
+          }
+        ],
+        "synonyms": ["test", "examination"],
+        "seeAlso": ["examination", "study"],
+        "notes": [
+          {
+            "enNote": "You “take” or “sit” an exam; you do not “make” an exam.",
+            "ptNote": "Você “take” ou “sit” um exame; não “make” um exame."
+          }
+        ]
+      },
+      {
+        "word": "examination",
+        "phonetics": "/ɪɡˌzæm.əˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal test, or the act of looking at something carefully",
+        "ptDefinition": "exame; análise",
+        "examples": [
+          {
+            "enExample": "Students must pass a written examination to enter the course.",
+            "ptExample": "Os estudantes precisam passar num exame escrito para entrar no curso."
+          }
+        ],
+        "synonyms": ["exam", "test", "inspection"],
+        "seeAlso": ["examine"]
+      },
+      {
+        "word": "examine",
+        "phonetics": "/ɪɡˈzæm.ɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something carefully in order to learn about it",
+        "ptDefinition": "examinar; analisar",
+        "examples": [
+          {
+            "enExample": "The doctor examined my knee and said it was fine.",
+            "ptExample": "O médico examinou meu joelho e disse que estava tudo bem."
+          }
+        ],
+        "synonyms": ["inspect", "check", "study"],
+        "seeAlso": ["examination"]
+      },
+      {
+        "word": "example",
+        "phonetics": "/ɪɡˈzæm.pəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that shows what a group or idea is like",
+        "ptDefinition": "exemplo",
+        "examples": [
+          {
+            "enExample": "This painting is a good example of his early work.",
+            "ptExample": "Esta pintura é um bom exemplo do trabalho inicial dele."
+          }
+        ],
+        "synonyms": ["instance", "case", "sample"],
+        "seeAlso": ["model"]
+      },
+      {
+        "word": "excellent",
+        "phonetics": "/ˈek.səl.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good; of very high quality",
+        "ptDefinition": "excelente; ótimo",
+        "examples": [
+          {
+            "enExample": "The food at that restaurant is excellent and not expensive.",
+            "ptExample": "A comida naquele restaurante é excelente e não é cara."
+          }
+        ],
+        "synonyms": ["great", "superb", "outstanding"],
+        "antonyms": ["terrible", "poor"],
+        "seeAlso": ["perfect"]
+      },
+      {
+        "word": "except",
+        "phonetics": "/ɪkˈsept/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "used to introduce the only person or thing not included",
+        "ptDefinition": "exceto; menos",
+        "examples": [
+          {
+            "enExample": "The shop is open every day except Sunday.",
+            "ptExample": "A loja abre todos os dias, exceto domingo."
+          },
+          {
+            "enExample": "Except for the rain, the trip was perfect.",
+            "ptExample": "Fora a chuva, a viagem foi perfeita."
+          }
+        ],
+        "synonyms": ["apart from", "but"],
+        "seeAlso": ["exception", "including"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “except” with “accept”, which sounds similar and means to say yes.",
+            "ptNote": "Não confunda “except” com “accept”, que soa parecido e significa aceitar."
+          }
+        ]
+      },
+      {
+        "word": "exception",
+        "phonetics": "/ɪkˈsep.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or thing that a rule does not include",
+        "ptDefinition": "exceção",
+        "examples": [
+          {
+            "enExample": "Everyone paid the fee, with the exception of the two new students.",
+            "ptExample": "Todos pagaram a taxa, com exceção dos dois alunos novos."
+          }
+        ],
+        "seeAlso": ["except", "rule"]
+      },
+      {
+        "word": "exchange",
+        "phonetics": "/ɪksˈtʃeɪndʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give something to someone and receive something else in return",
+        "ptDefinition": "trocar",
+        "examples": [
+          {
+            "enExample": "I need to exchange these shoes for a bigger size.",
+            "ptExample": "Preciso trocar estes sapatos por um número maior."
+          },
+          {
+            "enExample": "Where can I exchange dollars for reais?",
+            "ptExample": "Onde posso trocar dólares por reais?"
+          }
+        ],
+        "synonyms": ["swap", "trade", "change"],
+        "seeAlso": ["change"]
+      },
+      {
+        "word": "excited",
+        "phonetics": "/ɪkˈsaɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very happy and enthusiastic about something that will happen",
+        "ptDefinition": "animado; empolgado",
+        "examples": [
+          {
+            "enExample": "The children are excited about the school trip.",
+            "ptExample": "As crianças estão animadas com a viagem da escola."
+          }
+        ],
+        "synonyms": ["thrilled", "eager", "enthusiastic"],
+        "seeAlso": ["exciting", "excitement"],
+        "notes": [
+          {
+            "enNote": "People feel excited; events are exciting: “I’m excited about the show”.",
+            "ptNote": "Pessoas ficam excited; eventos são exciting: “I’m excited about the show”."
+          }
+        ]
+      },
+      {
+        "word": "excitement",
+        "phonetics": "/ɪkˈsaɪt.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of being very happy and enthusiastic",
+        "ptDefinition": "empolgação; entusiasmo",
+        "examples": [
+          {
+            "enExample": "There was great excitement when the team won the final.",
+            "ptExample": "Houve grande empolgação quando o time ganhou a final."
+          }
+        ],
+        "synonyms": ["enthusiasm", "thrill"],
+        "seeAlso": ["excited"]
+      },
+      {
+        "word": "exciting",
+        "phonetics": "/ɪkˈsaɪ.t̬ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel happy, interested and full of energy",
+        "ptDefinition": "emocionante; empolgante",
+        "examples": [
+          {
+            "enExample": "The last five minutes of the match were really exciting.",
+            "ptExample": "Os últimos cinco minutos da partida foram bem emocionantes."
+          }
+        ],
+        "synonyms": ["thrilling", "lively", "stimulating"],
+        "antonyms": ["boring", "dull"],
+        "seeAlso": ["excited"]
+      },
+      {
+        "word": "exclude",
+        "phonetics": "/ɪkˈskluːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to deliberately not include someone or something",
+        "ptDefinition": "excluir",
+        "examples": [
+          {
+            "enExample": "The price excludes breakfast and parking.",
+            "ptExample": "O preço não inclui café da manhã nem estacionamento."
+          }
+        ],
+        "synonyms": ["leave out", "omit", "ban"],
+        "antonyms": ["include"],
+        "seeAlso": ["excluding"]
+      },
+      {
+        "word": "excluding",
+        "phonetics": "/ɪkˈskluː.dɪŋ/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "not including; apart from",
+        "ptDefinition": "excluindo; fora",
+        "examples": [
+          {
+            "enExample": "The trip costs 800 reais, excluding meals.",
+            "ptExample": "A viagem custa 800 reais, excluindo as refeições."
+          }
+        ],
+        "synonyms": ["apart from", "except"],
+        "seeAlso": ["including", "exclude"]
+      },
+      {
+        "word": "excuse",
+        "phonetics": "/ɪkˈskjuːz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to forgive someone for something small they did",
+        "ptDefinition": "desculpar; perdoar",
+        "examples": [
+          {
+            "enExample": "Please excuse me for arriving so late.",
+            "ptExample": "Por favor, me desculpe por chegar tão tarde."
+          },
+          {
+            "enExample": "Excuse me, is this seat free?",
+            "ptExample": "Com licença, este lugar está livre?"
+          }
+        ],
+        "synonyms": ["forgive", "pardon"],
+        "seeAlso": ["sorry"],
+        "notes": [
+          {
+            "enNote": "The verb ends in /z/ and the noun in /s/: “to excuse” but “a good excuse”.",
+            "ptNote": "O verbo termina em /z/ e o substantivo em /s/: “to excuse”, mas “a good excuse”."
+          }
+        ]
+      },
+      {
+        "word": "executive",
+        "phonetics": "/ɪɡˈzek.jə.t̬ɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a senior manager in a company or organization",
+        "ptDefinition": "executivo; dirigente",
+        "examples": [
+          {
+            "enExample": "She became a company executive at the age of thirty-two.",
+            "ptExample": "Ela se tornou executiva da empresa aos trinta e dois anos."
+          }
+        ],
+        "synonyms": ["manager", "director", "administrator"],
+        "seeAlso": ["manager"]
+      },
+      {
+        "word": "exercise",
+        "phonetics": "/ˈek.sɚ.saɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "physical activity that keeps you healthy, or a set of practice questions",
+        "ptDefinition": "exercício",
+        "examples": [
+          {
+            "enExample": "I do thirty minutes of exercise before breakfast.",
+            "ptExample": "Eu faço trinta minutos de exercício antes do café da manhã."
+          },
+          {
+            "enExample": "Do exercises 3 and 4 on page 20.",
+            "ptExample": "Faça os exercícios 3 e 4 da página 20."
+          }
+        ],
+        "synonyms": ["training", "workout", "practice"],
+        "seeAlso": ["sport", "health"]
+      },
+      {
+        "word": "exhibit",
+        "phonetics": "/ɪɡˈzɪb.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show something in a public place such as a museum",
+        "ptDefinition": "exibir; expor",
+        "examples": [
+          {
+            "enExample": "The museum will exhibit his photographs until December.",
+            "ptExample": "O museu vai expor as fotografias dele até dezembro."
+          }
+        ],
+        "synonyms": ["display", "show", "present"],
+        "seeAlso": ["exhibition"]
+      },
+      {
+        "word": "exhibition",
+        "phonetics": "/ˌek.səˈbɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public show of art or other objects",
+        "ptDefinition": "exposição",
+        "examples": [
+          {
+            "enExample": "We saw an exhibition of Brazilian photography at the museum.",
+            "ptExample": "Vimos uma exposição de fotografia brasileira no museu."
+          }
+        ],
+        "synonyms": ["show", "display"],
+        "seeAlso": ["museum", "exhibit"]
+      },
+      {
+        "word": "exist",
+        "phonetics": "/ɪɡˈzɪst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be real or present in the world",
+        "ptDefinition": "existir",
+        "examples": [
+          {
+            "enExample": "Do you think life exists on other planets?",
+            "ptExample": "Você acha que existe vida em outros planetas?"
+          }
+        ],
+        "seeAlso": ["existence"]
+      },
+      {
+        "word": "existence",
+        "phonetics": "/ɪɡˈzɪs.təns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being real or present",
+        "ptDefinition": "existência",
+        "examples": [
+          {
+            "enExample": "Scientists question the existence of life on that planet.",
+            "ptExample": "Os cientistas questionam a existência de vida naquele planeta."
+          }
+        ],
+        "synonyms": ["life", "being"],
+        "seeAlso": ["exist"]
+      },
+      {
+        "word": "exit",
+        "phonetics": "/ˈek.sɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a door or way out of a building",
+        "ptDefinition": "saída",
+        "examples": [
+          {
+            "enExample": "Please leave the building by the fire exit.",
+            "ptExample": "Por favor, saia do prédio pela saída de incêndio."
+          }
+        ],
+        "synonyms": ["way out", "doorway"],
+        "antonyms": ["entrance"],
+        "seeAlso": ["entrance"]
+      },
+      {
+        "word": "expand",
+        "phonetics": "/ɪkˈspænd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become bigger, or to make something bigger",
+        "ptDefinition": "expandir; ampliar",
+        "examples": [
+          {
+            "enExample": "The company plans to expand into three new countries.",
+            "ptExample": "A empresa planeja se expandir para três novos países."
+          }
+        ],
+        "synonyms": ["grow", "enlarge", "extend"],
+        "antonyms": ["shrink", "reduce"],
+        "seeAlso": ["extend"]
+      },
+      {
+        "word": "expect",
+        "phonetics": "/ɪkˈspekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think that something will probably happen",
+        "ptDefinition": "esperar; prever",
+        "examples": [
+          {
+            "enExample": "We expect the parcel to arrive on Tuesday.",
+            "ptExample": "Esperamos que a encomenda chegue na terça."
+          },
+          {
+            "enExample": "Nobody expected the team to win the cup.",
+            "ptExample": "Ninguém esperava que o time ganhasse a copa."
+          }
+        ],
+        "synonyms": ["anticipate", "predict", "suppose"],
+        "seeAlso": ["expectation"],
+        "notes": [
+          {
+            "enNote": "“Expect” means you think something will happen; for waiting, use “wait for”.",
+            "ptNote": "“Expect” é achar que algo vai acontecer; para esperar, use “wait for”."
+          }
+        ]
+      },
+      {
+        "word": "expectation",
+        "phonetics": "/ˌek.spekˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a belief that something will happen or should happen",
+        "ptDefinition": "expectativa",
+        "examples": [
+          {
+            "enExample": "The film was good but did not meet our expectations.",
+            "ptExample": "O filme era bom, mas não atendeu às nossas expectativas."
+          }
+        ],
+        "synonyms": ["hope", "belief", "assumption"],
+        "seeAlso": ["expect"]
+      },
+      {
+        "word": "expected",
+        "phonetics": "/ɪkˈspek.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "thought likely to happen or to arrive",
+        "ptDefinition": "esperado; previsto",
+        "examples": [
+          {
+            "enExample": "The expected rain did not arrive, so we went to the beach.",
+            "ptExample": "A chuva prevista não veio, então fomos à praia."
+          }
+        ],
+        "synonyms": ["predicted", "anticipated"],
+        "antonyms": ["unexpected"],
+        "seeAlso": ["unexpected"]
+      },
+      {
+        "word": "expense",
+        "phonetics": "/ɪkˈspens/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money you spend on something",
+        "ptDefinition": "despesa; gasto",
+        "examples": [
+          {
+            "enExample": "The company pays for travel expenses.",
+            "ptExample": "A empresa paga as despesas de viagem."
+          }
+        ],
+        "synonyms": ["cost", "spending", "charge"],
+        "seeAlso": ["expensive"]
+      },
+      {
+        "word": "expensive",
+        "phonetics": "/ɪkˈspen.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "costing a lot of money",
+        "ptDefinition": "caro",
+        "examples": [
+          {
+            "enExample": "That hotel is beautiful but far too expensive for us.",
+            "ptExample": "Aquele hotel é lindo, mas caro demais para nós."
+          }
+        ],
+        "synonyms": ["costly", "pricey"],
+        "antonyms": ["cheap", "affordable"],
+        "seeAlso": ["expense"]
+      },
+      {
+        "word": "experience",
+        "phonetics": "/ɪkˈspɪr.i.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "knowledge or skill you get from doing something, or something that happens to you",
+        "ptDefinition": "experiência",
+        "examples": [
+          {
+            "enExample": "She has ten years of experience as a nurse.",
+            "ptExample": "Ela tem dez anos de experiência como enfermeira."
+          },
+          {
+            "enExample": "Our trip to the Pantanal was an amazing experience.",
+            "ptExample": "Nossa viagem ao Pantanal foi uma experiência incrível."
+          }
+        ],
+        "synonyms": ["knowledge", "practice", "event"],
+        "seeAlso": ["experienced"]
+      },
+      {
+        "word": "experienced",
+        "phonetics": "/ɪkˈspɪr.i.ənst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a lot of knowledge or skill from practice",
+        "ptDefinition": "experiente",
+        "examples": [
+          {
+            "enExample": "We need an experienced driver for this route.",
+            "ptExample": "Precisamos de um motorista experiente para esta rota."
+          }
+        ],
+        "synonyms": ["skilled", "expert", "trained"],
+        "antonyms": ["inexperienced"],
+        "seeAlso": ["experience"]
+      },
+      {
+        "word": "experiment",
+        "phonetics": "/ɪkˈsper.ə.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a scientific test to learn what happens in particular conditions",
+        "ptDefinition": "experimento",
+        "examples": [
+          {
+            "enExample": "The students did an experiment with water and salt.",
+            "ptExample": "Os alunos fizeram um experimento com água e sal."
+          }
+        ],
+        "synonyms": ["test", "trial", "study"],
+        "seeAlso": ["science"]
+      },
+      {
+        "word": "expert",
+        "phonetics": "/ˈek.spɝːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person with a lot of knowledge about a subject",
+        "ptDefinition": "especialista; perito",
+        "examples": [
+          {
+            "enExample": "She is an expert on Brazilian birds.",
+            "ptExample": "Ela é especialista em aves brasileiras."
+          }
+        ],
+        "synonyms": ["specialist", "authority", "professional"],
+        "antonyms": ["beginner"],
+        "seeAlso": ["experienced"]
+      },
+      {
+        "word": "explain",
+        "phonetics": "/ɪkˈspleɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something clear by giving details or reasons",
+        "ptDefinition": "explicar",
+        "examples": [
+          {
+            "enExample": "Could you explain how this machine works?",
+            "ptExample": "Você poderia explicar como esta máquina funciona?"
+          }
+        ],
+        "synonyms": ["describe", "clarify", "show"],
+        "seeAlso": ["explanation"],
+        "notes": [
+          {
+            "enNote": "Say “explain something to someone”, not “explain me something”.",
+            "ptNote": "Diga “explain something to someone”, não “explain me something”."
+          }
+        ]
+      },
+      {
+        "word": "explanation",
+        "phonetics": "/ˌek.spləˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the reasons or details you give to make something clear",
+        "ptDefinition": "explicação",
+        "examples": [
+          {
+            "enExample": "He gave a simple explanation for the delay.",
+            "ptExample": "Ele deu uma explicação simples para o atraso."
+          }
+        ],
+        "synonyms": ["reason", "description", "excuse"],
+        "seeAlso": ["explain"]
+      },
+      {
+        "word": "explode",
+        "phonetics": "/ɪkˈsploʊd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to burst loudly with great force and heat",
+        "ptDefinition": "explodir",
+        "examples": [
+          {
+            "enExample": "The old gas bottle exploded in the heat.",
+            "ptExample": "O botijão velho explodiu com o calor."
+          }
+        ],
+        "synonyms": ["blow up", "burst"],
+        "seeAlso": ["explosion"]
+      },
+      {
+        "word": "explore",
+        "phonetics": "/ɪkˈsplɔːr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to travel around a place to learn about it",
+        "ptDefinition": "explorar",
+        "examples": [
+          {
+            "enExample": "We spent the afternoon exploring the old streets of the town.",
+            "ptExample": "Passamos a tarde explorando as ruas antigas da cidade."
+          }
+        ],
+        "synonyms": ["discover", "examine", "travel"],
+        "seeAlso": ["exploration"]
+      },
+      {
+        "word": "explosion",
+        "phonetics": "/ɪkˈsploʊ.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden loud burst of energy, sound and fire",
+        "ptDefinition": "explosão",
+        "examples": [
+          {
+            "enExample": "The explosion broke windows in the next street.",
+            "ptExample": "A explosão quebrou janelas na rua seguinte."
+          }
+        ],
+        "synonyms": ["blast", "burst"],
+        "seeAlso": ["explode"]
+      },
+      {
+        "word": "export",
+        "phonetics": "/ɪkˈspɔːrt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to sell goods to another country",
+        "ptDefinition": "exportar",
+        "examples": [
+          {
+            "enExample": "Brazil exports coffee, soy and iron ore.",
+            "ptExample": "O Brasil exporta café, soja e minério de ferro."
+          }
+        ],
+        "synonyms": ["ship", "sell abroad"],
+        "antonyms": ["import"],
+        "seeAlso": ["import"],
+        "notes": [
+          {
+            "enNote": "The verb is stressed at the end (ex-PORT); the noun at the start (EX-port).",
+            "ptNote": "O verbo tem a tônica no fim (ex-PORT); o substantivo, no começo (EX-port)."
+          }
+        ]
+      },
+      {
+        "word": "expose",
+        "phonetics": "/ɪkˈspoʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show something that is usually hidden",
+        "ptDefinition": "expor; revelar",
+        "examples": [
+          {
+            "enExample": "The article exposed the problems inside the company.",
+            "ptExample": "A reportagem expôs os problemas dentro da empresa."
+          }
+        ],
+        "synonyms": ["reveal", "uncover", "show"],
+        "seeAlso": ["exposure"]
+      },
+      {
+        "word": "express",
+        "phonetics": "/ɪkˈspres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say or show what you think or feel",
+        "ptDefinition": "expressar; manifestar",
+        "examples": [
+          {
+            "enExample": "He found it hard to express his feelings in words.",
+            "ptExample": "Ele achava difícil expressar os sentimentos dele em palavras."
+          }
+        ],
+        "synonyms": ["show", "state", "say"],
+        "seeAlso": ["expression"]
+      },
+      {
+        "word": "expression",
+        "phonetics": "/ɪkˈspreʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a word or phrase, or the look on someone’s face",
+        "ptDefinition": "expressão",
+        "examples": [
+          {
+            "enExample": "The phrase “give up” is a common English expression.",
+            "ptExample": "A frase “give up” é uma expressão comum em inglês."
+          },
+          {
+            "enExample": "Her expression changed when she heard the news.",
+            "ptExample": "A expressão dela mudou quando ouviu a notícia."
+          }
+        ],
+        "synonyms": ["phrase", "look", "face"],
+        "seeAlso": ["express", "idiom"]
+      },
+      {
+        "word": "extend",
+        "phonetics": "/ɪkˈstend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something longer or bigger, or to reach a place",
+        "ptDefinition": "estender; ampliar",
+        "examples": [
+          {
+            "enExample": "They plan to extend the metro line to the airport.",
+            "ptExample": "Eles planejam estender a linha do metrô até o aeroporto."
+          }
+        ],
+        "synonyms": ["lengthen", "expand", "stretch"],
+        "antonyms": ["shorten", "reduce"],
+        "seeAlso": ["extension"]
+      },
+      {
+        "word": "extension",
+        "phonetics": "/ɪkˈsten.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "extra time allowed, or a part added to something",
+        "ptDefinition": "prorrogação; extensão",
+        "examples": [
+          {
+            "enExample": "The teacher gave us an extension until Friday.",
+            "ptExample": "O professor nos deu uma prorrogação até sexta."
+          }
+        ],
+        "synonyms": ["addition", "extra"],
+        "seeAlso": ["extend"]
+      },
+      {
+        "word": "extensive",
+        "phonetics": "/ɪkˈsten.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "covering a large area or including a lot of detail",
+        "ptDefinition": "extenso; amplo; abrangente",
+        "examples": [
+          {
+            "enExample": "The country has extensive forests in the north.",
+            "ptExample": "O país tem florestas extensas no norte."
+          }
+        ],
+        "synonyms": ["wide", "large", "thorough"],
+        "antonyms": ["limited"],
+        "seeAlso": ["extent"]
+      },
+      {
+        "word": "extent",
+        "phonetics": "/ɪkˈstent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how large, important or serious something is",
+        "ptDefinition": "extensão; grau; alcance",
+        "examples": [
+          {
+            "enExample": "We were shocked by the extent of the damage.",
+            "ptExample": "Ficamos chocados com a extensão dos danos."
+          }
+        ],
+        "synonyms": ["size", "degree", "scale"],
+        "seeAlso": ["extensive"]
+      },
+      {
+        "word": "extra",
+        "phonetics": "/ˈek.strə/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "more than the usual or needed amount",
+        "ptDefinition": "extra; adicional",
+        "examples": [
+          {
+            "enExample": "Bring an extra jacket in case it gets cold.",
+            "ptExample": "Leve uma jaqueta extra caso esfrie."
+          }
+        ],
+        "synonyms": ["additional", "spare", "more"],
+        "seeAlso": ["more"]
+      },
+      {
+        "word": "extraordinary",
+        "phonetics": "/ɪkˈstrɔːr.dən.er.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unusual, surprising or impressive",
+        "ptDefinition": "extraordinário",
+        "examples": [
+          {
+            "enExample": "She has an extraordinary memory for names and faces.",
+            "ptExample": "Ela tem uma memória extraordinária para nomes e rostos."
+          }
+        ],
+        "synonyms": ["amazing", "remarkable", "unusual"],
+        "antonyms": ["ordinary", "normal"],
+        "seeAlso": ["special"]
+      },
+      {
+        "word": "extreme",
+        "phonetics": "/ɪkˈstriːm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very great in degree, or very severe",
+        "ptDefinition": "extremo; radical",
+        "examples": [
+          {
+            "enExample": "The desert has extreme temperatures in summer.",
+            "ptExample": "O deserto tem temperaturas extremas no verão."
+          }
+        ],
+        "synonyms": ["severe", "intense", "great"],
+        "antonyms": ["mild", "moderate"],
+        "seeAlso": ["extremely"]
+      },
+      {
+        "word": "extremely",
+        "phonetics": "/ɪkˈstriːm.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "to a very high degree; very",
+        "ptDefinition": "extremamente; muito",
+        "examples": [
+          {
+            "enExample": "The exam was extremely difficult for most students.",
+            "ptExample": "A prova foi extremamente difícil para a maioria dos alunos."
+          }
+        ],
+        "synonyms": ["very", "highly", "really"],
+        "seeAlso": ["extreme"]
+      },
+      {
+        "word": "eye",
+        "phonetics": "/aɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two parts of the body you see with",
+        "ptDefinition": "olho",
+        "examples": [
+          {
+            "enExample": "She closed her eyes and made a wish.",
+            "ptExample": "Ela fechou os olhos e fez um pedido."
+          }
+        ],
+        "seeAlso": ["ear", "face"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "empty",
+        "phonetics": "/ˈemp.ti/",
+        "partOfSpeech": "adjective / verb",
+        "enDefinition": "with nothing inside, or to remove everything from something",
+        "ptDefinition": "vazio; esvaziar",
+        "examples": [
+          {
+            "enExample": "The bottle is empty, so please buy another one.",
+            "ptExample": "A garrafa está vazia, então compre outra, por favor."
+          },
+          {
+            "enExample": "We emptied the cupboard before moving house.",
+            "ptExample": "Esvaziamos o armário antes de mudar de casa."
+          }
+        ],
+        "antonyms": ["full"]
       }
     ]
   }

@@ -162,6 +162,12 @@
             "src": "virion.avif",
             "alt": "A detailed educational illustration of a virus particle"
           }
+        ],
+        "examples": [
+          {
+            "enExample": "A virion can infect a host cell.",
+            "ptExample": "Um vírion pode infectar uma célula hospedeira."
+          }
         ]
       }
     ]
@@ -172,7 +178,13 @@
         "word": "venture funding",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Money invested in a new business with high growth potential.",
-        "ptDefinition": "Capital investido em um novo negócio com alto potencial de crescimento."
+        "ptDefinition": "Capital investido em um novo negócio com alto potencial de crescimento.",
+        "examples": [
+          {
+            "enExample": "The startup raised venture funding last year.",
+            "ptExample": "A startup levantou capital de risco no ano passado."
+          }
+        ]
       }
     ]
   },
@@ -182,7 +194,13 @@
         "word": "viral marketing",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Marketing that encourages people to share information about a product with others.",
-        "ptDefinition": "Marketing que incentiva as pessoas a compartilhar informações sobre um produto."
+        "ptDefinition": "Marketing que incentiva as pessoas a compartilhar informações sobre um produto.",
+        "examples": [
+          {
+            "enExample": "The video was a successful example of viral marketing.",
+            "ptExample": "O vídeo foi um exemplo bem-sucedido de marketing viral."
+          }
+        ]
       }
     ]
   },
@@ -192,7 +210,668 @@
         "word": "value proposition",
         "partOfSpeech": "noun phrase",
         "enDefinition": "The benefit a product promises to provide to customers.",
-        "ptDefinition": "O benefício que um produto promete oferecer aos clientes."
+        "ptDefinition": "O benefício que um produto promete oferecer aos clientes.",
+        "examples": [
+          {
+            "enExample": "Our value proposition is speed and reliability.",
+            "ptExample": "Nossa proposta de valor é rapidez e confiabilidade."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "vacation",
+        "phonetics": "/veɪˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of time when you travel or rest away from work or school",
+        "ptDefinition": "férias",
+        "examples": [
+          {
+            "enExample": "We spent our vacation at the beach in Bahia.",
+            "ptExample": "Passamos nossas férias na praia na Bahia."
+          }
+        ],
+        "synonyms": ["holiday", "break"],
+        "seeAlso": ["holiday", "trip", "travel"],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “holiday” for a trip away.",
+            "ptNote": "No inglês britânico, costuma-se dizer “holiday” para uma viagem."
+          }
+        ]
+      },
+      {
+        "word": "valid",
+        "phonetics": "/ˈvæl.ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on good reasons and likely to be accepted",
+        "ptDefinition": "válido; que tem fundamento",
+        "examples": [
+          {
+            "enExample": "She made a valid point about the cost of the plan.",
+            "ptExample": "Ela fez uma observação válida sobre o custo do plano."
+          },
+          {
+            "enExample": "Your passport is valid for ten years.",
+            "ptExample": "Seu passaporte é válido por dez anos."
+          }
+        ],
+        "synonyms": ["acceptable", "sound", "legitimate"],
+        "antonyms": ["invalid"]
+      },
+      {
+        "word": "valley",
+        "phonetics": "/ˈvæl.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of low land between hills or mountains",
+        "ptDefinition": "vale",
+        "examples": [
+          {
+            "enExample": "A small river runs through the valley behind our house.",
+            "ptExample": "Um rio pequeno passa pelo vale atrás da nossa casa."
+          }
+        ],
+        "seeAlso": ["hill", "mountain", "river"]
+      },
+      {
+        "word": "valuable",
+        "phonetics": "/ˈvæl.jə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "worth a lot of money, or very useful and important",
+        "ptDefinition": "valioso; de grande valor",
+        "examples": [
+          {
+            "enExample": "She keeps her valuable jewelry in a safe.",
+            "ptExample": "Ela guarda as joias valiosas num cofre."
+          },
+          {
+            "enExample": "His advice was very valuable to me.",
+            "ptExample": "O conselho dele foi muito valioso para mim."
+          }
+        ],
+        "synonyms": ["precious", "costly", "useful"],
+        "antonyms": ["worthless", "cheap"]
+      },
+      {
+        "word": "value",
+        "phonetics": "/ˈvæl.ju/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount of money something is worth, or how important it is",
+        "ptDefinition": "valor",
+        "examples": [
+          {
+            "enExample": "The value of the house has gone up since 2020.",
+            "ptExample": "O valor da casa subiu desde 2020."
+          }
+        ],
+        "synonyms": ["worth", "price", "importance"]
+      },
+      {
+        "word": "van",
+        "phonetics": "/væn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a road vehicle used for carrying goods or a group of people",
+        "ptDefinition": "van; furgão",
+        "examples": [
+          {
+            "enExample": "The baker loads the bread into a white van every morning.",
+            "ptExample": "O padeiro coloca o pão numa van branca todas as manhãs."
+          }
+        ],
+        "seeAlso": ["truck", "driver", "delivery"]
+      },
+      {
+        "word": "variation",
+        "phonetics": "/ˌver.iˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change or difference in something compared with the usual form",
+        "ptDefinition": "variação",
+        "examples": [
+          {
+            "enExample": "There is a lot of variation in prices between the two shops.",
+            "ptExample": "Há muita variação de preços entre as duas lojas."
+          }
+        ],
+        "synonyms": ["difference", "change", "version"]
+      },
+      {
+        "word": "varied",
+        "phonetics": "/ˈver.id/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having many different types or forms",
+        "ptDefinition": "variado; diversificado",
+        "examples": [
+          {
+            "enExample": "The museum has a varied collection of old maps.",
+            "ptExample": "O museu tem uma coleção variada de mapas antigos."
+          }
+        ],
+        "synonyms": ["diverse", "mixed", "different"],
+        "antonyms": ["uniform", "repetitive"]
+      },
+      {
+        "word": "variety",
+        "phonetics": "/vəˈraɪ.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "many different things of the same type, or one type of something",
+        "ptDefinition": "variedade",
+        "examples": [
+          {
+            "enExample": "The market sells a wide variety of fruit.",
+            "ptExample": "O mercado vende uma grande variedade de frutas."
+          }
+        ],
+        "synonyms": ["range", "selection", "assortment"],
+        "notes": [
+          {
+            "enNote": "After “a variety of” use a plural noun: “a variety of books”, not “a variety of book”.",
+            "ptNote": "Depois de “a variety of” use substantivo no plural: “a variety of books”, não “a variety of book”."
+          }
+        ]
+      },
+      {
+        "word": "various",
+        "phonetics": "/ˈver.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "several different; more than two but not many",
+        "ptDefinition": "vários; diversos",
+        "examples": [
+          {
+            "enExample": "We stopped at various small towns on the way.",
+            "ptExample": "Paramos em várias cidades pequenas no caminho."
+          }
+        ],
+        "synonyms": ["several", "different", "assorted"],
+        "notes": [
+          {
+            "enNote": "“Various” comes before a plural noun: “various reasons”, never “various of reasons”.",
+            "ptNote": "“Various” vem antes de substantivo plural: “various reasons”, nunca “various of reasons”."
+          }
+        ]
+      },
+      {
+        "word": "vary",
+        "phonetics": "/ˈver.i/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be different from each other, or to change something",
+        "ptDefinition": "variar",
+        "examples": [
+          {
+            "enExample": "Prices vary a lot from one region to another.",
+            "ptExample": "Os preços variam muito de uma região para outra."
+          },
+          {
+            "enExample": "The recipe is easy, and you can vary the spices.",
+            "ptExample": "A receita é fácil, e você pode variar os temperos."
+          }
+        ],
+        "synonyms": ["differ", "change", "range"]
+      },
+      {
+        "word": "vast",
+        "phonetics": "/væst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely large in size or amount",
+        "ptDefinition": "vasto; enorme",
+        "examples": [
+          {
+            "enExample": "A vast forest covers the north of the country.",
+            "ptExample": "Uma floresta vasta cobre o norte do país."
+          }
+        ],
+        "synonyms": ["huge", "enormous", "immense"],
+        "antonyms": ["tiny", "small"]
+      },
+      {
+        "word": "vegetable",
+        "phonetics": "/ˈvedʒ.tə.bəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant or part of a plant eaten as food, such as a carrot",
+        "ptDefinition": "legume; verdura",
+        "examples": [
+          {
+            "enExample": "He grows tomatoes and other vegetables in his garden.",
+            "ptExample": "Ele cultiva tomates e outros legumes na horta."
+          }
+        ],
+        "seeAlso": ["fruit", "carrot", "garden"],
+        "notes": [
+          {
+            "enNote": "“Vegetable” has three syllables: VEDG-tuh-bul, not “ve-ge-ta-ble”.",
+            "ptNote": "“Vegetable” tem três sílabas: VEDG-tuh-bul, não “ve-ge-ta-ble”."
+          }
+        ]
+      },
+      {
+        "word": "vehicle",
+        "phonetics": "/ˈviː.ə.kəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine such as a car, bus or truck used for transport",
+        "ptDefinition": "veículo",
+        "examples": [
+          {
+            "enExample": "Only emergency vehicles can use this road.",
+            "ptExample": "Apenas veículos de emergência podem usar esta estrada."
+          }
+        ],
+        "synonyms": ["automobile", "car", "transport"],
+        "seeAlso": ["traffic", "driver"],
+        "notes": [
+          {
+            "enNote": "The “h” is silent: /ˈviː.ə.kəl/, not “ve-hi-cle”.",
+            "ptNote": "O “h” é mudo: /ˈviː.ə.kəl/, não “ve-hi-cle”."
+          }
+        ]
+      },
+      {
+        "word": "venture",
+        "phonetics": "/ˈven.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a new business activity that involves risk",
+        "ptDefinition": "empreendimento; negócio arriscado",
+        "examples": [
+          {
+            "enExample": "Their new venture sells coffee online.",
+            "ptExample": "O novo empreendimento deles vende café online."
+          },
+          {
+            "enExample": "Few people venture into that part of the forest.",
+            "ptExample": "Poucas pessoas se aventuram naquela parte da floresta."
+          }
+        ],
+        "synonyms": ["enterprise", "project", "risk"]
+      },
+      {
+        "word": "version",
+        "phonetics": "/ˈvɝː.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a form of something that is different from other forms of it",
+        "ptDefinition": "versão",
+        "examples": [
+          {
+            "enExample": "I read the Portuguese version of the novel.",
+            "ptExample": "Eu li a versão em português do romance."
+          }
+        ],
+        "synonyms": ["edition", "form", "variant"]
+      },
+      {
+        "word": "vertical",
+        "phonetics": "/ˈvɝː.t̬ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "going straight up and down, not sideways",
+        "ptDefinition": "vertical",
+        "examples": [
+          {
+            "enExample": "The cliff is almost vertical, so climbing it is dangerous.",
+            "ptExample": "O penhasco é quase vertical, então escalá-lo é perigoso."
+          }
+        ],
+        "antonyms": ["horizontal"],
+        "seeAlso": ["line", "straight"]
+      },
+      {
+        "word": "very",
+        "phonetics": "/ˈver.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used before an adjective or adverb to mean “to a great degree”",
+        "ptDefinition": "muito",
+        "examples": [
+          {
+            "enExample": "The soup is very hot, so be careful.",
+            "ptExample": "A sopa está muito quente, então tenha cuidado."
+          },
+          {
+            "enExample": "She speaks very quickly when she is nervous.",
+            "ptExample": "Ela fala muito rápido quando está nervosa."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use “very” with adjectives, not verbs: say “I really like it”, not “I very like it”.",
+            "ptNote": "Use “very” com adjetivos, não com verbos: diga “I really like it”, não “I very like it”."
+          }
+        ]
+      },
+      {
+        "word": "via",
+        "phonetics": "/ˈvaɪ.ə/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "travelling through a place, or by means of something",
+        "ptDefinition": "via; por meio de",
+        "examples": [
+          {
+            "enExample": "We flew to Lisbon via Madrid.",
+            "ptExample": "Voamos para Lisboa via Madri."
+          },
+          {
+            "enExample": "You can send the file via email.",
+            "ptExample": "Você pode enviar o arquivo por e-mail."
+          }
+        ]
+      },
+      {
+        "word": "victim",
+        "phonetics": "/ˈvɪk.tɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who is hurt or harmed by an accident or crime",
+        "ptDefinition": "vítima",
+        "examples": [
+          {
+            "enExample": "The flood victims received food and blankets.",
+            "ptExample": "As vítimas da enchente receberam comida e cobertores."
+          }
+        ],
+        "synonyms": ["sufferer", "casualty"]
+      },
+      {
+        "word": "victory",
+        "phonetics": "/ˈvɪk.tɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a win in a game, battle or election",
+        "ptDefinition": "vitória",
+        "examples": [
+          {
+            "enExample": "The team celebrated a great victory over their rivals.",
+            "ptExample": "O time comemorou uma grande vitória sobre os rivais."
+          }
+        ],
+        "synonyms": ["win", "success", "triumph"],
+        "antonyms": ["defeat", "loss"]
+      },
+      {
+        "word": "video",
+        "phonetics": "/ˈvɪd.i.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a recording of moving pictures and sound, or a short film",
+        "ptDefinition": "vídeo",
+        "examples": [
+          {
+            "enExample": "She posted a video of her dog on social media.",
+            "ptExample": "Ela postou um vídeo do cachorro nas redes sociais."
+          }
+        ],
+        "seeAlso": ["film", "camera", "watch"]
+      },
+      {
+        "word": "view",
+        "phonetics": "/vjuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "what you can see from a place, or an opinion about something",
+        "ptDefinition": "vista; ponto de vista",
+        "examples": [
+          {
+            "enExample": "The hotel room has a beautiful view of the sea.",
+            "ptExample": "O quarto do hotel tem uma bela vista do mar."
+          },
+          {
+            "enExample": "In my view, the plan is too expensive.",
+            "ptExample": "Na minha opinião, o plano é caro demais."
+          }
+        ],
+        "synonyms": ["sight", "scene", "opinion"]
+      },
+      {
+        "word": "village",
+        "phonetics": "/ˈvɪl.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small town in the countryside",
+        "ptDefinition": "vila; povoado",
+        "examples": [
+          {
+            "enExample": "My grandmother lives in a quiet village near the mountains.",
+            "ptExample": "Minha avó mora num povoado tranquilo perto das montanhas."
+          }
+        ],
+        "seeAlso": ["town", "countryside", "rural"]
+      },
+      {
+        "word": "violence",
+        "phonetics": "/ˈvaɪə.ləns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "behaviour that is meant to hurt or kill people",
+        "ptDefinition": "violência",
+        "examples": [
+          {
+            "enExample": "The film shows too much violence for young children.",
+            "ptExample": "O filme mostra violência demais para crianças pequenas."
+          }
+        ],
+        "synonyms": ["brutality", "force"],
+        "antonyms": ["peace"]
+      },
+      {
+        "word": "violent",
+        "phonetics": "/ˈvaɪə.lənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "using force to hurt people, or very strong and sudden",
+        "ptDefinition": "violento",
+        "examples": [
+          {
+            "enExample": "A violent storm hit the coast last night.",
+            "ptExample": "Uma tempestade violenta atingiu o litoral ontem à noite."
+          }
+        ],
+        "synonyms": ["brutal", "fierce", "savage"],
+        "antonyms": ["peaceful", "gentle"]
+      },
+      {
+        "word": "violently",
+        "phonetics": "/ˈvaɪə.lənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that uses strong force or is very sudden",
+        "ptDefinition": "violentamente",
+        "examples": [
+          {
+            "enExample": "The car shook violently before it stopped.",
+            "ptExample": "O carro tremeu violentamente antes de parar."
+          }
+        ],
+        "synonyms": ["fiercely", "brutally"]
+      },
+      {
+        "word": "virtually",
+        "phonetics": "/ˈvɝː.tʃu.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "almost, or on a computer rather than in person",
+        "ptDefinition": "praticamente; de forma virtual",
+        "examples": [
+          {
+            "enExample": "The town is virtually empty in winter.",
+            "ptExample": "A cidade fica praticamente vazia no inverno."
+          },
+          {
+            "enExample": "The class was held virtually last week.",
+            "ptExample": "A aula foi realizada on-line na semana passada."
+          }
+        ],
+        "synonyms": ["almost", "nearly", "practically"],
+        "notes": [
+          {
+            "enNote": "It usually means “almost”, not “in a virtual way”: “virtually impossible” = almost impossible.",
+            "ptNote": "Geralmente significa “quase”, não “de forma virtual”: “virtually impossible” = quase impossível."
+          }
+        ]
+      },
+      {
+        "word": "virus",
+        "phonetics": "/ˈvaɪ.rəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small living thing that causes illness, or a harmful computer program",
+        "ptDefinition": "vírus",
+        "examples": [
+          {
+            "enExample": "A virus kept her in bed for three days.",
+            "ptExample": "Um vírus a deixou de cama por três dias."
+          },
+          {
+            "enExample": "My laptop caught a virus from an email attachment.",
+            "ptExample": "Meu notebook pegou um vírus de um anexo de e-mail."
+          }
+        ],
+        "seeAlso": ["illness", "infection", "computer"]
+      },
+      {
+        "word": "visible",
+        "phonetics": "/ˈvɪz.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to be seen, or easy to notice",
+        "ptDefinition": "visível",
+        "examples": [
+          {
+            "enExample": "The mountain is visible from our kitchen window.",
+            "ptExample": "A montanha é visível da janela da nossa cozinha."
+          }
+        ],
+        "synonyms": ["clear", "noticeable", "apparent"],
+        "antonyms": ["invisible", "hidden"]
+      },
+      {
+        "word": "vision",
+        "phonetics": "/ˈvɪʒ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to see, or an idea of how the future could be",
+        "ptDefinition": "visão",
+        "examples": [
+          {
+            "enExample": "Wearing glasses improves her vision at night.",
+            "ptExample": "Usar óculos melhora a visão dela à noite."
+          },
+          {
+            "enExample": "The mayor has a clear vision for the city.",
+            "ptExample": "O prefeito tem uma visão clara para a cidade."
+          }
+        ],
+        "synonyms": ["sight", "eyesight", "plan"]
+      },
+      {
+        "word": "visit",
+        "phonetics": "/ˈvɪz.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go to see a person or place for a time",
+        "ptDefinition": "visitar",
+        "examples": [
+          {
+            "enExample": "We visit our cousins in Recife every summer.",
+            "ptExample": "Visitamos nossos primos no Recife todo verão."
+          }
+        ],
+        "synonyms": ["call on", "see", "tour"],
+        "notes": [
+          {
+            "enNote": "“Visit” does not need “to”: say “I visited my aunt”, not “I visited to my aunt”.",
+            "ptNote": "“Visit” não precisa de “to”: diga “I visited my aunt”, não “I visited to my aunt”."
+          }
+        ]
+      },
+      {
+        "word": "visitor",
+        "phonetics": "/ˈvɪz.ɪ.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who comes to see a place or person for a short time",
+        "ptDefinition": "visitante",
+        "examples": [
+          {
+            "enExample": "The museum gets thousands of visitors every month.",
+            "ptExample": "O museu recebe milhares de visitantes todo mês."
+          }
+        ],
+        "synonyms": ["guest", "tourist", "caller"]
+      },
+      {
+        "word": "vital",
+        "phonetics": "/ˈvaɪ.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely important and necessary for something to succeed",
+        "ptDefinition": "vital; essencial",
+        "examples": [
+          {
+            "enExample": "Clean water is vital for good health.",
+            "ptExample": "Água limpa é vital para uma boa saúde."
+          }
+        ],
+        "synonyms": ["essential", "crucial", "necessary"],
+        "antonyms": ["unimportant", "minor"],
+        "notes": [
+          {
+            "enNote": "It means “essential”, not “full of life”.",
+            "ptNote": "Significa “essencial”, não “cheio de vida”."
+          }
+        ]
+      },
+      {
+        "word": "vocabulary",
+        "phonetics": "/voʊˈkæb.jə.ler.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all the words that someone knows or that a language has",
+        "ptDefinition": "vocabulário",
+        "examples": [
+          {
+            "enExample": "Reading every day helps you build your vocabulary.",
+            "ptExample": "Ler todos os dias ajuda você a aumentar seu vocabulário."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Vocabulary” is uncountable: say “a lot of vocabulary”, not “many vocabularies”.",
+            "ptNote": "“Vocabulary” é incontável: diga “a lot of vocabulary”, não “many vocabularies”."
+          }
+        ]
+      },
+      {
+        "word": "voice",
+        "phonetics": "/vɔɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sound made when someone speaks or sings",
+        "ptDefinition": "voz",
+        "examples": [
+          {
+            "enExample": "She has a soft voice on the phone.",
+            "ptExample": "Ela tem uma voz suave ao telefone."
+          },
+          {
+            "enExample": "Please lower your voice; the baby is sleeping.",
+            "ptExample": "Por favor, abaixe a voz; o bebê está dormindo."
+          }
+        ],
+        "synonyms": ["sound", "tone"],
+        "seeAlso": ["speak", "sing"]
+      },
+      {
+        "word": "volume",
+        "phonetics": "/ˈvɑːl.juːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the loudness of a sound, or the amount of space something fills",
+        "ptDefinition": "volume",
+        "examples": [
+          {
+            "enExample": "Can you turn the volume down a little?",
+            "ptExample": "Você pode abaixar um pouco o volume?"
+          },
+          {
+            "enExample": "The volume of traffic doubled in ten years.",
+            "ptExample": "O volume de trânsito dobrou em dez anos."
+          }
+        ],
+        "synonyms": ["loudness", "amount", "quantity"]
+      },
+      {
+        "word": "vote",
+        "phonetics": "/voʊt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to choose someone or something in an election or meeting",
+        "ptDefinition": "votar",
+        "examples": [
+          {
+            "enExample": "Brazilians vote for president every four years.",
+            "ptExample": "Os brasileiros votam para presidente a cada quatro anos."
+          }
+        ],
+        "synonyms": ["elect", "choose"],
+        "seeAlso": ["election", "candidate"]
       }
     ]
   }

@@ -2819,33 +2819,63 @@
         "word": "call the shots",
         "partOfSpeech": "idiom",
         "enDefinition": "To be the person who makes the decisions.",
-        "ptDefinition": "Ser a pessoa que toma as decisões."
+        "ptDefinition": "Ser a pessoa que toma as decisões.",
+        "examples": [
+          {
+            "enExample": "The director calls the shots on every decision.",
+            "ptExample": "O diretor toma as decisões em tudo."
+          }
+        ]
       },
       {
         "word": "caught someone off guard",
         "partOfSpeech": "idiom",
         "enDefinition": "Surprised someone when they were not prepared.",
-        "ptDefinition": "Pegou alguém de surpresa quando a pessoa não estava preparada."
+        "ptDefinition": "Pegou alguém de surpresa quando a pessoa não estava preparada.",
+        "examples": [
+          {
+            "enExample": "The question caught me off guard.",
+            "ptExample": "A pergunta me pegou de surpresa."
+          }
+        ]
       },
       {
         "word": "calling on",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "Visiting or contacting customers as part of sales work.",
-        "ptDefinition": "Visitar ou contatar clientes como parte do trabalho de vendas."
+        "ptDefinition": "Visitar ou contatar clientes como parte do trabalho de vendas.",
+        "examples": [
+          {
+            "enExample": "The sales team is calling on clients all week.",
+            "ptExample": "A equipe de vendas está visitando clientes a semana toda."
+          }
+        ]
       },
       {
         "word": "cherry-pick",
         "partOfSpeech": "verb",
         "enDefinition": "To choose only the best or most desirable items.",
         "ptDefinition": "Escolher apenas os itens melhores ou mais desejáveis.",
-        "phonetics": "/ˈtʃer.iˌpɪk/"
+        "phonetics": "/ˈtʃer.iˌpɪk/",
+        "examples": [
+          {
+            "enExample": "Don’t cherry-pick the data to support your argument.",
+            "ptExample": "Não escolha apenas os dados que apoiam seu argumento."
+          }
+        ]
       },
       {
         "word": "cut-and-dried",
         "partOfSpeech": "adjective",
         "enDefinition": "Clear and already decided, with little room for disagreement.",
         "ptDefinition": "Claro e já definido, com pouca margem para discordância.",
-        "phonetics": "/ˌkʌt.ənˈdraɪd/"
+        "phonetics": "/ˌkʌt.ənˈdraɪd/",
+        "examples": [
+          {
+            "enExample": "The decision wasn’t cut-and-dried; we debated for hours.",
+            "ptExample": "A decisão não era clara e definida; discutimos por horas."
+          }
+        ]
       }
     ]
   },
@@ -2855,13 +2885,25 @@
         "word": "catch someone off guard",
         "partOfSpeech": "idiom",
         "enDefinition": "To surprise someone when they are not prepared.",
-        "ptDefinition": "Pegar alguém de surpresa quando a pessoa não está preparada."
+        "ptDefinition": "Pegar alguém de surpresa quando a pessoa não está preparada.",
+        "examples": [
+          {
+            "enExample": "The sudden change caught everyone off guard.",
+            "ptExample": "A mudança repentina pegou todos de surpresa."
+          }
+        ]
       },
       {
         "word": "circle back",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To return to a subject or contact someone again later.",
-        "ptDefinition": "Retomar um assunto ou entrar em contato novamente mais tarde."
+        "ptDefinition": "Retomar um assunto ou entrar em contato novamente mais tarde.",
+        "examples": [
+          {
+            "enExample": "Let’s circle back to this topic after lunch.",
+            "ptExample": "Vamos retomar este assunto depois do almoço."
+          }
+        ]
       }
     ]
   },
@@ -2871,7 +2913,13 @@
         "word": "calculated risk",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A risk taken after carefully considering its possible results.",
-        "ptDefinition": "Risco assumido após considerar cuidadosamente seus possíveis resultados."
+        "ptDefinition": "Risco assumido após considerar cuidadosamente seus possíveis resultados.",
+        "examples": [
+          {
+            "enExample": "Investing in the startup was a calculated risk.",
+            "ptExample": "Investir na startup foi um risco calculado."
+          }
+        ]
       }
     ]
   },
@@ -2881,7 +2929,13 @@
         "word": "change tack",
         "partOfSpeech": "idiom",
         "enDefinition": "To change your approach or strategy.",
-        "ptDefinition": "Mudar sua abordagem ou estratégia."
+        "ptDefinition": "Mudar sua abordagem ou estratégia.",
+        "examples": [
+          {
+            "enExample": "Sales are falling, so we need to change tack.",
+            "ptExample": "As vendas estão caindo, então precisamos mudar de estratégia."
+          }
+        ]
       }
     ]
   },
@@ -2891,19 +2945,37 @@
         "word": "class-action lawsuit",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A lawsuit brought by one or more people on behalf of a larger group.",
-        "ptDefinition": "Ação judicial movida por uma ou mais pessoas em nome de um grupo maior."
+        "ptDefinition": "Ação judicial movida por uma ou mais pessoas em nome de um grupo maior.",
+        "examples": [
+          {
+            "enExample": "The customers filed a class-action lawsuit against the company.",
+            "ptExample": "Os clientes entraram com uma ação coletiva contra a empresa."
+          }
+        ]
       },
       {
         "word": "come under fire",
         "partOfSpeech": "idiom",
         "enDefinition": "To be strongly criticized or attacked.",
-        "ptDefinition": "Ser fortemente criticado ou atacado."
+        "ptDefinition": "Ser fortemente criticado ou atacado.",
+        "examples": [
+          {
+            "enExample": "The new policy came under fire from employees.",
+            "ptExample": "A nova política foi duramente criticada pelos funcionários."
+          }
+        ]
       },
       {
         "word": "conflict of interest",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A situation in which personal interests could affect professional judgment.",
-        "ptDefinition": "Situação em que interesses pessoais podem afetar o julgamento profissional."
+        "ptDefinition": "Situação em que interesses pessoais podem afetar o julgamento profissional.",
+        "examples": [
+          {
+            "enExample": "The board member resigned because of a conflict of interest.",
+            "ptExample": "O membro do conselho renunciou por causa de um conflito de interesses."
+          }
+        ]
       }
     ]
   },
@@ -2913,7 +2985,13 @@
         "word": "core competency",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A central ability or area of expertise of a person or company.",
-        "ptDefinition": "Habilidade central ou área principal de especialização de uma pessoa ou empresa."
+        "ptDefinition": "Habilidade central ou área principal de especialização de uma pessoa ou empresa.",
+        "examples": [
+          {
+            "enExample": "Our core competency is customer service.",
+            "ptExample": "Nossa competência central é o atendimento ao cliente."
+          }
+        ]
       }
     ]
   },
@@ -2923,86 +3001,170 @@
         "word": "call it a night",
         "enDefinition": "To stop an activity for the rest of the night.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "encerrar o programa por hoje; ir dormir"
+        "ptDefinition": "encerrar o programa por hoje; ir dormir",
+        "examples": [
+          {
+            "enExample": "It’s late; let’s call it a night.",
+            "ptExample": "Está tarde; vamos encerrar por hoje."
+          }
+        ]
       },
       {
         "word": "can't complain",
         "enDefinition": "Things are going well; I'm fine.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "não tenho do que me queixar; está tudo bem"
+        "ptDefinition": "não tenho do que me queixar; está tudo bem",
+        "examples": [
+          {
+            "enExample": "Business is slow, but I can’t complain.",
+            "ptExample": "O negócio está lento, mas não tenho do que me queixar."
+          }
+        ]
       },
       {
         "word": "crank out",
         "enDefinition": "To produce rapidly or in a routine manner.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "produzir rapidamente; fabricar em série"
+        "ptDefinition": "produzir rapidamente; fabricar em série",
+        "examples": [
+          {
+            "enExample": "The factory cranks out thousands of units a day.",
+            "ptExample": "A fábrica produz milhares de unidades por dia."
+          }
+        ]
       },
       {
         "word": "crash course",
         "enDefinition": "Short and intensive instruction.",
         "partOfSpeech": "noun",
-        "ptDefinition": "curso intensivo e rápido"
+        "ptDefinition": "curso intensivo e rápido",
+        "examples": [
+          {
+            "enExample": "I took a crash course in Spanish before the trip.",
+            "ptExample": "Fiz um curso intensivo de espanhol antes da viagem."
+          }
+        ]
       },
       {
         "word": "cheer someone up",
         "enDefinition": "To make someone happy.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "animar alguém; levantar o astral de alguém"
+        "ptDefinition": "animar alguém; levantar o astral de alguém",
+        "examples": [
+          {
+            "enExample": "I brought flowers to cheer her up.",
+            "ptExample": "Trouxe flores para animá-la."
+          }
+        ]
       },
       {
         "word": "crazy about",
         "enDefinition": "To like very much.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "louco por; gostar muito de"
+        "ptDefinition": "louco por; gostar muito de",
+        "examples": [
+          {
+            "enExample": "She’s crazy about that new band.",
+            "ptExample": "Ela é louca por aquela banda nova."
+          }
+        ]
       },
       {
         "word": "cream of the crop",
         "enDefinition": "The best of a group.",
         "partOfSpeech": "noun",
-        "ptDefinition": "o melhor do grupo; a nata"
+        "ptDefinition": "o melhor do grupo; a nata",
+        "examples": [
+          {
+            "enExample": "These students are the cream of the crop.",
+            "ptExample": "Estes alunos são a nata."
+          }
+        ]
       },
       {
         "word": "chitchat",
         "enDefinition": "Casual conversation; gossip.",
         "partOfSpeech": "verb / noun",
         "ptDefinition": "bate-papo; conversa informal",
-        "phonetics": "/ˈtʃɪt.tʃæt/"
+        "phonetics": "/ˈtʃɪt.tʃæt/",
+        "examples": [
+          {
+            "enExample": "We had a little chitchat before the meeting.",
+            "ptExample": "Tivemos um bate-papo rápido antes da reunião."
+          }
+        ]
       },
       {
         "word": "crunch numbers",
         "enDefinition": "To perform calculations (especially financial calculations).",
         "partOfSpeech": "idiom",
-        "ptDefinition": "fazer cálculos; analisar números"
+        "ptDefinition": "fazer cálculos; analisar números",
+        "examples": [
+          {
+            "enExample": "I’ll crunch the numbers and send you a report.",
+            "ptExample": "Vou analisar os números e enviar um relatório."
+          }
+        ]
       },
       {
         "word": "come on in",
         "enDefinition": "Enter.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "entre; pode entrar"
+        "ptDefinition": "entre; pode entrar",
+        "examples": [
+          {
+            "enExample": "The door is open; come on in!",
+            "ptExample": "A porta está aberta; entre!"
+          }
+        ]
       },
       {
         "word": "cup of tea",
         "enDefinition": "The type of person or thing that one generally likes.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "o tipo de pessoa ou coisa de que alguém gosta"
+        "ptDefinition": "o tipo de pessoa ou coisa de que alguém gosta",
+        "examples": [
+          {
+            "enExample": "Horror movies aren’t really my cup of tea.",
+            "ptExample": "Filmes de terror não são bem o meu tipo."
+          }
+        ]
       },
       {
         "word": "come to an agreement",
         "enDefinition": "To reach an agreement.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "chegar a um acordo"
+        "ptDefinition": "chegar a um acordo",
+        "examples": [
+          {
+            "enExample": "After hours of talks, they came to an agreement.",
+            "ptExample": "Depois de horas de conversa, chegaram a um acordo."
+          }
+        ]
       },
       {
         "word": "conventional wisdom",
         "enDefinition": "A widely held belief.",
         "partOfSpeech": "noun",
-        "ptDefinition": "sabedoria popular; crença amplamente aceita"
+        "ptDefinition": "sabedoria popular; crença amplamente aceita",
+        "examples": [
+          {
+            "enExample": "Conventional wisdom says to save for retirement early.",
+            "ptExample": "A sabedoria popular diz para economizar para a aposentadoria cedo."
+          }
+        ]
       },
       {
         "word": "cut it out",
         "enDefinition": "Stop it; stop the annoying behavior.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "pare com isso"
+        "ptDefinition": "pare com isso",
+        "examples": [
+          {
+            "enExample": "Cut it out! You’re making the baby cry.",
+            "ptExample": "Pare com isso! Você está fazendo o bebê chorar."
+          }
+        ]
       }
     ]
   },

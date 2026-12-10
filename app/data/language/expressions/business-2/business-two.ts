@@ -1031,7 +1031,7 @@ export const businessTwoLessons: BusinessTwoLesson[] = [
     lines: [
       { speaker: "Joe", line: ["I just got the numbers. It looks like you didn’t hit ", mark("your sales target"), " again this past quarter."] },
       { speaker: "Andy", line: ["We were ", mark("hit hard by"), " the economy. Companies have ", mark("slashed"), " their IT budgets. Computer sales were down 50 percent versus a year ago. That’s a huge ", mark("drop-off"), "."] },
-      { speaker: "Joe", line: ["Everybody’s feeling ", mark("the pinch"), " in this ", mark("downturn"), ". I know it’s not a pretty ", mark("picture"), " out there."] },
+      { speaker: "Joe", line: ["Everybody’s feeling ", mark("the pinch"), " in this ", mark("downturn"), ". I know it’s ", mark("not a pretty picture"), " out there."] },
       { speaker: "Andy", line: ["I think the market has finally ", mark("bottomed out"), ". We’re not ", mark("out of the woods"), " yet, but I think we’re starting to ", mark("turn the corner"), "."] },
       { speaker: "Joe", line: ["So when will orders ", mark("pick up"), "?"] },
       { speaker: "Andy", line: ["Hopefully, next quarter. There’s ", mark("pent-up demand"), " because companies have ", mark("put off"), " spending for some time."] },

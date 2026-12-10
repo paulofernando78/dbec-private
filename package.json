@@ -10,6 +10,7 @@
     "test:scramble": "node --test shared/scramble/*.test.mjs",
     "lexicon:scramble": "node ./scripts/build-scramble-lexicon.mjs",
     "audit:course": "node ./scripts/audit-course-content.mjs",
+    "audit:dictionary": "node ./scripts/audit-dictionary.mjs",
     "audit:expressions": "node ./scripts/audit-expression-dictionary.mjs",
     "audit:search": "node ./scripts/audit-search-index.mjs",
     "audiobooks:sync": "node ./scripts/sync-audiobook-durations.mjs",

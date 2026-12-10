@@ -1,12 +1,5 @@
 import { useState } from "react";
-import {
-  Bot,
-  Copy,
-  LogIn,
-  Play,
-  Plus,
-  Users,
-} from "lucide-react";
+import { Bot, Copy, LogIn, Play, Plus, Users } from "lucide-react";
 
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { Button } from "@/components/ui/Button";
@@ -56,8 +49,20 @@ export function ScrambleLobby({
 
   if (!room) {
     return (
-      <div className="mx-auto grid w-full max-w-5xl gap-4 lg:grid-cols-2">
-        <GameRoomEntryCard>
+      <div className="mx-auto grid gap-4 justify-center lg:grid-cols-2">
+        <Card className="w-max bg-(--surface) shadow-sm justify-self-end">
+          <h2 className="text-xl font-black">How it works</h2>
+          <p className="text-sm text-slate-500">
+            Every player opens this page on their own device.
+          </p>
+          <ul className="mt-4 space-y-2 text-sm text-slate-600">
+            <li>1. The host creates the room and shares the code.</li>
+            <li>2. Students join with the five-digit code.</li>
+            <li>3. The host adds bots to fill the empty seats.</li>
+            <li>4. Words are validated against the course dictionary.</li>
+          </ul>
+        </Card>
+        <GameRoomEntryCard className="w-fit justify-self-center lg:justify-self-start">
           <p className="mb-4 text-sm text-slate-500">
             Create a room and share the five-digit code with your class. Add
             bots to the room after the students arrive.
@@ -106,28 +111,8 @@ export function ScrambleLobby({
           {connection === "connecting" && (
             <p className="mt-3 text-sm text-slate-500">Connecting…</p>
           )}
-          {error && (
-            <p className="mt-3 font-semibold text-red-600">{error}</p>
-          )}
+          {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
         </GameRoomEntryCard>
-
-        <Card className="bg-(--surface) shadow-sm">
-          <div className="flex items-center gap-3">
-            <Users className="size-8 text-slate-400" />
-            <div>
-              <h2 className="text-xl font-black">How it works</h2>
-              <p className="text-sm text-slate-500">
-                Every player opens this page on their own device.
-              </p>
-            </div>
-          </div>
-          <ul className="mt-4 space-y-2 text-sm text-slate-600">
-            <li>1. The host creates the room and shares the code.</li>
-            <li>2. Students join with the five-digit code.</li>
-            <li>3. The host adds bots to fill the empty seats.</li>
-            <li>4. Words are validated against the competitive word list.</li>
-          </ul>
-        </Card>
       </div>
     );
   }
@@ -139,8 +124,7 @@ export function ScrambleLobby({
   const everyoneConnected = room.players
     .filter((player) => player.kind === "human")
     .every((player) => player.connected);
-  const canStart =
-    isHost && room.players.length >= 2 && everyoneConnected;
+  const canStart = isHost && room.players.length >= 2 && everyoneConnected;
 
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-4 lg:grid-cols-[18rem_1fr]">

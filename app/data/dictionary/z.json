@@ -1,1 +1,42 @@
-[]
+[
+{
+    "definitions": [
+      {
+        "word": "zero",
+        "phonetics": "/ˈzɪr.oʊ/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 0; nothing at all",
+        "ptDefinition": "zero",
+        "examples": [
+          {
+            "enExample": "The temperature fell to zero degrees last night.",
+            "ptExample": "A temperatura caiu para zero graus ontem à noite."
+          }
+        ],
+        "synonyms": ["nought", "nil"],
+        "seeAlso": ["one", "number"],
+        "notes": [
+          {
+            "enNote": "In football scores British English says “nil”, as in “two nil”.",
+            "ptNote": "Em placares de futebol o inglês britânico diz “nil”, como em “two nil”."
+          }
+        ]
+      },
+      {
+        "word": "zone",
+        "phonetics": "/zoʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area with a particular purpose or a special feature",
+        "ptDefinition": "zona; área",
+        "examples": [
+          {
+            "enExample": "Cars are not allowed in the pedestrian zone.",
+            "ptExample": "Carros não são permitidos na zona para pedestres."
+          }
+        ],
+        "synonyms": ["area", "region", "district"],
+        "seeAlso": ["area", "region"]
+      }
+    ]
+  }
+]

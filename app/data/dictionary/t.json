@@ -2549,7 +2549,13 @@
         "word": "transferable skills",
         "partOfSpeech": "plural noun",
         "enDefinition": "Abilities that are useful across different jobs or roles.",
-        "ptDefinition": "Habilidades que podem ser aplicadas em diferentes empregos ou funções."
+        "ptDefinition": "Habilidades que podem ser aplicadas em diferentes empregos ou funções.",
+        "examples": [
+          {
+            "enExample": "The course teaches transferable skills for any job.",
+            "ptExample": "O curso ensina habilidades úteis em qualquer trabalho."
+          }
+        ]
       }
     ]
   },
@@ -2560,7 +2566,13 @@
         "partOfSpeech": "noun",
         "enDefinition": "A person between the ages of 20 and 29.",
         "ptDefinition": "Pessoa na faixa dos vinte anos.",
-        "phonetics": "/ˈtwen.tiˌsʌm.θɪŋ/"
+        "phonetics": "/ˈtwen.tiˌsʌm.θɪŋ/",
+        "examples": [
+          {
+            "enExample": "The app is popular with twentysomethings.",
+            "ptExample": "O aplicativo é popular entre jovens na faixa dos vinte anos."
+          }
+        ]
       }
     ]
   },
@@ -2570,7 +2582,13 @@
         "word": "there’s a fine line between",
         "partOfSpeech": "expression",
         "enDefinition": "Used to say that two things are very similar and hard to distinguish.",
-        "ptDefinition": "Há uma linha tênue entre duas coisas difíceis de distinguir."
+        "ptDefinition": "Há uma linha tênue entre duas coisas difíceis de distinguir.",
+        "examples": [
+          {
+            "enExample": "There’s a fine line between confidence and arrogance.",
+            "ptExample": "Há uma linha muito tênue entre confiança e arrogância."
+          }
+        ]
       }
     ]
   },
@@ -2581,7 +2599,13 @@
         "partOfSpeech": "adjective",
         "enDefinition": "Very openly emotional, affectionate, or focused on feelings.",
         "ptDefinition": "Muito emotivo, afetivo ou focado em sentimentos.",
-        "phonetics": "/ˌtʌtʃ.iˈfiː.li/"
+        "phonetics": "/ˌtʌtʃ.iˈfiː.li/",
+        "examples": [
+          {
+            "enExample": "The workshop was too touchy-feely for my taste.",
+            "ptExample": "O workshop era emocional demais para o meu gosto."
+          }
+        ]
       }
     ]
   },
@@ -2591,7 +2615,13 @@
         "word": "turf war",
         "partOfSpeech": "noun phrase",
         "enDefinition": "A conflict between groups over control of an area or responsibility.",
-        "ptDefinition": "Conflito entre grupos pelo controle de uma área ou responsabilidade."
+        "ptDefinition": "Conflito entre grupos pelo controle de uma área ou responsabilidade.",
+        "examples": [
+          {
+            "enExample": "A turf war broke out between the two departments.",
+            "ptExample": "Estourou uma disputa entre os dois departamentos."
+          }
+        ]
       }
     ]
   },
@@ -2601,7 +2631,13 @@
         "word": "take the plunge",
         "partOfSpeech": "idiom",
         "enDefinition": "To make a difficult or risky decision and begin doing something.",
-        "ptDefinition": "Tomar uma decisão difícil ou arriscada e começar a agir."
+        "ptDefinition": "Tomar uma decisão difícil ou arriscada e começar a agir.",
+        "examples": [
+          {
+            "enExample": "After years of planning, they took the plunge and opened a café.",
+            "ptExample": "Depois de anos planejando, eles tomaram a decisão e abriram um café."
+          }
+        ]
       }
     ]
   },
@@ -2612,7 +2648,13 @@
         "partOfSpeech": "adjective",
         "enDefinition": "Proven to work well through repeated use or experience.",
         "ptDefinition": "Comprovadamente eficaz por uso ou experiência repetida.",
-        "phonetics": "/ˌtraɪd.ənˈtruː/"
+        "phonetics": "/ˌtraɪd.ənˈtruː/",
+        "examples": [
+          {
+            "enExample": "We used a tried-and-true method to fix the engine.",
+            "ptExample": "Usamos um método testado e confiável para consertar o motor."
+          }
+        ]
       }
     ]
   },
@@ -2622,7 +2664,13 @@
         "word": "tapped out",
         "partOfSpeech": "adjective",
         "enDefinition": "Used up or exhausted, with no more available.",
-        "ptDefinition": "Esgotado, sem mais disponibilidade."
+        "ptDefinition": "Esgotado, sem mais disponibilidade.",
+        "examples": [
+          {
+            "enExample": "I’m tapped out after paying the rent.",
+            "ptExample": "Estou sem dinheiro depois de pagar o aluguel."
+          }
+        ]
       }
     ]
   },
@@ -2632,7 +2680,13 @@
         "word": "trade down",
         "partOfSpeech": "phrasal verb",
         "enDefinition": "To choose a cheaper product or service.",
-        "ptDefinition": "Escolher um produto ou serviço mais barato."
+        "ptDefinition": "Escolher um produto ou serviço mais barato.",
+        "examples": [
+          {
+            "enExample": "Many shoppers are trading down to cheaper brands.",
+            "ptExample": "Muitos consumidores estão passando a comprar marcas mais baratas."
+          }
+        ]
       }
     ]
   },
@@ -2642,139 +2696,277 @@
         "word": "take a break",
         "enDefinition": "To stop and rest from an activity.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "fazer uma pausa; descansar"
+        "ptDefinition": "fazer uma pausa; descansar",
+        "examples": [
+          {
+            "enExample": "Let’s take a break and get some coffee.",
+            "ptExample": "Vamos fazer uma pausa e tomar um café."
+          }
+        ]
       },
       {
         "word": "those are the breaks",
         "enDefinition": "When something bad happens and you can’t do anything about it.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "é assim que as coisas são; faz parte"
+        "ptDefinition": "é assim que as coisas são; faz parte",
+        "examples": [
+          {
+            "enExample": "We lost the bid, but those are the breaks.",
+            "ptExample": "Perdemos a licitação, mas é assim que as coisas são."
+          }
+        ]
       },
       {
         "word": "there's no accounting for taste",
         "enDefinition": "It’s impossible to explain individual likes and dislikes.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "gosto não se discute"
+        "ptDefinition": "gosto não se discute",
+        "examples": [
+          {
+            "enExample": "He likes pineapple on pizza; there’s no accounting for taste.",
+            "ptExample": "Ele gosta de abacaxi na pizza; gosto não se discute."
+          }
+        ]
       },
       {
         "word": "take it or leave it",
         "enDefinition": "Accept or reject an offer, usually a final one.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "é pegar ou largar"
+        "ptDefinition": "é pegar ou largar",
+        "examples": [
+          {
+            "enExample": "The price is final: take it or leave it.",
+            "ptExample": "O preço é final: é pegar ou largar."
+          }
+        ]
       },
       {
         "word": "things are looking up",
         "enDefinition": "Things are improving.",
         "partOfSpeech": "phrase",
-        "ptDefinition": "as coisas estão melhorando"
+        "ptDefinition": "as coisas estão melhorando",
+        "examples": [
+          {
+            "enExample": "After a difficult year, things are looking up.",
+            "ptExample": "Depois de um ano difícil, as coisas estão melhorando."
+          }
+        ]
       },
       {
         "word": "take off",
         "enDefinition": "To become popular; to grow suddenly.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "tornar-se popular; crescer de repente"
+        "ptDefinition": "tornar-se popular; crescer de repente",
+        "examples": [
+          {
+            "enExample": "The product took off after the launch.",
+            "ptExample": "O produto decolou depois do lançamento."
+          }
+        ]
       },
       {
         "word": "think big",
         "enDefinition": "To set high goals.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "pensar grande; ter metas ambiciosas"
+        "ptDefinition": "pensar grande; ter metas ambiciosas",
+        "examples": [
+          {
+            "enExample": "If you want to grow, you have to think big.",
+            "ptExample": "Se você quer crescer, precisa pensar grande."
+          }
+        ]
       },
       {
         "word": "take over",
         "enDefinition": "To assume control.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "assumir o controle"
+        "ptDefinition": "assumir o controle",
+        "examples": [
+          {
+            "enExample": "She will take over the department next month.",
+            "ptExample": "Ela vai assumir o departamento no mês que vem."
+          }
+        ]
       },
       {
         "word": "three sheets to the wind",
         "enDefinition": "Drunk.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "bêbado; alto"
+        "ptDefinition": "bêbado; alto",
+        "examples": [
+          {
+            "enExample": "By midnight, he was three sheets to the wind.",
+            "ptExample": "À meia-noite, ele estava bêbado."
+          }
+        ]
       },
       {
         "word": "throw the book at someone",
         "enDefinition": "To punish or chide severely.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "punir severamente alguém"
+        "ptDefinition": "punir severamente alguém",
+        "examples": [
+          {
+            "enExample": "The judge threw the book at the repeat offender.",
+            "ptExample": "O juiz puniu severamente o reincidente."
+          }
+        ]
       },
       {
         "word": "take something the wrong way",
         "enDefinition": "To take offense.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "ofender-se com algo; interpretar mal"
+        "ptDefinition": "ofender-se com algo; interpretar mal",
+        "examples": [
+          {
+            "enExample": "Don’t take this the wrong way, but the report needs work.",
+            "ptExample": "Não interprete mal, mas o relatório precisa melhorar."
+          }
+        ]
       },
       {
         "word": "to tell you the truth",
         "enDefinition": "To speak openly; to admit.",
         "partOfSpeech": "adverb",
-        "ptDefinition": "para falar a verdade"
+        "ptDefinition": "para falar a verdade",
+        "examples": [
+          {
+            "enExample": "To tell you the truth, I’m not sure it will work.",
+            "ptExample": "Para falar a verdade, não tenho certeza de que vai funcionar."
+          }
+        ]
       },
       {
         "word": "taken aback",
         "enDefinition": "Surprised (almost always in a negative sense).",
         "partOfSpeech": "adjective",
-        "ptDefinition": "surpreso; pego de surpresa"
+        "ptDefinition": "surpreso; pego de surpresa",
+        "examples": [
+          {
+            "enExample": "I was taken aback by his reaction.",
+            "ptExample": "Fiquei surpreso com a reação dele."
+          }
+        ]
       },
       {
         "word": "too many cooks spoil the broth",
         "enDefinition": "Too many people involved in an activity can ruin it.",
         "partOfSpeech": "proverb",
-        "ptDefinition": "muita gente atrapalha; panela demais queima a comida"
+        "ptDefinition": "muita gente atrapalha; panela demais queima a comida",
+        "examples": [
+          {
+            "enExample": "Too many cooks spoil the broth, so let one person lead.",
+            "ptExample": "Muita gente atrapalha, então deixe uma pessoa liderar."
+          }
+        ]
       },
       {
         "word": "talk into",
         "enDefinition": "To persuade; to convince.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "convencer alguém a fazer algo"
+        "ptDefinition": "convencer alguém a fazer algo",
+        "examples": [
+          {
+            "enExample": "She talked me into joining the gym.",
+            "ptExample": "Ela me convenceu a entrar na academia."
+          }
+        ]
       },
       {
         "word": "tall order",
         "enDefinition": "A task or goal that is difficult to achieve.",
         "partOfSpeech": "noun",
-        "ptDefinition": "tarefa difícil; pedido exigente"
+        "ptDefinition": "tarefa difícil; pedido exigente",
+        "examples": [
+          {
+            "enExample": "Finishing by Friday is a tall order.",
+            "ptExample": "Terminar até sexta-feira é uma tarefa difícil."
+          }
+        ]
       },
       {
         "word": "treat someone like dirt",
         "enDefinition": "To behave in a nasty way towards someone; to treat someone poorly.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "tratar alguém mal; tratar como lixo"
+        "ptDefinition": "tratar alguém mal; tratar como lixo",
+        "examples": [
+          {
+            "enExample": "He treats his staff like dirt.",
+            "ptExample": "Ele trata sua equipe como lixo."
+          }
+        ]
       },
       {
         "word": "tell off",
         "enDefinition": "To scold; to tell someone in strong words what one really thinks.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "dar uma bronca em alguém"
+        "ptDefinition": "dar uma bronca em alguém",
+        "examples": [
+          {
+            "enExample": "The teacher told him off for cheating.",
+            "ptExample": "A professora deu uma bronca nele por colar."
+          }
+        ]
       },
       {
         "word": "tricks of the trade",
         "enDefinition": "Clever shortcuts gained by experience.",
         "partOfSpeech": "noun",
-        "ptDefinition": "macetes da profissão"
+        "ptDefinition": "macetes da profissão",
+        "examples": [
+          {
+            "enExample": "The book shares the tricks of the trade.",
+            "ptExample": "O livro compartilha os macetes da profissão."
+          }
+        ]
       },
       {
         "word": "thank goodness",
         "enDefinition": "I’m grateful; I’m relieved.",
         "ptDefinition": "ainda bem; graças a Deus, usado para expressar alívio",
-        "partOfSpeech": "phrase"
+        "partOfSpeech": "phrase",
+        "examples": [
+          {
+            "enExample": "Thank goodness you’re safe!",
+            "ptExample": "Graças a Deus você está bem!"
+          }
+        ]
       },
       {
         "word": "turn off",
         "enDefinition": "To cause to feel dislike or revulsion.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "causar aversão; desanimar"
+        "ptDefinition": "causar aversão; desanimar",
+        "examples": [
+          {
+            "enExample": "His rude comments turned me off.",
+            "ptExample": "Os comentários grosseiros dele me causaram aversão."
+          }
+        ]
       },
       {
         "word": "that's the way the cookie crumbles",
         "enDefinition": "That’s the way things go sometimes and there’s nothing you can do about it.",
         "partOfSpeech": "proverb",
-        "ptDefinition": "é assim que as coisas são; não há o que fazer"
+        "ptDefinition": "é assim que as coisas são; não há o que fazer",
+        "examples": [
+          {
+            "enExample": "We lost the client, but that’s the way the cookie crumbles.",
+            "ptExample": "Perdemos o cliente, mas é assim que as coisas são."
+          }
+        ]
       },
       {
         "word": "twist someone's arm",
         "enDefinition": "To persuade someone; to convince someone.",
         "partOfSpeech": "idiom",
-        "ptDefinition": "convencer alguém; pressionar alguém"
+        "ptDefinition": "convencer alguém; pressionar alguém",
+        "examples": [
+          {
+            "enExample": "She twisted my arm until I agreed to help.",
+            "ptExample": "Ela me convenceu até eu concordar em ajudar."
+          }
+        ]
       }
     ]
   },
@@ -2848,6 +3040,3444 @@
           "CD",
           "DVD",
           "program"
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "table",
+        "phonetics": "/ˈteɪ.bəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of furniture with a flat top and legs, used for eating or working",
+        "ptDefinition": "mesa",
+        "examples": [
+          {
+            "enExample": "We sat around the kitchen table and talked for hours.",
+            "ptExample": "Sentamos em volta da mesa da cozinha e conversamos por horas."
+          }
+        ],
+        "seeAlso": ["chair", "desk"]
+      },
+      {
+        "word": "tablet",
+        "phonetics": "/ˈtæb.lət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small flat computer with a touch screen, or a small round pill",
+        "ptDefinition": "tablet; comprimido",
+        "examples": [
+          {
+            "enExample": "She reads the news on her tablet every morning before work.",
+            "ptExample": "Ela lê as notícias no tablet toda manhã antes do trabalho."
+          },
+          {
+            "enExample": "Take one tablet with water after breakfast.",
+            "ptExample": "Tome um comprimido com água depois do café da manhã."
+          }
+        ],
+        "synonyms": ["pill", "pad"],
+        "seeAlso": ["phone", "medicine"]
+      },
+      {
+        "word": "tail",
+        "phonetics": "/teɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the long part that grows at the back of an animal’s body",
+        "ptDefinition": "rabo, cauda",
+        "examples": [
+          {
+            "enExample": "The dog wagged its tail when I came home from work.",
+            "ptExample": "O cachorro abanou o rabo quando cheguei do trabalho."
+          }
+        ],
+        "antonyms": ["head"],
+        "seeAlso": ["animal", "fur"]
+      },
+      {
+        "word": "take",
+        "phonetics": "/teɪk/",
+        "partOfSpeech": "irregular verb (past: took / participle: taken)",
+        "enDefinition": "to carry something somewhere, or to need a certain amount of time",
+        "ptDefinition": "levar, pegar; tomar",
+        "examples": [
+          {
+            "enExample": "Could you take this bag to the kitchen, please?",
+            "ptExample": "Você poderia levar esta bolsa para a cozinha, por favor?"
+          },
+          {
+            "enExample": "It takes about twenty minutes to walk to the station.",
+            "ptExample": "Leva uns vinte minutos para ir a pé até a estação."
+          }
+        ],
+        "synonyms": ["carry", "grab", "accept"],
+        "seeAlso": ["bring", "give"],
+        "notes": [
+          {
+            "enNote": "Use “take” for moving something away and “bring” for moving it towards the speaker.",
+            "ptNote": "Use “take” para levar algo para longe e “bring” para trazer algo até quem fala."
+          }
+        ]
+      },
+      {
+        "word": "take away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to remove something or someone from a place or situation",
+        "ptDefinition": "levar embora, retirar",
+        "examples": [
+          {
+            "enExample": "The waiter took away our plates before we finished talking.",
+            "ptExample": "O garçom levou nossos pratos embora antes de terminarmos a conversa."
+          }
+        ],
+        "synonyms": ["remove", "carry off"],
+        "seeAlso": ["take out", "remove"]
+      },
+      {
+        "word": "take back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return something to the place or person you got it from",
+        "ptDefinition": "devolver, levar de volta",
+        "examples": [
+          {
+            "enExample": "I had to take the shoes back because they were too small.",
+            "ptExample": "Tive que devolver os sapatos porque eram pequenos demais."
+          }
+        ],
+        "synonyms": ["return", "give back"],
+        "seeAlso": ["return", "refund"],
+        "notes": [
+          {
+            "enNote": "The object can go in the middle: “take it back”, not “take back it”.",
+            "ptNote": "O objeto pode ficar no meio: “take it back”, não “take back it”."
+          }
+        ]
+      },
+      {
+        "word": "take down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to write down what someone says, or to remove something from a wall",
+        "ptDefinition": "anotar; tirar, desmontar",
+        "examples": [
+          {
+            "enExample": "The assistant took down every word the manager said.",
+            "ptExample": "O assistente anotou cada palavra que o gerente disse."
+          },
+          {
+            "enExample": "We took down the old pictures and painted the wall.",
+            "ptExample": "Tiramos os quadros velhos e pintamos a parede."
+          }
+        ],
+        "synonyms": ["write down", "remove"]
+      },
+      {
+        "word": "take in",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to understand something fully, or to let someone stay in your home",
+        "ptDefinition": "entender, assimilar; hospedar",
+        "examples": [
+          {
+            "enExample": "It took me a while to take in the news about the accident.",
+            "ptExample": "Levei um tempo para assimilar a notícia do acidente."
+          },
+          {
+            "enExample": "My aunt took in two students from the exchange program.",
+            "ptExample": "Minha tia hospedou dois estudantes do programa de intercâmbio."
+          }
+        ],
+        "synonyms": ["absorb", "comprehend"]
+      },
+      {
+        "word": "take on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to accept a job or responsibility, or to employ someone",
+        "ptDefinition": "assumir; contratar",
+        "examples": [
+          {
+            "enExample": "She took on too much work and felt exhausted by Friday.",
+            "ptExample": "Ela assumiu trabalho demais e estava exausta na sexta-feira."
+          },
+          {
+            "enExample": "The factory is taking on twenty new workers this month.",
+            "ptExample": "A fábrica está contratando vinte novos funcionários este mês."
+          }
+        ],
+        "synonyms": ["accept", "hire"]
+      },
+      {
+        "word": "take up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to start a hobby or activity, or to fill time or space",
+        "ptDefinition": "começar a praticar; ocupar",
+        "examples": [
+          {
+            "enExample": "He took up running after his fortieth birthday.",
+            "ptExample": "Ele começou a correr depois dos quarenta anos."
+          },
+          {
+            "enExample": "The new sofa takes up half of the living room.",
+            "ptExample": "O sofá novo ocupa metade da sala de estar."
+          }
+        ],
+        "synonyms": ["begin", "occupy"]
+      },
+      {
+        "word": "talk",
+        "phonetics": "/tɔːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say words to someone, or to speak about something",
+        "ptDefinition": "falar, conversar",
+        "examples": [
+          {
+            "enExample": "We talked on the phone for almost an hour last night.",
+            "ptExample": "Conversamos ao telefone por quase uma hora ontem à noite."
+          },
+          {
+            "enExample": "Let’s talk about the plan at dinner.",
+            "ptExample": "Vamos falar sobre o plano no jantar."
+          }
+        ],
+        "synonyms": ["speak", "chat", "converse"],
+        "seeAlso": ["say", "speak"]
+      },
+      {
+        "word": "tall",
+        "phonetics": "/tɔːl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a greater height than normal or than other people",
+        "ptDefinition": "alto",
+        "examples": [
+          {
+            "enExample": "My brother is so tall that he hits his head on the door.",
+            "ptExample": "Meu irmão é tão alto que bate a cabeça na porta."
+          }
+        ],
+        "antonyms": ["short"],
+        "seeAlso": ["high", "short"],
+        "notes": [
+          {
+            "enNote": "Use “tall” for people and narrow things; use “high” for walls, mountains and prices.",
+            "ptNote": "Use “tall” para pessoas e coisas estreitas; use “high” para paredes, montanhas e preços."
+          }
+        ]
+      },
+      {
+        "word": "tank",
+        "phonetics": "/tæŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large container used for holding liquid or gas",
+        "ptDefinition": "tanque, reservatório",
+        "examples": [
+          {
+            "enExample": "The car’s fuel tank was almost empty when we left.",
+            "ptExample": "O tanque de combustível do carro estava quase vazio quando saímos."
+          }
+        ],
+        "synonyms": ["container", "reservoir"],
+        "seeAlso": ["fuel", "water"]
+      },
+      {
+        "word": "tap",
+        "phonetics": "/tæp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device that you turn to let water flow out of a pipe",
+        "ptDefinition": "torneira",
+        "examples": [
+          {
+            "enExample": "Don’t leave the tap running while you brush your teeth.",
+            "ptExample": "Não deixe a torneira aberta enquanto escova os dentes."
+          }
+        ],
+        "synonyms": ["faucet"],
+        "seeAlso": ["sink", "water"],
+        "notes": [
+          {
+            "enNote": "British English says “tap”; American English usually says “faucet”.",
+            "ptNote": "O inglês britânico diz “tap”; o inglês americano costuma dizer “faucet”."
+          }
+        ]
+      },
+      {
+        "word": "tape",
+        "phonetics": "/teɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "thin plastic material with a sticky side, used to stick things together",
+        "ptDefinition": "fita adesiva; fita",
+        "examples": [
+          {
+            "enExample": "She fixed the broken box with a piece of tape.",
+            "ptExample": "Ela consertou a caixa quebrada com um pedaço de fita adesiva."
+          }
+        ],
+        "synonyms": ["strip", "band"],
+        "seeAlso": ["glue", "sticky"]
+      },
+      {
+        "word": "target",
+        "phonetics": "/ˈtɑːr.ɡɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you aim at, or a result you plan to achieve",
+        "ptDefinition": "alvo; meta",
+        "examples": [
+          {
+            "enExample": "Our sales team reached its target three months early.",
+            "ptExample": "Nossa equipe de vendas atingiu a meta três meses antes do prazo."
+          }
+        ],
+        "synonyms": ["goal", "aim", "objective"],
+        "seeAlso": ["aim", "goal"]
+      },
+      {
+        "word": "task",
+        "phonetics": "/tæsk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of work that you have to do",
+        "ptDefinition": "tarefa",
+        "examples": [
+          {
+            "enExample": "Cleaning the bathroom is my least favourite task.",
+            "ptExample": "Limpar o banheiro é a minha tarefa menos favorita."
+          }
+        ],
+        "synonyms": ["job", "chore", "assignment"],
+        "seeAlso": ["work", "job"]
+      },
+      {
+        "word": "taste",
+        "phonetics": "/teɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the flavour of food in your mouth, or the ability to feel flavours",
+        "ptDefinition": "sabor; paladar",
+        "examples": [
+          {
+            "enExample": "This soup has a strange taste; did you add too much salt?",
+            "ptExample": "Esta sopa tem um sabor estranho; você colocou sal demais?"
+          },
+          {
+            "enExample": "I have a cold, so I have lost my sense of taste.",
+            "ptExample": "Estou resfriado, então perdi o paladar."
+          }
+        ],
+        "synonyms": ["flavour", "savor"],
+        "seeAlso": ["smell", "flavour"]
+      },
+      {
+        "word": "tax",
+        "phonetics": "/tæks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money that you pay to the government on income or goods",
+        "ptDefinition": "imposto",
+        "examples": [
+          {
+            "enExample": "Everyone in the country pays tax on the money they earn.",
+            "ptExample": "Todos no país pagam imposto sobre o dinheiro que ganham."
+          }
+        ],
+        "synonyms": ["duty", "levy"],
+        "seeAlso": ["government", "income"]
+      },
+      {
+        "word": "tea",
+        "phonetics": "/tiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hot drink made by pouring boiling water onto dried leaves",
+        "ptDefinition": "chá",
+        "examples": [
+          {
+            "enExample": "Would you like a cup of tea with your cake?",
+            "ptExample": "Você gostaria de uma xícara de chá com o seu bolo?"
+          }
+        ],
+        "seeAlso": ["coffee", "cup"]
+      },
+      {
+        "word": "teach",
+        "phonetics": "/tiːtʃ/",
+        "partOfSpeech": "irregular verb (past: taught / participle: taught)",
+        "enDefinition": "to help someone learn something by explaining or showing it",
+        "ptDefinition": "ensinar, lecionar",
+        "examples": [
+          {
+            "enExample": "She teaches English to children at a small school.",
+            "ptExample": "Ela ensina inglês para crianças em uma escola pequena."
+          }
+        ],
+        "synonyms": ["instruct", "train", "educate"],
+        "seeAlso": ["learn", "teacher"],
+        "notes": [
+          {
+            "enNote": "Say “teach someone something” or “teach something to someone”.",
+            "ptNote": "Diga “teach someone something” ou “teach something to someone”."
+          }
+        ]
+      },
+      {
+        "word": "teacher",
+        "phonetics": "/ˈtiː.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to help students learn",
+        "ptDefinition": "professor, professora",
+        "examples": [
+          {
+            "enExample": "Our teacher gave us an extra week to finish the project.",
+            "ptExample": "Nosso professor nos deu uma semana extra para terminar o projeto."
+          }
+        ],
+        "synonyms": ["instructor", "tutor", "educator"],
+        "seeAlso": ["school", "student"]
+      },
+      {
+        "word": "teaching",
+        "phonetics": "/ˈtiː.tʃɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of a teacher, or the ideas that someone teaches",
+        "ptDefinition": "ensino; magistério",
+        "examples": [
+          {
+            "enExample": "She has been in teaching for more than twenty years.",
+            "ptExample": "Ela está no magistério há mais de vinte anos."
+          }
+        ],
+        "synonyms": ["education", "instruction"],
+        "seeAlso": ["teacher", "school"]
+      },
+      {
+        "word": "team",
+        "phonetics": "/tiːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people who play a sport or work together",
+        "ptDefinition": "equipe, time",
+        "examples": [
+          {
+            "enExample": "Our team won the match by two goals.",
+            "ptExample": "Nosso time ganhou a partida por dois gols."
+          }
+        ],
+        "synonyms": ["group", "squad", "crew"],
+        "seeAlso": ["player", "club"]
+      },
+      {
+        "word": "tear",
+        "phonetics": "/ter/",
+        "partOfSpeech": "irregular verb (past: tore / participle: torn)",
+        "enDefinition": "to pull paper or cloth so that it breaks into pieces",
+        "ptDefinition": "rasgar",
+        "examples": [
+          {
+            "enExample": "Be careful with that old map; it tears very easily.",
+            "ptExample": "Cuidado com esse mapa velho; ele rasga com muita facilidade."
+          }
+        ],
+        "synonyms": ["rip", "split"],
+        "seeAlso": ["cut", "rip"],
+        "notes": [
+          {
+            "enNote": "The verb is /ter/, but a tear from your eye is /tɪr/.",
+            "ptNote": "O verbo é /ter/, mas a lágrima do olho é /tɪr/."
+          }
+        ]
+      },
+      {
+        "word": "tear",
+        "phonetics": "/tɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a drop of water that comes from your eye when you cry",
+        "ptDefinition": "lágrima",
+        "examples": [
+          {
+            "enExample": "A tear rolled down her cheek as she said goodbye.",
+            "ptExample": "Uma lágrima desceu pela bochecha dela quando se despediu."
+          }
+        ],
+        "synonyms": ["teardrop", "drop"],
+        "seeAlso": ["cry", "eye"],
+        "notes": [
+          {
+            "enNote": "The plural “tears” is much more common: “She left the room in tears.”",
+            "ptNote": "O plural “tears” é muito mais comum: “She left the room in tears.”"
+          }
+        ]
+      },
+      {
+        "word": "tear up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to tear a piece of paper or cloth into small pieces",
+        "ptDefinition": "rasgar em pedaços",
+        "examples": [
+          {
+            "enExample": "He tore up the letter and threw the pieces away.",
+            "ptExample": "Ele rasgou a carta em pedaços e jogou os pedaços fora."
+          }
+        ],
+        "synonyms": ["rip up", "shred"],
+        "seeAlso": ["tear", "throw away"]
+      },
+      {
+        "word": "technical",
+        "phonetics": "/ˈtek.nɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to machines, science or the details of a subject",
+        "ptDefinition": "técnico",
+        "examples": [
+          {
+            "enExample": "The flight was delayed because of a technical problem.",
+            "ptExample": "O voo atrasou por causa de um problema técnico."
+          }
+        ],
+        "synonyms": ["mechanical", "specialized"],
+        "seeAlso": ["technology", "technique"]
+      },
+      {
+        "word": "technique",
+        "phonetics": "/tekˈniːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a special way of doing something, especially in art or sport",
+        "ptDefinition": "técnica",
+        "examples": [
+          {
+            "enExample": "The coach showed us a new technique for kicking the ball.",
+            "ptExample": "O treinador nos mostrou uma nova técnica para chutar a bola."
+          }
+        ],
+        "synonyms": ["method", "skill", "approach"],
+        "seeAlso": ["skill", "method"]
+      },
+      {
+        "word": "technology",
+        "phonetics": "/tekˈnɑː.lə.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "scientific knowledge used in machines and practical things",
+        "ptDefinition": "tecnologia",
+        "examples": [
+          {
+            "enExample": "Modern technology lets us work from home easily.",
+            "ptExample": "A tecnologia moderna nos permite trabalhar de casa com facilidade."
+          }
+        ],
+        "synonyms": ["engineering", "innovation"],
+        "seeAlso": ["science", "machine"]
+      },
+      {
+        "word": "telephone",
+        "phonetics": "/ˈtel.ə.foʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device you use to speak to someone who is far away",
+        "ptDefinition": "telefone",
+        "examples": [
+          {
+            "enExample": "The telephone rang twice and then stopped.",
+            "ptExample": "O telefone tocou duas vezes e depois parou."
+          }
+        ],
+        "synonyms": ["phone", "handset"],
+        "seeAlso": ["call", "phone"]
+      },
+      {
+        "word": "television",
+        "phonetics": "/ˈtel.ə.vɪʒ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a box with a screen that shows programmes, or the system itself",
+        "ptDefinition": "televisão",
+        "examples": [
+          {
+            "enExample": "We watch the news on television every evening.",
+            "ptExample": "Assistimos às notícias na televisão todas as noites."
+          }
+        ],
+        "synonyms": ["TV", "set"],
+        "seeAlso": ["screen", "channel"]
+      },
+      {
+        "word": "tell",
+        "phonetics": "/tel/",
+        "partOfSpeech": "irregular verb (past: told / participle: told)",
+        "enDefinition": "to give someone information by speaking or writing",
+        "ptDefinition": "contar, dizer",
+        "examples": [
+          {
+            "enExample": "Please tell me what happened at the meeting.",
+            "ptExample": "Por favor, me conte o que aconteceu na reunião."
+          }
+        ],
+        "synonyms": ["inform", "say", "report"],
+        "seeAlso": ["say", "speak"],
+        "notes": [
+          {
+            "enNote": "“Tell” needs a person: “tell me”, but “say something to me”.",
+            "ptNote": "“Tell” precisa de uma pessoa: “tell me”, mas “say something to me”."
+          }
+        ]
+      },
+      {
+        "word": "temporarily",
+        "phonetics": "/ˈtem.pə.rer.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "for a short time only, not permanently",
+        "ptDefinition": "temporariamente, provisoriamente",
+        "examples": [
+          {
+            "enExample": "The road is temporarily closed because of the flooding.",
+            "ptExample": "A estrada está temporariamente fechada por causa da enchente."
+          }
+        ],
+        "antonyms": ["permanently"],
+        "seeAlso": ["temporary"]
+      },
+      {
+        "word": "temporary",
+        "phonetics": "/ˈtem.pə.rer.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting only for a short time",
+        "ptDefinition": "temporário, provisório",
+        "examples": [
+          {
+            "enExample": "He found a temporary job at a hotel for the summer.",
+            "ptExample": "Ele encontrou um trabalho temporário em um hotel para o verão."
+          }
+        ],
+        "synonyms": ["short-term", "brief"],
+        "antonyms": ["permanent"],
+        "seeAlso": ["temporarily"]
+      },
+      {
+        "word": "ten",
+        "phonetics": "/ten/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 10",
+        "ptDefinition": "dez",
+        "examples": [
+          {
+            "enExample": "There are ten students in the class today.",
+            "ptExample": "Há dez alunos na turma hoje."
+          }
+        ],
+        "seeAlso": ["nine", "eleven"]
+      },
+      {
+        "word": "tend",
+        "phonetics": "/tend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to often do something or usually behave in a certain way",
+        "ptDefinition": "tender a; costumar",
+        "examples": [
+          {
+            "enExample": "People tend to eat more when they are tired.",
+            "ptExample": "As pessoas tendem a comer mais quando estão cansadas."
+          }
+        ],
+        "synonyms": ["incline", "lean"],
+        "seeAlso": ["tendency"],
+        "notes": [
+          {
+            "enNote": "Follow “tend” with “to” plus a verb: “tend to forget”.",
+            "ptNote": "Use “tend” com “to” mais um verbo: “tend to forget”."
+          }
+        ]
+      },
+      {
+        "word": "tendency",
+        "phonetics": "/ˈten.dən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a habit of behaving in a particular way",
+        "ptDefinition": "tendência",
+        "examples": [
+          {
+            "enExample": "He has a tendency to talk too much when he is nervous.",
+            "ptExample": "Ele tem a tendência de falar demais quando está nervoso."
+          }
+        ],
+        "synonyms": ["habit", "inclination"],
+        "seeAlso": ["tend"],
+        "notes": [
+          {
+            "enNote": "The pattern is “a tendency to do something”, not “a tendency of doing”.",
+            "ptNote": "O padrão é “a tendency to do something”, não “a tendency of doing”."
+          }
+        ]
+      },
+      {
+        "word": "tension",
+        "phonetics": "/ˈten.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of worry or nervousness, especially between people",
+        "ptDefinition": "tensão",
+        "examples": [
+          {
+            "enExample": "You could feel the tension in the room before the exam.",
+            "ptExample": "Dava para sentir a tensão na sala antes da prova."
+          }
+        ],
+        "synonyms": ["stress", "strain"],
+        "seeAlso": ["stress", "nervous"]
+      },
+      {
+        "word": "tent",
+        "phonetics": "/tent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shelter made of cloth held up by poles, used for camping",
+        "ptDefinition": "barraca de camping",
+        "examples": [
+          {
+            "enExample": "We put up our tent next to the river.",
+            "ptExample": "Montamos nossa barraca ao lado do rio."
+          }
+        ],
+        "synonyms": ["shelter", "camp"],
+        "seeAlso": ["camp", "sleeping bag"],
+        "notes": [
+          {
+            "enNote": "You “put up” a tent and later “take it down”.",
+            "ptNote": "Você “put up” uma barraca e depois “take it down” (desmonta)."
+          }
+        ]
+      },
+      {
+        "word": "tenth",
+        "phonetics": "/tenθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the ninth and before the eleventh",
+        "ptDefinition": "décimo",
+        "examples": [
+          {
+            "enExample": "She finished tenth in the city swimming competition.",
+            "ptExample": "Ela terminou em décimo lugar na competição de natação da cidade."
+          }
+        ],
+        "seeAlso": ["ten", "ninth"]
+      },
+      {
+        "word": "term",
+        "phonetics": "/tɜːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a word or phrase, or one of the periods of a school year",
+        "ptDefinition": "termo; período letivo, semestre",
+        "examples": [
+          {
+            "enExample": "The doctor used a medical term I didn’t understand.",
+            "ptExample": "O médico usou um termo médico que eu não entendi."
+          },
+          {
+            "enExample": "Our new course starts at the beginning of next term.",
+            "ptExample": "Nosso novo curso começa no início do próximo semestre."
+          }
+        ],
+        "synonyms": ["word", "expression"],
+        "seeAlso": ["word", "semester"]
+      },
+      {
+        "word": "terrible",
+        "phonetics": "/ˈter.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very bad, or very unpleasant",
+        "ptDefinition": "terrível, péssimo",
+        "examples": [
+          {
+            "enExample": "The weather was terrible, so we stayed home all weekend.",
+            "ptExample": "O tempo estava terrível, então ficamos em casa o fim de semana todo."
+          }
+        ],
+        "synonyms": ["awful", "dreadful", "horrible"],
+        "antonyms": ["wonderful", "excellent"],
+        "seeAlso": ["terribly"]
+      },
+      {
+        "word": "terribly",
+        "phonetics": "/ˈter.ə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "very much, or in a very bad way",
+        "ptDefinition": "terrivelmente, muito",
+        "examples": [
+          {
+            "enExample": "I’m terribly sorry about the noise last night.",
+            "ptExample": "Sinto muitíssimo pelo barulho de ontem à noite."
+          }
+        ],
+        "synonyms": ["awfully", "extremely"],
+        "seeAlso": ["terrible"]
+      },
+      {
+        "word": "test",
+        "phonetics": "/test/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of questions or activities used to measure knowledge or ability",
+        "ptDefinition": "teste, prova",
+        "examples": [
+          {
+            "enExample": "We have a math test on Friday morning.",
+            "ptExample": "Temos uma prova de matemática na sexta-feira de manhã."
+          }
+        ],
+        "synonyms": ["exam", "quiz", "check"],
+        "seeAlso": ["exam", "score"]
+      },
+      {
+        "word": "text",
+        "phonetics": "/tekst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "written words, or a short message you send by phone",
+        "ptDefinition": "texto; mensagem",
+        "examples": [
+          {
+            "enExample": "Read the text again and answer the questions.",
+            "ptExample": "Leia o texto novamente e responda às perguntas."
+          },
+          {
+            "enExample": "I sent him a text to say I was late.",
+            "ptExample": "Enviei uma mensagem para ele dizendo que eu estava atrasado."
+          }
+        ],
+        "synonyms": ["message", "writing"],
+        "seeAlso": ["message", "phone"]
+      },
+      {
+        "word": "than",
+        "phonetics": "/ðæn/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to compare two things that are different",
+        "ptDefinition": "do que, que",
+        "examples": [
+          {
+            "enExample": "My sister is two years older than me.",
+            "ptExample": "Minha irmã é dois anos mais velha do que eu."
+          }
+        ],
+        "seeAlso": ["then", "compare"],
+        "notes": [
+          {
+            "enNote": "“Than” compares; “then” talks about time. They sound similar but are different.",
+            "ptNote": "“Than” compara; “then” fala de tempo. Eles soam parecidos, mas são diferentes."
+          }
+        ]
+      },
+      {
+        "word": "thank",
+        "phonetics": "/θæŋk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to tell someone you are happy about something they did",
+        "ptDefinition": "agradecer",
+        "examples": [
+          {
+            "enExample": "I called to thank her for the lovely flowers.",
+            "ptExample": "Liguei para agradecer pelas lindas flores."
+          }
+        ],
+        "synonyms": ["appreciate"],
+        "seeAlso": ["thanks", "grateful"],
+        "notes": [
+          {
+            "enNote": "The pattern is “thank someone for something”.",
+            "ptNote": "O padrão é “thank someone for something” (agradecer alguém por algo)."
+          }
+        ]
+      },
+      {
+        "word": "thanks",
+        "phonetics": "/θæŋks/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "a word you say to show that you are grateful",
+        "ptDefinition": "obrigado, obrigada",
+        "examples": [
+          {
+            "enExample": "Thanks for helping me carry the boxes upstairs.",
+            "ptExample": "Obrigado por me ajudar a levar as caixas para cima."
+          }
+        ],
+        "synonyms": ["thank you", "cheers"],
+        "seeAlso": ["thank", "please"],
+        "notes": [
+          {
+            "enNote": "“Thanks” is friendly and informal; “thank you” is more polite.",
+            "ptNote": "“Thanks” é amigável e informal; “thank you” é mais educado."
+          }
+        ]
+      },
+      {
+        "word": "thank you",
+        "partOfSpeech": "phrase",
+        "enDefinition": "a polite way of saying that you are grateful to someone",
+        "ptDefinition": "muito obrigado, muito obrigada",
+        "examples": [
+          {
+            "enExample": "Thank you for the wonderful dinner last night.",
+            "ptExample": "Muito obrigado pelo jantar maravilhoso de ontem à noite."
+          }
+        ],
+        "synonyms": ["thanks", "cheers"],
+        "seeAlso": ["please", "sorry"],
+        "notes": [
+          {
+            "enNote": "The usual answer is “you’re welcome”.",
+            "ptNote": "A resposta usual é “you’re welcome” (de nada)."
+          }
+        ]
+      },
+      {
+        "word": "the",
+        "phonetics": "/ðə/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used before a noun that is already known or was mentioned",
+        "ptDefinition": "o, a, os, as",
+        "examples": [
+          {
+            "enExample": "Did you lock the door when you left?",
+            "ptExample": "Você trancou a porta quando saiu?"
+          }
+        ],
+        "seeAlso": ["a", "an"],
+        "notes": [
+          {
+            "enNote": "Say /ðə/ before consonants and /ðiː/ before vowel sounds: “the apple”.",
+            "ptNote": "Diga /ðə/ antes de consoantes e /ðiː/ antes de sons de vogal: “the apple”."
+          }
+        ]
+      },
+      {
+        "word": "theatre",
+        "phonetics": "/ˈθiː.ə.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building where people watch plays and other shows",
+        "ptDefinition": "teatro",
+        "examples": [
+          {
+            "enExample": "We saw a wonderful play at the theatre last night.",
+            "ptExample": "Vimos uma peça maravilhosa no teatro ontem à noite."
+          }
+        ],
+        "synonyms": ["playhouse", "venue"],
+        "seeAlso": ["play", "stage"],
+        "notes": [
+          {
+            "enNote": "British English writes “theatre”; American English writes “theater”.",
+            "ptNote": "O inglês britânico escreve “theatre”; o americano escreve “theater”."
+          }
+        ]
+      },
+      {
+        "word": "their",
+        "phonetics": "/ðer/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "belonging to them",
+        "ptDefinition": "deles, delas; seu, sua",
+        "examples": [
+          {
+            "enExample": "The children left their shoes by the door.",
+            "ptExample": "As crianças deixaram os sapatos delas perto da porta."
+          }
+        ],
+        "seeAlso": ["they", "theirs"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “their” (belonging to them) with “there” (place) or “they’re”.",
+            "ptNote": "Não confunda “their” (deles) com “there” (lugar) nem com “they’re” (they are)."
+          }
+        ]
+      },
+      {
+        "word": "theirs",
+        "phonetics": "/ðerz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the thing or things that belong to them",
+        "ptDefinition": "deles, delas",
+        "examples": [
+          {
+            "enExample": "That blue car isn’t ours; it’s theirs.",
+            "ptExample": "Aquele carro azul não é nosso; é deles."
+          }
+        ],
+        "seeAlso": ["their", "ours"]
+      },
+      {
+        "word": "them",
+        "phonetics": "/ðem/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the object form of “they”, used for people or things",
+        "ptDefinition": "eles, elas; os, as",
+        "examples": [
+          {
+            "enExample": "I called the kids but I couldn’t reach them.",
+            "ptExample": "Liguei para as crianças, mas não consegui falar com elas."
+          }
+        ],
+        "seeAlso": ["they", "their"]
+      },
+      {
+        "word": "theme",
+        "phonetics": "/θiːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the main subject or idea of a book, film or talk",
+        "ptDefinition": "tema",
+        "examples": [
+          {
+            "enExample": "The theme of the film is family and forgiveness.",
+            "ptExample": "O tema do filme é família e perdão."
+          }
+        ],
+        "synonyms": ["subject", "topic"],
+        "seeAlso": ["topic", "subject"]
+      },
+      {
+        "word": "themselves",
+        "phonetics": "/ðəmˈselvz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used when people do something to their own selves",
+        "ptDefinition": "eles mesmos, elas mesmas; se",
+        "examples": [
+          {
+            "enExample": "The children made the whole cake themselves.",
+            "ptExample": "As crianças fizeram o bolo inteiro sozinhas."
+          }
+        ],
+        "seeAlso": ["ourselves", "himself"],
+        "notes": [
+          {
+            "enNote": "The correct form is “themselves”, never “theirselves”.",
+            "ptNote": "A forma correta é “themselves”, nunca “theirselves”."
+          }
+        ]
+      },
+      {
+        "word": "then",
+        "phonetics": "/ðen/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at that time in the past, or after that",
+        "ptDefinition": "então, naquela época; depois",
+        "examples": [
+          {
+            "enExample": "We had dinner and then watched a film.",
+            "ptExample": "Jantamos e depois assistimos a um filme."
+          },
+          {
+            "enExample": "Back then, nobody had a mobile phone.",
+            "ptExample": "Naquela época, ninguém tinha celular."
+          }
+        ],
+        "synonyms": ["next", "afterwards"],
+        "seeAlso": ["now", "than"]
+      },
+      {
+        "word": "theory",
+        "phonetics": "/ˈθɪr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an idea that explains why something happens, not yet proved",
+        "ptDefinition": "teoria",
+        "examples": [
+          {
+            "enExample": "Scientists have a new theory about how the universe began.",
+            "ptExample": "Os cientistas têm uma nova teoria sobre como o universo começou."
+          }
+        ],
+        "synonyms": ["idea", "hypothesis"],
+        "seeAlso": ["science", "idea"]
+      },
+      {
+        "word": "there",
+        "phonetics": "/ðer/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or to that place",
+        "ptDefinition": "lá, ali, aí",
+        "examples": [
+          {
+            "enExample": "Put the boxes over there, next to the window.",
+            "ptExample": "Coloque as caixas ali, ao lado da janela."
+          }
+        ],
+        "seeAlso": ["here", "where"]
+      },
+      {
+        "word": "therefore",
+        "phonetics": "/ˈðer.fɔːr/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "for that reason, as a result of what was just said",
+        "ptDefinition": "portanto, por isso",
+        "examples": [
+          {
+            "enExample": "He was ill and therefore missed the exam.",
+            "ptExample": "Ele estava doente e, por isso, perdeu a prova."
+          }
+        ],
+        "synonyms": ["so", "thus", "consequently"],
+        "seeAlso": ["so", "because"]
+      },
+      {
+        "word": "they",
+        "phonetics": "/ðeɪ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the people or things already mentioned, or people in general",
+        "ptDefinition": "eles, elas",
+        "examples": [
+          {
+            "enExample": "They arrived late because the traffic was terrible.",
+            "ptExample": "Eles chegaram atrasados porque o trânsito estava terrível."
+          }
+        ],
+        "seeAlso": ["them", "their"]
+      },
+      {
+        "word": "thick",
+        "phonetics": "/θɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a large distance between two opposite sides, not thin",
+        "ptDefinition": "grosso, espesso",
+        "examples": [
+          {
+            "enExample": "The walls of the old house are very thick.",
+            "ptExample": "As paredes da casa antiga são muito grossas."
+          }
+        ],
+        "synonyms": ["broad", "heavy"],
+        "antonyms": ["thin"],
+        "seeAlso": ["wide", "thin"]
+      },
+      {
+        "word": "thickly",
+        "phonetics": "/ˈθɪk.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a thick layer or in large amounts",
+        "ptDefinition": "em camada grossa; abundantemente",
+        "examples": [
+          {
+            "enExample": "She spread the jam thickly on her toast.",
+            "ptExample": "Ela passou a geleia em camada grossa no pão torrado."
+          }
+        ],
+        "antonyms": ["thinly"],
+        "seeAlso": ["thick"]
+      },
+      {
+        "word": "thickness",
+        "phonetics": "/ˈθɪk.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the distance between the two sides of something",
+        "ptDefinition": "espessura",
+        "examples": [
+          {
+            "enExample": "Measure the thickness of the wood before you cut it.",
+            "ptExample": "Meça a espessura da madeira antes de cortar."
+          }
+        ],
+        "synonyms": ["width", "depth"],
+        "seeAlso": ["thick"]
+      },
+      {
+        "word": "thing",
+        "phonetics": "/θɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an object, an idea, an action or a situation",
+        "ptDefinition": "coisa",
+        "examples": [
+          {
+            "enExample": "There are a few things I need to buy at the store.",
+            "ptExample": "Há algumas coisas que preciso comprar no mercado."
+          }
+        ],
+        "synonyms": ["object", "item", "matter"],
+        "seeAlso": ["something", "anything"]
+      },
+      {
+        "word": "think",
+        "phonetics": "/θɪŋk/",
+        "partOfSpeech": "irregular verb (past: thought / participle: thought)",
+        "enDefinition": "to use your mind to decide or understand something",
+        "ptDefinition": "pensar, achar",
+        "examples": [
+          {
+            "enExample": "I think we should leave before it gets dark.",
+            "ptExample": "Eu acho que devemos sair antes de escurecer."
+          }
+        ],
+        "synonyms": ["believe", "consider", "suppose"],
+        "seeAlso": ["thought", "idea"]
+      },
+      {
+        "word": "think about",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to consider something or keep it in your mind",
+        "ptDefinition": "pensar em, refletir sobre",
+        "examples": [
+          {
+            "enExample": "I’ve been thinking about your offer all week.",
+            "ptExample": "Estive pensando na sua proposta a semana toda."
+          }
+        ],
+        "synonyms": ["consider", "contemplate"],
+        "seeAlso": ["think of", "consider"],
+        "notes": [
+          {
+            "enNote": "“Think about” takes a noun or -ing: “think about moving”.",
+            "ptNote": "“Think about” aceita substantivo ou -ing: “think about moving”."
+          }
+        ]
+      },
+      {
+        "word": "thinking",
+        "phonetics": "/ˈθɪŋ.kɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of using your mind to consider something",
+        "ptDefinition": "pensamento, raciocínio",
+        "examples": [
+          {
+            "enExample": "Clear thinking is more useful than quick answers.",
+            "ptExample": "Pensamento claro é mais útil do que respostas rápidas."
+          }
+        ],
+        "synonyms": ["reasoning", "thought"],
+        "seeAlso": ["thought", "think"]
+      },
+      {
+        "word": "think of",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to have an idea, or to remember someone or something",
+        "ptDefinition": "pensar em; lembrar-se de; ter uma ideia",
+        "examples": [
+          {
+            "enExample": "Can you think of a good name for the café?",
+            "ptExample": "Você consegue pensar em um bom nome para o café?"
+          },
+          {
+            "enExample": "I can’t think of her surname right now.",
+            "ptExample": "Não consigo me lembrar do sobrenome dela agora."
+          }
+        ],
+        "synonyms": ["imagine", "recall"],
+        "seeAlso": ["think about", "remember"]
+      },
+      {
+        "word": "think of as",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to consider someone or something to be a certain type",
+        "ptDefinition": "considerar como; ter como",
+        "examples": [
+          {
+            "enExample": "Many people think of him as the father of modern music.",
+            "ptExample": "Muitas pessoas o consideram o pai da música moderna."
+          }
+        ],
+        "synonyms": ["regard as", "consider"],
+        "seeAlso": ["think of", "consider"],
+        "notes": [
+          {
+            "enNote": "The pattern is “think of somebody as + noun”: “think of her as a friend”.",
+            "ptNote": "O padrão é “think of somebody as + substantivo”: “think of her as a friend”."
+          }
+        ]
+      },
+      {
+        "word": "think over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to consider something carefully before you decide",
+        "ptDefinition": "pensar bem, ponderar",
+        "examples": [
+          {
+            "enExample": "Take a few days to think over our offer.",
+            "ptExample": "Leve alguns dias para pensar bem na nossa proposta."
+          }
+        ],
+        "synonyms": ["consider", "ponder"],
+        "seeAlso": ["think about", "decide"],
+        "notes": [
+          {
+            "enNote": "The pronoun goes in the middle: “think it over”.",
+            "ptNote": "O pronome fica no meio: “think it over”."
+          }
+        ]
+      },
+      {
+        "word": "think up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to invent an idea, plan or story",
+        "ptDefinition": "inventar, bolar",
+        "examples": [
+          {
+            "enExample": "She thought up a clever excuse for being late.",
+            "ptExample": "Ela inventou uma desculpa esperta para o atraso."
+          }
+        ],
+        "synonyms": ["invent", "devise", "come up with"],
+        "seeAlso": ["idea", "plan"]
+      },
+      {
+        "word": "third",
+        "phonetics": "/θɜːrd/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the second and before the fourth",
+        "ptDefinition": "terceiro",
+        "examples": [
+          {
+            "enExample": "Our flat is on the third floor, just above the bakery.",
+            "ptExample": "Nosso apartamento fica no terceiro andar, logo acima da padaria."
+          }
+        ],
+        "seeAlso": ["three", "second"]
+      },
+      {
+        "word": "thirsty",
+        "phonetics": "/ˈθɜːr.sti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling that you need to drink something",
+        "ptDefinition": "com sede",
+        "examples": [
+          {
+            "enExample": "After the long walk we were hot and thirsty.",
+            "ptExample": "Depois da longa caminhada estávamos com calor e com sede."
+          }
+        ],
+        "synonyms": ["dry", "parched"],
+        "seeAlso": ["hungry", "drink"],
+        "notes": [
+          {
+            "enNote": "Use “be thirsty”, not “have thirst”.",
+            "ptNote": "Use “be thirsty” (estar com sede), não “have thirst”."
+          }
+        ]
+      },
+      {
+        "word": "thirteen",
+        "phonetics": "/ˌθɜːrˈtiːn/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 13",
+        "ptDefinition": "treze",
+        "examples": [
+          {
+            "enExample": "She was thirteen when she first played the guitar.",
+            "ptExample": "Ela tinha treze anos quando tocou guitarra pela primeira vez."
+          }
+        ],
+        "seeAlso": ["twelve", "fourteen"]
+      },
+      {
+        "word": "thirteenth",
+        "phonetics": "/ˌθɜːrˈtiːnθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the twelfth and before the fourteenth",
+        "ptDefinition": "décimo terceiro",
+        "examples": [
+          {
+            "enExample": "His birthday is on the thirteenth of May.",
+            "ptExample": "O aniversário dele é no dia treze de maio."
+          }
+        ],
+        "seeAlso": ["thirteen", "twelfth"]
+      },
+      {
+        "word": "thirtieth",
+        "phonetics": "/ˈθɜːr.ti.əθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the twenty-ninth and before the thirty-first",
+        "ptDefinition": "trigésimo",
+        "examples": [
+          {
+            "enExample": "We celebrated her thirtieth birthday at the beach.",
+            "ptExample": "Comemoramos o trigésimo aniversário dela na praia."
+          }
+        ],
+        "seeAlso": ["thirty", "twentieth"]
+      },
+      {
+        "word": "thirty",
+        "phonetics": "/ˈθɜːr.t̬i/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 30",
+        "ptDefinition": "trinta",
+        "examples": [
+          {
+            "enExample": "The trip takes about thirty minutes by bus.",
+            "ptExample": "A viagem leva cerca de trinta minutos de ônibus."
+          }
+        ],
+        "seeAlso": ["twenty", "forty"]
+      },
+      {
+        "word": "this",
+        "phonetics": "/ðɪs/",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used to talk about something near you or happening now",
+        "ptDefinition": "este, esta, isso",
+        "examples": [
+          {
+            "enExample": "This coffee is much better than the one at the station.",
+            "ptExample": "Este café é muito melhor do que o da estação."
+          }
+        ],
+        "seeAlso": ["these", "that"],
+        "notes": [
+          {
+            "enNote": "The plural of “this” is “these”, not “this ones”.",
+            "ptNote": "O plural de “this” é “these”, não “this ones”."
+          }
+        ]
+      },
+      {
+        "word": "thorough",
+        "phonetics": "/ˈθɜːr.oʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "complete and careful, with attention to every detail",
+        "ptDefinition": "minucioso, completo",
+        "examples": [
+          {
+            "enExample": "The doctor gave him a thorough check-up.",
+            "ptExample": "O médico fez um check-up minucioso nele."
+          }
+        ],
+        "synonyms": ["complete", "careful", "detailed"],
+        "antonyms": ["careless"],
+        "seeAlso": ["thoroughly"]
+      },
+      {
+        "word": "thoroughly",
+        "phonetics": "/ˈθɜːr.oʊ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely, or in a careful and detailed way",
+        "ptDefinition": "completamente; minuciosamente",
+        "examples": [
+          {
+            "enExample": "Wash your hands thoroughly before you start cooking.",
+            "ptExample": "Lave bem as mãos antes de começar a cozinhar."
+          }
+        ],
+        "synonyms": ["completely", "carefully"],
+        "seeAlso": ["thorough"]
+      },
+      {
+        "word": "though",
+        "phonetics": "/ðoʊ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to add a fact that contrasts with what you just said",
+        "ptDefinition": "embora, apesar de; mas",
+        "examples": [
+          {
+            "enExample": "Though it was raining, we went for a long walk.",
+            "ptExample": "Embora estivesse chovendo, fomos fazer uma longa caminhada."
+          },
+          {
+            "enExample": "I liked the film, though the ending was a bit slow.",
+            "ptExample": "Gostei do filme, embora o final tenha sido um pouco lento."
+          }
+        ],
+        "synonyms": ["although", "even though"],
+        "seeAlso": ["although", "however"],
+        "notes": [
+          {
+            "enNote": "At the end of a sentence, “though” means “however”: “It’s cheap, though.”",
+            "ptNote": "No fim da frase, “though” significa “porém”: “It’s cheap, though.”"
+          }
+        ]
+      },
+      {
+        "word": "thought",
+        "phonetics": "/θɔːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an idea or opinion, or the act of thinking",
+        "ptDefinition": "pensamento; ideia",
+        "examples": [
+          {
+            "enExample": "That’s an interesting thought; let me write it down.",
+            "ptExample": "Essa é uma ideia interessante; deixe-me anotar."
+          }
+        ],
+        "synonyms": ["idea", "opinion", "notion"],
+        "seeAlso": ["think", "thinking"]
+      },
+      {
+        "word": "thousand",
+        "phonetics": "/ˈθaʊ.zənd/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 1,000",
+        "ptDefinition": "mil",
+        "examples": [
+          {
+            "enExample": "The concert hall can hold two thousand people.",
+            "ptExample": "A sala de concertos pode receber duas mil pessoas."
+          }
+        ],
+        "seeAlso": ["hundred", "million"]
+      },
+      {
+        "word": "thousandth",
+        "phonetics": "/ˈθaʊ.zənθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the nine hundred and ninety-ninth",
+        "ptDefinition": "milésimo",
+        "examples": [
+          {
+            "enExample": "This is the thousandth time I’ve asked you to close the door.",
+            "ptExample": "Esta é a milésima vez que peço para você fechar a porta."
+          }
+        ],
+        "seeAlso": ["thousand", "hundredth"]
+      },
+      {
+        "word": "thread",
+        "phonetics": "/θred/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin piece of cotton used for sewing",
+        "ptDefinition": "linha, fio",
+        "examples": [
+          {
+            "enExample": "She chose a blue thread to mend her jeans.",
+            "ptExample": "Ela escolheu uma linha azul para remendar o jeans."
+          }
+        ],
+        "synonyms": ["fiber", "strand"],
+        "seeAlso": ["needle", "sew"]
+      },
+      {
+        "word": "threat",
+        "phonetics": "/θret/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a statement or sign that something bad may happen",
+        "ptDefinition": "ameaça",
+        "examples": [
+          {
+            "enExample": "The rising sea is a serious threat to the island.",
+            "ptExample": "O mar que sobe é uma ameaça séria para a ilha."
+          }
+        ],
+        "synonyms": ["danger", "risk"],
+        "seeAlso": ["threaten", "danger"]
+      },
+      {
+        "word": "threaten",
+        "phonetics": "/ˈθret.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say you will hurt someone, or to be likely to harm",
+        "ptDefinition": "ameaçar",
+        "examples": [
+          {
+            "enExample": "He threatened to call the police if we didn’t leave.",
+            "ptExample": "Ele ameaçou chamar a polícia se não saíssemos."
+          }
+        ],
+        "synonyms": ["warn", "menace"],
+        "seeAlso": ["threat"],
+        "notes": [
+          {
+            "enNote": "The pattern is “threaten to do something”, not “threaten doing”.",
+            "ptNote": "O padrão é “threaten to do something”, não “threaten doing”."
+          }
+        ]
+      },
+      {
+        "word": "threatening",
+        "phonetics": "/ˈθret.ən.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel that you will be harmed",
+        "ptDefinition": "ameaçador",
+        "examples": [
+          {
+            "enExample": "The dog gave a low, threatening growl.",
+            "ptExample": "O cachorro deu um rosnado baixo e ameaçador."
+          }
+        ],
+        "synonyms": ["menacing", "dangerous"],
+        "seeAlso": ["threaten"]
+      },
+      {
+        "word": "three",
+        "phonetics": "/θriː/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 3",
+        "ptDefinition": "três",
+        "examples": [
+          {
+            "enExample": "There are three keys on the kitchen counter.",
+            "ptExample": "Há três chaves na bancada da cozinha."
+          }
+        ],
+        "seeAlso": ["two", "four"]
+      },
+      {
+        "word": "throat",
+        "phonetics": "/θroʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the passage inside your neck that you breathe and swallow through",
+        "ptDefinition": "garganta",
+        "examples": [
+          {
+            "enExample": "I have a sore throat, so I can’t sing tonight.",
+            "ptExample": "Estou com dor de garganta, então não posso cantar hoje."
+          }
+        ],
+        "seeAlso": ["neck", "cough"],
+        "notes": [
+          {
+            "enNote": "The common collocation is “a sore throat”, not “a pain throat”.",
+            "ptNote": "A colocação comum é “a sore throat” (dor de garganta), não “a pain throat”."
+          }
+        ]
+      },
+      {
+        "word": "through",
+        "phonetics": "/θruː/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "from one end or side of something to the other",
+        "ptDefinition": "através de, por",
+        "examples": [
+          {
+            "enExample": "We walked through the park to reach the station.",
+            "ptExample": "Atravessamos o parque para chegar à estação."
+          }
+        ],
+        "seeAlso": ["across", "along"],
+        "notes": [
+          {
+            "enNote": "“Through” has one syllable; “thorough” has two and means “complete”.",
+            "ptNote": "“Through” tem uma sílaba; “thorough” tem duas e significa “completo”."
+          }
+        ]
+      },
+      {
+        "word": "throughout",
+        "phonetics": "/θruːˈaʊt/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in every part of a place, or during the whole of a period",
+        "ptDefinition": "por todo, em todo; durante todo",
+        "examples": [
+          {
+            "enExample": "The museum is free throughout the year.",
+            "ptExample": "O museu é gratuito durante todo o ano."
+          }
+        ],
+        "synonyms": ["all over", "during"],
+        "seeAlso": ["through", "whole"]
+      },
+      {
+        "word": "throw",
+        "phonetics": "/θroʊ/",
+        "partOfSpeech": "irregular verb (past: threw / participle: thrown)",
+        "enDefinition": "to send something through the air with your hand",
+        "ptDefinition": "jogar, arremessar",
+        "examples": [
+          {
+            "enExample": "Throw the ball to me and I’ll catch it.",
+            "ptExample": "Jogue a bola para mim e eu pego."
+          }
+        ],
+        "synonyms": ["toss", "hurl", "pitch"],
+        "seeAlso": ["catch", "throw away"]
+      },
+      {
+        "word": "throw away",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to get rid of something you no longer need",
+        "ptDefinition": "jogar fora",
+        "examples": [
+          {
+            "enExample": "Don’t throw away those old photos; they’re precious.",
+            "ptExample": "Não jogue fora essas fotos antigas; elas são preciosas."
+          }
+        ],
+        "synonyms": ["discard", "get rid of"],
+        "seeAlso": ["throw out", "rubbish"],
+        "notes": [
+          {
+            "enNote": "Pronouns go in the middle: “throw it away”.",
+            "ptNote": "Os pronomes ficam no meio: “throw it away”."
+          }
+        ]
+      },
+      {
+        "word": "throw out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to remove something from a place, or to make someone leave",
+        "ptDefinition": "jogar fora; expulsar",
+        "examples": [
+          {
+            "enExample": "We threw out the old sofa and bought a new one.",
+            "ptExample": "Jogamos fora o sofá velho e compramos um novo."
+          },
+          {
+            "enExample": "The manager threw him out of the meeting.",
+            "ptExample": "O gerente o expulsou da reunião."
+          }
+        ],
+        "synonyms": ["discard", "expel"],
+        "seeAlso": ["throw away", "rubbish"]
+      },
+      {
+        "word": "thumb",
+        "phonetics": "/θʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the short thick finger on the side of your hand",
+        "ptDefinition": "polegar",
+        "examples": [
+          {
+            "enExample": "She hurt her thumb while opening the jar.",
+            "ptExample": "Ela machucou o polegar ao abrir o pote."
+          }
+        ],
+        "seeAlso": ["finger", "hand"],
+        "notes": [
+          {
+            "enNote": "The “b” is silent: “thumb” sounds like “thum”.",
+            "ptNote": "O “b” é mudo: “thumb” soa como “thum”."
+          }
+        ]
+      },
+      {
+        "word": "thus",
+        "phonetics": "/ðʌs/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in this way, or as a result of this",
+        "ptDefinition": "assim, deste modo; portanto",
+        "examples": [
+          {
+            "enExample": "He arrived early and thus had time to prepare.",
+            "ptExample": "Ele chegou cedo e, assim, teve tempo para se preparar."
+          }
+        ],
+        "synonyms": ["therefore", "so"],
+        "seeAlso": ["therefore", "hence"],
+        "notes": [
+          {
+            "enNote": "“Thus” is formal; in everyday speech use “so” or “this way”.",
+            "ptNote": "“Thus” é formal; na fala do dia a dia use “so” ou “this way”."
+          }
+        ]
+      },
+      {
+        "word": "tidy",
+        "phonetics": "/ˈtaɪ.di/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having everything in the right place, clean and organized",
+        "ptDefinition": "arrumado, organizado",
+        "examples": [
+          {
+            "enExample": "Her desk is always tidy, even when she is busy.",
+            "ptExample": "A mesa dela está sempre arrumada, mesmo quando ela está ocupada."
+          }
+        ],
+        "synonyms": ["neat", "orderly", "clean"],
+        "antonyms": ["messy", "untidy"],
+        "seeAlso": ["clean", "messy"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "tie",
+        "phonetics": "/taɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fasten two things together with string, rope or cloth",
+        "ptDefinition": "amarrar; atar",
+        "examples": [
+          {
+            "enExample": "She tied the dog to the fence while she bought bread.",
+            "ptExample": "Ela amarrou o cachorro na cerca enquanto comprava pão."
+          }
+        ],
+        "synonyms": ["fasten", "bind", "knot"],
+        "antonyms": ["untie", "loosen"],
+        "seeAlso": ["knot", "rope"],
+        "notes": [
+          {
+            "enNote": "The past is “tied” and the -ing form is “tying”: the y changes to i.",
+            "ptNote": "O passado é “tied” e o gerúndio é “tying”: o y vira i."
+          }
+        ]
+      },
+      {
+        "word": "tie up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to fasten something firmly with rope or string",
+        "ptDefinition": "amarrar; prender",
+        "examples": [
+          {
+            "enExample": "The gardener tied up the tall plants before the storm.",
+            "ptExample": "O jardineiro amarrou as plantas altas antes da tempestade."
+          }
+        ],
+        "synonyms": ["fasten", "secure"]
+      },
+      {
+        "word": "tight",
+        "phonetics": "/taɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "fitting closely to your body, or fixed very firmly",
+        "ptDefinition": "apertado; justo; firme",
+        "examples": [
+          {
+            "enExample": "These shoes are too tight for my feet.",
+            "ptExample": "Estes sapatos estão apertados demais para os meus pés."
+          },
+          {
+            "enExample": "Make sure the lid is tight on the jar.",
+            "ptExample": "Verifique se a tampa do pote está bem firme."
+          }
+        ],
+        "synonyms": ["snug", "firm"],
+        "antonyms": ["loose", "baggy"]
+      },
+      {
+        "word": "tightly",
+        "phonetics": "/ˈtaɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a firm or close way",
+        "ptDefinition": "firmemente; apertadamente",
+        "examples": [
+          {
+            "enExample": "She held her mother’s hand tightly in the crowd.",
+            "ptExample": "Ela segurou a mão da mãe com força no meio da multidão."
+          }
+        ],
+        "synonyms": ["firmly", "closely"],
+        "antonyms": ["loosely"]
+      },
+      {
+        "word": "till",
+        "phonetics": "/tɪl/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "until a particular time",
+        "ptDefinition": "até",
+        "examples": [
+          {
+            "enExample": "We waited till six o’clock, but the bus never came.",
+            "ptExample": "Esperamos até as seis horas, mas o ônibus não veio."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Till” and “until” mean the same; “till” is common in everyday speech.",
+            "ptNote": "“Till” e “until” significam o mesmo; “till” é comum na fala do dia a dia."
+          }
+        ]
+      },
+      {
+        "word": "time",
+        "phonetics": "/taɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "what we measure in minutes and hours, or a particular occasion",
+        "ptDefinition": "tempo; hora; vez",
+        "examples": [
+          {
+            "enExample": "We don’t have much time before the train leaves.",
+            "ptExample": "Não temos muito tempo antes de o trem partir."
+          },
+          {
+            "enExample": "This is the first time I’ve flown alone.",
+            "ptExample": "É a primeira vez que viajo de avião sozinho."
+          }
+        ],
+        "synonyms": ["period", "moment"],
+        "seeAlso": ["clock", "hour"]
+      },
+      {
+        "word": "timetable",
+        "phonetics": "/ˈtaɪmˌteɪ.bəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list showing when buses, trains or classes happen",
+        "ptDefinition": "horário; tabela de horários",
+        "examples": [
+          {
+            "enExample": "Check the timetable to see when the next train leaves.",
+            "ptExample": "Consulte o horário para ver quando sai o próximo trem."
+          }
+        ],
+        "synonyms": ["schedule", "plan"],
+        "notes": [
+          {
+            "enNote": "In the US a bus or train timetable is usually called a “schedule”.",
+            "ptNote": "Nos Estados Unidos, o horário de ônibus ou trem costuma ser chamado de “schedule”."
+          }
+        ]
+      },
+      {
+        "word": "tin",
+        "phonetics": "/tɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal container for food, or the metal itself",
+        "ptDefinition": "lata; estanho",
+        "examples": [
+          {
+            "enExample": "She opened a tin of tomatoes for the sauce.",
+            "ptExample": "Ela abriu uma lata de tomates para o molho."
+          }
+        ],
+        "synonyms": ["can", "container"],
+        "notes": [
+          {
+            "enNote": "In British English a food tin is a “tin”; in the US it is a “can”.",
+            "ptNote": "No inglês britânico, a lata de comida é “tin”; nos Estados Unidos, é “can”."
+          }
+        ]
+      },
+      {
+        "word": "tiny",
+        "phonetics": "/ˈtaɪ.ni/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely small",
+        "ptDefinition": "minúsculo; muito pequeno",
+        "examples": [
+          {
+            "enExample": "A tiny bird landed on the kitchen windowsill.",
+            "ptExample": "Um passarinho minúsculo pousou no parapeito da cozinha."
+          }
+        ],
+        "synonyms": ["small", "little", "minute"],
+        "antonyms": ["huge", "enormous"]
+      },
+      {
+        "word": "tip",
+        "phonetics": "/tɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the pointed end of something, or extra money for good service",
+        "ptDefinition": "ponta; gorjeta",
+        "examples": [
+          {
+            "enExample": "The tip of my pencil broke during the test.",
+            "ptExample": "A ponta do meu lápis quebrou durante a prova."
+          },
+          {
+            "enExample": "We left a tip for the waiter after dinner.",
+            "ptExample": "Deixamos uma gorjeta para o garçom depois do jantar."
+          }
+        ],
+        "synonyms": ["end", "point"]
+      },
+      {
+        "word": "tip over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to fall or turn onto one side",
+        "ptDefinition": "virar; tombar",
+        "examples": [
+          {
+            "enExample": "The glass tipped over and the milk spilled on the table.",
+            "ptExample": "O copo virou e o leite derramou na mesa."
+          }
+        ],
+        "synonyms": ["overturn", "spill"]
+      },
+      {
+        "word": "tire out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to make someone feel very tired",
+        "ptDefinition": "cansar; esgotar",
+        "examples": [
+          {
+            "enExample": "Running up the hill tired me out completely.",
+            "ptExample": "Correr morro acima me cansou completamente."
+          }
+        ],
+        "synonyms": ["exhaust", "wear out"]
+      },
+      {
+        "word": "tiring",
+        "phonetics": "/ˈtaɪ.rɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel tired",
+        "ptDefinition": "cansativo",
+        "examples": [
+          {
+            "enExample": "The journey was long and tiring for the children.",
+            "ptExample": "A viagem foi longa e cansativa para as crianças."
+          }
+        ],
+        "synonyms": ["exhausting", "demanding"],
+        "antonyms": ["relaxing", "restful"]
+      },
+      {
+        "word": "title",
+        "phonetics": "/ˈtaɪ.təl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the name of a book, film, song or other work",
+        "ptDefinition": "título",
+        "examples": [
+          {
+            "enExample": "I can’t remember the title of that song.",
+            "ptExample": "Não consigo lembrar o título daquela música."
+          }
+        ],
+        "synonyms": ["name", "heading"],
+        "seeAlso": ["author", "cover"]
+      },
+      {
+        "word": "to",
+        "phonetics": "/tuː/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "showing direction, place, or the person who receives something",
+        "ptDefinition": "para; a",
+        "examples": [
+          {
+            "enExample": "We drove to the beach early in the morning.",
+            "ptExample": "Dirigimos para a praia cedo de manhã."
+          },
+          {
+            "enExample": "He gave the keys to his neighbour.",
+            "ptExample": "Ele deu as chaves ao vizinho."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“To” also comes before every infinitive verb: “to eat”, “to go”.",
+            "ptNote": "“To” também aparece antes de todo verbo no infinitivo: “to eat”, “to go”."
+          }
+        ]
+      },
+      {
+        "word": "today",
+        "phonetics": "/təˈdeɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "on this day, or at the present time",
+        "ptDefinition": "hoje",
+        "examples": [
+          {
+            "enExample": "I have three meetings today, so I can’t have lunch with you.",
+            "ptExample": "Tenho três reuniões hoje, então não posso almoçar com você."
+          }
+        ],
+        "seeAlso": ["tonight", "tomorrow", "yesterday"]
+      },
+      {
+        "word": "toe",
+        "phonetics": "/toʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the five small parts at the end of your foot",
+        "ptDefinition": "dedo do pé",
+        "examples": [
+          {
+            "enExample": "I hurt my toe on the edge of the table.",
+            "ptExample": "Machuquei o dedo do pé na quina da mesa."
+          }
+        ],
+        "seeAlso": ["foot", "finger"]
+      },
+      {
+        "word": "together",
+        "phonetics": "/təˈɡeð.ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "with each other, or joined into one group",
+        "ptDefinition": "juntos; junto",
+        "examples": [
+          {
+            "enExample": "We cooked dinner together last night.",
+            "ptExample": "Nós cozinhamos o jantar juntos ontem à noite."
+          }
+        ],
+        "antonyms": ["apart", "separately"]
+      },
+      {
+        "word": "toilet",
+        "phonetics": "/ˈtɔɪ.lət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bowl you sit on, or the room with one",
+        "ptDefinition": "banheiro; vaso sanitário",
+        "examples": [
+          {
+            "enExample": "The toilet is at the end of the hall.",
+            "ptExample": "O banheiro fica no fim do corredor."
+          }
+        ],
+        "synonyms": ["bathroom", "restroom", "loo"],
+        "notes": [
+          {
+            "enNote": "In the US people say “bathroom” or “restroom”; “toilet” sounds too direct.",
+            "ptNote": "Nos Estados Unidos, as pessoas dizem “bathroom” ou “restroom”; “toilet” soa direto demais."
+          }
+        ]
+      },
+      {
+        "word": "tomato",
+        "phonetics": "/təˈmeɪ.toʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft red fruit that people eat in salads and sauces",
+        "ptDefinition": "tomate",
+        "examples": [
+          {
+            "enExample": "She added a sliced tomato to the salad.",
+            "ptExample": "Ela acrescentou um tomate fatiado à salada."
+          }
+        ],
+        "seeAlso": ["salad", "sauce"],
+        "notes": [
+          {
+            "enNote": "The plural is “tomatoes”, with “es” after the o.",
+            "ptNote": "O plural é “tomatoes”, com “es” depois do o."
+          }
+        ]
+      },
+      {
+        "word": "tomorrow",
+        "phonetics": "/təˈmɑːr.oʊ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "on the day after today",
+        "ptDefinition": "amanhã",
+        "examples": [
+          {
+            "enExample": "The exam is tomorrow morning at nine.",
+            "ptExample": "A prova é amanhã de manhã às nove."
+          }
+        ],
+        "seeAlso": ["today", "yesterday"]
+      },
+      {
+        "word": "ton",
+        "phonetics": "/tʌn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of weight equal to about 1,000 kilograms",
+        "ptDefinition": "tonelada",
+        "examples": [
+          {
+            "enExample": "The truck was carrying ten tons of sand.",
+            "ptExample": "O caminhão transportava dez toneladas de areia."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "In informal English “tons of” means “a lot of”: “tons of homework”.",
+            "ptNote": "No inglês informal, “tons of” significa “muito”: “tons of homework”."
+          }
+        ]
+      },
+      {
+        "word": "tone",
+        "phonetics": "/toʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way someone’s voice sounds, or a shade of colour",
+        "ptDefinition": "tom; entonação",
+        "examples": [
+          {
+            "enExample": "She spoke in a calm tone to the nervous child.",
+            "ptExample": "Ela falou em um tom calmo com a criança nervosa."
+          }
+        ],
+        "synonyms": ["pitch", "shade"]
+      },
+      {
+        "word": "tongue",
+        "phonetics": "/tʌŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the soft part inside your mouth used for tasting and speaking",
+        "ptDefinition": "língua",
+        "examples": [
+          {
+            "enExample": "He burned his tongue on the hot soup.",
+            "ptExample": "Ele queimou a língua com a sopa quente."
+          }
+        ],
+        "seeAlso": ["mouth", "taste"],
+        "notes": [
+          {
+            "enNote": "The “ue” is silent: “tongue” sounds like “tung”.",
+            "ptNote": "O “ue” é mudo: “tongue” soa como “tung”."
+          }
+        ]
+      },
+      {
+        "word": "tonight",
+        "phonetics": "/təˈnaɪt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "on the evening or night of today",
+        "ptDefinition": "hoje à noite",
+        "examples": [
+          {
+            "enExample": "We’re having pizza tonight at seven.",
+            "ptExample": "Vamos comer pizza hoje à noite, às sete."
+          }
+        ],
+        "seeAlso": ["today", "tomorrow"]
+      },
+      {
+        "word": "tonne",
+        "phonetics": "/tʌn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metric unit of weight equal to 1,000 kilograms",
+        "ptDefinition": "tonelada (métrica)",
+        "examples": [
+          {
+            "enExample": "The ship can carry fifty thousand tonnes of grain.",
+            "ptExample": "O navio pode transportar cinquenta mil toneladas de grãos."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Ton” and “tonne” sound the same, but a tonne is always 1,000 kilograms.",
+            "ptNote": "“Ton” e “tonne” têm o mesmo som, mas uma tonne é sempre 1.000 quilos."
+          }
+        ]
+      },
+      {
+        "word": "too",
+        "phonetics": "/tuː/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "more than is needed or wanted, or also",
+        "ptDefinition": "demais; também",
+        "examples": [
+          {
+            "enExample": "It’s too cold to go outside without a coat.",
+            "ptExample": "Está frio demais para sair sem casaco."
+          },
+          {
+            "enExample": "She plays the guitar, and she sings too.",
+            "ptExample": "Ela toca violão e também canta."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Too” has two o’s; “to” is a preposition and “two” is the number 2.",
+            "ptNote": "“Too” tem dois o; “to” é preposição e “two” é o número 2."
+          }
+        ]
+      },
+      {
+        "word": "tool",
+        "phonetics": "/tuːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an object you hold to do work, such as a hammer",
+        "ptDefinition": "ferramenta",
+        "examples": [
+          {
+            "enExample": "He fixed the shelf with a few simple tools.",
+            "ptExample": "Ele consertou a prateleira com algumas ferramentas simples."
+          }
+        ],
+        "synonyms": ["instrument", "implement"],
+        "seeAlso": ["hammer", "repair"]
+      },
+      {
+        "word": "tooth",
+        "phonetics": "/tuːθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the hard white things in your mouth for biting",
+        "ptDefinition": "dente",
+        "examples": [
+          {
+            "enExample": "The dentist found a small hole in my tooth.",
+            "ptExample": "O dentista encontrou um buraco pequeno no meu dente."
+          }
+        ],
+        "seeAlso": ["dentist", "mouth"],
+        "notes": [
+          {
+            "enNote": "The plural is “teeth”, not “tooths”.",
+            "ptNote": "O plural é “teeth”, não “tooths”."
+          }
+        ]
+      },
+      {
+        "word": "top",
+        "phonetics": "/tɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the highest part of something",
+        "ptDefinition": "topo; parte de cima",
+        "examples": [
+          {
+            "enExample": "We walked to the top of the hill.",
+            "ptExample": "Subimos até o topo da colina."
+          }
+        ],
+        "antonyms": ["bottom"],
+        "seeAlso": ["peak", "summit"]
+      },
+      {
+        "word": "topic",
+        "phonetics": "/ˈtɑː.pɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a subject that people talk or write about",
+        "ptDefinition": "assunto; tema",
+        "examples": [
+          {
+            "enExample": "We discussed several topics in class today.",
+            "ptExample": "Discutimos vários assuntos na aula hoje."
+          }
+        ],
+        "synonyms": ["subject", "theme"]
+      },
+      {
+        "word": "total",
+        "phonetics": "/ˈtoʊ.təl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "including everything; complete",
+        "ptDefinition": "total; completo",
+        "examples": [
+          {
+            "enExample": "The total cost of the trip was less than we expected.",
+            "ptExample": "O custo total da viagem foi menor do que esperávamos."
+          },
+          {
+            "enExample": "The total bill came to eighty reais.",
+            "ptExample": "A conta total ficou em oitenta reais."
+          }
+        ],
+        "synonyms": ["complete", "whole", "entire"]
+      },
+      {
+        "word": "totally",
+        "phonetics": "/ˈtoʊ.təl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely, in every way",
+        "ptDefinition": "totalmente; completamente",
+        "examples": [
+          {
+            "enExample": "I totally forgot about her birthday.",
+            "ptExample": "Eu esqueci completamente o aniversário dela."
+          }
+        ],
+        "synonyms": ["completely", "entirely", "absolutely"]
+      },
+      {
+        "word": "touch",
+        "phonetics": "/tʌtʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put your hand or fingers on something",
+        "ptDefinition": "tocar; mexer",
+        "examples": [
+          {
+            "enExample": "Please don’t touch the paintings in the museum.",
+            "ptExample": "Por favor, não toque nas pinturas do museu."
+          }
+        ],
+        "synonyms": ["feel", "handle"],
+        "seeAlso": ["hold", "feel"]
+      },
+      {
+        "word": "tough",
+        "phonetics": "/tʌf/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "difficult, or strong and not easily damaged",
+        "ptDefinition": "difícil; duro; resistente",
+        "examples": [
+          {
+            "enExample": "The exam was tough, but I passed.",
+            "ptExample": "A prova foi difícil, mas eu passei."
+          },
+          {
+            "enExample": "This bag is made of tough plastic.",
+            "ptExample": "Esta bolsa é feita de plástico resistente."
+          }
+        ],
+        "synonyms": ["hard", "difficult", "strong"],
+        "antonyms": ["easy", "soft"],
+        "notes": [
+          {
+            "enNote": "“Tough” rhymes with “stuff”: the “gh” sounds like /f/.",
+            "ptNote": "“Tough” rima com “stuff”: o “gh” soa como /f/."
+          }
+        ]
+      },
+      {
+        "word": "tour",
+        "phonetics": "/tʊr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a journey visiting several places, often with a guide",
+        "ptDefinition": "passeio; turnê",
+        "examples": [
+          {
+            "enExample": "We took a guided tour of the old city.",
+            "ptExample": "Fizemos um passeio guiado pela cidade antiga."
+          }
+        ],
+        "synonyms": ["trip", "journey"],
+        "seeAlso": ["guide", "tourist"]
+      },
+      {
+        "word": "tourist",
+        "phonetics": "/ˈtʊr.ɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who travels to a place for pleasure",
+        "ptDefinition": "turista",
+        "examples": [
+          {
+            "enExample": "The beach is full of tourists in January.",
+            "ptExample": "A praia fica cheia de turistas em janeiro."
+          }
+        ],
+        "seeAlso": ["tour", "travel"]
+      },
+      {
+        "word": "towards",
+        "phonetics": "/təˈwɔːrdz/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in the direction of someone or something",
+        "ptDefinition": "em direção a; para",
+        "examples": [
+          {
+            "enExample": "She walked towards the door without a word.",
+            "ptExample": "Ela caminhou em direção à porta sem dizer nada."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "American English usually uses “toward”; British English prefers “towards”.",
+            "ptNote": "O inglês americano costuma usar “toward”; o britânico prefere “towards”."
+          }
+        ]
+      },
+      {
+        "word": "towel",
+        "phonetics": "/ˈtaʊ.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of cloth used to dry your body or hands",
+        "ptDefinition": "toalha",
+        "examples": [
+          {
+            "enExample": "Take a towel with you to the pool.",
+            "ptExample": "Leve uma toalha para a piscina."
+          }
+        ],
+        "seeAlso": ["bathroom", "dry"]
+      },
+      {
+        "word": "tower",
+        "phonetics": "/ˈtaʊ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall narrow building, or a tall part of a building",
+        "ptDefinition": "torre",
+        "examples": [
+          {
+            "enExample": "The church tower can be seen from the whole town.",
+            "ptExample": "A torre da igreja pode ser vista de toda a cidade."
+          }
+        ],
+        "seeAlso": ["church", "castle"]
+      },
+      {
+        "word": "town",
+        "phonetics": "/taʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place with houses and shops, smaller than a city",
+        "ptDefinition": "cidade pequena; vila",
+        "examples": [
+          {
+            "enExample": "My grandparents live in a small town near the coast.",
+            "ptExample": "Meus avós moram em uma cidade pequena perto do litoral."
+          }
+        ],
+        "seeAlso": ["city", "village", "street"]
+      },
+      {
+        "word": "toy",
+        "phonetics": "/tɔɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an object that children play with",
+        "ptDefinition": "brinquedo",
+        "examples": [
+          {
+            "enExample": "The baby dropped her toy on the floor.",
+            "ptExample": "O bebê deixou cair o brinquedo no chão."
+          }
+        ],
+        "seeAlso": ["game", "child"]
+      },
+      {
+        "word": "trace",
+        "phonetics": "/treɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find someone or something by following signs",
+        "ptDefinition": "rastrear; localizar",
+        "examples": [
+          {
+            "enExample": "The police traced the car to a garage in the next town.",
+            "ptExample": "A polícia rastreou o carro até uma oficina na cidade vizinha."
+          }
+        ],
+        "synonyms": ["track", "follow", "find"]
+      },
+      {
+        "word": "trading",
+        "phonetics": "/ˈtreɪ.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of buying and selling goods or shares",
+        "ptDefinition": "comércio; negociação",
+        "examples": [
+          {
+            "enExample": "The market opens for trading at nine o’clock.",
+            "ptExample": "O mercado abre para negociação às nove horas."
+          }
+        ],
+        "seeAlso": ["trade", "business"]
+      },
+      {
+        "word": "tradition",
+        "phonetics": "/trəˈdɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a custom that people have followed for a long time",
+        "ptDefinition": "tradição",
+        "examples": [
+          {
+            "enExample": "Eating cake on birthdays is a family tradition.",
+            "ptExample": "Comer bolo nos aniversários é uma tradição da família."
+          }
+        ],
+        "synonyms": ["custom", "habit"]
+      },
+      {
+        "word": "traditional",
+        "phonetics": "/trəˈdɪʃ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "following old customs or styles",
+        "ptDefinition": "tradicional",
+        "examples": [
+          {
+            "enExample": "They danced in traditional clothes at the festival.",
+            "ptExample": "Eles dançaram com roupas tradicionais na festa."
+          }
+        ],
+        "synonyms": ["classic", "old-fashioned"],
+        "antonyms": ["modern"]
+      },
+      {
+        "word": "traditionally",
+        "phonetics": "/trəˈdɪʃ.ən.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that follows old customs",
+        "ptDefinition": "tradicionalmente",
+        "examples": [
+          {
+            "enExample": "The festival is traditionally held in June.",
+            "ptExample": "A festa é realizada tradicionalmente em junho."
+          }
+        ]
+      },
+      {
+        "word": "traffic",
+        "phonetics": "/ˈtræf.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the cars, buses and other vehicles moving on a road",
+        "ptDefinition": "trânsito; tráfego",
+        "examples": [
+          {
+            "enExample": "We were late because of heavy traffic downtown.",
+            "ptExample": "Chegamos atrasados por causa do trânsito intenso no centro."
+          }
+        ],
+        "seeAlso": ["road", "jam"],
+        "notes": [
+          {
+            "enNote": "“Traffic” is uncountable: say “heavy traffic”, not “a traffic”.",
+            "ptNote": "“Traffic” é incontável: diga “heavy traffic”, não “a traffic”."
+          }
+        ]
+      },
+      {
+        "word": "train",
+        "phonetics": "/treɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a line of connected carriages pulled by an engine on rails",
+        "ptDefinition": "trem",
+        "examples": [
+          {
+            "enExample": "The train to São Paulo leaves at eight.",
+            "ptExample": "O trem para São Paulo parte às oito."
+          }
+        ],
+        "seeAlso": ["station", "railway", "platform"]
+      },
+      {
+        "word": "training",
+        "phonetics": "/ˈtreɪ.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of learning the skills for a job or sport",
+        "ptDefinition": "treinamento; formação",
+        "examples": [
+          {
+            "enExample": "New staff receive two weeks of training.",
+            "ptExample": "Os novos funcionários recebem duas semanas de treinamento."
+          }
+        ],
+        "seeAlso": ["course", "practice"]
+      },
+      {
+        "word": "transfer",
+        "phonetics": "/trænsˈfɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move someone or something to a different place",
+        "ptDefinition": "transferir; passar",
+        "examples": [
+          {
+            "enExample": "They transferred my call to another department.",
+            "ptExample": "Eles transferiram minha ligação para outro departamento."
+          }
+        ],
+        "synonyms": ["move", "send", "shift"]
+      },
+      {
+        "word": "transform",
+        "phonetics": "/trænsˈfɔːrm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change something completely, often into something better",
+        "ptDefinition": "transformar",
+        "examples": [
+          {
+            "enExample": "The old factory was transformed into a museum.",
+            "ptExample": "A antiga fábrica foi transformada em museu."
+          }
+        ],
+        "synonyms": ["change", "convert"]
+      },
+      {
+        "word": "translation",
+        "phonetics": "/trænsˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a text that has been changed from one language into another",
+        "ptDefinition": "tradução",
+        "examples": [
+          {
+            "enExample": "The book has an excellent Portuguese translation.",
+            "ptExample": "O livro tem uma excelente tradução para o português."
+          }
+        ],
+        "seeAlso": ["translate", "language"]
+      },
+      {
+        "word": "transparent",
+        "phonetics": "/trænsˈper.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "clear enough to see through",
+        "ptDefinition": "transparente",
+        "examples": [
+          {
+            "enExample": "The bottle is made of transparent plastic.",
+            "ptExample": "A garrafa é feita de plástico transparente."
+          }
+        ],
+        "synonyms": ["clear", "see-through"],
+        "antonyms": ["opaque"]
+      },
+      {
+        "word": "transport",
+        "phonetics": "/ˈtræn.spɔːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the system of moving people or goods from place to place",
+        "ptDefinition": "transporte",
+        "examples": [
+          {
+            "enExample": "Public transport in this city is cheap and fast.",
+            "ptExample": "O transporte público nesta cidade é barato e rápido."
+          }
+        ],
+        "seeAlso": ["transportation", "travel"],
+        "notes": [
+          {
+            "enNote": "American English usually says “transportation” for this system.",
+            "ptNote": "O inglês americano costuma dizer “transportation” para esse sistema."
+          }
+        ]
+      },
+      {
+        "word": "transportation",
+        "phonetics": "/ˌtræn.spɚˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the system or business of moving people or goods",
+        "ptDefinition": "transporte",
+        "examples": [
+          {
+            "enExample": "The city needs better transportation for its workers.",
+            "ptExample": "A cidade precisa de um transporte melhor para os trabalhadores."
+          }
+        ],
+        "synonyms": ["transport"]
+      },
+      {
+        "word": "trap",
+        "phonetics": "/træp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device for catching animals, or a bad situation you cannot escape",
+        "ptDefinition": "armadilha",
+        "examples": [
+          {
+            "enExample": "The mouse escaped from the trap in the kitchen.",
+            "ptExample": "O rato escapou da armadilha na cozinha."
+          }
+        ],
+        "seeAlso": ["catch", "animal"]
+      },
+      {
+        "word": "travel",
+        "phonetics": "/ˈtræv.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go from one place to another, especially far away",
+        "ptDefinition": "viajar",
+        "examples": [
+          {
+            "enExample": "She travels to Brasília for work every month.",
+            "ptExample": "Ela viaja para Brasília a trabalho todo mês."
+          }
+        ],
+        "synonyms": ["journey", "go"],
+        "seeAlso": ["trip", "tourist"],
+        "notes": [
+          {
+            "enNote": "British English writes “travelled”; American English writes “traveled”.",
+            "ptNote": "O inglês britânico escreve “travelled”; o americano escreve “traveled”."
+          }
+        ]
+      },
+      {
+        "word": "traveller",
+        "phonetics": "/ˈtræv.əl.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is travelling",
+        "ptDefinition": "viajante",
+        "examples": [
+          {
+            "enExample": "The hotel welcomes tired travellers with hot coffee.",
+            "ptExample": "O hotel recebe os viajantes cansados com café quente."
+          }
+        ],
+        "synonyms": ["tourist", "passenger"],
+        "notes": [
+          {
+            "enNote": "British spelling is “traveller”; American spelling is “traveler”.",
+            "ptNote": "A grafia britânica é “traveller”; a americana é “traveler”."
+          }
+        ]
+      },
+      {
+        "word": "treat",
+        "phonetics": "/triːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to behave towards someone in a way, or to give medical care",
+        "ptDefinition": "tratar",
+        "examples": [
+          {
+            "enExample": "The teacher treats all her students fairly.",
+            "ptExample": "A professora trata todos os alunos com justiça."
+          },
+          {
+            "enExample": "Doctors treated his arm with ice and rest.",
+            "ptExample": "Os médicos trataram o braço dele com gelo e repouso."
+          }
+        ],
+        "synonyms": ["handle", "cure"],
+        "seeAlso": ["treatment", "doctor"]
+      },
+      {
+        "word": "treatment",
+        "phonetics": "/ˈtriːt.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "medical care, or the way you deal with someone",
+        "ptDefinition": "tratamento",
+        "examples": [
+          {
+            "enExample": "She is having treatment for a bad back.",
+            "ptExample": "Ela está fazendo tratamento para dor nas costas."
+          }
+        ],
+        "seeAlso": ["doctor", "hospital"]
+      },
+      {
+        "word": "tree",
+        "phonetics": "/triː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall plant with a wooden trunk and branches",
+        "ptDefinition": "árvore",
+        "examples": [
+          {
+            "enExample": "The children climbed the mango tree in the garden.",
+            "ptExample": "As crianças subiram na mangueira do quintal."
+          }
+        ],
+        "seeAlso": ["leaf", "branch", "forest"]
+      },
+      {
+        "word": "trend",
+        "phonetics": "/trend/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a general change or development over time",
+        "ptDefinition": "tendência",
+        "examples": [
+          {
+            "enExample": "Short hair is a popular trend this year.",
+            "ptExample": "O cabelo curto é uma tendência popular este ano."
+          }
+        ],
+        "synonyms": ["pattern", "fashion"]
+      },
+      {
+        "word": "trial",
+        "phonetics": "/ˈtraɪ.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a test of something, or a legal process in a court",
+        "ptDefinition": "teste; julgamento",
+        "examples": [
+          {
+            "enExample": "The new medicine is still on trial in three hospitals.",
+            "ptExample": "O novo remédio ainda está em teste em três hospitais."
+          }
+        ],
+        "synonyms": ["test", "experiment"]
+      },
+      {
+        "word": "triangle",
+        "phonetics": "/ˈtraɪ.æŋ.ɡəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat shape with three straight sides",
+        "ptDefinition": "triângulo",
+        "examples": [
+          {
+            "enExample": "He cut the sandwich into small triangles.",
+            "ptExample": "Ele cortou o sanduíche em triângulos pequenos."
+          }
+        ],
+        "seeAlso": ["square", "circle"]
+      },
+      {
+        "word": "trick",
+        "phonetics": "/trɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something clever you do to entertain or deceive someone",
+        "ptDefinition": "truque; artifício",
+        "examples": [
+          {
+            "enExample": "The magician showed us a simple card trick.",
+            "ptExample": "O mágico nos mostrou um truque de cartas simples."
+          }
+        ],
+        "synonyms": ["prank", "joke"]
+      },
+      {
+        "word": "trip",
+        "phonetics": "/trɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a journey to a place and back again",
+        "ptDefinition": "viagem",
+        "examples": [
+          {
+            "enExample": "We’re planning a short trip to the mountains.",
+            "ptExample": "Estamos planejando uma viagem curta para as montanhas."
+          }
+        ],
+        "synonyms": ["journey", "tour"],
+        "seeAlso": ["travel", "holiday"]
+      },
+      {
+        "word": "tropical",
+        "phonetics": "/ˈtrɑː.pɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "from or typical of the hot, wet parts of the world",
+        "ptDefinition": "tropical",
+        "examples": [
+          {
+            "enExample": "Bananas grow well in tropical countries.",
+            "ptExample": "Bananas crescem bem em países tropicais."
+          }
+        ],
+        "antonyms": ["arctic", "polar"]
+      },
+      {
+        "word": "trouble",
+        "phonetics": "/ˈtrʌb.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a problem or a difficult situation",
+        "ptDefinition": "problema; dificuldade",
+        "examples": [
+          {
+            "enExample": "We had trouble finding a parking space.",
+            "ptExample": "Tivemos dificuldade para encontrar uma vaga."
+          }
+        ],
+        "synonyms": ["problem", "difficulty"],
+        "seeAlso": ["help", "worry"],
+        "notes": [
+          {
+            "enNote": "Say “have trouble doing something”, not “have troubles to do”.",
+            "ptNote": "Diga “have trouble doing something”, não “have troubles to do”."
+          }
+        ]
+      },
+      {
+        "word": "trousers",
+        "phonetics": "/ˈtraʊ.zɚz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing that covers your legs from the waist down",
+        "ptDefinition": "calça",
+        "examples": [
+          {
+            "enExample": "He wore dark trousers and a white shirt.",
+            "ptExample": "Ele usava calça escura e camisa branca."
+          }
+        ],
+        "synonyms": ["pants", "slacks"],
+        "notes": [
+          {
+            "enNote": "Always plural: “a pair of trousers”. In the US people usually say “pants”.",
+            "ptNote": "Sempre no plural: “a pair of trousers”. Nos Estados Unidos, costuma-se dizer “pants”."
+          }
+        ]
+      },
+      {
+        "word": "truck",
+        "phonetics": "/trʌk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large road vehicle that carries goods",
+        "ptDefinition": "caminhão",
+        "examples": [
+          {
+            "enExample": "A truck delivered sand to the building site.",
+            "ptExample": "Um caminhão entregou areia na obra."
+          }
+        ],
+        "synonyms": ["lorry", "van"],
+        "notes": [
+          {
+            "enNote": "British English usually says “lorry” for a large goods vehicle.",
+            "ptNote": "O inglês britânico costuma dizer “lorry” para um veículo grande de carga."
+          }
+        ]
+      },
+      {
+        "word": "true",
+        "phonetics": "/truː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "agreeing with the facts; not false",
+        "ptDefinition": "verdadeiro",
+        "examples": [
+          {
+            "enExample": "The story she told us was completely true.",
+            "ptExample": "A história que ela nos contou era completamente verdadeira."
+          }
+        ],
+        "synonyms": ["correct", "accurate"],
+        "antonyms": ["false", "untrue"],
+        "seeAlso": ["truth"]
+      },
+      {
+        "word": "truly",
+        "phonetics": "/ˈtruː.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "really, or in a sincere way",
+        "ptDefinition": "verdadeiramente; realmente",
+        "examples": [
+          {
+            "enExample": "I am truly sorry for the mistake.",
+            "ptExample": "Sinto muito de verdade pelo erro."
+          }
+        ],
+        "synonyms": ["really", "sincerely"]
+      },
+      {
+        "word": "trust",
+        "phonetics": "/trʌst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to believe that someone is honest and reliable",
+        "ptDefinition": "confiar",
+        "examples": [
+          {
+            "enExample": "I trust her to look after my dog.",
+            "ptExample": "Eu confio nela para cuidar do meu cachorro."
+          }
+        ],
+        "synonyms": ["believe", "rely on"],
+        "antonyms": ["distrust", "doubt"],
+        "seeAlso": ["honest", "reliable"]
+      },
+      {
+        "word": "truth",
+        "phonetics": "/truːθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the real facts about something",
+        "ptDefinition": "verdade",
+        "examples": [
+          {
+            "enExample": "Nobody knows the truth about what happened that night.",
+            "ptExample": "Ninguém sabe a verdade sobre o que aconteceu naquela noite."
+          }
+        ],
+        "antonyms": ["lie"],
+        "seeAlso": ["true", "honest"]
+      },
+      {
+        "word": "try on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to put clothes on to see if they fit",
+        "ptDefinition": "experimentar (roupa)",
+        "examples": [
+          {
+            "enExample": "She tried on three dresses before choosing one.",
+            "ptExample": "Ela experimentou três vestidos antes de escolher um."
+          }
+        ],
+        "seeAlso": ["fit", "shop"]
+      },
+      {
+        "word": "tube",
+        "phonetics": "/tuːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long hollow pipe, or a soft container you squeeze",
+        "ptDefinition": "tubo; bisnaga",
+        "examples": [
+          {
+            "enExample": "He bought a tube of toothpaste at the pharmacy.",
+            "ptExample": "Ele comprou um tubo de pasta de dente na farmácia."
+          }
+        ],
+        "seeAlso": ["pipe", "toothpaste"]
+      },
+      {
+        "word": "tune",
+        "phonetics": "/tuːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a series of musical notes that make a song",
+        "ptDefinition": "melodia; música",
+        "examples": [
+          {
+            "enExample": "He was whistling a familiar tune.",
+            "ptExample": "Ele estava assobiando uma melodia conhecida."
+          }
+        ],
+        "synonyms": ["melody", "song"]
+      },
+      {
+        "word": "tunnel",
+        "phonetics": "/ˈtʌn.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long passage under the ground or through a hill",
+        "ptDefinition": "túnel",
+        "examples": [
+          {
+            "enExample": "The train went through a long tunnel under the mountain.",
+            "ptExample": "O trem passou por um túnel longo sob a montanha."
+          }
+        ],
+        "seeAlso": ["road", "bridge"]
+      },
+      {
+        "word": "turn",
+        "phonetics": "/tɝːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move your body or an object in a new direction",
+        "ptDefinition": "virar; girar",
+        "examples": [
+          {
+            "enExample": "Turn left at the second traffic light.",
+            "ptExample": "Vire à esquerda no segundo semáforo."
+          }
+        ],
+        "synonyms": ["rotate", "spin"],
+        "seeAlso": ["corner", "direction"]
+      },
+      {
+        "word": "turn back",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to return the way you came",
+        "ptDefinition": "voltar; dar meia-volta",
+        "examples": [
+          {
+            "enExample": "The road was flooded, so we had to turn back.",
+            "ptExample": "A estrada estava alagada, então tivemos que voltar."
+          }
+        ],
+        "synonyms": ["return", "go back"]
+      },
+      {
+        "word": "turn down",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to refuse an offer, or to make a sound or light less strong",
+        "ptDefinition": "recusar; abaixar",
+        "examples": [
+          {
+            "enExample": "She turned down the job because of the long commute.",
+            "ptExample": "Ela recusou o emprego por causa da viagem longa."
+          },
+          {
+            "enExample": "Could you turn down the music, please?",
+            "ptExample": "Você poderia abaixar a música, por favor?"
+          }
+        ],
+        "synonyms": ["refuse", "reject", "lower"],
+        "antonyms": ["accept", "turn up"]
+      },
+      {
+        "word": "turn into",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to become something different",
+        "ptDefinition": "transformar-se em; virar",
+        "examples": [
+          {
+            "enExample": "The little shop turned into a popular restaurant.",
+            "ptExample": "A lojinha virou um restaurante popular."
+          }
+        ],
+        "synonyms": ["become", "change into"]
+      },
+      {
+        "word": "turn on",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to make a machine or light start working",
+        "ptDefinition": "ligar",
+        "examples": [
+          {
+            "enExample": "He turned on the fan because the room was hot.",
+            "ptExample": "Ele ligou o ventilador porque o quarto estava quente."
+          }
+        ],
+        "antonyms": ["turn off"],
+        "seeAlso": ["switch", "light"]
+      },
+      {
+        "word": "turn out",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to happen in a particular way in the end",
+        "ptDefinition": "acabar sendo; revelar-se",
+        "examples": [
+          {
+            "enExample": "The party turned out better than we expected.",
+            "ptExample": "A festa acabou sendo melhor do que esperávamos."
+          }
+        ],
+        "synonyms": ["end up", "result"]
+      },
+      {
+        "word": "turn over",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move onto the other side, or to move something onto its other side",
+        "ptDefinition": "virar; folhear",
+        "examples": [
+          {
+            "enExample": "She turned over the page and kept reading.",
+            "ptExample": "Ela virou a página e continuou lendo."
+          }
+        ],
+        "synonyms": ["flip", "rotate"]
+      },
+      {
+        "word": "turn round",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to move so that you face the opposite direction",
+        "ptDefinition": "virar-se; dar meia-volta",
+        "examples": [
+          {
+            "enExample": "He turned round when he heard his name.",
+            "ptExample": "Ele se virou quando ouviu o próprio nome."
+          }
+        ],
+        "synonyms": ["turn around", "spin round"],
+        "notes": [
+          {
+            "enNote": "British English uses “turn round”; American English uses “turn around”.",
+            "ptNote": "O inglês britânico usa “turn round”; o americano usa “turn around”."
+          }
+        ]
+      },
+      {
+        "word": "turn to",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to ask someone for help or advice",
+        "ptDefinition": "recorrer a; pedir ajuda a",
+        "examples": [
+          {
+            "enExample": "When things got hard, she turned to her family.",
+            "ptExample": "Quando as coisas ficaram difíceis, ela recorreu à família."
+          }
+        ],
+        "synonyms": ["ask", "consult"]
+      },
+      {
+        "word": "turn up",
+        "partOfSpeech": "phrase",
+        "enDefinition": "to arrive somewhere, often unexpectedly",
+        "ptDefinition": "aparecer; chegar",
+        "examples": [
+          {
+            "enExample": "He turned up at the meeting twenty minutes late.",
+            "ptExample": "Ele apareceu na reunião vinte minutos atrasado."
+          }
+        ],
+        "synonyms": ["arrive", "show up"]
+      },
+      {
+        "word": "twelfth",
+        "phonetics": "/twelfθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the eleventh; one of twelve equal parts",
+        "ptDefinition": "décimo segundo; doze avos",
+        "examples": [
+          {
+            "enExample": "Her office is on the twelfth floor.",
+            "ptExample": "O escritório dela fica no décimo segundo andar."
+          }
+        ],
+        "seeAlso": ["twelve"],
+        "notes": [
+          {
+            "enNote": "Spell it with “f” before “th”: twelfth, not “twelvth”.",
+            "ptNote": "Escreva com “f” antes de “th”: twelfth, não “twelvth”."
+          }
+        ]
+      },
+      {
+        "word": "twelve",
+        "phonetics": "/twelv/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 12",
+        "ptDefinition": "doze",
+        "examples": [
+          {
+            "enExample": "The class starts at twelve o’clock.",
+            "ptExample": "A aula começa às doze horas."
+          }
+        ],
+        "seeAlso": ["twelfth", "twenty"]
+      },
+      {
+        "word": "twentieth",
+        "phonetics": "/ˈtwen.ti.əθ/",
+        "partOfSpeech": "number",
+        "enDefinition": "coming after the nineteenth; one of twenty equal parts",
+        "ptDefinition": "vigésimo",
+        "examples": [
+          {
+            "enExample": "She celebrated her twentieth birthday in Rio.",
+            "ptExample": "Ela comemorou o vigésimo aniversário no Rio."
+          }
+        ],
+        "seeAlso": ["twenty"]
+      },
+      {
+        "word": "twenty",
+        "phonetics": "/ˈtwen.ti/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 20",
+        "ptDefinition": "vinte",
+        "examples": [
+          {
+            "enExample": "Twenty students signed up for the course.",
+            "ptExample": "Vinte alunos se inscreveram no curso."
+          }
+        ],
+        "seeAlso": ["twelfth", "twentieth"]
+      },
+      {
+        "word": "twice",
+        "phonetics": "/twaɪs/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "two times",
+        "ptDefinition": "duas vezes",
+        "examples": [
+          {
+            "enExample": "I’ve seen this film twice.",
+            "ptExample": "Eu já vi este filme duas vezes."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "“Twice” sounds more natural than “two times” in most sentences.",
+            "ptNote": "“Twice” soa mais natural que “two times” na maioria das frases."
+          }
+        ]
+      },
+      {
+        "word": "twin",
+        "phonetics": "/twɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of two children born at the same time to the same mother",
+        "ptDefinition": "gêmeo",
+        "examples": [
+          {
+            "enExample": "My brother and I are twins.",
+            "ptExample": "Meu irmão e eu somos gêmeos."
+          }
+        ],
+        "seeAlso": ["brother", "sister"]
+      },
+      {
+        "word": "twist",
+        "phonetics": "/twɪst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to turn something around or bend it out of shape",
+        "ptDefinition": "torcer; girar",
+        "examples": [
+          {
+            "enExample": "She twisted the lid off the jar.",
+            "ptExample": "Ela girou a tampa para abrir o pote."
+          }
+        ],
+        "synonyms": ["turn", "bend", "wind"],
+        "seeAlso": ["twisted"]
+      },
+      {
+        "word": "twisted",
+        "phonetics": "/ˈtwɪs.tɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "bent or turned out of its normal shape",
+        "ptDefinition": "torto; retorcido",
+        "examples": [
+          {
+            "enExample": "The old tree had twisted branches.",
+            "ptExample": "A árvore velha tinha galhos retorcidos."
+          }
+        ],
+        "synonyms": ["bent", "crooked"],
+        "antonyms": ["straight"]
+      },
+      {
+        "word": "two",
+        "phonetics": "/tuː/",
+        "partOfSpeech": "number",
+        "enDefinition": "the number 2",
+        "ptDefinition": "dois; duas",
+        "examples": [
+          {
+            "enExample": "We booked two rooms for the weekend.",
+            "ptExample": "Reservamos dois quartos para o fim de semana."
+          }
+        ],
+        "seeAlso": ["twelve", "twenty"]
+      },
+      {
+        "word": "type",
+        "phonetics": "/taɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of things that are similar; a kind",
+        "ptDefinition": "tipo; espécie",
+        "examples": [
+          {
+            "enExample": "What type of music do you like?",
+            "ptExample": "Que tipo de música você gosta?"
+          },
+          {
+            "enExample": "This type of plant needs very little water.",
+            "ptExample": "Este tipo de planta precisa de pouquíssima água."
+          }
+        ],
+        "synonyms": ["kind", "sort", "category"]
+      },
+      {
+        "word": "typical",
+        "phonetics": "/ˈtɪp.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "usual for a person or place",
+        "ptDefinition": "típico",
+        "examples": [
+          {
+            "enExample": "On a typical Sunday we have lunch with my parents.",
+            "ptExample": "Num domingo típico, almoçamos com meus pais."
+          }
+        ],
+        "synonyms": ["normal", "usual"],
+        "antonyms": ["unusual", "atypical"]
+      },
+      {
+        "word": "typically",
+        "phonetics": "/ˈtɪp.ɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "usually, or in a way that is typical of someone",
+        "ptDefinition": "normalmente; tipicamente",
+        "examples": [
+          {
+            "enExample": "The shop typically closes at six on weekdays.",
+            "ptExample": "A loja normalmente fecha às seis durante a semana."
+          }
+        ],
+        "synonyms": ["usually", "normally"]
+      },
+      {
+        "word": "the unemployed",
+        "partOfSpeech": "noun",
+        "enDefinition": "people who do not have a job",
+        "ptDefinition": "os desempregados",
+        "examples": [
+          {
+            "enExample": "The government promised new help for the unemployed.",
+            "ptExample": "O governo prometeu nova ajuda para os desempregados."
+          }
+        ],
+        "seeAlso": ["unemployment", "job"],
+        "notes": [
+          {
+            "enNote": "Always with “the” and a plural verb: “The unemployed need help”.",
+            "ptNote": "Sempre com “the” e verbo no plural: “The unemployed need help”."
+          }
+        ]
+      },
+      {
+        "word": "the unexpected",
+        "partOfSpeech": "noun",
+        "enDefinition": "things that happen that you did not expect",
+        "ptDefinition": "o inesperado",
+        "examples": [
+          {
+            "enExample": "The film is a story about love and the unexpected.",
+            "ptExample": "O filme é uma história sobre amor e o inesperado."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Use it for surprising events in general: “expect the unexpected”.",
+            "ptNote": "Use para acontecimentos surpreendentes em geral: “expect the unexpected”."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "that",
+        "phonetics": "/ðæt/",
+        "partOfSpeech": "determiner / pronoun / conjunction",
+        "enDefinition": "used to point to something further away, or to introduce a clause",
+        "ptDefinition": "esse; essa; aquele; aquela; que",
+        "examples": [
+          {
+            "enExample": "That book on the shelf is mine.",
+            "ptExample": "Aquele livro na estante é meu."
+          },
+          {
+            "enExample": "I know that she is busy today.",
+            "ptExample": "Eu sei que ela está ocupada hoje."
+          }
+        ],
+        "seeAlso": ["this", "those"],
+        "notes": [
+          {
+            "enNote": "“That” points to something far; “this” points to something near.",
+            "ptNote": "“That” aponta para algo distante; “this” aponta para algo próximo."
+          }
+        ]
+      },
+      {
+        "word": "these",
+        "phonetics": "/ðiːz/",
+        "partOfSpeech": "determiner / pronoun",
+        "enDefinition": "the plural of “this”; used for things near you",
+        "ptDefinition": "estes; estas; esses; essas",
+        "examples": [
+          {
+            "enExample": "These shoes are too small for me.",
+            "ptExample": "Estes sapatos são pequenos demais para mim."
+          }
+        ],
+        "seeAlso": ["this", "those"],
+        "notes": [
+          {
+            "enNote": "“These” is plural and takes a plural verb: “These books are new”.",
+            "ptNote": "“These” é plural e pede verbo no plural: “These books are new”."
+          }
+        ]
+      },
+      {
+        "word": "those",
+        "phonetics": "/ðoʊz/",
+        "partOfSpeech": "determiner / pronoun",
+        "enDefinition": "the plural of “that”; used for things further away",
+        "ptDefinition": "aqueles; aquelas",
+        "examples": [
+          {
+            "enExample": "Those houses across the street are very old.",
+            "ptExample": "Aquelas casas do outro lado da rua são muito antigas."
+          }
+        ],
+        "seeAlso": ["that", "these"]
+      },
+      {
+        "word": "toward",
+        "phonetics": "/təˈwɔːrd/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in the direction of someone or something",
+        "ptDefinition": "em direção a; para",
+        "examples": [
+          {
+            "enExample": "She walked toward the door without a word.",
+            "ptExample": "Ela caminhou em direção à porta sem dizer nada."
+          }
+        ],
+        "seeAlso": ["towards", "forward"],
+        "notes": [
+          {
+            "enNote": "British English also uses “towards”; both forms are correct.",
+            "ptNote": "O inglês britânico também usa “towards”; as duas formas estão corretas."
+          }
         ]
       }
     ]

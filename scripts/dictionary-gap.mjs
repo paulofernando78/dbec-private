@@ -71,7 +71,19 @@ for (const file of readdirSync(dictionaryDir).filter((name) => name.endsWith(".j
 }
 
 const pending = readFileSync(gapPath, "utf8").split("\n").map((line) => line.trim()).filter(Boolean);
-const isCovered = (word) => [...americanVariants(word)].some((variant) => covered.has(variant));
+// "frighten away/off" vale por "frighten away" e "frighten off".
+const slashVariants = (word) => {
+  const match = word.match(/^(.*\S)\/(\S+)$/);
+  if (!match) return [word];
+  const left = match[1];
+  const head = left.split(" ").slice(0, -1).join(" ");
+  return [left, head ? `${head} ${match[2]}` : match[2]];
+};
+
+const isCovered = (word) =>
+  slashVariants(word).some((variant) =>
+    [...americanVariants(variant)].some((candidate) => covered.has(candidate)),
+  );
 const remaining = pending.filter((word) => !isCovered(word));
 
 const byLetter = new Map();
