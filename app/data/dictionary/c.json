@@ -15856,5 +15856,622 @@
         "seeAlso": ["compensate", "insurance"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "cable car",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a vehicle that hangs from a moving cable and carries people up a mountain",
+        "ptDefinition": "teleférico",
+        "examples": [
+          {
+            "enExample": "We took the cable car to the top of the hill.",
+            "ptExample": "Pegamos o teleférico até o topo do morro."
+          }
+        ],
+        "synonyms": ["gondola"]
+      },
+      {
+        "word": "cactus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant with thick stems and sharp points that grows in dry places",
+        "ptDefinition": "cacto",
+        "examples": [
+          {
+            "enExample": "The cactus needs very little water.",
+            "ptExample": "O cacto precisa de muito pouca água."
+          }
+        ],
+        "phonetics": "/ˈkæktəs/"
+      },
+      {
+        "word": "calculator",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small electronic device used for doing mathematical calculations",
+        "ptDefinition": "calculadora",
+        "examples": [
+          {
+            "enExample": "Use a calculator to check your answers.",
+            "ptExample": "Use uma calculadora para conferir suas respostas."
+          }
+        ],
+        "phonetics": "/ˈkælkjəleɪtər/"
+      },
+      {
+        "word": "calendar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a page or chart that shows the days, weeks, and months of a year",
+        "ptDefinition": "calendário",
+        "examples": [
+          {
+            "enExample": "She marked the trip on the calendar.",
+            "ptExample": "Ela marcou a viagem no calendário."
+          }
+        ],
+        "phonetics": "/ˈkælɪndər/"
+      },
+      {
+        "word": "calf",
+        "partOfSpeech": "noun",
+        "enDefinition": "the back part of your lower leg, between the knee and the ankle",
+        "ptDefinition": "panturrilha",
+        "examples": [
+          {
+            "enExample": "He stretched his calf before running.",
+            "ptExample": "Ele alongou a panturrilha antes de correr."
+          }
+        ],
+        "phonetics": "/kæf/"
+      },
+      {
+        "word": "camel",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large animal with a long neck and one or two humps that lives in deserts",
+        "ptDefinition": "camelo",
+        "examples": [
+          {
+            "enExample": "The camel carried water across the desert.",
+            "ptExample": "O camelo carregou água pelo deserto."
+          }
+        ],
+        "phonetics": "/ˈkæməl/"
+      },
+      {
+        "word": "canoe",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small narrow boat that you move with a paddle",
+        "ptDefinition": "canoa",
+        "examples": [
+          {
+            "enExample": "They paddled the canoe across the lake.",
+            "ptExample": "Eles remaram a canoa pelo lago."
+          }
+        ],
+        "phonetics": "/kəˈnuː/"
+      },
+      {
+        "word": "canyon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a deep valley with steep sides, often with a river at the bottom",
+        "ptDefinition": "cânion",
+        "examples": [
+          {
+            "enExample": "The river runs through a narrow canyon.",
+            "ptExample": "O rio corre por um cânion estreito."
+          }
+        ],
+        "phonetics": "/ˈkænjən/",
+        "synonyms": ["gorge"]
+      },
+      {
+        "word": "cardigan",
+        "partOfSpeech": "noun",
+        "enDefinition": "a warm sweater with buttons down the front",
+        "ptDefinition": "cardigã",
+        "examples": [
+          {
+            "enExample": "She put on a cardigan because the room was cold.",
+            "ptExample": "Ela vestiu um cardigã porque a sala estava fria."
+          }
+        ],
+        "phonetics": "/ˈkɑrdɪɡən/",
+        "synonyms": ["knit jacket"]
+      },
+      {
+        "word": "carpenter",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes and repairs wooden objects and structures",
+        "ptDefinition": "carpinteiro",
+        "examples": [
+          {
+            "enExample": "The carpenter built a new kitchen table.",
+            "ptExample": "O carpinteiro fez uma mesa nova para a cozinha."
+          }
+        ],
+        "phonetics": "/ˈkɑrpəntər/",
+        "synonyms": ["woodworker"]
+      },
+      {
+        "word": "cartilage",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong flexible tissue in the body, found at joints and in the nose and ears",
+        "ptDefinition": "cartilagem",
+        "examples": [
+          {
+            "enExample": "The cartilage in his knee was damaged.",
+            "ptExample": "A cartilagem do joelho dele foi danificada."
+          }
+        ],
+        "phonetics": "/ˈkɑrtɪlɪdʒ/",
+        "synonyms": ["gristle"]
+      },
+      {
+        "word": "cartographer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes maps",
+        "ptDefinition": "cartógrafo",
+        "examples": [
+          {
+            "enExample": "The cartographer drew a detailed map of the coast.",
+            "ptExample": "O cartógrafo desenhou um mapa detalhado da costa."
+          }
+        ],
+        "phonetics": "/kɑrˈtɑɡrəfər/",
+        "synonyms": ["mapmaker"]
+      },
+      {
+        "word": "cashier",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who receives payments in a shop, bank, or restaurant",
+        "ptDefinition": "caixa; operador de caixa",
+        "examples": [
+          {
+            "enExample": "The cashier gave me the change.",
+            "ptExample": "O caixa me deu o troco."
+          }
+        ],
+        "phonetics": "/kæˈʃɪr/",
+        "synonyms": ["teller"]
+      },
+      {
+        "word": "catching",
+        "partOfSpeech": "noun",
+        "enDefinition": "the action of stopping and holding a moving object, especially a ball",
+        "ptDefinition": "ato de pegar ou agarrar uma bola",
+        "examples": [
+          {
+            "enExample": "Catching is an important skill in baseball.",
+            "ptExample": "Pegar a bola é uma habilidade importante no beisebol."
+          }
+        ],
+        "phonetics": "/ˈkætʃɪŋ/",
+        "synonyms": ["catching the ball"]
+      },
+      {
+        "word": "ceiling fan",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a fan fixed to the ceiling that moves air around a room",
+        "ptDefinition": "ventilador de teto",
+        "examples": [
+          {
+            "enExample": "The ceiling fan kept us cool at night.",
+            "ptExample": "O ventilador de teto nos deixou frescos à noite."
+          }
+        ]
+      },
+      {
+        "word": "cement mixer",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a machine that mixes cement, sand, and water to make concrete",
+        "ptDefinition": "betoneira",
+        "examples": [
+          {
+            "enExample": "The cement mixer turned slowly at the building site.",
+            "ptExample": "A betoneira girava devagar na obra."
+          }
+        ],
+        "synonyms": ["concrete mixer"]
+      },
+      {
+        "word": "cereal",
+        "partOfSpeech": "noun",
+        "enDefinition": "a breakfast food made from grains, usually eaten with milk",
+        "ptDefinition": "cereal",
+        "examples": [
+          {
+            "enExample": "He eats cereal with milk every morning.",
+            "ptExample": "Ele come cereal com leite todas as manhãs."
+          }
+        ],
+        "phonetics": "/ˈsɪriəl/",
+        "synonyms": ["breakfast cereal"]
+      },
+      {
+        "word": "chalk",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft white or colored substance used for writing on a blackboard",
+        "ptDefinition": "giz",
+        "examples": [
+          {
+            "enExample": "The teacher wrote with white chalk.",
+            "ptExample": "O professor escreveu com giz branco."
+          }
+        ],
+        "phonetics": "/tʃɔk/"
+      },
+      {
+        "word": "chameleon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small lizard that can change the color of its skin",
+        "ptDefinition": "camaleão",
+        "examples": [
+          {
+            "enExample": "The chameleon turned green on the leaf.",
+            "ptExample": "O camaleão ficou verde na folha."
+          }
+        ],
+        "phonetics": "/kəˈmiːliən/"
+      },
+      {
+        "word": "chandelier",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large decorative light that hangs from the ceiling",
+        "ptDefinition": "lustre",
+        "examples": [
+          {
+            "enExample": "A crystal chandelier hung above the table.",
+            "ptExample": "Um lustre de cristal pendia sobre a mesa."
+          }
+        ],
+        "phonetics": "/ˌʃændəˈlɪr/"
+      },
+      {
+        "word": "chimney",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall pipe or structure that carries smoke from a fire out of a building",
+        "ptDefinition": "chaminé",
+        "examples": [
+          {
+            "enExample": "Smoke came out of the chimney.",
+            "ptExample": "Fumaça saía da chaminé."
+          }
+        ],
+        "phonetics": "/ˈtʃɪmni/"
+      },
+      {
+        "word": "chips",
+        "partOfSpeech": "noun",
+        "enDefinition": "thin pieces of potato that are fried and eaten as a snack or with a meal",
+        "ptDefinition": "batatas fritas; chips",
+        "examples": [
+          {
+            "enExample": "We ordered fish and chips.",
+            "ptExample": "Pedimos peixe com batatas fritas."
+          }
+        ],
+        "phonetics": "/tʃɪps/",
+        "synonyms": ["fries", "crisps"]
+      },
+      {
+        "word": "choreographer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who plans and arranges the movements of dancers",
+        "ptDefinition": "coreógrafo",
+        "examples": [
+          {
+            "enExample": "The choreographer taught the dancers a new routine.",
+            "ptExample": "O coreógrafo ensinou uma nova coreografia aos dançarinos."
+          }
+        ],
+        "phonetics": "/ˌkɔriˈɑɡrəfər/"
+      },
+      {
+        "word": "cleaner",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to clean buildings",
+        "ptDefinition": "faxineiro; profissional de limpeza",
+        "examples": [
+          {
+            "enExample": "The cleaner comes every Tuesday.",
+            "ptExample": "A faxineira vem todas as terças-feiras."
+          }
+        ],
+        "phonetics": "/ˈkliːnər/",
+        "synonyms": ["janitor"]
+      },
+      {
+        "word": "clipboard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small board with a clip at the top for holding papers",
+        "ptDefinition": "prancheta",
+        "examples": [
+          {
+            "enExample": "She wrote the list on a clipboard.",
+            "ptExample": "Ela escreveu a lista em uma prancheta."
+          }
+        ],
+        "phonetics": "/ˈklɪpbɔrd/"
+      },
+      {
+        "word": "coconut",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large brown nut with a hard shell, white flesh, and juice inside",
+        "ptDefinition": "coco",
+        "examples": [
+          {
+            "enExample": "He drank the coconut water on the beach.",
+            "ptExample": "Ele bebeu a água de coco na praia."
+          }
+        ],
+        "phonetics": "/ˈkoʊkənʌt/"
+      },
+      {
+        "word": "coffee maker",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an electric machine that makes coffee",
+        "ptDefinition": "cafeteira",
+        "examples": [
+          {
+            "enExample": "The coffee maker starts at six every morning.",
+            "ptExample": "A cafeteira liga às seis todas as manhãs."
+          }
+        ],
+        "synonyms": ["coffee machine"]
+      },
+      {
+        "word": "collarbone",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two bones between the neck and the shoulder",
+        "ptDefinition": "clavícula",
+        "examples": [
+          {
+            "enExample": "He broke his collarbone playing football.",
+            "ptExample": "Ele quebrou a clavícula jogando futebol."
+          }
+        ],
+        "phonetics": "/ˈkɑlərboʊn/",
+        "synonyms": ["clavicle"]
+      },
+      {
+        "word": "compass",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instrument with a needle that shows the direction of north",
+        "ptDefinition": "bússola",
+        "examples": [
+          {
+            "enExample": "The hikers used a compass to find the way.",
+            "ptExample": "Os caminhantes usaram uma bússola para achar o caminho."
+          }
+        ],
+        "phonetics": "/ˈkʌmpəs/"
+      },
+      {
+        "word": "coral reef",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a line of coral near the surface of the sea, where many fish live",
+        "ptDefinition": "recife de coral",
+        "examples": [
+          {
+            "enExample": "The diver photographed a colorful coral reef.",
+            "ptExample": "O mergulhador fotografou um recife de coral colorido."
+          }
+        ],
+        "synonyms": ["reef"]
+      },
+      {
+        "word": "corkboard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a board made of soft cork for pinning notes and pictures",
+        "ptDefinition": "mural de cortiça",
+        "examples": [
+          {
+            "enExample": "She pinned the photo to the corkboard.",
+            "ptExample": "Ela prendeu a foto no mural de cortiça."
+          }
+        ],
+        "phonetics": "/ˈkɔrkbɔrd/",
+        "synonyms": ["pinboard", "notice board"]
+      },
+      {
+        "word": "crab",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sea animal with a hard shell, ten legs, and large claws",
+        "ptDefinition": "caranguejo",
+        "examples": [
+          {
+            "enExample": "A crab walked sideways across the sand.",
+            "ptExample": "Um caranguejo andou de lado pela areia."
+          }
+        ],
+        "phonetics": "/kræb/"
+      },
+      {
+        "word": "crane",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall machine with a long arm used for lifting heavy objects",
+        "ptDefinition": "guindaste",
+        "examples": [
+          {
+            "enExample": "The crane lifted the steel beams onto the roof.",
+            "ptExample": "O guindaste levantou as vigas de aço para o telhado."
+          }
+        ],
+        "phonetics": "/kreɪn/",
+        "synonyms": ["hoist"]
+      },
+      {
+        "word": "crater",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large hole in the ground, often made by an explosion or a meteorite",
+        "ptDefinition": "cratera",
+        "examples": [
+          {
+            "enExample": "The astronauts studied a crater on the moon.",
+            "ptExample": "Os astronautas estudaram uma cratera na lua."
+          }
+        ],
+        "phonetics": "/ˈkreɪtər/"
+      },
+      {
+        "word": "crayon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a colored stick of wax used for drawing",
+        "ptDefinition": "giz de cera",
+        "examples": [
+          {
+            "enExample": "The child drew a house with a red crayon.",
+            "ptExample": "A criança desenhou uma casa com giz de cera vermelho."
+          }
+        ],
+        "phonetics": "/ˈkreɪɑn/"
+      },
+      {
+        "word": "cricket",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which two teams hit a ball with a bat and score runs",
+        "ptDefinition": "críquete",
+        "examples": [
+          {
+            "enExample": "They watched a cricket match on Sunday.",
+            "ptExample": "Eles assistiram a uma partida de críquete no domingo."
+          }
+        ],
+        "phonetics": "/ˈkrɪkɪt/"
+      },
+      {
+        "word": "crocodile",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large reptile with a long body, strong tail, and powerful jaws, living in rivers",
+        "ptDefinition": "crocodilo",
+        "examples": [
+          {
+            "enExample": "A crocodile was resting on the riverbank.",
+            "ptExample": "Um crocodilo descansava na margem do rio."
+          }
+        ],
+        "phonetics": "/ˈkrɑkədaɪl/",
+        "synonyms": ["croc"]
+      },
+      {
+        "word": "croissant",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small curved bread roll made from flaky pastry, often eaten for breakfast",
+        "ptDefinition": "croissant",
+        "examples": [
+          {
+            "enExample": "She ate a croissant with her coffee.",
+            "ptExample": "Ela comeu um croissant com o café."
+          }
+        ],
+        "phonetics": "/kwɑˈsɑnt/"
+      },
+      {
+        "word": "crosswalk",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of a road marked with lines where people can cross safely",
+        "ptDefinition": "faixa de pedestres",
+        "examples": [
+          {
+            "enExample": "Always use the crosswalk near the school.",
+            "ptExample": "Sempre use a faixa de pedestres perto da escola."
+          }
+        ],
+        "phonetics": "/ˈkrɔswɔk/",
+        "synonyms": ["pedestrian crossing"]
+      },
+      {
+        "word": "cruise liner",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a large ship that takes people on holiday cruises",
+        "ptDefinition": "navio de cruzeiro",
+        "examples": [
+          {
+            "enExample": "The cruise liner stopped at three islands.",
+            "ptExample": "O navio de cruzeiro parou em três ilhas."
+          }
+        ],
+        "synonyms": ["cruise ship"]
+      },
+      {
+        "word": "cufflinks",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pair of small decorative fasteners used to close the cuffs of a shirt",
+        "ptDefinition": "abotoaduras",
+        "examples": [
+          {
+            "enExample": "He wore silver cufflinks with his suit.",
+            "ptExample": "Ele usou abotoaduras de prata com o terno."
+          }
+        ],
+        "phonetics": "/ˈkʌflɪŋks/"
+      },
+      {
+        "word": "cupcake",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small cake baked in a paper cup and often covered with frosting",
+        "ptDefinition": "cupcake; bolinho",
+        "examples": [
+          {
+            "enExample": "She decorated the cupcakes with pink icing.",
+            "ptExample": "Ela decorou os bolinhos com glacê rosa."
+          }
+        ],
+        "phonetics": "/ˈkʌpkeɪk/"
+      },
+      {
+        "word": "curling",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which players slide heavy stones across ice toward a target",
+        "ptDefinition": "curling",
+        "examples": [
+          {
+            "enExample": "The team practised curling on the frozen lake.",
+            "ptExample": "A equipe praticou curling no lago congelado."
+          }
+        ],
+        "phonetics": "/ˈkɜrlɪŋ/"
+      },
+      {
+        "word": "curtains",
+        "partOfSpeech": "noun",
+        "enDefinition": "pieces of cloth that hang over a window to block light or keep privacy",
+        "ptDefinition": "cortinas",
+        "examples": [
+          {
+            "enExample": "She closed the curtains before going to bed.",
+            "ptExample": "Ela fechou as cortinas antes de dormir."
+          }
+        ],
+        "phonetics": "/ˈkɜrtənz/",
+        "synonyms": ["drapes"]
+      },
+      {
+        "word": "custard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet sauce or dessert made from milk, sugar, and eggs",
+        "ptDefinition": "creme; creme de baunilha",
+        "examples": [
+          {
+            "enExample": "He served apple pie with warm custard.",
+            "ptExample": "Ele serviu torta de maçã com creme quente."
+          }
+        ],
+        "phonetics": "/ˈkʌstərd/"
+      },
+      {
+        "word": "cuticle",
+        "partOfSpeech": "noun",
+        "enDefinition": "the hard skin around the base of a fingernail or toenail",
+        "ptDefinition": "cutícula",
+        "examples": [
+          {
+            "enExample": "She pushed back her cuticles carefully.",
+            "ptExample": "Ela empurrou as cutículas com cuidado."
+          }
+        ],
+        "phonetics": "/ˈkjuːtɪkəl/"
+      }
+    ]
   }
 ]

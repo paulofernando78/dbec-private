@@ -38,5 +38,50 @@
         "seeAlso": ["area", "region"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "zebra",
+        "partOfSpeech": "noun",
+        "enDefinition": "an African animal like a horse with black and white stripes",
+        "ptDefinition": "zebra",
+        "examples": [
+          {
+            "enExample": "A zebra ran with the herd.",
+            "ptExample": "Uma zebra correu com a manada."
+          }
+        ],
+        "phonetics": "/ˈziːbrə/"
+      },
+      {
+        "word": "zeppelin",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large long airship filled with gas",
+        "ptDefinition": "zepelim",
+        "examples": [
+          {
+            "enExample": "The zeppelin floated slowly over the city.",
+            "ptExample": "O zepelim flutuou devagar sobre a cidade."
+          }
+        ],
+        "phonetics": "/ˈzepəlɪn/",
+        "synonyms": ["airship"]
+      },
+      {
+        "word": "zipper",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device with two rows of metal teeth used to close clothes and bags",
+        "ptDefinition": "zíper",
+        "examples": [
+          {
+            "enExample": "The zipper on my jacket is broken.",
+            "ptExample": "O zíper da minha jaqueta está quebrado."
+          }
+        ],
+        "phonetics": "/ˈzɪpər/",
+        "synonyms": ["zip"]
+      }
+    ]
   }
 ]

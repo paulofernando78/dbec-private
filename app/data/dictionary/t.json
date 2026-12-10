@@ -8012,5 +8012,458 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "table tennis",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sport in which players hit a small ball over a net on a table",
+        "ptDefinition": "tênis de mesa; pingue-pongue",
+        "examples": [
+          {
+            "enExample": "They played table tennis in the basement.",
+            "ptExample": "Eles jogaram tênis de mesa no porão."
+          }
+        ],
+        "synonyms": ["ping-pong"]
+      },
+      {
+        "word": "tacos",
+        "partOfSpeech": "noun",
+        "enDefinition": "Mexican food made of a folded tortilla filled with meat, beans, or cheese",
+        "ptDefinition": "tacos",
+        "examples": [
+          {
+            "enExample": "We ate tacos with spicy sauce.",
+            "ptExample": "Comemos tacos com molho picante."
+          }
+        ],
+        "phonetics": "/ˈtɑkoʊz/"
+      },
+      {
+        "word": "tailcoat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal jacket with long tails at the back",
+        "ptDefinition": "casaca",
+        "examples": [
+          {
+            "enExample": "The conductor wore a black tailcoat.",
+            "ptExample": "O maestro usou uma casaca preta."
+          }
+        ],
+        "phonetics": "/ˈteɪlkoʊt/",
+        "synonyms": ["tails"]
+      },
+      {
+        "word": "tailor",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to make and repair clothes",
+        "ptDefinition": "alfaiate",
+        "examples": [
+          {
+            "enExample": "The tailor adjusted the jacket to fit him.",
+            "ptExample": "O alfaiate ajustou a jaqueta ao corpo dele."
+          }
+        ],
+        "phonetics": "/ˈteɪlər/"
+      },
+      {
+        "word": "tank top",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sleeveless shirt with wide shoulder straps",
+        "ptDefinition": "regata",
+        "examples": [
+          {
+            "enExample": "He wore a white tank top to the gym.",
+            "ptExample": "Ele usou uma regata branca na academia."
+          }
+        ],
+        "synonyms": ["vest top"]
+      },
+      {
+        "word": "tarantula",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large hairy spider",
+        "ptDefinition": "tarântula",
+        "examples": [
+          {
+            "enExample": "The tarantula crawled slowly across the floor.",
+            "ptExample": "A tarântula rastejou devagar pelo chão."
+          }
+        ],
+        "phonetics": "/təˈræntʃələ/"
+      },
+      {
+        "word": "telescope",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instrument that makes distant objects look bigger",
+        "ptDefinition": "telescópio",
+        "examples": [
+          {
+            "enExample": "We looked at the moon through a telescope.",
+            "ptExample": "Olhamos a lua por um telescópio."
+          }
+        ],
+        "phonetics": "/ˈteləskoʊp/"
+      },
+      {
+        "word": "tendon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong cord of tissue that connects a muscle to a bone",
+        "ptDefinition": "tendão",
+        "examples": [
+          {
+            "enExample": "He hurt his Achilles tendon while running.",
+            "ptExample": "Ele machucou o tendão de Aquiles ao correr."
+          }
+        ],
+        "phonetics": "/ˈtendən/",
+        "synonyms": ["sinew"]
+      },
+      {
+        "word": "test tube",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a thin glass tube used in laboratories",
+        "ptDefinition": "tubo de ensaio",
+        "examples": [
+          {
+            "enExample": "The scientist held the test tube carefully.",
+            "ptExample": "O cientista segurou o tubo de ensaio com cuidado."
+          }
+        ]
+      },
+      {
+        "word": "thigh",
+        "partOfSpeech": "noun",
+        "enDefinition": "the top part of your leg, between the hip and the knee",
+        "ptDefinition": "coxa",
+        "examples": [
+          {
+            "enExample": "He felt a pain in his right thigh.",
+            "ptExample": "Ele sentiu uma dor na coxa direita."
+          }
+        ],
+        "phonetics": "/θaɪ/"
+      },
+      {
+        "word": "throwing",
+        "partOfSpeech": "noun",
+        "enDefinition": "the action of sending something through the air with your hand",
+        "ptDefinition": "arremesso; ato de lançar",
+        "examples": [
+          {
+            "enExample": "Throwing is a key skill in handball.",
+            "ptExample": "O arremesso é uma habilidade essencial no handebol."
+          }
+        ],
+        "phonetics": "/ˈθroʊɪŋ/"
+      },
+      {
+        "word": "thumbnail",
+        "partOfSpeech": "noun",
+        "enDefinition": "the small hard nail on your thumb",
+        "ptDefinition": "unha do polegar",
+        "examples": [
+          {
+            "enExample": "He cut his thumbnail with a small scissors.",
+            "ptExample": "Ele cortou a unha do polegar com uma tesourinha."
+          }
+        ],
+        "phonetics": "/ˈθʌmneɪl/"
+      },
+      {
+        "word": "thunderstorm",
+        "partOfSpeech": "noun",
+        "enDefinition": "a storm with thunder, lightning, and heavy rain",
+        "ptDefinition": "tempestade com trovões",
+        "examples": [
+          {
+            "enExample": "The thunderstorm woke us during the night.",
+            "ptExample": "A tempestade com trovões nos acordou durante a noite."
+          }
+        ],
+        "phonetics": "/ˈθʌndərstɔrm/",
+        "synonyms": ["storm"]
+      },
+      {
+        "word": "tiger",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat with orange fur and black stripes",
+        "ptDefinition": "tigre",
+        "examples": [
+          {
+            "enExample": "The tiger slept in the shade.",
+            "ptExample": "O tigre dormiu na sombra."
+          }
+        ],
+        "phonetics": "/ˈtaɪɡər/"
+      },
+      {
+        "word": "tights",
+        "partOfSpeech": "noun",
+        "enDefinition": "tight thin clothing that covers the legs and feet",
+        "ptDefinition": "meia-calça",
+        "examples": [
+          {
+            "enExample": "She wore black tights with her skirt.",
+            "ptExample": "Ela usou meia-calça preta com a saia."
+          }
+        ],
+        "phonetics": "/taɪts/",
+        "synonyms": ["pantyhose"]
+      },
+      {
+        "word": "toaster",
+        "partOfSpeech": "noun",
+        "enDefinition": "an electric machine that browns slices of bread",
+        "ptDefinition": "torradeira",
+        "examples": [
+          {
+            "enExample": "The toaster popped up two slices.",
+            "ptExample": "A torradeira saltou duas fatias."
+          }
+        ],
+        "phonetics": "/ˈtoʊstər/"
+      },
+      {
+        "word": "toothbrush",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small brush used for cleaning your teeth",
+        "ptDefinition": "escova de dentes",
+        "examples": [
+          {
+            "enExample": "Don’t forget to pack your toothbrush.",
+            "ptExample": "Não esqueça de levar sua escova de dentes."
+          }
+        ],
+        "phonetics": "/ˈtuːθbrʌʃ/"
+      },
+      {
+        "word": "tornado",
+        "partOfSpeech": "noun",
+        "enDefinition": "a violent storm with a strong turning wind",
+        "ptDefinition": "tornado",
+        "examples": [
+          {
+            "enExample": "The tornado damaged several houses.",
+            "ptExample": "O tornado danificou várias casas."
+          }
+        ],
+        "phonetics": "/tɔrˈneɪdoʊ/",
+        "synonyms": ["twister"]
+      },
+      {
+        "word": "tour guide",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a person who shows visitors around a place and explains it",
+        "ptDefinition": "guia turístico",
+        "examples": [
+          {
+            "enExample": "The tour guide told us about the castle.",
+            "ptExample": "A guia turística nos contou sobre o castelo."
+          }
+        ]
+      },
+      {
+        "word": "tow truck",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a vehicle that pulls broken cars away",
+        "ptDefinition": "guincho",
+        "examples": [
+          {
+            "enExample": "A tow truck arrived to help the driver.",
+            "ptExample": "Um guincho chegou para ajudar o motorista."
+          }
+        ],
+        "synonyms": ["breakdown truck"]
+      },
+      {
+        "word": "tracksuit",
+        "partOfSpeech": "noun",
+        "enDefinition": "a loose jacket and trousers worn for sport or exercise",
+        "ptDefinition": "agasalho esportivo",
+        "examples": [
+          {
+            "enExample": "He wears a tracksuit when he runs.",
+            "ptExample": "Ele usa um agasalho esportivo quando corre."
+          }
+        ],
+        "phonetics": "/ˈtræksuːt/",
+        "synonyms": ["sweatsuit"]
+      },
+      {
+        "word": "tractor",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong farm vehicle used for pulling machines",
+        "ptDefinition": "trator",
+        "examples": [
+          {
+            "enExample": "The farmer drove the tractor across the field.",
+            "ptExample": "O fazendeiro dirigiu o trator pelo campo."
+          }
+        ],
+        "phonetics": "/ˈtræktər/"
+      },
+      {
+        "word": "traffic jam",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a long line of cars that cannot move",
+        "ptDefinition": "engarrafamento",
+        "examples": [
+          {
+            "enExample": "We were stuck in a traffic jam for an hour.",
+            "ptExample": "Ficamos presos em um engarrafamento por uma hora."
+          }
+        ],
+        "synonyms": ["gridlock"]
+      },
+      {
+        "word": "traffic light",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a set of colored lights that controls traffic",
+        "ptDefinition": "semáforo",
+        "examples": [
+          {
+            "enExample": "Stop when the traffic light turns red.",
+            "ptExample": "Pare quando o semáforo ficar vermelho."
+          }
+        ],
+        "synonyms": ["stoplight"]
+      },
+      {
+        "word": "tram",
+        "partOfSpeech": "noun",
+        "enDefinition": "an electric vehicle that runs on rails in a city",
+        "ptDefinition": "bonde",
+        "examples": [
+          {
+            "enExample": "The tram runs along the main street.",
+            "ptExample": "O bonde passa pela rua principal."
+          }
+        ],
+        "phonetics": "/træm/",
+        "synonyms": ["streetcar"]
+      },
+      {
+        "word": "translator",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who changes words from one language into another",
+        "ptDefinition": "tradutor",
+        "examples": [
+          {
+            "enExample": "The translator worked with four languages.",
+            "ptExample": "O tradutor trabalhava com quatro idiomas."
+          }
+        ],
+        "phonetics": "/ˈtrænsleɪtər/"
+      },
+      {
+        "word": "treadmill",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine with a moving belt that you walk or run on indoors",
+        "ptDefinition": "esteira",
+        "examples": [
+          {
+            "enExample": "She runs on the treadmill every morning.",
+            "ptExample": "Ela corre na esteira todas as manhãs."
+          }
+        ],
+        "phonetics": "/ˈtredmɪl/",
+        "synonyms": ["running machine"]
+      },
+      {
+        "word": "trench coat",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a long waterproof coat with a belt",
+        "ptDefinition": "sobretudo",
+        "examples": [
+          {
+            "enExample": "He wore a trench coat in the rain.",
+            "ptExample": "Ele usou um sobretudo na chuva."
+          }
+        ],
+        "synonyms": ["raincoat"]
+      },
+      {
+        "word": "triathlon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a race that combines swimming, cycling, and running",
+        "ptDefinition": "triatlo",
+        "examples": [
+          {
+            "enExample": "She finished her first triathlon last year.",
+            "ptExample": "Ela terminou o primeiro triatlo no ano passado."
+          }
+        ],
+        "phonetics": "/traɪˈæθlən/"
+      },
+      {
+        "word": "tumble dryer",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a machine that dries clothes with hot air while they turn",
+        "ptDefinition": "secadora de roupas",
+        "examples": [
+          {
+            "enExample": "Put the wet towels in the tumble dryer.",
+            "ptExample": "Coloque as toalhas molhadas na secadora."
+          }
+        ],
+        "synonyms": ["dryer"]
+      },
+      {
+        "word": "tundra",
+        "partOfSpeech": "noun",
+        "enDefinition": "the very cold flat land in the north where trees cannot grow",
+        "ptDefinition": "tundra",
+        "examples": [
+          {
+            "enExample": "Reindeer live on the frozen tundra.",
+            "ptExample": "As renas vivem na tundra congelada."
+          }
+        ],
+        "phonetics": "/ˈtʌndrə/"
+      },
+      {
+        "word": "turtle",
+        "partOfSpeech": "noun",
+        "enDefinition": "a reptile with a hard shell that moves slowly",
+        "ptDefinition": "tartaruga",
+        "examples": [
+          {
+            "enExample": "A turtle was resting on the log.",
+            "ptExample": "Uma tartaruga descansava no tronco."
+          }
+        ],
+        "phonetics": "/ˈtɜrtəl/"
+      },
+      {
+        "word": "tuxedo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal black suit worn by men at special events",
+        "ptDefinition": "smoking",
+        "examples": [
+          {
+            "enExample": "He rented a tuxedo for the wedding.",
+            "ptExample": "Ele alugou um smoking para o casamento."
+          }
+        ],
+        "phonetics": "/tʌkˈsiːdoʊ/",
+        "synonyms": ["dinner jacket"]
+      },
+      {
+        "word": "typewriter",
+        "partOfSpeech": "noun",
+        "enDefinition": "an old machine with keys that prints letters on paper",
+        "ptDefinition": "máquina de escrever",
+        "examples": [
+          {
+            "enExample": "She wrote her first novel on a typewriter.",
+            "ptExample": "Ela escreveu o primeiro romance em uma máquina de escrever."
+          }
+        ],
+        "phonetics": "/ˈtaɪpraɪtər/"
+      }
+    ]
   }
 ]

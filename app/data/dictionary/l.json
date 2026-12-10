@@ -4612,5 +4612,208 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "lacrosse",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which teams use long sticks with nets to throw a ball into a goal",
+        "ptDefinition": "lacrosse",
+        "examples": [
+          {
+            "enExample": "She plays lacrosse at university.",
+            "ptExample": "Ela joga lacrosse na universidade."
+          }
+        ],
+        "phonetics": "/ləˈkrɔs/"
+      },
+      {
+        "word": "lagoon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shallow area of water separated from the sea by sand or rocks",
+        "ptDefinition": "lagoa",
+        "examples": [
+          {
+            "enExample": "The hotel is next to a blue lagoon.",
+            "ptExample": "O hotel fica ao lado de uma lagoa azul."
+          }
+        ],
+        "phonetics": "/ləˈɡuːn/"
+      },
+      {
+        "word": "lasagna",
+        "partOfSpeech": "noun",
+        "enDefinition": "an Italian dish made with layers of pasta, meat, and cheese sauce",
+        "ptDefinition": "lasanha",
+        "examples": [
+          {
+            "enExample": "We had lasagna for dinner.",
+            "ptExample": "Jantamos lasanha."
+          }
+        ],
+        "phonetics": "/ləˈzɑnjə/",
+        "synonyms": ["lasagne"]
+      },
+      {
+        "word": "leggings",
+        "partOfSpeech": "noun",
+        "enDefinition": "tight trousers made of stretchy material",
+        "ptDefinition": "legging; calça justa",
+        "examples": [
+          {
+            "enExample": "She wore black leggings with a long shirt.",
+            "ptExample": "Ela usou legging preta com uma camisa comprida."
+          }
+        ],
+        "phonetics": "/ˈleɡɪŋz/",
+        "synonyms": ["tights"]
+      },
+      {
+        "word": "leopard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat with yellow fur and black spots",
+        "ptDefinition": "leopardo",
+        "examples": [
+          {
+            "enExample": "The leopard climbed the tree with its catch.",
+            "ptExample": "O leopardo subiu na árvore com sua presa."
+          }
+        ],
+        "phonetics": "/ˈlepərd/"
+      },
+      {
+        "word": "lettuce",
+        "partOfSpeech": "noun",
+        "enDefinition": "a green vegetable with large soft leaves, used in salads",
+        "ptDefinition": "alface",
+        "examples": [
+          {
+            "enExample": "Wash the lettuce before you make the salad.",
+            "ptExample": "Lave a alface antes de fazer a salada."
+          }
+        ],
+        "phonetics": "/ˈletəs/"
+      },
+      {
+        "word": "lifeguard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to keep swimmers safe at a beach or pool",
+        "ptDefinition": "salva-vidas",
+        "examples": [
+          {
+            "enExample": "The lifeguard blew his whistle at the swimmers.",
+            "ptExample": "O salva-vidas assobiou para os nadadores."
+          }
+        ],
+        "phonetics": "/ˈlaɪfɡɑrd/"
+      },
+      {
+        "word": "ligament",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong band of tissue that connects bones in a joint",
+        "ptDefinition": "ligamento",
+        "examples": [
+          {
+            "enExample": "He injured a ligament in his ankle.",
+            "ptExample": "Ele machucou um ligamento no tornozelo."
+          }
+        ],
+        "phonetics": "/ˈlɪɡəmənt/"
+      },
+      {
+        "word": "lightning",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bright flash of electricity in the sky during a storm",
+        "ptDefinition": "relâmpago",
+        "examples": [
+          {
+            "enExample": "Lightning lit up the sky.",
+            "ptExample": "Um relâmpago iluminou o céu."
+          }
+        ],
+        "phonetics": "/ˈlaɪtnɪŋ/"
+      },
+      {
+        "word": "lips",
+        "partOfSpeech": "noun",
+        "enDefinition": "the two soft edges of the mouth",
+        "ptDefinition": "lábios",
+        "examples": [
+          {
+            "enExample": "Her lips were dry from the cold.",
+            "ptExample": "Os lábios dela estavam secos por causa do frio."
+          }
+        ],
+        "phonetics": "/lɪps/"
+      },
+      {
+        "word": "lizard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small reptile with four legs and a long tail",
+        "ptDefinition": "lagarto",
+        "examples": [
+          {
+            "enExample": "A lizard ran across the hot stone.",
+            "ptExample": "Um lagarto correu pela pedra quente."
+          }
+        ],
+        "phonetics": "/ˈlɪzərd/"
+      },
+      {
+        "word": "locker",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small cupboard with a lock where you can store things",
+        "ptDefinition": "armário com tranca; escaninho",
+        "examples": [
+          {
+            "enExample": "He left his bag in his locker.",
+            "ptExample": "Ele deixou a mochila no armário."
+          }
+        ],
+        "phonetics": "/ˈlɑkər/",
+        "synonyms": ["cabinet"]
+      },
+      {
+        "word": "locksmith",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes and repairs locks and keys",
+        "ptDefinition": "chaveiro",
+        "examples": [
+          {
+            "enExample": "The locksmith opened the door in five minutes.",
+            "ptExample": "O chaveiro abriu a porta em cinco minutos."
+          }
+        ],
+        "phonetics": "/ˈlɑksmɪθ/"
+      },
+      {
+        "word": "lunchbox",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small box in which you carry your lunch",
+        "ptDefinition": "lancheira",
+        "examples": [
+          {
+            "enExample": "She packed a sandwich in his lunchbox.",
+            "ptExample": "Ela colocou um sanduíche na lancheira dele."
+          }
+        ],
+        "phonetics": "/ˈlʌntʃbɑks/",
+        "synonyms": ["lunch pail"]
+      },
+      {
+        "word": "lungs",
+        "partOfSpeech": "noun",
+        "enDefinition": "the two organs in your chest that fill with air when you breathe",
+        "ptDefinition": "pulmões",
+        "examples": [
+          {
+            "enExample": "Smoking damages your lungs.",
+            "ptExample": "Fumar danifica os pulmões."
+          }
+        ],
+        "phonetics": "/lʌŋz/"
+      }
+    ]
   }
 ]

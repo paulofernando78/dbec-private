@@ -1528,5 +1528,130 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "vacuum cleaner",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an electric machine that removes dirt from floors",
+        "ptDefinition": "aspirador de pó",
+        "examples": [
+          {
+            "enExample": "The vacuum cleaner is in the closet.",
+            "ptExample": "O aspirador de pó está no armário."
+          }
+        ],
+        "synonyms": ["vacuum"]
+      },
+      {
+        "word": "vase",
+        "partOfSpeech": "noun",
+        "enDefinition": "a container, often glass or ceramic, used for holding flowers",
+        "ptDefinition": "vaso",
+        "examples": [
+          {
+            "enExample": "She put the roses in a tall vase.",
+            "ptExample": "Ela colocou as rosas em um vaso alto."
+          }
+        ],
+        "phonetics": "/veɪs/"
+      },
+      {
+        "word": "vertebra",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the small bones that form the spine",
+        "ptDefinition": "vértebra",
+        "examples": [
+          {
+            "enExample": "He injured a vertebra in his back.",
+            "ptExample": "Ele machucou uma vértebra nas costas."
+          }
+        ],
+        "phonetics": "/ˈvɜrtəbrə/"
+      },
+      {
+        "word": "vest",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sleeveless piece of clothing worn over a shirt",
+        "ptDefinition": "colete",
+        "examples": [
+          {
+            "enExample": "He wore a light vest under his jacket.",
+            "ptExample": "Ele usou um colete leve sob a jaqueta."
+          }
+        ],
+        "phonetics": "/vest/",
+        "synonyms": ["waistcoat"]
+      },
+      {
+        "word": "veterinarian",
+        "partOfSpeech": "noun",
+        "enDefinition": "a doctor who treats sick animals",
+        "ptDefinition": "veterinário",
+        "examples": [
+          {
+            "enExample": "The veterinarian examined our dog.",
+            "ptExample": "O veterinário examinou nosso cachorro."
+          }
+        ],
+        "phonetics": "/ˌvetərəˈneriən/",
+        "synonyms": ["vet"]
+      },
+      {
+        "word": "vinaigrette",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dressing made of oil, vinegar, and seasonings",
+        "ptDefinition": "vinagrete",
+        "examples": [
+          {
+            "enExample": "She poured vinaigrette over the salad.",
+            "ptExample": "Ela despejou vinagrete sobre a salada."
+          }
+        ],
+        "phonetics": "/ˌvɪnəˈɡret/",
+        "synonyms": ["dressing"]
+      },
+      {
+        "word": "volcano",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mountain with an opening that can send out hot rock and gas",
+        "ptDefinition": "vulcão",
+        "examples": [
+          {
+            "enExample": "The volcano has not erupted for a century.",
+            "ptExample": "O vulcão não entra em erupção há um século."
+          }
+        ],
+        "phonetics": "/vɑlˈkeɪnoʊ/"
+      },
+      {
+        "word": "volleyball",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which two teams hit a ball over a net with their hands",
+        "ptDefinition": "vôlei",
+        "examples": [
+          {
+            "enExample": "They play volleyball on the beach.",
+            "ptExample": "Eles jogam vôlei na praia."
+          }
+        ],
+        "phonetics": "/ˈvɑlibɔl/"
+      },
+      {
+        "word": "vulture",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large bird that eats the flesh of dead animals",
+        "ptDefinition": "abutre",
+        "examples": [
+          {
+            "enExample": "Vultures circled above the empty plain.",
+            "ptExample": "Abutres circulavam sobre a planície vazia."
+          }
+        ],
+        "phonetics": "/ˈvʌltʃər/",
+        "synonyms": ["condor"]
+      }
+    ]
   }
 ]

@@ -1293,5 +1293,127 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "kangaroo",
+        "partOfSpeech": "noun",
+        "enDefinition": "an Australian animal that jumps on strong back legs and carries its baby in a pouch",
+        "ptDefinition": "canguru",
+        "examples": [
+          {
+            "enExample": "The kangaroo jumped across the field.",
+            "ptExample": "O canguru saltou pelo campo."
+          }
+        ],
+        "phonetics": "/ˌkæŋɡəˈruː/"
+      },
+      {
+        "word": "karate",
+        "partOfSpeech": "noun",
+        "enDefinition": "a Japanese fighting sport in which you hit with your hands and feet",
+        "ptDefinition": "caratê",
+        "examples": [
+          {
+            "enExample": "She takes karate lessons on Mondays.",
+            "ptExample": "Ela tem aulas de caratê às segundas."
+          }
+        ],
+        "phonetics": "/kəˈrɑti/"
+      },
+      {
+        "word": "kayaking",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of travelling on water in a small narrow boat",
+        "ptDefinition": "caiaque; canoagem em caiaque",
+        "examples": [
+          {
+            "enExample": "We went kayaking on the river.",
+            "ptExample": "Fizemos caiaque no rio."
+          }
+        ],
+        "phonetics": "/ˈkaɪækɪŋ/"
+      },
+      {
+        "word": "kettle",
+        "partOfSpeech": "noun",
+        "enDefinition": "a container with a handle and spout used for boiling water",
+        "ptDefinition": "chaleira",
+        "examples": [
+          {
+            "enExample": "Put the kettle on for tea.",
+            "ptExample": "Coloque a chaleira no fogo para o chá."
+          }
+        ],
+        "phonetics": "/ˈketəl/",
+        "synonyms": ["teakettle"]
+      },
+      {
+        "word": "kicking",
+        "partOfSpeech": "noun",
+        "enDefinition": "the action of hitting something with your foot",
+        "ptDefinition": "chute; ato de chutar",
+        "examples": [
+          {
+            "enExample": "Kicking the ball is the main skill in football.",
+            "ptExample": "Chutar a bola é a principal habilidade no futebol."
+          }
+        ],
+        "phonetics": "/ˈkɪkɪŋ/"
+      },
+      {
+        "word": "kilt",
+        "partOfSpeech": "noun",
+        "enDefinition": "a traditional skirt with pleats worn by men in Scotland",
+        "ptDefinition": "kilt; saia escocesa",
+        "examples": [
+          {
+            "enExample": "He wore a kilt at the Scottish wedding.",
+            "ptExample": "Ele usou um kilt no casamento escocês."
+          }
+        ],
+        "phonetics": "/kɪlt/"
+      },
+      {
+        "word": "kimono",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long traditional Japanese robe tied with a wide belt",
+        "ptDefinition": "quimono",
+        "examples": [
+          {
+            "enExample": "She wore a silk kimono for the ceremony.",
+            "ptExample": "Ela usou um quimono de seda na cerimônia."
+          }
+        ],
+        "phonetics": "/kɪˈmoʊnoʊ/"
+      },
+      {
+        "word": "knuckle",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the joints in your fingers",
+        "ptDefinition": "articulação do dedo; nó do dedo",
+        "examples": [
+          {
+            "enExample": "He cut his knuckle on the door.",
+            "ptExample": "Ele cortou o nó do dedo na porta."
+          }
+        ],
+        "phonetics": "/ˈnʌkəl/"
+      },
+      {
+        "word": "koala",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small Australian animal that lives in trees and eats leaves",
+        "ptDefinition": "coala",
+        "examples": [
+          {
+            "enExample": "The koala slept in the eucalyptus tree.",
+            "ptExample": "O coala dormiu na árvore de eucalipto."
+          }
+        ],
+        "phonetics": "/koʊˈɑlə/"
+      }
+    ]
   }
 ]

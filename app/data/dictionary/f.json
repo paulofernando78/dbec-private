@@ -5501,5 +5501,276 @@
         "synonyms": ["moreover", "also", "besides"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "fedora",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft hat with a wide brim and a band around it",
+        "ptDefinition": "chapéu fedora",
+        "examples": [
+          {
+            "enExample": "The detective wore a gray fedora.",
+            "ptExample": "O detetive usava um fedora cinza."
+          }
+        ],
+        "phonetics": "/fɪˈdɔrə/"
+      },
+      {
+        "word": "fencing",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of fighting with a thin sword",
+        "ptDefinition": "esgrima",
+        "examples": [
+          {
+            "enExample": "She practises fencing twice a week.",
+            "ptExample": "Ela pratica esgrima duas vezes por semana."
+          }
+        ],
+        "phonetics": "/ˈfensɪŋ/"
+      },
+      {
+        "word": "ferry",
+        "partOfSpeech": "noun",
+        "enDefinition": "a boat that carries people and vehicles across water",
+        "ptDefinition": "balsa; ferry",
+        "examples": [
+          {
+            "enExample": "We took the ferry to the island.",
+            "ptExample": "Pegamos a balsa para a ilha."
+          }
+        ],
+        "phonetics": "/ˈferi/",
+        "synonyms": ["ferryboat"]
+      },
+      {
+        "word": "field hockey",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sport in which two teams hit a ball with curved sticks on a grass field",
+        "ptDefinition": "hóquei em campo",
+        "examples": [
+          {
+            "enExample": "She plays field hockey for her school.",
+            "ptExample": "Ela joga hóquei em campo pela escola."
+          }
+        ],
+        "synonyms": ["hockey"]
+      },
+      {
+        "word": "figure skating",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the sport of moving and jumping on ice while wearing special boots with blades",
+        "ptDefinition": "patinação artística",
+        "examples": [
+          {
+            "enExample": "They watched figure skating at the Winter Olympics.",
+            "ptExample": "Eles assistiram à patinação artística nas Olimpíadas de Inverno."
+          }
+        ],
+        "synonyms": ["ice skating"]
+      },
+      {
+        "word": "filing cabinet",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a piece of office furniture with drawers for storing papers",
+        "ptDefinition": "arquivo de gavetas",
+        "examples": [
+          {
+            "enExample": "The contracts are in the filing cabinet.",
+            "ptExample": "Os contratos estão no arquivo de gavetas."
+          }
+        ],
+        "synonyms": ["file cabinet"]
+      },
+      {
+        "word": "fire engine",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a large red vehicle that firefighters use to put out fires",
+        "ptDefinition": "caminhão de bombeiros",
+        "examples": [
+          {
+            "enExample": "A fire engine raced past with its siren on.",
+            "ptExample": "Um caminhão de bombeiros passou correndo com a sirene ligada."
+          }
+        ],
+        "synonyms": ["fire truck"]
+      },
+      {
+        "word": "fireplace",
+        "partOfSpeech": "noun",
+        "enDefinition": "a space in the wall of a room where you can light a fire",
+        "ptDefinition": "lareira",
+        "examples": [
+          {
+            "enExample": "We sat by the fireplace and talked.",
+            "ptExample": "Sentamos perto da lareira e conversamos."
+          }
+        ],
+        "phonetics": "/ˈfaɪərpleɪs/",
+        "synonyms": ["hearth"]
+      },
+      {
+        "word": "fjord",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long deep narrow area of water between steep mountains",
+        "ptDefinition": "fiorde",
+        "examples": [
+          {
+            "enExample": "The boat sailed through a narrow fjord.",
+            "ptExample": "O barco navegou por um fiorde estreito."
+          }
+        ],
+        "phonetics": "/fjɔrd/"
+      },
+      {
+        "word": "flamingo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large pink bird with long thin legs and a curved neck",
+        "ptDefinition": "flamingo",
+        "examples": [
+          {
+            "enExample": "A flock of flamingos stood in the shallow water.",
+            "ptExample": "Um bando de flamingos estava na água rasa."
+          }
+        ],
+        "phonetics": "/fləˈmɪŋɡoʊ/"
+      },
+      {
+        "word": "flight attendant",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a person whose job is to serve and help passengers on an airplane",
+        "ptDefinition": "comissário de bordo",
+        "examples": [
+          {
+            "enExample": "The flight attendant offered us water.",
+            "ptExample": "O comissário de bordo nos ofereceu água."
+          }
+        ],
+        "synonyms": ["steward", "air hostess"]
+      },
+      {
+        "word": "flip-flops",
+        "partOfSpeech": "noun",
+        "enDefinition": "light rubber sandals with a strap between the toes",
+        "ptDefinition": "chinelos de dedo",
+        "examples": [
+          {
+            "enExample": "He wore flip-flops to the beach.",
+            "ptExample": "Ele usou chinelos de dedo na praia."
+          }
+        ],
+        "phonetics": "/ˈflɪp flɑps/",
+        "synonyms": ["thongs", "sandals"]
+      },
+      {
+        "word": "folder",
+        "partOfSpeech": "noun",
+        "enDefinition": "a folded cover used for keeping papers together",
+        "ptDefinition": "pasta",
+        "examples": [
+          {
+            "enExample": "She put the documents in a red folder.",
+            "ptExample": "Ela colocou os documentos em uma pasta vermelha."
+          }
+        ],
+        "phonetics": "/ˈfoʊldər/",
+        "synonyms": ["portfolio"]
+      },
+      {
+        "word": "food processor",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an electric machine that cuts, mixes, and blends food",
+        "ptDefinition": "processador de alimentos",
+        "examples": [
+          {
+            "enExample": "Chop the onions in the food processor.",
+            "ptExample": "Pique as cebolas no processador de alimentos."
+          }
+        ]
+      },
+      {
+        "word": "forehead",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of your face above your eyes and below your hair",
+        "ptDefinition": "testa",
+        "examples": [
+          {
+            "enExample": "She wiped the sweat from her forehead.",
+            "ptExample": "Ela enxugou o suor da testa."
+          }
+        ],
+        "phonetics": "/ˈfɔrhed/",
+        "synonyms": ["brow"]
+      },
+      {
+        "word": "forklift",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small vehicle with a metal fork used for lifting heavy goods",
+        "ptDefinition": "empilhadeira",
+        "examples": [
+          {
+            "enExample": "The worker moved the boxes with a forklift.",
+            "ptExample": "O trabalhador moveu as caixas com uma empilhadeira."
+          }
+        ],
+        "phonetics": "/ˈfɔrklɪft/",
+        "synonyms": ["lift truck"]
+      },
+      {
+        "word": "fox",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wild animal like a small dog with a pointed nose and a thick tail",
+        "ptDefinition": "raposa",
+        "examples": [
+          {
+            "enExample": "A red fox ran across the field.",
+            "ptExample": "Uma raposa vermelha atravessou o campo correndo."
+          }
+        ],
+        "phonetics": "/fɑks/"
+      },
+      {
+        "word": "freckle",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small light brown spot on the skin",
+        "ptDefinition": "sarda",
+        "examples": [
+          {
+            "enExample": "She has freckles on her nose.",
+            "ptExample": "Ela tem sardas no nariz."
+          }
+        ],
+        "phonetics": "/ˈfrekəl/",
+        "synonyms": ["spot"]
+      },
+      {
+        "word": "freezer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine or part of a refrigerator that keeps food very cold",
+        "ptDefinition": "freezer; congelador",
+        "examples": [
+          {
+            "enExample": "Put the ice cream in the freezer.",
+            "ptExample": "Coloque o sorvete no freezer."
+          }
+        ],
+        "phonetics": "/ˈfriːzər/",
+        "synonyms": ["deep freeze"]
+      },
+      {
+        "word": "frost",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin white layer of ice that forms on cold surfaces",
+        "ptDefinition": "geada",
+        "examples": [
+          {
+            "enExample": "The grass was covered with frost this morning.",
+            "ptExample": "A grama estava coberta de geada hoje de manhã."
+          }
+        ],
+        "phonetics": "/frɔst/"
+      }
+    ]
   }
 ]

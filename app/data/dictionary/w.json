@@ -4350,5 +4350,207 @@
         "seeAlso": ["surprise", "amazing"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "wagon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle with four wheels pulled by an animal or a person",
+        "ptDefinition": "carroça; vagão",
+        "examples": [
+          {
+            "enExample": "The horse pulled the wagon full of hay.",
+            "ptExample": "O cavalo puxou a carroça cheia de feno."
+          }
+        ],
+        "phonetics": "/ˈwæɡən/",
+        "synonyms": ["cart"]
+      },
+      {
+        "word": "waistcoat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sleeveless jacket worn over a shirt",
+        "ptDefinition": "colete",
+        "examples": [
+          {
+            "enExample": "He wore a gray waistcoat with his suit.",
+            "ptExample": "Ele usou um colete cinza com o terno."
+          }
+        ],
+        "phonetics": "/ˈweɪskoʊt/",
+        "synonyms": ["vest"]
+      },
+      {
+        "word": "walrus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large Arctic sea animal with long tusks",
+        "ptDefinition": "morsa",
+        "examples": [
+          {
+            "enExample": "The walrus rested on the ice.",
+            "ptExample": "A morsa descansou no gelo."
+          }
+        ],
+        "phonetics": "/ˈwɔlrəs/"
+      },
+      {
+        "word": "wardrobe",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large cupboard for keeping clothes",
+        "ptDefinition": "guarda-roupa",
+        "examples": [
+          {
+            "enExample": "She hung the dress in the wardrobe.",
+            "ptExample": "Ela pendurou o vestido no guarda-roupa."
+          }
+        ],
+        "phonetics": "/ˈwɔrdroʊb/",
+        "synonyms": ["closet"]
+      },
+      {
+        "word": "washing machine",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an electric machine that washes clothes",
+        "ptDefinition": "máquina de lavar roupa",
+        "examples": [
+          {
+            "enExample": "The washing machine is full of towels.",
+            "ptExample": "A máquina de lavar está cheia de toalhas."
+          }
+        ],
+        "synonyms": ["washer"]
+      },
+      {
+        "word": "water heater",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a device that heats water for a building",
+        "ptDefinition": "aquecedor de água; boiler",
+        "examples": [
+          {
+            "enExample": "The water heater broke on Sunday.",
+            "ptExample": "O aquecedor de água quebrou no domingo."
+          }
+        ],
+        "synonyms": ["boiler"]
+      },
+      {
+        "word": "water polo",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sport in which two teams throw a ball into a goal in a swimming pool",
+        "ptDefinition": "polo aquático",
+        "examples": [
+          {
+            "enExample": "She plays water polo at the club.",
+            "ptExample": "Ela joga polo aquático no clube."
+          }
+        ]
+      },
+      {
+        "word": "waterfall",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where water falls from a high rock",
+        "ptDefinition": "cachoeira",
+        "examples": [
+          {
+            "enExample": "The waterfall drops into a deep pool.",
+            "ptExample": "A cachoeira cai em um poço fundo."
+          }
+        ],
+        "phonetics": "/ˈwɔtərfɔl/",
+        "synonyms": ["falls"]
+      },
+      {
+        "word": "watermelon",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round fruit with green skin and red sweet flesh",
+        "ptDefinition": "melancia",
+        "examples": [
+          {
+            "enExample": "We ate cold watermelon in the heat.",
+            "ptExample": "Comemos melancia gelada no calor."
+          }
+        ],
+        "phonetics": "/ˈwɔtərmelən/"
+      },
+      {
+        "word": "weightlifting",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of lifting heavy weights",
+        "ptDefinition": "levantamento de peso",
+        "examples": [
+          {
+            "enExample": "He won gold in weightlifting.",
+            "ptExample": "Ele ganhou ouro no levantamento de peso."
+          }
+        ],
+        "phonetics": "/ˈweɪtlɪftɪŋ/"
+      },
+      {
+        "word": "welder",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to join pieces of metal together",
+        "ptDefinition": "soldador",
+        "examples": [
+          {
+            "enExample": "The welder repaired the metal gate.",
+            "ptExample": "O soldador consertou o portão de metal."
+          }
+        ],
+        "phonetics": "/ˈweldər/"
+      },
+      {
+        "word": "whiteboard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a white board that you write on with special pens",
+        "ptDefinition": "lousa branca",
+        "examples": [
+          {
+            "enExample": "The teacher wrote the plan on the whiteboard.",
+            "ptExample": "O professor escreveu o plano na lousa branca."
+          }
+        ],
+        "phonetics": "/ˈwaɪtbɔrd/"
+      },
+      {
+        "word": "wine rack",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a frame with shelves or holes for storing bottles of wine",
+        "ptDefinition": "adega; suporte para vinhos",
+        "examples": [
+          {
+            "enExample": "The wine rack holds twenty bottles.",
+            "ptExample": "A adega guarda vinte garrafas."
+          }
+        ]
+      },
+      {
+        "word": "wolf",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wild animal like a large dog that lives and hunts in groups",
+        "ptDefinition": "lobo",
+        "examples": [
+          {
+            "enExample": "A wolf howled in the forest.",
+            "ptExample": "Um lobo uivou na floresta."
+          }
+        ],
+        "phonetics": "/wʊlf/"
+      },
+      {
+        "word": "wolverine",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong wild animal with thick fur that lives in cold northern countries",
+        "ptDefinition": "carcaju",
+        "examples": [
+          {
+            "enExample": "The wolverine crossed the snowy valley.",
+            "ptExample": "O carcaju atravessou o vale nevado."
+          }
+        ],
+        "phonetics": "/ˌwʊlvəˈriːn/",
+        "synonyms": ["glutton"]
+      }
+    ]
   }
 ]

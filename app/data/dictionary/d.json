@@ -9071,5 +9071,182 @@
         "seeAlso": ["energy"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "darts",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game in which players throw small pointed objects at a round board",
+        "ptDefinition": "dardos",
+        "examples": [
+          {
+            "enExample": "They played darts in the pub.",
+            "ptExample": "Eles jogaram dardos no pub."
+          }
+        ],
+        "phonetics": "/dɑrts/"
+      },
+      {
+        "word": "dimple",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small natural hollow in the cheek or chin",
+        "ptDefinition": "covinha",
+        "examples": [
+          {
+            "enExample": "She smiles and shows a dimple on her left cheek.",
+            "ptExample": "Ela sorri e mostra uma covinha na bochecha esquerda."
+          }
+        ],
+        "phonetics": "/ˈdɪmpəl/"
+      },
+      {
+        "word": "diploma",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document that shows you have completed a course of study",
+        "ptDefinition": "diploma",
+        "examples": [
+          {
+            "enExample": "He hung his diploma on the wall.",
+            "ptExample": "Ele pendurou o diploma na parede."
+          }
+        ],
+        "phonetics": "/dɪˈploʊmə/",
+        "synonyms": ["certificate"]
+      },
+      {
+        "word": "discus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a heavy flat round object that athletes throw in a sport",
+        "ptDefinition": "disco; disco de arremesso",
+        "examples": [
+          {
+            "enExample": "She threw the discus thirty meters.",
+            "ptExample": "Ela arremessou o disco trinta metros."
+          }
+        ],
+        "phonetics": "/ˈdɪskəs/"
+      },
+      {
+        "word": "dishwasher",
+        "partOfSpeech": "noun",
+        "enDefinition": "an electric machine that washes plates, glasses, and cutlery",
+        "ptDefinition": "lava-louças",
+        "examples": [
+          {
+            "enExample": "Please put the plates in the dishwasher.",
+            "ptExample": "Por favor, coloque os pratos na lava-louças."
+          }
+        ],
+        "phonetics": "/ˈdɪʃwɑʃər/",
+        "synonyms": ["dishwashing machine"]
+      },
+      {
+        "word": "diving",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of jumping into water, often from a board, and performing movements in the air",
+        "ptDefinition": "mergulho; salto ornamental",
+        "examples": [
+          {
+            "enExample": "She won a gold medal in diving.",
+            "ptExample": "Ela ganhou uma medalha de ouro no salto ornamental."
+          }
+        ],
+        "phonetics": "/ˈdaɪvɪŋ/"
+      },
+      {
+        "word": "dolphin",
+        "partOfSpeech": "noun",
+        "enDefinition": "a smart sea animal with a smooth body and a long nose",
+        "ptDefinition": "golfinho",
+        "examples": [
+          {
+            "enExample": "A dolphin jumped out of the water.",
+            "ptExample": "Um golfinho saltou da água."
+          }
+        ],
+        "phonetics": "/ˈdɑlfɪn/"
+      },
+      {
+        "word": "doorbell",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bell outside a door that makes a sound when you press a button",
+        "ptDefinition": "campainha",
+        "examples": [
+          {
+            "enExample": "The doorbell rang twice.",
+            "ptExample": "A campainha tocou duas vezes."
+          }
+        ],
+        "phonetics": "/ˈdɔrbɛl/",
+        "synonyms": ["bell"]
+      },
+      {
+        "word": "doormat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat mat placed at a door for people to wipe their shoes on",
+        "ptDefinition": "capacho",
+        "examples": [
+          {
+            "enExample": "Wipe your feet on the doormat before you come in.",
+            "ptExample": "Limpe os pés no capacho antes de entrar."
+          }
+        ],
+        "phonetics": "/ˈdɔrmæt/",
+        "synonyms": ["mat"]
+      },
+      {
+        "word": "double-decker bus",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a bus with two floors",
+        "ptDefinition": "ônibus de dois andares",
+        "examples": [
+          {
+            "enExample": "We rode a double-decker bus around London.",
+            "ptExample": "Andamos de ônibus de dois andares por Londres."
+          }
+        ]
+      },
+      {
+        "word": "duck",
+        "partOfSpeech": "noun",
+        "enDefinition": "a water bird with a wide beak, short legs, and webbed feet",
+        "ptDefinition": "pato",
+        "examples": [
+          {
+            "enExample": "The ducks swam across the pond.",
+            "ptExample": "Os patos atravessaram o lago nadando."
+          }
+        ],
+        "phonetics": "/dʌk/"
+      },
+      {
+        "word": "dumplings",
+        "partOfSpeech": "noun",
+        "enDefinition": "small pieces of dough, often filled with meat or vegetables, cooked in water or steam",
+        "ptDefinition": "bolinhos; dumplings",
+        "examples": [
+          {
+            "enExample": "We ordered steamed dumplings with sauce.",
+            "ptExample": "Pedimos bolinhos no vapor com molho."
+          }
+        ],
+        "phonetics": "/ˈdʌmplɪŋz/"
+      },
+      {
+        "word": "dune",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hill of sand near the sea or in a desert",
+        "ptDefinition": "duna",
+        "examples": [
+          {
+            "enExample": "We climbed the sand dune to watch the sunset.",
+            "ptExample": "Subimos a duna de areia para ver o pôr do sol."
+          }
+        ],
+        "phonetics": "/duːn/",
+        "synonyms": ["sand hill"]
+      }
+    ]
   }
 ]

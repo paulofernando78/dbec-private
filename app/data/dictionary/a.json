@@ -9903,5 +9903,252 @@
         "seeAlso": ["apply", "application"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "abacus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wooden frame with beads that slide on rods, used for counting and calculating",
+        "ptDefinition": "ábaco; moldura com contas usada para contar e calcular",
+        "examples": [
+          {
+            "enExample": "The children learned to add numbers using an abacus.",
+            "ptExample": "As crianças aprenderam a somar usando um ábaco."
+          }
+        ],
+        "phonetics": "/ˈæbəkəs/",
+        "synonyms": ["counting frame"]
+      },
+      {
+        "word": "abdomen",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of the body between the chest and the hips that contains the stomach and other organs",
+        "ptDefinition": "abdômen; parte do corpo entre o peito e os quadris",
+        "examples": [
+          {
+            "enExample": "He felt a sharp pain in his lower abdomen.",
+            "ptExample": "Ele sentiu uma dor aguda na parte inferior do abdômen."
+          }
+        ],
+        "phonetics": "/ˈæbdəmən/",
+        "synonyms": ["belly", "stomach"]
+      },
+      {
+        "word": "air conditioner",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a machine that cools and dries the air inside a room or building",
+        "ptDefinition": "ar-condicionado; aparelho que resfria e seca o ar de um ambiente",
+        "examples": [
+          {
+            "enExample": "Turn on the air conditioner; it is very hot today.",
+            "ptExample": "Ligue o ar-condicionado; está muito calor hoje."
+          }
+        ],
+        "synonyms": ["AC", "air conditioning unit"]
+      },
+      {
+        "word": "airplane",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle with wings and engines that flies through the air",
+        "ptDefinition": "avião",
+        "examples": [
+          {
+            "enExample": "The airplane landed safely after a long flight.",
+            "ptExample": "O avião pousou em segurança depois de um longo voo."
+          }
+        ],
+        "phonetics": "/ˈerpleɪn/",
+        "synonyms": ["plane", "aircraft"]
+      },
+      {
+        "word": "albatross",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very large white seabird with long narrow wings that flies over the ocean",
+        "ptDefinition": "albatroz",
+        "examples": [
+          {
+            "enExample": "An albatross followed the ship for hours.",
+            "ptExample": "Um albatroz seguiu o navio por horas."
+          }
+        ],
+        "phonetics": "/ˈælbətrɔs/",
+        "synonyms": ["seabird"]
+      },
+      {
+        "word": "anteater",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mammal with a long snout and tongue that eats ants and termites",
+        "ptDefinition": "tamanduá",
+        "examples": [
+          {
+            "enExample": "The anteater used its long tongue to catch ants.",
+            "ptExample": "O tamanduá usou sua língua comprida para pegar formigas."
+          }
+        ],
+        "phonetics": "/ˈæntiːtər/"
+      },
+      {
+        "word": "archaeologist",
+        "partOfSpeech": "noun",
+        "enDefinition": "a scientist who studies ancient cultures by digging up and examining objects",
+        "ptDefinition": "arqueólogo",
+        "examples": [
+          {
+            "enExample": "The archaeologist found ancient pottery in the ruins.",
+            "ptExample": "O arqueólogo encontrou cerâmica antiga nas ruínas."
+          }
+        ],
+        "phonetics": "/ˌɑrkiˈɑlədʒɪst/"
+      },
+      {
+        "word": "archery",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of shooting arrows at a target with a bow",
+        "ptDefinition": "arco e flecha; esporte de atirar flechas em um alvo",
+        "examples": [
+          {
+            "enExample": "She won a silver medal in archery.",
+            "ptExample": "Ela ganhou uma medalha de prata no arco e flecha."
+          }
+        ],
+        "phonetics": "/ˈɑrtʃəri/"
+      },
+      {
+        "word": "archipelago",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of islands close together in the sea",
+        "ptDefinition": "arquipélago",
+        "examples": [
+          {
+            "enExample": "The country is an archipelago of more than a thousand islands.",
+            "ptExample": "O país é um arquipélago com mais de mil ilhas."
+          }
+        ],
+        "phonetics": "/ˌɑrkəˈpeləɡoʊ/",
+        "synonyms": ["island group"]
+      },
+      {
+        "word": "armadillo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a hard shell made of plates that lives in the Americas",
+        "ptDefinition": "tatu",
+        "examples": [
+          {
+            "enExample": "The armadillo rolled into a ball when it felt danger.",
+            "ptExample": "O tatu se enrolou em uma bola quando sentiu perigo."
+          }
+        ],
+        "phonetics": "/ˌɑrməˈdɪloʊ/"
+      },
+      {
+        "word": "armchair",
+        "partOfSpeech": "noun",
+        "enDefinition": "a comfortable chair with soft sides that support your arms",
+        "ptDefinition": "poltrona",
+        "examples": [
+          {
+            "enExample": "Grandfather fell asleep in his armchair.",
+            "ptExample": "O avô adormeceu na poltrona."
+          }
+        ],
+        "phonetics": "/ˈɑrmtʃer/",
+        "synonyms": ["easy chair"]
+      },
+      {
+        "word": "artichoke",
+        "partOfSpeech": "noun",
+        "enDefinition": "a green vegetable with thick leaves and a soft heart that you can eat",
+        "ptDefinition": "alcachofra",
+        "examples": [
+          {
+            "enExample": "We cooked the artichoke with lemon and olive oil.",
+            "ptExample": "Cozinhamos a alcachofra com limão e azeite."
+          }
+        ],
+        "phonetics": "/ˈɑrtɪtʃoʊk/"
+      },
+      {
+        "word": "asparagus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin green vegetable with a pointed tip",
+        "ptDefinition": "aspargo",
+        "examples": [
+          {
+            "enExample": "He grilled the asparagus for five minutes.",
+            "ptExample": "Ele grelhou o aspargo por cinco minutos."
+          }
+        ],
+        "phonetics": "/əˈspærəɡəs/"
+      },
+      {
+        "word": "astronaut",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who travels and works in space",
+        "ptDefinition": "astronauta",
+        "examples": [
+          {
+            "enExample": "The astronaut floated outside the space station.",
+            "ptExample": "O astronauta flutuou fora da estação espacial."
+          }
+        ],
+        "phonetics": "/ˈæstrənɔt/",
+        "synonyms": ["space traveler"]
+      },
+      {
+        "word": "atlas",
+        "partOfSpeech": "noun",
+        "enDefinition": "a book of maps",
+        "ptDefinition": "atlas",
+        "examples": [
+          {
+            "enExample": "She opened the atlas to find the mountain range.",
+            "ptExample": "Ela abriu o atlas para encontrar a cordilheira."
+          }
+        ],
+        "phonetics": "/ˈætləs/",
+        "synonyms": ["map book"]
+      },
+      {
+        "word": "auctioneer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who runs an auction and asks for bids",
+        "ptDefinition": "leiloeiro",
+        "examples": [
+          {
+            "enExample": "The auctioneer sold the painting for a million dollars.",
+            "ptExample": "O leiloeiro vendeu a pintura por um milhão de dólares."
+          }
+        ],
+        "phonetics": "/ˌɔkʃəˈnɪr/"
+      },
+      {
+        "word": "avalanche",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large amount of snow and ice that suddenly falls down a mountain",
+        "ptDefinition": "avalanche",
+        "examples": [
+          {
+            "enExample": "The avalanche blocked the mountain road.",
+            "ptExample": "A avalanche bloqueou a estrada da montanha."
+          }
+        ],
+        "phonetics": "/ˈævəlæntʃ/",
+        "synonyms": ["snowslide"]
+      },
+      {
+        "word": "avocado",
+        "partOfSpeech": "noun",
+        "enDefinition": "a green fruit with a large seed and soft yellow-green flesh",
+        "ptDefinition": "abacate",
+        "examples": [
+          {
+            "enExample": "She added sliced avocado to the salad.",
+            "ptExample": "Ela adicionou abacate fatiado à salada."
+          }
+        ],
+        "phonetics": "/ˌævəˈkɑdoʊ/"
+      }
+    ]
   }
 ]

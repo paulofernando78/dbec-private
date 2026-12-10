@@ -579,5 +579,23 @@
         "seeAlso": ["teenager"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "yogurt",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick food made from milk with helpful bacteria",
+        "ptDefinition": "iogurte",
+        "examples": [
+          {
+            "enExample": "She eats yogurt with fruit for breakfast.",
+            "ptExample": "Ela come iogurte com frutas no café da manhã."
+          }
+        ],
+        "phonetics": "/ˈjoʊɡərt/",
+        "synonyms": ["yoghurt"]
+      }
+    ]
   }
 ]

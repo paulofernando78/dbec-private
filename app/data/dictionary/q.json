@@ -594,5 +594,35 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "quicksand",
+        "partOfSpeech": "noun",
+        "enDefinition": "soft wet sand that pulls things down into it",
+        "ptDefinition": "areia movediça",
+        "examples": [
+          {
+            "enExample": "The sign warned travelers about the quicksand.",
+            "ptExample": "A placa avisava os viajantes sobre a areia movediça."
+          }
+        ],
+        "phonetics": "/ˈkwɪksænd/"
+      },
+      {
+        "word": "quinoa",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round seed from South America that is cooked and eaten like rice",
+        "ptDefinition": "quinoa",
+        "examples": [
+          {
+            "enExample": "She added quinoa to the salad.",
+            "ptExample": "Ela adicionou quinoa à salada."
+          }
+        ],
+        "phonetics": "/ˈkiːnwɑ/"
+      }
+    ]
   }
 ]

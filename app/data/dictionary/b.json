@@ -8849,5 +8849,536 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "backpack",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bag with straps that you carry on your back",
+        "ptDefinition": "mochila",
+        "examples": [
+          {
+            "enExample": "He packed his books into his backpack.",
+            "ptExample": "Ele guardou os livros na mochila."
+          }
+        ],
+        "phonetics": "/ˈbækpæk/",
+        "synonyms": ["rucksack", "knapsack"]
+      },
+      {
+        "word": "badminton",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which players hit a small feathered object over a net with rackets",
+        "ptDefinition": "badminton",
+        "examples": [
+          {
+            "enExample": "They played badminton in the park.",
+            "ptExample": "Eles jogaram badminton no parque."
+          }
+        ],
+        "phonetics": "/ˈbædmɪntən/"
+      },
+      {
+        "word": "baker",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes and sells bread and cakes",
+        "ptDefinition": "padeiro",
+        "examples": [
+          {
+            "enExample": "The baker takes the bread out of the oven at dawn.",
+            "ptExample": "O padeiro tira o pão do forno ao amanhecer."
+          }
+        ],
+        "phonetics": "/ˈbeɪkər/"
+      },
+      {
+        "word": "balcony",
+        "partOfSpeech": "noun",
+        "enDefinition": "a platform outside a window or door on an upper floor, often with a railing",
+        "ptDefinition": "varanda; sacada",
+        "examples": [
+          {
+            "enExample": "We had breakfast on the balcony.",
+            "ptExample": "Tomamos café da manhã na varanda."
+          }
+        ],
+        "phonetics": "/ˈbælkəni/",
+        "synonyms": ["terrace"]
+      },
+      {
+        "word": "banker",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who works in a bank, especially at a senior level",
+        "ptDefinition": "banqueiro; funcionário de banco",
+        "examples": [
+          {
+            "enExample": "The banker explained the loan to the couple.",
+            "ptExample": "O banqueiro explicou o empréstimo ao casal."
+          }
+        ],
+        "phonetics": "/ˈbæŋkər/"
+      },
+      {
+        "word": "barbecue",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meal or party where food is cooked outdoors over a fire",
+        "ptDefinition": "churrasco",
+        "examples": [
+          {
+            "enExample": "We had a barbecue in the garden on Saturday.",
+            "ptExample": "Fizemos um churrasco no jardim no sábado."
+          }
+        ],
+        "phonetics": "/ˈbɑrbɪkjuː/",
+        "synonyms": ["BBQ", "cookout"]
+      },
+      {
+        "word": "barber",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to cut men’s hair",
+        "ptDefinition": "barbeiro",
+        "examples": [
+          {
+            "enExample": "The barber gave him a short haircut.",
+            "ptExample": "O barbeiro deu a ele um corte de cabelo curto."
+          }
+        ],
+        "phonetics": "/ˈbɑrbər/"
+      },
+      {
+        "word": "baseball cap",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a soft hat with a curved front part and a long brim",
+        "ptDefinition": "boné de beisebol",
+        "examples": [
+          {
+            "enExample": "He wore a red baseball cap in the sun.",
+            "ptExample": "Ele usou um boné de beisebol vermelho no sol."
+          }
+        ],
+        "synonyms": ["cap"]
+      },
+      {
+        "word": "bathtub",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large container in which you sit to wash your body",
+        "ptDefinition": "banheira",
+        "examples": [
+          {
+            "enExample": "She filled the bathtub with warm water.",
+            "ptExample": "Ela encheu a banheira com água morna."
+          }
+        ],
+        "phonetics": "/ˈbæθtʌb/",
+        "synonyms": ["tub"]
+      },
+      {
+        "word": "beaker",
+        "partOfSpeech": "noun",
+        "enDefinition": "a glass or plastic cup with a flat bottom, used in a laboratory",
+        "ptDefinition": "béquer; copo de laboratório",
+        "examples": [
+          {
+            "enExample": "The scientist poured the liquid into a beaker.",
+            "ptExample": "O cientista despejou o líquido em um béquer."
+          }
+        ],
+        "phonetics": "/ˈbiːkər/"
+      },
+      {
+        "word": "beanie",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small close-fitting hat with no brim",
+        "ptDefinition": "gorro",
+        "examples": [
+          {
+            "enExample": "He pulled his beanie down over his ears.",
+            "ptExample": "Ele puxou o gorro para baixo, cobrindo as orelhas."
+          }
+        ],
+        "phonetics": "/ˈbiːni/",
+        "synonyms": ["knit cap"]
+      },
+      {
+        "word": "belly",
+        "partOfSpeech": "noun",
+        "enDefinition": "the front part of your body below the chest",
+        "ptDefinition": "barriga; ventre",
+        "examples": [
+          {
+            "enExample": "The puppy lay on its belly in the grass.",
+            "ptExample": "O filhote se deitou de barriga na grama."
+          }
+        ],
+        "phonetics": "/ˈbeli/",
+        "synonyms": ["stomach", "abdomen"]
+      },
+      {
+        "word": "beret",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft round flat hat",
+        "ptDefinition": "boina",
+        "examples": [
+          {
+            "enExample": "The artist wore a black beret.",
+            "ptExample": "O artista usava uma boina preta."
+          }
+        ],
+        "phonetics": "/bəˈreɪ/"
+      },
+      {
+        "word": "binder",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard cover with rings that holds loose papers",
+        "ptDefinition": "pasta com argolas; fichário",
+        "examples": [
+          {
+            "enExample": "She put the reports in a blue binder.",
+            "ptExample": "Ela colocou os relatórios em uma pasta azul."
+          }
+        ],
+        "phonetics": "/ˈbaɪndər/",
+        "synonyms": ["folder"]
+      },
+      {
+        "word": "blackboard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dark board that teachers write on with chalk",
+        "ptDefinition": "lousa",
+        "examples": [
+          {
+            "enExample": "The teacher wrote the date on the blackboard.",
+            "ptExample": "O professor escreveu a data na lousa."
+          }
+        ],
+        "phonetics": "/ˈblækbɔrd/",
+        "synonyms": ["chalkboard"]
+      },
+      {
+        "word": "blacksmith",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes things from iron by heating and hammering it",
+        "ptDefinition": "ferreiro",
+        "examples": [
+          {
+            "enExample": "The blacksmith shaped a horseshoe on the anvil.",
+            "ptExample": "O ferreiro moldou uma ferradura na bigorna."
+          }
+        ],
+        "phonetics": "/ˈblæksmɪθ/",
+        "synonyms": ["smith"]
+      },
+      {
+        "word": "blender",
+        "partOfSpeech": "noun",
+        "enDefinition": "an electric machine that mixes or crushes food and drinks",
+        "ptDefinition": "liquidificador",
+        "examples": [
+          {
+            "enExample": "She made a fruit smoothie in the blender.",
+            "ptExample": "Ela fez um smoothie de frutas no liquidificador."
+          }
+        ],
+        "phonetics": "/ˈblendər/",
+        "synonyms": ["mixer"]
+      },
+      {
+        "word": "blouse",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shirt for women with a soft, loose fit",
+        "ptDefinition": "blusa",
+        "examples": [
+          {
+            "enExample": "She wore a white blouse to the interview.",
+            "ptExample": "Ela usou uma blusa branca na entrevista."
+          }
+        ],
+        "phonetics": "/blaʊz/",
+        "synonyms": ["top"]
+      },
+      {
+        "word": "bobsled",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small vehicle with runners that slides down an icy track in races",
+        "ptDefinition": "trenó de corrida; bobsled",
+        "examples": [
+          {
+            "enExample": "The team pushed the bobsled and jumped in.",
+            "ptExample": "A equipe empurrou o trenó e pulou dentro."
+          }
+        ],
+        "phonetics": "/ˈbɑbsled/",
+        "synonyms": ["bobsleigh"]
+      },
+      {
+        "word": "bookshelf",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shelf or set of shelves for holding books",
+        "ptDefinition": "estante de livros",
+        "examples": [
+          {
+            "enExample": "He put the novel back on the bookshelf.",
+            "ptExample": "Ele colocou o romance de volta na estante."
+          }
+        ],
+        "phonetics": "/ˈbʊkʃelf/",
+        "synonyms": ["bookcase"]
+      },
+      {
+        "word": "boots",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong shoes that cover your feet and ankles",
+        "ptDefinition": "botas",
+        "examples": [
+          {
+            "enExample": "She put on her boots before walking in the snow.",
+            "ptExample": "Ela calçou as botas antes de caminhar na neve."
+          }
+        ],
+        "phonetics": "/buːts/"
+      },
+      {
+        "word": "bow tie",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a short necktie tied in the shape of a bow",
+        "ptDefinition": "gravata borboleta",
+        "examples": [
+          {
+            "enExample": "He wore a bow tie to the wedding.",
+            "ptExample": "Ele usou uma gravata borboleta no casamento."
+          }
+        ]
+      },
+      {
+        "word": "bowling",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game in which you roll a heavy ball to knock down pins",
+        "ptDefinition": "boliche",
+        "examples": [
+          {
+            "enExample": "We went bowling after dinner.",
+            "ptExample": "Fomos ao boliche depois do jantar."
+          }
+        ],
+        "phonetics": "/ˈboʊlɪŋ/",
+        "synonyms": ["tenpin bowling"]
+      },
+      {
+        "word": "boxing",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which two people fight with their hands inside gloves",
+        "ptDefinition": "boxe",
+        "examples": [
+          {
+            "enExample": "He trains for boxing every morning.",
+            "ptExample": "Ele treina boxe todas as manhãs."
+          }
+        ],
+        "phonetics": "/ˈbɑksɪŋ/",
+        "synonyms": ["pugilism"]
+      },
+      {
+        "word": "bracelet",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of jewelry worn around the wrist",
+        "ptDefinition": "pulseira",
+        "examples": [
+          {
+            "enExample": "She gave her daughter a silver bracelet.",
+            "ptExample": "Ela deu à filha uma pulseira de prata."
+          }
+        ],
+        "phonetics": "/ˈbreɪslət/",
+        "synonyms": ["bangle"]
+      },
+      {
+        "word": "breeze",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light gentle wind",
+        "ptDefinition": "brisa",
+        "examples": [
+          {
+            "enExample": "A cool breeze came from the sea.",
+            "ptExample": "Uma brisa fresca vinha do mar."
+          }
+        ],
+        "phonetics": "/briːz/",
+        "synonyms": ["light wind"]
+      },
+      {
+        "word": "brooch",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of jewelry that you fasten to your clothes with a pin",
+        "ptDefinition": "broche",
+        "examples": [
+          {
+            "enExample": "She pinned a gold brooch to her jacket.",
+            "ptExample": "Ela prendeu um broche de ouro na jaqueta."
+          }
+        ],
+        "phonetics": "/broʊtʃ/",
+        "synonyms": ["pin"]
+      },
+      {
+        "word": "brownie",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small chocolate cake cut into squares, often with nuts",
+        "ptDefinition": "brownie; bolinho de chocolate",
+        "examples": [
+          {
+            "enExample": "We shared a warm brownie with ice cream.",
+            "ptExample": "Dividimos um brownie quente com sorvete."
+          }
+        ],
+        "phonetics": "/ˈbraʊni/"
+      },
+      {
+        "word": "bucket",
+        "partOfSpeech": "noun",
+        "enDefinition": "an open container with a handle, used for carrying liquids",
+        "ptDefinition": "balde",
+        "examples": [
+          {
+            "enExample": "He filled the bucket with soapy water.",
+            "ptExample": "Ele encheu o balde com água e sabão."
+          }
+        ],
+        "phonetics": "/ˈbʌkɪt/",
+        "synonyms": ["pail"]
+      },
+      {
+        "word": "buffalo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild animal like a cow with thick hair and horns",
+        "ptDefinition": "búfalo",
+        "examples": [
+          {
+            "enExample": "A herd of buffalo crossed the plain.",
+            "ptExample": "Uma manada de búfalos atravessou a planície."
+          }
+        ],
+        "phonetics": "/ˈbʌfəloʊ/",
+        "synonyms": ["bison"]
+      },
+      {
+        "word": "builder",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to build or repair houses and other buildings",
+        "ptDefinition": "construtor; pedreiro",
+        "examples": [
+          {
+            "enExample": "The builder finished the new roof in two days.",
+            "ptExample": "O construtor terminou o telhado novo em dois dias."
+          }
+        ],
+        "phonetics": "/ˈbɪldər/",
+        "synonyms": ["construction worker"]
+      },
+      {
+        "word": "bulldozer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large heavy machine with a wide blade used to move earth",
+        "ptDefinition": "trator de esteira; bulldozer",
+        "examples": [
+          {
+            "enExample": "The bulldozer cleared the land for the new road.",
+            "ptExample": "O trator de esteira limpou o terreno para a nova estrada."
+          }
+        ],
+        "phonetics": "/ˈbʊldoʊzər/"
+      },
+      {
+        "word": "bullet train",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a very fast train, especially the high-speed trains in Japan",
+        "ptDefinition": "trem-bala",
+        "examples": [
+          {
+            "enExample": "The bullet train took us to the city in an hour.",
+            "ptExample": "O trem-bala nos levou à cidade em uma hora."
+          }
+        ],
+        "synonyms": ["high-speed train"]
+      },
+      {
+        "word": "bungee jumping",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the sport of jumping from a high place while tied to a strong elastic rope",
+        "ptDefinition": "bungee jumping; salto com elástico",
+        "examples": [
+          {
+            "enExample": "She tried bungee jumping on her holiday.",
+            "ptExample": "Ela experimentou bungee jumping nas férias."
+          }
+        ]
+      },
+      {
+        "word": "bunsen burner",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a small gas burner with a flame, used in science laboratories",
+        "ptDefinition": "bico de Bunsen",
+        "examples": [
+          {
+            "enExample": "He lit the bunsen burner to heat the water.",
+            "ptExample": "Ele acendeu o bico de Bunsen para aquecer a água."
+          }
+        ],
+        "synonyms": ["gas burner"]
+      },
+      {
+        "word": "burger",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat round piece of meat in a bread roll, usually with other fillings",
+        "ptDefinition": "hambúrguer",
+        "examples": [
+          {
+            "enExample": "He ordered a burger and fries.",
+            "ptExample": "Ele pediu um hambúrguer com batatas."
+          }
+        ],
+        "phonetics": "/ˈbɜrɡər/",
+        "synonyms": ["hamburger"]
+      },
+      {
+        "word": "bus stop",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a place where buses stop to let passengers get on and off",
+        "ptDefinition": "ponto de ônibus",
+        "examples": [
+          {
+            "enExample": "We waited at the bus stop for ten minutes.",
+            "ptExample": "Esperamos no ponto de ônibus por dez minutos."
+          }
+        ]
+      },
+      {
+        "word": "butcher",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who cuts and sells meat",
+        "ptDefinition": "açougueiro",
+        "examples": [
+          {
+            "enExample": "The butcher cut the meat into thin slices.",
+            "ptExample": "O açougueiro cortou a carne em fatias finas."
+          }
+        ],
+        "phonetics": "/ˈbʊtʃər/",
+        "synonyms": ["meat seller"]
+      },
+      {
+        "word": "butterfly",
+        "partOfSpeech": "noun",
+        "enDefinition": "an insect with large colorful wings",
+        "ptDefinition": "borboleta",
+        "examples": [
+          {
+            "enExample": "A yellow butterfly landed on the flower.",
+            "ptExample": "Uma borboleta amarela pousou na flor."
+          }
+        ],
+        "phonetics": "/ˈbʌtərflaɪ/"
+      }
+    ]
   }
 ]

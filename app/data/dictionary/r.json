@@ -6782,5 +6782,181 @@
         "seeAlso": ["court", "judge"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "radiator",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal device that heats a room or cools a car engine",
+        "ptDefinition": "radiador",
+        "examples": [
+          {
+            "enExample": "The radiator in the hall was warm.",
+            "ptExample": "O radiador do corredor estava quente."
+          }
+        ],
+        "phonetics": "/ˈreɪdieɪtər/",
+        "synonyms": ["heater"]
+      },
+      {
+        "word": "raft",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat boat made of wood or rubber that floats on water",
+        "ptDefinition": "balsa; jangada",
+        "examples": [
+          {
+            "enExample": "They crossed the river on a small raft.",
+            "ptExample": "Eles atravessaram o rio em uma pequena balsa."
+          }
+        ],
+        "phonetics": "/ræft/"
+      },
+      {
+        "word": "rainbow",
+        "partOfSpeech": "noun",
+        "enDefinition": "an arch of colors in the sky that appears after rain",
+        "ptDefinition": "arco-íris",
+        "examples": [
+          {
+            "enExample": "A rainbow appeared after the storm.",
+            "ptExample": "Um arco-íris apareceu depois da tempestade."
+          }
+        ],
+        "phonetics": "/ˈreɪnboʊ/"
+      },
+      {
+        "word": "raincoat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a waterproof coat worn to keep dry in the rain",
+        "ptDefinition": "capa de chuva",
+        "examples": [
+          {
+            "enExample": "He put on his raincoat before leaving.",
+            "ptExample": "Ele vestiu a capa de chuva antes de sair."
+          }
+        ],
+        "phonetics": "/ˈreɪnkoʊt/",
+        "synonyms": ["mackintosh"]
+      },
+      {
+        "word": "receptionist",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who works at the front desk of a hotel or office",
+        "ptDefinition": "recepcionista",
+        "examples": [
+          {
+            "enExample": "The receptionist gave us our room key.",
+            "ptExample": "A recepcionista nos deu a chave do quarto."
+          }
+        ],
+        "phonetics": "/rɪˈsepʃənɪst/"
+      },
+      {
+        "word": "report card",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a written report of a student’s progress at school",
+        "ptDefinition": "boletim escolar",
+        "examples": [
+          {
+            "enExample": "He showed his report card to his parents.",
+            "ptExample": "Ele mostrou o boletim escolar aos pais."
+          }
+        ],
+        "synonyms": ["school report"]
+      },
+      {
+        "word": "rhinoceros",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large heavy African animal with thick skin and one or two horns",
+        "ptDefinition": "rinoceronte",
+        "examples": [
+          {
+            "enExample": "The rhinoceros drank from the river.",
+            "ptExample": "O rinoceronte bebeu do rio."
+          }
+        ],
+        "phonetics": "/raɪˈnɑsərəs/",
+        "synonyms": ["rhino"]
+      },
+      {
+        "word": "ribs",
+        "partOfSpeech": "noun",
+        "enDefinition": "the curved bones in your chest that protect your heart and lungs",
+        "ptDefinition": "costelas",
+        "examples": [
+          {
+            "enExample": "He broke two ribs in the fall.",
+            "ptExample": "Ele quebrou duas costelas na queda."
+          }
+        ],
+        "phonetics": "/rɪbz/"
+      },
+      {
+        "word": "rice",
+        "partOfSpeech": "noun",
+        "enDefinition": "a white or brown grain that is cooked and eaten as food",
+        "ptDefinition": "arroz",
+        "examples": [
+          {
+            "enExample": "We had rice with chicken and vegetables.",
+            "ptExample": "Comemos arroz com frango e legumes."
+          }
+        ],
+        "phonetics": "/raɪs/"
+      },
+      {
+        "word": "rickshaw",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small passenger vehicle pulled by a person or a bicycle",
+        "ptDefinition": "riquixá",
+        "examples": [
+          {
+            "enExample": "They took a rickshaw through the old town.",
+            "ptExample": "Eles pegaram um riquixá pela cidade velha."
+          }
+        ],
+        "phonetics": "/ˈrɪkʃɔ/"
+      },
+      {
+        "word": "risotto",
+        "partOfSpeech": "noun",
+        "enDefinition": "an Italian rice dish cooked slowly with stock and other ingredients",
+        "ptDefinition": "risoto",
+        "examples": [
+          {
+            "enExample": "She made mushroom risotto for dinner.",
+            "ptExample": "Ela fez risoto de cogumelos no jantar."
+          }
+        ],
+        "phonetics": "/rɪˈzɑtoʊ/"
+      },
+      {
+        "word": "rock climbing",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the sport of climbing up rocks or cliffs",
+        "ptDefinition": "escalada",
+        "examples": [
+          {
+            "enExample": "They went rock climbing in the mountains.",
+            "ptExample": "Eles fizeram escalada nas montanhas."
+          }
+        ],
+        "synonyms": ["climbing"]
+      },
+      {
+        "word": "rowing",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of moving a boat through water with oars",
+        "ptDefinition": "remo",
+        "examples": [
+          {
+            "enExample": "He won a medal in rowing.",
+            "ptExample": "Ele ganhou uma medalha no remo."
+          }
+        ],
+        "phonetics": "/ˈroʊɪŋ/"
+      }
+    ]
   }
 ]

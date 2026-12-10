@@ -5155,5 +5155,35 @@
         "seeAlso": ["isolate"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "iguana",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large tropical lizard with a long tail and spiny skin",
+        "ptDefinition": "iguana",
+        "examples": [
+          {
+            "enExample": "The iguana sat still on the warm rock.",
+            "ptExample": "A iguana ficou parada na pedra quente."
+          }
+        ],
+        "phonetics": "/ɪˈɡwɑnə/"
+      },
+      {
+        "word": "iris",
+        "partOfSpeech": "noun",
+        "enDefinition": "the colored round part of the eye around the pupil",
+        "ptDefinition": "íris",
+        "examples": [
+          {
+            "enExample": "Her eyes have a light brown iris.",
+            "ptExample": "Os olhos dela têm uma íris castanha clara."
+          }
+        ],
+        "phonetics": "/ˈaɪrɪs/"
+      }
+    ]
   }
 ]

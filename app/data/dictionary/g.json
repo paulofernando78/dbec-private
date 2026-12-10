@@ -5352,5 +5352,180 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "gardener",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who takes care of a garden",
+        "ptDefinition": "jardineiro",
+        "examples": [
+          {
+            "enExample": "The gardener planted roses along the fence.",
+            "ptExample": "O jardineiro plantou rosas ao longo da cerca."
+          }
+        ],
+        "phonetics": "/ˈɡɑrdənər/"
+      },
+      {
+        "word": "garlic",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small white plant with a strong taste and smell, used in cooking",
+        "ptDefinition": "alho",
+        "examples": [
+          {
+            "enExample": "Add two cloves of garlic to the sauce.",
+            "ptExample": "Adicione dois dentes de alho ao molho."
+          }
+        ],
+        "phonetics": "/ˈɡɑrlɪk/"
+      },
+      {
+        "word": "gas station",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a place where you can buy fuel for a car",
+        "ptDefinition": "posto de gasolina",
+        "examples": [
+          {
+            "enExample": "We stopped at a gas station on the highway.",
+            "ptExample": "Paramos em um posto de gasolina na rodovia."
+          }
+        ],
+        "synonyms": ["petrol station", "filling station"]
+      },
+      {
+        "word": "geyser",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hole in the ground that sends hot water and steam into the air",
+        "ptDefinition": "gêiser",
+        "examples": [
+          {
+            "enExample": "The geyser erupts every few hours.",
+            "ptExample": "O gêiser entra em erupção a cada poucas horas."
+          }
+        ],
+        "phonetics": "/ˈɡaɪzər/"
+      },
+      {
+        "word": "giraffe",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall African animal with a very long neck and long legs",
+        "ptDefinition": "girafa",
+        "examples": [
+          {
+            "enExample": "The giraffe ate leaves from the top of the tree.",
+            "ptExample": "A girafa comeu folhas do topo da árvore."
+          }
+        ],
+        "phonetics": "/dʒəˈræf/"
+      },
+      {
+        "word": "glider",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light aircraft that flies without an engine",
+        "ptDefinition": "planador",
+        "examples": [
+          {
+            "enExample": "The glider circled above the valley.",
+            "ptExample": "O planador circulou sobre o vale."
+          }
+        ],
+        "phonetics": "/ˈɡlaɪdər/",
+        "synonyms": ["sailplane"]
+      },
+      {
+        "word": "gloves",
+        "partOfSpeech": "noun",
+        "enDefinition": "pieces of clothing that cover your hands and fingers",
+        "ptDefinition": "luvas",
+        "examples": [
+          {
+            "enExample": "Wear your gloves; it is freezing outside.",
+            "ptExample": "Use suas luvas; está congelando lá fora."
+          }
+        ],
+        "phonetics": "/ɡlʌvz/"
+      },
+      {
+        "word": "goat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a farm animal with horns that gives milk and eats grass",
+        "ptDefinition": "cabra",
+        "examples": [
+          {
+            "enExample": "The goat climbed onto the rocks.",
+            "ptExample": "A cabra subiu nas pedras."
+          }
+        ],
+        "phonetics": "/ɡoʊt/"
+      },
+      {
+        "word": "gown",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long formal dress, often worn on special occasions",
+        "ptDefinition": "vestido longo",
+        "examples": [
+          {
+            "enExample": "She wore a silver gown to the award ceremony.",
+            "ptExample": "Ela usou um vestido longo prateado na cerimônia de premiação."
+          }
+        ],
+        "phonetics": "/ɡaʊn/",
+        "synonyms": ["dress"]
+      },
+      {
+        "word": "graduation cap",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a square black hat worn at graduation ceremonies",
+        "ptDefinition": "capelo; chapéu de formatura",
+        "examples": [
+          {
+            "enExample": "He threw his graduation cap into the air.",
+            "ptExample": "Ele jogou o capelo para o alto."
+          }
+        ],
+        "synonyms": ["mortarboard"]
+      },
+      {
+        "word": "grandfather clock",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a tall clock that stands on the floor and has a pendulum",
+        "ptDefinition": "relógio de pêndulo",
+        "examples": [
+          {
+            "enExample": "The grandfather clock chimed twelve times.",
+            "ptExample": "O relógio de pêndulo bateu doze vezes."
+          }
+        ],
+        "synonyms": ["longcase clock"]
+      },
+      {
+        "word": "grapes",
+        "partOfSpeech": "noun",
+        "enDefinition": "small green or purple fruit that grows in bunches",
+        "ptDefinition": "uvas",
+        "examples": [
+          {
+            "enExample": "She bought a bunch of grapes.",
+            "ptExample": "Ela comprou um cacho de uvas."
+          }
+        ],
+        "phonetics": "/ɡreɪps/"
+      },
+      {
+        "word": "gymnastics",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport that involves jumping, balancing, and moving your body with skill",
+        "ptDefinition": "ginástica",
+        "examples": [
+          {
+            "enExample": "She started gymnastics when she was five.",
+            "ptExample": "Ela começou a fazer ginástica quando tinha cinco anos."
+          }
+        ],
+        "phonetics": "/dʒɪmˈnæstɪks/"
+      }
+    ]
   }
 ]

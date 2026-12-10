@@ -9839,5 +9839,431 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "paintbrush",
+        "partOfSpeech": "noun",
+        "enDefinition": "a brush with a handle used for painting",
+        "ptDefinition": "pincel",
+        "examples": [
+          {
+            "enExample": "She cleaned her paintbrush in water.",
+            "ptExample": "Ela lavou o pincel na água."
+          }
+        ],
+        "phonetics": "/ˈpeɪntbrʌʃ/",
+        "synonyms": ["brush"]
+      },
+      {
+        "word": "pajamas",
+        "partOfSpeech": "noun",
+        "enDefinition": "clothes that you wear in bed",
+        "ptDefinition": "pijama",
+        "examples": [
+          {
+            "enExample": "He put on his pajamas and went to bed.",
+            "ptExample": "Ele vestiu o pijama e foi dormir."
+          }
+        ],
+        "phonetics": "/pəˈdʒɑməz/",
+        "synonyms": ["pyjamas"]
+      },
+      {
+        "word": "paleontologist",
+        "partOfSpeech": "noun",
+        "enDefinition": "a scientist who studies fossils and ancient life",
+        "ptDefinition": "paleontólogo",
+        "examples": [
+          {
+            "enExample": "The paleontologist found a dinosaur bone.",
+            "ptExample": "O paleontólogo encontrou um osso de dinossauro."
+          }
+        ],
+        "phonetics": "/ˌpeɪliɑnˈtɑlədʒɪst/"
+      },
+      {
+        "word": "pancakes",
+        "partOfSpeech": "noun",
+        "enDefinition": "thin flat cakes made of flour, milk, and eggs, cooked in a pan",
+        "ptDefinition": "panquecas",
+        "examples": [
+          {
+            "enExample": "We ate pancakes with maple syrup.",
+            "ptExample": "Comemos panquecas com melado."
+          }
+        ],
+        "phonetics": "/ˈpænkeɪks/"
+      },
+      {
+        "word": "panda",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large black and white animal like a bear that eats bamboo",
+        "ptDefinition": "panda",
+        "examples": [
+          {
+            "enExample": "The panda ate bamboo all afternoon.",
+            "ptExample": "O panda comeu bambu a tarde toda."
+          }
+        ],
+        "phonetics": "/ˈpændə/"
+      },
+      {
+        "word": "paragliding",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of flying under a wide parachute-like wing",
+        "ptDefinition": "parapente",
+        "examples": [
+          {
+            "enExample": "They went paragliding over the mountains.",
+            "ptExample": "Eles fizeram parapente sobre as montanhas."
+          }
+        ],
+        "phonetics": "/ˈpærəɡlaɪdɪŋ/"
+      },
+      {
+        "word": "parking lot",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an area where cars can be parked",
+        "ptDefinition": "estacionamento",
+        "examples": [
+          {
+            "enExample": "The parking lot was full of cars.",
+            "ptExample": "O estacionamento estava cheio de carros."
+          }
+        ],
+        "synonyms": ["car park"]
+      },
+      {
+        "word": "parrot",
+        "partOfSpeech": "noun",
+        "enDefinition": "a brightly colored tropical bird with a curved beak",
+        "ptDefinition": "papagaio",
+        "examples": [
+          {
+            "enExample": "The parrot repeated everything we said.",
+            "ptExample": "O papagaio repetia tudo o que dizíamos."
+          }
+        ],
+        "phonetics": "/ˈpærət/"
+      },
+      {
+        "word": "peacock",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large male bird with a long tail of colorful feathers",
+        "ptDefinition": "pavão",
+        "examples": [
+          {
+            "enExample": "The peacock opened its feathers in the sun.",
+            "ptExample": "O pavão abriu as penas no sol."
+          }
+        ],
+        "phonetics": "/ˈpiːkɑk/"
+      },
+      {
+        "word": "pelican",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large water bird with a very long beak and a pouch under it",
+        "ptDefinition": "pelicano",
+        "examples": [
+          {
+            "enExample": "The pelican caught a fish in its beak.",
+            "ptExample": "O pelicano pegou um peixe no bico."
+          }
+        ],
+        "phonetics": "/ˈpelɪkən/"
+      },
+      {
+        "word": "pelvis",
+        "partOfSpeech": "noun",
+        "enDefinition": "the wide ring of bones at the base of the spine",
+        "ptDefinition": "pelve",
+        "examples": [
+          {
+            "enExample": "The fall injured her pelvis.",
+            "ptExample": "A queda machucou a pelve dela."
+          }
+        ],
+        "phonetics": "/ˈpelvɪs/"
+      },
+      {
+        "word": "penguin",
+        "partOfSpeech": "noun",
+        "enDefinition": "a black and white seabird that cannot fly and lives in cold places",
+        "ptDefinition": "pinguim",
+        "examples": [
+          {
+            "enExample": "The penguin waddled across the ice.",
+            "ptExample": "O pinguim andou balançando sobre o gelo."
+          }
+        ],
+        "phonetics": "/ˈpeŋɡwɪn/"
+      },
+      {
+        "word": "peninsula",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of land almost surrounded by water",
+        "ptDefinition": "península",
+        "examples": [
+          {
+            "enExample": "The town is on a narrow peninsula.",
+            "ptExample": "A cidade fica em uma península estreita."
+          }
+        ],
+        "phonetics": "/pəˈnɪnsələ/"
+      },
+      {
+        "word": "periodic table",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a chart that shows all the chemical elements arranged by number",
+        "ptDefinition": "tabela periódica",
+        "examples": [
+          {
+            "enExample": "The teacher pointed to oxygen on the periodic table.",
+            "ptExample": "O professor apontou o oxigênio na tabela periódica."
+          }
+        ]
+      },
+      {
+        "word": "pharmacist",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who prepares and sells medicines",
+        "ptDefinition": "farmacêutico",
+        "examples": [
+          {
+            "enExample": "The pharmacist explained how to take the pills.",
+            "ptExample": "O farmacêutico explicou como tomar os comprimidos."
+          }
+        ],
+        "phonetics": "/ˈfɑrməsɪst/",
+        "synonyms": ["chemist", "druggist"]
+      },
+      {
+        "word": "pillow",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft cushion that you put under your head in bed",
+        "ptDefinition": "travesseiro",
+        "examples": [
+          {
+            "enExample": "He fluffed his pillow and went to sleep.",
+            "ptExample": "Ele sacudiu o travesseiro e foi dormir."
+          }
+        ],
+        "phonetics": "/ˈpɪloʊ/",
+        "synonyms": ["cushion"]
+      },
+      {
+        "word": "pineapple",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large tropical fruit with a rough skin and sweet yellow flesh",
+        "ptDefinition": "abacaxi",
+        "examples": [
+          {
+            "enExample": "She cut the pineapple into slices.",
+            "ptExample": "Ela cortou o abacaxi em fatias."
+          }
+        ],
+        "phonetics": "/ˈpaɪnæpəl/"
+      },
+      {
+        "word": "piranha",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small fierce fish with sharp teeth that lives in South American rivers",
+        "ptDefinition": "piranha",
+        "examples": [
+          {
+            "enExample": "The piranhas attacked the meat in the water.",
+            "ptExample": "As piranhas atacaram a carne na água."
+          }
+        ],
+        "phonetics": "/pɪˈrɑnə/"
+      },
+      {
+        "word": "pizza",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat bread baked with tomato, cheese, and other toppings",
+        "ptDefinition": "pizza",
+        "examples": [
+          {
+            "enExample": "We ordered a large pizza with mushrooms.",
+            "ptExample": "Pedimos uma pizza grande com cogumelos."
+          }
+        ],
+        "phonetics": "/ˈpiːtsə/"
+      },
+      {
+        "word": "platypus",
+        "partOfSpeech": "noun",
+        "enDefinition": "an Australian animal with a duck-like beak and a flat tail that lays eggs",
+        "ptDefinition": "ornitorrinco",
+        "examples": [
+          {
+            "enExample": "The platypus swam in the river.",
+            "ptExample": "O ornitorrinco nadou no rio."
+          }
+        ],
+        "phonetics": "/ˈplætɪpʊs/"
+      },
+      {
+        "word": "playground",
+        "partOfSpeech": "noun",
+        "enDefinition": "an outdoor area with equipment for children to play on",
+        "ptDefinition": "parquinho; pátio de recreio",
+        "examples": [
+          {
+            "enExample": "The children ran to the playground after school.",
+            "ptExample": "As crianças correram para o parquinho depois da escola."
+          }
+        ],
+        "phonetics": "/ˈpleɪɡraʊnd/",
+        "synonyms": ["play area"]
+      },
+      {
+        "word": "plumber",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to fix pipes and water systems",
+        "ptDefinition": "encanador",
+        "examples": [
+          {
+            "enExample": "The plumber repaired the leaking pipe.",
+            "ptExample": "O encanador consertou o cano que vazava."
+          }
+        ],
+        "phonetics": "/ˈplʌmər/"
+      },
+      {
+        "word": "pocket watch",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a small watch carried in a pocket, often with a chain",
+        "ptDefinition": "relógio de bolso",
+        "examples": [
+          {
+            "enExample": "He checked the time on his grandfather’s pocket watch.",
+            "ptExample": "Ele olhou a hora no relógio de bolso do avô."
+          }
+        ],
+        "synonyms": ["fob watch"]
+      },
+      {
+        "word": "pole vault",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sport in which athletes jump over a high bar using a long pole",
+        "ptDefinition": "salto com vara",
+        "examples": [
+          {
+            "enExample": "She broke the national pole vault record.",
+            "ptExample": "Ela quebrou o recorde nacional de salto com vara."
+          }
+        ]
+      },
+      {
+        "word": "police officer",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a member of the police force",
+        "ptDefinition": "policial",
+        "examples": [
+          {
+            "enExample": "A police officer stopped the car.",
+            "ptExample": "Um policial parou o carro."
+          }
+        ],
+        "synonyms": ["policeman", "policewoman", "cop"]
+      },
+      {
+        "word": "polo shirt",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a shirt with a collar and a few buttons at the neck",
+        "ptDefinition": "camisa polo",
+        "examples": [
+          {
+            "enExample": "He wore a white polo shirt to the meeting.",
+            "ptExample": "Ele usou uma camisa polo branca na reunião."
+          }
+        ],
+        "synonyms": ["polo"]
+      },
+      {
+        "word": "poncho",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing like a large cloth with a hole for the head",
+        "ptDefinition": "poncho",
+        "examples": [
+          {
+            "enExample": "The rain ran off his wool poncho.",
+            "ptExample": "A chuva escorria do poncho de lã."
+          }
+        ],
+        "phonetics": "/ˈpɑntʃoʊ/",
+        "synonyms": ["cape"]
+      },
+      {
+        "word": "porcupine",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal covered with long sharp spines",
+        "ptDefinition": "porco-espinho",
+        "examples": [
+          {
+            "enExample": "The porcupine raised its spines when it felt scared.",
+            "ptExample": "O porco-espinho levantou os espinhos quando ficou assustado."
+          }
+        ],
+        "phonetics": "/ˈpɔrkjəpaɪn/"
+      },
+      {
+        "word": "programmer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to write computer programs",
+        "ptDefinition": "programador",
+        "examples": [
+          {
+            "enExample": "The programmer fixed the app in an hour.",
+            "ptExample": "O programador consertou o aplicativo em uma hora."
+          }
+        ],
+        "phonetics": "/ˈproʊɡræmər/",
+        "synonyms": ["developer", "coder"]
+      },
+      {
+        "word": "projector",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine that shows pictures or films on a wall or screen",
+        "ptDefinition": "projetor",
+        "examples": [
+          {
+            "enExample": "The teacher turned on the projector.",
+            "ptExample": "O professor ligou o projetor."
+          }
+        ],
+        "phonetics": "/prəˈdʒektər/"
+      },
+      {
+        "word": "protractor",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with a curved scale used for measuring and drawing angles",
+        "ptDefinition": "transferidor",
+        "examples": [
+          {
+            "enExample": "Use a protractor to measure the angle.",
+            "ptExample": "Use um transferidor para medir o ângulo."
+          }
+        ],
+        "phonetics": "/proʊˈtræktər/"
+      },
+      {
+        "word": "purse",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small bag for money, often carried by women",
+        "ptDefinition": "bolsa; carteira",
+        "examples": [
+          {
+            "enExample": "She took her purse out of her handbag.",
+            "ptExample": "Ela tirou a carteira da bolsa."
+          }
+        ],
+        "phonetics": "/pɜrs/",
+        "synonyms": ["wallet", "handbag"]
+      }
+    ]
   }
 ]

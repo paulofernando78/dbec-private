@@ -14109,5 +14109,793 @@
         "seeAlso": ["test", "laboratory"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "sailboat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a boat that moves using the power of the wind on its sails",
+        "ptDefinition": "veleiro; barco à vela",
+        "examples": [
+          {
+            "enExample": "A white sailboat crossed the bay.",
+            "ptExample": "Um veleiro branco cruzou a baía."
+          }
+        ],
+        "phonetics": "/ˈseɪlboʊt/",
+        "synonyms": ["sailing boat"]
+      },
+      {
+        "word": "salamander",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal like a lizard that lives near water",
+        "ptDefinition": "salamandra",
+        "examples": [
+          {
+            "enExample": "The salamander hid under a wet stone.",
+            "ptExample": "A salamandra se escondeu sob uma pedra molhada."
+          }
+        ],
+        "phonetics": "/ˈsæləmændər/"
+      },
+      {
+        "word": "sandals",
+        "partOfSpeech": "noun",
+        "enDefinition": "light open shoes with straps",
+        "ptDefinition": "sandálias",
+        "examples": [
+          {
+            "enExample": "She wore sandals on the warm beach.",
+            "ptExample": "Ela usou sandálias na praia quente."
+          }
+        ],
+        "phonetics": "/ˈsændəlz/"
+      },
+      {
+        "word": "sarong",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long piece of cloth worn around the waist like a skirt",
+        "ptDefinition": "sarongue",
+        "examples": [
+          {
+            "enExample": "He wore a cotton sarong at the resort.",
+            "ptExample": "Ele usou um sarongue de algodão no resort."
+          }
+        ],
+        "phonetics": "/səˈrɔŋ/"
+      },
+      {
+        "word": "sausage",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tube of meat that is cooked and eaten",
+        "ptDefinition": "linguiça; salsicha",
+        "examples": [
+          {
+            "enExample": "We grilled sausages for lunch.",
+            "ptExample": "Grelhamos linguiças no almoço."
+          }
+        ],
+        "phonetics": "/ˈsɔsɪdʒ/"
+      },
+      {
+        "word": "savanna",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large flat area of grass with few trees, especially in Africa",
+        "ptDefinition": "savana",
+        "examples": [
+          {
+            "enExample": "Lions hunt on the savanna.",
+            "ptExample": "Os leões caçam na savana."
+          }
+        ],
+        "phonetics": "/səˈvænə/",
+        "synonyms": ["grassland"]
+      },
+      {
+        "word": "scarf",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long piece of cloth worn around the neck",
+        "ptDefinition": "cachecol",
+        "examples": [
+          {
+            "enExample": "She wrapped a red scarf around her neck.",
+            "ptExample": "Ela enrolou um cachecol vermelho no pescoço."
+          }
+        ],
+        "phonetics": "/skɑrf/"
+      },
+      {
+        "word": "school bus",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a bus that takes children to and from school",
+        "ptDefinition": "ônibus escolar",
+        "examples": [
+          {
+            "enExample": "The school bus stops at the corner.",
+            "ptExample": "O ônibus escolar para na esquina."
+          }
+        ]
+      },
+      {
+        "word": "scooter",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small vehicle with two wheels that you stand on or ride",
+        "ptDefinition": "patinete; lambreta",
+        "examples": [
+          {
+            "enExample": "He rides his scooter to work.",
+            "ptExample": "Ele vai ao trabalho de lambreta."
+          }
+        ],
+        "phonetics": "/ˈskuːtər/",
+        "synonyms": ["moped"]
+      },
+      {
+        "word": "scorpion",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a curved tail that stings",
+        "ptDefinition": "escorpião",
+        "examples": [
+          {
+            "enExample": "A scorpion was hiding under the rock.",
+            "ptExample": "Um escorpião estava escondido sob a pedra."
+          }
+        ],
+        "phonetics": "/ˈskɔrpiən/"
+      },
+      {
+        "word": "seahorse",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small fish with a head like a horse that swims upright",
+        "ptDefinition": "cavalo-marinho",
+        "examples": [
+          {
+            "enExample": "A seahorse clung to the seaweed.",
+            "ptExample": "Um cavalo-marinho se agarrou à alga."
+          }
+        ],
+        "phonetics": "/ˈsiːhɔrs/"
+      },
+      {
+        "word": "security guard",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a person whose job is to protect a building or people",
+        "ptDefinition": "segurança; vigia",
+        "examples": [
+          {
+            "enExample": "The security guard checked our names at the door.",
+            "ptExample": "O segurança conferiu nossos nomes na porta."
+          }
+        ],
+        "synonyms": ["guard"]
+      },
+      {
+        "word": "semester",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two main periods of a school or university year",
+        "ptDefinition": "semestre",
+        "examples": [
+          {
+            "enExample": "She is studying French this semester.",
+            "ptExample": "Ela está estudando francês neste semestre."
+          }
+        ],
+        "phonetics": "/sɪˈmestər/",
+        "synonyms": ["term"]
+      },
+      {
+        "word": "sewing machine",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a machine used for sewing cloth",
+        "ptDefinition": "máquina de costura",
+        "examples": [
+          {
+            "enExample": "Her grandmother taught her to use a sewing machine.",
+            "ptExample": "A avó dela a ensinou a usar uma máquina de costura."
+          }
+        ]
+      },
+      {
+        "word": "sextant",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instrument used by sailors to measure angles and find their position",
+        "ptDefinition": "sextante",
+        "examples": [
+          {
+            "enExample": "The captain used a sextant to check their course.",
+            "ptExample": "O capitão usou um sextante para conferir o rumo."
+          }
+        ],
+        "phonetics": "/ˈsekstənt/"
+      },
+      {
+        "word": "shark",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large sea fish with sharp teeth that hunts other animals",
+        "ptDefinition": "tubarão",
+        "examples": [
+          {
+            "enExample": "A shark swam near the boat.",
+            "ptExample": "Um tubarão nadou perto do barco."
+          }
+        ],
+        "phonetics": "/ʃɑrk/"
+      },
+      {
+        "word": "shawl",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large piece of cloth worn over the shoulders",
+        "ptDefinition": "xale",
+        "examples": [
+          {
+            "enExample": "She put a wool shawl over her dress.",
+            "ptExample": "Ela colocou um xale de lã sobre o vestido."
+          }
+        ],
+        "phonetics": "/ʃɔl/",
+        "synonyms": ["wrap"]
+      },
+      {
+        "word": "shoes",
+        "partOfSpeech": "noun",
+        "enDefinition": "coverings for your feet, usually with a hard bottom",
+        "ptDefinition": "sapatos",
+        "examples": [
+          {
+            "enExample": "These shoes are too small for me.",
+            "ptExample": "Estes sapatos são pequenos demais para mim."
+          }
+        ],
+        "phonetics": "/ʃuːz/"
+      },
+      {
+        "word": "shopkeeper",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who owns or manages a small shop",
+        "ptDefinition": "comerciante; dono de loja",
+        "examples": [
+          {
+            "enExample": "The shopkeeper greeted every customer.",
+            "ptExample": "O comerciante cumprimentava todos os clientes."
+          }
+        ],
+        "phonetics": "/ˈʃɑpkiːpər/",
+        "synonyms": ["storekeeper"]
+      },
+      {
+        "word": "shorts",
+        "partOfSpeech": "noun",
+        "enDefinition": "short trousers that end above the knee",
+        "ptDefinition": "shorts; bermuda",
+        "examples": [
+          {
+            "enExample": "He wore shorts and a T-shirt to the beach.",
+            "ptExample": "Ele usou shorts e uma camiseta na praia."
+          }
+        ],
+        "phonetics": "/ʃɔrts/"
+      },
+      {
+        "word": "sinkhole",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large hole in the ground formed when the surface collapses",
+        "ptDefinition": "dolina; sumidouro",
+        "examples": [
+          {
+            "enExample": "The road closed after a sinkhole appeared.",
+            "ptExample": "A estrada fechou depois que uma dolina apareceu."
+          }
+        ],
+        "phonetics": "/ˈsɪŋkhoʊl/"
+      },
+      {
+        "word": "skateboard",
+        "partOfSpeech": "noun",
+        "enDefinition": "a board with wheels that you stand on and ride",
+        "ptDefinition": "skate",
+        "examples": [
+          {
+            "enExample": "He rode his skateboard down the hill.",
+            "ptExample": "Ele desceu o morro de skate."
+          }
+        ],
+        "phonetics": "/ˈskeɪtbɔrd/"
+      },
+      {
+        "word": "sled",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle with runners that slides over snow",
+        "ptDefinition": "trenó",
+        "examples": [
+          {
+            "enExample": "The children pulled the sled up the hill.",
+            "ptExample": "As crianças puxaram o trenó morro acima."
+          }
+        ],
+        "phonetics": "/sled/",
+        "synonyms": ["sledge", "sleigh"]
+      },
+      {
+        "word": "slide rule",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "an old tool with moving parts used for calculating numbers",
+        "ptDefinition": "régua de cálculo",
+        "examples": [
+          {
+            "enExample": "Engineers used a slide rule before computers.",
+            "ptExample": "Os engenheiros usavam uma régua de cálculo antes dos computadores."
+          }
+        ]
+      },
+      {
+        "word": "slippers",
+        "partOfSpeech": "noun",
+        "enDefinition": "soft comfortable shoes worn inside the house",
+        "ptDefinition": "pantufas",
+        "examples": [
+          {
+            "enExample": "He put on his slippers after work.",
+            "ptExample": "Ele calçou as pantufas depois do trabalho."
+          }
+        ],
+        "phonetics": "/ˈslɪpərz/"
+      },
+      {
+        "word": "smoothie",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick drink made by blending fruit with milk or juice",
+        "ptDefinition": "smoothie; vitamina de frutas",
+        "examples": [
+          {
+            "enExample": "She made a banana smoothie for breakfast.",
+            "ptExample": "Ela fez um smoothie de banana no café da manhã."
+          }
+        ],
+        "phonetics": "/ˈsmuːði/",
+        "synonyms": ["shake"]
+      },
+      {
+        "word": "snowboarding",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of sliding down snow on a wide board",
+        "ptDefinition": "snowboard",
+        "examples": [
+          {
+            "enExample": "He learned snowboarding in the Alps.",
+            "ptExample": "Ele aprendeu snowboard nos Alpes."
+          }
+        ],
+        "phonetics": "/ˈsnoʊbɔrdɪŋ/"
+      },
+      {
+        "word": "snowman",
+        "partOfSpeech": "noun",
+        "enDefinition": "a figure made of snow in the shape of a person",
+        "ptDefinition": "boneco de neve",
+        "examples": [
+          {
+            "enExample": "The children built a tall snowman.",
+            "ptExample": "As crianças fizeram um boneco de neve alto."
+          }
+        ],
+        "phonetics": "/ˈsnoʊmæn/"
+      },
+      {
+        "word": "snowplow",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle or machine that clears snow from roads",
+        "ptDefinition": "limpa-neve",
+        "examples": [
+          {
+            "enExample": "The snowplow cleared the road before dawn.",
+            "ptExample": "O limpa-neve limpou a estrada antes do amanhecer."
+          }
+        ],
+        "phonetics": "/ˈsnoʊplaʊ/",
+        "synonyms": ["snow plough"]
+      },
+      {
+        "word": "socks",
+        "partOfSpeech": "noun",
+        "enDefinition": "soft pieces of clothing worn on your feet inside shoes",
+        "ptDefinition": "meias",
+        "examples": [
+          {
+            "enExample": "He bought three pairs of socks.",
+            "ptExample": "Ele comprou três pares de meias."
+          }
+        ],
+        "phonetics": "/sɑks/"
+      },
+      {
+        "word": "sofa",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long soft seat for two or more people",
+        "ptDefinition": "sofá",
+        "examples": [
+          {
+            "enExample": "They sat on the sofa and watched a film.",
+            "ptExample": "Eles sentaram no sofá e assistiram a um filme."
+          }
+        ],
+        "phonetics": "/ˈsoʊfə/",
+        "synonyms": ["couch"]
+      },
+      {
+        "word": "softball",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport like baseball played with a larger softer ball",
+        "ptDefinition": "softbol",
+        "examples": [
+          {
+            "enExample": "She plays softball every Saturday.",
+            "ptExample": "Ela joga softbol todos os sábados."
+          }
+        ],
+        "phonetics": "/ˈsɔftbɔl/"
+      },
+      {
+        "word": "sommelier",
+        "partOfSpeech": "noun",
+        "enDefinition": "a trained person who serves and advises on wine in a restaurant",
+        "ptDefinition": "sommelier; enólogo",
+        "examples": [
+          {
+            "enExample": "The sommelier recommended a red wine.",
+            "ptExample": "O sommelier recomendou um vinho tinto."
+          }
+        ],
+        "phonetics": "/ˌsɑməlˈjeɪ/",
+        "synonyms": ["wine waiter"]
+      },
+      {
+        "word": "sourdough",
+        "partOfSpeech": "noun",
+        "enDefinition": "bread made with flour and water that is allowed to ferment",
+        "ptDefinition": "pão de fermentação natural",
+        "examples": [
+          {
+            "enExample": "The bakery sells fresh sourdough every morning.",
+            "ptExample": "A padaria vende pão de fermentação natural fresco todas as manhãs."
+          }
+        ],
+        "phonetics": "/ˈsaʊərdoʊ/"
+      },
+      {
+        "word": "spaceship",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle that travels in space",
+        "ptDefinition": "nave espacial",
+        "examples": [
+          {
+            "enExample": "The spaceship left the earth’s orbit.",
+            "ptExample": "A nave espacial saiu da órbita da Terra."
+          }
+        ],
+        "phonetics": "/ˈspeɪsʃɪp/",
+        "synonyms": ["spacecraft"]
+      },
+      {
+        "word": "spaghetti",
+        "partOfSpeech": "noun",
+        "enDefinition": "long thin pieces of pasta",
+        "ptDefinition": "espaguete",
+        "examples": [
+          {
+            "enExample": "We had spaghetti with tomato sauce.",
+            "ptExample": "Comemos espaguete com molho de tomate."
+          }
+        ],
+        "phonetics": "/spəˈɡeti/"
+      },
+      {
+        "word": "speed skating",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the sport of racing on ice skates",
+        "ptDefinition": "patinação de velocidade",
+        "examples": [
+          {
+            "enExample": "She trains for speed skating in winter.",
+            "ptExample": "Ela treina patinação de velocidade no inverno."
+          }
+        ]
+      },
+      {
+        "word": "spice rack",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a small shelf or stand for holding jars of spices",
+        "ptDefinition": "porta-temperos",
+        "examples": [
+          {
+            "enExample": "He put the pepper back on the spice rack.",
+            "ptExample": "Ele colocou a pimenta de volta no porta-temperos."
+          }
+        ]
+      },
+      {
+        "word": "sprinting",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of running very fast for a short distance",
+        "ptDefinition": "corrida de velocidade",
+        "examples": [
+          {
+            "enExample": "Sprinting is the last part of his training.",
+            "ptExample": "A corrida de velocidade é a última parte do treino dele."
+          }
+        ],
+        "phonetics": "/ˈsprɪntɪŋ/"
+      },
+      {
+        "word": "squash",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which players hit a ball against a wall in a closed court",
+        "ptDefinition": "squash",
+        "examples": [
+          {
+            "enExample": "They played squash after work.",
+            "ptExample": "Eles jogaram squash depois do trabalho."
+          }
+        ],
+        "phonetics": "/skwɑʃ/"
+      },
+      {
+        "word": "squirrel",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a long bushy tail that climbs trees",
+        "ptDefinition": "esquilo",
+        "examples": [
+          {
+            "enExample": "A squirrel ran up the tree.",
+            "ptExample": "Um esquilo subiu a árvore correndo."
+          }
+        ],
+        "phonetics": "/ˈskwɜrəl/"
+      },
+      {
+        "word": "staircase",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of stairs inside a building",
+        "ptDefinition": "escada",
+        "examples": [
+          {
+            "enExample": "The old hotel has a wide wooden staircase.",
+            "ptExample": "O hotel antigo tem uma escada de madeira larga."
+          }
+        ],
+        "phonetics": "/ˈsterkeɪs/",
+        "synonyms": ["stairs"]
+      },
+      {
+        "word": "stalactite",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pointed piece of rock that hangs from the roof of a cave",
+        "ptDefinition": "estalactite",
+        "examples": [
+          {
+            "enExample": "Water dripped from a long stalactite.",
+            "ptExample": "A água pingava de uma estalactite comprida."
+          }
+        ],
+        "phonetics": "/stəˈlæktaɪt/"
+      },
+      {
+        "word": "stalagmite",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pointed piece of rock that grows up from the floor of a cave",
+        "ptDefinition": "estalagmite",
+        "examples": [
+          {
+            "enExample": "The stalagmite had formed over thousands of years.",
+            "ptExample": "A estalagmite se formou ao longo de milhares de anos."
+          }
+        ],
+        "phonetics": "/stəˈlæɡmaɪt/"
+      },
+      {
+        "word": "stapler",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small tool that fastens papers together with metal pins",
+        "ptDefinition": "grampeador",
+        "examples": [
+          {
+            "enExample": "The stapler is on the teacher’s desk.",
+            "ptExample": "O grampeador está na mesa do professor."
+          }
+        ],
+        "phonetics": "/ˈsteɪplər/"
+      },
+      {
+        "word": "starfish",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sea animal shaped like a star with five arms",
+        "ptDefinition": "estrela-do-mar",
+        "examples": [
+          {
+            "enExample": "A starfish lay on the wet sand.",
+            "ptExample": "Uma estrela-do-mar estava na areia molhada."
+          }
+        ],
+        "phonetics": "/ˈstɑrfɪʃ/",
+        "synonyms": ["sea star"]
+      },
+      {
+        "word": "steam locomotive",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a train engine powered by steam",
+        "ptDefinition": "locomotiva a vapor",
+        "examples": [
+          {
+            "enExample": "The old steam locomotive pulled five carriages.",
+            "ptExample": "A velha locomotiva a vapor puxou cinco vagões."
+          }
+        ],
+        "synonyms": ["steam engine"]
+      },
+      {
+        "word": "steeplechase",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long race in which runners jump over fences and water",
+        "ptDefinition": "corrida de obstáculos",
+        "examples": [
+          {
+            "enExample": "He finished third in the steeplechase.",
+            "ptExample": "Ele terminou em terceiro na corrida de obstáculos."
+          }
+        ],
+        "phonetics": "/ˈstiːpəltʃeɪs/"
+      },
+      {
+        "word": "stenographer",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to write down what people say very quickly",
+        "ptDefinition": "taquígrafo",
+        "examples": [
+          {
+            "enExample": "The stenographer recorded every word of the meeting.",
+            "ptExample": "O taquígrafo registrou cada palavra da reunião."
+          }
+        ],
+        "phonetics": "/stəˈnɑɡrəfər/",
+        "synonyms": ["shorthand typist"]
+      },
+      {
+        "word": "sticker",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of paper with glue on the back",
+        "ptDefinition": "adesivo",
+        "examples": [
+          {
+            "enExample": "She put a star sticker on his notebook.",
+            "ptExample": "Ela colou um adesivo de estrela no caderno dele."
+          }
+        ],
+        "phonetics": "/ˈstɪkər/",
+        "synonyms": ["decal"]
+      },
+      {
+        "word": "stilettos",
+        "partOfSpeech": "noun",
+        "enDefinition": "women’s shoes with very high thin heels",
+        "ptDefinition": "sapatos de salto alto e fino",
+        "examples": [
+          {
+            "enExample": "She wore black stilettos to the party.",
+            "ptExample": "Ela usou sapatos de salto alto preto na festa."
+          }
+        ],
+        "phonetics": "/stɪˈletoʊz/",
+        "synonyms": ["high heels"]
+      },
+      {
+        "word": "strawberry",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red fruit with tiny seeds on its surface",
+        "ptDefinition": "morango",
+        "examples": [
+          {
+            "enExample": "He added strawberries to his yogurt.",
+            "ptExample": "Ele adicionou morangos ao iogurte."
+          }
+        ],
+        "phonetics": "/ˈstrɔberi/"
+      },
+      {
+        "word": "submarine",
+        "partOfSpeech": "noun",
+        "enDefinition": "a ship that can travel under water",
+        "ptDefinition": "submarino",
+        "examples": [
+          {
+            "enExample": "The submarine dived below the surface.",
+            "ptExample": "O submarino mergulhou abaixo da superfície."
+          }
+        ],
+        "phonetics": "/ˈsʌbməriːn/",
+        "synonyms": ["sub"]
+      },
+      {
+        "word": "subway",
+        "partOfSpeech": "noun",
+        "enDefinition": "an underground railway in a city",
+        "ptDefinition": "metrô",
+        "examples": [
+          {
+            "enExample": "She takes the subway to work.",
+            "ptExample": "Ela vai ao trabalho de metrô."
+          }
+        ],
+        "phonetics": "/ˈsʌbweɪ/",
+        "synonyms": ["underground", "metro"]
+      },
+      {
+        "word": "sunset",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time when the sun goes down and the sky becomes red or orange",
+        "ptDefinition": "pôr do sol",
+        "examples": [
+          {
+            "enExample": "We watched the sunset from the beach.",
+            "ptExample": "Assistimos ao pôr do sol da praia."
+          }
+        ],
+        "phonetics": "/ˈsʌnset/",
+        "synonyms": ["dusk"]
+      },
+      {
+        "word": "surfing",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of riding on waves on a board",
+        "ptDefinition": "surfe",
+        "examples": [
+          {
+            "enExample": "He learned surfing in Hawaii.",
+            "ptExample": "Ele aprendeu surfe no Havaí."
+          }
+        ],
+        "phonetics": "/ˈsɜrfɪŋ/"
+      },
+      {
+        "word": "swamp",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of soft wet land with trees and plants",
+        "ptDefinition": "pântano",
+        "examples": [
+          {
+            "enExample": "The swamp is full of insects and frogs.",
+            "ptExample": "O pântano é cheio de insetos e sapos."
+          }
+        ],
+        "phonetics": "/swɑmp/",
+        "synonyms": ["marsh", "bog"]
+      },
+      {
+        "word": "swimsuit",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing worn for swimming",
+        "ptDefinition": "traje de banho",
+        "examples": [
+          {
+            "enExample": "She packed a swimsuit for the trip.",
+            "ptExample": "Ela levou um traje de banho para a viagem."
+          }
+        ],
+        "phonetics": "/ˈswɪmsuːt/",
+        "synonyms": ["swimming costume"]
+      },
+      {
+        "word": "synchronized swimming",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a sport in which swimmers perform movements together in time to music",
+        "ptDefinition": "nado sincronizado",
+        "examples": [
+          {
+            "enExample": "The team won gold in synchronized swimming.",
+            "ptExample": "A equipe ganhou ouro no nado sincronizado."
+          }
+        ],
+        "synonyms": ["artistic swimming"]
+      }
+    ]
   }
 ]

@@ -997,5 +997,89 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "javelin",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin spear that athletes throw in a sport",
+        "ptDefinition": "dardo; lança",
+        "examples": [
+          {
+            "enExample": "He threw the javelin over fifty meters.",
+            "ptExample": "Ele arremessou o dardo mais de cinquenta metros."
+          }
+        ],
+        "phonetics": "/ˈdʒævəlɪn/",
+        "synonyms": ["spear"]
+      },
+      {
+        "word": "jaw",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two bones in your face that hold your teeth",
+        "ptDefinition": "mandíbula; maxilar",
+        "examples": [
+          {
+            "enExample": "He broke his jaw in the accident.",
+            "ptExample": "Ele quebrou a mandíbula no acidente."
+          }
+        ],
+        "phonetics": "/dʒɔ/"
+      },
+      {
+        "word": "jellyfish",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft sea animal with a round body and long tentacles that can sting",
+        "ptDefinition": "água-viva",
+        "examples": [
+          {
+            "enExample": "A jellyfish floated near the shore.",
+            "ptExample": "Uma água-viva flutuou perto da praia."
+          }
+        ],
+        "phonetics": "/ˈdʒelifɪʃ/"
+      },
+      {
+        "word": "judo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a Japanese sport in which you throw or hold your opponent",
+        "ptDefinition": "judô",
+        "examples": [
+          {
+            "enExample": "He has a black belt in judo.",
+            "ptExample": "Ele tem faixa preta em judô."
+          }
+        ],
+        "phonetics": "/ˈdʒuːdoʊ/"
+      },
+      {
+        "word": "jumping",
+        "partOfSpeech": "noun",
+        "enDefinition": "the action of pushing yourself into the air with your legs",
+        "ptDefinition": "salto; ato de pular",
+        "examples": [
+          {
+            "enExample": "Jumping is part of many track and field events.",
+            "ptExample": "O salto faz parte de muitas provas de atletismo."
+          }
+        ],
+        "phonetics": "/ˈdʒʌmpɪŋ/"
+      },
+      {
+        "word": "jumpsuit",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing that combines a shirt and trousers in one piece",
+        "ptDefinition": "macacão",
+        "examples": [
+          {
+            "enExample": "She wore a blue jumpsuit to the party.",
+            "ptExample": "Ela usou um macacão azul na festa."
+          }
+        ],
+        "phonetics": "/ˈdʒʌmpsuːt/",
+        "synonyms": ["romper"]
+      }
+    ]
   }
 ]

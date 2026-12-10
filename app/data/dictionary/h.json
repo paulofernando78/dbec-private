@@ -4377,5 +4377,222 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "hamburger",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round flat piece of beef in a bread roll, usually with salad and sauce",
+        "ptDefinition": "hambúrguer",
+        "examples": [
+          {
+            "enExample": "She ordered a hamburger with cheese.",
+            "ptExample": "Ela pediu um hambúrguer com queijo."
+          }
+        ],
+        "phonetics": "/ˈhæmbɜrɡər/",
+        "synonyms": ["burger"]
+      },
+      {
+        "word": "handbag",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small bag carried by women for personal items",
+        "ptDefinition": "bolsa",
+        "examples": [
+          {
+            "enExample": "She left her handbag on the chair.",
+            "ptExample": "Ela deixou a bolsa na cadeira."
+          }
+        ],
+        "phonetics": "/ˈhændbæɡ/",
+        "synonyms": ["purse"]
+      },
+      {
+        "word": "handball",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which two teams throw a ball into a goal with their hands",
+        "ptDefinition": "handebol",
+        "examples": [
+          {
+            "enExample": "They play handball in the school gym.",
+            "ptExample": "Eles jogam handebol na quadra da escola."
+          }
+        ],
+        "phonetics": "/ˈhændbɔl/"
+      },
+      {
+        "word": "hang glider",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a light frame with a large cloth wing that you hang under to fly",
+        "ptDefinition": "asa-delta",
+        "examples": [
+          {
+            "enExample": "He flew a hang glider over the cliffs.",
+            "ptExample": "Ele voou de asa-delta sobre os penhascos."
+          }
+        ]
+      },
+      {
+        "word": "headphones",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pair of speakers worn over your ears to listen to music",
+        "ptDefinition": "fones de ouvido",
+        "examples": [
+          {
+            "enExample": "She listened to music on her headphones.",
+            "ptExample": "Ela ouviu música nos fones de ouvido."
+          }
+        ],
+        "phonetics": "/ˈhedfoʊnz/",
+        "synonyms": ["earphones"]
+      },
+      {
+        "word": "heater",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device that makes a room warm",
+        "ptDefinition": "aquecedor",
+        "examples": [
+          {
+            "enExample": "Turn on the heater; the room is cold.",
+            "ptExample": "Ligue o aquecedor; a sala está fria."
+          }
+        ],
+        "phonetics": "/ˈhiːtər/",
+        "synonyms": ["radiator"]
+      },
+      {
+        "word": "hedgehog",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal covered with sharp points that eats insects",
+        "ptDefinition": "ouriço",
+        "examples": [
+          {
+            "enExample": "A hedgehog was hiding under the leaves.",
+            "ptExample": "Um ouriço estava escondido sob as folhas."
+          }
+        ],
+        "phonetics": "/ˈhedʒhɔɡ/"
+      },
+      {
+        "word": "highlighter",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick pen with bright ink used to mark important text",
+        "ptDefinition": "marca-texto",
+        "examples": [
+          {
+            "enExample": "Use a yellow highlighter for the key words.",
+            "ptExample": "Use um marca-texto amarelo para as palavras-chave."
+          }
+        ],
+        "phonetics": "/ˈhaɪlaɪtər/",
+        "synonyms": ["marker"]
+      },
+      {
+        "word": "honey",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet sticky food made by bees",
+        "ptDefinition": "mel",
+        "examples": [
+          {
+            "enExample": "He put honey in his tea.",
+            "ptExample": "Ele colocou mel no chá."
+          }
+        ],
+        "phonetics": "/ˈhʌni/"
+      },
+      {
+        "word": "hood",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a coat or jacket that covers your head and neck",
+        "ptDefinition": "capuz; capa",
+        "examples": [
+          {
+            "enExample": "She pulled up her hood in the rain.",
+            "ptExample": "Ela levantou o capuz na chuva."
+          }
+        ],
+        "phonetics": "/hʊd/"
+      },
+      {
+        "word": "hoodie",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweatshirt with a hood",
+        "ptDefinition": "moletom com capuz",
+        "examples": [
+          {
+            "enExample": "He wears a gray hoodie at the gym.",
+            "ptExample": "Ele usa um moletom cinza com capuz na academia."
+          }
+        ],
+        "phonetics": "/ˈhʊdi/",
+        "synonyms": ["hooded sweatshirt"]
+      },
+      {
+        "word": "horse riding",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the activity or sport of riding a horse",
+        "ptDefinition": "equitação; andar a cavalo",
+        "examples": [
+          {
+            "enExample": "She goes horse riding every weekend.",
+            "ptExample": "Ela anda a cavalo todos os fins de semana."
+          }
+        ],
+        "synonyms": ["horseback riding"]
+      },
+      {
+        "word": "hot air balloon",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a large bag filled with hot air that carries people through the sky in a basket",
+        "ptDefinition": "balão de ar quente",
+        "examples": [
+          {
+            "enExample": "We flew over the valley in a hot air balloon.",
+            "ptExample": "Voamos sobre o vale em um balão de ar quente."
+          }
+        ]
+      },
+      {
+        "word": "hovercraft",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle that travels over water or land on a cushion of air",
+        "ptDefinition": "aerodeslizador; hovercraft",
+        "examples": [
+          {
+            "enExample": "The hovercraft crossed the channel quickly.",
+            "ptExample": "O hovercraft atravessou o canal rapidamente."
+          }
+        ],
+        "phonetics": "/ˈhʌvərkræft/"
+      },
+      {
+        "word": "hummus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick soft food made from chickpeas, olive oil, and garlic",
+        "ptDefinition": "homus; pasta de grão-de-bico",
+        "examples": [
+          {
+            "enExample": "They served hummus with warm bread.",
+            "ptExample": "Eles serviram homus com pão quente."
+          }
+        ],
+        "phonetics": "/ˈhʊməs/"
+      },
+      {
+        "word": "hurdles",
+        "partOfSpeech": "noun",
+        "enDefinition": "a race in which runners jump over frames placed on the track",
+        "ptDefinition": "corrida com barreiras",
+        "examples": [
+          {
+            "enExample": "She won the 100-meter hurdles.",
+            "ptExample": "Ela ganhou os 100 metros com barreiras."
+          }
+        ],
+        "phonetics": "/ˈhɜrdəlz/",
+        "synonyms": ["hurdle race"]
+      }
+    ]
   }
 ]

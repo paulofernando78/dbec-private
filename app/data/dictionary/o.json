@@ -3119,5 +3119,116 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "oasis",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place in a desert where there is water and plants",
+        "ptDefinition": "oásis",
+        "examples": [
+          {
+            "enExample": "They rested at an oasis in the desert.",
+            "ptExample": "Eles descansaram em um oásis no deserto."
+          }
+        ],
+        "phonetics": "/oʊˈeɪsɪs/"
+      },
+      {
+        "word": "octopus",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sea animal with eight arms and a soft body",
+        "ptDefinition": "polvo",
+        "examples": [
+          {
+            "enExample": "The octopus hid behind a rock.",
+            "ptExample": "O polvo se escondeu atrás de uma pedra."
+          }
+        ],
+        "phonetics": "/ˈɑktəpʊs/"
+      },
+      {
+        "word": "omelette",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dish made of eggs beaten and cooked in a pan",
+        "ptDefinition": "omelete",
+        "examples": [
+          {
+            "enExample": "She made a cheese omelette for breakfast.",
+            "ptExample": "Ela fez uma omelete de queijo no café da manhã."
+          }
+        ],
+        "phonetics": "/ˈɑmələt/",
+        "synonyms": ["omelet"]
+      },
+      {
+        "word": "optician",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who tests your eyes and sells glasses",
+        "ptDefinition": "oftalmologista; ótico",
+        "examples": [
+          {
+            "enExample": "The optician gave him a new pair of glasses.",
+            "ptExample": "O ótico deu a ele um par de óculos novo."
+          }
+        ],
+        "phonetics": "/ɑpˈtɪʃən/",
+        "synonyms": ["optometrist"]
+      },
+      {
+        "word": "orienteering",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport in which you find your way through a place using a map and compass",
+        "ptDefinition": "corrida de orientação",
+        "examples": [
+          {
+            "enExample": "The scouts went orienteering in the forest.",
+            "ptExample": "Os escoteiros fizeram corrida de orientação na floresta."
+          }
+        ],
+        "phonetics": "/ˌɔriənˈtɪrɪŋ/"
+      },
+      {
+        "word": "ostrich",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large African bird with long legs and a long neck that cannot fly",
+        "ptDefinition": "avestruz",
+        "examples": [
+          {
+            "enExample": "The ostrich ran faster than the car.",
+            "ptExample": "O avestruz correu mais rápido que o carro."
+          }
+        ],
+        "phonetics": "/ˈɑstrɪtʃ/"
+      },
+      {
+        "word": "overalls",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of clothing like trousers with a top part, worn over other clothes",
+        "ptDefinition": "macacão",
+        "examples": [
+          {
+            "enExample": "The mechanic wore blue overalls.",
+            "ptExample": "O mecânico usou macacão azul."
+          }
+        ],
+        "phonetics": "/ˈoʊvərɔlz/",
+        "synonyms": ["dungarees"]
+      },
+      {
+        "word": "owl",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bird with large eyes that hunts at night",
+        "ptDefinition": "coruja",
+        "examples": [
+          {
+            "enExample": "An owl flew silently over the field.",
+            "ptExample": "Uma coruja voou em silêncio sobre o campo."
+          }
+        ],
+        "phonetics": "/aʊl/"
+      }
+    ]
   }
 ]

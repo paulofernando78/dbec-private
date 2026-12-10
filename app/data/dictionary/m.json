@@ -6407,5 +6407,199 @@
         "antonyms": ["fact", "truth"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "magician",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who performs tricks that seem impossible",
+        "ptDefinition": "mágico",
+        "examples": [
+          {
+            "enExample": "The magician pulled a rabbit from his hat.",
+            "ptExample": "O mágico tirou um coelho da cartola."
+          }
+        ],
+        "phonetics": "/məˈdʒɪʃən/",
+        "synonyms": ["conjurer"]
+      },
+      {
+        "word": "marmalade",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet spread made from oranges or other fruit",
+        "ptDefinition": "marmelada; geleia de laranja",
+        "examples": [
+          {
+            "enExample": "He spread marmalade on his toast.",
+            "ptExample": "Ele passou geleia de laranja na torrada."
+          }
+        ],
+        "phonetics": "/ˈmɑrməleɪd/",
+        "synonyms": ["jam"]
+      },
+      {
+        "word": "mattress",
+        "partOfSpeech": "noun",
+        "enDefinition": "the thick soft part of a bed that you lie on",
+        "ptDefinition": "colchão",
+        "examples": [
+          {
+            "enExample": "We bought a new mattress for the guest room.",
+            "ptExample": "Compramos um colchão novo para o quarto de hóspedes."
+          }
+        ],
+        "phonetics": "/ˈmætrəs/"
+      },
+      {
+        "word": "microscope",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instrument that makes very small things look bigger",
+        "ptDefinition": "microscópio",
+        "examples": [
+          {
+            "enExample": "They looked at the cells under a microscope.",
+            "ptExample": "Eles olharam as células no microscópio."
+          }
+        ],
+        "phonetics": "/ˈmaɪkrəskoʊp/"
+      },
+      {
+        "word": "microwave",
+        "partOfSpeech": "noun",
+        "enDefinition": "an oven that heats food quickly using electric waves",
+        "ptDefinition": "micro-ondas",
+        "examples": [
+          {
+            "enExample": "Heat the soup in the microwave for two minutes.",
+            "ptExample": "Aqueça a sopa no micro-ondas por dois minutos."
+          }
+        ],
+        "phonetics": "/ˈmaɪkrəweɪv/",
+        "synonyms": ["microwave oven"]
+      },
+      {
+        "word": "milkshake",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick cold drink made of milk and ice cream",
+        "ptDefinition": "milk-shake",
+        "examples": [
+          {
+            "enExample": "She ordered a chocolate milkshake.",
+            "ptExample": "Ela pediu um milk-shake de chocolate."
+          }
+        ],
+        "phonetics": "/ˈmɪlkʃeɪk/",
+        "synonyms": ["shake"]
+      },
+      {
+        "word": "mittens",
+        "partOfSpeech": "noun",
+        "enDefinition": "warm gloves that cover the fingers together, with one part for the thumb",
+        "ptDefinition": "mitenes; luvas sem dedos",
+        "examples": [
+          {
+            "enExample": "Put on your mittens before you go out.",
+            "ptExample": "Coloque as mitenes antes de sair."
+          }
+        ],
+        "phonetics": "/ˈmɪtənz/",
+        "synonyms": ["gloves"]
+      },
+      {
+        "word": "molar",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the large teeth at the back of your mouth used for grinding food",
+        "ptDefinition": "dente molar",
+        "examples": [
+          {
+            "enExample": "The dentist filled a molar on the left side.",
+            "ptExample": "O dentista restaurou um dente molar do lado esquerdo."
+          }
+        ],
+        "phonetics": "/ˈmoʊlər/",
+        "synonyms": ["back tooth"]
+      },
+      {
+        "word": "mongoose",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a long body that eats snakes and rats",
+        "ptDefinition": "mangusto",
+        "examples": [
+          {
+            "enExample": "A mongoose killed the snake in the grass.",
+            "ptExample": "Um mangusto matou a cobra na grama."
+          }
+        ],
+        "phonetics": "/ˈmɑŋɡuːs/"
+      },
+      {
+        "word": "monorail",
+        "partOfSpeech": "noun",
+        "enDefinition": "a train that runs on a single rail",
+        "ptDefinition": "monotrilho",
+        "examples": [
+          {
+            "enExample": "The monorail connects the airport to the city.",
+            "ptExample": "O monotrilho liga o aeroporto à cidade."
+          }
+        ],
+        "phonetics": "/ˈmɑnəreɪl/"
+      },
+      {
+        "word": "monsoon",
+        "partOfSpeech": "noun",
+        "enDefinition": "the season of heavy rain in South Asia",
+        "ptDefinition": "monção",
+        "examples": [
+          {
+            "enExample": "The roads flood during the monsoon.",
+            "ptExample": "As estradas alagam durante a monção."
+          }
+        ],
+        "phonetics": "/mɑnˈsuːn/",
+        "synonyms": ["rainy season"]
+      },
+      {
+        "word": "motorboat",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small boat with an engine",
+        "ptDefinition": "lancha",
+        "examples": [
+          {
+            "enExample": "They rented a motorboat for the afternoon.",
+            "ptExample": "Eles alugaram uma lancha para a tarde."
+          }
+        ],
+        "phonetics": "/ˈmoʊtərboʊt/"
+      },
+      {
+        "word": "mountaineering",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of climbing high mountains",
+        "ptDefinition": "alpinismo; montanhismo",
+        "examples": [
+          {
+            "enExample": "He took a course in mountaineering.",
+            "ptExample": "Ele fez um curso de montanhismo."
+          }
+        ],
+        "phonetics": "/ˌmaʊntənˈɪrɪŋ/",
+        "synonyms": ["mountain climbing"]
+      },
+      {
+        "word": "mushroom",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small fungus with a round top, some kinds of which can be eaten",
+        "ptDefinition": "cogumelo",
+        "examples": [
+          {
+            "enExample": "She added mushrooms to the pizza.",
+            "ptExample": "Ela adicionou cogumelos à pizza."
+          }
+        ],
+        "phonetics": "/ˈmʌʃruːm/"
+      }
+    ]
   }
 ]

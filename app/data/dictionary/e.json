@@ -5939,5 +5939,160 @@
         "seeAlso": ["extreme", "radical"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "eardrum",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin membrane inside the ear that vibrates when sound reaches it",
+        "ptDefinition": "tímpano",
+        "examples": [
+          {
+            "enExample": "Loud music can damage your eardrum.",
+            "ptExample": "Música alta pode danificar o tímpano."
+          }
+        ],
+        "phonetics": "/ˈɪrdrʌm/",
+        "synonyms": ["tympanic membrane"]
+      },
+      {
+        "word": "earlobe",
+        "partOfSpeech": "noun",
+        "enDefinition": "the soft round part at the bottom of your ear",
+        "ptDefinition": "lóbulo da orelha",
+        "examples": [
+          {
+            "enExample": "She wears a small earring on her left earlobe.",
+            "ptExample": "Ela usa um brinco pequeno no lóbulo da orelha esquerda."
+          }
+        ],
+        "phonetics": "/ˈɪrloʊb/",
+        "synonyms": ["lobe"]
+      },
+      {
+        "word": "earmuffs",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pair of soft covers worn over the ears to keep them warm",
+        "ptDefinition": "abafador de orelhas; protetor auricular",
+        "examples": [
+          {
+            "enExample": "He wore earmuffs in the cold wind.",
+            "ptExample": "Ele usou abafadores de orelhas no vento frio."
+          }
+        ],
+        "phonetics": "/ˈɪrmʌfs/"
+      },
+      {
+        "word": "earrings",
+        "partOfSpeech": "noun",
+        "enDefinition": "pieces of jewelry worn on the ears",
+        "ptDefinition": "brincos",
+        "examples": [
+          {
+            "enExample": "She wore gold earrings to dinner.",
+            "ptExample": "Ela usou brincos de ouro no jantar."
+          }
+        ],
+        "phonetics": "/ˈɪrɪŋz/"
+      },
+      {
+        "word": "electrician",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to install and repair electrical equipment",
+        "ptDefinition": "eletricista",
+        "examples": [
+          {
+            "enExample": "The electrician fixed the broken light switch.",
+            "ptExample": "O eletricista consertou o interruptor quebrado."
+          }
+        ],
+        "phonetics": "/ɪˌlekˈtrɪʃən/"
+      },
+      {
+        "word": "eraser",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of soft material used to remove pencil marks",
+        "ptDefinition": "borracha",
+        "examples": [
+          {
+            "enExample": "Can I borrow your eraser?",
+            "ptExample": "Posso pegar sua borracha emprestada?"
+          }
+        ],
+        "phonetics": "/ɪˈreɪsər/",
+        "synonyms": ["rubber"]
+      },
+      {
+        "word": "espresso",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong coffee made by forcing hot water through finely ground coffee",
+        "ptDefinition": "café expresso",
+        "examples": [
+          {
+            "enExample": "He drank a small cup of espresso after lunch.",
+            "ptExample": "Ele bebeu uma xícara pequena de café expresso depois do almoço."
+          }
+        ],
+        "phonetics": "/eˈspresoʊ/",
+        "synonyms": ["short black"]
+      },
+      {
+        "word": "estuary",
+        "partOfSpeech": "noun",
+        "enDefinition": "the wide part of a river where it meets the sea",
+        "ptDefinition": "estuário",
+        "examples": [
+          {
+            "enExample": "Many birds feed in the estuary at low tide.",
+            "ptExample": "Muitas aves se alimentam no estuário na maré baixa."
+          }
+        ],
+        "phonetics": "/ˈestʃueri/",
+        "synonyms": ["river mouth"]
+      },
+      {
+        "word": "eyebrow",
+        "partOfSpeech": "noun",
+        "enDefinition": "the line of hair above your eye",
+        "ptDefinition": "sobrancelha",
+        "examples": [
+          {
+            "enExample": "He raised an eyebrow in surprise.",
+            "ptExample": "Ele levantou uma sobrancelha de surpresa."
+          }
+        ],
+        "phonetics": "/ˈaɪbraʊ/",
+        "synonyms": ["brow"]
+      },
+      {
+        "word": "eyelashes",
+        "partOfSpeech": "noun",
+        "enDefinition": "the short hairs on the edge of your eyelid",
+        "ptDefinition": "cílios",
+        "examples": [
+          {
+            "enExample": "She has long dark eyelashes.",
+            "ptExample": "Ela tem cílios longos e escuros."
+          }
+        ],
+        "phonetics": "/ˈaɪlæʃɪz/",
+        "synonyms": ["lashes"]
+      },
+      {
+        "word": "eyelid",
+        "partOfSpeech": "noun",
+        "enDefinition": "the piece of skin that covers your eye when you close it",
+        "ptDefinition": "pálpebra",
+        "examples": [
+          {
+            "enExample": "His eyelids were heavy with sleep.",
+            "ptExample": "As pálpebras dele estavam pesadas de sono."
+          }
+        ],
+        "phonetics": "/ˈaɪlɪd/",
+        "synonyms": ["lid"]
+      }
+    ]
   }
 ]

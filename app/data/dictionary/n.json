@@ -3309,5 +3309,63 @@
         "seeAlso": ["nutrient", "healthy"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "narwhal",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small whale that lives in the Arctic and has a long tusk",
+        "ptDefinition": "narval",
+        "examples": [
+          {
+            "enExample": "The narwhal swam under the ice.",
+            "ptExample": "O narval nadou sob o gelo."
+          }
+        ],
+        "phonetics": "/ˈnɑrwɔl/"
+      },
+      {
+        "word": "necklace",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of jewelry worn around the neck",
+        "ptDefinition": "colar",
+        "examples": [
+          {
+            "enExample": "She wore a pearl necklace.",
+            "ptExample": "Ela usou um colar de pérolas."
+          }
+        ],
+        "phonetics": "/ˈnekləs/",
+        "synonyms": ["chain"]
+      },
+      {
+        "word": "noodles",
+        "partOfSpeech": "noun",
+        "enDefinition": "long thin strips of food made from flour and water",
+        "ptDefinition": "macarrão; noodles",
+        "examples": [
+          {
+            "enExample": "He ate a bowl of hot noodles.",
+            "ptExample": "Ele comeu uma tigela de noodles quentes."
+          }
+        ],
+        "phonetics": "/ˈnuːdəlz/",
+        "synonyms": ["pasta"]
+      },
+      {
+        "word": "nostril",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two holes in your nose through which you breathe",
+        "ptDefinition": "narina",
+        "examples": [
+          {
+            "enExample": "The horse’s nostrils opened wide as it ran.",
+            "ptExample": "As narinas do cavalo se abriram enquanto corria."
+          }
+        ],
+        "phonetics": "/ˈnɑstrəl/"
+      }
+    ]
   }
 ]
