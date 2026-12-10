@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Copy, LogIn, Plus, RefreshCw, UserX, Users, X } from "lucide-react";
+import { Bot, Copy, LogIn, Plus, RefreshCw, UserX, Users, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
@@ -17,6 +17,7 @@ type Player = {
   id: string;
   name: string;
   role: "teacher" | "student";
+  kind: "human" | "bot";
   connected: boolean;
   cardCount: number;
   isCurrent: boolean;
@@ -26,6 +27,8 @@ type RoomState = {
   status: "lobby" | "playing" | "finished";
   hostId: string;
   winnerId: string | null;
+  botCount: number;
+  maxBots: number;
   players: Player[];
   game: null | {
     hand: UnoCard[];
@@ -190,6 +193,9 @@ export default function Uno() {
   const hostName = room?.players.find((player) => player.id === room.hostId)?.name ?? "The room creator";
   const isMyTurn = room?.game?.currentPlayerId === myId;
   const connectedPlayerCount = room?.players.filter((player) => player.connected).length ?? 0;
+  // Compatibilidade durante a implantação: um Worker antigo ainda não envia maxBots.
+  const maxBots = room?.maxBots ?? 3;
+  const botCount = Math.min(room?.botCount ?? 0, maxBots);
 
   const connect = (code: string) => {
     const normalizedCode = code.trim().toUpperCase();
@@ -345,6 +351,7 @@ export default function Uno() {
           steps={[
             "The host creates the room and shares the five-digit code.",
             "Students join with the code and start with seven cards.",
+            "The host can add bots to fill the empty seats.",
             "Match the top card by color, number, or symbol.",
             "Skip, Reverse, and +2 change the turn order; Wild lets you pick a color.",
             "Draw a card when you cannot play one.",
@@ -397,7 +404,7 @@ export default function Uno() {
             <Card className="bg-(--surface) shadow-sm">
               <div className="mb-4 flex items-baseline justify-between gap-2">
                 <h2 className="text-lg font-bold">Players</h2>
-                <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{connectedPlayerCount} online</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{room.players.length} players</p>
               </div>
               <ul className="space-y-2">
                 {room.players.map((player) => (
@@ -405,10 +412,18 @@ export default function Uno() {
                     <div className="flex items-center gap-2">
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-2">
-                          <span className={`size-2 shrink-0 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} />
+                          {player.kind === "bot" ? (
+                            <Bot className="size-4 shrink-0 text-slate-500" aria-hidden="true" />
+                          ) : (
+                            <span className={`size-2 shrink-0 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} />
+                          )}
                           <span className="truncate font-bold">{player.name}{player.id === myId ? " (you)" : ""}</span>
                         </div>
-                        <span className="text-xs text-slate-500">{player.cardCount} cards{player.cardCount === 1 ? " · UNO!" : ""}</span>
+                        <span className="text-xs text-slate-500">
+                          {player.kind === "bot" && room.status === "lobby"
+                            ? "Bot"
+                            : `${player.cardCount} cards${player.cardCount === 1 ? " · UNO!" : ""}`}
+                        </span>
                       </div>
                       {isHost && player.id !== myId && (
                         <Button
@@ -446,6 +461,23 @@ export default function Uno() {
                       <Button icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)}>Copy code</Button>
                       {isHost && <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}
                     </div>
+                    {isHost && (
+                      <div className="mx-auto mt-6 w-full max-w-xs text-left">
+                        <label className="grid gap-1 text-sm font-bold text-emerald-100">
+                          Bots in this room
+                          <select
+                            value={botCount}
+                            onChange={(event) => send({ type: "room:configure", botCount: Number(event.target.value) })}
+                            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900"
+                          >
+                            {Array.from({ length: maxBots + 1 }, (_, count) => (
+                              <option key={count} value={count}>{count}</option>
+                            ))}
+                          </select>
+                        </label>
+                        <p className="mt-1 text-xs font-semibold text-emerald-200">Bots take the empty seats and play automatically.</p>
+                      </div>
+                    )}
                     <p className="mt-4 text-emerald-100">{hostName} can start with two or more players.</p>
                   </div>
                 </div>

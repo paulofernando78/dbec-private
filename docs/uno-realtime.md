@@ -30,6 +30,10 @@ Redeploy the Pages project after adding the binding.
 2. The host shares the five-digit room code.
 3. Authenticated students open `/games/uno`, enter the code, and join.
 4. The teacher starts the game when at least two players are connected.
+5. In the lobby the host fills the empty seats with bots (`0` to `3`). Bots
+   play automatically in the Durable Object: they follow the same validation as
+   humans, attack with `+2`, `+4` and Skip when the next player is close to
+   winning, and keep wild cards for when they have no other option.
 
 Hands are sent only to their owner. The Durable Object validates every draw
 and play, so clients cannot play out of turn or submit a card they do not own.

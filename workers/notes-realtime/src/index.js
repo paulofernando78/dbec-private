@@ -122,6 +122,20 @@ export class NotesRoom {
 
 const UNO_COLORS = ["red", "yellow", "green", "blue"];
 const UNO_ACTIONS = ["skip", "reverse", "draw2"];
+// Até três bots por sala, além de qualquer número de humanos.
+const MAX_UNO_BOTS = 3;
+// Pequena pausa antes de cada jogada automática para a mesa acompanhar.
+const UNO_BOT_TURN_DELAY_MS = 1200;
+
+const isBot = (player) => player?.kind === "bot";
+
+const createBotPlayer = (index) => ({
+  id: `bot:${index}`,
+  name: `Bot ${index}`,
+  role: "student",
+  kind: "bot",
+  connected: true,
+});
 
 const createUnoDeck = () => {
   const cards = [];
@@ -204,7 +218,7 @@ export class UnoRoom {
       await this.saveRoom({
         status: "lobby",
         hostId: player.id,
-        players: [{ ...player, connected: false }],
+        players: [{ ...player, kind: "human", connected: false }],
         game: null,
         winnerId: null,
         updatedAt: Date.now(),
@@ -224,11 +238,14 @@ export class UnoRoom {
     let roomPlayer = room.players.find((candidate) => candidate.id === player.id);
     if (!roomPlayer) {
       if (room.status !== "lobby") return new Response("Game already started.", { status: 409 });
-      roomPlayer = { ...player, connected: true };
-      room.players.push(roomPlayer);
+      roomPlayer = { ...player, kind: "human", connected: true };
+      const firstBotIndex = room.players.findIndex(isBot);
+      if (firstBotIndex < 0) room.players.push(roomPlayer);
+      else room.players.splice(firstBotIndex, 0, roomPlayer);
     } else {
       roomPlayer.connected = true;
       roomPlayer.name = player.name;
+      roomPlayer.kind ??= "human";
     }
     await this.saveRoom(room);
 
@@ -247,10 +264,13 @@ export class UnoRoom {
       status: room.status,
       hostId: room.hostId,
       winnerId: room.winnerId,
+      botCount: room.players.filter(isBot).length,
+      maxBots: MAX_UNO_BOTS,
       players: room.players.map((player, index) => ({
         id: player.id,
         name: player.name,
         role: player.role,
+        kind: isBot(player) ? "bot" : "human",
         connected: player.connected,
         cardCount: room.game?.hands?.[player.id]?.length ?? 0,
         isCurrent: room.game?.currentPlayerIndex === index,
@@ -290,6 +310,109 @@ export class UnoRoom {
       const card = game.drawPile.pop();
       if (card) game.hands[playerId].push(card);
     }
+  }
+
+  // Aplica uma carta já validada e resolve os efeitos dela. É usado tanto pelo
+  // humano (via WebSocket) quanto pelo bot, para as duas jogadas seguirem
+  // exatamente as mesmas regras.
+  playCard(room, playerId, card, color) {
+    const game = room.game;
+    const hand = game.hands[playerId];
+    const cardIndex = hand.findIndex((candidate) => candidate.id === card.id);
+    hand.splice(cardIndex, 1);
+    game.discard.push(card);
+    game.currentColor = card.color === "wild" ? color : card.color;
+    if (!hand.length) {
+      room.status = "finished";
+      room.winnerId = playerId;
+    } else if (card.value === "reverse") {
+      game.direction *= -1;
+      game.currentPlayerIndex = nextPlayerIndex(game, room.players.length === 2 ? 2 : 1);
+    } else if (card.value === "skip") {
+      game.currentPlayerIndex = nextPlayerIndex(game, 2);
+    } else if (card.value === "draw2" || card.value === "wild4") {
+      const targetIndex = nextPlayerIndex(game);
+      this.drawCards(game, room.players[targetIndex].id, card.value === "draw2" ? 2 : 4);
+      game.currentPlayerIndex = nextPlayerIndex(game, 2);
+    } else {
+      game.currentPlayerIndex = nextPlayerIndex(game);
+    }
+  }
+
+  // Cor que o bot escolhe ao jogar um curinga: a que ele tem em maior número.
+  bestBotColor(hand) {
+    const counts = new Map();
+    for (const card of hand) {
+      if (card.color === "wild") continue;
+      counts.set(card.color, (counts.get(card.color) ?? 0) + 1);
+    }
+    return UNO_COLORS.reduce(
+      (best, color) => ((counts.get(color) ?? 0) > (counts.get(best) ?? 0) ? color : best),
+      UNO_COLORS[0],
+    );
+  }
+
+  chooseBotCard(room, playable, hand) {
+    const game = room.game;
+    const nextIndex = nextPlayerIndex(game);
+    const nextHandSize = game.hands[room.players[nextIndex]?.id]?.length ?? 0;
+
+    // Ataca quando o próximo jogador está quase batendo.
+    if (nextHandSize <= 2) {
+      const attack = playable.find((card) => card.value === "draw2")
+        ?? playable.find((card) => card.value === "wild4")
+        ?? playable.find((card) => card.value === "skip");
+      if (attack) return attack;
+    }
+
+    // Guarda os curingas para quando não houver outra opção.
+    const colored = playable.filter((card) => card.color !== "wild");
+    if (!colored.length) return playable[0];
+
+    // Mantém a cor atual enquanto possível, para sobrar carta combinando depois.
+    const sameColor = colored.filter((card) => card.color === game.currentColor);
+    return sameColor[0] ?? colored[0];
+  }
+
+  playBotTurn(room, bot) {
+    const game = room.game;
+    const hand = game.hands[bot.id] ?? [];
+    const playable = hand.filter((card) => canPlayCard(card, game, hand));
+
+    if (!playable.length) {
+      this.drawCards(game, bot.id, 1);
+      game.currentPlayerIndex = nextPlayerIndex(game);
+      return;
+    }
+
+    const card = this.chooseBotCard(room, playable, hand);
+    this.playCard(room, bot.id, card, card.color === "wild" ? this.bestBotColor(hand) : undefined);
+  }
+
+  // Só agenda alarme quando a vez é de um bot; em turno humano não existe
+  // relógio e o alarme antigo é descartado.
+  async scheduleBotTurn(room) {
+    const current = room.status === "playing" && room.game
+      ? room.players[room.game.currentPlayerIndex]
+      : null;
+    if (isBot(current)) {
+      await this.state.storage.setAlarm(Date.now() + UNO_BOT_TURN_DELAY_MS);
+    } else {
+      await this.state.storage.deleteAlarm();
+    }
+  }
+
+  async alarm() {
+    const room = await this.getRoom();
+    if (!room || room.status !== "playing" || !room.game) return;
+    const bot = room.players[room.game.currentPlayerIndex];
+    if (!isBot(bot)) return;
+
+    this.playBotTurn(room, bot);
+    room.updatedAt = Date.now();
+    await this.scheduleBotTurn(room);
+    await this.saveRoom(room);
+    await this.broadcast(room);
   }
 
   removePlayer(room, targetPlayerId) {
@@ -358,7 +481,19 @@ export class UnoRoom {
     if (!room || !playerId) return;
     try {
       const message = JSON.parse(rawMessage);
-      if (message.type === "game:start") {
+      if (message.type === "room:configure") {
+        if (playerId !== room.hostId) throw new Error("Only the host can add bots.");
+        if (room.status !== "lobby") throw new Error("Bots can only be changed in the lobby.");
+        const botCount = Number(message.botCount);
+        if (!Number.isInteger(botCount) || botCount < 0 || botCount > MAX_UNO_BOTS) {
+          throw new Error(`This room allows at most ${MAX_UNO_BOTS} bots.`);
+        }
+        const humans = room.players.filter((player) => !isBot(player));
+        room.players = [
+          ...humans,
+          ...Array.from({ length: botCount }, (_, index) => createBotPlayer(index + 1)),
+        ];
+      } else if (message.type === "game:start") {
         room.players = room.players.filter((player) => player.connected);
         if (playerId !== room.hostId || room.players.length < 2) throw new Error("At least two connected players are required.");
         await this.startGame(room);
@@ -396,32 +531,15 @@ export class UnoRoom {
         const game = room.game;
         if (room.status !== "playing" || room.players[game.currentPlayerIndex]?.id !== playerId) throw new Error("It is not your turn.");
         const hand = game.hands[playerId];
-        const cardIndex = hand.findIndex((card) => card.id === message.cardId);
-        const card = hand[cardIndex];
+        const card = hand.find((candidate) => candidate.id === message.cardId);
         if (!card || !canPlayCard(card, game, hand)) throw new Error("That card cannot be played.");
         if (card.color === "wild" && !UNO_COLORS.includes(message.color)) throw new Error("Choose a color.");
-        hand.splice(cardIndex, 1);
-        game.discard.push(card);
-        game.currentColor = card.color === "wild" ? message.color : card.color;
-        if (!hand.length) {
-          room.status = "finished";
-          room.winnerId = playerId;
-        } else if (card.value === "reverse") {
-          game.direction *= -1;
-          game.currentPlayerIndex = nextPlayerIndex(game, room.players.length === 2 ? 2 : 1);
-        } else if (card.value === "skip") {
-          game.currentPlayerIndex = nextPlayerIndex(game, 2);
-        } else if (card.value === "draw2" || card.value === "wild4") {
-          const targetIndex = nextPlayerIndex(game);
-          this.drawCards(game, room.players[targetIndex].id, card.value === "draw2" ? 2 : 4);
-          game.currentPlayerIndex = nextPlayerIndex(game, 2);
-        } else {
-          game.currentPlayerIndex = nextPlayerIndex(game);
-        }
+        this.playCard(room, playerId, card, message.color);
       } else {
         throw new Error("Unknown action.");
       }
       room.updatedAt = Date.now();
+      await this.scheduleBotTurn(room);
       await this.saveRoom(room);
       await this.broadcast(room);
     } catch (error) {
@@ -451,6 +569,7 @@ export class UnoRoom {
           } catch {}
         }
         await this.state.storage.delete("room");
+        await this.state.storage.deleteAlarm();
         socket.close(code, reason);
         return;
       }
@@ -501,6 +620,7 @@ export class UnoRoom {
           }
         }
       }
+      await this.scheduleBotTurn(room);
       await this.saveRoom(room);
       await this.broadcast(room);
     }

@@ -55,8 +55,7 @@ export function ScramblePage({ session }: ScramblePageProps) {
     leaveGame(navigate, hasPreviousPage, session?.dashboardPath);
   };
 
-  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita
-  // que um clique errado destrua a partida (ou a sala inteira, quando é o host).
+  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita que um clique errado destrua a partida (ou a sala inteira, quando é o host).
   const requestClose = () => {
     if (!room) {
       closePage();

@@ -158,10 +158,10 @@ export const AccountBar = ({ className }: { className?: string }) => {
         ) : (
           <>
             <span
-              className="size-10 shrink-0 animate-pulse rounded-full bg-slate-200 dark:bg-slate-700"
+              className="translate-y-[0.1rem] size-10 shrink-0 animate-pulse rounded-full bg-slate-200 dark:bg-slate-700"
               aria-hidden="true"
             />
-            <div className="space-y-2" aria-hidden="true">
+            <div className="space-y-2 translate-y-[0.1rem]" aria-hidden="true">
               <span className="block h-3.5 w-32 animate-pulse rounded bg-slate-200 dark:bg-slate-700" />
               <span className="block h-2.5 w-24 animate-pulse rounded bg-slate-200 dark:bg-slate-700" />
             </div>
