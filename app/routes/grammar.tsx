@@ -1,40 +1,15 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { Card } from "@/components/ui/Card";
+import type { ReactNode } from "react";
 import { grammarTopicsById, type GrammarTopicId } from "@/data/language/grammar";
 import { findGrammarSection } from "@/data/language/grammar/sections";
-import { GrammarExercises, GrammarTopic } from "@/features/Grammar";
-import { completeGrammarTopic } from "@/utils/grammar-progress";
-import { useEffect, useRef, useState } from "react";
+import { getGrammarTopicSections } from "@/data/language/grammar/topic-sections";
+import { GrammarTopic, GrammarTopicExercises } from "@/features/Grammar";
 import { Navigate, useParams } from "react-router";
 
 export default function Grammar() {
   const { topic: topicId } = useParams();
-  const [exercisesComplete, setExercisesComplete] = useState(false);
-  const endRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    setExercisesComplete(false);
-  }, [topicId]);
-
-  // Como no Review do course: só conclui quando os exercícios estão 100%
-  // corretos e o aluno chega ao fim da lição.
-  useEffect(() => {
-    const end = endRef.current;
-    if (!topicId || !exercisesComplete || !end) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          observer.disconnect();
-          completeGrammarTopic(topicId);
-        }
-      },
-      { threshold: 1 },
-    );
-    observer.observe(end);
-    return () => observer.disconnect();
-  }, [exercisesComplete, topicId]);
 
   if (!topicId) {
     return <Navigate to="/grammar/collections/verb-tenses" replace />;
@@ -49,13 +24,48 @@ export default function Grammar() {
   const section = findGrammarSection(topic.id);
   const sectionTitle = section?.title ?? "Grammar";
 
-  const showContents = topic.id === "prefixes-suffixes";
-  const content = (
+  // Prefixos e sufixos: cada seção é uma página própria.
+  const isPaged = topic.id === "prefixes-suffixes";
+  // Plurais latinos: uma página longa com um índice de âncoras.
+  const hasAnchors = topic.id === "latin-plurals";
+  const hasTableOfContents = isPaged || hasAnchors;
+
+  const introduction = (
     <>
       <p lang="pt-BR" className="mb-4 text-slate-500">{topic.description}</p>
-      <GrammarTopic topic={topic} sectionAnchors={showContents} />
+      <p lang="pt-BR">{topic.introduction}</p>
     </>
   );
+
+  const body = (
+    <GrammarTopic
+      topic={topic}
+      hideSections={isPaged}
+      sectionAnchors={hasAnchors}
+      showIntroduction={false}
+    />
+  );
+
+  let content: ReactNode = (
+    <Card title={topic.title}>
+      {introduction}
+      {body}
+    </Card>
+  );
+
+  if (hasTableOfContents) {
+    // O intro fica antes do índice; o corpo só aparece nas páginas com âncoras.
+    content = hasAnchors ? <Card>{body}</Card> : null;
+  } else if (topic.id === "punctuation") {
+    content = (
+      <>
+        {introduction}
+        {body}
+      </>
+    );
+  }
+
+  const topicSections = getGrammarTopicSections(topic);
 
   return (
     <div>
@@ -74,30 +84,30 @@ export default function Grammar() {
             : undefined
         }
       />
-      {showContents && (
+      {hasTableOfContents && (
+        <Card title={topic.title} className="mb-4">
+          {introduction}
+        </Card>
+      )}
+      {isPaged && (
         <TableOfContents
-          items={[
-            ...topic.usages.map((usage, index) => ({
-              href: `grammar-usage-${index + 1}`,
-              label: usage.title,
-            })),
-            ...topic.warnings.map((warning, index) => ({
-              href: `grammar-warning-${index + 1}`,
-              label: warning.title,
-            })),
-            { href: "grammar-quick-rule", label: "Regra rápida" },
-            { href: "grammar-exercises", label: "Exercícios" },
-          ]}
+          items={topicSections.map((topicSection) => ({
+            to: `/grammar/${topic.id}/${topicSection.slug}`,
+            label: topicSection.title,
+          }))}
         />
       )}
-      {topic.id === "punctuation" ? content : <Card title={topic.title}>{content}</Card>}
-      <div id={showContents ? "grammar-exercises" : undefined} className="scroll-mt-4">
-        <GrammarExercises
-          topicId={topic.id}
-          onCompletionChange={setExercisesComplete}
+      {hasAnchors && (
+        <TableOfContents
+          items={topicSections.map((topicSection) => ({
+            href: `grammar-${topicSection.slug}`,
+            label: topicSection.title,
+          }))}
         />
-      </div>
-      <div ref={endRef} className="h-px" aria-hidden="true" />
+      )}
+      {content}
+      {/* Tópicos com uma página por seção mantêm o índice apenas com links. */}
+      {!isPaged && <GrammarTopicExercises topicId={topic.id} />}
     </div>
   );
 }

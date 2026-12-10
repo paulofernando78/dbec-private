@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Check, Eye, EyeClosed, RotateCcw } from "lucide-react";
+import { Check, Eye, EyeClosed, RotateCcw, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { recordExerciseAttempt } from "@/utils/student-report";
@@ -30,25 +30,32 @@ export function Matching({
   onCompletionChange,
 }: MatchingProps) {
   const pairsSignature = JSON.stringify(pairs);
-  const initialOrder = useMemo(
+  const initialLeftOrder = useMemo(
     () => shuffleIndexes(pairs.length),
     // A assinatura representa uma nova lista de pares.
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [pairsSignature],
   );
-  const [rightOrder, setRightOrder] = useState(initialOrder);
+  const initialRightOrder = useMemo(
+    () => shuffleIndexes(pairs.length),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [pairsSignature],
+  );
+  const [leftOrder, setLeftOrder] = useState(initialLeftOrder);
+  const [rightOrder, setRightOrder] = useState(initialRightOrder);
   const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
   const [matches, setMatches] = useState<Record<number, number>>({});
   const [checked, setChecked] = useState(false);
   const [showAnswers, setShowAnswers] = useState(false);
 
   useEffect(() => {
-    setRightOrder(initialOrder);
+    setLeftOrder(initialLeftOrder);
+    setRightOrder(initialRightOrder);
     setSelectedLeft(null);
     setMatches({});
     setChecked(false);
     setShowAnswers(false);
-  }, [initialOrder]);
+  }, [initialLeftOrder, initialRightOrder]);
 
   const connectRight = (rightIndex: number) => {
     if (selectedLeft === null || checked) return;
@@ -56,8 +63,8 @@ export function Matching({
     setMatches((current) => ({
       ...Object.fromEntries(
         Object.entries(current).filter(
-          ([leftIndex, matchedRight]) =>
-            Number(leftIndex) === selectedLeft || matchedRight !== rightIndex,
+          ([leftPosition, matchedRight]) =>
+            Number(leftPosition) === selectedLeft || matchedRight !== rightIndex,
         ),
       ),
       [selectedLeft]: rightIndex,
@@ -66,6 +73,7 @@ export function Matching({
   };
 
   const reset = () => {
+    setLeftOrder(shuffleIndexes(pairs.length));
     setRightOrder(shuffleIndexes(pairs.length));
     setSelectedLeft(null);
     setMatches({});
@@ -74,42 +82,63 @@ export function Matching({
     onCompletionChange?.(false);
   };
 
-  const score = pairs.reduce(
-    (total, _, index) => total + (matches[index] === index ? 1 : 0),
+  const isCorrectAt = (position: number) =>
+    matches[position] !== undefined && matches[position] === leftOrder[position];
+
+  const score = leftOrder.reduce(
+    (total, _, position) => total + (isCorrectAt(position) ? 1 : 0),
     0,
   );
-  const displayedRightOrder = showAnswers
-    ? pairs.map((_, index) => index)
-    : rightOrder;
+  const displayedRightOrder = showAnswers ? leftOrder : rightOrder;
 
   return (
     <div className="mb-4 grid gap-4">
       <p className="font-bold">{instruction}</p>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <div className="grid content-start gap-2">
-          {pairs.map((pair, index) => {
-            const isSelected = selectedLeft === index;
-            const isCorrect = checked && matches[index] === index;
-            const isWrong = checked && matches[index] !== index;
+          {leftOrder.map((pairIndex, position) => {
+            const pair = pairs[pairIndex];
+            const isSelected = selectedLeft === position;
+            const connectedRight = matches[position];
+            const isCorrect = showAnswers || connectedRight === pairIndex;
+            const isWrong =
+              !showAnswers &&
+              connectedRight !== undefined &&
+              connectedRight !== pairIndex;
 
             return (
               <button
-                key={`${pair.left}-${index}`}
+                key={`${pair.left}-${pairIndex}`}
                 type="button"
                 disabled={checked || showAnswers}
                 aria-pressed={isSelected}
-                onClick={() => setSelectedLeft(index)}
+                onClick={() => setSelectedLeft(position)}
                 className={[
-                  "min-h-14 rounded-xl border p-3 text-left transition-colors",
-                  isSelected && "border-blue-500 bg-blue-50",
-                  isCorrect && "border-green-400 bg-green-100",
-                  isWrong && "border-red-400 bg-red-100",
-                  !isSelected && !checked && "border-slate-300 bg-(--background)",
+                  "flex min-h-14 items-center rounded-xl border p-3 text-left transition-colors",
+                  isSelected && !isCorrect && !isWrong && "border-blue-500 bg-blue-50",
+                  isCorrect && "border-green-700 bg-green-600 text-white",
+                  isWrong && "border-red-700 bg-red-600 text-white",
+                  !isSelected &&
+                    !isCorrect &&
+                    !isWrong &&
+                    "border-slate-300 bg-(--background)",
                 ]
                   .filter(Boolean)
                   .join(" ")}
               >
-                <span className="mr-2 font-black">{index + 1}.</span>
+                <span className="mr-2 inline-grid size-6 shrink-0 place-items-center">
+                  {isCorrect ? (
+                    <span className="grid size-6 place-items-center rounded-full bg-white text-green-700">
+                      <Check className="size-4" />
+                    </span>
+                  ) : isWrong ? (
+                    <span className="grid size-6 place-items-center rounded-full bg-white text-red-700">
+                      <X className="size-4" />
+                    </span>
+                  ) : (
+                    <span className="font-black">{position + 1}.</span>
+                  )}
+                </span>
                 {pair.left}
               </button>
             );
@@ -121,6 +150,17 @@ export function Matching({
             const connectedLeft = Object.entries(matches).find(
               ([, rightIndex]) => rightIndex === pairIndex,
             )?.[0];
+            const connectedPosition =
+              connectedLeft === undefined ? undefined : Number(connectedLeft);
+            const isCorrectMatch =
+              showAnswers ||
+              (connectedPosition !== undefined &&
+                leftOrder[connectedPosition] === pairIndex);
+            const isWrongMatch =
+              !showAnswers &&
+              connectedPosition !== undefined &&
+              leftOrder[connectedPosition] !== pairIndex;
+
             return (
               <button
                 key={`${pairs[pairIndex]?.right}-${pairIndex}`}
@@ -128,15 +168,31 @@ export function Matching({
                 disabled={checked || showAnswers || selectedLeft === null}
                 onClick={() => connectRight(pairIndex)}
                 className={[
-                  "min-h-14 rounded-xl border p-3 text-left disabled:cursor-not-allowed",
-                  showAnswers
-                    ? "border-green-300 bg-green-100"
-                    : "border-slate-300 bg-(--background) disabled:opacity-70",
+                  "flex min-h-14 items-center rounded-xl border p-3 text-left disabled:cursor-not-allowed",
+                  isCorrectMatch
+                    ? "border-green-700 bg-green-600 text-white"
+                    : isWrongMatch
+                      ? "border-red-700 bg-red-600 text-white"
+                      : "border-slate-300 bg-(--background) disabled:opacity-70",
                 ].join(" ")}
               >
-                {!showAnswers && connectedLeft !== undefined && (
-                  <span className="mr-2 inline-grid size-6 place-items-center rounded-full bg-blue-600 text-sm font-black text-white">
-                    {Number(connectedLeft) + 1}
+                {!showAnswers && connectedPosition !== undefined && (
+                  <span
+                    className={`mr-2 grid size-6 shrink-0 place-items-center rounded-full ${
+                      isCorrectMatch
+                        ? "bg-white text-green-700"
+                        : isWrongMatch
+                          ? "bg-white text-red-700"
+                          : "bg-blue-600 text-sm font-black text-white"
+                    }`}
+                  >
+                    {isCorrectMatch ? (
+                      <Check className="size-4" />
+                    ) : isWrongMatch ? (
+                      <X className="size-4" />
+                    ) : (
+                      connectedPosition + 1
+                    )}
                   </span>
                 )}
                 {pairs[pairIndex]?.right}
@@ -159,15 +215,25 @@ export function Matching({
           icon={<Check />}
           onClick={() => {
             setChecked(true);
-            onCompletionChange?.(
-              pairs.length > 0 && pairs.every((_, index) => matches[index] === index),
+            const allCorrect =
+              pairs.length > 0 &&
+              leftOrder.every((pairIndex, position) => matches[position] === pairIndex);
+            onCompletionChange?.(allCorrect);
+            recordExerciseAttempt(
+              `${instruction} · ${pairs[0]?.left ?? ""}`,
+              leftOrder.map((pairIndex, position) => {
+                const matchedRight = matches[position];
+                return {
+                  question: pairs[pairIndex]?.left ?? "",
+                  response:
+                    matchedRight === undefined
+                      ? "No answer"
+                      : pairs[matchedRight]?.right ?? "",
+                  correctAnswer: pairs[pairIndex]?.right ?? "",
+                  correct: matchedRight === pairIndex,
+                };
+              }),
             );
-            recordExerciseAttempt(`${instruction} · ${pairs[0]?.left ?? ""}`, pairs.map((pair, index) => ({
-              question: pair.left,
-              response: pairs[matches[index]]?.right ?? "No answer",
-              correctAnswer: pair.right,
-              correct: matches[index] === index,
-            })));
           }}
         />
         <Button

@@ -1,7 +1,8 @@
-import { useEffect, useState, type ChangeEvent } from "react";
+import { useEffect, useMemo, useState, type ChangeEvent } from "react";
 import { Check, Eye, EyeClosed, RotateCcw } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { shuffle } from "@/utils/shuffle";
 import { recordExerciseAttempt } from "@/utils/student-report";
 
 export type WrittenAnswerItem = {
@@ -33,6 +34,12 @@ export function WrittenAnswerExercise({
   onCompletionChange,
 }: WrittenAnswerExerciseProps) {
   const itemsSignature = JSON.stringify(items);
+  const shuffledItems = useMemo(
+    () => shuffle([...items]),
+    // A assinatura representa uma nova lista de itens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [itemsSignature],
+  );
   const [responses, setResponses] = useState<Record<number, string>>({});
   const [results, setResults] = useState<Record<number, boolean>>({});
   const [checked, setChecked] = useState(false);
@@ -47,7 +54,7 @@ export function WrittenAnswerExercise({
 
   const checkAnswers = () => {
     const nextResults = Object.fromEntries(
-        items.map((item, index) => [
+        shuffledItems.map((item, index) => [
           index,
           item.answers
             .map(normalizeAnswer)
@@ -57,9 +64,10 @@ export function WrittenAnswerExercise({
     setResults(nextResults);
     setChecked(true);
     onCompletionChange?.(
-      items.length > 0 && items.every((_, index) => nextResults[index]),
+      shuffledItems.length > 0 &&
+        shuffledItems.every((_, index) => nextResults[index]),
     );
-    recordExerciseAttempt(`${instruction} · ${items[0]?.prompt ?? ""}`, items.map((item, index) => ({
+    recordExerciseAttempt(`${instruction} · ${shuffledItems[0]?.prompt ?? ""}`, shuffledItems.map((item, index) => ({
       question: item.prompt,
       response: responses[index]?.trim() || "No answer",
       correctAnswer: item.answers.join(" / "),
@@ -75,7 +83,7 @@ export function WrittenAnswerExercise({
     onCompletionChange?.(false);
   };
 
-  const score = items.reduce(
+  const score = shuffledItems.reduce(
     (total, _, index) => total + (results[index] ? 1 : 0),
     0,
   );
@@ -84,7 +92,7 @@ export function WrittenAnswerExercise({
     <div className="mb-4 grid gap-4">
       <p className="font-bold">{instruction}</p>
       <ol className="grid gap-4">
-        {items.map((item, index) => (
+        {shuffledItems.map((item, index) => (
           <li
             key={`${item.prompt}-${index}`}
             className="rounded-xl bg-(--background) p-4"
@@ -133,7 +141,7 @@ export function WrittenAnswerExercise({
 
       {checked && (
         <p>
-          <strong>Pontuação:</strong> {score} de {items.length}
+          <strong>Pontuação:</strong> {score} de {shuffledItems.length}
         </p>
       )}
 

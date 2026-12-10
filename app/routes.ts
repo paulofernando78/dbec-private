@@ -91,6 +91,7 @@ export default [
     route("/expressions", "routes/expressions-index.tsx"),
     route("/expressions/:category?", "routes/expressions.tsx"),
     route("/grammar/collections/:section", "routes/grammar-collection.tsx"),
+    route("/grammar/:topic/:section", "routes/grammar-section.tsx"),
     route("/grammar/:topic?", "routes/grammar.tsx"),
     route("/pronunciation", "routes/pronunciation-index.tsx"),
     route("/pronunciation/:topic?", "routes/pronunciation.tsx"),

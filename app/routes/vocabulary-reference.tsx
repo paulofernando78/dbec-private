@@ -1,4 +1,5 @@
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { PhoneticText, VocabularyExample } from "@/components/content/VocabularyExample";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Card } from "@/components/ui/Card";
@@ -21,8 +22,22 @@ export default function VocabularyReference() {
       <div className="grid gap-4">
         <PageHeader eyebrow="Language • Vocabulary" title={data.title} subtitle={"englishTitle" in data && typeof data.englishTitle === "string" ? data.englishTitle : undefined} />
         <p>{data.introduction}</p>
-        {data.sections.map((section) => (
-          <Card key={section.title} title={section.title}>
+        <TableOfContents
+          items={[
+            ...data.sections.map((section, index) => ({
+              href: `vocabulary-section-${index + 1}`,
+              label: section.title,
+            })),
+            { href: "vocabulary-practice", label: "Practice" },
+          ]}
+        />
+        {data.sections.map((section, index) => (
+          <Card
+            key={section.title}
+            id={`vocabulary-section-${index + 1}`}
+            className="scroll-mt-4"
+            title={section.title}
+          >
             <p>{section.explanation}</p>
             <ul className="mt-3 grid gap-2">
               {section.examples.map((example) => {
@@ -32,7 +47,7 @@ export default function VocabularyReference() {
             </ul>
           </Card>
         ))}
-        <Card title="Practice">
+        <Card id="vocabulary-practice" className="scroll-mt-4" title="Practice">
           <div className="grid gap-3">
             {data.practice.map(({ question, answer }) => (
               <details key={question} className="rounded-lg bg-(--background) p-3">
