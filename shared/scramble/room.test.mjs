@@ -31,6 +31,7 @@ test("a sala nasce no lobby com host e bots", () => {
   assert.equal(room.hostId, host.id);
   assert.equal(room.maxPlayers, 4);
   assert.equal(room.botLevel, "hard");
+  assert.equal(room.turnSeconds, 60);
   assert.equal(room.seats.length, 3);
   assert.equal(botCountOf(room), 2);
   assert.equal(humanSeatCount(room), 1);
@@ -60,6 +61,7 @@ test("a configuração de bots respeita o limite de humanos", () => {
   assert.equal(configured.ok, true);
   assert.equal(botCountOf(configured.room), 2);
   assert.equal(configured.room.botLevel, "easy");
+  assert.equal(configured.room.turnSeconds, 120);
   assert.equal(
     configured.room.seats
       .filter((seat) => seat.kind === "bot")

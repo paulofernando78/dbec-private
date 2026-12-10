@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Bot, Copy, LogOut, Users } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
@@ -21,6 +22,45 @@ export function ScrambleHud({
   onLeave,
 }: ScrambleHudProps) {
   const currentPlayer = room.players.find((player) => player.isCurrent);
+
+  // O relógio do countdown usa o horário do servidor (como no Draw & Guess):
+  // assim a barra fica igual em todos os navegadores, mesmo com relógios
+  // locais adiantados ou atrasados.
+  const [clock, setClock] = useState(() => Date.now());
+  const serverOffsetRef = useRef(0);
+  const turnEndsAt = room.game?.turnEndsAt ?? null;
+  const isTimedTurn = turnEndsAt !== null && room.game?.status === "playing";
+
+  useEffect(() => {
+    if (typeof room.now === "number") {
+      serverOffsetRef.current = room.now - Date.now();
+    }
+  }, [room.now]);
+
+  useEffect(() => {
+    if (!isTimedTurn) return;
+    setClock(Date.now());
+    const interval = window.setInterval(() => setClock(Date.now()), 250);
+    return () => window.clearInterval(interval);
+  }, [isTimedTurn]);
+
+  const remainingMs =
+    turnEndsAt !== null
+      ? Math.max(0, turnEndsAt - (clock + serverOffsetRef.current))
+      : 0;
+  const secondsLeft = Math.ceil(remainingMs / 1000);
+  const turnProgress = room.turnSeconds
+    ? Math.max(
+        0,
+        Math.min(100, (remainingMs / (room.turnSeconds * 1000)) * 100),
+      )
+    : 0;
+  const timerColor =
+    turnProgress > 50
+      ? "bg-green-500"
+      : turnProgress > 20
+        ? "bg-amber-400"
+        : "bg-red-500";
 
   return (
     <Card className="bg-(--surface) shadow-sm">
@@ -64,6 +104,29 @@ export function ScrambleHud({
         <p className="text-xs text-slate-500">
           Bag: {room.game?.bagCount ?? 0} tiles
         </p>
+        {isTimedTurn && (
+          <div className="mt-2 flex items-center gap-3">
+            <div
+              className="h-2.5 min-w-0 flex-1 overflow-hidden rounded-full bg-slate-200"
+              role="progressbar"
+              aria-label="Time left in this turn"
+              aria-valuemin={0}
+              aria-valuemax={room.turnSeconds}
+              aria-valuenow={secondsLeft}
+            >
+              <div
+                className={`h-full rounded-full transition-[width] duration-200 ease-linear ${timerColor}`}
+                style={{ width: `${turnProgress}%` }}
+              />
+            </div>
+            <span
+              className="w-8 text-right text-xs font-black tabular-nums text-slate-500"
+              aria-hidden="true"
+            >
+              {secondsLeft}s
+            </span>
+          </div>
+        )}
       </div>
 
       <div className="mt-4 grid gap-2 sm:grid-cols-2 xl:grid-cols-1">

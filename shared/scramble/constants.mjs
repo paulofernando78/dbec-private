@@ -11,6 +11,18 @@ export const RACK_SIZE = 7;
 export const BINGO_BONUS = 50;
 export const DEFAULT_MAX_SCORELESS_TURNS = 6;
 
+// Tempo de cada turno humano, definido pela dificuldade da sala. O Draw & Guess
+// usa 30/45/60/90/120 por rodada; no Scramble o turno também envolve procurar e
+// posicionar uma palavra, então a dificuldade vira o ritmo da partida.
+export const TURN_SECONDS_BY_LEVEL = Object.freeze({
+  easy: 120,
+  medium: 90,
+  hard: 60,
+});
+
+export const turnSecondsForLevel = (level) =>
+  TURN_SECONDS_BY_LEVEL[level] ?? TURN_SECONDS_BY_LEVEL.medium;
+
 // Scrabble clássico aceita de 2 a 4 jogadores. O número de bots é escolhido
 // pelo criador da sala e ocupa vagas dentro desse limite.
 export const MIN_PLAYERS = 2;

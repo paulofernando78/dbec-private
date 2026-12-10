@@ -40,6 +40,9 @@ export const CENTER_COL: number;
 export const RACK_SIZE: number;
 export const BINGO_BONUS: number;
 export const DEFAULT_MAX_SCORELESS_TURNS: number;
+
+export const TURN_SECONDS_BY_LEVEL: Readonly<Record<BotLevel, number>>;
+export function turnSecondsForLevel(level: unknown): number;
 export const MIN_PLAYERS: number;
 export const MAX_PLAYERS: number;
 export const LETTERS: string;
@@ -571,6 +574,7 @@ export interface RoomState {
   readonly hostId: string;
   readonly maxPlayers: number;
   readonly botLevel: BotLevel;
+  readonly turnSeconds: number;
   readonly seats: RoomSeat[];
   readonly game: GameState | null;
 }

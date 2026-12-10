@@ -231,7 +231,7 @@ export function ScrambleLobby({
                   </select>
                 </label>
                 <label className="grid gap-1 text-sm font-bold text-emerald-100">
-                  Bot level
+                  Difficulty
                   <select
                     className={selectClassName}
                     value={room.botLevel}
@@ -249,6 +249,9 @@ export function ScrambleLobby({
                       </option>
                     ))}
                   </select>
+                  <span className="text-xs font-semibold text-emerald-200">
+                    {room.turnSeconds} seconds per turn
+                  </span>
                 </label>
               </div>
             )}
@@ -261,7 +264,7 @@ export function ScrambleLobby({
               </p>
             ) : (
               <p className="mt-4 text-emerald-100">
-                Waiting for the host to start…
+                Waiting for the host to start… ({room.turnSeconds}s per turn)
               </p>
             )}
             {error && (

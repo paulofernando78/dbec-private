@@ -1,5 +1,5 @@
 import { chooseBotAction } from "../../../shared/scramble/bot.mjs";
-import { MAX_PLAYERS } from "../../../shared/scramble/constants.mjs";
+import { MAX_PLAYERS, turnSecondsForLevel } from "../../../shared/scramble/constants.mjs";
 import {
   applyAction,
   createGame,
@@ -106,7 +106,13 @@ export class ScrambleRoom {
     }
     room = joined.room;
     room.updatedAt = Date.now();
+
+    // Voltou dentro da carência: o turno não deve ser jogado pelo bot.
+    const currentPlayer = room.game?.players[room.game.currentPlayerIndex];
+    if (currentPlayer?.id === player.id) room.graceEndsAt = null;
+
     await this.saveRoom(room);
+    await this.scheduleAlarm(room);
 
     const pair = new WebSocketPair();
     const [client, server] = Object.values(pair);
@@ -130,6 +136,11 @@ export class ScrambleRoom {
       maxPlayers: room.maxPlayers,
       botCount: room.seats.filter((seat) => seat.kind === "bot").length,
       botLevel: room.botLevel,
+      turnSeconds:
+        room.turnSeconds ?? turnSecondsForLevel(room.botLevel),
+      // O relógio do servidor evita que um navegador adiantado/atrasado mostre
+      // um countdown diferente dos outros jogadores.
+      now: Date.now(),
       players: room.seats.map((seat) => {
         const gamePlayer = game?.players.find(
           (player) => player.id === seat.id,
@@ -158,6 +169,7 @@ export class ScrambleRoom {
             turnNumber: game.turnNumber,
             scorelessTurns: game.scorelessTurns,
             maxScorelessTurns: game.maxScorelessTurns,
+            turnEndsAt: room.turnEndsAt ?? null,
             myRack: viewer?.rack ?? [],
             moveLog: game.moveLog,
             lastMove: game.moveLog.at(-1) ?? null,
@@ -178,25 +190,108 @@ export class ScrambleRoom {
 
   startGame(room) {
     const [seed] = crypto.getRandomValues(new Uint32Array(1));
+    room.turnSeconds =
+      room.turnSeconds ?? turnSecondsForLevel(room.botLevel);
     room.game = createGame({
       players: seatPlayerSeeds(room),
       seed,
     });
     room.status = ROOM_STATUS.PLAYING;
+    room.graceEndsAt = null;
+    room.turnEndsAt = null;
     room.updatedAt = Date.now();
   }
 
-  // Disparado quando a carência de um humano desconectado termina. Se ele
-  // reconectou nesse meio-tempo, `runBotTurns` para no primeiro humano
-  // conectado e nada muda no tabuleiro.
+  currentPlayer(room) {
+    return room.game?.players[room.game.currentPlayerIndex] ?? null;
+  }
+
+  // Só turno de humano tem relógio: o bot joga na hora que a vez chega nele.
+  scheduleTurnDeadline(room) {
+    const player =
+      room.game?.status === "playing" ? this.currentPlayer(room) : null;
+    const seat = player ? findSeat(room, player.id) : null;
+    room.turnEndsAt =
+      player && seat?.kind === "human"
+        ? Date.now() + room.turnSeconds * 1000
+        : null;
+  }
+
+  // Há dois relógios: o turno e a carência de um humano desconectado. O
+  // Durable Object tem um alarme só, então agendamos o que vence primeiro.
+  async scheduleAlarm(room) {
+    const due =
+      room.status === ROOM_STATUS.PLAYING
+        ? Math.min(
+            room.turnEndsAt ?? Number.POSITIVE_INFINITY,
+            room.graceEndsAt ?? Number.POSITIVE_INFINITY,
+          )
+        : Number.POSITIVE_INFINITY;
+
+    if (Number.isFinite(due)) {
+      await this.state.storage.setAlarm(due);
+    } else {
+      await this.state.storage.deleteAlarm();
+    }
+  }
+
   async alarm() {
     const room = await this.getRoom();
     if (!room || room.status !== ROOM_STATUS.PLAYING || !room.game) return;
 
-    await this.runBotTurns(room);
+    const now = Date.now();
+    let changed = false;
+
+    // Carência de um humano desconectado: joga uma vez por ele para o jogo não
+    // travar. Se ele reconectou, o turno não é tocado.
+    if (room.graceEndsAt && room.graceEndsAt <= now) {
+      room.graceEndsAt = null;
+      const player = this.currentPlayer(room);
+      const seat = player ? findSeat(room, player.id) : null;
+
+      if (player && seat?.kind === "human" && !seat.connected) {
+        await this.runBotTurns(room);
+        changed = true;
+      }
+    }
+
+    // Tempo do turno esgotado: passa a vez, sem jogar pelo humano.
+    if (
+      room.game.status === "playing" &&
+      room.turnEndsAt &&
+      room.turnEndsAt <= now
+    ) {
+      const player = this.currentPlayer(room);
+      const seat = player ? findSeat(room, player.id) : null;
+
+      if (player && seat?.kind === "human") {
+        const result = applyAction({
+          state: room.game,
+          action: {
+            type: "pass",
+            playerId: player.id,
+            turnNumber: room.game.turnNumber,
+          },
+          lexicon: getWordIndex(),
+        });
+
+        if (result.ok) {
+          room.game = result.state;
+          if (result.state.status === "finished") {
+            room.status = ROOM_STATUS.FINISHED;
+          }
+        }
+      }
+
+      room.turnEndsAt = null;
+      await this.runBotTurns(room);
+      changed = true;
+    }
+
     room.updatedAt = Date.now();
     await this.saveRoom(room);
-    await this.broadcast(room);
+    await this.scheduleAlarm(room);
+    if (changed) await this.broadcast(room);
   }
 
   async runBotTurns(room) {
@@ -278,6 +373,7 @@ export class ScrambleRoom {
       turns += 1;
     }
 
+    this.scheduleTurnDeadline(room);
     room.updatedAt = Date.now();
   }
 
@@ -311,6 +407,7 @@ export class ScrambleRoom {
     await this.runBotTurns(room);
     room.updatedAt = Date.now();
     await this.saveRoom(room);
+    await this.scheduleAlarm(room);
     await this.broadcast(room);
   }
 
@@ -334,7 +431,7 @@ export class ScrambleRoom {
 
       if (message.type === "room:configure") {
         if (playerId !== room.hostId) {
-          throw new Error("Only the host can change the bots.");
+          throw new Error("Only the host can change the room settings.");
         }
         const configured = configureBots(
           room,
@@ -395,6 +492,7 @@ export class ScrambleRoom {
 
       room.updatedAt = Date.now();
       await this.saveRoom(room);
+      await this.scheduleAlarm(room);
       await this.broadcast(room);
     } catch (error) {
       try {
@@ -487,19 +585,18 @@ export class ScrambleRoom {
     }
 
     room.updatedAt = Date.now();
-    await this.saveRoom(room);
-    await this.broadcast(room);
 
+    // Espera a reconexão: um reload não deve virar uma jogada automática.
     if (
       room.status === ROOM_STATUS.PLAYING &&
-      room.game &&
-      room.game.players[room.game.currentPlayerIndex]?.id === playerId
+      room.game?.players[room.game.currentPlayerIndex]?.id === playerId
     ) {
-      // Espera a reconexão: um reload não deve virar uma jogada automática.
-      await this.state.storage.setAlarm(
-        Date.now() + DISCONNECTED_HUMAN_GRACE_MS,
-      );
+      room.graceEndsAt = Date.now() + DISCONNECTED_HUMAN_GRACE_MS;
     }
+
+    await this.saveRoom(room);
+    await this.broadcast(room);
+    await this.scheduleAlarm(room);
 
     socket.close(code, reason);
   }

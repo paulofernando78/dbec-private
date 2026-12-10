@@ -1,4 +1,4 @@
-import { MAX_PLAYERS, MIN_PLAYERS } from "./constants.mjs";
+import { MAX_PLAYERS, MIN_PLAYERS, turnSecondsForLevel } from "./constants.mjs";
 
 export const ROOM_STATUS = Object.freeze({
   LOBBY: "lobby",
@@ -57,6 +57,7 @@ export const createLobbyRoom = ({
     hostId: host.id,
     maxPlayers,
     botLevel: level,
+    turnSeconds: turnSecondsForLevel(level),
     seats: [
       ...humans,
       ...Array.from({ length: normalizedBots }, (_, index) =>
@@ -163,6 +164,7 @@ export const configureBots = (room, botCount, botLevel) => {
     room: {
       ...room,
       botLevel: level,
+      turnSeconds: turnSecondsForLevel(level),
       seats: [
         ...humans,
         ...Array.from({ length: botCount }, (_, index) =>

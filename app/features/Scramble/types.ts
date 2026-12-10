@@ -72,6 +72,7 @@ export type ScrambleGameView = {
   turnNumber: number;
   scorelessTurns: number;
   maxScorelessTurns: number;
+  turnEndsAt: number | null;
   myRack: TileView[];
   moveLog: ScrambleMove[];
   lastMove: ScrambleMove | null;
@@ -85,6 +86,8 @@ export type ScrambleRoomView = {
   maxPlayers: number;
   botCount: number;
   botLevel: BotLevel;
+  turnSeconds: number;
+  now: number;
   players: ScramblePlayerView[];
   game: ScrambleGameView | null;
 };

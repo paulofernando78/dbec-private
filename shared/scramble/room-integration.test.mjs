@@ -210,11 +210,44 @@ test("um reload agenda o turno automático em vez de jogar na hora", async () =>
   assert.ok(getAlarm() > Date.now());
 
   // Passada a carência sem reconexão, o turno automático roda.
+  await room.saveRoom({ ...afterReload, graceEndsAt: Date.now() - 1 });
   await room.alarm();
 
   const afterAlarm = await room.getRoom();
   assert.equal(afterAlarm.status, "playing");
   assert.equal(afterAlarm.game.turnNumber, 3);
+});
+
+test("o tempo do turno passa a vez sem jogar pelo humano", async () => {
+  const { state, sockets } = createState();
+  const room = new ScrambleRoom(state);
+  await room.fetch(createRequest());
+
+  const messages = [];
+  const hostSocket = createSocket("teacher:host", messages);
+  sockets.push(hostSocket);
+
+  await room.webSocketMessage(
+    hostSocket,
+    JSON.stringify({ type: "game:start" }),
+  );
+
+  const started = await room.getRoom();
+  assert.equal(started.game.turnNumber, 1);
+  assert.ok(started.turnEndsAt > Date.now());
+  assert.equal(started.turnSeconds, 90);
+
+  // Simula o alarme disparando depois do tempo do turno.
+  await room.saveRoom({ ...started, turnEndsAt: Date.now() - 1 });
+  await room.alarm();
+
+  const after = await room.getRoom();
+  assert.equal(after.status, "playing");
+  assert.equal(after.game.moveLog[0]?.type, "pass");
+  assert.equal(after.game.moveLog[0]?.playerId, "teacher:host");
+  // O bot joga e o turno volta para o host, com um novo relógio.
+  assert.equal(after.game.turnNumber, 3);
+  assert.ok(after.turnEndsAt > Date.now());
 });
 
 test("uma reconexão dentro da carência impede a jogada automática", async () => {
