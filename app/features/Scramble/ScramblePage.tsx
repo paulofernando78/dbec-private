@@ -1,10 +1,11 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { Modal } from "@/components/ui/Modal";
 import { notifySessionActivity } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
 
@@ -25,6 +26,7 @@ export function ScramblePage({ session }: ScramblePageProps) {
     typeof window !== "undefined" &&
       Number((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0,
   ).current;
+  const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
   const {
     myId,
     room,
@@ -34,6 +36,7 @@ export function ScramblePage({ session }: ScramblePageProps) {
     isRoomClosed,
     closedBy,
     wasRemoved,
+    isCreating,
     connect,
     createRoom,
     send,
@@ -43,9 +46,22 @@ export function ScramblePage({ session }: ScramblePageProps) {
     Boolean(room?.status === "playing" || room?.status === "finished"),
   );
 
+  const isHost = room?.hostId === myId;
+  const closesRoomOnLeave = isHost && room?.status === "lobby";
+
   const closePage = () => {
     leave();
     leaveGame(navigate, hasPreviousPage, session?.dashboardPath);
+  };
+
+  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita
+  // que um clique errado destrua a partida (ou a sala inteira, quando é o host).
+  const requestClose = () => {
+    if (!room) {
+      closePage();
+      return;
+    }
+    setIsExitConfirmOpen(true);
   };
 
   return (
@@ -68,7 +84,7 @@ export function ScramblePage({ session }: ScramblePageProps) {
             <Button
               ariaLabel="Close Scramble"
               icon={<X />}
-              onClick={closePage}
+              onClick={requestClose}
               className="size-11! p-1!"
             />
           </header>
@@ -106,7 +122,8 @@ export function ScramblePage({ session }: ScramblePageProps) {
             roomCode={roomCode}
             connection={connection}
             error={error}
-            isHost={room?.hostId === myId}
+            isHost={isHost}
+            isCreating={isCreating}
             createRoom={createRoom}
             connect={connect}
             send={send}
@@ -120,10 +137,34 @@ export function ScramblePage({ session }: ScramblePageProps) {
             lexicon={lexicon}
             lexiconError={lexiconError}
             error={error}
-            isHost={room.hostId === myId}
+            isHost={isHost}
             send={send}
             onLeave={leave}
           />
+        )}
+
+        {isExitConfirmOpen && (
+          <Modal
+            title="Leave the room?"
+            subtitle={
+              closesRoomOnLeave
+                ? "Leaving now closes the room for every player."
+                : isHost
+                  ? "You will leave the game. The room stays open for the other players."
+                  : "You will leave the game. Your tiles stay in the room, so you can rejoin with the code."
+            }
+            onClose={() => setIsExitConfirmOpen(false)}
+            className="max-w-sm"
+          >
+            <div className="grid grid-cols-2 gap-3">
+              <Button fullWidth onClick={() => setIsExitConfirmOpen(false)}>
+                Stay
+              </Button>
+              <Button fullWidth onClick={closePage}>
+                {closesRoomOnLeave ? "Close room" : "Leave game"}
+              </Button>
+            </div>
+          </Modal>
         )}
       </div>
     </div>

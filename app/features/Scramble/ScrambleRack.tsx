@@ -16,6 +16,7 @@ type ScrambleRackProps = {
   placements: Placement[];
   selectedTileId: string | null;
   isMyTurn: boolean;
+  isSubmitting: boolean;
   exchangeMode: boolean;
   exchangeSelection: Set<string>;
   previewScore: number | null;
@@ -36,6 +37,7 @@ export function ScrambleRack({
   placements,
   selectedTileId,
   isMyTurn,
+  isSubmitting,
   exchangeMode,
   exchangeSelection,
   previewScore,
@@ -129,7 +131,7 @@ export function ScrambleRack({
           <>
             <Button
               icon={<Repeat2 />}
-              disabled={exchangeSelection.size === 0}
+              disabled={exchangeSelection.size === 0 || isSubmitting}
               onClick={onConfirmExchange}
             >
               Exchange {exchangeSelection.size}
@@ -142,21 +144,21 @@ export function ScrambleRack({
           <>
             <Button
               icon={<Repeat2 />}
-              disabled={disabled || !canExchange}
+              disabled={disabled || !canExchange || isSubmitting}
               onClick={onToggleExchange}
             >
               Exchange
             </Button>
             <Button
               icon={<Flag />}
-              disabled={disabled || placements.length > 0}
+              disabled={disabled || placements.length > 0 || isSubmitting}
               onClick={onPass}
             >
               Pass
             </Button>
             <Button
               icon={<Play />}
-              disabled={disabled || !canPlay}
+              disabled={disabled || !canPlay || isSubmitting}
               onClick={onPlay}
             >
               {previewScore === null ? "Play" : `Play ${previewScore}`}

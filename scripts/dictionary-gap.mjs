@@ -2,9 +2,10 @@
 // Recalcula quantas palavras de uma lista Oxford ainda faltam no dicionário.
 // Uso: node scripts/dictionary-gap.mjs [--check] [--list lista.txt] [--out faltantes.txt]
 //
-// A lista de faltantes padrão vive em docs/dictionary-gap/oxford-3000-missing.txt.
-// O script remove dela o que já foi adicionado (considerando formas americanas
-// equivalentes às britânicas da lista) e imprime o recorte por letra.
+// Por padrão compara a lista-fonte do Oxford 5000 com o dicionário
+// (considerando formas americanas equivalentes às britânicas da lista) e
+// imprime o recorte por letra. Com --out grava os faltantes em arquivo; sem
+// isso a lista de faltantes vive em docs/dictionary-gap/oxford-5000-missing.txt.
 
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 
@@ -16,8 +17,8 @@ const getArg = (name) => {
 
 const dictionaryDir = "app/data/dictionary";
 const sourcePath =
-  getArg("list") ?? "docs/dictionary-gap/oxford-3000-missing.txt";
-const gapPath = getArg("out") ?? sourcePath;
+  getArg("list") ?? "docs/dictionary-gap/oxford-5000-source.txt";
+const gapPath = getArg("out") ?? "docs/dictionary-gap/oxford-5000-missing.txt";
 const checkOnly = args.includes("--check");
 
 const normalize = (word) =>

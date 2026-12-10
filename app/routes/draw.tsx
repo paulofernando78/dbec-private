@@ -440,7 +440,7 @@ export default function DrawAndGuess() {
           </header>
         </Card>
         {session && (
-          <Card className="fle justify-between mb-4 shadow-sm">
+          <Card className="flex justify-between mb-4 shadow-sm">
             <AccountSummary
               name={session.displayName}
               role={session.role}

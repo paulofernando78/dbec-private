@@ -18,6 +18,7 @@ type ScrambleLobbyProps = {
   connection: ScrambleConnection;
   error: string;
   isHost: boolean;
+  isCreating: boolean;
   createRoom: () => Promise<void>;
   connect: (code: string) => void;
   send: (message: object) => void;
@@ -40,6 +41,7 @@ export function ScrambleLobby({
   connection,
   error,
   isHost,
+  isCreating,
   createRoom,
   connect,
   send,
@@ -72,10 +74,10 @@ export function ScrambleLobby({
             className="mt-4 w-full!"
             fullWidth
             icon={<Plus />}
-            disabled={!session}
+            disabled={!session || isCreating}
             onClick={() => void createRoom()}
           >
-            Create room
+            {isCreating ? "Creating…" : "Create room"}
           </Button>
 
           <div className="mt-4 flex gap-2">
@@ -208,7 +210,7 @@ export function ScrambleLobby({
             </div>
 
             {isHost && (
-              <div className="mx-auto mt-6 grid w-20 max-w-sm gap-3 text-left">
+              <div className="mx-auto mt-6 grid w-full max-w-sm gap-3 text-left">
                 <label className="grid gap-1 text-sm font-bold text-emerald-100">
                   Bots in this room
                   <select

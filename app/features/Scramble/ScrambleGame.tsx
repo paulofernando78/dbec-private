@@ -62,6 +62,11 @@ export function ScrambleGame({
   onLeave,
 }: ScrambleGameProps) {
   const game = room.game;
+  const myRack = game?.myRack ?? [];
+  // `game.myRack` chega como um array novo em cada mensagem do servidor. A
+  // assinatura por IDs só reordena o rack quando as peças realmente mudam,
+  // preservando o shuffle local entre broadcasts.
+  const myRackKey = myRack.map((tile) => tile.id).join(",");
   const [placements, setPlacements] = useState<Placement[]>([]);
   const [selectedTileId, setSelectedTileId] = useState<string | null>(null);
   const [blankTarget, setBlankTarget] = useState<{
@@ -74,7 +79,8 @@ export function ScrambleGame({
     new Set(),
   );
   const [isPassConfirmOpen, setIsPassConfirmOpen] = useState(false);
-  const [rackView, setRackView] = useState<TileView[]>(game?.myRack ?? []);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [rackView, setRackView] = useState<TileView[]>(myRack);
 
   const isMyTurn =
     Boolean(game) &&
@@ -82,8 +88,9 @@ export function ScrambleGame({
     game?.currentPlayerId === myId;
 
   useEffect(() => {
-    setRackView(game?.myRack ?? []);
-  }, [game?.myRack]);
+    setRackView(myRack);
+    // A dependência é a assinatura das peças, não o array novo do servidor.
+  }, [myRackKey]);
 
   useEffect(() => {
     setPlacements([]);
@@ -92,7 +99,22 @@ export function ScrambleGame({
     setExchangeMode(false);
     setExchangeSelection(new Set());
     setIsPassConfirmOpen(false);
+    setIsSubmitting(false);
   }, [game?.turnNumber, game?.currentPlayerId]);
+
+  // Uma jogada recusada não muda o turno; liberar o envio no erro evita que os
+  // botões fiquem presos depois de uma rejeição do servidor.
+  useEffect(() => {
+    if (error) setIsSubmitting(false);
+  }, [error]);
+
+  // Rede de segurança: se o socket cair antes de responder, o envio é liberado
+  // em vez de deixar Play/Pass/Exchange desabilitados para sempre.
+  useEffect(() => {
+    if (!isSubmitting) return;
+    const timeout = window.setTimeout(() => setIsSubmitting(false), 8_000);
+    return () => window.clearTimeout(timeout);
+  }, [isSubmitting]);
 
   const previewState = useMemo(
     () =>
@@ -185,7 +207,8 @@ export function ScrambleGame({
   };
 
   const handlePlay = () => {
-    if (!canPlay) return;
+    if (!canPlay || isSubmitting) return;
+    setIsSubmitting(true);
     send({
       type: "play",
       turnNumber: game.turnNumber,
@@ -199,12 +222,15 @@ export function ScrambleGame({
   };
 
   const confirmPass = () => {
+    if (isSubmitting) return;
+    setIsSubmitting(true);
     send({ type: "pass", turnNumber: game.turnNumber });
     setIsPassConfirmOpen(false);
   };
 
   const handleExchange = () => {
-    if (exchangeSelection.size === 0) return;
+    if (exchangeSelection.size === 0 || isSubmitting) return;
+    setIsSubmitting(true);
     send({
       type: "exchange",
       turnNumber: game.turnNumber,
@@ -405,6 +431,7 @@ export function ScrambleGame({
               placements={placements}
               selectedTileId={selectedTileId}
               isMyTurn={isMyTurn}
+              isSubmitting={isSubmitting}
               exchangeMode={exchangeMode}
               exchangeSelection={exchangeSelection}
               previewScore={previewScore}

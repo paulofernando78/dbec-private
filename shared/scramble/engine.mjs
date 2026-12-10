@@ -446,7 +446,7 @@ const commitExchange = (state, action) => {
     currentPlayerIndex: nextPlayerIndex(state),
     turnNumber: state.turnNumber + 1,
     scorelessTurns: state.scorelessTurns + 1,
-    moveLog: [...state.moveLog, log],
+    moveLog: [...state.moveLog, log].slice(-MAX_MOVE_LOG),
   };
 
   nextState = finishIfNeeded(nextState);
@@ -480,7 +480,7 @@ const commitPass = (state) => {
     currentPlayerIndex: nextPlayerIndex(state),
     turnNumber: state.turnNumber + 1,
     scorelessTurns: state.scorelessTurns + 1,
-    moveLog: [...state.moveLog, log],
+    moveLog: [...state.moveLog, log].slice(-MAX_MOVE_LOG),
   };
 
   nextState = finishIfNeeded(nextState);

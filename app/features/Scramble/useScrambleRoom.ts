@@ -13,6 +13,13 @@ export function useScrambleRoom(
 ) {
   const socketRef = useRef<WebSocket | null>(null);
   const autoConnectRef = useRef(false);
+  // Uma tela pode ser fechada enquanto o POST de criação está no ar. Sem estas
+  // guardas, a resposta atrasada abria um WebSocket já sem montagem (sala
+  // fantasma) e trocava a URL do dashboard para /games/scramble?room=…
+  const activeRef = useRef(true);
+  const creatingRef = useRef(false);
+  const createTokenRef = useRef(0);
+  const [isCreating, setIsCreating] = useState(false);
   const [roomCode, setRoomCode] = useState("");
   const [room, setRoom] = useState<ScrambleRoomView | null>(null);
   const [connection, setConnection] =
@@ -30,6 +37,9 @@ export function useScrambleRoom(
 
   useEffect(() => {
     return () => {
+      activeRef.current = false;
+      // Invalida qualquer criação em andamento antes de fechar o socket.
+      createTokenRef.current += 1;
       const socket = socketRef.current;
       socketRef.current = null;
       socket?.close();
@@ -48,6 +58,10 @@ export function useScrambleRoom(
 
   const connect = useCallback(
     (code: string) => {
+      if (!activeRef.current) return;
+      // Entrar em outra sala cancela uma criação pendente, para a resposta
+      // atrasada não substituir a sala escolhida agora.
+      createTokenRef.current += 1;
       const normalizedCode = code.trim().toUpperCase();
 
       if (!/^\d{5}$/.test(normalizedCode)) {
@@ -153,8 +167,14 @@ export function useScrambleRoom(
       setError("Sign in to play Scramble.");
       return;
     }
+    if (!activeRef.current || creatingRef.current) return;
 
+    const token = createTokenRef.current + 1;
+    createTokenRef.current = token;
+    creatingRef.current = true;
+    setIsCreating(true);
     setError("");
+
     try {
       const response = await fetch("/api/scramble", {
         method: "POST",
@@ -167,13 +187,18 @@ export function useScrambleRoom(
           result.error ?? "The room could not be created.",
         );
       }
+      if (!activeRef.current || createTokenRef.current !== token) return;
       connect(result.code);
     } catch (cause) {
+      if (!activeRef.current || createTokenRef.current !== token) return;
       setError(
         cause instanceof Error
           ? cause.message
           : "The room could not be created.",
       );
+    } finally {
+      creatingRef.current = false;
+      if (activeRef.current) setIsCreating(false);
     }
   }, [connect, myId]);
 
@@ -184,6 +209,10 @@ export function useScrambleRoom(
   }, []);
 
   const leave = useCallback(() => {
+    // Abandonar a sala também cancela uma criação pendente.
+    createTokenRef.current += 1;
+    creatingRef.current = false;
+    setIsCreating(false);
     const socket = socketRef.current;
     socketRef.current = null;
     socket?.close(1000, "Left room");
@@ -208,6 +237,7 @@ export function useScrambleRoom(
     isRoomClosed,
     closedBy,
     wasRemoved,
+    isCreating,
     connect,
     createRoom,
     send,
