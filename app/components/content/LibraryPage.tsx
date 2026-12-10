@@ -3,7 +3,7 @@ import { LessonCard } from "@/components/content/LessonCard";
 import { Section } from "@/components/ui/Section";
 import { Subsection } from "@/components/ui/Subsection";
 
-import { BookText, LibraryBig } from "lucide-react";
+import { LibraryBig } from "lucide-react";
 import type { ElementType } from "react";
 
 import type { LessonCardContent } from "@/components/content/LessonCard";
@@ -63,7 +63,7 @@ export function LibraryPage({
   sections,
   startIndex = 0,
   headerIcon = LibraryBig,
-  itemIcon = BookText,
+  itemIcon,
   lessonCompletion,
   onLessonCompletionChange,
   showTableOfContents = true,

@@ -12,6 +12,9 @@ type ButtonProps = {
   draggable?: boolean;
   onDragStart?: DragEventHandler<HTMLButtonElement>;
   href?: string;
+  /** Só se aplica a links (`href`), para abrir noutro separador. */
+  target?: "_blank" | "_self" | "_parent" | "_top";
+  rel?: string;
   className?: string;
   style?: CSSProperties;
   variant?: "default" | "check" | "answer" | "reset" | "list";
@@ -37,6 +40,8 @@ export const Button = ({
   draggable,
   onDragStart,
   href,
+  target,
+  rel,
   className = "",
   style,
   variant = "default",
@@ -71,6 +76,8 @@ export const Button = ({
     return (
       <a
         href={href}
+        target={target}
+        rel={rel}
         aria-label={ariaLabel}
         style={style}
         className={classes}

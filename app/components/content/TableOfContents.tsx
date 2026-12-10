@@ -4,12 +4,14 @@ import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import type { RichContent } from "@/helpers/content";
-import { ArrowUpRight, Link2 } from "lucide-react";
+import { ArrowUpRight, BookOpenText, Link2 } from "lucide-react";
 
 type TableOfContentsItem = {
   title?: RichContent | string;
   description?: RichContent | string;
+  /** Âncora na mesma página: salta para a secção. */
   href?: string;
+  /** Rota interna (ou URL externa, que abre num separador novo). */
   to?: string;
   id?: string;
   label?: RichContent | string;
@@ -18,6 +20,9 @@ type TableOfContentsItem = {
   className?: string;
   contentAfter?: ReactNode;
 };
+
+const isExternalUrl = (value?: string) =>
+  Boolean(value && /^https?:\/\//i.test(value));
 
 type TableOfContentsProps = {
   subtitle?: ReactNode;
@@ -100,16 +105,31 @@ export const TableOfContents = ({
 
                 {item.to && (
                   <li className={`flex items-center gap-2 py-1 ${item.className ?? ""}`}>
-                    <Button
-                      ariaLabel={`Open ${typeof item.label === "string" ? item.label : "page"}`}
-                      icon={ItemIcon ? (
-                        <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                      ) : (
-                        <ArrowUpRight aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                      )}
-                      className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
-                      onClick={() => navigate(item.to!)}
-                    />
+                    {isExternalUrl(item.to) ? (
+                      <Button
+                        href={item.to}
+                        target="_blank"
+                        rel="noreferrer"
+                        ariaLabel={`Open ${typeof item.label === "string" ? item.label : "page"}`}
+                        icon={ItemIcon ? (
+                          <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
+                        ) : (
+                          <ArrowUpRight aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
+                        )}
+                        className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
+                      />
+                    ) : (
+                      <Button
+                        ariaLabel={`Open ${typeof item.label === "string" ? item.label : "page"}`}
+                        icon={ItemIcon ? (
+                          <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
+                        ) : (
+                          <BookOpenText aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
+                        )}
+                        className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
+                        onClick={() => navigate(item.to!)}
+                      />
+                    )}
                     <div>
                       {item.label && (
                         <span className="block text-(--text-color)">
