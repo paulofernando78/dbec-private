@@ -22,7 +22,6 @@ type PlayersListProps = {
 };
 
 type PlayersPanelProps = PlayersListProps & {
-  countLabel: string;
   footer?: ReactNode;
   className?: string;
 };
@@ -42,7 +41,7 @@ export const PlayersList = ({ players, onRemove }: PlayersListProps) => (
               : "bg-(--background)"
           }`}
         >
-          <div className="flex items-center gap-2">
+          <div className="flex items-cente gap-2">
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-2">
                 {player.isBot ? (
@@ -67,7 +66,7 @@ export const PlayersList = ({ players, onRemove }: PlayersListProps) => (
                 onClick={() => onRemove?.(player)}
                 ariaLabel={`Remove ${player.name} from the room`}
                 icon={<UserX aria-hidden="true" />}
-                className="size-8! p-1! [--button-icon:#dc2626]"
+                className="[--button-icon:#dc2626]"
               />
             )}
           </div>
@@ -79,7 +78,6 @@ export const PlayersList = ({ players, onRemove }: PlayersListProps) => (
 
 export const PlayersPanel = ({
   players,
-  countLabel,
   onRemove,
   footer,
   className = "",
@@ -88,7 +86,8 @@ export const PlayersPanel = ({
     <div className="mb-4 flex items-baseline justify-between gap-2">
       <h2 className="text-lg font-bold">Players</h2>
       <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
-        {countLabel}
+        {players.filter((player) => !player.isBot && player.connected).length}{" "}
+        online
       </p>
     </div>
     <PlayersList players={players} onRemove={onRemove} />

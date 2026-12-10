@@ -4,7 +4,6 @@ import { PlayersPanel, type PlayersPanelPlayer } from "./PlayersPanel";
 
 type GameRoomLayoutProps = {
   players: PlayersPanelPlayer[];
-  countLabel: string;
   onRemove?: (player: PlayersPanelPlayer) => void;
   /** Blocos acima do painel de jogadores (HUD, relógio…). */
   sidebarBefore?: ReactNode;
@@ -22,7 +21,6 @@ type GameRoomLayoutProps = {
  */
 export const GameRoomLayout = ({
   players,
-  countLabel,
   onRemove,
   sidebarBefore,
   sidebarAfter,
@@ -36,7 +34,6 @@ export const GameRoomLayout = ({
     <div className="grid min-w-0 content-start gap-4">
       {sidebarBefore}
       <PlayersPanel
-        countLabel={countLabel}
         onRemove={onRemove}
         players={players}
         footer={sidebarFooter}

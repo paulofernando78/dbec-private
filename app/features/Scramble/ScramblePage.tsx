@@ -6,7 +6,7 @@ import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { Modal } from "@/components/ui/Modal";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { notifySessionActivity } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
 
@@ -147,32 +147,25 @@ export function ScramblePage({ session }: ScramblePageProps) {
             error={error}
             isHost={isHost}
             send={send}
-            onLeave={leave}
+            onLeave={requestClose}
           />
         )}
 
         {isExitConfirmOpen && (
-          <Modal
+          <ConfirmDialog
             title="Leave the room?"
-            subtitle={
+            description={
               closesRoomOnLeave
                 ? "Leaving now closes the room for every player."
                 : isHost
                   ? "You will leave the game. The room stays open for the other players."
                   : "You will leave the game. Your tiles stay in the room, so you can rejoin with the code."
             }
-            onClose={() => setIsExitConfirmOpen(false)}
-            className="max-w-sm"
-          >
-            <div className="grid grid-cols-2 gap-3">
-              <Button fullWidth onClick={() => setIsExitConfirmOpen(false)}>
-                Stay
-              </Button>
-              <Button fullWidth onClick={closePage}>
-                {closesRoomOnLeave ? "Close room" : "Leave game"}
-              </Button>
-            </div>
-          </Modal>
+            cancelLabel="Stay"
+            confirmLabel={closesRoomOnLeave ? "Close room" : "Leave game"}
+            onCancel={() => setIsExitConfirmOpen(false)}
+            onConfirm={closePage}
+          />
         )}
       </div>
     </div>

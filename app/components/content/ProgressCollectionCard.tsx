@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { levelButtonClasses, type LevelTheme } from "@/utils/level-theme";
 
@@ -198,36 +199,16 @@ export function ProgressCollectionCard({
       </article>
 
       {isResetConfirmationOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-[2px]"
-          role="presentation"
-          onMouseDown={(event) => {
-            if (event.target === event.currentTarget) {
-              setIsResetConfirmationOpen(false);
-            }
-          }}
-        >
-          <div
-            className="w-full max-w-sm rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="reset-progress-title"
-          >
-            <h2 id="reset-progress-title" className="text-xl font-black">
-              Reset progress?
-            </h2>
-            <p className="mt-2 text-slate-500">
-              {resetConfirmationMessage ??
-                `Are you sure you want to reset the progress for ${title}?`}
-            </p>
-            <div className="mt-4 flex justify-end gap-3">
-              <Button onClick={() => setIsResetConfirmationOpen(false)}>
-                Cancel
-              </Button>
-              <Button onClick={confirmReset}>Reset</Button>
-            </div>
-          </div>
-        </div>
+        <ConfirmDialog
+          title="Reset progress?"
+          description={
+            resetConfirmationMessage ??
+            `Are you sure you want to reset the progress for ${title}?`
+          }
+          confirmLabel="Reset"
+          onCancel={() => setIsResetConfirmationOpen(false)}
+          onConfirm={confirmReset}
+        />
       )}
     </>
   );

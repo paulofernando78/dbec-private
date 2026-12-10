@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Flag, RotateCcw, Sparkles } from "lucide-react";
+import { RotateCcw, Sparkles } from "lucide-react";
 
 import type {
   AnalyzePlayResult,
@@ -18,6 +18,7 @@ import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { Modal } from "@/components/ui/Modal";
 
 import { ScrambleBoard } from "./ScrambleBoard";
@@ -265,7 +266,6 @@ export function ScrambleGame({
   return (
     <>
       <GameRoomLayout
-        countLabel={`${room.players.length} players`}
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         players={room.players.map((player) => ({
           id: player.id,
@@ -489,21 +489,15 @@ export function ScrambleGame({
       </GameRoomLayout>
 
       {isPassConfirmOpen && (
-        <Modal
+        <ConfirmDialog
           title="Pass your turn?"
-          subtitle="You will skip this turn without playing a word."
-          onClose={() => setIsPassConfirmOpen(false)}
-          className="max-w-sm"
-        >
-          <div className="grid grid-cols-2 gap-3">
-            <Button fullWidth onClick={() => setIsPassConfirmOpen(false)}>
-              Cancel
-            </Button>
-            <Button fullWidth icon={<Flag />} onClick={confirmPass}>
-              Pass turn
-            </Button>
-          </div>
-        </Modal>
+          description="You will skip this turn without playing a word."
+          confirmLabel="Pass turn"
+          tone="primary"
+          isPending={isSubmitting}
+          onCancel={() => setIsPassConfirmOpen(false)}
+          onConfirm={confirmPass}
+        />
       )}
 
       {playerToRemove && (

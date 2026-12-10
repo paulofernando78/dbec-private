@@ -9,6 +9,7 @@ import {
   Plus,
   Redo2,
   Send,
+  SkipForward,
   Undo2,
   X,
 } from "lucide-react";
@@ -33,6 +34,7 @@ import {
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { Modal } from "@/components/ui/Modal";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
@@ -174,6 +176,7 @@ export default function DrawAndGuess() {
   const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
   const [draft, setDraft] = useState<Stroke | null>(null);
   const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
+  const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
   const [wasRemoved, setWasRemoved] = useState(false);
   // Dicionário aberto pelo desenhista: a palavra em foco, o estado da busca e a
   // entrada encontrada (ou null quando a palavra não está no banco).
@@ -281,8 +284,24 @@ export default function DrawAndGuess() {
     setRoomCode("");
     setConnection("idle");
     setPlayerToRemove(null);
+    setIsExitConfirmOpen(false);
     setWasRemoved(false);
     history.replaceState(null, "", "/games/draw");
+  }
+
+  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita
+  // que um clique errado destrua a partida (ou a sala inteira, quando é o host).
+  function requestClose() {
+    if (!room) {
+      closePage();
+      return;
+    }
+    setIsExitConfirmOpen(true);
+  }
+
+  function closePage() {
+    leave();
+    leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
   }
 
   function connect(code: string, options?: { socket?: WebSocket }) {
@@ -469,10 +488,7 @@ export default function DrawAndGuess() {
             <Button
               ariaLabel="Close game"
               icon={<X />}
-              onClick={() => {
-                leave();
-                leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
-              }}
+              onClick={requestClose}
             />
           }
         />
@@ -645,23 +661,15 @@ export default function DrawAndGuess() {
                 details={roomDetails}
                 onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
                 actions={
-                  <>
-                    {isHost && room.status === "playing" && (
-                      <Button onClick={() => send({ type: "game:skip" })}>
-                        Skip word
-                      </Button>
-                    )}
-                    {isHost && room.status === "round-end" && (
-                      <Button onClick={() => send({ type: "game:next" })}>
-                        Next word
-                      </Button>
-                    )}
-                  </>
+                  isHost && room.status === "round-end" ? (
+                    <Button onClick={() => send({ type: "game:next" })}>
+                      Next word
+                    </Button>
+                  ) : undefined
                 }
               />
             )}
             <GameRoomLayout
-              countLabel={`${room.players.length} players`}
               onRemove={
                 isHost ? (player) => setPlayerToRemove(player) : undefined
               }
@@ -708,36 +716,44 @@ export default function DrawAndGuess() {
                   <div className="space-y-3">
                     {room.status === "playing" && (
                       <div
-                        className={`flex items-center gap-3 rounded-xl border p-4 ${isDrawer ? "border-blue-300 bg-blue-50 text-blue-950" : "border-slate-200 bg-slate-50 text-slate-900"}`}
+                        className={`rounded-xl border p-4 ${isDrawer ? "border-blue-300 bg-blue-50 text-blue-950" : "border-slate-200 bg-slate-50 text-slate-900"}`}
                       >
-                        <div className="min-w-0 flex-1 text-center">
-                          <p className="text-sm font-bold uppercase tracking-widest">
-                            {isDrawer
-                              ? "Your word — draw this"
-                              : `Guess the word · ${room.wordLength} letters`}
-                          </p>
-                          <p
-                            className="mt-2 text-3xl font-black tracking-wider"
-                            aria-live="polite"
-                          >
-                            {isDrawer ? room.word : (room.hint ?? "_")}
-                          </p>
-                          {!isDrawer && (
-                            <p className="mt-2 text-sm text-slate-500">
-                              Watch the drawing and type your answer in English
-                              below.
+                        <div className="flex flex-wrap items-center justify-center gap-3">
+                          <div className="min-w-0 flex-1 text-center">
+                            <p className="text-sm font-bold uppercase tracking-widest">
+                              {isDrawer
+                                ? "Your word — draw this"
+                                : `Guess the word · ${room.wordLength} letters`}
                             </p>
+                            <div className="mt-2 flex items-center justify-center gap-3">
+                              {isDrawer && room.word && (
+                                <Button
+                                  icon={<BookOpenText />}
+                                  ariaLabel="Open the dictionary for this word"
+                                  onClick={() => openDictionary(room.word)}
+                                />
+                              )}
+                              <p
+                                className="text-3xl font-black tracking-wider"
+                                aria-live="polite"
+                              >
+                                {isDrawer ? room.word : (room.hint ?? "_")}
+                              </p>
+                            </div>
+                          </div>
+                          {isHost && (
+                            <Button
+                              ariaLabel="Skip this word"
+                              icon={<SkipForward />}
+                              onClick={() => send({ type: "game:skip" })}
+                            />
                           )}
                         </div>
-                        {isDrawer && room.word && (
-                          <Button
-                            icon={<BookOpenText />}
-                            ariaLabel="Open the dictionary for this word"
-                            onClick={() => openDictionary(room.word)}
-                            className="shrink-0"
-                          >
-                            Dictionary
-                          </Button>
+                        {!isDrawer && (
+                          <p className="mt-2 text-center text-sm text-slate-500">
+                            Watch the drawing and type your answer in English
+                            below.
+                          </p>
                         )}
                       </div>
                     )}
@@ -968,6 +984,20 @@ export default function DrawAndGuess() {
             send({ type: "player:remove", playerId: playerToRemove.id });
             setPlayerToRemove(null);
           }}
+        />
+      )}
+      {isExitConfirmOpen && (
+        <ConfirmDialog
+          title="Leave the room?"
+          description={
+            isHost
+              ? "Leaving will close the room for every player."
+              : "You will leave the game. Your points stay in the room, so you can rejoin with the code."
+          }
+          cancelLabel="Stay"
+          confirmLabel={isHost ? "Close room" : "Leave game"}
+          onCancel={() => setIsExitConfirmOpen(false)}
+          onConfirm={closePage}
         />
       )}
       {dictionaryLookup && (

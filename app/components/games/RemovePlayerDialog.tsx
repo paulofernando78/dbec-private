@@ -1,5 +1,4 @@
-import { Button } from "@/components/ui/Button";
-import { Modal } from "@/components/ui/Modal";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 
 type RemovePlayerDialogProps = {
   playerName: string;
@@ -20,23 +19,11 @@ export const RemovePlayerDialog = ({
   onCancel,
   onConfirm,
 }: RemovePlayerDialogProps) => (
-  <Modal
+  <ConfirmDialog
     title="Remove player?"
-    subtitle={description ?? `${playerName} will leave the room.`}
-    onClose={onCancel}
-    className="max-w-sm"
-  >
-    <div className="grid grid-cols-2 gap-3">
-      <Button fullWidth onClick={onCancel}>
-        Cancel
-      </Button>
-      <Button
-        fullWidth
-        onClick={onConfirm}
-        className="[--button-border:#b91c1c] [--button-inner-end:#ef4444] [--button-inner-start:#dc2626] [--button-outer-end:#b91c1c] [--button-outer-start:#ef4444] [--button-text:#fff]"
-      >
-        Remove
-      </Button>
-    </div>
-  </Modal>
+    description={description ?? `${playerName} will leave the room.`}
+    confirmLabel="Remove"
+    onCancel={onCancel}
+    onConfirm={onConfirm}
+  />
 );

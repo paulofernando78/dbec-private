@@ -19,6 +19,12 @@
 - Links accompanied by a button-style icon must not underline their labels, including on hover or keyboard focus. Preserve a visible keyboard focus outline. Apply this pattern consistently throughout the project.
 - Collection lists (`ProgressCollectionCard`, `ActionTextRow`) use the shared `Button` at its default size (`size-10`). Do not enlarge it with `size-15` and do not draw connector lines between rows.
 
+# Confirmation dialogs
+
+- Every "are you sure?" step in the app uses the shared `ConfirmDialog` (`app/components/ui/ConfirmDialog.tsx`): centered title, gray sentence, and two side-by-side buttons — the cancel action on the left and the action on the right. Never hand-roll a confirmation overlay or reuse `Modal` for one.
+- The right button uses `tone="danger"` (red) for anything that deletes or abandons work, `tone="warning"` (amber) for actions that only unlink or detach, and `tone="primary"` (blue) for harmless actions. The left button stays the default `Button` appearance.
+- Label both buttons with the action itself ("Stay", "Close room", "Remove"), not "Yes"/"No", and pass `isPending` so the confirm button shows a spinner while the action runs.
+
 # Audiobook questions
 
 - Every audiobook section with comprehension questions must use the shared `AudiobookQuestions` component, including future additions.

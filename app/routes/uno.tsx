@@ -4,6 +4,7 @@ import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { PageHeader } from "@/components/content/PageHeader";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
@@ -425,7 +426,6 @@ export default function Uno() {
           )}
 
           <GameRoomLayout
-            countLabel={`${room.players.length} players`}
             onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
             players={room.players.map((player) => ({
               id: player.id,
@@ -602,38 +602,18 @@ export default function Uno() {
         </div>
       )}
       {isExitConfirmOpen && !isRoomClosed && (
-        <div
-          className="fixed inset-0 z-120 grid place-items-center bg-black/75 p-4 backdrop-blur-sm"
-          role="alertdialog"
-          aria-modal="true"
-          aria-labelledby="uno-exit-confirm-title"
-          aria-describedby="uno-exit-confirm-description"
-        >
-          <div className="w-full max-w-sm rounded-3xl bg-white p-7 text-center text-slate-900 shadow-[0_24px_80px_rgba(0,0,0,0.35)] ring-1 ring-black/5">
-            <h2 id="uno-exit-confirm-title" className="text-2xl font-black">
-              Leave the room?
-            </h2>
-            <p id="uno-exit-confirm-description" className="mx-auto mt-3 max-w-xs text-sm leading-6 text-slate-500">
-              {isHost
-                ? "Leaving will close the room for every player."
-                : "You will leave the game and your cards will be removed."}
-            </p>
-            <div className="mt-7 grid grid-cols-2 gap-3">
-              <Button
-                onClick={() => setIsExitConfirmOpen(false)}
-                className="w-full!"
-              >
-                Stay
-              </Button>
-              <Button
-                onClick={closeGame}
-                className="w-full! [--button-border:#b91c1c] [--button-inner-end:#ef4444] [--button-inner-start:#dc2626] [--button-outer-end:#b91c1c] [--button-outer-start:#ef4444] [--button-text:#fff]"
-              >
-                {isHost ? "Close room" : "Leave room"}
-              </Button>
-            </div>
-          </div>
-        </div>
+        <ConfirmDialog
+          title="Leave the room?"
+          description={
+            isHost
+              ? "Leaving will close the room for every player."
+              : "You will leave the game and your cards will be removed."
+          }
+          cancelLabel="Stay"
+          confirmLabel={isHost ? "Close room" : "Leave room"}
+          onCancel={() => setIsExitConfirmOpen(false)}
+          onConfirm={closeGame}
+        />
       )}
       </div>
     </div>

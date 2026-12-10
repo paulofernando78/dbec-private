@@ -135,7 +135,6 @@ export function ScrambleLobby({
   return (
     <>
       <GameRoomLayout
-        countLabel={`${room.players.length} players`}
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         players={room.players.map((player) => ({
           id: player.id,
