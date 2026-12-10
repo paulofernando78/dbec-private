@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { LogIn, Plus, RefreshCw, UserX, X } from "lucide-react";
+import { Plus, RefreshCw, UserX, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
@@ -7,9 +7,10 @@ import { Card } from "@/components/ui/Card";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { PageHeader } from "@/components/content/PageHeader";
 import { AccountSummary } from "@/components/layout/AccountSummary";
-import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
+import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
@@ -391,21 +392,11 @@ export default function Uno() {
           {(session || isDevPreview) && (
             <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>
           )}
-          <div className="flex gap-2">
-            <input
-              value={roomCode}
-              onChange={(event) => setRoomCode(event.target.value.replace(/\D/g, "").slice(0, 5))}
-              onKeyDown={(event) => event.key === "Enter" && connect(roomCode)}
-              placeholder="ROOM CODE"
-              aria-label="Room code"
-              inputMode="numeric"
-              pattern="[0-9]*"
-              autoComplete="one-time-code"
-              className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-[clamp(0.5rem,2vw,1rem)] py-3 text-center text-[clamp(0.75rem,4vw,1.25rem)] font-black uppercase tracking-[clamp(0.08em,1.2vw,0.3em)] text-slate-900"
-            />
-            <Button onClick={() => connect(roomCode)} icon={<LogIn />}>Join</Button>
-          </div>
-          {connection === "connecting" && <p className="mt-3 text-sm text-slate-500">Connecting…</p>}
+          <GameJoinRoomRow
+            roomCode={roomCode}
+            onRoomCodeChange={setRoomCode}
+            onJoin={() => connect(roomCode)}
+          />          {connection === "connecting" && <p className="mt-3 text-sm text-slate-500">Connecting…</p>}
           {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
         </GameRoomEntryCard>
         </div>

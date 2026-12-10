@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { LogIn, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 
+import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
@@ -84,30 +85,13 @@ export function ScrambleLobby({
             {isCreating ? "Creating…" : "Create room"}
           </Button>
 
-          <div className="mt-4 flex gap-2">
-            <input
-              value={joinCode}
-              onChange={(event) =>
-                setJoinCode(event.target.value.replace(/\D/g, "").slice(0, 5))
-              }
-              onKeyDown={(event) => {
-                if (event.key === "Enter") connect(joinCode);
-              }}
-              placeholder="ROOM CODE"
-              aria-label="Room code"
-              inputMode="numeric"
-              pattern="[0-9]*"
-              autoComplete="one-time-code"
-              className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 py-3 text-center text-lg font-black tracking-[0.25em] text-slate-900"
-            />
-            <Button
-              icon={<LogIn />}
-              disabled={!session}
-              onClick={() => connect(joinCode)}
-            >
-              Join
-            </Button>
-          </div>
+          <GameJoinRoomRow
+            className="mt-4"
+            roomCode={joinCode}
+            onRoomCodeChange={setJoinCode}
+            onJoin={() => connect(joinCode)}
+            disabled={!session}
+          />
 
           {!session && !isDevPreview && (
             <p className="mt-3 text-sm font-semibold text-amber-700">

@@ -5,7 +5,6 @@ import {
   ChevronDown,
   Eraser,
   PaintBucket,
-  LogIn,
   Plus,
   Redo2,
   Send,
@@ -17,9 +16,10 @@ import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
-import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameLobbyCard } from "@/components/games/GameLobbyCard";
+import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
@@ -51,38 +51,12 @@ type Difficulty = "a1" | "a2" | "b1" | "b2" | "c1";
 const difficulties: {
   id: Difficulty;
   label: string;
-  colorClassName: string;
 }[] = [
-  {
-    id: "a1",
-    label: "A1 - Beginner",
-    colorClassName:
-      "[--button-border:#c2410c] [--button-outer-start:#fbbf24] [--button-outer-end:#f97316] [--button-inner-start:#f59e0b] [--button-inner-end:#fbbf24] [--button-text:#000]",
-  },
-  {
-    id: "a2",
-    label: "A2 - Elementary",
-    colorClassName:
-      "[--button-border:#991b1b] [--button-outer-start:#ef4444] [--button-outer-end:#b91c1c] [--button-inner-start:#dc2626] [--button-inner-end:#ef4444] [--button-text:#fff]",
-  },
-  {
-    id: "b1",
-    label: "B1 - Intermediate",
-    colorClassName:
-      "[--button-border:#166534] [--button-outer-start:#10b981] [--button-outer-end:#15803d] [--button-inner-start:#059669] [--button-inner-end:#10b981] [--button-text:#fff]",
-  },
-  {
-    id: "b2",
-    label: "B2 - Upper Intermediate",
-    colorClassName:
-      "[--button-border:#6b21a8] [--button-outer-start:#d946ef] [--button-outer-end:#7e22ce] [--button-inner-start:#c026d3] [--button-inner-end:#d946ef] [--button-text:#fff]",
-  },
-  {
-    id: "c1",
-    label: "C1 - Advanced",
-    colorClassName:
-      "[--button-border:#4c1d95] [--button-outer-start:#6366f1] [--button-outer-end:#5b21b6] [--button-inner-start:#4f46e5] [--button-inner-end:#6366f1] [--button-text:#fff]",
-  },
+  { id: "a1", label: "A1 - Beginner" },
+  { id: "a2", label: "A2 - Elementary" },
+  { id: "b1", label: "B1 - Intermediate" },
+  { id: "b2", label: "B2 - Upper Intermediate" },
+  { id: "c1", label: "C1 - Advanced" },
 ];
 // 60 segundos é o padrão do Gartic.
 const timerOptions = [30, 45, 60, 90, 120];
@@ -552,23 +526,28 @@ export default function DrawAndGuess() {
                 className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700"
               />
             </div>
-            <p className="mb-2 font-bold">Level</p>
-            <div
-              className="mb-4 space-y-4"
-              role="group"
-              aria-label="Word level"
-            >
-              {difficulties.map((level) => (
-                <Button
-                  key={level.id}
-                  fullWidth
-                  pressed={difficulty === level.id}
-                  onClick={() => setDifficulty(level.id)}
-                  className={`${level.colorClassName} ${difficulty === level.id ? "ring-2 ring-blue-500 ring-offset-2" : ""} ${level.id === "c1" ? "col-span-2 max-[420px]:col-span-1" : ""}`}
-                >
-                  {level.label}
-                </Button>
-              ))}
+            <label htmlFor="draw-level" className="mb-2 block font-bold">
+              Level
+            </label>
+            <div className="relative mb-4">
+              <select
+                id="draw-level"
+                value={difficulty}
+                onChange={(event) =>
+                  setDifficulty(event.target.value as Difficulty)
+                }
+                className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+              >
+                {difficulties.map((level) => (
+                  <option key={level.id} value={level.id}>
+                    {level.label}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown
+                aria-hidden="true"
+                className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700"
+              />
             </div>
             <p className="mb-2 font-bold">Time</p>
             <div
@@ -625,24 +604,11 @@ export default function DrawAndGuess() {
                 Create room
               </Button>
             )}
-            <div className="flex gap-2">
-              <input
-                value={roomCode}
-                onChange={(event) =>
-                  setRoomCode(event.target.value.replace(/\D/g, "").slice(0, 5))
-                }
-                onKeyDown={(event) => {
-                  if (event.key === "Enter") connect(roomCode);
-                }}
-                placeholder="ROOM CODE"
-                aria-label="Room code"
-                inputMode="numeric"
-                className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-center text-xl font-black tracking-widest text-slate-900"
-              />
-              <Button onClick={() => connect(roomCode)} icon={<LogIn />}>
-                Join
-              </Button>
-            </div>
+            <GameJoinRoomRow
+              roomCode={roomCode}
+              onRoomCodeChange={setRoomCode}
+              onJoin={() => connect(roomCode)}
+            />
             {connection === "connecting" && (
               <p className="mt-3 text-slate-500">Connecting…</p>
             )}
