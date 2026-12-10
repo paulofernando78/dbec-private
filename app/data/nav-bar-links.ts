@@ -1,18 +1,16 @@
 import type { ElementType } from "react";
 import {
-  CircleUserRound,
-  BookOpenCheck,
-  Gamepad2,
   Grid3x3,
   Monitor,
   Plane,
   ListTodo,
   Briefcase,
   BookMarked,
-  MessageSquareQuote,
   Music2,
   Headphones,
   Landmark,
+  Brush,
+  PlayingCardsFan,
 } from "lucide-react";
 
 export type NavLinkItem = {
@@ -20,6 +18,8 @@ export type NavLinkItem = {
   label: string;
   icon?: ElementType;
   locked?: boolean;
+  /** Separa este item do bloco anterior na navbar. */
+  divider?: boolean;
 };
 
 export type NavGroup = {
@@ -47,32 +47,32 @@ export const links: NavItem[] = [
           {
             href: "/course/a1",
             label: "a1 beginner",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
           {
             href: "/course/a2",
             label: "a2 elementary",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
           {
             href: "/course/a2-b1",
             label: "a2-b1 pre-intermediate",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
           {
             href: "/course/b1",
             label: "b1 intermediate",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
           {
             href: "/course/b2",
             label: "b2 upper-intermediate",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
           {
             href: "/course/c1",
             label: "c1 advanced",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
         ],
       },
@@ -104,7 +104,7 @@ export const links: NavItem[] = [
           {
             href: "/authentic-content",
             label: "TED-Ed (B2+)",
-            icon: BookOpenCheck,
+            icon: BookMarked,
           },
         ],
       },
@@ -184,173 +184,31 @@ export const links: NavItem[] = [
       },
       // VERN TENSES
       {
-        subgroup: "verb tenses",
-        children: [
-          {
-            href: "/grammar/simple-present",
-            label: "simple present",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/future-forms",
-            label: "will & going to",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/present-continuous",
-            label: "present progressive",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/present-perfect",
-            label: "present perfect",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/present-perfect-progressive",
-            label: "present perfect progressive",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/past-perfect",
-            label: "past perfect",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/past-perfect-progressive",
-            label: "past perfect progressive",
-            icon: BookMarked,
-          },
-        ],
+        href: "/grammar/collections/verb-tenses",
+        label: "verb tenses",
+        icon: BookMarked,
+        divider: true,
       },
       // GRAMMAR STRUCTURES
       {
-        subgroup: "grammar structures",
-        children: [
-          {
-            href: "/grammar/relative-pronouns",
-            label: "relative pronouns",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/comparatives",
-            label: "comparatives",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/superlatives",
-            label: "superlatives",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/so-too",
-            label: "so / too",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/there-is-there-are",
-            label: "there is / there are",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/who-and-what-questions",
-            label: "who and what questions",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/conditionals",
-            label: "conditionals",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/modal-verbs",
-            label: "modal verbs",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/prepositions",
-            label: "prepositions",
-            icon: BookMarked,
-          },
-          { href: "/grammar/to-vs-for", label: "to vs. for", icon: BookMarked },
-          {
-            href: "/grammar/collocations",
-            label: "collocations",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/punctuation",
-            label: "punctuation",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/passive-voice",
-            label: "passive voice",
-            icon: BookMarked,
-          },
-        ],
+        href: "/grammar/collections/grammar-structures",
+        label: "grammar structures",
+        icon: BookMarked,
+        divider: true,
       },
       // PRONUCIATION
       {
-        subgroup: "pronunciation",
-        children: [
-          {
-            href: "/pronunciation/phonetics",
-            label: "phonetics",
-            icon: BookMarked,
-          },
-          {
-            href: "/pronunciation/word-stress",
-            label: "word stress",
-            icon: BookMarked,
-          },
-          {
-            href: "/pronunciation/linking-sounds",
-            label: "linking sounds",
-            icon: BookMarked,
-          },
-          {
-            href: "/pronunciation/accents",
-            label: "accents",
-            icon: BookMarked,
-          },
-          {
-            href: "/pronunciation/sites",
-            label: "sites",
-            icon: BookMarked,
-          },
-        ],
+        href: "/pronunciation",
+        label: "pronunciation",
+        icon: BookMarked,
+        divider: true,
       },
       // EXPRESSIONS
       {
-        subgroup: "expressions",
-        children: [
-          {
-            href: "/expressions/business",
-            label: "business 1",
-            icon: MessageSquareQuote,
-          },
-          {
-            href: "/expressions/business-2",
-            label: "business 2",
-            icon: MessageSquareQuote,
-          },
-          {
-            href: "/expressions/everyday-1",
-            label: "everyday 1",
-            icon: MessageSquareQuote,
-          },
-          {
-            href: "/expressions/everyday-2",
-            label: "everyday 2",
-            icon: MessageSquareQuote,
-          },
-          {
-            href: "/expressions/everyday-3",
-            label: "everyday 3",
-            icon: MessageSquareQuote,
-          },
-        ],
+        href: "/expressions",
+        label: "expressions",
+        icon: BookMarked,
+        divider: true,
       },
     ],
   },
@@ -371,8 +229,8 @@ export const links: NavItem[] = [
       {
         subgroup: "games",
         children: [
-          { href: "/games/uno", label: "UNO", icon: Gamepad2 },
-          { href: "/games/draw", label: "Draw & Guess", icon: Gamepad2 },
+          { href: "/games/uno", label: "UNO", icon: PlayingCardsFan },
+          { href: "/games/draw", label: "Draw & Guess", icon: Brush },
           { href: "/games/scramble", label: "Scramble", icon: Grid3x3 },
           { href: "/games", label: "old PC games", icon: Monitor },
         ],

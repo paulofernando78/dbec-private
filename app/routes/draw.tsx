@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  BookOpen,
+  BookOpenText,
   Brush,
   ChevronDown,
   Copy,
@@ -17,7 +17,9 @@ import {
 import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
+import { PageHeader } from "@/components/content/PageHeader";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import {
   CANVAS_HEIGHT,
   CANVAS_WIDTH,
@@ -411,23 +413,22 @@ export default function DrawAndGuess() {
     setDraft(null);
   }
 
+  const isFullscreen = Boolean(room);
+
   return (
     <div
-      className="fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)"
-      role="dialog"
-      aria-modal="true"
+      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" : ""}
+      role={isFullscreen ? "dialog" : undefined}
+      aria-modal={isFullscreen ? true : undefined}
       aria-label="Draw and guess online game"
       onPointerMove={notifySessionActivity}
     >
-      <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
-        <Card className="mb-4 shadow-sm">
-          <header className="flex items-center justify-between">
-            <div>
-              <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-                Online classroom game
-              </p>
-              <h1 className="text-4xl font-black">Draw & Guess</h1>
-            </div>
+      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6" : "mx-auto w-full max-w-7xl"}>
+        <PageHeader
+          eyebrow="Online classroom game"
+          title="Draw & Guess"
+          showNavigationTrail={false}
+          action={
             <Button
               ariaLabel="Close game"
               icon={<X />}
@@ -435,10 +436,9 @@ export default function DrawAndGuess() {
                 leave();
                 leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
               }}
-              className="self-start"
             />
-          </header>
-        </Card>
+          }
+        />
         {session && (
           <Card className="flex justify-between mb-4 shadow-sm">
             <AccountSummary
@@ -451,7 +451,19 @@ export default function DrawAndGuess() {
           </Card>
         )}
         {!room ? (
-          <GameRoomEntryCard>
+          <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
+          <GameHowToPlay
+            className="justify-self-center lg:justify-self-end"
+            intro="Every player opens this page on their own device."
+            steps={[
+              "The host creates the room with a theme, level, and timer.",
+              "Students join with the five-digit code.",
+              "One player draws the English word while the others guess.",
+              "A correct guess earns 10 points, and the drawer earns 5.",
+              "The round ends when the timer runs out or someone guesses.",
+            ]}
+          />
+          <GameRoomEntryCard className="mx-auto lg:mx-0">
             <p className="mb-4 text-slate-500">
               Choose a theme and level, create a room, and share its code.
               Players draw and guess English words on their own devices.
@@ -577,6 +589,7 @@ export default function DrawAndGuess() {
               </p>
             )}
           </GameRoomEntryCard>
+          </div>
         ) : (
           <div className="space-y-4">
             {room.status !== "lobby" && (
@@ -725,7 +738,7 @@ export default function DrawAndGuess() {
                         </div>
                         {isDrawer && room.word && (
                           <Button
-                            icon={<BookOpen />}
+                            icon={<BookOpenText />}
                             ariaLabel="Open the dictionary for this word"
                             onClick={() => openDictionary(room.word)}
                             className="shrink-0"

@@ -13,11 +13,13 @@ export type SentenceTransformationItem = {
 export type SentenceTransformationProps = {
   instruction?: string;
   items: readonly SentenceTransformationItem[];
+  onCompletionChange?: (complete: boolean) => void;
 };
 
 export function SentenceTransformation({
   instruction = "Reescreva as frases conforme a orientação.",
   items,
+  onCompletionChange,
 }: SentenceTransformationProps) {
   const writtenItems: WrittenAnswerItem[] = items.map((item) => ({
     prompt: item.sentence,
@@ -27,6 +29,10 @@ export function SentenceTransformation({
   }));
 
   return (
-    <WrittenAnswerExercise instruction={instruction} items={writtenItems} />
+    <WrittenAnswerExercise
+      instruction={instruction}
+      items={writtenItems}
+      onCompletionChange={onCompletionChange}
+    />
   );
 }

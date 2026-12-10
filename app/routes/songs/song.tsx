@@ -189,28 +189,28 @@ export default function SongsSong() {
         <section className="fixed inset-0 z-100 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={`Karaoke: ${song.title}`}>
           <button type="button" aria-label="Close Karaoke" className="absolute inset-0 bg-black/50" onClick={() => goToStep("practice")} />
           <div className="relative z-10 flex max-h-[95dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl">
-            <div className="flex items-center justify-between gap-4">
-              <div className="min-w-0 flex-1 [&>div]:mb-0">
-                <PageHeader
-                  eyebrow="Karaoke"
-                  title={song.title}
-                  description={`${song.album} (${song.year})`}
-                  image={
-                    band.albumCovers?.[song.album]
-                      ? {
-                          src: band.albumCovers[song.album],
-                          alt: `${song.album} album cover`,
-                        }
-                      : undefined
-                  }
-                  showNavigationTrail={false}
-                />
-              </div>
-              <Button
-                ariaLabel="Close Karaoke"
-                icon={<X />}
-                onClick={() => goToStep("practice")}
-                className="size-11! self-start p-1!"
+            <div className="[&>div]:mb-0">
+              <PageHeader
+                eyebrow="Karaoke"
+                title={song.title}
+                description={`${song.album} (${song.year})`}
+                image={
+                  band.albumCovers?.[song.album]
+                    ? {
+                        src: band.albumCovers[song.album],
+                        alt: `${song.album} album cover`,
+                      }
+                    : undefined
+                }
+                showNavigationTrail={false}
+                action={
+                  <Button
+                    ariaLabel="Close Karaoke"
+                    icon={<X />}
+                    onClick={() => goToStep("practice")}
+                    className="size-11! p-1!"
+                  />
+                }
               />
             </div>
             {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} segments={timedLines} onTimeUpdate={setKaraokeTime} /></div>}

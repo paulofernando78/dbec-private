@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BookOpen, Check, Flame } from "lucide-react";
+import { BookOpenText, Check, Flame } from "lucide-react";
 import { Link } from "react-router";
 
 import { Card } from "@/components/ui/Card";
@@ -65,7 +65,7 @@ export function DashboardProgress({ progress }: { progress: CourseProgressSummar
       </div>
       <div className="grid gap-4 sm:grid-cols-3">
         {items.map(({ title, subtitle, href, completed, total }) => {
-          const Icon = total > 0 && completed === total ? Check : BookOpen;
+          const Icon = total > 0 && completed === total ? Check : BookOpenText;
           return (
             <Link
               key={href}

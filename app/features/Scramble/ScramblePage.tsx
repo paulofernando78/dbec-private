@@ -3,6 +3,7 @@ import { X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { AccountSummary } from "@/components/layout/AccountSummary";
+import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Modal } from "@/components/ui/Modal";
@@ -64,31 +65,30 @@ export function ScramblePage({ session }: ScramblePageProps) {
     setIsExitConfirmOpen(true);
   };
 
+  const isFullscreen = Boolean(room);
+
   return (
     <div
-      className="fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)"
-      role="dialog"
-      aria-modal="true"
+      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" : ""}
+      role={isFullscreen ? "dialog" : undefined}
+      aria-modal={isFullscreen ? true : undefined}
       aria-label="Scramble online game"
       onPointerMove={notifySessionActivity}
     >
-      <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
-        <Card className="mb-4 shadow-sm">
-          <header className="flex items-center justify-between">
-            <div>
-              <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-                Online classroom game
-              </p>
-              <h1 className="text-4xl font-black">Scramble</h1>
-            </div>
+      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6" : "mx-auto w-full max-w-7xl"}>
+        <PageHeader
+          eyebrow="Online classroom game"
+          title="Scramble"
+          showNavigationTrail={false}
+          action={
             <Button
               ariaLabel="Close Scramble"
               icon={<X />}
               onClick={requestClose}
               className="size-11! p-1!"
             />
-          </header>
-        </Card>
+          }
+        />
 
         {session && (
           <Card className="mb-4 shadow-sm">

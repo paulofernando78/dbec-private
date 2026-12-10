@@ -49,6 +49,7 @@ export default function Audiobooks() {
         items={listeningLevels.map((level) => ({
           href: level.slug,
           label: level.title,
+          meta: `${level.titles.length} ${level.titles.length === 1 ? "book" : "books"}`,
         }))}
       />
 

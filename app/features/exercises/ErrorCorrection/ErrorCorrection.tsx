@@ -12,11 +12,13 @@ export type ErrorCorrectionItem = {
 export type ErrorCorrectionProps = {
   instruction?: string;
   items: readonly ErrorCorrectionItem[];
+  onCompletionChange?: (complete: boolean) => void;
 };
 
 export function ErrorCorrection({
   instruction = "Encontre e corrija o erro em cada frase.",
   items,
+  onCompletionChange,
 }: ErrorCorrectionProps) {
   const writtenItems: WrittenAnswerItem[] = items.map((item) => ({
     prompt: item.sentence,
@@ -25,6 +27,10 @@ export function ErrorCorrection({
   }));
 
   return (
-    <WrittenAnswerExercise instruction={instruction} items={writtenItems} />
+    <WrittenAnswerExercise
+      instruction={instruction}
+      items={writtenItems}
+      onCompletionChange={onCompletionChange}
+    />
   );
 }

@@ -4,8 +4,10 @@ import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { PageHeader } from "@/components/content/PageHeader";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { notifySessionActivity, useSession } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
 
@@ -301,31 +303,30 @@ export default function Uno() {
     history.replaceState(null, "", "/games/uno");
   };
 
+  const isFullscreen = Boolean(room);
+
   return (
     <div
-      className="fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)"
-      role="dialog"
-      aria-modal="true"
+      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" : ""}
+      role={isFullscreen ? "dialog" : undefined}
+      aria-modal={isFullscreen ? true : undefined}
       aria-label="UNO online game"
       onPointerMove={notifySessionActivity}
     >
-      <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
-        <Card className="mb-4 shadow-sm">
-          <header className="flex items-center justify-between">
-            <div>
-              <p className="text-xs font-black uppercase tracking-[0.25em] text-slate-400">
-                Online classroom game
-              </p>
-              <h1 className="text-4xl font-black">UNO</h1>
-            </div>
+      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6" : "mx-auto w-full max-w-7xl"}>
+        <PageHeader
+          eyebrow="Online classroom game"
+          title="UNO"
+          showNavigationTrail={false}
+          action={
             <Button
               ariaLabel="Close UNO"
               icon={<X />}
               onClick={() => setIsExitConfirmOpen(true)}
               className="size-11! p-1!"
             />
-          </header>
-        </Card>
+          }
+        />
         {session && (
           <Card className="mb-4 shadow-sm">
             <AccountSummary
@@ -337,7 +338,20 @@ export default function Uno() {
           </Card>
         )}
       {!room ? (
-        <GameRoomEntryCard>
+        <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
+        <GameHowToPlay
+          className="justify-self-center lg:justify-self-end"
+          intro="Every player opens this page on their own device."
+          steps={[
+            "The host creates the room and shares the five-digit code.",
+            "Students join with the code and start with seven cards.",
+            "Match the top card by color, number, or symbol.",
+            "Skip, Reverse, and +2 change the turn order; Wild lets you pick a color.",
+            "Draw a card when you cannot play one.",
+            "The first player with no cards left wins.",
+          ]}
+        />
+        <GameRoomEntryCard className="justify-self-center lg:justify-self-start">
           <p className="mb-5 text-slate-500">Create a room and share its code. Each player should open this page on their own device.</p>
           {session && (
             <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>
@@ -359,6 +373,7 @@ export default function Uno() {
           {connection === "connecting" && <p className="mt-3 text-sm text-slate-500">Connecting…</p>}
           {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
         </GameRoomEntryCard>
+        </div>
       ) : (
         <div className="space-y-4">
           {room.status !== "lobby" && (

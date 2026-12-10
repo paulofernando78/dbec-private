@@ -10,6 +10,7 @@ import {
 import type { ReactNode } from "react";
 
 import { Card } from "@/components/ui/Card";
+import { PageHeader } from "@/components/content/PageHeader";
 import { XP_BY_LEVEL } from "@/utils/course-progress";
 
 const levels = [
@@ -34,10 +35,11 @@ function GuideTitle({ icon, children }: { icon: ReactNode; children: ReactNode }
 export default function Guide() {
   return (
     <PageContainer>
-      <header className="mb-4">
-        <h1 className="text-4xl font-black text-black">How it works</h1>
-        <p className="text-slate-500">Learn how progress, XP, streaks, and lessons work.</p>
-      </header>
+      <PageHeader
+        title="How it works"
+        description="Learn how progress, XP, streaks, and lessons work."
+        showNavigationTrail={false}
+      />
 
       <div className="grid gap-4">
         <Card>

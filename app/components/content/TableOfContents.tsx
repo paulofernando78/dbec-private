@@ -13,6 +13,7 @@ type TableOfContentsItem = {
   to?: string;
   id?: string;
   label?: RichContent | string;
+  meta?: ReactNode;
   iconClassName?: string;
   className?: string;
   contentAfter?: ReactNode;
@@ -87,6 +88,11 @@ export const TableOfContents = ({
                     {item.label && (
                       <span className="text-(--text-color)">
                         <InlineRichContent value={toValue(item.label)} />
+                      </span>
+                    )}
+                    {item.meta && (
+                      <span className="ml-auto rounded-lg border border-gray-300 bg-white px-2 py-0.5 text-xs text-black dark:bg-(--background) dark:text-(--text-color)">
+                        {item.meta}
                       </span>
                     )}
                   </li>

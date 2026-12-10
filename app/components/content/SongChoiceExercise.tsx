@@ -452,25 +452,25 @@ export function SongChoiceExercise({
           }
         >
           {started && (
-            <div className="flex items-center justify-between gap-4 lg:col-span-2">
-              <div className="min-w-0 flex-1 [&>div]:mb-0">
-                <PageHeader
-                  eyebrow="Listen & choose"
-                  title={song.title}
-                  description={`${song.album} (${song.year})`}
-                  image={
-                    albumCoverUrl
-                      ? { src: albumCoverUrl, alt: `${song.album} album cover` }
-                      : undefined
-                  }
-                  showNavigationTrail={false}
-                />
-              </div>
-              <Button
-                ariaLabel="Close practice"
-                icon={<X />}
-                onClick={exitPractice}
-                className="size-11! self-start p-1!"
+            <div className="lg:col-span-2 [&>div]:mb-0">
+              <PageHeader
+                eyebrow="Listen & choose"
+                title={song.title}
+                description={`${song.album} (${song.year})`}
+                image={
+                  albumCoverUrl
+                    ? { src: albumCoverUrl, alt: `${song.album} album cover` }
+                    : undefined
+                }
+                showNavigationTrail={false}
+                action={
+                  <Button
+                    ariaLabel="Close practice"
+                    icon={<X />}
+                    onClick={exitPractice}
+                    className="size-11! p-1!"
+                  />
+                }
               />
             </div>
           )}

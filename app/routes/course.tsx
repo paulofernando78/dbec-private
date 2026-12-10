@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router";
-import { BookOpen } from "lucide-react";
+import { BookOpenText } from "lucide-react";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
@@ -114,7 +114,7 @@ export default function Levels() {
                     ariaLabel={`Access ${item.level} ${item.name}`}
                     disabled={!item.href}
                     onClick={() => item.href && navigate(item.href)}
-                    icon={<BookOpen />}
+                    icon={<BookOpenText />}
                   />
                 }>
                   <span className="font-semibold">

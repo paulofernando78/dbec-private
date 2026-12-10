@@ -2,30 +2,52 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { Card } from "@/components/ui/Card";
 import { grammarTopicsById, type GrammarTopicId } from "@/data/language/grammar";
-import { links } from "@/data/nav-bar-links";
+import { findGrammarSection } from "@/data/language/grammar/sections";
 import { GrammarExercises, GrammarTopic } from "@/features/Grammar";
+import { completeGrammarTopic } from "@/utils/grammar-progress";
+import { useEffect, useRef, useState } from "react";
 import { Navigate, useParams } from "react-router";
 
 export default function Grammar() {
   const { topic: topicId } = useParams();
+  const [exercisesComplete, setExercisesComplete] = useState(false);
+  const endRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setExercisesComplete(false);
+  }, [topicId]);
+
+  // Como no Review do course: só conclui quando os exercícios estão 100%
+  // corretos e o aluno chega ao fim da lição.
+  useEffect(() => {
+    const end = endRef.current;
+    if (!topicId || !exercisesComplete || !end) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          observer.disconnect();
+          completeGrammarTopic(topicId);
+        }
+      },
+      { threshold: 1 },
+    );
+    observer.observe(end);
+    return () => observer.disconnect();
+  }, [exercisesComplete, topicId]);
 
   if (!topicId) {
-    return <Navigate to="/grammar/present-perfect" replace />;
+    return <Navigate to="/grammar/collections/verb-tenses" replace />;
   }
 
   const topic = grammarTopicsById[topicId as GrammarTopicId];
 
   if (!topic) {
-    return <Navigate to="/grammar/present-perfect" replace />;
+    return <Navigate to="/grammar/collections/verb-tenses" replace />;
   }
 
-  const languageGroup = links.find((item) => "group" in item && item.group === "language");
-  const subgroup = languageGroup && "group" in languageGroup
-    ? languageGroup.children.find(
-        (item) => "subgroup" in item && item.children.some(({ href }) => href === `/grammar/${topic.id}`),
-      )
-    : undefined;
-  const section = subgroup && "subgroup" in subgroup ? subgroup.subgroup : "grammar";
+  const section = findGrammarSection(topic.id);
+  const sectionTitle = section?.title ?? "Grammar";
 
   const showContents = topic.id === "prefixes-suffixes";
   const content = (
@@ -37,7 +59,21 @@ export default function Grammar() {
 
   return (
     <div>
-      <PageHeader eyebrow={`Language • ${section}`} title={topic.title} subtitle={"englishTitle" in topic ? topic.englishTitle : undefined} />
+      <PageHeader
+        eyebrow={`Language • ${sectionTitle}`}
+        title={topic.title}
+        subtitle={"englishTitle" in topic ? topic.englishTitle : undefined}
+        trail={
+          section
+            ? [
+                {
+                  label: section.title,
+                  to: `/grammar/collections/${section.slug}`,
+                },
+              ]
+            : undefined
+        }
+      />
       {showContents && (
         <TableOfContents
           items={[
@@ -56,8 +92,12 @@ export default function Grammar() {
       )}
       {topic.id === "punctuation" ? content : <Card title={topic.title}>{content}</Card>}
       <div id={showContents ? "grammar-exercises" : undefined} className="scroll-mt-4">
-        <GrammarExercises topicId={topic.id} />
+        <GrammarExercises
+          topicId={topic.id}
+          onCompletionChange={setExercisesComplete}
+        />
       </div>
+      <div ref={endRef} className="h-px" aria-hidden="true" />
     </div>
   );
 }

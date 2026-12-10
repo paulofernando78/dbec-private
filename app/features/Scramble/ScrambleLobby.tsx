@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Bot, Copy, LogIn, Play, Plus, Users } from "lucide-react";
 
+import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -52,18 +53,16 @@ export function ScrambleLobby({
   if (!room) {
     return (
       <div className="mx-auto grid gap-4 justify-center lg:grid-cols-2">
-        <Card className="w-max bg-(--surface) shadow-sm justify-self-end">
-          <h2 className="text-xl font-black">How it works</h2>
-          <p className="text-sm text-slate-500">
-            Every player opens this page on their own device.
-          </p>
-          <ul className="mt-4 space-y-2 text-sm text-slate-600">
-            <li>1. The host creates the room and shares the code.</li>
-            <li>2. Students join with the five-digit code.</li>
-            <li>3. The host adds bots to fill the empty seats.</li>
-            <li>4. Words are validated against the course dictionary.</li>
-          </ul>
-        </Card>
+        <GameHowToPlay
+          className="justify-self-end"
+          intro="Every player opens this page on their own device."
+          steps={[
+            "The host creates the room and shares the code.",
+            "Students join with the five-digit code.",
+            "The host adds bots to fill the empty seats.",
+            "Words are validated against the course dictionary.",
+          ]}
+        />
         <GameRoomEntryCard className="w-fit justify-self-center lg:justify-self-start">
           <p className="mb-4 text-sm text-slate-500">
             Create a room and share the five-digit code with your class. Add

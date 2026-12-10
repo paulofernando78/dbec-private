@@ -12,6 +12,7 @@ export type MatchingPair = {
 export type MatchingProps = {
   instruction?: string;
   pairs: readonly MatchingPair[];
+  onCompletionChange?: (complete: boolean) => void;
 };
 
 const shuffleIndexes = (length: number) => {
@@ -26,6 +27,7 @@ const shuffleIndexes = (length: number) => {
 export function Matching({
   instruction = "Associe os itens das duas colunas.",
   pairs,
+  onCompletionChange,
 }: MatchingProps) {
   const pairsSignature = JSON.stringify(pairs);
   const initialOrder = useMemo(
@@ -50,6 +52,7 @@ export function Matching({
 
   const connectRight = (rightIndex: number) => {
     if (selectedLeft === null || checked) return;
+    onCompletionChange?.(false);
     setMatches((current) => ({
       ...Object.fromEntries(
         Object.entries(current).filter(
@@ -68,6 +71,7 @@ export function Matching({
     setMatches({});
     setChecked(false);
     setShowAnswers(false);
+    onCompletionChange?.(false);
   };
 
   const score = pairs.reduce(
@@ -155,6 +159,9 @@ export function Matching({
           icon={<Check />}
           onClick={() => {
             setChecked(true);
+            onCompletionChange?.(
+              pairs.length > 0 && pairs.every((_, index) => matches[index] === index),
+            );
             recordExerciseAttempt(`${instruction} · ${pairs[0]?.left ?? ""}`, pairs.map((pair, index) => ({
               question: pair.left,
               response: pairs[matches[index]]?.right ?? "No answer",

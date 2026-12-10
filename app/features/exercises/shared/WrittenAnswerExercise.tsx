@@ -14,6 +14,7 @@ export type WrittenAnswerItem = {
 type WrittenAnswerExerciseProps = {
   instruction: string;
   items: readonly WrittenAnswerItem[];
+  onCompletionChange?: (complete: boolean) => void;
 };
 
 const normalizeAnswer = (value: string) =>
@@ -29,6 +30,7 @@ const normalizeAnswer = (value: string) =>
 export function WrittenAnswerExercise({
   instruction,
   items,
+  onCompletionChange,
 }: WrittenAnswerExerciseProps) {
   const itemsSignature = JSON.stringify(items);
   const [responses, setResponses] = useState<Record<number, string>>({});
@@ -54,6 +56,9 @@ export function WrittenAnswerExercise({
       );
     setResults(nextResults);
     setChecked(true);
+    onCompletionChange?.(
+      items.length > 0 && items.every((_, index) => nextResults[index]),
+    );
     recordExerciseAttempt(`${instruction} · ${items[0]?.prompt ?? ""}`, items.map((item, index) => ({
       question: item.prompt,
       response: responses[index]?.trim() || "No answer",
@@ -67,6 +72,7 @@ export function WrittenAnswerExercise({
     setResults({});
     setChecked(false);
     setShowAnswers(false);
+    onCompletionChange?.(false);
   };
 
   const score = items.reduce(
@@ -96,10 +102,13 @@ export function WrittenAnswerExercise({
               disabled={checked}
               aria-label={`Resposta ${index + 1}`}
               onChange={(event: ChangeEvent<HTMLInputElement>) =>
-                setResponses((current) => ({
-                  ...current,
-                  [index]: event.target.value,
-                }))
+                {
+                  onCompletionChange?.(false);
+                  setResponses((current) => ({
+                    ...current,
+                    [index]: event.target.value,
+                  }));
+                }
               }
               className={[
                 "mt-3 w-full rounded-lg border px-3 py-2 font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-400",

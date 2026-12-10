@@ -114,20 +114,20 @@ export default function GameBuilder() {
       data-scroll-container
     >
       <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
-        <div className="mb-4 flex justify-end">
-          <Button
-            ariaLabel="Close game"
-            disabled={saving}
-            icon={<X />}
-            onClick={() => navigate("/games")}
-            className="size-11! p-1!"
-          />
-        </div>
         <PageHeader
           eyebrow="Content • Games"
           title={gameCard?.label ?? game?.whiteboard.subtitle ?? game?.whiteboard.title ?? "Game not found"}
           descriptions={gameCard ? [gameCard.description] : game?.whiteboard.descriptions}
           date={game?.whiteboard.date}
+          action={
+            <Button
+              ariaLabel="Close game"
+              disabled={saving}
+              icon={<X />}
+              onClick={() => navigate("/games")}
+              className="size-11! p-1!"
+            />
+          }
         />
 
         {game && (

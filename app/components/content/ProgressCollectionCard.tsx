@@ -1,7 +1,7 @@
 import { Fragment, useState } from "react";
 import type { ReactNode } from "react";
 import {
-  BookOpen,
+  BookOpenText,
   Check,
   Headphones,
   LockKeyhole,
@@ -144,7 +144,7 @@ export function ProgressCollectionCard({
                             ) : item.isCompleted ? (
                               <Check aria-hidden="true" />
                             ) : (
-                              (itemIcon ?? <BookOpen aria-hidden="true" />)
+                              (itemIcon ?? <BookOpenText aria-hidden="true" />)
                             )
                           }
                           onClick={item.onClick}

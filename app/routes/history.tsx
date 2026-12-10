@@ -1,5 +1,5 @@
 import { PageHeader } from "@/components/content/PageHeader";
-import { BookOpen } from "lucide-react";
+import { BookOpenText } from "lucide-react";
 import { Link } from "react-router";
 import { ukGreatBritainAndIreland } from "@/data/content/culture/history/uk-great-britain-and-ireland";
 import { bluetoothHistory } from "@/data/content/culture/history/bluetooth";
@@ -26,7 +26,7 @@ export default function History() {
                       className="grid size-10 shrink-0 place-items-center rounded-xl border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-1 shadow-sm"
                     >
                       <span className="grid size-full place-items-center rounded-lg bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
-                        <BookOpen className="size-4.5 text-(--button-icon)" />
+                        <BookOpenText className="size-4.5 text-(--button-icon)" />
                       </span>
                     </span>
                   }

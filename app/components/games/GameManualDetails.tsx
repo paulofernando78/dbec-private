@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { BookOpen, ChevronLeft, ChevronRight, Minus, Plus, Search, ZoomIn, ZoomOut } from "lucide-react";
+import { BookOpenText, ChevronLeft, ChevronRight, Minus, Plus, Search, ZoomIn, ZoomOut } from "lucide-react";
 
 type ReactPdfModule = typeof import("react-pdf");
 
@@ -128,7 +128,7 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
   return (
     <details className="group mb-4 rounded-xl bg-(--surface) p-4">
       <summary className="flex cursor-pointer list-none items-center gap-3 font-bold marker:content-none">
-        <BookOpen aria-hidden="true" className="size-5 shrink-0" />
+        <BookOpenText aria-hidden="true" className="size-5 shrink-0" />
         {title} Manual
         <span className="ml-auto grid size-6 shrink-0 place-items-center" aria-hidden="true">
           <Plus className="size-5 group-open:hidden" />

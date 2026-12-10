@@ -1,4 +1,4 @@
-import { BookOpen } from "lucide-react";
+import { BookOpenText } from "lucide-react";
 
 import { everydaySections } from "@/data/learn/specific-purposes/everyday-activities";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
@@ -50,7 +50,7 @@ export default function EverydayActivities() {
                         href={unit.href}
                         disabled={!unit.href}
                         ariaLabel={unit.href ? `Open Unit ${unit.number}: ${unit.title}` : `Unit ${unit.number}: ${unit.title} is not available yet`}
-                        icon={<BookOpen aria-hidden="true" />}
+                        icon={<BookOpenText aria-hidden="true" />}
                       />
                     }
                   >

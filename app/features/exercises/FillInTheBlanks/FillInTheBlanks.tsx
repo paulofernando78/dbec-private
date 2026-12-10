@@ -28,6 +28,7 @@ type FillInTheBlanksProps = {
   instruction: string;
   numbered?: boolean;
   exercise?: FillInTheBlanksExercise;
+  onCompletionChange?: (complete: boolean) => void;
 };
 
 const shuffleItems = (items: string[]) => {
@@ -83,6 +84,7 @@ export const FillInTheBlanks = ({
   instruction,
   numbered = true,
   exercise,
+  onCompletionChange,
 }: FillInTheBlanksProps) => {
   const descriptionText = exercise?.description;
   const rawBlocks = exercise?.blocks;
@@ -168,6 +170,7 @@ export const FillInTheBlanks = ({
     setTotalScore(score);
     setCrossWords(correctWords)
     setChecked(true);
+    onCompletionChange?.(totalBlanks > 0 && score === totalBlanks);
     recordExerciseAttempt(`${instruction} · ${blocks[0]?.block?.find((item) => item.text)?.text ?? ""}`, blocks.flatMap((block, blockIndex) =>
       (block.block || []).flatMap((item, itemIndex) => {
         if (!item.blank) return [];
@@ -192,6 +195,7 @@ export const FillInTheBlanks = ({
     setDescription(
       showWordBank ? buildDescription(descriptionText, blocks) : "",
     );
+    onCompletionChange?.(false);
   };
 
   const totalBlanks = blocks.reduce((acc, bs) => {
@@ -289,10 +293,13 @@ export const FillInTheBlanks = ({
                             }
                             readOnly={showAnswers}
                             onChange={(event: ChangeEvent<HTMLInputElement>) =>
-                              setAnswers((previous) => ({
-                                ...previous,
-                                [key]: event.target.value,
-                              }))
+                              {
+                                onCompletionChange?.(false);
+                                setAnswers((previous) => ({
+                                  ...previous,
+                                  [key]: event.target.value,
+                                }));
+                              }
                             }
                             className={[
                               "font-mono text-gray-900 box-content mx-1.25 mb-0.5 px-1 py-0.5 border rounded-lg",

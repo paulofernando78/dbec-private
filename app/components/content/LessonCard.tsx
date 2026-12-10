@@ -12,7 +12,7 @@ import {
 } from "@/components/GoogleIcons";
 
 import {
-  BookOpen,
+  BookOpenText,
   CalendarDays,
   ClipboardList,
   Clock2,
@@ -187,7 +187,7 @@ export const LessonCard = ({
                   font-semibold
                   hover:text-gray-700"
             >
-              <BookOpen className="shrink-0" />
+              <BookOpenText className="shrink-0" />
               <span>Open material</span>
             </Link>
           )}

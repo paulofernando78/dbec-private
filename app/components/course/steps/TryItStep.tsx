@@ -94,11 +94,13 @@ export function SentenceBuilder({
   correctAnswer,
   number,
   prompt,
+  onCompletionChange,
 }: {
   words: readonly string[];
   correctAnswer: readonly string[];
   number: number;
   prompt?: string;
+  onCompletionChange?: (complete: boolean) => void;
 }) {
   const initialTokens = useMemo(
     () => words.map((word, index) => ({ id: `${number}-${index}`, word })),
@@ -143,6 +145,7 @@ export function SentenceBuilder({
       });
     }
     setResult(null);
+    onCompletionChange?.(false);
   };
 
   const handleTokenClick = (token: Token, from: ContainerName, to: ContainerName) => {
@@ -180,6 +183,7 @@ export function SentenceBuilder({
     setBank(initialTokens);
     setAnswer([]);
     setResult(null);
+    onCompletionChange?.(false);
   };
 
   const check = () => {
@@ -187,6 +191,7 @@ export function SentenceBuilder({
       answer.length === correctAnswer.length &&
       answer.every((token, index) => token.word === correctAnswer[index]);
     setResult(isCorrect ? "correct" : "incorrect");
+    onCompletionChange?.(isCorrect);
     recordExerciseAttempt(`Try it · Sentence ${number}`, [{
       question: prompt || `Sentence ${number}`,
       response: answer.map((token) => token.word).join(" ") || "No answer",

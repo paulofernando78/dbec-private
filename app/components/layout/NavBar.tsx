@@ -1,11 +1,15 @@
 import { useSession } from "@/hooks/useSession";
-import { useLocation, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { links } from "@/data/nav-bar-links";
-import { useEffect, type ElementType } from "react";
-import { Bot, Eye, LockKeyhole, NotebookPen } from "lucide-react";
+import { useEffect, useState, type ElementType } from "react";
+import { Bot, Check, Eye, LockKeyhole, NotebookPen } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { DASHBOARD_PATH_STORAGE_KEY } from "@/utils/session-storage";
+import {
+  isGrammarTopicCompleted,
+  subscribeToGrammarProgress,
+} from "@/utils/grammar-progress";
 import type { SidePanel } from "@/utils/side-panel";
 
 type NavBarProps = {
@@ -27,12 +31,42 @@ export function NavBar({
     : null;
   const location = useLocation();
   const navigate = useNavigate();
+  const [, setGrammarProgressVersion] = useState(0);
+  useEffect(() => subscribeToGrammarProgress(() => {
+    setGrammarProgressVersion((version) => version + 1);
+  }), []);
   useEffect(() => {
     if (dashboardPath)
       localStorage.setItem(DASHBOARD_PATH_STORAGE_KEY, dashboardPath);
     else if (session === null)
       localStorage.removeItem(DASHBOARD_PATH_STORAGE_KEY);
   }, [dashboardPath, session]);
+
+  const linkWrapperClass =
+    "block rounded-xl no-underline hover:no-underline focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-offset-2";
+
+  const renderNavigationIcon = (Icon: ElementType, completed = false) => (
+    <span
+      aria-hidden="true"
+      className="relative grid size-10 shrink-0 place-items-center rounded-xl border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-0.75 text-(--button-text) shadow-sm"
+    >
+      <span className="absolute inset-1 grid place-items-center rounded-lg bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
+        {completed ? (
+          <Check className="size-4.5 stroke-(--button-icon)" />
+        ) : (
+          <Icon className="size-4.5 stroke-(--button-icon)" />
+        )}
+      </span>
+    </span>
+  );
+
+  const renderNavigationLabel = (href: string, label: string) => (
+    <span
+      className={`font-bold ${href === "/authentic-content" ? "normal-case" : "uppercase"}`}
+    >
+      {label}
+    </span>
+  );
 
   const renderNavigationButton = (
     href: string,
@@ -46,6 +80,36 @@ export function NavBar({
     // O cadeado é “precisa entrar”: com sessão aberta o link funciona normal.
     const isLocked = locked && !session;
     const isExternal = /^https?:\/\//i.test(href);
+    const [hrefPath, hrefHash = ""] = href.split("#");
+    const isCurrentDestination =
+      location.pathname === hrefPath &&
+      (!hrefHash || location.hash === `#${hrefHash}`);
+    const isCompleted =
+      !isExternal &&
+      href.startsWith("/grammar/") &&
+      isGrammarTopicCompleted(href.slice("/grammar/".length));
+
+    // Links internos são âncoras de verdade: abrem na área principal e podem
+    // ser abertos em outra aba.
+    if (!isExternal && !isLocked && !signedOutAction) {
+      return (
+        <Link
+          to={href}
+          onClick={closeNavBar}
+          aria-current={isActive || isCurrentDestination ? "page" : undefined}
+          className={`${linkWrapperClass} ${className}`}
+        >
+          <ActionTextRow
+            as="div"
+            gap="gap-3"
+            action={renderNavigationIcon(Icon, isCompleted)}
+          >
+            {renderNavigationLabel(href, label)}
+          </ActionTextRow>
+        </Link>
+      );
+    }
+
     if (isExternal && !isLocked) {
       return (
         <a
@@ -53,31 +117,18 @@ export function NavBar({
           target="_blank"
           rel="noopener noreferrer"
           onClick={closeNavBar}
-          className={`block rounded-xl no-underline hover:no-underline focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 ${className}`}
+          className={`${linkWrapperClass} ${className}`}
         >
           <ActionTextRow
             as="div"
             gap="gap-3"
-            action={
-              <span
-                aria-hidden="true"
-                className="relative grid size-10 shrink-0 place-items-center rounded-xl border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-0.75 text-(--button-text) shadow-sm"
-              >
-                <span className="absolute inset-1 grid place-items-center rounded-lg bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
-                  <Icon className="size-4.5 stroke-(--button-icon)" />
-                </span>
-              </span>
-            }
+            action={renderNavigationIcon(Icon)}
           >
-            <span className="font-bold uppercase">{label}</span>
+            {renderNavigationLabel(href, label)}
           </ActionTextRow>
         </a>
       );
     }
-    const [hrefPath, hrefHash = ""] = href.split("#");
-    const isCurrentDestination =
-      location.pathname === hrefPath &&
-      (!hrefHash || location.hash === `#${hrefHash}`);
 
     return (
       <ActionTextRow
@@ -94,7 +145,7 @@ export function NavBar({
                 ? Boolean(session) && location.pathname.startsWith(hrefPath)
                 : isCurrentDestination)
             }
-            icon={isLocked ? <LockKeyhole /> : <Icon />}
+            icon={isLocked ? <LockKeyhole /> : isCompleted ? <Check /> : <Icon />}
             onClick={() => {
               if (isLocked) return;
               if (signedOutAction && !session) {
@@ -111,11 +162,7 @@ export function NavBar({
           />
         }
       >
-        <span
-          className={`font-bold ${href === "/authentic-content" ? "normal-case" : "uppercase"}`}
-        >
-          {label}
-        </span>
+        {renderNavigationLabel(href, label)}
       </ActionTextRow>
     );
   };
@@ -210,9 +257,12 @@ export function NavBar({
                     );
                   }
 
-                  const { href, label, icon: Icon, locked } = child;
+                  const { href, label, icon: Icon, locked, divider } = child;
                   return Icon ? (
-                    <div key={href}>
+                    <div
+                      key={href}
+                      className={divider ? "border-t border-gray-300 pt-4" : undefined}
+                    >
                       {renderNavigationButton(href, label, Icon, "", locked)}
                     </div>
                   ) : null;
