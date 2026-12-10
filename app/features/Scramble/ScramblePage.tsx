@@ -131,6 +131,7 @@ export function ScramblePage({ session }: ScramblePageProps) {
             error={error}
             isHost={isHost}
             isCreating={isCreating}
+            myId={myId}
             createRoom={createRoom}
             connect={connect}
             send={send}

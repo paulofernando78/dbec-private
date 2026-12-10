@@ -13,6 +13,8 @@ import {
   toPlacedTile,
 } from "../../../shared/scramble/index.mjs";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
+import { PlayersPanel, type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Modal } from "@/components/ui/Modal";
@@ -79,6 +81,8 @@ export function ScrambleGame({
     new Set(),
   );
   const [isPassConfirmOpen, setIsPassConfirmOpen] = useState(false);
+  const [playerToRemove, setPlayerToRemove] =
+    useState<PlayersPanelPlayer | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [rackView, setRackView] = useState<TileView[]>(myRack);
 
@@ -269,6 +273,29 @@ export function ScrambleGame({
             onLeave={onLeave}
           />
         </div>
+
+        <PlayersPanel
+          className="order-1 min-w-0 xl:order-none"
+          countLabel={`${room.players.length} players`}
+          onRemove={
+            isHost ? (player) => setPlayerToRemove(player) : undefined
+          }
+          players={room.players.map((player) => ({
+            id: player.id,
+            name: player.name,
+            isYou: player.id === myId,
+            isCurrent: player.isCurrent,
+            isBot: player.kind === "bot",
+            connected: player.connected,
+            detail: `${player.rackCount} tiles · ${player.score} points${
+              player.kind === "bot"
+                ? ` · ${player.botLevel ?? "medium"}`
+                : !player.connected
+                  ? " · offline"
+                  : ""
+            }`,
+          }))}
+        />
 
         <aside className="order-3 min-w-0 space-y-4 xl:order-none">
           <Card
@@ -481,6 +508,17 @@ export function ScrambleGame({
             </Button>
           </div>
         </Modal>
+      )}
+
+      {playerToRemove && (
+        <RemovePlayerDialog
+          playerName={playerToRemove.name}
+          onCancel={() => setPlayerToRemove(null)}
+          onConfirm={() => {
+            send({ type: "player:remove", playerId: playerToRemove.id });
+            setPlayerToRemove(null);
+          }}
+        />
       )}
 
       {blankTarget && (

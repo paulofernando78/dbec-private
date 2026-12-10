@@ -12,7 +12,6 @@ import {
   createLobbyRoom,
   findSeat,
   isBotControlled,
-  removeHumanSeat,
   seatPlayerSeeds,
 } from "../../../shared/scramble/room.mjs";
 import { createStandardWordIndex } from "../../../shared/scramble/standard-lexicon.mjs";
@@ -421,6 +420,67 @@ export class ScrambleRoom {
     }
   }
 
+  // O host pode retirar qualquer assento (humano ou bot), inclusive com a
+  // partida em andamento. As peças do rack removido voltam para o saco e, se
+  // sobrar um único jogador, a partida termina com ele como vencedor.
+  removePlayer(room, targetPlayerId) {
+    if (targetPlayerId === room.hostId) {
+      return { ok: false, code: "CANNOT_REMOVE_HOST" };
+    }
+    if (!findSeat(room, targetPlayerId)) {
+      return { ok: false, code: "PLAYER_NOT_FOUND" };
+    }
+
+    const seats = room.seats.filter((seat) => seat.id !== targetPlayerId);
+    let game = room.game;
+    let status = room.status;
+
+    if (game) {
+      const index = game.players.findIndex(
+        (player) => player.id === targetPlayerId,
+      );
+
+      if (index >= 0) {
+        const removed = game.players[index];
+        const players = game.players.filter(
+          (player) => player.id !== targetPlayerId,
+        );
+        const wasCurrent = index === game.currentPlayerIndex;
+        let currentPlayerIndex = game.currentPlayerIndex;
+
+        if (index < currentPlayerIndex) currentPlayerIndex -= 1;
+        if (wasCurrent && players.length) {
+          currentPlayerIndex = index % players.length;
+        }
+
+        game = {
+          ...game,
+          players,
+          bag: [...game.bag, ...removed.rack],
+          currentPlayerIndex,
+          turnNumber: game.turnNumber + (wasCurrent ? 1 : 0),
+        };
+
+        if (players.length < 2) {
+          game = {
+            ...game,
+            status: "finished",
+            result: {
+              reason: "forfeit",
+              winnerIds: players.map((player) => player.id),
+              scores: Object.fromEntries(
+                players.map((player) => [player.id, player.score]),
+              ),
+            },
+          };
+          status = ROOM_STATUS.FINISHED;
+        }
+      }
+    }
+
+    return { ok: true, room: { ...room, seats, game, status } };
+  }
+
   async webSocketMessage(socket, rawMessage) {
     const { playerId } = socket.deserializeAttachment() ?? {};
     let room = await this.getRoom();
@@ -470,7 +530,10 @@ export class ScrambleRoom {
         if (playerId !== room.hostId) {
           throw new Error("Only the host can remove players.");
         }
-        const removed = removeHumanSeat(room, message.playerId);
+        if (typeof message.playerId !== "string") {
+          throw new Error("That player cannot be removed.");
+        }
+        const removed = this.removePlayer(room, message.playerId);
         if (!removed.ok) {
           throw new Error("That player cannot be removed.");
         }
@@ -479,6 +542,7 @@ export class ScrambleRoom {
           type: "player:removed",
           message: "You were removed from the room by the host.",
         });
+        await this.runBotTurns(room);
       } else if (
         message.type === "play" ||
         message.type === "exchange" ||

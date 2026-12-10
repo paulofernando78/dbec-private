@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Bot, Copy, LogIn, Plus, RefreshCw, UserX, Users, X } from "lucide-react";
+import { Copy, LogIn, Plus, RefreshCw, UserX, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
@@ -8,6 +8,10 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
+import { GameRoomLayout } from "@/components/games/GameRoomLayout";
+import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import { notifySessionActivity, useSession } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
 
@@ -168,7 +172,7 @@ export default function Uno() {
   const [roomClosedBy, setRoomClosedBy] = useState("");
   const [disconnectedPlayerName, setDisconnectedPlayerName] = useState("");
   const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
-  const [playerToRemove, setPlayerToRemove] = useState<Player | null>(null);
+  const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
   const [wasRemoved, setWasRemoved] = useState(false);
 
   useEffect(() => {
@@ -188,7 +192,19 @@ export default function Uno() {
     return () => window.clearInterval(heartbeat);
   }, [connection]);
 
-  const myId = session?.role === "teacher" ? `teacher:${session.username}` : `student:${session?.studentId}`;
+  // No localhost as Pages Functions não existem; o jogo abre uma sala de
+  // demonstração para revisar o layout, mesmo sem sessão.
+  const isDevPreview = import.meta.env.DEV;
+  const previewSession =
+    isDevPreview && !session
+      ? { username: "local", displayName: "me", role: "teacher" as const }
+      : null;
+  const activeSession = session ?? previewSession;
+  const myId = activeSession
+    ? activeSession.role === "teacher"
+      ? `teacher:${activeSession.username}`
+      : `student:${activeSession.studentId}`
+    : "";
   const isHost = room?.hostId === myId;
   const hostName = room?.players.find((player) => player.id === room.hostId)?.name ?? "The room creator";
   const isMyTurn = room?.game?.currentPlayerId === myId;
@@ -197,7 +213,7 @@ export default function Uno() {
   const maxBots = room?.maxBots ?? 3;
   const botCount = Math.min(room?.botCount ?? 0, maxBots);
 
-  const connect = (code: string) => {
+  const connect = (code: string, options?: { socket?: WebSocket }) => {
     const normalizedCode = code.trim().toUpperCase();
     if (!/^\d{5}$/.test(normalizedCode)) {
       setError("Enter a valid five-digit room code.");
@@ -212,7 +228,7 @@ export default function Uno() {
     setConnection("connecting");
     history.replaceState(null, "", `/games/uno?room=${normalizedCode}`);
     const protocol = location.protocol === "https:" ? "wss:" : "ws:";
-    const socket = new WebSocket(`${protocol}//${location.host}/api/uno-live?room=${normalizedCode}`);
+    const socket = options?.socket ?? new WebSocket(`${protocol}//${location.host}/api/uno-live?room=${normalizedCode}`);
     socketRef.current = socket;
     socket.addEventListener("open", () => setConnection("connected"));
     socket.addEventListener("message", (event) => {
@@ -251,6 +267,16 @@ export default function Uno() {
 
   const createRoom = async () => {
     setError("");
+    if (isDevPreview) {
+      const { createUnoPreviewSocket } = await import("@/utils/dev-room-preview");
+      connect("12345", {
+        socket: createUnoPreviewSocket({
+          id: myId,
+          name: activeSession?.displayName ?? "me",
+        }),
+      });
+      return;
+    }
     const response = await fetch("/api/uno", { method: "POST" });
     const result = await response.json();
     if (!response.ok) {
@@ -360,7 +386,7 @@ export default function Uno() {
         />
         <GameRoomEntryCard className="justify-self-center lg:justify-self-start">
           <p className="mb-5 text-slate-500">Create a room and share its code. Each player should open this page on their own device.</p>
-          {session && (
+          {(session || isDevPreview) && (
             <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>
           )}
           <div className="flex gap-2">
@@ -400,109 +426,85 @@ export default function Uno() {
             </Card>
           )}
 
-          <div className="grid gap-4 lg:grid-cols-[15rem_1fr]">
-            <Card className="bg-(--surface) shadow-sm">
-              <div className="mb-4 flex items-baseline justify-between gap-2">
-                <h2 className="text-lg font-bold">Players</h2>
-                <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{room.players.length} players</p>
-              </div>
-              <ul className="space-y-2">
-                {room.players.map((player) => (
-                  <li key={player.id} className={`rounded-lg p-2 ${player.isCurrent ? "bg-amber-100 text-slate-900 ring-2 ring-amber-400" : "bg-(--background)"}`}>
-                    <div className="flex items-center gap-2">
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center gap-2">
-                          {player.kind === "bot" ? (
-                            <Bot className="size-4 shrink-0 text-slate-500" aria-hidden="true" />
-                          ) : (
-                            <span className={`size-2 shrink-0 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`} />
-                          )}
-                          <span className="truncate font-bold">{player.name}{player.id === myId ? " (you)" : ""}</span>
-                        </div>
-                        <span className="text-xs text-slate-500">
-                          {player.kind === "bot" && room.status === "lobby"
-                            ? "Bot"
-                            : `${player.cardCount} cards${player.cardCount === 1 ? " · UNO!" : ""}`}
-                        </span>
-                      </div>
-                      {isHost && player.id !== myId && (
-                        <Button
-                          onClick={() => setPlayerToRemove(player)}
-                          ariaLabel={`Remove ${player.name} from the room`}
-                          icon={<UserX aria-hidden="true" />}
-                          className="size-8! p-1! [--button-icon:#dc2626]"
-                        />
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-              {room.status === "lobby" && (
+          <GameRoomLayout
+            countLabel={`${room.players.length} players`}
+            onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+            players={room.players.map((player) => ({
+              id: player.id,
+              name: player.name,
+              isYou: player.id === myId,
+              isCurrent: player.isCurrent,
+              isBot: player.kind === "bot",
+              connected: player.connected,
+              detail:
+                player.kind === "bot" && room.status === "lobby"
+                  ? "Bot"
+                  : `${player.cardCount} cards${player.cardCount === 1 ? " · UNO!" : ""}`,
+            }))}
+            sidebarFooter={
+              room.status === "lobby" ? (
                 <p className="mt-3 text-sm text-slate-500">Waiting for players…</p>
-              )}
-            </Card>
-
-            <Card
-              title={
-                room.status === "lobby" ? undefined :
-                room.status === "finished" ? "Game over" :
-                isMyTurn ? <span className="uno-turn-attention">Your turn</span> :
-                `${room.players.find((player) => player.isCurrent)?.name ?? "Player"}'s turn`
-              }
-              className="flex min-h-[28rem] flex-col bg-emerald-800 text-white shadow-sm"
-            >
-              {room.status === "lobby" && (
-                <div className="grid min-h-80 place-items-center text-center">
-                  <div>
-                    <Users className="mx-auto mb-4 size-12" />
-                    <p className="text-xs font-black uppercase tracking-widest text-emerald-200">Share this code</p>
-                    <p className="mt-2 text-6xl font-black tracking-[0.2em] tabular-nums">{roomCode}</p>
-                    <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                      <Button icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)}>Copy code</Button>
-                      {isHost && <Button disabled={connectedPlayerCount < 2} onClick={() => send({ type: "game:start" })}>Start game</Button>}
-                    </div>
-                    {isHost && (
-                      <div className="mx-auto mt-6 w-full max-w-xs text-left">
-                        <label className="grid gap-1 text-sm font-bold text-emerald-100">
-                          Bots in this room
-                          <select
-                            value={botCount}
-                            onChange={(event) => send({ type: "room:configure", botCount: Number(event.target.value) })}
-                            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900"
-                          >
-                            {Array.from({ length: maxBots + 1 }, (_, count) => (
-                              <option key={count} value={count}>{count}</option>
-                            ))}
-                          </select>
-                        </label>
-                        <p className="mt-1 text-xs font-semibold text-emerald-200">Bots take the empty seats and play automatically.</p>
+              ) : undefined
+            }
+          >
+            {room.status === "lobby" ? (
+              <GameLobbyCard
+                roomCode={roomCode}
+                canStart={connectedPlayerCount >= 2}
+                onStart={isHost ? () => send({ type: "game:start" }) : undefined}
+                config={
+                  isHost ? (
+                    <>
+                      <label className="grid gap-1 text-sm font-bold text-slate-900">
+                        Bots in this room
+                        <select
+                          value={botCount}
+                          onChange={(event) => send({ type: "room:configure", botCount: Number(event.target.value) })}
+                          className={gameSelectClassName}
+                        >
+                          {Array.from({ length: maxBots + 1 }, (_, count) => (
+                            <option key={count} value={count}>{count}</option>
+                          ))}
+                        </select>
+                      </label>
+                      <p className="text-xs font-semibold text-slate-500">Bots take the empty seats and play automatically.</p>
+                    </>
+                  ) : undefined
+                }
+                hint={`${hostName} can start with two or more players.`}
+                error={error || undefined}
+              />
+            ) : (
+              <Card
+                title={
+                  room.status === "finished" ? "Game over" :
+                  isMyTurn ? <span className="uno-turn-attention">Your turn</span> :
+                  `${room.players.find((player) => player.isCurrent)?.name ?? "Player"}'s turn`
+                }
+                className="flex min-h-112 flex-col bg-emerald-800 text-white shadow-sm"
+              >
+                {room.game && (
+                  <>
+                    <div className="flex min-h-52 items-center justify-center gap-8">
+                      <CardBack disabled={!isMyTurn || room.status !== "playing"} onClick={() => send({ type: "card:draw" })} />
+                      <div className="relative">
+                        <PlayingCard card={room.game.topCard} disabled />
+                        {room.game.topCard.color === "wild" && <span className={`absolute -bottom-3 left-1/2 h-5 w-12 -translate-x-1/2 rounded-full border-2 border-white ${colorStyles[room.game.currentColor]}`} />}
                       </div>
-                    )}
-                    <p className="mt-4 text-emerald-100">{hostName} can start with two or more players.</p>
-                  </div>
-                </div>
-              )}
-              {room.game && (
-                <>
-                  <div className="flex min-h-52 items-center justify-center gap-8">
-                    <CardBack disabled={!isMyTurn || room.status !== "playing"} onClick={() => send({ type: "card:draw" })} />
-                    <div className="relative">
-                      <PlayingCard card={room.game.topCard} disabled />
-                      {room.game.topCard.color === "wild" && <span className={`absolute -bottom-3 left-1/2 h-5 w-12 -translate-x-1/2 rounded-full border-2 border-white ${colorStyles[room.game.currentColor]}`} />}
                     </div>
-                  </div>
-                  <div className="mt-5 flex gap-2 overflow-x-auto px-2 pb-4 pt-4">
-                    {room.game.hand.map((card) => {
-                      const isDisabled = room.status !== "playing" || !canPlay(card);
-                      return <PlayingCard key={card.id} card={card} disabled={isDisabled} dimmed={isDisabled} onClick={() => playCard(card)} />;
-                    })}
-                  </div>
-                </>
-              )}
-              {room.status === "finished" && <div className="mt-auto rounded-xl bg-white/15 p-5 text-center text-2xl font-black">{room.players.find((player) => player.id === room.winnerId)?.name} wins! 🎉</div>}
-              {error && <p className="mt-3 rounded-lg bg-red-950/60 p-3 font-semibold text-white">{error}</p>}
-            </Card>
-          </div>
+                    <div className="mt-5 flex gap-2 overflow-x-auto px-2 pb-4 pt-4">
+                      {room.game.hand.map((card) => {
+                        const isDisabled = room.status !== "playing" || !canPlay(card);
+                        return <PlayingCard key={card.id} card={card} disabled={isDisabled} dimmed={isDisabled} onClick={() => playCard(card)} />;
+                      })}
+                    </div>
+                  </>
+                )}
+                {room.status === "finished" && <div className="mt-auto rounded-xl bg-white/15 p-5 text-center text-2xl font-black">{room.players.find((player) => player.id === room.winnerId)?.name} wins! 🎉</div>}
+                {error && <p className="mt-3 rounded-lg bg-red-950/60 p-3 font-semibold text-white">{error}</p>}
+              </Card>
+            )}
+          </GameRoomLayout>
         </div>
       )}
 
@@ -568,44 +570,15 @@ export default function Uno() {
         </div>
       )}
       {playerToRemove && !isRoomClosed && (
-        <div
-          className="fixed inset-0 z-120 grid place-items-center bg-black/75 p-4 backdrop-blur-sm"
-          role="alertdialog"
-          aria-modal="true"
-          aria-labelledby="uno-remove-player-title"
-          aria-describedby="uno-remove-player-description"
-        >
-          <div className="w-full max-w-sm rounded-3xl bg-white p-7 text-center text-slate-900 shadow-[0_24px_80px_rgba(0,0,0,0.35)] ring-1 ring-black/5">
-            <div className="mx-auto grid size-14 place-items-center rounded-2xl bg-red-50 text-red-600">
-              <UserX className="size-7" aria-hidden="true" />
-            </div>
-            <h2 id="uno-remove-player-title" className="mt-5 text-2xl font-black">
-              Remove player?
-            </h2>
-            <p id="uno-remove-player-description" className="mx-auto mt-3 max-w-xs text-sm leading-6 text-slate-500">
-              <strong className="font-bold text-slate-900">{playerToRemove.name}</strong> will leave the room and their cards will return to the draw pile.
-            </p>
-            <div className="mt-7 grid grid-cols-2 gap-3">
-              <button
-                type="button"
-                onClick={() => setPlayerToRemove(null)}
-                className="h-12 cursor-pointer rounded-xl border border-slate-300 bg-white px-4 font-bold text-slate-700 shadow-sm transition hover:bg-slate-50 active:scale-[0.98]"
-              >
-                Cancel
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  send({ type: "player:remove", playerId: playerToRemove.id });
-                  setPlayerToRemove(null);
-                }}
-                className="h-12 cursor-pointer rounded-xl bg-red-600 px-4 font-bold text-white shadow-lg shadow-red-600/25 transition hover:bg-red-700 active:scale-[0.98]"
-              >
-                Remove
-              </button>
-            </div>
-          </div>
-        </div>
+        <RemovePlayerDialog
+          playerName={playerToRemove.name}
+          description={`${playerToRemove.name} will leave the room and their cards will return to the draw pile.`}
+          onCancel={() => setPlayerToRemove(null)}
+          onConfirm={() => {
+            send({ type: "player:remove", playerId: playerToRemove.id });
+            setPlayerToRemove(null);
+          }}
+        />
       )}
       {wasRemoved && (
         <div

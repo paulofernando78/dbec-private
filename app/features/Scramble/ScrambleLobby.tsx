@@ -1,10 +1,13 @@
 import { useState } from "react";
-import { Bot, Copy, LogIn, Play, Plus, Users } from "lucide-react";
+import { LogIn, Plus } from "lucide-react";
 
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { GameRoomLayout } from "@/components/games/GameRoomLayout";
+import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
 
 import type {
   ScrambleConnection,
@@ -20,6 +23,7 @@ type ScrambleLobbyProps = {
   error: string;
   isHost: boolean;
   isCreating: boolean;
+  myId: string;
   createRoom: () => Promise<void>;
   connect: (code: string) => void;
   send: (message: object) => void;
@@ -32,9 +36,6 @@ const levelOptions = [
   { value: "hard", label: "Hard" },
 ];
 
-const selectClassName =
-  "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900";
-
 export function ScrambleLobby({
   session,
   room,
@@ -43,12 +44,16 @@ export function ScrambleLobby({
   error,
   isHost,
   isCreating,
+  myId,
   createRoom,
   connect,
   send,
   leave,
 }: ScrambleLobbyProps) {
   const [joinCode, setJoinCode] = useState("");
+  const [playerToRemove, setPlayerToRemove] =
+    useState<PlayersPanelPlayer | null>(null);
+  const isDevPreview = import.meta.env.DEV;
 
   if (!room) {
     return (
@@ -73,7 +78,7 @@ export function ScrambleLobby({
             className="mt-4 w-full!"
             fullWidth
             icon={<Plus />}
-            disabled={!session || isCreating}
+            disabled={(!session && !isDevPreview) || isCreating}
             onClick={() => void createRoom()}
           >
             {isCreating ? "Creating…" : "Create room"}
@@ -104,7 +109,7 @@ export function ScrambleLobby({
             </Button>
           </div>
 
-          {!session && (
+          {!session && !isDevPreview && (
             <p className="mt-3 text-sm font-semibold text-amber-700">
               Sign in to create or join a room.
             </p>
@@ -128,92 +133,46 @@ export function ScrambleLobby({
   const canStart = isHost && room.players.length >= 2 && everyoneConnected;
 
   return (
-    <div className="mx-auto grid w-full max-w-6xl gap-4 lg:grid-cols-[18rem_1fr]">
-      <Card className="bg-(--surface) shadow-sm">
-        <div className="flex items-baseline justify-between gap-2">
-          <h2 className="text-lg font-bold">Players</h2>
-          <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
-            {room.players.length}/{room.maxPlayers}
-          </p>
-        </div>
-
-        <ul className="mt-3 space-y-2">
-          {room.players.map((player) => (
-            <li
-              key={player.id}
-              className={`rounded-lg p-2 ${
-                player.isCurrent
-                  ? "bg-amber-100 text-slate-900 ring-2 ring-amber-400"
-                  : "bg-(--background)"
-              }`}
-            >
-              <div className="flex items-center gap-2">
-                {player.kind === "bot" ? (
-                  <Bot className="size-4 text-slate-500" />
-                ) : (
-                  <Users className="size-4 text-slate-500" />
-                )}
-                <span className="min-w-0 flex-1 truncate font-bold">
-                  {player.name}
-                  {player.id === room.hostId ? " (host)" : ""}
-                </span>
-              </div>
-              <p className="mt-1 text-xs text-slate-500">
-                {player.kind === "bot"
-                  ? `${player.botLevel ?? room.botLevel} bot`
-                  : player.connected
-                    ? "Online"
-                    : "Offline"}
-              </p>
-            </li>
-          ))}
-        </ul>
-
-        <Button
-          className="mt-4 w-full!"
-          fullWidth
-          variant="reset"
-          onClick={leave}
-        >
-          Leave room
-        </Button>
-      </Card>
-
-      <Card className="bg-emerald-800 text-white shadow-sm">
-        <div className="grid min-h-80 place-items-center text-center">
-          <div className="w-full max-w-md">
-            <Users className="mx-auto mb-4 size-12 text-emerald-200" />
-            <p className="text-xs font-black uppercase tracking-widest text-emerald-200">
-              Share this code
-            </p>
-            <p className="mt-2 text-6xl font-black tracking-[0.2em] tabular-nums">
-              {roomCode}
-            </p>
-
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-              <Button
-                icon={<Copy />}
-                onClick={() => void navigator.clipboard.writeText(roomCode)}
-              >
-                Copy code
-              </Button>
-              {isHost && (
-                <Button
-                  icon={<Play />}
-                  disabled={!canStart}
-                  onClick={() => send({ type: "game:start" })}
-                >
-                  Start game
-                </Button>
-              )}
-            </div>
-
-            {isHost && (
-              <div className="mx-auto mt-6 grid w-full max-w-sm gap-3 text-left">
-                <label className="grid gap-1 text-sm font-bold text-emerald-100">
+    <>
+      <GameRoomLayout
+        countLabel={`${room.players.length} players`}
+        onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+        players={room.players.map((player) => ({
+          id: player.id,
+          name: player.name,
+          isYou: player.id === myId,
+          isCurrent: player.isCurrent,
+          isBot: player.kind === "bot",
+          connected: player.connected,
+          detail:
+            player.kind === "bot"
+              ? `${player.botLevel ?? room.botLevel} bot`
+              : player.connected
+                ? "Online"
+                : "Offline",
+        }))}
+        sidebarFooter={
+          <Button
+            className="mt-4 w-full!"
+            fullWidth
+            variant="reset"
+            onClick={leave}
+          >
+            Leave room
+          </Button>
+        }
+      >
+        <GameLobbyCard
+          roomCode={roomCode}
+          canStart={canStart}
+          onStart={isHost ? () => send({ type: "game:start" }) : undefined}
+          config={
+            isHost ? (
+              <>
+                <label className="grid gap-1 text-sm font-bold text-slate-900">
                   Bots in this room
                   <select
-                    className={selectClassName}
+                    className={gameSelectClassName}
                     value={Math.min(room.botCount, maxBots)}
                     onChange={(event) =>
                       send({
@@ -230,10 +189,10 @@ export function ScrambleLobby({
                     ))}
                   </select>
                 </label>
-                <label className="grid gap-1 text-sm font-bold text-emerald-100">
+                <label className="grid gap-1 text-sm font-bold text-slate-900">
                   Difficulty
                   <select
-                    className={selectClassName}
+                    className={gameSelectClassName}
                     value={room.botLevel}
                     onChange={(event) =>
                       send({
@@ -249,32 +208,33 @@ export function ScrambleLobby({
                       </option>
                     ))}
                   </select>
-                  <span className="text-xs font-semibold text-emerald-200">
+                  <span className="text-xs font-semibold text-slate-500">
                     {room.turnSeconds} seconds per turn
                   </span>
                 </label>
-              </div>
-            )}
-
-            {isHost ? (
-              <p className="mt-4 text-emerald-100">
-                {canStart
-                  ? "You can start when everyone is online."
-                  : "Add a player or a bot to start."}
-              </p>
-            ) : (
-              <p className="mt-4 text-emerald-100">
-                Waiting for the host to start… ({room.turnSeconds}s per turn)
-              </p>
-            )}
-            {error && (
-              <p className="mt-3 rounded-lg bg-red-950/60 p-3 font-semibold text-white">
-                {error}
-              </p>
-            )}
-          </div>
-        </div>
-      </Card>
-    </div>
+              </>
+            ) : undefined
+          }
+          hint={
+            isHost
+              ? canStart
+                ? "You can start when everyone is online."
+                : "Add a player or a bot to start."
+              : `Waiting for the host to start… (${room.turnSeconds}s per turn)`
+          }
+          error={error || undefined}
+        />
+      </GameRoomLayout>
+      {playerToRemove && (
+        <RemovePlayerDialog
+          playerName={playerToRemove.name}
+          onCancel={() => setPlayerToRemove(null)}
+          onConfirm={() => {
+            send({ type: "player:remove", playerId: playerToRemove.id });
+            setPlayerToRemove(null);
+          }}
+        />
+      )}
+    </>
   );
 }

@@ -44,11 +44,14 @@ export function useScrambleRoom(
   const [closedBy, setClosedBy] = useState("");
   const [wasRemoved, setWasRemoved] = useState(false);
 
+  const isDevPreview = import.meta.env.DEV;
   const myId = session
     ? session.role === "teacher"
       ? `teacher:${session.username}`
       : `student:${session.studentId}`
-    : "";
+    : isDevPreview
+      ? "teacher:local"
+      : "";
 
   const clearReconnect = useCallback(() => {
     if (reconnectTimerRef.current !== null) {
@@ -58,6 +61,10 @@ export function useScrambleRoom(
   }, []);
 
   useEffect(() => {
+    // O StrictMode monta, desmonta e monta de novo em desenvolvimento. Sem
+    // reativar aqui, `activeRef` ficava false para sempre e o Create room
+    // retornava antes de abrir a sala.
+    activeRef.current = true;
     return () => {
       activeRef.current = false;
       // Invalida qualquer criação em andamento antes de fechar o socket.
@@ -108,7 +115,7 @@ export function useScrambleRoom(
   );
 
   const connect = useCallback(
-    (code: string, options?: { resume?: boolean }) => {
+    (code: string, options?: { resume?: boolean; socket?: WebSocket }) => {
       if (!activeRef.current) return;
       // Entrar em outra sala cancela uma criação pendente, para a resposta
       // atrasada não substituir a sala escolhida agora.
@@ -154,7 +161,7 @@ export function useScrambleRoom(
 
       const protocol =
         location.protocol === "https:" ? "wss:" : "ws:";
-      const socket = new WebSocket(
+      const socket = options?.socket ?? new WebSocket(
         `${protocol}//${location.host}/api/scramble-live?room=${normalizedCode}`,
       );
       socketRef.current = socket;
@@ -233,7 +240,7 @@ export function useScrambleRoom(
       });
       socket.addEventListener("error", () => socket.close());
     },
-    [clearReconnect, myId, scheduleReconnect],
+    [clearReconnect, myId, scheduleReconnect, session?.displayName],
   );
 
   // Mantém o timer apontando para a versão atual de `connect`.
@@ -299,6 +306,21 @@ export function useScrambleRoom(
     setError("");
 
     try {
+      if (isDevPreview) {
+        const { createScramblePreviewSocket } = await import(
+          "@/utils/dev-room-preview"
+        );
+        connect("12345", {
+          socket: createScramblePreviewSocket({
+            id: myId,
+            name: session?.displayName ?? "me",
+            botCount: 1,
+            botLevel: "medium",
+            turnSeconds: 90,
+          }),
+        });
+        return;
+      }
       const response = await fetch("/api/scramble", {
         method: "POST",
         headers: { "Content-Type": "application/json" },

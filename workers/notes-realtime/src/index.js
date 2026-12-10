@@ -856,6 +856,31 @@ export class DrawRoom {
     room.nextRoundAt = null;
   }
 
+  removePlayer(room, targetPlayerId) {
+    const index = room.players.findIndex((player) => player.id === targetPlayerId);
+    if (index < 0) return null;
+
+    const [player] = room.players.splice(index, 1);
+    room.guesses = (room.guesses ?? []).filter(
+      (guess) => guess.playerId !== targetPlayerId,
+    );
+
+    if (room.status === "playing" && room.drawerIndex === index) {
+      // Sem o desenhista a rodada não continua: revela a palavra e agenda a
+      // próxima, começando pelo jogador que ficou na posição seguinte.
+      room.drawerIndex = -1;
+      this.endRound(room);
+    } else if (index < room.drawerIndex) {
+      room.drawerIndex -= 1;
+    }
+
+    if (room.status !== "lobby" && room.players.length < 2) {
+      this.finishGame(room);
+    }
+
+    return player;
+  }
+
   async webSocketMessage(socket, rawMessage) {
     const { playerId } = socket.deserializeAttachment() ?? {};
     const room = await this.getRoom();
@@ -865,6 +890,7 @@ export class DrawRoom {
       // Draft messages are only for the live preview: they broadcast but do not
       // touch storage, so a long stroke does not rewrite the room on every move.
       let persist = true;
+      let removedPlayer = null;
       if (message.type === "game:start" || message.type === "game:next") {
         if (playerId !== room.hostId) throw new Error("Only the host can start a round.");
         if (message.type === "game:start" && room.status !== "lobby" || message.type === "game:next" && room.status !== "round-end") throw new Error("The round cannot start yet.");
@@ -878,6 +904,11 @@ export class DrawRoom {
         room.word = null;
         for (const player of room.players) player.score = 0;
         this.nextRound(room);
+      } else if (message.type === "player:remove") {
+        if (playerId !== room.hostId) throw new Error("Only the host can remove players.");
+        if (typeof message.playerId !== "string" || message.playerId === room.hostId) throw new Error("That player cannot be removed.");
+        removedPlayer = this.removePlayer(room, message.playerId);
+        if (!removedPlayer) throw new Error("Player not found.");
       } else if (message.type === "draw:draft-start") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
         const stroke = message.stroke;
@@ -950,6 +981,18 @@ export class DrawRoom {
         if (playerId !== room.hostId || room.status !== "playing") throw new Error("Only the host can skip a round.");
         this.endRound(room);
       } else throw new Error("Unknown action.");
+      if (removedPlayer) {
+        const notice = JSON.stringify({
+          type: "player:removed",
+          playerId: removedPlayer.id,
+          playerName: removedPlayer.name,
+          message: "You were removed from the room by the host.",
+        });
+        for (const peer of this.state.getWebSockets()) {
+          if (peer.deserializeAttachment()?.playerId !== removedPlayer.id) continue;
+          try { peer.send(notice); peer.close(1000, "Removed by host"); } catch {}
+        }
+      }
       if (persist) {
         if (room.draft) await this.state.storage.put("draft", room.draft);
         else await this.state.storage.delete("draft");

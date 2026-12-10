@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import { Bot, Copy, LogOut, Users } from "lucide-react";
+import { Copy, LogOut } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 
-import type { ScramblePlayerView, ScrambleRoomView } from "./types";
+import type { ScrambleRoomView } from "./types";
 
 type ScrambleHudProps = {
   room: ScrambleRoomView;
@@ -127,39 +127,6 @@ export function ScrambleHud({
             </span>
           </div>
         )}
-      </div>
-
-      <div className="mt-4 grid gap-2 sm:grid-cols-2 xl:grid-cols-1">
-        {room.players.map((player: ScramblePlayerView) => (
-          <div
-            key={player.id}
-            className={`rounded-xl p-3 ${
-              player.isCurrent
-                ? "bg-amber-100 text-slate-900 ring-2 ring-amber-400"
-                : "bg-(--background)"
-            }`}
-          >
-            <div className="flex items-center gap-2">
-              {player.kind === "bot" ? (
-                <Bot className="size-4 text-slate-500" />
-              ) : (
-                <Users className="size-4 text-slate-500" />
-              )}
-              <span className="min-w-0 flex-1 truncate font-bold">
-                {player.name}
-                {player.id === myId ? " (you)" : ""}
-              </span>
-              <span className="text-lg font-black tabular-nums">
-                {player.score}
-              </span>
-            </div>
-            <p className="mt-1 text-xs text-slate-500">
-              {player.rackCount} tiles
-              {player.kind === "bot" ? ` · ${player.botLevel ?? "medium"}` : ""}
-              {!player.connected ? " · offline" : ""}
-            </p>
-          </div>
-        ))}
       </div>
     </Card>
   );

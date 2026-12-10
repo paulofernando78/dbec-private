@@ -402,7 +402,7 @@ export type MoveLogEntry =
     };
 
 export interface GameResult {
-  readonly reason: "rack-empty" | "scoreless-turns";
+  readonly reason: "rack-empty" | "scoreless-turns" | "forfeit";
   readonly winnerIds: string[];
   readonly scores: Record<string, number>;
   readonly finisherId?: string;

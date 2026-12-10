@@ -11,7 +11,6 @@ import {
   Redo2,
   Send,
   Undo2,
-  Users,
   X,
 } from "lucide-react";
 import { useNavigate } from "react-router";
@@ -20,6 +19,10 @@ import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameLobbyCard } from "@/components/games/GameLobbyCard";
+import { GameRoomLayout } from "@/components/games/GameRoomLayout";
+import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import {
   CANVAS_HEIGHT,
   CANVAS_WIDTH,
@@ -170,6 +173,8 @@ export default function DrawAndGuess() {
   const [width, setWidth] = useState(5);
   const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
   const [draft, setDraft] = useState<Stroke | null>(null);
+  const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
+  const [wasRemoved, setWasRemoved] = useState(false);
   // Dicionário aberto pelo desenhista: a palavra em foco, o estado da busca e a
   // entrada encontrada (ou null quando a palavra não está no banco).
   const [dictionaryLookup, setDictionaryLookup] = useState<{
@@ -182,10 +187,17 @@ export default function DrawAndGuess() {
   const sentPointsRef = useRef(0);
   const lastDraftSendRef = useRef(0);
 
-  const myId =
-    session?.role === "teacher"
-      ? `teacher:${session.username}`
-      : `student:${session?.studentId}`;
+  const isDevPreview = import.meta.env.DEV;
+  const previewSession =
+    isDevPreview && !session
+      ? { username: "local", displayName: "me", role: "teacher" as const }
+      : null;
+  const activeSession = session ?? previewSession;
+  const myId = activeSession
+    ? activeSession.role === "teacher"
+      ? `teacher:${activeSession.username}`
+      : `student:${activeSession.studentId}`
+    : "";
   const isHost = room?.hostId === myId;
   const isDrawer = room?.drawerId === myId;
   const drawerName =
@@ -268,10 +280,12 @@ export default function DrawAndGuess() {
     setRoom(null);
     setRoomCode("");
     setConnection("idle");
+    setPlayerToRemove(null);
+    setWasRemoved(false);
     history.replaceState(null, "", "/games/draw");
   }
 
-  function connect(code: string) {
+  function connect(code: string, options?: { socket?: WebSocket }) {
     if (!/^\d{5}$/.test(code)) {
       setError("Enter a valid five-digit room code.");
       return;
@@ -279,9 +293,10 @@ export default function DrawAndGuess() {
     socketRef.current?.close();
     setError("");
     setConnection("connecting");
+    setWasRemoved(false);
     setRoomCode(code);
     history.replaceState(null, "", `/games/draw?room=${code}`);
-    const socket = new WebSocket(
+    const socket = options?.socket ?? new WebSocket(
       `${location.protocol === "https:" ? "wss:" : "ws:"}//${location.host}/api/draw-live?room=${code}`,
     );
     socketRef.current = socket;
@@ -295,6 +310,15 @@ export default function DrawAndGuess() {
         setError("The host closed the room.");
         setRoom(null);
       }
+      if (message.type === "player:removed") {
+        setWasRemoved(true);
+        setRoom(null);
+        setRoomCode("");
+        setConnection("idle");
+        socketRef.current = null;
+        history.replaceState(null, "", "/games/draw");
+        socket.close();
+      }
     });
     socket.addEventListener("close", (event) => {
       if (socketRef.current !== socket) return;
@@ -305,6 +329,19 @@ export default function DrawAndGuess() {
 
   async function createRoom() {
     setError("");
+    if (isDevPreview) {
+      const { createDrawPreviewSocket } = await import("@/utils/dev-room-preview");
+      connect("12345", {
+        socket: createDrawPreviewSocket({
+          id: myId,
+          name: activeSession?.displayName ?? "me",
+          themeId,
+          difficulty,
+          timerSeconds: timed ? timerSeconds : 0,
+        }),
+      });
+      return;
+    }
     try {
       const response = await fetch("/api/draw", {
         method: "POST",
@@ -450,7 +487,17 @@ export default function DrawAndGuess() {
             <DateTimeCard />
           </Card>
         )}
-        {!room ? (
+        {wasRemoved ? (
+          <Card className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
+            <h2 className="text-2xl font-black">Removed from the room</h2>
+            <p className="mt-2 text-sm text-slate-500">
+              The host removed you from the room.
+            </p>
+            <Button className="mt-4" onClick={leave}>
+              Back to lobby
+            </Button>
+          </Card>
+        ) : !room ? (
           <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
           <GameHowToPlay
             className="justify-self-center lg:justify-self-end"
@@ -553,7 +600,7 @@ export default function DrawAndGuess() {
                 />
               </div>
             )}
-            {session && (
+            {(session || isDevPreview) && (
               <Button
                 onClick={() => void createRoom()}
                 icon={<Plus />}
@@ -627,91 +674,51 @@ export default function DrawAndGuess() {
                 </div>
               </Card>
             )}
-            <div className="grid gap-4 sm:grid-cols-[15rem_1fr]">
-              <Card className="bg-(--surface) shadow-sm">
-                <div className="mb-4 flex items-baseline justify-between gap-2">
-                  <h2 className="text-lg font-bold">Players</h2>
-                  <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                    {onlineCount} online
-                  </p>
-                </div>
-                <ul className="space-y-2">
-                  {room.players.map((player) => (
-                    <li
-                      key={player.id}
-                      className="rounded-lg bg-(--background) p-2"
-                    >
-                      <div className="flex items-center gap-2">
-                        <span
-                          className={`size-2 rounded-full ${player.connected ? "bg-green-500" : "bg-slate-300"}`}
-                        />
-                        <strong className="min-w-0 flex-1 truncate">
-                          {player.name}
-                          {player.id === myId ? " (you)" : ""}
-                        </strong>
-                      </div>
-                      <p className="text-xs text-slate-500">
-                        {player.score} points
-                        {player.id === room.drawerId ? " · drawing" : ""}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-                {room.status === "lobby" && (
+            <GameRoomLayout
+              countLabel={`${room.players.length} players`}
+              onRemove={
+                isHost ? (player) => setPlayerToRemove(player) : undefined
+              }
+              players={room.players.map((player) => ({
+                id: player.id,
+                name: player.name,
+                isYou: player.id === myId,
+                isCurrent: player.id === room.drawerId,
+                connected: player.connected,
+                detail: `${player.score} points${
+                  player.id === room.drawerId ? " · drawing" : ""
+                }${player.connected ? "" : " · offline"}`,
+              }))}
+              sidebarFooter={
+                room.status === "lobby" ? (
                   <p className="mt-3 text-sm text-slate-500">
                     Waiting for players…
                   </p>
-                )}
-              </Card>
-              <Card
-                title={
-                  room.status === "playing"
-                    ? `Round ${room.round} · ${drawerName} is drawing`
-                    : room.status === "lobby"
-                      ? undefined
+                ) : undefined
+              }
+            >
+              {room.status === "lobby" ? (
+                <GameLobbyCard
+                  roomCode={roomCode}
+                  canStart={onlineCount >= 2}
+                  onStart={
+                    isHost ? () => send({ type: "game:start" }) : undefined
+                  }
+                  details={roomDetails}
+                  hint="Start with two or more players."
+                  error={error || undefined}
+                />
+              ) : (
+                <Card
+                  title={
+                    room.status === "playing"
+                      ? `Round ${room.round} · ${drawerName} is drawing`
                       : room.status === "finished"
                         ? "Game over"
                         : "Round complete"
-                }
-                className="min-h-112 bg-(--surface) shadow-sm"
-              >
-                {room.status === "lobby" ? (
-                  <div className="grid min-h-80 place-items-center text-center">
-                    <div>
-                      <Users className="mx-auto mb-4 size-12" />
-                      <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-                        Share this code
-                      </p>
-                      <p className="mt-2 text-6xl font-black tracking-widest tabular-nums">
-                        {roomCode}
-                      </p>
-                      <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                        <Button
-                          icon={<Copy />}
-                          onClick={() =>
-                            void navigator.clipboard.writeText(roomCode)
-                          }
-                        >
-                          Copy code
-                        </Button>
-                      </div>
-                      <p className="mt-5 text-xs font-black uppercase tracking-widest text-slate-400">
-                        {roomDetails}
-                      </p>
-                      <p className="mt-2 text-slate-500">
-                        Start with two or more players.
-                      </p>
-                      {isHost && (
-                        <Button
-                          disabled={onlineCount < 2}
-                          onClick={() => send({ type: "game:start" })}
-                        >
-                          Start game
-                        </Button>
-                      )}
-                    </div>
-                  </div>
-                ) : (
+                  }
+                  className="min-h-112 bg-(--surface) shadow-sm"
+                >
                   <div className="space-y-3">
                     {room.status === "playing" && (
                       <div
@@ -956,17 +963,27 @@ export default function DrawAndGuess() {
                       ))}
                     </ul>
                   </div>
-                )}
-                {error && (
-                  <p role="alert" className="mt-3 text-red-600">
-                    {error}
-                  </p>
-                )}
-              </Card>
-            </div>
+                  {error && (
+                    <p role="alert" className="mt-3 text-red-600">
+                      {error}
+                    </p>
+                  )}
+                </Card>
+              )}
+            </GameRoomLayout>
           </div>
         )}
       </div>
+      {playerToRemove && (
+        <RemovePlayerDialog
+          playerName={playerToRemove.name}
+          onCancel={() => setPlayerToRemove(null)}
+          onConfirm={() => {
+            send({ type: "player:remove", playerId: playerToRemove.id });
+            setPlayerToRemove(null);
+          }}
+        />
+      )}
       {dictionaryLookup && (
         <Modal
           title={dictionaryLookup.entry?.word ?? dictionaryLookup.word}
