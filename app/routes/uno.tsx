@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Copy, LogIn, Plus, RefreshCw, UserX, X } from "lucide-react";
+import { LogIn, Plus, RefreshCw, UserX, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
@@ -9,6 +9,7 @@ import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
+import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
@@ -410,20 +411,17 @@ export default function Uno() {
       ) : (
         <div className="space-y-4">
           {room.status !== "lobby" && (
-            <Card className="bg-(--surface) shadow-sm">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <p className="text-xs font-black uppercase text-slate-400">Room</p>
-                  <div className="flex items-center gap-2">
-                    <span className="text-3xl font-black tracking-[0.2em]">{roomCode}</span>
-                    <Button ariaLabel="Copy room code" icon={<Copy />} onClick={() => void navigator.clipboard.writeText(roomCode)} className="size-9! p-1!" />
-                  </div>
-                </div>
-                <div className="flex items-center gap-3">
-                  {isHost && room.status === "finished" && <Button icon={<RefreshCw />} onClick={() => send({ type: "game:restart" })}>Play again</Button>}
-                </div>
-              </div>
-            </Card>
+            <GameRoomHeader
+              roomCode={roomCode}
+              onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
+              actions={
+                isHost && room.status === "finished" ? (
+                  <Button icon={<RefreshCw />} onClick={() => send({ type: "game:restart" })}>
+                    Play again
+                  </Button>
+                ) : undefined
+              }
+            />
           )}
 
           <GameRoomLayout

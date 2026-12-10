@@ -60,7 +60,7 @@ export function ScrambleRack({
   const disabled = !isMyTurn;
 
   return (
-    <div className="rounded-2xl bg-amber-900 p-3 shadow-[inset_0_0_14px_rgba(0,0,0,0.3)]">
+    <div className="rounded-2xl bg-amber-900 p-2 shadow-[inset_0_0_14px_rgba(0,0,0,0.3)] sm:p-3">
       <div className="flex items-end justify-center gap-1.5 sm:gap-2">
         {slots.map((tile, index) =>
           tile ? (
@@ -80,7 +80,7 @@ export function ScrambleRack({
               }
               aria-label={`Tile ${tile.isBlank ? "blank" : tile.letter}, value ${tile.value}`}
               className={[
-                "relative grid size-9 shrink-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform sm:size-12 md:size-14",
+                "relative grid aspect-square w-auto min-w-0 flex-1 basis-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform max-w-9 sm:max-w-12 md:max-w-14",
                 selectedTileId === tile.id
                   ? "-translate-y-1 ring-2 ring-emerald-500"
                   : "",
@@ -92,7 +92,7 @@ export function ScrambleRack({
                   : "cursor-pointer hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
               ].join(" ")}
             >
-              <span className="text-lg leading-none sm:text-2xl">
+              <span className="text-[clamp(1rem,4.6vw,1.5rem)] leading-none">
                 {tile.isBlank ? "?" : tile.letter}
               </span>
               <span className="absolute bottom-0.5 right-1 text-[0.55rem] font-bold text-slate-700/80">
@@ -108,7 +108,7 @@ export function ScrambleRack({
             <span
               key={`empty-${index}`}
               aria-hidden="true"
-              className="size-9 shrink-0 rounded-md border border-dashed border-amber-700/60 sm:size-12 md:size-14"
+              className="aspect-square w-auto min-w-0 flex-1 basis-0 rounded-md border border-dashed border-amber-700/60 max-w-9 sm:max-w-12 md:max-w-14"
             />
           ),
         )}

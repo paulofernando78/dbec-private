@@ -13,7 +13,8 @@ import {
   toPlacedTile,
 } from "../../../shared/scramble/index.mjs";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
-import { PlayersPanel, type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { GameRoomLayout } from "@/components/games/GameRoomLayout";
+import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -262,9 +263,26 @@ export function ScrambleGame({
       .join(", ") ?? "";
 
   return (
-    <div className="mx-auto grid w-full max-w-7xl gap-4 xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] xl:items-start">
-      <div className="contents xl:block xl:min-w-0 xl:space-y-4">
-        <div className="order-1 min-w-0 xl:order-none">
+    <>
+      <GameRoomLayout
+        countLabel={`${room.players.length} players`}
+        onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+        players={room.players.map((player) => ({
+          id: player.id,
+          name: player.name,
+          isYou: player.id === myId,
+          isCurrent: player.isCurrent,
+          isBot: player.kind === "bot",
+          connected: player.connected,
+          detail: `${player.rackCount} tiles · ${player.score} points${
+            player.kind === "bot"
+              ? ` · ${player.botLevel ?? "medium"}`
+              : !player.connected
+                ? " · offline"
+                : ""
+          }`,
+        }))}
+        sidebarBefore={
           <ScrambleHud
             room={room}
             myId={myId}
@@ -272,32 +290,9 @@ export function ScrambleGame({
             onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
             onLeave={onLeave}
           />
-        </div>
-
-        <PlayersPanel
-          className="order-1 min-w-0 xl:order-none"
-          countLabel={`${room.players.length} players`}
-          onRemove={
-            isHost ? (player) => setPlayerToRemove(player) : undefined
-          }
-          players={room.players.map((player) => ({
-            id: player.id,
-            name: player.name,
-            isYou: player.id === myId,
-            isCurrent: player.isCurrent,
-            isBot: player.kind === "bot",
-            connected: player.connected,
-            detail: `${player.rackCount} tiles · ${player.score} points${
-              player.kind === "bot"
-                ? ` · ${player.botLevel ?? "medium"}`
-                : !player.connected
-                  ? " · offline"
-                  : ""
-            }`,
-          }))}
-        />
-
-        <aside className="order-3 min-w-0 space-y-4 xl:order-none">
+        }
+        sidebarAfter={
+          <>
           <Card
             title="Your move"
             className="bg-(--surface) shadow-sm"
@@ -434,10 +429,10 @@ export function ScrambleGame({
             …
           </p>
         )}
-        </aside>
-      </div>
-
-      <div className="order-2 min-w-0 space-y-4 xl:order-none">
+          </>
+        }
+      >
+        <div className="min-w-0 space-y-4">
         <Card className="bg-(--surface) shadow-sm">
           <GlobalSearch closeNavBar={() => {}} />
         </Card>
@@ -490,7 +485,8 @@ export function ScrambleGame({
             </p>
           )}
         </Card>
-      </div>
+        </div>
+      </GameRoomLayout>
 
       {isPassConfirmOpen && (
         <Modal
@@ -549,6 +545,6 @@ export function ScrambleGame({
           </div>
         </Modal>
       )}
-    </div>
+    </>
   );
 }

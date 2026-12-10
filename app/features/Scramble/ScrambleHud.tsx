@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { Copy, LogOut } from "lucide-react";
+import { LogOut } from "lucide-react";
 
+import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
 
 import type { ScrambleRoomView } from "./types";
 
@@ -63,33 +63,18 @@ export function ScrambleHud({
         : "bg-red-500";
 
   return (
-    <Card className="bg-(--surface) shadow-sm">
-      <div className="flex items-start justify-between gap-2">
-        <div>
-          <p className="text-xs font-black uppercase tracking-widest text-slate-400">
-            Room
-          </p>
-          <div className="flex items-center gap-2">
-            <span className="text-2xl font-black tracking-[0.2em] tabular-nums">
-              {roomCode}
-            </span>
-            <Button
-              ariaLabel="Copy room code"
-              icon={<Copy />}
-              onClick={onCopyCode}
-              className="size-9! p-1!"
-            />
-          </div>
-        </div>
-
+    <GameRoomHeader
+      roomCode={roomCode}
+      onCopyCode={onCopyCode}
+      actions={
         <Button
           ariaLabel="Leave game"
           icon={<LogOut />}
           variant="reset"
           onClick={onLeave}
         />
-      </div>
-
+      }
+    >
       <div className="mt-4">
         <p className="text-xs font-black uppercase tracking-widest text-slate-400">
           Turn
@@ -128,6 +113,6 @@ export function ScrambleHud({
           </div>
         )}
       </div>
-    </Card>
+    </GameRoomHeader>
   );
 }

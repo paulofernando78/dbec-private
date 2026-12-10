@@ -3,7 +3,6 @@ import {
   BookOpenText,
   Brush,
   ChevronDown,
-  Copy,
   Eraser,
   PaintBucket,
   LogIn,
@@ -20,6 +19,7 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameLobbyCard } from "@/components/games/GameLobbyCard";
+import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
@@ -211,7 +211,7 @@ export default function DrawAndGuess() {
   );
   // Tema, nível e tempo aparecem no card de espera durante o lobby e no
   // cabeçalho da sala quando a partida começa.
-  const roomDetails = `Room · ${selectedTheme?.label} · ${selectedDifficulty?.label} · ${
+  const roomDetails = `${selectedTheme?.label} · ${selectedDifficulty?.label} · ${
     (room?.timerSeconds ?? 0) > 0 ? `${room?.timerSeconds}s` : "No time"
   }`;
   // Quem desenha usa o traço local (mais recente); os demais usam o preview transmitido pelo servidor enquanto o dedo/mouse ainda está na tela.
@@ -640,26 +640,12 @@ export default function DrawAndGuess() {
         ) : (
           <div className="space-y-4">
             {room.status !== "lobby" && (
-              <Card className="bg-(--surface) shadow-sm">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div>
-                    <p className="text-xs font-black uppercase text-slate-400">
-                      {roomDetails}
-                    </p>
-                    <div className="mt-1 flex items-center gap-2">
-                      <span className="text-3xl font-black tracking-widest">
-                        {roomCode}
-                      </span>
-                      <Button
-                        ariaLabel="Copy room code"
-                        icon={<Copy />}
-                        onClick={() =>
-                          void navigator.clipboard.writeText(roomCode)
-                        }
-                      />
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
+              <GameRoomHeader
+                roomCode={roomCode}
+                details={roomDetails}
+                onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
+                actions={
+                  <>
                     {isHost && room.status === "playing" && (
                       <Button onClick={() => send({ type: "game:skip" })}>
                         Skip word
@@ -670,9 +656,9 @@ export default function DrawAndGuess() {
                         Next word
                       </Button>
                     )}
-                  </div>
-                </div>
-              </Card>
+                  </>
+                }
+              />
             )}
             <GameRoomLayout
               countLabel={`${room.players.length} players`}
