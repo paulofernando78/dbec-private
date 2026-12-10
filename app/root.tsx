@@ -79,7 +79,9 @@ function AppContent() {
   const location = useLocation();
   const navigate = useNavigate();
   const isPresentationPage =
-    location.pathname === "/" || location.pathname === "/about";
+    location.pathname === "/" ||
+    location.pathname === "/about" ||
+    location.pathname === "/placement-test";
   // Os jogos online já mostram a conta no próprio cabeçalho (AccountSummary),
   // então o cartão global de conta não se repete nessas telas.
   const isGamePage = /^\/games\/(uno|draw|scramble)\/?$/.test(

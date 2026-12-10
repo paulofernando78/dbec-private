@@ -15,6 +15,7 @@ import { UnassignedStudents } from "@/components/content/UnassignedStudents";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
+import { PlacementAttempts } from "@/components/content/PlacementAttempts";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { notifyCalendarChanged } from "@/utils/calendar-events";
 import {
@@ -536,6 +537,12 @@ export default function TeacherDashboard() {
               onStudentSaved={refreshRoster}
               onStudentAssign={assignStudent}
             />
+          </Card>
+        </div>
+
+        <div id="placement-tests" className="scroll-mt-4">
+          <Card title="Placement Tests">
+            <PlacementAttempts />
           </Card>
         </div>
 

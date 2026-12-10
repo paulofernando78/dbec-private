@@ -11,6 +11,7 @@ export default [
 
   // About
   route("/about", "routes/about.tsx"),
+  route("/placement-test", "routes/placement-test.tsx"),
   route("/games/:developer/:slug", "routes/games/builder.tsx"),
 
   //! Layout

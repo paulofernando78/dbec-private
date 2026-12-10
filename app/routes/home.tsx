@@ -92,6 +92,26 @@ export default function Home() {
           auditiva), Leitura e Escrita.
         </p>
         <section
+          className="mx-auto w-[min(100%-2rem,56rem)] rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-emerald-800 dark:bg-emerald-950/40"
+          aria-label="Placement test"
+        >
+          <div className="flex flex-col items-center gap-5 text-center md:flex-row md:justify-between md:text-left">
+            <div>
+              <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-emerald-100">
+                Não sabe o seu nível?
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-200">
+                Faça o placement test gratuito e descubra, em poucos minutos, por
+                onde começar no curso.
+              </p>
+            </div>
+            <Button href="/placement-test" className="uppercase">
+              fazer o teste
+            </Button>
+          </div>
+        </section>
+
+        <section
           className="mx-auto grid w-[min(100%-2rem,56rem)] gap-5 md:grid-cols-2"
           aria-label="Course options"
         >

@@ -21,6 +21,12 @@ import { synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tt
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
 import { parseTutorModels, tutorModelsError } from "./shared/ai-tutor-models.mjs";
+import {
+  checkPlacementPart,
+  publicPlacementTest,
+  scorePlacement,
+  validatePlacementSubmission,
+} from "./shared/placement-test.mjs";
 import { rosterSignature } from "./shared/roster-version.mjs";
 import { addDaysToKey, lessonDateKeys, todayDateKey, weekStartKey } from "./shared/school-calendar.mjs";
 
@@ -47,6 +53,17 @@ const localCalendarStatuses = new Set([
   "H",
 ]);
 const localAiTutorRequests = new Map<string, number[]>();
+const localPlacementAttempts: Array<{
+  name: string;
+  email: string;
+  phone: string;
+  wantsContact: boolean;
+  level: string;
+  startLevel: string;
+  answered: number;
+  correct: number;
+  createdAtMs: number;
+}> = [];
 const localAiTutorHistory = new Map<string, { role: string; text: string }[]>();
 const localDictionaryTtsCache = new Map<
   string,
@@ -727,6 +744,99 @@ const localAuth = (): Plugin => ({
         }),
       );
     });
+
+    // Placement test: espelha functions/api/placement.js sem D1 nem Resend.
+    server.middlewares.use("/api/placement", async (request, response, next) => {
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
+
+      if (request.method === "GET") {
+        response.statusCode = 200;
+        response.end(JSON.stringify(publicPlacementTest()));
+        return;
+      }
+
+      if (request.method !== "POST") return next();
+
+      try {
+        request.setEncoding("utf8");
+        let body = "";
+        for await (const chunk of request) body += chunk;
+
+        const payload = JSON.parse(body);
+
+        if (payload?.stage === "check") {
+          const check = checkPlacementPart(payload.answers ?? {});
+          response.statusCode = check ? 200 : 400;
+          response.end(
+            JSON.stringify(
+              check ? { check } : { error: "Responda as questões desta parte." },
+            ),
+          );
+          return;
+        }
+
+        const problem = validatePlacementSubmission(payload);
+
+        if (problem) {
+          response.statusCode = 400;
+          response.end(JSON.stringify({ error: problem }));
+          return;
+        }
+
+        const result = scorePlacement(payload.answers);
+        localPlacementAttempts.push({
+          name: String(payload.name).trim(),
+          email: String(payload.email).trim(),
+          phone: typeof payload.phone === "string" ? payload.phone.trim() : "",
+          wantsContact: payload.wantsContact === true,
+          level: result.level,
+          startLevel: result.startLevel,
+          answered: result.answered,
+          correct: result.correct,
+          createdAtMs: Date.now(),
+        });
+        console.log(
+          `[placement] ${payload.name} → ${result.level} (${result.correct}/${result.answered})`,
+        );
+
+        response.statusCode = 200;
+        response.end(JSON.stringify({ result }));
+      } catch (error) {
+        response.statusCode = 400;
+        response.end(
+          JSON.stringify({ error: "Não foi possível ler as respostas." }),
+        );
+        console.error("[placement]", error);
+      }
+    });
+
+    // Placement tests no painel do professor: só leitura, espelha a Function.
+    server.middlewares.use(
+      "/api/placement-attempts",
+      (request, response, next) => {
+        if (request.method !== "GET") return next();
+
+        response.setHeader("Content-Type", "application/json");
+        response.setHeader("Cache-Control", "no-store");
+
+        if (localSession?.role !== "teacher") {
+          response.statusCode = 401;
+          response.end(JSON.stringify({ error: "Não autorizado." }));
+          return;
+        }
+
+        response.statusCode = 200;
+        response.end(
+          JSON.stringify({
+            attempts: [...localPlacementAttempts].reverse().map((attempt, index) => ({
+              id: localPlacementAttempts.length - index,
+              ...attempt,
+            })),
+          }),
+        );
+      },
+    );
 
     server.middlewares.use(
       "/api/dictionary-tts.wav",
