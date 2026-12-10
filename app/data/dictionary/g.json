@@ -4502,5 +4502,855 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "gallery",
+        "phonetics": "/ˈɡæl.ɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room or building where paintings and other art are shown",
+        "ptDefinition": "galeria",
+        "examples": [
+          {
+            "enExample": "We spent the afternoon looking at old paintings in the city gallery.",
+            "ptExample": "Passamos a tarde vendo pinturas antigas na galeria da cidade."
+          }
+        ],
+        "synonyms": ["exhibition", "showroom"],
+        "seeAlso": ["museum", "exhibition"]
+      },
+      {
+        "word": "gaming",
+        "phonetics": "/ˈɡeɪ.mɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of playing video games, for fun or for work",
+        "ptDefinition": "jogos eletrônicos; ato de jogar videogame",
+        "examples": [
+          {
+            "enExample": "He earns money from gaming and streams his matches every night.",
+            "ptExample": "Ele ganha dinheiro com jogos eletrônicos e transmite suas partidas todas as noites."
+          }
+        ],
+        "synonyms": ["video games", "playing games"],
+        "seeAlso": ["console", "streamer"]
+      },
+      {
+        "word": "gang",
+        "phonetics": "/ɡæŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people, often young, who spend time together and may cause trouble",
+        "ptDefinition": "gangue; grupo",
+        "examples": [
+          {
+            "enExample": "A gang of teenagers was hanging around the shopping centre after school.",
+            "ptExample": "Uma gangue de adolescentes ficava rondando o shopping depois da escola."
+          }
+        ],
+        "synonyms": ["group", "band"],
+        "seeAlso": ["crowd"]
+      },
+      {
+        "word": "gathering",
+        "phonetics": "/ˈɡæð.ɚ.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meeting of a group of people, usually for a social reason",
+        "ptDefinition": "reunião; encontro",
+        "examples": [
+          {
+            "enExample": "It was a small family gathering with food, music and old photos.",
+            "ptExample": "Foi um pequeno encontro de família com comida, música e fotos antigas."
+          }
+        ],
+        "synonyms": ["meeting", "get-together", "assembly"]
+      },
+      {
+        "word": "gay",
+        "phonetics": "/ɡeɪ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sexually attracted to people of the same sex, especially said of men",
+        "ptDefinition": "gay; homossexual",
+        "examples": [
+          {
+            "enExample": "Her uncle is gay and has lived with his partner for twenty years.",
+            "ptExample": "O tio dela é gay e vive com o companheiro há vinte anos."
+          }
+        ],
+        "synonyms": ["homosexual", "same-sex"],
+        "antonyms": ["heterosexual"],
+        "notes": [
+          {
+            "enNote": "“Gay” describes who a person is, so use it as a neutral adjective and never as an insult.",
+            "ptNote": "“Gay” descreve quem a pessoa é: use como adjetivo neutro e nunca como insulto."
+          }
+        ]
+      },
+      {
+        "word": "gaze",
+        "phonetics": "/ɡeɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something for a long time without looking away",
+        "ptDefinition": "olhar fixamente; contemplar",
+        "examples": [
+          {
+            "enExample": "She gazed out of the window at the mountains for a long time.",
+            "ptExample": "Ela olhou fixamente pela janela para as montanhas por muito tempo."
+          }
+        ],
+        "synonyms": ["stare", "look"],
+        "seeAlso": ["glance", "glimpse"],
+        "notes": [
+          {
+            "enNote": "“Gaze” needs “at”: you gaze at the sea, not gaze the sea.",
+            "ptNote": "“Gaze” pede “at”: diga “gaze at the sea”, não “gaze the sea”."
+          }
+        ]
+      },
+      {
+        "word": "gender",
+        "phonetics": "/ˈdʒen.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being male or female, especially as a social idea",
+        "ptDefinition": "gênero",
+        "examples": [
+          {
+            "enExample": "The company now asks about gender in a more inclusive way.",
+            "ptExample": "A empresa agora pergunta sobre gênero de uma forma mais inclusiva."
+          }
+        ],
+        "synonyms": ["sex", "identity"],
+        "seeAlso": ["identity"],
+        "notes": [
+          {
+            "enNote": "“Gender” is the usual word for social identity; “sex” refers to biology.",
+            "ptNote": "“Gender” é a palavra usual para identidade social; “sex” se refere à biologia."
+          }
+        ]
+      },
+      {
+        "word": "generic",
+        "phonetics": "/dʒəˈner.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "shared by a whole group, with no special or original features",
+        "ptDefinition": "genérico; comum",
+        "examples": [
+          {
+            "enExample": "The medicine is generic, so it costs much less than the famous brand.",
+            "ptExample": "O remédio é genérico, então custa bem menos que a marca famosa."
+          }
+        ],
+        "synonyms": ["general", "basic", "ordinary"],
+        "antonyms": ["specific", "original"]
+      },
+      {
+        "word": "genetic",
+        "phonetics": "/dʒəˈnet̬.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the genes that pass features from parents to children",
+        "ptDefinition": "genético",
+        "examples": [
+          {
+            "enExample": "Doctors say the illness is partly genetic and runs in families.",
+            "ptExample": "Os médicos dizem que a doença é em parte genética e passa de família para família."
+          }
+        ],
+        "synonyms": ["inherited", "hereditary"],
+        "seeAlso": ["gene", "DNA"]
+      },
+      {
+        "word": "genius",
+        "phonetics": "/ˈdʒiː.ni.əs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person with extraordinary intelligence or skill",
+        "ptDefinition": "gênio",
+        "examples": [
+          {
+            "enExample": "Einstein is often called a genius, and his ideas changed physics.",
+            "ptExample": "Einstein costuma ser chamado de gênio, e suas ideias mudaram a física."
+          },
+          {
+            "enExample": "She had a genius for fixing old machines with very simple tools.",
+            "ptExample": "Ela tinha um talento genial para consertar máquinas velhas com ferramentas simples."
+          }
+        ],
+        "synonyms": ["mastermind", "prodigy"]
+      },
+      {
+        "word": "genocide",
+        "phonetics": "/ˈdʒen.ə.saɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the deliberate killing of a large group of people because of who they are",
+        "ptDefinition": "genocídio",
+        "examples": [
+          {
+            "enExample": "The museum tells the story of the genocide and the families who survived.",
+            "ptExample": "O museu conta a história do genocídio e das famílias que sobreviveram."
+          }
+        ],
+        "synonyms": ["mass murder", "atrocity"]
+      },
+      {
+        "word": "genre",
+        "phonetics": "/ˈʒɑːn.rə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of book, film or music with its own style and rules",
+        "ptDefinition": "gênero",
+        "examples": [
+          {
+            "enExample": "My favourite genre is science fiction, especially stories about space travel.",
+            "ptExample": "Meu gênero favorito é a ficção científica, especialmente histórias sobre viagens espaciais."
+          }
+        ],
+        "synonyms": ["type", "category", "style"],
+        "notes": [
+          {
+            "enNote": "The g in “genre” sounds like the s in “pleasure”, not like a hard g.",
+            "ptNote": "O “g” de “genre” soa como o “s” de “prazer”, não como um “g” forte."
+          }
+        ]
+      },
+      {
+        "word": "gesture",
+        "phonetics": "/ˈdʒes.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a movement of the hands or head that shows an idea or feeling",
+        "ptDefinition": "gesto",
+        "examples": [
+          {
+            "enExample": "He made a small gesture with his hand to show the way.",
+            "ptExample": "Ele fez um pequeno gesto com a mão para mostrar o caminho."
+          },
+          {
+            "enExample": "Paying for her coffee was a kind gesture, not a romantic one.",
+            "ptExample": "Pagar o café dela foi um gesto gentil, não um gesto romântico."
+          }
+        ],
+        "synonyms": ["movement", "sign", "signal"]
+      },
+      {
+        "word": "ghost",
+        "phonetics": "/ɡoʊst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the spirit of a dead person that some people believe they can see",
+        "ptDefinition": "fantasma",
+        "examples": [
+          {
+            "enExample": "The children say a ghost walks in the old house at night.",
+            "ptExample": "As crianças dizem que um fantasma anda na casa velha à noite."
+          }
+        ],
+        "synonyms": ["spirit", "phantom"]
+      },
+      {
+        "word": "gig",
+        "phonetics": "/ɡɪɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a live performance by a band or singer; also a short piece of work",
+        "ptDefinition": "show; apresentação ao vivo",
+        "examples": [
+          {
+            "enExample": "The band played a free gig in the park on Saturday.",
+            "ptExample": "A banda fez um show gratuito no parque no sábado."
+          },
+          {
+            "enExample": "He drives for a delivery app to earn extra money between gigs.",
+            "ptExample": "Ele dirige para um aplicativo de entregas para ganhar um dinheiro extra entre trabalhos."
+          }
+        ],
+        "synonyms": ["concert", "show", "performance"]
+      },
+      {
+        "word": "glance",
+        "phonetics": "/ɡlæns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something very quickly and then look away",
+        "ptDefinition": "dar uma olhada rápida",
+        "examples": [
+          {
+            "enExample": "She glanced at her watch and hurried to catch the bus.",
+            "ptExample": "Ela deu uma olhada rápida no relógio e correu para pegar o ônibus."
+          }
+        ],
+        "synonyms": ["peek", "look"],
+        "seeAlso": ["glimpse", "gaze"],
+        "notes": [
+          {
+            "enNote": "Say “glance at” something. A glance is quick; a gaze is long.",
+            "ptNote": "Diga “glance at” algo. Um “glance” é rápido; um “gaze” é longo."
+          }
+        ]
+      },
+      {
+        "word": "glimpse",
+        "phonetics": "/ɡlɪmps/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a quick, incomplete look at something or someone",
+        "ptDefinition": "vislumbre; olhada rápida",
+        "examples": [
+          {
+            "enExample": "We caught a glimpse of the singer as her car drove past.",
+            "ptExample": "Nós vimos de relance a cantora quando o carro dela passou."
+          }
+        ],
+        "synonyms": ["peek", "glance"],
+        "notes": [
+          {
+            "enNote": "The common pattern is “catch a glimpse of” someone or something.",
+            "ptNote": "A expressão comum é “catch a glimpse of” alguém ou algo."
+          }
+        ]
+      },
+      {
+        "word": "globalization",
+        "phonetics": "/ˌɡloʊ.bəl.əˈzeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of countries trading and sharing ideas more closely",
+        "ptDefinition": "globalização",
+        "examples": [
+          {
+            "enExample": "Globalization brought cheaper phones but also closed many local factories.",
+            "ptExample": "A globalização trouxe celulares mais baratos, mas também fechou muitas fábricas locais."
+          }
+        ],
+        "synonyms": ["worldwide trade", "integration"],
+        "seeAlso": ["global", "trade"]
+      },
+      {
+        "word": "globe",
+        "phonetics": "/ɡloʊb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the world; also a round model of the earth",
+        "ptDefinition": "globo; o mundo",
+        "examples": [
+          {
+            "enExample": "Their music is now heard all around the globe.",
+            "ptExample": "A música deles agora é ouvida em todo o globo."
+          }
+        ],
+        "synonyms": ["world", "earth"],
+        "seeAlso": ["global"]
+      },
+      {
+        "word": "glorious",
+        "phonetics": "/ˈɡlɔːr.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very beautiful, wonderful or deserving great praise",
+        "ptDefinition": "glorioso; maravilhoso",
+        "examples": [
+          {
+            "enExample": "We had glorious weather for the whole week by the sea.",
+            "ptExample": "Tivemos um tempo maravilhoso a semana toda à beira-mar."
+          }
+        ],
+        "synonyms": ["wonderful", "splendid", "magnificent"],
+        "antonyms": ["dreadful", "awful"]
+      },
+      {
+        "word": "glory",
+        "phonetics": "/ˈɡlɔːr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "great honour, praise and fame that comes from success",
+        "ptDefinition": "glória",
+        "examples": [
+          {
+            "enExample": "The team played for the glory of the club, not for money.",
+            "ptExample": "O time jogava pela glória do clube, não por dinheiro."
+          }
+        ],
+        "synonyms": ["honour", "fame", "praise"],
+        "antonyms": ["shame"]
+      },
+      {
+        "word": "golden",
+        "phonetics": "/ˈɡoʊl.dən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made of gold or having a bright yellow colour",
+        "ptDefinition": "dourado; de ouro",
+        "examples": [
+          {
+            "enExample": "She wore a thin golden ring on her little finger.",
+            "ptExample": "Ela usava um anel dourado fino no dedinho."
+          },
+          {
+            "enExample": "The dry summer was a golden chance to paint the whole house.",
+            "ptExample": "O verão seco foi uma chance de ouro para pintar a casa toda."
+          }
+        ],
+        "synonyms": ["gold", "yellow"]
+      },
+      {
+        "word": "golf",
+        "phonetics": "/ɡɑːlf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game in which players hit a small ball into holes with a club",
+        "ptDefinition": "golfe",
+        "examples": [
+          {
+            "enExample": "My grandfather plays golf with friends every Sunday morning.",
+            "ptExample": "Meu avô joga golfe com os amigos todo domingo de manhã."
+          }
+        ],
+        "seeAlso": ["club", "course"],
+        "notes": [
+          {
+            "enNote": "Say “play golf”: the names of games take no “the”.",
+            "ptNote": "Diga “play golf”: nomes de jogos não levam “the”."
+          }
+        ]
+      },
+      {
+        "word": "goodness",
+        "phonetics": "/ˈɡʊd.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being kind, honest and morally good",
+        "ptDefinition": "bondade",
+        "examples": [
+          {
+            "enExample": "Nobody doubted the goodness of her intentions, only her methods.",
+            "ptExample": "Ninguém duvidava da bondade das intenções dela, só dos métodos."
+          }
+        ],
+        "synonyms": ["kindness", "virtue"],
+        "antonyms": ["evil", "wickedness"]
+      },
+      {
+        "word": "gorgeous",
+        "phonetics": "/ˈɡɔːr.dʒəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely beautiful or attractive",
+        "ptDefinition": "lindo; deslumbrante",
+        "examples": [
+          {
+            "enExample": "The view from the top of the hill was gorgeous at sunset.",
+            "ptExample": "A vista do alto do morro estava deslumbrante no pôr do sol."
+          }
+        ],
+        "synonyms": ["beautiful", "stunning", "lovely"],
+        "antonyms": ["ugly", "plain"],
+        "notes": [
+          {
+            "enNote": "“Gorgeous” is stronger than “beautiful” and sounds warm and informal.",
+            "ptNote": "“Gorgeous” é mais forte que “beautiful” e soa caloroso e informal."
+          }
+        ]
+      },
+      {
+        "word": "governance",
+        "phonetics": "/ˈɡʌv.ɚ.nəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way a country or an organization is controlled and managed",
+        "ptDefinition": "governança; forma de governo",
+        "examples": [
+          {
+            "enExample": "Good governance means clear rules and honest use of public money.",
+            "ptExample": "Boa governança significa regras claras e uso honesto do dinheiro público."
+          }
+        ],
+        "synonyms": ["management", "administration", "rule"],
+        "seeAlso": ["government", "policy"]
+      },
+      {
+        "word": "grace",
+        "phonetics": "/ɡreɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "smooth, attractive movement; also polite kindness",
+        "ptDefinition": "graça; elegância",
+        "examples": [
+          {
+            "enExample": "She moved across the dance floor with the grace of a cat.",
+            "ptExample": "Ela atravessou o salão de dança com a graça de um gato."
+          },
+          {
+            "enExample": "He accepted the bad news with grace and thanked everyone for helping.",
+            "ptExample": "Ele aceitou a má notícia com elegância e agradeceu a ajuda de todos."
+          }
+        ],
+        "synonyms": ["elegance", "poise", "kindness"]
+      },
+      {
+        "word": "graduate",
+        "phonetics": "/ˈɡrædʒ.u.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to finish a course of study at a school or university",
+        "ptDefinition": "formar-se; graduar-se",
+        "examples": [
+          {
+            "enExample": "She graduated from medical school in 2019 and now works in a small clinic.",
+            "ptExample": "Ela se formou em medicina em 2019 e hoje trabalha numa clínica pequena."
+          }
+        ],
+        "synonyms": ["finish school", "qualify"],
+        "seeAlso": ["degree", "university"],
+        "notes": [
+          {
+            "enNote": "In American English you “graduate from” a school, not “graduate school”.",
+            "ptNote": "No inglês americano se diz “graduate from” uma escola, não “graduate school”."
+          }
+        ]
+      },
+      {
+        "word": "graphic",
+        "phonetics": "/ˈɡræf.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing something very clearly, often in an unpleasant or shocking way",
+        "ptDefinition": "explícito; vívido",
+        "examples": [
+          {
+            "enExample": "The film shows graphic images of the accident, so it is not for children.",
+            "ptExample": "O filme mostra imagens explícitas do acidente, então não é para crianças."
+          },
+          {
+            "enExample": "She works as a graphic designer for a small magazine.",
+            "ptExample": "Ela trabalha como designer gráfica numa revista pequena."
+          }
+        ],
+        "synonyms": ["vivid", "detailed", "explicit"],
+        "seeAlso": ["graphics", "design"]
+      },
+      {
+        "word": "graphics",
+        "phonetics": "/ˈɡræf.ɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the pictures, designs and images used on a screen or in a book",
+        "ptDefinition": "gráficos; imagens",
+        "examples": [
+          {
+            "enExample": "The game has simple graphics but the story is excellent.",
+            "ptExample": "O jogo tem gráficos simples, mas a história é excelente."
+          }
+        ],
+        "synonyms": ["images", "visuals", "design"]
+      },
+      {
+        "word": "gravity",
+        "phonetics": "/ˈɡræv.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the force that pulls objects towards the earth; also serious importance",
+        "ptDefinition": "gravidade",
+        "examples": [
+          {
+            "enExample": "Gravity pulls the ball back to the ground when you throw it up.",
+            "ptExample": "A gravidade puxa a bola de volta ao chão quando você a joga para cima."
+          },
+          {
+            "enExample": "Nobody understood the gravity of the situation until the next morning.",
+            "ptExample": "Ninguém entendeu a gravidade da situação até a manhã seguinte."
+          }
+        ],
+        "seeAlso": ["weight", "physics"]
+      },
+      {
+        "word": "greenhouse",
+        "phonetics": "/ˈɡriːn.haʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a glass building where plants are grown and kept warm",
+        "ptDefinition": "estufa",
+        "examples": [
+          {
+            "enExample": "She grows tomatoes in a small greenhouse at the back of the garden.",
+            "ptExample": "Ela cultiva tomates numa estufa pequena no fundo do quintal."
+          }
+        ],
+        "seeAlso": ["garden", "greenhouse gas"]
+      },
+      {
+        "word": "greet",
+        "phonetics": "/ɡriːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to welcome someone with words, a smile or a movement",
+        "ptDefinition": "cumprimentar; receber",
+        "examples": [
+          {
+            "enExample": "The host greeted each guest at the door with a warm smile.",
+            "ptExample": "O anfitrião cumprimentou cada convidado na porta com um sorriso caloroso."
+          }
+        ],
+        "synonyms": ["welcome", "say hello to"],
+        "notes": [
+          {
+            "enNote": "“Greet” is a little formal; in everyday speech we usually say “say hello to”.",
+            "ptNote": "“Greet” é um pouco formal; no dia a dia normalmente dizemos “say hello to”."
+          }
+        ]
+      },
+      {
+        "word": "grid",
+        "phonetics": "/ɡrɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pattern of crossing lines, or a network that supplies power",
+        "ptDefinition": "grade; rede",
+        "examples": [
+          {
+            "enExample": "The city is built on a grid, so the streets are easy to follow.",
+            "ptExample": "A cidade foi construída numa grade, então as ruas são fáceis de seguir."
+          },
+          {
+            "enExample": "Strong winds damaged the power grid and left whole villages dark.",
+            "ptExample": "Ventos fortes danificaram a rede elétrica e deixaram vilarejos inteiros sem luz."
+          }
+        ],
+        "synonyms": ["network", "framework"]
+      },
+      {
+        "word": "grief",
+        "phonetics": "/ɡriːf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "deep sadness, especially after someone you love dies",
+        "ptDefinition": "luto; dor profunda",
+        "examples": [
+          {
+            "enExample": "She needed a year to deal with her grief after her father died.",
+            "ptExample": "Ela precisou de um ano para lidar com o luto após a morte do pai."
+          }
+        ],
+        "synonyms": ["sadness", "sorrow", "mourning"],
+        "antonyms": ["joy"],
+        "notes": [
+          {
+            "enNote": "“Grief” means deep sadness; it is not Portuguese “greve” (strike).",
+            "ptNote": "“Grief” significa dor profunda; não é o português “greve” (strike)."
+          }
+        ]
+      },
+      {
+        "word": "grin",
+        "phonetics": "/ɡrɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to smile widely, showing your teeth",
+        "ptDefinition": "sorrir abertamente",
+        "examples": [
+          {
+            "enExample": "He grinned at the camera when he heard the good news.",
+            "ptExample": "Ele sorriu para a câmera quando ouviu a boa notícia."
+          }
+        ],
+        "synonyms": ["smile", "beam"],
+        "antonyms": ["frown"],
+        "notes": [
+          {
+            "enNote": "A “grin” shows the teeth; a “smile” can be very small and closed.",
+            "ptNote": "Um “grin” mostra os dentes; um “smile” pode ser bem pequeno e de boca fechada."
+          }
+        ]
+      },
+      {
+        "word": "grind",
+        "phonetics": "/ɡraɪnd/",
+        "partOfSpeech": "irregular verb (past: ground / participle: ground)",
+        "enDefinition": "to crush something into small pieces or powder",
+        "ptDefinition": "moer; triturar",
+        "examples": [
+          {
+            "enExample": "She grinds the coffee beans fresh every morning before work.",
+            "ptExample": "Ela mói os grãos de café na hora toda manhã antes do trabalho."
+          },
+          {
+            "enExample": "Traffic ground to a halt after the heavy rain.",
+            "ptExample": "O trânsito parou completamente depois da chuva forte."
+          }
+        ],
+        "synonyms": ["crush", "mill", "pound"],
+        "notes": [
+          {
+            "enNote": "The past form is “ground”, spelled like the noun “ground”.",
+            "ptNote": "O passado é “ground”, com a mesma grafia do substantivo “ground”."
+          }
+        ]
+      },
+      {
+        "word": "grip",
+        "phonetics": "/ɡrɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hold something very tightly",
+        "ptDefinition": "segurar com força; agarrar",
+        "examples": [
+          {
+            "enExample": "She gripped the handrail as the bus turned the corner fast.",
+            "ptExample": "Ela segurou o corrimão com força quando o ônibus virou a esquina rápido."
+          },
+          {
+            "enExample": "Fear gripped the whole town during the long storm.",
+            "ptExample": "O medo tomou conta da cidade inteira durante a longa tempestade."
+          }
+        ],
+        "synonyms": ["hold", "clutch", "grab"],
+        "notes": [
+          {
+            "enNote": "As a noun, “grip” is a firm hold or control: “get a grip on the problem”.",
+            "ptNote": "Como substantivo, “grip” é uma pegada firme ou controle: “get a grip on the problem”."
+          }
+        ]
+      },
+      {
+        "word": "gross",
+        "phonetics": "/ɡroʊs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unpleasant or disgusting; also total, before anything is taken away",
+        "ptDefinition": "nojento; bruto (total)",
+        "examples": [
+          {
+            "enExample": "There was a gross smell coming from the bin in the kitchen.",
+            "ptExample": "Havia um cheiro nojento vindo da lixeira na cozinha."
+          },
+          {
+            "enExample": "The film earned 200 million dollars in gross ticket sales.",
+            "ptExample": "O filme arrecadou 200 milhões de dólares em bilheteria bruta."
+          }
+        ],
+        "synonyms": ["disgusting", "revolting", "total"],
+        "antonyms": ["pleasant", "net"],
+        "notes": [
+          {
+            "enNote": "In speech “gross” is informal for “disgusting”; in business it is the opposite of “net”.",
+            "ptNote": "Na fala, “gross” é informal para “nojento”; nos negócios é o oposto de “net”."
+          }
+        ]
+      },
+      {
+        "word": "guerrilla",
+        "phonetics": "/ɡəˈrɪl.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fighter who is not in a regular army and uses surprise attacks",
+        "ptDefinition": "guerrilheiro; combatente de guerrilha",
+        "examples": [
+          {
+            "enExample": "The guerrillas hid in the mountains and attacked at night.",
+            "ptExample": "Os guerrilheiros se escondiam nas montanhas e atacavam à noite."
+          }
+        ],
+        "synonyms": ["rebel", "insurgent", "fighter"],
+        "notes": [
+          {
+            "enNote": "“Guerrilla” has a double r and means a fighter; a “gorilla” is a large ape.",
+            "ptNote": "“Guerrilla” tem dois “r” e significa combatente; um “gorilla” é um grande macaco."
+          }
+        ]
+      },
+      {
+        "word": "guidance",
+        "phonetics": "/ˈɡaɪ.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "help and advice about what to do, especially from someone with experience",
+        "ptDefinition": "orientação; aconselhamento",
+        "examples": [
+          {
+            "enExample": "New students get guidance from a teacher during their first week.",
+            "ptExample": "Alunos novos recebem orientação de um professor na primeira semana."
+          }
+        ],
+        "synonyms": ["advice", "direction", "help"],
+        "notes": [
+          {
+            "enNote": "“Guidance” is uncountable: say “some guidance”, not “a guidance”.",
+            "ptNote": "“Guidance” é incontável: diga “some guidance”, não “a guidance”."
+          }
+        ]
+      },
+      {
+        "word": "guideline",
+        "phonetics": "/ˈɡaɪd.laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rule or piece of advice that says how something should be done",
+        "ptDefinition": "diretriz; orientação",
+        "examples": [
+          {
+            "enExample": "The school sent parents a clear guideline about using phones in class.",
+            "ptExample": "A escola enviou aos pais uma diretriz clara sobre o uso de celulares em aula."
+          }
+        ],
+        "synonyms": ["rule", "instruction", "recommendation"],
+        "notes": [
+          {
+            "enNote": "It is usually plural: “follow the guidelines”.",
+            "ptNote": "Normalmente se usa no plural: “follow the guidelines”."
+          }
+        ]
+      },
+      {
+        "word": "guilt",
+        "phonetics": "/ɡɪlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bad feeling you have when you know you did something wrong",
+        "ptDefinition": "culpa",
+        "examples": [
+          {
+            "enExample": "He felt guilt for years about the lie he told his brother.",
+            "ptExample": "Ele sentiu culpa por anos pela mentira que contou ao irmão."
+          }
+        ],
+        "synonyms": ["shame", "regret", "remorse"],
+        "antonyms": ["innocence"],
+        "notes": [
+          {
+            "enNote": "The adjective is “guilty”, not “guilt”: say “I feel guilty”.",
+            "ptNote": "O adjetivo é “guilty”, não “guilt”: diga “I feel guilty”."
+          }
+        ]
+      },
+      {
+        "word": "guitar",
+        "phonetics": "/ɡɪˈtɑːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a musical instrument with strings that you play with your fingers",
+        "ptDefinition": "violão; guitarra",
+        "examples": [
+          {
+            "enExample": "He learned to play the guitar by watching videos online.",
+            "ptExample": "Ele aprendeu a tocar violão assistindo a vídeos na internet."
+          }
+        ],
+        "seeAlso": ["strings", "band"],
+        "notes": [
+          {
+            "enNote": "Say “play the guitar”; “guitar” covers both violão and guitarra.",
+            "ptNote": "Diga “play the guitar”; “guitar” cobre tanto violão quanto guitarra."
+          }
+        ]
+      },
+      {
+        "word": "gut",
+        "phonetics": "/ɡʌt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the tube in your body where food is digested; also courage",
+        "ptDefinition": "intestino; coragem",
+        "examples": [
+          {
+            "enExample": "Too much sugar is not good for your gut, doctors say.",
+            "ptExample": "Açúcar demais não faz bem ao intestino, dizem os médicos."
+          },
+          {
+            "enExample": "He didn’t have the guts to tell her the truth.",
+            "ptExample": "Ele não teve coragem de contar a verdade a ela."
+          }
+        ],
+        "synonyms": ["stomach", "intestine", "courage"],
+        "notes": [
+          {
+            "enNote": "In informal speech “guts” means courage: “it takes guts to speak up”.",
+            "ptNote": "Na fala informal, “guts” significa coragem: “it takes guts to speak up”."
+          }
+        ]
+      },
+      {
+        "word": "gym",
+        "phonetics": "/dʒɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place with equipment where people exercise and get fit",
+        "ptDefinition": "academia",
+        "examples": [
+          {
+            "enExample": "I go to the gym three times a week after work.",
+            "ptExample": "Vou à academia três vezes por semana depois do trabalho."
+          }
+        ],
+        "synonyms": ["fitness centre", "health club"],
+        "notes": [
+          {
+            "enNote": "“Gym” is short for “gymnasium” and takes “the”: “go to the gym”.",
+            "ptNote": "“Gym” é abreviação de “gymnasium” e pede “the”: “go to the gym”."
+          }
+        ]
+      }
+    ]
   }
 ]

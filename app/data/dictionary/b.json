@@ -7638,5 +7638,1216 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "backdrop",
+        "phonetics": "/ˈbæk.drɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the background or setting in which an event happens",
+        "ptDefinition": "cenário; contexto em que algo acontece",
+        "examples": [
+          {
+            "enExample": "The play had a simple painted backdrop of a forest.",
+            "ptExample": "A peça tinha um cenário simples pintado com uma floresta."
+          },
+          {
+            "enExample": "The election took place against a backdrop of economic crisis.",
+            "ptExample": "A eleição aconteceu em um cenário de crise econômica."
+          }
+        ],
+        "synonyms": ["background", "setting", "context"],
+        "seeAlso": ["stage", "scenery"]
+      },
+      {
+        "word": "backing",
+        "phonetics": "/ˈbæk.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money or support that helps someone do something",
+        "ptDefinition": "apoio; apoio financeiro",
+        "examples": [
+          {
+            "enExample": "The project only started after the bank gave its backing.",
+            "ptExample": "O projeto só começou depois que o banco deu seu apoio."
+          }
+        ],
+        "synonyms": ["support", "help", "funding"],
+        "seeAlso": ["sponsor"]
+      },
+      {
+        "word": "badge",
+        "phonetics": "/bædʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of metal or plastic you wear to show who you are",
+        "ptDefinition": "crachá; distintivo",
+        "examples": [
+          {
+            "enExample": "Every visitor must wear a badge inside the building.",
+            "ptExample": "Todo visitante precisa usar um crachá dentro do prédio."
+          }
+        ],
+        "synonyms": ["tag", "pin"],
+        "seeAlso": ["ID card"]
+      },
+      {
+        "word": "bail",
+        "phonetics": "/beɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid so an accused person can leave prison until the trial",
+        "ptDefinition": "fiança",
+        "examples": [
+          {
+            "enExample": "The judge released him on bail until the trial next month.",
+            "ptExample": "O juiz o libertou sob fiança até o julgamento no mês que vem."
+          }
+        ],
+        "synonyms": ["security", "deposit"],
+        "seeAlso": ["court", "trial"]
+      },
+      {
+        "word": "balanced",
+        "phonetics": "/ˈbæl.ənst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "including the right amounts of different things, without too much of one",
+        "ptDefinition": "equilibrado; com proporções adequadas",
+        "examples": [
+          {
+            "enExample": "A balanced diet includes fruit, vegetables and some protein.",
+            "ptExample": "Uma dieta equilibrada inclui frutas, legumes e um pouco de proteína."
+          }
+        ],
+        "synonyms": ["even", "fair", "steady"],
+        "seeAlso": ["diet"]
+      },
+      {
+        "word": "ballet",
+        "phonetics": "/bæˈleɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a style of dance with controlled, graceful movements, often performed on stage",
+        "ptDefinition": "balé",
+        "examples": [
+          {
+            "enExample": "She has studied ballet since she was five years old.",
+            "ptExample": "Ela estuda balé desde os cinco anos."
+          }
+        ],
+        "seeAlso": ["dancer", "performance"],
+        "notes": [
+          {
+            "enNote": "The final “t” is silent: “ballet” sounds like “ba-LAY”.",
+            "ptNote": "O “t” final é mudo: “ballet” soa como “ba-LÊ”."
+          }
+        ]
+      },
+      {
+        "word": "balloon",
+        "phonetics": "/bəˈluːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small rubber bag filled with air or gas, used as a toy",
+        "ptDefinition": "balão",
+        "examples": [
+          {
+            "enExample": "The children let the balloons go and watched them fly away.",
+            "ptExample": "As crianças soltaram os balões e os viram voar para longe."
+          }
+        ],
+        "seeAlso": ["party", "air"]
+      },
+      {
+        "word": "ballot",
+        "phonetics": "/ˈbæl.ət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a secret vote, or the piece of paper used to vote",
+        "ptDefinition": "votação secreta; cédula de voto",
+        "examples": [
+          {
+            "enExample": "Members will choose the new leader by secret ballot.",
+            "ptExample": "Os membros vão escolher o novo líder por votação secreta."
+          }
+        ],
+        "synonyms": ["vote", "poll"],
+        "seeAlso": ["election", "voter"]
+      },
+      {
+        "word": "banana",
+        "phonetics": "/bəˈnæn.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long curved fruit with soft yellow skin and sweet flesh",
+        "ptDefinition": "banana",
+        "examples": [
+          {
+            "enExample": "He eats a banana with his breakfast every morning.",
+            "ptExample": "Ele come uma banana no café da manhã todas as manhãs."
+          }
+        ],
+        "seeAlso": ["fruit"]
+      },
+      {
+        "word": "banner",
+        "phonetics": "/ˈbæn.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long piece of cloth or paper with a message on it",
+        "ptDefinition": "faixa; cartaz pendurado",
+        "examples": [
+          {
+            "enExample": "Fans held a huge banner with the team’s name.",
+            "ptExample": "Os torcedores seguravam uma faixa enorme com o nome do time."
+          }
+        ],
+        "synonyms": ["flag", "sign"],
+        "seeAlso": ["protest"]
+      },
+      {
+        "word": "bare",
+        "phonetics": "/ber/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not covered by clothes or by anything else; empty",
+        "ptDefinition": "nu; descoberto; vazio",
+        "examples": [
+          {
+            "enExample": "He walked on the beach with bare feet.",
+            "ptExample": "Ele caminhou na praia com os pés descalços."
+          },
+          {
+            "enExample": "The walls were completely bare after they moved out.",
+            "ptExample": "As paredes ficaram completamente vazias depois que eles se mudaram."
+          }
+        ],
+        "synonyms": ["naked", "empty", "uncovered"],
+        "antonyms": ["covered", "full"]
+      },
+      {
+        "word": "barely",
+        "phonetics": "/ˈber.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "only just; almost not",
+        "ptDefinition": "quase não; apenas",
+        "examples": [
+          {
+            "enExample": "I could barely hear her voice over the noise.",
+            "ptExample": "Eu mal conseguia ouvir a voz dela com o barulho."
+          }
+        ],
+        "synonyms": ["hardly", "scarcely"],
+        "notes": [
+          {
+            "enNote": "“Barely” already carries a negative idea: say “I barely slept”, not “I didn’t barely sleep”.",
+            "ptNote": "“Barely” já tem ideia negativa: diga “I barely slept”, não “I didn’t barely sleep”."
+          }
+        ]
+      },
+      {
+        "word": "barrel",
+        "phonetics": "/ˈber.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round container with a flat top and bottom, often made of wood",
+        "ptDefinition": "barril",
+        "examples": [
+          {
+            "enExample": "They stored the wine in wooden barrels for two years.",
+            "ptExample": "Eles guardaram o vinho em barris de madeira por dois anos."
+          }
+        ],
+        "seeAlso": ["wine", "container"]
+      },
+      {
+        "word": "baseball",
+        "phonetics": "/ˈbeɪs.bɑːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game where two teams hit a ball with a bat and run around bases",
+        "ptDefinition": "beisebol",
+        "examples": [
+          {
+            "enExample": "My cousin plays baseball for his school team.",
+            "ptExample": "Meu primo joga beisebol no time da escola."
+          }
+        ],
+        "seeAlso": ["bat", "ball"]
+      },
+      {
+        "word": "basement",
+        "phonetics": "/ˈbeɪs.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room or floor below the ground level of a building",
+        "ptDefinition": "porão; subsolo",
+        "examples": [
+          {
+            "enExample": "We keep our bicycles in the basement of the building.",
+            "ptExample": "Guardamos nossas bicicletas no porão do prédio."
+          }
+        ],
+        "synonyms": ["cellar", "lower floor"],
+        "antonyms": ["attic"]
+      },
+      {
+        "word": "basket",
+        "phonetics": "/ˈbæs.kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a container made of thin sticks, wire or plastic, used for carrying things",
+        "ptDefinition": "cesta; cesto",
+        "examples": [
+          {
+            "enExample": "She put the tomatoes in a small basket.",
+            "ptExample": "Ela colocou os tomates numa pequena cesta."
+          }
+        ],
+        "seeAlso": ["shopping"]
+      },
+      {
+        "word": "basketball",
+        "phonetics": "/ˈbæs.kɪt.bɑːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game where two teams try to throw a ball through a high net",
+        "ptDefinition": "basquete",
+        "examples": [
+          {
+            "enExample": "We play basketball in the park every Saturday.",
+            "ptExample": "Jogamos basquete no parque todo sábado."
+          }
+        ],
+        "seeAlso": ["ball", "court"]
+      },
+      {
+        "word": "bass",
+        "phonetics": "/beɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the lowest musical notes, or the instrument or voice that produces them",
+        "ptDefinition": "baixo; som grave",
+        "examples": [
+          {
+            "enExample": "The song has a strong bass line that you can feel.",
+            "ptExample": "A música tem uma linha de baixo forte que dá para sentir."
+          }
+        ],
+        "seeAlso": ["guitar", "drum"],
+        "notes": [
+          {
+            "enNote": "For music, “bass” is /beɪs/; the fish is pronounced /bæs/.",
+            "ptNote": "Para música, “bass” é /beɪs/; o peixe se pronuncia /bæs/."
+          }
+        ]
+      },
+      {
+        "word": "bat",
+        "phonetics": "/bæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wooden or metal stick used to hit the ball in games like baseball",
+        "ptDefinition": "bastão; taco",
+        "examples": [
+          {
+            "enExample": "He swung the bat and sent the ball over the fence.",
+            "ptExample": "Ele balançou o taco e mandou a bola por cima da cerca."
+          },
+          {
+            "enExample": "Bats sleep during the day and fly at night.",
+            "ptExample": "Os morcegos dormem de dia e voam à noite."
+          }
+        ],
+        "seeAlso": ["baseball", "ball"],
+        "notes": [
+          {
+            "enNote": "“Bat” also means a small flying animal that sleeps in the day.",
+            "ptNote": "“Bat” também significa morcego, um pequeno animal que voa e dorme de dia."
+          }
+        ]
+      },
+      {
+        "word": "battlefield",
+        "phonetics": "/ˈbæt.əl.fiːld/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where a battle is fought",
+        "ptDefinition": "campo de batalha",
+        "examples": [
+          {
+            "enExample": "The museum stands on the old battlefield.",
+            "ptExample": "O museu fica no antigo campo de batalha."
+          }
+        ],
+        "seeAlso": ["battle", "war"]
+      },
+      {
+        "word": "beam",
+        "phonetics": "/biːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a line of light, or a long piece of wood or metal that supports a building",
+        "ptDefinition": "raio de luz; viga",
+        "examples": [
+          {
+            "enExample": "A beam of sunlight came through the window.",
+            "ptExample": "Um raio de sol entrou pela janela."
+          }
+        ],
+        "synonyms": ["ray", "girder"],
+        "seeAlso": ["light"]
+      },
+      {
+        "word": "bean",
+        "phonetics": "/biːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a seed of some plants that is cooked and eaten as food",
+        "ptDefinition": "feijão; grão",
+        "examples": [
+          {
+            "enExample": "She cooked rice and beans for lunch.",
+            "ptExample": "Ela fez arroz e feijão no almoço."
+          }
+        ],
+        "seeAlso": ["rice", "vegetable"]
+      },
+      {
+        "word": "beast",
+        "phonetics": "/biːst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large or dangerous animal, especially a wild one",
+        "ptDefinition": "fera; animal selvagem",
+        "examples": [
+          {
+            "enExample": "The hunters followed the beast through the forest.",
+            "ptExample": "Os caçadores seguiram a fera pela floresta."
+          }
+        ],
+        "synonyms": ["animal", "creature", "monster"],
+        "notes": [
+          {
+            "enNote": "“Beast” usually suggests a big or frightening wild animal, not a pet.",
+            "ptNote": "“Beast” normalmente sugere um animal selvagem grande ou assustador, não um animal de estimação."
+          }
+        ]
+      },
+      {
+        "word": "bee",
+        "phonetics": "/biː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small flying insect with yellow and black stripes that makes honey",
+        "ptDefinition": "abelha",
+        "examples": [
+          {
+            "enExample": "A bee landed on the flowers in our garden.",
+            "ptExample": "Uma abelha pousou nas flores do nosso jardim."
+          }
+        ],
+        "seeAlso": ["honey", "insect"]
+      },
+      {
+        "word": "beg",
+        "phonetics": "/beɡ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to ask for something in a strong or desperate way",
+        "ptDefinition": "implorar; pedir com insistência",
+        "examples": [
+          {
+            "enExample": "She begged her parents to let her stay out later.",
+            "ptExample": "Ela implorou aos pais para deixá-la ficar até mais tarde."
+          }
+        ],
+        "synonyms": ["plead", "ask"],
+        "notes": [
+          {
+            "enNote": "Use “beg someone to do something”: “She begged me to stay”, not “begged that I stay”.",
+            "ptNote": "Use “beg someone to do something”: “She begged me to stay”, não “begged that I stay”."
+          }
+        ]
+      },
+      {
+        "word": "being",
+        "phonetics": "/ˈbiː.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a living creature, especially a person or an animal",
+        "ptDefinition": "ser; criatura",
+        "examples": [
+          {
+            "enExample": "Every human being deserves respect and dignity.",
+            "ptExample": "Todo ser humano merece respeito e dignidade."
+          }
+        ],
+        "synonyms": ["creature", "life"],
+        "seeAlso": ["human"]
+      },
+      {
+        "word": "beloved",
+        "phonetics": "/bɪˈlʌv.ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "loved very much by many people",
+        "ptDefinition": "amado; querido",
+        "examples": [
+          {
+            "enExample": "She wrote a book about her beloved grandmother.",
+            "ptExample": "Ela escreveu um livro sobre sua avó querida."
+          }
+        ],
+        "synonyms": ["loved", "dear", "cherished"],
+        "seeAlso": ["love"]
+      },
+      {
+        "word": "bench",
+        "phonetics": "/bentʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long seat for two or more people, usually found outside",
+        "ptDefinition": "banco",
+        "examples": [
+          {
+            "enExample": "We sat on a bench in the park and talked.",
+            "ptExample": "Sentamos num banco do parque e conversamos."
+          }
+        ],
+        "seeAlso": ["park", "seat"]
+      },
+      {
+        "word": "benchmark",
+        "phonetics": "/ˈbentʃ.mɑːrk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a standard used to compare the quality or speed of other things",
+        "ptDefinition": "parâmetro; referência de comparação",
+        "examples": [
+          {
+            "enExample": "This test is a benchmark for measuring reading speed.",
+            "ptExample": "Este teste é um parâmetro para medir a velocidade de leitura."
+          }
+        ],
+        "synonyms": ["standard", "yardstick"],
+        "seeAlso": ["comparison"]
+      },
+      {
+        "word": "beneficial",
+        "phonetics": "/ˌben.əˈfɪʃ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a good effect; helpful",
+        "ptDefinition": "benéfico; vantajoso",
+        "examples": [
+          {
+            "enExample": "Regular exercise is beneficial for both body and mind.",
+            "ptExample": "Exercício regular é benéfico para o corpo e para a mente."
+          }
+        ],
+        "synonyms": ["helpful", "useful", "positive"],
+        "antonyms": ["harmful", "damaging"],
+        "notes": [
+          {
+            "enNote": "“Beneficial” is followed by “to” or “for”, never “of”: “beneficial to health”.",
+            "ptNote": "“Beneficial” vem seguido de “to” ou “for”, nunca de “of”: “beneficial to health”."
+          }
+        ]
+      },
+      {
+        "word": "beneficiary",
+        "phonetics": "/ˌben.əˈfɪʃ.er.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who receives money or other benefits from something",
+        "ptDefinition": "beneficiário",
+        "examples": [
+          {
+            "enExample": "His daughter is the main beneficiary of the will.",
+            "ptExample": "A filha dele é a principal beneficiária do testamento."
+          }
+        ],
+        "seeAlso": ["inheritance", "benefit"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “beneficiary” (a person) with “beneficial” (helpful).",
+            "ptNote": "Não confunda “beneficiary” (a pessoa) com “beneficial” (benéfico)."
+          }
+        ]
+      },
+      {
+        "word": "besides",
+        "phonetics": "/bɪˈsaɪdz/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in addition to something; also",
+        "ptDefinition": "além de; também",
+        "examples": [
+          {
+            "enExample": "Besides English, she speaks French and Spanish.",
+            "ptExample": "Além de inglês, ela fala francês e espanhol."
+          }
+        ],
+        "synonyms": ["also", "moreover", "apart from"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “besides” (also) with “beside” (next to).",
+            "ptNote": "Não confunda “besides” (além de) com “beside” (ao lado de)."
+          }
+        ]
+      },
+      {
+        "word": "betray",
+        "phonetics": "/bɪˈtreɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break someone’s trust by doing something that harms them",
+        "ptDefinition": "trair",
+        "examples": [
+          {
+            "enExample": "He betrayed his friend by telling everyone the secret.",
+            "ptExample": "Ele traiu o amigo contando o segredo para todos."
+          }
+        ],
+        "synonyms": ["deceive", "let down"],
+        "seeAlso": ["trust", "loyal"]
+      },
+      {
+        "word": "bias",
+        "phonetics": "/ˈbaɪ.əs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an unfair preference for or against a person or group",
+        "ptDefinition": "preconceito; tendência injusta",
+        "examples": [
+          {
+            "enExample": "The report showed a clear bias against younger workers.",
+            "ptExample": "O relatório mostrava um claro preconceito contra trabalhadores mais jovens."
+          }
+        ],
+        "synonyms": ["prejudice", "partiality"],
+        "seeAlso": ["fair", "discrimination"]
+      },
+      {
+        "word": "bind",
+        "phonetics": "/baɪnd/",
+        "partOfSpeech": "irregular verb (past: bound / participle: bound)",
+        "enDefinition": "to tie things together, or to make someone have to do something",
+        "ptDefinition": "amarrar; unir; obrigar",
+        "examples": [
+          {
+            "enExample": "They bound the boxes with strong tape.",
+            "ptExample": "Eles amarraram as caixas com fita forte."
+          }
+        ],
+        "synonyms": ["tie", "fasten", "unite"],
+        "antonyms": ["untie", "loosen"],
+        "notes": [
+          {
+            "enNote": "The past form is “bound”, never “binded”.",
+            "ptNote": "O passado é “bound”, nunca “binded”."
+          }
+        ]
+      },
+      {
+        "word": "biography",
+        "phonetics": "/baɪˈɑː.ɡrə.fi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the story of a person’s life written by someone else",
+        "ptDefinition": "biografia",
+        "examples": [
+          {
+            "enExample": "I am reading a biography of a famous Brazilian writer.",
+            "ptExample": "Estou lendo a biografia de um escritor brasileiro famoso."
+          }
+        ],
+        "seeAlso": ["autobiography", "memoir"]
+      },
+      {
+        "word": "biological",
+        "phonetics": "/ˌbaɪ.əˈlɑː.dʒɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the study of living things, or to a person’s natural parents",
+        "ptDefinition": "biológico",
+        "examples": [
+          {
+            "enExample": "The lab studies the biological effects of sleep loss.",
+            "ptExample": "O laboratório estuda os efeitos biológicos da falta de sono."
+          }
+        ],
+        "seeAlso": ["biology", "science"]
+      },
+      {
+        "word": "bishop",
+        "phonetics": "/ˈbɪʃ.əp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a senior priest in some Christian churches",
+        "ptDefinition": "bispo",
+        "examples": [
+          {
+            "enExample": "The bishop spoke to the whole town on Sunday.",
+            "ptExample": "O bispo falou com a cidade inteira no domingo."
+          }
+        ],
+        "seeAlso": ["church", "priest"],
+        "notes": [
+          {
+            "enNote": "In chess, a “bishop” is also a piece that moves diagonally.",
+            "ptNote": "No xadrez, “bishop” também é a peça que se move na diagonal."
+          }
+        ]
+      },
+      {
+        "word": "bizarre",
+        "phonetics": "/bəˈzɑːr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very strange and difficult to explain",
+        "ptDefinition": "bizarro; esquisito",
+        "examples": [
+          {
+            "enExample": "The film tells a bizarre story about a talking house.",
+            "ptExample": "O filme conta uma história bizarra sobre uma casa que fala."
+          }
+        ],
+        "synonyms": ["strange", "weird", "odd"],
+        "antonyms": ["normal", "ordinary"]
+      },
+      {
+        "word": "blanket",
+        "phonetics": "/ˈblæŋ.kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick cover made of wool or cotton that keeps you warm",
+        "ptDefinition": "cobertor; manta",
+        "examples": [
+          {
+            "enExample": "She pulled the blanket up to her chin and slept.",
+            "ptExample": "Ela puxou o cobertor até o queixo e dormiu."
+          }
+        ],
+        "seeAlso": ["bed", "pillow"]
+      },
+      {
+        "word": "blast",
+        "phonetics": "/blæst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden strong explosion, or a powerful movement of air",
+        "ptDefinition": "explosão; rajada de ar",
+        "examples": [
+          {
+            "enExample": "The blast broke windows in several nearby buildings.",
+            "ptExample": "A explosão quebrou janelas em vários prédios próximos."
+          }
+        ],
+        "synonyms": ["explosion", "bang"],
+        "seeAlso": ["bomb", "wind"]
+      },
+      {
+        "word": "bleed",
+        "phonetics": "/bliːd/",
+        "partOfSpeech": "irregular verb (past: bled / participle: bled)",
+        "enDefinition": "to lose blood from a cut or injury",
+        "ptDefinition": "sangrar",
+        "examples": [
+          {
+            "enExample": "His hand was bleeding after the accident.",
+            "ptExample": "A mão dele estava sangrando depois do acidente."
+          }
+        ],
+        "seeAlso": ["blood", "wound"],
+        "notes": [
+          {
+            "enNote": "The past form is “bled”, which sounds like “bed”.",
+            "ptNote": "O passado é “bled”, que soa como “bed”."
+          }
+        ]
+      },
+      {
+        "word": "blend",
+        "phonetics": "/blend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to mix different things together until they form one",
+        "ptDefinition": "misturar; combinar",
+        "examples": [
+          {
+            "enExample": "Blend the fruit with milk until it is smooth.",
+            "ptExample": "Misture a fruta com o leite até ficar homogêneo."
+          }
+        ],
+        "synonyms": ["mix", "combine", "stir"],
+        "antonyms": ["separate"]
+      },
+      {
+        "word": "bless",
+        "phonetics": "/bles/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to ask God to protect and help someone or something",
+        "ptDefinition": "abençoar",
+        "examples": [
+          {
+            "enExample": "The priest blessed the child at the ceremony.",
+            "ptExample": "O padre abençoou a criança na cerimônia."
+          }
+        ],
+        "seeAlso": ["pray", "church"],
+        "notes": [
+          {
+            "enNote": "People say “Bless you” when someone sneezes.",
+            "ptNote": "As pessoas dizem “Bless you” quando alguém espirra."
+          }
+        ]
+      },
+      {
+        "word": "blessing",
+        "phonetics": "/ˈbles.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a good thing that brings help or happiness, or a prayer for God’s help",
+        "ptDefinition": "bênção; coisa boa",
+        "examples": [
+          {
+            "enExample": "Having a garden in the city is a real blessing.",
+            "ptExample": "Ter um jardim na cidade é uma verdadeira bênção."
+          }
+        ],
+        "antonyms": ["curse"]
+      },
+      {
+        "word": "blog",
+        "phonetics": "/blɑːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a website where someone writes regularly about their life or a subject",
+        "ptDefinition": "blog",
+        "examples": [
+          {
+            "enExample": "She writes a travel blog about cheap places to visit.",
+            "ptExample": "Ela escreve um blog de viagens sobre lugares baratos para visitar."
+          }
+        ],
+        "seeAlso": ["website", "post"]
+      },
+      {
+        "word": "boast",
+        "phonetics": "/boʊst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to talk with too much pride about something you have or can do",
+        "ptDefinition": "gabar-se; vangloriar-se",
+        "examples": [
+          {
+            "enExample": "He likes to boast about how fast his car is.",
+            "ptExample": "Ele gosta de se gabar de como seu carro é rápido."
+          }
+        ],
+        "synonyms": ["brag", "show off"],
+        "notes": [
+          {
+            "enNote": "“Boast” is followed by “about”: “boast about your success”.",
+            "ptNote": "“Boast” vem seguido de “about”: “boast about your success”."
+          }
+        ]
+      },
+      {
+        "word": "bold",
+        "phonetics": "/boʊld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "brave and confident, or very strong and easy to notice",
+        "ptDefinition": "ousado; corajoso; marcante",
+        "examples": [
+          {
+            "enExample": "It was a bold decision to leave a safe job.",
+            "ptExample": "Foi uma decisão ousada deixar um emprego seguro."
+          }
+        ],
+        "synonyms": ["brave", "daring", "striking"],
+        "antonyms": ["timid", "shy"]
+      },
+      {
+        "word": "bombing",
+        "phonetics": "/ˈbɑː.mɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of attacking a place with bombs",
+        "ptDefinition": "bombardeio",
+        "examples": [
+          {
+            "enExample": "The city was badly damaged during the bombing.",
+            "ptExample": "A cidade foi muito danificada durante o bombardeio."
+          }
+        ],
+        "seeAlso": ["bomb", "war"]
+      },
+      {
+        "word": "bond",
+        "phonetics": "/bɑːnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a close connection between people, or a document promising to pay money",
+        "ptDefinition": "vínculo; título financeiro",
+        "examples": [
+          {
+            "enExample": "A strong bond grew between the two sisters.",
+            "ptExample": "Um vínculo forte cresceu entre as duas irmãs."
+          }
+        ],
+        "synonyms": ["link", "tie", "connection"],
+        "seeAlso": ["relationship"]
+      },
+      {
+        "word": "bonus",
+        "phonetics": "/ˈboʊ.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "extra money given to an employee, or an advantage you did not expect",
+        "ptDefinition": "bônus; vantagem extra",
+        "examples": [
+          {
+            "enExample": "Everyone in the team received a bonus at the end of the year.",
+            "ptExample": "Todos da equipe receberam um bônus no fim do ano."
+          }
+        ],
+        "synonyms": ["reward", "extra"],
+        "seeAlso": ["salary"]
+      },
+      {
+        "word": "booking",
+        "phonetics": "/ˈbʊk.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an arrangement to keep a seat, room or ticket for later",
+        "ptDefinition": "reserva; agendamento",
+        "examples": [
+          {
+            "enExample": "I made a booking for two nights at the hotel.",
+            "ptExample": "Fiz uma reserva para duas noites no hotel."
+          }
+        ],
+        "synonyms": ["reservation", "appointment"],
+        "notes": [
+          {
+            "enNote": "British English uses “booking”; American English usually says “reservation”.",
+            "ptNote": "O inglês britânico usa “booking”; o americano costuma dizer “reservation”."
+          }
+        ]
+      },
+      {
+        "word": "boom",
+        "phonetics": "/buːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of fast economic growth, or a loud deep sound",
+        "ptDefinition": "auge econômico; estrondo",
+        "examples": [
+          {
+            "enExample": "The city grew quickly during the building boom.",
+            "ptExample": "A cidade cresceu rápido durante o auge da construção."
+          }
+        ],
+        "synonyms": ["growth", "expansion", "bang"],
+        "antonyms": ["slump", "recession"]
+      },
+      {
+        "word": "boost",
+        "phonetics": "/buːst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to increase something or make it better",
+        "ptDefinition": "aumentar; impulsionar",
+        "examples": [
+          {
+            "enExample": "The new ad campaign boosted sales by twenty percent.",
+            "ptExample": "A nova campanha publicitária aumentou as vendas em vinte por cento."
+          }
+        ],
+        "synonyms": ["increase", "raise", "improve"],
+        "antonyms": ["reduce", "lower"],
+        "notes": [
+          {
+            "enNote": "In “boosted”, the “ed” is pronounced /ɪd/ because the verb ends in /t/.",
+            "ptNote": "Em “boosted”, o “ed” soa /ɪd/ porque o verbo termina em /t/."
+          }
+        ]
+      },
+      {
+        "word": "bounce",
+        "phonetics": "/baʊns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit a surface and move back up again",
+        "ptDefinition": "quicar; saltar",
+        "examples": [
+          {
+            "enExample": "The ball bounced twice before he caught it.",
+            "ptExample": "A bola quicou duas vezes antes de ele pegá-la."
+          }
+        ],
+        "synonyms": ["rebound", "spring"],
+        "seeAlso": ["ball"]
+      },
+      {
+        "word": "boundary",
+        "phonetics": "/ˈbaʊn.dər.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a line that marks the edge of an area, or a limit between things",
+        "ptDefinition": "fronteira; limite",
+        "examples": [
+          {
+            "enExample": "The river forms the boundary between the two countries.",
+            "ptExample": "O rio forma a fronteira entre os dois países."
+          }
+        ],
+        "synonyms": ["border", "limit", "edge"],
+        "seeAlso": ["country"]
+      },
+      {
+        "word": "bow",
+        "phonetics": "/baʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to bend your head or the top of your body forward to show respect",
+        "ptDefinition": "curvar-se; fazer reverência",
+        "examples": [
+          {
+            "enExample": "The actor bowed to the audience at the end of the show.",
+            "ptExample": "O ator fez uma reverência para a plateia no fim do espetáculo."
+          }
+        ],
+        "synonyms": ["bend", "nod"],
+        "notes": [
+          {
+            "enNote": "The verb is /baʊ/; the weapon and the knot are /boʊ/.",
+            "ptNote": "O verbo é /baʊ/; a arma e o laço são /boʊ/."
+          }
+        ]
+      },
+      {
+        "word": "breach",
+        "phonetics": "/briːtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an act of breaking a law, rule or agreement",
+        "ptDefinition": "violação; quebra de contrato",
+        "examples": [
+          {
+            "enExample": "Sharing the file was a breach of the contract.",
+            "ptExample": "Compartilhar o arquivo foi uma violação do contrato."
+          }
+        ],
+        "synonyms": ["violation", "break"],
+        "seeAlso": ["contract", "law"]
+      },
+      {
+        "word": "breakthrough",
+        "phonetics": "/ˈbreɪk.θruː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an important discovery or change that solves a problem",
+        "ptDefinition": "avanço; descoberta importante",
+        "examples": [
+          {
+            "enExample": "Scientists made a major breakthrough in cancer research.",
+            "ptExample": "Os cientistas fizeram um grande avanço na pesquisa do câncer."
+          }
+        ],
+        "synonyms": ["discovery", "advance", "progress"]
+      },
+      {
+        "word": "bride",
+        "phonetics": "/braɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who is getting married or who has just married",
+        "ptDefinition": "noiva; noiva no dia do casamento",
+        "examples": [
+          {
+            "enExample": "The bride wore a simple white dress.",
+            "ptExample": "A noiva usou um vestido branco simples."
+          }
+        ],
+        "seeAlso": ["groom", "wedding"],
+        "notes": [
+          {
+            "enNote": "The woman is the “bride”; the man is the “groom”.",
+            "ptNote": "A mulher é a “bride”; o homem é o “groom”."
+          }
+        ]
+      },
+      {
+        "word": "bridge",
+        "phonetics": "/brɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a structure built over a river or road so people can cross",
+        "ptDefinition": "ponte",
+        "examples": [
+          {
+            "enExample": "We walked across the old stone bridge into town.",
+            "ptExample": "Atravessamos a velha ponte de pedra até o centro."
+          }
+        ],
+        "seeAlso": ["river", "cross"]
+      },
+      {
+        "word": "broadband",
+        "phonetics": "/ˈbrɑːd.bænd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fast, permanent internet connection",
+        "ptDefinition": "banda larga",
+        "examples": [
+          {
+            "enExample": "Our broadband is too slow for video calls.",
+            "ptExample": "Nossa banda larga é lenta demais para chamadas de vídeo."
+          }
+        ],
+        "seeAlso": ["internet", "connection"]
+      },
+      {
+        "word": "broadcaster",
+        "phonetics": "/ˈbrɑːd.kæs.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company or person that sends out television or radio programmes",
+        "ptDefinition": "emissora; locutor",
+        "examples": [
+          {
+            "enExample": "The national broadcaster showed the match live.",
+            "ptExample": "A emissora nacional transmitiu a partida ao vivo."
+          }
+        ],
+        "synonyms": ["station", "channel"],
+        "seeAlso": ["television", "radio"]
+      },
+      {
+        "word": "browser",
+        "phonetics": "/ˈbraʊ.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a program used to look at pages on the internet",
+        "ptDefinition": "navegador",
+        "examples": [
+          {
+            "enExample": "Open a new tab in your browser and search for the address.",
+            "ptExample": "Abra uma nova aba no seu navegador e procure o endereço."
+          }
+        ],
+        "seeAlso": ["internet", "website"]
+      },
+      {
+        "word": "brutal",
+        "phonetics": "/ˈbruː.təl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely violent or very harsh",
+        "ptDefinition": "brutal; muito violento",
+        "examples": [
+          {
+            "enExample": "The film shows the brutal reality of the war.",
+            "ptExample": "O filme mostra a realidade brutal da guerra."
+          }
+        ],
+        "synonyms": ["violent", "savage", "harsh"],
+        "antonyms": ["gentle", "kind"]
+      },
+      {
+        "word": "buck",
+        "phonetics": "/bʌk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one US dollar, or a male deer",
+        "ptDefinition": "dólar (informal); cervo macho",
+        "examples": [
+          {
+            "enExample": "I only have ten bucks left until Friday.",
+            "ptExample": "Só tenho dez dólares até sexta."
+          }
+        ],
+        "seeAlso": ["dollar", "money"],
+        "notes": [
+          {
+            "enNote": "“Buck” meaning a dollar is informal American English.",
+            "ptNote": "“Buck” no sentido de dólar é informal e americano."
+          }
+        ]
+      },
+      {
+        "word": "buddy",
+        "phonetics": "/ˈbʌd.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a friend, especially a close male friend",
+        "ptDefinition": "amigo; companheiro",
+        "examples": [
+          {
+            "enExample": "He went fishing with his old buddy from school.",
+            "ptExample": "Ele foi pescar com o velho amigo da escola."
+          }
+        ],
+        "synonyms": ["friend", "pal", "mate"],
+        "notes": [
+          {
+            "enNote": "“Buddy” is informal and very common in American English.",
+            "ptNote": "“Buddy” é informal e muito comum no inglês americano."
+          }
+        ]
+      },
+      {
+        "word": "buffer",
+        "phonetics": "/ˈbʌf.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that reduces the harmful effect of something else",
+        "ptDefinition": "proteção; amortecedor",
+        "examples": [
+          {
+            "enExample": "Savings act as a buffer when money gets tight.",
+            "ptExample": "As economias servem de proteção quando o dinheiro fica curto."
+          }
+        ],
+        "synonyms": ["protection", "shield", "cushion"],
+        "seeAlso": ["savings"],
+        "notes": [
+          {
+            "enNote": "In computing, a “buffer” is memory that holds data for a short time.",
+            "ptNote": "Na informática, “buffer” é a memória que guarda dados por pouco tempo."
+          }
+        ]
+      },
+      {
+        "word": "bug",
+        "phonetics": "/bʌɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small insect, or a fault in a computer program",
+        "ptDefinition": "inseto; erro de programa",
+        "examples": [
+          {
+            "enExample": "A bug in the app closes it every time I log in.",
+            "ptExample": "Um erro no aplicativo o fecha toda vez que entro."
+          }
+        ],
+        "synonyms": ["insect", "fault", "error"],
+        "seeAlso": ["computer", "software"]
+      },
+      {
+        "word": "burden",
+        "phonetics": "/ˈbɝː.dən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a heavy load or a difficult thing you have to deal with",
+        "ptDefinition": "fardo; carga",
+        "examples": [
+          {
+            "enExample": "The cost of care became a heavy burden for the family.",
+            "ptExample": "O custo do cuidado virou um fardo pesado para a família."
+          }
+        ],
+        "synonyms": ["load", "weight", "strain"],
+        "antonyms": ["relief"],
+        "notes": [
+          {
+            "enNote": "Say “a burden on someone”: “It was a burden on her parents”.",
+            "ptNote": "Diga “a burden on someone”: “It was a burden on her parents”."
+          }
+        ]
+      },
+      {
+        "word": "bureaucracy",
+        "phonetics": "/bjʊˈrɑː.krə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "complicated official rules and processes that slow things down",
+        "ptDefinition": "burocracia",
+        "examples": [
+          {
+            "enExample": "Too much bureaucracy makes it hard to open a small business.",
+            "ptExample": "Burocracia demais dificulta abrir um pequeno negócio."
+          }
+        ],
+        "synonyms": ["red tape", "administration"],
+        "seeAlso": ["government", "paperwork"]
+      },
+      {
+        "word": "burial",
+        "phonetics": "/ˈber.i.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of putting a dead body into the ground",
+        "ptDefinition": "enterro; sepultamento",
+        "examples": [
+          {
+            "enExample": "The burial took place in a small village cemetery.",
+            "ptExample": "O enterro aconteceu num pequeno cemitério da vila."
+          }
+        ],
+        "synonyms": ["funeral", "interment"],
+        "seeAlso": ["grave", "death"]
+      },
+      {
+        "word": "butter",
+        "phonetics": "/ˈbʌt̬.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft yellow food made from cream, spread on bread",
+        "ptDefinition": "manteiga",
+        "examples": [
+          {
+            "enExample": "He spread butter on his toast.",
+            "ptExample": "Ele passou manteiga na torrada."
+          }
+        ],
+        "seeAlso": ["bread", "milk"],
+        "notes": [
+          {
+            "enNote": "“Butter” is uncountable: say “some butter”, not “a butter”.",
+            "ptNote": "“Butter” é incontável: diga “some butter”, não “a butter”."
+          }
+        ]
+      }
+    ]
   }
 ]

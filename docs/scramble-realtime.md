@@ -14,4 +14,4 @@ Authenticated players use `/games/scramble`. The host creates a room and shares 
 
 The server is authoritative: the client sends the placements of a move, and the Durable Object revalidates geometry, words, cross words and score with the shared engine before changing the game. Bots run in the Durable Object, including when a human seat is disconnected.
 
-The word list comes from the course dictionary: every single-word entry in `app/data/dictionary/*.json` (letters only, 2 to 15 characters) is accepted. Regenerate it with `npm run lexicon:scramble` after changing the dictionary.
+The word list comes from the course dictionary: every single-word entry in `app/data/dictionary/*.json` is accepted, together with its regular inflections (plural, third person, `-ing`, past, comparatives). Regenerate it with `npm run lexicon:scramble` after changing the dictionary, then redeploy the Worker so the bot and the server-side validation use the same list.

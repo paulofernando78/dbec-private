@@ -4332,5 +4332,1174 @@
         "seeAlso": ["past", "present"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "fabric",
+        "phonetics": "/ˈfæb.rɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "cloth; also the basic structure of a society or building",
+        "ptDefinition": "tecido; também a estrutura básica de algo",
+        "examples": [
+          {
+            "enExample": "She chose a soft cotton fabric for the curtains.",
+            "ptExample": "Ela escolheu um tecido de algodão macio para as cortinas."
+          },
+          {
+            "enExample": "Trust is part of the fabric of a good team.",
+            "ptExample": "A confiança faz parte da estrutura de uma boa equipe."
+          }
+        ],
+        "synonyms": ["cloth", "material", "textile"],
+        "seeAlso": ["cotton", "texture"]
+      },
+      {
+        "word": "fabulous",
+        "phonetics": "/ˈfæb.jə.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good; wonderful",
+        "ptDefinition": "fabuloso; maravilhoso",
+        "examples": [
+          {
+            "enExample": "We had a fabulous time at the beach last weekend.",
+            "ptExample": "Nos divertimos muito na praia no fim de semana passado."
+          }
+        ],
+        "synonyms": ["great", "wonderful", "amazing"],
+        "antonyms": ["terrible"]
+      },
+      {
+        "word": "facilitate",
+        "phonetics": "/fəˈsɪl.ə.teɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something easier to happen",
+        "ptDefinition": "facilitar",
+        "examples": [
+          {
+            "enExample": "The new app facilitates communication between teachers and parents.",
+            "ptExample": "O novo aplicativo facilita a comunicação entre professores e pais."
+          }
+        ],
+        "synonyms": ["help", "ease", "assist"],
+        "antonyms": ["hinder"]
+      },
+      {
+        "word": "faction",
+        "phonetics": "/ˈfæk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small group inside a larger group that disagrees with the rest",
+        "ptDefinition": "facção",
+        "examples": [
+          {
+            "enExample": "Two rival factions inside the party refused to cooperate.",
+            "ptExample": "Duas facções rivais dentro do partido se recusaram a cooperar."
+          }
+        ],
+        "synonyms": ["group", "wing", "side"]
+      },
+      {
+        "word": "faculty",
+        "phonetics": "/ˈfæk.əl.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a department of a university; or a natural ability to do something",
+        "ptDefinition": "faculdade; também uma capacidade natural",
+        "examples": [
+          {
+            "enExample": "She teaches in the faculty of medicine at the university.",
+            "ptExample": "Ela leciona na faculdade de medicina da universidade."
+          },
+          {
+            "enExample": "After the accident he lost the faculty of speech.",
+            "ptExample": "Depois do acidente, ele perdeu a capacidade de falar."
+          }
+        ],
+        "synonyms": ["department", "ability", "power"]
+      },
+      {
+        "word": "fade",
+        "phonetics": "/feɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become lighter, weaker or less bright over time",
+        "ptDefinition": "desbotar; desaparecer aos poucos",
+        "examples": [
+          {
+            "enExample": "The colours of the curtains faded in the strong sun.",
+            "ptExample": "As cores das cortinas desbotaram com o sol forte."
+          }
+        ],
+        "synonyms": ["dim", "pale", "weaken"],
+        "antonyms": ["brighten"]
+      },
+      {
+        "word": "failed",
+        "phonetics": "/feɪld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "that did not succeed or did not work",
+        "ptDefinition": "fracassado; que não deu certo",
+        "examples": [
+          {
+            "enExample": "The failed project cost the company a lot of money.",
+            "ptExample": "O projeto fracassado custou muito dinheiro à empresa."
+          }
+        ],
+        "synonyms": ["unsuccessful", "aborted"],
+        "antonyms": ["successful"]
+      },
+      {
+        "word": "fairness",
+        "phonetics": "/ˈfer.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of treating people in a just and equal way",
+        "ptDefinition": "justiça; imparcialidade",
+        "examples": [
+          {
+            "enExample": "The players questioned the fairness of the referee’s decision.",
+            "ptExample": "Os jogadores questionaram a justiça da decisão do árbitro."
+          }
+        ],
+        "synonyms": ["justice", "equality"],
+        "antonyms": ["unfairness"]
+      },
+      {
+        "word": "fake",
+        "phonetics": "/feɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not real, but made to look real",
+        "ptDefinition": "falso; falsificado",
+        "examples": [
+          {
+            "enExample": "He was caught using a fake passport at the airport.",
+            "ptExample": "Ele foi pego usando um passaporte falso no aeroporto."
+          }
+        ],
+        "synonyms": ["false", "counterfeit", "bogus"],
+        "antonyms": ["real", "genuine"]
+      },
+      {
+        "word": "fantastic",
+        "phonetics": "/fænˈtæs.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good; wonderful",
+        "ptDefinition": "fantástico; ótimo",
+        "examples": [
+          {
+            "enExample": "The view from the top of the mountain was fantastic.",
+            "ptExample": "A vista do topo da montanha era fantástica."
+          }
+        ],
+        "synonyms": ["great", "wonderful", "amazing"],
+        "antonyms": ["awful"]
+      },
+      {
+        "word": "fantasy",
+        "phonetics": "/ˈfæn.tə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pleasant situation you imagine, which is unlikely to happen",
+        "ptDefinition": "fantasia; sonho",
+        "examples": [
+          {
+            "enExample": "Winning the lottery is just a fantasy for most people.",
+            "ptExample": "Ganhar na loteria é só fantasia para a maioria das pessoas."
+          }
+        ],
+        "synonyms": ["dream", "imagination"],
+        "antonyms": ["reality"],
+        "seeAlso": ["fiction"]
+      },
+      {
+        "word": "fare",
+        "phonetics": "/fer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money you pay to travel on a bus, train or plane",
+        "ptDefinition": "tarifa; passagem",
+        "examples": [
+          {
+            "enExample": "The bus fare went up again this month.",
+            "ptExample": "A tarifa do ônibus subiu de novo neste mês."
+          }
+        ],
+        "synonyms": ["price", "charge"],
+        "seeAlso": ["ticket"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “fare” (travel money) with “fair” (just or equal): they sound the same.",
+            "ptNote": "Não confunda “fare” (dinheiro do transporte) com “fair” (justo): a pronúncia é igual."
+          }
+        ]
+      },
+      {
+        "word": "fascinating",
+        "phonetics": "/ˈfæs.ə.neɪ.tɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely interesting",
+        "ptDefinition": "fascinante",
+        "examples": [
+          {
+            "enExample": "The museum has a fascinating collection of old maps.",
+            "ptExample": "O museu tem uma coleção fascinante de mapas antigos."
+          }
+        ],
+        "synonyms": ["interesting", "captivating", "absorbing"],
+        "antonyms": ["boring"]
+      },
+      {
+        "word": "fatal",
+        "phonetics": "/ˈfeɪ.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing death; also causing serious failure",
+        "ptDefinition": "fatal; mortal",
+        "examples": [
+          {
+            "enExample": "The accident was fatal for two of the passengers.",
+            "ptExample": "O acidente foi fatal para dois dos passageiros."
+          },
+          {
+            "enExample": "One small mistake was not fatal to her plans.",
+            "ptExample": "Um pequeno erro não foi fatal para os planos dela."
+          }
+        ],
+        "synonyms": ["deadly", "lethal"]
+      },
+      {
+        "word": "fate",
+        "phonetics": "/feɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the power that controls events; what finally happens to someone",
+        "ptDefinition": "destino; sorte",
+        "examples": [
+          {
+            "enExample": "Nobody knows the fate of the three missing climbers.",
+            "ptExample": "Ninguém sabe o destino dos três alpinistas desaparecidos."
+          }
+        ],
+        "synonyms": ["destiny", "fortune", "luck"]
+      },
+      {
+        "word": "favourable",
+        "phonetics": "/ˈfeɪ.vər.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "good or helpful for a plan; showing approval",
+        "ptDefinition": "favorável",
+        "examples": [
+          {
+            "enExample": "The weather was favourable for the boat trip.",
+            "ptExample": "O tempo estava favorável para o passeio de barco."
+          },
+          {
+            "enExample": "The film received favourable reviews in the newspaper.",
+            "ptExample": "O filme recebeu críticas favoráveis no jornal."
+          }
+        ],
+        "synonyms": ["positive", "helpful", "good"],
+        "antonyms": ["unfavourable"],
+        "notes": [
+          {
+            "enNote": "“Favourable” is the British spelling; in American English it is “favorable”.",
+            "ptNote": "“Favourable” é a grafia britânica; no inglês americano escreve-se “favorable”."
+          }
+        ]
+      },
+      {
+        "word": "feat",
+        "phonetics": "/fiːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something difficult that someone manages to do",
+        "ptDefinition": "feito; proeza",
+        "examples": [
+          {
+            "enExample": "Climbing that mountain alone was an amazing feat.",
+            "ptExample": "Escalar aquela montanha sozinho foi uma proeza incrível."
+          }
+        ],
+        "synonyms": ["achievement", "accomplishment"],
+        "notes": [
+          {
+            "enNote": "“Feat” sounds like “feet”, the plural of “foot”, but the meanings are different.",
+            "ptNote": "“Feat” soa como “feet”, plural de “foot”, mas os significados são diferentes."
+          }
+        ]
+      },
+      {
+        "word": "feeding",
+        "phonetics": "/ˈfiː.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of giving food to a baby or an animal",
+        "ptDefinition": "alimentação; mamada",
+        "examples": [
+          {
+            "enExample": "The baby needs a feeding every three hours.",
+            "ptExample": "O bebê precisa mamar a cada três horas."
+          }
+        ],
+        "synonyms": ["nursing"],
+        "seeAlso": ["feed", "breastfeeding"]
+      },
+      {
+        "word": "feminist",
+        "phonetics": "/ˈfem.ə.nɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who believes women should have the same rights as men",
+        "ptDefinition": "feminista",
+        "examples": [
+          {
+            "enExample": "She became a feminist after reading about unequal pay.",
+            "ptExample": "Ela se tornou feminista depois de ler sobre salários desiguais."
+          }
+        ],
+        "seeAlso": ["feminism", "equality"]
+      },
+      {
+        "word": "fiction",
+        "phonetics": "/ˈfɪk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "books and stories about imagined people and events",
+        "ptDefinition": "ficção",
+        "examples": [
+          {
+            "enExample": "He prefers fiction to books about real history.",
+            "ptExample": "Ele prefere ficção a livros sobre história real."
+          }
+        ],
+        "synonyms": ["novels", "stories"],
+        "antonyms": ["non-fiction"],
+        "notes": [
+          {
+            "enNote": "“Fiction” is uncountable in this sense: say “a work of fiction”, not “a fiction”.",
+            "ptNote": "“Fiction” é incontável nesse sentido: diga “a work of fiction”, não “a fiction”."
+          }
+        ]
+      },
+      {
+        "word": "fierce",
+        "phonetics": "/fɪrs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very strong and angry; very intense",
+        "ptDefinition": "feroz; intenso",
+        "examples": [
+          {
+            "enExample": "A fierce dog guarded the entrance to the farm.",
+            "ptExample": "Um cachorro feroz vigiava a entrada da fazenda."
+          },
+          {
+            "enExample": "There is fierce competition for places at that school.",
+            "ptExample": "Há uma competição acirrada por vagas naquela escola."
+          }
+        ],
+        "synonyms": ["violent", "intense", "strong"],
+        "antonyms": ["gentle"]
+      },
+      {
+        "word": "film-maker",
+        "phonetics": "/ˈfɪlmˌmeɪ.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes films",
+        "ptDefinition": "cineasta",
+        "examples": [
+          {
+            "enExample": "The young film-maker won a prize at the festival.",
+            "ptExample": "O jovem cineasta ganhou um prêmio no festival."
+          }
+        ],
+        "synonyms": ["director", "producer"]
+      },
+      {
+        "word": "filter",
+        "phonetics": "/ˈfɪl.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device that removes something bad from water, air or light",
+        "ptDefinition": "filtro",
+        "examples": [
+          {
+            "enExample": "The water filter in the kitchen needs a new cartridge.",
+            "ptExample": "O filtro de água da cozinha precisa de um refil novo."
+          },
+          {
+            "enExample": "You can filter the results by date or by price.",
+            "ptExample": "Você pode filtrar os resultados por data ou por preço."
+          }
+        ],
+        "synonyms": ["strainer", "sieve"]
+      },
+      {
+        "word": "finding",
+        "phonetics": "/ˈfaɪn.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of information discovered by research",
+        "ptDefinition": "constatação; resultado de pesquisa",
+        "examples": [
+          {
+            "enExample": "One finding of the survey was that students sleep too little.",
+            "ptExample": "Uma constatação da pesquisa foi que os alunos dormem pouco."
+          }
+        ],
+        "synonyms": ["result", "conclusion"]
+      },
+      {
+        "word": "firearm",
+        "phonetics": "/ˈfaɪr.ɑːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a gun",
+        "ptDefinition": "arma de fogo",
+        "examples": [
+          {
+            "enExample": "Police found an illegal firearm hidden in the car.",
+            "ptExample": "A polícia encontrou uma arma de fogo ilegal escondida no carro."
+          }
+        ],
+        "synonyms": ["gun", "weapon"]
+      },
+      {
+        "word": "firefighter",
+        "phonetics": "/ˈfaɪrˌfaɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to put out fires",
+        "ptDefinition": "bombeiro",
+        "examples": [
+          {
+            "enExample": "Firefighters rescued the family from the burning building.",
+            "ptExample": "Os bombeiros resgataram a família do prédio em chamas."
+          }
+        ],
+        "seeAlso": ["fire", "rescue"]
+      },
+      {
+        "word": "firework",
+        "phonetics": "/ˈfaɪr.wɝːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small object that explodes in the sky with colour and noise",
+        "ptDefinition": "foguete; fogo de artifício",
+        "examples": [
+          {
+            "enExample": "We watched the fireworks over the river at midnight.",
+            "ptExample": "Assistimos aos fogos de artifício sobre o rio à meia-noite."
+          }
+        ]
+      },
+      {
+        "word": "firstly",
+        "phonetics": "/ˈfɝːst.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to introduce the first of several points",
+        "ptDefinition": "primeiramente; em primeiro lugar",
+        "examples": [
+          {
+            "enExample": "Firstly, we need to agree on a date for the meeting.",
+            "ptExample": "Primeiramente, precisamos combinar uma data para a reunião."
+          }
+        ],
+        "synonyms": ["first", "to begin with"],
+        "notes": [
+          {
+            "enNote": "“Firstly” is common in British English; Americans usually say “first”.",
+            "ptNote": "“Firstly” é comum no inglês britânico; os americanos costumam dizer “first”."
+          }
+        ]
+      },
+      {
+        "word": "fitness",
+        "phonetics": "/ˈfɪt.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the condition of being healthy and strong",
+        "ptDefinition": "boa forma; condicionamento físico",
+        "examples": [
+          {
+            "enExample": "She goes running every morning to improve her fitness.",
+            "ptExample": "Ela corre todas as manhãs para melhorar o condicionamento físico."
+          }
+        ],
+        "synonyms": ["health", "strength"]
+      },
+      {
+        "word": "fixture",
+        "phonetics": "/ˈfɪks.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sports event on a fixed date; something fixed in a building",
+        "ptDefinition": "partida marcada; item fixo de um imóvel",
+        "examples": [
+          {
+            "enExample": "The next fixture is against the team from our town.",
+            "ptExample": "A próxima partida é contra o time da nossa cidade."
+          },
+          {
+            "enExample": "The old sink is a permanent fixture in the kitchen.",
+            "ptExample": "A pia antiga é um item fixo permanente da cozinha."
+          }
+        ],
+        "synonyms": ["match", "game"]
+      },
+      {
+        "word": "flaw",
+        "phonetics": "/flɔː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small mistake or weakness in something",
+        "ptDefinition": "falha; defeito",
+        "examples": [
+          {
+            "enExample": "The only flaw in the plan is the high cost.",
+            "ptExample": "A única falha do plano é o custo alto."
+          }
+        ],
+        "synonyms": ["fault", "weakness", "defect"],
+        "antonyms": ["strength"]
+      },
+      {
+        "word": "flawed",
+        "phonetics": "/flɔːd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a mistake or weakness",
+        "ptDefinition": "falho; defeituoso",
+        "examples": [
+          {
+            "enExample": "The report was based on flawed data.",
+            "ptExample": "O relatório se baseava em dados falhos."
+          }
+        ],
+        "synonyms": ["imperfect", "faulty"],
+        "antonyms": ["perfect"]
+      },
+      {
+        "word": "flee",
+        "phonetics": "/fliː/",
+        "partOfSpeech": "irregular verb (past: fled / participle: fled)",
+        "enDefinition": "to run away from danger",
+        "ptDefinition": "fugir",
+        "examples": [
+          {
+            "enExample": "Thousands of families fled the city during the war.",
+            "ptExample": "Milhares de famílias fugiram da cidade durante a guerra."
+          }
+        ],
+        "synonyms": ["escape", "run away"],
+        "antonyms": ["stay"]
+      },
+      {
+        "word": "fleet",
+        "phonetics": "/fliːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of ships, planes or vehicles owned by one company or country",
+        "ptDefinition": "frota",
+        "examples": [
+          {
+            "enExample": "The company has a fleet of thirty electric vans.",
+            "ptExample": "A empresa tem uma frota de trinta vans elétricas."
+          }
+        ],
+        "synonyms": ["armada"],
+        "seeAlso": ["ship", "vehicle"]
+      },
+      {
+        "word": "flexibility",
+        "phonetics": "/ˌflek.səˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to change or bend easily",
+        "ptDefinition": "flexibilidade",
+        "examples": [
+          {
+            "enExample": "This job offers flexibility about working hours.",
+            "ptExample": "Este trabalho oferece flexibilidade de horário."
+          }
+        ],
+        "synonyms": ["adaptability", "elasticity"],
+        "antonyms": ["rigidity"]
+      },
+      {
+        "word": "flexible",
+        "phonetics": "/ˈflek.sə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to change or bend easily",
+        "ptDefinition": "flexível",
+        "examples": [
+          {
+            "enExample": "My manager is flexible about when I start work.",
+            "ptExample": "Meu gerente é flexível quanto ao horário em que começo a trabalhar."
+          }
+        ],
+        "synonyms": ["adaptable", "elastic"],
+        "antonyms": ["rigid"]
+      },
+      {
+        "word": "flourish",
+        "phonetics": "/ˈflɝː.ɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to grow well and be successful",
+        "ptDefinition": "florescer; prosperar",
+        "examples": [
+          {
+            "enExample": "The small business flourished after it moved online.",
+            "ptExample": "O pequeno negócio prosperou depois de migrar para o online."
+          }
+        ],
+        "synonyms": ["thrive", "prosper", "bloom"],
+        "antonyms": ["fail"]
+      },
+      {
+        "word": "fluid",
+        "phonetics": "/ˈfluː.ɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a liquid such as water or oil",
+        "ptDefinition": "líquido; fluido",
+        "examples": [
+          {
+            "enExample": "Drink plenty of fluids when you have a cold.",
+            "ptExample": "Beba bastante líquido quando estiver resfriado."
+          }
+        ],
+        "synonyms": ["liquid"]
+      },
+      {
+        "word": "folk",
+        "phonetics": "/foʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "people, especially those from a particular place or group",
+        "ptDefinition": "gente; pessoas",
+        "examples": [
+          {
+            "enExample": "Local folk say the old house is haunted.",
+            "ptExample": "O pessoal da região diz que a casa velha é assombrada."
+          }
+        ],
+        "synonyms": ["people"],
+        "seeAlso": ["folk music"]
+      },
+      {
+        "word": "fond",
+        "phonetics": "/fɑːnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "liking someone or something very much",
+        "ptDefinition": "afeiçoado; que gosta muito",
+        "examples": [
+          {
+            "enExample": "She is very fond of her grandmother’s cooking.",
+            "ptExample": "Ela gosta muito da comida da avó."
+          }
+        ],
+        "synonyms": ["loving", "attached"],
+        "notes": [
+          {
+            "enNote": "Use “fond of”, not “fond about”: “I’m fond of jazz.”",
+            "ptNote": "Use “fond of”, não “fond about”: “I’m fond of jazz”."
+          }
+        ]
+      },
+      {
+        "word": "fool",
+        "phonetics": "/fuːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who behaves in a stupid way",
+        "ptDefinition": "tolo; bobo",
+        "examples": [
+          {
+            "enExample": "I felt like a fool when I forgot her name.",
+            "ptExample": "Me senti um tolo quando esqueci o nome dela."
+          }
+        ],
+        "synonyms": ["idiot"]
+      },
+      {
+        "word": "footage",
+        "phonetics": "/ˈfʊt̬.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "film or video of an event",
+        "ptDefinition": "filmagem; imagens gravadas",
+        "examples": [
+          {
+            "enExample": "The news showed footage of the flooded streets.",
+            "ptExample": "O noticiário mostrou imagens das ruas alagadas."
+          }
+        ],
+        "synonyms": ["film", "recording"],
+        "notes": [
+          {
+            "enNote": "“Footage” is uncountable: say “some footage”, never “a footage”.",
+            "ptNote": "“Footage” é incontável: diga “some footage”, nunca “a footage”."
+          }
+        ]
+      },
+      {
+        "word": "forbid",
+        "phonetics": "/fɚˈbɪd/",
+        "partOfSpeech": "irregular verb (past: forbade / participle: forbidden)",
+        "enDefinition": "to order someone not to do something",
+        "ptDefinition": "proibir",
+        "examples": [
+          {
+            "enExample": "The school forbids students to use phones in class.",
+            "ptExample": "A escola proíbe os alunos de usar celular nas aulas."
+          }
+        ],
+        "synonyms": ["ban", "prohibit"],
+        "antonyms": ["allow"],
+        "notes": [
+          {
+            "enNote": "Pattern: “forbid somebody to do something” or “forbid doing something”.",
+            "ptNote": "Estrutura: “forbid somebody to do something” ou “forbid doing something”."
+          }
+        ]
+      },
+      {
+        "word": "foreigner",
+        "phonetics": "/ˈfɔːr.ə.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person from another country",
+        "ptDefinition": "estrangeiro",
+        "examples": [
+          {
+            "enExample": "Many foreigners come to Brazil to learn Portuguese.",
+            "ptExample": "Muitos estrangeiros vêm ao Brasil para aprender português."
+          }
+        ]
+      },
+      {
+        "word": "forge",
+        "phonetics": "/fɔːrdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make an illegal copy; or to build something strong over time",
+        "ptDefinition": "falsificar; também construir, fortalecer",
+        "examples": [
+          {
+            "enExample": "He forged his father’s signature on the letter.",
+            "ptExample": "Ele falsificou a assinatura do pai na carta."
+          },
+          {
+            "enExample": "The two countries forged a strong friendship over the years.",
+            "ptExample": "Os dois países construíram uma forte amizade ao longo dos anos."
+          }
+        ],
+        "synonyms": ["fake", "counterfeit", "build"]
+      },
+      {
+        "word": "format",
+        "phonetics": "/ˈfɔːr.mæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the shape, size or style in which something is made",
+        "ptDefinition": "formato",
+        "examples": [
+          {
+            "enExample": "The report must be sent in PDF format.",
+            "ptExample": "O relatório deve ser enviado em formato PDF."
+          }
+        ],
+        "synonyms": ["layout", "style"]
+      },
+      {
+        "word": "formation",
+        "phonetics": "/fɔːrˈmeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of forming something, or the pattern it makes",
+        "ptDefinition": "formação",
+        "examples": [
+          {
+            "enExample": "The formation of a new government took three weeks.",
+            "ptExample": "A formação de um novo governo levou três semanas."
+          }
+        ],
+        "synonyms": ["creation", "structure"]
+      },
+      {
+        "word": "formulate",
+        "phonetics": "/ˈfɔːr.mjə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to create and express a plan or idea carefully",
+        "ptDefinition": "formular",
+        "examples": [
+          {
+            "enExample": "The team formulated a plan to cut costs.",
+            "ptExample": "A equipe formulou um plano para reduzir custos."
+          }
+        ],
+        "synonyms": ["devise", "draft", "express"]
+      },
+      {
+        "word": "forth",
+        "phonetics": "/fɔːrθ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "forward; used mainly in fixed phrases",
+        "ptDefinition": "adiante; para frente",
+        "examples": [
+          {
+            "enExample": "She walked back and forth outside the hospital.",
+            "ptExample": "Ela andava de um lado para o outro em frente ao hospital."
+          }
+        ],
+        "synonyms": ["forward", "onward"],
+        "notes": [
+          {
+            "enNote": "“Forth” appears mostly in fixed phrases like “back and forth” and “and so forth”.",
+            "ptNote": "“Forth” aparece principalmente em expressões fixas como “back and forth” e “and so forth”."
+          }
+        ]
+      },
+      {
+        "word": "forthcoming",
+        "phonetics": "/ˈfɔːrθˌkʌm.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening soon; or willing to give information",
+        "ptDefinition": "próximo; também disposto a dar informações",
+        "examples": [
+          {
+            "enExample": "The band will play songs from their forthcoming album.",
+            "ptExample": "A banda vai tocar músicas do próximo álbum."
+          },
+          {
+            "enExample": "He was not very forthcoming about his plans.",
+            "ptExample": "Ele não estava muito disposto a falar sobre os planos."
+          }
+        ],
+        "synonyms": ["upcoming", "approaching", "open"]
+      },
+      {
+        "word": "fortunate",
+        "phonetics": "/ˈfɔːr.tʃə.nət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lucky",
+        "ptDefinition": "sortudo; felizardo",
+        "examples": [
+          {
+            "enExample": "We were fortunate to find a table in the busy restaurant.",
+            "ptExample": "Tivemos sorte de encontrar uma mesa no restaurante cheio."
+          }
+        ],
+        "synonyms": ["lucky", "blessed"],
+        "antonyms": ["unfortunate"]
+      },
+      {
+        "word": "fortunately",
+        "phonetics": "/ˈfɔːr.tʃə.nət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something good happened",
+        "ptDefinition": "felizmente; por sorte",
+        "examples": [
+          {
+            "enExample": "Fortunately, nobody was hurt in the accident.",
+            "ptExample": "Felizmente, ninguém se machucou no acidente."
+          }
+        ],
+        "synonyms": ["luckily"],
+        "antonyms": ["unfortunately"]
+      },
+      {
+        "word": "forum",
+        "phonetics": "/ˈfɔːr.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place, often online, where people discuss ideas",
+        "ptDefinition": "fórum",
+        "examples": [
+          {
+            "enExample": "She asked for advice on a forum for language learners.",
+            "ptExample": "Ela pediu conselhos em um fórum para estudantes de idiomas."
+          }
+        ],
+        "synonyms": ["discussion group", "board"]
+      },
+      {
+        "word": "foster",
+        "phonetics": "/ˈfɑː.stɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to help something develop; or to care for a child for a time",
+        "ptDefinition": "incentivar, promover; também acolher temporariamente",
+        "examples": [
+          {
+            "enExample": "Good teachers foster curiosity in their students.",
+            "ptExample": "Bons professores incentivam a curiosidade nos alunos."
+          },
+          {
+            "enExample": "They fostered two children for a year.",
+            "ptExample": "Eles acolheram duas crianças por um ano."
+          }
+        ],
+        "synonyms": ["encourage", "promote", "nurture"]
+      },
+      {
+        "word": "founder",
+        "phonetics": "/ˈfaʊn.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who starts a company or organization",
+        "ptDefinition": "fundador",
+        "examples": [
+          {
+            "enExample": "The founder of the charity still visits the school.",
+            "ptExample": "O fundador da instituição de caridade ainda visita a escola."
+          }
+        ],
+        "synonyms": ["creator", "originator"]
+      },
+      {
+        "word": "fraction",
+        "phonetics": "/ˈfræk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small part of something; also a number such as ½",
+        "ptDefinition": "fração; pequena parte",
+        "examples": [
+          {
+            "enExample": "Only a fraction of the students finished the test.",
+            "ptExample": "Só uma fração dos alunos terminou a prova."
+          }
+        ],
+        "synonyms": ["portion", "part"]
+      },
+      {
+        "word": "fragile",
+        "phonetics": "/ˈfrædʒ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easily broken or damaged",
+        "ptDefinition": "frágil",
+        "examples": [
+          {
+            "enExample": "Be careful with those glasses; they are very fragile.",
+            "ptExample": "Cuidado com esses copos; eles são muito frágeis."
+          }
+        ],
+        "synonyms": ["delicate", "breakable"],
+        "antonyms": ["strong", "sturdy"]
+      },
+      {
+        "word": "fragment",
+        "phonetics": "/ˈfræɡ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece that has broken off something",
+        "ptDefinition": "fragmento; pedaço",
+        "examples": [
+          {
+            "enExample": "Archaeologists found fragments of an ancient pot.",
+            "ptExample": "Arqueólogos encontraram fragmentos de um vaso antigo."
+          }
+        ],
+        "synonyms": ["piece", "bit", "scrap"]
+      },
+      {
+        "word": "framework",
+        "phonetics": "/ˈfreɪm.wɝːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of rules or ideas used as a base for something",
+        "ptDefinition": "estrutura; arcabouço",
+        "examples": [
+          {
+            "enExample": "The course follows a clear framework for teaching grammar.",
+            "ptExample": "O curso segue uma estrutura clara para ensinar gramática."
+          }
+        ],
+        "synonyms": ["structure", "system"]
+      },
+      {
+        "word": "franchise",
+        "phonetics": "/ˈfræn.tʃaɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a legal right to sell a company’s products under its name",
+        "ptDefinition": "franquia",
+        "examples": [
+          {
+            "enExample": "He bought a coffee franchise in the city centre.",
+            "ptExample": "Ele comprou uma franquia de café no centro da cidade."
+          }
+        ],
+        "seeAlso": ["licence", "chain"]
+      },
+      {
+        "word": "frankly",
+        "phonetics": "/ˈfræŋ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "honestly and directly, even when it is uncomfortable",
+        "ptDefinition": "francamente; sinceramente",
+        "examples": [
+          {
+            "enExample": "Frankly, I don’t think the plan will work.",
+            "ptExample": "Francamente, acho que o plano não vai funcionar."
+          }
+        ],
+        "synonyms": ["honestly", "openly"]
+      },
+      {
+        "word": "fraud",
+        "phonetics": "/frɔːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the crime of getting money by deceiving people",
+        "ptDefinition": "fraude",
+        "examples": [
+          {
+            "enExample": "He was sent to prison for bank fraud.",
+            "ptExample": "Ele foi para a prisão por fraude bancária."
+          }
+        ],
+        "synonyms": ["deception", "scam", "swindle"]
+      },
+      {
+        "word": "frequency",
+        "phonetics": "/ˈfriː.kwən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how often something happens",
+        "ptDefinition": "frequência",
+        "examples": [
+          {
+            "enExample": "The frequency of buses increases in the morning.",
+            "ptExample": "A frequência dos ônibus aumenta pela manhã."
+          }
+        ],
+        "synonyms": ["rate", "regularity"],
+        "seeAlso": ["frequent"]
+      },
+      {
+        "word": "frog",
+        "phonetics": "/frɑːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small green or brown animal that lives near water and jumps",
+        "ptDefinition": "sapo; rã",
+        "examples": [
+          {
+            "enExample": "A frog jumped into the pond in front of us.",
+            "ptExample": "Um sapo pulou no lago na nossa frente."
+          }
+        ],
+        "seeAlso": ["pond", "toad"]
+      },
+      {
+        "word": "frustrating",
+        "phonetics": "/ˈfrʌs.treɪ.tɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you annoyed because you cannot succeed",
+        "ptDefinition": "frustrante",
+        "examples": [
+          {
+            "enExample": "It was frustrating to lose the match in the last minute.",
+            "ptExample": "Foi frustrante perder a partida no último minuto."
+          }
+        ],
+        "synonyms": ["annoying", "irritating"]
+      },
+      {
+        "word": "frustration",
+        "phonetics": "/frʌsˈtreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the annoyed feeling you get when you cannot succeed",
+        "ptDefinition": "frustração",
+        "examples": [
+          {
+            "enExample": "He shouted in frustration when the computer crashed again.",
+            "ptExample": "Ele gritou de frustração quando o computador travou de novo."
+          }
+        ],
+        "synonyms": ["annoyance", "anger"]
+      },
+      {
+        "word": "fulfil",
+        "phonetics": "/fʊlˈfɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do what you promised, or to reach a goal",
+        "ptDefinition": "cumprir; realizar",
+        "examples": [
+          {
+            "enExample": "She worked hard to fulfil her dream of becoming a nurse.",
+            "ptExample": "Ela se esforçou muito para realizar o sonho de ser enfermeira."
+          }
+        ],
+        "synonyms": ["achieve", "complete", "satisfy"],
+        "notes": [
+          {
+            "enNote": "“Fulfil” is the British spelling; American English writes “fulfill”, spelled with two l’s.",
+            "ptNote": "“Fulfil” é a grafia britânica; o inglês americano escreve “fulfill”, com dois l."
+          }
+        ]
+      },
+      {
+        "word": "full-time",
+        "phonetics": "/ˌfʊlˈtaɪm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "for the whole of a normal working week",
+        "ptDefinition": "de tempo integral",
+        "examples": [
+          {
+            "enExample": "He has a full-time job at the hospital.",
+            "ptExample": "Ele tem um emprego de tempo integral no hospital."
+          }
+        ],
+        "antonyms": ["part-time"]
+      },
+      {
+        "word": "functional",
+        "phonetics": "/ˈfʌŋk.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working properly; or designed to be practical",
+        "ptDefinition": "funcional; que funciona",
+        "examples": [
+          {
+            "enExample": "The kitchen is small but fully functional.",
+            "ptExample": "A cozinha é pequena, mas totalmente funcional."
+          }
+        ],
+        "synonyms": ["working", "practical", "useful"],
+        "antonyms": ["broken"]
+      },
+      {
+        "word": "fundamentally",
+        "phonetics": "/ˌfʌn.dəˈmen.t̬əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the most basic and important way",
+        "ptDefinition": "fundamentalmente; essencialmente",
+        "examples": [
+          {
+            "enExample": "The two designs are fundamentally different.",
+            "ptExample": "Os dois projetos são fundamentalmente diferentes."
+          }
+        ],
+        "synonyms": ["basically", "essentially"]
+      },
+      {
+        "word": "funding",
+        "phonetics": "/ˈfʌn.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money given for a project or organization",
+        "ptDefinition": "financiamento; verba",
+        "examples": [
+          {
+            "enExample": "The school lost its funding for music lessons.",
+            "ptExample": "A escola perdeu a verba para as aulas de música."
+          }
+        ],
+        "synonyms": ["money", "finance", "support"]
+      },
+      {
+        "word": "fundraising",
+        "phonetics": "/ˈfʌndˌreɪ.zɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of collecting money for a cause",
+        "ptDefinition": "captação de recursos; arrecadação de fundos",
+        "examples": [
+          {
+            "enExample": "The club organized a fundraising event for the animal shelter.",
+            "ptExample": "O clube organizou um evento para arrecadar fundos para o abrigo de animais."
+          }
+        ],
+        "seeAlso": ["donation", "charity"]
+      },
+      {
+        "word": "furious",
+        "phonetics": "/ˈfjʊr.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely angry",
+        "ptDefinition": "furioso; furiosa",
+        "examples": [
+          {
+            "enExample": "My father was furious when I came home so late.",
+            "ptExample": "Meu pai ficou furioso quando cheguei em casa tão tarde."
+          }
+        ],
+        "synonyms": ["angry", "livid"],
+        "antonyms": ["calm", "pleased"]
+      },
+      {
+        "word": "furthermore",
+        "phonetics": "/ˈfɝː.ðɚ.mɔːr/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in addition; used to add another point",
+        "ptDefinition": "além disso",
+        "examples": [
+          {
+            "enExample": "The hotel is cheap; furthermore, it is close to the beach.",
+            "ptExample": "O hotel é barato; além disso, fica perto da praia."
+          }
+        ],
+        "synonyms": ["moreover", "also", "besides"]
+      }
+    ]
   }
 ]

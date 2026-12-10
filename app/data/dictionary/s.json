@@ -11154,5 +11154,2960 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "spectacle",
+        "phonetics": "/ˈspek.tə.kəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very impressive or surprising sight or event",
+        "ptDefinition": "espetáculo; cena impressionante",
+        "examples": [
+          {
+            "enExample": "The fireworks over the river were a wonderful spectacle.",
+            "ptExample": "Os fogos sobre o rio foram um espetáculo maravilhoso."
+          }
+        ],
+        "synonyms": ["show", "display", "scene"],
+        "seeAlso": ["spectacular"]
+      },
+      {
+        "word": "spectacular",
+        "phonetics": "/spekˈtæk.jə.lɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely impressive and beautiful to look at",
+        "ptDefinition": "espetacular; impressionante",
+        "examples": [
+          {
+            "enExample": "The view from the mountain was spectacular at sunset.",
+            "ptExample": "A vista da montanha era espetacular ao pôr do sol."
+          }
+        ],
+        "synonyms": ["amazing", "impressive", "breathtaking"],
+        "antonyms": ["ordinary"]
+      },
+      {
+        "word": "spectator",
+        "phonetics": "/ˈspek.teɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who watches an event, especially a sport",
+        "ptDefinition": "espectador, espectadora",
+        "examples": [
+          {
+            "enExample": "Thousands of spectators cheered when the goal was scored.",
+            "ptExample": "Milhares de espectadores vibraram quando saiu o gol."
+          }
+        ],
+        "synonyms": ["viewer", "onlooker", "observer"],
+        "seeAlso": ["audience"]
+      },
+      {
+        "word": "spectrum",
+        "phonetics": "/ˈspek.trəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a range of different things, or the colours in light",
+        "ptDefinition": "espectro; gama, variedade",
+        "examples": [
+          {
+            "enExample": "The magazine covers a wide spectrum of political opinions.",
+            "ptExample": "A revista cobre um amplo espectro de opiniões políticas."
+          }
+        ],
+        "synonyms": ["range", "scale", "variety"],
+        "notes": [
+          {
+            "enNote": "The plural is “spectra”, not “spectrums”.",
+            "ptNote": "O plural é “spectra”, e não “spectrums”."
+          }
+        ]
+      },
+      {
+        "word": "speculate",
+        "phonetics": "/ˈspek.jə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to guess about something without knowing all the facts",
+        "ptDefinition": "especular; fazer suposições",
+        "examples": [
+          {
+            "enExample": "Reporters speculated about why the manager suddenly resigned.",
+            "ptExample": "Os repórteres especularam sobre por que o gerente pediu demissão de repente."
+          }
+        ],
+        "synonyms": ["guess", "wonder", "suppose"],
+        "notes": [
+          {
+            "enNote": "Use “speculate about” or “speculate on” something.",
+            "ptNote": "Use “speculate about” ou “speculate on” algo."
+          }
+        ]
+      },
+      {
+        "word": "speculation",
+        "phonetics": "/ˌspek.jəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "guesses about something without knowing the facts",
+        "ptDefinition": "especulação",
+        "examples": [
+          {
+            "enExample": "There was a lot of speculation about the wedding date.",
+            "ptExample": "Houve muita especulação sobre a data do casamento."
+          }
+        ],
+        "synonyms": ["guesswork", "rumour", "theory"]
+      },
+      {
+        "word": "spending",
+        "phonetics": "/ˈspen.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money that people or governments use to buy things",
+        "ptDefinition": "gastos, despesas",
+        "examples": [
+          {
+            "enExample": "The government plans to increase spending on public health.",
+            "ptExample": "O governo planeja aumentar os gastos com saúde pública."
+          }
+        ],
+        "synonyms": ["expenditure", "outlay", "costs"]
+      },
+      {
+        "word": "sphere",
+        "phonetics": "/sfɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round object like a ball, or an area of activity",
+        "ptDefinition": "esfera",
+        "examples": [
+          {
+            "enExample": "The earth is not a perfect sphere.",
+            "ptExample": "A Terra não é uma esfera perfeita."
+          }
+        ],
+        "synonyms": ["ball", "globe", "area"]
+      },
+      {
+        "word": "spill",
+        "phonetics": "/spɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to accidentally let liquid fall out of a container",
+        "ptDefinition": "derramar",
+        "examples": [
+          {
+            "enExample": "Be careful not to spill coffee on the keyboard.",
+            "ptExample": "Cuidado para não derramar café no teclado."
+          }
+        ],
+        "synonyms": ["pour", "tip over", "overflow"],
+        "notes": [
+          {
+            "enNote": "American English uses “spilled”; British English also uses “spilt”.",
+            "ptNote": "O inglês americano usa “spilled”; o britânico também usa “spilt”."
+          }
+        ]
+      },
+      {
+        "word": "spine",
+        "phonetics": "/spaɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the line of bones down the middle of your back",
+        "ptDefinition": "coluna vertebral; espinha",
+        "examples": [
+          {
+            "enExample": "She hurt her spine in a skiing accident.",
+            "ptExample": "Ela machucou a coluna num acidente de esqui."
+          }
+        ],
+        "synonyms": ["backbone"],
+        "seeAlso": ["spinal"]
+      },
+      {
+        "word": "spokesman",
+        "phonetics": "/ˈspoʊks.mən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a man who speaks officially for a group or company",
+        "ptDefinition": "porta-voz (homem)",
+        "examples": [
+          {
+            "enExample": "A police spokesman confirmed that the road was closed.",
+            "ptExample": "Um porta-voz da polícia confirmou que a estrada estava fechada."
+          }
+        ],
+        "synonyms": ["representative", "spokesperson"],
+        "notes": [
+          {
+            "enNote": "Use “spokesperson” for anyone; “spokesman” refers only to a man.",
+            "ptNote": "Use “spokesperson” para qualquer pessoa; “spokesman” refere-se apenas a um homem."
+          }
+        ]
+      },
+      {
+        "word": "spokesperson",
+        "phonetics": "/ˈspoʊks.pɝː.sən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who speaks officially for a group or company",
+        "ptDefinition": "porta-voz",
+        "examples": [
+          {
+            "enExample": "A company spokesperson said the delay was temporary.",
+            "ptExample": "Um porta-voz da empresa disse que o atraso era temporário."
+          }
+        ],
+        "synonyms": ["representative", "spokesman"]
+      },
+      {
+        "word": "spokeswoman",
+        "phonetics": "/ˈspoʊks.wʊm.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who speaks officially for a group or company",
+        "ptDefinition": "porta-voz (mulher)",
+        "examples": [
+          {
+            "enExample": "The spokeswoman answered questions from journalists outside.",
+            "ptExample": "A porta-voz respondeu a perguntas dos jornalistas do lado de fora."
+          }
+        ],
+        "synonyms": ["representative", "spokesperson"]
+      },
+      {
+        "word": "sponsor",
+        "phonetics": "/ˈspɑːn.sɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company that pays for an event in exchange for advertising",
+        "ptDefinition": "patrocinador, patrocinadora",
+        "examples": [
+          {
+            "enExample": "The bank is the main sponsor of the football tournament.",
+            "ptExample": "O banco é o principal patrocinador do torneio de futebol."
+          }
+        ],
+        "synonyms": ["backer", "supporter", "funder"]
+      },
+      {
+        "word": "sponsorship",
+        "phonetics": "/ˈspɑːn.sɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money that a company pays to support an event or person",
+        "ptDefinition": "patrocínio",
+        "examples": [
+          {
+            "enExample": "The athlete lost her sponsorship after the injury.",
+            "ptExample": "A atleta perdeu o patrocínio depois da lesão."
+          }
+        ],
+        "synonyms": ["funding", "backing", "support"]
+      },
+      {
+        "word": "sporting",
+        "phonetics": "/ˈspɔːr.t̬ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with sport, or fair and generous in behaviour",
+        "ptDefinition": "esportivo, desportivo; leal, generoso",
+        "examples": [
+          {
+            "enExample": "The city has excellent sporting facilities for young people.",
+            "ptExample": "A cidade tem ótimas instalações esportivas para os jovens."
+          }
+        ],
+        "synonyms": ["athletic", "fair", "generous"]
+      },
+      {
+        "word": "spotlight",
+        "phonetics": "/ˈspɑːt.laɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong light that shines on a performer or place",
+        "ptDefinition": "holofote; destaque",
+        "examples": [
+          {
+            "enExample": "The singer stood in the spotlight and began to sing.",
+            "ptExample": "A cantora ficou sob o holofote e começou a cantar."
+          }
+        ],
+        "synonyms": ["limelight", "attention"],
+        "seeAlso": ["stage"]
+      },
+      {
+        "word": "spouse",
+        "phonetics": "/spaʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a husband or wife",
+        "ptDefinition": "cônjuge",
+        "examples": [
+          {
+            "enExample": "Employees may bring their spouse to the dinner.",
+            "ptExample": "Os funcionários podem levar o cônjuge ao jantar."
+          }
+        ],
+        "synonyms": ["partner", "husband", "wife"]
+      },
+      {
+        "word": "spy",
+        "phonetics": "/spaɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who secretly collects information about another country",
+        "ptDefinition": "espião, espiã",
+        "examples": [
+          {
+            "enExample": "The novel tells the story of a spy in Berlin.",
+            "ptExample": "O romance conta a história de um espião em Berlim."
+          }
+        ],
+        "synonyms": ["agent", "secret agent"]
+      },
+      {
+        "word": "squad",
+        "phonetics": "/skwɑːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small group of people who work or play together",
+        "ptDefinition": "equipe; esquadrão",
+        "examples": [
+          {
+            "enExample": "The coach named the squad for Saturday’s match.",
+            "ptExample": "O técnico anunciou a equipe para a partida de sábado."
+          }
+        ],
+        "synonyms": ["team", "group", "unit"]
+      },
+      {
+        "word": "stab",
+        "phonetics": "/stæb/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push a knife or sharp object into someone or something",
+        "ptDefinition": "esfaquear, apunhalar; espetar",
+        "examples": [
+          {
+            "enExample": "She stabbed the meat with a fork to check if it was ready.",
+            "ptExample": "Ela espetou a carne com um garfo para ver se estava pronta."
+          }
+        ],
+        "synonyms": ["pierce", "jab"]
+      },
+      {
+        "word": "stability",
+        "phonetics": "/stəˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being steady and not likely to change",
+        "ptDefinition": "estabilidade",
+        "examples": [
+          {
+            "enExample": "The country needs political stability to attract investors.",
+            "ptExample": "O país precisa de estabilidade política para atrair investidores."
+          }
+        ],
+        "synonyms": ["steadiness", "balance", "security"],
+        "antonyms": ["instability"]
+      },
+      {
+        "word": "stabilize",
+        "phonetics": "/ˈsteɪ.bə.laɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become or make something steady and unlikely to change",
+        "ptDefinition": "estabilizar",
+        "examples": [
+          {
+            "enExample": "Doctors worked quickly to stabilize the patient’s condition.",
+            "ptExample": "Os médicos trabalharam rápido para estabilizar o estado do paciente."
+          }
+        ],
+        "synonyms": ["steady", "balance", "settle"],
+        "notes": [
+          {
+            "enNote": "British English also writes “stabilise”.",
+            "ptNote": "O inglês britânico também escreve “stabilise”."
+          }
+        ]
+      },
+      {
+        "word": "stadium",
+        "phonetics": "/ˈsteɪ.di.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large building with a field for sports and seats around it",
+        "ptDefinition": "estádio",
+        "examples": [
+          {
+            "enExample": "Sixty thousand fans filled the stadium for the final.",
+            "ptExample": "Sessenta mil torcedores lotaram o estádio para a final."
+          }
+        ],
+        "synonyms": ["arena", "ground"]
+      },
+      {
+        "word": "stake",
+        "phonetics": "/steɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money risked on a bet, or an important interest in something",
+        "ptDefinition": "aposta; participação, interesse",
+        "examples": [
+          {
+            "enExample": "The company has a large stake in the new project.",
+            "ptExample": "A empresa tem uma grande participação no novo projeto."
+          }
+        ],
+        "synonyms": ["share", "interest", "bet"],
+        "notes": [
+          {
+            "enNote": "“At stake” means at risk: “Our jobs are at stake.”",
+            "ptNote": "“At stake” significa em risco: “Our jobs are at stake.”"
+          }
+        ]
+      },
+      {
+        "word": "stall",
+        "phonetics": "/stɔːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small shop or table where things are sold",
+        "ptDefinition": "barraca, banca",
+        "examples": [
+          {
+            "enExample": "We bought mangoes from a stall at the market.",
+            "ptExample": "Compramos mangas numa barraca do mercado."
+          }
+        ],
+        "synonyms": ["stand", "booth", "kiosk"]
+      },
+      {
+        "word": "stance",
+        "phonetics": "/stæns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an attitude or opinion about something, stated publicly",
+        "ptDefinition": "posição, postura",
+        "examples": [
+          {
+            "enExample": "The party changed its stance on immigration last year.",
+            "ptExample": "O partido mudou sua posição sobre a imigração no ano passado."
+          }
+        ],
+        "synonyms": ["position", "attitude", "view"]
+      },
+      {
+        "word": "standing",
+        "phonetics": "/ˈstæn.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the reputation and respect that someone has among other people",
+        "ptDefinition": "reputação, posição",
+        "examples": [
+          {
+            "enExample": "Her standing in the team improved after the tournament.",
+            "ptExample": "A reputação dela na equipe melhorou depois do torneio."
+          }
+        ],
+        "synonyms": ["reputation", "status", "rank"]
+      },
+      {
+        "word": "stark",
+        "phonetics": "/stɑːrk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very clear and plain, often in an unpleasant way",
+        "ptDefinition": "claro, evidente; austero",
+        "examples": [
+          {
+            "enExample": "The report shows a stark difference between rich and poor.",
+            "ptExample": "O relatório mostra uma diferença gritante entre ricos e pobres."
+          }
+        ],
+        "synonyms": ["clear", "plain", "harsh"]
+      },
+      {
+        "word": "starve",
+        "phonetics": "/stɑːrv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to suffer or die because you do not have enough food",
+        "ptDefinition": "passar fome; morrer de fome",
+        "examples": [
+          {
+            "enExample": "Millions of people are starving because of the drought.",
+            "ptExample": "Milhões de pessoas estão passando fome por causa da seca."
+          }
+        ],
+        "synonyms": ["go hungry"]
+      },
+      {
+        "word": "statistic",
+        "phonetics": "/stəˈtɪs.tɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a number that shows a fact, especially from a study",
+        "ptDefinition": "estatística, dado",
+        "examples": [
+          {
+            "enExample": "One statistic shows that most students own a smartphone.",
+            "ptExample": "Uma estatística mostra que a maioria dos estudantes tem celular."
+          }
+        ],
+        "synonyms": ["figure", "number", "data"]
+      },
+      {
+        "word": "statistical",
+        "phonetics": "/stəˈtɪs.tɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to numbers and the study of information",
+        "ptDefinition": "estatístico",
+        "examples": [
+          {
+            "enExample": "There is no statistical evidence that the drug works.",
+            "ptExample": "Não há evidência estatística de que o remédio funcione."
+          }
+        ],
+        "synonyms": ["numerical", "quantitative"]
+      },
+      {
+        "word": "stem",
+        "phonetics": "/stem/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the long thin part of a plant that supports leaves or flowers",
+        "ptDefinition": "caule; haste, talo",
+        "examples": [
+          {
+            "enExample": "She cut the stem of the rose before putting it in water.",
+            "ptExample": "Ela cortou a haste da rosa antes de colocá-la na água."
+          }
+        ],
+        "synonyms": ["stalk", "trunk"]
+      },
+      {
+        "word": "stereotype",
+        "phonetics": "/ˈster.i.ə.taɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fixed idea about a group that is often wrong",
+        "ptDefinition": "estereótipo",
+        "examples": [
+          {
+            "enExample": "The film avoids the usual stereotype of the lazy teenager.",
+            "ptExample": "O filme evita o estereótipo comum do adolescente preguiçoso."
+          }
+        ],
+        "synonyms": ["cliché", "generalization"]
+      },
+      {
+        "word": "stimulate",
+        "phonetics": "/ˈstɪm.jə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something develop or become more active",
+        "ptDefinition": "estimular; incentivar",
+        "examples": [
+          {
+            "enExample": "The government wants to stimulate growth in small businesses.",
+            "ptExample": "O governo quer estimular o crescimento das pequenas empresas."
+          }
+        ],
+        "synonyms": ["encourage", "boost", "inspire"],
+        "antonyms": ["discourage"]
+      },
+      {
+        "word": "stimulus",
+        "phonetics": "/ˈstɪm.jə.ləs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that causes growth, activity or a reaction",
+        "ptDefinition": "estímulo",
+        "examples": [
+          {
+            "enExample": "Lower taxes acted as a stimulus for the local economy.",
+            "ptExample": "Impostos menores serviram de estímulo para a economia local."
+          }
+        ],
+        "synonyms": ["incentive", "boost", "spur"],
+        "notes": [
+          {
+            "enNote": "The plural is “stimuli”, pronounced /ˈstɪm.jə.laɪ/.",
+            "ptNote": "O plural é “stimuli”, pronunciado /ˈstɪm.jə.laɪ/."
+          }
+        ]
+      },
+      {
+        "word": "straightforward",
+        "phonetics": "/ˌstreɪtˈfɔːr.wɚd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "simple and easy to understand or do",
+        "ptDefinition": "simples, direto; franco",
+        "examples": [
+          {
+            "enExample": "The instructions were straightforward and easy to follow.",
+            "ptExample": "As instruções eram simples e fáceis de seguir."
+          }
+        ],
+        "synonyms": ["simple", "clear", "easy"],
+        "antonyms": ["complicated"]
+      },
+      {
+        "word": "strand",
+        "phonetics": "/strænd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one thin piece of hair, thread or rope",
+        "ptDefinition": "fio, mecha; vertente",
+        "examples": [
+          {
+            "enExample": "A single strand of hair was lying on the pillow.",
+            "ptExample": "Um único fio de cabelo estava no travesseiro."
+          }
+        ],
+        "synonyms": ["thread", "fibre", "piece"]
+      },
+      {
+        "word": "strategic",
+        "phonetics": "/strəˈtiː.dʒɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "planned carefully to reach a long-term goal",
+        "ptDefinition": "estratégico",
+        "examples": [
+          {
+            "enExample": "The shop opened in a strategic location near the station.",
+            "ptExample": "A loja abriu num local estratégico perto da estação."
+          }
+        ],
+        "synonyms": ["planned", "tactical", "calculated"]
+      },
+      {
+        "word": "strengthen",
+        "phonetics": "/ˈstreŋ.θən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something stronger or become stronger",
+        "ptDefinition": "fortalecer; reforçar",
+        "examples": [
+          {
+            "enExample": "Regular exercise strengthens your heart and muscles.",
+            "ptExample": "Exercício regular fortalece o coração e os músculos."
+          }
+        ],
+        "synonyms": ["reinforce", "build up", "toughen"],
+        "antonyms": ["weaken"],
+        "notes": [
+          {
+            "enNote": "Say /ˈstreŋθ/ without a hard /g/ sound after the /ŋ/.",
+            "ptNote": "Diga /ˈstreŋθ/ sem um som forte de /g/ depois do /ŋ/."
+          }
+        ]
+      },
+      {
+        "word": "strive",
+        "phonetics": "/straɪv/",
+        "partOfSpeech": "irregular verb (past: strove / participle: striven)",
+        "enDefinition": "to try very hard to achieve something",
+        "ptDefinition": "esforçar-se, empenhar-se",
+        "examples": [
+          {
+            "enExample": "The company strives to reduce waste every year.",
+            "ptExample": "A empresa se esforça para reduzir o desperdício todo ano."
+          }
+        ],
+        "synonyms": ["try", "struggle", "aim"],
+        "notes": [
+          {
+            "enNote": "Formal word; in speech people usually say “try hard”.",
+            "ptNote": "Palavra formal; na fala as pessoas costumam dizer “try hard”."
+          }
+        ]
+      },
+      {
+        "word": "structural",
+        "phonetics": "/ˈstrʌk.tʃɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the parts that form a building or system",
+        "ptDefinition": "estrutural",
+        "examples": [
+          {
+            "enExample": "Engineers found structural damage in the old bridge.",
+            "ptExample": "Os engenheiros encontraram danos estruturais na ponte antiga."
+          }
+        ],
+        "synonyms": ["organizational", "fundamental"]
+      },
+      {
+        "word": "stumble",
+        "phonetics": "/ˈstʌm.bəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit your foot on something and almost fall",
+        "ptDefinition": "tropeçar",
+        "examples": [
+          {
+            "enExample": "He stumbled on the stairs and dropped his bag.",
+            "ptExample": "Ele tropeçou na escada e deixou a bolsa cair."
+          }
+        ],
+        "synonyms": ["trip", "stagger", "falter"],
+        "notes": [
+          {
+            "enNote": "You stumble on or over something, or stumble while walking.",
+            "ptNote": "Você “stumble on” ou “over” algo, ou tropeça enquanto caminha."
+          }
+        ]
+      },
+      {
+        "word": "stun",
+        "phonetics": "/stʌn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to surprise or shock someone very much",
+        "ptDefinition": "deixar atordoado; chocar",
+        "examples": [
+          {
+            "enExample": "The news stunned everyone in the office.",
+            "ptExample": "A notícia deixou todos no escritório atordoados."
+          }
+        ],
+        "synonyms": ["shock", "amaze", "astonish"]
+      },
+      {
+        "word": "stunning",
+        "phonetics": "/ˈstʌn.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely beautiful or impressive",
+        "ptDefinition": "deslumbrante, impressionante",
+        "examples": [
+          {
+            "enExample": "The hotel has a stunning view of the bay.",
+            "ptExample": "O hotel tem uma vista deslumbrante da baía."
+          }
+        ],
+        "synonyms": ["beautiful", "gorgeous", "amazing"]
+      },
+      {
+        "word": "submission",
+        "phonetics": "/səbˈmɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of giving a document or plan to someone in authority",
+        "ptDefinition": "entrega, envio; submissão",
+        "examples": [
+          {
+            "enExample": "The deadline for submission of applications is Friday.",
+            "ptExample": "O prazo para envio das inscrições é sexta-feira."
+          }
+        ],
+        "synonyms": ["handing in", "delivery", "entry"]
+      },
+      {
+        "word": "submit",
+        "phonetics": "/səbˈmɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give a document or plan to someone for a decision",
+        "ptDefinition": "enviar, entregar; submeter",
+        "examples": [
+          {
+            "enExample": "Please submit your report before Friday at noon.",
+            "ptExample": "Por favor, envie seu relatório antes do meio-dia de sexta-feira."
+          }
+        ],
+        "synonyms": ["hand in", "send", "present"],
+        "notes": [
+          {
+            "enNote": "Say “submit the form”, not “submit in the form”.",
+            "ptNote": "Diga “submit the form”, não “submit in the form”."
+          }
+        ]
+      },
+      {
+        "word": "subscriber",
+        "phonetics": "/səbˈskraɪ.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who pays to receive a service regularly",
+        "ptDefinition": "assinante",
+        "examples": [
+          {
+            "enExample": "The newspaper has over a million online subscribers.",
+            "ptExample": "O jornal tem mais de um milhão de assinantes online."
+          }
+        ],
+        "synonyms": ["member", "customer"]
+      },
+      {
+        "word": "subscription",
+        "phonetics": "/səbˈskrɪp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an agreement to pay regularly for a service",
+        "ptDefinition": "assinatura",
+        "examples": [
+          {
+            "enExample": "My gym subscription renews automatically every month.",
+            "ptExample": "Minha assinatura da academia renova automaticamente todo mês."
+          }
+        ],
+        "synonyms": ["membership", "plan"],
+        "notes": [
+          {
+            "enNote": "Say “a subscription to a magazine”, not “of a magazine”.",
+            "ptNote": "Diga “a subscription to a magazine”, não “of a magazine”."
+          }
+        ]
+      },
+      {
+        "word": "subsequent",
+        "phonetics": "/ˈsʌb.sə.kwənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening after something else",
+        "ptDefinition": "subsequente, seguinte",
+        "examples": [
+          {
+            "enExample": "The first meeting was short; the subsequent ones were longer.",
+            "ptExample": "A primeira reunião foi curta; as seguintes foram mais longas."
+          }
+        ],
+        "synonyms": ["following", "later", "next"],
+        "antonyms": ["previous"],
+        "notes": [
+          {
+            "enNote": "It comes before a noun: “the subsequent weeks”.",
+            "ptNote": "Vem antes de um substantivo: “the subsequent weeks”."
+          }
+        ]
+      },
+      {
+        "word": "subsequently",
+        "phonetics": "/ˈsʌb.sə.kwənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "after something else happened",
+        "ptDefinition": "subsequentemente, depois",
+        "examples": [
+          {
+            "enExample": "He was arrested and subsequently released without charge.",
+            "ptExample": "Ele foi preso e depois liberado sem acusação."
+          }
+        ],
+        "synonyms": ["later", "afterwards", "then"]
+      },
+      {
+        "word": "subsidy",
+        "phonetics": "/ˈsʌb.sə.di/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money that a government pays to lower the cost of something",
+        "ptDefinition": "subsídio",
+        "examples": [
+          {
+            "enExample": "Farmers receive a subsidy for growing this crop.",
+            "ptExample": "Os agricultores recebem um subsídio por cultivar essa lavoura."
+          }
+        ],
+        "synonyms": ["grant", "allowance", "aid"]
+      },
+      {
+        "word": "substitution",
+        "phonetics": "/ˌsʌb.stəˈtuː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of using one person or thing instead of another",
+        "ptDefinition": "substituição",
+        "examples": [
+          {
+            "enExample": "The coach made a substitution in the second half.",
+            "ptExample": "O técnico fez uma substituição no segundo tempo."
+          }
+        ],
+        "synonyms": ["replacement", "swap", "change"]
+      },
+      {
+        "word": "subtle",
+        "phonetics": "/ˈsʌt̬.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not obvious and therefore hard to notice",
+        "ptDefinition": "sutil",
+        "examples": [
+          {
+            "enExample": "There is a subtle difference between the two words.",
+            "ptExample": "Há uma diferença sutil entre as duas palavras."
+          }
+        ],
+        "synonyms": ["slight", "delicate", "faint"],
+        "notes": [
+          {
+            "enNote": "The “b” is silent: /ˈsʌt̬.əl/, like “suttle”.",
+            "ptNote": "O “b” é mudo: /ˈsʌt̬.əl/, soa como “sátel”."
+          }
+        ]
+      },
+      {
+        "word": "suburb",
+        "phonetics": "/ˈsʌb.ɝːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area where people live outside the centre of a city",
+        "ptDefinition": "bairro residencial, arredores da cidade",
+        "examples": [
+          {
+            "enExample": "They moved to a quiet suburb with good schools.",
+            "ptExample": "Eles se mudaram para um bairro residencial tranquilo com boas escolas."
+          }
+        ],
+        "synonyms": ["neighbourhood", "outskirts"],
+        "notes": [
+          {
+            "enNote": "In English a suburb is often a pleasant residential area, not a poor one.",
+            "ptNote": "Em inglês “suburb” costuma ser uma área residencial agradável, não pobre."
+          }
+        ]
+      },
+      {
+        "word": "suburban",
+        "phonetics": "/səˈbɝː.bən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the areas where people live outside a city centre",
+        "ptDefinition": "suburbano, de bairro residencial",
+        "examples": [
+          {
+            "enExample": "They live in a quiet suburban street with gardens.",
+            "ptExample": "Eles moram numa rua tranquila de bairro residencial com jardins."
+          }
+        ],
+        "synonyms": ["residential", "outlying"]
+      },
+      {
+        "word": "succession",
+        "phonetics": "/səkˈseʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a series of things that come one after another",
+        "ptDefinition": "sequência, sucessão",
+        "examples": [
+          {
+            "enExample": "The team won three games in quick succession.",
+            "ptExample": "A equipe venceu três jogos em rápida sequência."
+          }
+        ],
+        "synonyms": ["series", "sequence", "run"],
+        "notes": [
+          {
+            "enNote": "The common phrase is “in succession”, meaning one after another.",
+            "ptNote": "A expressão comum é “in succession”, que significa um após o outro."
+          }
+        ]
+      },
+      {
+        "word": "successive",
+        "phonetics": "/səkˈses.ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "following one after another without a break",
+        "ptDefinition": "sucessivo, consecutivo",
+        "examples": [
+          {
+            "enExample": "The company has grown for five successive years.",
+            "ptExample": "A empresa cresceu por cinco anos consecutivos."
+          }
+        ],
+        "synonyms": ["consecutive", "following", "repeated"]
+      },
+      {
+        "word": "successor",
+        "phonetics": "/səkˈses.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who takes a job after someone else",
+        "ptDefinition": "sucessor, sucessora",
+        "examples": [
+          {
+            "enExample": "She trained her successor before leaving the company.",
+            "ptExample": "Ela treinou sua sucessora antes de sair da empresa."
+          }
+        ],
+        "synonyms": ["replacement", "heir"],
+        "antonyms": ["predecessor"]
+      },
+      {
+        "word": "sue",
+        "phonetics": "/suː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take someone to court to get money from them",
+        "ptDefinition": "processar, entrar na justiça contra",
+        "examples": [
+          {
+            "enExample": "The singer is suing the magazine for damaging her reputation.",
+            "ptExample": "A cantora está processando a revista por prejudicar sua reputação."
+          }
+        ],
+        "synonyms": ["prosecute", "take to court"],
+        "notes": [
+          {
+            "enNote": "You sue someone for something: “sue the company for damages”.",
+            "ptNote": "Você “sue someone for something”: “sue the company for damages”."
+          }
+        ]
+      },
+      {
+        "word": "suicide",
+        "phonetics": "/ˈsuː.ə.saɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of killing yourself",
+        "ptDefinition": "suicídio",
+        "examples": [
+          {
+            "enExample": "The campaign aims to prevent suicide among young men.",
+            "ptExample": "A campanha tem o objetivo de prevenir o suicídio entre homens jovens."
+          }
+        ],
+        "seeAlso": ["mental health"]
+      },
+      {
+        "word": "suite",
+        "phonetics": "/swiːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of rooms in a hotel, or a set of matching furniture",
+        "ptDefinition": "suíte; conjunto",
+        "examples": [
+          {
+            "enExample": "They stayed in a suite with a view of the sea.",
+            "ptExample": "Eles ficaram numa suíte com vista para o mar."
+          }
+        ],
+        "synonyms": ["set", "apartment"],
+        "notes": [
+          {
+            "enNote": "It sounds like “sweet”, not like the verb “suit”.",
+            "ptNote": "Soa como “sweet”, não como o verbo “suit”."
+          }
+        ]
+      },
+      {
+        "word": "summarize",
+        "phonetics": "/ˈsʌm.ə.raɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give the main points of something briefly",
+        "ptDefinition": "resumir",
+        "examples": [
+          {
+            "enExample": "Could you summarize the report in two minutes?",
+            "ptExample": "Você poderia resumir o relatório em dois minutos?"
+          }
+        ],
+        "synonyms": ["sum up", "condense", "outline"],
+        "notes": [
+          {
+            "enNote": "British English also writes “summarise”.",
+            "ptNote": "O inglês britânico também escreve “summarise”."
+          }
+        ]
+      },
+      {
+        "word": "summit",
+        "phonetics": "/ˈsʌm.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the top of a mountain, or a meeting of world leaders",
+        "ptDefinition": "cume, topo; cúpula",
+        "examples": [
+          {
+            "enExample": "They reached the summit after eight hours of climbing.",
+            "ptExample": "Eles chegaram ao cume depois de oito horas de escalada."
+          }
+        ],
+        "synonyms": ["top", "peak", "meeting"]
+      },
+      {
+        "word": "super",
+        "phonetics": "/ˈsuː.pɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely good or pleasant, in informal speech",
+        "ptDefinition": "ótimo, super",
+        "examples": [
+          {
+            "enExample": "We had a super time at the beach yesterday.",
+            "ptExample": "Nos divertimos muito na praia ontem."
+          }
+        ],
+        "synonyms": ["great", "excellent", "wonderful"],
+        "notes": [
+          {
+            "enNote": "Informal in this sense; “superb” is a more formal choice.",
+            "ptNote": "Informal nesse sentido; “superb” é uma opção mais formal."
+          }
+        ]
+      },
+      {
+        "word": "superb",
+        "phonetics": "/suːˈpɝːb/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "excellent, of very high quality",
+        "ptDefinition": "excelente, magnífico",
+        "examples": [
+          {
+            "enExample": "The food at the wedding was superb.",
+            "ptExample": "A comida do casamento estava excelente."
+          }
+        ],
+        "synonyms": ["excellent", "outstanding", "splendid"]
+      },
+      {
+        "word": "supervise",
+        "phonetics": "/ˈsuː.pɚ.vaɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to watch people or work to make sure it is done correctly",
+        "ptDefinition": "supervisionar, coordenar",
+        "examples": [
+          {
+            "enExample": "A teacher supervises the children during lunch.",
+            "ptExample": "Um professor supervisiona as crianças durante o almoço."
+          }
+        ],
+        "synonyms": ["oversee", "manage", "monitor"]
+      },
+      {
+        "word": "supervision",
+        "phonetics": "/ˌsuː.pɚˈvɪʒ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of watching work or people to check they are correct",
+        "ptDefinition": "supervisão",
+        "examples": [
+          {
+            "enExample": "New employees work under close supervision for a month.",
+            "ptExample": "Os novos funcionários trabalham sob supervisão constante por um mês."
+          }
+        ],
+        "synonyms": ["oversight", "management", "control"]
+      },
+      {
+        "word": "supervisor",
+        "phonetics": "/ˈsuː.pɚ.vaɪ.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who directs the work of other people",
+        "ptDefinition": "supervisor, supervisora; chefe",
+        "examples": [
+          {
+            "enExample": "Ask your supervisor if you can leave early today.",
+            "ptExample": "Pergunte ao seu supervisor se você pode sair mais cedo hoje."
+          }
+        ],
+        "synonyms": ["manager", "boss", "overseer"]
+      },
+      {
+        "word": "supplement",
+        "phonetics": "/ˈsʌp.lə.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something added to improve or complete something else",
+        "ptDefinition": "suplemento",
+        "examples": [
+          {
+            "enExample": "She takes a vitamin supplement every morning.",
+            "ptExample": "Ela toma um suplemento de vitaminas toda manhã."
+          }
+        ],
+        "synonyms": ["addition", "extra"],
+        "notes": [
+          {
+            "enNote": "The noun ends /mənt/; the verb ends /ment/ and means “to add to”.",
+            "ptNote": "O substantivo termina em /mənt/; o verbo termina em /ment/ e significa “acrescentar”."
+          }
+        ]
+      },
+      {
+        "word": "supportive",
+        "phonetics": "/səˈpɔːr.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "giving help and encouragement to someone",
+        "ptDefinition": "que apoia; solidário, incentivador",
+        "examples": [
+          {
+            "enExample": "My parents were very supportive when I changed careers.",
+            "ptExample": "Meus pais me apoiaram muito quando mudei de carreira."
+          }
+        ],
+        "synonyms": ["helpful", "encouraging", "caring"]
+      },
+      {
+        "word": "supposedly",
+        "phonetics": "/səˈpoʊ.zɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "according to what some people say, but perhaps not true",
+        "ptDefinition": "supostamente",
+        "examples": [
+          {
+            "enExample": "He is supposedly writing a book, but nobody has seen it.",
+            "ptExample": "Ele está supostamente escrevendo um livro, mas ninguém o viu."
+          }
+        ],
+        "synonyms": ["allegedly", "reportedly"]
+      },
+      {
+        "word": "suppress",
+        "phonetics": "/səˈpres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop something by force, or to hide a feeling",
+        "ptDefinition": "reprimir; suprimir",
+        "examples": [
+          {
+            "enExample": "The government tried to suppress the protests.",
+            "ptExample": "O governo tentou reprimir os protestos."
+          }
+        ],
+        "synonyms": ["crush", "stop", "hide"]
+      },
+      {
+        "word": "supreme",
+        "phonetics": "/suːˈpriːm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "highest in rank, power or importance",
+        "ptDefinition": "supremo",
+        "examples": [
+          {
+            "enExample": "The Supreme Court will decide the case next month.",
+            "ptExample": "A Suprema Corte vai decidir o caso no mês que vem."
+          }
+        ],
+        "synonyms": ["highest", "top", "greatest"]
+      },
+      {
+        "word": "surge",
+        "phonetics": "/sɝːdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden large increase or forward movement",
+        "ptDefinition": "aumento repentino; onda, avanço",
+        "examples": [
+          {
+            "enExample": "There was a surge in demand for electric cars.",
+            "ptExample": "Houve um aumento repentino na procura por carros elétricos."
+          }
+        ],
+        "synonyms": ["increase", "rise", "rush"]
+      },
+      {
+        "word": "surgeon",
+        "phonetics": "/ˈsɝː.dʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a doctor who performs operations in a hospital",
+        "ptDefinition": "cirurgião, cirurgiã",
+        "examples": [
+          {
+            "enExample": "The surgeon explained the operation to the patient.",
+            "ptExample": "O cirurgião explicou a operação ao paciente."
+          }
+        ],
+        "synonyms": ["doctor", "specialist"]
+      },
+      {
+        "word": "surgery",
+        "phonetics": "/ˈsɝː.dʒɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "medical treatment in which a doctor cuts your body",
+        "ptDefinition": "cirurgia",
+        "examples": [
+          {
+            "enExample": "She needs surgery on her knee next week.",
+            "ptExample": "Ela precisa de cirurgia no joelho na semana que vem."
+          }
+        ],
+        "synonyms": ["operation"],
+        "notes": [
+          {
+            "enNote": "In British English “surgery” can also mean a doctor’s office.",
+            "ptNote": "No inglês britânico “surgery” também pode significar o consultório médico."
+          }
+        ]
+      },
+      {
+        "word": "surgical",
+        "phonetics": "/ˈsɝː.dʒɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to medical operations",
+        "ptDefinition": "cirúrgico",
+        "examples": [
+          {
+            "enExample": "The nurse prepared the surgical instruments before the operation.",
+            "ptExample": "A enfermeira preparou os instrumentos cirúrgicos antes da operação."
+          }
+        ],
+        "synonyms": ["operational", "medical"]
+      },
+      {
+        "word": "surplus",
+        "phonetics": "/ˈsɝː.pləs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount that is more than what is needed",
+        "ptDefinition": "excedente, sobra",
+        "examples": [
+          {
+            "enExample": "The farm sells its surplus vegetables at the local market.",
+            "ptExample": "A fazenda vende o excedente de legumes no mercado local."
+          }
+        ],
+        "synonyms": ["excess", "extra", "remainder"],
+        "antonyms": ["shortage"]
+      },
+      {
+        "word": "surrender",
+        "phonetics": "/səˈren.dɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop fighting and admit that you have lost",
+        "ptDefinition": "render-se, entregar-se",
+        "examples": [
+          {
+            "enExample": "The soldiers surrendered after three days without food.",
+            "ptExample": "Os soldados se renderam depois de três dias sem comida."
+          }
+        ],
+        "synonyms": ["give in", "yield", "capitulate"],
+        "antonyms": ["resist", "fight"]
+      },
+      {
+        "word": "surveillance",
+        "phonetics": "/sɚˈveɪ.ləns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the careful watching of a person or place",
+        "ptDefinition": "vigilância",
+        "examples": [
+          {
+            "enExample": "The building is under constant surveillance by cameras.",
+            "ptExample": "O prédio está sob vigilância constante de câmeras."
+          }
+        ],
+        "synonyms": ["observation", "watch", "monitoring"],
+        "notes": [
+          {
+            "enNote": "Stress the second syllable: /sɚˈveɪ.ləns/, not the first.",
+            "ptNote": "A sílaba tônica é a segunda: /sɚˈveɪ.ləns/, não a primeira."
+          }
+        ]
+      },
+      {
+        "word": "survival",
+        "phonetics": "/sɚˈvaɪ.vəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of continuing to live or exist",
+        "ptDefinition": "sobrevivência",
+        "examples": [
+          {
+            "enExample": "The survival of the species depends on clean water.",
+            "ptExample": "A sobrevivência da espécie depende de água limpa."
+          }
+        ],
+        "synonyms": ["existence", "life"]
+      },
+      {
+        "word": "survivor",
+        "phonetics": "/sɚˈvaɪ.vɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who continues to live after a dangerous event",
+        "ptDefinition": "sobrevivente",
+        "examples": [
+          {
+            "enExample": "The survivors of the fire were taken to hospital.",
+            "ptExample": "Os sobreviventes do incêndio foram levados ao hospital."
+          }
+        ]
+      },
+      {
+        "word": "suspend",
+        "phonetics": "/səˈspend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop something for a period, or to hang something",
+        "ptDefinition": "suspender; interromper",
+        "examples": [
+          {
+            "enExample": "The airline suspended all flights during the storm.",
+            "ptExample": "A companhia aérea suspendeu todos os voos durante a tempestade."
+          }
+        ],
+        "synonyms": ["stop", "halt", "postpone"],
+        "antonyms": ["resume"]
+      },
+      {
+        "word": "suspension",
+        "phonetics": "/səˈspen.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a temporary stop, or the system that supports a vehicle’s wheels",
+        "ptDefinition": "suspensão; interrupção",
+        "examples": [
+          {
+            "enExample": "The player received a two-match suspension.",
+            "ptExample": "O jogador recebeu uma suspensão de duas partidas."
+          }
+        ],
+        "synonyms": ["delay", "pause", "interruption"]
+      },
+      {
+        "word": "sustain",
+        "phonetics": "/səˈsteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to keep something going over a period of time",
+        "ptDefinition": "sustentar, manter",
+        "examples": [
+          {
+            "enExample": "The economy cannot sustain such fast growth for long.",
+            "ptExample": "A economia não consegue sustentar um crescimento tão rápido por muito tempo."
+          }
+        ],
+        "synonyms": ["maintain", "support", "keep up"]
+      },
+      {
+        "word": "sustainable",
+        "phonetics": "/səˈsteɪ.nə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to continue for a long time without damaging the environment",
+        "ptDefinition": "sustentável",
+        "examples": [
+          {
+            "enExample": "The city is investing in sustainable forms of energy.",
+            "ptExample": "A cidade está investindo em formas sustentáveis de energia."
+          }
+        ],
+        "synonyms": ["renewable", "lasting", "viable"],
+        "antonyms": ["unsustainable"]
+      },
+      {
+        "word": "symbolic",
+        "phonetics": "/sɪmˈbɑː.lɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "representing an important idea or feeling",
+        "ptDefinition": "simbólico",
+        "examples": [
+          {
+            "enExample": "The white dove is symbolic of peace.",
+            "ptExample": "A pomba branca é símbolo da paz."
+          }
+        ],
+        "synonyms": ["representative", "emblematic"],
+        "notes": [
+          {
+            "enNote": "Use “symbolic of something”: “symbolic of peace”.",
+            "ptNote": "Use “symbolic of something”: “symbolic of peace”."
+          }
+        ]
+      },
+      {
+        "word": "syndrome",
+        "phonetics": "/ˈsɪn.droʊm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medical condition with a group of signs or symptoms",
+        "ptDefinition": "síndrome",
+        "examples": [
+          {
+            "enExample": "The doctor diagnosed a rare syndrome affecting the nerves.",
+            "ptExample": "O médico diagnosticou uma síndrome rara que afeta os nervos."
+          }
+        ],
+        "synonyms": ["condition", "disorder", "illness"]
+      },
+      {
+        "word": "synthesis",
+        "phonetics": "/ˈsɪn.θə.sɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the combining of ideas or substances into one thing",
+        "ptDefinition": "síntese",
+        "examples": [
+          {
+            "enExample": "The book is a synthesis of history and economics.",
+            "ptExample": "O livro é uma síntese de história e economia."
+          }
+        ],
+        "synonyms": ["combination", "blend", "fusion"],
+        "notes": [
+          {
+            "enNote": "The plural is “syntheses” /ˈsɪn.θə.siːz/.",
+            "ptNote": "O plural é “syntheses” /ˈsɪn.θə.siːz/."
+          }
+        ]
+      },
+      {
+        "word": "systematic",
+        "phonetics": "/ˌsɪs.təˈmæt̬.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done carefully and in an organized way",
+        "ptDefinition": "sistemático",
+        "examples": [
+          {
+            "enExample": "They made a systematic search of every room.",
+            "ptExample": "Eles fizeram uma busca sistemática em cada sala."
+          }
+        ],
+        "synonyms": ["methodical", "organized", "orderly"],
+        "antonyms": ["random"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "sacred",
+        "phonetics": "/ˈseɪ.krɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "holy and deserving great respect, especially in a religion",
+        "ptDefinition": "sagrado",
+        "examples": [
+          {
+            "enExample": "This forest is sacred to the local indigenous people.",
+            "ptExample": "Esta floresta é sagrada para o povo indígena local."
+          }
+        ],
+        "synonyms": ["holy", "blessed", "divine"],
+        "antonyms": ["ordinary", "secular"],
+        "seeAlso": ["ritual", "temple"]
+      },
+      {
+        "word": "sacrifice",
+        "phonetics": "/ˈsæk.rə.faɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "giving up something important for a better purpose",
+        "ptDefinition": "sacrifício",
+        "examples": [
+          {
+            "enExample": "Her parents made many sacrifices so she could study abroad.",
+            "ptExample": "Os pais dela fizeram muitos sacrifícios para que ela pudesse estudar fora."
+          },
+          {
+            "enExample": "He sacrificed his free time to finish the project.",
+            "ptExample": "Ele sacrificou seu tempo livre para terminar o projeto."
+          }
+        ],
+        "synonyms": ["give up", "give away"],
+        "seeAlso": ["effort", "commitment"]
+      },
+      {
+        "word": "saint",
+        "phonetics": "/seɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very holy person, often honoured by a church",
+        "ptDefinition": "santo, santa",
+        "examples": [
+          {
+            "enExample": "The church is named after a saint from the fifth century.",
+            "ptExample": "A igreja recebe o nome de um santo do século quinto."
+          }
+        ],
+        "seeAlso": ["church", "faith"],
+        "notes": [
+          {
+            "enNote": "The “ai” sounds like /eɪ/: “saint” rhymes with “paint”, not with “faint”.",
+            "ptNote": "O “ai” soa como /eɪ/: “saint” rima com “paint”, não com “faint”."
+          }
+        ]
+      },
+      {
+        "word": "sake",
+        "phonetics": "/seɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the purpose or benefit of someone or something",
+        "ptDefinition": "bem, causa; usada na expressão “for the sake of”",
+        "examples": [
+          {
+            "enExample": "For the sake of your health, try to sleep more.",
+            "ptExample": "Pelo bem da sua saúde, tente dormir mais."
+          }
+        ],
+        "synonyms": ["benefit", "good"],
+        "seeAlso": ["reason", "purpose"],
+        "notes": [
+          {
+            "enNote": "Almost always used in the phrase “for the sake of” or “for someone’s sake”.",
+            "ptNote": "Quase sempre usado na expressão “for the sake of” ou “for someone’s sake”."
+          }
+        ]
+      },
+      {
+        "word": "sanction",
+        "phonetics": "/ˈsæŋk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "official permission, or a punishment that limits trade with a country",
+        "ptDefinition": "autorização; sanção, punição",
+        "examples": [
+          {
+            "enExample": "The government imposed sanctions on the country’s oil exports.",
+            "ptExample": "O governo impôs sanções às exportações de petróleo do país."
+          },
+          {
+            "enExample": "The plan needs the sanction of the city council.",
+            "ptExample": "O plano precisa da autorização do conselho municipal."
+          }
+        ],
+        "synonyms": ["approval", "penalty"],
+        "antonyms": ["ban", "prohibition"],
+        "seeAlso": ["embargo", "restriction"]
+      },
+      {
+        "word": "sandwich",
+        "phonetics": "/ˈsæn.wɪtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "two slices of bread with food between them",
+        "ptDefinition": "sanduíche",
+        "examples": [
+          {
+            "enExample": "I made a cheese sandwich for lunch and ate it in the park.",
+            "ptExample": "Fiz um sanduíche de queijo para o almoço e comi no parque."
+          }
+        ],
+        "seeAlso": ["bread", "snack"],
+        "notes": [
+          {
+            "enNote": "Most people say /ˈsæn.wɪtʃ/ and drop the first “d” in speech.",
+            "ptNote": "A maioria das pessoas diz /ˈsæn.wɪtʃ/ e omite o primeiro “d” na fala."
+          }
+        ]
+      },
+      {
+        "word": "satellite",
+        "phonetics": "/ˈsæt̬.əl.aɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine sent into space that moves around the earth",
+        "ptDefinition": "satélite",
+        "examples": [
+          {
+            "enExample": "The satellite sends weather pictures to stations on the ground.",
+            "ptExample": "O satélite envia imagens do tempo para estações em terra."
+          }
+        ],
+        "seeAlso": ["orbit", "signal"]
+      },
+      {
+        "word": "scan",
+        "phonetics": "/skæn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something quickly, or to copy it with a machine",
+        "ptDefinition": "examinar rapidamente; escanear, digitalizar",
+        "examples": [
+          {
+            "enExample": "She scanned the page for her name and found it at the top.",
+            "ptExample": "Ela examinou a página em busca do nome dela e o encontrou no topo."
+          },
+          {
+            "enExample": "Please scan your passport and send me the file.",
+            "ptExample": "Por favor, escaneie seu passaporte e me envie o arquivo."
+          }
+        ],
+        "synonyms": ["examine", "copy", "check"],
+        "seeAlso": ["scanner", "document"]
+      },
+      {
+        "word": "scandal",
+        "phonetics": "/ˈskæn.dəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an event that shocks people because it is wrong or dishonest",
+        "ptDefinition": "escândalo",
+        "examples": [
+          {
+            "enExample": "The money scandal forced the mayor to leave his job.",
+            "ptExample": "O escândalo do dinheiro forçou o prefeito a deixar o cargo."
+          }
+        ],
+        "synonyms": ["outrage", "disgrace"],
+        "seeAlso": ["corruption", "rumour"]
+      },
+      {
+        "word": "scary",
+        "phonetics": "/ˈsker.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel afraid or nervous",
+        "ptDefinition": "assustador, assustadoramente difícil",
+        "examples": [
+          {
+            "enExample": "Driving at night in the rain can be really scary.",
+            "ptExample": "Dirigir à noite na chuva pode ser realmente assustador."
+          }
+        ],
+        "synonyms": ["frightening", "terrifying"],
+        "antonyms": ["calm", "reassuring"],
+        "seeAlso": ["afraid", "fear"]
+      },
+      {
+        "word": "scattered",
+        "phonetics": "/ˈskæt̬.ɚd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "spread over a wide area in small numbers",
+        "ptDefinition": "espalhado, disperso",
+        "examples": [
+          {
+            "enExample": "Books and papers were scattered across the kitchen table.",
+            "ptExample": "Livros e papéis estavam espalhados pela mesa da cozinha."
+          }
+        ],
+        "synonyms": ["spread", "spread out", "dispersed"],
+        "antonyms": ["gathered", "collected"],
+        "seeAlso": ["scatter"]
+      },
+      {
+        "word": "scenario",
+        "phonetics": "/səˈner.i.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one possible way that events could develop",
+        "ptDefinition": "cenário, situação possível",
+        "examples": [
+          {
+            "enExample": "In the worst scenario, we lose the client and the contract.",
+            "ptExample": "No pior cenário, perdemos o cliente e o contrato."
+          }
+        ],
+        "synonyms": ["situation", "case", "possibility"],
+        "seeAlso": ["possibility", "outcome"]
+      },
+      {
+        "word": "sceptical",
+        "phonetics": "/ˈskep.tɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "doubting that something is true or will work",
+        "ptDefinition": "cético",
+        "examples": [
+          {
+            "enExample": "The doctors were sceptical about the new treatment at first.",
+            "ptExample": "Os médicos estavam céticos em relação ao novo tratamento no início."
+          }
+        ],
+        "synonyms": ["doubtful", "unconvinced"],
+        "antonyms": ["convinced", "trusting"],
+        "seeAlso": ["doubt", "distrust"],
+        "notes": [
+          {
+            "enNote": "British English writes “sceptical”; American English writes “skeptical”.",
+            "ptNote": "O inglês britânico escreve “sceptical”; o americano escreve “skeptical”."
+          }
+        ]
+      },
+      {
+        "word": "scholar",
+        "phonetics": "/ˈskɑː.lɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who studies a subject deeply and knows a lot about it",
+        "ptDefinition": "estudioso, acadêmico",
+        "examples": [
+          {
+            "enExample": "She is a well-known scholar of Brazilian literature.",
+            "ptExample": "Ela é uma estudiosa conhecida da literatura brasileira."
+          }
+        ],
+        "synonyms": ["academic", "researcher", "expert"],
+        "seeAlso": ["scholarship", "research"]
+      },
+      {
+        "word": "scholarship",
+        "phonetics": "/ˈskɑː.lɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money given to a student to help pay for study",
+        "ptDefinition": "bolsa de estudos",
+        "examples": [
+          {
+            "enExample": "He won a scholarship to study engineering in Canada.",
+            "ptExample": "Ele ganhou uma bolsa de estudos para estudar engenharia no Canadá."
+          }
+        ],
+        "synonyms": ["grant", "funding"],
+        "seeAlso": ["university", "tuition"],
+        "notes": [
+          {
+            "enNote": "Say “win” or “get” a scholarship, not “gain” it.",
+            "ptNote": "Diga “win” ou “get” a scholarship, não “gain”."
+          }
+        ]
+      },
+      {
+        "word": "scope",
+        "phonetics": "/skoʊp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the range of things that a subject or activity includes",
+        "ptDefinition": "escopo, âmbito, alcance",
+        "examples": [
+          {
+            "enExample": "That question is outside the scope of this report.",
+            "ptExample": "Essa pergunta está fora do escopo deste relatório."
+          }
+        ],
+        "synonyms": ["range", "extent", "reach"],
+        "seeAlso": ["limit", "focus"]
+      },
+      {
+        "word": "screening",
+        "phonetics": "/ˈskriː.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a test to find a disease, or a showing of a film",
+        "ptDefinition": "triagem, exame; exibição (de filme)",
+        "examples": [
+          {
+            "enExample": "The clinic offers free screening for high blood pressure.",
+            "ptExample": "A clínica oferece triagem gratuita para pressão alta."
+          },
+          {
+            "enExample": "There is a special screening of the film on Friday.",
+            "ptExample": "Há uma exibição especial do filme na sexta-feira."
+          }
+        ],
+        "synonyms": ["test", "showing"],
+        "seeAlso": ["exam", "cinema"]
+      },
+      {
+        "word": "script",
+        "phonetics": "/skrɪpt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the written words of a film, play or speech",
+        "ptDefinition": "roteiro, texto",
+        "examples": [
+          {
+            "enExample": "The actors read the script together before the first rehearsal.",
+            "ptExample": "Os atores leram o roteiro juntos antes do primeiro ensaio."
+          }
+        ],
+        "synonyms": ["text", "screenplay"],
+        "seeAlso": ["actor", "director"]
+      },
+      {
+        "word": "scrutiny",
+        "phonetics": "/ˈskruː.tə.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "careful and detailed examination of something",
+        "ptDefinition": "escrutínio, análise minuciosa",
+        "examples": [
+          {
+            "enExample": "The company’s accounts came under close scrutiny last year.",
+            "ptExample": "As contas da empresa passaram por um escrutínio rigoroso no ano passado."
+          }
+        ],
+        "synonyms": ["examination", "inspection", "review"],
+        "seeAlso": ["investigation", "audit"]
+      },
+      {
+        "word": "sculpture",
+        "phonetics": "/ˈskʌlp.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a work of art made by shaping stone, wood or metal",
+        "ptDefinition": "escultura",
+        "examples": [
+          {
+            "enExample": "A huge stone sculpture stands in the middle of the square.",
+            "ptExample": "Uma enorme escultura de pedra fica no meio da praça."
+          }
+        ],
+        "synonyms": ["statue", "carving"],
+        "seeAlso": ["artist", "gallery"]
+      },
+      {
+        "word": "secondly",
+        "phonetics": "/ˈsek.ənd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to introduce the second point in a list",
+        "ptDefinition": "em segundo lugar",
+        "examples": [
+          {
+            "enExample": "Firstly, the flat is small; secondly, it is far from work.",
+            "ptExample": "Primeiro, o apartamento é pequeno; em segundo lugar, é longe do trabalho."
+          }
+        ],
+        "seeAlso": ["firstly", "finally"],
+        "notes": [
+          {
+            "enNote": "In writing, follow it with a comma: “Secondly, we need more time.”",
+            "ptNote": "Na escrita, use vírgula depois: “Secondly, we need more time.”"
+          }
+        ]
+      },
+      {
+        "word": "secular",
+        "phonetics": "/ˈsek.jə.lɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not connected with religion",
+        "ptDefinition": "secular, laico",
+        "examples": [
+          {
+            "enExample": "The country has a secular government and many different faiths.",
+            "ptExample": "O país tem um governo secular e muitas religiões diferentes."
+          }
+        ],
+        "synonyms": ["non-religious", "lay"],
+        "antonyms": ["religious", "sacred"],
+        "seeAlso": ["religion", "state"]
+      },
+      {
+        "word": "seeker",
+        "phonetics": "/ˈsiː.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is looking for something",
+        "ptDefinition": "buscador; candidato (job seeker)",
+        "examples": [
+          {
+            "enExample": "The website helps job seekers find work near their homes.",
+            "ptExample": "O site ajuda candidatos a encontrar trabalho perto de casa."
+          }
+        ],
+        "synonyms": ["searcher", "applicant"],
+        "seeAlso": ["seek", "job"]
+      },
+      {
+        "word": "segment",
+        "phonetics": "/ˈseɡ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the parts that something is divided into",
+        "ptDefinition": "segmento, parte",
+        "examples": [
+          {
+            "enExample": "The show has a short news segment after the interview.",
+            "ptExample": "O programa tem um pequeno segmento de notícias depois da entrevista."
+          }
+        ],
+        "synonyms": ["part", "section", "piece"],
+        "antonyms": ["whole"],
+        "seeAlso": ["divide", "portion"]
+      },
+      {
+        "word": "seize",
+        "phonetics": "/siːz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take something quickly and firmly, sometimes by force",
+        "ptDefinition": "apreender, agarrar; aproveitar (uma oportunidade)",
+        "examples": [
+          {
+            "enExample": "Police seized two trucks full of illegal wood.",
+            "ptExample": "A polícia apreendeu dois caminhões cheios de madeira ilegal."
+          },
+          {
+            "enExample": "You should seize this chance to study abroad.",
+            "ptExample": "Você deveria aproveitar esta chance de estudar fora."
+          }
+        ],
+        "synonyms": ["grab", "take", "capture"],
+        "antonyms": ["release", "return"],
+        "seeAlso": ["opportunity", "police"]
+      },
+      {
+        "word": "selective",
+        "phonetics": "/səˈlek.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "careful about choosing, or affecting only some things",
+        "ptDefinition": "seletivo",
+        "examples": [
+          {
+            "enExample": "The school is very selective and accepts few students each year.",
+            "ptExample": "A escola é muito seletiva e aceita poucos alunos por ano."
+          }
+        ],
+        "synonyms": ["choosy", "picky"],
+        "antonyms": ["open", "general"],
+        "seeAlso": ["select", "choice"]
+      },
+      {
+        "word": "seminar",
+        "phonetics": "/ˈsem.ə.nɑːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a class or meeting where a small group discusses a subject",
+        "ptDefinition": "seminário",
+        "examples": [
+          {
+            "enExample": "She gave a seminar on climate data for first-year students.",
+            "ptExample": "Ela deu um seminário sobre dados climáticos para alunos do primeiro ano."
+          }
+        ],
+        "synonyms": ["workshop", "class", "session"],
+        "seeAlso": ["lecture", "conference"]
+      },
+      {
+        "word": "sensation",
+        "phonetics": "/senˈseɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling in your body, or great excitement about something",
+        "ptDefinition": "sensação",
+        "examples": [
+          {
+            "enExample": "I felt a strange sensation in my fingers after the cold swim.",
+            "ptExample": "Senti uma sensação estranha nos dedos depois do banho de mar frio."
+          }
+        ],
+        "synonyms": ["feeling", "impression"],
+        "seeAlso": ["sense", "physical"]
+      },
+      {
+        "word": "sensitivity",
+        "phonetics": "/ˌsen.səˈtɪv.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to notice or feel small changes, or care for feelings",
+        "ptDefinition": "sensibilidade",
+        "examples": [
+          {
+            "enExample": "The test measures the sensitivity of the skin to sunlight.",
+            "ptExample": "O teste mede a sensibilidade da pele à luz do sol."
+          }
+        ],
+        "synonyms": ["care", "awareness"],
+        "antonyms": ["insensitivity"],
+        "seeAlso": ["sensitive", "feeling"]
+      },
+      {
+        "word": "sentiment",
+        "phonetics": "/ˈsen.t̬ə.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thought or feeling based on emotion rather than reason",
+        "ptDefinition": "sentimento, opinião sentimental",
+        "examples": [
+          {
+            "enExample": "Public sentiment about the new road has changed quickly.",
+            "ptExample": "O sentimento do público sobre a nova estrada mudou rapidamente."
+          }
+        ],
+        "synonyms": ["feeling", "opinion", "attitude"],
+        "seeAlso": ["emotion", "mood"]
+      },
+      {
+        "word": "sequence",
+        "phonetics": "/ˈsiː.kwəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of things that come one after another in a fixed order",
+        "ptDefinition": "sequência",
+        "examples": [
+          {
+            "enExample": "Follow the sequence of steps on the form carefully.",
+            "ptExample": "Siga a sequência de passos no formulário com atenção."
+          }
+        ],
+        "synonyms": ["order", "series", "succession"],
+        "seeAlso": ["order", "step"]
+      },
+      {
+        "word": "serial",
+        "phonetics": "/ˈsɪr.i.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening in a series, one after another",
+        "ptDefinition": "em série, serial; seriado",
+        "examples": [
+          {
+            "enExample": "The magazine published the story in six serial parts.",
+            "ptExample": "A revista publicou a história em seis partes seriadas."
+          }
+        ],
+        "synonyms": ["consecutive", "successive"],
+        "antonyms": ["single"],
+        "seeAlso": ["series", "episode"]
+      },
+      {
+        "word": "setting",
+        "phonetics": "/ˈset̬.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place or situation where something happens, or a control level",
+        "ptDefinition": "cenário, ambiente; ajuste, configuração",
+        "examples": [
+          {
+            "enExample": "The novel’s setting is a small fishing village in the north.",
+            "ptExample": "O cenário do romance é uma pequena vila de pescadores no norte."
+          },
+          {
+            "enExample": "Change the setting to low heat and wait ten minutes.",
+            "ptExample": "Mude o ajuste para fogo baixo e espere dez minutos."
+          }
+        ],
+        "synonyms": ["background", "location", "adjustment"],
+        "seeAlso": ["scene", "control"]
+      },
+      {
+        "word": "settlement",
+        "phonetics": "/ˈset̬.əl.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official agreement that ends a disagreement, or a small community",
+        "ptDefinition": "acordo, acordo judicial; assentamento",
+        "examples": [
+          {
+            "enExample": "The two companies reached a settlement after months of talks.",
+            "ptExample": "As duas empresas chegaram a um acordo após meses de conversas."
+          }
+        ],
+        "synonyms": ["agreement", "deal", "resolution"],
+        "seeAlso": ["court", "community"]
+      },
+      {
+        "word": "sexuality",
+        "phonetics": "/ˌsek.suˈæl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person’s sexual feelings and who they are attracted to",
+        "ptDefinition": "sexualidade",
+        "examples": [
+          {
+            "enExample": "The film talks openly about identity and sexuality.",
+            "ptExample": "O filme fala abertamente sobre identidade e sexualidade."
+          }
+        ],
+        "seeAlso": ["identity", "gender"]
+      },
+      {
+        "word": "sexy",
+        "phonetics": "/ˈsek.si/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sexually attractive, or exciting and interesting",
+        "ptDefinition": "sexy, atraente",
+        "examples": [
+          {
+            "enExample": "She wore a sexy red dress to the party.",
+            "ptExample": "Ela usou um vestido vermelho sexy para a festa."
+          }
+        ],
+        "synonyms": ["attractive", "appealing"],
+        "antonyms": ["unattractive"],
+        "seeAlso": ["attractive", "style"]
+      },
+      {
+        "word": "shareholder",
+        "phonetics": "/ˈʃerˌhoʊl.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or group that owns part of a company",
+        "ptDefinition": "acionista",
+        "examples": [
+          {
+            "enExample": "Shareholders will vote on the new plan next month.",
+            "ptExample": "Os acionistas vão votar o novo plano no mês que vem."
+          }
+        ],
+        "synonyms": ["stockholder", "investor"],
+        "seeAlso": ["company", "profit"]
+      },
+      {
+        "word": "shatter",
+        "phonetics": "/ˈʃæt̬.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break suddenly into many small pieces",
+        "ptDefinition": "estilhaçar, quebrar em pedaços",
+        "examples": [
+          {
+            "enExample": "The glass shattered when it hit the stone floor.",
+            "ptExample": "O copo estilhaçou quando bateu no chão de pedra."
+          }
+        ],
+        "synonyms": ["smash", "break", "destroy"],
+        "seeAlso": ["damage", "glass"]
+      },
+      {
+        "word": "shed",
+        "phonetics": "/ʃed/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to lose something naturally, or to let something fall",
+        "ptDefinition": "derramar (lágrimas); perder (folhas, pele)",
+        "examples": [
+          {
+            "enExample": "The trees shed their leaves in early autumn.",
+            "ptExample": "As árvores perdem as folhas no início do outono."
+          }
+        ],
+        "synonyms": ["drop", "lose", "remove"],
+        "seeAlso": ["tears", "light"],
+        "notes": [
+          {
+            "enNote": "The past forms stay the same: shed, shed, shed. “Shed light on” means explain.",
+            "ptNote": "As formas do passado não mudam: shed, shed, shed. “Shed light on” significa esclarecer."
+          }
+        ]
+      },
+      {
+        "word": "sheer",
+        "phonetics": "/ʃɪr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "used to emphasise that something is complete or very steep",
+        "ptDefinition": "puro, absoluto; íngreme (encosta)",
+        "examples": [
+          {
+            "enExample": "We won by sheer luck in the last minute.",
+            "ptExample": "Ganhamos por pura sorte no último minuto."
+          }
+        ],
+        "synonyms": ["pure", "complete", "absolute"],
+        "seeAlso": ["luck", "cliff"],
+        "notes": [
+          {
+            "enNote": "Sounds like “shear”. Not the same as “shine” or “chair”.",
+            "ptNote": "Soa como “shear”. Não é o mesmo que “shine” ou “chair”."
+          }
+        ]
+      },
+      {
+        "word": "shipping",
+        "phonetics": "/ˈʃɪp.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the transport of goods by ship, truck or plane",
+        "ptDefinition": "transporte, envio, frete",
+        "examples": [
+          {
+            "enExample": "Shipping costs are included in the final price.",
+            "ptExample": "Os custos de envio estão incluídos no preço final."
+          }
+        ],
+        "synonyms": ["transport", "delivery", "freight"],
+        "seeAlso": ["package", "port"]
+      },
+      {
+        "word": "shore",
+        "phonetics": "/ʃɔːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the land along the edge of a sea or lake",
+        "ptDefinition": "costa, margem, praia",
+        "examples": [
+          {
+            "enExample": "We walked along the shore looking for shells.",
+            "ptExample": "Caminhamos pela costa procurando conchas."
+          }
+        ],
+        "synonyms": ["coast", "beach", "bank"],
+        "seeAlso": ["sea", "wave"]
+      },
+      {
+        "word": "short-term",
+        "phonetics": "/ˌʃɔːrt.ˈtɝːm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting or affecting only a short period of time",
+        "ptDefinition": "de curto prazo",
+        "examples": [
+          {
+            "enExample": "We need a short-term solution until the new system works.",
+            "ptExample": "Precisamos de uma solução de curto prazo até o novo sistema funcionar."
+          }
+        ],
+        "synonyms": ["brief", "temporary"],
+        "antonyms": ["long-term", "permanent"],
+        "seeAlso": ["temporary", "plan"]
+      },
+      {
+        "word": "shortage",
+        "phonetics": "/ˈʃɔːr.t̬ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation when there is not enough of something",
+        "ptDefinition": "escassez, falta",
+        "examples": [
+          {
+            "enExample": "The hospital has a serious shortage of nurses this winter.",
+            "ptExample": "O hospital tem uma escassez séria de enfermeiros neste inverno."
+          }
+        ],
+        "synonyms": ["lack", "scarcity"],
+        "antonyms": ["surplus", "abundance"],
+        "seeAlso": ["supply", "demand"]
+      },
+      {
+        "word": "shrink",
+        "phonetics": "/ʃrɪŋk/",
+        "partOfSpeech": "irregular verb (past: shrank / participle: shrunk)",
+        "enDefinition": "to become smaller, or to make something smaller",
+        "ptDefinition": "encolher, diminuir",
+        "examples": [
+          {
+            "enExample": "This shirt shrank in the hot wash.",
+            "ptExample": "Esta camisa encolheu na lavagem quente."
+          }
+        ],
+        "synonyms": ["get smaller", "reduce"],
+        "antonyms": ["grow", "expand"],
+        "seeAlso": ["size", "reduce"]
+      },
+      {
+        "word": "shrug",
+        "phonetics": "/ʃrʌɡ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move your shoulders up to show you do not know or care",
+        "ptDefinition": "dar de ombros",
+        "examples": [
+          {
+            "enExample": "He just shrugged when I asked where the keys were.",
+            "ptExample": "Ele apenas deu de ombros quando perguntei onde estavam as chaves."
+          }
+        ],
+        "seeAlso": ["shoulder", "gesture"],
+        "notes": [
+          {
+            "enNote": "Use “shrug your shoulders” or “shrug off” a problem.",
+            "ptNote": "Use “shrug your shoulders” ou “shrug off” um problema."
+          }
+        ]
+      },
+      {
+        "word": "sibling",
+        "phonetics": "/ˈsɪb.lɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a brother or sister",
+        "ptDefinition": "irmão, irmã",
+        "examples": [
+          {
+            "enExample": "She has three siblings and they all live nearby.",
+            "ptExample": "Ela tem três irmãos e todos moram perto."
+          }
+        ],
+        "synonyms": ["brother", "sister"],
+        "seeAlso": ["family", "relative"]
+      },
+      {
+        "word": "sigh",
+        "phonetics": "/saɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to breathe out slowly and noisily, often when tired or sad",
+        "ptDefinition": "suspirar",
+        "examples": [
+          {
+            "enExample": "She sighed and put the heavy bag down on the floor.",
+            "ptExample": "Ela suspirou e colocou a bolsa pesada no chão."
+          }
+        ],
+        "seeAlso": ["breath", "tired"]
+      },
+      {
+        "word": "significance",
+        "phonetics": "/sɪɡˈnɪf.ə.kəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the importance or meaning of something",
+        "ptDefinition": "importância, significado",
+        "examples": [
+          {
+            "enExample": "Few people understood the significance of the discovery.",
+            "ptExample": "Poucas pessoas entenderam a importância da descoberta."
+          }
+        ],
+        "synonyms": ["importance", "meaning"],
+        "antonyms": ["insignificance"],
+        "seeAlso": ["important", "meaning"]
+      },
+      {
+        "word": "similarity",
+        "phonetics": "/ˌsɪm.əˈler.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of being like something else",
+        "ptDefinition": "semelhança, similaridade",
+        "examples": [
+          {
+            "enExample": "There is a clear similarity between the two languages.",
+            "ptExample": "Há uma semelhança clara entre as duas línguas."
+          }
+        ],
+        "synonyms": ["resemblance", "likeness"],
+        "antonyms": ["difference"],
+        "seeAlso": ["similar", "compare"]
+      },
+      {
+        "word": "simulate",
+        "phonetics": "/ˈsɪm.jə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to copy the way something works so you can study or test it",
+        "ptDefinition": "simular",
+        "examples": [
+          {
+            "enExample": "The program simulates how the bridge moves in strong wind.",
+            "ptExample": "O programa simula como a ponte se move com vento forte."
+          }
+        ],
+        "synonyms": ["copy", "imitate", "model"],
+        "seeAlso": ["simulation", "model"]
+      },
+      {
+        "word": "simulation",
+        "phonetics": "/ˌsɪm.jəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a model or activity that copies a real situation",
+        "ptDefinition": "simulação",
+        "examples": [
+          {
+            "enExample": "Pilots train in a flight simulation before their first real flight.",
+            "ptExample": "Os pilotos treinam numa simulação de voo antes do primeiro voo real."
+          }
+        ],
+        "synonyms": ["model", "imitation"],
+        "seeAlso": ["simulate", "training"]
+      },
+      {
+        "word": "simultaneously",
+        "phonetics": "/ˌsaɪ.məlˈteɪ.ni.əs.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at exactly the same time",
+        "ptDefinition": "simultaneamente, ao mesmo tempo",
+        "examples": [
+          {
+            "enExample": "The two events happened simultaneously in different cities.",
+            "ptExample": "Os dois eventos aconteceram simultaneamente em cidades diferentes."
+          }
+        ],
+        "synonyms": ["at the same time", "together"],
+        "antonyms": ["separately"],
+        "seeAlso": ["simultaneous", "at once"]
+      },
+      {
+        "word": "sin",
+        "phonetics": "/sɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an act that breaks a religious law, or something very wrong",
+        "ptDefinition": "pecado",
+        "examples": [
+          {
+            "enExample": "In his religion, lying is considered a serious sin.",
+            "ptExample": "Na religião dele, mentir é considerado um pecado sério."
+          }
+        ],
+        "synonyms": ["wrongdoing", "offence"],
+        "antonyms": ["virtue"],
+        "seeAlso": ["religion", "guilt"]
+      },
+      {
+        "word": "situated",
+        "phonetics": "/ˈsɪtʃ.u.eɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in a particular place or position",
+        "ptDefinition": "situado, localizado",
+        "examples": [
+          {
+            "enExample": "The hotel is situated just five minutes from the beach.",
+            "ptExample": "O hotel está situado a apenas cinco minutos da praia."
+          }
+        ],
+        "synonyms": ["located", "placed"],
+        "seeAlso": ["position", "location"]
+      },
+      {
+        "word": "sketch",
+        "phonetics": "/sketʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a simple quick drawing that is not finished",
+        "ptDefinition": "esboço, croqui",
+        "examples": [
+          {
+            "enExample": "He made a quick sketch of the building in his notebook.",
+            "ptExample": "Ele fez um esboço rápido do prédio no caderno."
+          }
+        ],
+        "synonyms": ["drawing", "outline", "draft"],
+        "seeAlso": ["draw", "pencil"]
+      },
+      {
+        "word": "ski",
+        "phonetics": "/skiː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move over snow on long thin boards",
+        "ptDefinition": "esquiar",
+        "examples": [
+          {
+            "enExample": "They learned to ski in the mountains near the border.",
+            "ptExample": "Eles aprenderam a esquiar nas montanhas perto da fronteira."
+          }
+        ],
+        "synonyms": ["slide", "glide"],
+        "seeAlso": ["skiing", "snow"],
+        "notes": [
+          {
+            "enNote": "The verb forms are “ski, skied, skied”, like “skiing” with two i’s.",
+            "ptNote": "As formas verbais são “ski, skied, skied”, e “skiing” tem dois “i”."
+          }
+        ]
+      },
+      {
+        "word": "skiing",
+        "phonetics": "/ˈskiː.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sport of moving over snow on skis",
+        "ptDefinition": "esqui, prática de esquiar",
+        "examples": [
+          {
+            "enExample": "Skiing is expensive, so we go only once a year.",
+            "ptExample": "Esquiar é caro, então vamos apenas uma vez por ano."
+          }
+        ],
+        "seeAlso": ["ski", "snow"],
+        "notes": [
+          {
+            "enNote": "Write “skiing” with two i’s, not “sking”.",
+            "ptNote": "Escreva “skiing” com dois “i”, não “sking”."
+          }
+        ]
+      },
+      {
+        "word": "skip",
+        "phonetics": "/skɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to not do something you usually do, or to jump lightly",
+        "ptDefinition": "pular, saltar; pular algo (aula, refeição)",
+        "examples": [
+          {
+            "enExample": "I skipped breakfast and felt hungry all morning.",
+            "ptExample": "Pulei o café da manhã e fiquei com fome a manhã toda."
+          },
+          {
+            "enExample": "The children skipped happily along the path.",
+            "ptExample": "As crianças saltavam alegremente pelo caminho."
+          }
+        ],
+        "synonyms": ["miss", "jump", "dance"],
+        "antonyms": ["attend", "include"],
+        "seeAlso": ["class", "meal"]
+      },
+      {
+        "word": "skull",
+        "phonetics": "/skʌl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bones of a head that protect the brain",
+        "ptDefinition": "crânio",
+        "examples": [
+          {
+            "enExample": "The helmet protects your skull if you fall.",
+            "ptExample": "O capacete protege seu crânio se você cair."
+          }
+        ],
+        "seeAlso": ["bone", "brain"]
+      },
+      {
+        "word": "slam",
+        "phonetics": "/slæm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to close or hit something with great force and noise",
+        "ptDefinition": "bater com força, fechar com estrondo",
+        "examples": [
+          {
+            "enExample": "He slammed the door when he left the room.",
+            "ptExample": "Ele bateu a porta com força quando saiu do quarto."
+          }
+        ],
+        "synonyms": ["bang", "smash", "close loudly"],
+        "seeAlso": ["noise", "door"]
+      },
+      {
+        "word": "slap",
+        "phonetics": "/slæp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit someone or something with a flat hand",
+        "ptDefinition": "dar uma bofetada, dar um tapa",
+        "examples": [
+          {
+            "enExample": "She slapped his arm and told him to be serious.",
+            "ptExample": "Ela deu um tapa no braço dele e disse para ele ficar sério."
+          }
+        ],
+        "synonyms": ["smack", "hit", "strike"],
+        "seeAlso": ["hit", "hand"]
+      },
+      {
+        "word": "slash",
+        "phonetics": "/slæʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut with a sharp movement, or to reduce an amount greatly",
+        "ptDefinition": "cortar, retalhar; reduzir drasticamente",
+        "examples": [
+          {
+            "enExample": "The company slashed prices before the holidays.",
+            "ptExample": "A empresa reduziu drasticamente os preços antes das festas."
+          }
+        ],
+        "synonyms": ["cut", "reduce", "gash"],
+        "antonyms": ["raise", "increase"],
+        "seeAlso": ["price", "cut"]
+      },
+      {
+        "word": "slave",
+        "phonetics": "/sleɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is owned by another and forced to work without pay",
+        "ptDefinition": "escravo, escrava",
+        "examples": [
+          {
+            "enExample": "The museum tells the story of enslaved people brought to Brazil.",
+            "ptExample": "O museu conta a história de pessoas escravizadas trazidas ao Brasil."
+          }
+        ],
+        "seeAlso": ["slavery", "freedom"]
+      },
+      {
+        "word": "slavery",
+        "phonetics": "/ˈsleɪ.vɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the system in which people are owned and forced to work",
+        "ptDefinition": "escravidão",
+        "examples": [
+          {
+            "enExample": "Slavery was abolished in Brazil in 1888.",
+            "ptExample": "A escravidão foi abolida no Brasil em 1888."
+          }
+        ],
+        "antonyms": ["freedom"],
+        "seeAlso": ["slave", "history"]
+      },
+      {
+        "word": "slogan",
+        "phonetics": "/ˈsloʊ.ɡən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short phrase used in advertising or by a group",
+        "ptDefinition": "slogan",
+        "examples": [
+          {
+            "enExample": "The campaign’s slogan is short and easy to remember.",
+            "ptExample": "O slogan da campanha é curto e fácil de lembrar."
+          }
+        ],
+        "synonyms": ["catchphrase", "motto"],
+        "seeAlso": ["advertisement", "brand"]
+      },
+      {
+        "word": "slot",
+        "phonetics": "/slɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a narrow opening, or a short period of time for an activity",
+        "ptDefinition": "fenda, abertura; horário, vaga",
+        "examples": [
+          {
+            "enExample": "I put the coin in the slot and pressed the green button.",
+            "ptExample": "Coloquei a moeda na fenda e apertei o botão verde."
+          },
+          {
+            "enExample": "There is a free slot at three o’clock tomorrow.",
+            "ptExample": "Há um horário livre às três horas amanhã."
+          }
+        ],
+        "synonyms": ["opening", "space", "time"],
+        "seeAlso": ["appointment", "schedule"]
+      },
+      {
+        "word": "smartphone",
+        "phonetics": "/ˈsmɑːrt.foʊn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mobile phone that can use apps and the internet",
+        "ptDefinition": "smartphone, celular inteligente",
+        "examples": [
+          {
+            "enExample": "Nearly everyone in the room was looking at a smartphone.",
+            "ptExample": "Quase todo mundo na sala estava olhando para um smartphone."
+          }
+        ],
+        "synonyms": ["mobile phone", "cell phone"],
+        "seeAlso": ["app", "device"]
+      },
+      {
+        "word": "so-called",
+        "phonetics": "/ˌsoʊ.ˈkɑːld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "used to show that a name may not be correct or deserved",
+        "ptDefinition": "chamado, dito, suposto",
+        "examples": [
+          {
+            "enExample": "The so-called experts gave us completely different advice.",
+            "ptExample": "Os supostos especialistas nos deram conselhos completamente diferentes."
+          }
+        ],
+        "synonyms": ["supposed", "alleged"],
+        "seeAlso": ["name", "claim"]
+      },
+      {
+        "word": "soak",
+        "phonetics": "/soʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something very wet, or to leave it in water",
+        "ptDefinition": "ensopar, molhar; deixar de molho",
+        "examples": [
+          {
+            "enExample": "Soak the beans overnight before you cook them.",
+            "ptExample": "Deixe o feijão de molho durante a noite antes de cozinhar."
+          }
+        ],
+        "synonyms": ["wet", "drench", "steep"],
+        "antonyms": ["dry"],
+        "seeAlso": ["water", "wash"]
+      },
+      {
+        "word": "soccer",
+        "phonetics": "/ˈsɑː.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game played by two teams who kick a ball into a goal",
+        "ptDefinition": "futebol",
+        "examples": [
+          {
+            "enExample": "My nephew plays soccer with his friends every Saturday.",
+            "ptExample": "Meu sobrinho joga futebol com os amigos todo sábado."
+          }
+        ],
+        "seeAlso": ["team", "match"],
+        "notes": [
+          {
+            "enNote": "“Soccer” is the usual American word; British English says “football”.",
+            "ptNote": "“Soccer” é a palavra americana; o inglês britânico diz “football”."
+          }
+        ]
+      },
+      {
+        "word": "socialist",
+        "phonetics": "/ˈsoʊ.ʃə.lɪst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on the idea that the state should control key resources fairly",
+        "ptDefinition": "socialista",
+        "examples": [
+          {
+            "enExample": "The party promised socialist policies on health and housing.",
+            "ptExample": "O partido prometeu políticas socialistas para saúde e moradia."
+          }
+        ],
+        "synonyms": ["left-wing", "leftist"],
+        "antonyms": ["capitalist"],
+        "seeAlso": ["politics", "equality"]
+      },
+      {
+        "word": "solar",
+        "phonetics": "/ˈsoʊ.lɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the sun, or using the sun’s energy",
+        "ptDefinition": "solar",
+        "examples": [
+          {
+            "enExample": "They installed solar panels on the roof to save electricity.",
+            "ptExample": "Eles instalaram painéis solares no telhado para economizar energia."
+          }
+        ],
+        "seeAlso": ["energy", "sun"]
+      },
+      {
+        "word": "sole",
+        "phonetics": "/soʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "only, or belonging to just one person or group",
+        "ptDefinition": "único, exclusivo",
+        "examples": [
+          {
+            "enExample": "She is the sole owner of the small bookshop.",
+            "ptExample": "Ela é a única dona da pequena livraria."
+          }
+        ],
+        "synonyms": ["only", "single", "exclusive"],
+        "seeAlso": ["only", "alone"],
+        "notes": [
+          {
+            "enNote": "“Sole” sounds exactly like “soul”. The noun is also the bottom of a shoe.",
+            "ptNote": "“Sole” soa exatamente como “soul”. Como substantivo, também é a sola do sapato."
+          }
+        ]
+      },
+      {
+        "word": "solely",
+        "phonetics": "/ˈsoʊl.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "only, and not involving anyone or anything else",
+        "ptDefinition": "somente, exclusivamente",
+        "examples": [
+          {
+            "enExample": "The decision was based solely on the cost of the project.",
+            "ptExample": "A decisão foi baseada somente no custo do projeto."
+          }
+        ],
+        "synonyms": ["only", "merely", "purely"],
+        "seeAlso": ["sole", "only"]
+      },
+      {
+        "word": "solicitor",
+        "phonetics": "/səˈlɪs.ə.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lawyer in Britain who advises people and prepares documents",
+        "ptDefinition": "advogado (no Reino Unido)",
+        "examples": [
+          {
+            "enExample": "Ask a solicitor to read the contract before you sign it.",
+            "ptExample": "Peça a um advogado para ler o contrato antes de assinar."
+          }
+        ],
+        "synonyms": ["lawyer", "attorney"],
+        "seeAlso": ["law", "contract"],
+        "notes": [
+          {
+            "enNote": "In British English a solicitor advises clients; in the US the word is not used this way.",
+            "ptNote": "No inglês britânico, solicitor orienta clientes; nos EUA a palavra não é usada assim."
+          }
+        ]
+      },
+      {
+        "word": "solidarity",
+        "phonetics": "/ˌsɑː.ləˈder.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "support that people show for each other, especially in difficulty",
+        "ptDefinition": "solidariedade",
+        "examples": [
+          {
+            "enExample": "Workers showed solidarity with the families who lost their homes.",
+            "ptExample": "Os trabalhadores mostraram solidariedade com as famílias que perderam as casas."
+          }
+        ],
+        "synonyms": ["support", "unity"],
+        "seeAlso": ["support", "community"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “solidarity with” someone.",
+            "ptNote": "A estrutura usual é “solidarity with” alguém."
+          }
+        ]
+      },
+      {
+        "word": "solo",
+        "phonetics": "/ˈsoʊ.loʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done alone, without other people",
+        "ptDefinition": "solo, sozinho; individual",
+        "examples": [
+          {
+            "enExample": "She made her first solo flight across the state.",
+            "ptExample": "Ela fez seu primeiro voo solo pelo estado."
+          }
+        ],
+        "synonyms": ["alone", "single"],
+        "antonyms": ["together", "joint"],
+        "seeAlso": ["alone", "independently"]
+      },
+      {
+        "word": "sometime",
+        "phonetics": "/ˈsʌm.taɪm/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at a time you do not know exactly, in the future or past",
+        "ptDefinition": "algum dia, em algum momento",
+        "examples": [
+          {
+            "enExample": "We should meet for coffee sometime next week.",
+            "ptExample": "Deveríamos nos encontrar para um café em algum momento da próxima semana."
+          }
+        ],
+        "synonyms": ["one day", "eventually"],
+        "seeAlso": ["sometimes", "soon"],
+        "notes": [
+          {
+            "enNote": "Write one word for a time (“sometime”) and two for frequency (“sometimes”).",
+            "ptNote": "Escreva uma palavra para um momento (“sometime”) e duas para frequência (“sometimes”)."
+          }
+        ]
+      },
+      {
+        "word": "sophisticated",
+        "phonetics": "/səˈfɪs.tə.keɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "advanced and complex, or stylish and experienced in culture",
+        "ptDefinition": "sofisticado, avançado",
+        "examples": [
+          {
+            "enExample": "The lab uses sophisticated equipment to study small particles.",
+            "ptExample": "O laboratório usa equipamentos sofisticados para estudar pequenas partículas."
+          }
+        ],
+        "synonyms": ["advanced", "complex", "refined"],
+        "antonyms": ["simple", "basic"],
+        "seeAlso": ["modern", "complex"]
+      },
+      {
+        "word": "sovereignty",
+        "phonetics": "/ˈsɑː.vɚ.ən.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the full right of a country to govern itself",
+        "ptDefinition": "soberania",
+        "examples": [
+          {
+            "enExample": "The treaty recognises the sovereignty of both nations.",
+            "ptExample": "O tratado reconhece a soberania das duas nações."
+          }
+        ],
+        "synonyms": ["independence", "self-rule"],
+        "seeAlso": ["nation", "government"]
+      },
+      {
+        "word": "spam",
+        "phonetics": "/spæm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "unwanted emails or messages sent to many people",
+        "ptDefinition": "spam, mensagens indesejadas",
+        "examples": [
+          {
+            "enExample": "My inbox was full of spam after I entered the competition.",
+            "ptExample": "Minha caixa de entrada ficou cheia de spam depois que entrei na promoção."
+          }
+        ],
+        "synonyms": ["junk mail", "unwanted email"],
+        "seeAlso": ["email", "filter"]
+      },
+      {
+        "word": "span",
+        "phonetics": "/spæn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the length of time that something lasts",
+        "ptDefinition": "período, intervalo; extensão",
+        "examples": [
+          {
+            "enExample": "The project was completed over a span of two years.",
+            "ptExample": "O projeto foi concluído ao longo de um período de dois anos."
+          }
+        ],
+        "synonyms": ["period", "duration", "length"],
+        "seeAlso": ["time", "period"]
+      },
+      {
+        "word": "spark",
+        "phonetics": "/spɑːrk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small bright flash from fire, or the start of a strong feeling",
+        "ptDefinition": "faísca; centelha",
+        "examples": [
+          {
+            "enExample": "A spark from the fire landed on the dry grass.",
+            "ptExample": "Uma faísca do fogo caiu na grama seca."
+          },
+          {
+            "enExample": "The new teacher sparked my interest in history.",
+            "ptExample": "O novo professor despertou meu interesse por história."
+          }
+        ],
+        "synonyms": ["flash", "trigger", "cause"],
+        "seeAlso": ["fire", "flame"]
+      },
+      {
+        "word": "specialize",
+        "phonetics": "/ˈspeʃ.əl.aɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to spend most of your time studying or working on one subject",
+        "ptDefinition": "especializar-se",
+        "examples": [
+          {
+            "enExample": "She specializes in helping children with reading difficulties.",
+            "ptExample": "Ela se especializa em ajudar crianças com dificuldades de leitura."
+          }
+        ],
+        "synonyms": ["focus", "concentrate"],
+        "seeAlso": ["specialist", "expert"],
+        "notes": [
+          {
+            "enNote": "The verb is followed by “in”: “specialize in law”.",
+            "ptNote": "O verbo é seguido de “in”: “specialize in law”."
+          }
+        ]
+      },
+      {
+        "word": "specialized",
+        "phonetics": "/ˈspeʃ.əl.aɪzd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "designed or studied for one particular purpose or subject",
+        "ptDefinition": "especializado",
+        "examples": [
+          {
+            "enExample": "You need specialized training before you can use this machine.",
+            "ptExample": "Você precisa de treinamento especializado antes de usar esta máquina."
+          }
+        ],
+        "synonyms": ["expert", "technical", "specific"],
+        "antonyms": ["general"],
+        "seeAlso": ["specialize", "skill"]
+      },
+      {
+        "word": "species",
+        "phonetics": "/ˈspiː.ʃiːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of animals or plants of the same type",
+        "ptDefinition": "espécie",
+        "examples": [
+          {
+            "enExample": "This bird species is found only in the Atlantic forest.",
+            "ptExample": "Esta espécie de ave é encontrada apenas na Mata Atlântica."
+          }
+        ],
+        "synonyms": ["type", "kind"],
+        "seeAlso": ["animal", "nature"],
+        "notes": [
+          {
+            "enNote": "“Species” is both singular and plural: “one species”, “many species”.",
+            "ptNote": "“Species” é singular e plural: “one species”, “many species”."
+          }
+        ]
+      },
+      {
+        "word": "specification",
+        "phonetics": "/ˌspes.ə.fəˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a detailed description of how something must be made or done",
+        "ptDefinition": "especificação",
+        "examples": [
+          {
+            "enExample": "The builder followed the specifications exactly, including the window size.",
+            "ptExample": "O construtor seguiu as especificações exatamente, incluindo o tamanho da janela."
+          }
+        ],
+        "synonyms": ["description", "details", "requirement"],
+        "seeAlso": ["design", "standard"]
+      },
+      {
+        "word": "specify",
+        "phonetics": "/ˈspes.ə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say exactly what is needed or meant",
+        "ptDefinition": "especificar, indicar",
+        "examples": [
+          {
+            "enExample": "Please specify the date and time of your arrival.",
+            "ptExample": "Por favor, especifique a data e a hora da sua chegada."
+          }
+        ],
+        "synonyms": ["state", "detail", "name"],
+        "seeAlso": ["specific", "detail"]
+      },
+      {
+        "word": "specimen",
+        "phonetics": "/ˈspes.ə.mən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount or single example used for testing or study",
+        "ptDefinition": "espécime, amostra",
+        "examples": [
+          {
+            "enExample": "The lab received a blood specimen from each patient.",
+            "ptExample": "O laboratório recebeu uma amostra de sangue de cada paciente."
+          }
+        ],
+        "synonyms": ["sample", "example"],
+        "seeAlso": ["test", "laboratory"]
+      }
+    ]
   }
 ]

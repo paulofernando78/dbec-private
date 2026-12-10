@@ -2264,5 +2264,860 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "obesity",
+        "phonetics": "/oʊˈbiː.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the condition of being very overweight",
+        "ptDefinition": "obesidade",
+        "examples": [
+          {
+            "enExample": "Obesity is a serious health problem in many countries.",
+            "ptExample": "A obesidade é um problema de saúde sério em muitos países."
+          }
+        ],
+        "synonyms": ["fatness", "excess weight"],
+        "seeAlso": ["diet", "exercise"]
+      },
+      {
+        "word": "objection",
+        "phonetics": "/əbˈdʒek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a statement or feeling that shows you disagree with something",
+        "ptDefinition": "objeção; discordância",
+        "examples": [
+          {
+            "enExample": "The neighbours raised an objection to the new road.",
+            "ptExample": "Os vizinhos fizeram uma objeção à nova estrada."
+          }
+        ],
+        "synonyms": ["complaint", "protest", "disagreement"],
+        "seeAlso": ["object", "oppose"],
+        "notes": [
+          {
+            "enNote": "Use “objection to” plus a noun or -ing form: “an objection to the plan”.",
+            "ptNote": "Use “objection to” com substantivo ou verbo em -ing: “an objection to the plan”."
+          }
+        ]
+      },
+      {
+        "word": "obligation",
+        "phonetics": "/ˌɑː.blɪˈɡeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you must do because of a rule, law, or duty",
+        "ptDefinition": "obrigação",
+        "examples": [
+          {
+            "enExample": "You have a legal obligation to pay your taxes on time.",
+            "ptExample": "Você tem a obrigação legal de pagar seus impostos em dia."
+          }
+        ],
+        "synonyms": ["duty", "responsibility", "commitment"],
+        "antonyms": ["choice"]
+      },
+      {
+        "word": "oblige",
+        "phonetics": "/əˈblaɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to force someone to do something, or to do someone a favour",
+        "ptDefinition": "obrigar; fazer um favor",
+        "examples": [
+          {
+            "enExample": "The bad weather obliged us to stay at home all weekend.",
+            "ptExample": "O mau tempo nos obrigou a ficar em casa o fim de semana todo."
+          },
+          {
+            "enExample": "Could you oblige me by closing the window?",
+            "ptExample": "Você poderia me fazer o favor de fechar a janela?"
+          }
+        ],
+        "synonyms": ["force", "require", "compel"]
+      },
+      {
+        "word": "observer",
+        "phonetics": "/əbˈzɝː.vɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who watches something carefully, often to report on it",
+        "ptDefinition": "observador",
+        "examples": [
+          {
+            "enExample": "Observers said the election was calm and well organized.",
+            "ptExample": "Observadores disseram que a eleição foi calma e bem organizada."
+          }
+        ],
+        "synonyms": ["watcher", "witness", "onlooker"],
+        "seeAlso": ["observe", "observation"]
+      },
+      {
+        "word": "obsess",
+        "phonetics": "/əbˈses/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think about something all the time and be unable to stop",
+        "ptDefinition": "obcecar; ficar obcecado",
+        "examples": [
+          {
+            "enExample": "She obsessed over the details of the party for days.",
+            "ptExample": "Ela ficou obcecada pelos detalhes da festa por dias."
+          }
+        ],
+        "synonyms": ["preoccupy", "haunt"],
+        "seeAlso": ["obsession", "obsessed"],
+        "notes": [
+          {
+            "enNote": "The adjective is usually “obsessed with”: “He is obsessed with football”.",
+            "ptNote": "O adjetivo geralmente pede “obsessed with”: “He is obsessed with football”."
+          }
+        ]
+      },
+      {
+        "word": "obsession",
+        "phonetics": "/əbˈseʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thought or interest that you cannot stop thinking about",
+        "ptDefinition": "obsessão",
+        "examples": [
+          {
+            "enExample": "His obsession with old cars takes up all his free time.",
+            "ptExample": "A obsessão dele por carros antigos ocupa todo o tempo livre."
+          }
+        ],
+        "synonyms": ["fixation", "passion", "preoccupation"]
+      },
+      {
+        "word": "obstacle",
+        "phonetics": "/ˈɑːb.stə.kəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that blocks you or makes progress difficult",
+        "ptDefinition": "obstáculo",
+        "examples": [
+          {
+            "enExample": "The biggest obstacle to the project was a lack of money.",
+            "ptExample": "O maior obstáculo ao projeto foi a falta de dinheiro."
+          }
+        ],
+        "synonyms": ["barrier", "problem", "difficulty"],
+        "notes": [
+          {
+            "enNote": "Say “an obstacle to something”, not “an obstacle for something”.",
+            "ptNote": "Diga “an obstacle to something”, não “an obstacle for something”."
+          }
+        ]
+      },
+      {
+        "word": "occasional",
+        "phonetics": "/əˈkeɪ.ʒən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening sometimes but not often",
+        "ptDefinition": "ocasional; esporádico",
+        "examples": [
+          {
+            "enExample": "We get the occasional visitor, but the house is usually quiet.",
+            "ptExample": "Recebemos uma visita ocasional, mas a casa geralmente é silenciosa."
+          }
+        ],
+        "synonyms": ["infrequent", "rare", "sporadic"],
+        "antonyms": ["regular", "frequent"],
+        "seeAlso": ["occasion", "occasionally"]
+      },
+      {
+        "word": "occupation",
+        "phonetics": "/ˌɑː.kjəˈpeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person’s job or profession",
+        "ptDefinition": "ocupação; profissão",
+        "examples": [
+          {
+            "enExample": "Please write your name, age, and occupation on the form.",
+            "ptExample": "Por favor, escreva seu nome, idade e profissão no formulário."
+          }
+        ],
+        "synonyms": ["job", "profession", "career"],
+        "seeAlso": ["occupied", "employ"]
+      },
+      {
+        "word": "occurrence",
+        "phonetics": "/əˈkɝː.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that happens, especially something unusual",
+        "ptDefinition": "ocorrência; acontecimento",
+        "examples": [
+          {
+            "enExample": "Power cuts are a common occurrence in this neighbourhood.",
+            "ptExample": "Quedas de energia são uma ocorrência comum neste bairro."
+          }
+        ],
+        "synonyms": ["event", "incident", "instance"],
+        "seeAlso": ["occur", "happen"]
+      },
+      {
+        "word": "odds",
+        "phonetics": "/ɑːdz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the probability that something will happen",
+        "ptDefinition": "probabilidades; chances",
+        "examples": [
+          {
+            "enExample": "The odds of winning the lottery are extremely low.",
+            "ptExample": "As probabilidades de ganhar na loteria são extremamente baixas."
+          }
+        ],
+        "synonyms": ["chances", "probability", "likelihood"],
+        "notes": [
+          {
+            "enNote": "“Odds” is always plural: “the odds are low”, not “the odd is low”.",
+            "ptNote": "“Odds” é sempre plural: “the odds are low”, não “the odd is low”."
+          }
+        ]
+      },
+      {
+        "word": "offender",
+        "phonetics": "/əˈfen.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who has broken a law or a rule",
+        "ptDefinition": "infrator; criminoso",
+        "examples": [
+          {
+            "enExample": "The police caught the offender a few hours after the robbery.",
+            "ptExample": "A polícia prendeu o infrator poucas horas depois do assalto."
+          }
+        ],
+        "synonyms": ["criminal", "wrongdoer", "culprit"],
+        "seeAlso": ["offence", "crime"]
+      },
+      {
+        "word": "offering",
+        "phonetics": "/ˈɑː.fɚ.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that is offered or sold, often as part of a group",
+        "ptDefinition": "oferta; produto oferecido",
+        "examples": [
+          {
+            "enExample": "The shop has a wide offering of fresh bread and cakes.",
+            "ptExample": "A loja tem uma ampla oferta de pães frescos e bolos."
+          }
+        ],
+        "synonyms": ["product", "service", "item"],
+        "seeAlso": ["offer", "provide"]
+      },
+      {
+        "word": "offspring",
+        "phonetics": "/ˈɑːf.sprɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the children of a person, or the young of an animal",
+        "ptDefinition": "filhos; descendentes; filhotes",
+        "examples": [
+          {
+            "enExample": "The couple has three offspring, and all of them live abroad.",
+            "ptExample": "O casal tem três filhos, e todos moram no exterior."
+          }
+        ],
+        "synonyms": ["children", "descendants", "young"],
+        "notes": [
+          {
+            "enNote": "The form never changes: “one offspring”, “two offspring”. It is quite formal.",
+            "ptNote": "A forma nunca muda: “one offspring”, “two offspring”. É bem formal."
+          }
+        ]
+      },
+      {
+        "word": "ongoing",
+        "phonetics": "/ˈɑːnˌɡoʊ.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "still happening or continuing now",
+        "ptDefinition": "em andamento; contínuo",
+        "examples": [
+          {
+            "enExample": "The ongoing study will finish sometime next year.",
+            "ptExample": "O estudo em andamento vai terminar no próximo ano."
+          }
+        ],
+        "synonyms": ["continuing", "current", "active"],
+        "antonyms": ["finished"]
+      },
+      {
+        "word": "opera",
+        "phonetics": "/ˈɑː.pɚ.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a play with music in which all the words are sung",
+        "ptDefinition": "ópera",
+        "examples": [
+          {
+            "enExample": "They went to see an opera by Verdi in Milan.",
+            "ptExample": "Eles foram ver uma ópera de Verdi em Milão."
+          }
+        ],
+        "seeAlso": ["theatre", "concert", "singer"]
+      },
+      {
+        "word": "operational",
+        "phonetics": "/ˌɑː.pəˈreɪ.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working and ready to be used",
+        "ptDefinition": "operacional; em funcionamento",
+        "examples": [
+          {
+            "enExample": "The new hospital will be fully operational in June.",
+            "ptExample": "O novo hospital estará totalmente operacional em junho."
+          }
+        ],
+        "synonyms": ["working", "functioning", "running"],
+        "antonyms": ["broken"],
+        "seeAlso": ["operate", "operation"]
+      },
+      {
+        "word": "operator",
+        "phonetics": "/ˈɑː.pə.reɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that runs a machine, service, or business",
+        "ptDefinition": "operador; operadora",
+        "examples": [
+          {
+            "enExample": "She works as a machine operator in the factory.",
+            "ptExample": "Ela trabalha como operadora de máquinas na fábrica."
+          }
+        ],
+        "synonyms": ["worker", "driver", "manager"],
+        "seeAlso": ["operate", "machine"]
+      },
+      {
+        "word": "opt",
+        "phonetics": "/ɑːpt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to choose one thing instead of another",
+        "ptDefinition": "optar",
+        "examples": [
+          {
+            "enExample": "Most people opt for the cheaper plan.",
+            "ptExample": "A maioria das pessoas opta pelo plano mais barato."
+          }
+        ],
+        "synonyms": ["choose", "select", "decide"],
+        "notes": [
+          {
+            "enNote": "We usually say “opt for something”, and “opt out of something” to refuse it.",
+            "ptNote": "Normalmente dizemos “opt for something”, e “opt out of something” para recusar."
+          }
+        ]
+      },
+      {
+        "word": "optical",
+        "phonetics": "/ˈɑːp.tɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to light, or to the way we see things",
+        "ptDefinition": "óptico",
+        "examples": [
+          {
+            "enExample": "The optical illusion makes the straight lines look curved.",
+            "ptExample": "A ilusão óptica faz as linhas retas parecerem curvas."
+          }
+        ],
+        "synonyms": ["visual"],
+        "seeAlso": ["eye", "lens", "light"]
+      },
+      {
+        "word": "optimism",
+        "phonetics": "/ˈɑːp.tə.mɪ.zəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the belief that good things will happen in the future",
+        "ptDefinition": "otimismo",
+        "examples": [
+          {
+            "enExample": "There is growing optimism about the economy this year.",
+            "ptExample": "Há um otimismo crescente em relação à economia este ano."
+          }
+        ],
+        "antonyms": ["pessimism"],
+        "seeAlso": ["optimistic", "hope"]
+      },
+      {
+        "word": "optimistic",
+        "phonetics": "/ˌɑːp.təˈmɪs.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "expecting good things to happen",
+        "ptDefinition": "otimista",
+        "examples": [
+          {
+            "enExample": "She is optimistic about her exam results.",
+            "ptExample": "Ela está otimista em relação aos resultados da prova."
+          }
+        ],
+        "synonyms": ["positive", "hopeful", "confident"],
+        "antonyms": ["pessimistic"],
+        "notes": [
+          {
+            "enNote": "Use “optimistic about” plus a situation: “optimistic about the future”.",
+            "ptNote": "Use “optimistic about” com uma situação: “optimistic about the future”."
+          }
+        ]
+      },
+      {
+        "word": "oral",
+        "phonetics": "/ˈɔːr.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "spoken rather than written; also relating to the mouth",
+        "ptDefinition": "oral; falado; bucal",
+        "examples": [
+          {
+            "enExample": "The exam has a written part and an oral part.",
+            "ptExample": "A prova tem uma parte escrita e uma parte oral."
+          },
+          {
+            "enExample": "The dentist checked my oral health in five minutes.",
+            "ptExample": "O dentista verificou minha saúde bucal em cinco minutos."
+          }
+        ],
+        "synonyms": ["spoken", "verbal"],
+        "antonyms": ["written"]
+      },
+      {
+        "word": "orchestra",
+        "phonetics": "/ˈɔːr.kə.strə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large group of musicians who play together",
+        "ptDefinition": "orquestra",
+        "examples": [
+          {
+            "enExample": "The orchestra played for two hours without a break.",
+            "ptExample": "A orquestra tocou por duas horas sem intervalo."
+          }
+        ],
+        "synonyms": ["ensemble", "band"],
+        "seeAlso": ["conductor", "concert", "violin"]
+      },
+      {
+        "word": "organic",
+        "phonetics": "/ɔːrˈɡæn.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "grown or made without chemicals; also relating to living things",
+        "ptDefinition": "orgânico",
+        "examples": [
+          {
+            "enExample": "We only buy organic vegetables at the farmers’ market.",
+            "ptExample": "Só compramos legumes orgânicos na feira dos produtores."
+          },
+          {
+            "enExample": "The soil is full of organic matter from dead plants.",
+            "ptExample": "O solo está cheio de matéria orgânica de plantas mortas."
+          }
+        ],
+        "synonyms": ["natural", "chemical-free"],
+        "seeAlso": ["farm", "healthy", "chemical"]
+      },
+      {
+        "word": "organizational",
+        "phonetics": "/ˌɔːr.ɡə.nəˈzeɪ.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to planning and arranging activities in a group",
+        "ptDefinition": "organizacional; de organização",
+        "examples": [
+          {
+            "enExample": "She has strong organizational skills and never misses a deadline.",
+            "ptExample": "Ela tem fortes habilidades organizacionais e nunca perde um prazo."
+          }
+        ],
+        "synonyms": ["administrative", "managerial"],
+        "seeAlso": ["organize", "organization"],
+        "notes": [
+          {
+            "enNote": "British English also writes “organisational” with an s.",
+            "ptNote": "O inglês britânico também escreve “organisational” com s."
+          }
+        ]
+      },
+      {
+        "word": "organizer",
+        "phonetics": "/ˈɔːr.ɡə.naɪ.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who plans and arranges an event or activity",
+        "ptDefinition": "organizador",
+        "examples": [
+          {
+            "enExample": "The organizers of the festival expect five thousand visitors.",
+            "ptExample": "Os organizadores do festival esperam cinco mil visitantes."
+          }
+        ],
+        "synonyms": ["planner", "arranger"],
+        "seeAlso": ["organize", "event"]
+      },
+      {
+        "word": "orientation",
+        "phonetics": "/ˌɔːr.i.enˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an introduction for new people; also the direction something faces",
+        "ptDefinition": "orientação; integração",
+        "examples": [
+          {
+            "enExample": "New students attend an orientation session before classes start.",
+            "ptExample": "Novos alunos participam de uma sessão de integração antes das aulas."
+          },
+          {
+            "enExample": "Check the orientation of the map before you start walking.",
+            "ptExample": "Verifique a orientação do mapa antes de começar a caminhar."
+          }
+        ],
+        "synonyms": ["introduction", "training", "direction"],
+        "seeAlso": ["orient", "guide"]
+      },
+      {
+        "word": "originate",
+        "phonetics": "/əˈrɪdʒ.ə.neɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to start in a particular place or come from somewhere",
+        "ptDefinition": "originar-se; ter origem",
+        "examples": [
+          {
+            "enExample": "This recipe originated in the south of Italy.",
+            "ptExample": "Esta receita se originou no sul da Itália."
+          }
+        ],
+        "synonyms": ["begin", "start", "arise"],
+        "seeAlso": ["origin", "original"],
+        "notes": [
+          {
+            "enNote": "Use “originate in” for a place and “originate from” for a source.",
+            "ptNote": "Use “originate in” para lugar e “originate from” para origem/fonte."
+          }
+        ]
+      },
+      {
+        "word": "ought",
+        "phonetics": "/ɔːt/",
+        "partOfSpeech": "modal verb",
+        "enDefinition": "used to say what is right or wise to do",
+        "ptDefinition": "deveria",
+        "examples": [
+          {
+            "enExample": "You ought to see a doctor about that cough.",
+            "ptExample": "Você deveria consultar um médico sobre essa tosse."
+          }
+        ],
+        "synonyms": ["should"],
+        "notes": [
+          {
+            "enNote": "“Ought” is always followed by “to”. The negative is “ought not to”.",
+            "ptNote": "“Ought” sempre vem seguido de “to”. O negativo é “ought not to”."
+          }
+        ]
+      },
+      {
+        "word": "outbreak",
+        "phonetics": "/ˈaʊt.breɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden start of a disease or of violence",
+        "ptDefinition": "surto; eclosão",
+        "examples": [
+          {
+            "enExample": "There was an outbreak of flu at the school last week.",
+            "ptExample": "Houve um surto de gripe na escola na semana passada."
+          }
+        ],
+        "synonyms": ["epidemic", "eruption", "start"],
+        "seeAlso": ["disease", "virus"]
+      },
+      {
+        "word": "outcome",
+        "phonetics": "/ˈaʊt.kʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the final result of an event or process",
+        "ptDefinition": "resultado; desfecho",
+        "examples": [
+          {
+            "enExample": "We are still waiting for the outcome of the talks.",
+            "ptExample": "Ainda estamos esperando o resultado das conversas."
+          }
+        ],
+        "synonyms": ["result", "conclusion", "effect"],
+        "seeAlso": ["consequence"]
+      },
+      {
+        "word": "outfit",
+        "phonetics": "/ˈaʊt.fɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of clothes worn together for a particular occasion",
+        "ptDefinition": "roupa; traje; conjunto",
+        "examples": [
+          {
+            "enExample": "She wore a bright red outfit to the wedding.",
+            "ptExample": "Ela usou um conjunto vermelho vivo no casamento."
+          }
+        ],
+        "synonyms": ["clothes", "costume", "ensemble"],
+        "seeAlso": ["clothing", "wear"]
+      },
+      {
+        "word": "outing",
+        "phonetics": "/ˈaʊ.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short trip away from home for pleasure",
+        "ptDefinition": "passeio; excursão",
+        "examples": [
+          {
+            "enExample": "The class went on an outing to the science museum.",
+            "ptExample": "A turma fez um passeio ao museu de ciências."
+          }
+        ],
+        "synonyms": ["trip", "excursion", "visit"],
+        "seeAlso": ["out", "travel"]
+      },
+      {
+        "word": "outlet",
+        "phonetics": "/ˈaʊt.let/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shop selling a company’s goods; a way to release feelings",
+        "ptDefinition": "loja de fábrica; saída; escape",
+        "examples": [
+          {
+            "enExample": "The brand opened a new outlet downtown last month.",
+            "ptExample": "A marca abriu uma nova loja no centro no mês passado."
+          },
+          {
+            "enExample": "Painting is a good outlet for stress after work.",
+            "ptExample": "Pintar é uma boa válvula de escape para o estresse depois do trabalho."
+          }
+        ],
+        "synonyms": ["shop", "store", "release"],
+        "notes": [
+          {
+            "enNote": "In American English an “outlet” is also a power socket in the wall.",
+            "ptNote": "No inglês americano, “outlet” também é uma tomada na parede."
+          }
+        ]
+      },
+      {
+        "word": "outlook",
+        "phonetics": "/ˈaʊt.lʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way you think about the future, or the likely future situation",
+        "ptDefinition": "perspectiva; visão; previsão",
+        "examples": [
+          {
+            "enExample": "The economic outlook for next year is not good.",
+            "ptExample": "A perspectiva econômica para o ano que vem não é boa."
+          }
+        ],
+        "synonyms": ["prospect", "attitude", "view"],
+        "seeAlso": ["future", "predict"]
+      },
+      {
+        "word": "outrage",
+        "phonetics": "/ˈaʊt.reɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling of anger and shock",
+        "ptDefinition": "indignação; ultraje",
+        "examples": [
+          {
+            "enExample": "The decision caused outrage among local residents.",
+            "ptExample": "A decisão causou indignação entre os moradores locais."
+          }
+        ],
+        "synonyms": ["anger", "fury", "indignation"],
+        "seeAlso": ["shock", "protest"]
+      },
+      {
+        "word": "outsider",
+        "phonetics": "/ˌaʊtˈsaɪ.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who does not belong to a particular group",
+        "ptDefinition": "pessoa de fora; estranho; azarão",
+        "examples": [
+          {
+            "enExample": "As a newcomer, she felt like an outsider at first.",
+            "ptExample": "Como recém-chegada, ela se sentiu uma pessoa de fora no começo."
+          }
+        ],
+        "synonyms": ["stranger", "newcomer"],
+        "antonyms": ["insider"],
+        "seeAlso": ["outside", "group"]
+      },
+      {
+        "word": "overlook",
+        "phonetics": "/ˌoʊ.vɚˈlʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fail to notice something; also to have a view over a place",
+        "ptDefinition": "não perceber; deixar passar; ter vista para",
+        "examples": [
+          {
+            "enExample": "We overlooked one important detail in the report.",
+            "ptExample": "Deixamos passar um detalhe importante no relatório."
+          },
+          {
+            "enExample": "Our hotel room overlooks the sea.",
+            "ptExample": "Nosso quarto de hotel tem vista para o mar."
+          }
+        ],
+        "synonyms": ["miss", "ignore", "face"],
+        "notes": [
+          {
+            "enNote": "Don’t confuse “overlook” with “look over”, which means to examine something.",
+            "ptNote": "Não confunda “overlook” com “look over”, que significa examinar algo."
+          }
+        ]
+      },
+      {
+        "word": "overly",
+        "phonetics": "/ˈoʊ.vɚ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "more than is necessary or wanted",
+        "ptDefinition": "excessivamente; demais",
+        "examples": [
+          {
+            "enExample": "He was overly careful and checked the door five times.",
+            "ptExample": "Ele foi excessivamente cuidadoso e conferiu a porta cinco vezes."
+          }
+        ],
+        "synonyms": ["too", "excessively", "extremely"],
+        "notes": [
+          {
+            "enNote": "“Overly” goes before an adjective: “overly worried”. It sounds rather formal.",
+            "ptNote": "“Overly” vem antes de adjetivo: “overly worried”. Soa bem formal."
+          }
+        ]
+      },
+      {
+        "word": "overnight",
+        "phonetics": "/ˌoʊ.vɚˈnaɪt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "during the night; or very suddenly",
+        "ptDefinition": "durante a noite; da noite para o dia",
+        "examples": [
+          {
+            "enExample": "We stayed overnight in a small hotel near the airport.",
+            "ptExample": "Passamos a noite em um hotel pequeno perto do aeroporto."
+          },
+          {
+            "enExample": "The band became famous overnight after one video.",
+            "ptExample": "A banda ficou famosa da noite para o dia depois de um vídeo."
+          }
+        ],
+        "synonyms": ["suddenly", "instantly"],
+        "seeAlso": ["night"]
+      },
+      {
+        "word": "overseas",
+        "phonetics": "/ˌoʊ.vɚˈsiːz/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "in or connected with a foreign country across the sea",
+        "ptDefinition": "estrangeiro; no exterior",
+        "examples": [
+          {
+            "enExample": "Overseas travel can be expensive for a large family.",
+            "ptExample": "Viagens ao exterior podem ser caras para uma família grande."
+          }
+        ],
+        "synonyms": ["foreign", "abroad"],
+        "notes": [
+          {
+            "enNote": "“Overseas” is used before a noun; as an adverb it means “abroad”: “work overseas”.",
+            "ptNote": "“Overseas” é usado antes de substantivo; como advérbio significa “no exterior”."
+          }
+        ]
+      },
+      {
+        "word": "oversee",
+        "phonetics": "/ˌoʊ.vɚˈsiː/",
+        "partOfSpeech": "irregular verb (past: oversaw / participle: overseen)",
+        "enDefinition": "to watch a job or activity to make sure it is done well",
+        "ptDefinition": "supervisionar; fiscalizar",
+        "examples": [
+          {
+            "enExample": "A senior manager will oversee the training program.",
+            "ptExample": "Um gerente sênior vai supervisionar o programa de treinamento."
+          }
+        ],
+        "synonyms": ["supervise", "manage", "monitor"],
+        "seeAlso": ["manager", "responsibility"]
+      },
+      {
+        "word": "overturn",
+        "phonetics": "/ˌoʊ.vɚˈtɝːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to turn something upside down; or to cancel a decision",
+        "ptDefinition": "virar; derrubar; anular",
+        "examples": [
+          {
+            "enExample": "The court overturned the earlier decision.",
+            "ptExample": "O tribunal anulou a decisão anterior."
+          },
+          {
+            "enExample": "The small boat overturned in the strong wind.",
+            "ptExample": "O barco pequeno virou com o vento forte."
+          }
+        ],
+        "synonyms": ["reverse", "cancel", "flip"],
+        "seeAlso": ["court", "decision"]
+      },
+      {
+        "word": "overwhelm",
+        "phonetics": "/ˌoʊ.vɚˈwelm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to affect someone very strongly, or to defeat completely",
+        "ptDefinition": "sobrecarregar; dominar; arrasar",
+        "examples": [
+          {
+            "enExample": "The number of emails can overwhelm a new employee.",
+            "ptExample": "A quantidade de e-mails pode sobrecarregar um funcionário novo."
+          },
+          {
+            "enExample": "The home team overwhelmed their opponents in the first half.",
+            "ptExample": "O time da casa dominou os adversários no primeiro tempo."
+          }
+        ],
+        "synonyms": ["defeat", "overpower", "flood"],
+        "seeAlso": ["overwhelming"]
+      },
+      {
+        "word": "overwhelming",
+        "phonetics": "/ˌoʊ.vɚˈwel.mɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very great, very strong, or very difficult to deal with",
+        "ptDefinition": "esmagador; avassalador",
+        "examples": [
+          {
+            "enExample": "The team won by an overwhelming majority.",
+            "ptExample": "O time venceu por uma maioria esmagadora."
+          }
+        ],
+        "synonyms": ["huge", "immense", "powerful"],
+        "seeAlso": ["overwhelm"]
+      },
+      {
+        "word": "ownership",
+        "phonetics": "/ˈoʊ.nɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of owning something",
+        "ptDefinition": "propriedade; posse",
+        "examples": [
+          {
+            "enExample": "The ownership of the land is still in dispute.",
+            "ptExample": "A propriedade da terra ainda está em disputa."
+          }
+        ],
+        "synonyms": ["possession", "control"],
+        "seeAlso": ["owner", "own"]
+      },
+      {
+        "word": "oxygen",
+        "phonetics": "/ˈɑːk.sɪ.dʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a gas in the air that people and animals need to live",
+        "ptDefinition": "oxigênio",
+        "examples": [
+          {
+            "enExample": "Plants release oxygen into the air during the day.",
+            "ptExample": "As plantas liberam oxigênio no ar durante o dia."
+          }
+        ],
+        "seeAlso": ["air", "breathe", "water"],
+        "notes": [
+          {
+            "enNote": "“Oxygen” is uncountable: say “oxygen”, not “an oxygen” or “oxygens”.",
+            "ptNote": "“Oxygen” é incontável: diga “oxygen”, não “an oxygen” nem “oxygens”."
+          }
+        ]
+      }
+    ]
   }
 ]

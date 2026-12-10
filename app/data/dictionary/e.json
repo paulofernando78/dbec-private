@@ -4202,5 +4202,1742 @@
         "antonyms": ["full"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "eager",
+        "phonetics": "/ˈiː.ɡɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "wanting very much to do or have something",
+        "ptDefinition": "ansioso, entusiasmado",
+        "examples": [
+          {
+            "enExample": "She was eager to start her new job on Monday.",
+            "ptExample": "Ela estava ansiosa para começar o novo emprego na segunda-feira."
+          }
+        ],
+        "synonyms": ["keen", "enthusiastic", "impatient"],
+        "antonyms": ["reluctant"],
+        "notes": [
+          {
+            "enNote": "Use “eager to + verb”: “eager to learn”, not “eager of learning”.",
+            "ptNote": "Use “eager to + verbo”: “eager to learn”, não “eager of learning”."
+          }
+        ]
+      },
+      {
+        "word": "earnings",
+        "phonetics": "/ˈɝː.nɪŋz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money you receive from work or from a business",
+        "ptDefinition": "rendimentos, ganhos",
+        "examples": [
+          {
+            "enExample": "His monthly earnings are not enough to pay the rent.",
+            "ptExample": "Os rendimentos mensais dele não bastam para pagar o aluguel."
+          }
+        ],
+        "synonyms": ["income", "salary", "wages"],
+        "notes": [
+          {
+            "enNote": "“Earnings” is always plural: “her earnings are high”, not “her earning is high”.",
+            "ptNote": "“Earnings” é sempre plural: “her earnings are high”, não “her earning is high”."
+          }
+        ]
+      },
+      {
+        "word": "earthquake",
+        "phonetics": "/ˈɝːθ.kweɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden strong shaking of the ground",
+        "ptDefinition": "terremoto",
+        "examples": [
+          {
+            "enExample": "The earthquake destroyed hundreds of houses in the village.",
+            "ptExample": "O terremoto destruiu centenas de casas na vila."
+          }
+        ],
+        "synonyms": ["tremor", "quake"],
+        "seeAlso": ["disaster", "volcano"]
+      },
+      {
+        "word": "echo",
+        "phonetics": "/ˈek.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sound that comes back to you from a wall or hill",
+        "ptDefinition": "eco",
+        "examples": [
+          {
+            "enExample": "We heard the echo of our voices across the lake.",
+            "ptExample": "Ouvimos o eco das nossas vozes do outro lado do lago."
+          },
+          {
+            "enExample": "The old building is an echo of the city’s past.",
+            "ptExample": "O prédio antigo é um eco do passado da cidade."
+          }
+        ],
+        "synonyms": ["reverberation", "repeat"],
+        "seeAlso": ["sound", "voice"]
+      },
+      {
+        "word": "ecological",
+        "phonetics": "/ˌek.əˈlɑː.dʒɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to nature and the environment",
+        "ptDefinition": "ecológico",
+        "examples": [
+          {
+            "enExample": "The dam caused serious ecological damage to the river.",
+            "ptExample": "A barragem causou sérios danos ecológicos ao rio."
+          }
+        ],
+        "synonyms": ["environmental", "green"],
+        "seeAlso": ["ecology", "nature"]
+      },
+      {
+        "word": "economics",
+        "phonetics": "/ˌek.əˈnɑː.mɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the study of money, trade and industry",
+        "ptDefinition": "economia; ciência econômica",
+        "examples": [
+          {
+            "enExample": "She studied economics and now works for a large bank.",
+            "ptExample": "Ela estudou economia e agora trabalha num banco grande."
+          }
+        ],
+        "seeAlso": ["economy", "economist"],
+        "notes": [
+          {
+            "enNote": "“Economics” takes a singular verb: “Economics is difficult.” Do not confuse it with “economical”, which means cheap.",
+            "ptNote": "“Economics” pede verbo no singular: “Economics is difficult.” Não confunda com “economical”, que significa econômico no sentido de barato."
+          }
+        ]
+      },
+      {
+        "word": "economist",
+        "phonetics": "/ɪˈkɑː.nə.mɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who studies or knows a lot about economics",
+        "ptDefinition": "economista",
+        "examples": [
+          {
+            "enExample": "The economist predicted that food prices would fall next year.",
+            "ptExample": "O economista previu que os preços dos alimentos cairiam no ano seguinte."
+          }
+        ],
+        "seeAlso": ["economics", "economy"]
+      },
+      {
+        "word": "edit",
+        "phonetics": "/ˈed.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change a text, photo or film to improve it",
+        "ptDefinition": "editar, revisar",
+        "examples": [
+          {
+            "enExample": "She edited the report carefully before sending it to her boss.",
+            "ptExample": "Ela revisou o relatório com cuidado antes de enviá-lo ao chefe."
+          }
+        ],
+        "synonyms": ["revise", "correct", "rewrite"],
+        "seeAlso": ["editor", "draft"]
+      },
+      {
+        "word": "editorial",
+        "phonetics": "/ˌed.əˈtɔːr.i.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a newspaper article that gives the editor’s opinion",
+        "ptDefinition": "editorial, artigo de opinião",
+        "examples": [
+          {
+            "enExample": "The newspaper published an editorial criticising the new law.",
+            "ptExample": "O jornal publicou um editorial criticando a nova lei."
+          }
+        ],
+        "synonyms": ["article", "opinion piece", "column"],
+        "seeAlso": ["newspaper", "editor"]
+      },
+      {
+        "word": "educational",
+        "phonetics": "/ˌedʒ.əˈkeɪ.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "teaching you something useful; connected with education",
+        "ptDefinition": "educativo, educacional",
+        "examples": [
+          {
+            "enExample": "The museum has many educational games for young children.",
+            "ptExample": "O museu tem muitos jogos educativos para crianças pequenas."
+          }
+        ],
+        "synonyms": ["instructive", "informative", "teaching"],
+        "seeAlso": ["education", "school"]
+      },
+      {
+        "word": "educator",
+        "phonetics": "/ˈedʒ.ə.keɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to teach people",
+        "ptDefinition": "educador, professor",
+        "examples": [
+          {
+            "enExample": "The conference brought together educators from across the country.",
+            "ptExample": "A conferência reuniu educadores de todo o país."
+          }
+        ],
+        "synonyms": ["teacher", "instructor", "tutor"],
+        "seeAlso": ["education", "school"]
+      },
+      {
+        "word": "effectiveness",
+        "phonetics": "/əˈfek.tɪv.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how well something produces the result you want",
+        "ptDefinition": "eficácia",
+        "examples": [
+          {
+            "enExample": "Scientists are testing the effectiveness of the new vaccine.",
+            "ptExample": "Os cientistas estão testando a eficácia da nova vacina."
+          }
+        ],
+        "synonyms": ["success", "power", "strength"],
+        "seeAlso": ["effective", "efficiency"]
+      },
+      {
+        "word": "efficiency",
+        "phonetics": "/əˈfɪʃ.ən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "working well without wasting time, money or energy",
+        "ptDefinition": "eficiência, rendimento",
+        "examples": [
+          {
+            "enExample": "New machines have improved the efficiency of the factory.",
+            "ptExample": "Máquinas novas melhoraram a eficiência da fábrica."
+          }
+        ],
+        "synonyms": ["productivity", "economy"],
+        "antonyms": ["inefficiency"],
+        "seeAlso": ["effective", "efficient"],
+        "notes": [
+          {
+            "enNote": "“Efficiency” is about wasting less; “effectiveness” is about getting the right result.",
+            "ptNote": "“Efficiency” é sobre desperdiçar menos; “effectiveness” é sobre obter o resultado certo."
+          }
+        ]
+      },
+      {
+        "word": "ego",
+        "phonetics": "/ˈiː.ɡoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "your feeling of your own importance and value",
+        "ptDefinition": "ego, amor-próprio",
+        "examples": [
+          {
+            "enExample": "His huge ego makes it hard for him to accept criticism.",
+            "ptExample": "O ego enorme dele dificulta aceitar críticas."
+          }
+        ],
+        "synonyms": ["pride", "self-esteem"],
+        "seeAlso": ["confident", "proud"]
+      },
+      {
+        "word": "elaborate",
+        "phonetics": "/ɪˈlæb.ɚ.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having many details and carefully planned",
+        "ptDefinition": "elaborado, detalhado",
+        "examples": [
+          {
+            "enExample": "They prepared an elaborate dinner for their parents’ anniversary.",
+            "ptExample": "Eles prepararam um jantar elaborado para o aniversário dos pais."
+          }
+        ],
+        "synonyms": ["detailed", "complex", "complicated"],
+        "antonyms": ["simple"],
+        "notes": [
+          {
+            "enNote": "As a verb it means “to explain more” and is pronounced /ɪˈlæb.ɚ.eɪt/.",
+            "ptNote": "Como verbo significa “explicar melhor” e se pronuncia /ɪˈlæb.ɚ.eɪt/."
+          }
+        ]
+      },
+      {
+        "word": "electoral",
+        "phonetics": "/ɪˈlek.tɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to elections and voting",
+        "ptDefinition": "eleitoral",
+        "examples": [
+          {
+            "enExample": "The country needs to reform its electoral system.",
+            "ptExample": "O país precisa reformar seu sistema eleitoral."
+          }
+        ],
+        "seeAlso": ["election", "vote"]
+      },
+      {
+        "word": "electronics",
+        "phonetics": "/ɪˌlekˈtrɑː.nɪks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "small machines like phones and computers, or the study of them",
+        "ptDefinition": "eletrônicos; eletrônica",
+        "examples": [
+          {
+            "enExample": "The shop sells cheap electronics such as phones and headphones.",
+            "ptExample": "A loja vende eletrônicos baratos, como celulares e fones de ouvido."
+          }
+        ],
+        "seeAlso": ["electronic", "device"]
+      },
+      {
+        "word": "elementary",
+        "phonetics": "/ˌel.əˈmen.t̬ɚ.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "basic and simple; relating to the first years of school",
+        "ptDefinition": "elementar, básico; fundamental",
+        "examples": [
+          {
+            "enExample": "He teaches science at a local elementary school.",
+            "ptExample": "Ele ensina ciências numa escola de ensino fundamental local."
+          }
+        ],
+        "synonyms": ["basic", "simple", "fundamental"],
+        "antonyms": ["advanced"]
+      },
+      {
+        "word": "elephant",
+        "phonetics": "/ˈel.ə.fənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very large grey animal with a long nose",
+        "ptDefinition": "elefante",
+        "examples": [
+          {
+            "enExample": "We saw an elephant drinking water at the zoo.",
+            "ptExample": "Vimos um elefante bebendo água no zoológico."
+          }
+        ],
+        "seeAlso": ["trunk", "tusk"]
+      },
+      {
+        "word": "elevate",
+        "phonetics": "/ˈel.ə.veɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to lift something or move it to a higher position",
+        "ptDefinition": "elevar, levantar",
+        "examples": [
+          {
+            "enExample": "The doctor told him to elevate his leg for an hour.",
+            "ptExample": "O médico mandou ele elevar a perna por uma hora."
+          }
+        ],
+        "synonyms": ["raise", "lift"],
+        "antonyms": ["lower"]
+      },
+      {
+        "word": "eligible",
+        "phonetics": "/ˈel.ɪ.dʒə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowed by the rules to do or receive something",
+        "ptDefinition": "elegível, apto, com direito a",
+        "examples": [
+          {
+            "enExample": "Only students over eighteen are eligible for the scholarship.",
+            "ptExample": "Só alunos com mais de dezoito anos têm direito à bolsa."
+          }
+        ],
+        "synonyms": ["qualified", "entitled"],
+        "antonyms": ["ineligible"],
+        "notes": [
+          {
+            "enNote": "The usual patterns are “eligible for” a benefit and “eligible to” vote.",
+            "ptNote": "Os padrões usuais são “eligible for” um benefício e “eligible to” votar."
+          }
+        ]
+      },
+      {
+        "word": "eliminate",
+        "phonetics": "/ɪˈlɪm.ə.neɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove something completely or get rid of it",
+        "ptDefinition": "eliminar, remover",
+        "examples": [
+          {
+            "enExample": "The new system will eliminate most of the paperwork.",
+            "ptExample": "O novo sistema vai eliminar a maior parte da papelada."
+          }
+        ],
+        "synonyms": ["remove", "get rid of", "cut"],
+        "antonyms": ["include"]
+      },
+      {
+        "word": "elite",
+        "phonetics": "/ɪˈliːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the most powerful or best group in a society",
+        "ptDefinition": "elite",
+        "examples": [
+          {
+            "enExample": "Only a small elite controls most of the country’s wealth.",
+            "ptExample": "Apenas uma pequena elite controla a maior parte da riqueza do país."
+          }
+        ],
+        "synonyms": ["upper class", "best"],
+        "notes": [
+          {
+            "enNote": "Stress the second syllable: /ɪˈliːt/, not /ˈiː.laɪt/.",
+            "ptNote": "A sílaba tônica é a segunda: /ɪˈliːt/, não /ˈiː.laɪt/."
+          }
+        ]
+      },
+      {
+        "word": "embark",
+        "phonetics": "/ɪmˈbɑːrk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to start something new and important; to get on a ship",
+        "ptDefinition": "embarcar; iniciar, lançar-se",
+        "examples": [
+          {
+            "enExample": "After college she embarked on a career in journalism.",
+            "ptExample": "Depois da faculdade ela iniciou uma carreira no jornalismo."
+          }
+        ],
+        "synonyms": ["begin", "start", "launch"],
+        "notes": [
+          {
+            "enNote": "For a new project or journey, use “embark on”: “embark on a journey”.",
+            "ptNote": "Para um projeto ou viagem nova, use “embark on”: “embark on a journey”."
+          }
+        ]
+      },
+      {
+        "word": "embassy",
+        "phonetics": "/ˈem.bə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the office of a country’s officials in another country",
+        "ptDefinition": "embaixada",
+        "examples": [
+          {
+            "enExample": "You need a visa from the Brazilian embassy in London.",
+            "ptExample": "Você precisa de um visto da embaixada do Brasil em Londres."
+          }
+        ],
+        "seeAlso": ["consulate", "visa"]
+      },
+      {
+        "word": "embed",
+        "phonetics": "/ɪmˈbed/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fix something firmly inside something else",
+        "ptDefinition": "incorporar, incrustar, embutir",
+        "examples": [
+          {
+            "enExample": "The video is embedded in the article on the website.",
+            "ptExample": "O vídeo está incorporado no artigo do site."
+          }
+        ],
+        "synonyms": ["insert", "fix", "implant"],
+        "seeAlso": ["attach", "link"]
+      },
+      {
+        "word": "embody",
+        "phonetics": "/ɪmˈbɑː.di/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be a clear example of an idea or quality",
+        "ptDefinition": "encarnar, personificar",
+        "examples": [
+          {
+            "enExample": "The old teacher embodied patience and kindness.",
+            "ptExample": "O velho professor personificava paciência e gentileza."
+          }
+        ],
+        "synonyms": ["represent", "personify", "express"]
+      },
+      {
+        "word": "embrace",
+        "phonetics": "/ɪmˈbreɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hold someone closely; to accept an idea willingly",
+        "ptDefinition": "abraçar; adotar, aceitar",
+        "examples": [
+          {
+            "enExample": "She embraced her daughter at the airport.",
+            "ptExample": "Ela abraçou a filha no aeroporto."
+          },
+          {
+            "enExample": "Many small farms have embraced new technology.",
+            "ptExample": "Muitas pequenas fazendas adotaram novas tecnologias."
+          }
+        ],
+        "synonyms": ["hug", "accept", "adopt"],
+        "antonyms": ["reject"]
+      },
+      {
+        "word": "emergence",
+        "phonetics": "/ɪˈmɝː.dʒəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of appearing or becoming known",
+        "ptDefinition": "surgimento, aparecimento",
+        "examples": [
+          {
+            "enExample": "The emergence of cheap phones changed how people communicate.",
+            "ptExample": "O surgimento dos celulares baratos mudou a forma como as pessoas se comunicam."
+          }
+        ],
+        "seeAlso": ["emerge", "rise"]
+      },
+      {
+        "word": "emission",
+        "phonetics": "/ɪˈmɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "gas or light that is sent out into the air",
+        "ptDefinition": "emissão",
+        "examples": [
+          {
+            "enExample": "Cars are a major source of carbon emissions in big cities.",
+            "ptExample": "Os carros são uma grande fonte de emissões de carbono nas cidades grandes."
+          }
+        ],
+        "seeAlso": ["pollution", "carbon"],
+        "notes": [
+          {
+            "enNote": "For gases and pollution, the plural “emissions” is more common.",
+            "ptNote": "Para gases e poluição, o plural “emissions” é mais comum."
+          }
+        ]
+      },
+      {
+        "word": "empirical",
+        "phonetics": "/ɪmˈpɪr.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on tests and real experience, not only on ideas",
+        "ptDefinition": "empírico",
+        "examples": [
+          {
+            "enExample": "There is little empirical evidence that the diet works.",
+            "ptExample": "Há pouca evidência empírica de que a dieta funcione."
+          }
+        ],
+        "antonyms": ["theoretical"],
+        "seeAlso": ["evidence", "research"]
+      },
+      {
+        "word": "empower",
+        "phonetics": "/ɪmˈpaʊ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone the power or confidence to act",
+        "ptDefinition": "capacitar, empoderar, dar poder a",
+        "examples": [
+          {
+            "enExample": "The course aims to empower women to start their own businesses.",
+            "ptExample": "O curso tem como objetivo capacitar mulheres para abrir seus próprios negócios."
+          }
+        ],
+        "synonyms": ["enable", "strengthen"],
+        "antonyms": ["weaken"]
+      },
+      {
+        "word": "enact",
+        "phonetics": "/ɪˈnækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a law officially; to perform a story on stage",
+        "ptDefinition": "promulgar, decretar; representar",
+        "examples": [
+          {
+            "enExample": "The government enacted a new law on plastic bags.",
+            "ptExample": "O governo promulgou uma nova lei sobre sacolas plásticas."
+          }
+        ],
+        "synonyms": ["pass", "approve", "perform"],
+        "seeAlso": ["law", "parliament"]
+      },
+      {
+        "word": "encompass",
+        "phonetics": "/ɪnˈkʌm.pəs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to include a wide range of things",
+        "ptDefinition": "abranger, englobar, incluir",
+        "examples": [
+          {
+            "enExample": "The job encompasses everything from planning to customer service.",
+            "ptExample": "O trabalho abrange tudo, do planejamento ao atendimento ao cliente."
+          }
+        ],
+        "synonyms": ["include", "cover", "contain"]
+      },
+      {
+        "word": "encouraging",
+        "phonetics": "/ɪnˈkɝː.ɪ.dʒɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "giving you hope or confidence about something",
+        "ptDefinition": "encorajador, animador",
+        "examples": [
+          {
+            "enExample": "The test results were very encouraging for the doctors.",
+            "ptExample": "Os resultados dos exames foram muito animadores para os médicos."
+          }
+        ],
+        "synonyms": ["positive", "hopeful", "promising"],
+        "antonyms": ["discouraging"]
+      },
+      {
+        "word": "endeavour",
+        "phonetics": "/ɪnˈdev.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious attempt to do something difficult",
+        "ptDefinition": "esforço, empreendimento",
+        "examples": [
+          {
+            "enExample": "Learning a language is a lifelong endeavour.",
+            "ptExample": "Aprender um idioma é um esforço para a vida toda."
+          }
+        ],
+        "synonyms": ["effort", "attempt", "try"],
+        "notes": [
+          {
+            "enNote": "British spelling is “endeavour”; American English writes “endeavor”.",
+            "ptNote": "A grafia britânica é “endeavour”; o inglês americano escreve “endeavor”."
+          }
+        ]
+      },
+      {
+        "word": "endless",
+        "phonetics": "/ˈend.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "seeming to have no end and never stopping",
+        "ptDefinition": "interminável, sem fim",
+        "examples": [
+          {
+            "enExample": "The children complained about the endless car journey.",
+            "ptExample": "As crianças reclamaram da viagem de carro interminável."
+          }
+        ],
+        "synonyms": ["never-ending", "constant", "infinite"],
+        "antonyms": ["limited"]
+      },
+      {
+        "word": "endorse",
+        "phonetics": "/ɪnˈdɔːrs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say publicly that you support something or someone",
+        "ptDefinition": "endossar, apoiar, aprovar",
+        "examples": [
+          {
+            "enExample": "Several famous athletes endorse this brand of running shoes.",
+            "ptExample": "Vários atletas famosos endossam esta marca de tênis de corrida."
+          }
+        ],
+        "synonyms": ["support", "approve", "back"],
+        "antonyms": ["oppose"]
+      },
+      {
+        "word": "endure",
+        "phonetics": "/ɪnˈdʊr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to suffer something difficult patiently; to continue to exist",
+        "ptDefinition": "suportar, aguentar; durar",
+        "examples": [
+          {
+            "enExample": "The family endured months of cold and hunger.",
+            "ptExample": "A família suportou meses de frio e fome."
+          }
+        ],
+        "synonyms": ["bear", "stand", "last"]
+      },
+      {
+        "word": "enforce",
+        "phonetics": "/ɪnˈfɔːrs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make people obey a rule or law",
+        "ptDefinition": "fazer cumprir, aplicar",
+        "examples": [
+          {
+            "enExample": "Police are enforcing the new speed limit on this road.",
+            "ptExample": "A polícia está fazendo cumprir o novo limite de velocidade nesta estrada."
+          }
+        ],
+        "synonyms": ["apply", "impose"],
+        "seeAlso": ["law", "fine"]
+      },
+      {
+        "word": "enforcement",
+        "phonetics": "/ɪnˈfɔːrs.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of making people obey rules or laws",
+        "ptDefinition": "aplicação, fiscalização",
+        "examples": [
+          {
+            "enExample": "Better enforcement of traffic laws would save many lives.",
+            "ptExample": "Uma fiscalização melhor das leis de trânsito salvaria muitas vidas."
+          }
+        ],
+        "seeAlso": ["police", "law"]
+      },
+      {
+        "word": "engagement",
+        "phonetics": "/ɪnˈɡeɪdʒ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an agreement to marry; an arrangement to meet someone",
+        "ptDefinition": "noivado; compromisso, encontro",
+        "examples": [
+          {
+            "enExample": "They announced their engagement at a family dinner.",
+            "ptExample": "Eles anunciaram o noivado num jantar de família."
+          },
+          {
+            "enExample": "The singer cancelled all her engagements for that week.",
+            "ptExample": "A cantora cancelou todos os compromissos dela naquela semana."
+          }
+        ],
+        "synonyms": ["commitment", "appointment"],
+        "seeAlso": ["engaged", "wedding"]
+      },
+      {
+        "word": "engaging",
+        "phonetics": "/ɪnˈɡeɪ.dʒɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "interesting and pleasant to watch or be with",
+        "ptDefinition": "envolvente, cativante",
+        "examples": [
+          {
+            "enExample": "She has an engaging way of telling stories.",
+            "ptExample": "Ela tem um jeito envolvente de contar histórias."
+          }
+        ],
+        "synonyms": ["charming", "appealing", "interesting"],
+        "antonyms": ["boring"]
+      },
+      {
+        "word": "enhance",
+        "phonetics": "/ɪnˈhæns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to improve something or make it stronger",
+        "ptDefinition": "melhorar, realçar, intensificar",
+        "examples": [
+          {
+            "enExample": "A little salt can enhance the flavour of the soup.",
+            "ptExample": "Um pouco de sal pode realçar o sabor da sopa."
+          }
+        ],
+        "synonyms": ["improve", "boost", "strengthen"],
+        "antonyms": ["weaken"]
+      },
+      {
+        "word": "enquire",
+        "phonetics": "/ɪnˈkwaɪ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to ask someone for information",
+        "ptDefinition": "perguntar, informar-se, indagar",
+        "examples": [
+          {
+            "enExample": "I phoned the hotel to enquire about prices.",
+            "ptExample": "Liguei para o hotel para perguntar sobre os preços."
+          }
+        ],
+        "synonyms": ["ask", "question"],
+        "notes": [
+          {
+            "enNote": "British spelling is “enquire”; American English uses “inquire”.",
+            "ptNote": "A grafia britânica é “enquire”; o inglês americano usa “inquire”."
+          }
+        ]
+      },
+      {
+        "word": "enrich",
+        "phonetics": "/ɪnˈrɪtʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to improve something by adding good things to it",
+        "ptDefinition": "enriquecer, melhorar",
+        "examples": [
+          {
+            "enExample": "Travel can enrich your understanding of other cultures.",
+            "ptExample": "Viajar pode enriquecer sua compreensão de outras culturas."
+          }
+        ],
+        "seeAlso": ["rich", "improve"]
+      },
+      {
+        "word": "enrol",
+        "phonetics": "/ɪnˈroʊl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put your name on a course or official list",
+        "ptDefinition": "inscrever-se, matricular-se",
+        "examples": [
+          {
+            "enExample": "Over two hundred students enrolled in the evening course.",
+            "ptExample": "Mais de duzentos alunos se matricularam no curso noturno."
+          }
+        ],
+        "synonyms": ["register", "sign up", "join"],
+        "antonyms": ["withdraw"],
+        "notes": [
+          {
+            "enNote": "American spelling is “enroll”; both spellings double the l: “enrolled”, “enrolling”.",
+            "ptNote": "A grafia americana é “enroll”; as duas dobram o l: “enrolled”, “enrolling”."
+          }
+        ]
+      },
+      {
+        "word": "ensue",
+        "phonetics": "/ɪnˈsuː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to happen after something else, often as a result",
+        "ptDefinition": "seguir-se, resultar, sobrevir",
+        "examples": [
+          {
+            "enExample": "A long argument ensued after the meeting.",
+            "ptExample": "Uma longa discussão se seguiu depois da reunião."
+          }
+        ],
+        "synonyms": ["follow", "result"],
+        "notes": [
+          {
+            "enNote": "This is a formal word, very often used as “a … ensued”.",
+            "ptNote": "É uma palavra formal, muito usada na estrutura “a … ensued”."
+          }
+        ]
+      },
+      {
+        "word": "enterprise",
+        "phonetics": "/ˈen.t̬ɚ.praɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company or business; a large planned project",
+        "ptDefinition": "empresa, negócio; empreendimento",
+        "examples": [
+          {
+            "enExample": "She runs a small enterprise selling handmade soap.",
+            "ptExample": "Ela tem uma pequena empresa que vende sabonete artesanal."
+          }
+        ],
+        "synonyms": ["business", "company", "venture"],
+        "seeAlso": ["entrepreneur"]
+      },
+      {
+        "word": "enthusiast",
+        "phonetics": "/ɪnˈθuː.zi.æst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is very interested in an activity",
+        "ptDefinition": "entusiasta, fã",
+        "examples": [
+          {
+            "enExample": "My uncle is a football enthusiast who never misses a game.",
+            "ptExample": "Meu tio é um entusiasta de futebol que nunca perde um jogo."
+          }
+        ],
+        "synonyms": ["fan", "lover", "supporter"],
+        "seeAlso": ["enthusiastic", "hobby"]
+      },
+      {
+        "word": "entity",
+        "phonetics": "/ˈen.t̬ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that exists separately, such as a company",
+        "ptDefinition": "entidade, organismo",
+        "examples": [
+          {
+            "enExample": "The two banks are now a single legal entity.",
+            "ptExample": "Os dois bancos agora são uma única entidade jurídica."
+          }
+        ],
+        "synonyms": ["organization", "body", "being"]
+      },
+      {
+        "word": "entrepreneur",
+        "phonetics": "/ˌɑːn.trə.prəˈnɝː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who starts businesses and takes risks",
+        "ptDefinition": "empreendedor, empresário",
+        "examples": [
+          {
+            "enExample": "The young entrepreneur opened her first café at twenty.",
+            "ptExample": "A jovem empreendedora abriu seu primeiro café aos vinte anos."
+          }
+        ],
+        "seeAlso": ["business", "enterprise"],
+        "notes": [
+          {
+            "enNote": "Stress the last syllable: /ˌɑːn.trə.prəˈnɝː/.",
+            "ptNote": "A sílaba tônica é a última: /ˌɑːn.trə.prəˈnɝː/."
+          }
+        ]
+      },
+      {
+        "word": "epidemic",
+        "phonetics": "/ˌep.əˈdem.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a disease that spreads quickly among many people",
+        "ptDefinition": "epidemia",
+        "examples": [
+          {
+            "enExample": "The flu epidemic forced schools to close for a week.",
+            "ptExample": "A epidemia de gripe obrigou as escolas a fechar por uma semana."
+          }
+        ],
+        "synonyms": ["outbreak", "plague"],
+        "seeAlso": ["disease", "pandemic"],
+        "notes": [
+          {
+            "enNote": "An “epidemic” stays in one area or country; a “pandemic” spreads across the world.",
+            "ptNote": "Uma “epidemic” fica numa área ou país; uma “pandemic” se espalha pelo mundo."
+          }
+        ]
+      },
+      {
+        "word": "episode",
+        "phonetics": "/ˈep.ə.soʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one part of a TV series; a short period of illness",
+        "ptDefinition": "episódio",
+        "examples": [
+          {
+            "enExample": "I missed the last episode of the series.",
+            "ptExample": "Perdi o último episódio da série."
+          }
+        ],
+        "synonyms": ["instalment", "part"],
+        "seeAlso": ["series", "season"]
+      },
+      {
+        "word": "equality",
+        "phonetics": "/iˈkwɑː.lə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of having the same rights or status",
+        "ptDefinition": "igualdade",
+        "examples": [
+          {
+            "enExample": "The law aims to bring equality to the workplace.",
+            "ptExample": "A lei tem como objetivo trazer igualdade ao ambiente de trabalho."
+          }
+        ],
+        "synonyms": ["fairness", "justice"],
+        "antonyms": ["inequality"],
+        "seeAlso": ["equal", "rights"]
+      },
+      {
+        "word": "equation",
+        "phonetics": "/iˈkweɪ.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mathematical statement showing that two things are equal",
+        "ptDefinition": "equação",
+        "examples": [
+          {
+            "enExample": "The teacher asked us to solve the equation on the board.",
+            "ptExample": "O professor pediu que resolvêssemos a equação no quadro."
+          }
+        ],
+        "seeAlso": ["maths", "solve"]
+      },
+      {
+        "word": "equip",
+        "phonetics": "/ɪˈkwɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone the tools or skills they need",
+        "ptDefinition": "equipar, munir, preparar",
+        "examples": [
+          {
+            "enExample": "The school equipped every classroom with a projector.",
+            "ptExample": "A escola equipou todas as salas de aula com um projetor."
+          }
+        ],
+        "synonyms": ["provide", "supply", "furnish"],
+        "notes": [
+          {
+            "enNote": "The past forms double the p: “equipped”, “equipping”.",
+            "ptNote": "As formas no passado dobram o p: “equipped”, “equipping”."
+          }
+        ]
+      },
+      {
+        "word": "era",
+        "phonetics": "/ˈɪr.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long period of history with a special character",
+        "ptDefinition": "era, época",
+        "examples": [
+          {
+            "enExample": "The internet began a new era in communication.",
+            "ptExample": "A internet iniciou uma nova era na comunicação."
+          }
+        ],
+        "synonyms": ["age", "period", "epoch"],
+        "seeAlso": ["century", "history"]
+      },
+      {
+        "word": "erect",
+        "phonetics": "/ɪˈrekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to build something or put it in an upright position",
+        "ptDefinition": "erguer, construir, levantar",
+        "examples": [
+          {
+            "enExample": "Workers erected a fence around the building site.",
+            "ptExample": "Os operários ergueram uma cerca ao redor do canteiro de obras."
+          }
+        ],
+        "synonyms": ["build", "raise", "construct"],
+        "antonyms": ["demolish"],
+        "notes": [
+          {
+            "enNote": "“Erect” is formal and often used for buildings, walls and signs.",
+            "ptNote": "“Erect” é formal e costuma ser usado para prédios, muros e placas."
+          }
+        ]
+      },
+      {
+        "word": "erupt",
+        "phonetics": "/ɪˈrʌpt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to explode suddenly, as a volcano does",
+        "ptDefinition": "entrar em erupção, explodir",
+        "examples": [
+          {
+            "enExample": "The volcano erupted for the first time in fifty years.",
+            "ptExample": "O vulcão entrou em erupção pela primeira vez em cinquenta anos."
+          }
+        ],
+        "synonyms": ["explode", "burst"],
+        "seeAlso": ["volcano", "lava"]
+      },
+      {
+        "word": "escalate",
+        "phonetics": "/ˈes.kə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become worse or more serious very quickly",
+        "ptDefinition": "agravar-se, piorar; intensificar",
+        "examples": [
+          {
+            "enExample": "The argument escalated into a fight outside the bar.",
+            "ptExample": "A discussão virou briga na porta do bar."
+          }
+        ],
+        "synonyms": ["increase", "intensify", "grow"],
+        "antonyms": ["decrease"]
+      },
+      {
+        "word": "essence",
+        "phonetics": "/ˈes.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the most important idea or quality of something",
+        "ptDefinition": "essência",
+        "examples": [
+          {
+            "enExample": "The essence of the plan is to save time and money.",
+            "ptExample": "A essência do plano é economizar tempo e dinheiro."
+          }
+        ],
+        "synonyms": ["core", "heart", "nature"],
+        "notes": [
+          {
+            "enNote": "“In essence” means “basically” or “in fact”.",
+            "ptNote": "“In essence” significa “basicamente” ou “na verdade”."
+          }
+        ]
+      },
+      {
+        "word": "establishment",
+        "phonetics": "/ɪˈstæb.lɪʃ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of starting something; a business or organization",
+        "ptDefinition": "estabelecimento; criação, fundação",
+        "examples": [
+          {
+            "enExample": "The establishment of the new hospital took five years.",
+            "ptExample": "A criação do novo hospital levou cinco anos."
+          },
+          {
+            "enExample": "That restaurant is a popular local establishment.",
+            "ptExample": "Aquele restaurante é um estabelecimento popular na região."
+          }
+        ],
+        "synonyms": ["creation", "founding", "institution"],
+        "seeAlso": ["establish"]
+      },
+      {
+        "word": "eternal",
+        "phonetics": "/ɪˈtɝː.nəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting for ever and never ending",
+        "ptDefinition": "eterno",
+        "examples": [
+          {
+            "enExample": "The poem is about eternal love and friendship.",
+            "ptExample": "O poema fala de amor eterno e amizade."
+          }
+        ],
+        "synonyms": ["everlasting", "permanent", "timeless"],
+        "antonyms": ["temporary"]
+      },
+      {
+        "word": "ethic",
+        "phonetics": "/ˈeθ.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a belief about what is morally right and wrong",
+        "ptDefinition": "ética, princípio moral",
+        "examples": [
+          {
+            "enExample": "Doctors must follow a strict professional ethic.",
+            "ptExample": "Os médicos devem seguir uma ética profissional rigorosa."
+          }
+        ],
+        "synonyms": ["principle", "moral", "value"],
+        "seeAlso": ["ethics", "moral"],
+        "notes": [
+          {
+            "enNote": "An “ethic” is one belief; “ethics” is the subject or a set of rules.",
+            "ptNote": "Um “ethic” é uma crença; “ethics” é a disciplina ou um conjunto de regras."
+          }
+        ]
+      },
+      {
+        "word": "ethnic",
+        "phonetics": "/ˈeθ.nɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with a group that shares a culture or origin",
+        "ptDefinition": "étnico",
+        "examples": [
+          {
+            "enExample": "The city has restaurants from many ethnic groups.",
+            "ptExample": "A cidade tem restaurantes de muitos grupos étnicos."
+          }
+        ],
+        "seeAlso": ["race", "culture"]
+      },
+      {
+        "word": "evacuate",
+        "phonetics": "/ɪˈvæk.ju.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move people away from a dangerous place",
+        "ptDefinition": "evacuar, retirar",
+        "examples": [
+          {
+            "enExample": "Fire officers evacuated the building after the alarm.",
+            "ptExample": "Os bombeiros evacuaram o prédio depois do alarme."
+          }
+        ],
+        "synonyms": ["clear", "remove", "withdraw"],
+        "seeAlso": ["emergency", "rescue"]
+      },
+      {
+        "word": "evaluate",
+        "phonetics": "/ɪˈvæl.ju.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to judge how good or useful something is",
+        "ptDefinition": "avaliar, analisar",
+        "examples": [
+          {
+            "enExample": "Teachers evaluate students’ progress at the end of term.",
+            "ptExample": "Os professores avaliam o progresso dos alunos no fim do período."
+          }
+        ],
+        "synonyms": ["assess", "judge", "rate"]
+      },
+      {
+        "word": "evaluation",
+        "phonetics": "/ɪˌvæl.juˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a careful judgement about how good something is",
+        "ptDefinition": "avaliação",
+        "examples": [
+          {
+            "enExample": "The project will have a final evaluation in June.",
+            "ptExample": "O projeto terá uma avaliação final em junho."
+          }
+        ],
+        "synonyms": ["assessment", "review", "analysis"]
+      },
+      {
+        "word": "everyday",
+        "phonetics": "/ˈev.ri.deɪ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "normal, usual, and part of daily life",
+        "ptDefinition": "cotidiano, comum, do dia a dia",
+        "examples": [
+          {
+            "enExample": "The book explains science using everyday examples.",
+            "ptExample": "O livro explica ciência usando exemplos do dia a dia."
+          }
+        ],
+        "synonyms": ["daily", "ordinary", "routine"],
+        "antonyms": ["unusual"],
+        "notes": [
+          {
+            "enNote": "“Everyday” (one word) is an adjective; “every day” (two words) means “each day”.",
+            "ptNote": "“Everyday” (uma palavra) é adjetivo; “every day” (duas palavras) significa “todos os dias”."
+          }
+        ]
+      },
+      {
+        "word": "evident",
+        "phonetics": "/ˈev.ə.dənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to see or understand",
+        "ptDefinition": "evidente, óbvio, claro",
+        "examples": [
+          {
+            "enExample": "It was evident that she had been crying.",
+            "ptExample": "Estava evidente que ela havia chorado."
+          }
+        ],
+        "synonyms": ["obvious", "clear", "plain"],
+        "antonyms": ["unclear"],
+        "notes": [
+          {
+            "enNote": "“Evident” is more formal than “obvious”, especially in writing.",
+            "ptNote": "“Evident” é mais formal que “obvious”, especialmente na escrita."
+          }
+        ]
+      },
+      {
+        "word": "evoke",
+        "phonetics": "/ɪˈvoʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone remember or feel something",
+        "ptDefinition": "evocar, despertar, trazer à memória",
+        "examples": [
+          {
+            "enExample": "The smell of coffee evokes memories of my grandmother’s kitchen.",
+            "ptExample": "O cheiro de café evoca lembranças da cozinha da minha avó."
+          }
+        ],
+        "synonyms": ["recall", "suggest", "awaken"]
+      },
+      {
+        "word": "evolution",
+        "phonetics": "/ˌev.əˈluː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the slow change and development of something over time",
+        "ptDefinition": "evolução, desenvolvimento",
+        "examples": [
+          {
+            "enExample": "The exhibition shows the evolution of the bicycle.",
+            "ptExample": "A exposição mostra a evolução da bicicleta."
+          }
+        ],
+        "synonyms": ["development", "growth", "progress"],
+        "seeAlso": ["evolve", "change"]
+      },
+      {
+        "word": "evolutionary",
+        "phonetics": "/ˌev.əˈluː.ʃən.er.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to slow natural change over a long time",
+        "ptDefinition": "evolutivo, evolucionário",
+        "examples": [
+          {
+            "enExample": "Scientists found evolutionary changes in the bird’s beak.",
+            "ptExample": "Os cientistas encontraram mudanças evolutivas no bico do pássaro."
+          }
+        ],
+        "seeAlso": ["evolution", "biology"]
+      },
+      {
+        "word": "evolve",
+        "phonetics": "/ɪˈvɑːlv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change slowly into a different or better form",
+        "ptDefinition": "evoluir, desenvolver-se",
+        "examples": [
+          {
+            "enExample": "The small shop evolved into a large online business.",
+            "ptExample": "A pequena loja se transformou num grande negócio online."
+          }
+        ],
+        "synonyms": ["develop", "grow", "change"]
+      },
+      {
+        "word": "exceed",
+        "phonetics": "/ɪkˈsiːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be more than a particular number or limit",
+        "ptDefinition": "exceder, ultrapassar",
+        "examples": [
+          {
+            "enExample": "The cost of the trip must not exceed two thousand reais.",
+            "ptExample": "O custo da viagem não pode ultrapassar dois mil reais."
+          }
+        ],
+        "synonyms": ["surpass", "overtake", "pass"],
+        "antonyms": ["fall short of"]
+      },
+      {
+        "word": "excellence",
+        "phonetics": "/ˈek.səl.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being extremely good",
+        "ptDefinition": "excelência",
+        "examples": [
+          {
+            "enExample": "The school has a reputation for academic excellence.",
+            "ptExample": "A escola tem reputação de excelência acadêmica."
+          }
+        ],
+        "synonyms": ["quality", "greatness"],
+        "seeAlso": ["excellent"]
+      },
+      {
+        "word": "exceptional",
+        "phonetics": "/ɪkˈsep.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "much better than usual, or very unusual",
+        "ptDefinition": "excepcional, fora do comum",
+        "examples": [
+          {
+            "enExample": "She is an exceptional pianist for her age.",
+            "ptExample": "Ela é uma pianista excepcional para a idade."
+          }
+        ],
+        "synonyms": ["outstanding", "remarkable", "unusual"],
+        "antonyms": ["ordinary"]
+      },
+      {
+        "word": "excess",
+        "phonetics": "/ɪkˈses/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount that is more than is needed or allowed",
+        "ptDefinition": "excesso, excedente",
+        "examples": [
+          {
+            "enExample": "An excess of salt in the diet can cause health problems.",
+            "ptExample": "Um excesso de sal na alimentação pode causar problemas de saúde."
+          }
+        ],
+        "synonyms": ["surplus", "extra"],
+        "antonyms": ["shortage"],
+        "notes": [
+          {
+            "enNote": "The noun is stressed /ɪkˈses/; as an adjective it is /ˈek.ses/.",
+            "ptNote": "O substantivo tem a tonicidade em /ɪkˈses/; como adjetivo é /ˈek.ses/."
+          }
+        ]
+      },
+      {
+        "word": "excessive",
+        "phonetics": "/ɪkˈses.ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "much more than is reasonable or necessary",
+        "ptDefinition": "excessivo, exagerado",
+        "examples": [
+          {
+            "enExample": "The report criticised the excessive use of plastic.",
+            "ptExample": "O relatório criticou o uso excessivo de plástico."
+          }
+        ],
+        "synonyms": ["extreme", "unreasonable", "undue"],
+        "antonyms": ["moderate"]
+      },
+      {
+        "word": "exclusion",
+        "phonetics": "/ɪkˈskluː.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of keeping someone or something out",
+        "ptDefinition": "exclusão",
+        "examples": [
+          {
+            "enExample": "The exclusion of women from the club caused protests.",
+            "ptExample": "A exclusão das mulheres do clube provocou protestos."
+          }
+        ],
+        "antonyms": ["inclusion"],
+        "seeAlso": ["exclude", "exclusive"]
+      },
+      {
+        "word": "exclusive",
+        "phonetics": "/ɪkˈskluː.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "only for a small group and not shared with others",
+        "ptDefinition": "exclusivo, restrito",
+        "examples": [
+          {
+            "enExample": "The hotel has an exclusive beach for its guests.",
+            "ptExample": "O hotel tem uma praia exclusiva para os hóspedes."
+          }
+        ],
+        "synonyms": ["private", "select", "limited"],
+        "antonyms": ["open"],
+        "notes": [
+          {
+            "enNote": "“Exclusive of” means “not including”: “the price, exclusive of tax”.",
+            "ptNote": "“Exclusive of” significa “sem incluir”: “the price, exclusive of tax”."
+          }
+        ]
+      },
+      {
+        "word": "exclusively",
+        "phonetics": "/ɪkˈskluː.sɪv.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "only, and involving nothing or nobody else",
+        "ptDefinition": "exclusivamente, somente",
+        "examples": [
+          {
+            "enExample": "The magazine is sold exclusively in large bookshops.",
+            "ptExample": "A revista é vendida exclusivamente em livrarias grandes."
+          }
+        ],
+        "synonyms": ["only", "solely", "purely"]
+      },
+      {
+        "word": "execute",
+        "phonetics": "/ˈek.sə.kjuːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to do a plan or task; to kill someone as a punishment",
+        "ptDefinition": "executar, realizar, cumprir",
+        "examples": [
+          {
+            "enExample": "The team executed the plan perfectly.",
+            "ptExample": "A equipe executou o plano perfeitamente."
+          }
+        ],
+        "synonyms": ["carry out", "perform", "complete"],
+        "notes": [
+          {
+            "enNote": "In business “execute” simply means “carry out”; the legal meaning is very different.",
+            "ptNote": "No mundo dos negócios “execute” significa apenas “realizar”; o sentido jurídico é bem diferente."
+          }
+        ]
+      },
+      {
+        "word": "execution",
+        "phonetics": "/ˌek.səˈkjuː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of doing a plan or performing something skilfully",
+        "ptDefinition": "execução, realização",
+        "examples": [
+          {
+            "enExample": "The execution of the new policy was slow and messy.",
+            "ptExample": "A execução da nova política foi lenta e desorganizada."
+          }
+        ],
+        "seeAlso": ["execute", "plan"]
+      },
+      {
+        "word": "exert",
+        "phonetics": "/ɪɡˈzɝːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to use power or effort to make something happen",
+        "ptDefinition": "exercer, empregar, fazer valer",
+        "examples": [
+          {
+            "enExample": "The moon exerts a strong pull on the sea.",
+            "ptExample": "A lua exerce uma forte atração sobre o mar."
+          }
+        ],
+        "synonyms": ["apply", "use", "exercise"],
+        "notes": [
+          {
+            "enNote": "“Exert yourself” means to make a great effort.",
+            "ptNote": "“Exert yourself” significa fazer um grande esforço."
+          }
+        ]
+      },
+      {
+        "word": "exile",
+        "phonetics": "/ˈek.saɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "being forced to live away from your own country",
+        "ptDefinition": "exílio",
+        "examples": [
+          {
+            "enExample": "The writer spent ten years in exile in Paris.",
+            "ptExample": "O escritor passou dez anos no exílio em Paris."
+          }
+        ],
+        "synonyms": ["banishment", "expulsion"],
+        "antonyms": ["return"]
+      },
+      {
+        "word": "exotic",
+        "phonetics": "/ɪɡˈzɑː.t̬ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unusual and interesting because it comes from a far country",
+        "ptDefinition": "exótico",
+        "examples": [
+          {
+            "enExample": "The market sells exotic fruit from the Amazon.",
+            "ptExample": "O mercado vende frutas exóticas da Amazônia."
+          }
+        ],
+        "synonyms": ["unusual", "foreign", "strange"],
+        "antonyms": ["familiar"]
+      },
+      {
+        "word": "expansion",
+        "phonetics": "/ɪkˈspæn.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of becoming larger in size or amount",
+        "ptDefinition": "expansão, ampliação, crescimento",
+        "examples": [
+          {
+            "enExample": "The company’s expansion into Asia was a big success.",
+            "ptExample": "A expansão da empresa para a Ásia foi um grande sucesso."
+          }
+        ],
+        "antonyms": ["contraction"],
+        "seeAlso": ["expand", "growth"]
+      },
+      {
+        "word": "expedition",
+        "phonetics": "/ˌek.spəˈdɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long organised journey made for a special purpose",
+        "ptDefinition": "expedição",
+        "examples": [
+          {
+            "enExample": "They joined an expedition to the South Pole.",
+            "ptExample": "Eles participaram de uma expedição ao Polo Sul."
+          }
+        ],
+        "synonyms": ["journey", "trip", "voyage"],
+        "seeAlso": ["explorer", "adventure"]
+      },
+      {
+        "word": "expenditure",
+        "phonetics": "/ɪkˈspen.də.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the total amount of money that is spent",
+        "ptDefinition": "gastos, despesas",
+        "examples": [
+          {
+            "enExample": "The government plans to cut public expenditure next year.",
+            "ptExample": "O governo pretende cortar os gastos públicos no ano que vem."
+          }
+        ],
+        "synonyms": ["spending", "costs", "expenses"],
+        "antonyms": ["income"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “expenditure on” something: “expenditure on health”.",
+            "ptNote": "O padrão usual é “expenditure on” algo: “expenditure on health”."
+          }
+        ]
+      },
+      {
+        "word": "experimental",
+        "phonetics": "/ɪkˌsper.əˈmen.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on tests, or using new and untested ideas",
+        "ptDefinition": "experimental",
+        "examples": [
+          {
+            "enExample": "The treatment is still at an experimental stage.",
+            "ptExample": "O tratamento ainda está numa fase experimental."
+          }
+        ],
+        "seeAlso": ["experiment", "test"]
+      },
+      {
+        "word": "expertise",
+        "phonetics": "/ˌek.spɝːˈtiːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "special skill or knowledge in a particular subject",
+        "ptDefinition": "especialização, perícia, competência",
+        "examples": [
+          {
+            "enExample": "We need someone with expertise in digital marketing.",
+            "ptExample": "Precisamos de alguém com especialização em marketing digital."
+          }
+        ],
+        "synonyms": ["skill", "knowledge", "mastery"],
+        "notes": [
+          {
+            "enNote": "“Expertise” is uncountable and the stress is on the last syllable: /ˌek.spɝːˈtiːz/.",
+            "ptNote": "“Expertise” é incontável e a sílaba tônica é a última: /ˌek.spɝːˈtiːz/."
+          }
+        ]
+      },
+      {
+        "word": "expire",
+        "phonetics": "/ɪkˈspaɪ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop being valid or to come to an end",
+        "ptDefinition": "expirar, vencer, caducar",
+        "examples": [
+          {
+            "enExample": "My passport expires next March, so I must renew it.",
+            "ptExample": "Meu passaporte vence em março, então preciso renová-lo."
+          }
+        ],
+        "synonyms": ["end", "finish", "run out"],
+        "seeAlso": ["expiry", "renew"]
+      },
+      {
+        "word": "explicit",
+        "phonetics": "/ɪkˈsplɪs.ɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "said or shown clearly, leaving no doubt",
+        "ptDefinition": "explícito, claro, direto",
+        "examples": [
+          {
+            "enExample": "The teacher gave explicit instructions for the exam.",
+            "ptExample": "O professor deu instruções explícitas para a prova."
+          }
+        ],
+        "synonyms": ["clear", "direct", "precise"],
+        "antonyms": ["vague"]
+      },
+      {
+        "word": "explicitly",
+        "phonetics": "/ɪkˈsplɪs.ɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a clear and direct way that cannot be misunderstood",
+        "ptDefinition": "explicitamente, claramente",
+        "examples": [
+          {
+            "enExample": "The rules explicitly forbid phones in the classroom.",
+            "ptExample": "As regras proíbem explicitamente celulares na sala de aula."
+          }
+        ],
+        "antonyms": ["vaguely"]
+      },
+      {
+        "word": "exploit",
+        "phonetics": "/ɪkˈsplɔɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to treat someone unfairly for your own benefit; to use well",
+        "ptDefinition": "explorar, aproveitar-se de; aproveitar",
+        "examples": [
+          {
+            "enExample": "Some companies exploit young workers with low pay.",
+            "ptExample": "Algumas empresas exploram trabalhadores jovens com salários baixos."
+          }
+        ],
+        "synonyms": ["abuse", "take advantage of", "use"],
+        "notes": [
+          {
+            "enNote": "As a noun, “exploit” means a brave act and is stressed /ˈek.splɔɪt/.",
+            "ptNote": "Como substantivo, “exploit” significa um ato de coragem e tem a tonicidade em /ˈek.splɔɪt/."
+          }
+        ]
+      },
+      {
+        "word": "exploitation",
+        "phonetics": "/ˌek.splɔɪˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the unfair treatment of people in order to make money",
+        "ptDefinition": "exploração",
+        "examples": [
+          {
+            "enExample": "The report describes the exploitation of children in factories.",
+            "ptExample": "O relatório descreve a exploração de crianças em fábricas."
+          }
+        ],
+        "seeAlso": ["exploit", "abuse"]
+      },
+      {
+        "word": "exploration",
+        "phonetics": "/ˌek.spləˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of travelling to learn about a place or subject",
+        "ptDefinition": "exploração, descoberta",
+        "examples": [
+          {
+            "enExample": "Space exploration costs a lot of money.",
+            "ptExample": "A exploração espacial custa muito dinheiro."
+          }
+        ],
+        "seeAlso": ["explore", "expedition"]
+      },
+      {
+        "word": "explosive",
+        "phonetics": "/ɪkˈsploʊ.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to blow up; likely to become violent or angry",
+        "ptDefinition": "explosivo; tenso, violento",
+        "examples": [
+          {
+            "enExample": "The police found explosive material in the car.",
+            "ptExample": "A polícia encontrou material explosivo no carro."
+          },
+          {
+            "enExample": "The situation in the region is highly explosive.",
+            "ptExample": "A situação na região é altamente explosiva."
+          }
+        ],
+        "synonyms": ["volatile", "dangerous"],
+        "seeAlso": ["bomb", "explode"]
+      },
+      {
+        "word": "exposure",
+        "phonetics": "/ɪkˈspoʊ.ʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being in a harmful situation; public attention",
+        "ptDefinition": "exposição, contato",
+        "examples": [
+          {
+            "enExample": "Long exposure to the sun damages your skin.",
+            "ptExample": "A longa exposição ao sol prejudica a pele."
+          }
+        ],
+        "seeAlso": ["expose", "risk"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “exposure to” something: “exposure to noise”.",
+            "ptNote": "O padrão usual é “exposure to” algo: “exposure to noise”."
+          }
+        ]
+      },
+      {
+        "word": "extensively",
+        "phonetics": "/ɪkˈsten.sɪv.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that covers a large area or a great amount",
+        "ptDefinition": "extensivamente, amplamente, muito",
+        "examples": [
+          {
+            "enExample": "She has travelled extensively in South America.",
+            "ptExample": "Ela viajou muito pela América do Sul."
+          }
+        ],
+        "synonyms": ["widely", "greatly"]
+      },
+      {
+        "word": "external",
+        "phonetics": "/ɪkˈstɝː.nəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "on or coming from the outside of something",
+        "ptDefinition": "externo, exterior",
+        "examples": [
+          {
+            "enExample": "The building’s external walls need painting.",
+            "ptExample": "As paredes externas do prédio precisam de pintura."
+          }
+        ],
+        "antonyms": ["internal"],
+        "seeAlso": ["outside", "outer"]
+      },
+      {
+        "word": "extract",
+        "phonetics": "/ɪkˈstrækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove something from inside something else",
+        "ptDefinition": "extrair, retirar, tirar",
+        "examples": [
+          {
+            "enExample": "The dentist had to extract two of my teeth.",
+            "ptExample": "O dentista teve que extrair dois dentes meus."
+          }
+        ],
+        "synonyms": ["remove", "take out", "pull"],
+        "notes": [
+          {
+            "enNote": "As a noun, “extract” is stressed /ˈek.strækt/ and means a concentrated substance or a short text.",
+            "ptNote": "Como substantivo, “extract” tem a tonicidade em /ˈek.strækt/ e significa uma substância concentrada ou um trecho de texto."
+          }
+        ]
+      },
+      {
+        "word": "extremist",
+        "phonetics": "/ɪkˈstriː.mɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person with very strong political or religious views",
+        "ptDefinition": "extremista",
+        "examples": [
+          {
+            "enExample": "The group of extremists rejected all compromise.",
+            "ptExample": "O grupo de extremistas rejeitou qualquer acordo."
+          }
+        ],
+        "seeAlso": ["extreme", "radical"]
+      }
+    ]
   }
 ]

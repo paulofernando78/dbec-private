@@ -3604,5 +3604,778 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "habitat",
+        "phonetics": "/ˈhæb.ɪ.tæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the natural home of an animal or plant",
+        "ptDefinition": "habitat",
+        "examples": [
+          {
+            "enExample": "The panda’s natural habitat is disappearing quickly.",
+            "ptExample": "O habitat natural do panda está desaparecendo rapidamente."
+          }
+        ],
+        "synonyms": ["home", "environment", "territory"],
+        "seeAlso": ["wildlife", "ecosystem"]
+      },
+      {
+        "word": "hail",
+        "phonetics": "/heɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "small balls of ice that fall from the sky like rain",
+        "ptDefinition": "granizo",
+        "examples": [
+          {
+            "enExample": "Hail damaged the roof of our house last night.",
+            "ptExample": "O granizo danificou o telhado da nossa casa ontem à noite."
+          }
+        ],
+        "synonyms": ["hailstones", "ice"],
+        "seeAlso": ["storm", "thunder"],
+        "notes": [
+          {
+            "enNote": "As weather it is uncountable, but as a verb “hail” means to call a taxi.",
+            "ptNote": "Como clima é incontável, mas como verbo “hail” significa chamar um táxi."
+          }
+        ]
+      },
+      {
+        "word": "halfway",
+        "phonetics": "/ˌhæfˈweɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at the middle point between two places or two moments",
+        "ptDefinition": "na metade do caminho; no meio",
+        "examples": [
+          {
+            "enExample": "We stopped halfway to have a coffee.",
+            "ptExample": "Paramos na metade do caminho para tomar um café."
+          },
+          {
+            "enExample": "The project is halfway finished, so we need two more months.",
+            "ptExample": "O projeto está pela metade, então precisamos de mais dois meses."
+          }
+        ],
+        "synonyms": ["midway", "partly"],
+        "seeAlso": ["middle"]
+      },
+      {
+        "word": "halt",
+        "phonetics": "/hɔːlt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stop moving, or to make something stop",
+        "ptDefinition": "parar; interromper",
+        "examples": [
+          {
+            "enExample": "The train halted suddenly just outside the station.",
+            "ptExample": "O trem parou de repente logo depois da estação."
+          }
+        ],
+        "synonyms": ["stop", "pause", "cease"],
+        "antonyms": ["continue", "proceed"]
+      },
+      {
+        "word": "handful",
+        "phonetics": "/ˈhænd.fʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount that fits in your hand, or a small number",
+        "ptDefinition": "punhado; pequena quantidade",
+        "examples": [
+          {
+            "enExample": "She added a handful of nuts to the salad.",
+            "ptExample": "Ela adicionou um punhado de castanhas à salada."
+          }
+        ],
+        "synonyms": ["small amount", "few"],
+        "notes": [
+          {
+            "enNote": "Use “a handful of” with plural nouns: a handful of people, not a handful people.",
+            "ptNote": "Use “a handful of” com plurais: a handful of people, não a handful people."
+          }
+        ]
+      },
+      {
+        "word": "handling",
+        "phonetics": "/ˈhæn.dlɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way someone deals with a situation or holds something",
+        "ptDefinition": "manuseio; forma de lidar com algo",
+        "examples": [
+          {
+            "enExample": "Her careful handling of the complaint impressed the manager.",
+            "ptExample": "A forma cuidadosa dela de lidar com a reclamação impressionou o gerente."
+          }
+        ],
+        "synonyms": ["management", "treatment"]
+      },
+      {
+        "word": "handy",
+        "phonetics": "/ˈhæn.di/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "useful and easy to use, or near and easy to reach",
+        "ptDefinition": "útil; prático; à mão",
+        "examples": [
+          {
+            "enExample": "A small torch is handy when the power goes off.",
+            "ptExample": "Uma lanterna pequena é útil quando a energia acaba."
+          },
+          {
+            "enExample": "Keep your passport handy at the airport.",
+            "ptExample": "Mantenha seu passaporte à mão no aeroporto."
+          }
+        ],
+        "synonyms": ["useful", "practical", "convenient"]
+      },
+      {
+        "word": "harassment",
+        "phonetics": "/həˈræs.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "repeated unwanted behaviour that annoys, threatens or upsets someone",
+        "ptDefinition": "assédio; perseguição",
+        "examples": [
+          {
+            "enExample": "She reported the harassment to her manager the next morning.",
+            "ptExample": "Ela denunciou o assédio ao gerente na manhã seguinte."
+          }
+        ],
+        "synonyms": ["abuse", "bullying", "intimidation"]
+      },
+      {
+        "word": "harbour",
+        "phonetics": "/ˈhɑːr.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of water where boats can stay safely",
+        "ptDefinition": "porto; ancoradouro",
+        "examples": [
+          {
+            "enExample": "Fishing boats returned to the harbour before the storm.",
+            "ptExample": "Os barcos de pesca voltaram ao porto antes da tempestade."
+          }
+        ],
+        "synonyms": ["port", "dock", "marina"],
+        "notes": [
+          {
+            "enNote": "UK spelling is “harbour”; US spelling is “harbor”.",
+            "ptNote": "A grafia britânica é “harbour”; a americana é “harbor”."
+          }
+        ]
+      },
+      {
+        "word": "hardware",
+        "phonetics": "/ˈhɑːrd.wer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the physical parts of a computer, or tools and equipment",
+        "ptDefinition": "hardware; ferramentas e equipamentos",
+        "examples": [
+          {
+            "enExample": "That shop sells computer hardware as well as software.",
+            "ptExample": "Aquela loja vende hardware de computador e também software."
+          }
+        ],
+        "synonyms": ["equipment", "tools"],
+        "seeAlso": ["software"]
+      },
+      {
+        "word": "harmony",
+        "phonetics": "/ˈhɑːr.mə.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation where people live or work well together, or pleasing musical notes",
+        "ptDefinition": "harmonia",
+        "examples": [
+          {
+            "enExample": "The two neighbours live in harmony despite their different habits.",
+            "ptExample": "Os dois vizinhos vivem em harmonia apesar dos hábitos diferentes."
+          }
+        ],
+        "synonyms": ["peace", "agreement", "unity"],
+        "antonyms": ["conflict", "discord"]
+      },
+      {
+        "word": "harsh",
+        "phonetics": "/hɑːrʃ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very severe, unkind or unpleasant",
+        "ptDefinition": "severo; duro; rigoroso",
+        "examples": [
+          {
+            "enExample": "The judge gave him a harsh punishment for a small mistake.",
+            "ptExample": "O juiz deu a ele uma punição severa por um erro pequeno."
+          }
+        ],
+        "synonyms": ["severe", "cruel", "strict"],
+        "antonyms": ["gentle", "mild"]
+      },
+      {
+        "word": "harvest",
+        "phonetics": "/ˈhɑːr.vɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time when crops are collected, or the crops that are collected",
+        "ptDefinition": "colheita; safra",
+        "examples": [
+          {
+            "enExample": "Farmers worked long hours during the harvest.",
+            "ptExample": "Os agricultores trabalharam muitas horas durante a colheita."
+          }
+        ],
+        "synonyms": ["crop", "gathering"],
+        "seeAlso": ["farmer", "field"]
+      },
+      {
+        "word": "haunt",
+        "phonetics": "/hɔːnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to trouble someone for a long time, or of a ghost, to visit a place",
+        "ptDefinition": "assombrar; atormentar",
+        "examples": [
+          {
+            "enExample": "The memory of that accident still haunts her.",
+            "ptExample": "A lembrança daquele acidente ainda a atormenta."
+          }
+        ],
+        "synonyms": ["trouble", "torment"]
+      },
+      {
+        "word": "hazard",
+        "phonetics": "/ˈhæz.ɚd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that could be dangerous or cause harm",
+        "ptDefinition": "perigo; risco",
+        "examples": [
+          {
+            "enExample": "Wet floors are a real hazard in this busy kitchen.",
+            "ptExample": "Pisos molhados são um risco real nesta cozinha movimentada."
+          }
+        ],
+        "synonyms": ["danger", "risk", "threat"],
+        "seeAlso": ["safety", "warning"]
+      },
+      {
+        "word": "headline",
+        "phonetics": "/ˈhed.laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the title of a news story, printed in large letters",
+        "ptDefinition": "manchete; título",
+        "examples": [
+          {
+            "enExample": "The story became the main headline in every newspaper.",
+            "ptExample": "A história virou a manchete principal em todos os jornais."
+          }
+        ],
+        "synonyms": ["title", "heading"],
+        "seeAlso": ["newspaper", "article"]
+      },
+      {
+        "word": "headquarters",
+        "phonetics": "/ˈhed.kwɔːr.tɚz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the main office or centre of an organisation",
+        "ptDefinition": "sede; quartel-general",
+        "examples": [
+          {
+            "enExample": "The company moved its headquarters to São Paulo last year.",
+            "ptExample": "A empresa mudou sua sede para São Paulo no ano passado."
+          }
+        ],
+        "synonyms": ["main office", "base"],
+        "notes": [
+          {
+            "enNote": "It ends in -s but names one place: the headquarters is in Rio.",
+            "ptNote": "Termina em -s, mas indica um lugar só: the headquarters is in Rio."
+          }
+        ]
+      },
+      {
+        "word": "healthcare",
+        "phonetics": "/ˈhelθ.ker/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the services and systems that keep people healthy and treat illness",
+        "ptDefinition": "assistência médica; saúde",
+        "examples": [
+          {
+            "enExample": "Access to free healthcare is a basic right for everyone.",
+            "ptExample": "O acesso à assistência médica gratuita é um direito básico de todos."
+          }
+        ],
+        "synonyms": ["medical care", "health services"]
+      },
+      {
+        "word": "heighten",
+        "phonetics": "/ˈhaɪ.tən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a feeling or situation stronger",
+        "ptDefinition": "aumentar; intensificar",
+        "examples": [
+          {
+            "enExample": "The long silence in the room heightened everyone’s fear.",
+            "ptExample": "O longo silêncio na sala aumentou o medo de todos."
+          }
+        ],
+        "synonyms": ["increase", "strengthen", "intensify"],
+        "antonyms": ["reduce", "lessen"]
+      },
+      {
+        "word": "helicopter",
+        "phonetics": "/ˈhel.ə.kɑːp.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an aircraft with long blades on top that spin and lift it",
+        "ptDefinition": "helicóptero",
+        "examples": [
+          {
+            "enExample": "A rescue helicopter flew over the burning forest.",
+            "ptExample": "Um helicóptero de resgate sobrevoou a floresta em chamas."
+          }
+        ],
+        "synonyms": ["chopper"]
+      },
+      {
+        "word": "helmet",
+        "phonetics": "/ˈhel.mət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard hat that protects your head",
+        "ptDefinition": "capacete",
+        "examples": [
+          {
+            "enExample": "Always wear a helmet when you ride a motorbike.",
+            "ptExample": "Sempre use capacete quando andar de moto."
+          }
+        ],
+        "synonyms": ["hard hat", "headgear"]
+      },
+      {
+        "word": "herb",
+        "phonetics": "/ɝːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant used to flavour food or as medicine",
+        "ptDefinition": "erva; erva aromática",
+        "examples": [
+          {
+            "enExample": "She grows basil and other herbs on the balcony.",
+            "ptExample": "Ela cultiva manjericão e outras ervas na varanda."
+          }
+        ],
+        "synonyms": ["plant", "spice"],
+        "notes": [
+          {
+            "enNote": "The h is silent in US English: “herb” sounds like “erb”.",
+            "ptNote": "O h é mudo no inglês americano: “herb” soa como “erb”."
+          }
+        ]
+      },
+      {
+        "word": "heritage",
+        "phonetics": "/ˈher.ə.tɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the history, traditions and buildings a society passes to the next generation",
+        "ptDefinition": "patrimônio; herança cultural",
+        "examples": [
+          {
+            "enExample": "The old town is protected as part of our national heritage.",
+            "ptExample": "A cidade antiga é protegida como parte do nosso patrimônio nacional."
+          }
+        ],
+        "synonyms": ["tradition", "legacy", "inheritance"]
+      },
+      {
+        "word": "hidden",
+        "phonetics": "/ˈhɪd.ən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not able to be seen, or not easy to find",
+        "ptDefinition": "escondido; oculto",
+        "examples": [
+          {
+            "enExample": "There is a hidden camera above the door.",
+            "ptExample": "Há uma câmera escondida acima da porta."
+          }
+        ],
+        "synonyms": ["concealed", "secret", "invisible"],
+        "antonyms": ["visible", "obvious"]
+      },
+      {
+        "word": "hierarchy",
+        "phonetics": "/ˈhaɪ.ə.rɑːr.ki/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a system in which people or things are arranged by rank or importance",
+        "ptDefinition": "hierarquia",
+        "examples": [
+          {
+            "enExample": "Decisions travel slowly through the company hierarchy.",
+            "ptExample": "As decisões percorrem lentamente a hierarquia da empresa."
+          }
+        ],
+        "synonyms": ["ranking", "order", "structure"]
+      },
+      {
+        "word": "high-profile",
+        "phonetics": "/ˌhaɪˈproʊ.faɪl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "receiving a lot of public attention",
+        "ptDefinition": "de grande visibilidade; notório",
+        "examples": [
+          {
+            "enExample": "She handled several high-profile cases as a lawyer.",
+            "ptExample": "Ela cuidou de vários casos de grande visibilidade como advogada."
+          }
+        ],
+        "synonyms": ["famous", "prominent", "well-known"],
+        "antonyms": ["low-profile"]
+      },
+      {
+        "word": "hilarious",
+        "phonetics": "/hɪˈler.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely funny",
+        "ptDefinition": "hilário; muito engraçado",
+        "examples": [
+          {
+            "enExample": "His story about the lost passport was hilarious.",
+            "ptExample": "A história dele sobre o passaporte perdido foi hilária."
+          }
+        ],
+        "synonyms": ["funny", "amusing", "comical"],
+        "antonyms": ["boring", "serious"]
+      },
+      {
+        "word": "hint",
+        "phonetics": "/hɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of advice or information that helps you guess something",
+        "ptDefinition": "dica; sugestão; indício",
+        "examples": [
+          {
+            "enExample": "Give me a hint and I’ll try to guess the answer.",
+            "ptExample": "Me dê uma dica e eu vou tentar adivinhar a resposta."
+          },
+          {
+            "enExample": "There was a hint of sadness in his voice.",
+            "ptExample": "Havia um toque de tristeza na voz dele."
+          }
+        ],
+        "synonyms": ["clue", "suggestion", "tip"]
+      },
+      {
+        "word": "historian",
+        "phonetics": "/hɪˈstɔːr.i.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who studies or writes about history",
+        "ptDefinition": "historiador",
+        "examples": [
+          {
+            "enExample": "The historian wrote a book about daily life in the 1800s.",
+            "ptExample": "O historiador escreveu um livro sobre a vida diária nos anos 1800."
+          }
+        ],
+        "synonyms": ["scholar", "chronicler"]
+      },
+      {
+        "word": "historic",
+        "phonetics": "/hɪˈstɔːr.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "important in history or likely to be remembered",
+        "ptDefinition": "histórico",
+        "examples": [
+          {
+            "enExample": "The two countries signed a historic peace agreement.",
+            "ptExample": "Os dois países assinaram um acordo de paz histórico."
+          }
+        ],
+        "synonyms": ["momentous", "significant"],
+        "notes": [
+          {
+            "enNote": "“Historic” means important in history; “historical” means related to the past.",
+            "ptNote": "“Historic” significa importante na história; “historical” significa relativo ao passado."
+          }
+        ]
+      },
+      {
+        "word": "hockey",
+        "phonetics": "/ˈhɑː.ki/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a team game played on ice or grass with sticks and a ball or puck",
+        "ptDefinition": "hóquei",
+        "examples": [
+          {
+            "enExample": "My cousins play hockey every Sunday in the winter.",
+            "ptExample": "Meus primos jogam hóquei todo domingo no inverno."
+          }
+        ],
+        "synonyms": ["ice hockey"],
+        "notes": [
+          {
+            "enNote": "In the US “hockey” usually means ice hockey; in the UK it means field hockey.",
+            "ptNote": "Nos EUA “hockey” costuma ser hóquei no gelo; no Reino Unido é hóquei de campo."
+          }
+        ]
+      },
+      {
+        "word": "homeland",
+        "phonetics": "/ˈhoʊm.lænd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the country where a person was born",
+        "ptDefinition": "terra natal; pátria",
+        "examples": [
+          {
+            "enExample": "Many refugees dream of returning to their homeland.",
+            "ptExample": "Muitos refugiados sonham em voltar à sua terra natal."
+          }
+        ],
+        "synonyms": ["native country", "motherland"]
+      },
+      {
+        "word": "homeless",
+        "phonetics": "/ˈhoʊm.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having no place to live",
+        "ptDefinition": "sem-teto; desabrigado",
+        "examples": [
+          {
+            "enExample": "The city opened shelters for homeless people in winter.",
+            "ptExample": "A cidade abriu abrigos para pessoas sem-teto no inverno."
+          }
+        ],
+        "synonyms": ["roofless", "displaced"],
+        "seeAlso": ["shelter", "poverty"]
+      },
+      {
+        "word": "honesty",
+        "phonetics": "/ˈɑː.nə.sti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being truthful and sincere",
+        "ptDefinition": "honestidade",
+        "examples": [
+          {
+            "enExample": "I respect her honesty, even when the truth hurts.",
+            "ptExample": "Eu respeito a honestidade dela, mesmo quando a verdade dói."
+          }
+        ],
+        "synonyms": ["truthfulness", "sincerity"],
+        "antonyms": ["dishonesty", "deceit"]
+      },
+      {
+        "word": "hopeful",
+        "phonetics": "/ˈhoʊp.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or giving hope that something good will happen",
+        "ptDefinition": "esperançoso; otimista",
+        "examples": [
+          {
+            "enExample": "We are hopeful that the rain will stop by Saturday.",
+            "ptExample": "Estamos esperançosos de que a chuva pare até sábado."
+          }
+        ],
+        "synonyms": ["optimistic", "positive", "confident"],
+        "antonyms": ["hopeless", "pessimistic"]
+      },
+      {
+        "word": "hopefully",
+        "phonetics": "/ˈhoʊp.fə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that you hope something will happen",
+        "ptDefinition": "esperançosamente; tomara que",
+        "examples": [
+          {
+            "enExample": "Hopefully, the train will arrive on time today.",
+            "ptExample": "Tomara que o trem chegue na hora hoje."
+          }
+        ],
+        "synonyms": ["if all goes well", "fingers crossed"],
+        "notes": [
+          {
+            "enNote": "In formal writing, many teachers prefer “I hope the train arrives on time”.",
+            "ptNote": "Na escrita formal, muitos professores preferem “I hope the train arrives on time”."
+          }
+        ]
+      },
+      {
+        "word": "horizon",
+        "phonetics": "/həˈraɪ.zən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the line where the land or sea seems to meet the sky",
+        "ptDefinition": "horizonte",
+        "examples": [
+          {
+            "enExample": "The sun sank slowly below the horizon.",
+            "ptExample": "O sol afundou devagar abaixo do horizonte."
+          }
+        ],
+        "synonyms": ["skyline", "limit"],
+        "seeAlso": ["sunset", "distance"]
+      },
+      {
+        "word": "horrible",
+        "phonetics": "/ˈhɔːr.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unpleasant or bad",
+        "ptDefinition": "horrível; terrível",
+        "examples": [
+          {
+            "enExample": "We had a horrible meal at that restaurant.",
+            "ptExample": "Comemos uma refeição horrível naquele restaurante."
+          }
+        ],
+        "synonyms": ["terrible", "awful", "dreadful"],
+        "antonyms": ["wonderful", "lovely"]
+      },
+      {
+        "word": "hostage",
+        "phonetics": "/ˈhɑː.stɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person held as a prisoner until demands are met",
+        "ptDefinition": "refém",
+        "examples": [
+          {
+            "enExample": "The robbers kept two customers as hostages for three hours.",
+            "ptExample": "Os assaltantes mantiveram dois clientes como reféns por três horas."
+          }
+        ],
+        "synonyms": ["captive", "prisoner"]
+      },
+      {
+        "word": "hostile",
+        "phonetics": "/ˈhɑː.stəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unfriendly and ready to argue or fight",
+        "ptDefinition": "hostil; agressivo",
+        "examples": [
+          {
+            "enExample": "The crowd became hostile when the referee made that decision.",
+            "ptExample": "A torcida ficou hostil quando o árbitro tomou aquela decisão."
+          }
+        ],
+        "synonyms": ["unfriendly", "aggressive", "opposed"],
+        "antonyms": ["friendly", "welcoming"]
+      },
+      {
+        "word": "hostility",
+        "phonetics": "/hɑːˈstɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong unfriendly feelings or opposition towards someone",
+        "ptDefinition": "hostilidade",
+        "examples": [
+          {
+            "enExample": "There was open hostility between the two managers.",
+            "ptExample": "Havia hostilidade aberta entre os dois gerentes."
+          }
+        ],
+        "synonyms": ["anger", "opposition", "unfriendliness"],
+        "antonyms": ["friendliness", "goodwill"]
+      },
+      {
+        "word": "humanitarian",
+        "phonetics": "/hjuːˌmæn.əˈter.i.ən/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with helping people who are suffering",
+        "ptDefinition": "humanitário",
+        "examples": [
+          {
+            "enExample": "Aid workers delivered humanitarian supplies to the flooded region.",
+            "ptExample": "Os agentes de ajuda entregaram suprimentos humanitários à região alagada."
+          }
+        ],
+        "synonyms": ["charitable", "compassionate"],
+        "notes": [
+          {
+            "enNote": "It is also a noun: “a humanitarian” is a person who helps others.",
+            "ptNote": "Também é substantivo: “a humanitarian” é uma pessoa que ajuda os outros."
+          }
+        ]
+      },
+      {
+        "word": "humanity",
+        "phonetics": "/hjuːˈmæn.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all people together, or kindness and understanding towards others",
+        "ptDefinition": "humanidade",
+        "examples": [
+          {
+            "enExample": "Climate change is a problem for all of humanity.",
+            "ptExample": "A mudança do clima é um problema para toda a humanidade."
+          }
+        ],
+        "synonyms": ["humankind", "mankind", "compassion"],
+        "seeAlso": ["kindness", "society"]
+      },
+      {
+        "word": "humble",
+        "phonetics": "/ˈhʌm.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not proud, and not thinking you are better than others",
+        "ptDefinition": "humilde",
+        "examples": [
+          {
+            "enExample": "Despite his success, he stays humble and generous.",
+            "ptExample": "Apesar do sucesso, ele continua humilde e generoso."
+          }
+        ],
+        "synonyms": ["modest", "simple", "unassuming"],
+        "antonyms": ["arrogant", "proud"]
+      },
+      {
+        "word": "hunger",
+        "phonetics": "/ˈhʌŋ.ɡɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling that you need food, or a lack of food in a place",
+        "ptDefinition": "fome",
+        "examples": [
+          {
+            "enExample": "The campaign aims to end child hunger by 2030.",
+            "ptExample": "A campanha quer acabar com a fome infantil até 2030."
+          }
+        ],
+        "synonyms": ["starvation", "appetite"],
+        "seeAlso": ["poverty", "food"]
+      },
+      {
+        "word": "hurricane",
+        "phonetics": "/ˈhɝː.ɪ.keɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very strong storm with heavy rain and fast winds",
+        "ptDefinition": "furacão",
+        "examples": [
+          {
+            "enExample": "The hurricane destroyed hundreds of homes along the coast.",
+            "ptExample": "O furacão destruiu centenas de casas no litoral."
+          }
+        ],
+        "synonyms": ["storm", "cyclone", "typhoon"],
+        "seeAlso": ["flood", "wind"]
+      },
+      {
+        "word": "hydrogen",
+        "phonetics": "/ˈhaɪ.drə.dʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very light gas that is the simplest chemical element",
+        "ptDefinition": "hidrogênio",
+        "examples": [
+          {
+            "enExample": "Buses in this city run on hydrogen instead of diesel.",
+            "ptExample": "Os ônibus desta cidade usam hidrogênio em vez de diesel."
+          }
+        ],
+        "seeAlso": ["oxygen", "fuel"]
+      },
+      {
+        "word": "hypothesis",
+        "phonetics": "/haɪˈpɑː.θə.sɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an idea suggested as an explanation but not yet proved",
+        "ptDefinition": "hipótese",
+        "examples": [
+          {
+            "enExample": "The scientists tested their hypothesis with three simple experiments.",
+            "ptExample": "Os cientistas testaram sua hipótese com três experimentos simples."
+          }
+        ],
+        "synonyms": ["theory", "idea", "assumption"],
+        "notes": [
+          {
+            "enNote": "The plural is “hypotheses”, pronounced /haɪˈpɑː.θə.siːz/.",
+            "ptNote": "O plural é “hypotheses”, pronunciado /haɪˈpɑː.θə.siːz/."
+          }
+        ]
+      }
+    ]
   }
 ]

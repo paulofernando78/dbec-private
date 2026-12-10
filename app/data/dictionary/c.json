@@ -12218,5 +12218,3643 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "correspondent",
+        "phonetics": "/ˌkɔːr.əˈspɑːn.dənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a journalist who reports news from a particular place or about a subject",
+        "ptDefinition": "correspondente (jornalista)",
+        "examples": [
+          {
+            "enExample": "The BBC correspondent in Brazil reported live from the airport.",
+            "ptExample": "O correspondente da BBC no Brasil reportou ao vivo do aeroporto."
+          }
+        ],
+        "synonyms": ["reporter", "journalist"],
+        "seeAlso": ["news", "report"]
+      },
+      {
+        "word": "corresponding",
+        "phonetics": "/ˌkɔːr.əˈspɑːn.dɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "matching or connected to something else",
+        "ptDefinition": "correspondente; que corresponde",
+        "examples": [
+          {
+            "enExample": "Sales rose by 10% in June, and the corresponding figure for July was 12%.",
+            "ptExample": "As vendas subiram 10% em junho, e o número correspondente de julho foi 12%."
+          }
+        ],
+        "synonyms": ["matching", "equivalent", "related"]
+      },
+      {
+        "word": "corridor",
+        "phonetics": "/ˈkɔːr.ə.dɔːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long narrow passage inside a building that connects rooms",
+        "ptDefinition": "corredor",
+        "examples": [
+          {
+            "enExample": "She waited for him in the corridor outside the classroom.",
+            "ptExample": "Ela esperou por ele no corredor em frente à sala de aula."
+          }
+        ],
+        "synonyms": ["hallway", "passage"]
+      },
+      {
+        "word": "corrupt",
+        "phonetics": "/kəˈrʌpt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "willing to do dishonest things, especially for money",
+        "ptDefinition": "corrupto",
+        "examples": [
+          {
+            "enExample": "The corrupt official took money from the construction company.",
+            "ptExample": "O funcionário corrupto recebeu dinheiro da construtora."
+          }
+        ],
+        "synonyms": ["dishonest", "crooked"],
+        "antonyms": ["honest"],
+        "seeAlso": ["corruption", "bribe"]
+      },
+      {
+        "word": "corruption",
+        "phonetics": "/kəˈrʌp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the dishonest use of power for personal gain",
+        "ptDefinition": "corrupção",
+        "examples": [
+          {
+            "enExample": "The journalist wrote a book about corruption in local government.",
+            "ptExample": "O jornalista escreveu um livro sobre corrupção no governo local."
+          }
+        ],
+        "synonyms": ["dishonesty", "fraud"],
+        "seeAlso": ["corrupt", "bribe"]
+      },
+      {
+        "word": "costly",
+        "phonetics": "/ˈkɔːst.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "expensive, or causing a lot of damage or loss",
+        "ptDefinition": "caro; dispendioso",
+        "examples": [
+          {
+            "enExample": "Fixing the old roof would be far too costly for us.",
+            "ptExample": "Consertar o telhado velho seria caro demais para nós."
+          },
+          {
+            "enExample": "It was a costly mistake that lost the team the match.",
+            "ptExample": "Foi um erro custoso que fez o time perder a partida."
+          }
+        ],
+        "synonyms": ["expensive", "dear"],
+        "antonyms": ["cheap", "inexpensive"]
+      },
+      {
+        "word": "costume",
+        "phonetics": "/ˈkɑː.stuːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "clothes worn by an actor or for a party to look like someone else",
+        "ptDefinition": "fantasia; figurino",
+        "examples": [
+          {
+            "enExample": "The children wore bright costumes for the school play.",
+            "ptExample": "As crianças usaram fantasias coloridas na peça da escola."
+          }
+        ],
+        "synonyms": ["outfit", "disguise"],
+        "notes": [
+          {
+            "enNote": "“Costume” is clothes for a play or party; “custom” means a tradition or habit.",
+            "ptNote": "“Costume” é roupa de teatro ou festa; “custom” significa tradição ou hábito."
+          }
+        ]
+      },
+      {
+        "word": "councillor",
+        "phonetics": "/ˈkaʊn.səl.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person elected to make decisions for a town or local area",
+        "ptDefinition": "vereador; conselheiro municipal",
+        "examples": [
+          {
+            "enExample": "Our local councillor promised to fix the broken street lights.",
+            "ptExample": "Nosso vereador prometeu consertar os postes quebrados."
+          }
+        ],
+        "synonyms": ["representative", "council member"],
+        "notes": [
+          {
+            "enNote": "A councillor works in local government (US: councilor); a counselor gives advice.",
+            "ptNote": "“Councillor” é do governo local (EUA: councilor); “counselor” dá conselhos."
+          }
+        ]
+      },
+      {
+        "word": "counselling",
+        "phonetics": "/ˈkaʊn.səl.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "advice and help from a trained person about personal problems",
+        "ptDefinition": "aconselhamento; terapia",
+        "examples": [
+          {
+            "enExample": "After the accident, she started counselling to help with her anxiety.",
+            "ptExample": "Depois do acidente, ela começou uma terapia para ajudar com a ansiedade."
+          }
+        ],
+        "synonyms": ["therapy", "guidance"],
+        "seeAlso": ["counsellor"],
+        "notes": [
+          {
+            "enNote": "British English writes “counselling” with two l’s; American English writes “counseling”.",
+            "ptNote": "O inglês britânico escreve “counselling” com dois l’s; o americano escreve “counseling”."
+          }
+        ]
+      },
+      {
+        "word": "counsellor",
+        "phonetics": "/ˈkaʊn.səl.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a trained person who gives advice and help with personal problems",
+        "ptDefinition": "conselheiro; terapeuta",
+        "examples": [
+          {
+            "enExample": "The school counsellor helped him talk about his worries.",
+            "ptExample": "O conselheiro da escola o ajudou a falar sobre suas preocupações."
+          }
+        ],
+        "synonyms": ["adviser", "therapist"],
+        "seeAlso": ["counselling", "advice"]
+      },
+      {
+        "word": "counterpart",
+        "phonetics": "/ˈkaʊn.tɚ.pɑːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or thing with the same job or purpose in another place",
+        "ptDefinition": "homólogo; equivalente",
+        "examples": [
+          {
+            "enExample": "The Brazilian minister met her French counterpart in Paris.",
+            "ptExample": "A ministra brasileira se encontrou com sua homóloga francesa em Paris."
+          }
+        ],
+        "synonyms": ["equivalent", "opposite number"],
+        "seeAlso": ["colleague"]
+      },
+      {
+        "word": "countless",
+        "phonetics": "/ˈkaʊnt.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "too many to count",
+        "ptDefinition": "incontável; inúmeros",
+        "examples": [
+          {
+            "enExample": "She has given countless hours of her time to the project.",
+            "ptExample": "Ela dedicou incontáveis horas do seu tempo ao projeto."
+          }
+        ],
+        "synonyms": ["many", "numerous", "endless"],
+        "antonyms": ["few"]
+      },
+      {
+        "word": "coup",
+        "phonetics": "/kuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden illegal and often violent takeover of a government",
+        "ptDefinition": "golpe de estado",
+        "examples": [
+          {
+            "enExample": "The army took power in a coup in 1979.",
+            "ptExample": "O exército tomou o poder num golpe de estado em 1979."
+          }
+        ],
+        "synonyms": ["takeover", "overthrow"],
+        "seeAlso": ["government", "military"],
+        "notes": [
+          {
+            "enNote": "The “p” is silent: “coup” sounds like “coo”.",
+            "ptNote": "O “p” é mudo: “coup” soa como “coo”."
+          }
+        ]
+      },
+      {
+        "word": "courtesy",
+        "phonetics": "/ˈkɝː.tə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "polite behavior that shows respect for other people",
+        "ptDefinition": "cortesia; gentileza",
+        "examples": [
+          {
+            "enExample": "He always treats his guests with great courtesy.",
+            "ptExample": "Ele sempre trata os convidados com muita cortesia."
+          }
+        ],
+        "synonyms": ["politeness", "good manners"],
+        "antonyms": ["rudeness"],
+        "seeAlso": ["polite"]
+      },
+      {
+        "word": "coverage",
+        "phonetics": "/ˈkʌv.ɚ.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the reporting of news by newspapers, TV or radio, or protection from insurance",
+        "ptDefinition": "cobertura (notícias); cobertura (seguro)",
+        "examples": [
+          {
+            "enExample": "The election received wide coverage on television.",
+            "ptExample": "A eleição teve ampla cobertura na televisão."
+          },
+          {
+            "enExample": "The policy gives full coverage for storm damage.",
+            "ptExample": "O seguro oferece cobertura total para danos de tempestade."
+          }
+        ],
+        "synonyms": ["reporting", "publicity"]
+      },
+      {
+        "word": "crawl",
+        "phonetics": "/krɔːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move forward on your hands and knees, or to move very slowly",
+        "ptDefinition": "engatinhar; rastejar; avançar lentamente",
+        "examples": [
+          {
+            "enExample": "The baby crawled across the living room floor.",
+            "ptExample": "O bebê engatinhou pelo chão da sala."
+          },
+          {
+            "enExample": "Traffic crawled along the highway for almost an hour.",
+            "ptExample": "O trânsito avançou lentamente pela rodovia por quase uma hora."
+          }
+        ],
+        "synonyms": ["creep", "move slowly"],
+        "seeAlso": ["creep"]
+      },
+      {
+        "word": "creation",
+        "phonetics": "/kriˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of making something new",
+        "ptDefinition": "criação",
+        "examples": [
+          {
+            "enExample": "The creation of the new park took three years.",
+            "ptExample": "A criação do novo parque levou três anos."
+          }
+        ],
+        "synonyms": ["making", "formation"],
+        "seeAlso": ["create", "creative"]
+      },
+      {
+        "word": "creative",
+        "phonetics": "/kriˈeɪ.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "good at thinking of new and original ideas",
+        "ptDefinition": "criativo",
+        "examples": [
+          {
+            "enExample": "She is very creative and makes her own jewelry.",
+            "ptExample": "Ela é muito criativa e faz as próprias joias."
+          }
+        ],
+        "synonyms": ["imaginative", "inventive", "original"],
+        "antonyms": ["unimaginative"],
+        "seeAlso": ["creativity", "create"]
+      },
+      {
+        "word": "creativity",
+        "phonetics": "/ˌkriː.eɪˈtɪv.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to produce new and original ideas",
+        "ptDefinition": "criatividade",
+        "examples": [
+          {
+            "enExample": "This job gives you space to use your creativity.",
+            "ptExample": "Este trabalho dá espaço para você usar sua criatividade."
+          }
+        ],
+        "synonyms": ["imagination", "inventiveness"],
+        "seeAlso": ["creative"]
+      },
+      {
+        "word": "creator",
+        "phonetics": "/kriˈeɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who makes or invents something",
+        "ptDefinition": "criador",
+        "examples": [
+          {
+            "enExample": "He is the creator of a very popular computer game.",
+            "ptExample": "Ele é o criador de um jogo de computador muito popular."
+          }
+        ],
+        "synonyms": ["maker", "inventor", "founder"],
+        "seeAlso": ["creation"]
+      },
+      {
+        "word": "credibility",
+        "phonetics": "/ˌkred.əˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being trusted and believed",
+        "ptDefinition": "credibilidade",
+        "examples": [
+          {
+            "enExample": "The scandal badly damaged the minister’s credibility.",
+            "ptExample": "O escândalo prejudicou seriamente a credibilidade da ministra."
+          }
+        ],
+        "synonyms": ["trustworthiness", "reliability"],
+        "seeAlso": ["credible"]
+      },
+      {
+        "word": "credible",
+        "phonetics": "/ˈkred.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to be believed or trusted",
+        "ptDefinition": "crível; convincente",
+        "examples": [
+          {
+            "enExample": "She gave a credible explanation for being late.",
+            "ptExample": "Ela deu uma explicação convincente para o atraso."
+          }
+        ],
+        "synonyms": ["believable", "convincing", "reliable"],
+        "antonyms": ["unbelievable"]
+      },
+      {
+        "word": "creep",
+        "phonetics": "/kriːp/",
+        "partOfSpeech": "irregular verb (past: crept / participle: crept)",
+        "enDefinition": "to move slowly and quietly so that nobody hears you",
+        "ptDefinition": "esgueirar-se; andar devagar e em silêncio",
+        "examples": [
+          {
+            "enExample": "He crept upstairs so he would not wake the baby.",
+            "ptExample": "Ele subiu as escadas devagar e em silêncio para não acordar o bebê."
+          }
+        ],
+        "synonyms": ["sneak", "tiptoe"],
+        "seeAlso": ["crawl"]
+      },
+      {
+        "word": "crew",
+        "phonetics": "/kruː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the people who work together on a ship, plane or film",
+        "ptDefinition": "tripulação; equipe",
+        "examples": [
+          {
+            "enExample": "The crew welcomed the passengers as they boarded the plane.",
+            "ptExample": "A tripulação recebeu os passageiros quando embarcaram no avião."
+          }
+        ],
+        "synonyms": ["team", "staff"],
+        "seeAlso": ["staff", "passenger"]
+      },
+      {
+        "word": "critic",
+        "phonetics": "/ˈkrɪt̬.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who judges books, films or art for a newspaper",
+        "ptDefinition": "crítico",
+        "examples": [
+          {
+            "enExample": "The film critic gave the new comedy four stars.",
+            "ptExample": "O crítico de cinema deu quatro estrelas à nova comédia."
+          }
+        ],
+        "synonyms": ["reviewer", "judge"],
+        "seeAlso": ["review", "critique"]
+      },
+      {
+        "word": "critically",
+        "phonetics": "/ˈkrɪt̬.ɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that shows careful judgement, or in a very serious way",
+        "ptDefinition": "criticamente; de forma crítica; gravemente",
+        "examples": [
+          {
+            "enExample": "Students are taught to read critically and question what they see.",
+            "ptExample": "Os alunos aprendem a ler criticamente e questionar o que veem."
+          },
+          {
+            "enExample": "He was critically injured in the crash and taken to hospital.",
+            "ptExample": "Ele ficou gravemente ferido no acidente e foi levado ao hospital."
+          }
+        ],
+        "synonyms": ["severely", "analytically"]
+      },
+      {
+        "word": "critique",
+        "phonetics": "/krɪˈtiːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a careful judgement about the good and bad parts of something",
+        "ptDefinition": "crítica; análise crítica",
+        "examples": [
+          {
+            "enExample": "She wrote a detailed critique of the government’s new policy.",
+            "ptExample": "Ela escreveu uma análise crítica detalhada da nova política do governo."
+          }
+        ],
+        "synonyms": ["review", "analysis", "assessment"],
+        "seeAlso": ["critic"],
+        "notes": [
+          {
+            "enNote": "The stress falls on the second syllable: cri-TIQUE.",
+            "ptNote": "A sílaba tônica é a segunda: cri-TIQUE."
+          }
+        ]
+      },
+      {
+        "word": "crude",
+        "phonetics": "/kruːd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "rude and offensive, or in a raw and untreated state",
+        "ptDefinition": "grosseiro; bruto; não refinado",
+        "examples": [
+          {
+            "enExample": "He made a crude joke that upset everyone at the table.",
+            "ptExample": "Ele fez uma piada grosseira que incomodou todos à mesa."
+          },
+          {
+            "enExample": "The country sells crude oil to many nations.",
+            "ptExample": "O país vende petróleo bruto para muitas nações."
+          }
+        ],
+        "synonyms": ["rude", "vulgar", "raw"],
+        "antonyms": ["polite", "refined"]
+      },
+      {
+        "word": "cruise",
+        "phonetics": "/kruːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vacation on a large ship that visits several places",
+        "ptDefinition": "cruzeiro",
+        "examples": [
+          {
+            "enExample": "They spent two weeks on a cruise around the Caribbean.",
+            "ptExample": "Eles passaram duas semanas num cruzeiro pelo Caribe."
+          }
+        ],
+        "synonyms": ["voyage", "trip"],
+        "seeAlso": ["ship", "vacation"]
+      },
+      {
+        "word": "crystal",
+        "phonetics": "/ˈkrɪs.təl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a clear hard rock, or good quality glass used for drinking glasses",
+        "ptDefinition": "cristal",
+        "examples": [
+          {
+            "enExample": "The glasses were made of fine crystal and shone in the light.",
+            "ptExample": "Os copos eram de cristal fino e brilhavam na luz."
+          }
+        ],
+        "synonyms": ["glass", "gem"]
+      },
+      {
+        "word": "cue",
+        "phonetics": "/kjuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a signal that tells someone it is their turn to speak or act",
+        "ptDefinition": "deixa; sinal",
+        "examples": [
+          {
+            "enExample": "The actor waited for his cue and walked onto the stage.",
+            "ptExample": "O ator esperou sua deixa e entrou no palco."
+          }
+        ],
+        "synonyms": ["signal", "sign", "prompt"],
+        "seeAlso": ["signal"],
+        "notes": [
+          {
+            "enNote": "“Cue” is a signal; “queue” is a line of people waiting.",
+            "ptNote": "“Cue” é um sinal; “queue” é uma fila de pessoas esperando."
+          }
+        ]
+      },
+      {
+        "word": "cult",
+        "phonetics": "/kʌlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small group of people with strong and unusual beliefs",
+        "ptDefinition": "seita; culto",
+        "examples": [
+          {
+            "enExample": "Police are investigating the cult and its mysterious leader.",
+            "ptExample": "A polícia está investigando a seita e seu líder misterioso."
+          }
+        ],
+        "synonyms": ["sect", "group"],
+        "seeAlso": ["religion", "belief"]
+      },
+      {
+        "word": "cultivate",
+        "phonetics": "/ˈkʌl.tə.veɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to grow plants, or to develop a skill or friendship over time",
+        "ptDefinition": "cultivar; desenvolver",
+        "examples": [
+          {
+            "enExample": "Farmers here cultivate rice and beans on small plots.",
+            "ptExample": "Os agricultores daqui cultivam arroz e feijão em pequenos lotes."
+          },
+          {
+            "enExample": "She worked hard to cultivate good relations with her neighbors.",
+            "ptExample": "Ela se esforçou para cultivar boas relações com os vizinhos."
+          }
+        ],
+        "synonyms": ["grow", "develop", "farm"],
+        "seeAlso": ["farming"]
+      },
+      {
+        "word": "curiosity",
+        "phonetics": "/ˌkjʊr.iˈɑː.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong wish to know or learn about something",
+        "ptDefinition": "curiosidade",
+        "examples": [
+          {
+            "enExample": "Out of curiosity, he opened the old wooden box.",
+            "ptExample": "Por curiosidade, ele abriu a velha caixa de madeira."
+          }
+        ],
+        "synonyms": ["interest", "inquisitiveness"],
+        "seeAlso": ["curious"]
+      },
+      {
+        "word": "currency",
+        "phonetics": "/ˈkɝː.ən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money used in a particular country",
+        "ptDefinition": "moeda; moeda corrente",
+        "examples": [
+          {
+            "enExample": "The euro is the currency of twenty European countries.",
+            "ptExample": "O euro é a moeda de vinte países europeus."
+          }
+        ],
+        "synonyms": ["money", "cash"],
+        "seeAlso": ["exchange"]
+      },
+      {
+        "word": "curriculum",
+        "phonetics": "/kəˈrɪk.jə.ləm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the subjects that are taught in a school or on a course",
+        "ptDefinition": "currículo escolar; grade curricular",
+        "examples": [
+          {
+            "enExample": "The school added coding to its curriculum this year.",
+            "ptExample": "A escola incluiu programação no currículo este ano."
+          }
+        ],
+        "synonyms": ["program", "syllabus"],
+        "seeAlso": ["syllabus", "subject"],
+        "notes": [
+          {
+            "enNote": "The plural is “curricula”: “several school curricula”.",
+            "ptNote": "O plural é “curricula”: “several school curricula”."
+          }
+        ]
+      },
+      {
+        "word": "custody",
+        "phonetics": "/ˈkʌs.tə.di/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the legal right to care for a child, or being kept by police",
+        "ptDefinition": "guarda (de filho); custódia (polícia)",
+        "examples": [
+          {
+            "enExample": "After the divorce, they shared custody of the children.",
+            "ptExample": "Depois do divórcio, eles dividiram a guarda dos filhos."
+          },
+          {
+            "enExample": "The suspect is in police custody this morning.",
+            "ptExample": "O suspeito está sob custódia da polícia nesta manhã."
+          }
+        ],
+        "synonyms": ["care", "guardianship"],
+        "seeAlso": ["divorce"]
+      },
+      {
+        "word": "cute",
+        "phonetics": "/kjuːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pretty and attractive in a lovely way",
+        "ptDefinition": "fofo; bonitinho",
+        "examples": [
+          {
+            "enExample": "Their new puppy is really cute.",
+            "ptExample": "O filhote novo deles é muito fofo."
+          }
+        ],
+        "synonyms": ["lovely", "charming", "sweet"]
+      },
+      {
+        "word": "cutting",
+        "phonetics": "/ˈkʌt̬.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unkind and hurtful in what you say",
+        "ptDefinition": "mordaz; cortante",
+        "examples": [
+          {
+            "enExample": "She made a cutting remark about his old car.",
+            "ptExample": "Ela fez um comentário mordaz sobre o carro velho dele."
+          }
+        ],
+        "synonyms": ["harsh", "hurtful", "sharp"]
+      },
+      {
+        "word": "cynical",
+        "phonetics": "/ˈsɪn.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "believing that people care only about themselves",
+        "ptDefinition": "cínico; desconfiado",
+        "examples": [
+          {
+            "enExample": "He is cynical about politicians and their promises.",
+            "ptExample": "Ele é desconfiado em relação aos políticos e às promessas deles."
+          }
+        ],
+        "synonyms": ["skeptical", "distrustful"],
+        "antonyms": ["trusting", "idealistic"],
+        "notes": [
+          {
+            "enNote": "In English it means doubting people’s honesty, not “shameless” as in Portuguese.",
+            "ptNote": "Em inglês significa desconfiar das pessoas, não “sem vergonha” como em português."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "competence",
+        "phonetics": "/ˈkɑːm.pə.təns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to do something well or correctly",
+        "ptDefinition": "competência; capacidade",
+        "examples": [
+          {
+            "enExample": "Her competence in three languages helped her get the job.",
+            "ptExample": "A competência dela em três idiomas a ajudou a conseguir o emprego."
+          }
+        ],
+        "synonyms": ["skill", "ability", "capability"],
+        "seeAlso": ["competent"]
+      },
+      {
+        "word": "competent",
+        "phonetics": "/ˈkɑːm.pə.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having enough skill or knowledge to do something well",
+        "ptDefinition": "competente; capacitado",
+        "examples": [
+          {
+            "enExample": "He is a competent driver, even in heavy rain.",
+            "ptExample": "Ele é um motorista competente, mesmo com chuva forte."
+          }
+        ],
+        "synonyms": ["capable", "skilled", "able"],
+        "antonyms": ["incompetent"]
+      },
+      {
+        "word": "competitor",
+        "phonetics": "/kəmˈpet.ɪ.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that tries to do better than others",
+        "ptDefinition": "concorrente; competidor",
+        "examples": [
+          {
+            "enExample": "Our main competitor lowered its prices last month.",
+            "ptExample": "Nosso principal concorrente baixou os preços no mês passado."
+          }
+        ],
+        "synonyms": ["rival", "opponent"],
+        "seeAlso": ["competition", "compete"]
+      },
+      {
+        "word": "compile",
+        "phonetics": "/kəmˈpaɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to collect information from different places and put it together",
+        "ptDefinition": "compilar; reunir",
+        "examples": [
+          {
+            "enExample": "She compiled a list of all the students who needed help.",
+            "ptExample": "Ela compilou uma lista de todos os alunos que precisavam de ajuda."
+          }
+        ],
+        "synonyms": ["collect", "gather", "assemble"]
+      },
+      {
+        "word": "complement",
+        "phonetics": "/ˈkɑːm.plə.ment/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go well with something and make it look or taste better",
+        "ptDefinition": "complementar; combinar com",
+        "examples": [
+          {
+            "enExample": "The red wine complements the cheese perfectly.",
+            "ptExample": "O vinho tinto combina perfeitamente com o queijo."
+          }
+        ],
+        "synonyms": ["match", "complete", "go with"],
+        "notes": [
+          {
+            "enNote": "“Complement” means to complete something; “compliment” means to praise someone.",
+            "ptNote": "“Complement” é completar algo; “compliment” é elogiar alguém."
+          }
+        ]
+      },
+      {
+        "word": "completion",
+        "phonetics": "/kəmˈpliː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of finishing something",
+        "ptDefinition": "conclusão; término",
+        "examples": [
+          {
+            "enExample": "The new bridge is due for completion in June.",
+            "ptExample": "A conclusão da nova ponte está prevista para junho."
+          }
+        ],
+        "synonyms": ["finish", "end", "conclusion"],
+        "seeAlso": ["complete"]
+      },
+      {
+        "word": "complexity",
+        "phonetics": "/kəmˈplek.sə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of having many parts and being hard to understand",
+        "ptDefinition": "complexidade",
+        "examples": [
+          {
+            "enExample": "The complexity of the tax system confuses many people.",
+            "ptExample": "A complexidade do sistema tributário confunde muita gente."
+          }
+        ],
+        "synonyms": ["difficulty", "intricacy"],
+        "antonyms": ["simplicity"],
+        "seeAlso": ["complex"]
+      },
+      {
+        "word": "compliance",
+        "phonetics": "/kəmˈplaɪ.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of obeying a rule or law",
+        "ptDefinition": "conformidade; cumprimento de regras",
+        "examples": [
+          {
+            "enExample": "The company hired a lawyer to ensure compliance with the new law.",
+            "ptExample": "A empresa contratou um advogado para garantir o cumprimento da nova lei."
+          }
+        ],
+        "synonyms": ["obedience", "conformity"],
+        "seeAlso": ["comply"]
+      },
+      {
+        "word": "complication",
+        "phonetics": "/ˌkɑːm.pləˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a problem that makes a situation harder or takes longer",
+        "ptDefinition": "complicação",
+        "examples": [
+          {
+            "enExample": "A last-minute complication delayed the surgery by two hours.",
+            "ptExample": "Uma complicação de última hora atrasou a cirurgia em duas horas."
+          }
+        ],
+        "synonyms": ["problem", "difficulty", "issue"],
+        "seeAlso": ["complicated"]
+      },
+      {
+        "word": "comply",
+        "phonetics": "/kəmˈplaɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to obey a rule, order or request",
+        "ptDefinition": "cumprir; obedecer",
+        "examples": [
+          {
+            "enExample": "Drivers must comply with the new speed limits.",
+            "ptExample": "Os motoristas devem cumprir os novos limites de velocidade."
+          }
+        ],
+        "synonyms": ["obey", "follow"],
+        "antonyms": ["disobey"],
+        "notes": [
+          {
+            "enNote": "The verb takes “with”: comply with the rules, not comply to the rules.",
+            "ptNote": "O verbo pede “with”: comply with the rules, não comply to the rules."
+          }
+        ]
+      },
+      {
+        "word": "component",
+        "phonetics": "/kəmˈpoʊ.nənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the parts that make up a whole machine or system",
+        "ptDefinition": "componente; peça",
+        "examples": [
+          {
+            "enExample": "The factory makes a small component for electric cars.",
+            "ptExample": "A fábrica produz um pequeno componente para carros elétricos."
+          }
+        ],
+        "synonyms": ["part", "piece", "element"]
+      },
+      {
+        "word": "compose",
+        "phonetics": "/kəmˈpoʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to write music or a text, or to form a whole",
+        "ptDefinition": "compor; escrever música",
+        "examples": [
+          {
+            "enExample": "Mozart composed his first piece at the age of five.",
+            "ptExample": "Mozart compôs sua primeira peça aos cinco anos."
+          },
+          {
+            "enExample": "The team is composed of six engineers and two designers.",
+            "ptExample": "A equipe é composta por seis engenheiros e dois designers."
+          }
+        ],
+        "synonyms": ["write", "create", "make up"],
+        "seeAlso": ["composer", "composition"],
+        "notes": [
+          {
+            "enNote": "For the parts of a whole, use “be composed of”: the team is composed of six people.",
+            "ptNote": "Para as partes de um todo, use “be composed of”: the team is composed of six people."
+          }
+        ]
+      },
+      {
+        "word": "composer",
+        "phonetics": "/kəmˈpoʊ.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who writes music",
+        "ptDefinition": "compositor",
+        "examples": [
+          {
+            "enExample": "The composer wrote the music for three famous films.",
+            "ptExample": "O compositor escreveu a música de três filmes famosos."
+          }
+        ],
+        "seeAlso": ["compose", "composition"]
+      },
+      {
+        "word": "composition",
+        "phonetics": "/ˌkɑːm.pəˈzɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short piece of writing or music, or the parts that form something",
+        "ptDefinition": "composição; redação",
+        "examples": [
+          {
+            "enExample": "Students have to write a short composition about their family.",
+            "ptExample": "Os alunos precisam escrever uma pequena redação sobre a família."
+          },
+          {
+            "enExample": "Scientists are studying the chemical composition of the rock.",
+            "ptExample": "Os cientistas estão estudando a composição química da rocha."
+          }
+        ],
+        "synonyms": ["piece", "work", "structure"],
+        "seeAlso": ["compose"]
+      },
+      {
+        "word": "compound",
+        "phonetics": "/ˈkɑːm.paʊnd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance or thing made of two or more parts",
+        "ptDefinition": "composto; substância composta",
+        "examples": [
+          {
+            "enExample": "Water is a compound of hydrogen and oxygen.",
+            "ptExample": "A água é um composto de hidrogênio e oxigênio."
+          }
+        ],
+        "synonyms": ["mixture", "blend"],
+        "antonyms": ["element"]
+      },
+      {
+        "word": "comprehensive",
+        "phonetics": "/ˌkɑːm.prəˈhen.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "including everything needed; complete and detailed",
+        "ptDefinition": "abrangente; completo",
+        "examples": [
+          {
+            "enExample": "The report gives a comprehensive review of the last ten years.",
+            "ptExample": "O relatório traz uma análise abrangente dos últimos dez anos."
+          }
+        ],
+        "synonyms": ["complete", "thorough", "full"],
+        "antonyms": ["partial", "limited"]
+      },
+      {
+        "word": "comprise",
+        "phonetics": "/kəmˈpraɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to consist of particular parts or members",
+        "ptDefinition": "abarcar; ser composto de",
+        "examples": [
+          {
+            "enExample": "The course comprises six units and a final test.",
+            "ptExample": "O curso é composto de seis unidades e um teste final."
+          }
+        ],
+        "synonyms": ["consist of", "include", "contain"],
+        "notes": [
+          {
+            "enNote": "In careful writing say “the team comprises five people”, not “is comprised of”.",
+            "ptNote": "Na escrita formal, diga “the team comprises five people”, não “is comprised of”."
+          }
+        ]
+      },
+      {
+        "word": "compromise",
+        "phonetics": "/ˈkɑːm.prə.maɪz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an agreement in which both sides accept less than they wanted",
+        "ptDefinition": "acordo; meio-termo; concessão mútua",
+        "examples": [
+          {
+            "enExample": "After long talks, the two sides reached a compromise.",
+            "ptExample": "Depois de longas conversas, os dois lados chegaram a um acordo."
+          },
+          {
+            "enExample": "She refused to compromise on safety standards.",
+            "ptExample": "Ela se recusou a ceder nos padrões de segurança."
+          }
+        ],
+        "synonyms": ["deal", "agreement", "trade-off"]
+      },
+      {
+        "word": "compulsory",
+        "phonetics": "/kəmˈpʌl.sɚ.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "required by a rule or law; that you must do",
+        "ptDefinition": "obrigatório",
+        "examples": [
+          {
+            "enExample": "Wearing a seat belt is compulsory in Brazil.",
+            "ptExample": "Usar cinto de segurança é obrigatório no Brasil."
+          }
+        ],
+        "synonyms": ["mandatory", "required", "obligatory"],
+        "antonyms": ["optional", "voluntary"]
+      },
+      {
+        "word": "compute",
+        "phonetics": "/kəmˈpjuːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to calculate an amount using numbers or a machine",
+        "ptDefinition": "calcular; computar",
+        "examples": [
+          {
+            "enExample": "The program computes the total cost in a few seconds.",
+            "ptExample": "O programa calcula o custo total em poucos segundos."
+          }
+        ],
+        "synonyms": ["calculate", "work out"],
+        "seeAlso": ["computer"]
+      },
+      {
+        "word": "conceal",
+        "phonetics": "/kənˈsiːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hide something carefully so nobody sees or knows it",
+        "ptDefinition": "esconder; ocultar",
+        "examples": [
+          {
+            "enExample": "He could not conceal his disappointment at the news.",
+            "ptExample": "Ele não conseguiu esconder a decepção com a notícia."
+          }
+        ],
+        "synonyms": ["hide", "cover", "mask"],
+        "antonyms": ["reveal", "show"]
+      },
+      {
+        "word": "concede",
+        "phonetics": "/kənˈsiːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to admit that something is true, often unwillingly",
+        "ptDefinition": "admitir; conceder",
+        "examples": [
+          {
+            "enExample": "She finally conceded that I was right about the plan.",
+            "ptExample": "Ela finalmente admitiu que eu estava certo sobre o plano."
+          }
+        ],
+        "synonyms": ["admit", "accept", "grant"],
+        "antonyms": ["deny"]
+      },
+      {
+        "word": "conceive",
+        "phonetics": "/kənˈsiːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to imagine or think of a new idea or plan",
+        "ptDefinition": "conceber; imaginar",
+        "examples": [
+          {
+            "enExample": "It is hard to conceive of a world without phones.",
+            "ptExample": "É difícil conceber um mundo sem celulares."
+          }
+        ],
+        "synonyms": ["imagine", "envisage", "think up"],
+        "seeAlso": ["conception"],
+        "notes": [
+          {
+            "enNote": "Before an idea, the verb usually takes “of”: conceive of a better system.",
+            "ptNote": "Antes de uma ideia, o verbo geralmente pede “of”: conceive of a better system."
+          }
+        ]
+      },
+      {
+        "word": "conception",
+        "phonetics": "/kənˈsep.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the idea or understanding you have of something",
+        "ptDefinition": "concepção; ideia",
+        "examples": [
+          {
+            "enExample": "Children have a simple conception of fair play.",
+            "ptExample": "As crianças têm uma concepção simples de jogo limpo."
+          }
+        ],
+        "synonyms": ["idea", "notion", "understanding"],
+        "seeAlso": ["conceive"]
+      },
+      {
+        "word": "concession",
+        "phonetics": "/kənˈseʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you allow or accept in order to end an argument",
+        "ptDefinition": "concessão",
+        "examples": [
+          {
+            "enExample": "The government made a small concession to the protesters.",
+            "ptExample": "O governo fez uma pequena concessão aos manifestantes."
+          }
+        ],
+        "synonyms": ["compromise", "allowance"],
+        "seeAlso": ["concede"]
+      },
+      {
+        "word": "condemn",
+        "phonetics": "/kənˈdem/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say strongly that something is wrong or bad",
+        "ptDefinition": "condenar; criticar duramente",
+        "examples": [
+          {
+            "enExample": "World leaders condemned the attack on the hospital.",
+            "ptExample": "Líderes mundiais condenaram o ataque ao hospital."
+          }
+        ],
+        "synonyms": ["criticize", "denounce", "blame"],
+        "antonyms": ["praise"]
+      },
+      {
+        "word": "confer",
+        "phonetics": "/kənˈfɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to discuss something with other people before deciding",
+        "ptDefinition": "conferenciar; consultar-se",
+        "examples": [
+          {
+            "enExample": "The judges conferred for ten minutes before announcing the winner.",
+            "ptExample": "Os jurados conferenciaram por dez minutos antes de anunciar o vencedor."
+          }
+        ],
+        "synonyms": ["consult", "discuss"]
+      },
+      {
+        "word": "confess",
+        "phonetics": "/kənˈfes/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to admit that you did something wrong",
+        "ptDefinition": "confessar; admitir",
+        "examples": [
+          {
+            "enExample": "He confessed that he had taken the money.",
+            "ptExample": "Ele confessou que tinha pegado o dinheiro."
+          }
+        ],
+        "synonyms": ["admit", "own up"],
+        "antonyms": ["deny"],
+        "seeAlso": ["confession"]
+      },
+      {
+        "word": "confession",
+        "phonetics": "/kənˈfeʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a statement in which you admit you did something wrong",
+        "ptDefinition": "confissão",
+        "examples": [
+          {
+            "enExample": "The police got a full confession from the driver.",
+            "ptExample": "A polícia obteve uma confissão completa do motorista."
+          }
+        ],
+        "synonyms": ["admission", "acknowledgement"],
+        "seeAlso": ["confess"]
+      },
+      {
+        "word": "configuration",
+        "phonetics": "/kənˌfɪɡ.jəˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way the parts of something are arranged or set up",
+        "ptDefinition": "configuração",
+        "examples": [
+          {
+            "enExample": "The default configuration works well for most users.",
+            "ptExample": "A configuração padrão funciona bem para a maioria dos usuários."
+          }
+        ],
+        "synonyms": ["arrangement", "setup", "layout"],
+        "seeAlso": ["configure"]
+      },
+      {
+        "word": "confirmation",
+        "phonetics": "/ˌkɑːn.fɚˈmeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "proof or a message that something is true or arranged",
+        "ptDefinition": "confirmação",
+        "examples": [
+          {
+            "enExample": "We are still waiting for confirmation of the booking.",
+            "ptExample": "Ainda estamos esperando a confirmação da reserva."
+          }
+        ],
+        "synonyms": ["proof", "verification"],
+        "antonyms": ["denial"],
+        "seeAlso": ["confirm"]
+      },
+      {
+        "word": "congregation",
+        "phonetics": "/ˌkɑːŋ.ɡrəˈɡeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the group of people gathered for a religious service",
+        "ptDefinition": "congregação; fiéis",
+        "examples": [
+          {
+            "enExample": "The congregation stood up to sing the final hymn.",
+            "ptExample": "A congregação se levantou para cantar o último hino."
+          }
+        ],
+        "synonyms": ["assembly", "worshippers"]
+      },
+      {
+        "word": "congressional",
+        "phonetics": "/kənˈɡreʃ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a national law-making body, especially the US Congress",
+        "ptDefinition": "congressional; do Congresso",
+        "examples": [
+          {
+            "enExample": "The congressional committee will vote on the bill tomorrow.",
+            "ptExample": "A comissão do Congresso vota o projeto amanhã."
+          }
+        ],
+        "seeAlso": ["congress"]
+      },
+      {
+        "word": "conquer",
+        "phonetics": "/ˈkɑːŋ.kɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take control of a place by force, or to defeat a problem",
+        "ptDefinition": "conquistar; vencer",
+        "examples": [
+          {
+            "enExample": "The Normans conquered England in 1066.",
+            "ptExample": "Os normandos conquistaram a Inglaterra em 1066."
+          },
+          {
+            "enExample": "It took him years to conquer his fear of flying.",
+            "ptExample": "Ele levou anos para vencer o medo de voar."
+          }
+        ],
+        "synonyms": ["defeat", "overcome", "beat"],
+        "seeAlso": ["conquest"]
+      },
+      {
+        "word": "conscience",
+        "phonetics": "/ˈkɑːn.ʃəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of your mind that tells you what is right and wrong",
+        "ptDefinition": "consciência moral",
+        "examples": [
+          {
+            "enExample": "His conscience would not let him lie to his friend.",
+            "ptExample": "A consciência dele não o deixava mentir para o amigo."
+          }
+        ],
+        "seeAlso": ["conscious", "consciousness"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “conscience” (sense of right and wrong) with “conscious” (awake, aware).",
+            "ptNote": "Não confunda “conscience” (noção de certo e errado) com “conscious” (acordado, ciente)."
+          }
+        ]
+      },
+      {
+        "word": "consciousness",
+        "phonetics": "/ˈkɑːn.ʃəs.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being awake and able to see and think",
+        "ptDefinition": "consciência; estado consciente",
+        "examples": [
+          {
+            "enExample": "The patient lost consciousness for a few seconds.",
+            "ptExample": "O paciente perdeu a consciência por alguns segundos."
+          }
+        ],
+        "antonyms": ["unconsciousness"],
+        "seeAlso": ["conscious"]
+      },
+      {
+        "word": "consecutive",
+        "phonetics": "/kənˈsek.jə.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "following one after another without a break",
+        "ptDefinition": "consecutivo; seguido",
+        "examples": [
+          {
+            "enExample": "It rained for five consecutive days last week.",
+            "ptExample": "Choveu cinco dias consecutivos na semana passada."
+          }
+        ],
+        "synonyms": ["successive", "straight", "running"]
+      },
+      {
+        "word": "consensus",
+        "phonetics": "/kənˈsen.səs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an opinion that everyone in a group agrees with",
+        "ptDefinition": "consenso",
+        "examples": [
+          {
+            "enExample": "The group finally reached a consensus on the budget.",
+            "ptExample": "O grupo finalmente chegou a um consenso sobre o orçamento."
+          }
+        ],
+        "synonyms": ["agreement", "accord"],
+        "antonyms": ["disagreement"]
+      },
+      {
+        "word": "consent",
+        "phonetics": "/kənˈsent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "permission for something to happen or be done",
+        "ptDefinition": "consentimento; permissão",
+        "examples": [
+          {
+            "enExample": "You cannot share the photos without her consent.",
+            "ptExample": "Você não pode compartilhar as fotos sem o consentimento dela."
+          },
+          {
+            "enExample": "Her parents consented to the school trip.",
+            "ptExample": "Os pais dela consentiram com a viagem da escola."
+          }
+        ],
+        "synonyms": ["permission", "approval", "agreement"],
+        "antonyms": ["refusal"]
+      },
+      {
+        "word": "consequently",
+        "phonetics": "/ˈkɑːn.sə.kwənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "as a result of what happened before",
+        "ptDefinition": "consequentemente; por isso",
+        "examples": [
+          {
+            "enExample": "The road was flooded and consequently closed all morning.",
+            "ptExample": "A estrada ficou alagada e, por isso, fechada toda a manhã."
+          }
+        ],
+        "synonyms": ["therefore", "so", "as a result"],
+        "seeAlso": ["consequence"]
+      },
+      {
+        "word": "conservation",
+        "phonetics": "/ˌkɑːn.sɚˈveɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the protection of nature, or of old buildings and objects",
+        "ptDefinition": "conservação; preservação",
+        "examples": [
+          {
+            "enExample": "The charity works on the conservation of wild birds.",
+            "ptExample": "A ONG trabalha na conservação de aves selvagens."
+          }
+        ],
+        "synonyms": ["protection", "preservation"],
+        "seeAlso": ["conserve"]
+      },
+      {
+        "word": "conserve",
+        "phonetics": "/kənˈsɝːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to protect something or use it carefully so it lasts",
+        "ptDefinition": "conservar; economizar",
+        "examples": [
+          {
+            "enExample": "We should conserve water during the dry season.",
+            "ptExample": "Devemos economizar água durante a estação seca."
+          }
+        ],
+        "synonyms": ["save", "protect", "preserve"],
+        "antonyms": ["waste"]
+      },
+      {
+        "word": "consistency",
+        "phonetics": "/kənˈsɪs.tən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of always being the same or behaving the same way",
+        "ptDefinition": "consistência; coerência",
+        "examples": [
+          {
+            "enExample": "Her consistency in training made her a champion.",
+            "ptExample": "A consistência dela nos treinos a tornou campeã."
+          }
+        ],
+        "antonyms": ["inconsistency"],
+        "seeAlso": ["consistent"]
+      },
+      {
+        "word": "consistent",
+        "phonetics": "/kənˈsɪs.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "always happening or behaving in the same way",
+        "ptDefinition": "consistente; coerente",
+        "examples": [
+          {
+            "enExample": "His test results have been consistent all year.",
+            "ptExample": "Os resultados dos testes dele foram consistentes o ano todo."
+          }
+        ],
+        "synonyms": ["steady", "regular", "reliable"],
+        "antonyms": ["inconsistent"]
+      },
+      {
+        "word": "consistently",
+        "phonetics": "/kənˈsɪs.tənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the same way every time; without changing",
+        "ptDefinition": "consistentemente; sempre",
+        "examples": [
+          {
+            "enExample": "She has consistently arrived early for every meeting.",
+            "ptExample": "Ela sempre chegou cedo em todas as reuniões."
+          }
+        ],
+        "synonyms": ["regularly", "reliably"],
+        "antonyms": ["inconsistently"]
+      },
+      {
+        "word": "consolidate",
+        "phonetics": "/kənˈsɑː.lə.deɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to combine things into one, or to make something stronger",
+        "ptDefinition": "consolidar; unir; fortalecer",
+        "examples": [
+          {
+            "enExample": "The company consolidated its three offices into one building.",
+            "ptExample": "A empresa uniu seus três escritórios em um único prédio."
+          }
+        ],
+        "synonyms": ["combine", "merge", "strengthen"]
+      },
+      {
+        "word": "conspiracy",
+        "phonetics": "/kənˈspɪr.ə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a secret plan by a group of people to do something harmful",
+        "ptDefinition": "conspiração",
+        "examples": [
+          {
+            "enExample": "Two men were arrested for a conspiracy to rob the bank.",
+            "ptExample": "Dois homens foram presos por uma conspiração para assaltar o banco."
+          }
+        ],
+        "synonyms": ["plot", "scheme"],
+        "seeAlso": ["conspire"]
+      },
+      {
+        "word": "constituency",
+        "phonetics": "/kənˈstɪtʃ.u.ən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area whose voters elect a politician",
+        "ptDefinition": "distrito eleitoral; base eleitoral",
+        "examples": [
+          {
+            "enExample": "The MP visits his constituency every weekend.",
+            "ptExample": "O deputado visita seu distrito eleitoral todo fim de semana."
+          }
+        ],
+        "synonyms": ["district", "electorate"]
+      },
+      {
+        "word": "constitute",
+        "phonetics": "/ˈkɑːn.stə.tuːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be or form something",
+        "ptDefinition": "constituir; representar",
+        "examples": [
+          {
+            "enExample": "Women constitute half of the students at the school.",
+            "ptExample": "As mulheres constituem metade dos alunos da escola."
+          }
+        ],
+        "synonyms": ["form", "make up", "represent"]
+      },
+      {
+        "word": "constitution",
+        "phonetics": "/ˌkɑːn.stəˈtuː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the basic set of laws by which a country is governed",
+        "ptDefinition": "constituição",
+        "examples": [
+          {
+            "enExample": "The right to vote is written in the constitution.",
+            "ptExample": "O direito ao voto está escrito na constituição."
+          }
+        ],
+        "seeAlso": ["constitutional"]
+      },
+      {
+        "word": "constitutional",
+        "phonetics": "/ˌkɑːn.stəˈtuː.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowed by, or relating to, the basic laws of a country",
+        "ptDefinition": "constitucional",
+        "examples": [
+          {
+            "enExample": "The court said the new tax was not constitutional.",
+            "ptExample": "O tribunal disse que o novo imposto não era constitucional."
+          }
+        ],
+        "antonyms": ["unconstitutional"],
+        "seeAlso": ["constitution"]
+      },
+      {
+        "word": "constraint",
+        "phonetics": "/kənˈstreɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that limits what you can do",
+        "ptDefinition": "restrição; limitação",
+        "examples": [
+          {
+            "enExample": "Time constraints forced us to cut two scenes.",
+            "ptExample": "As restrições de tempo nos obrigaram a cortar duas cenas."
+          }
+        ],
+        "synonyms": ["limit", "restriction", "limitation"]
+      },
+      {
+        "word": "consultant",
+        "phonetics": "/kənˈsʌl.tənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is paid to give expert advice",
+        "ptDefinition": "consultor; consultor",
+        "examples": [
+          {
+            "enExample": "The hospital hired a consultant to improve its service.",
+            "ptExample": "O hospital contratou um consultor para melhorar o atendimento."
+          }
+        ],
+        "synonyms": ["adviser", "expert"],
+        "seeAlso": ["consultation"]
+      },
+      {
+        "word": "consultation",
+        "phonetics": "/ˌkɑːn.səlˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meeting to discuss something or get expert advice",
+        "ptDefinition": "consulta; reunião de assessoria",
+        "examples": [
+          {
+            "enExample": "After a long consultation, the doctors decided to operate.",
+            "ptExample": "Depois de uma longa consulta, os médicos decidiram operar."
+          }
+        ],
+        "synonyms": ["meeting", "discussion"],
+        "seeAlso": ["consultant", "consult"]
+      },
+      {
+        "word": "consume",
+        "phonetics": "/kənˈsuːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to use fuel, energy or time, or to eat and drink something",
+        "ptDefinition": "consumir; gastar",
+        "examples": [
+          {
+            "enExample": "This old fridge consumes a lot of electricity.",
+            "ptExample": "Esta geladeira velha consome muita eletricidade."
+          }
+        ],
+        "synonyms": ["use", "spend", "eat"],
+        "antonyms": ["produce"],
+        "seeAlso": ["consumption"]
+      },
+      {
+        "word": "consumption",
+        "phonetics": "/kənˈsʌmp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of using, eating or drinking something",
+        "ptDefinition": "consumo",
+        "examples": [
+          {
+            "enExample": "Water consumption rises sharply in summer.",
+            "ptExample": "O consumo de água aumenta muito no verão."
+          }
+        ],
+        "seeAlso": ["consume", "consumer"]
+      },
+      {
+        "word": "contemplate",
+        "phonetics": "/ˈkɑːn.təm.pleɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think about something seriously for a period of time",
+        "ptDefinition": "contemplar; considerar",
+        "examples": [
+          {
+            "enExample": "He sat by the window, contemplating his next move.",
+            "ptExample": "Ele ficou sentado junto à janela, pensando no próximo passo."
+          }
+        ],
+        "synonyms": ["consider", "think about", "ponder"]
+      },
+      {
+        "word": "contempt",
+        "phonetics": "/kənˈtempt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling that someone or something deserves no respect",
+        "ptDefinition": "desprezo; desdém",
+        "examples": [
+          {
+            "enExample": "She looked at the cheating student with contempt.",
+            "ptExample": "Ela olhou com desprezo para o aluno que colava."
+          }
+        ],
+        "synonyms": ["scorn", "disdain"],
+        "antonyms": ["respect", "admiration"]
+      },
+      {
+        "word": "contend",
+        "phonetics": "/kənˈtend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to argue that something is true, or to compete for something",
+        "ptDefinition": "alegar; competir",
+        "examples": [
+          {
+            "enExample": "The lawyer contends that the evidence is false.",
+            "ptExample": "O advogado alega que a prova é falsa."
+          },
+          {
+            "enExample": "Five teams will contend for the title this year.",
+            "ptExample": "Cinco equipes vão disputar o título este ano."
+          }
+        ],
+        "synonyms": ["argue", "claim", "compete"],
+        "seeAlso": ["contender", "contention"]
+      },
+      {
+        "word": "contender",
+        "phonetics": "/kənˈten.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or team competing to win something",
+        "ptDefinition": "concorrente; candidato ao título",
+        "examples": [
+          {
+            "enExample": "She is a serious contender for the gold medal.",
+            "ptExample": "Ela é uma forte candidata à medalha de ouro."
+          }
+        ],
+        "synonyms": ["competitor", "rival", "challenger"],
+        "seeAlso": ["contend"]
+      },
+      {
+        "word": "contention",
+        "phonetics": "/kənˈten.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an opinion that someone argues for, or disagreement between people",
+        "ptDefinition": "alegação; disputa",
+        "examples": [
+          {
+            "enExample": "His main contention is that the plan costs too much.",
+            "ptExample": "A principal alegação dele é que o plano custa caro demais."
+          }
+        ],
+        "synonyms": ["claim", "argument", "dispute"]
+      },
+      {
+        "word": "continually",
+        "phonetics": "/kənˈtɪn.ju.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "again and again, often in a way that is annoying",
+        "ptDefinition": "continuamente; repetidamente",
+        "examples": [
+          {
+            "enExample": "The baby cried continually during the whole flight.",
+            "ptExample": "O bebê chorou sem parar durante todo o voo."
+          }
+        ],
+        "synonyms": ["constantly", "repeatedly"],
+        "seeAlso": ["continuous", "continual"],
+        "notes": [
+          {
+            "enNote": "“Continually” means again and again; “continuously” means without any pause.",
+            "ptNote": "“Continually” é repetidamente; “continuously” é sem nenhuma pausa."
+          }
+        ]
+      },
+      {
+        "word": "contractor",
+        "phonetics": "/ˈkɑːn.træk.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that is paid to do building or other work",
+        "ptDefinition": "empreiteiro; prestador de serviços",
+        "examples": [
+          {
+            "enExample": "The contractor promised to finish the roof by Friday.",
+            "ptExample": "O empreiteiro prometeu terminar o telhado até sexta."
+          }
+        ],
+        "synonyms": ["builder", "firm"],
+        "seeAlso": ["contract"]
+      },
+      {
+        "word": "contradiction",
+        "phonetics": "/ˌkɑːn.trəˈdɪk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a statement or fact that is the opposite of another",
+        "ptDefinition": "contradição",
+        "examples": [
+          {
+            "enExample": "There is a clear contradiction between his two statements.",
+            "ptExample": "Há uma clara contradição entre as duas declarações dele."
+          }
+        ],
+        "synonyms": ["inconsistency", "conflict"],
+        "seeAlso": ["contradict"]
+      },
+      {
+        "word": "contrary",
+        "phonetics": "/ˈkɑːn.trer.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely different from something; opposite",
+        "ptDefinition": "contrário; oposto",
+        "examples": [
+          {
+            "enExample": "Contrary to what people think, the job is quite easy.",
+            "ptExample": "Ao contrário do que as pessoas pensam, o trabalho é bem fácil."
+          }
+        ],
+        "synonyms": ["opposite", "different"],
+        "antonyms": ["similar"]
+      },
+      {
+        "word": "contributor",
+        "phonetics": "/kənˈtrɪb.jə.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who gives money, ideas or writing to something",
+        "ptDefinition": "colaborador; contribuinte",
+        "examples": [
+          {
+            "enExample": "She is a regular contributor to the science magazine.",
+            "ptExample": "Ela é colaboradora regular da revista de ciências."
+          }
+        ],
+        "seeAlso": ["contribute", "contribution"]
+      },
+      {
+        "word": "controversial",
+        "phonetics": "/ˌkɑːn.trəˈvɝː.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing strong public disagreement",
+        "ptDefinition": "polêmico; controverso",
+        "examples": [
+          {
+            "enExample": "The new law on smoking is highly controversial.",
+            "ptExample": "A nova lei sobre fumo é muito polêmica."
+          }
+        ],
+        "synonyms": ["disputed", "contentious"],
+        "antonyms": ["uncontroversial"],
+        "seeAlso": ["controversy"]
+      },
+      {
+        "word": "controversy",
+        "phonetics": "/ˈkɑːn.trə.vɝː.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public argument about something that many people disagree on",
+        "ptDefinition": "controvérsia; polêmica",
+        "examples": [
+          {
+            "enExample": "The film caused controversy when it was released.",
+            "ptExample": "O filme causou polêmica quando foi lançado."
+          }
+        ],
+        "synonyms": ["dispute", "debate"],
+        "seeAlso": ["controversial"]
+      },
+      {
+        "word": "convenience",
+        "phonetics": "/kənˈviː.ni.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being easy to use or reach and saving time",
+        "ptDefinition": "conveniência; comodidade",
+        "examples": [
+          {
+            "enExample": "People love the convenience of shopping on their phones.",
+            "ptExample": "As pessoas adoram a comodidade de comprar pelo celular."
+          }
+        ],
+        "antonyms": ["inconvenience"],
+        "seeAlso": ["convenient"]
+      },
+      {
+        "word": "conversion",
+        "phonetics": "/kənˈvɝː.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of changing something into a different form or use",
+        "ptDefinition": "conversão; transformação",
+        "examples": [
+          {
+            "enExample": "The conversion of the barn into a house took a year.",
+            "ptExample": "A conversão do celeiro em casa levou um ano."
+          }
+        ],
+        "synonyms": ["change", "transformation"],
+        "seeAlso": ["convert"]
+      },
+      {
+        "word": "convey",
+        "phonetics": "/kənˈveɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to communicate an idea or feeling to someone",
+        "ptDefinition": "transmitir; expressar",
+        "examples": [
+          {
+            "enExample": "Her smile conveyed more than words could.",
+            "ptExample": "O sorriso dela transmitiu mais do que palavras poderiam."
+          }
+        ],
+        "synonyms": ["communicate", "express", "pass on"]
+      },
+      {
+        "word": "convict",
+        "phonetics": "/kənˈvɪkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to decide officially in a court that someone is guilty",
+        "ptDefinition": "condenar; declarar culpado",
+        "examples": [
+          {
+            "enExample": "He was convicted of stealing from the shop.",
+            "ptExample": "Ele foi condenado por roubar da loja."
+          }
+        ],
+        "synonyms": ["find guilty", "sentence"],
+        "antonyms": ["acquit"],
+        "seeAlso": ["conviction"],
+        "notes": [
+          {
+            "enNote": "The verb stresses the second syllable; the noun “convict” (a prisoner) stresses the first.",
+            "ptNote": "O verbo tem a tônica na segunda sílaba; o substantivo “convict” (presidiário) na primeira."
+          }
+        ]
+      },
+      {
+        "word": "conviction",
+        "phonetics": "/kənˈvɪk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong belief, or a court decision that someone is guilty",
+        "ptDefinition": "convicção; condenação",
+        "examples": [
+          {
+            "enExample": "She spoke with deep conviction about the project.",
+            "ptExample": "Ela falou com profunda convicção sobre o projeto."
+          },
+          {
+            "enExample": "The conviction was later cancelled by a higher court.",
+            "ptExample": "A condenação foi anulada depois por um tribunal superior."
+          }
+        ],
+        "synonyms": ["belief", "certainty"],
+        "antonyms": ["doubt"]
+      },
+      {
+        "word": "convinced",
+        "phonetics": "/kənˈvɪnst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely sure that something is true",
+        "ptDefinition": "convencido; certo",
+        "examples": [
+          {
+            "enExample": "I am convinced that she is telling the truth.",
+            "ptExample": "Estou convencido de que ela está dizendo a verdade."
+          }
+        ],
+        "synonyms": ["sure", "certain", "positive"],
+        "antonyms": ["doubtful"]
+      },
+      {
+        "word": "convincing",
+        "phonetics": "/kənˈvɪn.sɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to make you believe that something is true",
+        "ptDefinition": "convincente",
+        "examples": [
+          {
+            "enExample": "The lawyer gave a convincing explanation of the delay.",
+            "ptExample": "O advogado deu uma explicação convincente para o atraso."
+          }
+        ],
+        "synonyms": ["persuasive", "believable"],
+        "antonyms": ["unconvincing"]
+      },
+      {
+        "word": "cooperate",
+        "phonetics": "/koʊˈɑː.pə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to work together with someone towards the same goal",
+        "ptDefinition": "cooperar; colaborar",
+        "examples": [
+          {
+            "enExample": "The two schools cooperated on a science project.",
+            "ptExample": "As duas escolas cooperaram em um projeto de ciências."
+          }
+        ],
+        "synonyms": ["collaborate", "work together"],
+        "antonyms": ["compete"],
+        "seeAlso": ["cooperative", "cooperation"]
+      },
+      {
+        "word": "cooperative",
+        "phonetics": "/koʊˈɑː.pə.rə.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "willing to help and work with other people",
+        "ptDefinition": "cooperativo; colaborativo",
+        "examples": [
+          {
+            "enExample": "The staff were friendly and cooperative during the move.",
+            "ptExample": "A equipe foi simpática e cooperativa durante a mudança."
+          }
+        ],
+        "synonyms": ["helpful", "collaborative"],
+        "antonyms": ["unhelpful"],
+        "seeAlso": ["cooperate"]
+      },
+      {
+        "word": "coordinate",
+        "phonetics": "/koʊˈɔːr.dən.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to organize people or parts so they work well together",
+        "ptDefinition": "coordenar; organizar",
+        "examples": [
+          {
+            "enExample": "She coordinates the volunteers at the food bank.",
+            "ptExample": "Ela coordena os voluntários do banco de alimentos."
+          }
+        ],
+        "synonyms": ["organize", "manage", "arrange"],
+        "seeAlso": ["coordinator", "coordination"]
+      },
+      {
+        "word": "coordination",
+        "phonetics": "/koʊˌɔːr.dənˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the careful organization of people or parts so they work together",
+        "ptDefinition": "coordenação",
+        "examples": [
+          {
+            "enExample": "Good coordination between the two teams saved time.",
+            "ptExample": "A boa coordenação entre as duas equipes economizou tempo."
+          }
+        ],
+        "seeAlso": ["coordinate", "coordinator"]
+      },
+      {
+        "word": "coordinator",
+        "phonetics": "/koʊˈɔːr.dən.eɪ.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who organizes a project or activity",
+        "ptDefinition": "coordenador",
+        "examples": [
+          {
+            "enExample": "The event coordinator booked the hall and the band.",
+            "ptExample": "O coordenador do evento reservou o salão e a banda."
+          }
+        ],
+        "seeAlso": ["coordinate", "coordination"]
+      },
+      {
+        "word": "cop",
+        "phonetics": "/kɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a police officer (informal word)",
+        "ptDefinition": "policial; tira",
+        "examples": [
+          {
+            "enExample": "A cop stopped us and asked for our documents.",
+            "ptExample": "Um policial nos parou e pediu nossos documentos."
+          }
+        ],
+        "synonyms": ["police officer", "officer"],
+        "notes": [
+          {
+            "enNote": "“Cop” is informal and can sound rude in some situations; use “police officer” in formal contexts.",
+            "ptNote": "“Cop” é informal e pode soar grosseiro; use “police officer” em contextos formais."
+          }
+        ]
+      },
+      {
+        "word": "copper",
+        "phonetics": "/ˈkɑː.pɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft reddish-brown metal used in wires and pipes",
+        "ptDefinition": "cobre",
+        "examples": [
+          {
+            "enExample": "The old pots were made of copper.",
+            "ptExample": "As panelas antigas eram feitas de cobre."
+          }
+        ]
+      },
+      {
+        "word": "copyright",
+        "phonetics": "/ˈkɑː.pi.raɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the legal right to control and sell a work you created",
+        "ptDefinition": "direitos autorais",
+        "examples": [
+          {
+            "enExample": "The photos are protected by copyright.",
+            "ptExample": "As fotos são protegidas por direitos autorais."
+          }
+        ]
+      },
+      {
+        "word": "corporate",
+        "phonetics": "/ˈkɔːr.pɚ.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a large company or to business in general",
+        "ptDefinition": "corporativo; empresarial",
+        "examples": [
+          {
+            "enExample": "He left his corporate job to open a bakery.",
+            "ptExample": "Ele deixou o emprego corporativo para abrir uma padaria."
+          }
+        ],
+        "synonyms": ["business", "commercial"],
+        "seeAlso": ["corporation"]
+      },
+      {
+        "word": "corporation",
+        "phonetics": "/ˌkɔːr.pəˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large company or group of companies acting as one",
+        "ptDefinition": "corporação; grande empresa",
+        "examples": [
+          {
+            "enExample": "The corporation employs over ten thousand people.",
+            "ptExample": "A corporação emprega mais de dez mil pessoas."
+          }
+        ],
+        "synonyms": ["company", "firm", "business"],
+        "seeAlso": ["corporate"]
+      },
+      {
+        "word": "correction",
+        "phonetics": "/kəˈrek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change that makes something right",
+        "ptDefinition": "correção",
+        "examples": [
+          {
+            "enExample": "The newspaper printed a correction the next day.",
+            "ptExample": "O jornal publicou uma correção no dia seguinte."
+          }
+        ],
+        "synonyms": ["fix", "amendment"],
+        "seeAlso": ["correct"]
+      },
+      {
+        "word": "correlate",
+        "phonetics": "/ˈkɔːr.ə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have a connection with something else",
+        "ptDefinition": "correlacionar; ter relação com",
+        "examples": [
+          {
+            "enExample": "Higher prices often correlate with lower sales.",
+            "ptExample": "Preços mais altos costumam ter relação com vendas menores."
+          }
+        ],
+        "synonyms": ["relate", "connect", "match"],
+        "seeAlso": ["correlation"]
+      },
+      {
+        "word": "correlation",
+        "phonetics": "/ˌkɔːr.əˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a connection between two things in which one affects the other",
+        "ptDefinition": "correlação; relação",
+        "examples": [
+          {
+            "enExample": "There is a clear correlation between sleep and memory.",
+            "ptExample": "Há uma clara correlação entre sono e memória."
+          }
+        ],
+        "synonyms": ["connection", "link", "relation"],
+        "seeAlso": ["correlate"]
+      },
+      {
+        "word": "correspond",
+        "phonetics": "/ˌkɔːr.əˈspɑːnd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to match something, or to write letters and emails to someone",
+        "ptDefinition": "corresponder; trocar correspondência",
+        "examples": [
+          {
+            "enExample": "The results do not correspond with our earlier data.",
+            "ptExample": "Os resultados não correspondem aos nossos dados anteriores."
+          },
+          {
+            "enExample": "She corresponded with her aunt in Portugal for years.",
+            "ptExample": "Ela trocou cartas com a tia em Portugal por anos."
+          }
+        ],
+        "synonyms": ["match", "agree", "write"],
+        "seeAlso": ["correspondence"]
+      },
+      {
+        "word": "correspondence",
+        "phonetics": "/ˌkɔːr.əˈspɑːn.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "letters and emails, or a connection between two things",
+        "ptDefinition": "correspondência",
+        "examples": [
+          {
+            "enExample": "All correspondence should be sent to the main office.",
+            "ptExample": "Toda correspondência deve ser enviada ao escritório central."
+          }
+        ],
+        "synonyms": ["letters", "mail"],
+        "seeAlso": ["correspond"]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "cabin",
+        "phonetics": "/ˈkæb.ɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small simple house made of wood, usually in the countryside",
+        "ptDefinition": "cabana; chalé de madeira",
+        "examples": [
+          {
+            "enExample": "We spent the weekend in a small wooden cabin by the lake.",
+            "ptExample": "Passamos o fim de semana numa cabana de madeira pequena perto do lago."
+          }
+        ],
+        "synonyms": ["hut", "lodge", "shed"],
+        "seeAlso": ["cottage", "hut"]
+      },
+      {
+        "word": "cafe",
+        "phonetics": "/kæˈfeɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small place that sells coffee, tea and light meals",
+        "ptDefinition": "café; lanchonete",
+        "examples": [
+          {
+            "enExample": "We met at a little cafe near the station for coffee.",
+            "ptExample": "Nos encontramos num café pequeno perto da estação para tomar um café."
+          }
+        ],
+        "synonyms": ["coffee shop", "bistro", "snack bar"],
+        "seeAlso": ["restaurant", "coffee"],
+        "notes": [
+          {
+            "enNote": "Often written “café” with an accent, especially in British English; both spellings are correct.",
+            "ptNote": "Muitas vezes se escreve “café” com acento, sobretudo no inglês britânico; as duas grafias estão corretas."
+          }
+        ]
+      },
+      {
+        "word": "campus",
+        "phonetics": "/ˈkæm.pəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the land and buildings of a university or college",
+        "ptDefinition": "campus; área da universidade",
+        "examples": [
+          {
+            "enExample": "Most first-year students live on campus.",
+            "ptExample": "A maioria dos alunos do primeiro ano mora no campus."
+          }
+        ],
+        "synonyms": ["grounds", "site"],
+        "seeAlso": ["university", "dormitory"]
+      },
+      {
+        "word": "canal",
+        "phonetics": "/kəˈnæl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long narrow waterway made by people, used by boats or for water",
+        "ptDefinition": "canal",
+        "examples": [
+          {
+            "enExample": "A narrow boat moved slowly along the canal.",
+            "ptExample": "Um barco estreito se movia devagar ao longo do canal."
+          }
+        ],
+        "synonyms": ["channel", "waterway"],
+        "seeAlso": ["river", "lock"]
+      },
+      {
+        "word": "canvas",
+        "phonetics": "/ˈkæn.vəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "strong cloth used for painting on or for making tents and sails",
+        "ptDefinition": "tela (para pintar); lona",
+        "examples": [
+          {
+            "enExample": "She painted the landscape on a large canvas.",
+            "ptExample": "Ela pintou a paisagem numa tela grande."
+          }
+        ],
+        "synonyms": ["cloth", "fabric"],
+        "seeAlso": ["painting", "paint"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “canvas” (the cloth) with “canvass” (to ask people for votes or opinions).",
+            "ptNote": "Não confunda “canvas” (o tecido) com “canvass” (pedir votos ou opiniões)."
+          }
+        ]
+      },
+      {
+        "word": "capability",
+        "phonetics": "/ˌkeɪ.pəˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability or power to do something",
+        "ptDefinition": "capacidade; habilidade",
+        "examples": [
+          {
+            "enExample": "The new software has the capability to translate speech.",
+            "ptExample": "O novo software tem a capacidade de traduzir fala."
+          }
+        ],
+        "synonyms": ["ability", "capacity", "skill"],
+        "seeAlso": ["capable", "able"]
+      },
+      {
+        "word": "capitalism",
+        "phonetics": "/ˈkæp.ə.t̬əl.ɪ.zəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an economic system where private owners control trade and industry for profit",
+        "ptDefinition": "capitalismo",
+        "examples": [
+          {
+            "enExample": "The country moved towards capitalism in the 1990s.",
+            "ptExample": "O país avançou em direção ao capitalismo nos anos 1990."
+          }
+        ],
+        "antonyms": ["socialism", "communism"],
+        "seeAlso": ["economy", "profit", "market"]
+      },
+      {
+        "word": "capitalist",
+        "phonetics": "/ˈkæp.ə.t̬əl.ɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who owns or invests money in a business",
+        "ptDefinition": "capitalista",
+        "examples": [
+          {
+            "enExample": "The factory was built by a wealthy capitalist from the north.",
+            "ptExample": "A fábrica foi construída por um capitalista rico do norte."
+          }
+        ],
+        "antonyms": ["socialist", "communist"],
+        "seeAlso": ["capitalism", "investor"]
+      },
+      {
+        "word": "carbon",
+        "phonetics": "/ˈkɑːr.bən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a chemical element found in coal, diamonds and all living things",
+        "ptDefinition": "carbono",
+        "examples": [
+          {
+            "enExample": "Burning coal releases carbon into the air.",
+            "ptExample": "Queimar carvão libera carbono no ar."
+          }
+        ],
+        "seeAlso": ["oxygen", "emission"]
+      },
+      {
+        "word": "cargo",
+        "phonetics": "/ˈkɑːr.ɡoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the goods carried by a ship, plane or truck",
+        "ptDefinition": "carga",
+        "examples": [
+          {
+            "enExample": "The ship was carrying a cargo of coffee beans.",
+            "ptExample": "O navio levava uma carga de grãos de café."
+          }
+        ],
+        "synonyms": ["freight", "load", "goods"],
+        "seeAlso": ["ship", "truck"],
+        "notes": [
+          {
+            "enNote": "The plural is “cargoes”, not “cargos”.",
+            "ptNote": "O plural é “cargoes”, não “cargos”."
+          }
+        ]
+      },
+      {
+        "word": "carriage",
+        "phonetics": "/ˈker.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the separate parts of a train where people sit",
+        "ptDefinition": "vagão de passageiros",
+        "examples": [
+          {
+            "enExample": "We found two empty seats in the last carriage.",
+            "ptExample": "Encontramos dois lugares vazios no último vagão."
+          }
+        ],
+        "synonyms": ["car", "coach"],
+        "seeAlso": ["train", "platform"]
+      },
+      {
+        "word": "cartoon",
+        "phonetics": "/kɑːrˈtuːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a funny drawing, or a film made with drawings that move",
+        "ptDefinition": "desenho animado; charge",
+        "examples": [
+          {
+            "enExample": "The children watch cartoons every Saturday morning.",
+            "ptExample": "As crianças assistem a desenhos animados todo sábado de manhã."
+          }
+        ],
+        "synonyms": ["animation", "comic"],
+        "seeAlso": ["comic", "animation"]
+      },
+      {
+        "word": "casino",
+        "phonetics": "/kəˈsiː.noʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a building where people play games for money",
+        "ptDefinition": "cassino",
+        "examples": [
+          {
+            "enExample": "He lost a hundred dollars at the casino in one evening.",
+            "ptExample": "Ele perdeu cem dólares no cassino numa só noite."
+          }
+        ],
+        "seeAlso": ["gambling", "bet"]
+      },
+      {
+        "word": "casual",
+        "phonetics": "/ˈkæʒ.u.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relaxed and not formal; also happening by chance",
+        "ptDefinition": "casual; informal; descontraído",
+        "examples": [
+          {
+            "enExample": "The restaurant is smart, but casual clothes are fine.",
+            "ptExample": "O restaurante é chique, mas roupas casuais são aceitas."
+          },
+          {
+            "enExample": "It was only a casual remark and she soon forgot it.",
+            "ptExample": "Foi só um comentário casual e ela logo esqueceu."
+          }
+        ],
+        "synonyms": ["informal", "relaxed", "careless"],
+        "antonyms": ["formal", "official"],
+        "seeAlso": ["relaxed", "informal"]
+      },
+      {
+        "word": "casualty",
+        "phonetics": "/ˈkæʒ.u.əl.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person killed or injured in an accident or a war",
+        "ptDefinition": "vítima (morta ou ferida)",
+        "examples": [
+          {
+            "enExample": "The crash caused several casualties, but no one died.",
+            "ptExample": "O acidente causou várias vítimas, mas ninguém morreu."
+          }
+        ],
+        "synonyms": ["victim", "fatality"],
+        "seeAlso": ["accident", "injury"],
+        "notes": [
+          {
+            "enNote": "Not the same as Portuguese “casualidade”: “casualty” is a person hurt or killed, not a chance event.",
+            "ptNote": "Não é o mesmo que “casualidade”: “casualty” é uma pessoa ferida ou morta, não um acaso."
+          }
+        ]
+      },
+      {
+        "word": "catalogue",
+        "phonetics": "/ˈkæt̬.əl.ɑːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list of goods or items, often with pictures and prices",
+        "ptDefinition": "catálogo",
+        "examples": [
+          {
+            "enExample": "You can order anything from the winter catalogue.",
+            "ptExample": "Você pode encomendar qualquer coisa do catálogo de inverno."
+          }
+        ],
+        "synonyms": ["list", "directory", "index"],
+        "seeAlso": ["order", "price"],
+        "notes": [
+          {
+            "enNote": "American English spells it “catalog”; British English usually uses “catalogue”.",
+            "ptNote": "O inglês americano escreve “catalog”; o britânico costuma usar “catalogue”."
+          }
+        ]
+      },
+      {
+        "word": "cater",
+        "phonetics": "/ˈkeɪ.t̬ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to provide food and drink for an event or group of people",
+        "ptDefinition": "fornecer comida e bebida; atender",
+        "examples": [
+          {
+            "enExample": "A local company catered the wedding for eighty guests.",
+            "ptExample": "Uma empresa local forneceu a comida do casamento para oitenta convidados."
+          },
+          {
+            "enExample": "The hotel caters to business travellers and families.",
+            "ptExample": "O hotel atende viajantes de negócios e famílias."
+          }
+        ],
+        "synonyms": ["provide", "serve", "supply"],
+        "seeAlso": ["catering", "event"],
+        "notes": [
+          {
+            "enNote": "“Cater to” or “cater for” a group means to meet their needs; “cater an event” means to supply its food.",
+            "ptNote": "“Cater to” ou “cater for” um grupo significa atender suas necessidades; “cater an event” significa fornecer a comida."
+          }
+        ]
+      },
+      {
+        "word": "cattle",
+        "phonetics": "/ˈkæt̬.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "cows and bulls kept on a farm",
+        "ptDefinition": "gado; bois e vacas",
+        "examples": [
+          {
+            "enExample": "The farmer keeps cattle in the field behind the barn.",
+            "ptExample": "O fazendeiro cria gado no campo atrás do celeiro."
+          }
+        ],
+        "synonyms": ["cows", "livestock"],
+        "seeAlso": ["cow", "farm", "herd"],
+        "notes": [
+          {
+            "enNote": "“Cattle” is plural and uncountable: say “the cattle are outside”, never “a cattle” or “cattles”.",
+            "ptNote": "“Cattle” é plural e incontável: diga “the cattle are outside”, nunca “a cattle” ou “cattles”."
+          }
+        ]
+      },
+      {
+        "word": "caution",
+        "phonetics": "/ˈkɑː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "great care to avoid danger, or a warning about danger",
+        "ptDefinition": "cautela; cuidado; aviso",
+        "examples": [
+          {
+            "enExample": "Drive with caution on the wet road.",
+            "ptExample": "Dirija com cautela na estrada molhada."
+          },
+          {
+            "enExample": "The police gave a caution about pickpockets in the square.",
+            "ptExample": "A polícia fez um alerta sobre batedores de carteira na praça."
+          }
+        ],
+        "synonyms": ["care", "warning", "prudence"],
+        "antonyms": ["carelessness"],
+        "seeAlso": ["cautious", "warning"]
+      },
+      {
+        "word": "cautious",
+        "phonetics": "/ˈkɑː.ʃəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "careful to avoid danger or mistakes",
+        "ptDefinition": "cauteloso; cuidadoso",
+        "examples": [
+          {
+            "enExample": "She is cautious about lending money to friends.",
+            "ptExample": "Ela é cautelosa em emprestar dinheiro a amigos."
+          }
+        ],
+        "synonyms": ["careful", "wary", "prudent"],
+        "antonyms": ["careless", "reckless"],
+        "seeAlso": ["caution", "careful"]
+      },
+      {
+        "word": "celebrity",
+        "phonetics": "/səˈleb.rə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a famous person, especially in entertainment or sport",
+        "ptDefinition": "celebridade; famoso",
+        "examples": [
+          {
+            "enExample": "The magazine is full of photos of celebrities on holiday.",
+            "ptExample": "A revista está cheia de fotos de celebridades de férias."
+          }
+        ],
+        "synonyms": ["star", "famous person"],
+        "seeAlso": ["famous", "fame"]
+      },
+      {
+        "word": "cemetery",
+        "phonetics": "/ˈsem.ə.ter.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where dead people are buried",
+        "ptDefinition": "cemitério",
+        "examples": [
+          {
+            "enExample": "His grandparents are buried in the cemetery near the church.",
+            "ptExample": "Os avós dele estão enterrados no cemitério perto da igreja."
+          }
+        ],
+        "synonyms": ["graveyard", "burial ground"],
+        "seeAlso": ["grave", "funeral"],
+        "notes": [
+          {
+            "enNote": "Watch the spelling: “cemetery” has three e’s and no a, unlike Portuguese “cemitério”.",
+            "ptNote": "Atenção à grafia: “cemetery” tem três e e nenhum a, diferente de “cemitério”."
+          }
+        ]
+      },
+      {
+        "word": "certainty",
+        "phonetics": "/ˈsɝː.t̬ən.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being completely sure about something",
+        "ptDefinition": "certeza",
+        "examples": [
+          {
+            "enExample": "There is no certainty that prices will fall next year.",
+            "ptExample": "Não há certeza de que os preços vão cair no ano que vem."
+          }
+        ],
+        "synonyms": ["confidence", "assurance"],
+        "antonyms": ["doubt", "uncertainty"],
+        "seeAlso": ["certain", "sure"]
+      },
+      {
+        "word": "champion",
+        "phonetics": "/ˈtʃæm.pi.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or team that wins a competition",
+        "ptDefinition": "campeão; campeã",
+        "examples": [
+          {
+            "enExample": "She became world champion at the age of nineteen.",
+            "ptExample": "Ela se tornou campeã mundial aos dezenove anos."
+          }
+        ],
+        "synonyms": ["winner", "victor"],
+        "seeAlso": ["championship", "title"]
+      },
+      {
+        "word": "championship",
+        "phonetics": "/ˈtʃæm.pi.ən.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a competition to find the best player or team",
+        "ptDefinition": "campeonato",
+        "examples": [
+          {
+            "enExample": "Our school won the regional basketball championship.",
+            "ptExample": "Nossa escola ganhou o campeonato regional de basquete."
+          }
+        ],
+        "synonyms": ["tournament", "competition"],
+        "seeAlso": ["champion", "league"]
+      },
+      {
+        "word": "chaos",
+        "phonetics": "/ˈkeɪ.ɑːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation of complete disorder and confusion",
+        "ptDefinition": "caos",
+        "examples": [
+          {
+            "enExample": "The airport was in chaos after the snowstorm.",
+            "ptExample": "O aeroporto ficou no caos depois da tempestade de neve."
+          }
+        ],
+        "synonyms": ["disorder", "confusion", "mess"],
+        "antonyms": ["order", "calm"],
+        "seeAlso": ["confusion", "disorder"],
+        "notes": [
+          {
+            "enNote": "The “ch” is a /k/ sound and the stress is on the first syllable: /ˈkeɪ.ɑːs/.",
+            "ptNote": "O “ch” tem som de /k/ e a sílaba tônica é a primeira: /ˈkeɪ.ɑːs/."
+          }
+        ]
+      },
+      {
+        "word": "characterize",
+        "phonetics": "/ˈker.ək.tɚ.aɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to describe the typical qualities of someone or something",
+        "ptDefinition": "caracterizar; descrever",
+        "examples": [
+          {
+            "enExample": "The report characterizes the area as poor but peaceful.",
+            "ptExample": "O relatório caracteriza a região como pobre, mas tranquila."
+          }
+        ],
+        "synonyms": ["describe", "define", "portray"],
+        "seeAlso": ["character", "typical"],
+        "notes": [
+          {
+            "enNote": "British English also accepts “characterise”; American English uses “characterize”.",
+            "ptNote": "O inglês britânico também aceita “characterise”; o americano usa “characterize”."
+          }
+        ]
+      },
+      {
+        "word": "charm",
+        "phonetics": "/tʃɑːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pleasing quality that attracts people, or a small magic object",
+        "ptDefinition": "charme; encanto; amuleto",
+        "examples": [
+          {
+            "enExample": "He won the interview with his easy charm.",
+            "ptExample": "Ele conquistou a entrevista com seu charme natural."
+          },
+          {
+            "enExample": "She wears a small silver charm on a chain.",
+            "ptExample": "Ela usa um pequeno amuleto de prata numa corrente."
+          }
+        ],
+        "synonyms": ["appeal", "attraction", "magic"],
+        "seeAlso": ["charming", "attractive"]
+      },
+      {
+        "word": "charming",
+        "phonetics": "/ˈtʃɑːr.mɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very pleasant, friendly and attractive",
+        "ptDefinition": "encantador; charmoso",
+        "examples": [
+          {
+            "enExample": "We stayed in a charming little village by the sea.",
+            "ptExample": "Ficamos num vilarejo encantador à beira-mar."
+          }
+        ],
+        "synonyms": ["delightful", "lovely", "appealing"],
+        "antonyms": ["unpleasant", "rude"],
+        "seeAlso": ["charm", "friendly"]
+      },
+      {
+        "word": "charter",
+        "phonetics": "/ˈtʃɑːr.t̬ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hire a plane, boat or bus for your own group",
+        "ptDefinition": "fretar; alugar (veículo para uso próprio)",
+        "examples": [
+          {
+            "enExample": "We chartered a bus to take the whole class to the coast.",
+            "ptExample": "Fretamos um ônibus para levar a turma inteira ao litoral."
+          }
+        ],
+        "synonyms": ["hire", "rent", "lease"],
+        "seeAlso": ["flight", "rental"]
+      },
+      {
+        "word": "cheer",
+        "phonetics": "/tʃɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to shout loudly to show support or joy; to make someone happier",
+        "ptDefinition": "torcer; aplaudir; animar",
+        "examples": [
+          {
+            "enExample": "The crowd cheered when the team scored the winning goal.",
+            "ptExample": "A torcida vibrou quando o time marcou o gol da vitória."
+          },
+          {
+            "enExample": "She cheered up as soon as she heard the good news.",
+            "ptExample": "Ela se animou assim que ouviu a boa notícia."
+          }
+        ],
+        "synonyms": ["applaud", "shout", "encourage"],
+        "seeAlso": ["cheerful", "applause"]
+      },
+      {
+        "word": "chef",
+        "phonetics": "/ʃef/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a professional cook, especially the head cook in a restaurant",
+        "ptDefinition": "chefe de cozinha",
+        "examples": [
+          {
+            "enExample": "The chef prepared a special dish for our anniversary.",
+            "ptExample": "O chef preparou um prato especial para nosso aniversário de casamento."
+          }
+        ],
+        "synonyms": ["cook", "head cook"],
+        "seeAlso": ["kitchen", "restaurant"],
+        "notes": [
+          {
+            "enNote": "Pronounce it /ʃef/, not /tʃef/, and do not confuse it with “chief”, which means leader.",
+            "ptNote": "Pronuncie /ʃef/, não /tʃef/, e não confunda com “chief”, que significa chefe ou líder."
+          }
+        ]
+      },
+      {
+        "word": "childhood",
+        "phonetics": "/ˈtʃaɪld.hʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time when someone is a child",
+        "ptDefinition": "infância",
+        "examples": [
+          {
+            "enExample": "She spent her childhood on a farm in the south.",
+            "ptExample": "Ela passou a infância numa fazenda no sul."
+          }
+        ],
+        "synonyms": ["youth", "early years"],
+        "seeAlso": ["child", "adult"]
+      },
+      {
+        "word": "choir",
+        "phonetics": "/ˈkwaɪ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people who sing together",
+        "ptDefinition": "coral; coro",
+        "examples": [
+          {
+            "enExample": "He sings in the church choir every Sunday.",
+            "ptExample": "Ele canta no coral da igreja todo domingo."
+          }
+        ],
+        "synonyms": ["chorus", "singing group"],
+        "seeAlso": ["sing", "music"],
+        "notes": [
+          {
+            "enNote": "The “ch” sounds like /kw/: choir is pronounced /ˈkwaɪ.ɚ/, like “quire”.",
+            "ptNote": "O “ch” soa como /kw/: “choir” se pronuncia /ˈkwaɪ.ɚ/."
+          }
+        ]
+      },
+      {
+        "word": "chronic",
+        "phonetics": "/ˈkrɑː.nɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "continuing for a long time and difficult to cure or solve",
+        "ptDefinition": "crônico; persistente",
+        "examples": [
+          {
+            "enExample": "She suffers from chronic back pain.",
+            "ptExample": "Ela sofre de dor crônica nas costas."
+          },
+          {
+            "enExample": "The city has a chronic shortage of housing.",
+            "ptExample": "A cidade tem uma escassez crônica de moradias."
+          }
+        ],
+        "synonyms": ["persistent", "long-term", "constant"],
+        "antonyms": ["temporary", "acute"],
+        "seeAlso": ["illness", "severe"]
+      },
+      {
+        "word": "chunk",
+        "phonetics": "/tʃʌŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick solid piece of something, or a large part of something",
+        "ptDefinition": "pedaço grosso; bloco; parte grande",
+        "examples": [
+          {
+            "enExample": "He cut the cheese into large chunks.",
+            "ptExample": "Ele cortou o queijo em pedaços grandes."
+          }
+        ],
+        "synonyms": ["piece", "lump", "block"],
+        "seeAlso": ["slice", "piece"]
+      },
+      {
+        "word": "circuit",
+        "phonetics": "/ˈsɝː.kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a complete path that electricity flows around, or a circular route",
+        "ptDefinition": "circuito",
+        "examples": [
+          {
+            "enExample": "The lamp failed because the circuit was broken.",
+            "ptExample": "A lâmpada parou de funcionar porque o circuito estava interrompido."
+          }
+        ],
+        "synonyms": ["loop", "route"],
+        "seeAlso": ["electricity", "wire"]
+      },
+      {
+        "word": "circulate",
+        "phonetics": "/ˈsɝː.kjə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move around continuously through a system or place",
+        "ptDefinition": "circular; fazer circular; distribuir",
+        "examples": [
+          {
+            "enExample": "Blood circulates around the body in less than a minute.",
+            "ptExample": "O sangue circula pelo corpo em menos de um minuto."
+          },
+          {
+            "enExample": "Someone circulated the photos by email.",
+            "ptExample": "Alguém distribuiu as fotos por e-mail."
+          }
+        ],
+        "synonyms": ["flow", "spread", "distribute"],
+        "seeAlso": ["circulation", "blood"]
+      },
+      {
+        "word": "circulation",
+        "phonetics": "/ˌsɝː.kjəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the movement of blood around the body; the number of copies a newspaper sells",
+        "ptDefinition": "circulação; tiragem",
+        "examples": [
+          {
+            "enExample": "Regular exercise improves your circulation.",
+            "ptExample": "Exercício regular melhora a sua circulação."
+          }
+        ],
+        "synonyms": ["flow", "movement"],
+        "seeAlso": ["circulate", "blood"]
+      },
+      {
+        "word": "cite",
+        "phonetics": "/saɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to mention something as an example or as proof",
+        "ptDefinition": "citar; mencionar",
+        "examples": [
+          {
+            "enExample": "The author cites three studies to support her argument.",
+            "ptExample": "A autora cita três estudos para sustentar seu argumento."
+          }
+        ],
+        "synonyms": ["quote", "mention", "reference"],
+        "seeAlso": ["quote", "source"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “cite” (to quote) with “site” (a place or web page) or “sight” (the ability to see).",
+            "ptNote": "Não confunda “cite” (citar) com “site” (local ou página web) nem com “sight” (visão)."
+          }
+        ]
+      },
+      {
+        "word": "citizenship",
+        "phonetics": "/ˈsɪt̬.ə.zən.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the legal right to belong to a country",
+        "ptDefinition": "cidadania",
+        "examples": [
+          {
+            "enExample": "She applied for citizenship after ten years in the country.",
+            "ptExample": "Ela pediu cidadania depois de dez anos no país."
+          }
+        ],
+        "seeAlso": ["citizen", "passport"]
+      },
+      {
+        "word": "civic",
+        "phonetics": "/ˈsɪv.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a town or city and the duties of the people who live there",
+        "ptDefinition": "cívico; municipal",
+        "examples": [
+          {
+            "enExample": "The mayor thanked the civic groups that cleaned the park.",
+            "ptExample": "O prefeito agradeceu aos grupos cívicos que limparam o parque."
+          }
+        ],
+        "synonyms": ["municipal", "public"],
+        "seeAlso": ["citizen", "city"]
+      },
+      {
+        "word": "civilian",
+        "phonetics": "/səˈvɪl.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is not a soldier or a police officer",
+        "ptDefinition": "civil; pessoa que não é militar",
+        "examples": [
+          {
+            "enExample": "The attack injured several civilians near the market.",
+            "ptExample": "O ataque feriu vários civis perto do mercado."
+          }
+        ],
+        "antonyms": ["soldier"],
+        "seeAlso": ["army", "war"]
+      },
+      {
+        "word": "civilization",
+        "phonetics": "/ˌsɪv.ə.ləˈzeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a developed society with cities, writing and government",
+        "ptDefinition": "civilização",
+        "examples": [
+          {
+            "enExample": "Ancient Egyptian civilization lasted for thousands of years.",
+            "ptExample": "A civilização do antigo Egito durou milhares de anos."
+          }
+        ],
+        "synonyms": ["society", "culture"],
+        "seeAlso": ["ancient", "society"],
+        "notes": [
+          {
+            "enNote": "British English also writes “civilisation” with an s.",
+            "ptNote": "O inglês britânico também escreve “civilisation” com s."
+          }
+        ]
+      },
+      {
+        "word": "clarify",
+        "phonetics": "/ˈker.ə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something easier to understand",
+        "ptDefinition": "esclarecer; deixar claro",
+        "examples": [
+          {
+            "enExample": "Could you clarify what you mean by “flexible hours”?",
+            "ptExample": "Você poderia esclarecer o que quer dizer com “horário flexível”?"
+          }
+        ],
+        "synonyms": ["explain", "clear up"],
+        "seeAlso": ["clarity", "explain"],
+        "notes": [
+          {
+            "enNote": "“Clarify” takes a direct object: say “clarify the rule”, not “clarify about the rule”.",
+            "ptNote": "“Clarify” pede objeto direto: diga “clarify the rule”, não “clarify about the rule”."
+          }
+        ]
+      },
+      {
+        "word": "clarity",
+        "phonetics": "/ˈker.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being clear and easy to understand",
+        "ptDefinition": "clareza",
+        "examples": [
+          {
+            "enExample": "The report explains the problem with great clarity.",
+            "ptExample": "O relatório explica o problema com grande clareza."
+          }
+        ],
+        "synonyms": ["clearness", "accuracy"],
+        "antonyms": ["confusion"],
+        "seeAlso": ["clarify", "clear"]
+      },
+      {
+        "word": "clash",
+        "phonetics": "/klæʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fight or argue; to look bad together; to happen at the same time",
+        "ptDefinition": "confrontar; brigar; combinar mal; coincidir",
+        "examples": [
+          {
+            "enExample": "The two groups of fans clashed outside the stadium.",
+            "ptExample": "Os dois grupos de torcedores se enfrentaram do lado de fora do estádio."
+          },
+          {
+            "enExample": "The meeting clashes with my English class.",
+            "ptExample": "A reunião choca com a minha aula de inglês."
+          }
+        ],
+        "synonyms": ["fight", "conflict", "collide"],
+        "seeAlso": ["conflict", "argue"]
+      },
+      {
+        "word": "classical",
+        "phonetics": "/ˈklæs.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to ancient Greece and Rome, or to traditional serious music",
+        "ptDefinition": "clássico (da antiguidade ou música erudita)",
+        "examples": [
+          {
+            "enExample": "She studied classical languages at university.",
+            "ptExample": "Ela estudou línguas clássicas na universidade."
+          },
+          {
+            "enExample": "He listens to classical music while he works.",
+            "ptExample": "Ele ouve música clássica enquanto trabalha."
+          }
+        ],
+        "synonyms": ["traditional", "ancient"],
+        "seeAlso": ["classic", "music"],
+        "notes": [
+          {
+            "enNote": "“Classic” means of high quality or very typical; “classical” refers to ancient cultures or serious music.",
+            "ptNote": "“Classic” significa de alta qualidade ou típico; “classical” se refere a culturas antigas ou música erudita."
+          }
+        ]
+      },
+      {
+        "word": "classification",
+        "phonetics": "/ˌklæs.ə.fəˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of putting things into groups by type",
+        "ptDefinition": "classificação",
+        "examples": [
+          {
+            "enExample": "The library uses a simple classification system for novels.",
+            "ptExample": "A biblioteca usa um sistema simples de classificação para romances."
+          }
+        ],
+        "synonyms": ["grouping", "sorting", "category"],
+        "seeAlso": ["classify", "category"]
+      },
+      {
+        "word": "classify",
+        "phonetics": "/ˈklæs.ə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put things into groups according to their type",
+        "ptDefinition": "classificar",
+        "examples": [
+          {
+            "enExample": "Scientists classify these animals as mammals.",
+            "ptExample": "Os cientistas classificam esses animais como mamíferos."
+          }
+        ],
+        "synonyms": ["sort", "group", "categorize"],
+        "seeAlso": ["classification", "category"]
+      },
+      {
+        "word": "clause",
+        "phonetics": "/klɔːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a part of a sentence with a subject and verb, or a part of a contract",
+        "ptDefinition": "oração; cláusula",
+        "examples": [
+          {
+            "enExample": "The contract has a clause about late payment.",
+            "ptExample": "O contrato tem uma cláusula sobre pagamento atrasado."
+          }
+        ],
+        "synonyms": ["section", "condition", "provision"],
+        "seeAlso": ["sentence", "contract"],
+        "notes": [
+          {
+            "enNote": "The ending sounds like /z/: clause is /klɔːz/, and it rhymes with “laws”.",
+            "ptNote": "O final soa como /z/: “clause” é /klɔːz/ e rima com “laws”."
+          }
+        ]
+      },
+      {
+        "word": "cleaning",
+        "phonetics": "/ˈkliː.nɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of making a place clean",
+        "ptDefinition": "limpeza",
+        "examples": [
+          {
+            "enExample": "The cleaning takes me two hours on Saturdays.",
+            "ptExample": "A limpeza me toma duas horas nos sábados."
+          }
+        ],
+        "synonyms": ["housework", "tidying"],
+        "seeAlso": ["clean", "housework"]
+      },
+      {
+        "word": "cliff",
+        "phonetics": "/klɪf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a high, steep side of rock, often beside the sea",
+        "ptDefinition": "penhasco; falésia",
+        "examples": [
+          {
+            "enExample": "We walked along the cliff and looked down at the sea.",
+            "ptExample": "Caminhamos ao longo do penhasco e olhamos para o mar lá embaixo."
+          }
+        ],
+        "synonyms": ["rock face", "precipice"],
+        "seeAlso": ["coast", "rock"]
+      },
+      {
+        "word": "cling",
+        "phonetics": "/klɪŋ/",
+        "partOfSpeech": "irregular verb (past: clung / participle: clung)",
+        "enDefinition": "to hold on to something tightly, or to fit very closely",
+        "ptDefinition": "agarrar-se; grudar; colar ao corpo",
+        "examples": [
+          {
+            "enExample": "The child clung to her mother’s hand in the crowd.",
+            "ptExample": "A criança se agarrou à mão da mãe no meio da multidão."
+          }
+        ],
+        "synonyms": ["hold", "stick", "grip"],
+        "seeAlso": ["hold", "grasp"],
+        "notes": [
+          {
+            "enNote": "Irregular: cling – clung – clung. Use “cling to”, not “cling on someone”.",
+            "ptNote": "Irregular: cling – clung – clung. Use “cling to”, não “cling on someone”."
+          }
+        ]
+      },
+      {
+        "word": "clinic",
+        "phonetics": "/ˈklɪn.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where people go for medical advice or treatment",
+        "ptDefinition": "clínica; posto de saúde",
+        "examples": [
+          {
+            "enExample": "The clinic opens at eight every weekday morning.",
+            "ptExample": "A clínica abre às oito todas as manhãs de dias úteis."
+          }
+        ],
+        "synonyms": ["health centre", "surgery"],
+        "seeAlso": ["hospital", "doctor"]
+      },
+      {
+        "word": "clinical",
+        "phonetics": "/ˈklɪn.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to medical treatment or tests; also cold and without emotion",
+        "ptDefinition": "clínico; frio, sem emoção",
+        "examples": [
+          {
+            "enExample": "The drug is still in clinical trials.",
+            "ptExample": "O medicamento ainda está em testes clínicos."
+          }
+        ],
+        "synonyms": ["medical", "unemotional"],
+        "seeAlso": ["clinic", "trial"]
+      },
+      {
+        "word": "clip",
+        "phonetics": "/klɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small object that fastens things together, or a short piece of video",
+        "ptDefinition": "clipe; prendedor; trecho de vídeo",
+        "examples": [
+          {
+            "enExample": "He fixed the papers together with a paper clip.",
+            "ptExample": "Ele prendeu os papéis com um clipe de papel."
+          },
+          {
+            "enExample": "The clip of the goal got a million views.",
+            "ptExample": "O vídeo do gol teve um milhão de visualizações."
+          }
+        ],
+        "synonyms": ["fastener", "excerpt"],
+        "seeAlso": ["video", "fasten"]
+      },
+      {
+        "word": "closure",
+        "phonetics": "/ˈkloʊ.ʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the permanent closing of a business or place, or a feeling that something has ended",
+        "ptDefinition": "fechamento; encerramento",
+        "examples": [
+          {
+            "enExample": "The factory closure left two hundred people without work.",
+            "ptExample": "O fechamento da fábrica deixou duzentas pessoas sem trabalho."
+          }
+        ],
+        "synonyms": ["shutdown", "ending"],
+        "antonyms": ["opening"],
+        "seeAlso": ["close", "shutdown"]
+      },
+      {
+        "word": "clue",
+        "phonetics": "/kluː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of information that helps solve a problem or mystery",
+        "ptDefinition": "pista; indício",
+        "examples": [
+          {
+            "enExample": "The police found an important clue near the door.",
+            "ptExample": "A polícia encontrou uma pista importante perto da porta."
+          }
+        ],
+        "synonyms": ["hint", "sign", "evidence"],
+        "seeAlso": ["mystery", "solve"]
+      },
+      {
+        "word": "cluster",
+        "phonetics": "/ˈklʌs.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small group of things of the same type that are close together",
+        "ptDefinition": "grupo; conjunto; aglomerado",
+        "examples": [
+          {
+            "enExample": "A cluster of small shops stands near the station.",
+            "ptExample": "Um conjunto de lojinhas fica perto da estação."
+          }
+        ],
+        "synonyms": ["group", "bunch", "collection"],
+        "seeAlso": ["group", "bunch"]
+      },
+      {
+        "word": "coalition",
+        "phonetics": "/ˌkoʊ.əˈlɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a government or group formed by several parties working together",
+        "ptDefinition": "coalizão; coligação",
+        "examples": [
+          {
+            "enExample": "The two parties formed a coalition after the election.",
+            "ptExample": "Os dois partidos formaram uma coalizão depois da eleição."
+          }
+        ],
+        "synonyms": ["alliance", "union", "partnership"],
+        "seeAlso": ["party", "alliance"]
+      },
+      {
+        "word": "coastal",
+        "phonetics": "/ˈkoʊ.stəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "near the sea or on the coast",
+        "ptDefinition": "costeiro; litorâneo",
+        "examples": [
+          {
+            "enExample": "We drove along a quiet coastal road for hours.",
+            "ptExample": "Dirigimos por uma estrada costeira tranquila durante horas."
+          }
+        ],
+        "synonyms": ["seaside", "shoreline"],
+        "seeAlso": ["coast", "beach"]
+      },
+      {
+        "word": "cocktail",
+        "phonetics": "/ˈkɑːk.teɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cold alcoholic drink made by mixing several drinks together",
+        "ptDefinition": "coquetel; drinque",
+        "examples": [
+          {
+            "enExample": "They served cocktails on the terrace before dinner.",
+            "ptExample": "Eles serviram coquetéis na varanda antes do jantar."
+          }
+        ],
+        "synonyms": ["drink", "mixed drink"],
+        "seeAlso": ["wine", "bar"]
+      },
+      {
+        "word": "cognitive",
+        "phonetics": "/ˈkɑːɡ.nə.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to thinking, learning and understanding",
+        "ptDefinition": "cognitivo",
+        "examples": [
+          {
+            "enExample": "Sleep problems can affect cognitive performance at work.",
+            "ptExample": "Problemas de sono podem afetar o desempenho cognitivo no trabalho."
+          }
+        ],
+        "synonyms": ["mental", "intellectual"],
+        "seeAlso": ["memory", "learning"]
+      },
+      {
+        "word": "coincide",
+        "phonetics": "/ˌkoʊ.ɪnˈsaɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to happen at the same time, or to be the same or very similar",
+        "ptDefinition": "coincidir",
+        "examples": [
+          {
+            "enExample": "My holiday coincided with my brother’s wedding.",
+            "ptExample": "Minhas férias coincidiram com o casamento do meu irmão."
+          }
+        ],
+        "synonyms": ["match", "overlap", "agree"],
+        "seeAlso": ["coincidence", "agree"]
+      },
+      {
+        "word": "coincidence",
+        "phonetics": "/koʊˈɪn.sə.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation where two things happen at the same time by chance",
+        "ptDefinition": "coincidência",
+        "examples": [
+          {
+            "enExample": "It was a coincidence that we booked the same flight.",
+            "ptExample": "Foi coincidência termos reservado o mesmo voo."
+          }
+        ],
+        "synonyms": ["chance", "accident"],
+        "seeAlso": ["coincide", "chance"]
+      },
+      {
+        "word": "collaborate",
+        "phonetics": "/kəˈlæb.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to work together with someone to produce something",
+        "ptDefinition": "colaborar; trabalhar em conjunto",
+        "examples": [
+          {
+            "enExample": "The two universities collaborated on the research project.",
+            "ptExample": "As duas universidades colaboraram no projeto de pesquisa."
+          }
+        ],
+        "synonyms": ["cooperate", "work together"],
+        "seeAlso": ["collaboration", "team"],
+        "notes": [
+          {
+            "enNote": "Use “collaborate with” a person or group: “collaborate with a partner”, never “collaborate to a partner”.",
+            "ptNote": "Use “collaborate with” uma pessoa ou grupo: “collaborate with a partner”, nunca “collaborate to a partner”."
+          }
+        ]
+      },
+      {
+        "word": "collaboration",
+        "phonetics": "/kəˌlæb.əˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of working together with other people",
+        "ptDefinition": "colaboração",
+        "examples": [
+          {
+            "enExample": "The album is a collaboration between a singer and a pianist.",
+            "ptExample": "O álbum é uma colaboração entre uma cantora e um pianista."
+          }
+        ],
+        "synonyms": ["teamwork", "partnership", "cooperation"],
+        "seeAlso": ["collaborate", "team"]
+      },
+      {
+        "word": "collective",
+        "phonetics": "/kəˈlek.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "shared by or belonging to all the members of a group",
+        "ptDefinition": "coletivo; em grupo",
+        "examples": [
+          {
+            "enExample": "The team made a collective decision to stop the project.",
+            "ptExample": "A equipe tomou uma decisão coletiva de parar o projeto."
+          }
+        ],
+        "synonyms": ["shared", "joint", "common"],
+        "antonyms": ["individual"],
+        "seeAlso": ["group", "individual"]
+      },
+      {
+        "word": "collector",
+        "phonetics": "/kəˈlek.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who collects things as a hobby",
+        "ptDefinition": "colecionador; colecionadora",
+        "examples": [
+          {
+            "enExample": "My uncle is a collector of old coins and stamps.",
+            "ptExample": "Meu tio é colecionador de moedas e selos antigos."
+          }
+        ],
+        "synonyms": ["hobbyist", "gatherer"],
+        "seeAlso": ["collection", "collect"]
+      },
+      {
+        "word": "collision",
+        "phonetics": "/kəˈlɪʒ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a crash between two vehicles or objects",
+        "ptDefinition": "colisão; batida",
+        "examples": [
+          {
+            "enExample": "The collision damaged both cars but nobody was hurt.",
+            "ptExample": "A colisão danificou os dois carros, mas ninguém se machucou."
+          }
+        ],
+        "synonyms": ["crash", "accident", "impact"],
+        "seeAlso": ["crash", "accident"]
+      },
+      {
+        "word": "colonial",
+        "phonetics": "/kəˈloʊ.ni.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a country that controls another country, or to colonies",
+        "ptDefinition": "colonial",
+        "examples": [
+          {
+            "enExample": "The town still has many colonial buildings from the 1700s.",
+            "ptExample": "A cidade ainda tem muitos prédios coloniais dos anos 1700."
+          }
+        ],
+        "seeAlso": ["colony", "empire"]
+      },
+      {
+        "word": "colony",
+        "phonetics": "/ˈkɑː.lə.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a country or area controlled by another country, or a group of animals living together",
+        "ptDefinition": "colônia",
+        "examples": [
+          {
+            "enExample": "The island was a British colony for two centuries.",
+            "ptExample": "A ilha foi colônia britânica por dois séculos."
+          }
+        ],
+        "synonyms": ["settlement", "territory"],
+        "seeAlso": ["colonial", "empire"]
+      },
+      {
+        "word": "colourful",
+        "phonetics": "/ˈkʌl.ɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having many bright colours, or interesting and full of variety",
+        "ptDefinition": "colorido; cheio de cor",
+        "examples": [
+          {
+            "enExample": "The market was full of colourful fruit and flowers.",
+            "ptExample": "O mercado estava cheio de frutas e flores coloridas."
+          }
+        ],
+        "synonyms": ["bright", "vivid"],
+        "antonyms": ["dull", "plain"],
+        "seeAlso": ["colour", "bright"],
+        "notes": [
+          {
+            "enNote": "American English spells it “colorful” with one l.",
+            "ptNote": "O inglês americano escreve “colorful”, com um l só."
+          }
+        ]
+      },
+      {
+        "word": "columnist",
+        "phonetics": "/ˈkɑː.ləm.nɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a journalist who writes a regular article for a newspaper or magazine",
+        "ptDefinition": "colunista",
+        "examples": [
+          {
+            "enExample": "She works as a columnist for a daily newspaper.",
+            "ptExample": "Ela trabalha como colunista de um jornal diário."
+          }
+        ],
+        "synonyms": ["journalist", "writer"],
+        "seeAlso": ["column", "newspaper"]
+      },
+      {
+        "word": "combat",
+        "phonetics": "/ˈkɑːm.bæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "fighting, especially between soldiers in a war",
+        "ptDefinition": "combate",
+        "examples": [
+          {
+            "enExample": "The soldiers were injured in close combat.",
+            "ptExample": "Os soldados ficaram feridos em combate corpo a corpo."
+          }
+        ],
+        "synonyms": ["fighting", "battle", "war"],
+        "antonyms": ["peace"],
+        "seeAlso": ["war", "battle"],
+        "notes": [
+          {
+            "enNote": "The noun is stressed on the first syllable /ˈkɑːm.bæt/; the verb is /kəmˈbæt/.",
+            "ptNote": "O substantivo tem a tônica na primeira sílaba /ˈkɑːm.bæt/; o verbo é /kəmˈbæt/."
+          }
+        ]
+      },
+      {
+        "word": "comic",
+        "phonetics": "/ˈkɑː.mɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "funny and making people laugh",
+        "ptDefinition": "cômico; engraçado",
+        "examples": [
+          {
+            "enExample": "The film is a comic story about a clumsy detective.",
+            "ptExample": "O filme é uma história cômica sobre um detetive desastrado."
+          }
+        ],
+        "synonyms": ["funny", "humorous"],
+        "antonyms": ["serious", "tragic"],
+        "seeAlso": ["comedy", "humour"]
+      },
+      {
+        "word": "commander",
+        "phonetics": "/kəˈmæn.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an officer in charge of a group of soldiers or a ship",
+        "ptDefinition": "comandante",
+        "examples": [
+          {
+            "enExample": "The commander ordered his soldiers to return to base.",
+            "ptExample": "O comandante ordenou que seus soldados voltassem à base."
+          }
+        ],
+        "synonyms": ["leader", "officer", "chief"],
+        "seeAlso": ["army", "order"]
+      },
+      {
+        "word": "commence",
+        "phonetics": "/kəˈmens/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to begin, especially in a formal situation",
+        "ptDefinition": "iniciar; começar",
+        "examples": [
+          {
+            "enExample": "The ceremony will commence at nine o’clock sharp.",
+            "ptExample": "A cerimônia começará pontualmente às nove horas."
+          }
+        ],
+        "synonyms": ["begin", "start"],
+        "antonyms": ["end", "finish"],
+        "seeAlso": ["begin", "start"],
+        "notes": [
+          {
+            "enNote": "This is a formal word; in everyday speech people usually say “start” or “begin”.",
+            "ptNote": "É uma palavra formal; na fala do dia a dia as pessoas costumam dizer “start” ou “begin”."
+          }
+        ]
+      },
+      {
+        "word": "commentary",
+        "phonetics": "/ˈkɑː.mən.ter.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a spoken description of an event as it happens, or a written explanation",
+        "ptDefinition": "comentário; narração",
+        "examples": [
+          {
+            "enExample": "We listened to the radio commentary on the match.",
+            "ptExample": "Ouvimos a narração da partida pelo rádio."
+          }
+        ],
+        "synonyms": ["narration", "description"],
+        "seeAlso": ["commentator", "describe"]
+      },
+      {
+        "word": "commentator",
+        "phonetics": "/ˈkɑː.mən.teɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who describes an event on TV or radio as it happens",
+        "ptDefinition": "comentarista; narrador",
+        "examples": [
+          {
+            "enExample": "The commentator sounded excited when the goal went in.",
+            "ptExample": "O narrador pareceu empolgado quando o gol saiu."
+          }
+        ],
+        "synonyms": ["narrator", "reporter"],
+        "seeAlso": ["commentary", "broadcast"]
+      },
+      {
+        "word": "commerce",
+        "phonetics": "/ˈkɑː.mɝːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the buying and selling of goods and services",
+        "ptDefinition": "comércio",
+        "examples": [
+          {
+            "enExample": "The city grew rich through trade and commerce.",
+            "ptExample": "A cidade ficou rica por meio do comércio."
+          }
+        ],
+        "synonyms": ["trade", "business"],
+        "seeAlso": ["commercial", "trade"]
+      },
+      {
+        "word": "commissioner",
+        "phonetics": "/kəˈmɪʃ.ən.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official in charge of a department or a sports organization",
+        "ptDefinition": "comissário; dirigente",
+        "examples": [
+          {
+            "enExample": "The police commissioner promised more officers on the streets.",
+            "ptExample": "O comissário de polícia prometeu mais policiais nas ruas."
+          }
+        ],
+        "synonyms": ["official", "chief", "head"],
+        "seeAlso": ["commission", "police"]
+      },
+      {
+        "word": "commodity",
+        "phonetics": "/kəˈmɑː.də.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a product that can be bought and sold, like oil or coffee",
+        "ptDefinition": "mercadoria; produto negociável",
+        "examples": [
+          {
+            "enExample": "Coffee is an important commodity for the country’s economy.",
+            "ptExample": "O café é uma mercadoria importante para a economia do país."
+          }
+        ],
+        "synonyms": ["goods", "product", "merchandise"],
+        "seeAlso": ["trade", "goods"]
+      },
+      {
+        "word": "communist",
+        "phonetics": "/ˈkɑː.mjə.nɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who believes the state should own property and industry",
+        "ptDefinition": "comunista",
+        "examples": [
+          {
+            "enExample": "His grandfather was a communist who fought in the war.",
+            "ptExample": "O avô dele era comunista e lutou na guerra."
+          }
+        ],
+        "antonyms": ["capitalist"],
+        "seeAlso": ["communism", "socialist"]
+      },
+      {
+        "word": "companion",
+        "phonetics": "/kəmˈpæn.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who travels with you or spends time with you",
+        "ptDefinition": "companheiro; acompanhante",
+        "examples": [
+          {
+            "enExample": "The old man’s dog was his only companion.",
+            "ptExample": "O cachorro do velho era sua única companhia."
+          }
+        ],
+        "synonyms": ["friend", "partner", "escort"],
+        "seeAlso": ["company", "friend"]
+      },
+      {
+        "word": "comparable",
+        "phonetics": "/ˈkɑːm.pɚ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "similar enough to be compared, or about the same size or quality",
+        "ptDefinition": "comparável; semelhante",
+        "examples": [
+          {
+            "enExample": "The two cities have comparable populations.",
+            "ptExample": "As duas cidades têm populações comparáveis."
+          }
+        ],
+        "synonyms": ["similar", "equivalent", "equal"],
+        "antonyms": ["different"],
+        "seeAlso": ["compare", "comparison"],
+        "notes": [
+          {
+            "enNote": "Say “comparable to” or “comparable with”, never “comparable than”.",
+            "ptNote": "Diga “comparable to” ou “comparable with”, nunca “comparable than”."
+          }
+        ]
+      },
+      {
+        "word": "comparative",
+        "phonetics": "/kəmˈper.ə.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "measured or judged by comparing something with something else",
+        "ptDefinition": "comparativo; relativo",
+        "examples": [
+          {
+            "enExample": "The report gives a comparative analysis of both systems.",
+            "ptExample": "O relatório apresenta uma análise comparativa dos dois sistemas."
+          }
+        ],
+        "synonyms": ["relative", "contrastive"],
+        "seeAlso": ["compare", "comparison"]
+      },
+      {
+        "word": "compassion",
+        "phonetics": "/kəmˈpæʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling of sympathy for people who are suffering",
+        "ptDefinition": "compaixão",
+        "examples": [
+          {
+            "enExample": "She treats her patients with great compassion.",
+            "ptExample": "Ela trata seus pacientes com grande compaixão."
+          }
+        ],
+        "synonyms": ["sympathy", "kindness", "pity"],
+        "antonyms": ["cruelty"],
+        "seeAlso": ["kind", "sympathy"]
+      },
+      {
+        "word": "compensation",
+        "phonetics": "/ˌkɑːm.pənˈseɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid to someone for loss or injury, or something that makes a bad situation better",
+        "ptDefinition": "indenização; compensação",
+        "examples": [
+          {
+            "enExample": "He received compensation for the injury at work.",
+            "ptExample": "Ele recebeu indenização pelo ferimento no trabalho."
+          }
+        ],
+        "synonyms": ["payment", "damages", "reward"],
+        "seeAlso": ["compensate", "insurance"]
+      }
+    ]
   }
 ]

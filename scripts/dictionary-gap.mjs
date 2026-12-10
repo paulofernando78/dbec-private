@@ -1,16 +1,24 @@
 #!/usr/bin/env node
-// Recalcula quantas palavras da lista Oxford 3000 ainda faltam no dicionário.
-// Uso: node scripts/dictionary-gap.mjs [--check]
+// Recalcula quantas palavras de uma lista Oxford ainda faltam no dicionário.
+// Uso: node scripts/dictionary-gap.mjs [--check] [--list lista.txt] [--out faltantes.txt]
 //
-// A lista de faltantes vive em docs/dictionary-gap/oxford-3000-missing.txt.
+// A lista de faltantes padrão vive em docs/dictionary-gap/oxford-3000-missing.txt.
 // O script remove dela o que já foi adicionado (considerando formas americanas
 // equivalentes às britânicas da lista) e imprime o recorte por letra.
 
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 
+const args = process.argv.slice(2);
+const getArg = (name) => {
+  const index = args.indexOf(`--${name}`);
+  return index === -1 ? undefined : args[index + 1];
+};
+
 const dictionaryDir = "app/data/dictionary";
-const gapPath = "docs/dictionary-gap/oxford-3000-missing.txt";
-const checkOnly = process.argv.includes("--check");
+const sourcePath =
+  getArg("list") ?? "docs/dictionary-gap/oxford-3000-missing.txt";
+const gapPath = getArg("out") ?? sourcePath;
+const checkOnly = args.includes("--check");
 
 const normalize = (word) =>
   word
@@ -70,7 +78,7 @@ for (const file of readdirSync(dictionaryDir).filter((name) => name.endsWith(".j
   }
 }
 
-const pending = readFileSync(gapPath, "utf8").split("\n").map((line) => line.trim()).filter(Boolean);
+const pending = readFileSync(sourcePath, "utf8").split("\n").map((line) => line.trim()).filter(Boolean);
 // "frighten away/off" vale por "frighten away" e "frighten off".
 const slashVariants = (word) => {
   const match = word.match(/^(.*\S)\/(\S+)$/);

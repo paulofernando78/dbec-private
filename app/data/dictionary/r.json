@@ -5068,5 +5068,1719 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "racial",
+        "phonetics": "/ˈreɪ.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to race or to differences between races",
+        "ptDefinition": "racial",
+        "examples": [
+          {
+            "enExample": "The company denies any racial discrimination in hiring.",
+            "ptExample": "A empresa nega qualquer discriminação racial nas contratações."
+          }
+        ],
+        "synonyms": ["ethnic", "race-related"],
+        "seeAlso": ["racism", "racist"]
+      },
+      {
+        "word": "racism",
+        "phonetics": "/ˈreɪ.sɪ.zəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "unfair treatment of people because of their race",
+        "ptDefinition": "racismo",
+        "examples": [
+          {
+            "enExample": "The school has strict rules against racism.",
+            "ptExample": "A escola tem regras rígidas contra o racismo."
+          }
+        ],
+        "synonyms": ["prejudice", "discrimination"],
+        "seeAlso": ["racial", "racist"]
+      },
+      {
+        "word": "racist",
+        "phonetics": "/ˈreɪ.sɪst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "believing that one race is better than other races",
+        "ptDefinition": "racista",
+        "examples": [
+          {
+            "enExample": "He was suspended for making racist jokes at work.",
+            "ptExample": "Ele foi suspenso por fazer piadas racistas no trabalho."
+          }
+        ],
+        "synonyms": ["prejudiced", "discriminatory"],
+        "seeAlso": ["racism", "racial"]
+      },
+      {
+        "word": "radar",
+        "phonetics": "/ˈreɪ.dɑːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a system that uses radio waves to find planes or ships",
+        "ptDefinition": "radar",
+        "examples": [
+          {
+            "enExample": "The plane appeared on the radar just before landing.",
+            "ptExample": "O avião apareceu no radar pouco antes de pousar."
+          }
+        ],
+        "seeAlso": ["signal", "detection"]
+      },
+      {
+        "word": "radiation",
+        "phonetics": "/ˌreɪ.diˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "energy that travels in waves, sometimes harmful to people",
+        "ptDefinition": "radiação",
+        "examples": [
+          {
+            "enExample": "Workers wear special clothes to protect them from radiation.",
+            "ptExample": "Os trabalhadores usam roupas especiais para se proteger da radiação."
+          }
+        ],
+        "synonyms": ["rays", "emissions"],
+        "notes": [
+          {
+            "enNote": "“Radiation” is uncountable: say “a lot of radiation”, not “a radiation”.",
+            "ptNote": "“Radiation” é incontável: diga “a lot of radiation”, não “a radiation”."
+          }
+        ]
+      },
+      {
+        "word": "radical",
+        "phonetics": "/ˈræd.ɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very new and different, or far from what most people accept",
+        "ptDefinition": "radical; extremo",
+        "examples": [
+          {
+            "enExample": "The plan needs radical changes, not small repairs.",
+            "ptExample": "O plano precisa de mudanças radicais, não de pequenos reparos."
+          }
+        ],
+        "synonyms": ["extreme", "fundamental", "drastic"],
+        "antonyms": ["moderate", "conservative"]
+      },
+      {
+        "word": "rage",
+        "phonetics": "/reɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very strong feeling of anger that is hard to control",
+        "ptDefinition": "fúria; raiva intensa",
+        "examples": [
+          {
+            "enExample": "He shouted in rage and left the room.",
+            "ptExample": "Ele gritou de fúria e saiu da sala."
+          }
+        ],
+        "synonyms": ["fury", "anger", "outrage"],
+        "seeAlso": ["angry", "furious"]
+      },
+      {
+        "word": "raid",
+        "phonetics": "/reɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden attack, or a surprise visit by the police",
+        "ptDefinition": "ataque surpresa; operação policial",
+        "examples": [
+          {
+            "enExample": "Police made a raid on the warehouse at dawn.",
+            "ptExample": "A polícia fez uma operação no galpão ao amanhecer."
+          }
+        ],
+        "synonyms": ["attack", "invasion"],
+        "seeAlso": ["robbery", "police"]
+      },
+      {
+        "word": "rally",
+        "phonetics": "/ˈræl.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large public meeting where people support a cause",
+        "ptDefinition": "comício; manifestação",
+        "examples": [
+          {
+            "enExample": "Thousands of people joined the rally in the main square.",
+            "ptExample": "Milhares de pessoas participaram do comício na praça principal."
+          }
+        ],
+        "synonyms": ["gathering", "demonstration", "protest"],
+        "seeAlso": ["protest", "campaign"]
+      },
+      {
+        "word": "random",
+        "phonetics": "/ˈræn.dəm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "chosen or happening without a plan or pattern",
+        "ptDefinition": "aleatório",
+        "examples": [
+          {
+            "enExample": "We chose a random number between one and ten.",
+            "ptExample": "Escolhemos um número aleatório entre um e dez."
+          }
+        ],
+        "synonyms": ["chance", "arbitrary", "unplanned"],
+        "antonyms": ["planned", "deliberate"]
+      },
+      {
+        "word": "ranking",
+        "phonetics": "/ˈræŋ.kɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list that shows who or what is best in a group",
+        "ptDefinition": "classificação; ranking",
+        "examples": [
+          {
+            "enExample": "She is second in the world ranking of tennis players.",
+            "ptExample": "Ela é a segunda no ranking mundial de tenistas."
+          }
+        ],
+        "synonyms": ["table", "list", "standings"]
+      },
+      {
+        "word": "rape",
+        "phonetics": "/reɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious crime in which someone is forced to have sex",
+        "ptDefinition": "estupro",
+        "examples": [
+          {
+            "enExample": "The court gave him ten years in prison for rape.",
+            "ptExample": "O tribunal o condenou a dez anos de prisão por estupro."
+          }
+        ],
+        "synonyms": ["sexual assault"]
+      },
+      {
+        "word": "rat",
+        "phonetics": "/ræt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small animal with a long tail, like a large mouse",
+        "ptDefinition": "rato",
+        "examples": [
+          {
+            "enExample": "A rat ran across the kitchen floor last night.",
+            "ptExample": "Um rato correu pelo chão da cozinha ontem à noite."
+          }
+        ],
+        "synonyms": ["rodent"],
+        "seeAlso": ["mouse", "pest"]
+      },
+      {
+        "word": "rating",
+        "phonetics": "/ˈreɪ.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a score that shows how good or popular something is",
+        "ptDefinition": "avaliação; nota",
+        "examples": [
+          {
+            "enExample": "The film got a high rating from most critics.",
+            "ptExample": "O filme recebeu uma nota alta da maioria dos críticos."
+          }
+        ],
+        "synonyms": ["score", "grade", "evaluation"],
+        "seeAlso": ["ranking", "review"]
+      },
+      {
+        "word": "ratio",
+        "phonetics": "/ˈreɪ.ʃoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the relationship between two amounts, shown in numbers",
+        "ptDefinition": "proporção; razão",
+        "examples": [
+          {
+            "enExample": "The ratio of students to teachers is about ten to one.",
+            "ptExample": "A proporção de alunos por professor é de cerca de dez para um."
+          }
+        ],
+        "synonyms": ["proportion", "relation"],
+        "notes": [
+          {
+            "enNote": "A “ratio” compares two amounts; a “rate” measures change over time.",
+            "ptNote": "Um “ratio” compara duas quantidades; um “rate” mede mudança ao longo do tempo."
+          }
+        ]
+      },
+      {
+        "word": "rational",
+        "phonetics": "/ˈræʃ.ən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on clear thinking rather than feelings",
+        "ptDefinition": "racional",
+        "examples": [
+          {
+            "enExample": "It was a rational decision, based on the facts.",
+            "ptExample": "Foi uma decisão racional, baseada nos fatos."
+          }
+        ],
+        "synonyms": ["logical", "sensible", "reasonable"],
+        "antonyms": ["irrational", "emotional"]
+      },
+      {
+        "word": "ray",
+        "phonetics": "/reɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a narrow line of light or heat from the sun",
+        "ptDefinition": "raio",
+        "examples": [
+          {
+            "enExample": "A ray of sunlight came through the curtains.",
+            "ptExample": "Um raio de sol entrou pelas cortinas."
+          }
+        ],
+        "synonyms": ["beam", "shaft"],
+        "seeAlso": ["sunlight", "radiation"]
+      },
+      {
+        "word": "readily",
+        "phonetics": "/ˈred.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "quickly and without difficulty or hesitation",
+        "ptDefinition": "prontamente; facilmente",
+        "examples": [
+          {
+            "enExample": "He readily agreed to help us move the furniture.",
+            "ptExample": "Ele concordou prontamente em nos ajudar a mudar os móveis."
+          }
+        ],
+        "synonyms": ["willingly", "easily", "quickly"],
+        "antonyms": ["reluctantly"]
+      },
+      {
+        "word": "realization",
+        "phonetics": "/ˌriː.ə.ləˈzeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the moment when you suddenly understand something",
+        "ptDefinition": "percepção; constatação",
+        "examples": [
+          {
+            "enExample": "The realization that she had lost her keys came slowly.",
+            "ptExample": "A percepção de que tinha perdido as chaves veio aos poucos."
+          }
+        ],
+        "synonyms": ["awareness", "understanding"],
+        "seeAlso": ["realize", "discovery"]
+      },
+      {
+        "word": "realm",
+        "phonetics": "/relm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a particular area of activity, interest or knowledge",
+        "ptDefinition": "campo; domínio",
+        "examples": [
+          {
+            "enExample": "This question belongs to the realm of science.",
+            "ptExample": "Essa questão pertence ao campo da ciência."
+          }
+        ],
+        "synonyms": ["area", "field", "domain"]
+      },
+      {
+        "word": "reasoning",
+        "phonetics": "/ˈriː.zən.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way someone thinks and reaches a conclusion",
+        "ptDefinition": "raciocínio",
+        "examples": [
+          {
+            "enExample": "Her reasoning was clear and easy to follow.",
+            "ptExample": "O raciocínio dela era claro e fácil de acompanhar."
+          }
+        ],
+        "synonyms": ["logic", "thinking"],
+        "seeAlso": ["argue", "reason"]
+      },
+      {
+        "word": "reassure",
+        "phonetics": "/ˌriː.əˈʃʊr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel less worried about something",
+        "ptDefinition": "tranquilizar; sossegar",
+        "examples": [
+          {
+            "enExample": "The doctor reassured us that the baby was healthy.",
+            "ptExample": "O médico nos tranquilizou dizendo que o bebê estava saudável."
+          }
+        ],
+        "synonyms": ["comfort", "calm", "soothe"],
+        "seeAlso": ["relieve", "relieved"]
+      },
+      {
+        "word": "rebel",
+        "phonetics": "/ˈreb.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who fights against the people in power",
+        "ptDefinition": "rebelde",
+        "examples": [
+          {
+            "enExample": "The rebels took control of the northern city.",
+            "ptExample": "Os rebeldes assumiram o controle da cidade do norte."
+          }
+        ],
+        "synonyms": ["revolutionary", "insurgent"],
+        "seeAlso": ["rebellion", "protest"],
+        "notes": [
+          {
+            "enNote": "As a noun, “rebel” has the stress on the first syllable; the verb is /rɪˈbel/.",
+            "ptNote": "Como substantivo, “rebel” tem a tônica na primeira sílaba; o verbo é /rɪˈbel/."
+          }
+        ]
+      },
+      {
+        "word": "rebellion",
+        "phonetics": "/rɪˈbel.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an attempt by a group to fight against a government or rules",
+        "ptDefinition": "rebelião",
+        "examples": [
+          {
+            "enExample": "The rebellion was stopped after three weeks of fighting.",
+            "ptExample": "A rebelião foi contida depois de três semanas de combates."
+          }
+        ],
+        "synonyms": ["revolt", "uprising"],
+        "seeAlso": ["rebel", "protest"]
+      },
+      {
+        "word": "rebuild",
+        "phonetics": "/ˌriːˈbɪld/",
+        "partOfSpeech": "irregular verb (past: rebuilt / participle: rebuilt)",
+        "enDefinition": "to build something again after it has been damaged",
+        "ptDefinition": "reconstruir; montar de novo",
+        "examples": [
+          {
+            "enExample": "The town had to rebuild the bridge after the flood.",
+            "ptExample": "A cidade teve que reconstruir a ponte depois da enchente."
+          }
+        ],
+        "synonyms": ["reconstruct", "restore"],
+        "seeAlso": ["reconstruction", "build"]
+      },
+      {
+        "word": "receiver",
+        "phonetics": "/rɪˈsiː.vɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a phone that you hold to your ear",
+        "ptDefinition": "fone; aparelho",
+        "examples": [
+          {
+            "enExample": "She put the receiver down without saying goodbye.",
+            "ptExample": "Ela desligou o fone sem se despedir."
+          }
+        ],
+        "synonyms": ["handset"],
+        "seeAlso": ["recipient", "phone"]
+      },
+      {
+        "word": "recession",
+        "phonetics": "/rɪˈseʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period when a country’s economy becomes weaker",
+        "ptDefinition": "recessão",
+        "examples": [
+          {
+            "enExample": "Many shops closed during the recession.",
+            "ptExample": "Muitas lojas fecharam durante a recessão."
+          }
+        ],
+        "synonyms": ["downturn", "slump"],
+        "antonyms": ["growth", "boom"],
+        "seeAlso": ["economy", "unemployment"]
+      },
+      {
+        "word": "recipient",
+        "phonetics": "/rɪˈsɪp.i.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who receives something",
+        "ptDefinition": "destinatário; receptor",
+        "examples": [
+          {
+            "enExample": "The recipient of the prize was a young scientist.",
+            "ptExample": "O destinatário do prêmio era um jovem cientista."
+          }
+        ],
+        "synonyms": ["receiver", "beneficiary"]
+      },
+      {
+        "word": "recommendation",
+        "phonetics": "/ˌrek.ə.menˈdeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "advice about what someone should do or choose",
+        "ptDefinition": "recomendação",
+        "examples": [
+          {
+            "enExample": "My teacher wrote a recommendation for my university application.",
+            "ptExample": "Minha professora escreveu uma recomendação para minha candidatura à universidade."
+          }
+        ],
+        "synonyms": ["advice", "suggestion"],
+        "seeAlso": ["recommend", "reference"]
+      },
+      {
+        "word": "reconstruction",
+        "phonetics": "/ˌriː.kənˈstrʌk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of building something again after it was damaged",
+        "ptDefinition": "reconstrução",
+        "examples": [
+          {
+            "enExample": "The reconstruction of the city centre took five years.",
+            "ptExample": "A reconstrução do centro da cidade levou cinco anos."
+          }
+        ],
+        "synonyms": ["rebuilding", "restoration"],
+        "seeAlso": ["rebuild", "restoration"]
+      },
+      {
+        "word": "recount",
+        "phonetics": "/rɪˈkaʊnt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to tell someone the story of something that happened",
+        "ptDefinition": "relatar; contar em detalhes",
+        "examples": [
+          {
+            "enExample": "She recounted the whole story to the police.",
+            "ptExample": "Ela relatou toda a história à polícia."
+          }
+        ],
+        "synonyms": ["relate", "narrate", "tell"]
+      },
+      {
+        "word": "recruit",
+        "phonetics": "/rɪˈkruːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find new people to join a company or group",
+        "ptDefinition": "recrutar; contratar",
+        "examples": [
+          {
+            "enExample": "The firm is recruiting engineers for its new office.",
+            "ptExample": "A empresa está recrutando engenheiros para o novo escritório."
+          }
+        ],
+        "synonyms": ["hire", "enlist"],
+        "seeAlso": ["recruitment", "employee"]
+      },
+      {
+        "word": "recruitment",
+        "phonetics": "/rɪˈkruːt.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of finding new people to join a company",
+        "ptDefinition": "recrutamento",
+        "examples": [
+          {
+            "enExample": "The recruitment process takes about three weeks.",
+            "ptExample": "O processo de recrutamento leva cerca de três semanas."
+          }
+        ],
+        "synonyms": ["hiring", "staffing"],
+        "seeAlso": ["recruit", "interview"]
+      },
+      {
+        "word": "recycle",
+        "phonetics": "/ˌriːˈsaɪ.kəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to treat used things so that they can be used again",
+        "ptDefinition": "reciclar",
+        "examples": [
+          {
+            "enExample": "We recycle glass, paper and plastic at home.",
+            "ptExample": "Reciclamos vidro, papel e plástico em casa."
+          }
+        ],
+        "synonyms": ["reuse", "reprocess"],
+        "seeAlso": ["rubbish", "waste"]
+      },
+      {
+        "word": "referee",
+        "phonetics": "/ˌref.əˈriː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person who makes sure players follow the rules in a game",
+        "ptDefinition": "árbitro",
+        "examples": [
+          {
+            "enExample": "The referee sent two players off the field.",
+            "ptExample": "O árbitro expulsou dois jogadores de campo."
+          }
+        ],
+        "synonyms": ["umpire", "judge"],
+        "seeAlso": ["rugby", "match"]
+      },
+      {
+        "word": "referendum",
+        "phonetics": "/ˌref.əˈren.dəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vote by all the people of a country on one question",
+        "ptDefinition": "referendo",
+        "examples": [
+          {
+            "enExample": "The country held a referendum on changing the voting age.",
+            "ptExample": "O país realizou um referendo sobre a mudança da idade de voto."
+          }
+        ],
+        "synonyms": ["vote", "plebiscite"],
+        "seeAlso": ["election", "vote"]
+      },
+      {
+        "word": "reflection",
+        "phonetics": "/rɪˈflek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an image in a mirror, or careful thought about something",
+        "ptDefinition": "reflexo; reflexão",
+        "examples": [
+          {
+            "enExample": "She saw her reflection in the shop window.",
+            "ptExample": "Ela viu seu reflexo na vitrine da loja."
+          }
+        ],
+        "synonyms": ["image", "thought"],
+        "seeAlso": ["mirror", "reflect"]
+      },
+      {
+        "word": "refuge",
+        "phonetics": "/ˈref.juːdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a safe place where you are protected from danger",
+        "ptDefinition": "refúgio; abrigo",
+        "examples": [
+          {
+            "enExample": "The hikers found refuge in a small hut.",
+            "ptExample": "Os caminhantes encontraram refúgio numa pequena cabana."
+          }
+        ],
+        "synonyms": ["shelter", "sanctuary", "haven"],
+        "seeAlso": ["refugee", "safety"]
+      },
+      {
+        "word": "refugee",
+        "phonetics": "/ˌref.juˈdʒiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who has escaped from a country in danger",
+        "ptDefinition": "refugiado",
+        "examples": [
+          {
+            "enExample": "The refugee family was given a flat and some help.",
+            "ptExample": "A família de refugiados recebeu um apartamento e alguma ajuda."
+          }
+        ],
+        "synonyms": ["exile", "displaced person"],
+        "seeAlso": ["refuge", "immigrant"]
+      },
+      {
+        "word": "regain",
+        "phonetics": "/rɪˈɡeɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get something back after losing it",
+        "ptDefinition": "recuperar; retomar",
+        "examples": [
+          {
+            "enExample": "It took him a month to regain his strength.",
+            "ptExample": "Ele levou um mês para recuperar as forças."
+          }
+        ],
+        "synonyms": ["recover", "get back"],
+        "antonyms": ["lose"]
+      },
+      {
+        "word": "regardless",
+        "phonetics": "/rɪˈɡɑːrd.ləs/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "without letting something change your plans or opinion",
+        "ptDefinition": "independentemente; de qualquer modo",
+        "examples": [
+          {
+            "enExample": "She went running regardless of the cold weather.",
+            "ptExample": "Ela foi correr independentemente do frio."
+          }
+        ],
+        "synonyms": ["anyway", "nevertheless"],
+        "notes": [
+          {
+            "enNote": "Use “regardless of” before a noun: “regardless of the cost”.",
+            "ptNote": "Use “regardless of” antes de um substantivo: “regardless of the cost”."
+          }
+        ]
+      },
+      {
+        "word": "regime",
+        "phonetics": "/reɪˈʒiːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a government or system of rule, often a strict one",
+        "ptDefinition": "regime",
+        "examples": [
+          {
+            "enExample": "The old regime was known for its strict laws.",
+            "ptExample": "O antigo regime era conhecido por suas leis rígidas."
+          }
+        ],
+        "synonyms": ["government", "administration"],
+        "seeAlso": ["reign", "politics"],
+        "notes": [
+          {
+            "enNote": "“Regime” often sounds negative; use “government” for a neutral meaning.",
+            "ptNote": "“Regime” costuma soar negativo; use “government” para um sentido neutro."
+          }
+        ]
+      },
+      {
+        "word": "registration",
+        "phonetics": "/ˌredʒ.əˈstreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of putting a name or detail on an official list",
+        "ptDefinition": "inscrição; registro",
+        "examples": [
+          {
+            "enExample": "Registration for the course closes on Friday.",
+            "ptExample": "As inscrições para o curso terminam na sexta-feira."
+          }
+        ],
+        "synonyms": ["enrolment", "sign-up"],
+        "seeAlso": ["register", "form"]
+      },
+      {
+        "word": "regulate",
+        "phonetics": "/ˈreɡ.jə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to control an activity by making and enforcing rules",
+        "ptDefinition": "regular; controlar",
+        "examples": [
+          {
+            "enExample": "New laws regulate how companies use personal data.",
+            "ptExample": "Novas leis regulam como as empresas usam dados pessoais."
+          }
+        ],
+        "synonyms": ["control", "supervise", "govern"],
+        "seeAlso": ["regulator", "rule"]
+      },
+      {
+        "word": "regulator",
+        "phonetics": "/ˈreɡ.jə.leɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official group that controls an industry or activity",
+        "ptDefinition": "órgão regulador; regulador",
+        "examples": [
+          {
+            "enExample": "The regulator fined the bank for poor service.",
+            "ptExample": "O órgão regulador multou o banco por mau atendimento."
+          }
+        ],
+        "synonyms": ["watchdog", "authority"],
+        "seeAlso": ["regulate", "regulatory"]
+      },
+      {
+        "word": "regulatory",
+        "phonetics": "/ˈreɡ.jə.lə.tɔːr.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to official rules that control an activity",
+        "ptDefinition": "regulatório",
+        "examples": [
+          {
+            "enExample": "Banks face many regulatory checks before they open.",
+            "ptExample": "Os bancos enfrentam muitas verificações regulatórias antes de abrir."
+          }
+        ],
+        "synonyms": ["supervisory", "controlling"],
+        "seeAlso": ["regulate", "regulator"]
+      },
+      {
+        "word": "rehabilitation",
+        "phonetics": "/ˌriː.əˌbɪl.əˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "help given so someone can return to a normal life or job",
+        "ptDefinition": "reabilitação",
+        "examples": [
+          {
+            "enExample": "He spent six months in rehabilitation after the accident.",
+            "ptExample": "Ele passou seis meses em reabilitação depois do acidente."
+          }
+        ],
+        "synonyms": ["recovery", "therapy"],
+        "seeAlso": ["recover", "treatment"]
+      },
+      {
+        "word": "reign",
+        "phonetics": "/reɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the period during which a king or queen rules",
+        "ptDefinition": "reinado",
+        "examples": [
+          {
+            "enExample": "Her reign as queen lasted forty years.",
+            "ptExample": "Seu reinado como rainha durou quarenta anos."
+          }
+        ],
+        "synonyms": ["rule", "monarchy"],
+        "seeAlso": ["king", "queen"],
+        "notes": [
+          {
+            "enNote": "“Reign” sounds the same as “rain” and “rein” but has a different meaning.",
+            "ptNote": "“Reign” soa igual a “rain” e “rein”, mas tem significado diferente."
+          }
+        ]
+      },
+      {
+        "word": "reinforce",
+        "phonetics": "/ˌriː.ɪnˈfɔːrs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something stronger or make an idea clearer",
+        "ptDefinition": "reforçar",
+        "examples": [
+          {
+            "enExample": "The bridge was reinforced with steel bars.",
+            "ptExample": "A ponte foi reforçada com barras de aço."
+          }
+        ],
+        "synonyms": ["strengthen", "support", "bolster"],
+        "antonyms": ["weaken"]
+      },
+      {
+        "word": "rejection",
+        "phonetics": "/rɪˈdʒek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of refusing to accept someone or something",
+        "ptDefinition": "rejeição; recusa",
+        "examples": [
+          {
+            "enExample": "The rejection of his plan surprised the whole team.",
+            "ptExample": "A rejeição do plano dele surpreendeu toda a equipe."
+          }
+        ],
+        "synonyms": ["refusal", "denial"],
+        "antonyms": ["acceptance", "approval"]
+      },
+      {
+        "word": "relevance",
+        "phonetics": "/ˈrel.ə.vəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the connection between something and the subject being discussed",
+        "ptDefinition": "relevância",
+        "examples": [
+          {
+            "enExample": "The teacher explained the relevance of the topic to daily life.",
+            "ptExample": "A professora explicou a relevância do tema para a vida diária."
+          }
+        ],
+        "synonyms": ["connection", "importance"],
+        "antonyms": ["irrelevance"],
+        "seeAlso": ["relevant"]
+      },
+      {
+        "word": "reliability",
+        "phonetics": "/rɪˌlaɪ.əˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being able to be trusted",
+        "ptDefinition": "confiabilidade",
+        "examples": [
+          {
+            "enExample": "The reliability of the bus service has improved.",
+            "ptExample": "A confiabilidade do serviço de ônibus melhorou."
+          }
+        ],
+        "synonyms": ["trustworthiness", "dependability"],
+        "seeAlso": ["reliable"]
+      },
+      {
+        "word": "reliable",
+        "phonetics": "/rɪˈlaɪ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to be trusted to work well or tell the truth",
+        "ptDefinition": "confiável",
+        "examples": [
+          {
+            "enExample": "She is a reliable friend who always keeps her word.",
+            "ptExample": "Ela é uma amiga confiável que sempre cumpre a palavra."
+          }
+        ],
+        "synonyms": ["dependable", "trustworthy"],
+        "antonyms": ["unreliable"],
+        "seeAlso": ["reliability"]
+      },
+      {
+        "word": "relieve",
+        "phonetics": "/rɪˈliːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make pain or a problem less strong",
+        "ptDefinition": "aliviar",
+        "examples": [
+          {
+            "enExample": "This cream will relieve the pain in your back.",
+            "ptExample": "Este creme vai aliviar a dor nas suas costas."
+          }
+        ],
+        "synonyms": ["ease", "reduce", "soothe"],
+        "seeAlso": ["relieved", "pain"]
+      },
+      {
+        "word": "relieved",
+        "phonetics": "/rɪˈliːvd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling happy because a worry or problem has gone",
+        "ptDefinition": "aliviado",
+        "examples": [
+          {
+            "enExample": "I was relieved to hear that everyone was safe.",
+            "ptExample": "Fiquei aliviado ao saber que todos estavam bem."
+          }
+        ],
+        "synonyms": ["reassured", "glad"],
+        "antonyms": ["worried", "anxious"],
+        "seeAlso": ["relieve"]
+      },
+      {
+        "word": "reluctant",
+        "phonetics": "/rɪˈlʌk.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not wanting to do something and therefore slow to do it",
+        "ptDefinition": "relutante",
+        "examples": [
+          {
+            "enExample": "He was reluctant to lend his car to a stranger.",
+            "ptExample": "Ele estava relutante em emprestar o carro a um estranho."
+          }
+        ],
+        "synonyms": ["unwilling", "hesitant", "resistant"],
+        "antonyms": ["willing", "eager"],
+        "notes": [
+          {
+            "enNote": "Use “reluctant to + verb”: “reluctant to leave”, not “reluctant of leaving”.",
+            "ptNote": "Use “reluctant to + verbo”: “reluctant to leave”, não “reluctant of leaving”."
+          }
+        ]
+      },
+      {
+        "word": "remainder",
+        "phonetics": "/rɪˈmeɪn.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of something that is left after the rest is used",
+        "ptDefinition": "restante; resto",
+        "examples": [
+          {
+            "enExample": "She read the remainder of the letter in silence.",
+            "ptExample": "Ela leu o restante da carta em silêncio."
+          }
+        ],
+        "synonyms": ["rest", "remnant"],
+        "seeAlso": ["remain", "leftover"]
+      },
+      {
+        "word": "remedy",
+        "phonetics": "/ˈrem.ə.di/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a way to solve a problem or cure an illness",
+        "ptDefinition": "remédio; solução",
+        "examples": [
+          {
+            "enExample": "There is no simple remedy for traffic in big cities.",
+            "ptExample": "Não há solução simples para o trânsito nas grandes cidades."
+          }
+        ],
+        "synonyms": ["cure", "solution", "treatment"],
+        "seeAlso": ["treat", "solve"]
+      },
+      {
+        "word": "reminder",
+        "phonetics": "/rɪˈmaɪn.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that makes you remember a fact or a job",
+        "ptDefinition": "lembrete",
+        "examples": [
+          {
+            "enExample": "I set a reminder on my phone for the dentist appointment.",
+            "ptExample": "Coloquei um lembrete no celular para a consulta com o dentista."
+          }
+        ],
+        "synonyms": ["note", "prompt"],
+        "seeAlso": ["remember", "remind"]
+      },
+      {
+        "word": "render",
+        "phonetics": "/ˈren.dɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone or something be in a certain state",
+        "ptDefinition": "tornar; deixar",
+        "examples": [
+          {
+            "enExample": "The injury rendered him unable to play for months.",
+            "ptExample": "A lesão o deixou incapaz de jogar por meses."
+          }
+        ],
+        "synonyms": ["make", "cause"],
+        "notes": [
+          {
+            "enNote": "This use is formal and common in “render something useless or impossible”.",
+            "ptNote": "Esse uso é formal e comum em “render something useless or impossible”."
+          }
+        ]
+      },
+      {
+        "word": "renew",
+        "phonetics": "/rɪˈnuː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make an official document valid again, or start again",
+        "ptDefinition": "renovar",
+        "examples": [
+          {
+            "enExample": "I need to renew my passport before the trip.",
+            "ptExample": "Preciso renovar meu passaporte antes da viagem."
+          }
+        ],
+        "synonyms": ["extend", "restart", "refresh"],
+        "seeAlso": ["renewal", "expire"]
+      },
+      {
+        "word": "renowned",
+        "phonetics": "/rɪˈnaʊnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "famous for being very good at something",
+        "ptDefinition": "renomado; famoso",
+        "examples": [
+          {
+            "enExample": "The city is renowned for its beautiful old bridges.",
+            "ptExample": "A cidade é renomada por suas belas pontes antigas."
+          }
+        ],
+        "synonyms": ["famous", "celebrated", "well-known"],
+        "antonyms": ["unknown", "obscure"]
+      },
+      {
+        "word": "rental",
+        "phonetics": "/ˈren.təl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid, or the act of paying, to use something",
+        "ptDefinition": "aluguel; locação",
+        "examples": [
+          {
+            "enExample": "Car rental at the airport is very expensive.",
+            "ptExample": "O aluguel de carro no aeroporto é muito caro."
+          }
+        ],
+        "synonyms": ["hire", "lease"],
+        "seeAlso": ["rent", "tenant"]
+      },
+      {
+        "word": "replacement",
+        "phonetics": "/rɪˈpleɪs.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thing or person that takes the place of another",
+        "ptDefinition": "substituto; substituição",
+        "examples": [
+          {
+            "enExample": "We need a replacement for the broken printer.",
+            "ptExample": "Precisamos de um substituto para a impressora quebrada."
+          }
+        ],
+        "synonyms": ["substitute", "successor"],
+        "seeAlso": ["replace"]
+      },
+      {
+        "word": "reportedly",
+        "phonetics": "/rɪˈpɔːr.t̬ɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "according to what people say, although it is not proved",
+        "ptDefinition": "segundo relatos; supostamente",
+        "examples": [
+          {
+            "enExample": "The singer is reportedly working on a new album.",
+            "ptExample": "A cantora estaria supostamente trabalhando em um novo álbum."
+          }
+        ],
+        "synonyms": ["allegedly", "supposedly"],
+        "seeAlso": ["report", "reporter"]
+      },
+      {
+        "word": "reporter",
+        "phonetics": "/rɪˈpɔːr.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who writes or tells the news",
+        "ptDefinition": "repórter",
+        "examples": [
+          {
+            "enExample": "A reporter asked the mayor about the new school.",
+            "ptExample": "Um repórter perguntou ao prefeito sobre a nova escola."
+          }
+        ],
+        "synonyms": ["journalist", "correspondent"],
+        "seeAlso": ["news", "reporting"]
+      },
+      {
+        "word": "reporting",
+        "phonetics": "/rɪˈpɔːr.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of writing or presenting news for the public",
+        "ptDefinition": "reportagem; cobertura jornalística",
+        "examples": [
+          {
+            "enExample": "Her reporting on the war won an important prize.",
+            "ptExample": "A cobertura dela sobre a guerra ganhou um prêmio importante."
+          }
+        ],
+        "synonyms": ["coverage", "journalism"],
+        "seeAlso": ["reporter", "news"]
+      },
+      {
+        "word": "representation",
+        "phonetics": "/ˌrep.rɪ.zenˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of speaking or acting for another person or group",
+        "ptDefinition": "representação",
+        "examples": [
+          {
+            "enExample": "The group asked for better representation in parliament.",
+            "ptExample": "O grupo pediu mais representação no parlamento."
+          }
+        ],
+        "synonyms": ["depiction", "portrayal"],
+        "seeAlso": ["represent", "representative"]
+      },
+      {
+        "word": "reproduction",
+        "phonetics": "/ˌriː.prəˈdʌk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a copy of a work of art, or the process of making young",
+        "ptDefinition": "reprodução",
+        "examples": [
+          {
+            "enExample": "The museum sells cheap reproductions of the famous painting.",
+            "ptExample": "O museu vende reproduções baratas da pintura famosa."
+          }
+        ],
+        "synonyms": ["copy", "replica"],
+        "seeAlso": ["reproduce", "original"]
+      },
+      {
+        "word": "republic",
+        "phonetics": "/rɪˈpʌb.lɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a country ruled by an elected government, not a king",
+        "ptDefinition": "república",
+        "examples": [
+          {
+            "enExample": "Brazil became a republic in 1889.",
+            "ptExample": "O Brasil se tornou uma república em 1889."
+          }
+        ],
+        "seeAlso": ["democracy", "president"]
+      },
+      {
+        "word": "researcher",
+        "phonetics": "/rɪˈsɝː.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who studies a subject carefully to find new facts",
+        "ptDefinition": "pesquisador",
+        "examples": [
+          {
+            "enExample": "The researchers found a new way to clean dirty water.",
+            "ptExample": "Os pesquisadores encontraram uma nova forma de limpar água suja."
+          }
+        ],
+        "synonyms": ["scholar", "investigator", "scientist"],
+        "seeAlso": ["research", "study"]
+      },
+      {
+        "word": "resemble",
+        "phonetics": "/rɪˈzem.bəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look like or be similar to someone or something",
+        "ptDefinition": "parecer-se com; assemelhar-se a",
+        "examples": [
+          {
+            "enExample": "People say I resemble my grandfather when he was young.",
+            "ptExample": "As pessoas dizem que me pareço com meu avô quando era jovem."
+          }
+        ],
+        "synonyms": ["look like", "take after"],
+        "seeAlso": ["similar", "like"],
+        "notes": [
+          {
+            "enNote": "“Resemble” needs no preposition: “She resembles her mother”, not “resembles to”.",
+            "ptNote": "“Resemble” não pede preposição: “She resembles her mother”, não “resembles to”."
+          }
+        ]
+      },
+      {
+        "word": "reside",
+        "phonetics": "/rɪˈzaɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to live in a particular place, used in formal writing",
+        "ptDefinition": "residir; morar",
+        "examples": [
+          {
+            "enExample": "The family resides in a small town near the coast.",
+            "ptExample": "A família reside numa pequena cidade perto da costa."
+          }
+        ],
+        "synonyms": ["live", "dwell", "stay"],
+        "seeAlso": ["residence", "resident"]
+      },
+      {
+        "word": "residence",
+        "phonetics": "/ˈrez.ə.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a house, or the fact of living in a place",
+        "ptDefinition": "residência; moradia",
+        "examples": [
+          {
+            "enExample": "The president’s official residence is in the capital.",
+            "ptExample": "A residência oficial do presidente fica na capital."
+          }
+        ],
+        "synonyms": ["home", "house", "dwelling"],
+        "seeAlso": ["reside", "residential"]
+      },
+      {
+        "word": "residential",
+        "phonetics": "/ˌrez.əˈden.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "describing an area with houses, not shops or factories",
+        "ptDefinition": "residencial",
+        "examples": [
+          {
+            "enExample": "They live in a quiet residential area near the park.",
+            "ptExample": "Eles moram numa área residencial tranquila perto do parque."
+          }
+        ],
+        "seeAlso": ["residence", "neighbourhood"]
+      },
+      {
+        "word": "residue",
+        "phonetics": "/ˈrez.ə.duː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount of something left after a process",
+        "ptDefinition": "resíduo; resto",
+        "examples": [
+          {
+            "enExample": "Wipe the table to remove the sticky residue.",
+            "ptExample": "Passe um pano na mesa para remover o resíduo grudento."
+          }
+        ],
+        "synonyms": ["remains", "remnant", "leftover"],
+        "seeAlso": ["remainder"]
+      },
+      {
+        "word": "resign",
+        "phonetics": "/rɪˈzaɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to officially tell your employer that you are leaving your job",
+        "ptDefinition": "demitir-se; renunciar",
+        "examples": [
+          {
+            "enExample": "She resigned from her job to travel for a year.",
+            "ptExample": "Ela pediu demissão para viajar por um ano."
+          }
+        ],
+        "synonyms": ["quit", "step down", "leave"],
+        "seeAlso": ["resignation", "retire"],
+        "notes": [
+          {
+            "enNote": "“Resign” means you leave your job; “fire someone” is the company’s action.",
+            "ptNote": "“Resign” é você deixar o emprego; “fire someone” é a ação da empresa."
+          }
+        ]
+      },
+      {
+        "word": "resignation",
+        "phonetics": "/ˌrez.ɪɡˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of officially leaving your job",
+        "ptDefinition": "demissão; renúncia",
+        "examples": [
+          {
+            "enExample": "The minister announced his resignation on Monday.",
+            "ptExample": "O ministro anunciou sua demissão na segunda-feira."
+          }
+        ],
+        "synonyms": ["departure", "notice"],
+        "seeAlso": ["resign"]
+      },
+      {
+        "word": "resolution",
+        "phonetics": "/ˌrez.əˈluː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a firm promise to yourself, or an official decision",
+        "ptDefinition": "resolução; propósito",
+        "examples": [
+          {
+            "enExample": "My New Year’s resolution is to run every morning.",
+            "ptExample": "Meu propósito de Ano-Novo é correr todas as manhãs."
+          }
+        ],
+        "synonyms": ["promise", "decision", "pledge"],
+        "seeAlso": ["solve", "decide"]
+      },
+      {
+        "word": "respective",
+        "phonetics": "/rɪˈspek.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to each person or thing separately, in order",
+        "ptDefinition": "respectivo",
+        "examples": [
+          {
+            "enExample": "After the race, the runners returned to their respective teams.",
+            "ptExample": "Depois da corrida, os corredores voltaram para suas respectivas equipes."
+          }
+        ],
+        "synonyms": ["individual", "separate", "own"],
+        "seeAlso": ["respectively"]
+      },
+      {
+        "word": "respectively",
+        "phonetics": "/rɪˈspek.tɪv.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the same order as the things already mentioned",
+        "ptDefinition": "respectivamente",
+        "examples": [
+          {
+            "enExample": "Ana and Bruno finished first and third respectively.",
+            "ptExample": "Ana e Bruno terminaram em primeiro e terceiro lugares, respectivamente."
+          }
+        ],
+        "seeAlso": ["respective", "order"]
+      },
+      {
+        "word": "restoration",
+        "phonetics": "/ˌres.təˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of repairing an old building, painting or object",
+        "ptDefinition": "restauração",
+        "examples": [
+          {
+            "enExample": "The restoration of the old church took ten years.",
+            "ptExample": "A restauração da igreja antiga levou dez anos."
+          }
+        ],
+        "synonyms": ["repair", "renovation", "revival"],
+        "seeAlso": ["restore", "reconstruction"]
+      },
+      {
+        "word": "restraint",
+        "phonetics": "/rɪˈstreɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to control your feelings or actions",
+        "ptDefinition": "autocontrole; restrição",
+        "examples": [
+          {
+            "enExample": "He showed great restraint and did not answer the insult.",
+            "ptExample": "Ele mostrou grande autocontrole e não respondeu ao insulto."
+          }
+        ],
+        "synonyms": ["self-control", "moderation", "restriction"],
+        "seeAlso": ["restrain", "control"]
+      },
+      {
+        "word": "resume",
+        "phonetics": "/rɪˈzuːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to start something again after a pause",
+        "ptDefinition": "retomar; recomeçar",
+        "examples": [
+          {
+            "enExample": "We will resume the meeting after lunch.",
+            "ptExample": "Vamos retomar a reunião depois do almoço."
+          }
+        ],
+        "synonyms": ["restart", "continue", "recommence"],
+        "antonyms": ["stop", "pause"],
+        "seeAlso": ["pause", "continue"],
+        "notes": [
+          {
+            "enNote": "Don’t confuse the verb “resume” with “résumé”, a document about your job history.",
+            "ptNote": "Não confunda o verbo “resume” com “résumé”, o currículo com seu histórico profissional."
+          }
+        ]
+      },
+      {
+        "word": "retail",
+        "phonetics": "/ˈriː.teɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the business of selling goods directly to the public",
+        "ptDefinition": "varejo; comércio varejista",
+        "examples": [
+          {
+            "enExample": "She has worked in retail since she left school.",
+            "ptExample": "Ela trabalha no varejo desde que saiu da escola."
+          }
+        ],
+        "synonyms": ["selling", "trade"],
+        "antonyms": ["wholesale"],
+        "seeAlso": ["shop", "customer"],
+        "notes": [
+          {
+            "enNote": "“Retail” is selling to the public; “wholesale” is selling to shops.",
+            "ptNote": "“Retail” é vender ao público; “wholesale” é vender para lojas."
+          }
+        ]
+      },
+      {
+        "word": "retreat",
+        "phonetics": "/rɪˈtriːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move back or away from a place or enemy",
+        "ptDefinition": "recuar; retirar-se",
+        "examples": [
+          {
+            "enExample": "The army retreated to the hills after the attack.",
+            "ptExample": "O exército recuou para as colinas depois do ataque."
+          }
+        ],
+        "synonyms": ["withdraw", "pull back", "back off"],
+        "antonyms": ["advance", "attack"],
+        "seeAlso": ["refuge", "escape"]
+      },
+      {
+        "word": "retrieve",
+        "phonetics": "/rɪˈtriːv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get something back or find information stored somewhere",
+        "ptDefinition": "recuperar; buscar",
+        "examples": [
+          {
+            "enExample": "He went back to retrieve his umbrella from the café.",
+            "ptExample": "Ele voltou para buscar o guarda-chuva no café."
+          }
+        ],
+        "synonyms": ["recover", "get back", "fetch"],
+        "seeAlso": ["regain", "find"]
+      },
+      {
+        "word": "revelation",
+        "phonetics": "/ˌrev.əˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a surprising fact that becomes known",
+        "ptDefinition": "revelação",
+        "examples": [
+          {
+            "enExample": "The book contains a shocking revelation about the company.",
+            "ptExample": "O livro contém uma revelação chocante sobre a empresa."
+          }
+        ],
+        "synonyms": ["disclosure", "discovery"],
+        "seeAlso": ["reveal", "secret"]
+      },
+      {
+        "word": "revenge",
+        "phonetics": "/rɪˈvendʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you do to hurt someone who has hurt you",
+        "ptDefinition": "vingança",
+        "examples": [
+          {
+            "enExample": "He wanted revenge after losing the final match.",
+            "ptExample": "Ele queria vingança depois de perder a final."
+          }
+        ],
+        "synonyms": ["retaliation", "vengeance"],
+        "antonyms": ["forgiveness"],
+        "seeAlso": ["punish", "angry"]
+      },
+      {
+        "word": "revenue",
+        "phonetics": "/ˈrev.ə.nuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the money that a company or government receives",
+        "ptDefinition": "receita; faturamento",
+        "examples": [
+          {
+            "enExample": "The company’s revenue grew by ten percent last year.",
+            "ptExample": "A receita da empresa cresceu dez por cento no ano passado."
+          }
+        ],
+        "synonyms": ["income", "earnings", "takings"],
+        "seeAlso": ["profit", "tax"]
+      },
+      {
+        "word": "revival",
+        "phonetics": "/rɪˈvaɪ.vəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a return of interest or success after a period of decline",
+        "ptDefinition": "renascimento; retorno",
+        "examples": [
+          {
+            "enExample": "The tour led to a revival of interest in jazz.",
+            "ptExample": "A turnê levou a um renascimento do interesse pelo jazz."
+          }
+        ],
+        "synonyms": ["comeback", "renewal", "rebirth"],
+        "antonyms": ["decline"],
+        "seeAlso": ["revive"]
+      },
+      {
+        "word": "revive",
+        "phonetics": "/rɪˈvaɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become healthy, popular or successful again",
+        "ptDefinition": "reviver; reanimar",
+        "examples": [
+          {
+            "enExample": "A cup of coffee helped revive me after the long flight.",
+            "ptExample": "Uma xícara de café ajudou a me reanimar depois do voo longo."
+          }
+        ],
+        "synonyms": ["restore", "renew", "bring back"],
+        "seeAlso": ["revival", "recover"]
+      },
+      {
+        "word": "revolutionary",
+        "phonetics": "/ˌrev.əˈluː.ʃən.er.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely new and very different from what came before",
+        "ptDefinition": "revolucionário",
+        "examples": [
+          {
+            "enExample": "The new app offers a revolutionary way to learn languages.",
+            "ptExample": "O novo aplicativo oferece uma forma revolucionária de aprender idiomas."
+          }
+        ],
+        "synonyms": ["groundbreaking", "radical", "innovative"],
+        "seeAlso": ["revolution", "radical"]
+      },
+      {
+        "word": "rhetoric",
+        "phonetics": "/ˈret̬.ɚ.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "language used to persuade people, often without real meaning",
+        "ptDefinition": "retórica",
+        "examples": [
+          {
+            "enExample": "The speech was full of empty rhetoric and few real plans.",
+            "ptExample": "O discurso estava cheio de retórica vazia e poucos planos reais."
+          }
+        ],
+        "synonyms": ["oratory", "persuasive language"],
+        "seeAlso": ["speech", "argument"]
+      },
+      {
+        "word": "rifle",
+        "phonetics": "/ˈraɪ.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long gun that you hold with both hands",
+        "ptDefinition": "rifle; espingarda",
+        "examples": [
+          {
+            "enExample": "The hunter cleaned his rifle after the trip.",
+            "ptExample": "O caçador limpou o rifle depois da viagem."
+          }
+        ],
+        "synonyms": ["gun", "firearm"],
+        "seeAlso": ["weapon", "shoot"]
+      },
+      {
+        "word": "riot",
+        "phonetics": "/ˈraɪ.ət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a violent protest in which a crowd damages things",
+        "ptDefinition": "tumulto; revolta violenta",
+        "examples": [
+          {
+            "enExample": "A riot broke out after the football match.",
+            "ptExample": "Um tumulto começou depois da partida de futebol."
+          }
+        ],
+        "synonyms": ["disturbance", "unrest", "disorder"],
+        "seeAlso": ["protest", "police"]
+      },
+      {
+        "word": "risky",
+        "phonetics": "/ˈrɪs.ki/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "involving the chance that something bad will happen",
+        "ptDefinition": "arriscado; perigoso",
+        "examples": [
+          {
+            "enExample": "It is risky to swim here when the sea is rough.",
+            "ptExample": "É arriscado nadar aqui quando o mar está agitado."
+          }
+        ],
+        "synonyms": ["dangerous", "unsafe", "hazardous"],
+        "antonyms": ["safe", "secure"],
+        "seeAlso": ["risk"]
+      },
+      {
+        "word": "ritual",
+        "phonetics": "/ˈrɪtʃ.u.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of actions always done in the same way",
+        "ptDefinition": "ritual",
+        "examples": [
+          {
+            "enExample": "Making coffee is part of his morning ritual.",
+            "ptExample": "Fazer café faz parte do ritual matinal dele."
+          }
+        ],
+        "synonyms": ["custom", "ceremony", "tradition"],
+        "seeAlso": ["habit", "tradition"]
+      },
+      {
+        "word": "robbery",
+        "phonetics": "/ˈrɑː.bɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the crime of stealing money or things from a person or place",
+        "ptDefinition": "assalto; roubo",
+        "examples": [
+          {
+            "enExample": "Three men were arrested after the bank robbery.",
+            "ptExample": "Três homens foram presos depois do assalto ao banco."
+          }
+        ],
+        "synonyms": ["theft", "burglary", "heist"],
+        "seeAlso": ["rob", "thief"],
+        "notes": [
+          {
+            "enNote": "“Robbery” involves force or threat; “burglary” is entering a building to steal.",
+            "ptNote": "“Robbery” envolve força ou ameaça; “burglary” é entrar num imóvel para roubar."
+          }
+        ]
+      },
+      {
+        "word": "robot",
+        "phonetics": "/ˈroʊ.bɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a machine that can do work automatically",
+        "ptDefinition": "robô",
+        "examples": [
+          {
+            "enExample": "This robot can clean the whole kitchen by itself.",
+            "ptExample": "Este robô consegue limpar a cozinha inteira sozinho."
+          }
+        ],
+        "synonyms": ["machine", "android"],
+        "seeAlso": ["machine", "technology"]
+      },
+      {
+        "word": "robust",
+        "phonetics": "/roʊˈbʌst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "strong and able to work well in difficult conditions",
+        "ptDefinition": "robusto; sólido",
+        "examples": [
+          {
+            "enExample": "The phone has a robust case that survives drops.",
+            "ptExample": "O celular tem uma capa robusta que resiste a quedas."
+          }
+        ],
+        "synonyms": ["strong", "sturdy", "tough"],
+        "antonyms": ["fragile", "weak"],
+        "seeAlso": ["reliable", "strong"]
+      },
+      {
+        "word": "rocket",
+        "phonetics": "/ˈrɑː.kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a vehicle shaped like a tube that flies into space",
+        "ptDefinition": "foguete",
+        "examples": [
+          {
+            "enExample": "The rocket carried three astronauts to the space station.",
+            "ptExample": "O foguete levou três astronautas para a estação espacial."
+          }
+        ],
+        "synonyms": ["spacecraft", "missile"],
+        "seeAlso": ["space", "launch"]
+      },
+      {
+        "word": "rod",
+        "phonetics": "/rɑːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin straight piece of metal or wood",
+        "ptDefinition": "haste; vara",
+        "examples": [
+          {
+            "enExample": "He fixed the curtain with a metal rod.",
+            "ptExample": "Ele fixou a cortina com uma haste de metal."
+          }
+        ],
+        "synonyms": ["pole", "stick", "bar"],
+        "seeAlso": ["bar", "pipe"]
+      },
+      {
+        "word": "romance",
+        "phonetics": "/roʊˈmæns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "love between two people, or a story about love",
+        "ptDefinition": "romance; caso amoroso",
+        "examples": [
+          {
+            "enExample": "They read a romance set in a small Italian town.",
+            "ptExample": "Eles leram um romance ambientado numa pequena cidade italiana."
+          }
+        ],
+        "synonyms": ["love affair", "love story"],
+        "seeAlso": ["love", "novel"]
+      },
+      {
+        "word": "rose",
+        "phonetics": "/roʊz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flower with a sweet smell and a stem with thorns",
+        "ptDefinition": "rosa",
+        "examples": [
+          {
+            "enExample": "He gave her a red rose for her birthday.",
+            "ptExample": "Ele deu uma rosa vermelha para ela no aniversário."
+          }
+        ],
+        "synonyms": ["bloom", "blossom"],
+        "seeAlso": ["flower", "garden"]
+      },
+      {
+        "word": "rotate",
+        "phonetics": "/ˈroʊ.teɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to turn around a fixed central point",
+        "ptDefinition": "girar; rodar",
+        "examples": [
+          {
+            "enExample": "Rotate the handle to the left to open the door.",
+            "ptExample": "Gire a maçaneta para a esquerda para abrir a porta."
+          }
+        ],
+        "synonyms": ["turn", "spin", "revolve"],
+        "seeAlso": ["rotation", "spin"]
+      },
+      {
+        "word": "rotation",
+        "phonetics": "/roʊˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the movement of something turning around a central point",
+        "ptDefinition": "rotação",
+        "examples": [
+          {
+            "enExample": "The earth’s rotation gives us day and night.",
+            "ptExample": "A rotação da Terra nos dá o dia e a noite."
+          }
+        ],
+        "synonyms": ["turn", "spin", "revolution"],
+        "seeAlso": ["rotate"]
+      },
+      {
+        "word": "rugby",
+        "phonetics": "/ˈrʌɡ.bi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sport where two teams carry or kick an oval ball",
+        "ptDefinition": "rúgbi",
+        "examples": [
+          {
+            "enExample": "They play rugby every Saturday in winter.",
+            "ptExample": "Eles jogam rúgbi todos os sábados no inverno."
+          }
+        ],
+        "seeAlso": ["referee", "match"]
+      },
+      {
+        "word": "ruling",
+        "phonetics": "/ˈruː.lɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official decision made by a judge or a court",
+        "ptDefinition": "decisão; sentença",
+        "examples": [
+          {
+            "enExample": "The court’s ruling changed the law on holiday pay.",
+            "ptExample": "A decisão do tribunal mudou a lei sobre o pagamento de férias."
+          }
+        ],
+        "synonyms": ["decision", "verdict", "judgment"],
+        "seeAlso": ["court", "judge"]
+      }
+    ]
   }
 ]

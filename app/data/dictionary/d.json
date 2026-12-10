@@ -6789,5 +6789,2287 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "dairy",
+        "phonetics": "/ˈder.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "milk and products made from milk, such as cheese and butter",
+        "ptDefinition": "laticínios; produtos derivados do leite",
+        "examples": [
+          {
+            "enExample": "She stopped eating dairy to see if her skin improved.",
+            "ptExample": "Ela parou de comer laticínios para ver se a pele melhorava."
+          }
+        ],
+        "synonyms": ["milk products"],
+        "seeAlso": ["milk", "cheese", "butter"],
+        "notes": [
+          {
+            "enNote": "“Dairy” is uncountable when it means milk products: say “dairy products”, not “a dairy”.",
+            "ptNote": "“Dairy” é incontável quando significa derivados do leite: diga “dairy products”."
+          }
+        ]
+      },
+      {
+        "word": "dam",
+        "phonetics": "/dæm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wall built across a river to hold back water",
+        "ptDefinition": "barragem; represa",
+        "examples": [
+          {
+            "enExample": "The old dam supplies electricity to the whole valley.",
+            "ptExample": "A antiga barragem fornece eletricidade para todo o vale."
+          }
+        ],
+        "synonyms": ["barrier"],
+        "seeAlso": ["reservoir", "river"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “dam” (the wall) with “damn”, a swear word.",
+            "ptNote": "Não confunda “dam” (a barragem) com “damn”, um palavrão."
+          }
+        ]
+      },
+      {
+        "word": "damaging",
+        "phonetics": "/ˈdæm.ɪ.dʒɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing harm or making something worse",
+        "ptDefinition": "prejudicial; que causa danos",
+        "examples": [
+          {
+            "enExample": "The report showed that smoking is damaging to the heart.",
+            "ptExample": "O relatório mostrou que fumar é prejudicial ao coração."
+          }
+        ],
+        "synonyms": ["harmful", "hurtful"],
+        "antonyms": ["harmless"],
+        "seeAlso": ["damage"],
+        "notes": [
+          {
+            "enNote": "Use “damaging to” before the thing that is harmed: “damaging to health”.",
+            "ptNote": "Use “damaging to” antes do que é prejudicado: “damaging to health”."
+          }
+        ]
+      },
+      {
+        "word": "darkness",
+        "phonetics": "/ˈdɑːrk.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of having no light",
+        "ptDefinition": "escuridão",
+        "examples": [
+          {
+            "enExample": "We waited in the darkness until someone brought a lamp.",
+            "ptExample": "Esperamos na escuridão até alguém trazer uma lâmpada."
+          }
+        ],
+        "synonyms": ["dark", "gloom"],
+        "antonyms": ["light"],
+        "seeAlso": ["night"]
+      },
+      {
+        "word": "database",
+        "phonetics": "/ˈdeɪ.t̬ə.beɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large collection of information stored in a computer",
+        "ptDefinition": "banco de dados",
+        "examples": [
+          {
+            "enExample": "The school keeps every student’s record in a database.",
+            "ptExample": "A escola guarda o registro de cada aluno em um banco de dados."
+          }
+        ],
+        "synonyms": ["record system"],
+        "seeAlso": ["file", "software"]
+      },
+      {
+        "word": "dawn",
+        "phonetics": "/dɑːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the time of day when the sun first appears",
+        "ptDefinition": "amanhecer",
+        "examples": [
+          {
+            "enExample": "We left the house at dawn to avoid the traffic.",
+            "ptExample": "Saímos de casa ao amanhecer para evitar o trânsito."
+          }
+        ],
+        "synonyms": ["daybreak", "sunrise"],
+        "antonyms": ["dusk", "sunset"],
+        "seeAlso": ["morning"],
+        "notes": [
+          {
+            "enNote": "“Dawn” is when the sun rises; “dusk” is when it sets.",
+            "ptNote": "“Dawn” é quando o sol nasce; “dusk” é quando ele se põe."
+          }
+        ]
+      },
+      {
+        "word": "deadline",
+        "phonetics": "/ˈded.laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the latest time or date for finishing something",
+        "ptDefinition": "prazo final; data limite",
+        "examples": [
+          {
+            "enExample": "The deadline for the application is next Friday.",
+            "ptExample": "O prazo final da inscrição é na próxima sexta-feira."
+          }
+        ],
+        "synonyms": ["time limit", "cut-off date"],
+        "seeAlso": ["schedule"],
+        "notes": [
+          {
+            "enNote": "Common verbs are “meet a deadline” and “miss a deadline”.",
+            "ptNote": "Os verbos comuns são “meet a deadline” (cumprir) e “miss a deadline” (perder)."
+          }
+        ]
+      },
+      {
+        "word": "deadly",
+        "phonetics": "/ˈded.li/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able or likely to cause death",
+        "ptDefinition": "mortal; letal",
+        "examples": [
+          {
+            "enExample": "The snake’s bite can be deadly if it is not treated.",
+            "ptExample": "A mordida da cobra pode ser mortal se não for tratada."
+          }
+        ],
+        "synonyms": ["lethal", "fatal"],
+        "antonyms": ["harmless"],
+        "seeAlso": ["death", "dangerous"]
+      },
+      {
+        "word": "dealer",
+        "phonetics": "/ˈdiː.lɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that buys and sells a product",
+        "ptDefinition": "revendedor; comerciante",
+        "examples": [
+          {
+            "enExample": "He bought the car from a dealer near the station.",
+            "ptExample": "Ele comprou o carro de um revendedor perto da estação."
+          }
+        ],
+        "synonyms": ["seller", "trader"],
+        "seeAlso": ["deal", "shop"]
+      },
+      {
+        "word": "debut",
+        "phonetics": "/deɪˈbjuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the first public appearance of a performer or product",
+        "ptDefinition": "estreia; lançamento",
+        "examples": [
+          {
+            "enExample": "Her debut album sold a million copies in a month.",
+            "ptExample": "O álbum de estreia dela vendeu um milhão de cópias em um mês."
+          }
+        ],
+        "synonyms": ["first appearance", "launch"],
+        "seeAlso": ["premiere"],
+        "notes": [
+          {
+            "enNote": "The final “t” is silent: “debut” sounds like “day-byoo”.",
+            "ptNote": "O “t” final é mudo: “debut” soa como “day-byoo”."
+          }
+        ]
+      },
+      {
+        "word": "decent",
+        "phonetics": "/ˈdiː.sənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "good enough, but not excellent",
+        "ptDefinition": "razoável; decente",
+        "examples": [
+          {
+            "enExample": "We found a decent hotel for a fair price.",
+            "ptExample": "Encontramos um hotel razoável por um preço justo."
+          }
+        ],
+        "synonyms": ["acceptable", "reasonable", "okay"],
+        "antonyms": ["poor", "terrible"],
+        "seeAlso": ["good"]
+      },
+      {
+        "word": "decision-making",
+        "phonetics": "/dɪˈsɪʒ.ənˌmeɪ.kɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of choosing what to do",
+        "ptDefinition": "tomada de decisão",
+        "examples": [
+          {
+            "enExample": "The whole team takes part in decision-making now.",
+            "ptExample": "A equipe inteira participa da tomada de decisão agora."
+          }
+        ],
+        "synonyms": ["choosing"],
+        "seeAlso": ["decision", "choice"]
+      },
+      {
+        "word": "decisive",
+        "phonetics": "/dɪˈsaɪ.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to make choices quickly and with confidence",
+        "ptDefinition": "decidido; decisivo",
+        "examples": [
+          {
+            "enExample": "She is decisive and never wastes time on small choices.",
+            "ptExample": "Ela é decidida e nunca perde tempo com pequenas escolhas."
+          }
+        ],
+        "synonyms": ["firm", "determined"],
+        "antonyms": ["indecisive", "unsure"],
+        "seeAlso": ["decision"]
+      },
+      {
+        "word": "deck",
+        "phonetics": "/dek/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the flat floor of a ship, or a wooden area outside a house",
+        "ptDefinition": "convés; deck; terraço de madeira",
+        "examples": [
+          {
+            "enExample": "We sat on the deck and watched the sun go down.",
+            "ptExample": "Sentamos no deck e vimos o sol se pôr."
+          }
+        ],
+        "synonyms": ["platform", "terrace"],
+        "seeAlso": ["ship", "balcony"]
+      },
+      {
+        "word": "declaration",
+        "phonetics": "/ˌdek.ləˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official or formal statement",
+        "ptDefinition": "declaração",
+        "examples": [
+          {
+            "enExample": "The two countries signed a declaration of peace.",
+            "ptExample": "Os dois países assinaram uma declaração de paz."
+          }
+        ],
+        "synonyms": ["statement", "announcement"],
+        "seeAlso": ["declare"]
+      },
+      {
+        "word": "dedicated",
+        "phonetics": "/ˈded.ɪ.keɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "working hard for a purpose because you care about it",
+        "ptDefinition": "dedicado; empenhado",
+        "examples": [
+          {
+            "enExample": "She is a dedicated teacher who stays late to help students.",
+            "ptExample": "Ela é uma professora dedicada que fica até tarde para ajudar os alunos."
+          }
+        ],
+        "synonyms": ["committed", "devoted"],
+        "antonyms": ["indifferent"],
+        "seeAlso": ["dedication"]
+      },
+      {
+        "word": "dedication",
+        "phonetics": "/ˌded.ɪˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the hard work and care you give to something",
+        "ptDefinition": "dedicação",
+        "examples": [
+          {
+            "enExample": "Her dedication to the project impressed everyone in the office.",
+            "ptExample": "A dedicação dela ao projeto impressionou todos no escritório."
+          },
+          {
+            "enExample": "The book opens with a short dedication to his parents.",
+            "ptExample": "O livro começa com uma pequena dedicatória aos pais dele."
+          }
+        ],
+        "synonyms": ["commitment", "devotion"],
+        "seeAlso": ["dedicated"]
+      },
+      {
+        "word": "deed",
+        "phonetics": "/diːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an action, especially a good or bad one",
+        "ptDefinition": "ação; feito; escritura",
+        "examples": [
+          {
+            "enExample": "He is known for good deeds rather than fine words.",
+            "ptExample": "Ele é conhecido por boas ações, e não por belas palavras."
+          }
+        ],
+        "synonyms": ["act", "action"],
+        "seeAlso": ["behavior"],
+        "notes": [
+          {
+            "enNote": "In law, a “deed” is also a document proving who owns a property.",
+            "ptNote": "No direito, “deed” também é a escritura de um imóvel."
+          }
+        ]
+      },
+      {
+        "word": "deem",
+        "phonetics": "/diːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think or judge something to be true",
+        "ptDefinition": "considerar; julgar",
+        "examples": [
+          {
+            "enExample": "The court deemed the evidence too weak to use.",
+            "ptExample": "O tribunal considerou as provas fracas demais para serem usadas."
+          }
+        ],
+        "synonyms": ["consider", "judge", "regard"],
+        "seeAlso": ["believe"],
+        "notes": [
+          {
+            "enNote": "Formal and often passive: “The plan was deemed a success”.",
+            "ptNote": "É formal e aparece muito na voz passiva: “The plan was deemed a success”."
+          }
+        ]
+      },
+      {
+        "word": "default",
+        "phonetics": "/dɪˈfɑːlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way something works if you do not change it",
+        "ptDefinition": "padrão; configuração padrão",
+        "examples": [
+          {
+            "enExample": "The app saves new photos in a folder by default.",
+            "ptExample": "O aplicativo salva fotos novas em uma pasta por padrão."
+          }
+        ],
+        "synonyms": ["standard", "preset"],
+        "seeAlso": ["setting"],
+        "notes": [
+          {
+            "enNote": "The common phrase is “by default”, meaning without any change being made.",
+            "ptNote": "A expressão comum é “by default”, ou seja, sem nenhuma alteração."
+          }
+        ]
+      },
+      {
+        "word": "defect",
+        "phonetics": "/ˈdiː.fekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fault or problem that makes something imperfect",
+        "ptDefinition": "defeito",
+        "examples": [
+          {
+            "enExample": "The factory recalled the toys because of a defect in the battery.",
+            "ptExample": "A fábrica recolheu os brinquedos por causa de um defeito na bateria."
+          }
+        ],
+        "synonyms": ["fault", "flaw"],
+        "seeAlso": ["damage"],
+        "notes": [
+          {
+            "enNote": "As a noun the stress is on the first syllable: “DEE-fect”.",
+            "ptNote": "Como substantivo, a sílaba tônica é a primeira: “DEE-fect”."
+          }
+        ]
+      },
+      {
+        "word": "defender",
+        "phonetics": "/dɪˈfen.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who protects someone or something",
+        "ptDefinition": "defensor; zagueiro",
+        "examples": [
+          {
+            "enExample": "The defender blocked the shot with his head.",
+            "ptExample": "O zagueiro bloqueou o chute com a cabeça."
+          }
+        ],
+        "synonyms": ["protector", "supporter"],
+        "antonyms": ["attacker"],
+        "seeAlso": ["defense", "defend"]
+      },
+      {
+        "word": "defensive",
+        "phonetics": "/dɪˈfen.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "trying to protect someone or something from attack",
+        "ptDefinition": "defensivo; de defesa",
+        "examples": [
+          {
+            "enExample": "The team became defensive after conceding an early goal.",
+            "ptExample": "O time ficou defensivo depois de sofrer um gol cedo."
+          }
+        ],
+        "synonyms": ["protective"],
+        "antonyms": ["offensive", "aggressive"],
+        "seeAlso": ["defend", "defense"],
+        "notes": [
+          {
+            "enNote": "You can be “defensive about” criticism, meaning you react badly to it.",
+            "ptNote": "Você pode ficar “defensive about” uma crítica, ou seja, reagir mal a ela."
+          }
+        ]
+      },
+      {
+        "word": "deficiency",
+        "phonetics": "/dɪˈfɪʃ.ən.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lack of something needed, or a weakness in something",
+        "ptDefinition": "deficiência; carência",
+        "examples": [
+          {
+            "enExample": "A deficiency of vitamin D can make you feel tired.",
+            "ptExample": "A carência de vitamina D pode deixar você cansado."
+          }
+        ],
+        "synonyms": ["lack", "shortage"],
+        "antonyms": ["excess"],
+        "seeAlso": ["deficient"]
+      },
+      {
+        "word": "deficit",
+        "phonetics": "/ˈdef.ə.sɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount by which money spent is more than money received",
+        "ptDefinition": "déficit",
+        "examples": [
+          {
+            "enExample": "The city has a deficit of ten million dollars.",
+            "ptExample": "A cidade tem um déficit de dez milhões de dólares."
+          }
+        ],
+        "synonyms": ["shortfall", "gap"],
+        "antonyms": ["surplus"],
+        "seeAlso": ["debt", "budget"],
+        "notes": [
+          {
+            "enNote": "A “deficit” is a gap between spending and income; a “debt” is money you owe.",
+            "ptNote": "“Deficit” é a diferença entre gastos e receita; “debt” é dinheiro que se deve."
+          }
+        ]
+      },
+      {
+        "word": "defy",
+        "phonetics": "/dɪˈfaɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to refuse to obey someone or something",
+        "ptDefinition": "desafiar; desobedecer",
+        "examples": [
+          {
+            "enExample": "The workers defied the order and went on strike.",
+            "ptExample": "Os trabalhadores desafiaram a ordem e entraram em greve."
+          }
+        ],
+        "synonyms": ["disobey", "challenge"],
+        "antonyms": ["obey"],
+        "seeAlso": ["rebel"],
+        "notes": [
+          {
+            "enNote": "The past is “defied”, with “-ied”: the “y” changes to “i”.",
+            "ptNote": "O passado é “defied”, com “-ied”: o “y” vira “i”."
+          }
+        ]
+      },
+      {
+        "word": "delegate",
+        "phonetics": "/ˈdel.ə.ɡeɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give a job or power to someone else",
+        "ptDefinition": "delegar",
+        "examples": [
+          {
+            "enExample": "A good manager delegates small tasks and keeps the big ones.",
+            "ptExample": "Um bom gerente delega tarefas pequenas e mantém as grandes."
+          }
+        ],
+        "synonyms": ["assign", "hand over"],
+        "seeAlso": ["delegation"],
+        "notes": [
+          {
+            "enNote": "As a noun, “delegate” is a person at a meeting and sounds like “DEL-uh-guht”.",
+            "ptNote": "Como substantivo, “delegate” é um participante de reunião e soa como “DEL-uh-guht”."
+          }
+        ]
+      },
+      {
+        "word": "delegation",
+        "phonetics": "/ˌdel.əˈɡeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people sent to represent others",
+        "ptDefinition": "delegação",
+        "examples": [
+          {
+            "enExample": "A delegation from Brazil arrived for the talks.",
+            "ptExample": "Uma delegação do Brasil chegou para as conversas."
+          }
+        ],
+        "synonyms": ["deputation", "group"],
+        "seeAlso": ["delegate"]
+      },
+      {
+        "word": "delete",
+        "phonetics": "/dɪˈliːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove words or data from a text or computer",
+        "ptDefinition": "apagar; excluir",
+        "examples": [
+          {
+            "enExample": "Please delete the old files before you leave.",
+            "ptExample": "Por favor, apague os arquivos antigos antes de sair."
+          }
+        ],
+        "synonyms": ["erase", "remove"],
+        "antonyms": ["save", "keep"],
+        "seeAlso": ["file"]
+      },
+      {
+        "word": "democracy",
+        "phonetics": "/dɪˈmɑː.krə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a system where people choose their government by voting",
+        "ptDefinition": "democracia",
+        "examples": [
+          {
+            "enExample": "Free elections are essential to a healthy democracy.",
+            "ptExample": "Eleições livres são essenciais para uma democracia saudável."
+          }
+        ],
+        "synonyms": ["self-government"],
+        "antonyms": ["dictatorship"],
+        "seeAlso": ["vote", "election"]
+      },
+      {
+        "word": "democratic",
+        "phonetics": "/ˌdem.əˈkræt̬.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on the idea that everyone has an equal vote",
+        "ptDefinition": "democrático",
+        "examples": [
+          {
+            "enExample": "The club made a democratic decision by voting.",
+            "ptExample": "O clube tomou uma decisão democrática por meio de votação."
+          }
+        ],
+        "synonyms": ["fair", "equal"],
+        "antonyms": ["undemocratic"],
+        "seeAlso": ["democracy"]
+      },
+      {
+        "word": "demon",
+        "phonetics": "/ˈdiː.mən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an evil spirit in stories and religion",
+        "ptDefinition": "demônio",
+        "examples": [
+          {
+            "enExample": "In the story, a demon guards the entrance to the cave.",
+            "ptExample": "Na história, um demônio guarda a entrada da caverna."
+          }
+        ],
+        "synonyms": ["evil spirit", "devil"],
+        "antonyms": ["angel"],
+        "seeAlso": ["monster"]
+      },
+      {
+        "word": "demonstration",
+        "phonetics": "/ˌdem.ənˈstreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public meeting where people show they support or oppose something",
+        "ptDefinition": "manifestação; demonstração",
+        "examples": [
+          {
+            "enExample": "Thousands joined a peaceful demonstration against the new tax.",
+            "ptExample": "Milhares participaram de uma manifestação pacífica contra o novo imposto."
+          },
+          {
+            "enExample": "The teacher gave a short demonstration of the experiment.",
+            "ptExample": "O professor fez uma breve demonstração do experimento."
+          }
+        ],
+        "synonyms": ["protest", "show"],
+        "seeAlso": ["demonstrate"]
+      },
+      {
+        "word": "denial",
+        "phonetics": "/dɪˈnaɪ.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of saying that something is not true",
+        "ptDefinition": "negação; negativa",
+        "examples": [
+          {
+            "enExample": "His denial of the rumor did not convince anyone.",
+            "ptExample": "A negação do boato não convenceu ninguém."
+          }
+        ],
+        "synonyms": ["refusal", "rejection"],
+        "antonyms": ["acceptance", "confirmation"],
+        "seeAlso": ["deny"],
+        "notes": [
+          {
+            "enNote": "“In denial” means refusing to accept an unhappy fact.",
+            "ptNote": "“In denial” significa recusar-se a aceitar um fato triste."
+          }
+        ]
+      },
+      {
+        "word": "denounce",
+        "phonetics": "/dɪˈnaʊns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say publicly that something is wrong or bad",
+        "ptDefinition": "denunciar; condenar",
+        "examples": [
+          {
+            "enExample": "The mayor denounced the attack as an act of hate.",
+            "ptExample": "O prefeito condenou o ataque como um ato de ódio."
+          }
+        ],
+        "synonyms": ["condemn", "criticize"],
+        "antonyms": ["praise"],
+        "seeAlso": ["accuse"],
+        "notes": [
+          {
+            "enNote": "“Denounce” means to criticize publicly; telling the police about a crime is “report”.",
+            "ptNote": "“Denounce” é criticar publicamente; avisar a polícia sobre um crime é “report”."
+          }
+        ]
+      },
+      {
+        "word": "dense",
+        "phonetics": "/dens/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "containing a lot of things or people close together",
+        "ptDefinition": "denso; espesso",
+        "examples": [
+          {
+            "enExample": "The village sits in a dense forest of tall trees.",
+            "ptExample": "O vilarejo fica em uma floresta densa de árvores altas."
+          }
+        ],
+        "synonyms": ["thick", "crowded"],
+        "antonyms": ["thin", "sparse"],
+        "seeAlso": ["density"]
+      },
+      {
+        "word": "density",
+        "phonetics": "/ˈden.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how heavy or packed something is for its size",
+        "ptDefinition": "densidade",
+        "examples": [
+          {
+            "enExample": "This area has the highest population density in the country.",
+            "ptExample": "Esta área tem a maior densidade populacional do país."
+          }
+        ],
+        "synonyms": ["thickness", "concentration"],
+        "seeAlso": ["dense"]
+      },
+      {
+        "word": "depart",
+        "phonetics": "/dɪˈpɑːrt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to leave, especially to start a journey",
+        "ptDefinition": "partir; sair",
+        "examples": [
+          {
+            "enExample": "The train departs from platform three at six.",
+            "ptExample": "O trem parte da plataforma três às seis."
+          }
+        ],
+        "synonyms": ["leave", "set off"],
+        "antonyms": ["arrive"],
+        "seeAlso": ["departure"],
+        "notes": [
+          {
+            "enNote": "For journeys, “depart from” a place and “depart for” a destination.",
+            "ptNote": "Em viagens, use “depart from” para o lugar de saída e “depart for” para o destino."
+          }
+        ]
+      },
+      {
+        "word": "dependence",
+        "phonetics": "/dɪˈpen.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of needing someone or something to survive",
+        "ptDefinition": "dependência",
+        "examples": [
+          {
+            "enExample": "The country’s dependence on oil makes its economy fragile.",
+            "ptExample": "A dependência do país em relação ao petróleo deixa a economia frágil."
+          }
+        ],
+        "synonyms": ["reliance"],
+        "antonyms": ["independence"],
+        "seeAlso": ["dependent"]
+      },
+      {
+        "word": "dependent",
+        "phonetics": "/dɪˈpen.dənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "needing someone or something for help or support",
+        "ptDefinition": "dependente",
+        "examples": [
+          {
+            "enExample": "Young children are completely dependent on their parents.",
+            "ptExample": "Crianças pequenas são totalmente dependentes dos pais."
+          }
+        ],
+        "synonyms": ["reliant"],
+        "antonyms": ["independent"],
+        "seeAlso": ["dependence"],
+        "notes": [
+          {
+            "enNote": "The preposition is “on”: people are “dependent on” something, never “dependent of”.",
+            "ptNote": "A preposição é “on”: diz-se “dependent on”, nunca “dependent of”."
+          }
+        ]
+      },
+      {
+        "word": "depict",
+        "phonetics": "/dɪˈpɪkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show or describe something in a picture or story",
+        "ptDefinition": "retratar; representar",
+        "examples": [
+          {
+            "enExample": "The painting depicts a family eating dinner by the sea.",
+            "ptExample": "A pintura retrata uma família jantando à beira-mar."
+          }
+        ],
+        "synonyms": ["show", "portray", "describe"],
+        "seeAlso": ["painting"]
+      },
+      {
+        "word": "deploy",
+        "phonetics": "/dɪˈplɔɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move soldiers or equipment into position for use",
+        "ptDefinition": "mobilizar; posicionar; implantar",
+        "examples": [
+          {
+            "enExample": "Troops were deployed along the northern border.",
+            "ptExample": "Tropas foram posicionadas ao longo da fronteira norte."
+          },
+          {
+            "enExample": "The company deployed a new version of the app last night.",
+            "ptExample": "A empresa implantou uma nova versão do aplicativo ontem à noite."
+          }
+        ],
+        "synonyms": ["position", "station"],
+        "seeAlso": ["deployment"]
+      },
+      {
+        "word": "deployment",
+        "phonetics": "/dɪˈplɔɪ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of moving people or equipment into position",
+        "ptDefinition": "mobilização; implantação",
+        "examples": [
+          {
+            "enExample": "The deployment of extra staff helped during the holiday rush.",
+            "ptExample": "A mobilização de equipe extra ajudou no movimento de fim de ano."
+          }
+        ],
+        "synonyms": ["arrangement", "positioning"],
+        "seeAlso": ["deploy"]
+      },
+      {
+        "word": "depression",
+        "phonetics": "/dɪˈpreʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medical condition that makes you feel very sad for a long time",
+        "ptDefinition": "depressão",
+        "examples": [
+          {
+            "enExample": "He spoke openly about his depression and how therapy helped.",
+            "ptExample": "Ele falou abertamente sobre a depressão e como a terapia ajudou."
+          }
+        ],
+        "synonyms": ["low mood", "sadness"],
+        "seeAlso": ["anxiety", "therapy"],
+        "notes": [
+          {
+            "enNote": "It also means a long period of economic trouble, as in “the Great Depression”.",
+            "ptNote": "Também significa um longo período de crise econômica, como em “the Great Depression”."
+          }
+        ]
+      },
+      {
+        "word": "deprive",
+        "phonetics": "/dɪˈpraɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take something important away from someone",
+        "ptDefinition": "privar",
+        "examples": [
+          {
+            "enExample": "The new law deprives workers of their lunch break.",
+            "ptExample": "A nova lei priva os trabalhadores do intervalo do almoço."
+          }
+        ],
+        "synonyms": ["deny", "take away"],
+        "seeAlso": ["deprivation"],
+        "notes": [
+          {
+            "enNote": "The pattern is “deprive someone of something”; the “of” is always needed.",
+            "ptNote": "O padrão é “deprive someone of something”; o “of” é sempre necessário."
+          }
+        ]
+      },
+      {
+        "word": "deputy",
+        "phonetics": "/ˈdep.jə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the second most important person in an organization",
+        "ptDefinition": "vice; substituto; adjunto",
+        "examples": [
+          {
+            "enExample": "The deputy manager will lead the meeting today.",
+            "ptExample": "O gerente adjunto vai comandar a reunião hoje."
+          }
+        ],
+        "synonyms": ["assistant", "substitute"],
+        "seeAlso": ["manager"]
+      },
+      {
+        "word": "descend",
+        "phonetics": "/dɪˈsend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to go down from a higher place",
+        "ptDefinition": "descer",
+        "examples": [
+          {
+            "enExample": "The plane began to descend through thick clouds.",
+            "ptExample": "O avião começou a descer através de nuvens espessas."
+          }
+        ],
+        "synonyms": ["go down", "drop"],
+        "antonyms": ["rise", "climb"],
+        "seeAlso": ["descent"]
+      },
+      {
+        "word": "descent",
+        "phonetics": "/dɪˈsent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a movement downward, or a person’s family origin",
+        "ptDefinition": "descida; origem",
+        "examples": [
+          {
+            "enExample": "The descent from the mountain took three hours.",
+            "ptExample": "A descida da montanha levou três horas."
+          }
+        ],
+        "synonyms": ["drop", "origin"],
+        "antonyms": ["ascent"],
+        "seeAlso": ["descend"],
+        "notes": [
+          {
+            "enNote": "“Descent” (noun) ends in “-ent”; “descend” (verb) ends in “-end”.",
+            "ptNote": "“Descent” (substantivo) termina em “-ent”; “descend” (verbo) termina em “-end”."
+          }
+        ]
+      },
+      {
+        "word": "designate",
+        "phonetics": "/ˈdez.ɪɡ.neɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to choose someone or something officially for a purpose",
+        "ptDefinition": "designar; indicar",
+        "examples": [
+          {
+            "enExample": "The area was designated a national park in 1998.",
+            "ptExample": "A área foi designada parque nacional em 1998."
+          }
+        ],
+        "synonyms": ["appoint", "name"],
+        "seeAlso": ["title"]
+      },
+      {
+        "word": "designer",
+        "phonetics": "/dɪˈzaɪ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who plans how things will look or work",
+        "ptDefinition": "designer; projetista",
+        "examples": [
+          {
+            "enExample": "A local designer created the logo for the festival.",
+            "ptExample": "Um designer local criou o logotipo do festival."
+          }
+        ],
+        "synonyms": ["creator", "planner"],
+        "seeAlso": ["design", "fashion"]
+      },
+      {
+        "word": "desirable",
+        "phonetics": "/dɪˈzaɪ.rə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "worth having or wanting because it is good",
+        "ptDefinition": "desejável",
+        "examples": [
+          {
+            "enExample": "A short commute makes a house much more desirable.",
+            "ptExample": "Um trajeto curto até o trabalho torna uma casa muito mais desejável."
+          }
+        ],
+        "synonyms": ["attractive", "wanted"],
+        "antonyms": ["undesirable"],
+        "seeAlso": ["desire"]
+      },
+      {
+        "word": "desktop",
+        "phonetics": "/ˈdesk.tɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the main screen of a computer, or a computer that stays on a desk",
+        "ptDefinition": "área de trabalho; computador de mesa",
+        "examples": [
+          {
+            "enExample": "Save the file to your desktop so you can find it fast.",
+            "ptExample": "Salve o arquivo na área de trabalho para encontrá-lo rápido."
+          }
+        ],
+        "synonyms": ["home screen"],
+        "seeAlso": ["laptop", "screen"]
+      },
+      {
+        "word": "destination",
+        "phonetics": "/ˌdes.təˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place someone or something is going to",
+        "ptDefinition": "destino",
+        "examples": [
+          {
+            "enExample": "Our final destination is a small town near the coast.",
+            "ptExample": "Nosso destino final é uma cidade pequena perto da costa."
+          }
+        ],
+        "synonyms": ["end point", "goal"],
+        "seeAlso": ["journey", "arrival"]
+      },
+      {
+        "word": "destructive",
+        "phonetics": "/dɪˈstrʌk.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing serious damage",
+        "ptDefinition": "destrutivo",
+        "examples": [
+          {
+            "enExample": "The storm was destructive along the whole coast.",
+            "ptExample": "A tempestade foi destrutiva em todo o litoral."
+          }
+        ],
+        "synonyms": ["damaging", "harmful"],
+        "antonyms": ["harmless", "helpful"],
+        "seeAlso": ["destroy", "destruction"]
+      },
+      {
+        "word": "detain",
+        "phonetics": "/dɪˈteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to keep someone in official custody, or to delay them",
+        "ptDefinition": "deter; prender",
+        "examples": [
+          {
+            "enExample": "Police detained two men for questioning at the airport.",
+            "ptExample": "A polícia deteve dois homens para interrogatório no aeroporto."
+          }
+        ],
+        "synonyms": ["hold", "delay"],
+        "antonyms": ["release"],
+        "seeAlso": ["detention"]
+      },
+      {
+        "word": "detect",
+        "phonetics": "/dɪˈtekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to notice or discover something that is hidden or hard to see",
+        "ptDefinition": "detectar",
+        "examples": [
+          {
+            "enExample": "The device can detect smoke long before a fire starts.",
+            "ptExample": "O aparelho pode detectar fumaça muito antes de um incêndio começar."
+          }
+        ],
+        "synonyms": ["notice", "discover", "spot"],
+        "seeAlso": ["detection"]
+      },
+      {
+        "word": "detection",
+        "phonetics": "/dɪˈtek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of noticing or discovering something",
+        "ptDefinition": "detecção",
+        "examples": [
+          {
+            "enExample": "Early detection of the disease saves many lives.",
+            "ptExample": "A detecção precoce da doença salva muitas vidas."
+          }
+        ],
+        "synonyms": ["discovery", "identification"],
+        "seeAlso": ["detect", "diagnosis"]
+      },
+      {
+        "word": "detention",
+        "phonetics": "/dɪˈten.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being kept in a place, often as punishment",
+        "ptDefinition": "detenção",
+        "examples": [
+          {
+            "enExample": "The student was given detention for arriving late again.",
+            "ptExample": "O aluno foi castigado com detenção por chegar atrasado de novo."
+          }
+        ],
+        "synonyms": ["custody", "punishment"],
+        "seeAlso": ["prison", "detain"]
+      },
+      {
+        "word": "deteriorate",
+        "phonetics": "/dɪˈtɪr.i.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become worse over time",
+        "ptDefinition": "deteriorar; piorar",
+        "examples": [
+          {
+            "enExample": "His health deteriorated quickly during the winter.",
+            "ptExample": "A saúde dele se deteriorou rápido durante o inverno."
+          }
+        ],
+        "synonyms": ["worsen", "decline"],
+        "antonyms": ["improve", "recover"],
+        "seeAlso": ["damage"]
+      },
+      {
+        "word": "devil",
+        "phonetics": "/ˈdev.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the most powerful evil spirit in some religions",
+        "ptDefinition": "diabo",
+        "examples": [
+          {
+            "enExample": "The old story says the devil lives in that cave.",
+            "ptExample": "A velha história diz que o diabo mora naquela caverna."
+          }
+        ],
+        "synonyms": ["Satan", "evil spirit"],
+        "antonyms": ["angel", "god"],
+        "seeAlso": ["demon"]
+      },
+      {
+        "word": "devise",
+        "phonetics": "/dɪˈvaɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to invent a plan or method after thinking carefully",
+        "ptDefinition": "idealizar; elaborar",
+        "examples": [
+          {
+            "enExample": "The team devised a cheap way to clean the water.",
+            "ptExample": "A equipe criou um jeito barato de limpar a água."
+          }
+        ],
+        "synonyms": ["invent", "design", "plan"],
+        "seeAlso": ["plan"],
+        "notes": [
+          {
+            "enNote": "Do not confuse the verb “devise” with the noun “device”, a machine or tool.",
+            "ptNote": "Não confunda o verbo “devise” com o substantivo “device”, um aparelho."
+          }
+        ]
+      },
+      {
+        "word": "diagnose",
+        "phonetics": "/ˌdaɪ.əɡˈnoʊs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find out what illness or problem someone has",
+        "ptDefinition": "diagnosticar",
+        "examples": [
+          {
+            "enExample": "The doctor diagnosed him with a mild infection.",
+            "ptExample": "O médico diagnosticou uma infecção leve nele."
+          }
+        ],
+        "synonyms": ["identify"],
+        "seeAlso": ["diagnosis"],
+        "notes": [
+          {
+            "enNote": "The stress falls on the last syllable: “dye-ug-NOHS”.",
+            "ptNote": "A sílaba tônica é a última: “dye-ug-NOHS”."
+          }
+        ]
+      },
+      {
+        "word": "diagnosis",
+        "phonetics": "/ˌdaɪ.əɡˈnoʊ.sɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the name a doctor gives to an illness after tests",
+        "ptDefinition": "diagnóstico",
+        "examples": [
+          {
+            "enExample": "The diagnosis came after two weeks of tests.",
+            "ptExample": "O diagnóstico veio depois de duas semanas de exames."
+          }
+        ],
+        "synonyms": ["finding", "assessment"],
+        "seeAlso": ["diagnose", "treatment"],
+        "notes": [
+          {
+            "enNote": "The plural is “diagnoses”, pronounced with an “-eez” ending.",
+            "ptNote": "O plural é “diagnoses”, com som de “-eez” no final."
+          }
+        ]
+      },
+      {
+        "word": "dialogue",
+        "phonetics": "/ˈdaɪ.ə.lɑːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a conversation, or the words spoken in a film or play",
+        "ptDefinition": "diálogo",
+        "examples": [
+          {
+            "enExample": "The film is famous for its clever dialogue.",
+            "ptExample": "O filme é famoso pelos diálogos espirituosos."
+          }
+        ],
+        "synonyms": ["conversation", "talk"],
+        "antonyms": ["monologue"],
+        "seeAlso": ["discussion"],
+        "notes": [
+          {
+            "enNote": "The word ends in “-ogue”; in American software it is often written “dialog”.",
+            "ptNote": "A palavra termina em “-ogue”; em programas americanos, muitas vezes aparece como “dialog”."
+          }
+        ]
+      },
+      {
+        "word": "dictate",
+        "phonetics": "/ˈdɪk.teɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say words for someone to write down, or to control something",
+        "ptDefinition": "ditar; determinar",
+        "examples": [
+          {
+            "enExample": "She dictated the letter while her assistant typed.",
+            "ptExample": "Ela ditou a carta enquanto a assistente digitava."
+          },
+          {
+            "enExample": "The weather will dictate whether we travel tomorrow.",
+            "ptExample": "O tempo vai determinar se viajamos amanhã."
+          }
+        ],
+        "synonyms": ["control", "determine"],
+        "seeAlso": ["dictator"]
+      },
+      {
+        "word": "dictator",
+        "phonetics": "/ˈdɪk.teɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a leader with total power who rules without elections",
+        "ptDefinition": "ditador",
+        "examples": [
+          {
+            "enExample": "The country suffered for years under a brutal dictator.",
+            "ptExample": "O país sofreu durante anos sob um ditador brutal."
+          }
+        ],
+        "synonyms": ["tyrant", "ruler"],
+        "antonyms": ["democrat"],
+        "seeAlso": ["dictatorship"]
+      },
+      {
+        "word": "differ",
+        "phonetics": "/ˈdɪf.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be unlike something else",
+        "ptDefinition": "diferir; ser diferente",
+        "examples": [
+          {
+            "enExample": "Prices differ a lot between the two shops.",
+            "ptExample": "Os preços variam muito entre as duas lojas."
+          }
+        ],
+        "synonyms": ["vary"],
+        "antonyms": ["match"],
+        "seeAlso": ["difference"],
+        "notes": [
+          {
+            "enNote": "Use “differ from” before another thing: “My view differs from yours”.",
+            "ptNote": "Use “differ from” antes de outra coisa: “My view differs from yours”."
+          }
+        ]
+      },
+      {
+        "word": "differentiate",
+        "phonetics": "/ˌdɪf.əˈren.ʃi.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to see or show the difference between two things",
+        "ptDefinition": "diferenciar; distinguir",
+        "examples": [
+          {
+            "enExample": "It is hard to differentiate the twins by their voices.",
+            "ptExample": "É difícil diferenciar os gêmeos pela voz."
+          }
+        ],
+        "synonyms": ["distinguish", "tell apart"],
+        "seeAlso": ["difference"],
+        "notes": [
+          {
+            "enNote": "The pattern is “differentiate between A and B” or “differentiate A from B”.",
+            "ptNote": "O padrão é “differentiate between A and B” ou “differentiate A from B”."
+          }
+        ]
+      },
+      {
+        "word": "dignity",
+        "phonetics": "/ˈdɪɡ.nə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the right to be treated with respect",
+        "ptDefinition": "dignidade",
+        "examples": [
+          {
+            "enExample": "The residents asked to be treated with dignity and patience.",
+            "ptExample": "Os moradores pediram para ser tratados com dignidade e paciência."
+          }
+        ],
+        "synonyms": ["respect", "pride"],
+        "antonyms": ["humiliation"],
+        "seeAlso": ["respect"]
+      },
+      {
+        "word": "dilemma",
+        "phonetics": "/dɪˈlem.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a difficult choice between two options",
+        "ptDefinition": "dilema",
+        "examples": [
+          {
+            "enExample": "She faced a dilemma: stay with her job or move abroad.",
+            "ptExample": "Ela enfrentou um dilema: ficar no emprego ou se mudar para o exterior."
+          }
+        ],
+        "synonyms": ["problem", "choice"],
+        "seeAlso": ["decision"]
+      },
+      {
+        "word": "dimension",
+        "phonetics": "/daɪˈmen.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a measurement such as length, width or height",
+        "ptDefinition": "dimensão",
+        "examples": [
+          {
+            "enExample": "The room’s dimensions are too small for a piano.",
+            "ptExample": "As dimensões do quarto são pequenas demais para um piano."
+          }
+        ],
+        "synonyms": ["size", "measurement"],
+        "seeAlso": ["width", "height"]
+      },
+      {
+        "word": "diminish",
+        "phonetics": "/dɪˈmɪn.ɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become smaller or less important",
+        "ptDefinition": "diminuir",
+        "examples": [
+          {
+            "enExample": "The pain diminished after a few hours of rest.",
+            "ptExample": "A dor diminuiu depois de algumas horas de descanso."
+          }
+        ],
+        "synonyms": ["decrease", "reduce", "shrink"],
+        "antonyms": ["increase", "grow"],
+        "seeAlso": ["small"]
+      },
+      {
+        "word": "dip",
+        "phonetics": "/dɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put something into a liquid and take it out again",
+        "ptDefinition": "mergulhar; baixar",
+        "examples": [
+          {
+            "enExample": "She dipped the bread into the warm soup.",
+            "ptExample": "Ela mergulhou o pão na sopa quente."
+          },
+          {
+            "enExample": "Temperatures dip below zero here at night.",
+            "ptExample": "As temperaturas caem abaixo de zero aqui à noite."
+          }
+        ],
+        "synonyms": ["dunk", "lower"],
+        "seeAlso": ["sauce"]
+      },
+      {
+        "word": "diplomat",
+        "phonetics": "/ˈdɪp.lə.mæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official who represents a country in another country",
+        "ptDefinition": "diplomata",
+        "examples": [
+          {
+            "enExample": "A senior diplomat was sent to open the talks.",
+            "ptExample": "Um diplomata experiente foi enviado para abrir as conversas."
+          }
+        ],
+        "synonyms": ["envoy", "official"],
+        "seeAlso": ["embassy", "diplomatic"]
+      },
+      {
+        "word": "diplomatic",
+        "phonetics": "/ˌdɪp.ləˈmæt̬.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to relations between countries, or careful with words",
+        "ptDefinition": "diplomático",
+        "examples": [
+          {
+            "enExample": "The two sides reached a diplomatic solution.",
+            "ptExample": "Os dois lados chegaram a uma solução diplomática."
+          },
+          {
+            "enExample": "He gave a diplomatic answer that pleased nobody.",
+            "ptExample": "Ele deu uma resposta diplomática que não agradou a ninguém."
+          }
+        ],
+        "synonyms": ["tactful", "careful"],
+        "antonyms": ["blunt"],
+        "seeAlso": ["diplomat"]
+      },
+      {
+        "word": "directory",
+        "phonetics": "/dəˈrek.tɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list of names, addresses or files",
+        "ptDefinition": "diretório; lista; guia",
+        "examples": [
+          {
+            "enExample": "Look up the number in the phone directory.",
+            "ptExample": "Procure o número na lista telefônica."
+          }
+        ],
+        "synonyms": ["list", "index"],
+        "seeAlso": ["folder"]
+      },
+      {
+        "word": "disability",
+        "phonetics": "/ˌdɪs.əˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a condition that limits a person’s movement, senses or learning",
+        "ptDefinition": "deficiência",
+        "examples": [
+          {
+            "enExample": "The building was redesigned for people with a disability.",
+            "ptExample": "O prédio foi reformulado para pessoas com deficiência."
+          }
+        ],
+        "synonyms": ["impairment", "condition"],
+        "seeAlso": ["access"],
+        "notes": [
+          {
+            "enNote": "Say “a person with a disability” rather than naming the person by the condition.",
+            "ptNote": "Diga “a person with a disability” em vez de definir a pessoa pela condição."
+          }
+        ]
+      },
+      {
+        "word": "disastrous",
+        "phonetics": "/dɪˈzæs.trəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing great damage or failure",
+        "ptDefinition": "desastroso",
+        "examples": [
+          {
+            "enExample": "The match was a disastrous defeat for the home team.",
+            "ptExample": "A partida foi uma derrota desastrosa para o time da casa."
+          }
+        ],
+        "synonyms": ["terrible", "catastrophic"],
+        "antonyms": ["successful"],
+        "seeAlso": ["disaster"]
+      },
+      {
+        "word": "discard",
+        "phonetics": "/dɪˈskɑːrd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to throw something away because you no longer want it",
+        "ptDefinition": "descartar; jogar fora",
+        "examples": [
+          {
+            "enExample": "Please discard used batteries in the correct bin.",
+            "ptExample": "Por favor, descarte pilhas usadas na lixeira correta."
+          }
+        ],
+        "synonyms": ["throw away", "get rid of"],
+        "antonyms": ["keep"],
+        "seeAlso": ["waste"]
+      },
+      {
+        "word": "discharge",
+        "phonetics": "/dɪsˈtʃɑːrdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to release someone from the hospital, or to send out liquid or gas",
+        "ptDefinition": "liberar; descarregar",
+        "examples": [
+          {
+            "enExample": "The patient was discharged from the hospital the next morning.",
+            "ptExample": "O paciente recebeu alta do hospital na manhã seguinte."
+          },
+          {
+            "enExample": "The pipe discharges waste into the river.",
+            "ptExample": "O cano lança resíduos no rio."
+          }
+        ],
+        "synonyms": ["release", "emit"],
+        "seeAlso": ["hospital"]
+      },
+      {
+        "word": "disclose",
+        "phonetics": "/dɪˈskloʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a secret known publicly",
+        "ptDefinition": "divulgar; revelar",
+        "examples": [
+          {
+            "enExample": "The company refused to disclose the details of the deal.",
+            "ptExample": "A empresa se recusou a divulgar os detalhes do acordo."
+          }
+        ],
+        "synonyms": ["reveal", "make public"],
+        "antonyms": ["hide", "conceal"],
+        "seeAlso": ["disclosure"]
+      },
+      {
+        "word": "disclosure",
+        "phonetics": "/dɪˈskloʊ.ʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of making something known that was secret",
+        "ptDefinition": "divulgação; revelação",
+        "examples": [
+          {
+            "enExample": "The disclosure of the emails damaged the minister badly.",
+            "ptExample": "A divulgação dos e-mails prejudicou gravemente o ministro."
+          }
+        ],
+        "synonyms": ["revelation", "release"],
+        "seeAlso": ["disclose"]
+      },
+      {
+        "word": "discourage",
+        "phonetics": "/dɪˈskɝː.ɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone less confident or less willing to do something",
+        "ptDefinition": "desencorajar; desanimar",
+        "examples": [
+          {
+            "enExample": "The long waiting list discouraged many applicants.",
+            "ptExample": "A longa lista de espera desanimou muitos candidatos."
+          }
+        ],
+        "synonyms": ["put off", "dishearten"],
+        "antonyms": ["encourage"],
+        "seeAlso": ["discouraged"],
+        "notes": [
+          {
+            "enNote": "The pattern is “discourage someone from doing something”.",
+            "ptNote": "O padrão é “discourage someone from doing something”."
+          }
+        ]
+      },
+      {
+        "word": "discourse",
+        "phonetics": "/ˈdɪs.kɔːrs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "serious discussion or writing about a subject",
+        "ptDefinition": "discurso; debate",
+        "examples": [
+          {
+            "enExample": "The book changed the public discourse about housing.",
+            "ptExample": "O livro mudou o debate público sobre moradia."
+          }
+        ],
+        "synonyms": ["discussion", "debate"],
+        "seeAlso": ["conversation"]
+      },
+      {
+        "word": "discretion",
+        "phonetics": "/dɪˈskreʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the freedom to decide what to do in a situation",
+        "ptDefinition": "discrição; critério",
+        "examples": [
+          {
+            "enExample": "Staff may use their discretion when refunding tickets.",
+            "ptExample": "A equipe pode usar seu critério ao reembolsar ingressos."
+          }
+        ],
+        "synonyms": ["judgment", "choice"],
+        "seeAlso": ["decide"],
+        "notes": [
+          {
+            "enNote": "“At your discretion” means as you decide; it does not mean in a quiet, modest way.",
+            "ptNote": "“At your discretion” significa como você decidir; não quer dizer de forma discreta."
+          }
+        ]
+      },
+      {
+        "word": "discrimination",
+        "phonetics": "/dɪˌskrɪm.əˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "unfair treatment of people because of who they are",
+        "ptDefinition": "discriminação",
+        "examples": [
+          {
+            "enExample": "The law protects workers against discrimination based on age.",
+            "ptExample": "A lei protege os trabalhadores contra discriminação por idade."
+          }
+        ],
+        "synonyms": ["prejudice", "bias"],
+        "antonyms": ["fairness"],
+        "seeAlso": ["racism"]
+      },
+      {
+        "word": "dismissal",
+        "phonetics": "/dɪˈsmɪs.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of removing someone from their job, or rejecting an idea",
+        "ptDefinition": "demissão; rejeição",
+        "examples": [
+          {
+            "enExample": "His dismissal came as a shock to the whole staff.",
+            "ptExample": "A demissão dele foi um choque para toda a equipe."
+          }
+        ],
+        "synonyms": ["firing", "rejection"],
+        "antonyms": ["hiring", "acceptance"],
+        "seeAlso": ["dismiss"]
+      },
+      {
+        "word": "disorder",
+        "phonetics": "/dɪˈsɔːr.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an illness of the mind or body, or a lack of order",
+        "ptDefinition": "transtorno; desordem",
+        "examples": [
+          {
+            "enExample": "She was diagnosed with a sleep disorder last year.",
+            "ptExample": "Ela foi diagnosticada com um transtorno do sono no ano passado."
+          }
+        ],
+        "synonyms": ["illness", "chaos"],
+        "antonyms": ["order"],
+        "seeAlso": ["disease"]
+      },
+      {
+        "word": "displace",
+        "phonetics": "/dɪˈspleɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to force people to leave home, or to replace something",
+        "ptDefinition": "desalojar; deslocar; substituir",
+        "examples": [
+          {
+            "enExample": "The floods displaced thousands of families.",
+            "ptExample": "As enchentes desalojaram milhares de famílias."
+          }
+        ],
+        "synonyms": ["force out", "replace"],
+        "seeAlso": ["displacement"]
+      },
+      {
+        "word": "disposal",
+        "phonetics": "/dɪˈspoʊ.zəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of getting rid of something",
+        "ptDefinition": "descarte; eliminação",
+        "examples": [
+          {
+            "enExample": "Safe disposal of chemicals is a serious problem here.",
+            "ptExample": "O descarte seguro de produtos químicos é um problema sério aqui."
+          }
+        ],
+        "synonyms": ["removal", "dumping"],
+        "seeAlso": ["dispose", "waste"],
+        "notes": [
+          {
+            "enNote": "“At your disposal” means available to help you; it is not about throwing things away.",
+            "ptNote": "“At your disposal” significa à sua disposição; não tem relação com jogar coisas fora."
+          }
+        ]
+      },
+      {
+        "word": "dispose",
+        "phonetics": "/dɪˈspoʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get rid of something you do not want",
+        "ptDefinition": "descartar; livrar-se",
+        "examples": [
+          {
+            "enExample": "How do we dispose of old paint safely?",
+            "ptExample": "Como descartamos tinta velha com segurança?"
+          }
+        ],
+        "synonyms": ["throw away", "get rid of"],
+        "seeAlso": ["disposal"],
+        "notes": [
+          {
+            "enNote": "The verb needs “of”: “dispose of trash”, never “dispose trash”.",
+            "ptNote": "O verbo exige “of”: “dispose of trash”, nunca “dispose trash”."
+          }
+        ]
+      },
+      {
+        "word": "dispute",
+        "phonetics": "/dɪˈspjuːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious disagreement, often official or public",
+        "ptDefinition": "disputa; conflito",
+        "examples": [
+          {
+            "enExample": "The two countries settled their border dispute peacefully.",
+            "ptExample": "Os dois países resolveram a disputa de fronteira pacificamente."
+          }
+        ],
+        "synonyms": ["argument", "conflict"],
+        "antonyms": ["agreement"],
+        "seeAlso": ["disagree"]
+      },
+      {
+        "word": "disrupt",
+        "phonetics": "/dɪsˈrʌpt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to interrupt something and stop it working normally",
+        "ptDefinition": "interromper; perturbar",
+        "examples": [
+          {
+            "enExample": "Heavy snow disrupted flights across the north.",
+            "ptExample": "A neve forte interrompeu voos em todo o norte."
+          }
+        ],
+        "synonyms": ["interrupt", "disturb"],
+        "seeAlso": ["disruption"]
+      },
+      {
+        "word": "disruption",
+        "phonetics": "/dɪsˈrʌp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation in which something is interrupted",
+        "ptDefinition": "interrupção; transtorno",
+        "examples": [
+          {
+            "enExample": "The strike caused serious disruption to train services.",
+            "ptExample": "A greve causou sérios transtornos aos serviços de trem."
+          }
+        ],
+        "synonyms": ["interruption", "disturbance"],
+        "seeAlso": ["disrupt"]
+      },
+      {
+        "word": "distant",
+        "phonetics": "/ˈdɪs.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "far away in space or time",
+        "ptDefinition": "distante",
+        "examples": [
+          {
+            "enExample": "She could hear a distant siren in the night.",
+            "ptExample": "Ela conseguia ouvir uma sirene distante na noite."
+          }
+        ],
+        "synonyms": ["far", "remote"],
+        "antonyms": ["near", "close"],
+        "seeAlso": ["distance"]
+      },
+      {
+        "word": "distinct",
+        "phonetics": "/dɪˈstɪŋkt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "clearly different, or easy to see or hear",
+        "ptDefinition": "distinto; nítido",
+        "examples": [
+          {
+            "enExample": "The two languages are distinct, though they share some words.",
+            "ptExample": "As duas línguas são distintas, embora compartilhem algumas palavras."
+          }
+        ],
+        "synonyms": ["different", "clear"],
+        "antonyms": ["similar", "vague"],
+        "seeAlso": ["distinction"],
+        "notes": [
+          {
+            "enNote": "Say “distinct from” when comparing: “This style is distinct from hers”.",
+            "ptNote": "Diga “distinct from” ao comparar: “This style is distinct from hers”."
+          }
+        ]
+      },
+      {
+        "word": "distinction",
+        "phonetics": "/dɪˈstɪŋk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a clear difference between two similar things",
+        "ptDefinition": "distinção; diferença",
+        "examples": [
+          {
+            "enExample": "He draws a clear distinction between opinion and fact.",
+            "ptExample": "Ele faz uma distinção clara entre opinião e fato."
+          }
+        ],
+        "synonyms": ["difference", "contrast"],
+        "seeAlso": ["distinct"]
+      },
+      {
+        "word": "distinctive",
+        "phonetics": "/dɪˈstɪŋk.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to recognize because it is different",
+        "ptDefinition": "característico; marcante",
+        "examples": [
+          {
+            "enExample": "The bird has a distinctive yellow stripe on its head.",
+            "ptExample": "O pássaro tem uma faixa amarela marcante na cabeça."
+          }
+        ],
+        "synonyms": ["characteristic", "unique"],
+        "antonyms": ["ordinary"],
+        "seeAlso": ["distinct"]
+      },
+      {
+        "word": "distort",
+        "phonetics": "/dɪˈstɔːrt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change something so it is no longer true or accurate",
+        "ptDefinition": "distorcer",
+        "examples": [
+          {
+            "enExample": "The article distorted what she actually said.",
+            "ptExample": "O artigo distorceu o que ela realmente disse."
+          }
+        ],
+        "synonyms": ["twist", "misrepresent"],
+        "seeAlso": ["distortion"]
+      },
+      {
+        "word": "distract",
+        "phonetics": "/dɪˈstrækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take someone’s attention away from what they are doing",
+        "ptDefinition": "distrair",
+        "examples": [
+          {
+            "enExample": "Loud music distracts me when I am studying.",
+            "ptExample": "Música alta me distrai quando estou estudando."
+          }
+        ],
+        "synonyms": ["sidetrack", "bother"],
+        "antonyms": ["focus"],
+        "seeAlso": ["distraction"],
+        "notes": [
+          {
+            "enNote": "Use “distract someone from something”: “The noise distracted me from my work”.",
+            "ptNote": "Use “distract someone from something”: “The noise distracted me from my work”."
+          }
+        ]
+      },
+      {
+        "word": "distress",
+        "phonetics": "/dɪˈstres/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of great worry, sadness or pain",
+        "ptDefinition": "angústia; sofrimento",
+        "examples": [
+          {
+            "enExample": "The news caused her obvious distress.",
+            "ptExample": "A notícia causou sofrimento evidente a ela."
+          }
+        ],
+        "synonyms": ["upset", "suffering", "anxiety"],
+        "antonyms": ["comfort"],
+        "seeAlso": ["stress"],
+        "notes": [
+          {
+            "enNote": "“Distress” is strong unhappiness; “stress” is pressure from work or problems.",
+            "ptNote": "“Distress” é tristeza forte; “stress” é pressão por trabalho ou problemas."
+          }
+        ]
+      },
+      {
+        "word": "dive",
+        "phonetics": "/daɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to jump into water head first, or to go down quickly",
+        "ptDefinition": "mergulhar",
+        "examples": [
+          {
+            "enExample": "She dived into the cold lake without hesitating.",
+            "ptExample": "Ela mergulhou no lago gelado sem hesitar."
+          }
+        ],
+        "synonyms": ["plunge", "jump"],
+        "seeAlso": ["swim"],
+        "notes": [
+          {
+            "enNote": "American English often uses “dove” for the past; British English uses “dived”.",
+            "ptNote": "O inglês americano costuma usar “dove” no passado; o britânico usa “dived”."
+          }
+        ]
+      },
+      {
+        "word": "diverse",
+        "phonetics": "/dɪˈvɝːs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "including many different types of people or things",
+        "ptDefinition": "diverso; variado",
+        "examples": [
+          {
+            "enExample": "The city has a diverse population from many countries.",
+            "ptExample": "A cidade tem uma população diversa, vinda de muitos países."
+          }
+        ],
+        "synonyms": ["varied", "mixed"],
+        "antonyms": ["uniform"],
+        "seeAlso": ["diversity"]
+      },
+      {
+        "word": "diversity",
+        "phonetics": "/dɪˈvɝː.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of including many different types",
+        "ptDefinition": "diversidade",
+        "examples": [
+          {
+            "enExample": "The forest is famous for the diversity of its birds.",
+            "ptExample": "A floresta é famosa pela diversidade de suas aves."
+          }
+        ],
+        "synonyms": ["variety", "range"],
+        "antonyms": ["uniformity"],
+        "seeAlso": ["diverse"]
+      },
+      {
+        "word": "divert",
+        "phonetics": "/dɪˈvɝːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to change the direction of something, or to take attention away",
+        "ptDefinition": "desviar",
+        "examples": [
+          {
+            "enExample": "Police diverted traffic around the accident.",
+            "ptExample": "A polícia desviou o trânsito em volta do acidente."
+          }
+        ],
+        "synonyms": ["redirect", "reroute"],
+        "seeAlso": ["detour"]
+      },
+      {
+        "word": "divine",
+        "phonetics": "/dɪˈvaɪn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "coming from a god, or extremely good",
+        "ptDefinition": "divino",
+        "examples": [
+          {
+            "enExample": "The temple was seen as a divine gift.",
+            "ptExample": "O templo era visto como um presente divino."
+          }
+        ],
+        "synonyms": ["holy", "heavenly"],
+        "antonyms": ["human", "evil"],
+        "seeAlso": ["god"]
+      },
+      {
+        "word": "doctrine",
+        "phonetics": "/ˈdɑːk.trɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of beliefs taught by a religion or government",
+        "ptDefinition": "doutrina",
+        "examples": [
+          {
+            "enExample": "The party changed its economic doctrine after the election.",
+            "ptExample": "O partido mudou sua doutrina econômica depois da eleição."
+          }
+        ],
+        "synonyms": ["belief", "principle"],
+        "seeAlso": ["policy", "religion"]
+      },
+      {
+        "word": "documentary",
+        "phonetics": "/ˌdɑː.kjəˈmen.t̬ɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a film or program that gives facts about real events",
+        "ptDefinition": "documentário",
+        "examples": [
+          {
+            "enExample": "We watched a documentary about whales in the Pacific.",
+            "ptExample": "Assistimos a um documentário sobre baleias no Pacífico."
+          }
+        ],
+        "synonyms": ["report", "film"],
+        "seeAlso": ["cinema"]
+      },
+      {
+        "word": "documentation",
+        "phonetics": "/ˌdɑː.kjə.menˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "official papers or written instructions",
+        "ptDefinition": "documentação",
+        "examples": [
+          {
+            "enExample": "Please bring your documentation to the interview.",
+            "ptExample": "Por favor, traga sua documentação para a entrevista."
+          }
+        ],
+        "synonyms": ["papers", "records"],
+        "seeAlso": ["document", "paperwork"]
+      },
+      {
+        "word": "domain",
+        "phonetics": "/doʊˈmeɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of knowledge or activity, or a website name",
+        "ptDefinition": "domínio; área",
+        "examples": [
+          {
+            "enExample": "Weather is not my domain, so I asked an expert.",
+            "ptExample": "Clima não é meu domínio, então perguntei a um especialista."
+          },
+          {
+            "enExample": "They bought the domain name for their new shop.",
+            "ptExample": "Eles compraram o nome de domínio para a nova loja."
+          }
+        ],
+        "synonyms": ["field", "area"],
+        "seeAlso": ["website"]
+      },
+      {
+        "word": "dominance",
+        "phonetics": "/ˈdɑː.mə.nəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being more powerful or important than others",
+        "ptDefinition": "domínio; predominância",
+        "examples": [
+          {
+            "enExample": "The team’s dominance lasted for most of the match.",
+            "ptExample": "O domínio do time durou a maior parte da partida."
+          }
+        ],
+        "synonyms": ["control", "power"],
+        "seeAlso": ["dominant"]
+      },
+      {
+        "word": "dominant",
+        "phonetics": "/ˈdɑː.mə.nənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "more powerful, important or noticeable than others",
+        "ptDefinition": "dominante",
+        "examples": [
+          {
+            "enExample": "Blue is the dominant color in the whole painting.",
+            "ptExample": "O azul é a cor dominante em toda a pintura."
+          }
+        ],
+        "synonyms": ["main", "leading"],
+        "antonyms": ["minor", "weak"],
+        "seeAlso": ["dominance"]
+      },
+      {
+        "word": "donate",
+        "phonetics": "/ˈdoʊ.neɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give money or goods to help people or an organization",
+        "ptDefinition": "doar",
+        "examples": [
+          {
+            "enExample": "Local shops donated food to the shelter.",
+            "ptExample": "Lojas locais doaram comida ao abrigo."
+          }
+        ],
+        "synonyms": ["give", "contribute"],
+        "antonyms": ["receive"],
+        "seeAlso": ["donation"],
+        "notes": [
+          {
+            "enNote": "You donate something “to” a person or group: “She donated money to the school”.",
+            "ptNote": "Doa-se algo “to” uma pessoa ou grupo: “She donated money to the school”."
+          }
+        ]
+      },
+      {
+        "word": "donation",
+        "phonetics": "/doʊˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money or goods given to help people or a cause",
+        "ptDefinition": "doação",
+        "examples": [
+          {
+            "enExample": "The charity received a large donation from an unknown family.",
+            "ptExample": "A instituição recebeu uma grande doação de uma família desconhecida."
+          }
+        ],
+        "synonyms": ["gift", "contribution"],
+        "seeAlso": ["donate", "charity"]
+      },
+      {
+        "word": "donor",
+        "phonetics": "/ˈdoʊ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who gives money, blood or an organ",
+        "ptDefinition": "doador",
+        "examples": [
+          {
+            "enExample": "The clinic is looking for a blood donor with type O.",
+            "ptExample": "A clínica procura um doador de sangue do tipo O."
+          }
+        ],
+        "synonyms": ["giver"],
+        "antonyms": ["recipient"],
+        "seeAlso": ["donate", "charity"]
+      },
+      {
+        "word": "dose",
+        "phonetics": "/doʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount of medicine you take at one time",
+        "ptDefinition": "dose",
+        "examples": [
+          {
+            "enExample": "Take one dose of the syrup every four hours.",
+            "ptExample": "Tome uma dose do xarope a cada quatro horas."
+          }
+        ],
+        "synonyms": ["amount", "measure"],
+        "seeAlso": ["medicine", "prescription"]
+      },
+      {
+        "word": "download",
+        "phonetics": "/ˌdaʊnˈloʊd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to copy files from the internet to your computer",
+        "ptDefinition": "baixar",
+        "examples": [
+          {
+            "enExample": "I downloaded the map before we lost signal.",
+            "ptExample": "Baixei o mapa antes de perdermos o sinal."
+          }
+        ],
+        "synonyms": ["transfer", "save"],
+        "antonyms": ["upload"],
+        "seeAlso": ["file", "internet"],
+        "notes": [
+          {
+            "enNote": "As a verb the stress is on “load”: “down-LOAD”; as a noun it is “DOWN-load”.",
+            "ptNote": "Como verbo a tônica é “load”: “down-LOAD”; como substantivo é “DOWN-load”."
+          }
+        ]
+      },
+      {
+        "word": "downtown",
+        "phonetics": "/ˌdaʊnˈtaʊn/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or towards the central business area of a city",
+        "ptDefinition": "no centro da cidade",
+        "examples": [
+          {
+            "enExample": "We walked downtown to find a pharmacy.",
+            "ptExample": "Caminhamos até o centro para encontrar uma farmácia."
+          }
+        ],
+        "synonyms": ["city center"],
+        "antonyms": ["uptown"],
+        "seeAlso": ["city"],
+        "notes": [
+          {
+            "enNote": "American English uses “downtown”; British English usually says “the city centre”.",
+            "ptNote": "O inglês americano usa “downtown”; o britânico costuma dizer “the city centre”."
+          }
+        ]
+      },
+      {
+        "word": "drain",
+        "phonetics": "/dreɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make liquid flow away, or to use up energy or money",
+        "ptDefinition": "drenar; escoar; consumir",
+        "examples": [
+          {
+            "enExample": "The sink drains slowly, so we need a plumber.",
+            "ptExample": "A pia escoa devagar, então precisamos de um encanador."
+          },
+          {
+            "enExample": "The repairs drained our savings.",
+            "ptExample": "Os consertos consumiram nossas economias."
+          }
+        ],
+        "synonyms": ["empty", "use up"],
+        "antonyms": ["fill"],
+        "seeAlso": ["pipe"]
+      },
+      {
+        "word": "drift",
+        "phonetics": "/drɪft/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move slowly without a clear direction",
+        "ptDefinition": "derivar; flutuar",
+        "examples": [
+          {
+            "enExample": "Snow drifted against the door during the night.",
+            "ptExample": "A neve se acumulou contra a porta durante a noite."
+          }
+        ],
+        "synonyms": ["float", "wander"],
+        "seeAlso": ["current"]
+      },
+      {
+        "word": "drought",
+        "phonetics": "/draʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long period with no rain",
+        "ptDefinition": "seca",
+        "examples": [
+          {
+            "enExample": "The drought destroyed most of the corn crop.",
+            "ptExample": "A seca destruiu a maior parte da plantação de milho."
+          }
+        ],
+        "synonyms": ["dry spell"],
+        "antonyms": ["flood"],
+        "seeAlso": ["dry", "rain"],
+        "notes": [
+          {
+            "enNote": "“Drought” rhymes with “out”; the “gh” is silent and there is no “-th” sound.",
+            "ptNote": "“Drought” rima com “out”; o “gh” é mudo e não há som de “-th”."
+          }
+        ]
+      },
+      {
+        "word": "drown",
+        "phonetics": "/draʊn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to die under water because you cannot breathe",
+        "ptDefinition": "afogar-se; morrer afogado",
+        "examples": [
+          {
+            "enExample": "Two swimmers nearly drowned in the strong current.",
+            "ptExample": "Dois nadadores quase se afogaram na correnteza forte."
+          }
+        ],
+        "synonyms": ["suffocate"],
+        "seeAlso": ["water", "swim"],
+        "notes": [
+          {
+            "enNote": "The past is “drowned”, with no extra “n”: it is not “drownded”.",
+            "ptNote": "O passado é “drowned”, sem “n” extra: não se diz “drownded”."
+          }
+        ]
+      },
+      {
+        "word": "dual",
+        "phonetics": "/ˈduː.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having two parts or serving two purposes",
+        "ptDefinition": "duplo; que tem duas funções",
+        "examples": [
+          {
+            "enExample": "The phone has a dual camera on the back.",
+            "ptExample": "O celular tem uma câmera dupla na parte de trás."
+          }
+        ],
+        "synonyms": ["double", "twofold"],
+        "seeAlso": ["two"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “dual” (two) with “duel”, a fight between two people.",
+            "ptNote": "Não confunda “dual” (dois) com “duel”, um duelo entre duas pessoas."
+          }
+        ]
+      },
+      {
+        "word": "dub",
+        "phonetics": "/dʌb/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give a new name to something, or to replace a film’s voices",
+        "ptDefinition": "apelidar; dublar",
+        "examples": [
+          {
+            "enExample": "The film was dubbed into Portuguese for local cinemas.",
+            "ptExample": "O filme foi dublado em português para os cinemas locais."
+          },
+          {
+            "enExample": "The press dubbed her the queen of pop.",
+            "ptExample": "A imprensa a apelidou de rainha do pop."
+          }
+        ],
+        "synonyms": ["name", "call"],
+        "seeAlso": ["subtitle"]
+      },
+      {
+        "word": "dumb",
+        "phonetics": "/dʌm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unable to speak, or stupid in a rude, informal way",
+        "ptDefinition": "mudo; burro (informal e ofensivo)",
+        "examples": [
+          {
+            "enExample": "It was a dumb mistake that cost us the game.",
+            "ptExample": "Foi um erro idiota que nos custou o jogo."
+          }
+        ],
+        "synonyms": ["silent", "silly"],
+        "antonyms": ["clever"],
+        "seeAlso": ["mute"],
+        "notes": [
+          {
+            "enNote": "Using “dumb” to mean stupid is rude; prefer “silly” or “careless”.",
+            "ptNote": "Usar “dumb” com sentido de burro é grosseiro; prefira “silly” ou “careless”."
+          }
+        ]
+      },
+      {
+        "word": "duo",
+        "phonetics": "/ˈduː.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "two people who perform or work together",
+        "ptDefinition": "dupla",
+        "examples": [
+          {
+            "enExample": "The comedy duo has been touring for ten years.",
+            "ptExample": "A dupla de comédia está em turnê há dez anos."
+          }
+        ],
+        "synonyms": ["pair", "twosome"],
+        "seeAlso": ["band"]
+      },
+      {
+        "word": "duration",
+        "phonetics": "/duˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the length of time that something lasts",
+        "ptDefinition": "duração",
+        "examples": [
+          {
+            "enExample": "You must stay seated for the duration of the flight.",
+            "ptExample": "Você deve permanecer sentado durante toda a duração do voo."
+          }
+        ],
+        "synonyms": ["length", "period"],
+        "seeAlso": ["time"]
+      },
+      {
+        "word": "dynamic",
+        "phonetics": "/daɪˈnæm.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of energy and new ideas, or constantly changing",
+        "ptDefinition": "dinâmico",
+        "examples": [
+          {
+            "enExample": "She brings a dynamic style to a very old company.",
+            "ptExample": "Ela traz um estilo dinâmico para uma empresa muito antiga."
+          }
+        ],
+        "synonyms": ["energetic", "active"],
+        "antonyms": ["static", "dull"],
+        "seeAlso": ["energy"]
+      }
+    ]
   }
 ]

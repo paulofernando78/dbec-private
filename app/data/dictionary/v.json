@@ -874,5 +874,659 @@
         "seeAlso": ["election", "candidate"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "vacuum",
+        "phonetics": "/ˈvæk.juːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a space with no air in it; also a machine that sucks dirt from floors",
+        "ptDefinition": "vácuo; aspirador",
+        "examples": [
+          {
+            "enExample": "The cleaner uses a vacuum to remove dust from the carpets.",
+            "ptExample": "O faxineiro usa um aspirador para tirar a poeira dos tapetes."
+          },
+          {
+            "enExample": "Sound cannot travel through a vacuum.",
+            "ptExample": "O som não se propaga no vácuo."
+          }
+        ],
+        "synonyms": ["empty space", "cleaner"],
+        "seeAlso": ["dust", "carpet"],
+        "notes": [
+          {
+            "enNote": "“Vacuum” has two u’s in a row and is often misspelled.",
+            "ptNote": "“Vacuum” tem dois “u” seguidos e é frequentemente escrito errado."
+          }
+        ]
+      },
+      {
+        "word": "vague",
+        "phonetics": "/veɪɡ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not clear or exact, so it is difficult to understand",
+        "ptDefinition": "vago; impreciso",
+        "examples": [
+          {
+            "enExample": "He gave a vague answer, so nobody knew what he meant.",
+            "ptExample": "Ele deu uma resposta vaga, então ninguém sabia o que ele queria dizer."
+          }
+        ],
+        "synonyms": ["unclear", "imprecise", "general"],
+        "antonyms": ["clear", "precise"]
+      },
+      {
+        "word": "validity",
+        "phonetics": "/vəˈlɪd.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of being true, correct, or legally acceptable",
+        "ptDefinition": "validade; legitimidade",
+        "examples": [
+          {
+            "enExample": "The lawyer questioned the validity of the contract.",
+            "ptExample": "O advogado questionou a validade do contrato."
+          }
+        ],
+        "synonyms": ["legality", "soundness", "truth"],
+        "seeAlso": ["valid"],
+        "notes": [
+          {
+            "enNote": "The stress falls on the second syllable: va-LID-i-ty, unlike “valid”.",
+            "ptNote": "A sílaba tônica é a segunda: va-LID-i-ty, diferente de “valid”."
+          }
+        ]
+      },
+      {
+        "word": "vanish",
+        "phonetics": "/ˈvæn.ɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to disappear suddenly, often in a way that is hard to explain",
+        "ptDefinition": "desaparecer; sumir",
+        "examples": [
+          {
+            "enExample": "The keys vanished from the table while we were cooking.",
+            "ptExample": "As chaves sumiram da mesa enquanto cozinhávamos."
+          }
+        ],
+        "synonyms": ["disappear", "fade"],
+        "antonyms": ["appear"],
+        "notes": [
+          {
+            "enNote": "“Vanish” has no object: say “the money vanished”, not “he vanished the money”.",
+            "ptNote": "“Vanish” não tem objeto: diga “the money vanished”, não “he vanished the money”."
+          }
+        ]
+      },
+      {
+        "word": "variable",
+        "phonetics": "/ˈver.i.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "changing often and not staying the same",
+        "ptDefinition": "variável; inconstante",
+        "examples": [
+          {
+            "enExample": "The weather here is very variable, so bring a jacket.",
+            "ptExample": "O tempo aqui é muito variável, então leve um casaco."
+          }
+        ],
+        "synonyms": ["changeable", "unstable"],
+        "antonyms": ["constant", "steady"],
+        "seeAlso": ["vary"]
+      },
+      {
+        "word": "vein",
+        "phonetics": "/veɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin tube in the body that carries blood back to the heart",
+        "ptDefinition": "veia",
+        "examples": [
+          {
+            "enExample": "The nurse found a vein in his arm and took some blood.",
+            "ptExample": "A enfermeira encontrou uma veia no braço dele e tirou sangue."
+          }
+        ],
+        "synonyms": ["blood vessel"],
+        "seeAlso": ["artery", "blood"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “vein” with “vain” (too proud) or “vane” (a weather vane).",
+            "ptNote": "Não confunda “vein” com “vain” (vaidoso) nem com “vane” (cata-vento)."
+          }
+        ]
+      },
+      {
+        "word": "venue",
+        "phonetics": "/ˈven.juː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where an event such as a concert or meeting happens",
+        "ptDefinition": "local; espaço onde ocorre um evento",
+        "examples": [
+          {
+            "enExample": "The wedding venue was a small hotel by the sea.",
+            "ptExample": "O local do casamento era um pequeno hotel à beira-mar."
+          }
+        ],
+        "synonyms": ["place", "location", "site"],
+        "seeAlso": ["event"]
+      },
+      {
+        "word": "verbal",
+        "phonetics": "/ˈvɝː.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "spoken rather than written, or relating to words",
+        "ptDefinition": "verbal; falado",
+        "examples": [
+          {
+            "enExample": "We had a verbal agreement, but nothing was written down.",
+            "ptExample": "Tivemos um acordo verbal, mas nada foi escrito."
+          }
+        ],
+        "synonyms": ["spoken", "oral"],
+        "antonyms": ["written"],
+        "notes": [
+          {
+            "enNote": "In everyday English, “a verbal agreement” means a spoken one, not a written one.",
+            "ptNote": "No inglês do dia a dia, “a verbal agreement” é um acordo falado, não escrito."
+          }
+        ]
+      },
+      {
+        "word": "verdict",
+        "phonetics": "/ˈvɝː.dɪkt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official decision made by a court or a jury",
+        "ptDefinition": "veredito; sentença",
+        "examples": [
+          {
+            "enExample": "After two days, the jury reached a verdict of not guilty.",
+            "ptExample": "Depois de dois dias, o júri chegou a um veredito de inocência."
+          }
+        ],
+        "synonyms": ["decision", "judgment", "ruling"],
+        "seeAlso": ["court", "jury"]
+      },
+      {
+        "word": "verify",
+        "phonetics": "/ˈver.ə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to check that something is true or correct",
+        "ptDefinition": "verificar; confirmar",
+        "examples": [
+          {
+            "enExample": "Please verify your email address before you log in.",
+            "ptExample": "Por favor, confirme seu endereço de e-mail antes de entrar."
+          }
+        ],
+        "synonyms": ["check", "confirm", "prove"],
+        "seeAlso": ["verification"]
+      },
+      {
+        "word": "verse",
+        "phonetics": "/vɝːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of lines in a song or poem; poetry in general",
+        "ptDefinition": "estrofe; verso",
+        "examples": [
+          {
+            "enExample": "The second verse of the song is my favorite part.",
+            "ptExample": "A segunda estrofe da música é a minha parte favorita."
+          }
+        ],
+        "synonyms": ["stanza", "poetry"],
+        "seeAlso": ["chorus", "poem"],
+        "notes": [
+          {
+            "enNote": "In songs, the verse comes before the chorus and tells the story.",
+            "ptNote": "Nas músicas, a estrofe vem antes do refrão e conta a história."
+          }
+        ]
+      },
+      {
+        "word": "versus",
+        "phonetics": "/ˈvɝː.səs/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "used between two names to show they are competing or being compared",
+        "ptDefinition": "contra; versus",
+        "examples": [
+          {
+            "enExample": "Tonight’s match is Brazil versus Argentina.",
+            "ptExample": "O jogo de hoje à noite é Brasil contra Argentina."
+          }
+        ],
+        "synonyms": ["against", "compared with"],
+        "notes": [
+          {
+            "enNote": "“Versus” is often written “vs.” in sport and “v.” in law.",
+            "ptNote": "“Versus” costuma ser escrito “vs.” no esporte e “v.” no direito."
+          }
+        ]
+      },
+      {
+        "word": "vessel",
+        "phonetics": "/ˈves.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a ship or large boat; also a container for liquid",
+        "ptDefinition": "navio; recipiente",
+        "examples": [
+          {
+            "enExample": "A fishing vessel was waiting outside the harbor.",
+            "ptExample": "Um barco de pesca esperava do lado de fora do porto."
+          },
+          {
+            "enExample": "Pour the soup into a large vessel before serving.",
+            "ptExample": "Coloque a sopa em um recipiente grande antes de servir."
+          }
+        ],
+        "synonyms": ["ship", "boat", "container"],
+        "seeAlso": ["harbor"]
+      },
+      {
+        "word": "veteran",
+        "phonetics": "/ˈvet̬.ɚ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who has served in the military, or a person with long experience",
+        "ptDefinition": "veterano; ex-combatente",
+        "examples": [
+          {
+            "enExample": "My grandfather is a veteran who fought in the war.",
+            "ptExample": "Meu avô é um veterano que lutou na guerra."
+          }
+        ],
+        "synonyms": ["ex-soldier", "expert"],
+        "seeAlso": ["army", "war"]
+      },
+      {
+        "word": "viable",
+        "phonetics": "/ˈvaɪ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to work successfully, or practical enough to be done",
+        "ptDefinition": "viável; praticável",
+        "examples": [
+          {
+            "enExample": "Solar power is now a viable option for many families.",
+            "ptExample": "A energia solar é hoje uma opção viável para muitas famílias."
+          }
+        ],
+        "synonyms": ["workable", "practical", "feasible"],
+        "antonyms": ["unworkable", "impossible"]
+      },
+      {
+        "word": "vibrant",
+        "phonetics": "/ˈvaɪ.brənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of energy and life, often with strong bright colors",
+        "ptDefinition": "vibrante; cheio de vida",
+        "examples": [
+          {
+            "enExample": "The market is a vibrant place full of music and life.",
+            "ptExample": "O mercado é um lugar vibrante, cheio de música e vida."
+          }
+        ],
+        "synonyms": ["lively", "energetic", "bright"],
+        "antonyms": ["dull", "lifeless"]
+      },
+      {
+        "word": "vice",
+        "phonetics": "/vaɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bad habit or a moral fault in someone’s character",
+        "ptDefinition": "vício; defeito moral",
+        "examples": [
+          {
+            "enExample": "Smoking is his only vice, he always says.",
+            "ptExample": "Fumar é o único vício dele, ele sempre diz."
+          }
+        ],
+        "synonyms": ["bad habit", "sin", "fault"],
+        "antonyms": ["virtue"],
+        "seeAlso": ["virtue"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “vice” (a bad habit) with “vise”, the tool that holds wood.",
+            "ptNote": "Não confunda “vice” (um vício) com “vise”, o torno que segura a madeira."
+          }
+        ]
+      },
+      {
+        "word": "vicious",
+        "phonetics": "/ˈvɪʃ.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very cruel and violent",
+        "ptDefinition": "cruel; violento; feroz",
+        "examples": [
+          {
+            "enExample": "The dog became vicious when strangers came near the gate.",
+            "ptExample": "O cachorro ficou feroz quando estranhos se aproximaram do portão."
+          }
+        ],
+        "synonyms": ["cruel", "brutal", "savage"],
+        "antonyms": ["gentle", "kind"],
+        "notes": [
+          {
+            "enNote": "“Vicious” is not the adjective of “vice”: it means cruel, not “full of vices”.",
+            "ptNote": "“Vicious” não é o adjetivo de “vice”: significa cruel, não “cheio de vícios”."
+          }
+        ]
+      },
+      {
+        "word": "viewer",
+        "phonetics": "/ˈvjuː.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who watches television or online video",
+        "ptDefinition": "telespectador; espectador",
+        "examples": [
+          {
+            "enExample": "Millions of viewers watched the final match on TV.",
+            "ptExample": "Milhões de espectadores assistiram à final na TV."
+          }
+        ],
+        "synonyms": ["watcher", "audience"],
+        "seeAlso": ["audience", "screen"]
+      },
+      {
+        "word": "viewpoint",
+        "phonetics": "/ˈvjuː.pɔɪnt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a way of thinking about something, or a place to look from",
+        "ptDefinition": "ponto de vista; mirante",
+        "examples": [
+          {
+            "enExample": "From my viewpoint, the new plan is too expensive.",
+            "ptExample": "Do meu ponto de vista, o novo plano é caro demais."
+          }
+        ],
+        "synonyms": ["opinion", "perspective"],
+        "seeAlso": ["view"],
+        "notes": [
+          {
+            "enNote": "“Viewpoint” is one word, but “point of view” is three separate words.",
+            "ptNote": "“Viewpoint” é uma palavra só, mas “point of view” são três palavras separadas."
+          }
+        ]
+      },
+      {
+        "word": "villager",
+        "phonetics": "/ˈvɪl.ɪ.dʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who lives in a village",
+        "ptDefinition": "morador de vila; aldeão",
+        "examples": [
+          {
+            "enExample": "The villagers helped us find the way to the river.",
+            "ptExample": "Os moradores da vila nos ajudaram a achar o caminho do rio."
+          }
+        ],
+        "synonyms": ["resident", "local"],
+        "seeAlso": ["village"]
+      },
+      {
+        "word": "violate",
+        "phonetics": "/ˈvaɪ.ə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break a law, rule, or agreement",
+        "ptDefinition": "violar; infringir",
+        "examples": [
+          {
+            "enExample": "The company violated the safety rules and was fined.",
+            "ptExample": "A empresa violou as regras de segurança e foi multada."
+          }
+        ],
+        "synonyms": ["break", "breach"],
+        "antonyms": ["obey", "respect"],
+        "notes": [
+          {
+            "enNote": "You violate a law, rule, or right; for a promise, “break” sounds more natural.",
+            "ptNote": "Você viola uma lei, regra ou direito; para uma promessa, “break” soa mais natural."
+          }
+        ]
+      },
+      {
+        "word": "violation",
+        "phonetics": "/ˌvaɪ.əˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of breaking a law, rule, or agreement",
+        "ptDefinition": "violação; infração",
+        "examples": [
+          {
+            "enExample": "Parking here is a violation of the city rules.",
+            "ptExample": "Estacionar aqui é uma violação das regras da cidade."
+          }
+        ],
+        "synonyms": ["breach", "infringement"],
+        "seeAlso": ["violate"]
+      },
+      {
+        "word": "virtual",
+        "phonetics": "/ˈvɝː.tʃu.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening on computers or the internet rather than in the real world",
+        "ptDefinition": "virtual; on-line",
+        "examples": [
+          {
+            "enExample": "The class was virtual, so I joined from home.",
+            "ptExample": "A aula era virtual, então participei de casa."
+          }
+        ],
+        "synonyms": ["online", "digital"],
+        "antonyms": ["real", "physical"],
+        "seeAlso": ["reality"],
+        "notes": [
+          {
+            "enNote": "“Virtually” usually means “almost”, not “online”: “virtually impossible”.",
+            "ptNote": "“Virtually” geralmente significa “quase”, não “on-line”: “virtually impossible”."
+          }
+        ]
+      },
+      {
+        "word": "virtue",
+        "phonetics": "/ˈvɝː.tʃuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a good quality in someone’s character, or moral goodness",
+        "ptDefinition": "virtude; qualidade positiva",
+        "examples": [
+          {
+            "enExample": "Patience is a virtue that teachers need every day.",
+            "ptExample": "A paciência é uma virtude que os professores precisam todos os dias."
+          }
+        ],
+        "synonyms": ["goodness", "merit", "strength"],
+        "antonyms": ["vice"],
+        "seeAlso": ["vice"]
+      },
+      {
+        "word": "visa",
+        "phonetics": "/ˈviː.zə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document or mark that lets you enter a country",
+        "ptDefinition": "visto",
+        "examples": [
+          {
+            "enExample": "You need a visa to study in Canada for a year.",
+            "ptExample": "Você precisa de um visto para estudar no Canadá por um ano."
+          }
+        ],
+        "synonyms": ["permit"],
+        "seeAlso": ["passport", "border"],
+        "notes": [
+          {
+            "enNote": "A visa allows you to enter a country; a passport identifies who you are.",
+            "ptNote": "O visto permite entrar em um país; o passaporte identifica quem você é."
+          }
+        ]
+      },
+      {
+        "word": "visual",
+        "phonetics": "/ˈvɪʒ.u.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to seeing or to pictures and images",
+        "ptDefinition": "visual",
+        "examples": [
+          {
+            "enExample": "The film uses strong visual effects to show the storm.",
+            "ptExample": "O filme usa efeitos visuais fortes para mostrar a tempestade."
+          }
+        ],
+        "synonyms": ["optical", "pictorial"],
+        "seeAlso": ["vision", "image"]
+      },
+      {
+        "word": "vitamin",
+        "phonetics": "/ˈvaɪ.t̬ə.mɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a natural substance in food that the body needs to stay healthy",
+        "ptDefinition": "vitamina",
+        "examples": [
+          {
+            "enExample": "Oranges are full of vitamin C, which helps fight illness.",
+            "ptExample": "As laranjas são cheias de vitamina C, que ajuda a combater doenças."
+          }
+        ],
+        "seeAlso": ["fruit", "health"],
+        "notes": [
+          {
+            "enNote": "In American English, “vitamin” starts with a “vy-” sound, not “vee-”.",
+            "ptNote": "No inglês americano, “vitamin” começa com som de “vai”, não de “vi”."
+          }
+        ]
+      },
+      {
+        "word": "vocal",
+        "phonetics": "/ˈvoʊ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the voice, or expressing opinions strongly and openly",
+        "ptDefinition": "vocal; que se expressa abertamente",
+        "examples": [
+          {
+            "enExample": "The singer’s vocal style is simple but very powerful.",
+            "ptExample": "O estilo vocal do cantor é simples, mas muito potente."
+          },
+          {
+            "enExample": "He became vocal about the need for better public transport.",
+            "ptExample": "Ele passou a falar abertamente sobre a necessidade de melhor transporte público."
+          }
+        ],
+        "synonyms": ["outspoken", "voiced"],
+        "seeAlso": ["voice"]
+      },
+      {
+        "word": "voluntary",
+        "phonetics": "/ˈvɑː.lən.ter.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done because you want to, not because someone makes you",
+        "ptDefinition": "voluntário; facultativo",
+        "examples": [
+          {
+            "enExample": "Attendance at the meeting is voluntary, so you can stay home.",
+            "ptExample": "A presença na reunião é facultativa, então você pode ficar em casa."
+          }
+        ],
+        "synonyms": ["optional", "willing"],
+        "antonyms": ["compulsory", "forced"],
+        "seeAlso": ["volunteer"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “voluntary” (optional) with “volunteer” (a person who offers help).",
+            "ptNote": "Não confunda “voluntary” (facultativo) com “volunteer” (a pessoa que oferece ajuda)."
+          }
+        ]
+      },
+      {
+        "word": "volunteer",
+        "phonetics": "/ˌvɑː.lənˈtɪr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who offers to do something without being paid",
+        "ptDefinition": "voluntário; pessoa que ajuda de graça",
+        "examples": [
+          {
+            "enExample": "She works as a volunteer at the animal shelter on Sundays.",
+            "ptExample": "Ela trabalha como voluntária no abrigo de animais aos domingos."
+          }
+        ],
+        "synonyms": ["helper"],
+        "seeAlso": ["voluntary", "shelter"]
+      },
+      {
+        "word": "voting",
+        "phonetics": "/ˈvoʊ.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of choosing someone or something in an election",
+        "ptDefinition": "votação",
+        "examples": [
+          {
+            "enExample": "Voting closes at six o’clock on Sunday evening.",
+            "ptExample": "A votação termina às seis da tarde de domingo."
+          }
+        ],
+        "synonyms": ["election", "ballot"],
+        "seeAlso": ["vote", "election"],
+        "notes": [
+          {
+            "enNote": "“Voting” is the activity; “a vote” is one single choice or ballot.",
+            "ptNote": "“Voting” é a atividade; “a vote” é um único voto ou cédula."
+          }
+        ]
+      },
+      {
+        "word": "vow",
+        "phonetics": "/vaʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious promise, often made in a religious ceremony",
+        "ptDefinition": "voto; promessa solene",
+        "examples": [
+          {
+            "enExample": "They made a vow to stay together for life.",
+            "ptExample": "Eles fizeram um voto de ficar juntos para sempre."
+          }
+        ],
+        "synonyms": ["promise", "pledge", "oath"],
+        "seeAlso": ["wedding"],
+        "notes": [
+          {
+            "enNote": "“Vow” rhymes with “now”, not with “low”.",
+            "ptNote": "“Vow” rima com “now”, não com “low”."
+          }
+        ]
+      },
+      {
+        "word": "vulnerability",
+        "phonetics": "/ˌvʌl.nɚ.əˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being easy to hurt or attack, physically or emotionally",
+        "ptDefinition": "vulnerabilidade",
+        "examples": [
+          {
+            "enExample": "He showed real vulnerability when he spoke about his fears.",
+            "ptExample": "Ele mostrou uma vulnerabilidade real quando falou dos seus medos."
+          }
+        ],
+        "synonyms": ["weakness", "exposure"],
+        "antonyms": ["strength"],
+        "seeAlso": ["vulnerable"]
+      },
+      {
+        "word": "vulnerable",
+        "phonetics": "/ˈvʌl.nɚ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to hurt, attack, or harm",
+        "ptDefinition": "vulnerável; frágil",
+        "examples": [
+          {
+            "enExample": "Young children are vulnerable to illness in cold weather.",
+            "ptExample": "Crianças pequenas são vulneráveis a doenças no tempo frio."
+          }
+        ],
+        "synonyms": ["weak", "unprotected", "exposed"],
+        "antonyms": ["protected", "strong"],
+        "seeAlso": ["vulnerability"],
+        "notes": [
+          {
+            "enNote": "Use “vulnerable to” before the danger: “vulnerable to disease”, not “vulnerable for disease”.",
+            "ptNote": "Use “vulnerable to” antes do perigo: “vulnerable to disease”, não “vulnerable for disease”."
+          }
+        ]
+      }
+    ]
   }
 ]

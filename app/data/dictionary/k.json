@@ -1201,5 +1201,97 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "kidnap",
+        "phonetics": "/ˈkɪd.næp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take someone away by force, usually to get money for returning them",
+        "ptDefinition": "sequestrar",
+        "examples": [
+          {
+            "enExample": "Two men tried to kidnap the businessman outside his hotel.",
+            "ptExample": "Dois homens tentaram sequestrar o empresário na saída do hotel."
+          },
+          {
+            "enExample": "The gang kidnapped the child and asked the family for money.",
+            "ptExample": "A gangue sequestrou a criança e pediu dinheiro à família."
+          }
+        ],
+        "synonyms": ["abduct", "seize", "take hostage"],
+        "seeAlso": ["hostage", "ransom"],
+        "notes": [
+          {
+            "enNote": "“Kidnap” doubles the final “p”: “kidnapped” and “kidnapping”, not “kidnaped”.",
+            "ptNote": "“Kidnap” dobra o “p” final: “kidnapped” e “kidnapping”, não “kidnaped”."
+          }
+        ]
+      },
+      {
+        "word": "kidney",
+        "phonetics": "/ˈkɪd.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one of the two organs in your body that clean waste from your blood",
+        "ptDefinition": "rim",
+        "examples": [
+          {
+            "enExample": "He needs a new kidney because both of his are failing.",
+            "ptExample": "Ele precisa de um rim novo porque os dois dele estão falhando."
+          },
+          {
+            "enExample": "Drinking enough water is good for your kidneys.",
+            "ptExample": "Beber água suficiente faz bem para os rins."
+          }
+        ],
+        "synonyms": ["organ"],
+        "seeAlso": ["liver", "bladder"]
+      },
+      {
+        "word": "kingdom",
+        "phonetics": "/ˈkɪŋ.dəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a country or area ruled by a king or queen",
+        "ptDefinition": "reino",
+        "examples": [
+          {
+            "enExample": "The kingdom was ruled by a young queen for forty years.",
+            "ptExample": "O reino foi governado por uma jovem rainha durante quarenta anos."
+          },
+          {
+            "enExample": "Lions are at the top of the animal kingdom in Africa.",
+            "ptExample": "Os leões estão no topo do reino animal na África."
+          }
+        ],
+        "synonyms": ["realm", "monarchy", "nation"],
+        "seeAlso": ["king", "queen", "throne"]
+      },
+      {
+        "word": "kit",
+        "phonetics": "/kɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of tools or equipment kept together for a particular job",
+        "ptDefinition": "kit; conjunto de equipamentos",
+        "examples": [
+          {
+            "enExample": "She keeps a first-aid kit in the car for emergencies.",
+            "ptExample": "Ela mantém um kit de primeiros socorros no carro para emergências."
+          },
+          {
+            "enExample": "The school gave every student a small art kit.",
+            "ptExample": "A escola deu um pequeno kit de arte para cada aluno."
+          }
+        ],
+        "synonyms": ["set", "equipment", "outfit"],
+        "seeAlso": ["toolbox", "equipment"],
+        "notes": [
+          {
+            "enNote": "“Kit” is countable: say “a kit” or “two kits”, never “a kit of” on its own.",
+            "ptNote": "“Kit” é contável: diga “a kit” ou “two kits”."
+          }
+        ]
+      }
+    ]
   }
 ]

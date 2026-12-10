@@ -1681,5 +1681,379 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "uncertainty",
+        "phonetics": "/ʌnˈsɝː.tən.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling of not knowing what will happen",
+        "ptDefinition": "incerteza",
+        "examples": [
+          {
+            "enExample": "There is a lot of uncertainty about the new law.",
+            "ptExample": "Há muita incerteza sobre a nova lei."
+          },
+          {
+            "enExample": "She hates the uncertainty of waiting for test results.",
+            "ptExample": "Ela odeia a incerteza de esperar o resultado dos exames."
+          }
+        ],
+        "synonyms": ["doubt", "confusion"],
+        "antonyms": ["certainty"],
+        "seeAlso": ["doubt", "risk"]
+      },
+      {
+        "word": "undergo",
+        "phonetics": "/ˌʌn.dɚˈɡoʊ/",
+        "partOfSpeech": "irregular verb (past: underwent / participle: undergone)",
+        "enDefinition": "to experience something difficult or an important change",
+        "ptDefinition": "passar por; ser submetido a",
+        "examples": [
+          {
+            "enExample": "My father will undergo surgery on his knee next week.",
+            "ptExample": "Meu pai vai passar por uma cirurgia no joelho na semana que vem."
+          },
+          {
+            "enExample": "The neighborhood has undergone many changes in ten years.",
+            "ptExample": "O bairro passou por muitas mudanças em dez anos."
+          }
+        ],
+        "synonyms": ["experience", "go through"],
+        "seeAlso": ["treatment", "change"]
+      },
+      {
+        "word": "undergraduate",
+        "phonetics": "/ˌʌn.dɚˈɡrædʒ.u.ət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a university student who has not yet finished a first degree",
+        "ptDefinition": "estudante de graduação",
+        "examples": [
+          {
+            "enExample": "He is an undergraduate studying history at the university.",
+            "ptExample": "Ele é um estudante de graduação que cursa história na universidade."
+          }
+        ],
+        "synonyms": ["student"],
+        "seeAlso": ["degree", "graduate"],
+        "notes": [
+          {
+            "enNote": "“Undergraduate” is the student, not the degree; the qualification is a “bachelor’s degree”.",
+            "ptNote": "“Undergraduate” é o estudante, não o curso; o diploma é o “bachelor’s degree”."
+          }
+        ]
+      },
+      {
+        "word": "underlying",
+        "phonetics": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "real but hidden, and often the cause of something",
+        "ptDefinition": "subjacente; de fundo",
+        "examples": [
+          {
+            "enExample": "Doctors are still looking for the underlying cause of his pain.",
+            "ptExample": "Os médicos ainda procuram a causa subjacente da dor dele."
+          }
+        ],
+        "synonyms": ["basic", "hidden", "fundamental"],
+        "seeAlso": ["cause", "reason"]
+      },
+      {
+        "word": "undermine",
+        "phonetics": "/ˌʌn.dɚˈmaɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something weaker or less likely to succeed",
+        "ptDefinition": "minar; enfraquecer",
+        "examples": [
+          {
+            "enExample": "Constant criticism can undermine a child’s confidence.",
+            "ptExample": "Críticas constantes podem minar a confiança de uma criança."
+          }
+        ],
+        "synonyms": ["weaken", "damage", "hurt"],
+        "antonyms": ["strengthen", "support"],
+        "seeAlso": ["confidence", "trust"]
+      },
+      {
+        "word": "undertake",
+        "phonetics": "/ˌʌn.dɚˈteɪk/",
+        "partOfSpeech": "irregular verb (past: undertook / participle: undertaken)",
+        "enDefinition": "to agree to do a piece of work or a difficult task",
+        "ptDefinition": "empreender; assumir; realizar",
+        "examples": [
+          {
+            "enExample": "The company undertook a major study of the local market.",
+            "ptExample": "A empresa realizou um grande estudo do mercado local."
+          },
+          {
+            "enExample": "She undertook to finish the report by Friday.",
+            "ptExample": "Ela se comprometeu a terminar o relatório até sexta."
+          }
+        ],
+        "synonyms": ["take on", "carry out", "begin"],
+        "seeAlso": ["task", "project"]
+      },
+      {
+        "word": "undoubtedly",
+        "phonetics": "/ʌnˈdaʊ.t̬ɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something is certainly true",
+        "ptDefinition": "sem dúvida; indubitavelmente",
+        "examples": [
+          {
+            "enExample": "She is undoubtedly the best player on the team.",
+            "ptExample": "Ela é sem dúvida a melhor jogadora do time."
+          }
+        ],
+        "synonyms": ["certainly", "definitely", "surely"],
+        "seeAlso": ["doubt"]
+      },
+      {
+        "word": "unfold",
+        "phonetics": "/ʌnˈfoʊld/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to open something folded, or to develop and become known",
+        "ptDefinition": "desdobrar; desenrolar-se",
+        "examples": [
+          {
+            "enExample": "He unfolded the map on the kitchen table.",
+            "ptExample": "Ele desdobrou o mapa na mesa da cozinha."
+          },
+          {
+            "enExample": "The story unfolded slowly over the next three days.",
+            "ptExample": "A história se desenrolou lentamente nos três dias seguintes."
+          }
+        ],
+        "synonyms": ["open", "develop", "spread"],
+        "antonyms": ["fold"],
+        "seeAlso": ["map", "story"]
+      },
+      {
+        "word": "unify",
+        "phonetics": "/ˈjuː.nə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to join people or parts into one group or whole",
+        "ptDefinition": "unificar; unir",
+        "examples": [
+          {
+            "enExample": "The new leader promised to unify the divided country.",
+            "ptExample": "O novo líder prometeu unificar o país dividido."
+          }
+        ],
+        "synonyms": ["unite", "join", "combine"],
+        "antonyms": ["divide", "separate"],
+        "seeAlso": ["unity", "union"]
+      },
+      {
+        "word": "unity",
+        "phonetics": "/ˈjuː.nə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being joined together and acting as one",
+        "ptDefinition": "unidade; união",
+        "examples": [
+          {
+            "enExample": "The team showed great unity during the difficult match.",
+            "ptExample": "O time mostrou grande união durante a partida difícil."
+          }
+        ],
+        "synonyms": ["union", "harmony"],
+        "antonyms": ["division"],
+        "seeAlso": ["unify", "agreement"],
+        "notes": [
+          {
+            "enNote": "“Unity” is uncountable: say “a sense of unity”, not “a unity”.",
+            "ptNote": "“Unity” é incontável: diga “a sense of unity”, não “a unity”."
+          }
+        ]
+      },
+      {
+        "word": "universal",
+        "phonetics": "/ˌjuː.nəˈvɝː.səl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "true for or affecting everyone in the world",
+        "ptDefinition": "universal; geral",
+        "examples": [
+          {
+            "enExample": "Music is often called a universal language.",
+            "ptExample": "A música é muitas vezes chamada de linguagem universal."
+          },
+          {
+            "enExample": "Access to clean water should be a universal right.",
+            "ptExample": "O acesso à água limpa deveria ser um direito universal."
+          }
+        ],
+        "synonyms": ["general", "worldwide", "common"],
+        "seeAlso": ["world", "global"]
+      },
+      {
+        "word": "unprecedented",
+        "phonetics": "/ʌnˈpres.ə.den.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "never having happened or existed before",
+        "ptDefinition": "sem precedentes",
+        "examples": [
+          {
+            "enExample": "The heat this summer was unprecedented in this region.",
+            "ptExample": "O calor deste verão foi sem precedentes nesta região."
+          }
+        ],
+        "synonyms": ["unheard-of", "new", "record"],
+        "seeAlso": ["record", "first"]
+      },
+      {
+        "word": "unveil",
+        "phonetics": "/ʌnˈveɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to show something new to the public for the first time",
+        "ptDefinition": "revelar; lançar; apresentar",
+        "examples": [
+          {
+            "enExample": "The company unveiled its new electric car in Tokyo.",
+            "ptExample": "A empresa revelou seu novo carro elétrico em Tóquio."
+          }
+        ],
+        "synonyms": ["reveal", "present", "launch"],
+        "antonyms": ["hide"],
+        "seeAlso": ["announcement", "product"]
+      },
+      {
+        "word": "upcoming",
+        "phonetics": "/ˈʌpˌkʌm.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "going to happen soon",
+        "ptDefinition": "próximo; que está por vir",
+        "examples": [
+          {
+            "enExample": "She is busy preparing for the upcoming exams.",
+            "ptExample": "Ela está ocupada se preparando para as próximas provas."
+          }
+        ],
+        "synonyms": ["coming", "approaching", "next"],
+        "antonyms": ["past", "previous"],
+        "seeAlso": ["future", "soon"]
+      },
+      {
+        "word": "update",
+        "phonetics": "/ˌʌpˈdeɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to add the newest information to something",
+        "ptDefinition": "atualizar",
+        "examples": [
+          {
+            "enExample": "Please update your address in the system today.",
+            "ptExample": "Por favor, atualize seu endereço no sistema hoje."
+          },
+          {
+            "enExample": "We update the website every Monday morning.",
+            "ptExample": "Nós atualizamos o site toda segunda-feira de manhã."
+          }
+        ],
+        "synonyms": ["refresh", "renew", "revise"],
+        "seeAlso": ["upgrade", "news"],
+        "notes": [
+          {
+            "enNote": "As a verb the stress falls on “date”; the noun is said /ˈʌp.deɪt/.",
+            "ptNote": "Como verbo, a sílaba tônica é “date”; como substantivo, é “up”."
+          }
+        ]
+      },
+      {
+        "word": "uphold",
+        "phonetics": "/ʌpˈhoʊld/",
+        "partOfSpeech": "irregular verb (past: upheld / participle: upheld)",
+        "enDefinition": "to support a law or decision and say it is right",
+        "ptDefinition": "manter; confirmar; defender",
+        "examples": [
+          {
+            "enExample": "The court upheld the original decision on Friday.",
+            "ptExample": "O tribunal manteve a decisão original na sexta-feira."
+          }
+        ],
+        "synonyms": ["support", "defend", "confirm"],
+        "antonyms": ["reject", "overturn"],
+        "seeAlso": ["law", "court"]
+      },
+      {
+        "word": "usage",
+        "phonetics": "/ˈjuː.sɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way people use words, or the act of using something",
+        "ptDefinition": "uso; utilização",
+        "examples": [
+          {
+            "enExample": "This dictionary shows the usage of each word clearly.",
+            "ptExample": "Este dicionário mostra claramente o uso de cada palavra."
+          },
+          {
+            "enExample": "Water usage always rises in the summer months.",
+            "ptExample": "O consumo de água sempre aumenta nos meses de verão."
+          }
+        ],
+        "synonyms": ["use", "practice"],
+        "seeAlso": ["dictionary", "grammar"]
+      },
+      {
+        "word": "utility",
+        "phonetics": "/juːˈtɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a service such as water or electricity, or how useful something is",
+        "ptDefinition": "serviço público; utilidade",
+        "examples": [
+          {
+            "enExample": "The rent includes all utility bills except electricity.",
+            "ptExample": "O aluguel inclui todas as contas de serviços públicos, menos a luz."
+          },
+          {
+            "enExample": "Some teachers question the utility of these online tests.",
+            "ptExample": "Alguns professores questionam a utilidade dessas provas online."
+          }
+        ],
+        "synonyms": ["usefulness", "service", "value"],
+        "seeAlso": ["bill", "useful"]
+      },
+      {
+        "word": "utilize",
+        "phonetics": "/ˈjuː.t̬əl.aɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to use something in an effective way",
+        "ptDefinition": "utilizar; aproveitar",
+        "examples": [
+          {
+            "enExample": "We should utilize the space under the stairs better.",
+            "ptExample": "Devemos utilizar melhor o espaço embaixo da escada."
+          }
+        ],
+        "synonyms": ["use", "employ", "apply"],
+        "seeAlso": ["utility", "useful"],
+        "notes": [
+          {
+            "enNote": "“Utilize” sounds formal; in everyday speech most people just say “use”.",
+            "ptNote": "“Utilize” soa formal; na fala do dia a dia, a maioria das pessoas diz apenas “use”."
+          }
+        ]
+      },
+      {
+        "word": "utterly",
+        "phonetics": "/ˈʌt̬.ɚ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely, used to make a strong statement",
+        "ptDefinition": "totalmente; completamente",
+        "examples": [
+          {
+            "enExample": "I was utterly exhausted after the long flight.",
+            "ptExample": "Eu estava totalmente exausto depois do voo longo."
+          }
+        ],
+        "synonyms": ["completely", "totally", "entirely"],
+        "seeAlso": ["exhausted", "ridiculous"],
+        "notes": [
+          {
+            "enNote": "“Utterly” usually comes before a strong adjective like “exhausted” or “ridiculous”.",
+            "ptNote": "“Utterly” geralmente vem antes de um adjetivo forte como “exhausted” ou “ridiculous”."
+          }
+        ]
+      }
+    ]
   }
 ]

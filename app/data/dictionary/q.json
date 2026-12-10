@@ -499,5 +499,100 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "query",
+        "phonetics": "/ˈkwɪr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a question or a request for information",
+        "ptDefinition": "consulta; pergunta",
+        "examples": [
+          {
+            "enExample": "I sent a query to the hotel about my reservation.",
+            "ptExample": "Enviei uma consulta ao hotel sobre minha reserva."
+          }
+        ],
+        "synonyms": ["question", "inquiry"],
+        "seeAlso": ["search", "request"]
+      },
+      {
+        "word": "questionnaire",
+        "phonetics": "/ˌkwes.tʃəˈner/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a written list of questions used to collect information",
+        "ptDefinition": "questionário",
+        "examples": [
+          {
+            "enExample": "Please fill in the questionnaire before you leave the clinic.",
+            "ptExample": "Por favor, preencha o questionário antes de sair da clínica."
+          }
+        ],
+        "synonyms": ["survey", "form"],
+        "seeAlso": ["interview", "answer"]
+      },
+      {
+        "word": "queue",
+        "phonetics": "/kjuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a line of people waiting for their turn",
+        "ptDefinition": "fila",
+        "examples": [
+          {
+            "enExample": "We stood in a long queue outside the museum.",
+            "ptExample": "Ficamos numa fila comprida do lado de fora do museu."
+          }
+        ],
+        "synonyms": ["line", "file"],
+        "seeAlso": ["wait", "turn"],
+        "notes": [
+          {
+            "enNote": "In the US, people usually say “line” instead of “queue”.",
+            "ptNote": "Nos EUA, as pessoas costumam dizer “line” em vez de “queue”."
+          }
+        ]
+      },
+      {
+        "word": "quota",
+        "phonetics": "/ˈkwoʊ.tə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount of something that someone is allowed to have",
+        "ptDefinition": "cota; quota",
+        "examples": [
+          {
+            "enExample": "Each student has a quota of ten books per month.",
+            "ptExample": "Cada aluno tem uma cota de dez livros por mês."
+          }
+        ],
+        "synonyms": ["allowance", "share", "allocation"],
+        "seeAlso": ["limit", "budget"]
+      },
+      {
+        "word": "quotation",
+        "phonetics": "/ˌkwoʊˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "words repeated from a book or speech, or a price offered for work",
+        "ptDefinition": "citação; orçamento",
+        "examples": [
+          {
+            "enExample": "She began her speech with a quotation from Shakespeare.",
+            "ptExample": "Ela começou o discurso com uma citação de Shakespeare."
+          },
+          {
+            "enExample": "The builder sent us a quotation for the new roof.",
+            "ptExample": "O construtor nos enviou um orçamento para o telhado novo."
+          }
+        ],
+        "synonyms": ["quote", "citation", "estimate"],
+        "seeAlso": ["price", "speech"],
+        "notes": [
+          {
+            "enNote": "“Quotation” can mean a price, but Portuguese “cotação” means an exchange rate.",
+            "ptNote": "“Quotation” pode ser um preço, mas “cotação” em português é a taxa de câmbio."
+          }
+        ]
+      }
+    ]
   }
 ]

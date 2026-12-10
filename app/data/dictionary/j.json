@@ -795,5 +795,207 @@
         "seeAlso": ["justified", "reason"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "jail",
+        "phonetics": "/dʒeɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where people are kept as punishment for a crime",
+        "ptDefinition": "cadeia; prisão",
+        "examples": [
+          {
+            "enExample": "He spent two years in jail for stealing a car.",
+            "ptExample": "Ele passou dois anos na cadeia por roubar um carro."
+          }
+        ],
+        "synonyms": ["prison", "lockup"],
+        "seeAlso": ["prison", "crime", "court"],
+        "notes": [
+          {
+            "enNote": "“In jail” means in prison and takes no article; “in the jail” means inside the building.",
+            "ptNote": "“In jail” significa preso e não leva artigo; “in the jail” significa dentro do prédio."
+          }
+        ]
+      },
+      {
+        "word": "jazz",
+        "phonetics": "/dʒæz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a style of music with a strong rhythm and free improvisation",
+        "ptDefinition": "jazz; estilo musical com improvisação",
+        "examples": [
+          {
+            "enExample": "She loves listening to jazz while she cooks dinner.",
+            "ptExample": "Ela adora ouvir jazz enquanto prepara o jantar."
+          }
+        ],
+        "seeAlso": ["blues", "musician", "concert"],
+        "notes": [
+          {
+            "enNote": "“Jazz” is uncountable: say “I like jazz”, not “a jazz”.",
+            "ptNote": "“Jazz” é incontável: diga “I like jazz”, não “a jazz”."
+          }
+        ]
+      },
+      {
+        "word": "jet",
+        "phonetics": "/dʒet/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fast plane driven by jet engines",
+        "ptDefinition": "jato; avião a jato",
+        "examples": [
+          {
+            "enExample": "The jet landed smoothly despite the strong wind.",
+            "ptExample": "O jato pousou suavemente apesar do vento forte."
+          },
+          {
+            "enExample": "A jet of hot water came out of the broken pipe.",
+            "ptExample": "Um jato de água quente saiu do cano quebrado."
+          }
+        ],
+        "synonyms": ["aircraft", "plane"],
+        "seeAlso": ["airport", "flight", "engine"]
+      },
+      {
+        "word": "journal",
+        "phonetics": "/ˈdʒɝː.nəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious magazine about a subject, or a personal diary",
+        "ptDefinition": "revista especializada; diário pessoal",
+        "examples": [
+          {
+            "enExample": "She published her research in a medical journal.",
+            "ptExample": "Ela publicou sua pesquisa em uma revista médica."
+          },
+          {
+            "enExample": "He writes in his journal every night before bed.",
+            "ptExample": "Ele escreve no diário todas as noites antes de dormir."
+          }
+        ],
+        "synonyms": ["magazine", "diary", "periodical"],
+        "seeAlso": ["article", "research"]
+      },
+      {
+        "word": "journalism",
+        "phonetics": "/ˈdʒɝː.nəl.ɪ.zəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of writing and reporting news for newspapers or TV",
+        "ptDefinition": "jornalismo",
+        "examples": [
+          {
+            "enExample": "She studied journalism and now works for a large newspaper.",
+            "ptExample": "Ela estudou jornalismo e agora trabalha em um grande jornal."
+          }
+        ],
+        "synonyms": ["reporting", "the press"],
+        "seeAlso": ["journalist", "news", "media"],
+        "notes": [
+          {
+            "enNote": "“Journalism” is uncountable: say “a career in journalism”, not “a journalism”.",
+            "ptNote": "“Journalism” é incontável: diga “a career in journalism”, não “a journalism”."
+          }
+        ]
+      },
+      {
+        "word": "judicial",
+        "phonetics": "/dʒuːˈdɪʃ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to courts of law and judges",
+        "ptDefinition": "judicial; relativo a tribunais e juízes",
+        "examples": [
+          {
+            "enExample": "The case is part of a judicial review of the new law.",
+            "ptExample": "O caso faz parte de uma revisão judicial da nova lei."
+          }
+        ],
+        "seeAlso": ["court", "judge", "trial"]
+      },
+      {
+        "word": "junction",
+        "phonetics": "/ˈdʒʌŋk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where roads or railway lines meet",
+        "ptDefinition": "cruzamento; entroncamento",
+        "examples": [
+          {
+            "enExample": "Turn left at the next junction and follow the signs.",
+            "ptExample": "Vire à esquerda no próximo cruzamento e siga as placas."
+          }
+        ],
+        "synonyms": ["crossroads", "intersection"],
+        "seeAlso": ["road", "traffic lights"],
+        "notes": [
+          {
+            "enNote": "In the US, “intersection” is much more common than “junction” for roads.",
+            "ptNote": "Nos EUA, “intersection” é bem mais comum que “junction” para ruas."
+          }
+        ]
+      },
+      {
+        "word": "jurisdiction",
+        "phonetics": "/ˌdʒʊr.ɪsˈdɪk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the legal power of a court or police to act in an area",
+        "ptDefinition": "jurisdição; autoridade legal",
+        "examples": [
+          {
+            "enExample": "The police cannot act here because it is outside their jurisdiction.",
+            "ptExample": "A polícia não pode agir aqui porque está fora da sua jurisdição."
+          }
+        ],
+        "synonyms": ["authority", "control"],
+        "seeAlso": ["court", "law", "police"],
+        "notes": [
+          {
+            "enNote": "Say “within” or “outside the jurisdiction of a court”, not “in jurisdiction”.",
+            "ptNote": "Diga “within” ou “outside the jurisdiction of a court”, não “in jurisdiction”."
+          }
+        ]
+      },
+      {
+        "word": "jury",
+        "phonetics": "/ˈdʒʊr.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people who decide if someone is guilty in court",
+        "ptDefinition": "júri; grupo de jurados",
+        "examples": [
+          {
+            "enExample": "The jury found him not guilty after two hours.",
+            "ptExample": "O júri o considerou inocente após duas horas."
+          }
+        ],
+        "synonyms": ["panel", "jurors"],
+        "seeAlso": ["court", "trial", "judge"],
+        "notes": [
+          {
+            "enNote": "“Jury” can take a singular or plural verb: “the jury was divided” or “the jury were divided”.",
+            "ptNote": "“Jury” aceita verbo no singular ou no plural: “the jury was divided” ou “the jury were divided”."
+          }
+        ]
+      },
+      {
+        "word": "justification",
+        "phonetics": "/ˌdʒʌs.tə.fəˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a good reason that explains or defends an action",
+        "ptDefinition": "justificativa; razão que explica algo",
+        "examples": [
+          {
+            "enExample": "There is no justification for treating people so badly.",
+            "ptExample": "Não há justificativa para tratar as pessoas tão mal."
+          }
+        ],
+        "synonyms": ["reason", "excuse", "defence"],
+        "seeAlso": ["justify", "excuse"],
+        "notes": [
+          {
+            "enNote": "Say “a justification for something”, not “a justification of something”.",
+            "ptNote": "Diga “a justification for something”, não “a justification of something”."
+          }
+        ]
+      }
+    ]
   }
 ]

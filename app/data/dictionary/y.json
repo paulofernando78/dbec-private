@@ -510,5 +510,74 @@
         "seeAlso": ["yes", "nope"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "yell",
+        "phonetics": "/jel/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to shout very loudly, often because you are angry, excited or hurt",
+        "ptDefinition": "gritar; berrar",
+        "examples": [
+          {
+            "enExample": "The coach yelled at the players to run faster.",
+            "ptExample": "O treinador gritou com os jogadores para correrem mais rápido."
+          },
+          {
+            "enExample": "She yelled for help when she saw the smoke.",
+            "ptExample": "Ela gritou por ajuda quando viu a fumaça."
+          }
+        ],
+        "synonyms": ["shout", "scream", "call out"],
+        "seeAlso": ["scream", "whisper"],
+        "notes": [
+          {
+            "enNote": "Use “yell at” a person, but “yell for” help or attention.",
+            "ptNote": "Use “yell at” com uma pessoa, mas “yell for” para ajuda ou atenção."
+          }
+        ]
+      },
+      {
+        "word": "yield",
+        "phonetics": "/jiːld/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to produce something such as crops, results or money",
+        "ptDefinition": "produzir; render",
+        "examples": [
+          {
+            "enExample": "These fields yield enough corn to feed the whole village.",
+            "ptExample": "Estes campos produzem milho suficiente para alimentar a vila inteira."
+          },
+          {
+            "enExample": "The new method yields better results with less work.",
+            "ptExample": "O novo método rende melhores resultados com menos trabalho."
+          }
+        ],
+        "synonyms": ["produce", "generate", "give"],
+        "seeAlso": ["harvest", "crop"],
+        "notes": [
+          {
+            "enNote": "On the road, “yield” means to let other cars go first; British English often says “give way”.",
+            "ptNote": "No trânsito, “yield” significa dar passagem; o inglês britânico costuma dizer “give way”."
+          }
+        ]
+      },
+      {
+        "word": "youngster",
+        "phonetics": "/ˈjʌŋ.stɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young person or child",
+        "ptDefinition": "jovem; garoto, criança",
+        "examples": [
+          {
+            "enExample": "A group of youngsters played football in the park after school.",
+            "ptExample": "Um grupo de jovens jogou futebol no parque depois da escola."
+          }
+        ],
+        "synonyms": ["child", "kid", "youth"],
+        "seeAlso": ["teenager"]
+      }
+    ]
   }
 ]

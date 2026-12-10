@@ -2654,5 +2654,660 @@
         "seeAlso": ["no", "yep"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "namely",
+        "phonetics": "/ˈneɪm.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to introduce a more exact or specific detail",
+        "ptDefinition": "a saber; ou seja",
+        "examples": [
+          {
+            "enExample": "Two people were absent, namely Ana and João.",
+            "ptExample": "Duas pessoas estavam ausentes, a saber, Ana e João."
+          }
+        ],
+        "synonyms": ["specifically", "that is"]
+      },
+      {
+        "word": "narrative",
+        "phonetics": "/ˈnær.ə.tɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a story or a description of connected events",
+        "ptDefinition": "narrativa",
+        "examples": [
+          {
+            "enExample": "Her novel tells a moving narrative about two immigrant families.",
+            "ptExample": "Seu romance conta uma narrativa comovente sobre duas famílias de imigrantes."
+          }
+        ],
+        "synonyms": ["story", "account", "tale"],
+        "seeAlso": ["novel", "plot"]
+      },
+      {
+        "word": "nasty",
+        "phonetics": "/ˈnæs.ti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unpleasant, unkind or dangerous",
+        "ptDefinition": "desagradável; nojento",
+        "examples": [
+          {
+            "enExample": "He said something nasty to his sister and then apologized.",
+            "ptExample": "Ele disse algo desagradável para a irmã e depois pediu desculpas."
+          }
+        ],
+        "synonyms": ["unpleasant", "horrible", "mean"],
+        "antonyms": ["pleasant", "kind"]
+      },
+      {
+        "word": "nationwide",
+        "phonetics": "/ˌneɪ.ʃənˈwaɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening or existing in every part of a country",
+        "ptDefinition": "em âmbito nacional; por todo o país",
+        "examples": [
+          {
+            "enExample": "The government started a nationwide campaign to vaccinate children.",
+            "ptExample": "O governo iniciou uma campanha nacional para vacinar as crianças."
+          }
+        ],
+        "synonyms": ["national", "countrywide"]
+      },
+      {
+        "word": "native",
+        "phonetics": "/ˈneɪ.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "born in a place or naturally belonging to it",
+        "ptDefinition": "nativo; natural",
+        "examples": [
+          {
+            "enExample": "She speaks English like a native speaker, with almost no accent.",
+            "ptExample": "Ela fala inglês como falante nativa, quase sem sotaque."
+          }
+        ],
+        "synonyms": ["local", "indigenous", "natural"],
+        "seeAlso": ["accent", "fluent"],
+        "notes": [
+          {
+            "enNote": "Use “native to” for plants and animals, and “native speaker” for people.",
+            "ptNote": "Use “native to” para plantas e animais, e “native speaker” para pessoas."
+          }
+        ]
+      },
+      {
+        "word": "naval",
+        "phonetics": "/ˈneɪ.vəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a navy or to warships",
+        "ptDefinition": "naval",
+        "examples": [
+          {
+            "enExample": "The city has an important naval base near the harbour.",
+            "ptExample": "A cidade tem uma importante base naval perto do porto."
+          }
+        ],
+        "synonyms": ["maritime", "nautical"],
+        "seeAlso": ["navy", "harbour"],
+        "notes": [
+          {
+            "enNote": "“Naval” relates to a navy; “navel” is the belly button.",
+            "ptNote": "“Naval” se refere à marinha; “navel” é o umbigo."
+          }
+        ]
+      },
+      {
+        "word": "navigation",
+        "phonetics": "/ˌnæv.ɪˈɡeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of finding your way or directing a ship, plane or car",
+        "ptDefinition": "navegação",
+        "examples": [
+          {
+            "enExample": "Good navigation is essential when you sail at night.",
+            "ptExample": "Uma boa navegação é essencial quando você navega à noite."
+          }
+        ],
+        "synonyms": ["steering", "piloting"],
+        "seeAlso": ["navigate", "compass"]
+      },
+      {
+        "word": "necessity",
+        "phonetics": "/nəˈses.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that you must have or must do",
+        "ptDefinition": "necessidade",
+        "examples": [
+          {
+            "enExample": "A car is a necessity for families who live far from town.",
+            "ptExample": "Um carro é uma necessidade para famílias que moram longe da cidade."
+          }
+        ],
+        "synonyms": ["need", "requirement", "essential"],
+        "antonyms": ["luxury"],
+        "notes": [
+          {
+            "enNote": "“Necessity” is countable when it means a thing you need: “a necessity”.",
+            "ptNote": "“Necessity” é contável quando significa algo que você precisa: “a necessity”."
+          }
+        ]
+      },
+      {
+        "word": "neglect",
+        "phonetics": "/nɪˈɡlekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fail to take care of someone or something",
+        "ptDefinition": "negligenciar; descuidar",
+        "examples": [
+          {
+            "enExample": "She neglected her studies and failed the final exam.",
+            "ptExample": "Ela negligenciou os estudos e foi reprovada no exame final."
+          }
+        ],
+        "synonyms": ["ignore", "disregard", "overlook"],
+        "seeAlso": ["careless", "abandon"]
+      },
+      {
+        "word": "negotiate",
+        "phonetics": "/nɪˈɡoʊ.ʃi.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to discuss something in order to reach an agreement",
+        "ptDefinition": "negociar",
+        "examples": [
+          {
+            "enExample": "We negotiated with the landlord and got a lower rent.",
+            "ptExample": "Negociamos com o locador e conseguimos um aluguel mais baixo."
+          }
+        ],
+        "synonyms": ["bargain", "discuss", "deal"],
+        "seeAlso": ["negotiation", "agreement"],
+        "notes": [
+          {
+            "enNote": "Use “negotiate with” a person and “negotiate about/over” a topic.",
+            "ptNote": "Use “negotiate with” para pessoas e “negotiate about/over” para assuntos."
+          }
+        ]
+      },
+      {
+        "word": "negotiation",
+        "phonetics": "/nɪˌɡoʊ.ʃiˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a formal discussion aimed at reaching an agreement",
+        "ptDefinition": "negociação",
+        "examples": [
+          {
+            "enExample": "After hours of negotiation, the two companies signed the deal.",
+            "ptExample": "Depois de horas de negociação, as duas empresas assinaram o acordo."
+          }
+        ],
+        "synonyms": ["talks", "bargaining", "discussion"],
+        "seeAlso": ["negotiate", "contract"]
+      },
+      {
+        "word": "neighbouring",
+        "phonetics": "/ˈneɪ.bɚ.ɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "next to or near a place",
+        "ptDefinition": "vizinho; próximo",
+        "examples": [
+          {
+            "enExample": "The neighbouring town has a much bigger market on Saturdays.",
+            "ptExample": "A cidade vizinha tem um mercado muito maior aos sábados."
+          }
+        ],
+        "synonyms": ["nearby", "adjacent", "bordering"],
+        "notes": [
+          {
+            "enNote": "British English uses “neighbouring”; American English writes “neighboring”.",
+            "ptNote": "O inglês britânico usa “neighbouring”; o americano escreve “neighboring”."
+          }
+        ]
+      },
+      {
+        "word": "neutral",
+        "phonetics": "/ˈnuː.trəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not supporting either side in an argument or war",
+        "ptDefinition": "neutro",
+        "examples": [
+          {
+            "enExample": "Switzerland stayed neutral during both world wars.",
+            "ptExample": "A Suíça se manteve neutra durante as duas guerras mundiais."
+          },
+          {
+            "enExample": "She chose neutral colours for the living room walls.",
+            "ptExample": "Ela escolheu cores neutras para as paredes da sala."
+          }
+        ],
+        "synonyms": ["impartial", "unbiased"],
+        "antonyms": ["biased", "partisan"]
+      },
+      {
+        "word": "newsletter",
+        "phonetics": "/ˈnuːzˌlet.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short report with news sent regularly to a group of people",
+        "ptDefinition": "boletim informativo; newsletter",
+        "examples": [
+          {
+            "enExample": "The school sends a newsletter to parents every Friday.",
+            "ptExample": "A escola envia um boletim informativo aos pais toda sexta-feira."
+          }
+        ],
+        "synonyms": ["bulletin", "update"],
+        "seeAlso": ["subscribe", "email"]
+      },
+      {
+        "word": "niche",
+        "phonetics": "/niːʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, specific group of people or area of activity",
+        "ptDefinition": "nicho",
+        "examples": [
+          {
+            "enExample": "They found a profitable niche selling vegan cakes online.",
+            "ptExample": "Eles encontraram um nicho lucrativo vendendo bolos veganos on-line."
+          }
+        ],
+        "synonyms": ["specialty", "market segment"],
+        "notes": [
+          {
+            "enNote": "“Niche” is pronounced /niːʃ/ or /nɪtʃ/; both are accepted.",
+            "ptNote": "“Niche” se pronuncia /niːʃ/ ou /nɪtʃ/; as duas formas são aceitas."
+          }
+        ]
+      },
+      {
+        "word": "nightmare",
+        "phonetics": "/ˈnaɪt.mer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very frightening dream, or a very bad experience",
+        "ptDefinition": "pesadelo",
+        "examples": [
+          {
+            "enExample": "I had a nightmare about falling from a tall building.",
+            "ptExample": "Tive um pesadelo em que caía de um prédio alto."
+          },
+          {
+            "enExample": "The trip to the airport was a real nightmare.",
+            "ptExample": "A viagem até o aeroporto foi um verdadeiro pesadelo."
+          }
+        ],
+        "synonyms": ["bad dream", "horror"],
+        "antonyms": ["dream"]
+      },
+      {
+        "word": "noble",
+        "phonetics": "/ˈnoʊ.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having fine qualities such as honesty, courage and kindness",
+        "ptDefinition": "nobre",
+        "examples": [
+          {
+            "enExample": "Helping the poor was a noble thing to do.",
+            "ptExample": "Ajudar os pobres foi uma atitude nobre."
+          }
+        ],
+        "synonyms": ["honorable", "worthy", "aristocratic"],
+        "seeAlso": ["generous", "courage"]
+      },
+      {
+        "word": "nod",
+        "phonetics": "/nɑːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move your head down and up to show agreement",
+        "ptDefinition": "acenar com a cabeça; concordar",
+        "examples": [
+          {
+            "enExample": "She nodded her head to show she agreed with me.",
+            "ptExample": "Ela acenou com a cabeça para mostrar que concordava comigo."
+          }
+        ],
+        "synonyms": ["signal", "gesture"],
+        "seeAlso": ["shake", "agreement"],
+        "notes": [
+          {
+            "enNote": "“Nod” doubles the final consonant: nodded, nodding.",
+            "ptNote": "“Nod” dobra a consoante final: nodded, nodding."
+          }
+        ]
+      },
+      {
+        "word": "nominate",
+        "phonetics": "/ˈnɑː.mə.neɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to officially suggest someone for a job, prize or position",
+        "ptDefinition": "indicar; nomear",
+        "examples": [
+          {
+            "enExample": "The club nominated her for the prize for best young player.",
+            "ptExample": "O clube a indicou para o prêmio de melhor jogadora jovem."
+          }
+        ],
+        "synonyms": ["propose", "suggest", "name"],
+        "seeAlso": ["nomination", "nominee"],
+        "notes": [
+          {
+            "enNote": "Use “nominate someone for” a prize or job.",
+            "ptNote": "Use “nominate someone for” para prêmios ou cargos."
+          }
+        ]
+      },
+      {
+        "word": "nomination",
+        "phonetics": "/ˌnɑː.məˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of officially suggesting someone for a prize or position",
+        "ptDefinition": "indicação; nomeação",
+        "examples": [
+          {
+            "enExample": "His nomination for the award surprised the whole team.",
+            "ptExample": "A indicação dele para o prêmio surpreendeu toda a equipe."
+          }
+        ],
+        "synonyms": ["proposal", "suggestion", "candidacy"],
+        "seeAlso": ["nominate", "nominee"]
+      },
+      {
+        "word": "nominee",
+        "phonetics": "/ˌnɑː.məˈniː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who has been officially suggested for a prize or position",
+        "ptDefinition": "indicado; nomeado",
+        "examples": [
+          {
+            "enExample": "The nominee gave a short speech after the ceremony.",
+            "ptExample": "O indicado fez um discurso curto depois da cerimônia."
+          }
+        ],
+        "synonyms": ["candidate", "contender"],
+        "seeAlso": ["nominate", "award"]
+      },
+      {
+        "word": "non-profit",
+        "phonetics": "/ˌnɑːnˈprɑː.fɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not making a profit and used to help people",
+        "ptDefinition": "sem fins lucrativos",
+        "examples": [
+          {
+            "enExample": "She works for a non-profit group that teaches children to read.",
+            "ptExample": "Ela trabalha para um grupo sem fins lucrativos que ensina crianças a ler."
+          }
+        ],
+        "synonyms": ["charitable", "not-for-profit"],
+        "antonyms": ["commercial"],
+        "notes": [
+          {
+            "enNote": "American English often writes it as one word: “nonprofit”.",
+            "ptNote": "O inglês americano costuma escrever junto: “nonprofit”."
+          }
+        ]
+      },
+      {
+        "word": "nonetheless",
+        "phonetics": "/ˌnʌn.ðəˈles/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "despite what has just been said; however",
+        "ptDefinition": "mesmo assim; no entanto",
+        "examples": [
+          {
+            "enExample": "The test was hard; nonetheless, most students passed.",
+            "ptExample": "A prova foi difícil; mesmo assim, a maioria dos alunos passou."
+          }
+        ],
+        "synonyms": ["however", "nevertheless", "still"]
+      },
+      {
+        "word": "noon",
+        "phonetics": "/nuːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "twelve o’clock in the middle of the day",
+        "ptDefinition": "meio-dia",
+        "examples": [
+          {
+            "enExample": "We agreed to meet at noon in front of the library.",
+            "ptExample": "Combinamos de nos encontrar ao meio-dia em frente à biblioteca."
+          }
+        ],
+        "synonyms": ["midday", "twelve"],
+        "seeAlso": ["midnight", "afternoon"],
+        "notes": [
+          {
+            "enNote": "Say “at noon”, without “the” or “a”.",
+            "ptNote": "Diga “at noon”, sem “the” ou “a”."
+          }
+        ]
+      },
+      {
+        "word": "norm",
+        "phonetics": "/nɔːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a usual or expected way of behaving",
+        "ptDefinition": "norma; padrão",
+        "examples": [
+          {
+            "enExample": "Working from home has become the norm in many offices.",
+            "ptExample": "O trabalho em casa virou a norma em muitos escritórios."
+          }
+        ],
+        "synonyms": ["standard", "rule", "custom"],
+        "antonyms": ["exception"]
+      },
+      {
+        "word": "not",
+        "phonetics": "/nɑːt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to make a word, phrase or sentence negative",
+        "ptDefinition": "não",
+        "examples": [
+          {
+            "enExample": "It is not a good idea to drive when you are tired.",
+            "ptExample": "Não é uma boa ideia dirigir quando você está cansado."
+          }
+        ]
+      },
+      {
+        "word": "notable",
+        "phonetics": "/ˈnoʊ.tə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "important, interesting or worth noticing",
+        "ptDefinition": "notável; importante",
+        "examples": [
+          {
+            "enExample": "The city is notable for its beautiful old bridges.",
+            "ptExample": "A cidade é notável por suas belas pontes antigas."
+          }
+        ],
+        "synonyms": ["remarkable", "significant", "important"],
+        "notes": [
+          {
+            "enNote": "Use “notable for” to say why something is important.",
+            "ptNote": "Use “notable for” para dizer por que algo é importante."
+          }
+        ]
+      },
+      {
+        "word": "notably",
+        "phonetics": "/ˈnoʊ.tə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "especially; in a way that is worth noticing",
+        "ptDefinition": "notavelmente; especialmente",
+        "examples": [
+          {
+            "enExample": "The weather was bad, notably on the last two days.",
+            "ptExample": "O tempo estava ruim, especialmente nos dois últimos dias."
+          }
+        ],
+        "synonyms": ["especially", "particularly"],
+        "seeAlso": ["notable"]
+      },
+      {
+        "word": "notebook",
+        "phonetics": "/ˈnoʊt.bʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small book with empty pages for writing notes",
+        "ptDefinition": "caderno",
+        "examples": [
+          {
+            "enExample": "I wrote the address in my notebook before I forgot it.",
+            "ptExample": "Anotei o endereço no meu caderno antes de esquecer."
+          }
+        ],
+        "synonyms": ["notepad", "journal"],
+        "seeAlso": ["pen", "note"]
+      },
+      {
+        "word": "notify",
+        "phonetics": "/ˈnoʊ.tɪ.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to officially tell someone about something",
+        "ptDefinition": "notificar; avisar",
+        "examples": [
+          {
+            "enExample": "Please notify the office if your address changes.",
+            "ptExample": "Avise o escritório se o seu endereço mudar."
+          }
+        ],
+        "synonyms": ["inform", "tell", "alert"],
+        "seeAlso": ["notification"],
+        "notes": [
+          {
+            "enNote": "Use “notify someone of/about something”, not “notify to someone”.",
+            "ptNote": "Use “notify someone of/about something”, não “notify to someone”."
+          }
+        ]
+      },
+      {
+        "word": "notion",
+        "phonetics": "/ˈnoʊ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an idea, belief or understanding of something",
+        "ptDefinition": "noção; ideia",
+        "examples": [
+          {
+            "enExample": "He has a strange notion that cats bring good luck.",
+            "ptExample": "Ele tem uma noção estranha de que gatos trazem boa sorte."
+          }
+        ],
+        "synonyms": ["idea", "belief", "concept"],
+        "seeAlso": ["opinion", "thought"]
+      },
+      {
+        "word": "notorious",
+        "phonetics": "/noʊˈtɔːr.i.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "famous for something bad",
+        "ptDefinition": "famoso por algo ruim; notório",
+        "examples": [
+          {
+            "enExample": "The street is notorious for thefts late at night.",
+            "ptExample": "A rua é famosa por furtos tarde da noite."
+          }
+        ],
+        "synonyms": ["infamous", "disreputable"],
+        "antonyms": ["respected", "reputable"],
+        "notes": [
+          {
+            "enNote": "“Notorious” always suggests something bad; Portuguese “notório” can simply mean well-known.",
+            "ptNote": "“Notorious” sempre sugere algo ruim; “notório” em português pode significar apenas conhecido."
+          }
+        ]
+      },
+      {
+        "word": "novelist",
+        "phonetics": "/ˈnɑː.və.lɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who writes novels",
+        "ptDefinition": "romancista; escritor de romances",
+        "examples": [
+          {
+            "enExample": "The novelist spent five years writing her second book.",
+            "ptExample": "A romancista passou cinco anos escrevendo seu segundo livro."
+          }
+        ],
+        "synonyms": ["writer", "author"],
+        "seeAlso": ["novel", "fiction"]
+      },
+      {
+        "word": "nowadays",
+        "phonetics": "/ˈnaʊ.ə.deɪz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at the present time, in contrast to the past",
+        "ptDefinition": "hoje em dia; atualmente",
+        "examples": [
+          {
+            "enExample": "Nowadays most people pay for everything with their phones.",
+            "ptExample": "Hoje em dia a maioria das pessoas paga tudo com o celular."
+          }
+        ],
+        "synonyms": ["currently", "today", "these days"]
+      },
+      {
+        "word": "numerous",
+        "phonetics": "/ˈnuː.mɚ.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing in large numbers; many",
+        "ptDefinition": "numeroso; muitos",
+        "examples": [
+          {
+            "enExample": "The museum has numerous paintings from the nineteenth century.",
+            "ptExample": "O museu tem inúmeras pinturas do século XIX."
+          }
+        ],
+        "synonyms": ["many", "countless", "several"],
+        "antonyms": ["few"]
+      },
+      {
+        "word": "nursery",
+        "phonetics": "/ˈnɝː.sɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where small children are cared for, or where plants are grown",
+        "ptDefinition": "creche; viveiro",
+        "examples": [
+          {
+            "enExample": "My son goes to a nursery near our house.",
+            "ptExample": "Meu filho vai a uma creche perto da nossa casa."
+          },
+          {
+            "enExample": "They grow roses at a nursery outside the city.",
+            "ptExample": "Eles cultivam rosas em um viveiro fora da cidade."
+          }
+        ],
+        "synonyms": ["daycare", "greenhouse"],
+        "seeAlso": ["childcare", "plant"]
+      },
+      {
+        "word": "nursing",
+        "phonetics": "/ˈnɝː.sɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the job or practice of caring for sick or injured people",
+        "ptDefinition": "enfermagem",
+        "examples": [
+          {
+            "enExample": "She studied nursing for four years before working in a hospital.",
+            "ptExample": "Ela estudou enfermagem por quatro anos antes de trabalhar em um hospital."
+          }
+        ],
+        "synonyms": ["care", "caregiving"],
+        "seeAlso": ["nurse", "hospital"]
+      },
+      {
+        "word": "nutrition",
+        "phonetics": "/nuːˈtrɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of getting the food your body needs to stay healthy",
+        "ptDefinition": "nutrição",
+        "examples": [
+          {
+            "enExample": "Good nutrition helps children grow and learn better at school.",
+            "ptExample": "Uma boa nutrição ajuda as crianças a crescer e aprender melhor na escola."
+          }
+        ],
+        "synonyms": ["diet", "nourishment"],
+        "seeAlso": ["nutrient", "healthy"]
+      }
+    ]
   }
 ]

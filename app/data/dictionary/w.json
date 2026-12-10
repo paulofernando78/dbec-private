@@ -3773,5 +3773,582 @@
         "seeAlso": ["which", "whatever"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "ward",
+        "phonetics": "/wɔːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large room in a hospital where patients stay and are cared for",
+        "ptDefinition": "ala; enfermaria de hospital",
+        "examples": [
+          {
+            "enExample": "The nurse showed us to the ward on the second floor.",
+            "ptExample": "A enfermeira nos levou até a ala do segundo andar."
+          }
+        ],
+        "seeAlso": ["hospital", "nurse", "patient"]
+      },
+      {
+        "word": "warehouse",
+        "phonetics": "/ˈwer.haʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large building where goods are kept before they are sold or moved",
+        "ptDefinition": "armazém; galpão",
+        "examples": [
+          {
+            "enExample": "The boxes left the warehouse early and reached the shops by noon.",
+            "ptExample": "As caixas saíram do armazém cedo e chegaram às lojas ao meio-dia."
+          }
+        ],
+        "synonyms": ["storehouse", "depot"],
+        "seeAlso": ["goods", "storage", "delivery"]
+      },
+      {
+        "word": "warfare",
+        "phonetics": "/ˈwɔːr.fer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of fighting a war, or the methods used to fight it",
+        "ptDefinition": "guerra; combate",
+        "examples": [
+          {
+            "enExample": "Modern warfare depends heavily on computers and information.",
+            "ptExample": "A guerra moderna depende muito de computadores e informação."
+          }
+        ],
+        "synonyms": ["combat", "fighting", "conflict"],
+        "antonyms": ["peace"],
+        "seeAlso": ["war", "soldier", "weapon"]
+      },
+      {
+        "word": "warming",
+        "phonetics": "/ˈwɔːr.mɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of becoming warmer, especially in the earth’s climate",
+        "ptDefinition": "aquecimento",
+        "examples": [
+          {
+            "enExample": "Scientists say global warming is changing the weather in every country.",
+            "ptExample": "Cientistas dizem que o aquecimento global está mudando o clima em todos os países."
+          }
+        ],
+        "antonyms": ["cooling"],
+        "seeAlso": ["climate", "pollution", "temperature"]
+      },
+      {
+        "word": "warrant",
+        "phonetics": "/ˈwɔːr.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document that allows the police to do something",
+        "ptDefinition": "mandado; ordem judicial",
+        "examples": [
+          {
+            "enExample": "The police needed a warrant before they could search the house.",
+            "ptExample": "A polícia precisava de um mandado antes de poder revistar a casa."
+          },
+          {
+            "enExample": "A judge signed the arrest warrant on Friday morning.",
+            "ptExample": "Um juiz assinou o mandado de prisão na manhã de sexta-feira."
+          }
+        ],
+        "synonyms": ["authorization", "permit"],
+        "seeAlso": ["judge", "police", "court"]
+      },
+      {
+        "word": "warrior",
+        "phonetics": "/ˈwɔːr.i.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who fights in a war, especially in stories about the past",
+        "ptDefinition": "guerreiro",
+        "examples": [
+          {
+            "enExample": "The story tells of a brave warrior who defended his village.",
+            "ptExample": "A história fala de um guerreiro valente que defendeu sua aldeia."
+          }
+        ],
+        "synonyms": ["fighter", "soldier"],
+        "seeAlso": ["battle", "sword", "brave"]
+      },
+      {
+        "word": "weaken",
+        "phonetics": "/ˈwiː.kən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become less strong, or to make someone or something less strong",
+        "ptDefinition": "enfraquecer; ficar mais fraco",
+        "examples": [
+          {
+            "enExample": "The illness weakened him, but he slowly got better.",
+            "ptExample": "A doença o enfraqueceu, mas ele melhorou aos poucos."
+          },
+          {
+            "enExample": "Heavy rain weakened the old wooden bridge.",
+            "ptExample": "A chuva forte enfraqueceu a velha ponte de madeira."
+          }
+        ],
+        "synonyms": ["undermine", "decline"],
+        "antonyms": ["strengthen", "improve"],
+        "seeAlso": ["weak", "strength"]
+      },
+      {
+        "word": "wealthy",
+        "phonetics": "/ˈwel.θi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a lot of money, property or other things of value",
+        "ptDefinition": "rico; abastado",
+        "examples": [
+          {
+            "enExample": "A wealthy businessman paid for the new city library.",
+            "ptExample": "Um empresário rico pagou pela nova biblioteca da cidade."
+          }
+        ],
+        "synonyms": ["rich", "well-off", "affluent"],
+        "antonyms": ["poor", "needy"],
+        "seeAlso": ["wealth", "fortune", "income"]
+      },
+      {
+        "word": "weave",
+        "phonetics": "/wiːv/",
+        "partOfSpeech": "irregular verb (past: wove / participle: woven)",
+        "enDefinition": "to make cloth or an object by crossing threads or long thin pieces",
+        "ptDefinition": "tecer; trançar",
+        "examples": [
+          {
+            "enExample": "Her grandmother taught her to weave baskets from dry straw.",
+            "ptExample": "A avó dela lhe ensinou a tecer cestos com palha seca."
+          },
+          {
+            "enExample": "Workers wove the wool into soft blankets for winter.",
+            "ptExample": "Os trabalhadores teceram a lã em cobertores macios para o inverno."
+          }
+        ],
+        "synonyms": ["plait", "braid"],
+        "seeAlso": ["cloth", "thread", "wool"]
+      },
+      {
+        "word": "weed",
+        "phonetics": "/wiːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wild plant that grows where you do not want it",
+        "ptDefinition": "erva daninha; mato",
+        "examples": [
+          {
+            "enExample": "He spent the afternoon pulling weeds out of the flower bed.",
+            "ptExample": "Ele passou a tarde arrancando ervas daninhas do canteiro de flores."
+          }
+        ],
+        "synonyms": ["wild plant"],
+        "seeAlso": ["garden", "plant", "grass"]
+      },
+      {
+        "word": "welfare",
+        "phonetics": "/ˈwel.fer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the health and happiness of a person or group; money paid by the state to people in need",
+        "ptDefinition": "bem-estar; assistência social",
+        "examples": [
+          {
+            "enExample": "The company says it cares about the welfare of its workers.",
+            "ptExample": "A empresa diz que se preocupa com o bem-estar dos funcionários."
+          },
+          {
+            "enExample": "Many families depended on welfare after the factory closed.",
+            "ptExample": "Muitas famílias dependiam da assistência social depois que a fábrica fechou."
+          }
+        ],
+        "synonyms": ["well-being", "support"],
+        "seeAlso": ["benefit", "government", "health"]
+      },
+      {
+        "word": "well-being",
+        "phonetics": "/ˌwelˈbiː.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of feeling healthy, safe and happy",
+        "ptDefinition": "bem-estar",
+        "examples": [
+          {
+            "enExample": "Exercise, good food and enough sleep improve your well-being.",
+            "ptExample": "Exercício, boa alimentação e sono suficiente melhoram seu bem-estar."
+          }
+        ],
+        "synonyms": ["health", "comfort"],
+        "seeAlso": ["welfare", "happiness", "stress"]
+      },
+      {
+        "word": "whatsoever",
+        "phonetics": "/ˌwʌt.soʊˈev.ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used after a negative word to mean “at all”",
+        "ptDefinition": "de qualquer espécie; absolutamente",
+        "examples": [
+          {
+            "enExample": "There was no sound whatsoever coming from the empty house.",
+            "ptExample": "Não vinha som nenhum da casa vazia."
+          }
+        ],
+        "synonyms": ["at all", "entirely"],
+        "notes": [
+          {
+            "enNote": "It comes after a negative or a question: “no reason whatsoever”, not “a whatsoever reason”.",
+            "ptNote": "Ele vem depois de uma negativa: “no reason whatsoever”, não “a whatsoever reason”."
+          }
+        ]
+      },
+      {
+        "word": "wheat",
+        "phonetics": "/wiːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall plant grown for its grain, which is used to make flour",
+        "ptDefinition": "trigo",
+        "examples": [
+          {
+            "enExample": "Farmers in this region grow wheat and corn in the same fields.",
+            "ptExample": "Os agricultores desta região plantam trigo e milho nos mesmos campos."
+          }
+        ],
+        "seeAlso": ["flour", "bread", "grain"]
+      },
+      {
+        "word": "whereby",
+        "phonetics": "/werˈbaɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "by which; used to explain how something is done",
+        "ptDefinition": "pelo qual; por meio do qual",
+        "examples": [
+          {
+            "enExample": "They created a system whereby students borrow books for free.",
+            "ptExample": "Eles criaram um sistema pelo qual os alunos emprestam livros de graça."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "It is formal and mostly used in writing to describe a system or arrangement.",
+            "ptNote": "É formal e usado mais na escrita para descrever um sistema ou acordo."
+          }
+        ]
+      },
+      {
+        "word": "whilst",
+        "phonetics": "/waɪlst/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "during the time that something else is happening; the British form of “while”",
+        "ptDefinition": "enquanto",
+        "examples": [
+          {
+            "enExample": "He read the newspaper whilst waiting for the train.",
+            "ptExample": "Ele leu o jornal enquanto esperava o trem."
+          }
+        ],
+        "synonyms": ["while", "as"],
+        "notes": [
+          {
+            "enNote": "“Whilst” is mainly British and sounds formal; most speakers say “while”.",
+            "ptNote": "“Whilst” é principalmente britânico e formal; a maioria dos falantes diz “while”."
+          }
+        ]
+      },
+      {
+        "word": "whip",
+        "phonetics": "/wɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit with a long thin rope, or to mix food very quickly until it is thick",
+        "ptDefinition": "chicotear; bater (creme, ovos)",
+        "examples": [
+          {
+            "enExample": "Whip the cream until it is thick and light.",
+            "ptExample": "Bata o creme até ficar grosso e leve."
+          },
+          {
+            "enExample": "The driver whipped the horses to make them go faster.",
+            "ptExample": "O condutor chicoteou os cavalos para fazê-los correr mais."
+          }
+        ],
+        "synonyms": ["beat", "lash"],
+        "seeAlso": ["cream", "stir", "horse"]
+      },
+      {
+        "word": "wholly",
+        "phonetics": "/ˈhoʊl.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "completely and in every way",
+        "ptDefinition": "completamente; inteiramente",
+        "examples": [
+          {
+            "enExample": "I don’t wholly agree with your plan, but I like parts of it.",
+            "ptExample": "Não concordo completamente com seu plano, mas gosto de partes dele."
+          }
+        ],
+        "synonyms": ["completely", "entirely", "fully"],
+        "antonyms": ["partly"],
+        "seeAlso": ["whole"]
+      },
+      {
+        "word": "widen",
+        "phonetics": "/ˈwaɪ.dən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become wider, or to make something wider",
+        "ptDefinition": "alargar; ampliar",
+        "examples": [
+          {
+            "enExample": "The city plans to widen the road next year.",
+            "ptExample": "A cidade planeja alargar a estrada no ano que vem."
+          },
+          {
+            "enExample": "His eyes widened when he saw the price of the tickets.",
+            "ptExample": "Os olhos dele se arregalaram quando viu o preço dos ingressos."
+          }
+        ],
+        "antonyms": ["narrow"],
+        "seeAlso": ["wide", "width", "broaden"]
+      },
+      {
+        "word": "widespread",
+        "phonetics": "/ˈwaɪd.spred/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing or happening in many places or among many people",
+        "ptDefinition": "generalizado; muito difundido",
+        "examples": [
+          {
+            "enExample": "There is widespread support for the new health program.",
+            "ptExample": "Há um apoio generalizado ao novo programa de saúde."
+          }
+        ],
+        "synonyms": ["common", "general"],
+        "antonyms": ["rare", "limited"],
+        "seeAlso": ["spread", "popular"]
+      },
+      {
+        "word": "widow",
+        "phonetics": "/ˈwɪd.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman whose husband has died and who has not married again",
+        "ptDefinition": "viúva",
+        "examples": [
+          {
+            "enExample": "The widow raised three children on her own.",
+            "ptExample": "A viúva criou três filhos sozinha."
+          }
+        ],
+        "seeAlso": ["husband", "marriage", "funeral"]
+      },
+      {
+        "word": "wildlife",
+        "phonetics": "/ˈwaɪld.laɪf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "animals and plants living freely in nature, not kept by people",
+        "ptDefinition": "vida selvagem; fauna e flora",
+        "examples": [
+          {
+            "enExample": "The park protects wildlife such as deer and rare birds.",
+            "ptExample": "O parque protege a vida selvagem, como veados e pássaros raros."
+          }
+        ],
+        "seeAlso": ["animal", "nature", "forest"]
+      },
+      {
+        "word": "wipe",
+        "phonetics": "/waɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to clean or dry a surface or object with a cloth or paper",
+        "ptDefinition": "limpar; enxugar (com pano)",
+        "examples": [
+          {
+            "enExample": "Please wipe the table before we put the plates down.",
+            "ptExample": "Por favor, limpe a mesa antes de colocarmos os pratos."
+          },
+          {
+            "enExample": "She wiped her hands on a paper towel.",
+            "ptExample": "Ela enxugou as mãos em uma toalha de papel."
+          }
+        ],
+        "synonyms": ["clean", "rub"],
+        "seeAlso": ["cloth", "towel", "dirty"]
+      },
+      {
+        "word": "wisdom",
+        "phonetics": "/ˈwɪz.dəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to make good decisions because of knowledge and experience",
+        "ptDefinition": "sabedoria",
+        "examples": [
+          {
+            "enExample": "She asked for her grandfather’s wisdom before making the choice.",
+            "ptExample": "Ela pediu a sabedoria do avô antes de tomar a decisão."
+          }
+        ],
+        "synonyms": ["insight", "judgement"],
+        "antonyms": ["foolishness"],
+        "seeAlso": ["wise", "experience", "knowledge"]
+      },
+      {
+        "word": "wit",
+        "phonetics": "/wɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to say clever and funny things",
+        "ptDefinition": "humor inteligente; perspicácia",
+        "examples": [
+          {
+            "enExample": "His quick wit made everyone laugh during the meeting.",
+            "ptExample": "O humor rápido dele fez todos rirem durante a reunião."
+          }
+        ],
+        "synonyms": ["humour", "cleverness"],
+        "seeAlso": ["funny", "joke", "clever"]
+      },
+      {
+        "word": "withdrawal",
+        "phonetics": "/wɪðˈdrɔː.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of taking money out of a bank, or of leaving a place or activity",
+        "ptDefinition": "saque; retirada",
+        "examples": [
+          {
+            "enExample": "She made a withdrawal of two hundred reais at the bank.",
+            "ptExample": "Ela fez um saque de duzentos reais no banco."
+          },
+          {
+            "enExample": "The army’s withdrawal from the city began at night.",
+            "ptExample": "A retirada do exército da cidade começou à noite."
+          }
+        ],
+        "synonyms": ["removal", "exit"],
+        "antonyms": ["deposit"],
+        "seeAlso": ["withdraw", "account", "cash"]
+      },
+      {
+        "word": "word",
+        "phonetics": "/wɜːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a single unit of language that has a meaning and can be spoken or written",
+        "ptDefinition": "palavra",
+        "examples": [
+          {
+            "enExample": "I don’t know the meaning of this word.",
+            "ptExample": "Eu não sei o significado desta palavra."
+          },
+          {
+            "enExample": "She had a quick word with her boss before leaving.",
+            "ptExample": "Ela conversou rapidamente com o chefe antes de sair."
+          }
+        ],
+        "synonyms": ["term", "expression"],
+        "seeAlso": ["sentence", "language", "dictionary"]
+      },
+      {
+        "word": "workforce",
+        "phonetics": "/ˈwɜːrk.fɔːrs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all the people who work for a company or in a country",
+        "ptDefinition": "força de trabalho; quadro de funcionários",
+        "examples": [
+          {
+            "enExample": "Half of the company’s workforce now works from home.",
+            "ptExample": "Metade da força de trabalho da empresa agora trabalha em casa."
+          }
+        ],
+        "synonyms": ["staff", "employees"],
+        "seeAlso": ["employee", "employer", "job"]
+      },
+      {
+        "word": "workplace",
+        "phonetics": "/ˈwɜːrk.pleɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the place where someone does their job",
+        "ptDefinition": "local de trabalho",
+        "examples": [
+          {
+            "enExample": "New safety rules have made the workplace safer for everyone.",
+            "ptExample": "Novas regras de segurança tornaram o local de trabalho mais seguro para todos."
+          }
+        ],
+        "synonyms": ["office", "work"],
+        "seeAlso": ["job", "colleague", "safety"]
+      },
+      {
+        "word": "workshop",
+        "phonetics": "/ˈwɜːrk.ʃɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room where things are made or repaired, or a short practical class",
+        "ptDefinition": "oficina; curso prático",
+        "examples": [
+          {
+            "enExample": "He keeps his tools in a small workshop behind the house.",
+            "ptExample": "Ele guarda as ferramentas numa pequena oficina atrás da casa."
+          },
+          {
+            "enExample": "She attended a writing workshop on Saturday morning.",
+            "ptExample": "Ela participou de uma oficina de escrita no sábado de manhã."
+          }
+        ],
+        "synonyms": ["studio", "class"],
+        "seeAlso": ["tools", "repair", "training"]
+      },
+      {
+        "word": "worldwide",
+        "phonetics": "/ˈwɜːrld.waɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening or existing in every part of the world",
+        "ptDefinition": "mundial; em todo o mundo",
+        "examples": [
+          {
+            "enExample": "Climate change is a worldwide problem that needs global action.",
+            "ptExample": "A mudança climática é um problema mundial que precisa de ação global."
+          }
+        ],
+        "synonyms": ["global", "international"],
+        "antonyms": ["local"],
+        "seeAlso": ["world", "global", "international"]
+      },
+      {
+        "word": "worm",
+        "phonetics": "/wɜːrm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small thin animal with a soft body and no legs that lives in soil",
+        "ptDefinition": "minhoca; verme",
+        "examples": [
+          {
+            "enExample": "After the rain, worms appeared all over the wet path.",
+            "ptExample": "Depois da chuva, minhocas apareceram por todo o caminho molhado."
+          }
+        ],
+        "seeAlso": ["insect", "soil", "garden"]
+      },
+      {
+        "word": "worthy",
+        "phonetics": "/ˈwɜːr.ði/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "deserving respect, attention or support because of good qualities",
+        "ptDefinition": "digno; merecedor",
+        "examples": [
+          {
+            "enExample": "Her work with children is worthy of our support.",
+            "ptExample": "O trabalho dela com crianças é digno do nosso apoio."
+          }
+        ],
+        "synonyms": ["deserving", "valuable"],
+        "antonyms": ["unworthy"],
+        "notes": [
+          {
+            "enNote": "It usually takes “of” before a noun: “worthy of praise”, “worthy of attention”.",
+            "ptNote": "Normalmente pede “of” antes do substantivo: “worthy of praise”, “worthy of attention”."
+          }
+        ]
+      },
+      {
+        "word": "wow",
+        "phonetics": "/waʊ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to show surprise, pleasure or admiration",
+        "ptDefinition": "uau",
+        "examples": [
+          {
+            "enExample": "Wow, the view from the top of the mountain is amazing!",
+            "ptExample": "Uau, a vista do alto da montanha é incrível!"
+          }
+        ],
+        "synonyms": ["amazing"],
+        "seeAlso": ["surprise", "amazing"]
+      }
+    ]
   }
 ]

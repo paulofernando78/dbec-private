@@ -3451,5 +3451,1166 @@
         "seeAlso": ["breathe", "heart"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "lad",
+        "phonetics": "/læd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a boy or young man",
+        "ptDefinition": "rapaz, moço",
+        "examples": [
+          {
+            "enExample": "The lad helped his father carry the boxes to the car.",
+            "ptExample": "O rapaz ajudou o pai a levar as caixas até o carro."
+          }
+        ],
+        "synonyms": ["boy", "youth", "young man"],
+        "notes": [
+          {
+            "enNote": "“Lad” is informal and much more common in British English than in American English.",
+            "ptNote": "“Lad” é informal e muito mais comum no inglês britânico do que no americano."
+          }
+        ]
+      },
+      {
+        "word": "ladder",
+        "phonetics": "/ˈlæd.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of steps used to climb up to something high",
+        "ptDefinition": "escada de mão",
+        "examples": [
+          {
+            "enExample": "He climbed the ladder to fix the roof of the house.",
+            "ptExample": "Ele subiu a escada para consertar o telhado da casa."
+          }
+        ],
+        "synonyms": ["stepladder", "steps"],
+        "seeAlso": ["climb", "roof"],
+        "notes": [
+          {
+            "enNote": "A “ladder” is the object you carry and climb; “stairs” are built into a building.",
+            "ptNote": "“Ladder” é a escada portátil que você carrega; “stairs” é a escada fixa do prédio."
+          }
+        ]
+      },
+      {
+        "word": "landing",
+        "phonetics": "/ˈlæn.dɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of coming down to the ground, or the floor at the top of stairs",
+        "ptDefinition": "aterrissagem; patamar da escada",
+        "examples": [
+          {
+            "enExample": "The plane made a smooth landing even in the strong wind.",
+            "ptExample": "O avião fez uma aterrissagem suave mesmo com o vento forte."
+          },
+          {
+            "enExample": "She left her bag on the landing at the top of the stairs.",
+            "ptExample": "Ela deixou a bolsa no patamar no alto da escada."
+          }
+        ],
+        "synonyms": ["touchdown", "arrival"],
+        "seeAlso": ["take off", "stairs"]
+      },
+      {
+        "word": "landlord",
+        "phonetics": "/ˈlænd.lɔːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who owns a house or flat and rents it to other people",
+        "ptDefinition": "locador, proprietário que aluga imóvel",
+        "examples": [
+          {
+            "enExample": "Our landlord raised the rent again this year.",
+            "ptExample": "Nosso locador aumentou o aluguel de novo este ano."
+          }
+        ],
+        "synonyms": ["owner", "property owner"],
+        "antonyms": ["tenant"],
+        "seeAlso": ["rent", "lease"]
+      },
+      {
+        "word": "landmark",
+        "phonetics": "/ˈlænd.mɑːrk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a famous building or place that is easy to recognize",
+        "ptDefinition": "ponto de referência, marco",
+        "examples": [
+          {
+            "enExample": "The old tower is the best-known landmark in the city.",
+            "ptExample": "A torre antiga é o ponto de referência mais conhecido da cidade."
+          }
+        ],
+        "synonyms": ["monument", "sight"],
+        "seeAlso": ["tourist", "historic"]
+      },
+      {
+        "word": "lap",
+        "phonetics": "/læp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the flat area on top of your legs when you are sitting",
+        "ptDefinition": "colo",
+        "examples": [
+          {
+            "enExample": "The child fell asleep on her mother’s lap.",
+            "ptExample": "A criança adormeceu no colo da mãe."
+          }
+        ],
+        "seeAlso": ["knee", "sit"],
+        "notes": [
+          {
+            "enNote": "Say “a child on your lap”, not “in your lap”, when someone is sitting there.",
+            "ptNote": "Diga “a child on your lap”, não “in your lap”, quando alguém está sentado ali."
+          }
+        ]
+      },
+      {
+        "word": "laptop",
+        "phonetics": "/ˈlæp.tɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small computer that you can carry and use anywhere",
+        "ptDefinition": "notebook, laptop",
+        "examples": [
+          {
+            "enExample": "He opened his laptop and started writing the report.",
+            "ptExample": "Ele abriu o notebook e começou a escrever o relatório."
+          }
+        ],
+        "synonyms": ["notebook", "portable computer"],
+        "seeAlso": ["computer", "screen"]
+      },
+      {
+        "word": "large-scale",
+        "phonetics": "/ˌlɑːrdʒˈskeɪl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "involving many people, places or things; very big",
+        "ptDefinition": "em grande escala",
+        "examples": [
+          {
+            "enExample": "The government announced a large-scale plan to build new schools.",
+            "ptExample": "O governo anunciou um plano em grande escala para construir escolas novas."
+          }
+        ],
+        "synonyms": ["big", "extensive", "wide-ranging"],
+        "antonyms": ["small-scale"]
+      },
+      {
+        "word": "laser",
+        "phonetics": "/ˈleɪ.zɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device that makes a narrow, very strong beam of light",
+        "ptDefinition": "laser",
+        "examples": [
+          {
+            "enExample": "The doctor used a laser to remove the small mark on his skin.",
+            "ptExample": "O médico usou um laser para tirar a pequena marca da pele dele."
+          }
+        ],
+        "seeAlso": ["beam", "light"]
+      },
+      {
+        "word": "lately",
+        "phonetics": "/ˈleɪt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the recent past; recently",
+        "ptDefinition": "ultimamente",
+        "examples": [
+          {
+            "enExample": "I haven’t seen him lately, so I don’t know how he is.",
+            "ptExample": "Não o tenho visto ultimamente, então não sei como ele está."
+          }
+        ],
+        "synonyms": ["recently", "of late"],
+        "notes": [
+          {
+            "enNote": "“Lately” usually goes with the present perfect: “I haven’t slept well lately.”",
+            "ptNote": "“Lately” costuma vir com o present perfect: “I haven’t slept well lately.”"
+          }
+        ]
+      },
+      {
+        "word": "laughter",
+        "phonetics": "/ˈlæf.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sound of people laughing",
+        "ptDefinition": "risada, risos",
+        "examples": [
+          {
+            "enExample": "We could hear laughter coming from the kitchen.",
+            "ptExample": "Conseguíamos ouvir risadas vindo da cozinha."
+          }
+        ],
+        "synonyms": ["laughing", "giggling"],
+        "seeAlso": ["laugh", "smile"],
+        "notes": [
+          {
+            "enNote": "“Laughter” is uncountable: say “a lot of laughter”, not “a laughter”.",
+            "ptNote": "“Laughter” é incontável: diga “a lot of laughter”, não “a laughter”."
+          }
+        ]
+      },
+      {
+        "word": "lawn",
+        "phonetics": "/lɔːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of short grass in a garden or park",
+        "ptDefinition": "gramado, relvado",
+        "examples": [
+          {
+            "enExample": "My father cuts the lawn every Saturday morning.",
+            "ptExample": "Meu pai corta o gramado todo sábado de manhã."
+          }
+        ],
+        "synonyms": ["grass", "yard"],
+        "seeAlso": ["garden", "mow"]
+      },
+      {
+        "word": "lawsuit",
+        "phonetics": "/ˈlɔː.suːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a legal case that one person or company brings against another",
+        "ptDefinition": "processo judicial, ação judicial",
+        "examples": [
+          {
+            "enExample": "The company faces a lawsuit from two former employees.",
+            "ptExample": "A empresa enfrenta um processo judicial de dois ex-funcionários."
+          }
+        ],
+        "synonyms": ["case", "legal action"],
+        "seeAlso": ["court", "sue", "lawyer"]
+      },
+      {
+        "word": "layout",
+        "phonetics": "/ˈleɪ.aʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way things are arranged in a place or on a page",
+        "ptDefinition": "layout, disposição",
+        "examples": [
+          {
+            "enExample": "The new layout of the website makes it easier to find things.",
+            "ptExample": "O novo layout do site facilita encontrar as coisas."
+          }
+        ],
+        "synonyms": ["arrangement", "design", "format"],
+        "seeAlso": ["page", "design"]
+      },
+      {
+        "word": "leadership",
+        "phonetics": "/ˈliː.dɚ.ʃɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being a good leader, or the position of leading",
+        "ptDefinition": "liderança",
+        "examples": [
+          {
+            "enExample": "Her leadership helped the team finish the project on time.",
+            "ptExample": "A liderança dela ajudou a equipe a terminar o projeto no prazo."
+          }
+        ],
+        "synonyms": ["guidance", "direction"],
+        "seeAlso": ["leader", "team"]
+      },
+      {
+        "word": "leaflet",
+        "phonetics": "/ˈliː.flət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small printed sheet of paper that gives information",
+        "ptDefinition": "folheto",
+        "examples": [
+          {
+            "enExample": "A volunteer handed me a leaflet about the concert.",
+            "ptExample": "Um voluntário me entregou um folheto sobre o concerto."
+          }
+        ],
+        "synonyms": ["flyer", "pamphlet", "brochure"],
+        "seeAlso": ["brochure", "flyer"]
+      },
+      {
+        "word": "leak",
+        "phonetics": "/liːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to let liquid or gas escape through a hole",
+        "ptDefinition": "vazar, escapar",
+        "examples": [
+          {
+            "enExample": "The roof started to leak during the storm last night.",
+            "ptExample": "O telhado começou a vazar durante a tempestade de ontem à noite."
+          },
+          {
+            "enExample": "Gas was leaking from the old pipe in the basement.",
+            "ptExample": "Gás estava vazando do cano velho no porão."
+          }
+        ],
+        "synonyms": ["drip", "escape"],
+        "seeAlso": ["pipe", "roof"]
+      },
+      {
+        "word": "leap",
+        "phonetics": "/liːp/",
+        "partOfSpeech": "irregular verb (past: leapt / participle: leapt)",
+        "enDefinition": "to jump high or a long way, often with force",
+        "ptDefinition": "saltar, pular",
+        "examples": [
+          {
+            "enExample": "The cat leapt over the fence and ran into the garden.",
+            "ptExample": "O gato saltou o muro e correu para o jardim."
+          }
+        ],
+        "synonyms": ["jump", "spring", "bound"],
+        "seeAlso": ["jump", "fence"]
+      },
+      {
+        "word": "legacy",
+        "phonetics": "/ˈleɡ.ə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something valuable that a person leaves behind after they die",
+        "ptDefinition": "legado",
+        "examples": [
+          {
+            "enExample": "The scientist left a legacy of important medical research.",
+            "ptExample": "O cientista deixou um legado de pesquisas médicas importantes."
+          }
+        ],
+        "synonyms": ["inheritance", "heritage"],
+        "seeAlso": ["inherit", "heritage"]
+      },
+      {
+        "word": "legend",
+        "phonetics": "/ˈledʒ.ənd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very old story that may not be true, or a very famous person",
+        "ptDefinition": "lenda",
+        "examples": [
+          {
+            "enExample": "The story of the lake is an old local legend.",
+            "ptExample": "A história do lago é uma lenda antiga da região."
+          },
+          {
+            "enExample": "He became a legend in Brazilian football.",
+            "ptExample": "Ele se tornou uma lenda do futebol brasileiro."
+          }
+        ],
+        "synonyms": ["myth", "tale"],
+        "seeAlso": ["myth", "hero"]
+      },
+      {
+        "word": "legendary",
+        "phonetics": "/ˈledʒ.ən.der.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very famous and admired, often for a long time",
+        "ptDefinition": "lendário",
+        "examples": [
+          {
+            "enExample": "Her legendary kindness made her loved by everyone in town.",
+            "ptExample": "A bondade lendária dela fez com que todos na cidade a amassem."
+          }
+        ],
+        "synonyms": ["famous", "celebrated", "renowned"],
+        "seeAlso": ["legend", "famous"]
+      },
+      {
+        "word": "legislation",
+        "phonetics": "/ˌledʒ.əˈsleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a law or set of laws made by a government",
+        "ptDefinition": "legislação",
+        "examples": [
+          {
+            "enExample": "New legislation will limit the use of plastic bags in shops.",
+            "ptExample": "Nova legislação vai limitar o uso de sacolas plásticas nas lojas."
+          }
+        ],
+        "synonyms": ["laws", "regulations", "statutes"],
+        "seeAlso": ["law", "parliament"],
+        "notes": [
+          {
+            "enNote": "“Legislation” is uncountable: say “a piece of legislation”, not “a legislation”.",
+            "ptNote": "“Legislation” é incontável: diga “a piece of legislation”, não “a legislation”."
+          }
+        ]
+      },
+      {
+        "word": "legislative",
+        "phonetics": "/ˈledʒ.ə.sleɪ.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with making laws",
+        "ptDefinition": "legislativo",
+        "examples": [
+          {
+            "enExample": "The country held legislative elections in October.",
+            "ptExample": "O país realizou eleições legislativas em outubro."
+          }
+        ],
+        "synonyms": ["law-making", "parliamentary"],
+        "seeAlso": ["legislation", "parliament"]
+      },
+      {
+        "word": "legislature",
+        "phonetics": "/ˈledʒ.ə.sleɪ.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the group of people who have the power to make laws",
+        "ptDefinition": "poder legislativo, assembleia legislativa",
+        "examples": [
+          {
+            "enExample": "The state legislature voted to increase spending on schools.",
+            "ptExample": "A assembleia legislativa estadual votou para aumentar os gastos com escolas."
+          }
+        ],
+        "synonyms": ["parliament", "assembly", "congress"],
+        "seeAlso": ["legislation", "vote"]
+      },
+      {
+        "word": "legitimate",
+        "phonetics": "/ləˈdʒɪt.ə.mət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowed by law, or fair and reasonable",
+        "ptDefinition": "legítimo",
+        "examples": [
+          {
+            "enExample": "She had a legitimate reason for arriving late to the meeting.",
+            "ptExample": "Ela tinha um motivo legítimo para chegar atrasada à reunião."
+          }
+        ],
+        "synonyms": ["legal", "valid", "genuine"],
+        "antonyms": ["illegal", "fake"],
+        "notes": [
+          {
+            "enNote": "The “g” is soft: /dʒ/, as in “jam”. Do not say “legit-imate” with a hard /g/.",
+            "ptNote": "O “g” é brando: /dʒ/, como em “jam”. Não pronuncie com /g/ duro."
+          }
+        ]
+      },
+      {
+        "word": "leisure",
+        "phonetics": "/ˈliː.ʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "time when you are free from work and can relax",
+        "ptDefinition": "lazer, tempo livre",
+        "examples": [
+          {
+            "enExample": "He spends his leisure time playing guitar with friends.",
+            "ptExample": "Ele passa o tempo livre tocando violão com os amigos."
+          }
+        ],
+        "synonyms": ["free time", "spare time"],
+        "seeAlso": ["hobby", "relax"],
+        "notes": [
+          {
+            "enNote": "Uncountable: say “leisure time” or “at your leisure”, not “a leisure”.",
+            "ptNote": "Incontável: diga “leisure time” ou “at your leisure”, não “a leisure”."
+          }
+        ]
+      },
+      {
+        "word": "lengthy",
+        "phonetics": "/ˈleŋ.θi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting a long time, often longer than you want",
+        "ptDefinition": "longo, prolongado",
+        "examples": [
+          {
+            "enExample": "After a lengthy discussion, the group finally agreed.",
+            "ptExample": "Depois de uma discussão prolongada, o grupo finalmente concordou."
+          }
+        ],
+        "synonyms": ["long", "prolonged", "extended"],
+        "antonyms": ["brief", "short"]
+      },
+      {
+        "word": "lens",
+        "phonetics": "/lenz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a curved piece of glass used in glasses, cameras and telescopes",
+        "ptDefinition": "lente",
+        "examples": [
+          {
+            "enExample": "He cleaned the lens of his camera before taking the picture.",
+            "ptExample": "Ele limpou a lente da câmera antes de tirar a foto."
+          }
+        ],
+        "seeAlso": ["camera", "glasses"]
+      },
+      {
+        "word": "lesbian",
+        "phonetics": "/ˈlez.bi.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who is sexually attracted to other women",
+        "ptDefinition": "lésbica",
+        "examples": [
+          {
+            "enExample": "She is a lesbian and has been with her partner for ten years.",
+            "ptExample": "Ela é lésbica e está com a companheira há dez anos."
+          }
+        ],
+        "seeAlso": ["gay", "LGBTQ"]
+      },
+      {
+        "word": "lesser",
+        "phonetics": "/ˈles.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "smaller in size, importance or amount",
+        "ptDefinition": "menor, menos importante",
+        "examples": [
+          {
+            "enExample": "She was given a lesser role in the new film.",
+            "ptExample": "Ela recebeu um papel menor no filme novo."
+          }
+        ],
+        "synonyms": ["smaller", "minor"],
+        "antonyms": ["greater", "major"],
+        "notes": [
+          {
+            "enNote": "“Lesser” is an adjective before a noun; the comparative of “little” is “less”.",
+            "ptNote": "“Lesser” é adjetivo antes do substantivo; o comparativo de “little” é “less”."
+          }
+        ]
+      },
+      {
+        "word": "lethal",
+        "phonetics": "/ˈliː.θəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to kill someone or something",
+        "ptDefinition": "letal, mortal",
+        "examples": [
+          {
+            "enExample": "The snake’s bite can be lethal if you don’t get help fast.",
+            "ptExample": "A mordida da cobra pode ser letal se você não buscar ajuda rápido."
+          }
+        ],
+        "synonyms": ["deadly", "fatal"],
+        "seeAlso": ["poison", "deadly"]
+      },
+      {
+        "word": "liable",
+        "phonetics": "/ˈlaɪ.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "legally responsible for something, or likely to do something",
+        "ptDefinition": "responsável legalmente; propenso a",
+        "examples": [
+          {
+            "enExample": "The company is liable for the damage to the building.",
+            "ptExample": "A empresa é responsável pelos danos ao prédio."
+          },
+          {
+            "enExample": "He’s liable to forget if you don’t remind him.",
+            "ptExample": "Ele é capaz de esquecer se você não o lembrar."
+          }
+        ],
+        "synonyms": ["responsible", "likely"],
+        "notes": [
+          {
+            "enNote": "Use “liable for” + noun (a debt) but “liable to” + verb (to forget).",
+            "ptNote": "Use “liable for” + substantivo (uma dívida) e “liable to” + verbo (esquecer)."
+          }
+        ]
+      },
+      {
+        "word": "liberal",
+        "phonetics": "/ˈlɪb.ɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "willing to accept new ideas and different ways of living",
+        "ptDefinition": "liberal, tolerante",
+        "examples": [
+          {
+            "enExample": "Her parents are quite liberal and let her decide for herself.",
+            "ptExample": "Os pais dela são bem liberais e deixam que ela decida por si mesma."
+          }
+        ],
+        "synonyms": ["open-minded", "tolerant", "progressive"],
+        "antonyms": ["conservative", "strict"],
+        "seeAlso": ["politics", "tolerant"]
+      },
+      {
+        "word": "liberation",
+        "phonetics": "/ˌlɪb.əˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of freeing a person or place from control",
+        "ptDefinition": "libertação",
+        "examples": [
+          {
+            "enExample": "The city celebrates its liberation from colonial rule every year.",
+            "ptExample": "A cidade celebra todos os anos sua libertação do domínio colonial."
+          }
+        ],
+        "synonyms": ["freedom", "release"],
+        "seeAlso": ["freedom", "free"]
+      },
+      {
+        "word": "liberty",
+        "phonetics": "/ˈlɪb.ɚ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the freedom to live, speak or act as you choose",
+        "ptDefinition": "liberdade",
+        "examples": [
+          {
+            "enExample": "The new law protects the liberty of every citizen.",
+            "ptExample": "A nova lei protege a liberdade de cada cidadão."
+          }
+        ],
+        "synonyms": ["freedom", "independence"],
+        "seeAlso": ["freedom", "right"],
+        "notes": [
+          {
+            "enNote": "“Liberty” is more formal and political than “freedom”: liberty of speech, civil liberty.",
+            "ptNote": "“Liberty” é mais formal e político que “freedom”: liberdade civil, liberdade de expressão."
+          }
+        ]
+      },
+      {
+        "word": "lifelong",
+        "phonetics": "/ˈlaɪf.lɔːŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lasting for all of your life",
+        "ptDefinition": "para toda a vida, vitalício",
+        "examples": [
+          {
+            "enExample": "Reading gave him a lifelong love of history.",
+            "ptExample": "A leitura lhe deu um amor pela história que dura a vida toda."
+          }
+        ],
+        "synonyms": ["permanent", "lasting"],
+        "seeAlso": ["lifetime", "life"]
+      },
+      {
+        "word": "lifestyle",
+        "phonetics": "/ˈlaɪf.staɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way a person lives, including work, food and habits",
+        "ptDefinition": "estilo de vida",
+        "examples": [
+          {
+            "enExample": "Moving to the countryside completely changed their lifestyle.",
+            "ptExample": "Mudar-se para o campo mudou completamente o estilo de vida deles."
+          }
+        ],
+        "seeAlso": ["habit", "routine"]
+      },
+      {
+        "word": "lifetime",
+        "phonetics": "/ˈlaɪf.taɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the period of time during which someone is alive",
+        "ptDefinition": "vida, tempo de vida",
+        "examples": [
+          {
+            "enExample": "She has seen many changes in her lifetime.",
+            "ptExample": "Ela viu muitas mudanças durante a vida."
+          }
+        ],
+        "synonyms": ["life", "lifespan"],
+        "seeAlso": ["lifelong", "life"],
+        "notes": [
+          {
+            "enNote": "Say “in my lifetime” and “once in a lifetime”, with no hyphen in these phrases.",
+            "ptNote": "Diga “in my lifetime” e “once in a lifetime”, sem hífen nessas expressões."
+          }
+        ]
+      },
+      {
+        "word": "lighting",
+        "phonetics": "/ˈlaɪ.tɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the arrangement or type of lights in a place",
+        "ptDefinition": "iluminação",
+        "examples": [
+          {
+            "enExample": "The lighting in the room is too bright for reading.",
+            "ptExample": "A iluminação do quarto é forte demais para ler."
+          }
+        ],
+        "seeAlso": ["light", "lamp"],
+        "notes": [
+          {
+            "enNote": "“Lighting” is the lights in a place; “lightning” is the flash in a storm.",
+            "ptNote": "“Lighting” é a iluminação de um lugar; “lightning” é o raio da tempestade."
+          }
+        ]
+      },
+      {
+        "word": "likelihood",
+        "phonetics": "/ˈlaɪ.kli.hʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the chance that something will happen",
+        "ptDefinition": "probabilidade, chance",
+        "examples": [
+          {
+            "enExample": "There is a strong likelihood of rain this afternoon.",
+            "ptExample": "Há grande probabilidade de chuva hoje à tarde."
+          }
+        ],
+        "synonyms": ["probability", "chance"],
+        "seeAlso": ["likely", "chance"]
+      },
+      {
+        "word": "likewise",
+        "phonetics": "/ˈlaɪk.waɪz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the same way; also",
+        "ptDefinition": "da mesma forma, igualmente",
+        "examples": [
+          {
+            "enExample": "She works hard, and her brother does likewise.",
+            "ptExample": "Ela trabalha duro, e o irmão faz o mesmo."
+          }
+        ],
+        "synonyms": ["similarly", "also"],
+        "notes": [
+          {
+            "enNote": "“Likewise” is fairly formal; in speech, “me too” or “same here” is more common.",
+            "ptNote": "“Likewise” é bem formal; na fala, “me too” ou “same here” é mais comum."
+          }
+        ]
+      },
+      {
+        "word": "limb",
+        "phonetics": "/lɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an arm or a leg, or a large branch of a tree",
+        "ptDefinition": "membro; galho",
+        "examples": [
+          {
+            "enExample": "He lost the use of a limb after the accident.",
+            "ptExample": "Ele perdeu o movimento de um membro depois do acidente."
+          }
+        ],
+        "synonyms": ["arm", "leg", "branch"],
+        "seeAlso": ["arm", "leg"],
+        "notes": [
+          {
+            "enNote": "The “b” is silent: “limb” sounds exactly like “lim”.",
+            "ptNote": "O “b” é mudo: “limb” soa exatamente como “lim”."
+          }
+        ]
+      },
+      {
+        "word": "limitation",
+        "phonetics": "/ˌlɪm.əˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rule or fact that limits what someone can do",
+        "ptDefinition": "limitação",
+        "examples": [
+          {
+            "enExample": "The study has some limitations, such as its small size.",
+            "ptExample": "O estudo tem algumas limitações, como o tamanho pequeno."
+          }
+        ],
+        "synonyms": ["restriction", "limit", "weakness"],
+        "seeAlso": ["limit", "restrict"]
+      },
+      {
+        "word": "line-up",
+        "phonetics": "/ˈlaɪn.ʌp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people or things chosen to take part in an event",
+        "ptDefinition": "escalação, programação",
+        "examples": [
+          {
+            "enExample": "The festival announced a great line-up of bands for Friday.",
+            "ptExample": "O festival anunciou uma ótima programação de bandas para sexta."
+          }
+        ],
+        "synonyms": ["list", "programme", "roster"],
+        "seeAlso": ["festival", "team"]
+      },
+      {
+        "word": "linear",
+        "phonetics": "/ˈlɪn.i.ɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "arranged in a straight line, or developing in clear stages",
+        "ptDefinition": "linear",
+        "examples": [
+          {
+            "enExample": "The book tells the story in a simple, linear way.",
+            "ptExample": "O livro conta a história de um jeito simples e linear."
+          }
+        ],
+        "synonyms": ["straight", "sequential"],
+        "antonyms": ["curved", "non-linear"]
+      },
+      {
+        "word": "linger",
+        "phonetics": "/ˈlɪŋ.ɡɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stay somewhere longer than necessary",
+        "ptDefinition": "demorar-se, permanecer",
+        "examples": [
+          {
+            "enExample": "We lingered over coffee long after the meal was finished.",
+            "ptExample": "Ficamos no café por muito tempo depois que a refeição acabou."
+          }
+        ],
+        "synonyms": ["stay", "remain", "wait"],
+        "seeAlso": ["stay", "slow"]
+      },
+      {
+        "word": "lion",
+        "phonetics": "/ˈlaɪ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat from Africa with yellow-brown fur",
+        "ptDefinition": "leão",
+        "examples": [
+          {
+            "enExample": "We saw a lion sleeping under a tree on the safari.",
+            "ptExample": "Vimos um leão dormindo embaixo de uma árvore no safári."
+          }
+        ],
+        "seeAlso": ["tiger", "wild"]
+      },
+      {
+        "word": "listener",
+        "phonetics": "/ˈlɪs.ən.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who listens to someone or something",
+        "ptDefinition": "ouvinte",
+        "examples": [
+          {
+            "enExample": "The radio show has thousands of loyal listeners.",
+            "ptExample": "O programa de rádio tem milhares de ouvintes fiéis."
+          }
+        ],
+        "seeAlso": ["hear", "audience"],
+        "notes": [
+          {
+            "enNote": "The “t” in “listen” and “listener” is silent: /ˈlɪs.ən/.",
+            "ptNote": "O “t” de “listen” e “listener” é mudo: /ˈlɪs.ən/."
+          }
+        ]
+      },
+      {
+        "word": "listing",
+        "phonetics": "/ˈlɪs.tɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an item on an official list, or a short advertisement for something",
+        "ptDefinition": "listagem, anúncio",
+        "examples": [
+          {
+            "enExample": "We found the flat through an online listing.",
+            "ptExample": "Encontramos o apartamento por meio de um anúncio online."
+          }
+        ],
+        "synonyms": ["entry", "record", "advertisement"],
+        "seeAlso": ["list", "advertise"]
+      },
+      {
+        "word": "literacy",
+        "phonetics": "/ˈlɪt.ɚ.ə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability to read and write",
+        "ptDefinition": "alfabetização, letramento",
+        "examples": [
+          {
+            "enExample": "The programme aims to improve literacy among adults.",
+            "ptExample": "O programa tem como objetivo melhorar a alfabetização entre adultos."
+          }
+        ],
+        "synonyms": ["reading ability", "reading and writing"],
+        "seeAlso": ["read", "education"],
+        "notes": [
+          {
+            "enNote": "Uncountable: “literacy” is the skill itself, not “a literacy”.",
+            "ptNote": "Incontável: “literacy” é a habilidade em si, não “a literacy”."
+          }
+        ]
+      },
+      {
+        "word": "literally",
+        "phonetics": "/ˈlɪt.ɚ.ə.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the exact meaning of the words, or used to emphasize a statement",
+        "ptDefinition": "literalmente",
+        "examples": [
+          {
+            "enExample": "He was so tired that he literally fell asleep at the table.",
+            "ptExample": "Ele estava tão cansado que literalmente adormeceu à mesa."
+          }
+        ],
+        "synonyms": ["exactly", "word for word"],
+        "notes": [
+          {
+            "enNote": "Many speakers use “literally” for emphasis, but in careful writing keep its exact meaning.",
+            "ptNote": "Muitos usam “literally” só para ênfase, mas na escrita formal mantenha o sentido exato."
+          }
+        ]
+      },
+      {
+        "word": "literary",
+        "phonetics": "/ˈlɪt.ə.rer.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with literature or with books",
+        "ptDefinition": "literário",
+        "examples": [
+          {
+            "enExample": "The magazine publishes literary criticism and short stories.",
+            "ptExample": "A revista publica crítica literária e contos."
+          }
+        ],
+        "seeAlso": ["literature", "novel"]
+      },
+      {
+        "word": "litter",
+        "phonetics": "/ˈlɪt.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "waste paper and rubbish left in a public place",
+        "ptDefinition": "lixo jogado na rua",
+        "examples": [
+          {
+            "enExample": "There was a lot of litter on the beach after the holiday.",
+            "ptExample": "Havia muito lixo na praia depois do feriado."
+          }
+        ],
+        "synonyms": ["rubbish", "trash", "garbage"],
+        "seeAlso": ["bin", "rubbish"],
+        "notes": [
+          {
+            "enNote": "Uncountable: say “a piece of litter” or “some litter”, not “a litter”.",
+            "ptNote": "Incontável: diga “a piece of litter” ou “some litter”, não “a litter”."
+          }
+        ]
+      },
+      {
+        "word": "liver",
+        "phonetics": "/ˈlɪv.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large organ in the body that cleans the blood",
+        "ptDefinition": "fígado",
+        "examples": [
+          {
+            "enExample": "Too much alcohol can damage your liver.",
+            "ptExample": "Álcool em excesso pode prejudicar o fígado."
+          }
+        ],
+        "seeAlso": ["kidney", "organ"]
+      },
+      {
+        "word": "lobby",
+        "phonetics": "/ˈlɑː.bi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the large entrance hall of a hotel or public building",
+        "ptDefinition": "saguão, lobby",
+        "examples": [
+          {
+            "enExample": "We waited for our room in the hotel lobby.",
+            "ptExample": "Esperamos pelo quarto no saguão do hotel."
+          },
+          {
+            "enExample": "A crowd of journalists stood in the lobby of the parliament building.",
+            "ptExample": "Uma multidão de jornalistas estava no saguão do prédio do parlamento."
+          }
+        ],
+        "synonyms": ["entrance hall", "foyer", "reception"],
+        "seeAlso": ["hall", "hotel"]
+      },
+      {
+        "word": "log",
+        "phonetics": "/lɔːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick piece of cut wood, or a written record of events",
+        "ptDefinition": "tronco, lenha; registro",
+        "examples": [
+          {
+            "enExample": "He put another log on the fire to keep the room warm.",
+            "ptExample": "Ele pôs mais um pedaço de lenha no fogo para manter o quarto quente."
+          },
+          {
+            "enExample": "The pilot keeps a log of every flight.",
+            "ptExample": "O piloto mantém um registro de cada voo."
+          }
+        ],
+        "synonyms": ["wood", "record", "journal"],
+        "seeAlso": ["fire", "record"]
+      },
+      {
+        "word": "logo",
+        "phonetics": "/ˈloʊ.ɡoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small design or symbol that represents a company or product",
+        "ptDefinition": "logotipo, logo",
+        "examples": [
+          {
+            "enExample": "The new logo appears on all the company’s bags.",
+            "ptExample": "O novo logotipo aparece em todas as sacolas da empresa."
+          }
+        ],
+        "synonyms": ["symbol", "emblem", "trademark"],
+        "seeAlso": ["brand", "design"]
+      },
+      {
+        "word": "long-standing",
+        "phonetics": "/ˌlɔːŋˈstæn.dɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having existed for a long time",
+        "ptDefinition": "de longa data, antigo",
+        "examples": [
+          {
+            "enExample": "They have a long-standing agreement to share the office.",
+            "ptExample": "Eles têm um acordo de longa data para dividir o escritório."
+          }
+        ],
+        "synonyms": ["established", "old"],
+        "antonyms": ["recent", "new"]
+      },
+      {
+        "word": "long-term",
+        "phonetics": "/ˌlɔːŋˈtɝːm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "continuing or lasting for a long time into the future",
+        "ptDefinition": "de longo prazo",
+        "examples": [
+          {
+            "enExample": "The accident caused long-term damage to his back.",
+            "ptExample": "O acidente causou danos de longo prazo nas costas dele."
+          }
+        ],
+        "antonyms": ["short-term"],
+        "seeAlso": ["future", "lasting"]
+      },
+      {
+        "word": "long-time",
+        "phonetics": "/ˈlɔːŋ.taɪm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having been a friend, member or supporter for many years",
+        "ptDefinition": "de longa data",
+        "examples": [
+          {
+            "enExample": "She is a long-time supporter of the local theatre.",
+            "ptExample": "Ela é apoiadora de longa data do teatro local."
+          }
+        ],
+        "synonyms": ["veteran", "established"],
+        "notes": [
+          {
+            "enNote": "Write “long-time” before a noun; “a long time” is a separate time phrase.",
+            "ptNote": "Escreva “long-time” antes de um substantivo; “a long time” é expressão de tempo."
+          }
+        ]
+      },
+      {
+        "word": "loom",
+        "phonetics": "/luːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to appear large and frightening, or to be about to happen soon",
+        "ptDefinition": "surgir ameaçador, aproximar-se",
+        "examples": [
+          {
+            "enExample": "A deadline was looming, so we worked all weekend.",
+            "ptExample": "Um prazo se aproximava, então trabalhamos o fim de semana todo."
+          }
+        ],
+        "synonyms": ["appear", "threaten"],
+        "seeAlso": ["threat", "deadline"]
+      },
+      {
+        "word": "loop",
+        "phonetics": "/luːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shape or movement that curves round and joins itself",
+        "ptDefinition": "laço, volta",
+        "examples": [
+          {
+            "enExample": "Tie the rope in a loop around the post.",
+            "ptExample": "Amarre a corda num laço em volta do poste."
+          }
+        ],
+        "synonyms": ["circle", "ring", "curve"],
+        "seeAlso": ["circle", "repeat"]
+      },
+      {
+        "word": "lottery",
+        "phonetics": "/ˈlɑː.tɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a game in which people buy tickets to win money",
+        "ptDefinition": "loteria",
+        "examples": [
+          {
+            "enExample": "He bought a lottery ticket and won a small prize.",
+            "ptExample": "Ele comprou um bilhete de loteria e ganhou um prêmio pequeno."
+          }
+        ],
+        "seeAlso": ["prize", "gamble"]
+      },
+      {
+        "word": "lower",
+        "phonetics": "/ˈloʊ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something down, or to make it smaller in amount",
+        "ptDefinition": "baixar, reduzir",
+        "examples": [
+          {
+            "enExample": "Please lower your voice; the baby is sleeping.",
+            "ptExample": "Por favor, fale mais baixo; o bebê está dormindo."
+          },
+          {
+            "enExample": "The shop lowered its prices before the holiday.",
+            "ptExample": "A loja baixou os preços antes do feriado."
+          }
+        ],
+        "synonyms": ["reduce", "drop", "decrease"],
+        "antonyms": ["raise", "increase"],
+        "notes": [
+          {
+            "enNote": "The comparative of “low” is “lower” too: “a lower price” means a cheaper price.",
+            "ptNote": "O comparativo de “low” também é “lower”: “a lower price” é um preço mais baixo."
+          }
+        ]
+      },
+      {
+        "word": "loyalty",
+        "phonetics": "/ˈlɔɪ.əl.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of being faithful to a person, group or country",
+        "ptDefinition": "lealdade",
+        "examples": [
+          {
+            "enExample": "Her loyalty to her friends never changed, even after the argument.",
+            "ptExample": "A lealdade dela aos amigos nunca mudou, nem depois da discussão."
+          }
+        ],
+        "synonyms": ["faithfulness", "devotion"],
+        "antonyms": ["betrayal", "disloyalty"],
+        "seeAlso": ["loyal", "trust"]
+      },
+      {
+        "word": "luxury",
+        "phonetics": "/ˈlʌk.ʃɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "great comfort and expensive things that you enjoy",
+        "ptDefinition": "luxo",
+        "examples": [
+          {
+            "enExample": "They spent the weekend in luxury at a seaside hotel.",
+            "ptExample": "Eles passaram o fim de semana no luxo de um hotel à beira-mar."
+          }
+        ],
+        "synonyms": ["comfort", "wealth", "splendour"],
+        "seeAlso": ["expensive", "comfort"],
+        "notes": [
+          {
+            "enNote": "Uncountable in general, but countable for a special pleasure: “a hot bath is a luxury”.",
+            "ptNote": "Incontável em geral, mas contável para um prazer especial: “a hot bath is a luxury”."
+          }
+        ]
+      },
+      {
+        "word": "lyric",
+        "phonetics": "/ˈlɪr.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the words of a song",
+        "ptDefinition": "letra de música",
+        "examples": [
+          {
+            "enExample": "The lyrics of that song are easy to remember.",
+            "ptExample": "A letra dessa música é fácil de lembrar."
+          }
+        ],
+        "synonyms": ["words", "text"],
+        "seeAlso": ["song", "melody"],
+        "notes": [
+          {
+            "enNote": "Use the plural “lyrics” for a whole song; “lyric” is one line or a poetic form.",
+            "ptNote": "Use o plural “lyrics” para a música inteira; “lyric” é um verso ou forma poética."
+          }
+        ]
+      }
+    ]
   }
 ]

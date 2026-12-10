@@ -3162,5 +3162,1998 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "icon",
+        "phonetics": "/ˈaɪ.kɑːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small picture on a screen that you click to open something",
+        "ptDefinition": "ícone",
+        "examples": [
+          {
+            "enExample": "Tap the camera icon to take a photo.",
+            "ptExample": "Toque no ícone da câmera para tirar uma foto."
+          },
+          {
+            "enExample": "She became a fashion icon in the 1990s.",
+            "ptExample": "Ela se tornou um ícone da moda nos anos 1990."
+          }
+        ],
+        "synonyms": ["symbol", "image"],
+        "seeAlso": ["symbol", "screen"],
+        "notes": [
+          {
+            "enNote": "In American English the “o” is long: “EYE-kahn”. British speakers often say “EYE-kon”.",
+            "ptNote": "No inglês americano o “o” é longo: “EYE-kahn”. Britânicos costumam dizer “EYE-kon”."
+          }
+        ]
+      },
+      {
+        "word": "id",
+        "phonetics": "/ˌaɪˈdiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a document or number that shows who you are",
+        "ptDefinition": "documento de identidade; RG",
+        "examples": [
+          {
+            "enExample": "The security guard asked to see my ID at the entrance.",
+            "ptExample": "O segurança pediu para ver meu documento de identidade na entrada."
+          },
+          {
+            "enExample": "You need an ID to open a bank account here.",
+            "ptExample": "Você precisa de um documento para abrir uma conta bancária aqui."
+          }
+        ],
+        "synonyms": ["identification", "papers"],
+        "seeAlso": ["passport", "identification"],
+        "notes": [
+          {
+            "enNote": "“ID” is almost always written in capitals, even though it comes from “identity”.",
+            "ptNote": "“ID” quase sempre se escreve em maiúsculas, apesar de vir de “identity”."
+          }
+        ]
+      },
+      {
+        "word": "identical",
+        "phonetics": "/aɪˈden.tɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "exactly the same in every way",
+        "ptDefinition": "idêntico",
+        "examples": [
+          {
+            "enExample": "The twins wore identical blue dresses to the party.",
+            "ptExample": "As gêmeas usaram vestidos azuis idênticos na festa."
+          },
+          {
+            "enExample": "Her answer was identical to the one in the book.",
+            "ptExample": "A resposta dela era idêntica à do livro."
+          }
+        ],
+        "synonyms": ["the same", "alike", "matching"],
+        "antonyms": ["different"],
+        "notes": [
+          {
+            "enNote": "Use “identical to” or “identical with”, never “identical than”.",
+            "ptNote": "Use “identical to” ou “identical with”, nunca “identical than”."
+          }
+        ]
+      },
+      {
+        "word": "identification",
+        "phonetics": "/aɪˌden.tə.fəˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of recognizing who someone is, or proof of identity",
+        "ptDefinition": "identificação; documento de identidade",
+        "examples": [
+          {
+            "enExample": "Police are asking the public for help with the identification of the man.",
+            "ptExample": "A polícia pede ajuda ao público para identificar o homem."
+          },
+          {
+            "enExample": "Please bring some form of identification to the exam.",
+            "ptExample": "Por favor, traga algum documento de identificação para a prova."
+          }
+        ],
+        "synonyms": ["recognition", "ID"],
+        "seeAlso": ["identify", "identity"]
+      },
+      {
+        "word": "ideological",
+        "phonetics": "/ˌaɪ.di.əˈlɑː.dʒɪ.kəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "based on a set of strong political or social beliefs",
+        "ptDefinition": "ideológico",
+        "examples": [
+          {
+            "enExample": "The two parties have deep ideological differences.",
+            "ptExample": "Os dois partidos têm diferenças ideológicas profundas."
+          }
+        ],
+        "synonyms": ["political", "doctrinal"],
+        "seeAlso": ["ideology"]
+      },
+      {
+        "word": "ideology",
+        "phonetics": "/ˌaɪ.diˈɑː.lə.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of ideas and beliefs shared by a group",
+        "ptDefinition": "ideologia",
+        "examples": [
+          {
+            "enExample": "The party changed its ideology after the election.",
+            "ptExample": "O partido mudou sua ideologia depois da eleição."
+          }
+        ],
+        "synonyms": ["beliefs", "doctrine"],
+        "seeAlso": ["ideological"]
+      },
+      {
+        "word": "idiot",
+        "phonetics": "/ˈɪd.i.ət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very stupid person; an insulting word",
+        "ptDefinition": "idiota",
+        "examples": [
+          {
+            "enExample": "He felt like an idiot for forgetting her name.",
+            "ptExample": "Ele se sentiu um idiota por esquecer o nome dela."
+          }
+        ],
+        "synonyms": ["fool", "moron"],
+        "antonyms": ["genius"],
+        "notes": [
+          {
+            "enNote": "This word is rude. Use “fool” or “silly” in polite situations.",
+            "ptNote": "Esta palavra é grosseira. Use “fool” ou “silly” em situações educadas."
+          }
+        ]
+      },
+      {
+        "word": "ignorance",
+        "phonetics": "/ˈɪɡ.nɚ.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lack of knowledge or information about something",
+        "ptDefinition": "ignorância; desconhecimento",
+        "examples": [
+          {
+            "enExample": "Many problems here come from ignorance about the disease.",
+            "ptExample": "Muitos problemas aqui vêm do desconhecimento sobre a doença."
+          }
+        ],
+        "synonyms": ["lack of knowledge", "unawareness"],
+        "antonyms": ["knowledge"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: say “ignorance of the rules”, not “an ignorance”.",
+            "ptNote": "É incontável: diga “ignorance of the rules”, não “an ignorance”."
+          }
+        ]
+      },
+      {
+        "word": "illusion",
+        "phonetics": "/ɪˈluː.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that seems real but is not",
+        "ptDefinition": "ilusão",
+        "examples": [
+          {
+            "enExample": "The mirror creates the illusion that the room is bigger.",
+            "ptExample": "O espelho cria a ilusão de que o quarto é maior."
+          }
+        ],
+        "synonyms": ["false impression", "fantasy"],
+        "antonyms": ["reality"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “illusion” (something false) with “allusion” (an indirect reference).",
+            "ptNote": "Não confunda “illusion” (algo falso) com “allusion” (uma referência indireta)."
+          }
+        ]
+      },
+      {
+        "word": "illustration",
+        "phonetics": "/ˌɪl.əˈstreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a picture in a book, or an example that explains an idea",
+        "ptDefinition": "ilustração",
+        "examples": [
+          {
+            "enExample": "The children’s book has lovely illustrations on every page.",
+            "ptExample": "O livro infantil tem ilustrações lindas em cada página."
+          },
+          {
+            "enExample": "He used a simple illustration to explain how the engine works.",
+            "ptExample": "Ele usou um exemplo simples para explicar como o motor funciona."
+          }
+        ],
+        "synonyms": ["picture", "drawing", "example"],
+        "seeAlso": ["illustrate", "drawing"]
+      },
+      {
+        "word": "imagery",
+        "phonetics": "/ˈɪm.ɪ.dʒɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the pictures and images used in art, film or writing",
+        "ptDefinition": "imagens; imagética",
+        "examples": [
+          {
+            "enExample": "The poem uses vivid imagery of the sea and the wind.",
+            "ptExample": "O poema usa imagens vívidas do mar e do vento."
+          }
+        ],
+        "synonyms": ["images", "symbols"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: “strong imagery”, not “imagery images”.",
+            "ptNote": "É incontável: “strong imagery”, não “imagery images”."
+          }
+        ]
+      },
+      {
+        "word": "immense",
+        "phonetics": "/ɪˈmens/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely large in size or amount",
+        "ptDefinition": "imenso",
+        "examples": [
+          {
+            "enExample": "The project took an immense amount of time and money.",
+            "ptExample": "O projeto exigiu uma quantidade imensa de tempo e dinheiro."
+          }
+        ],
+        "synonyms": ["huge", "enormous", "vast"],
+        "antonyms": ["tiny"],
+        "seeAlso": ["enormous"]
+      },
+      {
+        "word": "immigrant",
+        "phonetics": "/ˈɪm.ə.ɡrənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who comes to live permanently in another country",
+        "ptDefinition": "imigrante",
+        "examples": [
+          {
+            "enExample": "Many immigrants arrived in the city looking for work.",
+            "ptExample": "Muitos imigrantes chegaram à cidade em busca de trabalho."
+          }
+        ],
+        "synonyms": ["newcomer", "migrant"],
+        "antonyms": ["emigrant"],
+        "notes": [
+          {
+            "enNote": "An “immigrant” comes in; an “emigrant” leaves. Use “emigrant” from the old country’s view.",
+            "ptNote": "Um “immigrant” entra; um “emigrant” sai. Use “emigrant” do ponto de vista do país de origem."
+          }
+        ]
+      },
+      {
+        "word": "immigration",
+        "phonetics": "/ˌɪm.əˈɡreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of people moving to live in another country",
+        "ptDefinition": "imigração",
+        "examples": [
+          {
+            "enExample": "Immigration has changed the food of this city.",
+            "ptExample": "A imigração mudou a comida desta cidade."
+          }
+        ],
+        "antonyms": ["emigration"],
+        "seeAlso": ["immigrant", "border"]
+      },
+      {
+        "word": "imminent",
+        "phonetics": "/ˈɪm.ə.nənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "likely to happen very soon",
+        "ptDefinition": "iminente",
+        "examples": [
+          {
+            "enExample": "The town was evacuated because a flood was imminent.",
+            "ptExample": "A cidade foi evacuada porque uma enchente era iminente."
+          }
+        ],
+        "synonyms": ["soon", "approaching", "near"],
+        "notes": [
+          {
+            "enNote": "“Imminent” means “about to happen”. Do not confuse it with “eminent” (famous, respected).",
+            "ptNote": "“Imminent” significa “prestes a acontecer”. Não confunda com “eminent” (famoso, respeitado)."
+          }
+        ]
+      },
+      {
+        "word": "immune",
+        "phonetics": "/ɪˈmjuːn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "protected against a disease, or not affected by something bad",
+        "ptDefinition": "imune",
+        "examples": [
+          {
+            "enExample": "Most adults are immune to this virus after one infection.",
+            "ptExample": "A maioria dos adultos fica imune a esse vírus após uma infecção."
+          },
+          {
+            "enExample": "No business is immune to the effects of a bad economy.",
+            "ptExample": "Nenhum negócio está imune aos efeitos de uma economia ruim."
+          }
+        ],
+        "synonyms": ["protected", "resistant"],
+        "seeAlso": ["immune system", "vaccine"],
+        "notes": [
+          {
+            "enNote": "Use “immune to”: “immune to the disease”, not “immune of”.",
+            "ptNote": "Use “immune to”: “immune to the disease”, não “immune of”."
+          }
+        ]
+      },
+      {
+        "word": "implement",
+        "phonetics": "/ˈɪm.plə.ment/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put a plan or decision into action",
+        "ptDefinition": "implementar; pôr em prática",
+        "examples": [
+          {
+            "enExample": "The school will implement the new rules next month.",
+            "ptExample": "A escola vai implementar as novas regras no mês que vem."
+          }
+        ],
+        "synonyms": ["carry out", "apply", "introduce"],
+        "seeAlso": ["implementation"],
+        "notes": [
+          {
+            "enNote": "As a verb the stress is on the first syllable: “IM-pluh-ment”. The noun for a tool sounds the same.",
+            "ptNote": "Como verbo, a sílaba tônica é a primeira: “IM-pluh-ment”. O substantivo para ferramenta tem o mesmo som."
+          }
+        ]
+      },
+      {
+        "word": "implementation",
+        "phonetics": "/ˌɪm.plə.menˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of making a plan or system work",
+        "ptDefinition": "implementação",
+        "examples": [
+          {
+            "enExample": "The implementation of the new system took six months.",
+            "ptExample": "A implementação do novo sistema levou seis meses."
+          }
+        ],
+        "synonyms": ["execution", "carrying out"],
+        "seeAlso": ["implement"]
+      },
+      {
+        "word": "imprison",
+        "phonetics": "/ɪmˈprɪz.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put someone in prison or keep them in a place",
+        "ptDefinition": "prender; encarcerar",
+        "examples": [
+          {
+            "enExample": "The government imprisoned the journalist for two years.",
+            "ptExample": "O governo prendeu o jornalista por dois anos."
+          }
+        ],
+        "synonyms": ["jail", "lock up"],
+        "antonyms": ["free", "release"],
+        "seeAlso": ["imprisonment", "prison"]
+      },
+      {
+        "word": "imprisonment",
+        "phonetics": "/ɪmˈprɪz.ən.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the punishment of being kept in prison",
+        "ptDefinition": "prisão; encarceramento",
+        "examples": [
+          {
+            "enExample": "He faced up to ten years of imprisonment for the crime.",
+            "ptExample": "Ele podia pegar até dez anos de prisão pelo crime."
+          }
+        ],
+        "synonyms": ["jail time", "custody"],
+        "antonyms": ["freedom"],
+        "seeAlso": ["imprison"]
+      },
+      {
+        "word": "inadequate",
+        "phonetics": "/ɪˈnæd.ə.kwət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not good enough or not enough for what is needed",
+        "ptDefinition": "inadequado; insuficiente",
+        "examples": [
+          {
+            "enExample": "The supply of clean water is inadequate for the village.",
+            "ptExample": "O fornecimento de água limpa é insuficiente para o vilarejo."
+          }
+        ],
+        "synonyms": ["insufficient", "poor"],
+        "antonyms": ["adequate", "sufficient"],
+        "seeAlso": ["inadequacy"]
+      },
+      {
+        "word": "inappropriate",
+        "phonetics": "/ˌɪn.əˈproʊ.pri.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not suitable or acceptable for the situation",
+        "ptDefinition": "inadequado; inapropriado",
+        "examples": [
+          {
+            "enExample": "Jeans are inappropriate for a formal job interview.",
+            "ptExample": "Jeans são inapropriados para uma entrevista de emprego formal."
+          }
+        ],
+        "synonyms": ["unsuitable", "wrong"],
+        "antonyms": ["appropriate", "suitable"],
+        "notes": [
+          {
+            "enNote": "Say “inappropriate for a wedding” or “inappropriate to joke about it”.",
+            "ptNote": "Diga “inappropriate for a wedding” ou “inappropriate to joke about it”."
+          }
+        ]
+      },
+      {
+        "word": "incentive",
+        "phonetics": "/ɪnˈsen.tɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something that encourages you to do something",
+        "ptDefinition": "incentivo",
+        "examples": [
+          {
+            "enExample": "The city offers tax incentives to companies that hire young people.",
+            "ptExample": "A cidade oferece incentivos fiscais a empresas que contratam jovens."
+          }
+        ],
+        "synonyms": ["motivation", "reward", "encouragement"],
+        "antonyms": ["disincentive"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “an incentive to do something” or “an incentive for workers”.",
+            "ptNote": "O padrão usual é “an incentive to do something” ou “an incentive for workers”."
+          }
+        ]
+      },
+      {
+        "word": "incidence",
+        "phonetics": "/ˈɪn.sə.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how often something happens, especially a disease",
+        "ptDefinition": "incidência",
+        "examples": [
+          {
+            "enExample": "The incidence of skin cancer is rising in this region.",
+            "ptExample": "A incidência de câncer de pele está aumentando nesta região."
+          }
+        ],
+        "synonyms": ["frequency", "rate"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “incidence” (a rate) with “incident” (a single event) or “incidents” (plural).",
+            "ptNote": "Não confunda “incidence” (uma taxa) com “incident” (um evento isolado) ou “incidents” (plural)."
+          }
+        ]
+      },
+      {
+        "word": "inclined",
+        "phonetics": "/ɪnˈklaɪnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "likely to do something, or tending to have an opinion",
+        "ptDefinition": "inclinado; propenso",
+        "examples": [
+          {
+            "enExample": "I’m inclined to agree with your first idea.",
+            "ptExample": "Estou inclinado a concordar com sua primeira ideia."
+          },
+          {
+            "enExample": "She is more inclined to stay home on cold evenings.",
+            "ptExample": "Ela é mais propensa a ficar em casa em noites frias."
+          }
+        ],
+        "synonyms": ["likely", "tending"],
+        "notes": [
+          {
+            "enNote": "Use “inclined to do”: “inclined to agree”, not “inclined to agreeing”.",
+            "ptNote": "Use “inclined to do”: “inclined to agree”, não “inclined to agreeing”."
+          }
+        ]
+      },
+      {
+        "word": "included",
+        "phonetics": "/ɪnˈkluː.dɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "forming part of a price, group or list",
+        "ptDefinition": "incluído",
+        "examples": [
+          {
+            "enExample": "Breakfast is included in the price of the room.",
+            "ptExample": "O café da manhã está incluído no preço do quarto."
+          }
+        ],
+        "synonyms": ["covered", "contained"],
+        "antonyms": ["excluded"],
+        "notes": [
+          {
+            "enNote": "“Included” comes after the noun: “drinks not included”, not “included drinks”.",
+            "ptNote": "“Included” vem depois do substantivo: “drinks not included”, não “included drinks”."
+          }
+        ]
+      },
+      {
+        "word": "inclusion",
+        "phonetics": "/ɪnˈkluː.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of including someone or something in a group",
+        "ptDefinition": "inclusão",
+        "examples": [
+          {
+            "enExample": "The school is known for its inclusion of children with disabilities.",
+            "ptExample": "A escola é conhecida pela inclusão de crianças com deficiência."
+          }
+        ],
+        "synonyms": ["involvement", "acceptance"],
+        "antonyms": ["exclusion"],
+        "seeAlso": ["included"]
+      },
+      {
+        "word": "incorrect",
+        "phonetics": "/ˌɪn.kəˈrekt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not right or not true",
+        "ptDefinition": "incorreto; errado",
+        "examples": [
+          {
+            "enExample": "Two of the answers on my test were incorrect.",
+            "ptExample": "Duas das respostas da minha prova estavam erradas."
+          }
+        ],
+        "synonyms": ["wrong", "false"],
+        "antonyms": ["correct", "right"],
+        "seeAlso": ["mistake"]
+      },
+      {
+        "word": "incredible",
+        "phonetics": "/ɪnˈkred.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very good, or very hard to believe",
+        "ptDefinition": "incrível",
+        "examples": [
+          {
+            "enExample": "We had an incredible view of the mountains from our room.",
+            "ptExample": "Tivemos uma vista incrível das montanhas do nosso quarto."
+          },
+          {
+            "enExample": "It seems incredible that he finished the race with a broken arm.",
+            "ptExample": "Parece incrível que ele tenha terminado a corrida com o braço quebrado."
+          }
+        ],
+        "synonyms": ["amazing", "unbelievable", "wonderful"],
+        "antonyms": ["ordinary", "believable"]
+      },
+      {
+        "word": "incredibly",
+        "phonetics": "/ɪnˈkred.ə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is very surprising or very great",
+        "ptDefinition": "incrivelmente",
+        "examples": [
+          {
+            "enExample": "The train was incredibly crowded this morning.",
+            "ptExample": "O trem estava incrivelmente cheio hoje de manhã."
+          }
+        ],
+        "synonyms": ["extremely", "amazingly"],
+        "seeAlso": ["incredible"]
+      },
+      {
+        "word": "incur",
+        "phonetics": "/ɪnˈkɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to experience something bad because of your actions",
+        "ptDefinition": "incorrer em; sofrer (custos, dívidas)",
+        "examples": [
+          {
+            "enExample": "If you pay late, you will incur extra charges.",
+            "ptExample": "Se você pagar atrasado, vai incorrer em cobranças extras."
+          }
+        ],
+        "synonyms": ["suffer", "incur costs"],
+        "notes": [
+          {
+            "enNote": "It doubles the “r”: “incurred”, “incurring”. It is usually used with costs, debts or losses.",
+            "ptNote": "Dobra o “r”: “incurred”, “incurring”. Costuma aparecer com custos, dívidas ou perdas."
+          }
+        ]
+      },
+      {
+        "word": "indicator",
+        "phonetics": "/ˈɪn.də.keɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sign that shows what a situation is like",
+        "ptDefinition": "indicador; sinal",
+        "examples": [
+          {
+            "enExample": "Rising prices are a clear indicator of trouble in the economy.",
+            "ptExample": "Os preços em alta são um indicador claro de problemas na economia."
+          }
+        ],
+        "synonyms": ["sign", "signal", "measure"],
+        "seeAlso": ["indicate"]
+      },
+      {
+        "word": "indictment",
+        "phonetics": "/ɪnˈdaɪt.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official charge that someone has committed a crime",
+        "ptDefinition": "acusação formal; denúncia",
+        "examples": [
+          {
+            "enExample": "The court issued an indictment against three company directors.",
+            "ptExample": "O tribunal emitiu uma denúncia formal contra três diretores da empresa."
+          }
+        ],
+        "synonyms": ["charge", "accusation"],
+        "notes": [
+          {
+            "enNote": "The “c” is silent: “in-DITE-ment”, not “in-DIKT-ment”.",
+            "ptNote": "O “c” é mudo: “in-DITE-ment”, não “in-DIKT-ment”."
+          }
+        ]
+      },
+      {
+        "word": "indigenous",
+        "phonetics": "/ɪnˈdɪdʒ.ə.nəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "belonging naturally to a place; used about original peoples",
+        "ptDefinition": "indígena; nativo",
+        "examples": [
+          {
+            "enExample": "The park protects plants that are indigenous to this valley.",
+            "ptExample": "O parque protege plantas que são nativas deste vale."
+          },
+          {
+            "enExample": "Indigenous communities have lived here for thousands of years.",
+            "ptExample": "Comunidades indígenas vivem aqui há milhares de anos."
+          }
+        ],
+        "synonyms": ["native", "original"],
+        "antonyms": ["foreign"],
+        "notes": [
+          {
+            "enNote": "Use “indigenous to” a place: “indigenous to Brazil”, not “indigenous of Brazil”.",
+            "ptNote": "Use “indigenous to” um lugar: “indigenous to Brazil”, não “indigenous of Brazil”."
+          }
+        ]
+      },
+      {
+        "word": "induce",
+        "phonetics": "/ɪnˈduːs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cause something to happen, or to persuade someone",
+        "ptDefinition": "induzir; provocar",
+        "examples": [
+          {
+            "enExample": "The drug can induce sleep within twenty minutes.",
+            "ptExample": "O remédio pode induzir o sono em vinte minutos."
+          },
+          {
+            "enExample": "Nothing could induce him to change his mind.",
+            "ptExample": "Nada podia induzi-lo a mudar de ideia."
+          }
+        ],
+        "synonyms": ["cause", "persuade", "bring about"],
+        "seeAlso": ["inducement"]
+      },
+      {
+        "word": "indulge",
+        "phonetics": "/ɪnˈdʌldʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to allow yourself or someone else a pleasure",
+        "ptDefinition": "satisfazer; permitir-se um prazer",
+        "examples": [
+          {
+            "enExample": "On holiday we indulge in long lunches and good wine.",
+            "ptExample": "Nas férias nos permitimos almoços longos e um bom vinho."
+          }
+        ],
+        "synonyms": ["treat yourself", "spoil"],
+        "antonyms": ["deny"],
+        "notes": [
+          {
+            "enNote": "Use “indulge in something”: “indulge in chocolate”, not “indulge chocolate”.",
+            "ptNote": "Use “indulge in something”: “indulge in chocolate”, não “indulge chocolate”."
+          }
+        ]
+      },
+      {
+        "word": "inequality",
+        "phonetics": "/ˌɪn.ɪˈkwɑː.lə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an unfair difference between groups of people",
+        "ptDefinition": "desigualdade",
+        "examples": [
+          {
+            "enExample": "The report shows growing inequality between rich and poor families.",
+            "ptExample": "O relatório mostra uma desigualdade crescente entre famílias ricas e pobres."
+          }
+        ],
+        "synonyms": ["unfairness", "disparity"],
+        "antonyms": ["equality"],
+        "seeAlso": ["equal"]
+      },
+      {
+        "word": "infamous",
+        "phonetics": "/ˈɪn.fə.məs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "well known for something bad",
+        "ptDefinition": "famoso por algo ruim; de má fama",
+        "examples": [
+          {
+            "enExample": "This road is infamous for its terrible accidents.",
+            "ptExample": "Esta estrada é famosa pelos acidentes terríveis."
+          }
+        ],
+        "synonyms": ["notorious", "disreputable"],
+        "antonyms": ["famous", "respected"],
+        "notes": [
+          {
+            "enNote": "“Infamous” is always negative. For a good reputation use “famous” or “renowned”.",
+            "ptNote": "“Infamous” é sempre negativo. Para boa reputação use “famous” ou “renowned”."
+          }
+        ]
+      },
+      {
+        "word": "infant",
+        "phonetics": "/ˈɪn.fənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a baby or a very young child",
+        "ptDefinition": "bebê; criança pequena",
+        "examples": [
+          {
+            "enExample": "The clinic offers free check-ups for infants and their mothers.",
+            "ptExample": "A clínica oferece consultas gratuitas para bebês e suas mães."
+          }
+        ],
+        "synonyms": ["baby", "newborn"],
+        "seeAlso": ["child", "toddler"],
+        "notes": [
+          {
+            "enNote": "“Infant” is formal and common in medical contexts; in everyday speech say “baby”.",
+            "ptNote": "“Infant” é formal e comum em contexto médico; na fala do dia a dia diga “baby”."
+          }
+        ]
+      },
+      {
+        "word": "infer",
+        "phonetics": "/ɪnˈfɝː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to guess something from the information you have",
+        "ptDefinition": "inferir; deduzir",
+        "examples": [
+          {
+            "enExample": "From her silence we inferred that she disagreed.",
+            "ptExample": "Pelo silêncio dela, deduzimos que ela discordava."
+          }
+        ],
+        "synonyms": ["deduce", "conclude", "gather"],
+        "seeAlso": ["inference"],
+        "notes": [
+          {
+            "enNote": "The listener “infers”; the speaker “implies”. Do not swap these two verbs.",
+            "ptNote": "Quem ouve “infers”; quem fala “implies”. Não troque esses dois verbos."
+          }
+        ]
+      },
+      {
+        "word": "inflation",
+        "phonetics": "/ɪnˈfleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a general rise in prices over time",
+        "ptDefinition": "inflação",
+        "examples": [
+          {
+            "enExample": "Inflation reached ten percent last year, so food cost more.",
+            "ptExample": "A inflação chegou a dez por cento no ano passado, então a comida custou mais."
+          }
+        ],
+        "synonyms": ["rising prices", "price increases"],
+        "antonyms": ["deflation"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: “high inflation”, not “a high inflation”.",
+            "ptNote": "É incontável: “high inflation”, não “a high inflation”."
+          }
+        ]
+      },
+      {
+        "word": "inflict",
+        "phonetics": "/ɪnˈflɪkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone suffer something unpleasant",
+        "ptDefinition": "infligir; causar (sofrimento)",
+        "examples": [
+          {
+            "enExample": "The storm inflicted serious damage on the coastal towns.",
+            "ptExample": "A tempestade causou danos sérios às cidades costeiras."
+          }
+        ],
+        "synonyms": ["cause", "impose"],
+        "notes": [
+          {
+            "enNote": "Use “inflict something on someone”: “inflict pain on patients”.",
+            "ptNote": "Use “inflict something on someone”: “inflict pain on patients”."
+          }
+        ]
+      },
+      {
+        "word": "influential",
+        "phonetics": "/ˌɪn.fluˈen.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to change how people think or act",
+        "ptDefinition": "influente",
+        "examples": [
+          {
+            "enExample": "She is one of the most influential writers of her generation.",
+            "ptExample": "Ela é uma das escritoras mais influentes de sua geração."
+          }
+        ],
+        "synonyms": ["powerful", "important"],
+        "antonyms": ["powerless"],
+        "seeAlso": ["influence"]
+      },
+      {
+        "word": "info",
+        "phonetics": "/ˈɪn.foʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "information; a short informal word",
+        "ptDefinition": "informação; info",
+        "examples": [
+          {
+            "enExample": "For more info, visit our website.",
+            "ptExample": "Para mais informações, visite nosso site."
+          }
+        ],
+        "synonyms": ["information", "details"],
+        "notes": [
+          {
+            "enNote": "“Info” is informal and uncountable: “some info”, never “an info” or “infos”.",
+            "ptNote": "“Info” é informal e incontável: “some info”, nunca “an info” ou “infos”."
+          }
+        ]
+      },
+      {
+        "word": "infrastructure",
+        "phonetics": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the basic roads, bridges and services a country needs",
+        "ptDefinition": "infraestrutura",
+        "examples": [
+          {
+            "enExample": "The government is investing in roads, water and other infrastructure.",
+            "ptExample": "O governo está investindo em estradas, água e outras infraestruturas."
+          }
+        ],
+        "synonyms": ["facilities", "basic systems"],
+        "seeAlso": ["transport", "network"]
+      },
+      {
+        "word": "inhabitant",
+        "phonetics": "/ɪnˈhæb.ɪ.tənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or animal that lives in a place",
+        "ptDefinition": "habitante; morador",
+        "examples": [
+          {
+            "enExample": "The island has only about two hundred inhabitants.",
+            "ptExample": "A ilha tem apenas cerca de duzentos habitantes."
+          }
+        ],
+        "synonyms": ["resident", "dweller"],
+        "seeAlso": ["inhabit"]
+      },
+      {
+        "word": "inherent",
+        "phonetics": "/ɪnˈhɪr.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing as a natural part of something",
+        "ptDefinition": "inerente",
+        "examples": [
+          {
+            "enExample": "There are risks inherent in any kind of surgery.",
+            "ptExample": "Há riscos inerentes a qualquer tipo de cirurgia."
+          }
+        ],
+        "synonyms": ["natural", "built-in", "basic"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “inherent in something” or “inherent to something”.",
+            "ptNote": "O padrão usual é “inherent in something” ou “inherent to something”."
+          }
+        ]
+      },
+      {
+        "word": "inherit",
+        "phonetics": "/ɪnˈher.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to receive money or property from someone who died",
+        "ptDefinition": "herdar",
+        "examples": [
+          {
+            "enExample": "She inherited the house from her grandmother.",
+            "ptExample": "Ela herdou a casa da avó."
+          },
+          {
+            "enExample": "He inherited his father’s love of music.",
+            "ptExample": "Ele herdou do pai o amor pela música."
+          }
+        ],
+        "synonyms": ["receive", "take over"],
+        "seeAlso": ["inheritance", "heir"]
+      },
+      {
+        "word": "inhibit",
+        "phonetics": "/ɪnˈhɪb.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to prevent something from growing or developing",
+        "ptDefinition": "inibir; impedir",
+        "examples": [
+          {
+            "enExample": "Cold weather can inhibit the growth of these plants.",
+            "ptExample": "O tempo frio pode inibir o crescimento dessas plantas."
+          }
+        ],
+        "synonyms": ["prevent", "hold back", "restrict"],
+        "antonyms": ["encourage"],
+        "notes": [
+          {
+            "enNote": "It doubles the “t”: “inhibited”, “inhibiting”. Do not confuse it with “prohibit” (to forbid).",
+            "ptNote": "Dobra o “t”: “inhibited”, “inhibiting”. Não confunda com “prohibit” (proibir)."
+          }
+        ]
+      },
+      {
+        "word": "initiate",
+        "phonetics": "/ɪˈnɪʃ.i.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to start a process or action",
+        "ptDefinition": "iniciar; dar início a",
+        "examples": [
+          {
+            "enExample": "The company initiated a review of its safety rules.",
+            "ptExample": "A empresa iniciou uma revisão de suas normas de segurança."
+          }
+        ],
+        "synonyms": ["start", "begin", "launch"],
+        "antonyms": ["end", "stop"],
+        "seeAlso": ["initiative"]
+      },
+      {
+        "word": "inject",
+        "phonetics": "/ɪnˈdʒekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put liquid medicine into the body with a needle",
+        "ptDefinition": "injetar; aplicar (injeção)",
+        "examples": [
+          {
+            "enExample": "The nurse injected the vaccine into my arm.",
+            "ptExample": "A enfermeira aplicou a vacina no meu braço."
+          },
+          {
+            "enExample": "The government injected money into the failing banks.",
+            "ptExample": "O governo injetou dinheiro nos bancos em crise."
+          }
+        ],
+        "synonyms": ["shoot", "put in"],
+        "seeAlso": ["injection", "needle"]
+      },
+      {
+        "word": "injustice",
+        "phonetics": "/ɪnˈdʒʌs.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation that is unfair and wrong",
+        "ptDefinition": "injustiça",
+        "examples": [
+          {
+            "enExample": "The film tells the story of a family fighting a great injustice.",
+            "ptExample": "O filme conta a história de uma família que luta contra uma grande injustiça."
+          }
+        ],
+        "synonyms": ["unfairness", "wrong"],
+        "antonyms": ["justice", "fairness"],
+        "seeAlso": ["unfair"]
+      },
+      {
+        "word": "inmate",
+        "phonetics": "/ˈɪn.meɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who lives in a prison or hospital",
+        "ptDefinition": "detento; interno",
+        "examples": [
+          {
+            "enExample": "The prison now holds more than a thousand inmates.",
+            "ptExample": "A prisão agora abriga mais de mil detentos."
+          }
+        ],
+        "synonyms": ["prisoner", "detainee"],
+        "seeAlso": ["prison", "jail"],
+        "notes": [
+          {
+            "enNote": "It means “prisoner” in modern use; the “hospital patient” sense is old-fashioned.",
+            "ptNote": "No uso moderno significa “preso”; o sentido de “paciente de hospital” é antigo."
+          }
+        ]
+      },
+      {
+        "word": "innovation",
+        "phonetics": "/ˌɪn.əˈveɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a new idea or method, or the act of creating one",
+        "ptDefinition": "inovação",
+        "examples": [
+          {
+            "enExample": "The prize rewards innovation in small businesses.",
+            "ptExample": "O prêmio recompensa a inovação em pequenas empresas."
+          }
+        ],
+        "synonyms": ["invention", "new idea", "change"],
+        "seeAlso": ["innovative", "invent"]
+      },
+      {
+        "word": "innovative",
+        "phonetics": "/ˈɪn.ə.veɪ.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "using new ideas or methods",
+        "ptDefinition": "inovador",
+        "examples": [
+          {
+            "enExample": "The team designed an innovative app for blind readers.",
+            "ptExample": "A equipe criou um aplicativo inovador para leitores cegos."
+          }
+        ],
+        "synonyms": ["original", "creative", "new"],
+        "antonyms": ["traditional", "old-fashioned"],
+        "seeAlso": ["innovation"]
+      },
+      {
+        "word": "input",
+        "phonetics": "/ˈɪn.pʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "information or ideas you give to a project or system",
+        "ptDefinition": "contribuição; entrada (de dados)",
+        "examples": [
+          {
+            "enExample": "We would welcome your input on the new design.",
+            "ptExample": "Agradeceríamos sua contribuição no novo projeto."
+          }
+        ],
+        "synonyms": ["contribution", "feedback"],
+        "antonyms": ["output"],
+        "notes": [
+          {
+            "enNote": "It is uncountable in this sense: “some input”, not “an input”.",
+            "ptNote": "Neste sentido é incontável: “some input”, não “an input”."
+          }
+        ]
+      },
+      {
+        "word": "insertion",
+        "phonetics": "/ɪnˈsɝː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of putting something inside something else",
+        "ptDefinition": "inserção",
+        "examples": [
+          {
+            "enExample": "The insertion of a new paragraph changed the meaning of the contract.",
+            "ptExample": "A inserção de um novo parágrafo mudou o sentido do contrato."
+          }
+        ],
+        "synonyms": ["addition", "putting in"],
+        "seeAlso": ["insert"]
+      },
+      {
+        "word": "insider",
+        "phonetics": "/ɪnˈsaɪ.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who belongs to a group and knows its secrets",
+        "ptDefinition": "pessoa de dentro; conhecedor interno",
+        "examples": [
+          {
+            "enExample": "An insider told the newspaper what happened at the meeting.",
+            "ptExample": "Alguém de dentro contou ao jornal o que aconteceu na reunião."
+          }
+        ],
+        "synonyms": ["member", "informant"],
+        "antonyms": ["outsider"],
+        "seeAlso": ["inside"]
+      },
+      {
+        "word": "insight",
+        "phonetics": "/ˈɪn.saɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a clear understanding of something complicated",
+        "ptDefinition": "compreensão profunda; percepção",
+        "examples": [
+          {
+            "enExample": "The book gives useful insight into how children learn languages.",
+            "ptExample": "O livro oferece uma compreensão útil de como as crianças aprendem idiomas."
+          }
+        ],
+        "synonyms": ["understanding", "awareness"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “insight into something”, not “insight of something”.",
+            "ptNote": "O padrão usual é “insight into something”, não “insight of something”."
+          }
+        ]
+      },
+      {
+        "word": "inspect",
+        "phonetics": "/ɪnˈspekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something carefully to check it",
+        "ptDefinition": "inspecionar; examinar",
+        "examples": [
+          {
+            "enExample": "Officials came to inspect the kitchen before the restaurant opened.",
+            "ptExample": "Os fiscais vieram inspecionar a cozinha antes da abertura do restaurante."
+          }
+        ],
+        "synonyms": ["examine", "check"],
+        "seeAlso": ["inspection", "inspector"]
+      },
+      {
+        "word": "inspection",
+        "phonetics": "/ɪnˈspek.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official visit to check that things are correct",
+        "ptDefinition": "inspeção; vistoria",
+        "examples": [
+          {
+            "enExample": "The building passed its safety inspection last week.",
+            "ptExample": "O prédio passou na vistoria de segurança na semana passada."
+          }
+        ],
+        "synonyms": ["check", "review", "examination"],
+        "seeAlso": ["inspect"]
+      },
+      {
+        "word": "inspector",
+        "phonetics": "/ɪnˈspek.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to check that rules are followed",
+        "ptDefinition": "inspetor; fiscal",
+        "examples": [
+          {
+            "enExample": "A food inspector found problems in the storage room.",
+            "ptExample": "Um fiscal de alimentos encontrou problemas na despensa."
+          }
+        ],
+        "synonyms": ["official", "checker"],
+        "seeAlso": ["inspect"]
+      },
+      {
+        "word": "inspiration",
+        "phonetics": "/ˌɪn.spəˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden good idea, or someone who gives you ideas",
+        "ptDefinition": "inspiração",
+        "examples": [
+          {
+            "enExample": "The design came to him as sudden inspiration on a bus.",
+            "ptExample": "O projeto lhe veio como inspiração repentina em um ônibus."
+          },
+          {
+            "enExample": "Her grandmother was a great inspiration to her.",
+            "ptExample": "A avó dela foi uma grande inspiração para ela."
+          }
+        ],
+        "synonyms": ["idea", "motivation", "model"],
+        "seeAlso": ["inspire"]
+      },
+      {
+        "word": "inspire",
+        "phonetics": "/ɪnˈspaɪ.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel excited to do something",
+        "ptDefinition": "inspirar; motivar",
+        "examples": [
+          {
+            "enExample": "His story inspired me to start running again.",
+            "ptExample": "A história dele me inspirou a voltar a correr."
+          }
+        ],
+        "synonyms": ["motivate", "encourage"],
+        "antonyms": ["discourage"],
+        "seeAlso": ["inspiration"]
+      },
+      {
+        "word": "installation",
+        "phonetics": "/ˌɪn.stəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of putting equipment or software in place",
+        "ptDefinition": "instalação",
+        "examples": [
+          {
+            "enExample": "The installation of the new heating system took two days.",
+            "ptExample": "A instalação do novo sistema de aquecimento levou dois dias."
+          }
+        ],
+        "synonyms": ["setting up", "fitting"],
+        "seeAlso": ["install"]
+      },
+      {
+        "word": "instant",
+        "phonetics": "/ˈɪn.stənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "happening immediately, without delay",
+        "ptDefinition": "instantâneo; imediato",
+        "examples": [
+          {
+            "enExample": "She felt instant relief when the test results were normal.",
+            "ptExample": "Ela sentiu um alívio imediato quando os resultados deram normais."
+          },
+          {
+            "enExample": "Instant coffee is quick, but fresh coffee tastes better.",
+            "ptExample": "O café solúvel é rápido, mas o café fresco é mais gostoso."
+          }
+        ],
+        "synonyms": ["immediate", "instantaneous"],
+        "antonyms": ["delayed", "gradual"]
+      },
+      {
+        "word": "instantly",
+        "phonetics": "/ˈɪn.stənt.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "immediately, without any delay",
+        "ptDefinition": "instantaneamente; na hora",
+        "examples": [
+          {
+            "enExample": "The doctor recognized the illness instantly.",
+            "ptExample": "O médico reconheceu a doença na hora."
+          }
+        ],
+        "synonyms": ["immediately", "at once"],
+        "seeAlso": ["instant"]
+      },
+      {
+        "word": "instinct",
+        "phonetics": "/ˈɪn.stɪŋkt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a natural feeling that makes you act without thinking",
+        "ptDefinition": "instinto",
+        "examples": [
+          {
+            "enExample": "Her instinct told her something was wrong in the house.",
+            "ptExample": "O instinto dela disse que algo estava errado na casa."
+          }
+        ],
+        "synonyms": ["gut feeling", "intuition"],
+        "seeAlso": ["instinctive"]
+      },
+      {
+        "word": "institutional",
+        "phonetics": "/ˌɪn.stəˈtuː.ʃən.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a large organization or to a public system",
+        "ptDefinition": "institucional",
+        "examples": [
+          {
+            "enExample": "The report calls for institutional reform in the police.",
+            "ptExample": "O relatório pede reforma institucional na polícia."
+          }
+        ],
+        "synonyms": ["organizational", "official"],
+        "seeAlso": ["institution"]
+      },
+      {
+        "word": "instruct",
+        "phonetics": "/ɪnˈstrʌkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to tell someone officially what to do",
+        "ptDefinition": "instruir; orientar; ordenar",
+        "examples": [
+          {
+            "enExample": "The judge instructed the jury to ignore that comment.",
+            "ptExample": "O juiz instruiu o júri a ignorar aquele comentário."
+          },
+          {
+            "enExample": "She instructed us to wait outside the office.",
+            "ptExample": "Ela nos instruiu a esperar do lado de fora do escritório."
+          }
+        ],
+        "synonyms": ["order", "direct", "teach"],
+        "seeAlso": ["instruction", "instructor"]
+      },
+      {
+        "word": "instructor",
+        "phonetics": "/ɪnˈstrʌk.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who teaches a skill or activity",
+        "ptDefinition": "instrutor; professor",
+        "examples": [
+          {
+            "enExample": "My driving instructor says I am ready for the test.",
+            "ptExample": "Meu instrutor de direção diz que estou pronto para a prova."
+          }
+        ],
+        "synonyms": ["teacher", "trainer", "coach"],
+        "seeAlso": ["instruct"]
+      },
+      {
+        "word": "instrumental",
+        "phonetics": "/ˌɪn.strəˈmen.t̬əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very important in helping something to happen",
+        "ptDefinition": "fundamental; decisivo",
+        "examples": [
+          {
+            "enExample": "She was instrumental in creating the new library.",
+            "ptExample": "Ela foi fundamental na criação da nova biblioteca."
+          }
+        ],
+        "synonyms": ["essential", "key", "important"],
+        "notes": [
+          {
+            "enNote": "Use “instrumental in doing something”: “instrumental in setting up the group”.",
+            "ptNote": "Use “instrumental in doing something”: “instrumental in setting up the group”."
+          }
+        ]
+      },
+      {
+        "word": "insufficient",
+        "phonetics": "/ˌɪn.səˈfɪʃ.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not enough for a particular purpose",
+        "ptDefinition": "insuficiente",
+        "examples": [
+          {
+            "enExample": "There was insufficient evidence to take the case to court.",
+            "ptExample": "Havia provas insuficientes para levar o caso ao tribunal."
+          }
+        ],
+        "synonyms": ["not enough", "inadequate"],
+        "antonyms": ["sufficient", "enough"],
+        "seeAlso": ["sufficient"]
+      },
+      {
+        "word": "intact",
+        "phonetics": "/ɪnˈtækt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "complete and not damaged",
+        "ptDefinition": "intacto",
+        "examples": [
+          {
+            "enExample": "The old church survived the earthquake intact.",
+            "ptExample": "A igreja antiga sobreviveu ao terremoto intacta."
+          }
+        ],
+        "synonyms": ["undamaged", "whole", "complete"],
+        "antonyms": ["damaged", "broken"]
+      },
+      {
+        "word": "integral",
+        "phonetics": "/ˈɪn.tə.ɡrəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "necessary and forming an important part of something",
+        "ptDefinition": "integrante; essencial",
+        "examples": [
+          {
+            "enExample": "Music is an integral part of the school day here.",
+            "ptExample": "A música é parte essencial do dia escolar aqui."
+          }
+        ],
+        "synonyms": ["essential", "necessary", "basic"],
+        "antonyms": ["optional"],
+        "seeAlso": ["integrate"]
+      },
+      {
+        "word": "integrate",
+        "phonetics": "/ˈɪn.tə.ɡreɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to combine things so that they work together",
+        "ptDefinition": "integrar",
+        "examples": [
+          {
+            "enExample": "The school integrates art lessons into the science course.",
+            "ptExample": "A escola integra aulas de arte ao curso de ciências."
+          },
+          {
+            "enExample": "It took the family years to integrate into the new community.",
+            "ptExample": "A família levou anos para se integrar à nova comunidade."
+          }
+        ],
+        "synonyms": ["combine", "merge", "fit in"],
+        "antonyms": ["separate"],
+        "seeAlso": ["integration", "integrated"]
+      },
+      {
+        "word": "integrated",
+        "phonetics": "/ˈɪn.tə.ɡreɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "joined together to work as one system",
+        "ptDefinition": "integrado",
+        "examples": [
+          {
+            "enExample": "The city has a single integrated transport system.",
+            "ptExample": "A cidade tem um sistema de transporte único e integrado."
+          }
+        ],
+        "synonyms": ["combined", "unified"],
+        "antonyms": ["separate"],
+        "seeAlso": ["integrate"]
+      },
+      {
+        "word": "integration",
+        "phonetics": "/ˌɪn.təˈɡreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the process of joining things or people into one group",
+        "ptDefinition": "integração",
+        "examples": [
+          {
+            "enExample": "Language classes help with the integration of new arrivals.",
+            "ptExample": "Aulas de idioma ajudam na integração dos recém-chegados."
+          }
+        ],
+        "synonyms": ["combination", "merging"],
+        "antonyms": ["separation"],
+        "seeAlso": ["integrate"]
+      },
+      {
+        "word": "integrity",
+        "phonetics": "/ɪnˈteɡ.rə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "honesty and strong moral principles",
+        "ptDefinition": "integridade",
+        "examples": [
+          {
+            "enExample": "Nobody doubts the integrity of the judge.",
+            "ptExample": "Ninguém duvida da integridade do juiz."
+          },
+          {
+            "enExample": "The flooding threatened the integrity of the dam.",
+            "ptExample": "A enchente ameaçou a integridade da represa."
+          }
+        ],
+        "synonyms": ["honesty", "honor"],
+        "antonyms": ["dishonesty"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: “a man of integrity”, not “an integrity”.",
+            "ptNote": "É incontável: “a man of integrity”, não “an integrity”."
+          }
+        ]
+      },
+      {
+        "word": "intellectual",
+        "phonetics": "/ˌɪn.təlˈek.tʃu.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to careful thinking and understanding ideas",
+        "ptDefinition": "intelectual",
+        "examples": [
+          {
+            "enExample": "The debate was an intellectual challenge for everyone involved.",
+            "ptExample": "O debate foi um desafio intelectual para todos os envolvidos."
+          }
+        ],
+        "synonyms": ["mental", "academic", "thoughtful"],
+        "antonyms": ["physical"],
+        "seeAlso": ["intelligence"]
+      },
+      {
+        "word": "intense",
+        "phonetics": "/ɪnˈtens/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very strong or extreme in feeling or force",
+        "ptDefinition": "intenso",
+        "examples": [
+          {
+            "enExample": "The heat was so intense that we stayed indoors all day.",
+            "ptExample": "O calor era tão intenso que ficamos dentro de casa o dia todo."
+          }
+        ],
+        "synonyms": ["strong", "extreme", "powerful"],
+        "antonyms": ["mild", "weak"],
+        "notes": [
+          {
+            "enNote": "“Intense” describes a strong feeling or force; “intensive” describes a short, concentrated course or effort.",
+            "ptNote": "“Intense” descreve sentimento ou força forte; “intensive” descreve um curso ou esforço curto e concentrado."
+          }
+        ]
+      },
+      {
+        "word": "intensify",
+        "phonetics": "/ɪnˈten.sə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become stronger or make something stronger",
+        "ptDefinition": "intensificar",
+        "examples": [
+          {
+            "enExample": "The rain intensified as we drove up the mountain.",
+            "ptExample": "A chuva se intensificou enquanto subíamos a montanha."
+          }
+        ],
+        "synonyms": ["increase", "strengthen", "grow"],
+        "antonyms": ["weaken", "reduce"],
+        "seeAlso": ["intensity", "intense"]
+      },
+      {
+        "word": "intensity",
+        "phonetics": "/ɪnˈten.sə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the strength of a feeling, sound or force",
+        "ptDefinition": "intensidade",
+        "examples": [
+          {
+            "enExample": "The intensity of the storm surprised the forecasters.",
+            "ptExample": "A intensidade da tempestade surpreendeu os meteorologistas."
+          }
+        ],
+        "synonyms": ["strength", "force", "power"],
+        "seeAlso": ["intense", "intensify"]
+      },
+      {
+        "word": "intensive",
+        "phonetics": "/ɪnˈten.sɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "involving a lot of work in a short period of time",
+        "ptDefinition": "intensivo",
+        "examples": [
+          {
+            "enExample": "He took an intensive course in Portuguese before moving to Brazil.",
+            "ptExample": "Ele fez um curso intensivo de português antes de se mudar para o Brasil."
+          }
+        ],
+        "synonyms": ["concentrated", "thorough"],
+        "antonyms": ["casual", "relaxed"],
+        "seeAlso": ["intense"],
+        "notes": [
+          {
+            "enNote": "Use “intensive” for courses, training and care, not for strong emotions or heat.",
+            "ptNote": "Use “intensive” para cursos, treinamento e cuidados, não para emoções fortes ou calor."
+          }
+        ]
+      },
+      {
+        "word": "interact",
+        "phonetics": "/ˌɪn.t̬ɚˈækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to talk to or do things with other people",
+        "ptDefinition": "interagir",
+        "examples": [
+          {
+            "enExample": "The children interact with each other much more in small groups.",
+            "ptExample": "As crianças interagem muito mais entre si em grupos pequenos."
+          },
+          {
+            "enExample": "Some medicines interact badly with alcohol.",
+            "ptExample": "Alguns remédios interagem mal com álcool."
+          }
+        ],
+        "synonyms": ["communicate", "mix"],
+        "seeAlso": ["interaction", "interactive"]
+      },
+      {
+        "word": "interaction",
+        "phonetics": "/ˌɪn.t̬ɚˈæk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "communication or activity between people or things",
+        "ptDefinition": "interação",
+        "examples": [
+          {
+            "enExample": "There was little interaction between the two departments.",
+            "ptExample": "Houve pouca interação entre os dois departamentos."
+          }
+        ],
+        "synonyms": ["communication", "contact"],
+        "seeAlso": ["interact"]
+      },
+      {
+        "word": "interactive",
+        "phonetics": "/ˌɪn.t̬ɚˈæk.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowing the user to take part and respond",
+        "ptDefinition": "interativo",
+        "examples": [
+          {
+            "enExample": "The museum has an interactive display where visitors can build a bridge.",
+            "ptExample": "O museu tem uma exibição interativa em que os visitantes podem construir uma ponte."
+          }
+        ],
+        "synonyms": ["two-way", "participatory"],
+        "antonyms": ["passive"],
+        "seeAlso": ["interact"]
+      },
+      {
+        "word": "interface",
+        "phonetics": "/ˈɪn.t̬ɚ.feɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the screen and controls you use to work with a program",
+        "ptDefinition": "interface",
+        "examples": [
+          {
+            "enExample": "The new interface is easier for older users.",
+            "ptExample": "A nova interface é mais fácil para usuários mais velhos."
+          }
+        ],
+        "synonyms": ["screen", "menu"],
+        "seeAlso": ["software", "screen"]
+      },
+      {
+        "word": "interfere",
+        "phonetics": "/ˌɪn.t̬ɚˈfɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get involved in something that is not your business",
+        "ptDefinition": "interferir; intrometer-se",
+        "examples": [
+          {
+            "enExample": "Please don’t interfere in your brother’s decision.",
+            "ptExample": "Por favor, não interfira na decisão do seu irmão."
+          },
+          {
+            "enExample": "Loud music can interfere with your sleep.",
+            "ptExample": "Música alta pode interferir no seu sono."
+          }
+        ],
+        "synonyms": ["meddle", "disturb"],
+        "seeAlso": ["interference"],
+        "notes": [
+          {
+            "enNote": "Use “interfere in” an affair but “interfere with” a process or activity.",
+            "ptNote": "Use “interfere in” um assunto, mas “interfere with” um processo ou atividade."
+          }
+        ]
+      },
+      {
+        "word": "interference",
+        "phonetics": "/ˌɪn.t̬ɚˈfɪr.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "unwanted involvement, or noise that spoils a signal",
+        "ptDefinition": "interferência",
+        "examples": [
+          {
+            "enExample": "The radio signal was lost because of interference from the storm.",
+            "ptExample": "O sinal de rádio se perdeu por causa da interferência da tempestade."
+          }
+        ],
+        "synonyms": ["meddling", "disturbance"],
+        "seeAlso": ["interfere"]
+      },
+      {
+        "word": "interim",
+        "phonetics": "/ˈɪn.t̬ɚ.ɪm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "temporary, used until something permanent is ready",
+        "ptDefinition": "interino; provisório",
+        "examples": [
+          {
+            "enExample": "She was appointed interim manager until a new one was hired.",
+            "ptExample": "Ela foi nomeada gerente interina até a contratação de um novo."
+          }
+        ],
+        "synonyms": ["temporary", "provisional"],
+        "antonyms": ["permanent"],
+        "notes": [
+          {
+            "enNote": "The phrase “in the interim” means “in the meantime”.",
+            "ptNote": "A expressão “in the interim” significa “nesse meio-tempo”."
+          }
+        ]
+      },
+      {
+        "word": "intermediate",
+        "phonetics": "/ˌɪn.t̬ɚˈmiː.di.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "at a middle level between beginner and advanced",
+        "ptDefinition": "intermediário",
+        "examples": [
+          {
+            "enExample": "She joined an intermediate English class in January.",
+            "ptExample": "Ela entrou numa turma de inglês intermediário em janeiro."
+          }
+        ],
+        "synonyms": ["middle", "mid-level"],
+        "antonyms": ["beginner", "advanced"],
+        "seeAlso": ["advanced"]
+      },
+      {
+        "word": "intervene",
+        "phonetics": "/ˌɪn.t̬ɚˈviːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become involved in a problem to change what happens",
+        "ptDefinition": "intervir",
+        "examples": [
+          {
+            "enExample": "A neighbour intervened before the argument became a fight.",
+            "ptExample": "Um vizinho interveio antes que a discussão virasse briga."
+          }
+        ],
+        "synonyms": ["step in", "get involved"],
+        "seeAlso": ["intervention"],
+        "notes": [
+          {
+            "enNote": "Use “intervene in” a dispute: “intervene in the argument”, not “intervene the argument”.",
+            "ptNote": "Use “intervene in” uma disputa: “intervene in the argument”, não “intervene the argument”."
+          }
+        ]
+      },
+      {
+        "word": "intervention",
+        "phonetics": "/ˌɪn.t̬ɚˈven.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of becoming involved to change a situation",
+        "ptDefinition": "intervenção",
+        "examples": [
+          {
+            "enExample": "The doctor’s quick intervention saved the patient’s life.",
+            "ptExample": "A intervenção rápida do médico salvou a vida do paciente."
+          }
+        ],
+        "synonyms": ["involvement", "action"],
+        "seeAlso": ["intervene"]
+      },
+      {
+        "word": "intimate",
+        "phonetics": "/ˈɪn.t̬ə.mət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very close and personal, or private and small",
+        "ptDefinition": "íntimo",
+        "examples": [
+          {
+            "enExample": "They had an intimate dinner with only four friends.",
+            "ptExample": "Eles tiveram um jantar íntimo com apenas quatro amigos."
+          },
+          {
+            "enExample": "The letter describes intimate details of his family life.",
+            "ptExample": "A carta descreve detalhes íntimos da vida familiar dele."
+          }
+        ],
+        "synonyms": ["close", "personal", "private"],
+        "antonyms": ["distant", "public"],
+        "notes": [
+          {
+            "enNote": "The adjective ends with a weak “-mət” sound; the verb “intimate” (to hint) sounds different.",
+            "ptNote": "O adjetivo termina com som fraco “-mət”; o verbo “intimate” (sugerir) tem som diferente."
+          }
+        ]
+      },
+      {
+        "word": "intriguing",
+        "phonetics": "/ɪnˈtriː.ɡɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very interesting because it is strange or mysterious",
+        "ptDefinition": "intrigante; curioso",
+        "examples": [
+          {
+            "enExample": "The article raises an intriguing question about memory.",
+            "ptExample": "O artigo levanta uma questão intrigante sobre a memória."
+          }
+        ],
+        "synonyms": ["interesting", "fascinating", "curious"],
+        "antonyms": ["boring"],
+        "seeAlso": ["intrigue"]
+      },
+      {
+        "word": "invade",
+        "phonetics": "/ɪnˈveɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to enter a country or place by force",
+        "ptDefinition": "invadir",
+        "examples": [
+          {
+            "enExample": "The army invaded the country from the north.",
+            "ptExample": "O exército invadiu o país pelo norte."
+          },
+          {
+            "enExample": "Tourists invade this small beach every summer.",
+            "ptExample": "Turistas invadem esta pequena praia todo verão."
+          }
+        ],
+        "synonyms": ["attack", "enter", "overrun"],
+        "antonyms": ["defend", "withdraw"],
+        "seeAlso": ["invasion"]
+      },
+      {
+        "word": "invasion",
+        "phonetics": "/ɪnˈveɪ.ʒən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of entering a place by force",
+        "ptDefinition": "invasão",
+        "examples": [
+          {
+            "enExample": "The invasion began early in the morning and lasted three days.",
+            "ptExample": "A invasão começou de manhã cedo e durou três dias."
+          }
+        ],
+        "synonyms": ["attack", "raid"],
+        "antonyms": ["defense"],
+        "seeAlso": ["invade"]
+      },
+      {
+        "word": "investigator",
+        "phonetics": "/ɪnˈves.tə.ɡeɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who tries to find out the truth about something",
+        "ptDefinition": "investigador",
+        "examples": [
+          {
+            "enExample": "Investigators spent months examining the company’s accounts.",
+            "ptExample": "Os investigadores passaram meses examinando as contas da empresa."
+          }
+        ],
+        "synonyms": ["detective", "researcher"],
+        "seeAlso": ["investigate", "investigation"]
+      },
+      {
+        "word": "investor",
+        "phonetics": "/ɪnˈves.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or company that puts money into a business",
+        "ptDefinition": "investidor",
+        "examples": [
+          {
+            "enExample": "The startup found an investor willing to risk two million dollars.",
+            "ptExample": "A startup encontrou um investidor disposto a arriscar dois milhões de dólares."
+          }
+        ],
+        "synonyms": ["backer", "financier"],
+        "seeAlso": ["invest", "investment"]
+      },
+      {
+        "word": "invisible",
+        "phonetics": "/ɪnˈvɪz.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "impossible to see",
+        "ptDefinition": "invisível",
+        "examples": [
+          {
+            "enExample": "The bird’s feathers make it almost invisible in the grass.",
+            "ptExample": "As penas do pássaro o deixam quase invisível no capim."
+          }
+        ],
+        "synonyms": ["unseen", "hidden"],
+        "antonyms": ["visible"],
+        "seeAlso": ["visible"]
+      },
+      {
+        "word": "invoke",
+        "phonetics": "/ɪnˈvoʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to use a law or rule, or to call on a higher power",
+        "ptDefinition": "invocar; recorrer a",
+        "examples": [
+          {
+            "enExample": "The lawyer invoked an old law from 1890.",
+            "ptExample": "O advogado invocou uma lei antiga de 1890."
+          }
+        ],
+        "synonyms": ["call on", "apply"],
+        "notes": [
+          {
+            "enNote": "The “o” is long and ends with a “v” sound: “in-VOHK”. There is no “w” sound.",
+            "ptNote": "O “o” é longo e termina com som de “v”: “in-VOHK”. Não há som de “w”."
+          }
+        ]
+      },
+      {
+        "word": "ironic",
+        "phonetics": "/aɪˈrɑː.nɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing that the opposite of what is said is true",
+        "ptDefinition": "irônico",
+        "examples": [
+          {
+            "enExample": "It is ironic that the fire station burned down.",
+            "ptExample": "É irônico que o posto dos bombeiros tenha pegado fogo."
+          }
+        ],
+        "synonyms": ["mocking", "sarcastic"],
+        "seeAlso": ["irony", "ironically"],
+        "notes": [
+          {
+            "enNote": "“Ironic” is about a strange situation; “sarcastic” is about hurting someone with words.",
+            "ptNote": "“Ironic” é sobre uma situação estranha; “sarcastic” é sobre magoar alguém com palavras."
+          }
+        ]
+      },
+      {
+        "word": "ironically",
+        "phonetics": "/aɪˈrɑː.nɪ.kli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that seems opposite to what you expect",
+        "ptDefinition": "ironicamente",
+        "examples": [
+          {
+            "enExample": "Ironically, the fitness coach caught a bad cold on holiday.",
+            "ptExample": "Ironicamente, o personal trainer pegou um resfriado forte nas férias."
+          }
+        ],
+        "synonyms": ["strangely", "paradoxically"],
+        "seeAlso": ["ironic"]
+      },
+      {
+        "word": "irony",
+        "phonetics": "/ˈaɪ.rə.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a situation that is strange because it is the opposite of expected",
+        "ptDefinition": "ironia",
+        "examples": [
+          {
+            "enExample": "The irony is that the safety expert hurt himself at work.",
+            "ptExample": "A ironia é que o especialista em segurança se machucou no trabalho."
+          }
+        ],
+        "synonyms": ["oddity", "paradox"],
+        "seeAlso": ["ironic"]
+      },
+      {
+        "word": "irrelevant",
+        "phonetics": "/ɪˈrel.ə.vənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not connected with the subject or situation",
+        "ptDefinition": "irrelevante",
+        "examples": [
+          {
+            "enExample": "His age is irrelevant; what matters is his experience.",
+            "ptExample": "A idade dele é irrelevante; o que importa é a experiência."
+          }
+        ],
+        "synonyms": ["unrelated", "unimportant"],
+        "antonyms": ["relevant"],
+        "notes": [
+          {
+            "enNote": "Use “irrelevant to”: “irrelevant to the discussion”, not “irrelevant for”.",
+            "ptNote": "Use “irrelevant to”: “irrelevant to the discussion”, não “irrelevant for”."
+          }
+        ]
+      },
+      {
+        "word": "isolate",
+        "phonetics": "/ˈaɪ.sə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to separate someone or something from others",
+        "ptDefinition": "isolar",
+        "examples": [
+          {
+            "enExample": "Doctors isolated the patient to stop the infection spreading.",
+            "ptExample": "Os médicos isolaram o paciente para impedir o avanço da infecção."
+          }
+        ],
+        "synonyms": ["separate", "cut off"],
+        "antonyms": ["join", "connect"],
+        "seeAlso": ["isolated", "isolation"]
+      },
+      {
+        "word": "isolated",
+        "phonetics": "/ˈaɪ.sə.leɪ.t̬ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "far away from other places or people",
+        "ptDefinition": "isolado",
+        "examples": [
+          {
+            "enExample": "They live in an isolated farmhouse two hours from the city.",
+            "ptExample": "Eles vivem numa casa isolada a duas horas da cidade."
+          }
+        ],
+        "synonyms": ["remote", "lonely", "separate"],
+        "antonyms": ["crowded", "connected"],
+        "seeAlso": ["isolate"]
+      },
+      {
+        "word": "isolation",
+        "phonetics": "/ˌaɪ.səˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being alone or separated from others",
+        "ptDefinition": "isolamento",
+        "examples": [
+          {
+            "enExample": "Many older people suffer from isolation in big cities.",
+            "ptExample": "Muitas pessoas idosas sofrem de isolamento nas grandes cidades."
+          }
+        ],
+        "synonyms": ["loneliness", "separation"],
+        "antonyms": ["company"],
+        "seeAlso": ["isolate"]
+      }
+    ]
   }
 ]

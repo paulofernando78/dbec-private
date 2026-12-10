@@ -7547,5 +7547,2361 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "appreciation",
+        "phonetics": "/əˌpriː.ʃiˈeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling of being grateful for something good",
+        "ptDefinition": "apreciação; gratidão",
+        "examples": [
+          {
+            "enExample": "She showed her appreciation with a warm thank-you card.",
+            "ptExample": "Ela demonstrou sua gratidão com um cartão de agradecimento caloroso."
+          }
+        ],
+        "synonyms": ["gratitude", "thankfulness", "recognition"],
+        "seeAlso": ["grateful"],
+        "notes": [
+          {
+            "enNote": "Say “appreciation for” a person’s help, and “appreciation of” art or music.",
+            "ptNote": "Diga “appreciation for” a ajuda de alguém, e “appreciation of” para arte ou música."
+          }
+        ]
+      },
+      {
+        "word": "appropriately",
+        "phonetics": "/əˈproʊ.pri.ət.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is right for the situation",
+        "ptDefinition": "adequadamente; de forma apropriada",
+        "examples": [
+          {
+            "enExample": "He dressed appropriately for the job interview.",
+            "ptExample": "Ele se vestiu adequadamente para a entrevista de emprego."
+          }
+        ],
+        "synonyms": ["suitably", "properly", "fittingly"],
+        "antonyms": ["inappropriately"],
+        "seeAlso": ["appropriate"]
+      },
+      {
+        "word": "arbitrary",
+        "phonetics": "/ˈɑːr.bə.trer.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "decided by chance or personal opinion, not by clear rules",
+        "ptDefinition": "arbitrário",
+        "examples": [
+          {
+            "enExample": "The teacher picked names in an arbitrary way, with no clear rule.",
+            "ptExample": "O professor escolheu os nomes de forma arbitrária, sem regra clara."
+          }
+        ],
+        "synonyms": ["random", "unreasonable"],
+        "seeAlso": ["random"]
+      },
+      {
+        "word": "architect",
+        "phonetics": "/ˈɑːr.kə.tekt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who designs buildings",
+        "ptDefinition": "arquiteto",
+        "examples": [
+          {
+            "enExample": "The architect showed us her plans for the new school.",
+            "ptExample": "A arquiteta nos mostrou os planos dela para a nova escola."
+          }
+        ],
+        "synonyms": ["designer", "planner"],
+        "seeAlso": ["architecture", "building"]
+      },
+      {
+        "word": "architectural",
+        "phonetics": "/ˌɑːr.kəˈtek.tʃɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to the design of buildings",
+        "ptDefinition": "arquitetônico",
+        "examples": [
+          {
+            "enExample": "The old church is an architectural treasure of the city.",
+            "ptExample": "A igreja antiga é um tesouro arquitetônico da cidade."
+          }
+        ],
+        "seeAlso": ["architect", "architecture"]
+      },
+      {
+        "word": "architecture",
+        "phonetics": "/ˈɑːr.kə.tek.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the art and work of designing buildings",
+        "ptDefinition": "arquitetura",
+        "examples": [
+          {
+            "enExample": "He studied architecture for five years in São Paulo.",
+            "ptExample": "Ele estudou arquitetura por cinco anos em São Paulo."
+          }
+        ],
+        "seeAlso": ["architect", "building"]
+      },
+      {
+        "word": "archive",
+        "phonetics": "/ˈɑːr.kaɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a collection of old records or documents kept for history",
+        "ptDefinition": "arquivo; acervo",
+        "examples": [
+          {
+            "enExample": "The newspaper archive has photos from the 1920s.",
+            "ptExample": "O arquivo do jornal tem fotos dos anos 1920."
+          }
+        ],
+        "synonyms": ["records", "collection"],
+        "seeAlso": ["museum"]
+      },
+      {
+        "word": "arena",
+        "phonetics": "/əˈriː.nə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large place with seats where sports or shows happen",
+        "ptDefinition": "arena; estádio",
+        "examples": [
+          {
+            "enExample": "Thousands of fans filled the arena before the concert.",
+            "ptExample": "Milhares de fãs encheram a arena antes do show."
+          }
+        ],
+        "synonyms": ["stadium", "hall"],
+        "seeAlso": ["concert"]
+      },
+      {
+        "word": "arguably",
+        "phonetics": "/ˈɑːr.gju.ə.bli/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to say that something can be judged as true",
+        "ptDefinition": "provavelmente; pode-se dizer que",
+        "examples": [
+          {
+            "enExample": "She is arguably the best singer in the group.",
+            "ptExample": "Ela é provavelmente a melhor cantora do grupo."
+          }
+        ],
+        "synonyms": ["probably", "possibly"],
+        "notes": [
+          {
+            "enNote": "“Arguably” means “probably true”; it has nothing to do with fighting or arguing.",
+            "ptNote": "“Arguably” significa “provavelmente verdadeiro”; não tem relação com brigar."
+          }
+        ]
+      },
+      {
+        "word": "array",
+        "phonetics": "/əˈreɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large group of things, often of different kinds",
+        "ptDefinition": "variedade; série",
+        "examples": [
+          {
+            "enExample": "The shop sells a wide array of fresh fruit and vegetables.",
+            "ptExample": "A loja vende uma grande variedade de frutas e legumes frescos."
+          }
+        ],
+        "synonyms": ["range", "selection", "collection"],
+        "notes": [
+          {
+            "enNote": "Use “an array of” before the group: “an array of options”.",
+            "ptNote": "Use “an array of” antes do grupo: “an array of options”."
+          }
+        ]
+      },
+      {
+        "word": "articulate",
+        "phonetics": "/ɑːrˈtɪk.jə.lət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to express ideas clearly in words",
+        "ptDefinition": "articulado; que se expressa bem",
+        "examples": [
+          {
+            "enExample": "She is an articulate speaker who explains difficult ideas simply.",
+            "ptExample": "Ela é uma palestrante articulada que explica ideias difíceis de forma simples."
+          }
+        ],
+        "synonyms": ["clear", "fluent", "expressive"],
+        "notes": [
+          {
+            "enNote": "As a verb, “articulate” ends with /leɪt/: /ɑːrˈtɪk.jə.leɪt/.",
+            "ptNote": "Como verbo, “articulate” termina com /leɪt/: /ɑːrˈtɪk.jə.leɪt/."
+          }
+        ]
+      },
+      {
+        "word": "artwork",
+        "phonetics": "/ˈɑːrt.wɝːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "paintings, drawings and other art made by an artist",
+        "ptDefinition": "obra de arte",
+        "examples": [
+          {
+            "enExample": "The gallery displays artwork by local students.",
+            "ptExample": "A galeria exibe obras de arte de estudantes locais."
+          }
+        ],
+        "synonyms": ["art", "piece"],
+        "notes": [
+          {
+            "enNote": "“Artwork” is usually uncountable: say “a piece of artwork”.",
+            "ptNote": "“Artwork” é geralmente incontável: diga “a piece of artwork”."
+          }
+        ]
+      },
+      {
+        "word": "ash",
+        "phonetics": "/æʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the grey powder left after something has burned",
+        "ptDefinition": "cinza",
+        "examples": [
+          {
+            "enExample": "The volcano covered the town with a thick layer of ash.",
+            "ptExample": "O vulcão cobriu a cidade com uma camada espessa de cinza."
+          }
+        ],
+        "synonyms": ["cinders", "residue"],
+        "seeAlso": ["smoke", "fire"]
+      },
+      {
+        "word": "aspiration",
+        "phonetics": "/ˌæs.pəˈreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong hope or wish to achieve something",
+        "ptDefinition": "aspiração; desejo",
+        "examples": [
+          {
+            "enExample": "Her main aspiration is to open a small bakery.",
+            "ptExample": "A principal aspiração dela é abrir uma pequena padaria."
+          }
+        ],
+        "synonyms": ["ambition", "goal", "dream"],
+        "seeAlso": ["aspire"]
+      },
+      {
+        "word": "aspire",
+        "phonetics": "/əˈspaɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to want very much to achieve something important",
+        "ptDefinition": "aspirar; almejar",
+        "examples": [
+          {
+            "enExample": "He aspires to become a doctor and help his community.",
+            "ptExample": "Ele aspira se tornar médico e ajudar a comunidade."
+          }
+        ],
+        "synonyms": ["aim", "hope", "dream"],
+        "seeAlso": ["aspiration"],
+        "notes": [
+          {
+            "enNote": "Use “aspire to” with a noun or verb: “aspire to become a pilot”.",
+            "ptNote": "Use “aspire to” com substantivo ou verbo: “aspire to become a pilot”."
+          }
+        ]
+      },
+      {
+        "word": "assassination",
+        "phonetics": "/əˌsæs.əˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the murder of an important person, often for political reasons",
+        "ptDefinition": "assassinato; magnicídio",
+        "examples": [
+          {
+            "enExample": "The assassination of the president shocked the whole country.",
+            "ptExample": "O assassinato do presidente chocou o país inteiro."
+          }
+        ],
+        "synonyms": ["murder", "killing"],
+        "seeAlso": ["assassin"]
+      },
+      {
+        "word": "assault",
+        "phonetics": "/əˈsɑːlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a violent attack on someone",
+        "ptDefinition": "agressão; ataque",
+        "examples": [
+          {
+            "enExample": "The man was arrested after an assault outside the bar.",
+            "ptExample": "O homem foi preso após uma agressão na porta do bar."
+          }
+        ],
+        "synonyms": ["attack", "violence"],
+        "seeAlso": ["attack"]
+      },
+      {
+        "word": "assemble",
+        "phonetics": "/əˈsem.bəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put the parts of something together, or to gather in a group",
+        "ptDefinition": "montar; reunir",
+        "examples": [
+          {
+            "enExample": "We assembled the bookshelf in about an hour.",
+            "ptExample": "Montamos a estante em cerca de uma hora."
+          },
+          {
+            "enExample": "A crowd assembled in the square to watch the game.",
+            "ptExample": "Uma multidão se reuniu na praça para assistir ao jogo."
+          }
+        ],
+        "synonyms": ["build", "gather", "collect"],
+        "seeAlso": ["assembly"]
+      },
+      {
+        "word": "assembly",
+        "phonetics": "/əˈsem.bli/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meeting of many people, or the act of joining parts together",
+        "ptDefinition": "assembleia; montagem",
+        "examples": [
+          {
+            "enExample": "The whole school met for an assembly in the hall.",
+            "ptExample": "A escola inteira se reuniu para uma assembleia no salão."
+          },
+          {
+            "enExample": "The factory handles the final assembly of the cars.",
+            "ptExample": "A fábrica cuida da montagem final dos carros."
+          }
+        ],
+        "synonyms": ["meeting", "gathering", "construction"],
+        "seeAlso": ["assemble"]
+      },
+      {
+        "word": "assert",
+        "phonetics": "/əˈsɝːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say something firmly as true",
+        "ptDefinition": "afirmar",
+        "examples": [
+          {
+            "enExample": "She asserted that the report was completely wrong.",
+            "ptExample": "Ela afirmou que o relatório estava completamente errado."
+          }
+        ],
+        "synonyms": ["claim", "declare", "state"],
+        "seeAlso": ["assertion"]
+      },
+      {
+        "word": "assertion",
+        "phonetics": "/əˈsɝː.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a firm statement that something is true",
+        "ptDefinition": "afirmação",
+        "examples": [
+          {
+            "enExample": "His assertion about the costs was never proved.",
+            "ptExample": "A afirmação dele sobre os custos nunca foi comprovada."
+          }
+        ],
+        "synonyms": ["claim", "statement"],
+        "seeAlso": ["assert"]
+      },
+      {
+        "word": "assess",
+        "phonetics": "/əˈses/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to judge the quality or value of something",
+        "ptDefinition": "avaliar",
+        "examples": [
+          {
+            "enExample": "Teachers assess the students’ writing twice a year.",
+            "ptExample": "Os professores avaliam a escrita dos alunos duas vezes por ano."
+          }
+        ],
+        "synonyms": ["evaluate", "judge", "measure"],
+        "seeAlso": ["assessment"],
+        "notes": [
+          {
+            "enNote": "“Assess” ends with a double s: assess, assessed, assessment.",
+            "ptNote": "“Assess” termina com dois s: assess, assessed, assessment."
+          }
+        ]
+      },
+      {
+        "word": "assessment",
+        "phonetics": "/əˈses.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a judgement about the quality or value of something",
+        "ptDefinition": "avaliação",
+        "examples": [
+          {
+            "enExample": "The final assessment includes a written test and a short talk.",
+            "ptExample": "A avaliação final inclui uma prova escrita e uma pequena apresentação."
+          }
+        ],
+        "synonyms": ["evaluation", "judgement", "test"],
+        "seeAlso": ["assess"]
+      },
+      {
+        "word": "asset",
+        "phonetics": "/ˈæs.et/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something useful or valuable that a person or company has",
+        "ptDefinition": "recurso valioso; bem; ativo",
+        "examples": [
+          {
+            "enExample": "Her calm manner is a great asset in this job.",
+            "ptExample": "O jeito calmo dela é um grande trunfo neste trabalho."
+          }
+        ],
+        "synonyms": ["advantage", "resource", "benefit"],
+        "antonyms": ["liability"]
+      },
+      {
+        "word": "assign",
+        "phonetics": "/əˈsaɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone a job, task or piece of work",
+        "ptDefinition": "atribuir; designar",
+        "examples": [
+          {
+            "enExample": "The manager assigned the new project to two engineers.",
+            "ptExample": "O gerente atribuiu o novo projeto a dois engenheiros."
+          }
+        ],
+        "synonyms": ["give", "allocate", "appoint"],
+        "seeAlso": ["assignment"]
+      },
+      {
+        "word": "assignment",
+        "phonetics": "/əˈsaɪn.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of work given to a student or worker",
+        "ptDefinition": "tarefa; trabalho",
+        "examples": [
+          {
+            "enExample": "Our history assignment is due on Friday morning.",
+            "ptExample": "Nossa tarefa de história deve ser entregue na sexta de manhã."
+          }
+        ],
+        "synonyms": ["task", "job", "homework"],
+        "seeAlso": ["assign"]
+      },
+      {
+        "word": "assumption",
+        "phonetics": "/əˈsʌmp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you believe is true without checking it",
+        "ptDefinition": "suposição; pressuposto",
+        "examples": [
+          {
+            "enExample": "His assumption that everyone spoke English was wrong.",
+            "ptExample": "A suposição dele de que todos falavam inglês estava errada."
+          }
+        ],
+        "synonyms": ["belief", "guess"],
+        "seeAlso": ["assume"]
+      },
+      {
+        "word": "assurance",
+        "phonetics": "/əˈʃʊr.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a promise that something is true or will happen",
+        "ptDefinition": "garantia; segurança",
+        "examples": [
+          {
+            "enExample": "The company gave us assurance that the order would arrive.",
+            "ptExample": "A empresa nos deu a garantia de que o pedido chegaria."
+          }
+        ],
+        "synonyms": ["promise", "guarantee", "confidence"],
+        "seeAlso": ["assure", "reassurance"]
+      },
+      {
+        "word": "astonishing",
+        "phonetics": "/əˈstɑː.nɪ.ʃɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely surprising",
+        "ptDefinition": "surpreendente; espantoso",
+        "examples": [
+          {
+            "enExample": "The team won by an astonishing score of six to zero.",
+            "ptExample": "O time venceu por um placar surpreendente de seis a zero."
+          }
+        ],
+        "synonyms": ["amazing", "surprising", "incredible"],
+        "seeAlso": ["astonished"]
+      },
+      {
+        "word": "asylum",
+        "phonetics": "/əˈsaɪ.ləm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "protection given by a country to someone escaping danger",
+        "ptDefinition": "asilo; refúgio político",
+        "examples": [
+          {
+            "enExample": "The family asked for asylum after leaving their country.",
+            "ptExample": "A família pediu asilo depois de deixar o país."
+          }
+        ],
+        "synonyms": ["protection", "refuge"],
+        "seeAlso": ["refugee"],
+        "notes": [
+          {
+            "enNote": "“Asylum” means political protection, not a home for old people.",
+            "ptNote": "“Asylum” é proteção política, não “asilo” no sentido de lar de idosos."
+          }
+        ]
+      },
+      {
+        "word": "athlete",
+        "phonetics": "/ˈæθ.liːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is good at sports, especially running or jumping",
+        "ptDefinition": "atleta",
+        "examples": [
+          {
+            "enExample": "The young athlete trains six days a week.",
+            "ptExample": "O jovem atleta treina seis dias por semana."
+          }
+        ],
+        "synonyms": ["sportsperson", "player"],
+        "seeAlso": ["athletic", "sport"],
+        "notes": [
+          {
+            "enNote": "The “th” in “athlete” is /θ/; do not say “atlete”.",
+            "ptNote": "O “th” de “athlete” é /θ/; não diga “atlete”."
+          }
+        ]
+      },
+      {
+        "word": "atrocity",
+        "phonetics": "/əˈtrɑː.sə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an extremely cruel and violent act",
+        "ptDefinition": "atrocidade",
+        "examples": [
+          {
+            "enExample": "The museum reminds visitors of the atrocities of the war.",
+            "ptExample": "O museu lembra aos visitantes as atrocidades da guerra."
+          }
+        ],
+        "synonyms": ["cruelty", "horror"],
+        "seeAlso": ["war"]
+      },
+      {
+        "word": "attachment",
+        "phonetics": "/əˈtætʃ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a file sent with an email, or a strong feeling of love",
+        "ptDefinition": "anexo; apego",
+        "examples": [
+          {
+            "enExample": "Please open the attachment to see the full schedule.",
+            "ptExample": "Abra o anexo para ver o cronograma completo."
+          },
+          {
+            "enExample": "The child has a strong attachment to her old blanket.",
+            "ptExample": "A criança tem um forte apego à sua velha coberta."
+          }
+        ],
+        "synonyms": ["connection", "affection", "file"],
+        "seeAlso": ["attach"],
+        "notes": [
+          {
+            "enNote": "Use “attachment to” for feelings: “a strong attachment to his dog”.",
+            "ptNote": "Use “attachment to” para sentimentos: “a strong attachment to his dog”."
+          }
+        ]
+      },
+      {
+        "word": "attain",
+        "phonetics": "/əˈteɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to succeed in reaching a goal or level",
+        "ptDefinition": "alcançar; atingir",
+        "examples": [
+          {
+            "enExample": "She attained a high level of Portuguese in two years.",
+            "ptExample": "Ela alcançou um alto nível de português em dois anos."
+          }
+        ],
+        "synonyms": ["achieve", "reach", "gain"],
+        "seeAlso": ["achievement"]
+      },
+      {
+        "word": "attendance",
+        "phonetics": "/əˈten.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the number of people present at an event, or being present",
+        "ptDefinition": "comparecimento; frequência",
+        "examples": [
+          {
+            "enExample": "Attendance at the evening classes has grown this year.",
+            "ptExample": "A frequência nas aulas noturnas cresceu este ano."
+          }
+        ],
+        "synonyms": ["presence", "turnout"],
+        "seeAlso": ["attend"],
+        "notes": [
+          {
+            "enNote": "“Attendance” is uncountable: say “high attendance”, not “many attendances”.",
+            "ptNote": "“Attendance” é incontável: diga “high attendance”, não “many attendances”."
+          }
+        ]
+      },
+      {
+        "word": "attribute",
+        "phonetics": "/əˈtrɪb.juːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that something is caused by or belongs to something",
+        "ptDefinition": "atribuir",
+        "examples": [
+          {
+            "enExample": "She attributes her success to hard work and good teachers.",
+            "ptExample": "Ela atribui seu sucesso ao trabalho duro e a bons professores."
+          }
+        ],
+        "synonyms": ["credit", "connect"],
+        "seeAlso": ["contribute"],
+        "notes": [
+          {
+            "enNote": "The verb has stress on the second syllable; the noun is /ˈæt.rə.bjuːt/.",
+            "ptNote": "O verbo tem a tônica na segunda sílaba; o substantivo, na primeira."
+          }
+        ]
+      },
+      {
+        "word": "auction",
+        "phonetics": "/ˈɑːk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public sale where people offer higher and higher prices",
+        "ptDefinition": "leilão",
+        "examples": [
+          {
+            "enExample": "The painting was sold at auction for two million dollars.",
+            "ptExample": "O quadro foi vendido em leilão por dois milhões de dólares."
+          }
+        ],
+        "synonyms": ["sale", "bidding"],
+        "seeAlso": ["bid"]
+      },
+      {
+        "word": "audio",
+        "phonetics": "/ˈɑː.di.oʊ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "connected with sound, especially recorded sound",
+        "ptDefinition": "de áudio; sonoro",
+        "examples": [
+          {
+            "enExample": "The audio quality of the recording is very clear.",
+            "ptExample": "A qualidade do áudio da gravação é muito clara."
+          }
+        ],
+        "seeAlso": ["sound", "video"]
+      },
+      {
+        "word": "audit",
+        "phonetics": "/ˈɑː.dɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official check of a company’s accounts or processes",
+        "ptDefinition": "auditoria",
+        "examples": [
+          {
+            "enExample": "The bank ordered an audit of its security systems.",
+            "ptExample": "O banco pediu uma auditoria dos seus sistemas de segurança."
+          }
+        ],
+        "synonyms": ["inspection", "review", "check"],
+        "seeAlso": ["auditor"]
+      },
+      {
+        "word": "authentic",
+        "phonetics": "/ɑːˈθen.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "real and genuine, not a copy",
+        "ptDefinition": "autêntico",
+        "examples": [
+          {
+            "enExample": "This restaurant serves authentic food from Bahia.",
+            "ptExample": "Este restaurante serve comida autêntica da Bahia."
+          }
+        ],
+        "synonyms": ["real", "genuine", "original"],
+        "antonyms": ["fake", "false"],
+        "notes": [
+          {
+            "enNote": "“Authentic” has a /θ/ sound in the middle: /ɑːˈθen.tɪk/.",
+            "ptNote": "“Authentic” tem o som /θ/ no meio: /ɑːˈθen.tɪk/."
+          }
+        ]
+      },
+      {
+        "word": "authorize",
+        "phonetics": "/ˈɑː.θə.raɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give official permission for something",
+        "ptDefinition": "autorizar",
+        "examples": [
+          {
+            "enExample": "Only the director can authorize payments above this amount.",
+            "ptExample": "Só o diretor pode autorizar pagamentos acima desse valor."
+          }
+        ],
+        "synonyms": ["permit", "allow", "approve"],
+        "antonyms": ["forbid"],
+        "seeAlso": ["authority", "authorization"]
+      },
+      {
+        "word": "auto",
+        "phonetics": "/ˈɑː.toʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a car; a short word used mainly in American English",
+        "ptDefinition": "carro; automóvel",
+        "examples": [
+          {
+            "enExample": "He works at an auto factory in Detroit.",
+            "ptExample": "Ele trabalha numa fábrica de automóveis em Detroit."
+          }
+        ],
+        "synonyms": ["car", "vehicle"],
+        "seeAlso": ["automobile"],
+        "notes": [
+          {
+            "enNote": "“Auto” is mostly American and common in compounds like “auto repair”.",
+            "ptNote": "“Auto” é mais americano e comum em compostos como “auto repair”."
+          }
+        ]
+      },
+      {
+        "word": "autonomy",
+        "phonetics": "/ɑːˈtɑː.nə.mi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the freedom to make your own decisions",
+        "ptDefinition": "autonomia",
+        "examples": [
+          {
+            "enExample": "Teenagers need some autonomy to make small choices.",
+            "ptExample": "Adolescentes precisam de certa autonomia para fazer pequenas escolhas."
+          }
+        ],
+        "synonyms": ["independence", "freedom"],
+        "antonyms": ["dependence"],
+        "seeAlso": ["independent"]
+      },
+      {
+        "word": "availability",
+        "phonetics": "/əˌveɪ.ləˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of being ready to be used or bought",
+        "ptDefinition": "disponibilidade",
+        "examples": [
+          {
+            "enExample": "Please tell me your availability for a meeting next week.",
+            "ptExample": "Por favor, me diga sua disponibilidade para uma reunião na semana que vem."
+          }
+        ],
+        "synonyms": ["access", "supply"],
+        "seeAlso": ["available"],
+        "notes": [
+          {
+            "enNote": "“Availability” is uncountable: say “limited availability”, not “availabilities”.",
+            "ptNote": "“Availability” é incontável: diga “limited availability”, não “availabilities”."
+          }
+        ]
+      },
+      {
+        "word": "await",
+        "phonetics": "/əˈweɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to wait for something, especially something important",
+        "ptDefinition": "aguardar; esperar",
+        "examples": [
+          {
+            "enExample": "We are awaiting the doctor’s results with some worry.",
+            "ptExample": "Estamos aguardando os resultados do médico com certa preocupação."
+          }
+        ],
+        "synonyms": ["wait for", "expect"],
+        "notes": [
+          {
+            "enNote": "“Await” takes no “for”: say “await the results”, not “await for the results”.",
+            "ptNote": "“Await” não leva “for”: diga “await the results”, não “await for the results”."
+          }
+        ]
+      },
+      {
+        "word": "awareness",
+        "phonetics": "/əˈwer.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "knowledge that something exists or is happening",
+        "ptDefinition": "consciência; conhecimento",
+        "examples": [
+          {
+            "enExample": "The campaign raises awareness about water waste.",
+            "ptExample": "A campanha aumenta a conscientização sobre o desperdício de água."
+          }
+        ],
+        "synonyms": ["knowledge", "understanding", "consciousness"],
+        "seeAlso": ["aware"],
+        "notes": [
+          {
+            "enNote": "Use “awareness of” before a noun: “awareness of the risks”.",
+            "ptNote": "Use “awareness of” antes de um substantivo: “awareness of the risks”."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "abolish",
+        "phonetics": "/əˈbɑː.lɪʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to officially end a law, system or practice",
+        "ptDefinition": "abolir; acabar oficialmente com algo",
+        "examples": [
+          {
+            "enExample": "The country abolished the death penalty many years ago.",
+            "ptExample": "O país aboliu a pena de morte muitos anos atrás."
+          }
+        ],
+        "synonyms": ["end", "cancel", "scrap"],
+        "antonyms": ["introduce", "establish"],
+        "seeAlso": ["ban", "repeal"]
+      },
+      {
+        "word": "abortion",
+        "phonetics": "/əˈbɔːr.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the deliberate ending of a pregnancy",
+        "ptDefinition": "aborto",
+        "examples": [
+          {
+            "enExample": "The law about abortion is still debated in many countries.",
+            "ptExample": "A lei sobre o aborto ainda é discutida em muitos países."
+          }
+        ],
+        "seeAlso": ["pregnancy", "clinic"]
+      },
+      {
+        "word": "abstract",
+        "phonetics": "/ˈæb.strækt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing as an idea rather than as a real object",
+        "ptDefinition": "abstrato",
+        "examples": [
+          {
+            "enExample": "Freedom is an abstract idea that is hard to measure.",
+            "ptExample": "A liberdade é uma ideia abstrata difícil de medir."
+          }
+        ],
+        "synonyms": ["theoretical", "conceptual"],
+        "antonyms": ["concrete", "physical"],
+        "notes": [
+          {
+            "enNote": "The adjective is stressed on the first syllable, but the verb is /æbˈstrækt/.",
+            "ptNote": "O adjetivo tem acento na primeira sílaba, mas o verbo é /æbˈstrækt/."
+          }
+        ]
+      },
+      {
+        "word": "absurd",
+        "phonetics": "/əbˈsɝːd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "completely unreasonable, silly or impossible to believe",
+        "ptDefinition": "absurdo; sem sentido",
+        "examples": [
+          {
+            "enExample": "It is absurd to expect a child to work such long hours.",
+            "ptExample": "É absurdo esperar que uma criança trabalhe tantas horas."
+          }
+        ],
+        "synonyms": ["ridiculous", "crazy", "unreasonable"],
+        "antonyms": ["sensible", "reasonable"],
+        "seeAlso": ["ridiculous"]
+      },
+      {
+        "word": "abundance",
+        "phonetics": "/əˈbʌn.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large quantity of something, more than enough",
+        "ptDefinition": "abundância",
+        "examples": [
+          {
+            "enExample": "There is an abundance of fresh fruit in the market here.",
+            "ptExample": "Há abundância de frutas frescas no mercado daqui."
+          }
+        ],
+        "synonyms": ["plenty", "wealth", "supply"],
+        "antonyms": ["shortage", "lack"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: say “an abundance of water”, not “an abundance of waters”.",
+            "ptNote": "É incontável: diga “an abundance of water”, não “an abundance of waters”."
+          }
+        ]
+      },
+      {
+        "word": "academy",
+        "phonetics": "/əˈkæd.ə.mi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a school or official organization for a special subject",
+        "ptDefinition": "academia; escola especializada",
+        "examples": [
+          {
+            "enExample": "She studied painting at the national academy of arts.",
+            "ptExample": "Ela estudou pintura na academia nacional de artes."
+          }
+        ],
+        "synonyms": ["institute", "school", "college"],
+        "seeAlso": ["training", "course"]
+      },
+      {
+        "word": "accelerate",
+        "phonetics": "/əkˈsel.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move faster, or to make something happen sooner",
+        "ptDefinition": "acelerar",
+        "examples": [
+          {
+            "enExample": "The car accelerated quickly when the light turned green.",
+            "ptExample": "O carro acelerou rápido quando o sinal ficou verde."
+          },
+          {
+            "enExample": "New technology has accelerated the growth of the company.",
+            "ptExample": "A nova tecnologia acelerou o crescimento da empresa."
+          }
+        ],
+        "synonyms": ["speed up", "hurry", "quicken"],
+        "antonyms": ["slow down", "delay"],
+        "seeAlso": ["speed"]
+      },
+      {
+        "word": "acceptance",
+        "phonetics": "/əkˈsep.təns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of agreeing to something or receiving it willingly",
+        "ptDefinition": "aceitação; aceite",
+        "examples": [
+          {
+            "enExample": "Her acceptance of the new job surprised the whole team.",
+            "ptExample": "A aceitação dela pelo novo emprego surpreendeu toda a equipe."
+          }
+        ],
+        "synonyms": ["approval", "agreement"],
+        "antonyms": ["refusal", "rejection"],
+        "seeAlso": ["accept"]
+      },
+      {
+        "word": "accessible",
+        "phonetics": "/əkˈses.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to reach, enter, use or understand",
+        "ptDefinition": "acessível",
+        "examples": [
+          {
+            "enExample": "The museum is accessible to people who use wheelchairs.",
+            "ptExample": "O museu é acessível para pessoas que usam cadeira de rodas."
+          },
+          {
+            "enExample": "The teacher explained the topic in an accessible way.",
+            "ptExample": "A professora explicou o assunto de forma acessível."
+          }
+        ],
+        "synonyms": ["reachable", "available", "clear"],
+        "antonyms": ["inaccessible", "unreachable"],
+        "notes": [
+          {
+            "enNote": "Use “accessible to” for people and “accessible by” for a means of transport.",
+            "ptNote": "Use “accessible to” para pessoas e “accessible by” para meio de transporte."
+          }
+        ]
+      },
+      {
+        "word": "accommodate",
+        "phonetics": "/əˈkɑː.mə.deɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone a place to stay, or to have room for something",
+        "ptDefinition": "acomodar; hospedar; comportar",
+        "examples": [
+          {
+            "enExample": "The hotel can accommodate up to three hundred guests.",
+            "ptExample": "O hotel pode acomodar até trezentos hóspedes."
+          },
+          {
+            "enExample": "We changed the plan to accommodate her needs.",
+            "ptExample": "Mudamos o plano para atender às necessidades dela."
+          }
+        ],
+        "synonyms": ["house", "hold", "fit"],
+        "seeAlso": ["hotel", "space"],
+        "notes": [
+          {
+            "enNote": "Remember the double c and double m: “accommodate”, not “acommodate”.",
+            "ptNote": "Lembre do c duplo e do m duplo: “accommodate”, não “acommodate”."
+          }
+        ]
+      },
+      {
+        "word": "accomplishment",
+        "phonetics": "/əˈkɑːm.plɪʃ.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "something difficult that you succeed in doing",
+        "ptDefinition": "conquista; realização",
+        "examples": [
+          {
+            "enExample": "Finishing the marathon was a great personal accomplishment for him.",
+            "ptExample": "Terminar a maratona foi uma grande conquista pessoal para ele."
+          }
+        ],
+        "synonyms": ["achievement", "success"],
+        "antonyms": ["failure"],
+        "seeAlso": ["achieve"]
+      },
+      {
+        "word": "accordance",
+        "phonetics": "/əˈkɔːr.dəns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "agreement with a rule, used mainly in the phrase “in accordance with”",
+        "ptDefinition": "conformidade; acordo",
+        "examples": [
+          {
+            "enExample": "The company acted in accordance with local safety laws.",
+            "ptExample": "A empresa agiu em conformidade com as leis locais de segurança."
+          }
+        ],
+        "synonyms": ["agreement", "conformity"],
+        "notes": [
+          {
+            "enNote": "It almost always appears in the fixed phrase “in accordance with”.",
+            "ptNote": "Quase sempre aparece na expressão fixa “in accordance with”."
+          }
+        ]
+      },
+      {
+        "word": "accordingly",
+        "phonetics": "/əˈkɔːr.dɪŋ.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a way that is suitable for the situation or what was said",
+        "ptDefinition": "consequentemente; de acordo com isso",
+        "examples": [
+          {
+            "enExample": "The weather changed, so we planned the trip accordingly.",
+            "ptExample": "O tempo mudou, então planejamos a viagem de acordo com isso."
+          }
+        ],
+        "synonyms": ["therefore", "consequently"],
+        "seeAlso": ["according to"]
+      },
+      {
+        "word": "accountability",
+        "phonetics": "/əˌkaʊn.təˈbɪl.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fact of being responsible for your actions and having to explain them",
+        "ptDefinition": "responsabilidade; prestação de contas",
+        "examples": [
+          {
+            "enExample": "Voters are demanding more accountability from their politicians.",
+            "ptExample": "Os eleitores estão exigindo mais responsabilidade dos políticos."
+          }
+        ],
+        "synonyms": ["responsibility", "answerability"],
+        "seeAlso": ["accountable", "transparency"]
+      },
+      {
+        "word": "accountable",
+        "phonetics": "/əˈkaʊn.t̬ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "responsible for your actions and required to explain them",
+        "ptDefinition": "responsável; que deve prestar contas",
+        "examples": [
+          {
+            "enExample": "Managers are accountable to the director for their spending.",
+            "ptExample": "Os gerentes são responsáveis perante a diretora por seus gastos."
+          }
+        ],
+        "synonyms": ["responsible", "answerable"],
+        "notes": [
+          {
+            "enNote": "The pattern is “accountable to someone for something”.",
+            "ptNote": "A estrutura é “accountable to someone for something”."
+          }
+        ]
+      },
+      {
+        "word": "accountant",
+        "phonetics": "/əˈkaʊn.t̬ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person whose job is to keep or check financial records",
+        "ptDefinition": "contador; contabilista",
+        "examples": [
+          {
+            "enExample": "Our accountant prepares the tax documents every February.",
+            "ptExample": "Nosso contador prepara os documentos do imposto todo fevereiro."
+          }
+        ],
+        "synonyms": ["bookkeeper", "auditor"],
+        "seeAlso": ["accounting", "tax"]
+      },
+      {
+        "word": "accounting",
+        "phonetics": "/əˈkaʊn.t̬ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of keeping and checking financial records",
+        "ptDefinition": "contabilidade",
+        "examples": [
+          {
+            "enExample": "She studied accounting before joining the family business.",
+            "ptExample": "Ela estudou contabilidade antes de entrar no negócio da família."
+          }
+        ],
+        "seeAlso": ["accountant", "finance"]
+      },
+      {
+        "word": "accumulate",
+        "phonetics": "/əˈkjuː.mjə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to collect or increase in amount over a period of time",
+        "ptDefinition": "acumular",
+        "examples": [
+          {
+            "enExample": "Dust had accumulated on the shelves while nobody was home.",
+            "ptExample": "A poeira se acumulou nas prateleiras enquanto ninguém estava em casa."
+          }
+        ],
+        "synonyms": ["collect", "gather", "build up"],
+        "antonyms": ["spend", "reduce"],
+        "seeAlso": ["accumulation"]
+      },
+      {
+        "word": "accumulation",
+        "phonetics": "/əˌkjuː.mjəˈleɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a gradual increase or collection of something over time",
+        "ptDefinition": "acumulação",
+        "examples": [
+          {
+            "enExample": "The accumulation of small mistakes caused a serious problem.",
+            "ptExample": "O acúmulo de pequenos erros causou um problema sério."
+          }
+        ],
+        "synonyms": ["build-up", "collection"],
+        "seeAlso": ["accumulate"]
+      },
+      {
+        "word": "accuracy",
+        "phonetics": "/ˈæk.jɚ.ə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "how correct or exact something is",
+        "ptDefinition": "precisão; exatidão",
+        "examples": [
+          {
+            "enExample": "The accuracy of the weather report has improved a lot.",
+            "ptExample": "A precisão da previsão do tempo melhorou muito."
+          }
+        ],
+        "synonyms": ["precision", "exactness"],
+        "antonyms": ["inaccuracy"],
+        "seeAlso": ["accurate"]
+      },
+      {
+        "word": "accusation",
+        "phonetics": "/ˌæk.jəˈzeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a claim that someone has done something wrong or illegal",
+        "ptDefinition": "acusação",
+        "examples": [
+          {
+            "enExample": "He denied the accusation and asked for a fair investigation.",
+            "ptExample": "Ele negou a acusação e pediu uma investigação justa."
+          }
+        ],
+        "synonyms": ["claim", "charge"],
+        "seeAlso": ["accuse", "accused"]
+      },
+      {
+        "word": "accused",
+        "phonetics": "/əˈkjuːzd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person in a court case who is said to have committed a crime",
+        "ptDefinition": "acusado; réu",
+        "examples": [
+          {
+            "enExample": "The accused sat quietly next to her lawyer in court.",
+            "ptExample": "A acusada ficou quieta ao lado do advogado no tribunal."
+          }
+        ],
+        "seeAlso": ["accusation", "trial"],
+        "notes": [
+          {
+            "enNote": "It is nearly always used with “the”: “the accused”, never “an accused”.",
+            "ptNote": "Quase sempre é usado com “the”: “the accused”, nunca “an accused”."
+          }
+        ]
+      },
+      {
+        "word": "acquisition",
+        "phonetics": "/ˌæk.wəˈzɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of getting or buying something, especially a company",
+        "ptDefinition": "aquisição",
+        "examples": [
+          {
+            "enExample": "The acquisition of the small startup cost millions of dollars.",
+            "ptExample": "A aquisição da pequena startup custou milhões de dólares."
+          }
+        ],
+        "synonyms": ["purchase", "takeover"],
+        "antonyms": ["sale"],
+        "seeAlso": ["acquire", "company"]
+      },
+      {
+        "word": "acre",
+        "phonetics": "/ˈeɪ.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of land area, about four thousand square metres",
+        "ptDefinition": "acre; medida de área de terra",
+        "examples": [
+          {
+            "enExample": "They grow coffee on twenty acres of land.",
+            "ptExample": "Eles cultivam café em vinte acres de terra."
+          }
+        ],
+        "seeAlso": ["hectare", "field"],
+        "notes": [
+          {
+            "enNote": "One acre is about 0.4 hectares, a little smaller than a football field.",
+            "ptNote": "Um acre equivale a cerca de 0,4 hectares, um pouco menos que um campo de futebol."
+          }
+        ]
+      },
+      {
+        "word": "activate",
+        "phonetics": "/ˈæk.tə.veɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a device, system or process start working",
+        "ptDefinition": "ativar",
+        "examples": [
+          {
+            "enExample": "Press this button to activate the alarm system.",
+            "ptExample": "Aperte este botão para ativar o sistema de alarme."
+          }
+        ],
+        "synonyms": ["start", "switch on", "trigger"],
+        "antonyms": ["deactivate", "turn off"],
+        "seeAlso": ["activation", "button"]
+      },
+      {
+        "word": "activation",
+        "phonetics": "/ˌæk.təˈveɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of making a device or system start working",
+        "ptDefinition": "ativação",
+        "examples": [
+          {
+            "enExample": "The activation of the new account takes about ten minutes.",
+            "ptExample": "A ativação da nova conta leva cerca de dez minutos."
+          }
+        ],
+        "seeAlso": ["activate"]
+      },
+      {
+        "word": "activist",
+        "phonetics": "/ˈæk.tə.vɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who works hard to cause political or social change",
+        "ptDefinition": "ativista",
+        "examples": [
+          {
+            "enExample": "The young activist spoke about climate change at the school.",
+            "ptExample": "O jovem ativista falou sobre mudanças climáticas na escola."
+          }
+        ],
+        "synonyms": ["campaigner", "protester"],
+        "seeAlso": ["protest", "campaign"]
+      },
+      {
+        "word": "acute",
+        "phonetics": "/əˈkjuːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very serious or severe, or very sharp and strong",
+        "ptDefinition": "agudo; grave; intenso",
+        "examples": [
+          {
+            "enExample": "The city has an acute shortage of affordable housing.",
+            "ptExample": "A cidade tem uma escassez grave de moradia barata."
+          },
+          {
+            "enExample": "He felt an acute pain in his lower back.",
+            "ptExample": "Ele sentiu uma dor aguda na parte inferior das costas."
+          }
+        ],
+        "synonyms": ["severe", "serious", "sharp"],
+        "antonyms": ["mild", "slight"],
+        "seeAlso": ["chronic"]
+      },
+      {
+        "word": "adaptation",
+        "phonetics": "/ˌæd.əpˈteɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change made to suit a new situation or use",
+        "ptDefinition": "adaptação",
+        "examples": [
+          {
+            "enExample": "The film is an adaptation of a famous Brazilian novel.",
+            "ptExample": "O filme é uma adaptação de um romance brasileiro famoso."
+          }
+        ],
+        "synonyms": ["adjustment", "change", "version"],
+        "seeAlso": ["adapt", "novel"]
+      },
+      {
+        "word": "addiction",
+        "phonetics": "/əˈdɪk.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the inability to stop using or doing something harmful",
+        "ptDefinition": "dependência; vício",
+        "examples": [
+          {
+            "enExample": "The clinic helps people who are fighting drug addiction.",
+            "ptExample": "A clínica ajuda pessoas que estão lutando contra a dependência de drogas."
+          }
+        ],
+        "synonyms": ["dependence", "habit"],
+        "seeAlso": ["addict", "addicted"]
+      },
+      {
+        "word": "additionally",
+        "phonetics": "/əˈdɪʃ.ən.əl.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "used to add one more fact or reason",
+        "ptDefinition": "além disso; adicionalmente",
+        "examples": [
+          {
+            "enExample": "Additionally, students receive a free dictionary at the start.",
+            "ptExample": "Além disso, os alunos recebem um dicionário gratuito no início."
+          }
+        ],
+        "synonyms": ["also", "moreover", "besides"],
+        "seeAlso": ["in addition"]
+      },
+      {
+        "word": "adhere",
+        "phonetics": "/ədˈhɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stick firmly to a surface, or to follow a rule closely",
+        "ptDefinition": "aderir; seguir uma regra",
+        "examples": [
+          {
+            "enExample": "The sticker adheres well to clean, dry glass.",
+            "ptExample": "O adesivo adere bem a vidro limpo e seco."
+          },
+          {
+            "enExample": "All members must adhere to the rules of the club.",
+            "ptExample": "Todos os sócios devem seguir as regras do clube."
+          }
+        ],
+        "synonyms": ["stick", "follow", "obey"],
+        "seeAlso": ["adhesive"],
+        "notes": [
+          {
+            "enNote": "For rules, the verb is followed by “to”: “adhere to the rules”.",
+            "ptNote": "Para regras, o verbo pede “to”: “adhere to the rules”."
+          }
+        ]
+      },
+      {
+        "word": "adjacent",
+        "phonetics": "/əˈdʒeɪ.sənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "next to or very near something else",
+        "ptDefinition": "adjacente; vizinho",
+        "examples": [
+          {
+            "enExample": "The office is in the building adjacent to the station.",
+            "ptExample": "O escritório fica no prédio ao lado da estação."
+          }
+        ],
+        "synonyms": ["neighbouring", "nearby", "next"],
+        "notes": [
+          {
+            "enNote": "It is followed by “to”: “the room adjacent to the kitchen”.",
+            "ptNote": "É seguido de “to”: “the room adjacent to the kitchen”."
+          }
+        ]
+      },
+      {
+        "word": "adjustment",
+        "phonetics": "/əˈdʒʌst.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small change made to improve something or make it fit",
+        "ptDefinition": "ajuste",
+        "examples": [
+          {
+            "enExample": "A small adjustment to the handlebars made the bike comfortable.",
+            "ptExample": "Um pequeno ajuste no guidão deixou a bicicleta confortável."
+          }
+        ],
+        "synonyms": ["change", "alteration", "tweak"],
+        "seeAlso": ["adjust"]
+      },
+      {
+        "word": "administer",
+        "phonetics": "/ədˈmɪn.ə.stɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to manage an organization, or to give a drug or treatment",
+        "ptDefinition": "administrar; aplicar",
+        "examples": [
+          {
+            "enExample": "The fund is administered by a group of local volunteers.",
+            "ptExample": "O fundo é administrado por um grupo de voluntários locais."
+          },
+          {
+            "enExample": "A nurse administered the medicine through a small tube.",
+            "ptExample": "Uma enfermeira administrou o remédio por um tubinho."
+          }
+        ],
+        "synonyms": ["manage", "run", "give"],
+        "seeAlso": ["administration"]
+      },
+      {
+        "word": "administration",
+        "phonetics": "/ədˌmɪn.əˈstreɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the work of managing an organization or a country",
+        "ptDefinition": "administração; gestão",
+        "examples": [
+          {
+            "enExample": "She works in administration at the city hospital.",
+            "ptExample": "Ela trabalha na administração do hospital municipal."
+          }
+        ],
+        "synonyms": ["management", "running"],
+        "seeAlso": ["administer", "administrative"]
+      },
+      {
+        "word": "administrative",
+        "phonetics": "/ədˈmɪn.ə.streɪ.t̬ɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to managing or organizing the work of an institution",
+        "ptDefinition": "administrativo",
+        "examples": [
+          {
+            "enExample": "Most administrative tasks can now be done online.",
+            "ptExample": "A maioria das tarefas administrativas agora pode ser feita on-line."
+          }
+        ],
+        "synonyms": ["managerial", "organizational"],
+        "seeAlso": ["administration"]
+      },
+      {
+        "word": "administrator",
+        "phonetics": "/ədˈmɪn.ə.streɪ.t̬ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who manages the work and systems of an organization",
+        "ptDefinition": "administrador",
+        "examples": [
+          {
+            "enExample": "The school administrator answered questions about the new timetable.",
+            "ptExample": "O administrador da escola respondeu a perguntas sobre o novo horário."
+          }
+        ],
+        "synonyms": ["manager", "director"],
+        "seeAlso": ["administration"]
+      },
+      {
+        "word": "admission",
+        "phonetics": "/ədˈmɪʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of letting someone enter, or a statement that something is true",
+        "ptDefinition": "admissão; entrada; confissão",
+        "examples": [
+          {
+            "enExample": "Admission to the exhibition is free for students.",
+            "ptExample": "A entrada na exposição é gratuita para estudantes."
+          },
+          {
+            "enExample": "His admission that he was wrong surprised everyone.",
+            "ptExample": "A admissão de que estava errado surpreendeu todo mundo."
+          }
+        ],
+        "synonyms": ["entry", "confession"],
+        "antonyms": ["refusal"],
+        "seeAlso": ["admit"]
+      },
+      {
+        "word": "adolescent",
+        "phonetics": "/ˌæd.əˈles.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young person between being a child and an adult",
+        "ptDefinition": "adolescente",
+        "examples": [
+          {
+            "enExample": "Many adolescents need more sleep than adults do.",
+            "ptExample": "Muitos adolescentes precisam de mais sono do que os adultos."
+          }
+        ],
+        "synonyms": ["teenager", "youth"],
+        "seeAlso": ["teenage", "adult"]
+      },
+      {
+        "word": "adoption",
+        "phonetics": "/əˈdɑːp.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of legally taking a child into your family",
+        "ptDefinition": "adoção",
+        "examples": [
+          {
+            "enExample": "The couple began the adoption process two years ago.",
+            "ptExample": "O casal começou o processo de adoção dois anos atrás."
+          }
+        ],
+        "seeAlso": ["adopt", "family"]
+      },
+      {
+        "word": "adverse",
+        "phonetics": "/ˌædˈvɝːs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "negative, harmful or not helpful",
+        "ptDefinition": "adverso; negativo",
+        "examples": [
+          {
+            "enExample": "The medicine can have adverse effects on older patients.",
+            "ptExample": "O remédio pode ter efeitos adversos em pacientes idosos."
+          }
+        ],
+        "synonyms": ["harmful", "negative", "unfavourable"],
+        "antonyms": ["favourable", "positive"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “adverse” (harmful) with “averse” (not liking something).",
+            "ptNote": "Não confunda “adverse” (prejudicial) com “averse” (que não gosta de algo)."
+          }
+        ]
+      },
+      {
+        "word": "advocate",
+        "phonetics": "/ˈæd.və.keɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to publicly support an idea, plan or way of doing something",
+        "ptDefinition": "defender; advogar por",
+        "examples": [
+          {
+            "enExample": "The doctor advocates a simple diet and more walking.",
+            "ptExample": "O médico defende uma dieta simples e mais caminhadas."
+          }
+        ],
+        "synonyms": ["support", "promote", "recommend"],
+        "antonyms": ["oppose"],
+        "seeAlso": ["supporter"],
+        "notes": [
+          {
+            "enNote": "As a verb it ends with /keɪt/; the noun “advocate” ends with /kət/.",
+            "ptNote": "Como verbo termina em /keɪt/; o substantivo “advocate” termina em /kət/."
+          }
+        ]
+      },
+      {
+        "word": "aesthetic",
+        "phonetics": "/esˈθet̬.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to beauty and the way something looks",
+        "ptDefinition": "estético",
+        "examples": [
+          {
+            "enExample": "The old building has great aesthetic value for the city.",
+            "ptExample": "O prédio antigo tem grande valor estético para a cidade."
+          }
+        ],
+        "synonyms": ["artistic", "visual"],
+        "seeAlso": ["beauty", "design"]
+      },
+      {
+        "word": "affordable",
+        "phonetics": "/əˈfɔːr.də.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "cheap enough for ordinary people to pay for",
+        "ptDefinition": "acessível; com preço razoável",
+        "examples": [
+          {
+            "enExample": "The city needs more affordable homes for young families.",
+            "ptExample": "A cidade precisa de mais moradias acessíveis para famílias jovens."
+          }
+        ],
+        "synonyms": ["cheap", "reasonable", "low-cost"],
+        "antonyms": ["expensive", "unaffordable"],
+        "seeAlso": ["afford"]
+      },
+      {
+        "word": "aftermath",
+        "phonetics": "/ˈæf.tɚ.mæθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the situation that follows a bad event or disaster",
+        "ptDefinition": "consequências; rescaldo",
+        "examples": [
+          {
+            "enExample": "In the aftermath of the flood, many roads were closed.",
+            "ptExample": "Depois da enchente, muitas estradas ficaram fechadas."
+          }
+        ],
+        "synonyms": ["consequences", "result"],
+        "notes": [
+          {
+            "enNote": "It is usually used in the phrase “in the aftermath of”.",
+            "ptNote": "Normalmente aparece na expressão “in the aftermath of”."
+          }
+        ]
+      },
+      {
+        "word": "agenda",
+        "phonetics": "/əˈdʒen.də/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a list of things to discuss at a meeting",
+        "ptDefinition": "pauta; ordem do dia",
+        "examples": [
+          {
+            "enExample": "The first item on the agenda is the new budget.",
+            "ptExample": "O primeiro item da pauta é o novo orçamento."
+          }
+        ],
+        "synonyms": ["schedule", "plan"],
+        "seeAlso": ["meeting"]
+      },
+      {
+        "word": "aggression",
+        "phonetics": "/əˈɡreʃ.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "angry or violent behaviour towards other people",
+        "ptDefinition": "agressão; agressividade",
+        "examples": [
+          {
+            "enExample": "The school has a clear policy against aggression and bullying.",
+            "ptExample": "A escola tem uma política clara contra agressão e bullying."
+          }
+        ],
+        "synonyms": ["violence", "hostility"],
+        "seeAlso": ["aggressive"]
+      },
+      {
+        "word": "agricultural",
+        "phonetics": "/ˌæɡ.rəˈkʌl.tʃɚ.əl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to farming and the growing of food",
+        "ptDefinition": "agrícola",
+        "examples": [
+          {
+            "enExample": "The region depends on agricultural exports like coffee and soy.",
+            "ptExample": "A região depende de exportações agrícolas como café e soja."
+          }
+        ],
+        "seeAlso": ["agriculture", "farm"]
+      },
+      {
+        "word": "agriculture",
+        "phonetics": "/ˈæɡ.rɪ.kʌl.tʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the practice or science of farming",
+        "ptDefinition": "agricultura",
+        "examples": [
+          {
+            "enExample": "Agriculture employs a large part of the population here.",
+            "ptExample": "A agricultura emprega grande parte da população aqui."
+          }
+        ],
+        "synonyms": ["farming", "cultivation"],
+        "seeAlso": ["farmer", "crop"]
+      },
+      {
+        "word": "ah",
+        "phonetics": "/ɑː/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to express surprise, pleasure or understanding",
+        "ptDefinition": "ah",
+        "examples": [
+          {
+            "enExample": "Ah, now I understand what you meant!",
+            "ptExample": "Ah, agora entendi o que você quis dizer!"
+          }
+        ]
+      },
+      {
+        "word": "aide",
+        "phonetics": "/eɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who helps an important person with their work",
+        "ptDefinition": "assessor; assistente",
+        "examples": [
+          {
+            "enExample": "A senior aide to the president spoke to journalists.",
+            "ptExample": "Um assessor sênior do presidente falou com jornalistas."
+          }
+        ],
+        "synonyms": ["assistant", "adviser"],
+        "notes": [
+          {
+            "enNote": "“Aide” and “aid” sound the same but have different meanings.",
+            "ptNote": "“Aide” e “aid” têm o mesmo som, mas significados diferentes."
+          }
+        ]
+      },
+      {
+        "word": "aids",
+        "phonetics": "/eɪdz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious disease that destroys the body’s ability to fight infection",
+        "ptDefinition": "aids; doença grave que ataca o sistema imunológico",
+        "examples": [
+          {
+            "enExample": "The clinic offers free tests for AIDS and other infections.",
+            "ptExample": "A clínica oferece testes gratuitos para aids e outras infecções."
+          }
+        ],
+        "seeAlso": ["virus", "infection"],
+        "notes": [
+          {
+            "enNote": "It is usually written “AIDS” in capitals and is never used in the plural.",
+            "ptNote": "Geralmente é escrito “AIDS” em maiúsculas e nunca vai para o plural."
+          }
+        ]
+      },
+      {
+        "word": "airline",
+        "phonetics": "/ˈer.laɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company that carries passengers and goods by plane",
+        "ptDefinition": "companhia aérea",
+        "examples": [
+          {
+            "enExample": "The airline cancelled our flight because of strong winds.",
+            "ptExample": "A companhia aérea cancelou nosso voo por causa dos ventos fortes."
+          }
+        ],
+        "synonyms": ["carrier", "air carrier"],
+        "seeAlso": ["flight", "airport"]
+      },
+      {
+        "word": "albeit",
+        "phonetics": "/ɔːlˈbiː.ɪt/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "although; used to add a fact that slightly contrasts",
+        "ptDefinition": "embora; ainda que",
+        "examples": [
+          {
+            "enExample": "He accepted the job, albeit with little enthusiasm.",
+            "ptExample": "Ele aceitou o emprego, embora com pouco entusiasmo."
+          }
+        ],
+        "synonyms": ["although", "though"],
+        "notes": [
+          {
+            "enNote": "It is formal and usually comes before a phrase, not a full clause.",
+            "ptNote": "É formal e geralmente vem antes de uma frase curta, não de uma oração completa."
+          }
+        ]
+      },
+      {
+        "word": "album",
+        "phonetics": "/ˈæl.bəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a collection of songs or photographs kept together",
+        "ptDefinition": "álbum",
+        "examples": [
+          {
+            "enExample": "Their new album has twelve songs and one bonus track.",
+            "ptExample": "O novo álbum deles tem doze músicas e uma faixa bônus."
+          }
+        ],
+        "synonyms": ["record", "collection"],
+        "seeAlso": ["song", "band"]
+      },
+      {
+        "word": "alert",
+        "phonetics": "/əˈlɝːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to warn someone about a danger or problem",
+        "ptDefinition": "alertar; avisar",
+        "examples": [
+          {
+            "enExample": "The police alerted residents about the escaped animal.",
+            "ptExample": "A polícia alertou os moradores sobre o animal que escapou."
+          }
+        ],
+        "synonyms": ["warn", "notify", "inform"],
+        "seeAlso": ["alarm", "warning"]
+      },
+      {
+        "word": "alien",
+        "phonetics": "/ˈeɪ.li.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a creature from another planet, or a person from a foreign country",
+        "ptDefinition": "alienígena; estrangeiro",
+        "examples": [
+          {
+            "enExample": "The film is about aliens who visit a small town.",
+            "ptExample": "O filme é sobre alienígenas que visitam uma cidade pequena."
+          }
+        ],
+        "synonyms": ["foreigner", "outsider"],
+        "seeAlso": ["space", "planet"],
+        "notes": [
+          {
+            "enNote": "Calling a person an “alien” sounds official or unfriendly; say “foreigner” instead.",
+            "ptNote": "Chamar uma pessoa de “alien” soa oficial ou hostil; prefira “foreigner”."
+          }
+        ]
+      },
+      {
+        "word": "alignment",
+        "phonetics": "/əˈlaɪn.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the correct position of parts in relation to each other",
+        "ptDefinition": "alinhamento",
+        "examples": [
+          {
+            "enExample": "The mechanic checked the alignment of the front wheels.",
+            "ptExample": "O mecânico verificou o alinhamento das rodas dianteiras."
+          }
+        ],
+        "synonyms": ["positioning", "arrangement"],
+        "seeAlso": ["align"]
+      },
+      {
+        "word": "alike",
+        "phonetics": "/əˈlaɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "similar to each other in appearance or character",
+        "ptDefinition": "parecido; semelhante",
+        "examples": [
+          {
+            "enExample": "The two sisters look so alike that people confuse them.",
+            "ptExample": "As duas irmãs são tão parecidas que as pessoas as confundem."
+          }
+        ],
+        "synonyms": ["similar", "identical"],
+        "antonyms": ["different", "unlike"],
+        "notes": [
+          {
+            "enNote": "It comes after the verb: “they look alike”, not “they are alike people”.",
+            "ptNote": "Vem depois do verbo: “they look alike”, não “they are alike people”."
+          }
+        ]
+      },
+      {
+        "word": "allege",
+        "phonetics": "/əˈledʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that something is true without giving proof",
+        "ptDefinition": "alegar; afirmar sem provas",
+        "examples": [
+          {
+            "enExample": "The report alleges that the company hid important information.",
+            "ptExample": "O relatório alega que a empresa escondeu informações importantes."
+          }
+        ],
+        "synonyms": ["claim", "assert"],
+        "seeAlso": ["allegedly", "accuse"],
+        "notes": [
+          {
+            "enNote": "It is formal and common in news: “he is alleged to have stolen money”.",
+            "ptNote": "É formal e comum nas notícias: “he is alleged to have stolen money”."
+          }
+        ]
+      },
+      {
+        "word": "allegedly",
+        "phonetics": "/əˈledʒ.ɪd.li/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "according to what people say, but not yet proved",
+        "ptDefinition": "supostamente; segundo o que se diz",
+        "examples": [
+          {
+            "enExample": "He allegedly took money from the company account.",
+            "ptExample": "Ele supostamente tirou dinheiro da conta da empresa."
+          }
+        ],
+        "synonyms": ["supposedly", "reportedly"],
+        "seeAlso": ["allege"]
+      },
+      {
+        "word": "alliance",
+        "phonetics": "/əˈlaɪ.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an agreement between countries or groups to work together",
+        "ptDefinition": "aliança",
+        "examples": [
+          {
+            "enExample": "The two parties formed an alliance before the election.",
+            "ptExample": "Os dois partidos formaram uma aliança antes da eleição."
+          }
+        ],
+        "synonyms": ["partnership", "union", "agreement"],
+        "antonyms": ["rivalry"],
+        "seeAlso": ["ally", "agreement"]
+      },
+      {
+        "word": "allocate",
+        "phonetics": "/ˈæl.ə.keɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give money, time or space for a particular purpose",
+        "ptDefinition": "destinar; alocar",
+        "examples": [
+          {
+            "enExample": "The council allocated more money to public transport this year.",
+            "ptExample": "A prefeitura destinou mais dinheiro ao transporte público este ano."
+          }
+        ],
+        "synonyms": ["assign", "give", "distribute"],
+        "seeAlso": ["allocation", "budget"],
+        "notes": [
+          {
+            "enNote": "The pattern is “allocate something to someone or something”.",
+            "ptNote": "A estrutura é “allocate something to someone or something”."
+          }
+        ]
+      },
+      {
+        "word": "allocation",
+        "phonetics": "/ˌæl.əˈkeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of giving out money, time or resources for a purpose",
+        "ptDefinition": "alocação; distribuição",
+        "examples": [
+          {
+            "enExample": "The allocation of funds to each school was announced today.",
+            "ptExample": "A distribuição de verbas para cada escola foi anunciada hoje."
+          }
+        ],
+        "synonyms": ["distribution", "assignment"],
+        "seeAlso": ["allocate"]
+      },
+      {
+        "word": "allowance",
+        "phonetics": "/əˈlaʊ.əns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "money given regularly, for example to a child or for a trip",
+        "ptDefinition": "mesada; ajuda de custo",
+        "examples": [
+          {
+            "enExample": "She saves half of her monthly allowance in a jar.",
+            "ptExample": "Ela guarda metade da mesada mensal num cofrinho."
+          }
+        ],
+        "synonyms": ["pocket money", "stipend"],
+        "seeAlso": ["budget", "salary"],
+        "notes": [
+          {
+            "enNote": "For money given to a child, British English usually says “pocket money”.",
+            "ptNote": "Para dinheiro dado a uma criança, o inglês britânico geralmente diz “pocket money”."
+          }
+        ]
+      },
+      {
+        "word": "aluminium",
+        "phonetics": "/ˌæl.jəˈmɪn.i.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light silver metal used for cans, foil and machine parts",
+        "ptDefinition": "alumínio",
+        "examples": [
+          {
+            "enExample": "The frame of the bike is made of light aluminium.",
+            "ptExample": "O quadro da bicicleta é feito de alumínio leve."
+          }
+        ],
+        "seeAlso": ["metal", "foil"],
+        "notes": [
+          {
+            "enNote": "American English spells and says it “aluminum”: /əˈluː.mə.nəm/.",
+            "ptNote": "O inglês americano escreve e pronuncia “aluminum”: /əˈluː.mə.nəm/."
+          }
+        ]
+      },
+      {
+        "word": "amateur",
+        "phonetics": "/ˈæm.ə.tʃɚ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "doing an activity for pleasure, not as a paid job",
+        "ptDefinition": "amador",
+        "examples": [
+          {
+            "enExample": "He plays amateur football on Sundays with his neighbours.",
+            "ptExample": "Ele joga futebol amador aos domingos com os vizinhos."
+          }
+        ],
+        "synonyms": ["non-professional", "recreational"],
+        "antonyms": ["professional"],
+        "notes": [
+          {
+            "enNote": "As an insult, “amateur” means someone who does something badly.",
+            "ptNote": "Como insulto, “amateur” significa alguém que faz algo mal."
+          }
+        ]
+      },
+      {
+        "word": "ambassador",
+        "phonetics": "/æmˈbæs.ə.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official who represents their country in another country",
+        "ptDefinition": "embaixador",
+        "examples": [
+          {
+            "enExample": "The Brazilian ambassador invited us to a cultural evening.",
+            "ptExample": "O embaixador brasileiro nos convidou para uma noite cultural."
+          }
+        ],
+        "seeAlso": ["embassy", "diplomat"]
+      },
+      {
+        "word": "ambitious",
+        "phonetics": "/æmˈbɪʃ.əs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "wanting very much to succeed or achieve something difficult",
+        "ptDefinition": "ambicioso",
+        "examples": [
+          {
+            "enExample": "She is ambitious and hopes to run her own company.",
+            "ptExample": "Ela é ambiciosa e espera ter a própria empresa."
+          }
+        ],
+        "synonyms": ["determined", "driven"],
+        "antonyms": ["unambitious"],
+        "seeAlso": ["ambition"]
+      },
+      {
+        "word": "amend",
+        "phonetics": "/əˈmend/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make small changes to a law, document or text",
+        "ptDefinition": "alterar; emendar",
+        "examples": [
+          {
+            "enExample": "Parliament voted to amend the law on data protection.",
+            "ptExample": "O parlamento votou para alterar a lei de proteção de dados."
+          }
+        ],
+        "synonyms": ["change", "revise", "modify"],
+        "seeAlso": ["amendment"]
+      },
+      {
+        "word": "amendment",
+        "phonetics": "/əˈmend.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small change made to a law, document or agreement",
+        "ptDefinition": "emenda; alteração",
+        "examples": [
+          {
+            "enExample": "The senate approved an amendment to the housing law.",
+            "ptExample": "O senado aprovou uma emenda à lei de habitação."
+          }
+        ],
+        "synonyms": ["change", "revision"],
+        "seeAlso": ["amend"]
+      },
+      {
+        "word": "amid",
+        "phonetics": "/əˈmɪd/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in the middle of something, or during an event",
+        "ptDefinition": "em meio a; durante",
+        "examples": [
+          {
+            "enExample": "She smiled amid all the noise and confusion.",
+            "ptExample": "Ela sorriu em meio a todo aquele barulho e confusão."
+          }
+        ],
+        "synonyms": ["among", "during"],
+        "notes": [
+          {
+            "enNote": "It is formal and common in news writing: “amid reports of… ”.",
+            "ptNote": "É formal e comum no jornalismo: “amid reports of… ”."
+          }
+        ]
+      },
+      {
+        "word": "analogy",
+        "phonetics": "/əˈnæl.ə.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a comparison that shows how two things are similar",
+        "ptDefinition": "analogia",
+        "examples": [
+          {
+            "enExample": "The teacher used an analogy between the heart and a pump.",
+            "ptExample": "A professora usou uma analogia entre o coração e uma bomba."
+          }
+        ],
+        "synonyms": ["comparison", "parallel"],
+        "seeAlso": ["compare", "metaphor"],
+        "notes": [
+          {
+            "enNote": "The usual patterns are “an analogy between” and “by analogy with”.",
+            "ptNote": "As estruturas usuais são “an analogy between” e “by analogy with”."
+          }
+        ]
+      },
+      {
+        "word": "analyst",
+        "phonetics": "/ˈæn.əl.ɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone whose job is to study information and explain it",
+        "ptDefinition": "analista",
+        "examples": [
+          {
+            "enExample": "The analyst expects prices to fall next month.",
+            "ptExample": "O analista espera que os preços caiam no próximo mês."
+          }
+        ],
+        "seeAlso": ["analysis", "analyse"]
+      },
+      {
+        "word": "ancestor",
+        "phonetics": "/ˈæn.ses.tɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a member of your family who lived a long time ago",
+        "ptDefinition": "antepassado; ancestral",
+        "examples": [
+          {
+            "enExample": "Her ancestors came from a small village in Italy.",
+            "ptExample": "Os antepassados dela vieram de um vilarejo na Itália."
+          }
+        ],
+        "synonyms": ["forefather", "forebear"],
+        "antonyms": ["descendant"],
+        "seeAlso": ["family tree"]
+      },
+      {
+        "word": "anchor",
+        "phonetics": "/ˈæŋ.kɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a heavy metal object that stops a boat from moving",
+        "ptDefinition": "âncora",
+        "examples": [
+          {
+            "enExample": "The captain dropped the anchor near the quiet beach.",
+            "ptExample": "O capitão jogou a âncora perto da praia tranquila."
+          }
+        ],
+        "seeAlso": ["boat", "harbour"]
+      },
+      {
+        "word": "angel",
+        "phonetics": "/ˈeɪn.dʒəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a spirit from heaven, often shown as a person with wings",
+        "ptDefinition": "anjo",
+        "examples": [
+          {
+            "enExample": "The children drew angels with golden wings above the clouds.",
+            "ptExample": "As crianças desenharam anjos com asas douradas sobre as nuvens."
+          }
+        ],
+        "seeAlso": ["heaven", "wing"],
+        "notes": [
+          {
+            "enNote": "Do not confuse “angel” with “angle”, which means a corner or a point of view.",
+            "ptNote": "Não confunda “angel” com “angle”, que significa ângulo ou ponto de vista."
+          }
+        ]
+      },
+      {
+        "word": "animation",
+        "phonetics": "/ˌæn.əˈmeɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the making of films from drawings or models that seem to move",
+        "ptDefinition": "animação",
+        "examples": [
+          {
+            "enExample": "The studio is famous for its hand-drawn animation.",
+            "ptExample": "O estúdio é famoso pela animação feita à mão."
+          }
+        ],
+        "synonyms": ["cartoon", "cartoons"],
+        "seeAlso": ["cartoon", "film"]
+      },
+      {
+        "word": "announcement",
+        "phonetics": "/əˈnaʊns.mənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a spoken or written statement that gives information to people",
+        "ptDefinition": "anúncio; comunicado",
+        "examples": [
+          {
+            "enExample": "The airline made an announcement about the delayed flight.",
+            "ptExample": "A companhia aérea fez um comunicado sobre o voo atrasado."
+          }
+        ],
+        "synonyms": ["statement", "notice", "declaration"],
+        "seeAlso": ["announce"]
+      },
+      {
+        "word": "anonymous",
+        "phonetics": "/əˈnɑː.nə.məs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "with a name that is not known or not made public",
+        "ptDefinition": "anônimo",
+        "examples": [
+          {
+            "enExample": "The newspaper received an anonymous letter about the case.",
+            "ptExample": "O jornal recebeu uma carta anônima sobre o caso."
+          }
+        ],
+        "synonyms": ["unnamed", "unknown"],
+        "antonyms": ["known", "named"],
+        "seeAlso": ["anonymity"]
+      },
+      {
+        "word": "any more",
+        "partOfSpeech": "phrase",
+        "enDefinition": "used to mean “no longer” or to ask for an extra amount",
+        "ptDefinition": "não mais; mais um pouco",
+        "examples": [
+          {
+            "enExample": "I don’t live in that neighbourhood any more.",
+            "ptExample": "Eu não moro mais naquele bairro."
+          },
+          {
+            "enExample": "Would you like any more rice with your dinner?",
+            "ptExample": "Você quer mais um pouco de arroz com o jantar?"
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "American English usually writes “anymore” as one word for “no longer”.",
+            "ptNote": "O inglês americano geralmente escreve “anymore” junto quando significa “não mais”."
+          }
+        ]
+      },
+      {
+        "word": "apology",
+        "phonetics": "/əˈpɑː.lə.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "words or a message saying that you are sorry",
+        "ptDefinition": "desculpa; pedido de desculpas",
+        "examples": [
+          {
+            "enExample": "The manager sent a public apology to the customers.",
+            "ptExample": "O gerente enviou um pedido de desculpas público aos clientes."
+          }
+        ],
+        "synonyms": ["excuse", "expression of regret"],
+        "seeAlso": ["apologize"]
+      },
+      {
+        "word": "app",
+        "phonetics": "/æp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a program that you download and use on a phone or tablet",
+        "ptDefinition": "aplicativo; app",
+        "examples": [
+          {
+            "enExample": "This app helps you practise English for ten minutes a day.",
+            "ptExample": "Este aplicativo ajuda você a praticar inglês dez minutos por dia."
+          }
+        ],
+        "synonyms": ["application", "program"],
+        "seeAlso": ["phone", "download"]
+      },
+      {
+        "word": "apparatus",
+        "phonetics": "/ˌæp.əˈræt̬.əs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of equipment used for a particular purpose",
+        "ptDefinition": "aparelho; equipamento",
+        "examples": [
+          {
+            "enExample": "The laboratory bought new apparatus for the chemistry lessons.",
+            "ptExample": "O laboratório comprou novos equipamentos para as aulas de química."
+          }
+        ],
+        "synonyms": ["equipment", "device", "gear"],
+        "notes": [
+          {
+            "enNote": "The plural is “apparatuses”, not “apparati”.",
+            "ptNote": "O plural é “apparatuses”, não “apparati”."
+          }
+        ]
+      },
+      {
+        "word": "appealing",
+        "phonetics": "/əˈpiː.lɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "attractive or interesting in a pleasant way",
+        "ptDefinition": "atraente; convidativo",
+        "examples": [
+          {
+            "enExample": "Working from home is appealing to many young parents.",
+            "ptExample": "Trabalhar de casa é atraente para muitos pais jovens."
+          }
+        ],
+        "synonyms": ["attractive", "inviting"],
+        "antonyms": ["unappealing", "unattractive"],
+        "seeAlso": ["appeal"]
+      },
+      {
+        "word": "appetite",
+        "phonetics": "/ˈæp.ə.taɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the natural desire to eat, or a strong wish for something",
+        "ptDefinition": "apetite; vontade",
+        "examples": [
+          {
+            "enExample": "The walk in the cold air gave the children a big appetite.",
+            "ptExample": "A caminhada no ar frio deu às crianças um grande apetite."
+          }
+        ],
+        "synonyms": ["hunger", "desire"],
+        "seeAlso": ["hungry", "food"]
+      },
+      {
+        "word": "applaud",
+        "phonetics": "/əˈplɔːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to clap your hands to show that you liked something",
+        "ptDefinition": "aplaudir",
+        "examples": [
+          {
+            "enExample": "The audience applauded for a long time after the concert.",
+            "ptExample": "A plateia aplaudiu por muito tempo depois do concerto."
+          }
+        ],
+        "synonyms": ["clap", "cheer"],
+        "seeAlso": ["applause"]
+      },
+      {
+        "word": "applicable",
+        "phonetics": "/əˈplɪk.ə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relevant to a particular person, situation or rule",
+        "ptDefinition": "aplicável",
+        "examples": [
+          {
+            "enExample": "These rules are not applicable to children under twelve.",
+            "ptExample": "Estas regras não se aplicam a crianças menores de doze anos."
+          }
+        ],
+        "synonyms": ["relevant", "valid"],
+        "antonyms": ["irrelevant"],
+        "seeAlso": ["apply"],
+        "notes": [
+          {
+            "enNote": "The usual pattern is “applicable to”: “the discount is applicable to all tickets”.",
+            "ptNote": "A estrutura usual é “applicable to”: “the discount is applicable to all tickets”."
+          }
+        ]
+      },
+      {
+        "word": "applicant",
+        "phonetics": "/ˈæp.lɪ.kənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who formally asks for a job, place or service",
+        "ptDefinition": "candidato; requerente",
+        "examples": [
+          {
+            "enExample": "Each applicant must send a short letter and a CV.",
+            "ptExample": "Cada candidato deve enviar uma carta curta e um currículo."
+          }
+        ],
+        "synonyms": ["candidate", "job-seeker"],
+        "seeAlso": ["apply", "application"]
+      }
+    ]
   }
 ]
