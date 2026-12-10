@@ -4,6 +4,7 @@ import { useNavigate } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ProgressCollectionCard } from "@/components/content/ProgressCollectionCard";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import {
   audiobooks,
   audiobookPreview,
@@ -44,6 +45,13 @@ export default function Audiobooks() {
     <div>
       <PageHeader eyebrow="Skills • Listening" title="Audiobooks" />
 
+      <TableOfContents
+        items={listeningLevels.map((level) => ({
+          href: level.slug,
+          label: level.title,
+        }))}
+      />
+
       <div className="grid gap-4">
         {listeningLevels.map((level) => {
           const completedCount = level.titles.filter((item) =>
@@ -64,43 +72,48 @@ export default function Audiobooks() {
           };
 
           return (
-          <ProgressCollectionCard
-            key={level.slug}
-            title={level.title}
-            eyebrow={level.exam}
-            description={level.wordCount}
-            completedCount={completedCount}
-            totalCount={level.titles.length}
-            resetAriaLabel={`Reset ${level.title} progress`}
-            onReset={resetLevel}
-            disableResetWhenEmpty
-            emptyMessage="Books coming soon."
-            emptyMessageItalic
-            items={level.titles.map((item) => {
-              const isAvailable = availableAudiobookSlugs.has(
-                item.slug as AudiobookSlug,
-              );
-              const isCompleted =
-                isAvailable && completedAudiobooks.has(item.slug);
-              const isPreview = item.slug === audiobookPreview.slug;
-              const isLocalDraft = import.meta.env.DEV && item.slug === "treasure-island";
-              const isLocked = isAuthenticated === false && !isPreview && !isLocalDraft;
+            <div key={level.slug} id={level.slug} className="scroll-mt-4">
+              <ProgressCollectionCard
+                title={level.title}
+                eyebrow={level.exam}
+                description={level.wordCount}
+                completedCount={completedCount}
+                totalCount={level.titles.length}
+                resetAriaLabel={`Reset ${level.title} progress`}
+                onReset={resetLevel}
+                disableResetWhenEmpty
+                emptyMessage="Books coming soon."
+                emptyMessageItalic
+                items={level.titles.map((item) => {
+                  const isAvailable = availableAudiobookSlugs.has(
+                    item.slug as AudiobookSlug,
+                  );
+                  const isCompleted =
+                    isAvailable && completedAudiobooks.has(item.slug);
+                  const isPreview = item.slug === audiobookPreview.slug;
+                  const isLocalDraft =
+                    import.meta.env.DEV && item.slug === "treasure-island";
+                  const isLocked =
+                    isAuthenticated === false && !isPreview && !isLocalDraft;
 
-              return {
-                id: item.slug,
-                title: item.title,
-                description: item.description,
-                meta: item.duration,
-                isCompleted,
-                isLocked,
-                ariaLabel: `${isLocked ? "Locked" : isCompleted ? "Completed" : "Open"} ${item.title}`,
-                onClick:
-                  (isAuthenticated || isPreview || isLocalDraft) && isAvailable && item.slug in audiobooks
-                    ? () => navigate(`/audiobooks/${item.slug}`)
-                    : undefined,
-              };
-            })}
-          />
+                  return {
+                    id: item.slug,
+                    title: item.title,
+                    description: item.description,
+                    meta: item.duration,
+                    isCompleted,
+                    isLocked,
+                    ariaLabel: `${isLocked ? "Locked" : isCompleted ? "Completed" : "Open"} ${item.title}`,
+                    onClick:
+                      (isAuthenticated || isPreview || isLocalDraft) &&
+                      isAvailable &&
+                      item.slug in audiobooks
+                        ? () => navigate(`/audiobooks/${item.slug}`)
+                        : undefined,
+                  };
+                })}
+              />
+            </div>
           );
         })}
       </div>

@@ -133,7 +133,13 @@ export const listeningLevels: readonly ListeningLevel[] = [
           "Marcel, a French detective mouse, teams up with his friend Henry in London to rescue stolen Shakespeare letters before a flight to New York.",
         duration: "--",
       },
-
+      {
+        slug: "mother-teresa",
+        title: "Mother Teresa",
+        description:
+          "The life of Mother Teresa, from her childhood in Skopje to her selfless work helping the poor in Calcutta.",
+        duration: "17:07",
+      },
       {
         slug: "the-adventures-of-tom-sawyer",
         title: "The Adventures of Tom Sawyer",
@@ -181,6 +187,12 @@ export const listeningLevels: readonly ListeningLevel[] = [
         description: "Herman Melville · complete 13-chapter Elementary reader.",
         duration: "--",
       },
+      {
+        slug: "robin-hood",
+        title: "Robin Hood",
+        description: "Retold by Liz Austin · Penguin Readers Level 2",
+        duration: "--",
+      },
     ],
   },
   // Pre-Intermediate
@@ -190,6 +202,13 @@ export const listeningLevels: readonly ListeningLevel[] = [
     exam: "PET",
     wordCount: "1200 headwords",
     titles: [
+      {
+        slug: "hamlet",
+        title: "Hamlet",
+        description:
+          "William Shakespeare’s classic tragedy of Prince Hamlet, the Ghost, and revenge in Denmark.",
+        duration: "--",
+      },
       {
         slug: "pirates-of-caribbean-at-worlds-end",
         title: "Pirates of the Caribbean: At World’s End",
@@ -205,7 +224,15 @@ export const listeningLevels: readonly ListeningLevel[] = [
     title: "Intermediate",
     exam: "PET",
     wordCount: "1700 headwords",
-    titles: [],
+    titles: [
+      {
+        slug: "gladiator",
+        title: "Gladiator",
+        description:
+          "Dewey Gram · General Maximus is betrayed and becomes a slave and gladiator in Rome’s Colosseum. Penguin Readers Level 4.",
+        duration: "--",
+      },
+    ],
   },
   // Upper-Intermediate
   {

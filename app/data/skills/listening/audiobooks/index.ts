@@ -96,6 +96,7 @@ import { tinkersIsland } from "./starter/tinkers-island";
 import { whoWantsToBeAStar } from "./starter/who-wants-to-be-a-star";
 
 // Beginner
+import { motherTeresa } from "./beginner/mother-teresa";
 import { theAdventuresOfTomSawyer } from "./beginner/the-adventures-of-tom-sawyer";
 
 // Elementary
@@ -103,14 +104,17 @@ import { aliceInWonderland } from "./elementary/alice-in-wonderland";
 import { donQuixote } from "./elementary/don-quixote";
 import { mobyDick } from "./elementary/moby-dick";
 import { projectOmega } from "./elementary/project-omega";
+import { robinHood } from "./elementary/robin-hood";
 import { treasureIsland } from "./elementary/treasure-island";
 
 // Pre-intermediate
+import { hamlet } from "./pre-intermediate/hamlet";
 import { piratesOfCaribbeanAtWorldsEnd } from "./pre-intermediate/pirates-of-caribbean-at-worlds-end";
 
 // Lower-intermediate
 
 // Intermediate
+import { gladiator } from "./intermediate/gladiator";
 
 // Upper-intermediate
 
@@ -179,6 +183,7 @@ export const audiobooks = {
   [whoWantsToBeAStar.slug]: withSectionAudioPaths(whoWantsToBeAStar),
 
   // Beginner
+  [motherTeresa.slug]: withSectionAudioPaths(motherTeresa, "beginner"),
   [theAdventuresOfTomSawyer.slug]: withSectionAudioPaths(
     theAdventuresOfTomSawyer,
     "beginner",
@@ -193,10 +198,19 @@ export const audiobooks = {
   [donQuixote.slug]: withSectionAudioPaths(donQuixote, "elementary", 2),
   [mobyDick.slug]: withSectionAudioPaths(mobyDick, "elementary"),
   [projectOmega.slug]: withSectionAudioPaths(projectOmega, "elementary"),
+  [robinHood.slug]: withSectionAudioPaths(robinHood, "elementary"),
+  [hamlet.slug]: withSectionAudioPaths(hamlet, "pre-intermediate"),
   [piratesOfCaribbeanAtWorldsEnd.slug]: withSectionAudioPaths(
     piratesOfCaribbeanAtWorldsEnd,
     "pre-intermediate",
   ),
+
+  // Intermediate
+  [gladiator.slug]: withSectionAudioPaths(gladiator, "intermediate"),
+
+  // Upper-intermediate
+
+  // Advanced
   [braveNewWorld.slug]: withSectionAudioPaths(braveNewWorld, "advanced"),
 };
 
@@ -227,6 +241,7 @@ export const availableAudiobookSlugs: ReadonlySet<AudiobookSlug> = new Set([
   "who-wants-to-be-a-star",
 
   // Beginner
+  motherTeresa.slug,
   theAdventuresOfTomSawyer.slug,
 
   // Elementary
@@ -235,13 +250,16 @@ export const availableAudiobookSlugs: ReadonlySet<AudiobookSlug> = new Set([
   donQuixote.slug,
   mobyDick.slug,
   projectOmega.slug,
+  robinHood.slug,
 
   // Pre-Intermediate
+  hamlet.slug,
   piratesOfCaribbeanAtWorldsEnd.slug,
 
   // Lower-Intermediate
 
   // Intermediate
+  gladiator.slug,
 
   // Upper-Intermediate
 
