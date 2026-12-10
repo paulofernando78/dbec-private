@@ -18,20 +18,8 @@ const isProtectedPath = (pathname) =>
 export async function onRequest(context) {
   const url = new URL(context.request.url);
 
-  if (url.pathname === "/") {
-    const token = readCookie(context.request, "dbec_session");
-    const session = await verifySession(token, context.env.SESSION_SECRET);
-
-    if (session) {
-      url.pathname =
-        session.role === "teacher"
-          ? "/teacher/dashboard"
-          : `/dashboard/${encodeURIComponent(session.studentId)}`;
-      url.search = "";
-      return Response.redirect(url.toString(), 302);
-    }
-  }
-
+  // A home é pública também para quem já entrou: o aluno pode voltar a ela
+  // sem ser jogado de volta ao painel. Quem quiser o painel usa o atalho.
   if (!isProtectedPath(url.pathname)) {
     return context.next();
   }

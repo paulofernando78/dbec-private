@@ -49,11 +49,10 @@ export default function Home() {
   const [greetingIndex, setGreetingIndex] = useState(0);
   const [opacity, setOpacity] = useState(1);
 
-  const dashboardPath = useSession()?.dashboardPath;
-
-  useEffect(() => {
-    if (dashboardPath) navigate(dashboardPath, { replace: true });
-  }, [dashboardPath, navigate]);
+  const session = useSession();
+  // A home continua acessível para quem já entrou: o botão "Entrar" leva ao
+  // painel, mas o aluno pode voltar aqui sem ser redirecionado de novo.
+  const dashboardPath = session?.dashboardPath ?? "/dashboard";
 
   useEffect(() => {
     let timeout: ReturnType<typeof setTimeout>;
@@ -132,10 +131,10 @@ export default function Home() {
             </ul>
             <div className="mt-auto flex justify-center pt-6">
               <Button
-                onClick={() => navigate("/dashboard")}
+                onClick={() => navigate(dashboardPath)}
                 className="uppercase"
               >
-                entrar
+                {session ? "continuar" : "entrar"}
               </Button>
             </div>
           </article>

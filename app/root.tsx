@@ -28,6 +28,7 @@ import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
 import {
+  Eye,
   House,
   Info,
   LoaderCircle,
@@ -206,7 +207,8 @@ function AppContent() {
       <div className="app-container">
         {showTopBar && (
           <Card className="flex min-h-10.25 items-center justify-between gap-2">
-            {/* Fora das páginas de apresentação, a Home é a volta ao deck. */}
+            {/* A Home fica acessível mesmo com a sessão ativa: quem está logado
+                pode passear pelo site e voltar ao painel pelo atalho. */}
             {!isPresentationPage && (
               <Button
                 ariaLabel="Home"
@@ -230,6 +232,14 @@ function AppContent() {
                   onClick={() => navigate("/about")}
                   className="size-10! p-0.75!"
                 />
+                {isAuthenticated && session?.dashboardPath && (
+                  <Button
+                    ariaLabel="Dashboard"
+                    icon={<Eye />}
+                    onClick={() => navigate(session.dashboardPath)}
+                    className="size-10! p-0.75!"
+                  />
+                )}
               </div>
             )}
             {location.pathname !== "/" && (
