@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import {
   BookOpenText,
   Brush,
-  ChevronDown,
   Eraser,
   PaintBucket,
   Plus,
@@ -17,6 +16,7 @@ import { useNavigate } from "react-router";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameField, GameSelect } from "@/components/games/GameField";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameLobbyCard } from "@/components/games/GameLobbyCard";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
@@ -500,123 +500,93 @@ export default function DrawAndGuess() {
               "The round ends when the timer runs out or someone guesses.",
             ]}
           />
-          <GameRoomEntryCard className="mx-auto lg:mx-0">
-            <p className="mb-4 text-slate-500">
-              Choose a theme and level, create a room, and share its code.
-              Players draw and guess English words on their own devices.
-            </p>
-            <label htmlFor="draw-theme" className="mb-2 block font-bold">
-              Theme
-            </label>
-            <div className="relative mb-4">
-              <select
-                id="draw-theme"
-                value={themeId}
-                onChange={(event) => setThemeId(event.target.value)}
-                className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-              >
-                {themes.map((theme) => (
-                  <option key={theme.id} value={theme.id}>
-                    {theme.label}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                aria-hidden="true"
-                className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700"
-              />
-            </div>
-            <label htmlFor="draw-level" className="mb-2 block font-bold">
-              Level
-            </label>
-            <div className="relative mb-4">
-              <select
-                id="draw-level"
-                value={difficulty}
-                onChange={(event) =>
-                  setDifficulty(event.target.value as Difficulty)
-                }
-                className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-              >
-                {difficulties.map((level) => (
-                  <option key={level.id} value={level.id}>
-                    {level.label}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                aria-hidden="true"
-                className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700"
-              />
-            </div>
-            <p className="mb-2 font-bold">Time</p>
-            <div
-              className="mb-4 grid grid-cols-2 gap-2 max-[420px]:grid-cols-1"
-              role="group"
-              aria-label="Round timer"
-            >
-              <Button
-                fullWidth
-                pressed={timed}
-                onClick={() => setTimed(true)}
-                className={timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
-              >
-                Timed
-              </Button>
-              <Button
-                fullWidth
-                pressed={!timed}
-                onClick={() => setTimed(false)}
-                className={!timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
-              >
-                No time
-              </Button>
-            </div>
-            {timed && (
-              <div className="relative mb-4">
-                <select
-                  id="draw-timer"
-                  aria-label="Round time"
-                  value={timerSeconds}
-                  onChange={(event) =>
-                    setTimerSeconds(Number(event.target.value))
-                  }
-                  className="w-full appearance-none rounded-lg border border-slate-300 bg-white py-3 pr-10 pl-3 text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+          <GameRoomEntryCard
+            className="mx-auto lg:mx-0"
+            description="Choose a theme and level, create a room, and share its code. Players draw and guess English words on their own devices."
+            error={error || undefined}
+          >
+            <div className="space-y-4">
+              <GameField label="Theme" htmlFor="draw-theme">
+                <GameSelect
+                  id="draw-theme"
+                  value={themeId}
+                  onChange={setThemeId}
                 >
-                  {timerOptions.map((seconds) => (
-                    <option key={seconds} value={seconds}>
-                      {seconds} seconds
+                  {themes.map((theme) => (
+                    <option key={theme.id} value={theme.id}>
+                      {theme.label}
                     </option>
                   ))}
-                </select>
-                <ChevronDown
-                  aria-hidden="true"
-                  className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-700"
-                />
-              </div>
-            )}
-            {(session || isDevPreview) && (
-              <Button
-                onClick={() => void createRoom()}
-                icon={<Plus />}
-                className="mb-5 w-full!"
-              >
-                Create room
-              </Button>
-            )}
-            <GameJoinRoomRow
-              roomCode={roomCode}
-              onRoomCodeChange={setRoomCode}
-              onJoin={() => connect(roomCode)}
-            />
-            {connection === "connecting" && (
-              <p className="mt-3 text-slate-500">Connecting…</p>
-            )}
-            {error && (
-              <p role="alert" className="mt-3 text-red-600">
-                {error}
-              </p>
-            )}
+                </GameSelect>
+              </GameField>
+              <GameField label="Level" htmlFor="draw-level">
+                <GameSelect
+                  id="draw-level"
+                  value={difficulty}
+                  onChange={(value) => setDifficulty(value as Difficulty)}
+                >
+                  {difficulties.map((level) => (
+                    <option key={level.id} value={level.id}>
+                      {level.label}
+                    </option>
+                  ))}
+                </GameSelect>
+              </GameField>
+              <GameField label="Time">
+                <div
+                  className="grid grid-cols-2 gap-2 max-[420px]:grid-cols-1"
+                  role="group"
+                  aria-label="Round timer"
+                >
+                  <Button
+                    fullWidth
+                    pressed={timed}
+                    onClick={() => setTimed(true)}
+                    className={timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
+                  >
+                    Timed
+                  </Button>
+                  <Button
+                    fullWidth
+                    pressed={!timed}
+                    onClick={() => setTimed(false)}
+                    className={!timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
+                  >
+                    No time
+                  </Button>
+                </div>
+                {timed && (
+                  <GameSelect
+                    ariaLabel="Round time"
+                    value={timerSeconds}
+                    onChange={(value) => setTimerSeconds(Number(value))}
+                  >
+                    {timerOptions.map((seconds) => (
+                      <option key={seconds} value={seconds}>
+                        {seconds} seconds
+                      </option>
+                    ))}
+                  </GameSelect>
+                )}
+              </GameField>
+              {(session || isDevPreview) && (
+                <Button
+                  onClick={() => void createRoom()}
+                  icon={<Plus />}
+                  fullWidth
+                >
+                  Create room
+                </Button>
+              )}
+              <GameJoinRoomRow
+                roomCode={roomCode}
+                onRoomCodeChange={setRoomCode}
+                onJoin={() => connect(roomCode)}
+              />
+              {connection === "connecting" && (
+                <p className="text-sm text-slate-500">Connecting…</p>
+              )}
+            </div>
           </GameRoomEntryCard>
           </div>
         ) : (
@@ -799,24 +769,15 @@ export default function DrawAndGuess() {
                             style={{ backgroundColor: item }}
                           />
                         ))}
-                        <div className="relative">
-                          <select
-                            aria-label="Brush width"
-                            value={width}
-                            onChange={(event) =>
-                              setWidth(Number(event.target.value))
-                            }
-                            className="appearance-none rounded-lg border border-slate-300 bg-white py-2 pr-10 pl-3 text-slate-900"
-                          >
-                            <option value={3}>Thin</option>
-                            <option value={5}>Medium</option>
-                            <option value={10}>Thick</option>
-                          </select>
-                          <ChevronDown
-                            aria-hidden="true"
-                            className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-slate-700"
-                          />
-                        </div>
+                        <GameSelect
+                          ariaLabel="Brush width"
+                          value={width}
+                          onChange={(value) => setWidth(Number(value))}
+                        >
+                          <option value={3}>Thin</option>
+                          <option value={5}>Medium</option>
+                          <option value={10}>Thick</option>
+                        </GameSelect>
                         <Button
                           ariaLabel="Clear entire drawing"
                           icon={<X />}

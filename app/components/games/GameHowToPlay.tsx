@@ -6,15 +6,20 @@ type GameHowToPlayProps = {
   className?: string;
 };
 
+/**
+ * Card de instruções compartilhado pelos jogos online. O título vem do `Card`
+ * (como no card “Online classroom game”) e o corpo usa os mesmos tamanhos de
+ * fonte em todos os jogos.
+ */
 export function GameHowToPlay({ intro, steps, className }: GameHowToPlayProps) {
   return (
     <Card
       maxContent
+      title="How to play"
       className={`bg-(--surface) shadow-sm${className ? ` ${className}` : ""}`}
     >
-      <h2 className="text-xl font-black">How to play</h2>
       {intro && <p className="text-sm text-slate-500">{intro}</p>}
-      <ol className="mt-4 space-y-2 text-sm text-slate-600">
+      <ol className="mt-4 space-y-2 text-sm leading-6 text-slate-600">
         {steps.map((step, index) => (
           <li key={index}>{`${index + 1}. ${step}`}</li>
         ))}

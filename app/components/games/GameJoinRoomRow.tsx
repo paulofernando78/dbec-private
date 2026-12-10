@@ -36,7 +36,7 @@ export function GameJoinRoomRow({
         inputMode="numeric"
         pattern="[0-9]*"
         autoComplete="one-time-code"
-        className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-[clamp(0.5rem,2vw,1rem)] py-3 text-center text-[clamp(0.75rem,4vw,1.25rem)] font-black uppercase tracking-[clamp(0.08em,1.2vw,0.3em)] text-slate-900"
+        className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-center text-xl font-black uppercase tracking-[0.2em] text-slate-900"
       />
       <Button icon={<LogIn />} disabled={disabled} onClick={onJoin}>
         Join

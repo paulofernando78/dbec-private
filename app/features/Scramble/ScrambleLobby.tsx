@@ -3,7 +3,8 @@ import { Plus } from "lucide-react";
 
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
-import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
+import { GameField, GameSelect } from "@/components/games/GameField";
+import { GameLobbyCard } from "@/components/games/GameLobbyCard";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
@@ -69,14 +70,12 @@ export function ScrambleLobby({
             "Words are validated against the course dictionary.",
           ]}
         />
-        <GameRoomEntryCard className="w-fit justify-self-center lg:justify-self-start">
-          <p className="mb-4 text-sm text-slate-500">
-            Create a room and share the five-digit code with your class. Add
-            bots to the room after the students arrive.
-          </p>
-
+        <GameRoomEntryCard
+          className="w-fit justify-self-center lg:justify-self-start"
+          description="Create a room and share the five-digit code with your class. Add bots to the room after the students arrive."
+          error={error || undefined}
+        >
           <Button
-            className="mt-4 w-full!"
             fullWidth
             icon={<Plus />}
             disabled={(!session && !isDevPreview) || isCreating}
@@ -101,7 +100,6 @@ export function ScrambleLobby({
           {connection === "connecting" && (
             <p className="mt-3 text-sm text-slate-500">Connecting…</p>
           )}
-          {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
         </GameRoomEntryCard>
       </div>
     );
@@ -152,15 +150,13 @@ export function ScrambleLobby({
           config={
             isHost ? (
               <>
-                <label className="grid gap-1 text-sm font-bold text-slate-900">
-                  Bots in this room
-                  <select
-                    className={gameSelectClassName}
+                <GameField label="Bots in this room">
+                  <GameSelect
                     value={Math.min(room.botCount, maxBots)}
-                    onChange={(event) =>
+                    onChange={(value) =>
                       send({
                         type: "room:configure",
-                        botCount: Number(event.target.value),
+                        botCount: Number(value),
                         botLevel: room.botLevel,
                       })
                     }
@@ -170,18 +166,19 @@ export function ScrambleLobby({
                         {count}
                       </option>
                     ))}
-                  </select>
-                </label>
-                <label className="grid gap-1 text-sm font-bold text-slate-900">
-                  Difficulty
-                  <select
-                    className={gameSelectClassName}
+                  </GameSelect>
+                </GameField>
+                <GameField
+                  label="Difficulty"
+                  hint={`${room.turnSeconds} seconds per turn`}
+                >
+                  <GameSelect
                     value={room.botLevel}
-                    onChange={(event) =>
+                    onChange={(value) =>
                       send({
                         type: "room:configure",
                         botCount: room.botCount,
-                        botLevel: event.target.value,
+                        botLevel: value,
                       })
                     }
                   >
@@ -190,11 +187,8 @@ export function ScrambleLobby({
                         {option.label}
                       </option>
                     ))}
-                  </select>
-                  <span className="text-xs font-semibold text-slate-500">
-                    {room.turnSeconds} seconds per turn
-                  </span>
-                </label>
+                  </GameSelect>
+                </GameField>
               </>
             ) : undefined
           }

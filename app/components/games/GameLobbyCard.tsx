@@ -4,10 +4,6 @@ import { Copy, Play, Users } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 
-/** Select padrão das configurações de sala (bots, dificuldade, nível). */
-export const gameSelectClassName =
-  "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900";
-
 type GameLobbyCardProps = {
   roomCode: string;
   /** Texto abaixo da configuração: quem pode iniciar a partida. */
@@ -71,9 +67,9 @@ export const GameLobbyCard = ({
             {config}
           </div>
         )}
-        <p className="mt-4 text-slate-500">{hint}</p>
+        <p className="mt-4 text-sm text-slate-500">{hint}</p>
         {error && (
-          <p className="mt-3 rounded-lg bg-red-50 p-3 font-semibold text-red-700">
+          <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm font-semibold text-red-700">
             {error}
           </p>
         )}

@@ -9,7 +9,8 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
-import { GameLobbyCard, gameSelectClassName } from "@/components/games/GameLobbyCard";
+import { GameField, GameSelect } from "@/components/games/GameField";
+import { GameLobbyCard } from "@/components/games/GameLobbyCard";
 import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
@@ -387,17 +388,25 @@ export default function Uno() {
             "The first player with no cards left wins.",
           ]}
         />
-        <GameRoomEntryCard className="justify-self-center lg:justify-self-start">
-          <p className="mb-5 text-slate-500">Create a room and share its code. Each player should open this page on their own device.</p>
+        <GameRoomEntryCard
+          className="justify-self-center lg:justify-self-start"
+          description="Create a room and share its code. Each player should open this page on their own device."
+          error={error || undefined}
+        >
           {(session || isDevPreview) && (
-            <Button onClick={() => void createRoom()} icon={<Plus />} className="mb-5 w-full!">Create room</Button>
+            <Button onClick={() => void createRoom()} icon={<Plus />} fullWidth>
+              Create room
+            </Button>
           )}
           <GameJoinRoomRow
+            className="mt-4"
             roomCode={roomCode}
             onRoomCodeChange={setRoomCode}
             onJoin={() => connect(roomCode)}
-          />          {connection === "connecting" && <p className="mt-3 text-sm text-slate-500">Connecting…</p>}
-          {error && <p className="mt-3 font-semibold text-red-600">{error}</p>}
+          />
+          {connection === "connecting" && (
+            <p className="mt-3 text-sm text-slate-500">Connecting…</p>
+          )}
         </GameRoomEntryCard>
         </div>
       ) : (
@@ -443,21 +452,26 @@ export default function Uno() {
                 onStart={isHost ? () => send({ type: "game:start" }) : undefined}
                 config={
                   isHost ? (
-                    <>
-                      <label className="grid gap-1 text-sm font-bold text-slate-900">
-                        Bots in this room
-                        <select
-                          value={botCount}
-                          onChange={(event) => send({ type: "room:configure", botCount: Number(event.target.value) })}
-                          className={gameSelectClassName}
-                        >
-                          {Array.from({ length: maxBots + 1 }, (_, count) => (
-                            <option key={count} value={count}>{count}</option>
-                          ))}
-                        </select>
-                      </label>
-                      <p className="text-xs font-semibold text-slate-500">Bots take the empty seats and play automatically.</p>
-                    </>
+                    <GameField
+                      label="Bots in this room"
+                      hint="Bots take the empty seats and play automatically."
+                    >
+                      <GameSelect
+                        value={botCount}
+                        onChange={(value) =>
+                          send({
+                            type: "room:configure",
+                            botCount: Number(value),
+                          })
+                        }
+                      >
+                        {Array.from({ length: maxBots + 1 }, (_, count) => (
+                          <option key={count} value={count}>
+                            {count}
+                          </option>
+                        ))}
+                      </GameSelect>
+                    </GameField>
                   ) : undefined
                 }
                 hint={`${hostName} can start with two or more players.`}
