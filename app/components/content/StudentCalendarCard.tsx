@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { IconAction } from "@/components/ui/IconAction";
 import { useSession } from "@/hooks/useSession";
+import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { CALENDAR_CARD_OPEN_STORAGE_KEY } from "@/utils/session-storage";
 import { subscribeCalendarChanged } from "@/utils/calendar-events";
 import { getCalendarStatusOption } from "@/utils/calendar-status";
@@ -121,6 +122,11 @@ export const StudentCalendarCard = ({
 }) => {
   const session = useSession();
   const navigate = useNavigate();
+  const {
+    ref: weekScrollRef,
+    isDragging,
+    events: dragEvents,
+  } = useDraggableScroll();
   const isTeacher = session?.role === "teacher";
   const teacherId = session?.userId;
   const [now, setNow] = useState<Date | null>(null);
@@ -344,7 +350,25 @@ export const StudentCalendarCard = ({
           <p className="text-center text-gray-500">…</p>
         ) : (
           <>
-            <div className="overflow-x-auto pb-1">
+            <div
+              ref={weekScrollRef}
+              {...dragEvents}
+              // Um clique no olho do aluno não deve virar arrasto da semana.
+              onMouseDown={(event) => {
+                if (
+                  (event.target as HTMLElement).closest(
+                    "button, a, input, select",
+                  )
+                ) {
+                  return;
+                }
+
+                dragEvents.onMouseDown(event);
+              }}
+              className={`overflow-x-auto pb-1 ${
+                isDragging ? "cursor-grabbing select-none" : "cursor-grab"
+              }`}
+            >
               <ul className="grid min-w-277 grid-cols-5 gap-2">
                 {days.map((day) => {
                   const dayLessons = lessonsByDay.get(day.key) ?? [];

@@ -4,6 +4,7 @@ import { Eye, MessageCircle, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { PlacementAttemptReview } from "@/components/content/PlacementAttemptReview";
+import { useDraggableScroll } from "@/utils/useDraggableScroll";
 
 type PlacementAttempt = {
   id: number;
@@ -56,6 +57,11 @@ export const PlacementAttempts = () => {
   const [deleting, setDeleting] = useState<PlacementAttempt | null>(null);
   const [isDeleting, setIsDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState("");
+  const {
+    ref: tableScrollRef,
+    isDragging,
+    events: dragEvents,
+  } = useDraggableScroll();
 
   useEffect(() => {
     let active = true;
@@ -127,7 +133,23 @@ export const PlacementAttempts = () => {
 
   return (
     <>
-      <div className="overflow-x-auto">
+      <div
+        ref={tableScrollRef}
+        {...dragEvents}
+        // Os botões de ação não devem iniciar o arrasto da tabela.
+        onMouseDown={(event) => {
+          if (
+            (event.target as HTMLElement).closest("button, a, input, select")
+          ) {
+            return;
+          }
+
+          dragEvents.onMouseDown(event);
+        }}
+        className={`overflow-x-auto ${
+          isDragging ? "cursor-grabbing select-none" : "cursor-grab"
+        }`}
+      >
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-700">
