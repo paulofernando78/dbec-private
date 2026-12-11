@@ -265,7 +265,7 @@ const PresenceList = ({
       {items.map((item) => (
         <li
           key={item.key}
-          className="flex min-w-0 items-center gap-2.5 rounded-lg px-2 py-2 odd:bg-(--background)"
+          className="flex min-w-0 items-center gap-2.5 rounded-lg p-4 odd:bg-(--background)"
         >
           <span
             className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[role].container} ${onlineAvatarClasses[role].icon}`}
