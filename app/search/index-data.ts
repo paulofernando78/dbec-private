@@ -89,10 +89,17 @@ const pageItems: readonly SearchItem[] = [
     keywords: "audio books listening",
   },
   {
+    title: "Vocabulary",
+    category: "Language",
+    description: "Vocabulário: palavras parecidas, expressões e falsos cognatos.",
+    href: "/vocabulary",
+    keywords: "vocabulary vocabulário palavras",
+  },
+  {
     title: "Qual usar?",
     category: "Language · Vocabulary",
     description: "Commonly confused English words.",
-    href: "/vocabulary",
+    href: "/vocabulary/qual-usar",
     keywords: "vocabulary which one palavras parecidas",
   },
   {
@@ -106,6 +113,15 @@ const pageItems: readonly SearchItem[] = [
     category: "Language · Vocabulary · Como se diz?",
     description: "Entenda quando usar finish, end ou run out of.",
     href: "/vocabulary/como-se-diz/acabar",
+  },
+  {
+    title: "Phrasal Verbs",
+    category: "Language",
+    description:
+      "Os phrasal verbs mais comuns com explicações, exemplos e áudio.",
+    href: "/phrasal-verbs",
+    keywords:
+      "phrasal verbs get up wake up turn on turn off look for find out run out of give up look after put off call off",
   },
   {
     title: "Grammar",

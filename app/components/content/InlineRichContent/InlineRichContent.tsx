@@ -4,6 +4,7 @@ import type { ContentToken, RichContent } from "@/helpers/content";
 import { Audio } from "@/components/ui/Audio";
 import { Mark } from "@/components/content/Mark";
 import { AttentionMark } from "@/components/content/AttentionMark";
+import { AnswerMark } from "@/components/content/AnswerMark";
 import { BoldMark } from "@/components/content/BoldMark";
 import { Underline } from "@/components/content/Underline";
 import { PartOfSpeech } from "@/components/content/PartOfSpeech";
@@ -131,6 +132,11 @@ export const InlineRichContent = ({ value }: InlineRichContentProps) => {
             break;
           case "attentionMark":
             content = <AttentionMark>{part.part}</AttentionMark>;
+            break;
+          case "answerMark":
+            content = (
+              <AnswerMark number={part.number}>{part.part}</AnswerMark>
+            );
             break;
           case "bold-mark":
             content = <BoldMark>{part.part}</BoldMark>;

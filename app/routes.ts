@@ -35,6 +35,7 @@ export default [
     route("/levels/*", "routes/legacy-course.tsx"),
     route("/travel", "routes/travel.tsx"),
     route("/job-interviews", "routes/job-interviews.tsx"),
+    route("/phrasal-verbs", "routes/phrasal-verbs.tsx"),
     route("/everyday-activities", "routes/everyday-activities.tsx"),
     route(
       "/everyday-activities/first-thing-in-the-morning",
@@ -74,7 +75,8 @@ export default [
       "routes/authentic-content/builder.tsx",
     ),
 
-    route("/vocabulary", "routes/vocabulary.tsx"),
+    route("/vocabulary", "routes/vocabulary-index.tsx"),
+    route("/vocabulary/qual-usar", "routes/vocabulary-qual-usar.tsx"),
     route("/vocabulary/como-se-diz/:entry?", "routes/como-se-diz.tsx"),
     route("/vocabulary/:topic", "routes/vocabulary-topic.tsx"),
     route("/vocabulary/reference/:topic", "routes/vocabulary-reference.tsx"),

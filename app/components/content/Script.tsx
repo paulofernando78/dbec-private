@@ -18,6 +18,11 @@ export interface ScriptProps {
   /** Estado controlado externamente (usado com `hideButton`). */
   open?: boolean;
   onToggle?: () => void;
+  /**
+   * Altura máxima da área rolável do texto (padrão `max-h-100`). Em janelas
+   * baixas, como a do player de vídeo, passe um limite relativo ao viewport.
+   */
+  scrollAreaClassName?: string;
 }
 
 export const Script = ({
@@ -26,6 +31,7 @@ export const Script = ({
   hideButton = false,
   open,
   onToggle,
+  scrollAreaClassName = "max-h-100",
 }: ScriptProps) => {
   const [internalOpen, setInternalOpen] = useState(false);
   const isOpen = open ?? internalOpen;
@@ -60,7 +66,12 @@ export const Script = ({
       >
         <div className="smooth-collapse__inner">
           <div className="mt-4 overflow-hidden rounded-lg border border-gray-300">
-            <div className="max-h-100 min-h-40 overflow-y-auto bg-white p-3">
+            {/* `contain-paint` isola o texto que rola aqui de dentro: sem
+                isso o conteúdo escondido aumenta o scroll do contêiner pai
+                (o modal do player), criando espaço vazio abaixo do script. */}
+            <div
+              className={`${scrollAreaClassName} min-h-40 overflow-y-auto bg-white p-3 contain-paint`}
+            >
               {/* <AudioPlayer src="" /> */}
               {content.map((line) => (
                 <div key={line.pt} className="mb-4 last:mb-0">

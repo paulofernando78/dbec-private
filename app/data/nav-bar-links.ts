@@ -146,69 +146,45 @@ export const links: NavItem[] = [
     children: [
       // VOCABULARY
       {
-        subgroup: "vocabulary",
-        children: [
-          { href: "/vocabulary", label: "qual usar?", icon: BookMarked },
-          {
-            href: "/vocabulary/como-se-diz",
-            label: "como se diz?",
-            icon: BookMarked,
-          },
-          {
-            href: "/vocabulary/reference/false-cognates",
-            label: "falsos cognatos",
-            icon: BookMarked,
-          },
-          {
-            href: "/vocabulary/reference/homophones-homographs-homonyms",
-            label: "homó (-fonos/-grafos/-nimos)",
-            icon: BookMarked,
-          },
-        ],
+        href: "/vocabulary",
+        label: "vocabulary",
+        icon: BookMarked,
       },
       // WORD FORMATION
       {
-        subgroup: "formação de palavras",
-        children: [
-          {
-            href: "/grammar/prefixes-suffixes",
-            label: "prefixos e sufixos",
-            icon: BookMarked,
-          },
-          {
-            href: "/grammar/latin-plurals",
-            label: "plurais latinos",
-            icon: BookMarked,
-          },
-        ],
+        href: "/grammar/collections/word-formation",
+        label: "formação de palavras",
+        icon: BookMarked,
       },
-      // VERN TENSES
+      // PHRASAL VERBS
+      {
+        href: "/phrasal-verbs",
+        label: "phrasal verbs",
+        icon: BookMarked,
+      },
+      // VERB TENSES
       {
         href: "/grammar/collections/verb-tenses",
         label: "verb tenses",
         icon: BookMarked,
-        divider: true,
       },
       // GRAMMAR STRUCTURES
       {
         href: "/grammar/collections/grammar-structures",
         label: "grammar structures",
         icon: BookMarked,
-        divider: true,
       },
       // PRONUCIATION
       {
         href: "/pronunciation",
         label: "pronunciation",
         icon: BookMarked,
-        divider: true,
       },
       // EXPRESSIONS
       {
         href: "/expressions",
         label: "expressions",
         icon: BookMarked,
-        divider: true,
       },
     ],
   },

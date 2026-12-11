@@ -246,8 +246,8 @@ function PlayerControls({
     <div
       className={
         stackControlsOnMobile
-          ? "flex flex-wrap items-center gap-3"
-          : "flex items-center gap-3"
+          ? "flex shrink-0 flex-wrap items-center gap-3"
+          : "flex shrink-0 items-center gap-3"
       }
       role="group"
       aria-label={`${stopLabel} controls`}
@@ -421,15 +421,17 @@ function PlayerLayout({
   if (placement === "right") {
     return (
       <div
-        className={`grid gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start ${className}`}
+        // Em duas colunas a linha ocupa a altura disponível: o vídeo encolhe
+        // (min-h-0 na coluna e no media) para o conteúdo caber sem rolagem.
+        className={`grid gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:grid-rows-[minmax(0,1fr)] ${className}`}
       >
-        <div className="min-w-0">
+        <div className="flex min-h-0 min-w-0 flex-col">
           {mediaView}
           {controls}
           {afterControls}
           {errorMessage}
         </div>
-        {companion && <div className="min-w-0">{companion}</div>}
+        {companion && <div className="min-h-0 min-w-0">{companion}</div>}
       </div>
     );
   }
@@ -884,10 +886,10 @@ function SingleMediaStopsPlayer({
     media.kind === "youtube" ? (
       <div
         ref={youtubeMountRef}
-        className="mb-4 aspect-video w-full overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full"
+        className="mb-4 aspect-video min-h-0 w-full overflow-hidden rounded-lg bg-black [&_iframe]:h-full [&_iframe]:w-full"
       />
     ) : media.kind === "video" ? (
-      <div className="aspect-video w-full overflow-hidden rounded-lg bg-black">
+      <div className="aspect-video min-h-0 w-full overflow-hidden rounded-lg bg-black">
         <video
           ref={videoRef}
           src={media.src}

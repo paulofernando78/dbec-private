@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 const words = [
@@ -327,7 +327,11 @@ export const thePhysicsOfMagnets = {
               parts: [
                 "By the 1920s, physicists had learned quite a bit about the fundamentals of matter. They knew that every material is made of atoms, each comprised of a nucleus containing protons and orbited by electrons. They also knew that both of these particles have a few fundamental properties, including a small amount of mass, an electrical charge, and some amount of ",
                 mark("magnetism"),
-                ". The origin of these intrinsic properties remains an ongoing mystery.",
+                ". ",
+                answerMark(
+                  "The origin of these intrinsic properties remains an ongoing mystery.",
+                  1,
+                ),
               ],
             }),
           ],
@@ -337,7 +341,11 @@ export const thePhysicsOfMagnets = {
           en: [
             ...content({
               parts: [
-                "But the result is that every electron and proton is a tiny magnet that works just like their full-size counterparts. Both have invisible ",
+                answerMark(
+                  "But the result is that every electron and proton is a tiny magnet that works just like their full-size counterparts.",
+                  2,
+                ),
+                " Both have invisible ",
                 mark("magnetic fields"),
                 " that radiate out in ",
                 underline("closed loops"),
@@ -387,7 +395,11 @@ export const thePhysicsOfMagnets = {
                 underline("1926"),
                 ", a pair of Dutch physicists discovered that—in addition to mass, charge, and magnetism—particles had another fundamental property: ",
                 mark("quantum spin"),
-                ". This is a confusing label because while nothing is actually spinning, spin does refer to a kind of innate direction that influences a particle’s behavior.",
+                ". ",
+                answerMark(
+                  "This is a confusing label because while nothing is actually spinning, spin does refer to a kind of innate direction that influences a particle’s behavior.",
+                  3,
+                ),
               ],
             }),
           ],
@@ -407,7 +419,11 @@ export const thePhysicsOfMagnets = {
           en: [
             ...content({
               parts: [
-                "And since electrons have much stronger magnetic fields than protons, the direction of their spin determines whether or not something is magnetic. If enough of a material’s electrons spin in the same direction, their many tiny magnetic fields will ",
+                answerMark(
+                  "And since electrons have much stronger magnetic fields than protons, the direction of their spin determines whether or not something is magnetic.",
+                  4,
+                ),
+                " If enough of a material’s electrons spin in the same direction, their many tiny magnetic fields will ",
                 mark("align"),
                 ", turning the material into a magnet with a field pointing in that direction.",
               ],
@@ -429,7 +445,11 @@ export const thePhysicsOfMagnets = {
           en: [
             ...content({
               parts: [
-                "Most elements have electrons that come in pairs and spin in opposite directions, which is why most materials aren’t magnetic. But ",
+                answerMark(
+                  "Most elements have electrons that come in pairs and spin in opposite directions, which is why most materials aren’t magnetic.",
+                  5,
+                ),
+                " But ",
                 underline("iron, nickel, cobalt"),
                 ", and a few rare metals prefer to leave some of their electrons ",
                 mark("unpaired"),
@@ -445,7 +465,11 @@ export const thePhysicsOfMagnets = {
               parts: [
                 "This doesn’t automatically make them magnetic—just because their electrons are ",
                 mark("unpaired"),
-                " doesn’t mean they always spin in the same direction. However, they can be nudged into alignment by interacting with neighboring atoms. And researchers can kick-start this process by applying a strong magnetic field or by heating and cooling the material inside a weaker magnetic field.",
+                " doesn’t mean they always spin in the same direction. However, they can be nudged into alignment by interacting with neighboring atoms. ",
+                answerMark(
+                  "And researchers can kick-start this process by applying a strong magnetic field or by heating and cooling the material inside a weaker magnetic field.",
+                  6,
+                ),
               ],
             }),
           ],
@@ -455,7 +479,11 @@ export const thePhysicsOfMagnets = {
           en: [
             ...content({
               parts: [
-                "These metals will stay magnets permanently unless their electrons are scrambled by intense heat or an extremely strong magnetic field. But this magnetization process can make anything magnetic temporarily.",
+                answerMark(
+                  "These metals will stay magnets permanently unless their electrons are scrambled by intense heat or an extremely strong magnetic field.",
+                  6,
+                ),
+                " But this magnetization process can make anything magnetic temporarily.",
               ],
             }),
           ],
@@ -469,7 +497,11 @@ export const thePhysicsOfMagnets = {
                 underline("1945"),
                 " when they invented ",
                 mark("nuclear magnetic resonance"),
-                " spectroscopy. This technology uses a strong magnetic field to temporarily align a material’s protons, then a weaker field to knock specific molecules out of alignment. The machine then tracks the electromagnetic energy expended by the jostled protons as they realign, allowing researchers to map the material’s molecular structure.",
+                " spectroscopy. This technology uses a strong magnetic field to temporarily align a material’s protons, then a weaker field to knock specific molecules out of alignment. ",
+                answerMark(
+                  "The machine then tracks the electromagnetic energy expended by the jostled protons as they realign, allowing researchers to map the material’s molecular structure.",
+                  7,
+                ),
               ],
             }),
           ],
@@ -483,7 +515,12 @@ export const thePhysicsOfMagnets = {
                 mark("magnetize"),
                 " the water in our bodies and map our tissues. Of course, NMR and MRI are just two of countless modern technologies that rely on ",
                 mark("magnetism"),
-                ". Computer hard drives, electric motors, speakers, wireless communication—all these inventions prove that not only does magnetism exist, but studying this phenomenon remains endlessly attractive.",
+                ". ",
+                answerMark(
+                  "Computer hard drives, electric motors, speakers, wireless communication",
+                  8,
+                ),
+                "—all these inventions prove that not only does magnetism exist, but studying this phenomenon remains endlessly attractive.",
               ],
             }),
           ],

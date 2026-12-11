@@ -25,6 +25,7 @@ export type TokenType =
   | "stressed"
   | "mark"
   | "attentionMark"
+  | "answerMark"
   | "underline"
   | "bold-mark"
   | "partOfSpeech"
@@ -41,6 +42,8 @@ export type ContentToken = {
   audio?: string;
   bullet?: boolean;
   lineBreak?: boolean;
+  /** Número mostrado no selo de um `answerMark` (número da pergunta). */
+  number?: number;
 };
 
 export type ContentValue = string | ContentToken;
@@ -149,6 +152,13 @@ export const mark = (text: string): ContentToken => ({
 export const attentionMark = (text: string): ContentToken => ({
   part: text,
   type: "attentionMark",
+});
+
+// answer mark
+export const answerMark = (text: string, number?: number): ContentToken => ({
+  part: text,
+  type: "answerMark",
+  number,
 });
 
 // underline

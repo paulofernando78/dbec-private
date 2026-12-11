@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Eye, EyeClosed, Play, X } from "lucide-react";
+import { Play, SquareText, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import {
@@ -152,7 +152,8 @@ export function VideoSequence({
   const [showScript, setShowScript] = useState(false);
   const [isFullScreen, setIsFullScreen] = useState(false);
 
-  // Esc sai da tela cheia, como nos jogos (Uno, Draw & Guess).
+  // Esc sai da tela cheia, como nos jogos (Uno, Draw & Guess). Com o player
+  // aberto a página fica travada: só o player rola, nunca a janela principal.
   useEffect(() => {
     if (!isFullScreen) return;
 
@@ -160,8 +161,19 @@ export function VideoSequence({
       if (event.key === "Escape") setIsFullScreen(false);
     };
 
+    const { body, documentElement } = document;
+    const previousBodyOverflow = body.style.overflow;
+    const previousRootOverflow = documentElement.style.overflow;
+    body.style.overflow = "hidden";
+    documentElement.style.overflow = "hidden";
+
     document.addEventListener("keydown", onKeyDown);
-    return () => document.removeEventListener("keydown", onKeyDown);
+
+    return () => {
+      body.style.overflow = previousBodyOverflow;
+      documentElement.style.overflow = previousRootOverflow;
+      document.removeEventListener("keydown", onKeyDown);
+    };
   }, [isFullScreen]);
   // A ordem é sorteada uma vez por montagem; responder não reembaralha, e um
   // render do pai com as mesmas perguntas mantém a ordem sorteada.
@@ -267,7 +279,7 @@ export function VideoSequence({
               ? "This video has no questions yet."
               : state.isPlaying
                 ? "Watching… the video will pause at the first question."
-                : "Press play. The video pauses at each question."}
+                : "Press Start. The video pauses at each question."}
           </p>
           {orderedQuestions.length > 0 && !state.isPlaying && (
             <div className="mt-3">
@@ -340,8 +352,11 @@ export function VideoSequence({
         className="absolute inset-0 cursor-default bg-black/40"
         onClick={() => setIsFullScreen(false)}
       />
-      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto overscroll-contain rounded-xl bg-(--background) p-4 shadow-xl">
-        <div className="flex justify-end">
+      {/* `overflow-hidden` + `max-h`: o modal nunca passa da janela. Em duas
+          colunas o conteúdo encolhe para caber; em telas estreitas é o painel
+          do player que rola, por dentro. */}
+      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-hidden overscroll-contain rounded-xl bg-(--background) p-4 shadow-xl">
+        <div className="flex shrink-0 justify-end">
           <Button
             icon={<X />}
             ariaLabel="Close video"
@@ -350,31 +365,45 @@ export function VideoSequence({
           />
         </div>
 
-        <div className="rounded-xl bg-(--surface) p-4">
+        {/* Em duas colunas o painel preenche o modal e o vídeo encolhe para o
+            script caber sem rolagem; em telas estreitas é o painel que rola. */}
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto rounded-xl bg-(--surface) p-4">
           <StopsPlayer
             media={media}
+            className="lg:min-h-0 lg:flex-1"
             stops={stops}
             pauseOnStop
             placement="right"
             stopLabel="question"
+            // Sem play/pause no player: o vídeo começa pelo botão Start e
+            // retoma pelo Continue da pergunta. O Repeat do trecho continua.
+            showPlayPause={false}
             stackControlsOnMobile
             renderCompanion={renderCompanion}
             extraControls={
               script ? (
                 <Button
                   ariaLabel={showScript ? "Hide script" : "Show script"}
-                  icon={showScript ? <EyeClosed /> : <Eye />}
+                  icon={<SquareText />}
                   pressed={showScript}
                   onClick={() => setShowScript((open) => !open)}
                 />
               ) : null
             }
-            afterControls={
-              script ? (
-                <Script {...script} hideButton open={showScript} />
-              ) : null
-            }
           />
+          {/* O script ocupa a largura toda, abaixo do vídeo e das perguntas,
+              em vez de ficar espremido na coluna do player. */}
+          <div className="shrink-0">
+            {script ? (
+              <Script
+                {...script}
+                hideButton
+                open={showScript}
+                // A caixa nunca cresce além da janela: o texto rola dentro.
+                scrollAreaClassName="max-h-[min(24rem,40dvh)]"
+              />
+            ) : null}
+          </div>
         </div>
       </div>
     </div>
