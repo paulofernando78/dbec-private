@@ -540,7 +540,7 @@ export default function TeacherDashboard() {
           </Card>
         </div>
 
-        <div id="placement-tests" className="scroll-mt-4">
+        <div id="placement-tests" className="min-w-0 scroll-mt-4">
           <Card title="Placement Tests">
             <PlacementAttempts />
           </Card>
