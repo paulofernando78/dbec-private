@@ -38,6 +38,11 @@ const bonusClasses: Record<string, string> = {
   [BONUS.TRIPLE_WORD]: "bg-red-700 text-white",
 };
 
+/**
+ * Tabuleiro 15×15. Ele preenche o quadrado que recebe (ver ScrabbleGame), e os
+ * textos usam `cqw` para acompanhar o tamanho real das casas — inclusive
+ * quando o tabuleiro encolhe para caber na altura da janela.
+ */
 export function ScrabbleBoard({
   board,
   placements,
@@ -62,7 +67,7 @@ export function ScrabbleBoard({
 
   return (
     <div
-      className="rounded-2xl bg-amber-900 p-2 shadow-[inset_0_0_18px_rgba(0,0,0,0.35)] sm:p-3"
+      className="@container size-full rounded-2xl bg-amber-900 p-1.5 shadow-[inset_0_0_18px_rgba(0,0,0,0.35)] sm:p-2"
       aria-label="Scrabble board"
     >
       <div
@@ -97,7 +102,7 @@ export function ScrabbleBoard({
                 onClick={() => onCellClick(rowIndex, colIndex)}
                 aria-label={`Row ${rowIndex + 1}, column ${colIndex + 1}, ${label}`}
                 className={[
-                  "relative grid aspect-square min-w-0 place-items-center overflow-hidden rounded-[3px] text-[clamp(0.4rem,1.1vw,0.7rem)] font-black leading-none transition-transform",
+                  "relative grid aspect-square min-w-0 place-items-center overflow-hidden rounded-[3px] text-[clamp(0.35rem,2.1cqw,0.72rem)] font-black leading-none transition-transform",
                   tile
                     ? "bg-amber-200 text-slate-900 shadow-sm"
                     : bonus
@@ -117,17 +122,17 @@ export function ScrabbleBoard({
               >
                 {tile ? (
                   <>
-                    <span className="translate-y-[-2%] text-[clamp(0.6rem,1.8vw,1.15rem)]">
+                    <span className="translate-y-[-2%] text-[clamp(0.55rem,3.6cqw,1.35rem)]">
                       {tile.letter}
                     </span>
                     {tile.value > 0 && (
-                      <span className="absolute bottom-0 right-0.5 text-[clamp(0.35rem,0.9vw,0.55rem)] font-bold text-slate-700/80">
+                      <span className="absolute bottom-0 right-0.5 text-[clamp(0.3rem,1.5cqw,0.55rem)] font-bold text-slate-700/80">
                         {tile.value}
                       </span>
                     )}
                   </>
                 ) : center ? (
-                  <span className="text-[clamp(0.55rem,1.6vw,1rem)] text-white">
+                  <span className="text-[clamp(0.5rem,3cqw,1rem)] text-white">
                     ★
                   </span>
                 ) : (

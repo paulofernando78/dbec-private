@@ -136,7 +136,7 @@ export default function DrawAndGuess() {
   const [roomCode, setRoomCode] = useState("");
   const [themeId, setThemeId] = useState(themes[0].id);
   const [difficulty, setDifficulty] = useState<Difficulty>("a1");
-  const [timed, setTimed] = useState(true);
+  // 0 significa sem cronómetro; o servidor recebe sempre este número.
   const [timerSeconds, setTimerSeconds] = useState(defaultTimerSeconds);
   const [room, setRoom] = useState<Room | null>(null);
   const [clock, setClock] = useState(() => Date.now());
@@ -329,7 +329,7 @@ export default function DrawAndGuess() {
           name: activeSession?.displayName ?? "me",
           themeId,
           difficulty,
-          timerSeconds: timed ? timerSeconds : 0,
+          timerSeconds,
         }),
       });
       return;
@@ -341,7 +341,7 @@ export default function DrawAndGuess() {
         body: JSON.stringify({
           themeId,
           difficulty,
-          timerSeconds: timed ? timerSeconds : 0,
+          timerSeconds,
         }),
       });
       const result = await response.json();
@@ -525,42 +525,19 @@ export default function DrawAndGuess() {
                   ))}
                 </GameSelect>
               </GameField>
-              <GameField label="Time">
-                <div
-                  className="grid grid-cols-2 gap-2 max-[420px]:grid-cols-1"
-                  role="group"
-                  aria-label="Round timer"
+              <GameField label="Time" htmlFor="draw-time">
+                <GameSelect
+                  id="draw-time"
+                  value={timerSeconds}
+                  onChange={(value) => setTimerSeconds(Number(value))}
                 >
-                  <Button
-                    fullWidth
-                    pressed={timed}
-                    onClick={() => setTimed(true)}
-                    className={timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
-                  >
-                    Timed
-                  </Button>
-                  <Button
-                    fullWidth
-                    pressed={!timed}
-                    onClick={() => setTimed(false)}
-                    className={!timed ? "ring-2 ring-blue-500 ring-offset-2" : ""}
-                  >
-                    No time
-                  </Button>
-                </div>
-                {timed && (
-                  <GameSelect
-                    ariaLabel="Round time"
-                    value={timerSeconds}
-                    onChange={(value) => setTimerSeconds(Number(value))}
-                  >
-                    {timerOptions.map((seconds) => (
-                      <option key={seconds} value={seconds}>
-                        {seconds} seconds
-                      </option>
-                    ))}
-                  </GameSelect>
-                )}
+                  <option value={0}>No time</option>
+                  {timerOptions.map((seconds) => (
+                    <option key={seconds} value={seconds}>
+                      {seconds} seconds
+                    </option>
+                  ))}
+                </GameSelect>
               </GameField>
               {(session || isDevPreview) && (
                 <Button

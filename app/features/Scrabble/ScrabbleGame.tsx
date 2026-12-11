@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import { RotateCcw, Sparkles } from "lucide-react";
 
 import type {
   AnalyzePlayResult,
@@ -16,13 +15,15 @@ import { GlobalSearch } from "@/components/layout/GlobalSearch";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
-import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { Modal } from "@/components/ui/Modal";
 
 import { ScrabbleBoard } from "./ScrabbleBoard";
+import { ScrabbleGameOver } from "./ScrabbleGameOver";
 import { ScrabbleHud } from "./ScrabbleHud";
+import { ScrabbleLastMove } from "./ScrabbleLastMove";
+import { ScrabbleMoveSummary } from "./ScrabbleMoveSummary";
 import { ScrabbleRack } from "./ScrabbleRack";
 import type {
   ScrabbleRoomView,
@@ -257,15 +258,11 @@ export function ScrabbleGame({
 
   const lastMove = game.lastMove;
   const result = game.result;
-  const winners =
-    result?.winnerIds
-      .map((id) => room.players.find((player) => player.id === id)?.name)
-      .filter(Boolean)
-      .join(", ") ?? "";
 
   return (
     <>
       <GameRoomLayout
+        fill
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         players={room.players.map((player) => ({
           id: player.id,
@@ -293,161 +290,56 @@ export function ScrabbleGame({
         }
         sidebarAfter={
           <>
-          <Card
-            title="Your move"
-            className="bg-(--surface) shadow-sm"
-          >
-          {!lexicon ? (
-            <p className="text-sm text-slate-500">
-              Loading the word list…
-            </p>
-          ) : placements.length === 0 ? (
-            <div className="space-y-2 text-sm text-slate-500">
-              <p>Select a tile, then tap a square.</p>
-              <p>
-                The first word must cover the center and use at least two
-                tiles.
-              </p>
-            </div>
-          ) : preview?.ok ? (
-            <div>
-              <div className="flex items-center justify-between gap-2">
-                <p className="text-3xl font-black tabular-nums">
-                  {preview.score.total}
-                </p>
-                {preview.score.bingo > 0 && (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-1 text-xs font-black text-amber-800">
-                    <Sparkles className="size-3" /> Bingo +{preview.score.bingo}
-                  </span>
-                )}
-              </div>
-              <ul className="mt-3 space-y-1 text-sm">
-                {preview.score.words.map((word) => (
-                  <li
-                    key={`${word.direction}-${word.row}-${word.col}`}
-                    className="flex items-baseline justify-between gap-2"
-                  >
-                    <span className="font-black tracking-wide">
-                      {word.word}
-                    </span>
-                    <span className="font-semibold text-slate-500">
-                      +{word.points}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : (
-            <div className="space-y-2">
-              <p className="font-semibold text-red-700">
-                {preview?.message ?? "This move is not valid."}
-              </p>
-              {preview &&
-                !preview.ok &&
-                typeof preview.details?.word === "string" && (
-                  <p className="text-sm text-slate-500">
-                    Word: {preview.details.word}
-                  </p>
-                )}
-            </div>
-          )}
-        </Card>
-
-        <Card title="Last move" className="bg-(--surface) shadow-sm">
-          {!lastMove ? (
-            <p className="text-sm text-slate-500">No moves yet.</p>
-          ) : lastMove.type === "play" ? (
-            <div>
-              <p className="text-sm font-semibold text-slate-500">
-                {room.players.find((player) => player.id === lastMove.playerId)
-                  ?.name ?? "Player"}{" "}
-                scored {lastMove.score}
-              </p>
-              <ul className="mt-2 space-y-1 text-sm">
-                {lastMove.words.map((word) => (
-                  <li
-                    key={`${word.direction}-${word.row}-${word.col}`}
-                    className="flex items-baseline justify-between gap-2"
-                  >
-                    <span className="font-black tracking-wide">
-                      {word.word}
-                    </span>
-                    <span className="font-semibold text-slate-500">
-                      +{word.points}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : lastMove.type === "exchange" ? (
-            <p className="text-sm text-slate-500">
-              Exchanged {lastMove.returnedCount} tile
-              {lastMove.returnedCount === 1 ? "" : "s"}.
-            </p>
-          ) : (
-            <p className="text-sm text-slate-500">Passed the turn.</p>
-          )}
-        </Card>
-
-        {result && (
-          <Card title="Game over" className="bg-amber-50 shadow-sm">
-            <p className="text-lg font-black">
-              {winners ? `${winners} won!` : "Game finished"}
-            </p>
-            <ul className="mt-2 space-y-1 text-sm">
-              {room.players.map((player) => (
-                <li
-                  key={player.id}
-                  className="flex items-baseline justify-between gap-2"
-                >
-                  <span className="font-semibold">{player.name}</span>
-                  <span className="font-black tabular-nums">
-                    {result.scores[player.id] ?? player.score}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            {isHost && (
-              <Button
-                className="mt-4 w-full!"
-                fullWidth
-                icon={<RotateCcw />}
-                onClick={() => send({ type: "game:restart" })}
-              >
-                Play again
-              </Button>
+            <ScrabbleMoveSummary
+              isLexiconReady={Boolean(lexicon)}
+              hasPlacements={placements.length > 0}
+              preview={preview}
+            />
+            <ScrabbleLastMove lastMove={lastMove} players={room.players} />
+            {result && (
+              <ScrabbleGameOver
+                result={result}
+                players={room.players}
+                isHost={isHost}
+                onRestart={() => send({ type: "game:restart" })}
+              />
             )}
-          </Card>
-        )}
-
-        {!isMyTurn && game.status === "playing" && (
-          <p className="rounded-xl bg-slate-100 p-3 text-center text-sm font-semibold text-slate-500">
-            Waiting for{" "}
-            {room.players.find(
-              (player) => player.id === game.currentPlayerId,
-            )?.name ?? "the next player"}
-            …
-          </p>
-        )}
+            {!isMyTurn && game.status === "playing" && (
+              <p className="rounded-xl bg-slate-100 p-3 text-center text-sm font-semibold text-slate-500">
+                Waiting for{" "}
+                {room.players.find(
+                  (player) => player.id === game.currentPlayerId,
+                )?.name ?? "the next player"}
+                …
+              </p>
+            )}
           </>
         }
       >
-        <div className="min-w-0 space-y-4">
-        <Card className="bg-(--surface) shadow-sm">
-          <GlobalSearch closeNavBar={() => {}} />
-        </Card>
+        <div className="flex min-w-0 flex-1 flex-col gap-2">
+          <Card className="shrink-0 bg-(--surface) p-3! shadow-sm">
+            <GlobalSearch closeNavBar={() => {}} />
+          </Card>
 
-        <Card className="bg-(--surface) shadow-sm">
-          <ScrabbleBoard
-            board={game.board}
-            placements={placements}
-            lastMove={lastMove}
-            disabled={!isMyTurn || exchangeMode}
-            invalid={Boolean(preview && !preview.ok)}
-            onCellClick={handleCellClick}
-          />
+          {/* A stage é um container de tamanho: o tabuleiro é quadrado e usa o
+              menor lado entre a largura da coluna e a altura que sobra na
+              janela, então o rack nunca fica abaixo da dobra. Em uma coluna só
+              (telas estreitas) ela passa a crescer com o tabuleiro e a página
+              rola normalmente. */}
+          <div className="grid min-h-80 flex-1 place-items-center [container-type:size] max-[805px]:block max-[805px]:[container-type:inline-size]">
+            <div className="aspect-square w-[min(100cqw,100cqh)] max-w-full max-[805px]:w-full">
+              <ScrabbleBoard
+                board={game.board}
+                placements={placements}
+                lastMove={lastMove}
+                disabled={!isMyTurn || exchangeMode}
+                invalid={Boolean(preview && !preview.ok)}
+                onCellClick={handleCellClick}
+              />
+            </div>
+          </div>
 
-          <div className="mt-3">
+          <div className="shrink-0">
             <ScrabbleRack
               rack={rackView}
               placements={placements}
@@ -475,16 +367,15 @@ export function ScrabbleGame({
           </div>
 
           {error && (
-            <p className="mt-3 rounded-lg bg-red-50 p-3 font-semibold text-red-700">
+            <p className="shrink-0 rounded-lg bg-red-50 p-3 font-semibold text-red-700">
               {error}
             </p>
           )}
           {lexiconError && (
-            <p className="mt-3 rounded-lg bg-amber-50 p-3 font-semibold text-amber-800">
+            <p className="shrink-0 rounded-lg bg-amber-50 p-3 font-semibold text-amber-800">
               {lexiconError}
             </p>
           )}
-        </Card>
         </div>
       </GameRoomLayout>
 

@@ -32,6 +32,11 @@ type ScrabbleRackProps = {
   onPlay: () => void;
 };
 
+/**
+ * Rack + ações do turno. Fica sempre no rodapé da mesa, com altura fixa: no
+ * desktop as peças e os botões dividem a mesma linha, economizando a altura
+ * que o tabuleiro precisa para caber inteiro na janela.
+ */
 export function ScrabbleRack({
   rack,
   placements,
@@ -60,8 +65,8 @@ export function ScrabbleRack({
   const disabled = !isMyTurn;
 
   return (
-    <div className="rounded-2xl bg-amber-900 p-2 shadow-[inset_0_0_14px_rgba(0,0,0,0.3)] sm:p-3">
-      <div className="flex items-end justify-center gap-1.5 sm:gap-2">
+    <div className="flex flex-col gap-2 rounded-2xl bg-amber-900 p-2 shadow-[inset_0_0_14px_rgba(0,0,0,0.3)] sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 sm:p-2.5">
+      <div className="flex items-end justify-center gap-1.5 sm:min-w-64 sm:flex-1 sm:gap-2">
         {slots.map((tile, index) =>
           tile ? (
             <button
@@ -80,7 +85,7 @@ export function ScrabbleRack({
               }
               aria-label={`Tile ${tile.isBlank ? "blank" : tile.letter}, value ${tile.value}`}
               className={[
-                "relative grid aspect-square w-auto min-w-0 flex-1 basis-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform max-w-9 sm:max-w-12 md:max-w-14",
+                "relative grid @container aspect-square w-auto min-w-0 flex-1 basis-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform max-w-10 sm:max-w-12",
                 selectedTileId === tile.id
                   ? "-translate-y-1 ring-2 ring-emerald-500"
                   : "",
@@ -92,10 +97,10 @@ export function ScrabbleRack({
                   : "cursor-pointer hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
               ].join(" ")}
             >
-              <span className="text-[clamp(1rem,4.6vw,1.5rem)] leading-none">
+              <span className="text-[clamp(0.8rem,52cqw,1.5rem)] leading-none">
                 {tile.isBlank ? "?" : tile.letter}
               </span>
-              <span className="absolute bottom-0.5 right-1 text-[0.55rem] font-bold text-slate-700/80">
+              <span className="absolute bottom-0.5 right-1 text-[clamp(0.4rem,24cqw,0.6rem)] font-bold text-slate-700/80">
                 {tile.value}
               </span>
               {exchangeMode && exchangeSelection.has(tile.id) && (
@@ -108,13 +113,13 @@ export function ScrabbleRack({
             <span
               key={`empty-${index}`}
               aria-hidden="true"
-              className="aspect-square w-auto min-w-0 flex-1 basis-0 rounded-md border border-dashed border-amber-700/60 max-w-9 sm:max-w-12 md:max-w-14"
+              className="aspect-square w-auto min-w-0 flex-1 basis-0 rounded-md border border-dashed border-amber-700/60 max-w-10 sm:max-w-12"
             />
           ),
         )}
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+      <div className="flex flex-wrap items-center justify-center gap-2 sm:min-w-0 sm:flex-initial sm:justify-end">
         <Button
           ariaLabel="Shuffle rack"
           icon={<Shuffle />}

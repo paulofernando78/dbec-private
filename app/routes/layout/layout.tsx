@@ -1,4 +1,4 @@
-import { Outlet, useOutletContext } from "react-router";
+import { Outlet, useLocation, useOutletContext } from "react-router";
 import { NavBar } from "@/components/layout/NavBar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { StudentNotesPanel } from "@/components/content/StudentNotesPanel";
@@ -17,6 +17,13 @@ type LayoutContext = {
 export default function Layout() {
   const { isNavBarOpen, closeNavBar, openPanel, togglePanel, closePanel } =
     useOutletContext<LayoutContext>();
+  // Todas as páginas de jogo (UNO, Draw & Guess, Scrabble e os jogos do
+  // builder) têm a própria busca dentro da partida, e os lobbies com "How to
+  // play" não precisam da busca global. O índice /games continua com ela.
+  const { pathname } = useLocation();
+  const gamePageSegments = pathname.split("/").filter(Boolean);
+  const hidesGlobalSearch =
+    gamePageSegments[0] === "games" && gamePageSegments.length > 1;
   return (
     <div
       className="
@@ -37,11 +44,13 @@ export default function Layout() {
         togglePanel={togglePanel}
       />
       <main className="relative flex min-h-0 flex-col">
-        <div className="flex shrink-0 flex-wrap items-center gap-4 pb-4">
-          <Card className="min-w-0 flex-1 basis-64 p-4!">
-            <GlobalSearch closeNavBar={closeNavBar} />
-          </Card>
-        </div>
+        {!hidesGlobalSearch && (
+          <div className="flex shrink-0 flex-wrap items-center gap-4 pb-4">
+            <Card className="min-w-0 flex-1 basis-64 p-4!">
+              <GlobalSearch closeNavBar={closeNavBar} />
+            </Card>
+          </div>
+        )}
         <div
           id="student-notes-panel-host"
           className="pointer-events-none absolute top-0 bottom-4 left-1/2 z-40 w-[calc(100%_-_0.1rem)]
