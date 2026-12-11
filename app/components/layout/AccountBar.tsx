@@ -316,14 +316,20 @@ const PresenceAvatar = ({
       <Button
         ariaLabel={`Show ${label}`}
         onClick={onClick}
-        icon={role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap />}
+        icon={
+          role === "teacher" ? (
+            <TeacherAvatarIcon className="size-4.5 text-(--button-icon)" />
+          ) : (
+            <GraduationCap />
+          )
+        }
       />
       {/* Selo de contagem no canto superior direito, como um badge de notificação. */}
       <span
         className={`pointer-events-none absolute -top-2 -right-2 grid size-4.5 place-items-center rounded-full text-[0.7rem] leading-none font-bold tabular-nums ring-2 ring-(--surface) ${colors.badge}`}
         aria-hidden="true"
       >
-        <span>{count}</span>
+        {count}
       </span>
     </span>
   );
