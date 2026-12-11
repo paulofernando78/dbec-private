@@ -67,7 +67,7 @@ export function ScrambleLobby({
             "The host creates the room and shares the code.",
             "Students join with the five-digit code.",
             "The host adds bots to fill the empty seats.",
-            "Words are validated against the course dictionary.",
+            "Words are validated against a full English word list.",
           ]}
         />
         <GameRoomEntryCard

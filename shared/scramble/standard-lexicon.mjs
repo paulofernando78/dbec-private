@@ -3,8 +3,9 @@ import { createWordIndex } from "./lexicon.mjs";
 
 let cachedIndex = null;
 
-// A lista é gerada a partir de app/data/dictionary/, então o tabuleiro só
-// aceita palavras que o aluno encontra na página do dicionário.
+// O léxico cobre o inglês comum (ENABLE 2K) e é completado pelo dicionário do
+// curso, então o tabuleiro aceita tanto “cat” quanto “soy”. O arquivo
+// lexicon-data.mjs é gerado por scripts/build-scramble-lexicon.mjs.
 export const createStandardWordIndex = () => {
   if (!cachedIndex) {
     cachedIndex = createWordIndex(SCRAMBLE_WORDS);

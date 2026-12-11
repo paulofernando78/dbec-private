@@ -1,4 +1,5 @@
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
@@ -20,6 +21,13 @@ export const Modal = ({
   children,
   className = "max-w-lg",
 }: ModalProps) => {
+  // Só existe no cliente: o portal usa `document.body`, que não existe no SSR.
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
@@ -29,7 +37,11 @@ export const Modal = ({
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [onClose]);
 
-  return (
+  if (!isMounted) return null;
+
+  // Portal no body: assim o painel fica centralizado na janela mesmo quando o
+  // gatilho vive dentro de um ancestral com transform, overflow ou scroll.
+  return createPortal(
     <div
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
       role="dialog"
@@ -59,6 +71,7 @@ export const Modal = ({
 
         <div className="mt-4">{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 };

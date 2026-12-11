@@ -50,7 +50,7 @@ const MESSAGES = Object.freeze({
   [SCRAMBLE_ERROR.NO_WORDS_FORMED]:
     "That move does not form a word.",
   [SCRAMBLE_ERROR.WORD_NOT_IN_LEXICON]:
-    "One of the words is not in the dictionary.",
+    "One of the words is not in the word list.",
   [SCRAMBLE_ERROR.INVALID_PLAYER_COUNT]:
     "The game needs two to four players.",
   [SCRAMBLE_ERROR.DUPLICATE_PLAYER]: "Each player must be unique.",

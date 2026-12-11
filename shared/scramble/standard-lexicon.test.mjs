@@ -10,9 +10,16 @@ import {
 } from "./lexicon-data.mjs";
 import { createStandardLexicon, createStandardWordIndex } from "./standard-lexicon.mjs";
 
-test("o léxico padrão carrega as palavras do dicionário", () => {
+test("o léxico padrão carrega o inglês comum e o dicionário", () => {
   const lexicon = createStandardLexicon();
 
+  // Inglês comum, mesmo quando não é entrada do dicionário do curso.
+  assert.equal(lexicon.hasWord("soy"), true);
+  assert.equal(lexicon.hasWord("soya"), true);
+  // Palavras atuais que não estão no ENABLE 2K nem no dicionário.
+  assert.equal(lexicon.hasWord("selfie"), true);
+  assert.equal(lexicon.hasWord("emoji"), true);
+  assert.equal(lexicon.hasWord("qi"), true);
   // Palavras que existem no dicionário do curso.
   assert.equal(lexicon.hasWord("cat"), true);
   assert.equal(lexicon.hasWord("CAT"), true);
