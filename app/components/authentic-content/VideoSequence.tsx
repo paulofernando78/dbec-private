@@ -23,11 +23,17 @@ export type VideoSequenceOption = {
 };
 
 export type VideoSequenceQuestion = {
-  /** Segundo do vídeo onde a pergunta aparece (Edpuzzle style). */
+  /**
+   * Segundo do vídeo onde a pergunta aparece (Edpuzzle style) e onde o vídeo
+   * pausa. É também o fim do trecho do Repeat.
+   */
   time: number;
   /** Início do trecho que ajuda a responder esta pergunta. */
   replayStart?: number;
-  /** Fim do trecho que ajuda a responder esta pergunta. */
+  /**
+   * Fim do trecho do Repeat, só quando termina em outro ponto. Por padrão é o
+   * próprio `time`.
+   */
   replayEnd?: number;
   question?: string | RichContent;
   options?: VideoSequenceOption[];
@@ -255,7 +261,9 @@ export function VideoSequence({
   const stops = orderedQuestions.map((question, index) => ({
     time: question.time,
     replayStart: question.replayStart,
-    replayEnd: question.replayEnd,
+    // O trecho do Repeat termina onde o vídeo pausa, salvo quando o dado
+    // aponta outro fim.
+    replayEnd: question.replayEnd ?? question.time,
     label: `Question ${index + 1}`,
   }));
 
@@ -380,6 +388,21 @@ export function VideoSequence({
             showPlayPause={false}
             stackControlsOnMobile
             renderCompanion={renderCompanion}
+            // O script fica na coluna do vídeo, abaixo dos controles, para
+            // não passar por cima das opções da pergunta à direita.
+            afterControls={
+              script ? (
+                <div className="mt-3 shrink-0">
+                  <Script
+                    {...script}
+                    hideButton
+                    open={showScript}
+                    // A caixa nunca cresce além da janela: o texto rola dentro.
+                    scrollAreaClassName="max-h-[min(24rem,40dvh)]"
+                  />
+                </div>
+              ) : null
+            }
             extraControls={
               script ? (
                 <Button
@@ -391,19 +414,6 @@ export function VideoSequence({
               ) : null
             }
           />
-          {/* O script ocupa a largura toda, abaixo do vídeo e das perguntas,
-              em vez de ficar espremido na coluna do player. */}
-          <div className="shrink-0">
-            {script ? (
-              <Script
-                {...script}
-                hideButton
-                open={showScript}
-                // A caixa nunca cresce além da janela: o texto rola dentro.
-                scrollAreaClassName="max-h-[min(24rem,40dvh)]"
-              />
-            ) : null}
-          </div>
         </div>
       </div>
     </div>

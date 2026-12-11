@@ -100,9 +100,8 @@ export const thePhysicsOfMagnets = {
       },
       questions: [
         {
-          time: 73,
+          time: 73.8,
           replayStart: 69,
-          replayEnd: 73,
           question:
             "What do physicists still not know about protons and electrons?",
           options: shuffle([
@@ -123,8 +122,7 @@ export const thePhysicsOfMagnets = {
         },
         {
           time: 82,
-          replayStart: 73,
-          replayEnd: 82,
+          replayStart: 73.8,
           question:
             "What is every electron and proton, according to the video?",
           options: shuffle([
@@ -149,7 +147,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 149,
           replayStart: 138,
-          replayEnd: 149,
           question: "What does quantum spin actually describe?",
           options: shuffle([
             {
@@ -174,7 +171,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 179,
           replayStart: 169,
-          replayEnd: 179,
           question:
             "Which particles decide whether a material is magnetic, and why?",
           options: shuffle([
@@ -201,7 +197,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 218,
           replayStart: 209,
-          replayEnd: 218,
           question: "Why are most materials not magnetic?",
           options: shuffle([
             {
@@ -226,7 +221,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 261,
           replayStart: 239,
-          replayEnd: 261,
           question:
             "How can researchers magnetize iron, nickel or cobalt, and when do those metals lose their magnetism?",
           options: shuffle([
@@ -255,7 +249,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 301,
           replayStart: 266,
-          replayEnd: 301,
           question:
             "What did nuclear magnetic resonance spectroscopy allow researchers to do?",
           options: shuffle([
@@ -282,7 +275,6 @@ export const thePhysicsOfMagnets = {
         {
           time: 331,
           replayStart: 312,
-          replayEnd: 331,
           question:
             "Which technologies does the video mention as relying on magnetism?",
           options: shuffle([

@@ -13,7 +13,6 @@ import {
 } from "lucide-react";
 import { useNavigate } from "react-router";
 
-import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameField, GameSelect } from "@/components/games/GameField";
@@ -467,13 +466,7 @@ export default function DrawAndGuess() {
           }
         />
         {session && (
-          <Card className="flex justify-between mb-4 shadow-sm">
-            <AccountSummary
-              name={session.displayName}
-              role={session.role}
-              online
-              subtitle={session.role === "student" ? "Full access" : "Teacher"}
-            />
+          <Card className="flex justify-end mb-4 shadow-sm">
             <DateTimeCard />
           </Card>
         )}

@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { PageHeader } from "@/components/content/PageHeader";
-import { AccountSummary } from "@/components/layout/AccountSummary";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
 import { GameField, GameSelect } from "@/components/games/GameField";
@@ -363,16 +362,6 @@ export default function Uno() {
             />
           }
         />
-        {session && (
-          <Card className="mb-4 shadow-sm">
-            <AccountSummary
-              name={session.displayName}
-              role={session.role}
-              online
-              subtitle={session.role === "student" ? "Full access" : "Teacher"}
-            />
-          </Card>
-        )}
       {!room ? (
         <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
         <GameHowToPlay

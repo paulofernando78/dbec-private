@@ -81,8 +81,8 @@ function AppContent() {
     location.pathname === "/" ||
     location.pathname === "/about" ||
     location.pathname === "/placement-test";
-  // Os jogos online já mostram a conta no próprio cabeçalho (AccountSummary),
-  // então o cartão global de conta não se repete nessas telas.
+  // Os jogos online não mostram o cartão de conta no topo, então a faixa
+  // global também não aparece nessas telas.
   const isGamePage = /^\/games\/(uno|draw|scramble)\/?$/.test(
     location.pathname,
   );

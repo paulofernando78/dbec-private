@@ -2,7 +2,6 @@ import { useRef, useState } from "react";
 import { X } from "lucide-react";
 import { useNavigate } from "react-router";
 
-import { AccountSummary } from "@/components/layout/AccountSummary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -88,17 +87,6 @@ export function ScramblePage({ session }: ScramblePageProps) {
             />
           }
         />
-
-        {session && (
-          <Card className="mb-4 shadow-sm">
-            <AccountSummary
-              name={session.displayName}
-              role={session.role}
-              online
-              subtitle={session.role === "student" ? "Full access" : "Teacher"}
-            />
-          </Card>
-        )}
 
         {room && connection === "reconnecting" && (
           <Card className="mb-4 bg-amber-50 text-center shadow-sm">
