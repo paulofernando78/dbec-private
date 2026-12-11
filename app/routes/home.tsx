@@ -74,44 +74,25 @@ export default function Home() {
 
   return (
     <div className="flex min-h-full flex-col">
-      <div className="mt-12 flex flex-col gap-10">
+      <div className="mt-12 flex flex-col gap-4">
         <BrandLogo heading className="mx-auto" />
         <ul className="w-max mx-auto">
           <li
-            className="font-walter text-2xl mt-3 transition-opacity duration-500 ease-in-out"
+            className="font-walter text-2xl my-5 transition-opacity duration-500 ease-in-out"
             style={{ opacity }}
           >
             {greetingsList[greetingIndex]}
           </li>
         </ul>
-        <p className="mx-[min(100px,max(10px,calc((100vw-360px)*0.135)))]">
+        <p className="mx-[min(100px,max(10px,calc((100vw-360px)*0.135)))] mb-8">
           <b>O DAILY BASIS ENGLISH COURSE</b> oferece aulas de inglês
           especializadas e focadas nas quatro habilidades linguísticas
           fundamentais: Fala (com ênfase em conversação), Escuta (compreensão
           auditiva), Leitura e Escrita.
         </p>
-        <section
-          className="mx-auto w-[min(100%-2rem,56rem)] rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-emerald-800 dark:bg-emerald-950/40"
-          aria-label="Placement test"
-        >
-          <div className="flex flex-col items-center gap-5 text-center md:flex-row md:justify-between md:text-left">
-            <div>
-              <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-emerald-100">
-                Não sabe o seu nível?
-              </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-200">
-                Faça o placement test gratuito e descubra, em poucos minutos, por
-                onde começar no curso.
-              </p>
-            </div>
-            <Button href="/placement-test" className="uppercase">
-              fazer o teste
-            </Button>
-          </div>
-        </section>
 
         <section
-          className="mx-auto grid w-[min(100%-2rem,56rem)] gap-5 md:grid-cols-2"
+          className="mx-auto grid w-[min(100%-2rem,56rem)] gap-4 md:grid-cols-2"
           aria-label="Course options"
         >
           <article className="flex h-full flex-col rounded-2xl border border-amber-200 bg-amber-50/70 p-6 text-left shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-amber-800 dark:bg-amber-950/40">
@@ -126,7 +107,7 @@ export default function Home() {
                 <CheckText plan="free" text="Prévia do curso" />
               </li>
               <li>
-                <CheckText  plan="free" text="Conteúdos gratuitos" />
+                <CheckText plan="free" text="Conteúdos gratuitos" />
               </li>
             </ul>
             <div className="mt-auto flex justify-center pt-6">
@@ -148,10 +129,16 @@ export default function Home() {
             </p>
             <ul className="mt-5 grid gap-2 text-sm text-slate-700 dark:text-slate-100">
               <li>
-                <CheckText plan="plus" text="Aulas particulares e conversação" />
+                <CheckText
+                  plan="plus"
+                  text="Aulas particulares e conversação"
+                />
               </li>
               <li>
-                <CheckText plan="plus" text="Orientação personalizada de estudos" />
+                <CheckText
+                  plan="plus"
+                  text="Orientação personalizada de estudos"
+                />
               </li>
               <li>
                 <CheckText plan="plus" text="Audio com vozes mais naturais" />
@@ -178,9 +165,26 @@ export default function Home() {
             </div>
           </article>
         </section>
-        <div className="w-max mx-auto">
-          {/* <Contact /> */}
-        </div>
+        {/* Placement Test */}
+        <section
+          className="mx-auto w-[min(100%-2rem,56rem)] rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-emerald-800 dark:bg-emerald-950/40"
+          aria-label="Placement test"
+        >
+          <div className="flex flex-col items-center gap-5 text-center md:flex-row md:justify-between md:text-left">
+            <div>
+              <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-emerald-100">
+                Não sabe o seu nível?
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-200">
+                Faça o placement test gratuito e descubra, em poucos minutos,
+                por onde começar no curso.
+              </p>
+            </div>
+            <Button href="/placement-test" className="uppercase">
+              fazer o teste
+            </Button>
+          </div>
+        </section>
       </div>
 
       <div className="mt-auto pt-4">
