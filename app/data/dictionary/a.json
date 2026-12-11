@@ -10202,6 +10202,51 @@
             "ptNote": "Histórica. Arras também é o nome da cidade francesa onde essas tapeçarias eram feitas."
           }
         ]
+      },
+      {
+        "word": "ai",
+        "phonetics": "/ˈaɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a South American sloth; also an abbreviation for artificial intelligence",
+        "ptDefinition": "bicho-preguiça sul-americano; também abreviação de inteligência artificial (AI)",
+        "examples": [
+          {
+            "enExample": "The ai moves very slowly through the trees.",
+            "ptExample": "O ai se move muito devagar entre as árvores."
+          },
+          {
+            "enExample": "The app uses AI to translate text.",
+            "ptExample": "O app usa IA para traduzir texto."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "As a word-game word, ai names a kind of sloth; in everyday English, AI means artificial intelligence.",
+            "ptNote": "Como palavra de jogo, ai nomeia um tipo de bicho-preguiça; no inglês do dia a dia, AI significa inteligência artificial."
+          }
+        ]
+      },
+      {
+        "word": "ayin",
+        "phonetics": "/ˈaɪ.ɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sixteenth letter of the Hebrew alphabet",
+        "ptDefinition": "ayin; a décima sexta letra do alfabeto hebraico",
+        "examples": [
+          {
+            "enExample": "Ayin is written like a circle in Hebrew.",
+            "ptExample": "Ayin é escrita como um círculo em hebraico."
+          },
+          {
+            "enExample": "The word begins with the letter ayin.",
+            "ptExample": "A palavra começa com a letra ayin."
+          }
+        ],
+        "seeAlso": [
+          "aleph",
+          "beth",
+          "shin"
+        ]
       }
     ]
   }

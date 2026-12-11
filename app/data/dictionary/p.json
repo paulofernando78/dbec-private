@@ -10291,6 +10291,32 @@
             "ptNote": "Como verbo, to pip alguém significa vencê-lo por uma pequena margem."
           }
         ]
+      },
+      {
+        "word": "pirogues",
+        "phonetics": "/pɪˈroʊɡz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of pirogue; long narrow boats made from a hollowed tree trunk, used in the Caribbean and South America",
+        "ptDefinition": "pirogas; plural de pirogue, canoas longas e estreitas feitas de um tronco escavado, usadas no Caribe e na América do Sul",
+        "examples": [
+          {
+            "enExample": "The fishermen crossed the river in pirogues.",
+            "ptExample": "Os pescadores atravessaram o rio em pirogas."
+          },
+          {
+            "enExample": "Pirogues are still built by hand in some villages.",
+            "ptExample": "Pirogas ainda são feitas à mão em algumas aldeias."
+          }
+        ],
+        "synonyms": [
+          "canoes",
+          "dugouts"
+        ],
+        "seeAlso": [
+          "pirogue",
+          "canoe",
+          "boat"
+        ]
       }
     ]
   }

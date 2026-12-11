@@ -9246,6 +9246,29 @@
         ],
         "phonetics": "/duːn/",
         "synonyms": ["sand hill"]
+      },
+      {
+        "word": "de",
+        "phonetics": "/də/",
+        "partOfSpeech": "preposition",
+        "enDefinition": "of or from, used in names, titles, and phrases borrowed from French, Spanish, and Portuguese",
+        "ptDefinition": "de; preposição usada em nomes, títulos e expressões de origem francesa, espanhola e portuguesa",
+        "examples": [
+          {
+            "enExample": "The writer Maria de Souza lives in Rio.",
+            "ptExample": "A escritora Maria de Souza mora no Rio."
+          },
+          {
+            "enExample": "He studied at the University of Notre Dame de Paris.",
+            "ptExample": "Ele estudou na Universidade de Notre Dame de Paris."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "English keeps de in many borrowed proper names, such as de Souza and de la Cruz.",
+            "ptNote": "O inglês mantém de em muitos nomes próprios emprestados, como de Souza e de la Cruz."
+          }
+        ]
       }
     ]
   }

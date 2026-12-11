@@ -1679,6 +1679,39 @@
           "extol",
           "glorify"
         ]
+      },
+      {
+        "word": "vex",
+        "phonetics": "/veks/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel annoyed, worried, or troubled",
+        "ptDefinition": "irritar; incomodar; preocupar alguém",
+        "examples": [
+          {
+            "enExample": "The long delay began to vex the passengers.",
+            "ptExample": "A longa demora começou a irritar os passageiros."
+          },
+          {
+            "enExample": "Do not let small problems vex you.",
+            "ptExample": "Não deixe pequenos problemas te incomodarem."
+          }
+        ],
+        "synonyms": [
+          "annoy",
+          "irritate",
+          "bother",
+          "trouble"
+        ],
+        "antonyms": [
+          "please",
+          "calm",
+          "comfort"
+        ],
+        "seeAlso": [
+          "vexed",
+          "vexing",
+          "annoyance"
+        ]
       }
     ]
   }

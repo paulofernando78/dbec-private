@@ -104,6 +104,32 @@
             "ptNote": "Conhecida principalmente como palavra de jogos de palavras."
           }
         ]
+      },
+      {
+        "word": "zoo",
+        "phonetics": "/zuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a place where wild animals are kept in enclosures so that people can see them",
+        "ptDefinition": "zoológico; lugar onde animais selvagens são mantidos em recintos para visitação",
+        "examples": [
+          {
+            "enExample": "We saw lions and elephants at the zoo.",
+            "ptExample": "Vimos leões e elefantes no zoológico."
+          },
+          {
+            "enExample": "The zoo is open every day except Monday.",
+            "ptExample": "O zoológico abre todos os dias, menos segunda-feira."
+          }
+        ],
+        "synonyms": [
+          "zoological garden",
+          "animal park"
+        ],
+        "seeAlso": [
+          "animal",
+          "cage",
+          "wildlife"
+        ]
       }
     ]
   }

@@ -2053,6 +2053,29 @@
             "ptNote": "“Utterly” geralmente vem antes de um adjetivo forte como “exhausted” ou “ridiculous”."
           }
         ]
+      },
+      {
+        "word": "ut",
+        "phonetics": "/uːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the name of the first note of the musical scale in the old solfège system, now called do",
+        "ptDefinition": "ut; nome antigo da primeira nota da escala musical, hoje chamada dó",
+        "examples": [
+          {
+            "enExample": "Old music books use ut for the first note.",
+            "ptExample": "Livros antigos de música usam ut para a primeira nota."
+          },
+          {
+            "enExample": "The scale begins with ut in old notation.",
+            "ptExample": "A escala começa com ut na notação antiga."
+          }
+        ],
+        "seeAlso": [
+          "do",
+          "re",
+          "mi",
+          "sol"
+        ]
       }
     ]
   }

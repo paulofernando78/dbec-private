@@ -6981,6 +6981,32 @@
           "la",
           "ti"
         ]
+      },
+      {
+        "word": "rioters",
+        "phonetics": "/ˈraɪ.ə.tərz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of rioter; people who take part in a riot or behave in a violent and uncontrolled way in public",
+        "ptDefinition": "agitadores; plural de rioter, pessoas que participam de um tumulto ou agem com violência em público",
+        "examples": [
+          {
+            "enExample": "The rioters broke shop windows during the protest.",
+            "ptExample": "Os agitadores quebraram vitrines durante o protesto."
+          },
+          {
+            "enExample": "Police asked the rioters to leave the square.",
+            "ptExample": "A polícia pediu que os agitadores deixassem a praça."
+          }
+        ],
+        "synonyms": [
+          "protesters",
+          "troublemakers"
+        ],
+        "seeAlso": [
+          "riot",
+          "rioter",
+          "protest"
+        ]
       }
     ]
   }

@@ -1079,6 +1079,54 @@
         ],
         "phonetics": "/ˈdʒʌmpsuːt/",
         "synonyms": ["romper"]
+      },
+      {
+        "word": "jo",
+        "phonetics": "/dʒoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweetheart or darling, used especially in Scottish English",
+        "ptDefinition": "jo; namorado ou pessoa querida, usado especialmente no inglês escocês",
+        "examples": [
+          {
+            "enExample": "He called her his jo.",
+            "ptExample": "Ele a chamou de sua querida."
+          },
+          {
+            "enExample": "The old song is about a sailor and his jo.",
+            "ptExample": "A canção antiga fala de um marinheiro e sua amada."
+          }
+        ],
+        "synonyms": [
+          "sweetheart",
+          "darling"
+        ]
+      },
+      {
+        "word": "jebel",
+        "phonetics": "/ˈdʒeb.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hill or mountain, especially in North Africa and the Middle East",
+        "ptDefinition": "jebel; colina ou montanha, especialmente no norte da África e no Oriente Médio",
+        "examples": [
+          {
+            "enExample": "The village sits at the foot of a jebel.",
+            "ptExample": "A aldeia fica ao pé de um jebel."
+          },
+          {
+            "enExample": "The word jebel appears in many place names.",
+            "ptExample": "A palavra jebel aparece em muitos nomes de lugares."
+          }
+        ],
+        "synonyms": [
+          "hill",
+          "mountain"
+        ],
+        "notes": [
+          {
+            "enNote": "From Arabic jabal. Often written as jebel in English place names.",
+            "ptNote": "Do árabe jabal. Frequentemente escrito jebel em nomes de lugares em inglês."
+          }
+        ]
       }
     ]
   }

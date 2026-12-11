@@ -6115,6 +6115,28 @@
             "ptNote": "O sentido tipográfico aparece em em dash (travessão) e em space (espaço)."
           }
         ]
+      },
+      {
+        "word": "en",
+        "phonetics": "/en/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of measurement in printing, half the width of an em; also the letter N",
+        "ptDefinition": "ene; unidade de medida tipográfica com metade da largura de um eme; também a letra N",
+        "examples": [
+          {
+            "enExample": "The gap is one en wide.",
+            "ptExample": "O espaço tem a largura de um ene."
+          },
+          {
+            "enExample": "The word ends with an en.",
+            "ptExample": "A palavra termina com um ene."
+          }
+        ],
+        "seeAlso": [
+          "em",
+          "letter",
+          "typography"
+        ]
       }
     ]
   }

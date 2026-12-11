@@ -595,6 +595,33 @@
         ],
         "phonetics": "/ˈjoʊɡərt/",
         "synonyms": ["yoghurt"]
+      },
+      {
+        "word": "ya",
+        "phonetics": "/jə/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "an informal way of writing you or your, common in relaxed speech",
+        "ptDefinition": "você; forma informal de escrever you ou your, comum na fala descontraída",
+        "examples": [
+          {
+            "enExample": "See ya later!",
+            "ptExample": "Até mais!"
+          },
+          {
+            "enExample": "How are ya?",
+            "ptExample": "Como você está?"
+          }
+        ],
+        "synonyms": [
+          "you",
+          "your"
+        ],
+        "notes": [
+          {
+            "enNote": "Informal spelling of you. Not used in formal writing.",
+            "ptNote": "Grafia informal de you. Não é usada na escrita formal."
+          }
+        ]
       }
     ]
   }

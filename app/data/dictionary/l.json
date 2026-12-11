@@ -4836,6 +4836,31 @@
             "ptNote": "Superlativo de lardy, que significa gorduroso. Raro fora de jogos de palavras."
           }
         ]
+      },
+      {
+        "word": "la",
+        "phonetics": "/lɑː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the sixth note of the musical scale in solfège",
+        "ptDefinition": "lá; a sexta nota da escala musical",
+        "examples": [
+          {
+            "enExample": "The melody ends on la.",
+            "ptExample": "A melodia termina no lá."
+          },
+          {
+            "enExample": "She sang do, re, mi, fa, sol, la.",
+            "ptExample": "Ela cantou dó, ré, mi, fá, sol, lá."
+          }
+        ],
+        "seeAlso": [
+          "do",
+          "re",
+          "mi",
+          "fa",
+          "sol",
+          "ti"
+        ]
       }
     ]
   }

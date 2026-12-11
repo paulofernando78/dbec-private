@@ -14946,6 +14946,81 @@
             "ptNote": "Aparece principalmente em nomes de marcas, como o time Red Sox, e como plural de sock em jogos de palavras."
           }
         ]
+      },
+      {
+        "word": "saintdom",
+        "phonetics": "/ˈseɪnt.dəm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state or dignity of being a saint; the community of saints",
+        "ptDefinition": "santidade; a condição ou dignidade de ser santo; o conjunto dos santos",
+        "examples": [
+          {
+            "enExample": "The old book describes the saintdom of the monks.",
+            "ptExample": "O livro antigo descreve a santidade dos monges."
+          },
+          {
+            "enExample": "Saintdom is a rare word today.",
+            "ptExample": "Saintdom é uma palavra rara hoje."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Rare and mostly literary.",
+            "ptNote": "Rara e principalmente literária."
+          }
+        ]
+      },
+      {
+        "word": "seif",
+        "phonetics": "/seɪf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long, narrow sand dune with a sharp crest, common in deserts",
+        "ptDefinition": "seif; duna longa e estreita de crista afiada, comum em desertos",
+        "examples": [
+          {
+            "enExample": "The wind shaped a long seif across the desert.",
+            "ptExample": "O vento formou um longo seif no deserto."
+          },
+          {
+            "enExample": "Seifs can stretch for many kilometres.",
+            "ptExample": "Os seifs podem se estender por muitos quilômetros."
+          }
+        ],
+        "synonyms": [
+          "sand dune",
+          "dune"
+        ],
+        "seeAlso": [
+          "desert",
+          "dune",
+          "sand"
+        ]
+      },
+      {
+        "word": "sandal",
+        "phonetics": "/ˈsæn.dəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light shoe with straps that go over the foot and around the ankle",
+        "ptDefinition": "sandália; calçado leve com tiras sobre o pé e ao redor do tornozelo",
+        "examples": [
+          {
+            "enExample": "She wore sandals to the beach.",
+            "ptExample": "Ela usou sandálias na praia."
+          },
+          {
+            "enExample": "These sandals are comfortable for walking.",
+            "ptExample": "Estas sandálias são confortáveis para caminhar."
+          }
+        ],
+        "synonyms": [
+          "flip-flop",
+          "thong"
+        ],
+        "seeAlso": [
+          "shoe",
+          "slipper",
+          "footwear"
+        ]
       }
     ]
   }

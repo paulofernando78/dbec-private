@@ -622,6 +622,28 @@
           }
         ],
         "phonetics": "/ˈkiːnwɑ/"
+      },
+      {
+        "word": "quinic",
+        "phonetics": "/ˈkwɪn.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to or derived from quinine, the bitter substance found in cinchona bark",
+        "ptDefinition": "quínico; relacionado à quinina, a substância amarga encontrada na casca da quina",
+        "examples": [
+          {
+            "enExample": "Tonic water has a quinic, bitter taste.",
+            "ptExample": "A água tônica tem um sabor quínico e amargo."
+          },
+          {
+            "enExample": "Chemists studied the quinic acid in the bark.",
+            "ptExample": "Os químicos estudaram o ácido quínico na casca."
+          }
+        ],
+        "seeAlso": [
+          "quinine",
+          "bitter",
+          "tonic"
+        ]
       }
     ]
   }
