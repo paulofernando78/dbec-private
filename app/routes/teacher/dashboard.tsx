@@ -16,6 +16,7 @@ import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { PlacementAttempts } from "@/components/content/PlacementAttempts";
+import { StudentCalendarCard } from "@/components/content/StudentCalendarCard";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { notifyCalendarChanged } from "@/utils/calendar-events";
 import {
@@ -503,6 +504,10 @@ export default function TeacherDashboard() {
       />
 
       <div className="grid gap-4">
+        <div id="student-calendar-card" className="scroll-mt-4">
+          <StudentCalendarCard />
+        </div>
+
         {isAdmin && (
           <div id="teacher-registration" className="scroll-mt-4">
             <Card title="Teacher Registration">

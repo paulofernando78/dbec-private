@@ -23,8 +23,6 @@ import {
 
 import { Header } from "@/components/layout/Header";
 import { AccountBar } from "@/components/layout/AccountBar";
-import { StudentCalendarCard } from "@/components/content/StudentCalendarCard";
-import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
 import {
@@ -93,7 +91,6 @@ function AppContent() {
   const [isDarkMode, setIsDarkMode] = useState(false);
   const session = useSession();
   const isAuthenticated = Boolean(session);
-  const isTeacher = session?.role === "teacher";
   // O “buy me a coffee” é um convite para quem ainda não entrou (“start free”).
   // Depois do login ele sai do topo e, no mesmo lugar, entra a faixa da conta.
   const showCoffee = !session;
@@ -289,11 +286,6 @@ function AppContent() {
               )}
               <AccountBar className="self-start translate-y-px" />
             </div>
-          </Card>
-        )}
-        {isTeacher && (
-          <Card>
-            <StudentCalendarCard />
           </Card>
         )}
         <Header />
