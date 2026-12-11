@@ -6,6 +6,24 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
   translation: "Fale sobre você.",
   focus:
     "O entrevistador quer um resumo profissional curto: quem você é, o que faz bem e por que está ali. Não é um resumo da sua vida pessoal.",
+  starters: [
+    {
+      en: "I’m a … with … years of experience in …",
+      pt: "Sou … com … anos de experiência em …",
+    },
+    {
+      en: "I specialize in …",
+      pt: "Eu me especializo em …",
+    },
+    {
+      en: "Most of my work has been on …",
+      pt: "A maior parte do meu trabalho foi em …",
+    },
+    {
+      en: "Right now I’m looking for …",
+      pt: "No momento, estou procurando …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -24,24 +42,6 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
           note: "E-commerce, performance, resultado com número e busca de mentoria.",
         },
       ],
-      starters: [
-        {
-          en: "I’m a frontend developer with … years of experience in …",
-          pt: "Sou desenvolvedor frontend com … anos de experiência em …",
-        },
-        {
-          en: "I specialize in …",
-          pt: "Eu me especializo em …",
-        },
-        {
-          en: "Most of my work has been on …",
-          pt: "A maior parte do meu trabalho foi em …",
-        },
-        {
-          en: "Right now I’m looking for …",
-          pt: "No momento, estou procurando …",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -58,24 +58,6 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
         {
           text: "I’m a backend developer with three years of experience with Python and cloud services. I enjoy automating manual work and making deployments safer. Last year I cut our infrastructure costs by 30%, and I’m looking for a team where I can keep solving problems at scale.",
           note: "Python, nuvem, automação e resultado com número.",
-        },
-      ],
-      starters: [
-        {
-          en: "I’m a backend developer with … years of experience in …",
-          pt: "Sou desenvolvedor backend com … anos de experiência em …",
-        },
-        {
-          en: "I’ve spent most of my career building …",
-          pt: "Passei a maior parte da minha carreira construindo …",
-        },
-        {
-          en: "My main strengths are …",
-          pt: "Meus principais pontos fortes são …",
-        },
-        {
-          en: "I’m now looking for a role where …",
-          pt: "Agora procuro uma vaga em que …",
         },
       ],
     },
@@ -98,20 +80,8 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I’m a full-stack developer with … years of experience in …",
-          pt: "Sou desenvolvedor full-stack com … anos de experiência em …",
-        },
-        {
           en: "I work across … on the frontend and … on the backend.",
           pt: "Trabalho com … no frontend e … no backend.",
-        },
-        {
-          en: "I enjoy owning a feature from … to …",
-          pt: "Gosto de cuidar de uma funcionalidade de … até …",
-        },
-        {
-          en: "I’d like to join a team where …",
-          pt: "Eu gostaria de entrar em um time em que …",
         },
       ],
     },
@@ -132,18 +102,6 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
         },
       ],
       starters: [
-        {
-          en: "I’m a cook with … years of experience in …",
-          pt: "Sou cozinheiro com … anos de experiência em …",
-        },
-        {
-          en: "I started as … and now I …",
-          pt: "Comecei como … e hoje eu …",
-        },
-        {
-          en: "I’m used to working with …",
-          pt: "Estou acostumado a trabalhar com …",
-        },
         {
           en: "I’m looking for a kitchen where …",
           pt: "Procuro uma cozinha em que …",
@@ -166,24 +124,6 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
           note: "Family office, portfólio e busca de especialização.",
         },
       ],
-      starters: [
-        {
-          en: "I’m a financial analyst with … years of experience in …",
-          pt: "Sou analista de mercado financeiro com … anos de experiência em …",
-        },
-        {
-          en: "I work mainly with …",
-          pt: "Trabalho principalmente com …",
-        },
-        {
-          en: "My day-to-day involves …",
-          pt: "Meu dia a dia envolve …",
-        },
-        {
-          en: "I’m now looking for a role where …",
-          pt: "Agora procuro uma função em que …",
-        },
-      ],
     },
     {
       profession: "Vendedor",
@@ -203,20 +143,8 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I’m a sales representative with … years of experience in …",
-          pt: "Sou vendedor com … anos de experiência em …",
-        },
-        {
           en: "I’ve consistently …",
           pt: "Eu tenho consistentemente …",
-        },
-        {
-          en: "What I enjoy most is …",
-          pt: "O que eu mais gosto é …",
-        },
-        {
-          en: "I’m ready for a role with …",
-          pt: "Estou pronto para uma função com …",
         },
       ],
     },
@@ -238,20 +166,8 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I’m a nurse with … years of experience in …",
-          pt: "Sou enfermeiro com … anos de experiência em …",
-        },
-        {
           en: "I look after patients with …",
           pt: "Cuido de pacientes com …",
-        },
-        {
-          en: "I stay calm when …",
-          pt: "Eu mantenho a calma quando …",
-        },
-        {
-          en: "I’m looking for a team where …",
-          pt: "Procuro uma equipe em que …",
         },
       ],
     },

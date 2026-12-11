@@ -6,6 +6,24 @@ export const greatestWeakness: JobInterviewQuestion = {
   translation: "Qual é o seu maior ponto fraco?",
   focus:
     "A empresa quer ver autoconhecimento e ação concreta para melhorar — não uma qualidade disfarçada de defeito.",
+  starters: [
+    {
+      en: "I used to …",
+      pt: "Eu costumava …",
+    },
+    {
+      en: "What I’m working on is …",
+      pt: "No que eu estou trabalhando é …",
+    },
+    {
+      en: "Now I …",
+      pt: "Agora eu …",
+    },
+    {
+      en: "I’m still working on …",
+      pt: "Ainda estou trabalhando em …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const greatestWeakness: JobInterviewQuestion = {
         {
           text: "I used to be nervous about presenting my work in team meetings. I started with short five-minute demos and now I show the whole feature. My manager says my explanations are clear, and I feel much more confident.",
           note: "Nervosismo ao apresentar e evolução com demonstrações curtas.",
-        },
-      ],
-      starters: [
-        {
-          en: "I used to …",
-          pt: "Eu costumava …",
-        },
-        {
-          en: "What I’m working on is …",
-          pt: "No que eu estou trabalhando é …",
-        },
-        {
-          en: "Now I …",
-          pt: "Agora eu …",
-        },
-        {
-          en: "It’s still hard when …",
-          pt: "Ainda é difícil quando …",
         },
       ],
     },
@@ -60,24 +60,6 @@ export const greatestWeakness: JobInterviewQuestion = {
           note: "Resistência a testes e mudança depois de um problema real.",
         },
       ],
-      starters: [
-        {
-          en: "I used to focus only on …",
-          pt: "Eu costumava focar só em …",
-        },
-        {
-          en: "I’ve started …",
-          pt: "Eu comecei a …",
-        },
-        {
-          en: "That changed when …",
-          pt: "Isso mudou quando …",
-        },
-        {
-          en: "The result is that …",
-          pt: "O resultado é que …",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -94,24 +76,6 @@ export const greatestWeakness: JobInterviewQuestion = {
         {
           text: "I was too optimistic with deadlines. I said yes to every date without checking the work. Now I break the task into small steps and add extra time, and my last three features were delivered on schedule.",
           note: "Estimativas otimistas e método para calcular prazos.",
-        },
-      ],
-      starters: [
-        {
-          en: "I used to try to … by myself",
-          pt: "Eu costumava tentar … sozinho",
-        },
-        {
-          en: "I’ve learned to …",
-          pt: "Eu aprendi a …",
-        },
-        {
-          en: "Now I … before …",
-          pt: "Agora eu … antes de …",
-        },
-        {
-          en: "It still happens when …",
-          pt: "Ainda acontece quando …",
         },
       ],
     },
@@ -133,20 +97,8 @@ export const greatestWeakness: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I used to find it hard to …",
-          pt: "Eu tinha dificuldade para …",
-        },
-        {
-          en: "I’ve learned to …",
-          pt: "Eu aprendi a …",
-        },
-        {
           en: "Now the kitchen …",
           pt: "Agora a cozinha …",
-        },
-        {
-          en: "I’m still working on …",
-          pt: "Ainda estou trabalhando em …",
         },
       ],
     },
@@ -166,24 +118,6 @@ export const greatestWeakness: JobInterviewQuestion = {
           note: "Excesso de confiança nos modelos e revisão por um colega.",
         },
       ],
-      starters: [
-        {
-          en: "I sometimes spend too long …",
-          pt: "Às vezes eu passo tempo demais …",
-        },
-        {
-          en: "I used to …",
-          pt: "Eu costumava …",
-        },
-        {
-          en: "Now I set a …",
-          pt: "Agora eu defino um …",
-        },
-        {
-          en: "I’m getting better at …",
-          pt: "Estou melhorando em …",
-        },
-      ],
     },
     {
       profession: "Vendedor",
@@ -201,24 +135,6 @@ export const greatestWeakness: JobInterviewQuestion = {
           note: "E-mails longos e mudança para mensagens curtas e diretas.",
         },
       ],
-      starters: [
-        {
-          en: "I used to …",
-          pt: "Eu costumava …",
-        },
-        {
-          en: "I’ve started …",
-          pt: "Eu comecei a …",
-        },
-        {
-          en: "My manager helped me …",
-          pt: "Meu gerente me ajudou a …",
-        },
-        {
-          en: "Now I always …",
-          pt: "Agora eu sempre …",
-        },
-      ],
     },
     {
       profession: "Enfermeiro",
@@ -234,24 +150,6 @@ export const greatestWeakness: JobInterviewQuestion = {
         {
           text: "I used to skip my break when the ward was busy. After I made a mistake because I was tired, I started planning breaks with the team. I’m more focused now and patients notice the difference.",
           note: "Pular o intervalo e a mudança para planejar o descanso.",
-        },
-      ],
-      starters: [
-        {
-          en: "I used to find it hard to …",
-          pt: "Eu tinha dificuldade para …",
-        },
-        {
-          en: "I’ve learned to …",
-          pt: "Eu aprendi a …",
-        },
-        {
-          en: "Now I … before …",
-          pt: "Agora eu … antes de …",
-        },
-        {
-          en: "I still need to improve …",
-          pt: "Ainda preciso melhorar …",
         },
       ],
     },

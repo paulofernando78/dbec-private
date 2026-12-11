@@ -6,6 +6,24 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
   translation: "Por que devemos contratar você?",
   focus:
     "A empresa quer ouvir os motivos pelos quais você é a pessoa certa, ligados às necessidades da vaga.",
+  starters: [
+    {
+      en: "You need someone who can …",
+      pt: "Vocês precisam de alguém que saiba …",
+    },
+    {
+      en: "I’ve done that for … years",
+      pt: "Faço isso há … anos",
+    },
+    {
+      en: "I can start contributing to …",
+      pt: "Posso começar a contribuir com …",
+    },
+    {
+      en: "What I bring is …",
+      pt: "O que eu trago é …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
         {
           text: "You need a frontend developer who understands both design and performance. In my last job I reduced our main page load time by 40%, and I can bring that experience to your product from the first month.",
           note: "Equilíbrio entre design e performance com resultado numérico.",
-        },
-      ],
-      starters: [
-        {
-          en: "You need someone who can …",
-          pt: "Vocês precisam de alguém que saiba …",
-        },
-        {
-          en: "I’ve done that for … years",
-          pt: "Faço isso há … anos",
-        },
-        {
-          en: "I can help your team …",
-          pt: "Posso ajudar seu time a …",
-        },
-        {
-          en: "What I bring is …",
-          pt: "O que eu trago é …",
         },
       ],
     },
@@ -60,24 +60,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
           note: "Segurança, custos de nuvem e revisão da estrutura atual.",
         },
       ],
-      starters: [
-        {
-          en: "You need someone who can …",
-          pt: "Vocês precisam de alguém que saiba …",
-        },
-        {
-          en: "I’ve built … that …",
-          pt: "Eu construí … que …",
-        },
-        {
-          en: "I can start contributing to …",
-          pt: "Posso começar a contribuir com …",
-        },
-        {
-          en: "My experience with … fits this role",
-          pt: "Minha experiência com … se encaixa nesta vaga",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -94,24 +76,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
         {
           text: "You need a full-stack developer who can talk to customers and turn their problems into working software. I’ve done that in education products for three years, and I can start with your roadmap right away.",
           note: "Contato com clientes e tradução de problemas em software.",
-        },
-      ],
-      starters: [
-        {
-          en: "You need someone who can …",
-          pt: "Vocês precisam de alguém que saiba …",
-        },
-        {
-          en: "I’ve launched …",
-          pt: "Eu lancei …",
-        },
-        {
-          en: "I can work across … and …",
-          pt: "Posso trabalhar com … e …",
-        },
-        {
-          en: "I’d bring … to this team",
-          pt: "Eu traria … para este time",
         },
       ],
     },
@@ -140,14 +104,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
           en: "I’ve worked in … kitchens",
           pt: "Trabalhei em cozinhas …",
         },
-        {
-          en: "I can help with …",
-          pt: "Posso ajudar com …",
-        },
-        {
-          en: "What I bring to a kitchen is …",
-          pt: "O que eu trago para uma cozinha é …",
-        },
       ],
     },
     {
@@ -175,14 +131,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
           en: "I’ve analyzed …",
           pt: "Eu analisei …",
         },
-        {
-          en: "I can bring … to your team",
-          pt: "Posso trazer … para o seu time",
-        },
-        {
-          en: "My experience with … is a good fit",
-          pt: "Minha experiência com … é uma boa combinação",
-        },
       ],
     },
     {
@@ -205,14 +153,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
         {
           en: "You need a seller who can …",
           pt: "Vocês precisam de um vendedor que saiba …",
-        },
-        {
-          en: "I have a record of …",
-          pt: "Tenho um histórico de …",
-        },
-        {
-          en: "I can help your team …",
-          pt: "Posso ajudar seu time a …",
         },
         {
           en: "My network in … can …",
@@ -240,14 +180,6 @@ export const whyShouldWeHireYou: JobInterviewQuestion = {
         {
           en: "You need a nurse who can …",
           pt: "Vocês precisam de um enfermeiro que saiba …",
-        },
-        {
-          en: "I’ve worked in … for … years",
-          pt: "Trabalhei em … por … anos",
-        },
-        {
-          en: "I can support …",
-          pt: "Posso apoiar …",
         },
         {
           en: "What I bring to a ward is …",

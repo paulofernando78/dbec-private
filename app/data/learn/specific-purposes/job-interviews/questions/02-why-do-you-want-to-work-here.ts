@@ -6,6 +6,24 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
   translation: "Por que você quer trabalhar aqui?",
   focus:
     "A empresa quer saber se você pesquisou sobre ela e se a vaga faz sentido para o seu momento profissional.",
+  starters: [
+    {
+      en: "I’ve used your … for years and I …",
+      pt: "Uso o … de vocês há anos e eu …",
+    },
+    {
+      en: "What I admire about your company is …",
+      pt: "O que eu admiro na sua empresa é …",
+    },
+    {
+      en: "This role would let me …",
+      pt: "Esta vaga me permitiria …",
+    },
+    {
+      en: "I’d like to work here because …",
+      pt: "Eu gostaria de trabalhar aqui porque …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
         {
           text: "I want to work on a product that people open every day to study or to work. Your team is small, so one frontend developer can really change the experience. I’d like to bring my e-commerce experience to that kind of work.",
           note: "Produto de uso diário, time pequeno e impacto real na experiência.",
-        },
-      ],
-      starters: [
-        {
-          en: "I’ve used your … for years and I …",
-          pt: "Uso o … de vocês há anos e eu …",
-        },
-        {
-          en: "What I admire about your company is …",
-          pt: "O que eu admiro na sua empresa é …",
-        },
-        {
-          en: "This role would let me …",
-          pt: "Esta vaga me permitiria …",
-        },
-        {
-          en: "I’d like to work here because …",
-          pt: "Eu gostaria de trabalhar aqui porque …",
         },
       ],
     },
@@ -65,18 +65,6 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
           en: "I read your engineering blog and I …",
           pt: "Li o blog de engenharia de vocês e eu …",
         },
-        {
-          en: "What impresses me is how …",
-          pt: "O que me impressiona é como …",
-        },
-        {
-          en: "This role would let me work on …",
-          pt: "Esta vaga me permitiria trabalhar em …",
-        },
-        {
-          en: "I’d like to help your team …",
-          pt: "Eu gostaria de ajudar seu time a …",
-        },
       ],
     },
     {
@@ -94,24 +82,6 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
         {
           text: "I’ve been a customer of your platform since last year. I noticed a few small problems in the sign-up flow, and I’d like to help fix that kind of detail. This role would let me work on the whole product, not only one layer.",
           note: "Experiência como cliente, atenção a detalhes e visão completa do produto.",
-        },
-      ],
-      starters: [
-        {
-          en: "I’ve followed your product since …",
-          pt: "Acompanho o produto de vocês desde …",
-        },
-        {
-          en: "Your team is small and …",
-          pt: "Seu time é pequeno e …",
-        },
-        {
-          en: "I’d like to own a feature from … to …",
-          pt: "Eu gostaria de cuidar de uma funcionalidade de … até …",
-        },
-        {
-          en: "Working here would let me …",
-          pt: "Trabalhar aqui me permitiria …",
         },
       ],
     },
@@ -140,14 +110,6 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
           en: "Your kitchen has a reputation for …",
           pt: "Sua cozinha tem reputação de …",
         },
-        {
-          en: "I’d like to bring my experience with …",
-          pt: "Eu gostaria de trazer minha experiência com …",
-        },
-        {
-          en: "I’m looking for a kitchen where …",
-          pt: "Procuro uma cozinha em que …",
-        },
       ],
     },
     {
@@ -175,14 +137,6 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
           en: "What I admire is how your analysts …",
           pt: "O que eu admiro é como seus analistas …",
         },
-        {
-          en: "This position would let me …",
-          pt: "Esta posição me permitiria …",
-        },
-        {
-          en: "I’d like to cover …",
-          pt: "Eu gostaria de cobrir …",
-        },
       ],
     },
     {
@@ -207,16 +161,8 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
           pt: "Eu já tenho clientes em …",
         },
         {
-          en: "Your company is growing in …",
-          pt: "Sua empresa está crescendo em …",
-        },
-        {
           en: "I’d like to use my network to …",
           pt: "Eu gostaria de usar minha rede para …",
-        },
-        {
-          en: "I’d like to sell a product that …",
-          pt: "Eu gostaria de vender um produto que …",
         },
       ],
     },
@@ -242,16 +188,8 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
           pt: "Seu hospital é conhecido por …",
         },
         {
-          en: "I want to work in a place where …",
-          pt: "Quero trabalhar em um lugar onde …",
-        },
-        {
           en: "I did my training at …",
           pt: "Fiz meu estágio em …",
-        },
-        {
-          en: "I’d like to keep learning from …",
-          pt: "Eu gostaria de continuar aprendendo com …",
         },
       ],
     },

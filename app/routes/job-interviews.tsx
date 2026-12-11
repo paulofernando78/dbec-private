@@ -13,6 +13,7 @@ import {
   jobInterviewVocabulary,
   type InterviewArea,
   type InterviewExample,
+  type InterviewStarter,
   type JobInterviewDialogueLine,
 } from "@/data/learn/specific-purposes/job-interviews";
 import { useJobInterviewAnswers } from "@/hooks/useJobInterviewAnswers";
@@ -41,12 +42,26 @@ function InterviewExampleBody({
         fallbackText={text}
         ariaLabel={ariaLabel}
         withBottomMargin={false}
+        background="background"
       />
       <p className="mt-4">{text}</p>
       <p className="mt-2 text-sm text-slate-500">
         <strong>Nota:</strong> {note}
       </p>
     </>
+  );
+}
+
+function StarterList({ starters }: { starters: InterviewStarter[] }) {
+  return (
+    <ul className="mt-2 grid gap-2 text-sm">
+      {starters.map(({ en, pt }) => (
+        <li key={en}>
+          <strong>{en}</strong>
+          <span className="block text-xs text-slate-500">{pt}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -114,7 +129,16 @@ export default function JobInterviews() {
       <div className="grid gap-4">
         {jobInterviewQuestions.map(
           (
-            { id, question, translation, focus, areas, expressions, tip },
+            {
+              id,
+              question,
+              translation,
+              focus,
+              starters: questionStarters,
+              areas,
+              expressions,
+              tip,
+            },
             index,
           ) => (
             <article
@@ -143,8 +167,20 @@ export default function JobInterviews() {
                 </p>
                 <p className="mt-1 text-sm text-slate-500">
                   Três exemplos por área e, no fim de cada uma, formas de
-                  começar a resposta.
+                  começar.
                 </p>
+
+                <div className="mt-4 rounded-xl bg-(--surface) p-4">
+                  <p className="text-xs font-bold uppercase text-orange-700">
+                    Formas de começar
+                  </p>
+                  <p className="mt-1 text-sm text-slate-500">
+                    Servem para qualquer área. Depois, dentro de cada área, você
+                    encontra as aberturas específicas dela.
+                  </p>
+                  <StarterList starters={questionStarters} />
+                </div>
+
                 <div className="mt-2 grid gap-2">
                   {areas.map((area, areaIndex) => {
                     const title = areaTitle(area);
@@ -158,8 +194,11 @@ export default function JobInterviews() {
                           {area.examples.map((example, exampleIndex) => {
                             const label = `Exemplo ${exampleIndex + 1}`;
                             return (
-                              <div key={label}>
-                                <p className="text-xs font-bold uppercase text-slate-500">
+                              <div
+                                key={label}
+                                className="rounded-xl bg-(--surface) p-4"
+                              >
+                                <p className="text-xs font-bold uppercase text-slate-500 mb-4">
                                   {label}
                                 </p>
                                 <InterviewExampleBody
@@ -170,21 +209,14 @@ export default function JobInterviews() {
                             );
                           })}
 
-                          <div className="rounded-xl bg-(--background) p-4">
-                            <p className="text-xs font-bold uppercase text-orange-700">
-                              Formas de começar
-                            </p>
-                            <ul className="mt-2 grid gap-2 text-sm">
-                              {area.starters.map(({ en, pt }) => (
-                                <li key={en}>
-                                  <strong>{en}</strong>
-                                  <span className="block text-xs text-slate-500">
-                                    {pt}
-                                  </span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
+                          {area.starters && area.starters.length > 0 && (
+                            <div className="rounded-xl bg-(--surface) p-4">
+                              <p className="text-xs font-bold uppercase text-orange-700">
+                                Formas de começar desta área
+                              </p>
+                              <StarterList starters={area.starters} />
+                            </div>
+                          )}
                         </div>
                       </Collapsible>
                     );

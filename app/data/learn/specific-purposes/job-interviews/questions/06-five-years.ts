@@ -6,6 +6,24 @@ export const fiveYears: JobInterviewQuestion = {
   translation: "Onde você se vê em cinco anos?",
   focus:
     "A empresa quer saber se seus planos combinam com a vaga e se você pretende ficar e crescer.",
+  starters: [
+    {
+      en: "In five years I’d like to …",
+      pt: "Em cinco anos, eu gostaria de …",
+    },
+    {
+      en: "I hope to be …",
+      pt: "Espero ser …",
+    },
+    {
+      en: "My goal is to …",
+      pt: "Meu objetivo é …",
+    },
+    {
+      en: "I want to keep learning …",
+      pt: "Quero continuar aprendendo …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const fiveYears: JobInterviewQuestion = {
         {
           text: "In five years I hope to be a specialist in web performance and accessibility. I’d like to teach internal workshops and publish short articles about what our team learns with each release.",
           note: "Especialização em performance, workshops e compartilhamento de conhecimento.",
-        },
-      ],
-      starters: [
-        {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
-          en: "I hope to be …",
-          pt: "Espero ser …",
-        },
-        {
-          en: "My goal is to grow into …",
-          pt: "Meu objetivo é crescer para …",
-        },
-        {
-          en: "I want to keep learning …",
-          pt: "Quero continuar aprendendo …",
         },
       ],
     },
@@ -60,24 +60,6 @@ export const fiveYears: JobInterviewQuestion = {
           note: "Liderança de time, segurança e aproximação com dados.",
         },
       ],
-      starters: [
-        {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
-          en: "I’d like to move into …",
-          pt: "Eu gostaria de migrar para …",
-        },
-        {
-          en: "I want to understand … deeply",
-          pt: "Quero entender … profundamente",
-        },
-        {
-          en: "My plan is to become …",
-          pt: "Meu plano é me tornar …",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -94,24 +76,6 @@ export const fiveYears: JobInterviewQuestion = {
         {
           text: "In five years I hope to run my own small software business, but only after learning how a mature product team works. For now I want to grow inside one company and understand its whole operation.",
           note: "Sonho de negócio próprio e foco atual em aprender a operação.",
-        },
-      ],
-      starters: [
-        {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
-          en: "I hope to lead …",
-          pt: "Espero liderar …",
-        },
-        {
-          en: "I’d like to be responsible for …",
-          pt: "Eu gostaria de ser responsável por …",
-        },
-        {
-          en: "Long term, I want to …",
-          pt: "A longo prazo, quero …",
         },
       ],
     },
@@ -133,20 +97,8 @@ export const fiveYears: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
           en: "I hope to run …",
           pt: "Espero comandar …",
-        },
-        {
-          en: "My goal is to become …",
-          pt: "Meu objetivo é me tornar …",
-        },
-        {
-          en: "I want to learn more about …",
-          pt: "Quero aprender mais sobre …",
         },
       ],
     },
@@ -168,16 +120,8 @@ export const fiveYears: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
           en: "I hope to cover …",
           pt: "Espero cobrir …",
-        },
-        {
-          en: "My goal is to specialize in …",
-          pt: "Meu objetivo é me especializar em …",
         },
         {
           en: "I’d like to be a reference in …",
@@ -203,18 +147,6 @@ export const fiveYears: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
-          en: "I hope to manage …",
-          pt: "Espero gerenciar …",
-        },
-        {
-          en: "My goal is to grow with …",
-          pt: "Meu objetivo é crescer com …",
-        },
-        {
           en: "I see myself leading …",
           pt: "Eu me vejo liderando …",
         },
@@ -238,20 +170,8 @@ export const fiveYears: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "In five years I’d like to …",
-          pt: "Em cinco anos, eu gostaria de …",
-        },
-        {
           en: "I hope to specialize in …",
           pt: "Espero me especializar em …",
-        },
-        {
-          en: "My goal is to become …",
-          pt: "Meu objetivo é me tornar …",
-        },
-        {
-          en: "I want to keep working with …",
-          pt: "Quero continuar trabalhando com …",
         },
       ],
     },

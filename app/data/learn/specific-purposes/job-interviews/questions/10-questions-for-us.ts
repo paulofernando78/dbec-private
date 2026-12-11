@@ -6,6 +6,24 @@ export const questionsForUs: JobInterviewQuestion = {
   translation: "Você tem alguma pergunta para nós?",
   focus:
     "É a sua chance de mostrar interesse e descobrir se a vaga combina com você.",
+  starters: [
+    {
+      en: "Yes. How does the team handle …?",
+      pt: "Sim. Como a equipe lida com …?",
+    },
+    {
+      en: "Could you tell me more about …?",
+      pt: "Você poderia me contar mais sobre …?",
+    },
+    {
+      en: "What does success look like in …?",
+      pt: "Como é o sucesso em …?",
+    },
+    {
+      en: "How do you measure …?",
+      pt: "Como vocês medem …?",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -26,20 +44,8 @@ export const questionsForUs: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "Yes. How does the team handle …?",
-          pt: "Sim. Como a equipe lida com …?",
-        },
-        {
           en: "And how do designers and developers …?",
           pt: "E como designers e desenvolvedores …?",
-        },
-        {
-          en: "I’d also like to know if developers can …",
-          pt: "Também gostaria de saber se os desenvolvedores podem …",
-        },
-        {
-          en: "What are the next steps in the …?",
-          pt: "Quais são as próximas etapas no …?",
         },
       ],
     },
@@ -66,16 +72,8 @@ export const questionsForUs: JobInterviewQuestion = {
           pt: "Sim. Como funciona o processo de revisão de código?",
         },
         {
-          en: "And how do you decide which … to prioritize?",
-          pt: "E como vocês decidem quais … priorizar?",
-        },
-        {
           en: "How is on-call organized …?",
           pt: "Como o plantão de suporte é organizado …?",
-        },
-        {
-          en: "I’m also interested in how you handle …",
-          pt: "Também me interessa como vocês lidam com …",
         },
       ],
     },
@@ -105,14 +103,6 @@ export const questionsForUs: JobInterviewQuestion = {
           en: "And how much ownership does a full-stack developer have over …?",
           pt: "E quanta autonomia um desenvolvedor full-stack tem sobre …?",
         },
-        {
-          en: "What would my first month look like …?",
-          pt: "Como seria meu primeiro mês …?",
-        },
-        {
-          en: "I’d like to understand how the team …",
-          pt: "Gostaria de entender como a equipe …",
-        },
       ],
     },
     {
@@ -135,18 +125,6 @@ export const questionsForUs: JobInterviewQuestion = {
         {
           en: "Yes. How does the kitchen handle … during the year?",
           pt: "Sim. Como a cozinha lida com … durante o ano?",
-        },
-        {
-          en: "And what training do you offer to …?",
-          pt: "E que treinamento vocês oferecem para …?",
-        },
-        {
-          en: "Will I have the chance to suggest …?",
-          pt: "Terei a chance de sugerir …?",
-        },
-        {
-          en: "How do you organize the schedule during …?",
-          pt: "Como vocês organizam a escala durante …?",
         },
       ],
     },
@@ -172,16 +150,8 @@ export const questionsForUs: JobInterviewQuestion = {
           pt: "Sim. Como a pesquisa é dividida entre …?",
         },
         {
-          en: "And how do you measure the success of …?",
-          pt: "E como vocês medem o sucesso de …?",
-        },
-        {
           en: "What sectors would I cover in …?",
           pt: "Que setores eu cobriria em …?",
-        },
-        {
-          en: "I’d also like to understand how the team …",
-          pt: "Também gostaria de entender como a equipe …",
         },
       ],
     },
@@ -203,20 +173,12 @@ export const questionsForUs: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "Yes. What does success look like in …?",
-          pt: "Sim. Como é o sucesso em …?",
-        },
-        {
           en: "And how are accounts divided across …?",
           pt: "E como as contas são divididas entre …?",
         },
         {
           en: "What targets would I have in …?",
           pt: "Que metas eu teria em …?",
-        },
-        {
-          en: "I’d like to understand the commission plan and …",
-          pt: "Gostaria de entender o plano de comissão e …",
         },
       ],
     },
@@ -240,14 +202,6 @@ export const questionsForUs: JobInterviewQuestion = {
         {
           en: "Yes. What is the nurse-to-patient ratio on …?",
           pt: "Sim. Qual é a proporção de enfermeiros por paciente em …?",
-        },
-        {
-          en: "And what opportunities are there for …?",
-          pt: "E que oportunidades existem para …?",
-        },
-        {
-          en: "Is there a budget for … this year?",
-          pt: "Há verba para … este ano?",
         },
         {
           en: "I’d also like to know how the ward …",

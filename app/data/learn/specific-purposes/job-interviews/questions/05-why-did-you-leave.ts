@@ -6,6 +6,24 @@ export const whyDidYouLeave: JobInterviewQuestion = {
   translation: "Por que você saiu do seu último emprego?",
   focus:
     "O entrevistador quer entender sua trajetória e ver se você fala de empregos anteriores com maturidade.",
+  starters: [
+    {
+      en: "I left because …",
+      pt: "Saí porque …",
+    },
+    {
+      en: "I left on good terms because …",
+      pt: "Saí em bons termos porque …",
+    },
+    {
+      en: "I’d learned everything I could at …",
+      pt: "Eu tinha aprendido tudo o que podia em …",
+    },
+    {
+      en: "I’m looking for a role where …",
+      pt: "Procuro uma função em que …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -26,20 +44,8 @@ export const whyDidYouLeave: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
-          en: "I’d learned everything I could at …",
-          pt: "Eu tinha aprendido tudo o que podia em …",
-        },
-        {
           en: "My role was eliminated when …",
           pt: "Meu cargo foi eliminado quando …",
-        },
-        {
-          en: "I’m looking for a team where …",
-          pt: "Procuro um time em que …",
         },
       ],
     },
@@ -60,24 +66,6 @@ export const whyDidYouLeave: JobInterviewQuestion = {
           note: "Terceirização da infraestrutura e perda dos projetos preferidos.",
         },
       ],
-      starters: [
-        {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
-          en: "Most of my work had become …",
-          pt: "A maior parte do meu trabalho tinha se tornado …",
-        },
-        {
-          en: "The company decided to …",
-          pt: "A empresa decidiu …",
-        },
-        {
-          en: "I’d rather work somewhere that …",
-          pt: "Prefiro trabalhar em um lugar que …",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -94,24 +82,6 @@ export const whyDidYouLeave: JobInterviewQuestion = {
         {
           text: "My last role became mostly maintenance work, and I stopped learning new technologies. I’d like to join a team that still builds new features and gives developers room to try different tools.",
           note: "Muito trabalho de manutenção e vontade de construir coisas novas.",
-        },
-      ],
-      starters: [
-        {
-          en: "I left after …",
-          pt: "Saí depois de …",
-        },
-        {
-          en: "My last role became mostly …",
-          pt: "Meu último cargo virou principalmente …",
-        },
-        {
-          en: "I wanted to keep growing in …",
-          pt: "Eu queria continuar crescendo em …",
-        },
-        {
-          en: "I’m now looking for a product where …",
-          pt: "Agora procuro um produto em que …",
         },
       ],
     },
@@ -133,20 +103,8 @@ export const whyDidYouLeave: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
           en: "The restaurant changed …",
           pt: "O restaurante mudou …",
-        },
-        {
-          en: "I stayed there for … years, and then …",
-          pt: "Fiquei lá por … anos e então …",
-        },
-        {
-          en: "I left on good terms because …",
-          pt: "Saí em bons termos porque …",
         },
       ],
     },
@@ -168,20 +126,8 @@ export const whyDidYouLeave: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
-          en: "My team was restructured when …",
-          pt: "Meu time foi reestruturado quando …",
-        },
-        {
           en: "The bank decided to …",
           pt: "O banco decidiu …",
-        },
-        {
-          en: "I’m looking for a role where …",
-          pt: "Procuro uma função em que …",
         },
       ],
     },
@@ -199,24 +145,6 @@ export const whyDidYouLeave: JobInterviewQuestion = {
         {
           text: "I was selling a product I no longer believed in. The company reduced support and clients started to leave, so I decided to move to a market where I can build real relationships.",
           note: "Perda de confiança no produto e busca de relações reais.",
-        },
-      ],
-      starters: [
-        {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
-          en: "The company changed …",
-          pt: "A empresa mudou …",
-        },
-        {
-          en: "I had reached …",
-          pt: "Eu tinha alcançado …",
-        },
-        {
-          en: "I’m looking for a place where …",
-          pt: "Procuro um lugar em que …",
         },
       ],
     },
@@ -238,20 +166,8 @@ export const whyDidYouLeave: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I left because …",
-          pt: "Saí porque …",
-        },
-        {
           en: "My ward was …",
           pt: "Minha ala foi …",
-        },
-        {
-          en: "I needed a schedule that …",
-          pt: "Eu precisava de uma escala que …",
-        },
-        {
-          en: "I’m ready to return to …",
-          pt: "Estou pronto para voltar a …",
         },
       ],
     },

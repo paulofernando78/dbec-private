@@ -12,7 +12,8 @@ export type InterviewArea = {
   profession: string;
   subtitle?: string;
   examples: InterviewExample[];
-  starters: InterviewStarter[];
+  /** Aberturas que só fazem sentido nesta área. */
+  starters?: InterviewStarter[];
 };
 
 export type JobInterviewQuestion = {
@@ -20,6 +21,8 @@ export type JobInterviewQuestion = {
   question: string;
   translation: string;
   focus: string;
+  /** Aberturas comuns a todas as áreas. */
+  starters: InterviewStarter[];
   areas: InterviewArea[];
   expressions: { en: string; pt: string }[];
   tip: string;

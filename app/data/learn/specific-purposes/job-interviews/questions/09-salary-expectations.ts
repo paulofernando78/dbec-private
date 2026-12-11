@@ -6,6 +6,24 @@ export const salaryExpectations: JobInterviewQuestion = {
   translation: "Qual é a sua pretensão salarial?",
   focus:
     "A empresa quer saber se suas expectativas estão dentro do orçamento — e se você sabe negociar.",
+  starters: [
+    {
+      en: "Based on my experience with …, I’m looking for X to Y.",
+      pt: "Com base na minha experiência com …, procuro X a Y.",
+    },
+    {
+      en: "I’m open to discussing …",
+      pt: "Estou aberto a discutir …",
+    },
+    {
+      en: "Could you tell me how … is handled?",
+      pt: "Você poderia me dizer como … é tratado?",
+    },
+    {
+      en: "The complete package matters to me because …",
+      pt: "O pacote completo importa para mim porque …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const salaryExpectations: JobInterviewQuestion = {
         {
           text: "I’m currently paid at the top of my range, so I’m looking for X to Y in this role. That reflects the extra responsibility for design systems and the mentoring this position includes.",
           note: "Salário atual, nova faixa e justificativa pelas responsabilidades.",
-        },
-      ],
-      starters: [
-        {
-          en: "Based on my experience with …, I’m looking for X to Y.",
-          pt: "Com base na minha experiência com …, procuro X a Y.",
-        },
-        {
-          en: "I checked the market for … in …",
-          pt: "Pesquisei o mercado para … em …",
-        },
-        {
-          en: "I’m open to discussing …",
-          pt: "Estou aberto a discutir …",
-        },
-        {
-          en: "Could you tell me how … is handled?",
-          pt: "Você poderia me dizer como … é tratado?",
         },
       ],
     },
@@ -60,24 +60,6 @@ export const salaryExpectations: JobInterviewQuestion = {
           note: "Salário atual e prioridade no trabalho, não só no valor.",
         },
       ],
-      starters: [
-        {
-          en: "With … years of experience in …, my range is X to Y.",
-          pt: "Com … anos de experiência em …, minha faixa é X a Y.",
-        },
-        {
-          en: "I’m looking for X to Y, depending on …",
-          pt: "Procuro X a Y, dependendo de …",
-        },
-        {
-          en: "The complete package matters to me because …",
-          pt: "O pacote completo importa para mim porque …",
-        },
-        {
-          en: "How often do you review …?",
-          pt: "Com que frequência vocês revisam …?",
-        },
-      ],
     },
     {
       profession: "Desenvolvedor de software",
@@ -94,24 +76,6 @@ export const salaryExpectations: JobInterviewQuestion = {
         {
           text: "I’m interviewing for two full-stack roles and my range is X to Y. I’m telling you this openly because I’d prefer to compare the work, the team and the benefits, not only the salary.",
           note: "Transparência sobre outras propostas e comparação do pacote.",
-        },
-      ],
-      starters: [
-        {
-          en: "For a role that covers … and …, I’m looking for X to Y.",
-          pt: "Para uma vaga que cobre … e …, procuro X a Y.",
-        },
-        {
-          en: "I’m comparing offers, so …",
-          pt: "Estou comparando propostas, então …",
-        },
-        {
-          en: "I’d like to understand the …, not only the salary.",
-          pt: "Gostaria de entender o …, não só o salário.",
-        },
-        {
-          en: "Is there room to grow the … after the first year?",
-          pt: "Há espaço para crescer o … depois do primeiro ano?",
         },
       ],
     },
@@ -137,14 +101,6 @@ export const salaryExpectations: JobInterviewQuestion = {
           pt: "Para uma cozinha com essa escala, procuro X a Y.",
         },
         {
-          en: "I’d also like to ask about …",
-          pt: "Também gostaria de perguntar sobre …",
-        },
-        {
-          en: "How are … and … handled here?",
-          pt: "Como … e … são tratados aqui?",
-        },
-        {
           en: "Is there extra pay for …?",
           pt: "Há pagamento extra por …?",
         },
@@ -168,20 +124,8 @@ export const salaryExpectations: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "With … years in …, I’m looking for X to Y plus …",
-          pt: "Com … anos em …, procuro X a Y mais …",
-        },
-        {
-          en: "My research shows that …",
-          pt: "Minha pesquisa mostra que …",
-        },
-        {
           en: "How is the … calculated?",
           pt: "Como o … é calculado?",
-        },
-        {
-          en: "I’m open to discussing the … after I understand …",
-          pt: "Estou aberto a discutir o … depois de entender …",
         },
       ],
     },
@@ -203,20 +147,8 @@ export const salaryExpectations: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "I’m looking for a base of X to Y, plus …",
-          pt: "Procuro uma base de X a Y, mais …",
-        },
-        {
-          en: "My results last year were …",
-          pt: "Meus resultados no ano passado foram …",
-        },
-        {
           en: "Could you show me the … plan?",
           pt: "Você poderia me mostrar o plano de …?",
-        },
-        {
-          en: "I’d rather discuss … now than …",
-          pt: "Prefiro discutir … agora do que …",
         },
       ],
     },
@@ -238,20 +170,8 @@ export const salaryExpectations: JobInterviewQuestion = {
       ],
       starters: [
         {
-          en: "For a role with …, I’m looking for X to Y.",
-          pt: "Para uma vaga com …, procuro X a Y.",
-        },
-        {
-          en: "I’d like to understand how … works.",
-          pt: "Gostaria de entender como … funciona.",
-        },
-        {
           en: "Does the hospital pay for …?",
           pt: "O hospital paga por …?",
-        },
-        {
-          en: "The … matters as much as the salary to me.",
-          pt: "O … importa tanto quanto o salário para mim.",
         },
       ],
     },

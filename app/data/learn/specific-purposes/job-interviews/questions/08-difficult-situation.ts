@@ -6,6 +6,24 @@ export const difficultSituation: JobInterviewQuestion = {
   translation: "Conte sobre uma situação difícil e como você lidou com ela.",
   focus:
     "A empresa quer ver como você pensa, se comunica e resolve problemas na prática.",
+  starters: [
+    {
+      en: "Last year … happened during …",
+      pt: "No ano passado, … aconteceu durante …",
+    },
+    {
+      en: "First, I …",
+      pt: "Primeiro, eu …",
+    },
+    {
+      en: "Then I …",
+      pt: "Depois eu …",
+    },
+    {
+      en: "In the end, we …",
+      pt: "No fim, nós …",
+    },
+  ],
   areas: [
     {
       profession: "Desenvolvedor de software",
@@ -22,24 +40,6 @@ export const difficultSituation: JobInterviewQuestion = {
         {
           text: "Our homepage failed an accessibility audit three weeks before a client event. I organized the fixes with the team, started with keyboard navigation and color contrast, and we passed the audit on the second review.",
           note: "Auditoria de acessibilidade, priorização dos ajustes e resultado.",
-        },
-      ],
-      starters: [
-        {
-          en: "Last year a bug broke … during …",
-          pt: "No ano passado, um bug quebrou … durante …",
-        },
-        {
-          en: "I stopped the release and …",
-          pt: "Eu parei o lançamento e …",
-        },
-        {
-          en: "First I told the team, then I …",
-          pt: "Primeiro avisei a equipe, depois eu …",
-        },
-        {
-          en: "In the end we restored … and added …",
-          pt: "No fim, restauramos … e adicionamos …",
         },
       ],
     },
@@ -69,14 +69,6 @@ export const difficultSituation: JobInterviewQuestion = {
           en: "I rolled back the deployment and …",
           pt: "Eu reverti a implantação e …",
         },
-        {
-          en: "I found the cause in …",
-          pt: "Encontrei a causa em …",
-        },
-        {
-          en: "We restored the service in … and …",
-          pt: "Restauramos o serviço em … e …",
-        },
       ],
     },
     {
@@ -100,18 +92,6 @@ export const difficultSituation: JobInterviewQuestion = {
         {
           en: "A feature worked in development but … in production.",
           pt: "Uma funcionalidade funcionava em desenvolvimento, mas … em produção.",
-        },
-        {
-          en: "I traced the problem from … to …",
-          pt: "Rastreei o problema de … até …",
-        },
-        {
-          en: "I stopped the release, told the team and …",
-          pt: "Parei o lançamento, avisei a equipe e …",
-        },
-        {
-          en: "We fixed it in … and added …",
-          pt: "Corrigimos em … e adicionamos …",
         },
       ],
     },
@@ -140,14 +120,6 @@ export const difficultSituation: JobInterviewQuestion = {
           en: "I reorganized the stations and …",
           pt: "Reorganizei as praças e …",
         },
-        {
-          en: "I simplified the menu because …",
-          pt: "Simplifiquei o menu porque …",
-        },
-        {
-          en: "We served every table and …",
-          pt: "Atendemos todas as mesas e …",
-        },
       ],
     },
     {
@@ -175,14 +147,6 @@ export const difficultSituation: JobInterviewQuestion = {
           en: "I reviewed the model and …",
           pt: "Revisei o modelo e …",
         },
-        {
-          en: "The data was outdated, so I …",
-          pt: "Os dados estavam desatualizados, então eu …",
-        },
-        {
-          en: "I presented the new numbers and …",
-          pt: "Apresentei os novos números e …",
-        },
       ],
     },
     {
@@ -206,18 +170,6 @@ export const difficultSituation: JobInterviewQuestion = {
           en: "A large client threatened to leave after …",
           pt: "Um grande cliente ameaçou sair depois de …",
         },
-        {
-          en: "I listened to their concerns and …",
-          pt: "Ouvi as preocupações deles e …",
-        },
-        {
-          en: "I worked with operations to …",
-          pt: "Trabalhei com a operação para …",
-        },
-        {
-          en: "In the end they …",
-          pt: "No fim, eles …",
-        },
       ],
     },
     {
@@ -240,18 +192,6 @@ export const difficultSituation: JobInterviewQuestion = {
         {
           en: "A patient’s family was angry about …",
           pt: "A família de um paciente estava irritada por causa de …",
-        },
-        {
-          en: "I listened without interrupting and …",
-          pt: "Escutei sem interromper e …",
-        },
-        {
-          en: "I explained what was happening and …",
-          pt: "Expliquei o que estava acontecendo e …",
-        },
-        {
-          en: "Later they thanked us because …",
-          pt: "Depois eles nos agradeceram porque …",
         },
       ],
     },
