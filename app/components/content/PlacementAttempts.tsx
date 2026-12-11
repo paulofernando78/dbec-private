@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
-import { MessageCircle } from "lucide-react";
+import { Eye, MessageCircle, Trash2 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
+import { PlacementAttemptReview } from "@/components/content/PlacementAttemptReview";
 
 type PlacementAttempt = {
   id: number;
@@ -50,6 +52,10 @@ const whatsappHref = (phone: string, name: string) => {
 export const PlacementAttempts = () => {
   const [attempts, setAttempts] = useState<PlacementAttempt[] | null>(null);
   const [error, setError] = useState("");
+  const [reviewId, setReviewId] = useState<number | null>(null);
+  const [deleting, setDeleting] = useState<PlacementAttempt | null>(null);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [deleteError, setDeleteError] = useState("");
 
   useEffect(() => {
     let active = true;
@@ -73,6 +79,40 @@ export const PlacementAttempts = () => {
     };
   }, []);
 
+  const deleteAttempt = async () => {
+    if (!deleting) return;
+
+    setDeleteError("");
+    setIsDeleting(true);
+
+    try {
+      const response = await fetch(
+        `/api/placement-attempts?id=${deleting.id}`,
+        { method: "DELETE", headers: { Accept: "application/json" } },
+      );
+      const data = (await response.json().catch(() => ({}))) as {
+        error?: string;
+      };
+
+      if (!response.ok) {
+        throw new Error(data.error ?? "Não foi possível apagar o teste.");
+      }
+
+      setAttempts((current) =>
+        (current ?? []).filter((attempt) => attempt.id !== deleting.id),
+      );
+      setDeleting(null);
+    } catch (deleteFailure) {
+      setDeleteError(
+        deleteFailure instanceof Error
+          ? deleteFailure.message
+          : "Não foi possível apagar o teste.",
+      );
+    } finally {
+      setIsDeleting(false);
+    }
+  };
+
   if (attempts === null) {
     return <p className="text-sm text-slate-500">Carregando…</p>;
   }
@@ -86,69 +126,105 @@ export const PlacementAttempts = () => {
   }
 
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full text-left text-sm">
-        <thead>
-          <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-700">
-            <th className="py-2 pr-4 font-bold">Nome</th>
-            <th className="py-2 pr-4 font-bold">Nível</th>
-            <th className="py-2 pr-4 font-bold">Data</th>
-            <th className="py-2 pr-4 font-bold">Horário</th>
-            <th className="py-2 pr-4 font-bold">Pontuação</th>
-            <th className="py-2 font-bold">
-              <span className="sr-only">Contato</span>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {attempts.map((attempt) => {
-            const whatsapp = whatsappHref(attempt.phone, attempt.name);
+    <>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left text-sm">
+          <thead>
+            <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-700">
+              <th className="py-2 pr-4 font-bold">Nome</th>
+              <th className="py-2 pr-4 font-bold">Nível</th>
+              <th className="py-2 pr-4 font-bold">Data</th>
+              <th className="py-2 pr-4 font-bold">Horário</th>
+              <th className="py-2 pr-4 font-bold">Pontuação</th>
+              <th className="py-2 font-bold">
+                <span className="sr-only">Ações</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {attempts.map((attempt) => {
+              const whatsapp = whatsappHref(attempt.phone, attempt.name);
 
-            return (
-              <tr
-                key={attempt.id}
-                className="border-b border-slate-100 last:border-0 dark:border-slate-800"
-              >
-                <td className="py-2 pr-4">
-                  <span className="font-semibold text-slate-800 dark:text-slate-100">
-                    {attempt.name}
-                  </span>
-                  {attempt.email && (
-                    <span className="block text-xs text-slate-500">
-                      {attempt.email}
+              return (
+                <tr
+                  key={attempt.id}
+                  className="border-b border-slate-100 last:border-0 dark:border-slate-800"
+                >
+                  <td className="py-2 pr-4">
+                    <span className="font-semibold text-slate-800 dark:text-slate-100">
+                      {attempt.name}
                     </span>
-                  )}
-                </td>
-                <td className="py-2 pr-4 font-bold text-slate-700 dark:text-slate-200">
-                  {attempt.level}
-                </td>
-                <td className="py-2 pr-4 text-slate-600 dark:text-slate-300">
-                  {formatDate(attempt.createdAtMs)}
-                </td>
-                <td className="py-2 pr-4 text-slate-600 dark:text-slate-300">
-                  {formatTime(attempt.createdAtMs)}
-                </td>
-                <td className="py-2 pr-4 font-semibold text-slate-700 dark:text-slate-200">
-                  {attempt.correct}/{attempt.answered}
-                </td>
-                <td className="py-2">
-                  {whatsapp ? (
-                    <Button
-                      href={whatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      ariaLabel={`Falar com ${attempt.name} no WhatsApp`}
-                      icon={<MessageCircle />}
-                    />
-                  ) : (
-                    <span className="text-xs text-slate-400">—</span>
-                  )}
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </div>
+                    {attempt.email && (
+                      <span className="block text-xs text-slate-500">
+                        {attempt.email}
+                      </span>
+                    )}
+                  </td>
+                  <td className="py-2 pr-4 font-bold text-slate-700 dark:text-slate-200">
+                    {attempt.level}
+                  </td>
+                  <td className="py-2 pr-4 text-slate-600 dark:text-slate-300">
+                    {formatDate(attempt.createdAtMs)}
+                  </td>
+                  <td className="py-2 pr-4 text-slate-600 dark:text-slate-300">
+                    {formatTime(attempt.createdAtMs)}
+                  </td>
+                  <td className="py-2 pr-4 font-semibold text-slate-700 dark:text-slate-200">
+                    {attempt.correct}/{attempt.answered}
+                  </td>
+                  <td className="py-2">
+                    <div className="flex items-center justify-end gap-2">
+                      <Button
+                        ariaLabel={`Ver as respostas do teste de ${attempt.name}`}
+                        icon={<Eye />}
+                        onClick={() => setReviewId(attempt.id)}
+                      />
+                      <Button
+                        ariaLabel={`Apagar o teste de ${attempt.name}`}
+                        icon={<Trash2 />}
+                        onClick={() => {
+                          setDeleteError("");
+                          setDeleting(attempt);
+                        }}
+                      />
+                      {whatsapp ? (
+                        <Button
+                          href={whatsapp}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          ariaLabel={`Falar com ${attempt.name} no WhatsApp`}
+                          icon={<MessageCircle />}
+                        />
+                      ) : (
+                        <span className="text-xs text-slate-400">—</span>
+                      )}
+                    </div>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
+      {reviewId !== null && (
+        <PlacementAttemptReview
+          attemptId={reviewId}
+          onClose={() => setReviewId(null)}
+        />
+      )}
+
+      {deleting && (
+        <ConfirmDialog
+          title={`Delete ${deleting.name}’s test?`}
+          description="The questions, the answers and the score will be deleted. This cannot be undone."
+          confirmLabel="Delete test"
+          isPending={isDeleting}
+          error={deleteError}
+          onConfirm={() => void deleteAttempt()}
+          onCancel={() => setDeleting(null)}
+        />
+      )}
+    </>
   );
 };

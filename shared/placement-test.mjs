@@ -378,6 +378,49 @@ export const scorePlacement = (answers = {}) => {
   };
 };
 
+/**
+ * Revisão para o painel do professor: as questões que a pessoa respondeu, a
+ * alternativa escolhida e a correta. Só roda no servidor — devolve o gabarito.
+ */
+export const reviewPlacement = (answers = {}) => {
+  const parts = [];
+
+  for (const [index, band] of bands.entries()) {
+    const items = band.items.map((item) => {
+      const given = isAnswer(answers[item.id]) ? answers[item.id] : null;
+      return {
+        id: item.id,
+        prompt: item.prompt,
+        options: item.options,
+        given,
+        answer: item.answer,
+        isCorrect: given === item.answer,
+      };
+    });
+    const answered = items.filter((item) => item.given !== null).length;
+
+    // A pessoa para na primeira parte que não passa: sem respostas, acabou.
+    if (answered === 0) break;
+
+    const correct = items.filter((item) => item.isCorrect).length;
+
+    parts.push({
+      index: index + 1,
+      code: band.code,
+      name: band.name,
+      correct,
+      answered,
+      total: band.items.length,
+      passed: correct >= PLACEMENT_PASS_MARK,
+      items,
+    });
+
+    if (correct < PLACEMENT_PASS_MARK) break;
+  }
+
+  return parts;
+};
+
 export const validatePlacementSubmission = (payload) => {
   if (!payload || typeof payload !== "object") return "Dados inválidos.";
 

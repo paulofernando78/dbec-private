@@ -75,6 +75,30 @@ export declare const checkPlacementPart: (
     }
   | null;
 
+export type PlacementReviewItem = {
+  id: string;
+  prompt: string;
+  options: string[];
+  given: number | null;
+  answer: number;
+  isCorrect: boolean;
+};
+
+export type PlacementReviewPart = {
+  index: number;
+  code: string;
+  name: string;
+  correct: number;
+  answered: number;
+  total: number;
+  passed: boolean;
+  items: PlacementReviewItem[];
+};
+
+export declare const reviewPlacement: (
+  answers?: Record<string, number>,
+) => PlacementReviewPart[];
+
 export declare const validatePlacementSubmission: (payload: {
   answers?: Record<string, number>;
   name?: string;

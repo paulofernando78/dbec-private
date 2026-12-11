@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { Checkbox } from "@/components/ui/Checkbox";
 import { FeedbackModal } from "@/components/ui/FeedbackModal";
 import {
   formatBrazilianPhone,
@@ -31,6 +32,8 @@ type StudentEditState = {
   time: string;
   lessonPrice: string;
   plan: "free" | "plus";
+  /** Guest é derivado do cadastro: sem Schedule nem Time definidos. */
+  guest: boolean;
 };
 
 /**
@@ -55,6 +58,7 @@ export const StudentEditFields = ({
     time: student.time,
     lessonPrice: String(student.lessonPrice ?? 0),
     plan: student.plan,
+    guest: !student.schedule && !student.time,
   });
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -179,6 +183,22 @@ export const StudentEditFields = ({
         </label>
       </div>
 
+      <div className="flex items-center gap-2">
+        <Checkbox
+          ariaLabel="Guest student"
+          checked={form.guest}
+          onCheckedChange={(guest) =>
+            update({
+              guest,
+              schedule: guest ? "" : form.schedule,
+              time: guest ? "" : form.time,
+              lessonPrice: guest ? "" : form.lessonPrice,
+            })
+          }
+        />
+        <span className="text-sm font-semibold">Guest</span>
+      </div>
+
       <div className="grid grid-cols-3 gap-4 max-[420px]:grid-cols-1">
         <label className="grid min-w-0 gap-1">
           <span className="text-sm font-semibold">Schedule</span>
@@ -187,7 +207,8 @@ export const StudentEditFields = ({
               value={form.schedule}
               onChange={(event) => update({ schedule: event.target.value })}
               required
-              className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3"
+              disabled={form.guest}
+              className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3 disabled:cursor-not-allowed disabled:opacity-55"
             >
               <option value="">...</option>
 
@@ -208,7 +229,8 @@ export const StudentEditFields = ({
               value={form.time}
               onChange={(event) => update({ time: event.target.value })}
               required
-              className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3"
+              disabled={form.guest}
+              className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3 disabled:cursor-not-allowed disabled:opacity-55"
             >
               <option value="">...</option>
 
@@ -232,7 +254,8 @@ export const StudentEditFields = ({
             step="0.01"
             inputMode="decimal"
             placeholder="R$ 0,00"
-            className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2"
+            disabled={form.guest}
+            className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2 disabled:cursor-not-allowed disabled:opacity-55"
           />
         </label>
       </div>

@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { Checkbox } from "@/components/ui/Checkbox";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { FeedbackModal } from "@/components/ui/FeedbackModal";
 import { IconAction } from "@/components/ui/IconAction";
@@ -69,6 +70,8 @@ type StudentFormState = {
   time: string;
   lessonPrice: string;
   plan: StudentPlan;
+  /** Guest não tem Schedule, Time nem Hora/Aula definidos no cadastro. */
+  guest: boolean;
 };
 
 const initialForm: StudentFormState = {
@@ -81,6 +84,7 @@ const initialForm: StudentFormState = {
   time: "",
   lessonPrice: "",
   plan: "free",
+  guest: false,
 };
 
 const teacherName = (teachers: Teacher[], teacherId: number) =>
@@ -354,6 +358,23 @@ export const StudentForm = ({
           </label>
         </div>
 
+        <div className="flex items-center gap-2">
+          <Checkbox
+            ariaLabel="Guest student"
+            checked={form.guest}
+            onCheckedChange={(guest) =>
+              setForm((current) => ({
+                ...current,
+                guest,
+                schedule: guest ? "" : current.schedule,
+                time: guest ? "" : current.time,
+                lessonPrice: guest ? "" : current.lessonPrice,
+              }))
+            }
+          />
+          <span className="text-sm font-semibold">Guest</span>
+        </div>
+
         <div className="grid grid-cols-3 gap-4 max-[420px]:grid-cols-1">
           {/* Schedule */}
           <label className="grid min-w-0 gap-1">
@@ -369,7 +390,8 @@ export const StudentForm = ({
                   }))
                 }
                 required
-                className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3"
+                disabled={form.guest}
+                className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3 disabled:cursor-not-allowed disabled:opacity-55"
               >
                 <option value="">...</option>
 
@@ -397,7 +419,8 @@ export const StudentForm = ({
                   }))
                 }
                 required
-                className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3"
+                disabled={form.guest}
+                className="w-full min-w-0 appearance-none rounded-lg border border-gray-300 bg-white py-2 pr-10 pl-3 disabled:cursor-not-allowed disabled:opacity-55"
               >
                 <option value="">...</option>
 
@@ -427,7 +450,8 @@ export const StudentForm = ({
               step="0.01"
               inputMode="decimal"
               placeholder="R$ 0,00"
-              className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2"
+              disabled={form.guest}
+              className="w-full min-w-0 rounded-lg border border-gray-300 bg-white px-3 py-2 disabled:cursor-not-allowed disabled:opacity-55"
             />
           </label>
         </div>
@@ -520,9 +544,15 @@ export const StudentForm = ({
                         </span>
                         <span
                           className="block max-w-full truncate text-xs font-normal text-gray-500"
-                          title={`${student.schedule} · ${student.time}`}
+                          title={
+                            student.schedule || student.time
+                              ? `${student.schedule} · ${student.time}`
+                              : "Guest"
+                          }
                         >
-                          {student.schedule} · {student.time}
+                          {student.schedule || student.time
+                            ? `${student.schedule} · ${student.time}`
+                            : "Guest"}
                           {owner ? ` · ${owner.displayName}` : ""}
                         </span>
                       </span>

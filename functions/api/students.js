@@ -59,6 +59,8 @@ const validateStudentInput = (input) => {
   // Essa validação será executada também no servidor. A validação do formulário no React, sozinha, não é suficiente porque pode ser ignorada pelo navegador.
 
   const { name, email, phone, username, password, schedule, time, plan } = input;
+  // Guest é o aluno sem dias/horário fixos nem valor de hora/aula.
+  const isGuest = input.guest === true;
 
   if (typeof name !== "string" || name.trim().length < 3) {
     return "Informe o nome do aluno.";
@@ -83,11 +85,11 @@ const validateStudentInput = (input) => {
     return "A senha deve ter pelo menos 8 caracteres.";
   }
 
-  if (typeof schedule !== "string" || !schedule) {
+  if (!isGuest && (typeof schedule !== "string" || !schedule)) {
     return "Selecione os dias das aulas.";
   }
 
-  if (typeof time !== "string" || !time) {
+  if (!isGuest && (typeof time !== "string" || !time)) {
     return "Selecione o horário das aulas.";
   }
 
@@ -192,7 +194,10 @@ export async function onRequestPost(context) {
   const phone = input.phone.trim();
   const username = input.username.trim().toLowerCase();
   const studentId = createStudentSlug(name);
-  const lessonPrice = Number(input.lessonPrice ?? 0);
+  const isGuest = input.guest === true;
+  const schedule = isGuest ? "" : input.schedule;
+  const time = isGuest ? "" : input.time;
+  const lessonPrice = isGuest ? 0 : Number(input.lessonPrice ?? 0);
   const { hash, salt } = await createPassword(input.password);
   const ownerId = teacher.userId ?? null;
 
@@ -232,8 +237,8 @@ export async function onRequestPost(context) {
         name,
         email,
         phone,
-        input.schedule,
-        input.time,
+        schedule,
+        time,
         lessonPrice,
         input.plan,
         hash,
@@ -243,11 +248,14 @@ export async function onRequestPost(context) {
       .run();
 
     // As aulas futuras dos dias escolhidos já nascem pendentes no calendário.
-    await syncPendingLessons(
-      context.env.DB,
-      inserted.meta.last_row_id,
-      input.schedule,
-    );
+    // Guest não tem dias fixos, então não gera pendências.
+    if (!isGuest) {
+      await syncPendingLessons(
+        context.env.DB,
+        inserted.meta.last_row_id,
+        schedule,
+      );
+    }
 
     return Response.json(
       {
@@ -258,10 +266,11 @@ export async function onRequestPost(context) {
           name,
           email,
           phone,
-          schedule: input.schedule,
-          time: input.time,
+          schedule,
+          time,
           lessonPrice,
           plan: input.plan,
+          guest: isGuest,
         },
       },
       { status: 201, headers: noStoreHeaders },
@@ -310,9 +319,14 @@ export async function onRequestPut(context) {
   const email = input?.email?.trim();
   const phone = input?.phone?.trim();
   const password = input?.password;
-  const schedule = input?.schedule;
-  const time = input?.time;
-  const lessonPrice = input?.lessonPrice === undefined ? 0 : Number(input.lessonPrice);
+  const isGuest = input?.guest === true;
+  const schedule = isGuest ? "" : input?.schedule;
+  const time = isGuest ? "" : input?.time;
+  const lessonPrice = isGuest
+    ? 0
+    : input?.lessonPrice === undefined
+      ? 0
+      : Number(input.lessonPrice);
   const plan = input?.plan;
 
   if (
@@ -321,8 +335,8 @@ export async function onRequestPut(context) {
     !username ||
     typeof email !== "string" ||
     typeof phone !== "string" ||
-    !schedule ||
-    !time ||
+    (!isGuest && !schedule) ||
+    (!isGuest && !time) ||
     !Number.isFinite(lessonPrice) ||
     lessonPrice < 0 ||
     (plan !== "free" && plan !== "plus")

@@ -24,6 +24,7 @@ import { parseTutorModels, tutorModelsError } from "./shared/ai-tutor-models.mjs
 import {
   checkPlacementPart,
   publicPlacementTest,
+  reviewPlacement,
   scorePlacement,
   validatePlacementSubmission,
 } from "./shared/placement-test.mjs";
@@ -62,6 +63,7 @@ const localPlacementAttempts: Array<{
   startLevel: string;
   answered: number;
   correct: number;
+  answers: Record<string, number>;
   createdAtMs: number;
 }> = [];
 const localAiTutorHistory = new Map<string, { role: string; text: string }[]>();
@@ -794,6 +796,7 @@ const localAuth = (): Plugin => ({
           startLevel: result.startLevel,
           answered: result.answered,
           correct: result.correct,
+          answers: payload.answers,
           createdAtMs: Date.now(),
         });
         console.log(
@@ -811,11 +814,11 @@ const localAuth = (): Plugin => ({
       }
     });
 
-    // Placement tests no painel do professor: só leitura, espelha a Function.
+    // Placement tests no painel do professor: lista, revisão e exclusão.
     server.middlewares.use(
       "/api/placement-attempts",
       (request, response, next) => {
-        if (request.method !== "GET") return next();
+        if (!["GET", "DELETE"].includes(request.method ?? "")) return next();
 
         response.setHeader("Content-Type", "application/json");
         response.setHeader("Cache-Control", "no-store");
@@ -826,12 +829,46 @@ const localAuth = (): Plugin => ({
           return;
         }
 
+        const id = Number(new URL(request.url ?? "", "http://localhost").searchParams.get("id"));
+        const index = Number.isInteger(id) && id > 0 ? id - 1 : -1;
+        const attempt = localPlacementAttempts[index];
+
+        if (request.method === "DELETE") {
+          if (!attempt) {
+            response.statusCode = 400;
+            response.end(JSON.stringify({ error: "Teste inválido." }));
+            return;
+          }
+
+          localPlacementAttempts.splice(index, 1);
+          response.statusCode = 200;
+          response.end(JSON.stringify({ deleted: id }));
+          return;
+        }
+
+        if (Number.isInteger(id) && id > 0) {
+          if (!attempt) {
+            response.statusCode = 404;
+            response.end(JSON.stringify({ error: "Teste não encontrado." }));
+            return;
+          }
+
+          response.statusCode = 200;
+          response.end(
+            JSON.stringify({
+              attempt: { id, ...attempt },
+              parts: reviewPlacement(attempt.answers),
+            }),
+          );
+          return;
+        }
+
         response.statusCode = 200;
         response.end(
           JSON.stringify({
-            attempts: [...localPlacementAttempts].reverse().map((attempt, index) => ({
-              id: localPlacementAttempts.length - index,
-              ...attempt,
+            attempts: [...localPlacementAttempts].reverse().map((entry, position) => ({
+              id: localPlacementAttempts.length - position,
+              ...entry,
             })),
           }),
         );

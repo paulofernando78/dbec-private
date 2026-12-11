@@ -152,6 +152,7 @@ CREATE TABLE IF NOT EXISTS placement_attempts (
   answered INTEGER NOT NULL DEFAULT 0,
   correct INTEGER NOT NULL DEFAULT 0,
   parts_json TEXT NOT NULL,
+  answers_json TEXT NOT NULL DEFAULT '{}',
   duration_ms INTEGER NOT NULL DEFAULT 0,
   ip_hash TEXT NOT NULL DEFAULT '',
   user_agent TEXT NOT NULL DEFAULT '',

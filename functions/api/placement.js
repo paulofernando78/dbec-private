@@ -41,11 +41,32 @@ const prepareStorage = (db) => {
       db.prepare(`CREATE INDEX IF NOT EXISTS idx_placement_attempts_created
       ON placement_attempts (created_at)`),
     ])
+    .then(() => ensureAnswersColumn(db))
     .catch((error) => {
       storageReady = undefined;
       throw error;
     });
   return storageReady;
+};
+
+// Tabelas criadas antes da revisão no painel não têm as respostas gravadas.
+const ensureAnswersColumn = async (db) => {
+  const { results } = await db
+    .prepare("PRAGMA table_info(placement_attempts)")
+    .all();
+
+  if ((results ?? []).some((column) => column.name === "answers_json")) return;
+
+  try {
+    await db
+      .prepare(
+        "ALTER TABLE placement_attempts ADD COLUMN answers_json TEXT NOT NULL DEFAULT '{}'",
+      )
+      .run();
+  } catch (error) {
+    // Outra requisição já adicionou a coluna: segue em frente.
+    if (!String(error).includes("duplicate column")) throw error;
+  }
 };
 
 const hashIp = async (ip) => {
@@ -139,8 +160,8 @@ export async function onRequestPost(context) {
     await env.DB.prepare(
       `INSERT INTO placement_attempts
         (name, email, phone, wants_contact, level, start_level,
-         answered, correct, parts_json, duration_ms, ip_hash, user_agent)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+         answered, correct, parts_json, answers_json, duration_ms, ip_hash, user_agent)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     )
       .bind(
         name,
@@ -152,6 +173,7 @@ export async function onRequestPost(context) {
         result.answered,
         result.correct,
         JSON.stringify(result.parts),
+        JSON.stringify(payload.answers),
         durationMs,
         ipHash,
         request.headers.get("user-agent")?.slice(0, 255) ?? "",

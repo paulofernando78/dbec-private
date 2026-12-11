@@ -4,7 +4,7 @@ Teste de nivelamento público, ligado ao card “Não sabe o seu nível?” da h
 
 - Página: `/placement-test` (`app/routes/placement-test.tsx`)
 - API: `/api/placement` (`functions/api/placement.js`) — responde o teste
-- Painel: `/api/placement-attempts` (`functions/api/placement-attempts.js`) — lista para o professor
+- Painel: `/api/placement-attempts` (`functions/api/placement-attempts.js`) — lista, revisa e apaga
 - Questões e gabarito: `shared/placement-test.mjs`
 
 ## Como funciona
@@ -50,8 +50,19 @@ Business verificado, e a WhatsApp Cloud API é a opção com garantia de entrega
 ## Painel do professor
 
 O card “Placement Tests” em `/teacher/dashboard` lista os 200 testes mais
-recentes com nome, email, nível, data, horário e pontuação, além de um botão de
-WhatsApp quando o visitante deixou o número.
+recentes com nome, email, nível, data, horário e pontuação. Cada linha tem três
+botões:
+
+- **Ver** abre a revisão: todas as questões respondidas, a alternativa marcada
+  pela pessoa e o gabarito (verde é a correta, vermelho é o erro).
+- **Apagar** remove o teste depois da confirmação (`ConfirmDialog`).
+- **WhatsApp** acontece quando o visitante deixou o número.
+
+A revisão sai de `GET /api/placement-attempts?id=12` e a exclusão de
+`DELETE /api/placement-attempts?id=12`; ambos exigem sessão de professor. As
+respostas ficam em `placement_attempts.answers_json` e o gabarito continua fora
+da `/api/placement` pública. Testes gravados antes da coluna `answers_json`
+mostram só a pontuação, porque as respostas não foram guardadas.
 
 Datas e horários são gravados em UTC e mostrados em `America/Sao_Paulo`.
 
