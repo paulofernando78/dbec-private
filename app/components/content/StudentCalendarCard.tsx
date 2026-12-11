@@ -277,9 +277,10 @@ export const StudentCalendarCard = ({
 
   return (
     <Card className={`min-w-0 flex-1 ${className}`}>
-      {/* Date Time Card */}
-      <div className="flex w-full items-center gap-2">
-        <DateTimeCard className="ml-auto max-[550px]:mt-2 mb-px" />
+      {/* Title + Date Time Card */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+        <h2 className="text-lg font-bold">Calendar</h2>
+        <DateTimeCard className="max-[550px]:mt-2 mb-px" />
       </div>
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do cartão e não empurra o conteúdo da página. */}
@@ -328,11 +329,11 @@ export const StudentCalendarCard = ({
 
                 dragEvents.onMouseDown(event);
               }}
-              className={`overflow-x-auto pb-1 ${
+              className={`w-full overflow-x-auto pb-1 ${
                 isDragging ? "cursor-grabbing select-none" : "cursor-grab"
               }`}
             >
-              <ul className="grid min-w-277 grid-cols-5 gap-2">
+              <ul className="grid w-full min-w-277 grid-cols-5 gap-2">
                 {days.map((day) => {
                   const dayLessons = lessonsByDay.get(day.key) ?? [];
                   const isToday = day.key === today;

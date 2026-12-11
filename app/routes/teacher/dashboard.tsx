@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { PlacementAttempts } from "@/components/content/PlacementAttempts";
 import { StudentCalendarCard } from "@/components/content/StudentCalendarCard";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { notifyCalendarChanged } from "@/utils/calendar-events";
 import {
@@ -503,8 +504,19 @@ export default function TeacherDashboard() {
         title={isAdmin ? "Admin Dashboard" : "Teacher's Dashboard"}
       />
 
+      <TableOfContents
+        items={[
+          { href: "student-calendar-card", label: "Calendar" },
+          ...(isAdmin
+            ? [{ href: "teacher-registration", label: "Teacher Registration" }]
+            : []),
+          { href: "student-registration", label: "Student Registration" },
+          { href: "placement-tests", label: "Placement Tests" },
+        ]}
+      />
+
       <div className="grid gap-4">
-        <div id="student-calendar-card" className="scroll-mt-4">
+        <div id="student-calendar-card" className="min-w-0 scroll-mt-4">
           <StudentCalendarCard />
         </div>
 
