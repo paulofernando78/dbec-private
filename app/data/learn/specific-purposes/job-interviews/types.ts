@@ -1,6 +1,8 @@
 export type InterviewExample = {
   text: string;
   note: string;
+  /** MP3 do exemplo; sem ele o AudioPlayer usa a voz do navegador. */
+  audio?: string;
 };
 
 export type InterviewStarter = {

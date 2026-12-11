@@ -32,13 +32,13 @@ function areaTitle({ profession, subtitle }: InterviewArea) {
 function InterviewExampleBody({
   text,
   note,
+  audio,
   ariaLabel,
 }: InterviewExample & { ariaLabel: string }) {
   return (
     <>
-      {/* Sem MP3 ainda: o AudioPlayer usa a voz do navegador. */}
       <AudioPlayer
-        src=""
+        src={audio ?? ""}
         fallbackText={text}
         ariaLabel={ariaLabel}
         withBottomMargin={false}
