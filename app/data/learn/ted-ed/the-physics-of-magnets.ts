@@ -99,6 +99,7 @@ export const thePhysicsOfMagnets = {
         title: "Do we actually know how magnets work? - Rachel Yang",
       },
       questions: [
+        // 1
         {
           time: 73.8,
           replayStart: 69,
@@ -120,6 +121,7 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 2
         {
           time: 82,
           replayStart: 73.8,
@@ -144,6 +146,7 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 3
         {
           time: 149,
           replayStart: 138,
@@ -168,6 +171,7 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 4
         {
           time: 179,
           replayStart: 169,
@@ -194,6 +198,7 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 5
         {
           time: 218,
           replayStart: 209,
@@ -218,37 +223,66 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 6
         {
-          time: 261,
-          replayStart: 239,
-          question:
-            "How can researchers magnetize iron, nickel or cobalt, and when do those metals lose their magnetism?",
+          time: 251,
+          replayStart: 239.50,
+          question: "How can researchers magnetize iron, nickel or cobalt?",
           options: shuffle([
             {
               option:
-                "By applying a strong field or by heating and cooling them in a weaker field; intense heat or an extremely strong field can later scramble their electrons.",
+                "By applying a strong magnetic field or by heating and cooling the material inside a weaker field.",
               isCorrect: true,
             },
             {
               option:
-                "By cooling them to absolute zero; they then stay magnetic in every condition.",
+                "By cooling the material to absolute zero and keeping it in a vacuum.",
               isCorrect: false,
             },
             {
               option:
-                "By removing their unpaired electrons; they lose their magnetism when they get warm.",
+                "By removing all the unpaired electrons from the material’s atoms.",
               isCorrect: false,
             },
             {
               option:
-                "By pairing all their electrons; they lose their magnetism when they touch other metals.",
+                "By pairing every electron so that their fields cancel out.",
               isCorrect: false,
             },
           ]),
         },
+        // 7
+        {
+          time: 261,
+          replayStart: 251,
+          question: "When do these metals lose their magnetism?",
+          options: shuffle([
+            {
+              option:
+                "When their electrons are scrambled by intense heat or an extremely strong magnetic field.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "When a weak magnetic field gently nudges their electrons into pairs.",
+              isCorrect: false,
+            },
+            {
+              option:
+                "When they are cooled inside a weaker magnetic field for a long time.",
+              isCorrect: false,
+            },
+            {
+              option:
+                "When they touch other magnetic metals, which cancels their field.",
+              isCorrect: false,
+            },
+          ]),
+        },
+        // 8
         {
           time: 301,
-          replayStart: 266,
+          replayStart: 289,
           question:
             "What did nuclear magnetic resonance spectroscopy allow researchers to do?",
           options: shuffle([
@@ -272,9 +306,10 @@ export const thePhysicsOfMagnets = {
             },
           ]),
         },
+        // 9
         {
           time: 331,
-          replayStart: 312,
+          replayStart: 320,
           question:
             "Which technologies does the video mention as relying on magnetism?",
           options: shuffle([
@@ -473,7 +508,7 @@ export const thePhysicsOfMagnets = {
               parts: [
                 answerMark(
                   "These metals will stay magnets permanently unless their electrons are scrambled by intense heat or an extremely strong magnetic field.",
-                  6,
+                  7,
                 ),
                 " But this magnetization process can make anything magnetic temporarily.",
               ],
@@ -492,7 +527,7 @@ export const thePhysicsOfMagnets = {
                 " spectroscopy. This technology uses a strong magnetic field to temporarily align a material’s protons, then a weaker field to knock specific molecules out of alignment. ",
                 answerMark(
                   "The machine then tracks the electromagnetic energy expended by the jostled protons as they realign, allowing researchers to map the material’s molecular structure.",
-                  7,
+                  8,
                 ),
               ],
             }),
@@ -510,7 +545,7 @@ export const thePhysicsOfMagnets = {
                 ". ",
                 answerMark(
                   "Computer hard drives, electric motors, speakers, wireless communication",
-                  8,
+                  9,
                 ),
                 "—all these inventions prove that not only does magnetism exist, but studying this phenomenon remains endlessly attractive.",
               ],
