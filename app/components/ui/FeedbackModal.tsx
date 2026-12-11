@@ -34,7 +34,7 @@ export const FeedbackModal = ({
   const styles = toneStyles[tone];
 
   return (
-    <Modal title={styles.title} onClose={onClose}>
+    <Modal title={styles.title} onClose={onClose} className="max-w-sm">
       <div className="grid gap-4">
         <div
           className={`flex items-start gap-3 rounded-lg border p-3 text-sm ${styles.box}`}

@@ -4,6 +4,7 @@ import { GraduationCap } from "lucide-react";
 
 import { AccountSummary } from "./AccountSummary";
 import { TeacherAvatarIcon } from "@/components/ui/TeacherAvatarIcon";
+import { Modal } from "@/components/ui/Modal";
 import { useSession } from "@/hooks/useSession";
 import { offlineAvatarClasses, onlineAvatarClasses, type AvatarRole } from "@/utils/avatar-theme";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
@@ -16,22 +17,35 @@ type SelectedStudent = {
   lastSeenMs?: number;
 };
 
+type ConnectedTeacher = {
+  id?: number;
+  username?: string;
+  displayName?: string;
+  lastSeenMs?: number;
+};
+
 // Faixa da conta no topo: botão do dashboard, professores e alunos conectados.
 export const AccountBar = ({ className }: { className?: string }) => {
   const session = useSession();
   const location = useLocation();
   const [selectedStudent, setSelectedStudent] =
     useState<SelectedStudent | null>(null);
-  const [connectedStudentCount, setConnectedStudentCount] = useState(0);
-  const [connectedTeacherCount, setConnectedTeacherCount] = useState(0);
+  const [connectedStudents, setConnectedStudents] = useState<
+    SelectedStudent[]
+  >([]);
+  const [connectedTeachers, setConnectedTeachers] = useState<
+    ConnectedTeacher[]
+  >([]);
+  const [presenceModal, setPresenceModal] = useState<AvatarRole | null>(null);
 
   useEffect(() => {
     let isCurrent = true;
 
     if (session?.role !== "teacher") {
       setSelectedStudent(null);
-      setConnectedStudentCount(0);
-      setConnectedTeacherCount(0);
+      setConnectedStudents([]);
+      setConnectedTeachers([]);
+      setPresenceModal(null);
       return;
     }
 
@@ -52,11 +66,11 @@ export const AccountBar = ({ className }: { className?: string }) => {
         .then((students) => {
           if (!isCurrent || !students) return;
           const now = Date.now();
-          setConnectedStudentCount(
+          setConnectedStudents(
             students.filter(
               (student) =>
                 student.lastSeenMs && now - student.lastSeenMs < 90_000,
-            ).length,
+            ),
           );
           setSelectedStudent(
             students.find(
@@ -71,7 +85,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
         .then(async (response) => {
           if (!response.ok) return null;
           const result = (await response.json()) as {
-            teachers?: { id?: number; lastSeenMs?: number }[];
+            teachers?: ConnectedTeacher[];
           };
           return result.teachers ?? [];
         })
@@ -79,13 +93,13 @@ export const AccountBar = ({ className }: { className?: string }) => {
           if (!isCurrent || !teachers) return;
           const now = Date.now();
           // O próprio professor não conta: o número mostra só os outros online.
-          setConnectedTeacherCount(
+          setConnectedTeachers(
             teachers.filter(
               (teacher) =>
                 teacher.id !== session?.userId &&
                 teacher.lastSeenMs &&
                 now - teacher.lastSeenMs < 90_000,
-            ).length,
+            ),
           );
         })
         .catch(() => {});
@@ -113,6 +127,8 @@ export const AccountBar = ({ className }: { className?: string }) => {
   const studentSchedule = session
     ? [session.schedule, session.time].filter(Boolean).join(" · ")
     : "";
+  const connectedStudentCount = connectedStudents.length;
+  const connectedTeacherCount = connectedTeachers.length;
 
   return (
     <div
@@ -143,8 +159,16 @@ export const AccountBar = ({ className }: { className?: string }) => {
                 <div className="w-[0.1rem] h-8 mx-2 bg-gray-400"></div>
                 {session.role === "teacher" && (
                   <span className="inline-flex items-center gap-1.5">
-                    <PresenceAvatar role="teacher" count={connectedTeacherCount} />
-                    <PresenceAvatar role="student" count={connectedStudentCount} />
+                    <PresenceAvatar
+                      role="teacher"
+                      count={connectedTeacherCount}
+                      onClick={() => setPresenceModal("teacher")}
+                    />
+                    <PresenceAvatar
+                      role="student"
+                      count={connectedStudentCount}
+                      onClick={() => setPresenceModal("student")}
+                    />
                   </span>
                 )}
               </div>
@@ -180,7 +204,92 @@ export const AccountBar = ({ className }: { className?: string }) => {
           subtitle={`${selectedStudent.schedule} · ${selectedStudent.time}`}
         />
       )}
+      {presenceModal && (
+        <Modal
+          title={presenceModal === "teacher" ? "Teachers online" : "Students online"}
+          subtitle={
+            presenceModal === "teacher"
+              ? `${connectedTeacherCount} teacher${connectedTeacherCount === 1 ? "" : "s"} online`
+              : `${connectedStudentCount} student${connectedStudentCount === 1 ? "" : "s"} online`
+          }
+          onClose={() => setPresenceModal(null)}
+        >
+          {presenceModal === "teacher" ? (
+            <PresenceList
+              role="teacher"
+              items={connectedTeachers.map((teacher) => ({
+                key: String(teacher.id ?? teacher.username ?? teacher.displayName),
+                name:
+                  teacher.displayName || teacher.username || "Teacher",
+                subtitle: teacher.username ? `@${teacher.username}` : "",
+              }))}
+            />
+          ) : (
+            <PresenceList
+              role="student"
+              items={connectedStudents.map((student) => ({
+                key: student.studentId,
+                name: student.name,
+                subtitle: [student.schedule, student.time]
+                  .filter(Boolean)
+                  .join(" · "),
+              }))}
+            />
+          )}
+        </Modal>
+      )}
     </div>
+  );
+};
+
+// Lista de quem está conectado dentro do modal dos avatares de presença.
+const PresenceList = ({
+  role,
+  items,
+}: {
+  role: AvatarRole;
+  items: { key: string; name: string; subtitle: string }[];
+}) => {
+  if (items.length === 0) {
+    return (
+      <p className="text-sm text-gray-500">
+        {role === "teacher"
+          ? "Nenhum outro professor conectado agora."
+          : "Nenhum aluno conectado agora."}
+      </p>
+    );
+  }
+
+  return (
+    <ul className="grid gap-1">
+      {items.map((item) => (
+        <li
+          key={item.key}
+          className="flex min-w-0 items-center gap-2.5 rounded-lg px-2 py-2 odd:bg-(--background)"
+        >
+          <span
+            className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses[role].container} ${onlineAvatarClasses[role].icon}`}
+            aria-hidden="true"
+          >
+            {role === "teacher" ? (
+              <TeacherAvatarIcon />
+            ) : (
+              <GraduationCap className="size-5" />
+            )}
+          </span>
+          <span className="min-w-0 leading-tight">
+            <span className="block truncate text-sm font-semibold text-gray-800 dark:text-gray-100">
+              {item.name}
+            </span>
+            {item.subtitle && (
+              <span className="block truncate text-xs text-gray-500 dark:text-gray-400">
+                {item.subtitle}
+              </span>
+            )}
+          </span>
+        </li>
+      ))}
+    </ul>
   );
 };
 
@@ -188,9 +297,11 @@ export const AccountBar = ({ className }: { className?: string }) => {
 const PresenceAvatar = ({
   role,
   count,
+  onClick,
 }: {
   role: AvatarRole;
   count: number;
+  onClick: () => void;
 }) => {
   const online = count > 0;
   const colors = online ? onlineAvatarClasses[role] : offlineAvatarClasses;
@@ -200,22 +311,25 @@ const PresenceAvatar = ({
       : `${count} student${count === 1 ? "" : "s"} online`;
 
   return (
-    <span className="inline-flex items-center" title={label}>
+    <button
+      type="button"
+      title={label}
+      aria-label={`Show ${label}`}
+      onClick={onClick}
+      className={`relative flex size-10 cursor-pointer items-center justify-center rounded-full transition-transform active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${colors.container} ${colors.icon}`}
+    >
+      {/* Ícone ao fundo, bem apagado, para o número continuar legível. */}
       <span
-        className={`relative flex size-10 items-center justify-center rounded-full ${colors.container} ${colors.icon}`}
+        className="absolute inset-0 flex items-center justify-center opacity-30"
         aria-hidden="true"
       >
-        {/* Ícone ao fundo, bem apagado, para o número continuar legível. */}
-        <span className="absolute inset-0 flex items-center justify-center opacity-30">
-          {role === "teacher" ? (
-            <TeacherAvatarIcon className="size-5" />
-          ) : (
-            <GraduationCap className="size-5" />
-          )}
-        </span>
-        <span className="relative text-xs font-bold tabular-nums">{count}</span>
+        {role === "teacher" ? (
+          <TeacherAvatarIcon className="size-5" />
+        ) : (
+          <GraduationCap className="size-5" />
+        )}
       </span>
-      <span className="sr-only">{label}</span>
-    </span>
+      <span className="relative text-xs font-bold tabular-nums">{count}</span>
+    </button>
   );
 };
