@@ -5525,6 +5525,33 @@
           }
         ],
         "phonetics": "/dʒɪmˈnæstɪks/"
+      },
+      {
+        "word": "gent",
+        "phonetics": "/dʒent/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a man, especially a polite and well-dressed one; a short form of gentleman",
+        "ptDefinition": "cavalheiro; homem educado e bem vestido; forma curta de gentleman",
+        "examples": [
+          {
+            "enExample": "A tall gent in a grey coat opened the door.",
+            "ptExample": "Um cavalheiro alto de casaco cinza abriu a porta."
+          },
+          {
+            "enExample": "The gents are on the left.",
+            "ptExample": "O banheiro masculino fica à esquerda."
+          }
+        ],
+        "synonyms": [
+          "gentleman",
+          "man"
+        ],
+        "notes": [
+          {
+            "enNote": "Informal. In British English, the gents is also a men's public toilet.",
+            "ptNote": "Informal. No inglês britânico, the gents também significa banheiro masculino."
+          }
+        ]
       }
     ]
   }

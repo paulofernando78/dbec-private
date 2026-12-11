@@ -4550,6 +4550,29 @@
         ],
         "phonetics": "/ˌwʊlvəˈriːn/",
         "synonyms": ["glutton"]
+      },
+      {
+        "word": "wo",
+        "phonetics": "/woʊ/",
+        "partOfSpeech": "noun, interjection",
+        "enDefinition": "an old spelling of woe, meaning great sadness or trouble; also a command used to stop a horse",
+        "ptDefinition": "grafia antiga de woe (tristeza, aflição); também uma ordem para parar um cavalo",
+        "examples": [
+          {
+            "enExample": "The poem is full of wo and sorrow.",
+            "ptExample": "O poema está cheio de dor e tristeza."
+          },
+          {
+            "enExample": "The driver shouted “wo” to stop the horse.",
+            "ptExample": "O condutor gritou “wo” para parar o cavalo."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Archaic. The horse command survives today as whoa.",
+            "ptNote": "Arcaica. A ordem para o cavalo sobrevive hoje como whoa."
+          }
+        ]
       }
     ]
   }

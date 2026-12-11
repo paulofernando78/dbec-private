@@ -81,6 +81,29 @@
         ],
         "phonetics": "/ˈzɪpər/",
         "synonyms": ["zip"]
+      },
+      {
+        "word": "zo",
+        "phonetics": "/zoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a Tibetan animal bred from the yak and the domestic cow",
+        "ptDefinition": "zo; bovino tibetano resultante do cruzamento entre iaque e vaca doméstica",
+        "examples": [
+          {
+            "enExample": "The zo is used as a farm animal in Tibet.",
+            "ptExample": "O zo é usado como animal de criação no Tibete."
+          },
+          {
+            "enExample": "A zo is stronger than a common cow.",
+            "ptExample": "Um zo é mais forte que uma vaca comum."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Mainly known as a word-game word.",
+            "ptNote": "Conhecida principalmente como palavra de jogos de palavras."
+          }
+        ]
       }
     ]
   }

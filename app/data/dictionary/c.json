@@ -16502,6 +16502,29 @@
             "ptNote": "As civetas são parentes dos mangustos. O café conhecido como kopi luwak é feito de grãos comidos e eliminados por uma civeta."
           }
         ]
+      },
+      {
+        "word": "cateran",
+        "phonetics": "/ˈkæt.ər.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a Scottish Highland warrior or marauder, especially one who raided for plunder",
+        "ptDefinition": "cateran; guerreiro ou saqueador das Terras Altas da Escócia que roubava gado e bens",
+        "examples": [
+          {
+            "enExample": "The old story tells of a cateran who stole cattle.",
+            "ptExample": "A velha história fala de um cateran que roubava gado."
+          },
+          {
+            "enExample": "Caterans raided farms along the valley.",
+            "ptExample": "Caterans saqueavam fazendas ao longo do vale."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "A historical and archaic word, mostly found in Scottish literature and word games.",
+            "ptNote": "Palavra histórica e arcaica, encontrada principalmente na literatura escocesa e em jogos de palavras."
+          }
+        ]
       }
     ]
   }

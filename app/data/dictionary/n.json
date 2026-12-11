@@ -3365,6 +3365,28 @@
           }
         ],
         "phonetics": "/ˈnɑstrəl/"
+      },
+      {
+        "word": "nu",
+        "phonetics": "/njuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the thirteenth letter of the Greek alphabet",
+        "ptDefinition": "ni; décima terceira letra do alfabeto grego",
+        "examples": [
+          {
+            "enExample": "The Greek letter nu looks like a small v.",
+            "ptExample": "A letra grega ni parece um v pequeno."
+          },
+          {
+            "enExample": "Nu is used in physics and mathematics.",
+            "ptExample": "O ni é usado na física e na matemática."
+          }
+        ],
+        "seeAlso": [
+          "alpha",
+          "beta",
+          "omega"
+        ]
       }
     ]
   }

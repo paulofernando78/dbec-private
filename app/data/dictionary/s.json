@@ -14895,6 +14895,57 @@
           }
         ],
         "synonyms": ["artistic swimming"]
+      },
+      {
+        "word": "suq",
+        "phonetics": "/suːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a market or marketplace in an Arab or North African town; a souk",
+        "ptDefinition": "souq; mercado típico de cidades árabes ou do norte da África",
+        "examples": [
+          {
+            "enExample": "We bought spices in the suq.",
+            "ptExample": "Compramos especiarias no souq."
+          },
+          {
+            "enExample": "The old suq is full of small shops.",
+            "ptExample": "O souq antigo está cheio de lojinhas."
+          }
+        ],
+        "synonyms": [
+          "souk",
+          "souq",
+          "market"
+        ],
+        "notes": [
+          {
+            "enNote": "An alternative spelling of souk and souq.",
+            "ptNote": "Uma grafia alternativa de souk e souq."
+          }
+        ]
+      },
+      {
+        "word": "sox",
+        "phonetics": "/sɑːks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an informal plural of sock; pairs of soft coverings for the feet",
+        "ptDefinition": "meias; plural informal de sock",
+        "examples": [
+          {
+            "enExample": "He packed three pairs of sox for the trip.",
+            "ptExample": "Ele levou três pares de meias para a viagem."
+          },
+          {
+            "enExample": "The team wears red sox.",
+            "ptExample": "O time usa meias vermelhas."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Mostly seen in brand names, such as the Red Sox, and as a word-game plural of sock.",
+            "ptNote": "Aparece principalmente em nomes de marcas, como o time Red Sox, e como plural de sock em jogos de palavras."
+          }
+        ]
       }
     ]
   }

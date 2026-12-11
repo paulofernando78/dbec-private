@@ -10148,6 +10148,60 @@
           }
         ],
         "phonetics": "/ˌævəˈkɑdoʊ/"
+      },
+      {
+        "word": "ag",
+        "phonetics": "/æɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an informal short form of agriculture, especially as a school or university subject",
+        "ptDefinition": "agricultura; forma informal curta de agriculture, especialmente como disciplina escolar ou universitária",
+        "examples": [
+          {
+            "enExample": "She is studying ag at university.",
+            "ptExample": "Ela está estudando agricultura na universidade."
+          },
+          {
+            "enExample": "The town fair celebrates the local ag industry.",
+            "ptExample": "A feira da cidade celebra a indústria agrícola local."
+          }
+        ],
+        "synonyms": [
+          "agriculture",
+          "farming"
+        ],
+        "notes": [
+          {
+            "enNote": "Informal; common in ag science and the ag industry.",
+            "ptNote": "Informal; comum em ag science (ciência agrícola) e the ag industry (indústria agrícola)."
+          }
+        ]
+      },
+      {
+        "word": "arras",
+        "phonetics": "/ˈær.əs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rich tapestry or wall hanging, especially one made in the city of Arras in northern France",
+        "ptDefinition": "arrás; tapeçaria decorativa, especialmente as produzidas na cidade de Arras, no norte da França",
+        "examples": [
+          {
+            "enExample": "An arras covered the wall behind the throne.",
+            "ptExample": "Um arrás cobria a parede atrás do trono."
+          },
+          {
+            "enExample": "The museum displays a rare medieval arras.",
+            "ptExample": "O museu exibe um raro arrás medieval."
+          }
+        ],
+        "synonyms": [
+          "tapestry",
+          "hanging"
+        ],
+        "notes": [
+          {
+            "enNote": "Historical. Arras is also the name of the French city where such tapestries were made.",
+            "ptNote": "Histórica. Arras também é o nome da cidade francesa onde essas tapeçarias eram feitas."
+          }
+        ]
       }
     ]
   }

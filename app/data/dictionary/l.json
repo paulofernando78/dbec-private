@@ -4813,6 +4813,29 @@
           }
         ],
         "phonetics": "/lʌŋz/"
+      },
+      {
+        "word": "lardiest",
+        "phonetics": "/ˈlɑːr.di.ɪst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "the superlative of lardy; containing the most fat or lard",
+        "ptDefinition": "o mais gorduroso; superlativo de lardy, que contém mais gordura ou banha",
+        "examples": [
+          {
+            "enExample": "It was the lardiest cut of meat in the shop.",
+            "ptExample": "Era o corte de carne mais gorduroso da loja."
+          },
+          {
+            "enExample": "The lardiest dish on the menu was also the cheapest.",
+            "ptExample": "O prato mais gorduroso do menu era também o mais barato."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Superlative of lardy, meaning fatty or greasy. Rare outside word games.",
+            "ptNote": "Superlativo de lardy, que significa gorduroso. Raro fora de jogos de palavras."
+          }
+        ]
       }
     ]
   }

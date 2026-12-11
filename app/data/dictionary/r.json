@@ -6956,6 +6956,31 @@
           }
         ],
         "phonetics": "/ˈroʊɪŋ/"
+      },
+      {
+        "word": "re",
+        "phonetics": "/reɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the second note of the musical scale in solfège; also (formal) in the matter of, used in legal and business writing",
+        "ptDefinition": "ré; segunda nota da escala musical; também (formal) sobre, a respeito de, em linguagem jurídica e comercial",
+        "examples": [
+          {
+            "enExample": "The song begins on re.",
+            "ptExample": "A música começa no ré."
+          },
+          {
+            "enExample": "Please see the memo re the new schedule.",
+            "ptExample": "Consulte o memorando sobre o novo horário."
+          }
+        ],
+        "seeAlso": [
+          "do",
+          "mi",
+          "fa",
+          "sol",
+          "la",
+          "ti"
+        ]
       }
     ]
   }

@@ -5770,6 +5770,28 @@
           }
         ],
         "phonetics": "/frɔst/"
+      },
+      {
+        "word": "fin",
+        "phonetics": "/fɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin part that sticks out from the body of a fish or other water animal and is used for swimming and balance; a similar part on an aircraft or vehicle",
+        "ptDefinition": "nadadeira; barbatana; parte fina usada para nadar e equilibrar; peça semelhante em aviões e veículos",
+        "examples": [
+          {
+            "enExample": "The shark's fin cut through the water.",
+            "ptExample": "A barbatana do tubarão cortou a água."
+          },
+          {
+            "enExample": "The plane has a tail fin.",
+            "ptExample": "O avião tem uma aleta na cauda."
+          }
+        ],
+        "seeAlso": [
+          "tail",
+          "gill",
+          "scale"
+        ]
       }
     ]
   }

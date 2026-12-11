@@ -169204,6 +169204,7 @@ zloties
 zloty
 zlotych
 zlotys
+zo
 zoa
 zoantharian
 zoantharians
@@ -169430,4 +169431,4 @@ zymurgy
 zyzzyva
 zyzzyvas
 `;
-export const SCRAMBLE_WORD_COUNT = 169426;
+export const SCRAMBLE_WORD_COUNT = 169427;

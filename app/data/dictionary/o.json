@@ -3228,6 +3228,32 @@
           }
         ],
         "phonetics": "/aʊl/"
+      },
+      {
+        "word": "ode",
+        "phonetics": "/oʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a poem that expresses strong feeling or praise for a person, thing, or event",
+        "ptDefinition": "ode; poema lírico que expressa exaltação ou louvor a alguém ou algo",
+        "examples": [
+          {
+            "enExample": "He wrote an ode to his old school.",
+            "ptExample": "Ele escreveu uma ode à sua antiga escola."
+          },
+          {
+            "enExample": "The poem is a famous ode about autumn.",
+            "ptExample": "O poema é uma ode famosa sobre o outono."
+          }
+        ],
+        "synonyms": [
+          "lyric poem",
+          "tribute"
+        ],
+        "seeAlso": [
+          "poem",
+          "elegy",
+          "sonnet"
+        ]
       }
     ]
   }

@@ -10263,6 +10263,34 @@
         ],
         "phonetics": "/pɜrs/",
         "synonyms": ["wallet", "handbag"]
+      },
+      {
+        "word": "pip",
+        "phonetics": "/pɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the small hard seed inside some fruits such as apples, pears, and oranges; also a small spot or mark",
+        "ptDefinition": "semente; caroço de frutas como maçã, pera e laranja; também um ponto ou marca pequena",
+        "examples": [
+          {
+            "enExample": "She removed the pips before making the jam.",
+            "ptExample": "Ela tirou os caroços antes de fazer a geleia."
+          },
+          {
+            "enExample": "Every card has a small blue pip.",
+            "ptExample": "Cada carta tem um pequeno símbolo azul."
+          }
+        ],
+        "synonyms": [
+          "seed",
+          "stone",
+          "pit"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, to pip someone means to beat them by a small margin.",
+            "ptNote": "Como verbo, to pip alguém significa vencê-lo por uma pequena margem."
+          }
+        ]
       }
     ]
   }

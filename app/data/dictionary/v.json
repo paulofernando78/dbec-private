@@ -1651,6 +1651,34 @@
         ],
         "phonetics": "/ˈvʌltʃər/",
         "synonyms": ["condor"]
+      },
+      {
+        "word": "vilify",
+        "phonetics": "/ˈvɪl.ə.faɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak or write about someone in an abusive or strongly negative way; to defame",
+        "ptDefinition": "difamar; falar ou escrever mal de alguém de forma abusiva",
+        "examples": [
+          {
+            "enExample": "The article tried to vilify the new mayor.",
+            "ptExample": "O artigo tentou difamar o novo prefeito."
+          },
+          {
+            "enExample": "It is unfair to vilify someone without proof.",
+            "ptExample": "É injusto difamar alguém sem provas."
+          }
+        ],
+        "synonyms": [
+          "defame",
+          "slander",
+          "smear",
+          "disparage"
+        ],
+        "antonyms": [
+          "praise",
+          "extol",
+          "glorify"
+        ]
       }
     ]
   }

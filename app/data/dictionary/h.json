@@ -4592,6 +4592,56 @@
         ],
         "phonetics": "/ˈhɜrdəlz/",
         "synonyms": ["hurdle race"]
+      },
+      {
+        "word": "hoagie",
+        "phonetics": "/ˈhoʊ.ɡi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long bread roll split and filled with cold cuts, cheese, and vegetables; a submarine sandwich",
+        "ptDefinition": "sanduíche submarino; pão comprido recheado com frios, queijo e legumes",
+        "examples": [
+          {
+            "enExample": "He ordered a hoagie with turkey and cheese.",
+            "ptExample": "Ele pediu um sanduíche submarino de peru com queijo."
+          },
+          {
+            "enExample": "The shop on the corner makes the best hoagies in town.",
+            "ptExample": "A loja da esquina faz os melhores sanduíches submarinos da cidade."
+          }
+        ],
+        "synonyms": [
+          "sub",
+          "submarine sandwich",
+          "hero"
+        ],
+        "notes": [
+          {
+            "enNote": "Chiefly used in Philadelphia and the northeastern United States.",
+            "ptNote": "Usado principalmente na Filadélfia e no nordeste dos Estados Unidos."
+          }
+        ]
+      },
+      {
+        "word": "hubs",
+        "phonetics": "/hʌbz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of hub; the central parts of wheels, or central places where people, vehicles, or connections meet",
+        "ptDefinition": "cubos (plural de hub); centros de rodas ou pontos centrais de conexões e transportes",
+        "examples": [
+          {
+            "enExample": "The bicycle wheels have new hubs.",
+            "ptExample": "As rodas da bicicleta têm cubos novos."
+          },
+          {
+            "enExample": "Airports are hubs for many flights.",
+            "ptExample": "Os aeroportos são centros de conexão para muitos voos."
+          }
+        ],
+        "seeAlso": [
+          "hub",
+          "center",
+          "spoke"
+        ]
       }
     ]
   }

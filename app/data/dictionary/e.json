@@ -6092,6 +6092,29 @@
         ],
         "phonetics": "/ˈaɪlɪd/",
         "synonyms": ["lid"]
+      },
+      {
+        "word": "em",
+        "phonetics": "/em/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit of typography equal to the width of the letter M in a given font; also (informal) them",
+        "ptDefinition": "eme; unidade tipográfica igual à largura da letra M; também (informal) forma reduzida de them",
+        "examples": [
+          {
+            "enExample": "The heading uses an em of space.",
+            "ptExample": "O título usa um eme de espaço."
+          },
+          {
+            "enExample": "The tool uses an em dash, not a hyphen.",
+            "ptExample": "A ferramenta usa um travessão (em dash), não um hífen."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "The typographic sense appears in em dash and em space.",
+            "ptNote": "O sentido tipográfico aparece em em dash (travessão) e em space (espaço)."
+          }
+        ]
       }
     ]
   }
