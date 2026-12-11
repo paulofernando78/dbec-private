@@ -1,7 +1,7 @@
 import type { InterviewArea } from "@/data/learn/specific-purposes/job-interviews/types";
 
 const backendExampleAudio =
-  "/media/audio/learn/specific-purposes/job-interviews/1.tell-me-about-yourself/desenvolvedor-de-software/backend";
+  "/media/audio/learn/specific-purposes/job-interviews/1-tell-me-about-yourself/desenvolvedor-de-software/backend";
 
 export const backend: InterviewArea = {
   profession: "Desenvolvedor de software",

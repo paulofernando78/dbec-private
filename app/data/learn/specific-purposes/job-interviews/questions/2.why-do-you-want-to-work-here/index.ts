@@ -12,6 +12,8 @@ export const whyDoYouWantToWorkHere: JobInterviewQuestion = {
   id: "why-do-you-want-to-work-here",
   question: "Why do you want to work here?",
   translation: "Por que você quer trabalhar aqui?",
+  audio:
+    "/media/audio/learn/specific-purposes/job-interviews/2-why-do-you-want-to-work-here/why-do-you-want-to-work-here.mp3",
   focus:
     "A empresa quer saber se você pesquisou sobre ela e se a vaga faz sentido para o seu momento profissional.",
   starters: [

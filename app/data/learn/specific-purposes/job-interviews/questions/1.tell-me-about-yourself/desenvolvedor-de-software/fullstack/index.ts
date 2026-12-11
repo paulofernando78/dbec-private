@@ -1,7 +1,7 @@
 import type { InterviewArea } from "@/data/learn/specific-purposes/job-interviews/types";
 
 const fullstackExampleAudio =
-  "/media/audio/learn/specific-purposes/job-interviews/1.tell-me-about-yourself/desenvolvedor-de-software/fullstack";
+  "/media/audio/learn/specific-purposes/job-interviews/1-tell-me-about-yourself/desenvolvedor-de-software/fullstack";
 
 export const fullstack: InterviewArea = {
   profession: "Desenvolvedor de software",
