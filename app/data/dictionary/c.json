@@ -16471,6 +16471,37 @@
           }
         ],
         "phonetics": "/ˈkjuːtɪkəl/"
+      },
+      {
+        "word": "civet",
+        "phonetics": "/ˈsɪv.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small nocturnal mammal with spotted fur and a long tail, native to Africa and Asia, known for the strong-smelling substance it produces",
+        "ptDefinition": "civeta; pequeno mamífero noturno de pelo manchado e cauda longa, nativo da África e da Ásia, conhecido pela substância de cheiro forte que produz",
+        "examples": [
+          {
+            "enExample": "The civet is active mostly at night and lives in trees.",
+            "ptExample": "A civeta é ativa principalmente à noite e vive em árvores."
+          },
+          {
+            "enExample": "Some perfumes traditionally used a substance produced by civets.",
+            "ptExample": "Alguns perfumes usavam tradicionalmente uma substância produzida por civetas."
+          }
+        ],
+        "synonyms": [
+          "civet cat"
+        ],
+        "seeAlso": [
+          "mongoose",
+          "weasel",
+          "nocturnal"
+        ],
+        "notes": [
+          {
+            "enNote": "Civets are related to mongooses. The coffee known as kopi luwak is made from beans eaten and passed by a civet.",
+            "ptNote": "As civetas são parentes dos mangustos. O café conhecido como kopi luwak é feito de grãos comidos e eliminados por uma civeta."
+          }
+        ]
       }
     ]
   }
