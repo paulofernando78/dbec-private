@@ -8,6 +8,7 @@ import { Modal } from "@/components/ui/Modal";
 import { useSession } from "@/hooks/useSession";
 import { offlineAvatarClasses, onlineAvatarClasses, type AvatarRole } from "@/utils/avatar-theme";
 import { SELECTED_STUDENT_STORAGE_KEY } from "@/utils/session-storage";
+import { Button } from "@/components/ui/Button";
 
 type SelectedStudent = {
   studentId: string;
@@ -132,7 +133,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
 
   return (
     <div
-      className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pb-px max-[480px]:flex-col ${className ?? ""}`}
+      className={`flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden pt-2 pr-2 pb-px -mt-2 -mr-2 max-[480px]:flex-col ${className ?? ""}`}
     >
       {/* Avatar e nome da conta conectada. O atalho do dashboard fica na navbar. */}
       <div
@@ -158,7 +159,7 @@ export const AccountBar = ({ className }: { className?: string }) => {
                 </p>
                 <div className="w-[0.1rem] h-8 mx-2 bg-gray-400"></div>
                 {session.role === "teacher" && (
-                  <span className="inline-flex items-center gap-1.5">
+                  <span className="inline-flex items-center gap-2">
                     <PresenceAvatar
                       role="teacher"
                       count={connectedTeacherCount}
@@ -311,25 +312,19 @@ const PresenceAvatar = ({
       : `${count} student${count === 1 ? "" : "s"} online`;
 
   return (
-    <button
-      type="button"
-      title={label}
-      aria-label={`Show ${label}`}
-      onClick={onClick}
-      className={`relative flex size-10 cursor-pointer items-center justify-center rounded-full transition-transform active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${colors.container} ${colors.icon}`}
-    >
-      {/* Ícone ao fundo, bem apagado, para o número continuar legível. */}
+    <span title={label} className="relative inline-flex">
+      <Button
+        ariaLabel={`Show ${label}`}
+        onClick={onClick}
+        icon={role === "teacher" ? <TeacherAvatarIcon /> : <GraduationCap />}
+      />
+      {/* Selo de contagem no canto superior direito, como um badge de notificação. */}
       <span
-        className="absolute inset-0 flex items-center justify-center opacity-30"
+        className={`pointer-events-none absolute -top-2 -right-2 grid size-4.5 place-items-center rounded-full text-[0.7rem] leading-none font-bold tabular-nums ring-2 ring-(--surface) ${colors.badge}`}
         aria-hidden="true"
       >
-        {role === "teacher" ? (
-          <TeacherAvatarIcon className="size-5" />
-        ) : (
-          <GraduationCap className="size-5" />
-        )}
+        <span>{count}</span>
       </span>
-      <span className="relative text-xs font-bold tabular-nums">{count}</span>
-    </button>
+    </span>
   );
 };

@@ -238,8 +238,7 @@ export const StudentCalendarCard = ({
       })
     : [];
 
-  // Agrupa por dia uma vez só. Aula já terminada continua na lista, só que
-  // mais apagada.
+  // Agrupa por dia uma vez só. Aula já terminada continua na lista, só que mais apagada.
   const lessonsByDay = new Map<string, DayLesson[]>();
 
   for (const lesson of lessons) {
@@ -278,14 +277,13 @@ export const StudentCalendarCard = ({
   return (
     <Card className={`min-w-0 flex-1 ${className}`}>
       {/* Title + Date Time Card */}
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+      <div className="mb-4 flex flex-wrap justify-between gap-2">
         <h2 className="text-lg font-bold">Calendar</h2>
         <DateTimeCard className="max-[550px]:mt-2 mb-px" />
       </div>
 
       {/* Altura mínima fixa: semana vazia (ou carregando) não muda o tamanho do cartão e não empurra o conteúdo da página. */}
-      <div className="flex flex-col mt-2 min-h-[333px]" aria-live="polite">
-        <hr className="m-2 mb-4 text-gray-300" />
+      <div className="flex flex-col min-h-[333px]" aria-live="polite">
 
         {/* Navigation */}
         <div className="flex items-center gap-2 mb-4">
