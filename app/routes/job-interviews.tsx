@@ -11,9 +11,10 @@ import {
   jobInterviewOpening,
   jobInterviewQuestions,
   jobInterviewVocabulary,
+  type InterviewArea,
+  type InterviewExample,
   type JobInterviewDialogueLine,
-  type JobInterviewQuestion,
-} from "@/data/learn/specific-purposes/job-interviews/questions";
+} from "@/data/learn/specific-purposes/job-interviews";
 import { useJobInterviewAnswers } from "@/hooks/useJobInterviewAnswers";
 
 const saveStatusLabel = {
@@ -23,41 +24,22 @@ const saveStatusLabel = {
   error: "Não foi possível salvar. Tente novamente.",
 } as const;
 
-function groupAnswersByProfession(
-  answers: JobInterviewQuestion["answers"],
-): { profession: string; answers: JobInterviewQuestion["answers"] }[] {
-  const groups = new Map<string, JobInterviewQuestion["answers"]>();
-
-  for (const answer of answers) {
-    const group = groups.get(answer.profession);
-    if (group) {
-      group.push(answer);
-    } else {
-      groups.set(answer.profession, [answer]);
-    }
-  }
-
-  return [...groups.entries()]
-    .map(([profession, professionAnswers]) => ({
-      profession,
-      answers: professionAnswers,
-    }))
-    .sort((a, b) => a.profession.localeCompare(b.profession, "pt-BR"));
+function areaTitle({ profession, subtitle }: InterviewArea) {
+  return subtitle ? `${profession} — ${subtitle}` : profession;
 }
 
-function InterviewAnswerBody({
-  profession,
-  subtitle,
+function InterviewExampleBody({
   text,
   note,
-}: JobInterviewQuestion["answers"][number]) {
+  ariaLabel,
+}: InterviewExample & { ariaLabel: string }) {
   return (
     <>
       {/* Sem MP3 ainda: o AudioPlayer usa a voz do navegador. */}
       <AudioPlayer
         src=""
         fallbackText={text}
-        ariaLabel={`Ouvir a resposta de ${profession}${subtitle ? ` (${subtitle})` : ""}`}
+        ariaLabel={ariaLabel}
         withBottomMargin={false}
       />
       <p className="mt-4">{text}</p>
@@ -78,9 +60,7 @@ function DialogueBubble({
     <div className={`flex ${isCandidate ? "justify-end" : "justify-start"}`}>
       <div
         className={`max-w-[90%] rounded-xl p-4 sm:max-w-[80%] ${
-          isCandidate
-            ? "bg-orange-100 dark:bg-orange-950"
-            : "bg-(--background)"
+          isCandidate ? "bg-orange-100 dark:bg-orange-950" : "bg-(--background)"
         }`}
       >
         <p className="text-xs font-bold uppercase text-orange-700">
@@ -134,15 +114,7 @@ export default function JobInterviews() {
       <div className="grid gap-4">
         {jobInterviewQuestions.map(
           (
-            {
-              id,
-              question,
-              translation,
-              focus,
-              answers: possibleAnswers,
-              expressions,
-              tip,
-            },
+            { id, question, translation, focus, areas, expressions, tip },
             index,
           ) => (
             <article
@@ -167,32 +139,56 @@ export default function JobInterviews() {
 
               <div className="p-4 mb-6">
                 <p className="text-xs font-bold uppercase text-orange-700">
-                  Respostas possíveis por área
+                  Respostas por área
+                </p>
+                <p className="mt-1 text-sm text-slate-500">
+                  Três exemplos por área e, no fim de cada uma, formas de
+                  começar a resposta.
                 </p>
                 <div className="mt-2 grid gap-2">
-                  {groupAnswersByProfession(possibleAnswers).map(
-                    ({ profession, answers: professionAnswers }) => (
-                      <Collapsible key={profession} title={profession}>
-                        <div className="grid gap-2">
-                          {professionAnswers.map((answer) =>
-                            answer.subtitle ? (
-                              <Collapsible
-                                key={answer.subtitle}
-                                title={answer.subtitle}
-                                variant="compact"
-                              >
-                                <InterviewAnswerBody {...answer} />
-                              </Collapsible>
-                            ) : (
-                              <div key={answer.text} className="p-1">
-                                <InterviewAnswerBody {...answer} />
+                  {areas.map((area, areaIndex) => {
+                    const title = areaTitle(area);
+                    return (
+                      <Collapsible
+                        key={title}
+                        title={title}
+                        defaultOpen={areaIndex === 0}
+                      >
+                        <div className="grid gap-5">
+                          {area.examples.map((example, exampleIndex) => {
+                            const label = `Exemplo ${exampleIndex + 1}`;
+                            return (
+                              <div key={label}>
+                                <p className="text-xs font-bold uppercase text-slate-500">
+                                  {label}
+                                </p>
+                                <InterviewExampleBody
+                                  {...example}
+                                  ariaLabel={`Ouvir o ${label.toLowerCase()} de ${title}`}
+                                />
                               </div>
-                            ),
-                          )}
+                            );
+                          })}
+
+                          <div className="rounded-xl bg-(--background) p-4">
+                            <p className="text-xs font-bold uppercase text-orange-700">
+                              Formas de começar
+                            </p>
+                            <ul className="mt-2 grid gap-2 text-sm">
+                              {area.starters.map(({ en, pt }) => (
+                                <li key={en}>
+                                  <strong>{en}</strong>
+                                  <span className="block text-xs text-slate-500">
+                                    {pt}
+                                  </span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
                         </div>
                       </Collapsible>
-                    ),
-                  )}
+                    );
+                  })}
                 </div>
 
                 <div className="mt-4 rounded-xl bg-(--background) p-4">

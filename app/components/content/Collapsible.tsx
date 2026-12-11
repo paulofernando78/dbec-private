@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 
 type CollapsibleVariant = "default" | "compact";
@@ -8,6 +8,7 @@ interface CollapsibleProps {
   children: ReactNode;
   variant?: CollapsibleVariant;
   className?: string;
+  defaultOpen?: boolean;
 }
 
 const variantStyles: Record<
@@ -35,11 +36,15 @@ export const Collapsible = ({
   children,
   variant = "default",
   className,
+  defaultOpen = false,
 }: CollapsibleProps) => {
   const styles = variantStyles[variant];
+  const [open, setOpen] = useState(defaultOpen);
 
   return (
     <details
+      open={open}
+      onToggle={(event) => setOpen(event.currentTarget.open)}
       className={[styles.details, className].filter(Boolean).join(" ")}
     >
       <summary className={styles.summary}>
