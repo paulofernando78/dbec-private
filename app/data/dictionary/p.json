@@ -10317,6 +10317,87 @@
           "canoe",
           "boat"
         ]
+      },
+      {
+        "word": "pageant",
+        "phonetics": "/ˈpædʒ.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public show or ceremony with costumes, music, and a theme; also a beauty contest",
+        "ptDefinition": "desfile ou espetáculo público com fantasias, música e um tema; também concurso de beleza",
+        "examples": [
+          {
+            "enExample": "The town holds a pageant every summer.",
+            "ptExample": "A cidade faz um desfile todo verão."
+          },
+          {
+            "enExample": "She won the beauty pageant last year.",
+            "ptExample": "Ela venceu o concurso de beleza no ano passado."
+          }
+        ],
+        "synonyms": [
+          "show",
+          "parade",
+          "spectacle"
+        ],
+        "seeAlso": [
+          "parade",
+          "contest",
+          "ceremony"
+        ]
+      },
+      {
+        "word": "poco",
+        "phonetics": "/ˈpoʊ.koʊ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "a little, used in musical directions, from Italian poco",
+        "ptDefinition": "poco; um pouco, usado em indicações musicais, do italiano poco",
+        "examples": [
+          {
+            "enExample": "The score says poco a poco, step by step.",
+            "ptExample": "A partitura diz poco a poco, aos poucos."
+          },
+          {
+            "enExample": "Poco forte means a little loud.",
+            "ptExample": "Poco forte significa um pouco forte."
+          }
+        ],
+        "synonyms": [
+          "little",
+          "slightly"
+        ],
+        "seeAlso": [
+          "forte",
+          "piano",
+          "tempo"
+        ]
+      },
+      {
+        "word": "poop",
+        "phonetics": "/puːp/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "solid waste from the body, used mainly by or with children; also the raised deck at the back of a ship",
+        "ptDefinition": "cocô; resíduo sólido do corpo, usado principalmente com crianças; também a popa de um navio",
+        "examples": [
+          {
+            "enExample": "The dog left poop on the grass.",
+            "ptExample": "O cachorro deixou cocô na grama."
+          },
+          {
+            "enExample": "They stood on the poop of the ship.",
+            "ptExample": "Eles ficaram na popa do navio."
+          }
+        ],
+        "synonyms": [
+          "poo",
+          "feces",
+          "stern"
+        ],
+        "notes": [
+          {
+            "enNote": "The child word is informal. The ship sense is technical and unrelated.",
+            "ptNote": "A palavra infantil é informal. O sentido náutico é técnico e não tem relação."
+          }
+        ]
       }
     ]
   }

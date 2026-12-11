@@ -644,6 +644,60 @@
           "bitter",
           "tonic"
         ]
+      },
+      {
+        "word": "qi",
+        "phonetics": "/tʃiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the vital energy believed to flow through the body in Chinese philosophy and medicine",
+        "ptDefinition": "qi; energia vital que, segundo a filosofia e a medicina chinesas, circula pelo corpo",
+        "examples": [
+          {
+            "enExample": "The exercises help the qi flow.",
+            "ptExample": "Os exercícios ajudam o qi a fluir."
+          },
+          {
+            "enExample": "Qi is an important idea in Chinese medicine.",
+            "ptExample": "O qi é uma ideia importante na medicina chinesa."
+          }
+        ],
+        "synonyms": [
+          "chi",
+          "energy"
+        ],
+        "seeAlso": [
+          "tai chi",
+          "acupuncture",
+          "meditation"
+        ]
+      },
+      {
+        "word": "queers",
+        "phonetics": "/kwɪrz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of queer; people who are not heterosexual or not cisgender, used as a self-chosen term",
+        "ptDefinition": "plural de queer; pessoas que não são heterossexuais ou não são cisgênero, termo adotado pelo próprio grupo",
+        "examples": [
+          {
+            "enExample": "The festival was organized by and for queers.",
+            "ptExample": "O festival foi organizado por e para pessoas queer."
+          },
+          {
+            "enExample": "Many queers use the word as a positive label.",
+            "ptExample": "Muitas pessoas queer usam a palavra como rótulo positivo."
+          }
+        ],
+        "seeAlso": [
+          "queer",
+          "LGBTQ",
+          "pride"
+        ],
+        "notes": [
+          {
+            "enNote": "Historically an insult. Today it is widely used by LGBTQ+ people themselves; use it with care.",
+            "ptNote": "Historicamente um insulto. Hoje é amplamente usado pelas próprias pessoas LGBTQ+; use com cuidado."
+          }
+        ]
       }
     ]
   }

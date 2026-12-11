@@ -16525,6 +16525,28 @@
             "ptNote": "Palavra histórica e arcaica, encontrada principalmente na literatura escocesa e em jogos de palavras."
           }
         ]
+      },
+      {
+        "word": "clavi",
+        "phonetics": "/ˈklɑː.vi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of clavus; in music, the keys of a keyboard or a set of keyboards",
+        "ptDefinition": "clavi; plural de clavus; em música, as teclas de um instrumento ou um conjunto de teclados",
+        "examples": [
+          {
+            "enExample": "The old organ has wooden clavi.",
+            "ptExample": "O órgão antigo tem clavi de madeira."
+          },
+          {
+            "enExample": "Clavi is mostly seen in word games today.",
+            "ptExample": "Clavi é visto principalmente em jogos de palavras hoje."
+          }
+        ],
+        "seeAlso": [
+          "clavus",
+          "keyboard",
+          "key"
+        ]
       }
     ]
   }

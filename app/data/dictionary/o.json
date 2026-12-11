@@ -3254,6 +3254,101 @@
           "elegy",
           "sonnet"
         ]
+      },
+      {
+        "word": "oe",
+        "phonetics": "/oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong wind that blows near the Faroe Islands and the North Atlantic",
+        "ptDefinition": "oe; vento forte que sopra perto das Ilhas Faroé e no Atlântico Norte",
+        "examples": [
+          {
+            "enExample": "An oe blew across the islands for three days.",
+            "ptExample": "Um oe soprou pelas ilhas por três dias."
+          },
+          {
+            "enExample": "Sailors watch for the oe in winter.",
+            "ptExample": "Os marinheiros ficam atentos ao oe no inverno."
+          }
+        ],
+        "seeAlso": [
+          "wind",
+          "gale",
+          "storm"
+        ]
+      },
+      {
+        "word": "oho",
+        "phonetics": "/oʊˈhoʊ/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "used to express surprise, discovery, or triumph",
+        "ptDefinition": "interjeição usada para expressar surpresa, descoberta ou triunfo",
+        "examples": [
+          {
+            "enExample": "Oho! I found the last piece.",
+            "ptExample": "Oho! Encontrei a última peça."
+          },
+          {
+            "enExample": "Oho, so that is what happened!",
+            "ptExample": "Oho, então foi isso que aconteceu!"
+          }
+        ],
+        "synonyms": [
+          "aha",
+          "wow"
+        ]
+      },
+      {
+        "word": "om",
+        "phonetics": "/oʊm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sacred syllable used in meditation in Hinduism and Buddhism",
+        "ptDefinition": "om; sílaba sagrada usada na meditação no hinduísmo e no budismo",
+        "examples": [
+          {
+            "enExample": "Together they chanted om.",
+            "ptExample": "Juntos eles entoaram om."
+          },
+          {
+            "enExample": "The symbol om is painted on the wall.",
+            "ptExample": "O símbolo om está pintado na parede."
+          }
+        ],
+        "synonyms": [
+          "aum"
+        ],
+        "seeAlso": [
+          "meditation",
+          "mantra",
+          "yoga"
+        ]
+      },
+      {
+        "word": "oy",
+        "phonetics": "/ɔɪ/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "used to express annoyance, surprise, or to call someone (informal)",
+        "ptDefinition": "oi; interjeição usada para expressar irritação, surpresa ou chamar alguém (informal)",
+        "examples": [
+          {
+            "enExample": "Oy, watch where you are going!",
+            "ptExample": "Oi, olhe por onde anda!"
+          },
+          {
+            "enExample": "Oy! We are over here.",
+            "ptExample": "Oi! Estamos aqui."
+          }
+        ],
+        "synonyms": [
+          "hey",
+          "oi"
+        ],
+        "notes": [
+          {
+            "enNote": "Very common in British and Northern English speech.",
+            "ptNote": "Muito comum na fala britânica e do norte da Inglaterra."
+          }
+        ]
       }
     ]
   }

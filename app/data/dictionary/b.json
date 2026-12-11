@@ -9378,6 +9378,31 @@
           }
         ],
         "phonetics": "/ˈbʌtərflaɪ/"
+      },
+      {
+        "word": "bream",
+        "phonetics": "/briːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a freshwater or sea fish with a deep body and silvery scales",
+        "ptDefinition": "brema; peixe de água doce ou salgada, de corpo alto e escamas prateadas",
+        "examples": [
+          {
+            "enExample": "They caught a large bream in the river.",
+            "ptExample": "Eles pegaram uma brema grande no rio."
+          },
+          {
+            "enExample": "Bream is a common fish in European lakes.",
+            "ptExample": "A brema é um peixe comum em lagos europeus."
+          }
+        ],
+        "synonyms": [
+          "fish"
+        ],
+        "seeAlso": [
+          "carp",
+          "trout",
+          "fishing"
+        ]
       }
     ]
   }

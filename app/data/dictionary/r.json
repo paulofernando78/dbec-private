@@ -7007,6 +7007,54 @@
           "rioter",
           "protest"
         ]
+      },
+      {
+        "word": "reinvest",
+        "phonetics": "/ˌriː.ɪnˈvest/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put money earned back into the same business or investment",
+        "ptDefinition": "reinvestir; aplicar novamente o dinheiro ganho no mesmo negócio ou investimento",
+        "examples": [
+          {
+            "enExample": "The company plans to reinvest its profit.",
+            "ptExample": "A empresa planeja reinvestir seu lucro."
+          },
+          {
+            "enExample": "She reinvests part of her salary every month.",
+            "ptExample": "Ela reinveste parte do salário todos os meses."
+          }
+        ],
+        "synonyms": [
+          "invest again",
+          "plough back"
+        ],
+        "seeAlso": [
+          "invest",
+          "investment",
+          "profit"
+        ]
+      },
+      {
+        "word": "roux",
+        "phonetics": "/ruː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mixture of fat and flour cooked together and used to thicken sauces",
+        "ptDefinition": "roux; mistura de gordura e farinha cozida, usada para engrossar molhos",
+        "examples": [
+          {
+            "enExample": "Start the sauce with a light roux.",
+            "ptExample": "Comece o molho com um roux claro."
+          },
+          {
+            "enExample": "The chef stirred the roux for ten minutes.",
+            "ptExample": "O chef mexeu o roux por dez minutos."
+          }
+        ],
+        "seeAlso": [
+          "flour",
+          "butter",
+          "sauce"
+        ]
       }
     ]
   }

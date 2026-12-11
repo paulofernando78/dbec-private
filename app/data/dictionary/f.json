@@ -5792,6 +5792,34 @@
           "gill",
           "scale"
         ]
+      },
+      {
+        "word": "flukey",
+        "phonetics": "/ˈfluː.ki/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unpredictable and depending on luck; happening by chance rather than skill",
+        "ptDefinition": "de sorte; imprevisível e dependente da sorte, que acontece por acaso e não por habilidade",
+        "examples": [
+          {
+            "enExample": "It was a flukey win for the young team.",
+            "ptExample": "Foi uma vitória de sorte para o time jovem."
+          },
+          {
+            "enExample": "The weather here is flukey in spring.",
+            "ptExample": "O tempo aqui é imprevisível na primavera."
+          }
+        ],
+        "synonyms": [
+          "lucky",
+          "chance",
+          "unpredictable"
+        ],
+        "notes": [
+          {
+            "enNote": "Also written fluky.",
+            "ptNote": "Também escrito fluky."
+          }
+        ]
       }
     ]
   }

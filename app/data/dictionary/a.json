@@ -10247,6 +10247,79 @@
           "beth",
           "shin"
         ]
+      },
+      {
+        "word": "aba",
+        "phonetics": "/ˈɑː.bə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a loose robe with wide sleeves, worn in some Arab countries",
+        "ptDefinition": "aba; túnica larga e folgada usada em alguns países árabes",
+        "examples": [
+          {
+            "enExample": "The man wore a simple aba over his clothes.",
+            "ptExample": "O homem usava uma aba simples sobre a roupa."
+          },
+          {
+            "enExample": "The aba is a traditional garment in the region.",
+            "ptExample": "A aba é uma vestimenta tradicional na região."
+          }
+        ],
+        "synonyms": [
+          "robe",
+          "cloak"
+        ]
+      },
+      {
+        "word": "attains",
+        "phonetics": "/əˈteɪnz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "the third person singular of attain; reaches or achieves something, often after effort",
+        "ptDefinition": "alcança; terceira pessoa do singular de attain, que chega a ou conquista algo, geralmente com esforço",
+        "examples": [
+          {
+            "enExample": "She attains good results every semester.",
+            "ptExample": "Ela alcança bons resultados todos os semestres."
+          },
+          {
+            "enExample": "The team attains its goal after months of work.",
+            "ptExample": "A equipe alcança seu objetivo após meses de trabalho."
+          }
+        ],
+        "synonyms": [
+          "achieves",
+          "reaches",
+          "gains"
+        ],
+        "seeAlso": [
+          "attain",
+          "attainment"
+        ]
+      },
+      {
+        "word": "awa",
+        "phonetics": "/əˈwɑː/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "away, used in Scottish and literary English",
+        "ptDefinition": "embora, fora; forma de away usada no inglês escocês e literário",
+        "examples": [
+          {
+            "enExample": "The old song says to go awa from the town.",
+            "ptExample": "A canção antiga diz para ir embora da cidade."
+          },
+          {
+            "enExample": "Awa is a Scots form of away.",
+            "ptExample": "Awa é uma forma escocesa de away."
+          }
+        ],
+        "synonyms": [
+          "away"
+        ],
+        "notes": [
+          {
+            "enNote": "Mostly Scottish and literary; in standard English, use away.",
+            "ptNote": "Principalmente escocesa e literária; no inglês padrão, use away."
+          }
+        ]
       }
     ]
   }

@@ -5552,6 +5552,34 @@
             "ptNote": "Informal. No inglês britânico, the gents também significa banheiro masculino."
           }
         ]
+      },
+      {
+        "word": "gaga",
+        "phonetics": "/ˈɡɑː.ɡɑː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very enthusiastic about something (informal); also confused or silly because of old age",
+        "ptDefinition": "gaga; muito entusiasmado com algo (informal); também confuso ou abobalhado pela idade",
+        "examples": [
+          {
+            "enExample": "The fans went gaga over the new song.",
+            "ptExample": "Os fãs ficaram gaga com a música nova."
+          },
+          {
+            "enExample": "He is a little gaga after the long trip.",
+            "ptExample": "Ele está um pouco gaga depois da longa viagem."
+          }
+        ],
+        "synonyms": [
+          "enthusiastic",
+          "doting",
+          "confused"
+        ],
+        "notes": [
+          {
+            "enNote": "In the sense of being confused, it can sound unkind.",
+            "ptNote": "No sentido de confusão, pode soar indelicado."
+          }
+        ]
       }
     ]
   }

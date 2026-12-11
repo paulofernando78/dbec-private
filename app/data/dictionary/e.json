@@ -6137,6 +6137,128 @@
           "letter",
           "typography"
         ]
+      },
+      {
+        "word": "ed",
+        "phonetics": "/ed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an informal short form of education; also a short form of editor",
+        "ptDefinition": "educação (informal); também forma curta de editor",
+        "examples": [
+          {
+            "enExample": "He works in ed and trains new teachers.",
+            "ptExample": "Ele trabalha na área de educação e treina novos professores."
+          },
+          {
+            "enExample": "Ask the ed to check the page before it goes out.",
+            "ptExample": "Peça ao editor para revisar a página antes de publicar."
+          }
+        ],
+        "synonyms": [
+          "education",
+          "editor"
+        ],
+        "notes": [
+          {
+            "enNote": "Informal. In job titles, Ed is also a short form of Edward.",
+            "ptNote": "Informal. Em nomes, Ed também é forma curta de Edward."
+          }
+        ]
+      },
+      {
+        "word": "edh",
+        "phonetics": "/eð/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a letter of the old English and Icelandic alphabets (ð), used for the sounds th",
+        "ptDefinition": "edh; letra do antigo alfabeto inglês e do islandês (ð), usada para os sons de th",
+        "examples": [
+          {
+            "enExample": "The letter edh looks like a d with a line through it.",
+            "ptExample": "A letra edh parece um d com uma linha atravessada."
+          },
+          {
+            "enExample": "Old English texts use edh for the th sound.",
+            "ptExample": "Textos em inglês antigo usam edh para o som de th."
+          }
+        ],
+        "seeAlso": [
+          "thorn",
+          "eth",
+          "alphabet"
+        ]
+      },
+      {
+        "word": "eft",
+        "phonetics": "/eft/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small newt, especially the common newt, that lives partly on land",
+        "ptDefinition": "tritão; pequeno anfíbio semelhante à salamandra que vive em parte em terra",
+        "examples": [
+          {
+            "enExample": "We found an eft under a stone near the pond.",
+            "ptExample": "Encontramos um tritão sob uma pedra perto do lago."
+          },
+          {
+            "enExample": "An eft is smaller than a frog.",
+            "ptExample": "Um tritão é menor que uma rã."
+          }
+        ],
+        "synonyms": [
+          "newt"
+        ],
+        "seeAlso": [
+          "frog",
+          "toad",
+          "amphibian"
+        ]
+      },
+      {
+        "word": "er",
+        "phonetics": "/ɜːr/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "used to express hesitation or to fill a pause while speaking",
+        "ptDefinition": "é; interjeição usada para expressar hesitação ou preencher uma pausa ao falar",
+        "examples": [
+          {
+            "enExample": "Er, I think the answer is on the next page.",
+            "ptExample": "É, acho que a resposta está na próxima página."
+          },
+          {
+            "enExample": "She said er twice before answering.",
+            "ptExample": "Ela disse é duas vezes antes de responder."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "A hesitation sound, also written erm or uh.",
+            "ptNote": "Som de hesitação, também escrito erm ou uh."
+          }
+        ]
+      },
+      {
+        "word": "ewe",
+        "phonetics": "/juː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female sheep",
+        "ptDefinition": "ovelha; fêmea do carneiro",
+        "examples": [
+          {
+            "enExample": "The ewe stayed close to her lamb.",
+            "ptExample": "A ovelha ficou perto do seu cordeiro."
+          },
+          {
+            "enExample": "Farmers milk the ewes in spring.",
+            "ptExample": "Os fazendeiros ordenham as ovelhas na primavera."
+          }
+        ],
+        "synonyms": [
+          "sheep"
+        ],
+        "seeAlso": [
+          "ram",
+          "lamb",
+          "sheep"
+        ]
       }
     ]
   }

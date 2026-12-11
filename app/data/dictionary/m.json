@@ -6599,6 +6599,33 @@
           }
         ],
         "phonetics": "/ˈmʌʃruːm/"
+      },
+      {
+        "word": "mog",
+        "phonetics": "/mɒɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cat, especially an ordinary one, in British informal English",
+        "ptDefinition": "gato; especialmente um gato comum, no inglês britânico informal",
+        "examples": [
+          {
+            "enExample": "Their old mog sleeps all day.",
+            "ptExample": "O gato velho deles dorme o dia todo."
+          },
+          {
+            "enExample": "The mog sat by the fire.",
+            "ptExample": "O gato ficou perto do fogo."
+          }
+        ],
+        "synonyms": [
+          "cat",
+          "moggy"
+        ],
+        "notes": [
+          {
+            "enNote": "More common as moggy or moggie.",
+            "ptNote": "Mais comum como moggy ou moggie."
+          }
+        ]
       }
     ]
   }

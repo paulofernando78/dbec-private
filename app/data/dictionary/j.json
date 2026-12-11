@@ -1127,6 +1127,31 @@
             "ptNote": "Do árabe jabal. Frequentemente escrito jebel em nomes de lugares em inglês."
           }
         ]
+      },
+      {
+        "word": "juba",
+        "phonetics": "/ˈdʒuː.bə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dance in which people clap and slap their bodies, from the southern United States",
+        "ptDefinition": "juba; dança rítmica com palmas e batidas no corpo, originária do sul dos Estados Unidos",
+        "examples": [
+          {
+            "enExample": "The dancers kept time with a juba.",
+            "ptExample": "Os dançarinos marcavam o ritmo com uma juba."
+          },
+          {
+            "enExample": "Juba is an old dance from the southern states.",
+            "ptExample": "A juba é uma dança antiga dos estados do sul."
+          }
+        ],
+        "synonyms": [
+          "dance"
+        ],
+        "seeAlso": [
+          "dance",
+          "rhythm",
+          "clapping"
+        ]
       }
     ]
   }

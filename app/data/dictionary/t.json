@@ -8463,6 +8463,32 @@
           }
         ],
         "phonetics": "/ˈtaɪpraɪtər/"
+      },
+      {
+        "word": "trams",
+        "phonetics": "/træmz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of tram; electric vehicles that run on rails along city streets",
+        "ptDefinition": "bondes; plural de tram, veículos elétricos que andam sobre trilhos nas ruas da cidade",
+        "examples": [
+          {
+            "enExample": "The trams stop in front of the station.",
+            "ptExample": "Os bondes param em frente à estação."
+          },
+          {
+            "enExample": "Old trams still run in some cities.",
+            "ptExample": "Bondes antigos ainda circulam em algumas cidades."
+          }
+        ],
+        "synonyms": [
+          "street cars",
+          "trolleys"
+        ],
+        "seeAlso": [
+          "tram",
+          "rail",
+          "public transport"
+        ]
       }
     ]
   }
