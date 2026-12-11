@@ -23,6 +23,8 @@ export type JobInterviewQuestion = {
   question: string;
   translation: string;
   focus: string;
+  /** MP3 da pergunta lida pelo entrevistador; sem ele o player usa a voz do navegador. */
+  audio?: string;
   /** Aberturas comuns a todas as áreas. */
   starters: InterviewStarter[];
   areas: InterviewArea[];

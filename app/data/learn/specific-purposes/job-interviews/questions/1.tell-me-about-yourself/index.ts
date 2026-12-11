@@ -12,6 +12,8 @@ export const tellMeAboutYourself: JobInterviewQuestion = {
   id: "tell-me-about-yourself",
   question: "Tell me about yourself.",
   translation: "Fale sobre você.",
+  audio:
+    "/media/audio/learn/specific-purposes/job-interviews/1.tell-me-about-yourself/tell-me-about-yourself.mp3",
   focus:
     "O entrevistador quer um resumo profissional curto: quem você é, o que faz bem e por que está ali. Não é um resumo da sua vida pessoal.",
   starters: [

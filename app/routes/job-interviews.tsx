@@ -2,6 +2,7 @@ import { Collapsible } from "@/components/content/Collapsible";
 import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { PageContainer } from "@/components/layout/PageContainer";
+import { Audio } from "@/components/ui/Audio";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
 import { Card } from "@/components/ui/Card";
 import { TextArea } from "@/components/ui/TextArea";
@@ -134,6 +135,7 @@ export default function JobInterviews() {
               question,
               translation,
               focus,
+              audio,
               starters: questionStarters,
               areas,
               expressions,
@@ -150,9 +152,18 @@ export default function JobInterviews() {
                 <p className="text-xs font-bold uppercase text-orange-700">
                   Pergunta {index + 1}
                 </p>
-                <h2 className="text-2xl font-black text-black dark:text-(--text-color)">
-                  {question}
-                </h2>
+                <div className="mt-1 flex items-center gap-2">
+                  <Audio
+                    asButton
+                    src={audio ?? ""}
+                    fallbackText={question}
+                    speechLang="en-US"
+                    ariaLabel={`Ouvir a pergunta ${index + 1} em inglês`}
+                  />
+                  <h2 className="text-2xl font-black text-black dark:text-(--text-color)">
+                    {question}
+                  </h2>
+                </div>
                 <p className="mt-1 text-sm italic text-slate-600">
                   Em português: {translation}
                 </p>
