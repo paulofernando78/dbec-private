@@ -83,7 +83,7 @@ function AppContent() {
     location.pathname === "/placement-test";
   // Os jogos online não mostram o cartão de conta no topo, então a faixa
   // global também não aparece nessas telas.
-  const isGamePage = /^\/games\/(uno|draw|scramble)\/?$/.test(
+  const isGamePage = /^\/games\/(uno|draw|scrabble)\/?$/.test(
     location.pathname,
   );
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);

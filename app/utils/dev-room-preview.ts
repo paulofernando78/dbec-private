@@ -1,7 +1,7 @@
 /**
  * Salas de demonstração para o `npm run dev`.
  *
- * As funções reais de `/api/uno`, `/api/draw` e `/api/scramble` vivem nas
+ * As funções reais de `/api/uno`, `/api/draw` e `/api/scrabble` vivem nas
  * Pages Functions, que só existem no domínio publicado. No localhost o botão
  * "Create room" abriria um erro 404 e não daria para revisar o layout.
  *
@@ -382,31 +382,31 @@ export const createDrawPreviewSocket = (
   );
 };
 
-/* --------------------------------------------------------------- Scramble */
+/* --------------------------------------------------------------- Scrabble */
 
-type ScrambleBotLevel = "easy" | "medium" | "hard";
+type ScrabbleBotLevel = "easy" | "medium" | "hard";
 
-type ScramblePreviewOptions = PreviewPlayer & {
+type ScrabblePreviewOptions = PreviewPlayer & {
   botCount: number;
-  botLevel: ScrambleBotLevel;
+  botLevel: ScrabbleBotLevel;
   turnSeconds: number;
 };
 
-type ScramblePreviewSeat = PreviewPlayer & {
+type ScrabblePreviewSeat = PreviewPlayer & {
   kind: "human" | "bot";
   connected: boolean;
-  botLevel?: ScrambleBotLevel;
+  botLevel?: ScrabbleBotLevel;
   score: number;
   rackCount: number;
   isCurrent: boolean;
 };
 
-const scrambleBoard = () =>
+const scrabbleBoard = () =>
   Array.from({ length: 15 }, () =>
     Array.from({ length: 15 }, () => null as null),
   );
 
-const scrambleRack = () =>
+const scrabbleRack = () =>
   [
     { id: "preview-tile-1", letter: "A", value: 1, isBlank: false },
     { id: "preview-tile-2", letter: "E", value: 1, isBlank: false },
@@ -417,14 +417,14 @@ const scrambleRack = () =>
     { id: "preview-tile-7", letter: "T", value: 1, isBlank: false },
   ];
 
-export const createScramblePreviewSocket = (
-  options: ScramblePreviewOptions,
+export const createScrabblePreviewSocket = (
+  options: ScrabblePreviewOptions,
 ): WebSocket => {
   let status: "lobby" | "playing" | "finished" = "lobby";
   let botCount = Math.max(0, Math.min(7, Math.floor(options.botCount)));
   let botLevel = options.botLevel;
   let game: {
-    board: ReturnType<typeof scrambleBoard>;
+    board: ReturnType<typeof scrabbleBoard>;
     currentPlayerId: string;
     turnNumber: number;
     snapshots: {
@@ -432,7 +432,7 @@ export const createScramblePreviewSocket = (
       name: string;
       kind: "human" | "bot";
       connected: boolean;
-      botLevel?: ScrambleBotLevel;
+      botLevel?: ScrabbleBotLevel;
       score: number;
       rackCount: number;
     }[];
@@ -460,7 +460,7 @@ export const createScramblePreviewSocket = (
   const start = () => {
     status = "playing";
     game = {
-      board: scrambleBoard(),
+      board: scrabbleBoard(),
       currentPlayerId: options.id,
       turnNumber: 1,
       snapshots: seats().map((seat) => ({
@@ -477,7 +477,7 @@ export const createScramblePreviewSocket = (
 
   const view = () => {
     const currentId = game?.currentPlayerId ?? null;
-    const players: ScramblePreviewSeat[] = (game?.snapshots ?? seats()).map(
+    const players: ScrabblePreviewSeat[] = (game?.snapshots ?? seats()).map(
       (seat) => {
         const snapshot = game?.snapshots.find((item) => item.id === seat.id);
         return {
@@ -515,7 +515,7 @@ export const createScramblePreviewSocket = (
             scorelessTurns: 0,
             maxScorelessTurns: 12,
             turnEndsAt: null,
-            myRack: scrambleRack(),
+            myRack: scrabbleRack(),
             moveLog: [],
             lastMove: null,
             result: null,

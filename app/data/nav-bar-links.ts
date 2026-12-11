@@ -207,7 +207,7 @@ export const links: NavItem[] = [
         children: [
           { href: "/games/uno", label: "UNO", icon: PlayingCardsFan },
           { href: "/games/draw", label: "Draw & Guess", icon: Brush },
-          { href: "/games/scramble", label: "Scramble", icon: Grid3x3 },
+          { href: "/games/scrabble", label: "Scrabble", icon: Grid3x3 },
           { href: "/games", label: "old PC games", icon: Monitor },
         ],
       },

@@ -1,0 +1,217 @@
+import { useState } from "react";
+import { Plus } from "lucide-react";
+
+import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
+import { GameHowToPlay } from "@/components/games/GameHowToPlay";
+import { GameField, GameSelect } from "@/components/games/GameField";
+import { GameLobbyCard } from "@/components/games/GameLobbyCard";
+import { GameRoomEntryCard } from "@/components/games/GameRoomEntryCard";
+import { GameRoomLayout } from "@/components/games/GameRoomLayout";
+import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
+import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
+import { Button } from "@/components/ui/Button";
+
+import type {
+  ScrabbleConnection,
+  ScrabbleRoomView,
+  ScrabbleSession,
+} from "./types";
+
+type ScrabbleLobbyProps = {
+  session: ScrabbleSession | null | undefined;
+  room: ScrabbleRoomView | null;
+  roomCode: string;
+  connection: ScrabbleConnection;
+  error: string;
+  isHost: boolean;
+  isCreating: boolean;
+  myId: string;
+  createRoom: () => Promise<void>;
+  connect: (code: string) => void;
+  send: (message: object) => void;
+  leave: () => void;
+};
+
+const levelOptions = [
+  { value: "easy", label: "Easy" },
+  { value: "medium", label: "Medium" },
+  { value: "hard", label: "Hard" },
+];
+
+export function ScrabbleLobby({
+  session,
+  room,
+  roomCode,
+  connection,
+  error,
+  isHost,
+  isCreating,
+  myId,
+  createRoom,
+  connect,
+  send,
+  leave,
+}: ScrabbleLobbyProps) {
+  const [joinCode, setJoinCode] = useState("");
+  const [playerToRemove, setPlayerToRemove] =
+    useState<PlayersPanelPlayer | null>(null);
+  const isDevPreview = import.meta.env.DEV;
+
+  if (!room) {
+    return (
+      <div className="mx-auto grid gap-4 justify-center lg:grid-cols-2">
+        <GameHowToPlay
+          className="justify-self-end"
+          intro="Every player opens this page on their own device."
+          steps={[
+            "The host creates the room and shares the code.",
+            "Students join with the five-digit code.",
+            "The host adds bots to fill the empty seats.",
+            "Words are validated against a full English word list.",
+          ]}
+        />
+        <GameRoomEntryCard
+          className="w-fit justify-self-center lg:justify-self-start"
+          description="Create a room and share the five-digit code with your class. Add bots to the room after the students arrive."
+          error={error || undefined}
+        >
+          <Button
+            fullWidth
+            icon={<Plus />}
+            disabled={(!session && !isDevPreview) || isCreating}
+            onClick={() => void createRoom()}
+          >
+            {isCreating ? "Creating…" : "Create room"}
+          </Button>
+
+          <GameJoinRoomRow
+            className="mt-4"
+            roomCode={joinCode}
+            onRoomCodeChange={setJoinCode}
+            onJoin={() => connect(joinCode)}
+            disabled={!session}
+          />
+
+          {!session && !isDevPreview && (
+            <p className="mt-3 text-sm font-semibold text-amber-700">
+              Sign in to create or join a room.
+            </p>
+          )}
+          {connection === "connecting" && (
+            <p className="mt-3 text-sm text-slate-500">Connecting…</p>
+          )}
+        </GameRoomEntryCard>
+      </div>
+    );
+  }
+
+  const humanCount = room.players.filter(
+    (player) => player.kind === "human",
+  ).length;
+  const maxBots = Math.max(0, room.maxPlayers - humanCount);
+  const everyoneConnected = room.players
+    .filter((player) => player.kind === "human")
+    .every((player) => player.connected);
+  const canStart = isHost && room.players.length >= 2 && everyoneConnected;
+
+  return (
+    <>
+      <GameRoomLayout
+        onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+        players={room.players.map((player) => ({
+          id: player.id,
+          name: player.name,
+          isYou: player.id === myId,
+          isCurrent: player.isCurrent,
+          isBot: player.kind === "bot",
+          connected: player.connected,
+          detail:
+            player.kind === "bot"
+              ? `${player.botLevel ?? room.botLevel} bot`
+              : player.connected
+                ? "Online"
+                : "Offline",
+        }))}
+        sidebarFooter={
+          <Button
+            className="mt-4 w-full!"
+            fullWidth
+            variant="reset"
+            onClick={leave}
+          >
+            Leave room
+          </Button>
+        }
+      >
+        <GameLobbyCard
+          roomCode={roomCode}
+          canStart={canStart}
+          onStart={isHost ? () => send({ type: "game:start" }) : undefined}
+          config={
+            isHost ? (
+              <>
+                <GameField label="Bots in this room">
+                  <GameSelect
+                    value={Math.min(room.botCount, maxBots)}
+                    onChange={(value) =>
+                      send({
+                        type: "room:configure",
+                        botCount: Number(value),
+                        botLevel: room.botLevel,
+                      })
+                    }
+                  >
+                    {Array.from({ length: maxBots + 1 }, (_, count) => (
+                      <option key={count} value={count}>
+                        {count}
+                      </option>
+                    ))}
+                  </GameSelect>
+                </GameField>
+                <GameField
+                  label="Difficulty"
+                  hint={`${room.turnSeconds} seconds per turn`}
+                >
+                  <GameSelect
+                    value={room.botLevel}
+                    onChange={(value) =>
+                      send({
+                        type: "room:configure",
+                        botCount: room.botCount,
+                        botLevel: value,
+                      })
+                    }
+                  >
+                    {levelOptions.map((option) => (
+                      <option key={option.value} value={option.value}>
+                        {option.label}
+                      </option>
+                    ))}
+                  </GameSelect>
+                </GameField>
+              </>
+            ) : undefined
+          }
+          hint={
+            isHost
+              ? canStart
+                ? "You can start when everyone is online."
+                : "Add a player or a bot to start."
+              : `Waiting for the host to start… (${room.turnSeconds}s per turn)`
+          }
+          error={error || undefined}
+        />
+      </GameRoomLayout>
+      {playerToRemove && (
+        <RemovePlayerDialog
+          playerName={playerToRemove.name}
+          onCancel={() => setPlayerToRemove(null)}
+          onConfirm={() => {
+            send({ type: "player:remove", playerId: playerToRemove.id });
+            setPlayerToRemove(null);
+          }}
+        />
+      )}
+    </>
+  );
+}

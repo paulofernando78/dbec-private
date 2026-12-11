@@ -25,8 +25,8 @@ The script accepts British spellings when the American equivalent exists
 (`colour`/`color`, `organise`/`organize`, `centre`/`center`) and understands
 variants such as `frighten away/off`.
 
-Regenerate the Scramble list after any dictionary change:
+Regenerate the Scrabble list after any dictionary change:
 
 ```bash
-npm run lexicon:scramble
+npm run lexicon:scrabble
 ```

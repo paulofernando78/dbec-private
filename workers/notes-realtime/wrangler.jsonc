@@ -18,8 +18,8 @@
         "class_name": "DrawRoom"
       },
       {
-        "name": "SCRAMBLE_REALTIME",
-        "class_name": "ScrambleRoom"
+        "name": "SCRABBLE_REALTIME",
+        "class_name": "ScrabbleRoom"
       }
     ]
   },
@@ -39,6 +39,15 @@
     {
       "tag": "v4",
       "new_sqlite_classes": ["ScrambleRoom"]
+    },
+    {
+      "tag": "v5",
+      "renamed_classes": [
+        {
+          "from": "ScrambleRoom",
+          "to": "ScrabbleRoom"
+        }
+      ]
     }
   ]
 }

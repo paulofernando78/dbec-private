@@ -11,7 +11,7 @@ type GameRoomHeaderProps = {
   actions?: ReactNode;
   /** Linha discreta abaixo do código, como tema/nível/tempo. */
   details?: ReactNode;
-  /** Conteúdo extra abaixo do código, como turno e relógio do Scramble. */
+  /** Conteúdo extra abaixo do código, como turno e relógio do Scrabble. */
   children?: ReactNode;
   className?: string;
 };
