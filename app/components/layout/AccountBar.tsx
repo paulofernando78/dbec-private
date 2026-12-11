@@ -209,8 +209,8 @@ export const AccountBar = ({ className }: { className?: string }) => {
           title={presenceModal === "teacher" ? "Teachers" : "Students"}
           subtitle={
             presenceModal === "teacher"
-              ? `${connectedTeacherCount} ${connectedTeacherCount === 1 ? "" : "s"} online`
-              : `${connectedStudentCount} ${connectedStudentCount === 1 ? "" : "s"} online`
+              ? `${connectedTeacherCount} teacher${connectedTeacherCount === 1 ? "" : "s"} online`
+              : `${connectedStudentCount} student${connectedStudentCount === 1 ? "" : "s"} online`
           }
           onClose={() => setPresenceModal(null)}
         >
