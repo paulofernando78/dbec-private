@@ -8489,6 +8489,33 @@
           "rail",
           "public transport"
         ]
+      },
+      {
+        "word": "ta",
+        "phonetics": "/tɑː/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "thank you, in British informal speech",
+        "ptDefinition": "obrigado(a), na fala informal britânica",
+        "examples": [
+          {
+            "enExample": "Ta for the lift!",
+            "ptExample": "Obrigado pela carona!"
+          },
+          {
+            "enExample": "She said ta and left.",
+            "ptExample": "Ela disse obrigada e saiu."
+          }
+        ],
+        "synonyms": [
+          "thanks",
+          "thank you"
+        ],
+        "notes": [
+          {
+            "enNote": "Very common in British English, especially in the north.",
+            "ptNote": "Muito comum no inglês britânico, especialmente no norte."
+          }
+        ]
       }
     ]
   }

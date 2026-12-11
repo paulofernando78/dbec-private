@@ -6259,6 +6259,109 @@
           "lamb",
           "sheep"
         ]
+      },
+      {
+        "word": "eh",
+        "phonetics": "/eɪ/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "used to ask for agreement or confirmation, or to express doubt or surprise",
+        "ptDefinition": "hein?; interjeição usada para pedir concordância ou confirmação, ou expressar dúvida ou surpresa",
+        "examples": [
+          {
+            "enExample": "Nice day, eh?",
+            "ptExample": "Belo dia, hein?"
+          },
+          {
+            "enExample": "Eh? I did not hear you.",
+            "ptExample": "Hein? Não ouvi você."
+          }
+        ],
+        "synonyms": [
+          "huh",
+          "right"
+        ],
+        "notes": [
+          {
+            "enNote": "Very common in Canadian English.",
+            "ptNote": "Muito comum no inglês canadense."
+          }
+        ]
+      },
+      {
+        "word": "et",
+        "phonetics": "/et/",
+        "partOfSpeech": "verb",
+        "enDefinition": "an old or dialect past tense of eat",
+        "ptDefinition": "comeu; forma antiga ou dialetal do passado de eat",
+        "examples": [
+          {
+            "enExample": "In the old tale, the giant et a whole cow.",
+            "ptExample": "No conto antigo, o gigante comeu uma vaca inteira."
+          },
+          {
+            "enExample": "Et is a dialect form of ate.",
+            "ptExample": "Et é uma forma dialetal de ate."
+          }
+        ],
+        "seeAlso": [
+          "eat",
+          "ate",
+          "eaten"
+        ],
+        "notes": [
+          {
+            "enNote": "Archaic and dialectal; standard English uses ate.",
+            "ptNote": "Arcaica e dialetal; o inglês padrão usa ate."
+          }
+        ]
+      },
+      {
+        "word": "eme",
+        "phonetics": "/iːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an uncle or a friend, in Scottish English",
+        "ptDefinition": "tio ou amigo, no inglês escocês",
+        "examples": [
+          {
+            "enExample": "My eme taught me to fish.",
+            "ptExample": "Meu tio me ensinou a pescar."
+          },
+          {
+            "enExample": "He is an old eme of the family.",
+            "ptExample": "Ele é um velho amigo da família."
+          }
+        ],
+        "synonyms": [
+          "uncle",
+          "friend"
+        ],
+        "notes": [
+          {
+            "enNote": "A Scots word; rare outside Scotland and word games.",
+            "ptNote": "Palavra escocesa; rara fora da Escócia e dos jogos de palavras."
+          }
+        ]
+      },
+      {
+        "word": "ef",
+        "phonetics": "/ef/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the name of the letter F",
+        "ptDefinition": "efe; o nome da letra F",
+        "examples": [
+          {
+            "enExample": "The word begins with an ef.",
+            "ptExample": "A palavra começa com um efe."
+          },
+          {
+            "enExample": "He wrote ef on the board.",
+            "ptExample": "Ele escreveu efe na lousa."
+          }
+        ],
+        "seeAlso": [
+          "letter",
+          "alphabet"
+        ]
       }
     ]
   }

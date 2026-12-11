@@ -4642,6 +4642,54 @@
           "center",
           "spoke"
         ]
+      },
+      {
+        "word": "hare",
+        "phonetics": "/her/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an animal like a large rabbit with long ears and long back legs, which runs very fast",
+        "ptDefinition": "lebre; animal parecido com um coelho grande, de orelhas e patas traseiras compridas, que corre muito rápido",
+        "examples": [
+          {
+            "enExample": "A hare ran across the field.",
+            "ptExample": "Uma lebre atravessou o campo correndo."
+          },
+          {
+            "enExample": "Hares are faster than rabbits.",
+            "ptExample": "Lebres são mais rápidas que coelhos."
+          }
+        ],
+        "synonyms": [
+          "jackrabbit"
+        ],
+        "seeAlso": [
+          "rabbit",
+          "bunny",
+          "animal"
+        ]
+      },
+      {
+        "word": "hods",
+        "phonetics": "/hɒdz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of hod; small containers on a long handle, used by builders to carry bricks or mortar",
+        "ptDefinition": "plural de hod; caixas pequenas presas a uma haste longa, usadas por pedreiros para carregar tijolos ou argamassa",
+        "examples": [
+          {
+            "enExample": "The workers filled their hods with bricks.",
+            "ptExample": "Os trabalhadores encheram as caixas de tijolos."
+          },
+          {
+            "enExample": "Two hods stood against the wall.",
+            "ptExample": "Duas caixas estavam encostadas na parede."
+          }
+        ],
+        "seeAlso": [
+          "hod",
+          "brick",
+          "mortar",
+          "builder"
+        ]
       }
     ]
   }

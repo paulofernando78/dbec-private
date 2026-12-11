@@ -5580,6 +5580,32 @@
             "ptNote": "No sentido de confusão, pode soar indelicado."
           }
         ]
+      },
+      {
+        "word": "gae",
+        "phonetics": "/ɡeɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "a Scottish form of go",
+        "ptDefinition": "ir; forma escocesa de go",
+        "examples": [
+          {
+            "enExample": "We gae to the market on Saturdays.",
+            "ptExample": "Nós vamos ao mercado aos sábados."
+          },
+          {
+            "enExample": "Gae is a Scots spelling of go.",
+            "ptExample": "Gae é uma grafia escocesa de go."
+          }
+        ],
+        "synonyms": [
+          "go"
+        ],
+        "notes": [
+          {
+            "enNote": "Scottish; standard English uses go.",
+            "ptNote": "Escocesa; o inglês padrão usa go."
+          }
+        ]
       }
     ]
   }

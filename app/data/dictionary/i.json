@@ -5183,6 +5183,28 @@
           }
         ],
         "phonetics": "/ˈaɪrɪs/"
+      },
+      {
+        "word": "ixia",
+        "phonetics": "/ˈɪk.si.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant of the iris family with colorful flowers, native to South Africa",
+        "ptDefinition": "ixia; planta da família da íris com flores coloridas, nativa da África do Sul",
+        "examples": [
+          {
+            "enExample": "Ixia flowers open in spring.",
+            "ptExample": "As flores de ixia abrem na primavera."
+          },
+          {
+            "enExample": "The garden has red and white ixia.",
+            "ptExample": "O jardim tem ixia vermelha e branca."
+          }
+        ],
+        "seeAlso": [
+          "iris",
+          "flower",
+          "bulb"
+        ]
       }
     ]
   }

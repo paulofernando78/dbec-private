@@ -1712,6 +1712,82 @@
           "vexing",
           "annoyance"
         ]
+      },
+      {
+        "word": "vittae",
+        "phonetics": "/ˈvɪt.aɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the plural of vitta; bands or stripes of color, especially on plants and animals",
+        "ptDefinition": "vittae; plural de vitta, faixas ou listras coloridas, especialmente em plantas e animais",
+        "examples": [
+          {
+            "enExample": "The flower has yellow vittae along the petals.",
+            "ptExample": "A flor tem vittae amarelas nas pétalas."
+          },
+          {
+            "enExample": "Vittae is used mostly in biology.",
+            "ptExample": "Vittae é usado principalmente em biologia."
+          }
+        ],
+        "seeAlso": [
+          "vitta",
+          "stripe",
+          "band"
+        ]
+      },
+      {
+        "word": "vau",
+        "phonetics": "/vɑːv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a variant of vav, the sixth letter of the Hebrew alphabet",
+        "ptDefinition": "vau; variante de vav, a sexta letra do alfabeto hebraico",
+        "examples": [
+          {
+            "enExample": "The letter vau is written like a hook.",
+            "ptExample": "A letra vau é escrita como um gancho."
+          },
+          {
+            "enExample": "Vau appears in many Hebrew words.",
+            "ptExample": "Vau aparece em muitas palavras hebraicas."
+          }
+        ],
+        "synonyms": [
+          "vav",
+          "waw"
+        ],
+        "seeAlso": [
+          "aleph",
+          "bet",
+          "ayin"
+        ]
+      },
+      {
+        "word": "vis",
+        "phonetics": "/vɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "strength or power, used in formal and literary English; also an informal short form of visibility",
+        "ptDefinition": "força ou poder, em inglês formal e literário; também forma informal de visibility (visibilidade)",
+        "examples": [
+          {
+            "enExample": "The engine has great vis.",
+            "ptExample": "O motor tem grande força."
+          },
+          {
+            "enExample": "The fog cut the vis to a few metres.",
+            "ptExample": "O nevoeiro reduziu a visibilidade a poucos metros."
+          }
+        ],
+        "synonyms": [
+          "strength",
+          "power",
+          "force"
+        ],
+        "notes": [
+          {
+            "enNote": "The literary sense is rare. Vis. can also abbreviate viscount.",
+            "ptNote": "O sentido literário é raro. Vis. também pode abreviar viscount (visconde)."
+          }
+        ]
       }
     ]
   }

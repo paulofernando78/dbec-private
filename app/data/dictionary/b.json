@@ -9403,6 +9403,31 @@
           "trout",
           "fishing"
         ]
+      },
+      {
+        "word": "begot",
+        "phonetics": "/bɪˈɡɒt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "the past tense of beget; became the father of",
+        "ptDefinition": "gerou; passado de beget, tornar-se pai de",
+        "examples": [
+          {
+            "enExample": "The king begot three sons.",
+            "ptExample": "O rei gerou três filhos."
+          },
+          {
+            "enExample": "Old texts often use begot instead of fathered.",
+            "ptExample": "Textos antigos costumam usar begot em vez de fathered."
+          }
+        ],
+        "synonyms": [
+          "fathered",
+          "sired"
+        ],
+        "seeAlso": [
+          "beget",
+          "begotten"
+        ]
       }
     ]
   }

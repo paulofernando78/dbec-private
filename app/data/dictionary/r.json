@@ -7055,6 +7055,38 @@
           "butter",
           "sauce"
         ]
+      },
+      {
+        "word": "rancour",
+        "phonetics": "/ˈræŋ.kər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of long-lasting anger and bitterness towards someone",
+        "ptDefinition": "rancor; sentimento duradouro de raiva e amargura contra alguém",
+        "examples": [
+          {
+            "enExample": "She still felt rancour after all those years.",
+            "ptExample": "Ela ainda sentia rancor depois de todos aqueles anos."
+          },
+          {
+            "enExample": "They settled the dispute without rancour.",
+            "ptExample": "Eles resolveram a disputa sem rancor."
+          }
+        ],
+        "synonyms": [
+          "bitterness",
+          "resentment",
+          "spite"
+        ],
+        "antonyms": [
+          "forgiveness",
+          "goodwill"
+        ],
+        "notes": [
+          {
+            "enNote": "British spelling; in American English, rancor.",
+            "ptNote": "Grafia britânica; no inglês americano, rancor."
+          }
+        ]
       }
     ]
   }

@@ -6626,6 +6626,59 @@
             "ptNote": "Mais comum como moggy ou moggie."
           }
         ]
+      },
+      {
+        "word": "mullen",
+        "phonetics": "/ˈmʌl.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall plant with soft, woolly leaves and yellow flowers, also called mullein",
+        "ptDefinition": "verbasco; planta alta de folhas macias e felpudas e flores amarelas, também chamada mullein",
+        "examples": [
+          {
+            "enExample": "Mullen grows along the side of the road.",
+            "ptExample": "O verbasco cresce à beira da estrada."
+          },
+          {
+            "enExample": "The leaves of mullen feel soft.",
+            "ptExample": "As folhas do verbasco são macias."
+          }
+        ],
+        "synonyms": [
+          "mullein"
+        ],
+        "seeAlso": [
+          "plant",
+          "flower",
+          "weed"
+        ]
+      },
+      {
+        "word": "ma",
+        "phonetics": "/mɑː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "mother, used in informal speech",
+        "ptDefinition": "mãe, usado na fala informal",
+        "examples": [
+          {
+            "enExample": "Ma is cooking dinner.",
+            "ptExample": "A mãe está fazendo o jantar."
+          },
+          {
+            "enExample": "Ask your ma if you can stay.",
+            "ptExample": "Pergunte à sua mãe se você pode ficar."
+          }
+        ],
+        "synonyms": [
+          "mother",
+          "mum",
+          "mom"
+        ],
+        "notes": [
+          {
+            "enNote": "Informal; also written ma'.",
+            "ptNote": "Informal; também escrito ma'."
+          }
+        ]
       }
     ]
   }

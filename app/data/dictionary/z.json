@@ -130,6 +130,62 @@
           "cage",
           "wildlife"
         ]
+      },
+      {
+        "word": "za",
+        "phonetics": "/zɑː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "pizza, used in informal English",
+        "ptDefinition": "pizza, usado no inglês informal",
+        "examples": [
+          {
+            "enExample": "Let us order a za for dinner.",
+            "ptExample": "Vamos pedir uma pizza para o jantar."
+          },
+          {
+            "enExample": "Za is slang for pizza.",
+            "ptExample": "Za é gíria para pizza."
+          }
+        ],
+        "synonyms": [
+          "pizza"
+        ],
+        "notes": [
+          {
+            "enNote": "Slang, mostly American.",
+            "ptNote": "Gíria, principalmente americana."
+          }
+        ]
+      },
+      {
+        "word": "zappy",
+        "phonetics": "/ˈzæp.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "lively, energetic, and exciting, in informal English",
+        "ptDefinition": "animado, vibrante e empolgante, no inglês informal",
+        "examples": [
+          {
+            "enExample": "The band played a zappy tune.",
+            "ptExample": "A banda tocou uma música animada."
+          },
+          {
+            "enExample": "The show is short but zappy.",
+            "ptExample": "O show é curto, mas animado."
+          }
+        ],
+        "synonyms": [
+          "lively",
+          "energetic",
+          "snappy"
+        ],
+        "antonyms": [
+          "dull",
+          "boring"
+        ],
+        "seeAlso": [
+          "zip",
+          "zest"
+        ]
       }
     ]
   }

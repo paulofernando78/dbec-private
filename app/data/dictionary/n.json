@@ -3387,6 +3387,55 @@
           "beta",
           "omega"
         ]
+      },
+      {
+        "word": "nitty",
+        "phonetics": "/ˈnɪt.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of nits, the small eggs of lice; also used in the phrase nitty-gritty",
+        "ptDefinition": "cheio de lêndeas, os ovos de piolho; também aparece na expressão nitty-gritty",
+        "examples": [
+          {
+            "enExample": "The comb was full of nitty hair.",
+            "ptExample": "O pente estava cheio de cabelo com lêndeas."
+          },
+          {
+            "enExample": "Let us get down to the nitty-gritty details.",
+            "ptExample": "Vamos aos detalhes essenciais."
+          }
+        ],
+        "seeAlso": [
+          "nit",
+          "louse",
+          "nitty-gritty"
+        ]
+      },
+      {
+        "word": "na",
+        "phonetics": "/nɑː/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "no, in Scottish and Northern English speech",
+        "ptDefinition": "não, na fala escocesa e do norte da Inglaterra",
+        "examples": [
+          {
+            "enExample": "Na, I do not want any more.",
+            "ptExample": "Não, não quero mais."
+          },
+          {
+            "enExample": "He said na and walked away.",
+            "ptExample": "Ele disse não e foi embora."
+          }
+        ],
+        "synonyms": [
+          "no",
+          "naw"
+        ],
+        "notes": [
+          {
+            "enNote": "Regional. In chemistry, Na is the symbol for sodium.",
+            "ptNote": "Regional. Na química, Na é o símbolo do sódio."
+          }
+        ]
       }
     ]
   }

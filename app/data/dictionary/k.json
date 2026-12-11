@@ -1413,6 +1413,32 @@
           }
         ],
         "phonetics": "/koʊˈɑlə/"
+      },
+      {
+        "word": "kroon",
+        "phonetics": "/kruːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the former currency of Estonia",
+        "ptDefinition": "coroa; a antiga moeda da Estônia",
+        "examples": [
+          {
+            "enExample": "Estonia used the kroon before the euro.",
+            "ptExample": "A Estônia usou a coroa antes do euro."
+          },
+          {
+            "enExample": "The old coins are called kroon.",
+            "ptExample": "As moedas antigas se chamam kroon."
+          }
+        ],
+        "synonyms": [
+          "crown",
+          "currency"
+        ],
+        "seeAlso": [
+          "euro",
+          "currency",
+          "Estonia"
+        ]
       }
     ]
   }

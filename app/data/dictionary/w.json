@@ -4573,6 +4573,91 @@
             "ptNote": "Arcaica. A ordem para o cavalo sobrevive hoje como whoa."
           }
         ]
+      },
+      {
+        "word": "whiny",
+        "phonetics": "/ˈwaɪ.ni/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "complaining in an annoying, high-pitched way",
+        "ptDefinition": "queixoso; que se lamenta de forma irritante e aguda",
+        "examples": [
+          {
+            "enExample": "The tired child had a whiny voice.",
+            "ptExample": "A criança cansada tinha uma voz queixosa."
+          },
+          {
+            "enExample": "Stop being whiny and help us.",
+            "ptExample": "Pare de reclamar e venha nos ajudar."
+          }
+        ],
+        "synonyms": [
+          "complaining",
+          "grumbling"
+        ],
+        "antonyms": [
+          "cheerful",
+          "content"
+        ],
+        "seeAlso": [
+          "whine",
+          "complain"
+        ]
+      },
+      {
+        "word": "woe",
+        "phonetics": "/woʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "great sadness, trouble, or misfortune",
+        "ptDefinition": "tristeza profunda, aflição ou infortúnio",
+        "examples": [
+          {
+            "enExample": "The villagers told a tale of woe.",
+            "ptExample": "Os moradores contaram uma história de infortúnio."
+          },
+          {
+            "enExample": "He listened to her tale of woe.",
+            "ptExample": "Ele ouviu a história de aflições dela."
+          }
+        ],
+        "synonyms": [
+          "sorrow",
+          "misery",
+          "misfortune"
+        ],
+        "antonyms": [
+          "joy",
+          "happiness"
+        ],
+        "seeAlso": [
+          "sadness",
+          "grief",
+          "trouble"
+        ]
+      },
+      {
+        "word": "wen",
+        "phonetics": "/wen/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a benign swelling on the skin, especially on the head; also an old word for a large town, seen in place names",
+        "ptDefinition": "cisto sebáceo; inchaço benigno na pele, especialmente na cabeça; também palavra antiga para cidade grande, em nomes de lugares",
+        "examples": [
+          {
+            "enExample": "The doctor said the wen was harmless.",
+            "ptExample": "O médico disse que o cisto era inofensivo."
+          },
+          {
+            "enExample": "The name of the town ends in wen.",
+            "ptExample": "O nome da cidade termina em wen."
+          }
+        ],
+        "synonyms": [
+          "cyst",
+          "lump"
+        ],
+        "seeAlso": [
+          "skin",
+          "swelling"
+        ]
       }
     ]
   }

@@ -4861,6 +4861,28 @@
           "sol",
           "ti"
         ]
+      },
+      {
+        "word": "lipa",
+        "phonetics": "/ˈliː.pə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a former unit of money in Croatia, one hundredth of a kuna",
+        "ptDefinition": "lipa; antiga unidade monetária da Croácia, centésimo da kuna",
+        "examples": [
+          {
+            "enExample": "One kuna was worth one hundred lipa.",
+            "ptExample": "Uma kuna valia cem lipa."
+          },
+          {
+            "enExample": "The lipa is no longer used in Croatia.",
+            "ptExample": "A lipa não é mais usada na Croácia."
+          }
+        ],
+        "seeAlso": [
+          "kuna",
+          "currency",
+          "Croatia"
+        ]
       }
     ]
   }

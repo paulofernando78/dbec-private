@@ -5820,6 +5820,36 @@
             "ptNote": "Também escrito fluky."
           }
         ]
+      },
+      {
+        "word": "flaunty",
+        "phonetics": "/ˈflɔːn.ti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showy and eager to impress; tending to show off",
+        "ptDefinition": "ostensivo; que gosta de se exibir e chamar atenção",
+        "examples": [
+          {
+            "enExample": "He wore a flaunty red jacket to the party.",
+            "ptExample": "Ele usou uma jaqueta vermelha ostensiva na festa."
+          },
+          {
+            "enExample": "The flaunty design was not to everyone's taste.",
+            "ptExample": "O design ostensivo não agradou a todos."
+          }
+        ],
+        "synonyms": [
+          "showy",
+          "flashy",
+          "ostentatious"
+        ],
+        "antonyms": [
+          "plain",
+          "modest"
+        ],
+        "seeAlso": [
+          "flaunt",
+          "show off"
+        ]
       }
     ]
   }

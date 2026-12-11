@@ -10320,6 +10320,31 @@
             "ptNote": "Principalmente escocesa e literária; no inglês padrão, use away."
           }
         ]
+      },
+      {
+        "word": "aa",
+        "phonetics": "/ˈɑː.ɑː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of rough lava with a broken, blocky surface",
+        "ptDefinition": "aa; tipo de lava áspera, com superfície quebrada em blocos",
+        "examples": [
+          {
+            "enExample": "The lava cooled into sharp aa.",
+            "ptExample": "A lava esfriou e virou aa pontiagudo."
+          },
+          {
+            "enExample": "Walking on aa is difficult and dangerous.",
+            "ptExample": "Caminhar sobre aa é difícil e perigoso."
+          }
+        ],
+        "synonyms": [
+          "lava"
+        ],
+        "seeAlso": [
+          "pahoehoe",
+          "volcano",
+          "lava"
+        ]
       }
     ]
   }

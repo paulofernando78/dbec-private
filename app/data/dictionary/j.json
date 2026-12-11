@@ -1152,6 +1152,32 @@
           "rhythm",
           "clapping"
         ]
+      },
+      {
+        "word": "jus",
+        "phonetics": "/ʒuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin sauce made from the juices of cooked meat; also law, in Latin phrases",
+        "ptDefinition": "jus; molho fino feito do suco da carne cozida; também direito, em expressões latinas",
+        "examples": [
+          {
+            "enExample": "The roast is served with a light jus.",
+            "ptExample": "O assado é servido com um jus leve."
+          },
+          {
+            "enExample": "Chefs often use jus instead of gravy.",
+            "ptExample": "Chefs costumam usar jus em vez de gravy."
+          }
+        ],
+        "synonyms": [
+          "gravy",
+          "sauce"
+        ],
+        "seeAlso": [
+          "sauce",
+          "roast",
+          "gravy"
+        ]
       }
     ]
   }

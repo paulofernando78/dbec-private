@@ -15021,6 +15021,28 @@
           "slipper",
           "footwear"
         ]
+      },
+      {
+        "word": "sickbed",
+        "phonetics": "/ˈsɪk.bed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bed where a sick person stays",
+        "ptDefinition": "leito de doente; a cama onde uma pessoa doente fica",
+        "examples": [
+          {
+            "enExample": "He read letters at his sickbed.",
+            "ptExample": "Ele leu cartas no seu leito de doente."
+          },
+          {
+            "enExample": "The family stayed near her sickbed.",
+            "ptExample": "A família ficou perto do leito dela."
+          }
+        ],
+        "seeAlso": [
+          "bed",
+          "illness",
+          "hospital"
+        ]
       }
     ]
   }
