@@ -4572,6 +4572,31 @@
         ]
       },
       {
+        "word": "bestow",
+        "phonetics": "/bɪˈstoʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give something valuable, such as a gift, an honor, or an award, to someone",
+        "ptDefinition": "conceder; outorgar; conferir (um presente, uma honra ou um prêmio)",
+        "examples": [
+          {
+            "enExample": "The university bestowed an honorary degree on the scientist.",
+            "ptExample": "A universidade conferiu um título honorário ao cientista."
+          },
+          {
+            "enExample": "She never forgot the kindness bestowed on her family.",
+            "ptExample": "Ela nunca esqueceu a gentileza concedida à sua família."
+          }
+        ],
+        "synonyms": ["grant", "confer", "award"],
+        "seeAlso": ["gift", "honor", "award"],
+        "notes": [
+          {
+            "enNote": "Bestow is formal and is usually followed by “on” or “upon”: “bestow an award on someone”.",
+            "ptNote": "Bestow é formal e geralmente vem seguido de “on” ou “upon”: “bestow an award on someone”."
+          }
+        ]
+      },
+      {
         "word": "bet",
         "phonetics": "/bet/",
         "partOfSpeech": "verb",
