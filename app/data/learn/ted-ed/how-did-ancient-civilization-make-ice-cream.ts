@@ -476,26 +476,36 @@ export const howDidAncientCivilizationsMakeIceCream = {
           "Discuss the questions below, using ideas and examples from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Yes, quite a lot. Icehouses, mechanical freezing and street vendors turned ice cream into an affordable treat, so what began as a dessert for elites became a product for everyone.",
             content: [
               "To what extent did technological innovation democratize ice cream consumption?",
             ],
           },
           {
+            suggestedAnswer:
+              "I would say technology, because cheap freezing and refrigerated transport made ice cream available everywhere. Migration and social habits then decided which flavours people wanted.",
             content: [
               "Which had a greater influence on the popularity of ice cream: technological progress, migration, or changing social habits? Justify your answer.",
             ],
           },
           {
+            suggestedAnswer:
+              "Adaptation changes a dish while respecting and crediting its origin, whereas appropriation takes it without acknowledgement or benefit to the source culture. Ice cream flavours borrowed from other cuisines seem fair when the origin is recognised.",
             content: [
               "The history of ice cream involves cultural exchange between Persia, Europe, and North America. When does cultural adaptation become cultural appropriation?",
             ],
           },
           {
+            suggestedAnswer:
+              "Refrigeration uses a lot of energy, so producers may invest in more efficient freezers, use local ingredients, and shorten the distance the product travels.",
             content: [
               "How might the environmental cost of modern refrigeration change the way frozen products are produced and transported in the future?",
             ],
           },
           {
+            suggestedAnswer:
+              "I would try mango with chili ice cream and offer free samples, because people are more willing to taste something unusual when they can try it first.",
             content: [
               "If you had to create an unconventional ice cream flavor, which ingredient would you choose, and how would you persuade consumers to try it?",
             ],

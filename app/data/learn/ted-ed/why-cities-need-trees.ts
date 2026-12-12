@@ -597,16 +597,22 @@ export const whyCitiesNeedTrees = {
           "Discuss the questions below, using ideas and evidence from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Cleaner air seems most urgent in my city, because traffic pollution is visible every day and trees filter some of it.",
             content: [
               "Which benefit of urban trees seems most urgent in your city: cleaner air, cooler temperatures, better water management, or mental health support? Explain.",
             ],
           },
           {
+            suggestedAnswer:
+              "Yes, trees are infrastructure: they cool streets, absorb rainwater and reduce the energy used for air conditioning, so they need the same planning and budget as roads.",
             content: [
               "Do you think cities should treat trees as essential infrastructure in the same way they treat roads, drains, and public transport? Why?",
             ],
           },
           {
+            suggestedAnswer:
+              "I would plant trees along the hottest streets, then measure the temperature drop to show that the money made a difference.",
             content: [
               "If your neighborhood had funding for only one green project, what would you choose and how would you justify it?",
             ],

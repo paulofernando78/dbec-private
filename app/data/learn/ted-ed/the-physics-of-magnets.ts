@@ -718,16 +718,15 @@ export const thePhysicsOfMagnets = {
           "Discuss the questions below, using ideas and evidence from the video.",
         items: [
           {
+            suggestedAnswer:
+              "The video’s answer is quantum spin: the direction of an electron’s spin decides the direction of its magnetic field. In my daily life I use magnetism when I listen to headphones and speakers, when the motor of a washing machine or a fan turns, and when a magnet holds a note on my fridge door.",
             content: [
-              "Why did magnetism seem impossible to physicists in the early 1900s, and what changed their understanding?",
+              "Can you think of any applications of the study of magnetism in your daily or weekly life?",
             ],
           },
           {
-            content: [
-              "How does quantum spin explain the difference between a magnetic material and a non-magnetic one?",
-            ],
-          },
-          {
+            suggestedAnswer:
+              "I think electric motors have had the greatest impact, because they power transport, elevators, fans and machines in almost every factory. MRI is also a strong candidate, since it maps the tissue inside the body without surgery. Both support the video’s point that magnetism is everywhere in modern technology.",
             content: [
               "Which technology that relies on magnetism do you think has had the greatest impact, and why?",
             ],

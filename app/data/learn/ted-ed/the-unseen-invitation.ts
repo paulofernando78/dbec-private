@@ -216,9 +216,9 @@ export const theUnseenInvitation = {
         type: "ol" as const,
         instruction: "Discuss the questions below, using ideas and evidence from the video.",
         items: [
-          { content: ["Why do you think mosquito-borne diseases are only common in some parts of the world?"] },
-          { content: ["What can be done to stop the transmission of mosquito-borne diseases?"] },
-          { content: ["What could you do to understand what makes some people mosquito magnets? How have scientists used gene-editing technology to study this question?"] },
+          { suggestedAnswer: "Because mosquitoes need warmth, water and hosts. Some regions offer those conditions all year, while others have a dry or cold season that limits them.", content: ["Why do you think mosquito-borne diseases are only common in some parts of the world?"] },
+          { suggestedAnswer: "Removing standing water, using nets and repellents, and spraying in places where the diseases circulate.", content: ["What can be done to stop the transmission of mosquito-borne diseases?"] },
+          { suggestedAnswer: "I would compare people whom mosquitoes ignore with people they always bite. Scientists used gene editing to switch off the mosquitoes’ sense of smell and showed which receptors help them find humans.", content: ["What could you do to understand what makes some people mosquito magnets? How have scientists used gene-editing technology to study this question?"] },
         ],
       },
     },

@@ -629,16 +629,22 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
           "Discuss the questions below, using ideas and evidence from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Because once a spice is cheap and easy to find, people stop thinking about it. Abundance makes an ingredient invisible.",
             content: [
               "Why do you think a spice that was once a luxury became something people stop noticing?",
             ],
           },
           {
+            suggestedAnswer:
+              "It shows that names travel separately from the thing itself, so Europeans reused a familiar word for a completely new product.",
             content: [
               "The video says Europeans called chilies \"pepper\" too. What does this tell us about how names and labels travel?",
             ],
           },
           {
+            suggestedAnswer:
+              "I think habit matters most, because people keep buying what they ate as children, even when a cheaper or stronger option is available.",
             content: [
               "Which matters more for a food's success today: taste, price, or habit? Defend your answer.",
             ],

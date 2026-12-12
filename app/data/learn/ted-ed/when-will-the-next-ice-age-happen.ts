@@ -767,16 +767,22 @@ export const whenWillTheNextIceAgeHappen = {
           "Complete the tasks. Distinguish explanation from evaluation and cite information from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Changes in Earth’s orbit and tilt alter the summer sunlight in the north, ice sheets then grow or melt, and carbon dioxide amplifies the change.",
             content: [
               "Synthesize how orbital cycles, ice cover, and carbon dioxide interact in the video's explanation of glacial periods.",
             ],
           },
           {
+            suggestedAnswer:
+              "The natural cycle works over tens of thousands of years, while human emissions change the climate within decades. Keeping the two apart avoids blaming current warming on the natural cycle.",
             content: [
               "Distinguish the natural climate cycle described in the video from the influence of human emissions. Why is this distinction important?",
             ],
           },
           {
+            suggestedAnswer:
+              "The next ice age is tens of thousands of years away and depends on orbital cycles, so it cannot cancel the warming that human emissions cause now. The misunderstanding is that a natural cycle could remove the extra carbon dioxide from the atmosphere.",
             content: [
               "Evaluate the implications of the video's explanation for the claim that a future ice age will solve current global warming. Address one possible misunderstanding.",
             ],

@@ -517,16 +517,22 @@ export const theBodysHiddenBalance = {
           "Discuss the questions below, using ideas and evidence from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Because a single number is easy to remember and gives a clear target, even though the body already regulates water with thirst and hormones.",
             content: [
               "Why can a simple rule such as ‘eight glasses a day’ be attractive even when it is scientifically incomplete?",
             ],
           },
           {
+            suggestedAnswer:
+              "Babies cannot ask for water, older adults may feel thirst less often, and athletes lose a lot of fluid through sweat, so all three groups need extra attention.",
             content: [
               "Which groups may be particularly vulnerable to dehydration or overhydration, and why?",
             ],
           },
           {
+            suggestedAnswer:
+              "To a large extent, because fruit, soup and vegetables contain water that the body absorbs. Drinks are not the only source of fluid.",
             content: [
               "To what extent should food and other beverages count toward a person’s daily fluid target?",
             ],

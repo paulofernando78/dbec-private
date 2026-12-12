@@ -236,9 +236,9 @@ export const theAccidentalMainstay = {
         type: "ol" as const,
         instruction: "Discuss the questions below, using ideas and evidence from the video.",
         items: [
-          { content: ["Which mattered more to the product's success: technological innovation, economic conditions, or marketing? Defend your answer."] },
-          { content: ["Can you identify another product that changed from being considered low-status to becoming a cultural mainstay?"] },
-          { content: ["Are high concession markups fair if they help theaters cover the cost of showing films? Why or why not?"] },
+          { suggestedAnswer: "I would say economic conditions mattered most, because the Great Depression pushed cinemas to sell a cheap snack that customers wanted, and marketing later made it the standard.", content: ["Which mattered more to the product's success: technological innovation, economic conditions, or marketing? Defend your answer."] },
+          { suggestedAnswer: "Instant coffee and margarine were once seen as low-status substitutes, and both became ordinary products in most kitchens.", content: ["Can you identify another product that changed from being considered low-status to becoming a cultural mainstay?"] },
+          { suggestedAnswer: "They can be justified when ticket sales alone do not cover the cost of running the cinema. They are unfair when customers have no other option inside the building.", content: ["Are high concession markups fair if they help theaters cover the cost of showing films? Why or why not?"] },
         ],
       },
     },

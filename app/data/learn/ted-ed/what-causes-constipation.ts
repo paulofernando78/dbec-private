@@ -618,16 +618,22 @@ export const whatCausesConstipation = {
           "Complete the tasks. Explain relationships precisely and support evaluations with information from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Slow movement lets the colon absorb too much water, so the stool becomes hard and small, and passing it becomes difficult and painful.",
             content: [
               "Reconstruct the cause-and-effect chain from slow movement through the colon to the symptoms of constipation.",
             ],
           },
           {
+            suggestedAnswer:
+              "A low-fibre diet gives the colon less material to move, so the muscles work less. Dehydration removes water from the stool and makes it dry and hard.",
             content: [
               "Compare two causes mentioned in the video. Explain how each one disrupts the normal digestive process.",
             ],
           },
           {
+            suggestedAnswer:
+              "Fibre, water and exercise are the best-supported remedies, because they directly affect stool volume, softness and movement. One limitation is that this advice helps less when the cause is a medication or a medical condition.",
             content: [
               "Evaluate which remedies are most logically supported by the biological mechanisms explained in the video. Acknowledge one limitation of the advice.",
             ],

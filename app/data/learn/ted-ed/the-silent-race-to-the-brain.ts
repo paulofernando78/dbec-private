@@ -524,16 +524,22 @@ export const theSilentRaceToTheBrain = {
           "Discuss the questions below, using ideas and evidence from the video.",
         items: [
           {
+            suggestedAnswer:
+              "Because the virus moves slowly along the nerves, a vaccine or antibodies given soon after a bite can stop it before it reaches the brain. Once symptoms appear, the damage cannot be reversed.",
             content: [
               "Why is waiting for symptoms especially dangerous in this disease?",
             ],
           },
           {
+            suggestedAnswer:
+              "Regions with fewer vaccines, less equipment for treating bites and fewer trained staff lose more people, even though rabies is preventable.",
             content: [
               "How do unequal access to vaccines and medical care affect global rabies deaths?",
             ],
           },
           {
+            suggestedAnswer:
+              "Vaccinating dogs, controlling stray animals, teaching people to wash wounds and reach a clinic quickly, and keeping vaccines available in local health centres.",
             content: [
               "Which public-health actions could reduce exposure in communities where rabies is common?",
             ],

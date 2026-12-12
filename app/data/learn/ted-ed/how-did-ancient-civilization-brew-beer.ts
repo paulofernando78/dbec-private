@@ -778,16 +778,22 @@ export const howDidAncientCivilizationsBrewBeer = {
           "Complete the tasks. Organize information coherently and support evaluations with details from the video.",
         items: [
           {
+            suggestedAnswer:
+              "The main turning points are the move from accidental fermentation of cereal mixtures to deliberate brewing, then controlled management of temperature and yeast, and finally industrial production with consistent quality.",
             content: [
               "Reconstruct the development of brewing from early cereal mixtures to controlled modern production. Select the turning points that matter most.",
             ],
           },
           {
+            suggestedAnswer:
+              "Yeast converts sugars from the grain into alcohol and carbon dioxide. Warmer conditions speed up fermentation, while temperature and the choice of ingredients shape the flavour and strength of the beer.",
             content: [
               "Explain the causal stages of fermentation and how temperature, yeast, and ingredients affect the result.",
             ],
           },
           {
+            suggestedAnswer:
+              "Science brought safer, more consistent beer and longer shelf life. The trade-off is that standardization can push local recipes and small breweries aside.",
             content: [
               "Evaluate how scientific knowledge changed beer production. Discuss one benefit and one possible trade-off between standardization and tradition.",
             ],

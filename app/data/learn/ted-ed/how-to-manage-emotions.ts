@@ -455,16 +455,22 @@ export const howToManageEmotions = {
           "Complete the tasks. Compare strategies, explain their mechanisms, and evaluate their suitability.",
         items: [
           {
+            suggestedAnswer:
+              "Situation selection acts before the emotion starts, attention deployment changes what we focus on, and cognitive reappraisal reinterprets the situation afterwards.",
             content: [
               "Compare situation selection, attention deployment, and cognitive reappraisal. Explain when each strategy acts in the emotional process.",
             ],
           },
           {
+            suggestedAnswer:
+              "If a colleague sends a rude email, I would first reappraise it as a sign of their own stress, then use situation selection and reply after a short break. That way the interpretation comes before the response.",
             content: [
               "Choose a complex real-life scenario and evaluate which two strategies could be combined. Justify the sequence you recommend.",
             ],
           },
           {
+            suggestedAnswer:
+              "The video argues that an emotion is only useful or harmful depending on the situation and how we respond to it. One limitation is that some responses, such as violence, clearly cause harm whatever the feeling behind them.",
             content: [
               "Critically evaluate the idea that no emotion is inherently good or bad. Use the video's reasoning, then acknowledge one limitation or exception.",
             ],
