@@ -4885,5 +4885,87 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "lax",
+        "phonetics": "/læks/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not strict or severe enough; careless or not well controlled",
+        "ptDefinition": "laxo; sem rigor ou severidade suficientes; descuidado ou mal controlado",
+        "examples": [
+          {
+            "enExample": "The school was criticized for its lax security.",
+            "ptExample": "A escola foi criticada pela segurança relaxada."
+          },
+          {
+            "enExample": "Lax attitudes toward safety can lead to accidents.",
+            "ptExample": "Atitudes negligentes em relação à segurança podem causar acidentes."
+          }
+        ],
+        "synonyms": [
+          "careless",
+          "negligent",
+          "loose",
+          "sloppy"
+        ],
+        "antonyms": [
+          "strict",
+          "careful",
+          "rigorous",
+          "tight"
+        ],
+        "seeAlso": [
+          "negligent",
+          "sloppy",
+          "slack"
+        ],
+        "notes": [
+          {
+            "enNote": "Lax is a homophone of “lacks”, so the two sound identical but are written differently. It is not the same word as “relax”.",
+            "ptNote": "Lax é homófono de “lacks”: os dois soam igual, mas são escritos de forma diferente. Não é a mesma palavra que “relax”."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "lien",
+        "phonetics": "/liːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a legal right to keep someone’s property until a debt owed on it has been paid",
+        "ptDefinition": "penhora; direito legal de reter o bem de alguém até que a dívida relacionada a ele seja paga",
+        "examples": [
+          {
+            "enExample": "The bank placed a lien on the house until the loan was paid.",
+            "ptExample": "O banco colocou uma penhora na casa até o empréstimo ser pago."
+          },
+          {
+            "enExample": "You cannot sell the car while there is a lien on it.",
+            "ptExample": "Você não pode vender o carro enquanto houver uma penhora sobre ele."
+          }
+        ],
+        "synonyms": [
+          "claim",
+          "charge",
+          "encumbrance"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "mortgage",
+          "debt",
+          "loan"
+        ],
+        "notes": [
+          {
+            "enNote": "Lien is a homophone of “lean”, so the two sound the same but have different meanings. The word is mostly used in law and finance.",
+            "ptNote": "Lien é homófono de “lean”: os dois soam igual, mas têm significados diferentes. A palavra é usada principalmente em direito e finanças."
+          }
+        ]
+      }
+    ]
   }
 ]

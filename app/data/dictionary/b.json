@@ -9430,5 +9430,69 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "bid",
+        "phonetics": "/bɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an offer of a particular amount of money for something, especially at an auction; also, an attempt to achieve something",
+        "ptDefinition": "lance; oferta de certa quantia por algo, especialmente em leilão; também, tentativa de conseguir algo",
+        "examples": [
+          {
+            "enExample": "The highest bid for the painting was five thousand dollars.",
+            "ptExample": "O lance mais alto pela pintura foi de cinco mil dólares."
+          },
+          {
+            "enExample": "Their bid to win the contract failed.",
+            "ptExample": "A tentativa deles de ganhar o contrato fracassou."
+          }
+        ],
+        "synonyms": [
+          "offer",
+          "tender",
+          "attempt"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "auction",
+          "tender",
+          "offer"
+        ]
+      },
+      {
+        "word": "bid",
+        "phonetics": "/bɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say something as a greeting or farewell, as in “bid someone good morning” or “bid farewell”",
+        "ptDefinition": "dizer algo como saudação ou despedida, como em “bid someone good morning” ou “bid farewell”",
+        "examples": [
+          {
+            "enExample": "She bid farewell to her friends at the airport.",
+            "ptExample": "Ela se despediu dos amigos no aeroporto."
+          },
+          {
+            "enExample": "He bid us good morning and left.",
+            "ptExample": "Ele nos desejou bom dia e saiu."
+          }
+        ],
+        "synonyms": [
+          "wish",
+          "greet",
+          "say goodbye"
+        ],
+        "seeAlso": [
+          "bid farewell",
+          "greet"
+        ],
+        "notes": [
+          {
+            "enNote": "In this sense the past tense is usually “bade”, as in “she bade us goodbye”. The auction sense keeps “bid” as the past tense.",
+            "ptNote": "Neste sentido, o passado geralmente é “bade”, como em “she bade us goodbye”. No sentido de leilão, o passado continua “bid”."
+          }
+        ]
+      }
+    ]
   }
 ]

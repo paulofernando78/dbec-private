@@ -700,5 +700,43 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "quin",
+        "phonetics": "/kwɪn/",
+        "partOfSpeech": "noun (informal)",
+        "enDefinition": "a quintuplet; one of five children born at the same time to the same mother",
+        "ptDefinition": "quíntuplo; uma das cinco crianças nascidas ao mesmo tempo da mesma mãe",
+        "examples": [
+          {
+            "enExample": "The couple brought their quins home after months in the hospital.",
+            "ptExample": "O casal levou os quíntuplos para casa depois de meses no hospital."
+          },
+          {
+            "enExample": "She is the youngest of the quins.",
+            "ptExample": "Ela é a mais nova dos quíntuplos."
+          }
+        ],
+        "synonyms": [
+          "quintuplet",
+          "quint"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "quintuplet",
+          "twin",
+          "triplet",
+          "quadruplet"
+        ],
+        "notes": [
+          {
+            "enNote": "Mainly informal and common in British English. The usual formal word is “quintuplet”.",
+            "ptNote": "Principalmente informal e comum no inglês britânico. A palavra formal usual é “quintuplet”."
+          }
+        ]
+      }
+    ]
   }
 ]

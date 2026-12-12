@@ -42,7 +42,7 @@ export const Dictionary = () => {
       .replace(/[^a-z0-9\s']/g, "")
       .trim();
 
-  const searchedWord =
+  const matches =
     query.trim() === ""
       ? []
       : definitions
@@ -70,6 +70,32 @@ export const Dictionary = () => {
 
             return 0;
           });
+
+  // Flexões (“took”) vêm acompanhadas do verbo base (“take”), para o aluno
+  // encontrar o significado completo sem precisar buscar de novo.
+  const searchedWord = (() => {
+    if (!matches.length) return matches;
+
+    const results = [...matches];
+    const seen = new Set(results.map((item) => normalize(item.word)));
+
+    for (const item of matches) {
+      if (!item.baseWord) continue;
+
+      const base = definitions.find(
+        (entry) => normalize(entry.word) === normalize(item.baseWord),
+      );
+      if (!base) continue;
+
+      const key = normalize(base.word);
+      if (seen.has(key)) continue;
+
+      seen.add(key);
+      results.push(base);
+    }
+
+    return results;
+  })();
 
   const handleKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {

@@ -3438,5 +3438,46 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "nil",
+        "phonetics": "/nɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "nothing; zero, especially as a score in a game or as an amount",
+        "ptDefinition": "nada; zero, especialmente no placar de um jogo ou como quantidade",
+        "examples": [
+          {
+            "enExample": "We won the match two–nil.",
+            "ptExample": "Ganhamos a partida por dois a zero."
+          },
+          {
+            "enExample": "The chances of rain tomorrow are virtually nil.",
+            "ptExample": "As chances de chuva amanhã são praticamente nulas."
+          }
+        ],
+        "synonyms": [
+          "zero",
+          "nothing",
+          "none"
+        ],
+        "antonyms": [
+          "everything",
+          "all"
+        ],
+        "seeAlso": [
+          "nought",
+          "null",
+          "zero"
+        ],
+        "notes": [
+          {
+            "enNote": "Common in British English for sports scores, as in “three–nil”. In American English, “three–nothing” is more usual.",
+            "ptNote": "Comum no inglês britânico para placares, como em “three–nil”. No inglês americano, o mais usual é “three–nothing”."
+          }
+        ]
+      }
+    ]
   }
 ]

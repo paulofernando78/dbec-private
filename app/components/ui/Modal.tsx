@@ -41,9 +41,11 @@ export const Modal = ({
 
   // Portal no body: assim o painel fica centralizado na janela mesmo quando o
   // gatilho vive dentro de um ancestral com transform, overflow ou scroll.
+  // O z-index fica acima das telas de jogo em tela cheia (z-100) e abaixo dos
+  // diálogos de confirmação (z-120), como o seletor de cor do UNO.
   return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4"
+      className="fixed inset-0 z-110 flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       aria-label={title}

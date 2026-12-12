@@ -5608,5 +5608,41 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "gul",
+        "phonetics": "/ɡʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rose or flower, especially in Persian and Central Asian poetry; used as a rare borrowing in English word lists",
+        "ptDefinition": "gul; rosa ou flor, especialmente na poesia persa e da Ásia Central; empréstimo raro usado em listas de palavras do inglês",
+        "examples": [
+          {
+            "enExample": "In Persian poetry, the gul often stands for the beloved.",
+            "ptExample": "Na poesia persa, o gul costuma representar a pessoa amada."
+          },
+          {
+            "enExample": "Word-game players learn rare words such as gul.",
+            "ptExample": "Jogadores de jogos de palavras aprendem palavras raras como gul."
+          }
+        ],
+        "synonyms": [
+          "rose",
+          "flower"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "rose",
+          "garden"
+        ],
+        "notes": [
+          {
+            "enNote": "This is a rare borrowing found mostly in word-game dictionaries; it is not used in everyday English.",
+            "ptNote": "É um empréstimo raro encontrado principalmente em dicionários de jogos de palavras; não é usado no inglês cotidiano."
+          }
+        ]
+      }
+    ]
   }
 ]

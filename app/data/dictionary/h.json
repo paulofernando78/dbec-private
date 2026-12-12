@@ -4692,5 +4692,45 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "het",
+        "phonetics": "/hɛt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "hot; heated, especially in Scottish and Northern English dialect; also used in the phrase “het up”, meaning angry or agitated",
+        "ptDefinition": "quente; aquecido, especialmente no dialeto escocês e do norte da Inglaterra; também aparece na expressão “het up”, que significa irritado ou agitado",
+        "examples": [
+          {
+            "enExample": "The soup was still het when it reached the table.",
+            "ptExample": "A sopa ainda estava quente quando chegou à mesa."
+          },
+          {
+            "enExample": "Don’t get so het up about a small mistake.",
+            "ptExample": "Não fique tão irritado por causa de um erro pequeno."
+          }
+        ],
+        "synonyms": [
+          "hot",
+          "heated",
+          "agitated"
+        ],
+        "antonyms": [
+          "cold",
+          "calm"
+        ],
+        "seeAlso": [
+          "het up",
+          "hot"
+        ],
+        "notes": [
+          {
+            "enNote": "Het is regional or informal. In everyday English, “het up” is far more common than the adjective on its own.",
+            "ptNote": "Het é regional ou informal. No inglês cotidiano, “het up” é bem mais comum do que o adjetivo sozinho."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -4660,5 +4660,179 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "waxy",
+        "phonetics": "/ˈwæk.si/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made of or covered with wax; looking or feeling like wax",
+        "ptDefinition": "ceroso; feito de cera ou coberto de cera; que parece ou tem a textura de cera",
+        "examples": [
+          {
+            "enExample": "The leaves have a waxy surface that repels water.",
+            "ptExample": "As folhas têm uma superfície cerosa que repele a água."
+          },
+          {
+            "enExample": "His skin looked pale and waxy after the long illness.",
+            "ptExample": "A pele dele parecia pálida e cerosa depois da longa doença."
+          }
+        ],
+        "synonyms": [
+          "waxen",
+          "smooth",
+          "shiny"
+        ],
+        "antonyms": [
+          "rough",
+          "matte"
+        ],
+        "seeAlso": [
+          "wax",
+          "coating",
+          "texture"
+        ],
+        "notes": [
+          {
+            "enNote": "A waxy coating on fruit and leaves is natural and helps keep moisture in. Applied to skin, “waxy” often suggests pallor or illness.",
+            "ptNote": "Uma camada cerosa em frutas e folhas é natural e ajuda a manter a umidade. Aplicado à pele, “waxy” costuma sugerir palidez ou doença."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "wax",
+        "phonetics": "/wæks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a solid, slightly soft substance made from beeswax, paraffin, or similar materials, used for candles, polishing, and sealing",
+        "ptDefinition": "cera; substância sólida e levemente macia feita de cera de abelha, parafina ou materiais semelhantes, usada em velas, polimento e vedação",
+        "examples": [
+          {
+            "enExample": "The candle is made of natural beeswax.",
+            "ptExample": "A vela é feita de cera de abelha natural."
+          },
+          {
+            "enExample": "He rubbed wax into the wooden table to protect it.",
+            "ptExample": "Ele esfregou cera na mesa de madeira para protegê-la."
+          }
+        ],
+        "synonyms": [
+          "beeswax",
+          "paraffin",
+          "polish"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "candle",
+          "polish",
+          "waxy"
+        ]
+      },
+      {
+        "word": "wax",
+        "phonetics": "/wæks/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put wax on a surface, for example to polish it or to remove hair",
+        "ptDefinition": "encerar; aplicar cera em uma superfície, por exemplo para polir ou para remover pelos",
+        "examples": [
+          {
+            "enExample": "She waxed the car until it shone.",
+            "ptExample": "Ela encerou o carro até ele brilhar."
+          },
+          {
+            "enExample": "He waxed his legs before the swimming competition.",
+            "ptExample": "Ele depilou as pernas com cera antes da competição de natação."
+          }
+        ],
+        "synonyms": [
+          "polish",
+          "buff"
+        ],
+        "seeAlso": [
+          "waxing",
+          "polish"
+        ]
+      },
+      {
+        "word": "wax",
+        "phonetics": "/wæks/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to grow larger or stronger over time, used especially of the moon and of feelings or moods",
+        "ptDefinition": "crescer ou aumentar com o tempo, usado especialmente para a lua e para sentimentos ou estados de espírito",
+        "examples": [
+          {
+            "enExample": "The moon waxes until it is full.",
+            "ptExample": "A lua cresce até ficar cheia."
+          },
+          {
+            "enExample": "His enthusiasm waxed as the project progressed.",
+            "ptExample": "O entusiasmo dele aumentou conforme o projeto avançava."
+          }
+        ],
+        "synonyms": [
+          "grow",
+          "increase",
+          "expand"
+        ],
+        "antonyms": [
+          "wane",
+          "shrink",
+          "decrease"
+        ],
+        "seeAlso": [
+          "wane",
+          "moon",
+          "wax and wane"
+        ],
+        "notes": [
+          {
+            "enNote": "The opposite of this sense is “wane”, as in “the moon waxes and wanes”. The noun and polishing verb have no such pair.",
+            "ptNote": "O oposto deste sentido é “wane”, como em “the moon waxes and wanes”. O substantivo e o verbo de polir não têm esse par."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "wig",
+        "phonetics": "/wɪɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a covering of artificial hair worn on the head, often to hide hair loss or as part of a costume or official uniform",
+        "ptDefinition": "peruca; cobertura de cabelo artificial usada na cabeça, muitas vezes para esconder a perda de cabelo ou como parte de um figurino ou uniforme oficial",
+        "examples": [
+          {
+            "enExample": "She wore a blonde wig to the party.",
+            "ptExample": "Ela usou uma peruca loira na festa."
+          },
+          {
+            "enExample": "Judges in some countries still wear a powdered wig in court.",
+            "ptExample": "Juízes em alguns países ainda usam peruca empoada no tribunal."
+          }
+        ],
+        "synonyms": [
+          "hairpiece",
+          "toupee",
+          "false hair"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "hairpiece",
+          "toupee",
+          "costume"
+        ],
+        "notes": [
+          {
+            "enNote": "Informally, “to wig out” means to become very anxious or excited, but that is a separate phrasal verb.",
+            "ptNote": "Informalmente, “to wig out” significa ficar muito ansioso ou agitado, mas isso é um phrasal verb diferente."
+          }
+        ]
+      }
+    ]
   }
 ]

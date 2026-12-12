@@ -1180,5 +1180,45 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "joker",
+        "phonetics": "/ˈdʒoʊ.kər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who likes telling jokes; in games, a card or tile that can stand for any other card or letter",
+        "ptDefinition": "piadista; em jogos, carta ou peça que pode valer por qualquer outra carta ou letra",
+        "examples": [
+          {
+            "enExample": "He is the joker of the group and always makes everyone laugh.",
+            "ptExample": "Ele é o piadista do grupo e sempre faz todo mundo rir."
+          },
+          {
+            "enExample": "She used the joker to stand in for the letter K.",
+            "ptExample": "Ela usou o curinga para valer como a letra K."
+          }
+        ],
+        "synonyms": [
+          "jester",
+          "comedian",
+          "wild card"
+        ],
+        "antonyms": [
+          "serious person"
+        ],
+        "seeAlso": [
+          "joke",
+          "wild card",
+          "blank tile"
+        ],
+        "notes": [
+          {
+            "enNote": "In this app’s Scrabble game the joker is called the blank tile and appears as “?”. In UNO, the wild cards let you choose the next color.",
+            "ptNote": "No jogo de Scrabble deste app, o curinga é chamado de blank tile e aparece como “?”. No UNO, as cartas curinga deixam você escolher a próxima cor."
+          }
+        ]
+      }
+    ]
   }
 ]

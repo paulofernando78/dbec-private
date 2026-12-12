@@ -15,6 +15,9 @@ export type DictionaryImage = {
 
 export type DictionaryDefinition = {
   word: string;
+  // Quando o verbete é uma flexão (“took”, “taken”), guarda o verbo base
+  // (“take”) para a busca também exibir o significado completo dele.
+  baseWord?: string;
   phonetics?: string;
   partOfSpeech?: string;
   enDefinition?: string;
@@ -42,6 +45,117 @@ const dictionaryLetters = import.meta.glob<unknown>(
   { import: "default" },
 ) as Record<string, () => Promise<unknown>>;
 
+type IrregularVerbFormData = {
+  form?: string;
+  kind?: string;
+  phonetics?: string;
+};
+
+type IrregularVerbData = {
+  base?: string;
+  forms?: IrregularVerbFormData[];
+};
+
+type InflectionKind = "past" | "past participle";
+
+const inflectionLabels: Record<
+  InflectionKind | "both",
+  { partOfSpeech: string; en: string; pt: string }
+> = {
+  past: {
+    partOfSpeech: "past tense",
+    en: "The past tense",
+    pt: "O passado",
+  },
+  "past participle": {
+    partOfSpeech: "past participle",
+    en: "The past participle",
+    pt: "O particípio passado",
+  },
+  both: {
+    partOfSpeech: "past tense and past participle",
+    en: "The past tense and past participle",
+    pt: "O passado e o particípio passado",
+  },
+};
+
+// Constrói, a partir da tabela de verbos irregulares, verbetes como “took —
+// past tense of take”. A tabela é a fonte única: incluir uma forma nova lá já
+// a torna pesquisável no dicionário, sem duplicar dados nas letras.
+const buildInflectionDefinitions = (
+  groups: readonly IrregularVerbData[],
+): DictionaryDefinition[] => {
+  const byForm = new Map<
+    string,
+    { base: string; kinds: Set<InflectionKind>; phonetics?: string }
+  >();
+
+  for (const group of groups) {
+    const base = group.base?.trim().toLowerCase();
+    if (!base) continue;
+
+    for (const form of group.forms ?? []) {
+      const word = form.form?.trim().toLowerCase();
+      if (!word || word === base) continue;
+
+      const kind: InflectionKind =
+        form.kind === "past participle" ? "past participle" : "past";
+      const current = byForm.get(word);
+
+      if (current) {
+        current.kinds.add(kind);
+        current.phonetics ||= form.phonetics;
+        continue;
+      }
+
+      byForm.set(word, {
+        base,
+        kinds: new Set([kind]),
+        phonetics: form.phonetics,
+      });
+    }
+  }
+
+  return [...byForm.entries()].map(([word, { base, kinds, phonetics }]) => {
+    const isParticiple = kinds.has("past participle");
+    const isPast = kinds.has("past");
+    const label =
+      isPast && isParticiple
+        ? inflectionLabels.both
+        : inflectionLabels[isParticiple ? "past participle" : "past"];
+
+    return {
+      word,
+      baseWord: base,
+      ...(phonetics ? { phonetics } : {}),
+      partOfSpeech: `${label.partOfSpeech} of “${base}”`,
+      enDefinition: `${label.en} of the verb “${base}”.`,
+      ptDefinition: `${label.pt} do verbo “${base}”.`,
+      seeAlso: [base],
+    };
+  });
+};
+
+const inflectionDefinitions = buildInflectionDefinitions(
+  irregularVerbs as IrregularVerbData[],
+);
+
+const inflectionDefinitionsByLetter = new Map<
+  string,
+  DictionaryDefinition[]
+>();
+
+const inflectionDefinitionsForLetter = (letter: string) => {
+  let definitions = inflectionDefinitionsByLetter.get(letter);
+  if (!definitions) {
+    definitions = inflectionDefinitions.filter((definition) =>
+      definition.word.startsWith(letter),
+    );
+    inflectionDefinitionsByLetter.set(letter, definitions);
+  }
+  return definitions;
+};
+
 export const nonAlphabeticDictionaryDefinitions = () => [
   ...flattenDictionaryDefinitions(businessOneDictionary),
   ...flattenDictionaryDefinitions(expressionsDictionary),
@@ -61,10 +175,12 @@ export const loadDictionaryLetter = async (
   ].filter((definition) =>
     definition.word.toLowerCase().startsWith(normalizedLetter),
   );
+  const inflections = inflectionDefinitionsForLetter(normalizedLetter);
 
   return [
     ...(Array.isArray(baseData) ? baseData : [baseData]),
     { definitions: supplementalDefinitions },
+    ...(inflections.length ? [{ definitions: inflections }] : []),
   ];
 };
 
@@ -219,4 +335,5 @@ export const loadDictionaryPhonetics = (
 };
 import businessOneDictionary from "@/data/dictionary/business-1.generated.json";
 import expressionsDictionary from "@/data/dictionary/expressions.generated.json";
+import irregularVerbs from "@/data/dictionary/irregular-verbs.json";
 

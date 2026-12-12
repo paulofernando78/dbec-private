@@ -3351,5 +3351,78 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "os",
+        "phonetics": "/oʊz/",
+        "partOfSpeech": "noun (plural)",
+        "enDefinition": "the plural of “o”, the letter O; used when there is more than one letter O",
+        "ptDefinition": "o plural de “o”, a letra O; usado quando há mais de uma letra O",
+        "examples": [
+          {
+            "enExample": "The word “book” is spelled with two os.",
+            "ptExample": "A palavra “book” é escrita com dois o."
+          },
+          {
+            "enExample": "In Scrabble, “os” is the plural of the letter O.",
+            "ptExample": "No Scrabble, “os” é o plural da letra O."
+          }
+        ],
+        "synonyms": [
+          "o’s",
+          "letter Os"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "o",
+          "plural"
+        ],
+        "notes": [
+          {
+            "enNote": "The plural is also written “o’s”. With capital letters, OS usually means operating system, which is a different word.",
+            "ptNote": "O plural também aparece como “o’s”. Com maiúsculas, OS geralmente significa sistema operacional, que é outra palavra."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "ose",
+        "phonetics": "/oʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long, winding ridge of sand and gravel left by a glacier; an esker",
+        "ptDefinition": "ose; crista longa e sinuosa de areia e cascalho deixada por uma geleira; esker",
+        "examples": [
+          {
+            "enExample": "The ose runs for several kilometers across the valley.",
+            "ptExample": "O ose se estende por vários quilômetros pelo vale."
+          },
+          {
+            "enExample": "Geologists study the ose to understand how the ice sheet melted.",
+            "ptExample": "Geólogos estudam o ose para entender como a camada de gelo derreteu."
+          }
+        ],
+        "synonyms": [
+          "esker",
+          "glacial ridge"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "esker",
+          "glacier",
+          "gravel"
+        ],
+        "notes": [
+          {
+            "enNote": "A rare geology term borrowed from Norwegian. It appears in word-game dictionaries, while “esker” is the usual English word.",
+            "ptNote": "Termo raro de geologia emprestado do norueguês. Aparece em dicionários de jogos de palavras, enquanto “esker” é a palavra usual em inglês."
+          }
+        ]
+      }
+    ]
   }
 ]

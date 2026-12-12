@@ -6247,14 +6247,23 @@
           {
             "enExample": "She sewed a button back onto his shirt.",
             "ptExample": "Ela costurou um botão de volta na camisa dele."
+          },
+          {
+            "enExample": "He is learning to sew his own clothes.",
+            "ptExample": "Ele está aprendendo a costurar as próprias roupas."
+          },
+          {
+            "enExample": "The curtains were sewn by hand.",
+            "ptExample": "As cortinas foram costuradas à mão."
           }
         ],
-        "synonyms": ["stitch", "mend"],
-        "seeAlso": ["sewing", "needle"],
+        "synonyms": ["stitch", "mend", "darn"],
+        "antonyms": ["unpick", "undo"],
+        "seeAlso": ["sewing", "needle", "thread", "stitch", "sew up"],
         "notes": [
           {
-            "enNote": "The “w” in “sew” is silent: it sounds exactly like “so”.",
-            "ptNote": "O “w” de “sew” é mudo: a pronúncia é igual à de “so”."
+            "enNote": "The “w” in “sew” is silent: it sounds exactly like “so”. Do not confuse it with “sow”, which sounds the same but means to plant seeds.",
+            "ptNote": "O “w” de “sew” é mudo: a pronúncia é igual à de “so”. Não confunda com “sow”, que soa igual, mas significa semear."
           }
         ]
       },
@@ -15042,6 +15051,83 @@
           "bed",
           "illness",
           "hospital"
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "sati",
+        "phonetics": "/ˈsʌt.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a former Hindu custom in which a widow was burned on her husband’s funeral pyre; also, a widow who did this",
+        "ptDefinition": "sati; antigo costume hindu em que a viúva era queimada na pira funerária do marido; também a viúva que fazia isso",
+        "examples": [
+          {
+            "enExample": "The practice of sati was banned in India in the nineteenth century.",
+            "ptExample": "A prática do sati foi proibida na Índia no século XIX."
+          },
+          {
+            "enExample": "Historians study sati as part of the social history of South Asia.",
+            "ptExample": "Historiadores estudam o sati como parte da história social do sul da Ásia."
+          }
+        ],
+        "synonyms": [
+          "suttee"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "suttee",
+          "widow",
+          "funeral pyre"
+        ],
+        "notes": [
+          {
+            "enNote": "The spelling “suttee” is an older English variant. Sati is also the name of a Hindu goddess, but only the lowercase common noun is used in general vocabulary.",
+            "ptNote": "A grafia “suttee” é uma variante inglesa mais antiga. Sati também é o nome de uma deusa hindu, mas apenas o substantivo comum em minúsculas entra no vocabulário geral."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "sow",
+        "phonetics": "/soʊ/",
+        "partOfSpeech": "verb (past: sowed / participle: sown)",
+        "enDefinition": "to plant seeds in the ground, especially by scattering them",
+        "ptDefinition": "semear; plantar sementes na terra, especialmente espalhando-as",
+        "examples": [
+          {
+            "enExample": "Farmers sow wheat in early spring.",
+            "ptExample": "Os agricultores semeiam trigo no início da primavera."
+          },
+          {
+            "enExample": "She sowed the seeds in small pots before planting them outside.",
+            "ptExample": "Ela semeou as sementes em vasos pequenos antes de plantá-las do lado de fora."
+          }
+        ],
+        "synonyms": [
+          "plant",
+          "scatter",
+          "seed"
+        ],
+        "antonyms": [
+          "reap",
+          "harvest"
+        ],
+        "seeAlso": [
+          "seed",
+          "sowing",
+          "harvest"
+        ],
+        "notes": [
+          {
+            "enNote": "Sow is a homophone of “sew” and “so”, so the three sound identical. The verb meaning to plant is spelled with “sow”, never “sew”. As a noun, “sow” is a female pig, pronounced /saʊ/.",
+            "ptNote": "Sow é homófono de “sew” e “so”: os três soam igual. O verbo que significa plantar é escrito “sow”, nunca “sew”. Como substantivo, “sow” é a fêmea do porco, pronunciado /saʊ/."
+          }
         ]
       }
     ]

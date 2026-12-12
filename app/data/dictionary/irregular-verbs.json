@@ -1,0 +1,659 @@
+[
+  {
+    "base": "be",
+    "forms": [
+      { "form": "was", "kind": "past", "phonetics": "/wʌz/" },
+      { "form": "were", "kind": "past", "phonetics": "/wɜːr/" },
+      { "form": "been", "kind": "past participle", "phonetics": "/bɪn/" }
+    ]
+  },
+  {
+    "base": "begin",
+    "forms": [
+      { "form": "began", "kind": "past", "phonetics": "/bɪˈɡæn/" },
+      { "form": "begun", "kind": "past participle", "phonetics": "/bɪˈɡʌn/" }
+    ]
+  },
+  {
+    "base": "bite",
+    "forms": [
+      { "form": "bit", "kind": "past", "phonetics": "/bɪt/" },
+      { "form": "bitten", "kind": "past participle", "phonetics": "/ˈbɪt.ən/" }
+    ]
+  },
+  {
+    "base": "blow",
+    "forms": [
+      { "form": "blew", "kind": "past", "phonetics": "/bluː/" },
+      { "form": "blown", "kind": "past participle", "phonetics": "/bloʊn/" }
+    ]
+  },
+  {
+    "base": "break",
+    "forms": [
+      { "form": "broke", "kind": "past", "phonetics": "/broʊk/" },
+      { "form": "broken", "kind": "past participle", "phonetics": "/ˈbroʊ.kən/" }
+    ]
+  },
+  {
+    "base": "bring",
+    "forms": [
+      { "form": "brought", "kind": "past", "phonetics": "/brɔːt/" },
+      { "form": "brought", "kind": "past participle", "phonetics": "/brɔːt/" }
+    ]
+  },
+  {
+    "base": "build",
+    "forms": [{ "form": "built", "kind": "past", "phonetics": "/bɪlt/" }]
+  },
+  {
+    "base": "buy",
+    "forms": [{ "form": "bought", "kind": "past", "phonetics": "/bɔːt/" }]
+  },
+  {
+    "base": "catch",
+    "forms": [{ "form": "caught", "kind": "past", "phonetics": "/kɔːt/" }]
+  },
+  {
+    "base": "choose",
+    "forms": [
+      { "form": "chose", "kind": "past", "phonetics": "/tʃoʊz/" },
+      { "form": "chosen", "kind": "past participle", "phonetics": "/ˈtʃoʊ.zən/" }
+    ]
+  },
+  {
+    "base": "come",
+    "forms": [{ "form": "came", "kind": "past", "phonetics": "/keɪm/" }]
+  },
+  {
+    "base": "do",
+    "forms": [
+      { "form": "did", "kind": "past", "phonetics": "/dɪd/" },
+      { "form": "done", "kind": "past participle", "phonetics": "/dʌn/" }
+    ]
+  },
+  {
+    "base": "draw",
+    "forms": [
+      { "form": "drew", "kind": "past", "phonetics": "/druː/" },
+      { "form": "drawn", "kind": "past participle", "phonetics": "/drɔːn/" }
+    ]
+  },
+  {
+    "base": "drink",
+    "forms": [
+      { "form": "drank", "kind": "past", "phonetics": "/dræŋk/" },
+      { "form": "drunk", "kind": "past participle", "phonetics": "/drʌŋk/" }
+    ]
+  },
+  {
+    "base": "drive",
+    "forms": [
+      { "form": "drove", "kind": "past", "phonetics": "/droʊv/" },
+      { "form": "driven", "kind": "past participle", "phonetics": "/ˈdrɪv.ən/" }
+    ]
+  },
+  {
+    "base": "eat",
+    "forms": [
+      { "form": "ate", "kind": "past", "phonetics": "/eɪt/" },
+      { "form": "eaten", "kind": "past participle", "phonetics": "/ˈiː.tən/" }
+    ]
+  },
+  {
+    "base": "fall",
+    "forms": [
+      { "form": "fell", "kind": "past", "phonetics": "/fel/" },
+      { "form": "fallen", "kind": "past participle", "phonetics": "/ˈfɔː.lən/" }
+    ]
+  },
+  {
+    "base": "feel",
+    "forms": [{ "form": "felt", "kind": "past", "phonetics": "/felt/" }]
+  },
+  {
+    "base": "fight",
+    "forms": [{ "form": "fought", "kind": "past", "phonetics": "/fɔːt/" }]
+  },
+  {
+    "base": "find",
+    "forms": [{ "form": "found", "kind": "past", "phonetics": "/faʊnd/" }]
+  },
+  {
+    "base": "fly",
+    "forms": [
+      { "form": "flew", "kind": "past", "phonetics": "/fluː/" },
+      { "form": "flown", "kind": "past participle", "phonetics": "/floʊn/" }
+    ]
+  },
+  {
+    "base": "forget",
+    "forms": [
+      { "form": "forgot", "kind": "past", "phonetics": "/fərˈɡɑːt/" },
+      { "form": "forgotten", "kind": "past participle", "phonetics": "/fərˈɡɑː.tən/" }
+    ]
+  },
+  {
+    "base": "get",
+    "forms": [
+      { "form": "got", "kind": "past", "phonetics": "/ɡɑːt/" },
+      { "form": "gotten", "kind": "past participle", "phonetics": "/ˈɡɑː.tən/" }
+    ]
+  },
+  {
+    "base": "give",
+    "forms": [
+      { "form": "gave", "kind": "past", "phonetics": "/ɡeɪv/" },
+      { "form": "given", "kind": "past participle", "phonetics": "/ˈɡɪv.ən/" }
+    ]
+  },
+  {
+    "base": "go",
+    "forms": [
+      { "form": "went", "kind": "past", "phonetics": "/went/" },
+      { "form": "gone", "kind": "past participle", "phonetics": "/ɡɔːn/" }
+    ]
+  },
+  {
+    "base": "grow",
+    "forms": [
+      { "form": "grew", "kind": "past", "phonetics": "/ɡruː/" },
+      { "form": "grown", "kind": "past participle", "phonetics": "/ɡroʊn/" }
+    ]
+  },
+  {
+    "base": "have",
+    "forms": [
+      { "form": "had", "kind": "past", "phonetics": "/hæd/" },
+      { "form": "had", "kind": "past participle", "phonetics": "/hæd/" }
+    ]
+  },
+  {
+    "base": "hear",
+    "forms": [{ "form": "heard", "kind": "past", "phonetics": "/hɜːrd/" }]
+  },
+  {
+    "base": "hide",
+    "forms": [
+      { "form": "hid", "kind": "past", "phonetics": "/hɪd/" },
+      { "form": "hidden", "kind": "past participle", "phonetics": "/ˈhɪd.ən/" }
+    ]
+  },
+  {
+    "base": "hold",
+    "forms": [{ "form": "held", "kind": "past", "phonetics": "/held/" }]
+  },
+  {
+    "base": "keep",
+    "forms": [{ "form": "kept", "kind": "past", "phonetics": "/kept/" }]
+  },
+  {
+    "base": "know",
+    "forms": [
+      { "form": "knew", "kind": "past", "phonetics": "/nuː/" },
+      { "form": "known", "kind": "past participle", "phonetics": "/noʊn/" }
+    ]
+  },
+  {
+    "base": "lead",
+    "forms": [{ "form": "led", "kind": "past", "phonetics": "/led/" }]
+  },
+  {
+    "base": "leave",
+    "forms": [{ "form": "left", "kind": "past", "phonetics": "/left/" }]
+  },
+  {
+    "base": "lend",
+    "forms": [{ "form": "lent", "kind": "past", "phonetics": "/lent/" }]
+  },
+  {
+    "base": "lose",
+    "forms": [{ "form": "lost", "kind": "past", "phonetics": "/lɔːst/" }]
+  },
+  {
+    "base": "make",
+    "forms": [{ "form": "made", "kind": "past", "phonetics": "/meɪd/" }]
+  },
+  {
+    "base": "mean",
+    "forms": [{ "form": "meant", "kind": "past", "phonetics": "/ment/" }]
+  },
+  {
+    "base": "meet",
+    "forms": [{ "form": "met", "kind": "past", "phonetics": "/met/" }]
+  },
+  {
+    "base": "pay",
+    "forms": [{ "form": "paid", "kind": "past", "phonetics": "/peɪd/" }]
+  },
+  {
+    "base": "ride",
+    "forms": [
+      { "form": "rode", "kind": "past", "phonetics": "/roʊd/" },
+      { "form": "ridden", "kind": "past participle", "phonetics": "/ˈrɪd.ən/" }
+    ]
+  },
+  {
+    "base": "ring",
+    "forms": [
+      { "form": "rang", "kind": "past", "phonetics": "/ræŋ/" },
+      { "form": "rung", "kind": "past participle", "phonetics": "/rʌŋ/" }
+    ]
+  },
+  {
+    "base": "rise",
+    "forms": [
+      { "form": "rose", "kind": "past", "phonetics": "/roʊz/" },
+      { "form": "risen", "kind": "past participle", "phonetics": "/ˈrɪz.ən/" }
+    ]
+  },
+  {
+    "base": "run",
+    "forms": [{ "form": "ran", "kind": "past", "phonetics": "/ræn/" }]
+  },
+  {
+    "base": "say",
+    "forms": [{ "form": "said", "kind": "past", "phonetics": "/sed/" }]
+  },
+  {
+    "base": "see",
+    "forms": [
+      { "form": "saw", "kind": "past", "phonetics": "/sɔː/" },
+      { "form": "seen", "kind": "past participle", "phonetics": "/siːn/" }
+    ]
+  },
+  {
+    "base": "sell",
+    "forms": [{ "form": "sold", "kind": "past", "phonetics": "/soʊld/" }]
+  },
+  {
+    "base": "send",
+    "forms": [{ "form": "sent", "kind": "past", "phonetics": "/sent/" }]
+  },
+  {
+    "base": "sing",
+    "forms": [
+      { "form": "sang", "kind": "past", "phonetics": "/sæŋ/" },
+      { "form": "sung", "kind": "past participle", "phonetics": "/sʌŋ/" }
+    ]
+  },
+  {
+    "base": "sit",
+    "forms": [{ "form": "sat", "kind": "past", "phonetics": "/sæt/" }]
+  },
+  {
+    "base": "sleep",
+    "forms": [{ "form": "slept", "kind": "past", "phonetics": "/slept/" }]
+  },
+  {
+    "base": "speak",
+    "forms": [
+      { "form": "spoke", "kind": "past", "phonetics": "/spoʊk/" },
+      { "form": "spoken", "kind": "past participle", "phonetics": "/ˈspoʊ.kən/" }
+    ]
+  },
+  {
+    "base": "spend",
+    "forms": [{ "form": "spent", "kind": "past", "phonetics": "/spent/" }]
+  },
+  {
+    "base": "stand",
+    "forms": [{ "form": "stood", "kind": "past", "phonetics": "/stʊd/" }]
+  },
+  {
+    "base": "steal",
+    "forms": [
+      { "form": "stole", "kind": "past", "phonetics": "/stoʊl/" },
+      { "form": "stolen", "kind": "past participle", "phonetics": "/ˈstoʊ.lən/" }
+    ]
+  },
+  {
+    "base": "swim",
+    "forms": [
+      { "form": "swam", "kind": "past", "phonetics": "/swæm/" },
+      { "form": "swum", "kind": "past participle", "phonetics": "/swʌm/" }
+    ]
+  },
+  {
+    "base": "take",
+    "forms": [
+      { "form": "took", "kind": "past", "phonetics": "/tʊk/" },
+      { "form": "taken", "kind": "past participle", "phonetics": "/ˈteɪ.kən/" }
+    ]
+  },
+  {
+    "base": "teach",
+    "forms": [{ "form": "taught", "kind": "past", "phonetics": "/tɔːt/" }]
+  },
+  {
+    "base": "tell",
+    "forms": [{ "form": "told", "kind": "past", "phonetics": "/toʊld/" }]
+  },
+  {
+    "base": "think",
+    "forms": [{ "form": "thought", "kind": "past", "phonetics": "/θɔːt/" }]
+  },
+  {
+    "base": "throw",
+    "forms": [
+      { "form": "threw", "kind": "past", "phonetics": "/θruː/" },
+      { "form": "thrown", "kind": "past participle", "phonetics": "/θroʊn/" }
+    ]
+  },
+  {
+    "base": "understand",
+    "forms": [
+      { "form": "understood", "kind": "past", "phonetics": "/ˌʌn.dərˈstʊd/" },
+      { "form": "understood", "kind": "past participle", "phonetics": "/ˌʌn.dərˈstʊd/" }
+    ]
+  },
+  {
+    "base": "wake",
+    "forms": [
+      { "form": "woke", "kind": "past", "phonetics": "/woʊk/" },
+      { "form": "woken", "kind": "past participle", "phonetics": "/ˈwoʊ.kən/" }
+    ]
+  },
+  {
+    "base": "wear",
+    "forms": [
+      { "form": "wore", "kind": "past", "phonetics": "/wɔːr/" },
+      { "form": "worn", "kind": "past participle", "phonetics": "/wɔːrn/" }
+    ]
+  },
+  {
+    "base": "win",
+    "forms": [{ "form": "won", "kind": "past", "phonetics": "/wʌn/" }]
+  },
+  {
+    "base": "write",
+    "forms": [
+      { "form": "wrote", "kind": "past", "phonetics": "/roʊt/" },
+      { "form": "written", "kind": "past participle", "phonetics": "/ˈrɪt.ən/" }
+    ]
+  },
+  {
+    "base": "shoot",
+    "forms": [{ "form": "shot", "kind": "past", "phonetics": "/ʃɑːt/" }]
+  },
+  {
+    "base": "shake",
+    "forms": [
+      { "form": "shook", "kind": "past", "phonetics": "/ʃʊk/" },
+      { "form": "shaken", "kind": "past participle", "phonetics": "/ˈʃeɪ.kən/" }
+    ]
+  },
+  {
+    "base": "seek",
+    "forms": [{ "form": "sought", "kind": "past", "phonetics": "/sɔːt/" }]
+  },
+  {
+    "base": "bend",
+    "forms": [{ "form": "bent", "kind": "past", "phonetics": "/bent/" }]
+  },
+  {
+    "base": "breed",
+    "forms": [{ "form": "bred", "kind": "past", "phonetics": "/bred/" }]
+  },
+  {
+    "base": "dig",
+    "forms": [{ "form": "dug", "kind": "past", "phonetics": "/dʌɡ/" }]
+  },
+  {
+    "base": "feed",
+    "forms": [{ "form": "fed", "kind": "past", "phonetics": "/fed/" }]
+  },
+  {
+    "base": "flee",
+    "forms": [{ "form": "fled", "kind": "past", "phonetics": "/fled/" }]
+  },
+  {
+    "base": "freeze",
+    "forms": [
+      { "form": "froze", "kind": "past", "phonetics": "/froʊz/" },
+      { "form": "frozen", "kind": "past participle", "phonetics": "/ˈfroʊ.zən/" }
+    ]
+  },
+  {
+    "base": "hang",
+    "forms": [{ "form": "hung", "kind": "past", "phonetics": "/hʌŋ/" }]
+  },
+  {
+    "base": "lay",
+    "forms": [{ "form": "laid", "kind": "past", "phonetics": "/leɪd/" }]
+  },
+  {
+    "base": "light",
+    "forms": [{ "form": "lit", "kind": "past", "phonetics": "/lɪt/" }]
+  },
+  {
+    "base": "strike",
+    "forms": [{ "form": "struck", "kind": "past", "phonetics": "/strʌk/" }]
+  },
+  {
+    "base": "sweep",
+    "forms": [{ "form": "swept", "kind": "past", "phonetics": "/swept/" }]
+  },
+  {
+    "base": "swear",
+    "forms": [
+      { "form": "swore", "kind": "past", "phonetics": "/swɔːr/" },
+      { "form": "sworn", "kind": "past participle", "phonetics": "/swɔːrn/" }
+    ]
+  },
+  {
+    "base": "tear",
+    "forms": [
+      { "form": "tore", "kind": "past", "phonetics": "/tɔːr/" },
+      { "form": "torn", "kind": "past participle", "phonetics": "/tɔːrn/" }
+    ]
+  },
+  {
+    "base": "wind",
+    "forms": [{ "form": "wound", "kind": "past", "phonetics": "/wuːnd/" }]
+  },
+  {
+    "base": "deal",
+    "forms": [{ "form": "dealt", "kind": "past", "phonetics": "/delt/" }]
+  },
+  {
+    "base": "kneel",
+    "forms": [{ "form": "knelt", "kind": "past", "phonetics": "/nelt/" }]
+  },
+  {
+    "base": "weep",
+    "forms": [{ "form": "wept", "kind": "past", "phonetics": "/wept/" }]
+  },
+  {
+    "base": "cling",
+    "forms": [{ "form": "clung", "kind": "past", "phonetics": "/klʌŋ/" }]
+  },
+  {
+    "base": "sting",
+    "forms": [{ "form": "stung", "kind": "past", "phonetics": "/stʌŋ/" }]
+  },
+  {
+    "base": "swing",
+    "forms": [{ "form": "swung", "kind": "past", "phonetics": "/swʌŋ/" }]
+  },
+  {
+    "base": "sink",
+    "forms": [
+      { "form": "sank", "kind": "past", "phonetics": "/sæŋk/" },
+      { "form": "sunk", "kind": "past participle", "phonetics": "/sʌŋk/" }
+    ]
+  },
+  {
+    "base": "shrink",
+    "forms": [
+      { "form": "shrank", "kind": "past", "phonetics": "/ʃræŋk/" },
+      { "form": "shrunk", "kind": "past participle", "phonetics": "/ʃrʌŋk/" }
+    ]
+  },
+  {
+    "base": "spring",
+    "forms": [
+      { "form": "sprang", "kind": "past", "phonetics": "/spræŋ/" },
+      { "form": "sprung", "kind": "past participle", "phonetics": "/sprʌŋ/" }
+    ]
+  },
+  {
+    "base": "stink",
+    "forms": [
+      { "form": "stank", "kind": "past", "phonetics": "/stæŋk/" },
+      { "form": "stunk", "kind": "past participle", "phonetics": "/stʌŋk/" }
+    ]
+  },
+  {
+    "base": "forbid",
+    "forms": [
+      { "form": "forbade", "kind": "past", "phonetics": "/fərˈbæd/" },
+      { "form": "forbidden", "kind": "past participle", "phonetics": "/fərˈbɪd.ən/" }
+    ]
+  },
+  {
+    "base": "forgive",
+    "forms": [
+      { "form": "forgave", "kind": "past", "phonetics": "/fərˈɡeɪv/" },
+      { "form": "forgiven", "kind": "past participle", "phonetics": "/fərˈɡɪv.ən/" }
+    ]
+  },
+  {
+    "base": "withdraw",
+    "forms": [
+      { "form": "withdrew", "kind": "past", "phonetics": "/wɪðˈdruː/" },
+      { "form": "withdrawn", "kind": "past participle", "phonetics": "/wɪðˈdrɔːn/" }
+    ]
+  },
+  {
+    "base": "arise",
+    "forms": [
+      { "form": "arose", "kind": "past", "phonetics": "/əˈroʊz/" },
+      { "form": "arisen", "kind": "past participle", "phonetics": "/əˈrɪz.ən/" }
+    ]
+  },
+  {
+    "base": "awake",
+    "forms": [
+      { "form": "awoke", "kind": "past", "phonetics": "/əˈwoʊk/" },
+      { "form": "awoken", "kind": "past participle", "phonetics": "/əˈwoʊ.kən/" }
+    ]
+  },
+  {
+    "base": "bear",
+    "forms": [
+      { "form": "bore", "kind": "past", "phonetics": "/bɔːr/" },
+      { "form": "borne", "kind": "past participle", "phonetics": "/bɔːrn/" }
+    ]
+  },
+  {
+    "base": "beat",
+    "forms": [{ "form": "beaten", "kind": "past participle", "phonetics": "/ˈbiː.tən/" }]
+  },
+  {
+    "base": "bind",
+    "forms": [{ "form": "bound", "kind": "past", "phonetics": "/baʊnd/" }]
+  },
+  {
+    "base": "bleed",
+    "forms": [{ "form": "bled", "kind": "past", "phonetics": "/bled/" }]
+  },
+  {
+    "base": "creep",
+    "forms": [{ "form": "crept", "kind": "past", "phonetics": "/krept/" }]
+  },
+  {
+    "base": "fling",
+    "forms": [{ "form": "flung", "kind": "past", "phonetics": "/flʌŋ/" }]
+  },
+  {
+    "base": "grind",
+    "forms": [{ "form": "ground", "kind": "past", "phonetics": "/ɡraʊnd/" }]
+  },
+  {
+    "base": "mistake",
+    "forms": [
+      { "form": "mistook", "kind": "past", "phonetics": "/mɪˈstʊk/" },
+      { "form": "mistaken", "kind": "past participle", "phonetics": "/mɪˈsteɪ.kən/" }
+    ]
+  },
+  {
+    "base": "overtake",
+    "forms": [
+      { "form": "overtook", "kind": "past", "phonetics": "/ˌoʊ.vərˈtʊk/" },
+      { "form": "overtaken", "kind": "past participle", "phonetics": "/ˌoʊ.vərˈteɪ.kən/" }
+    ]
+  },
+  {
+    "base": "rebuild",
+    "forms": [{ "form": "rebuilt", "kind": "past", "phonetics": "/ˌriːˈbɪlt/" }]
+  },
+  {
+    "base": "repay",
+    "forms": [{ "form": "repaid", "kind": "past", "phonetics": "/ˌriːˈpeɪd/" }]
+  },
+  {
+    "base": "retell",
+    "forms": [{ "form": "retold", "kind": "past", "phonetics": "/ˌriːˈtoʊld/" }]
+  },
+  {
+    "base": "rewrite",
+    "forms": [
+      { "form": "rewrote", "kind": "past", "phonetics": "/ˌriːˈroʊt/" },
+      { "form": "rewritten", "kind": "past participle", "phonetics": "/ˌriːˈrɪt.ən/" }
+    ]
+  },
+  {
+    "base": "sew",
+    "forms": [{ "form": "sewn", "kind": "past participle", "phonetics": "/soʊn/" }]
+  },
+  {
+    "base": "sow",
+    "forms": [{ "form": "sown", "kind": "past participle", "phonetics": "/soʊn/" }]
+  },
+  {
+    "base": "speed",
+    "forms": [{ "form": "sped", "kind": "past", "phonetics": "/sped/" }]
+  },
+  {
+    "base": "stick",
+    "forms": [{ "form": "stuck", "kind": "past", "phonetics": "/stʌk/" }]
+  },
+  {
+    "base": "strive",
+    "forms": [
+      { "form": "strove", "kind": "past", "phonetics": "/stroʊv/" },
+      { "form": "striven", "kind": "past participle", "phonetics": "/ˈstrɪv.ən/" }
+    ]
+  },
+  {
+    "base": "swell",
+    "forms": [{ "form": "swollen", "kind": "past participle", "phonetics": "/ˈswoʊ.lən/" }]
+  },
+  {
+    "base": "tread",
+    "forms": [
+      { "form": "trod", "kind": "past", "phonetics": "/trɑːd/" },
+      { "form": "trodden", "kind": "past participle", "phonetics": "/ˈtrɑːd.ən/" }
+    ]
+  },
+  {
+    "base": "undergo",
+    "forms": [
+      { "form": "underwent", "kind": "past", "phonetics": "/ˌʌn.dərˈwent/" },
+      { "form": "undergone", "kind": "past participle", "phonetics": "/ˌʌn.dərˈɡɔːn/" }
+    ]
+  },
+  {
+    "base": "withhold",
+    "forms": [{ "form": "withheld", "kind": "past", "phonetics": "/wɪðˈheld/" }]
+  },
+  {
+    "base": "wring",
+    "forms": [{ "form": "wrung", "kind": "past", "phonetics": "/rʌŋ/" }]
+  },
+  {
+    "base": "shine",
+    "forms": [{ "form": "shone", "kind": "past", "phonetics": "/ʃoʊn/" }]
+  }
+]
