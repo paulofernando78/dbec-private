@@ -44,6 +44,10 @@ export const ImageQuiz = ({
   const [isCorrect, setIsCorrect] = useState(false);
   const [isFeedbackVisible, setIsFeedbackVisible] = useState(false);
   const [completed, setCompleted] = useState(false);
+  // Palavras que o aluno já acertou: continuam aparecendo como opções nas
+  // perguntas seguintes, mas com opacidade reduzida para mostrar que já foram
+  // escolhidas.
+  const [answeredWords, setAnsweredWords] = useState<Set<string>>(new Set());
   const [meaning, setMeaning] = useState<string>("");
   const [optionPhonetics, setOptionPhonetics] = useState<
     Record<string, string>
@@ -155,6 +159,7 @@ export const ImageQuiz = ({
 
       if (active) {
         setCurrentIndex(0);
+        setAnsweredWords(new Set());
         setGeneratedQuestions(shuffle(nextQuestions));
       }
     };
@@ -227,9 +232,18 @@ export const ImageQuiz = ({
   const selectOption = (optionIndex: number) => {
     if (isCorrect) return;
 
+    const option = currentQuestion.options[optionIndex];
+    const correct = Boolean(option?.isCorrect);
+
     setSelectedIndex(optionIndex);
-    setIsCorrect(Boolean(currentQuestion.options[optionIndex]?.isCorrect));
+    setIsCorrect(correct);
     setIsFeedbackVisible(true);
+
+    if (correct) {
+      setAnsweredWords((current) =>
+        new Set(current).add(currentQuestion.word.toLowerCase()),
+      );
+    }
 
     if (feedbackTimeoutRef.current) {
       window.clearTimeout(feedbackTimeoutRef.current);
@@ -244,6 +258,7 @@ export const ImageQuiz = ({
     setSelectedIndex(null);
     setIsCorrect(false);
     setIsFeedbackVisible(false);
+    setAnsweredWords(new Set());
     setCompleted(false);
   };
 
@@ -329,11 +344,19 @@ export const ImageQuiz = ({
                   const isSelected = selectedIndex === optionIndex;
                   const selectedCorrect = isSelected && option.isCorrect;
                   const selectedWrong = isSelected && !option.isCorrect;
+                  const isAnswered =
+                    answeredWords.has(option.option.toLowerCase()) &&
+                    !isSelected;
 
                   return (
                     <div
                       key={`${option.option}-${optionIndex}`}
-                      className="flex w-full gap-2"
+                      className={[
+                        "flex w-full gap-2 transition-opacity duration-200",
+                        isAnswered ? "opacity-45" : "",
+                      ]
+                        .filter(Boolean)
+                        .join(" ")}
                     >
                       <Audio
                         asButton

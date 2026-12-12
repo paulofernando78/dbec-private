@@ -321,8 +321,6 @@ export function VideoSequence({
         onCorrect={(optionIndex) => {
           recordFirstAnswer(index, optionIndex);
           setSolved((previous) => new Set(previous).add(index));
-          // Retoma o vídeo assim que a resposta certa é escolhida.
-          state.play();
         }}
         onWrongOption={(optionIndex) => {
           recordFirstAnswer(index, optionIndex);
