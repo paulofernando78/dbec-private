@@ -3,6 +3,12 @@ export type YouTubePlayer = {
   playVideo: () => void;
   pauseVideo: () => void;
   setPlaybackRate?: (rate: number) => void;
+  /** Usado para desligar as legendas (`setOption("captions", "track", {})`). */
+  setOption?: (
+    module: string,
+    option: string,
+    value: Record<string, unknown>,
+  ) => void;
   getCurrentTime: () => number;
   getDuration: () => number;
   getPlayerState: () => number;
@@ -14,7 +20,12 @@ export type YouTubePlayer = {
 type YouTubeApi = {
   Player: new (element: HTMLElement, config: {
     videoId: string;
-    playerVars: { playsinline: number; origin: string; controls?: number };
+    playerVars: {
+      playsinline: number;
+      origin: string;
+      controls?: number;
+      cc_load_policy?: number;
+    };
     events: { onReady: () => void; onError: () => void };
   }) => YouTubePlayer;
 };

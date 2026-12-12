@@ -1,6 +1,22 @@
+// O `cc_load_policy=0` desliga as legendas do YouTube por padrão no embed.
+// Sem isso, o vídeo pode abrir com as legendas ligadas pelo idioma/preferência
+// do visitante, cobrindo a parte de baixo da imagem.
+const withCaptionsHidden = (url: string): string => {
+  if (!url) return url;
+
+  try {
+    const embed = new URL(url);
+    embed.searchParams.set("cc_load_policy", "0");
+    return embed.toString();
+  } catch {
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}cc_load_policy=0`;
+  }
+};
+
 const getEmbedUrl = (src?: string, videoId?: string): string => {
   if (videoId) {
-    return `https://www.youtube.com/embed/${videoId}`;
+    return withCaptionsHidden(`https://www.youtube.com/embed/${videoId}`);
   }
 
   if (!src) {
@@ -8,23 +24,25 @@ const getEmbedUrl = (src?: string, videoId?: string): string => {
   }
 
   if (src.includes("/embed/")) {
-    return src;
+    return withCaptionsHidden(src);
   }
 
   try {
     const url = new URL(src);
 
     if (url.hostname === "youtu.be") {
-      return `https://www.youtube.com/embed/${url.pathname.slice(1)}`;
+      return withCaptionsHidden(
+        `https://www.youtube.com/embed/${url.pathname.slice(1)}`,
+      );
     }
 
     const id = url.searchParams.get("v");
 
     if (id) {
-      return `https://www.youtube.com/embed/${id}`;
+      return withCaptionsHidden(`https://www.youtube.com/embed/${id}`);
     }
   } catch {
-    return `https://www.youtube.com/embed/${src}`;
+    return withCaptionsHidden(`https://www.youtube.com/embed/${src}`);
   }
 
   return "";

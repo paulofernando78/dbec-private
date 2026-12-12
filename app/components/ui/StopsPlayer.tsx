@@ -672,6 +672,8 @@ function SingleMediaStopsPlayer({
             playsinline: 1,
             controls: hasCustomControls ? 0 : 1,
             origin: window.location.origin,
+            // Mantém as legendas desligadas nos vídeos do TED-Ed.
+            cc_load_policy: 0,
           },
           events: {
             onReady: () => {
@@ -679,6 +681,13 @@ function SingleMediaStopsPlayer({
               setIsReady(true);
               setDuration(readDuration());
               youtubeRef.current?.setPlaybackRate?.(playbackRateRef.current);
+              try {
+                // `cc_load_policy` só define o padrão; esta opção força o
+                // player a não carregar a faixa de legendas.
+                youtubeRef.current?.setOption?.("captions", "track", {});
+              } catch {
+                // Player antigo ou vídeo sem legendas: nada a fazer.
+              }
             },
             onError: () => {
               if (!disposed) setError(true);

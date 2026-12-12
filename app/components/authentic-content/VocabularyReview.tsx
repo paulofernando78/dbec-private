@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Check, FlipHorizontal2, Shuffle } from "lucide-react";
+import { FlipHorizontal2, Shuffle } from "lucide-react";
 
 import { Phonetics } from "@/components/content/Phonetics";
 import { Button } from "@/components/ui/Button";
@@ -27,23 +27,17 @@ type VocabularyReviewProps = {
 
 const ReviewFlipCard = ({
   card,
-  mastered,
-  onMasteredChange,
   resetKey,
 }: {
   card: ReviewCard;
-  mastered: boolean;
-  onMasteredChange: () => void;
   resetKey: number;
 }) => {
   const [flipped, setFlipped] = useState(false);
 
   useEffect(() => setFlipped(false), [resetKey]);
 
-  const borderClass = mastered ? "border-green-500" : "border-slate-300";
-
   return (
-    <div className="flex w-full max-w-72 flex-col items-center gap-2">
+    <div className="w-full max-w-72">
       <div className="relative aspect-[4/5] w-full perspective-[1400px]">
         <button
           type="button"
@@ -56,7 +50,7 @@ const ReviewFlipCard = ({
             className={`relative block size-full transform-3d transition-transform duration-700 ${flipped ? "transform-[rotateY(180deg)]" : ""}`}
           >
             <span
-              className={`absolute inset-0 flex backface-hidden flex-col items-center gap-3 overflow-hidden rounded-xl border-4 ${borderClass} bg-(--background) p-3 text-center shadow-sm`}
+              className="absolute inset-0 flex backface-hidden flex-col items-center gap-3 overflow-hidden rounded-xl border-4 border-slate-300 bg-(--background) p-3 text-center shadow-sm"
             >
               <FlipHorizontal2
                 aria-hidden="true"
@@ -81,7 +75,7 @@ const ReviewFlipCard = ({
                   <span className="shrink-0 text-xs font-black uppercase tracking-wider text-slate-400">
                     Meaning
                   </span>
-                  <span className="min-h-0 w-full flex-1 overflow-y-auto overscroll-contain text-base font-semibold leading-7 text-slate-700">
+                  <span className="min-h-0 w-full flex-1 overflow-y-auto overscroll-contain rounded-lg bg-slate-100 p-3 text-base font-semibold leading-7 text-slate-600">
                     {card.meaning}
                   </span>
                   <span className="shrink-0 text-xs text-slate-400">
@@ -92,34 +86,25 @@ const ReviewFlipCard = ({
             </span>
 
             <span
-              className={`absolute inset-0 flex backface-hidden transform-[rotateY(180deg)] flex-col items-center gap-3 overflow-hidden rounded-xl border-4 ${mastered ? "border-green-500" : "border-blue-300"} bg-(--background) p-4 text-center shadow-sm`}
+              className="absolute inset-0 flex backface-hidden transform-[rotateY(180deg)] flex-col items-center gap-3 overflow-hidden rounded-xl border-4 border-blue-300 bg-(--background) p-4 text-center shadow-sm"
             >
-              <span className="shrink-0 text-xl font-black leading-tight">
-                {card.word}
-              </span>
-              {card.phonetic && (
-                <span className="shrink-0">
-                  <Phonetics>{card.phonetic}</Phonetics>
+              <span className="flex min-h-0 w-full flex-1 flex-col items-center gap-3 overflow-hidden rounded-lg bg-slate-100 p-3">
+                <span className="shrink-0 text-xl font-black leading-tight">
+                  {card.word}
                 </span>
-              )}
-              <span className="min-h-0 w-full flex-1 overflow-y-auto overscroll-contain text-base font-semibold leading-7 text-slate-700">
-                {card.meaning}
+                {card.phonetic && (
+                  <span className="shrink-0">
+                    <Phonetics>{card.phonetic}</Phonetics>
+                  </span>
+                )}
+                <span className="min-h-0 w-full flex-1 overflow-y-auto overscroll-contain text-base font-semibold leading-7 text-slate-600">
+                  {card.meaning}
+                </span>
               </span>
             </span>
           </span>
         </button>
       </div>
-      <Button
-        pressed={mastered}
-        ariaLabel={`Mark ${card.word} as ${mastered ? "needs review" : "known"}`}
-        icon={<Check />}
-        className={
-          mastered
-            ? "border-green-600! bg-green-100! [&>span]:bg-green-100! [&_svg]:stroke-green-700!"
-            : "hover:border-green-500! hover:[&_svg]:stroke-green-600!"
-        }
-        onClick={onMasteredChange}
-      />
     </div>
   );
 };
@@ -128,7 +113,6 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
   const wordsSignature = JSON.stringify(words);
   const [cards, setCards] = useState<ReviewCard[]>([]);
   const [resetKey, setResetKey] = useState(0);
-  const [masteredWords, setMasteredWords] = useState<Set<string>>(new Set());
 
   useEffect(() => {
     let active = true;
@@ -170,9 +154,6 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
             Look at the picture, then flip the card to check the word,
             pronunciation, and meaning.
           </p>
-          <p className="mt-1 text-xs font-semibold text-green-700">
-            Known: {masteredWords.size} of {cards.length}
-          </p>
         </div>
         <Button
           ariaLabel="Shuffle vocabulary cards"
@@ -187,15 +168,6 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
           <ReviewFlipCard
             key={`${resetKey}-${card.word}`}
             card={card}
-            mastered={masteredWords.has(card.word)}
-            onMasteredChange={() =>
-              setMasteredWords((current) => {
-                const next = new Set(current);
-                if (next.has(card.word)) next.delete(card.word);
-                else next.add(card.word);
-                return next;
-              })
-            }
             resetKey={resetKey}
           />
         ))}
