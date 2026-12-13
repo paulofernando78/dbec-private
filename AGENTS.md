@@ -70,6 +70,15 @@
 - Store reusable vocabulary images in the dictionary image collection instead of a lesson folder, using the existing first-letter routing: `/media/images/dictionary/{first-letter}/{filename}.avif`.
 - Before adding an image, decide whether it is lesson-specific or reusable vocabulary content and choose the destination accordingly.
 
+## Media folders follow the sequence
+
+- Whenever a unit, step or sentence changes position, rename its media folders and files in the same change so the paths keep matching the order shown on the page.
+- Unit folders carry the number the page displays (`unit-{n}-{slug}/`), and step files carry the two-digit card index (`{accent}-{speed}/01.mp3`). Reordering, inserting, merging or removing a unit or step means renumbering every path after it — images and audio alike.
+- A moved step keeps its content but lives in the folder of its new unit, with the index of its new position.
+- Missing media is expected while a lesson is being written: the `Audio` component falls back to the browser voice and the page keeps working. Wire the path for the correct position now instead of leaving the old one, and note in the handoff which files still need to be recorded or generated.
+- The numbering shown to the student ("Unit 5", the step's `05`) is the source of truth. If a path and the displayed number disagree, fix the path.
+- Renaming a path changes its R2 key: mention that `media:upload` for the new path plus `media:delete` for the old one is required before production matches development.
+
 ## Generated TTS audio
 
 - Server TTS is generated only for the dictionary: the headword and its examples. Every other page speaks with the browser voice, and the server rejects non-dictionary folders.

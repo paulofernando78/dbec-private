@@ -23,9 +23,7 @@ import { Button } from "@/components/ui/Button";
 type SequenceStep = { id: string; image: string; alt: string };
 
 /**
- * Ordem inicial embaralhada de forma determinística: intercala a segunda
- * metade com a primeira e começa pela segunda metade, para nunca coincidir
- * com a ordem correta.
+ * Ordem inicial embaralhada de forma determinística: intercala a segunda metade com a primeira e começa pela segunda metade, para nunca coincidir com a ordem correta.
  */
 const buildInitialOrder = (length: number) => {
   const mid = Math.ceil(length / 2);

@@ -31,14 +31,14 @@ export default function TakingAShower() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 2
+            Unit 3
           </p>
           <h2 className="text-2xl font-black">Taking a Shower</h2>
         </div>
 
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
-          unit="unit-2-taking-a-shower"
+          unit="unit-3-taking-a-shower"
           accent={accent}
           sentences={[...showerSteps].map((item) =>
             everydaySentence(item.sentence, accent),
@@ -64,7 +64,7 @@ export default function TakingAShower() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit="unit-2-taking-a-shower"
+                  unit="unit-3-taking-a-shower"
                   index={index}
                   accent={accent}
                   sentence={everydaySentence(step.sentence, accent)}

@@ -67,17 +67,6 @@ export const morningSteps = [
       "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/06.mp3",
     alt: "Eric washes his hands at the sink.",
   },
-  // 07
-  {
-    id: "shave",
-    sentence: "Then, he shaves.",
-    translation: "Ele faz a barba.",
-    image:
-      "/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/shave.avif?v=2",
-    audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/07.mp3",
-    alt: "Eric shaves in front of a mirror.",
-  },
 ];
 
 /**
@@ -95,18 +84,10 @@ export const morningVerbBlanks = {
       ],
     },
     {
-      block: [
-        { text: "...and he " },
-        { blank: "wakes" },
-        { text: " up" },
-      ],
+      block: [{ text: "...and he " }, { blank: "wakes" }, { text: " up" }],
     },
     {
-      block: [
-        { text: "He " },
-        { blank: "gets" },
-        { text: " out of bed." },
-      ],
+      block: [{ text: "He " }, { blank: "gets" }, { text: " out of bed." }],
     },
     {
       block: [
@@ -125,18 +106,7 @@ export const morningVerbBlanks = {
       ],
     },
     {
-      block: [
-        { text: "...he " },
-        { blank: "washes" },
-        { text: " his hands." },
-      ],
-    },
-    {
-      block: [
-        { text: "Then, he " },
-        { blank: "shaves" },
-        { text: "." },
-      ],
+      block: [{ text: "...he " }, { blank: "washes" }, { text: " his hands." }],
     },
   ],
 };

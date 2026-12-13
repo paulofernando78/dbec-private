@@ -50,12 +50,8 @@ export default [
       "routes/everyday-activities/brushing-your-teeth-flossing.tsx",
     ),
     route(
-      "/everyday-activities/getting-dressed-a-man",
-      "routes/everyday-activities/getting-dressed-a-man.tsx",
-    ),
-    route(
-      "/everyday-activities/getting-dressed-a-woman",
-      "routes/everyday-activities/getting-dressed-a-woman.tsx",
+      "/everyday-activities/getting-dressed",
+      "routes/everyday-activities/getting-dressed.tsx",
     ),
     route(
       "/travel/unit/:unit/lesson/:lesson/:step?",

@@ -31,7 +31,7 @@ export default function BrushingYourTeethFlossing() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 3
+            Unit 4
           </p>
           <h2 className="text-2xl font-black">
             Brushing Your Teeth / Flossing
@@ -40,7 +40,7 @@ export default function BrushingYourTeethFlossing() {
 
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
-          unit="unit-3-brushing-your-teeth-flossing"
+          unit="unit-4-brushing-your-teeth-flossing"
           accent={accent}
           sentences={[...brushingSteps].map((item) =>
             everydaySentence(item.sentence, accent),
@@ -66,7 +66,7 @@ export default function BrushingYourTeethFlossing() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit="unit-3-brushing-your-teeth-flossing"
+                  unit="unit-4-brushing-your-teeth-flossing"
                   index={index}
                   accent={accent}
                   sentence={everydaySentence(step.sentence, accent)}

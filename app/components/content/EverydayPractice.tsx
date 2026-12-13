@@ -25,9 +25,7 @@ type EverydayPracticeProps = {
 };
 
 /**
- * Exercícios de uma unidade do Everyday Activities: ordenar a rotina,
- * completar as lacunas dos verbos e o retell final. A unidade só conta como
- * concluída com os dois exercícios a 100%; o retell fica de fora.
+ * Exercícios de uma unidade do Everyday Activities: ordenar a rotina, completar as lacunas dos verbos e o retell final. A unidade só conta como concluída com os dois exercícios a 100%; o retell fica de fora.
  */
 export function EverydayPractice({
   unitHref,

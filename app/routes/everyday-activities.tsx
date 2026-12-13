@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { BookOpenText, Check } from "lucide-react";
 
 import { everydaySections } from "@/data/learn/specific-purposes/everyday-activities";
+import type { EverydayUnit } from "@/data/learn/specific-purposes/everyday-activities";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageContainer } from "@/components/layout/PageContainer";
@@ -11,6 +12,17 @@ import {
   isEverydayUnitCompleted,
   subscribeToEverydayProgress,
 } from "@/utils/everyday-progress";
+
+/** Agrupa unidades consecutivas que partilham a mesma subsecção. */
+function groupUnitsBySubsection(units: EverydayUnit[]) {
+  const groups: { subsection?: string; units: EverydayUnit[] }[] = [];
+  for (const unit of units) {
+    const last = groups.at(-1);
+    if (last && last.subsection === unit.subsection) last.units.push(unit);
+    else groups.push({ subsection: unit.subsection, units: [unit] });
+  }
+  return groups;
+}
 
 export default function EverydayActivities() {
   const [, setProgressVersion] = useState(0);
@@ -30,8 +42,7 @@ export default function EverydayActivities() {
         subtitle="English for your daily routine"
         description="Learn useful English through everyday actions and illustrated sequences."
         footer={`${everydaySections.reduce((total, section) => total + section.units.length, 0)} units across ${everydaySections.length} sections • ${everydaySections.reduce((total, section) => total + section.units.filter((unit) => unit.href).length, 0)} available now`}
-        variant="level"
-        levelTheme="amber"
+        variant="default"
       />
 
       <div className="grid gap-4">
@@ -52,49 +63,71 @@ export default function EverydayActivities() {
               </p>
             </header>
 
-            <ol className="grid gap-3 p-4">
-              {section.units.map((unit) => (
-                <li key={unit.number} className="rounded-xl bg-(--background) p-4">
-                  <ActionTextRow
-                    as="div"
-                    gap="gap-4"
-                    textAtTop
-                    alignCenter
-                    action={
-                      <Button
-                        href={unit.href}
-                        disabled={!unit.href}
-                        ariaLabel={
-                          unit.href
-                            ? `${isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? "Completed" : "Open"} Unit ${unit.number}: ${unit.title}`
-                            : `Unit ${unit.number}: ${unit.title} is not available yet`
-                        }
-                        icon={
-                          unit.href &&
-                          isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? (
-                            <Check aria-hidden="true" />
-                          ) : (
-                            <BookOpenText aria-hidden="true" />
-                          )
-                        }
+            <div className="grid gap-4 p-4">
+              {groupUnitsBySubsection(section.units).map((group) => (
+                <div key={group.subsection ?? "units"} className="min-w-0">
+                  {group.subsection && (
+                    <h3 className="mb-2 flex items-center gap-3 text-xs font-black uppercase tracking-wider text-orange-700">
+                      {group.subsection}
+                      <span
+                        aria-hidden="true"
+                        className="h-px flex-1 bg-gray-300 dark:bg-gray-600"
                       />
-                    }
-                  >
-                    <div>
-                      <span className="block text-xs font-bold uppercase text-orange-700">
-                        Unit {unit.number}
-                      </span>
-                      <h3 className="text-xl font-black text-black dark:text-(--text-color)">
-                        {unit.title}
-                      </h3>
-                      {unit.group && (
-                        <p className="text-sm text-slate-500">{unit.group}</p>
-                      )}
-                    </div>
-                  </ActionTextRow>
-                </li>
+                    </h3>
+                  )}
+                  <ol className="grid gap-3">
+                    {group.units.map((unit) => (
+                      <li
+                        key={unit.number}
+                        className="rounded-xl bg-(--background) p-4"
+                      >
+                        <ActionTextRow
+                          as="div"
+                          gap="gap-4"
+                          textAtTop
+                          alignCenter
+                          action={
+                            <Button
+                              href={unit.href}
+                              disabled={!unit.href}
+                              ariaLabel={
+                                unit.href
+                                  ? `${isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? "Completed" : "Open"} Unit ${unit.number}: ${unit.title}`
+                                  : `Unit ${unit.number}: ${unit.title} is not available yet`
+                              }
+                              icon={
+                                unit.href &&
+                                isEverydayUnitCompleted(
+                                  everydayUnitSlug(unit.href),
+                                ) ? (
+                                  <Check aria-hidden="true" />
+                                ) : (
+                                  <BookOpenText aria-hidden="true" />
+                                )
+                              }
+                            />
+                          }
+                        >
+                          <div>
+                            <span className="block text-xs font-bold uppercase text-orange-700">
+                              Unit {unit.number}
+                            </span>
+                            <h4 className="text-xl font-black text-black dark:text-(--text-color)">
+                              {unit.title}
+                            </h4>
+                            {unit.group && (
+                              <p className="text-sm text-slate-500">
+                                {unit.group}
+                              </p>
+                            )}
+                          </div>
+                        </ActionTextRow>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
               ))}
-            </ol>
+            </div>
           </article>
         ))}
       </div>
