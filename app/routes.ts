@@ -27,7 +27,10 @@ export default [
     route("/teacher/dashboard/:studentId?", "routes/teacher/dashboard.tsx"),
     route("/course", "routes/course.tsx"),
     route("/course/:level", "routes/course/builder.tsx"),
-    route("/course/:level/unit/:unit/extra-listening", "routes/course/extra-listening.tsx"),
+    route(
+      "/course/:level/unit/:unit/extra-listening",
+      "routes/course/extra-listening.tsx",
+    ),
     route(
       "/course/:level/unit/:unit/lesson/:lesson/:step?",
       "routes/course/lesson.tsx",
@@ -54,6 +57,10 @@ export default [
       "routes/everyday-activities/getting-dressed.tsx",
     ),
     route(
+      "/everyday-activities/locations",
+      "routes/everyday-activities/locations.tsx",
+    ),
+    route(
       "/travel/unit/:unit/lesson/:lesson/:step?",
       "routes/travel/lesson.tsx",
     ),
@@ -76,10 +83,7 @@ export default [
     route("/vocabulary/como-se-diz/:entry?", "routes/como-se-diz.tsx"),
     route("/vocabulary/:topic", "routes/vocabulary-topic.tsx"),
     route("/vocabulary/reference/:topic", "routes/vocabulary-reference.tsx"),
-    route(
-      "/expressions/business/:lesson",
-      "routes/business-expression.tsx",
-    ),
+    route("/expressions/business/:lesson", "routes/business-expression.tsx"),
     route("/expressions/business-2", "routes/business-two.tsx"),
     route("/expressions/business-2/:lesson", "routes/business-two-lesson.tsx"),
     route("/expressions/everyday-3", "routes/everyday-three.tsx"),
@@ -98,7 +102,10 @@ export default [
     route("/audiobooks/:book/:section?", "routes/listening-book.tsx"),
     route("/culture/history", "routes/history.tsx"),
     route("/culture/history/bluetooth", "routes/history/bluetooth.tsx"),
-    route("/culture/history/uk-great-britain-and-ireland", "routes/history/uk-great-britain-and-ireland.tsx"),
+    route(
+      "/culture/history/uk-great-britain-and-ireland",
+      "routes/history/uk-great-britain-and-ireland.tsx",
+    ),
     route("/songs", "routes/songs.tsx"),
     route("/songs/:band", "routes/songs/band.tsx"),
     route("/songs/:band/albums/:album", "routes/songs/album.tsx"),
@@ -113,6 +120,5 @@ export default [
     route("/games/uno", "routes/uno.tsx"),
     route("/games/draw", "routes/draw.tsx"),
     route("/games/scrabble", "routes/scrabble.tsx"),
-
   ]),
 ] satisfies RouteConfig;

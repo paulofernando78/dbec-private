@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Map, X } from "lucide-react";
 import { useNavigate, useParams } from "react-router";
 
@@ -36,19 +36,7 @@ export default function GameBuilder() {
   const [progressError, setProgressError] = useState("");
   const [isMapOpen, setIsMapOpen] = useState(false);
   const mapDialogRef = useRef<HTMLDialogElement>(null);
-  const monitorRef = useRef<HTMLDivElement>(null);
-  const [monitorHeight, setMonitorHeight] = useState(0);
   const checked = progress?.gameId === gameHref ? progress.checked : undefined;
-
-  useEffect(() => {
-    const monitor = monitorRef.current;
-    if (!monitor) return;
-    const updateHeight = () => setMonitorHeight(monitor.getBoundingClientRect().height);
-    updateHeight();
-    const observer = new ResizeObserver(updateHeight);
-    observer.observe(monitor);
-    return () => observer.disconnect();
-  }, [game]);
 
   useEffect(() => {
     if (!isMapOpen) return;
@@ -132,22 +120,27 @@ export default function GameBuilder() {
 
         {game && (
           <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-            <div ref={monitorRef} className="sticky top-4 z-10 flex min-w-0 justify-end self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <Card className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
-                {game.bundleUrl ? (
-                  <JsDosPlayer
-                    bundleUrl={game.bundleUrl}
-                    gameId={game.saveId ?? gameHref}
-                    title={gameCard?.label ?? game.whiteboard.title}
-                    mouseCapture={game.mouseCapture}
-                    captions={game.captions ?? developer === "lucas-arts"}
-                  />
-                ) : (
-                  <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
-                    Coming soon
-                  </div>
-                )}
+            <div className="sticky top-4 z-10 flex min-w-0 flex-col gap-4 self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
+              <Card className="ml-auto w-full max-w-xl! lg:max-w-4xl!">
+                <GlobalSearch closeNavBar={() => {}} />
               </Card>
+              <div className="flex min-w-0 justify-end">
+                <Card className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
+                  {game.bundleUrl ? (
+                    <JsDosPlayer
+                      bundleUrl={game.bundleUrl}
+                      gameId={game.saveId ?? gameHref}
+                      title={gameCard?.label ?? game.whiteboard.title}
+                      mouseCapture={game.mouseCapture}
+                      captions={game.captions ?? developer === "lucas-arts"}
+                    />
+                  ) : (
+                    <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
+                      Coming soon
+                    </div>
+                  )}
+                </Card>
+              </div>
             </div>
 
             <div className="min-w-0 lg:col-start-1 lg:row-start-1">
@@ -175,16 +168,7 @@ export default function GameBuilder() {
               )}
             </div>
 
-            <div
-              className="min-w-0 [--search-top:var(--monitor-offset)] lg:[--search-top:0px] lg:col-start-1 lg:row-start-2"
-              style={{ "--monitor-offset": `${monitorHeight + 16}px` } as CSSProperties}
-            >
-              {/* A busca acompanha o scroll: no mobile ela para abaixo do monitor, no desktop no topo da coluna. */}
-              <div className="sticky top-(--search-top) z-20 bg-(--background) pt-4 pb-4">
-                <Card>
-                  <GlobalSearch closeNavBar={() => {}} />
-                </Card>
-              </div>
+            <div className="min-w-0 lg:col-start-1 lg:row-start-2">
               {progressError && <p role="alert" className="mb-4">{progressError}</p>}
               {game.sections.map((section) => {
                 const start = sectionOffset;

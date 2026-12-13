@@ -23,7 +23,7 @@ export default function TakingAShower() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Taking a Shower"
+        title="Taking a Shower / Shaving"
         subtitle="Section 1 • Starting the Day"
         description="Acompanhe Eric tomando banho e se preparando depois, uma ação de cada vez."
       />
@@ -33,7 +33,7 @@ export default function TakingAShower() {
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 3
           </p>
-          <h2 className="text-2xl font-black">Taking a Shower</h2>
+          <h2 className="text-2xl font-black">Taking a Shower / Shaving</h2>
         </div>
 
         <EverydayLanguageControls {...language} />
