@@ -3,7 +3,14 @@ import { useEffect, useState } from "react";
 import { GameStudioCard } from "@/components/games/GameStudioCard";
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageSections } from "@/components/content/PageSections";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { gameStudios } from "@/data/content/games/old-pc-games/studios";
+
+const studioSlug = (studio: string) =>
+  studio
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
 
 export default function Game() {
   const [gameCompletion, setGameCompletion] = useState<Record<string, boolean>>(
@@ -38,19 +45,30 @@ export default function Game() {
   return (
     <div>
       <PageHeader eyebrow="Content" title="Games" />
-      <PageSections
-        showTableOfContents={false}
-        subtitle="GAMES"
-      >
+
+      <TableOfContents
+        items={gameStudios.map((group) => ({
+          href: studioSlug(group.studio),
+          label: group.studio,
+          meta: `${group.games.length} games`,
+        }))}
+      />
+
+      <PageSections showTableOfContents={false} subtitle="GAMES">
         {gameStudios.map((group) => (
-          <GameStudioCard
+          <div
             key={group.studio}
-            studio={group.studio}
-            image={group.image}
-            games={group.games}
-            gameCompletion={gameCompletion}
-            onGameCompletionChange={saveGameCompletion}
-          />
+            id={studioSlug(group.studio)}
+            className="scroll-mt-2"
+          >
+            <GameStudioCard
+              studio={group.studio}
+              image={group.image}
+              games={group.games}
+              gameCompletion={gameCompletion}
+              onGameCompletionChange={saveGameCompletion}
+            />
+          </div>
         ))}
       </PageSections>
     </div>

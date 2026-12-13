@@ -84,14 +84,14 @@ export default function Locations() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Locations"
-        subtitle="Section 2 • Getting Around"
+        subtitle="Section 3 • Getting Around"
         description="Mapa da cidade do Eric e da Laura: as casas, o escritório, a biblioteca, o internet café e o parque."
       />
 
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 23
+            Unit 34
           </p>
           <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
             Esboço — mapa ilustrado a seguir

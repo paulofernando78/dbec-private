@@ -41,6 +41,10 @@ export default [
     route("/phrasal-verbs", "routes/phrasal-verbs.tsx"),
     route("/everyday-activities", "routes/everyday-activities.tsx"),
     route(
+      "/everyday-activities/making-the-bed",
+      "routes/everyday-activities/making-the-bed.tsx",
+    ),
+    route(
       "/everyday-activities/first-thing-in-the-morning",
       "routes/everyday-activities/first-thing-in-the-morning.tsx",
     ),

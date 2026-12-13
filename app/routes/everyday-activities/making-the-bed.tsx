@@ -1,0 +1,84 @@
+import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
+import { PageContainer } from "@/components/layout/PageContainer";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
+import {
+  EverydayLanguageControls,
+  everydaySentence,
+  everydaySentenceContent,
+  useEverydayLanguage,
+} from "@/components/content/EverydayLanguageControls";
+import { bedSteps } from "@/data/learn/specific-purposes/everyday-activities/making-the-bed";
+
+const unitHref = "/everyday-activities/making-the-bed";
+const unitSlug = "unit-2-making-the-bed";
+
+export default function MakingTheBed() {
+  const language = useEverydayLanguage();
+  const { accent, showPortuguese } = language;
+
+  return (
+    <PageContainer>
+      <PageHeader
+        eyebrow="Learn • Specific Purposes"
+        title="Making a Bed"
+        subtitle="Section 1 • Starting the Day"
+        description="Acompanhe Eric arrumando a cama, um gesto de cada vez."
+      />
+
+      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+        <div className="mb-5">
+          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
+            Unit 2
+          </p>
+          <h2 className="text-2xl font-black">Making a Bed</h2>
+        </div>
+
+        <EverydayLanguageControls {...language} />
+        <EverydayFullAudio
+          unit={unitSlug}
+          accent={accent}
+          sentences={[...bedSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
+
+        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {bedSteps.map((step, index) => (
+            <li
+              key={step.id}
+              className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+            >
+              <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div className="p-3">
+                <EverydayStepAudio
+                  unit={unitSlug}
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
+                />
+                <p className="mt-2 font-semibold">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
+                {showPortuguese && (
+                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    {step.translation}
+                  </p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <EverydayLessonNavigation currentHref={unitHref} />
+    </PageContainer>
+  );
+}
