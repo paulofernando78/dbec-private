@@ -58,7 +58,7 @@ const pageItems: readonly SearchItem[] = [
     title: "Course (A1-C1)",
     category: "Learn",
     description: "English courses from A1 to C1.",
-    href: "/course",
+    href: "/course/a1",
     keywords: "levels lessons units",
   },
   {
@@ -77,9 +77,11 @@ const pageItems: readonly SearchItem[] = [
   {
     title: "Job Interviews",
     category: "Learn · Specific purposes",
-    description: "Perguntas e respostas para entrevistas de emprego, com notas em português.",
+    description:
+      "Perguntas e respostas para entrevistas de emprego, com notas em português.",
     href: "/job-interviews",
-    keywords: "jobs work interview perguntas respostas entrevista emprego currículo salário",
+    keywords:
+      "jobs work interview perguntas respostas entrevista emprego currículo salário",
   },
   {
     title: "Audiobooks",
@@ -91,7 +93,8 @@ const pageItems: readonly SearchItem[] = [
   {
     title: "Vocabulary",
     category: "Language",
-    description: "Vocabulário: palavras parecidas, expressões e falsos cognatos.",
+    description:
+      "Vocabulário: palavras parecidas, expressões e falsos cognatos.",
     href: "/vocabulary",
     keywords: "vocabulary vocabulário palavras",
   },
@@ -214,7 +217,8 @@ const pageItems: readonly SearchItem[] = [
     category: "Grammar",
     description: "Subject and object questions with who and what.",
     href: "/grammar/who-and-what-questions",
-    keywords: "who what questions do does did auxiliar sujeito objeto perguntas",
+    keywords:
+      "who what questions do does did auxiliar sujeito objeto perguntas",
   },
   {
     title: "Prepositions",
@@ -226,7 +230,8 @@ const pageItems: readonly SearchItem[] = [
   {
     title: "Collocations",
     category: "Grammar",
-    description: "Common word combinations like make a decision and heavy rain.",
+    description:
+      "Common word combinations like make a decision and heavy rain.",
     href: "/grammar/collocations",
     keywords: "collocation colocações colocacoes combinações make do take have",
   },
@@ -466,4 +471,6 @@ export const searchIndex: readonly SearchItem[] = [
   ...authenticStepItems,
   ...courseItems,
   ...courseStepItems,
-].map((item) => (lockedHrefs.has(item.href) ? { ...item, locked: true } : item));
+].map((item) =>
+  lockedHrefs.has(item.href) ? { ...item, locked: true } : item,
+);

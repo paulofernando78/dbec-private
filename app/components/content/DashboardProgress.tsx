@@ -5,9 +5,17 @@ import { Link } from "react-router";
 import { Card } from "@/components/ui/Card";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 import { travel } from "@/data/learn/specific-purposes/travel";
-import { isLessonCompleted, XP_BY_LEVEL, type CourseProgressSummary } from "@/utils/course-progress";
+import {
+  isLessonCompleted,
+  XP_BY_LEVEL,
+  type CourseProgressSummary,
+} from "@/utils/course-progress";
 
-export function DashboardProgress({ progress }: { progress: CourseProgressSummary }) {
+export function DashboardProgress({
+  progress,
+}: {
+  progress: CourseProgressSummary;
+}) {
   const [tedEdCount, setTedEdCount] = useState<number | null>(null);
   const [tedEdLoading, setTedEdLoading] = useState(true);
 
@@ -15,11 +23,17 @@ export function DashboardProgress({ progress }: { progress: CourseProgressSummar
     const controller = new AbortController();
     void (async () => {
       try {
-        const response = await fetch("/api/lesson-progress", { signal: controller.signal });
+        const response = await fetch("/api/lesson-progress", {
+          signal: controller.signal,
+        });
         if (!response.ok) return;
         const { lessons } = await response.json();
         if (!controller.signal.aborted) {
-          setTedEdCount(authenticContentTedEdLessons.filter(({ href }) => lessons?.[href] === true).length);
+          setTedEdCount(
+            authenticContentTedEdLessons.filter(
+              ({ href }) => lessons?.[href] === true,
+            ).length,
+          );
         }
       } catch {
         // The total is still available when saved progress cannot be loaded.
@@ -34,15 +48,16 @@ export function DashboardProgress({ progress }: { progress: CourseProgressSummar
     unit.lessons.map((_, index) => ({ unit: unit.number, lesson: index + 1 })),
   );
   const travelXpLessons = travelLessons.filter(({ lesson }) => lesson <= 2);
-  const travelEarnedXp = travelXpLessons.filter(({ unit, lesson }) =>
-    isLessonCompleted(travel.slug, unit, lesson),
-  ).length * XP_BY_LEVEL.travel;
+  const travelEarnedXp =
+    travelXpLessons.filter(({ unit, lesson }) =>
+      isLessonCompleted(travel.slug, unit, lesson),
+    ).length * XP_BY_LEVEL.travel;
   const travelTotalXp = travelXpLessons.length * XP_BY_LEVEL.travel;
   const items = [
     {
       title: "Course",
       subtitle: "Beginner to Advanced (A1–C1)",
-      href: "/course",
+      href: "/course/a1",
       completed: progress.completedLessons,
       total: progress.totalLessons,
     },
@@ -50,10 +65,17 @@ export function DashboardProgress({ progress }: { progress: CourseProgressSummar
       title: "Travel English",
       subtitle: "Practical English for Travel · Recommended from A2",
       href: "/travel",
-      completed: travelLessons.filter(({ unit, lesson }) => isLessonCompleted(travel.slug, unit, lesson)).length,
+      completed: travelLessons.filter(({ unit, lesson }) =>
+        isLessonCompleted(travel.slug, unit, lesson),
+      ).length,
       total: travelLessons.length,
     },
-    { title: "TED-Ed", href: "/authentic-content", completed: tedEdCount, total: authenticContentTedEdLessons.length },
+    {
+      title: "TED-Ed",
+      href: "/authentic-content",
+      completed: tedEdCount,
+      total: authenticContentTedEdLessons.length,
+    },
   ];
 
   return (
@@ -74,20 +96,32 @@ export function DashboardProgress({ progress }: { progress: CourseProgressSummar
             >
               <Icon aria-hidden="true" className="mb-2 size-7 text-green-600" />
               <span className="font-bold">{title}</span>
-              {subtitle && <span className="text-sm text-slate-500">{subtitle}</span>}
+              {subtitle && (
+                <span className="text-sm text-slate-500">{subtitle}</span>
+              )}
               <strong className="text-xl">
                 {completed === null
-                  ? tedEdLoading ? "…" : `— of ${total}`
+                  ? tedEdLoading
+                    ? "…"
+                    : `— of ${total}`
                   : `${completed} of ${total}`}
               </strong>
               <span className="text-sm">
-                {completed === null ? tedEdLoading ? "Loading progress" : "Progress unavailable" : "Lessons completed"}
+                {completed === null
+                  ? tedEdLoading
+                    ? "Loading progress"
+                    : "Progress unavailable"
+                  : "Lessons completed"}
               </span>
-              {href === "/course" && (
-                <span className="text-sm">{progress.earnedXp} of {progress.totalXp} XP</span>
+              {href === "/course/a1" && (
+                <span className="text-sm">
+                  {progress.earnedXp} of {progress.totalXp} XP
+                </span>
               )}
               {href === "/travel" && (
-                <span className="text-sm">{travelEarnedXp} of {travelTotalXp} XP</span>
+                <span className="text-sm">
+                  {travelEarnedXp} of {travelTotalXp} XP
+                </span>
               )}
             </Link>
           );

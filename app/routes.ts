@@ -25,7 +25,7 @@ export default [
     route("dashboard/:studentId?", "routes/students/dashboard.tsx"),
     route("/guide", "routes/guide.tsx"),
     route("/teacher/dashboard/:studentId?", "routes/teacher/dashboard.tsx"),
-    route("/course", "routes/course.tsx"),
+    route("/course", "routes/course/redirect.tsx"),
     route("/course/:level", "routes/course/builder.tsx"),
     route(
       "/course/:level/unit/:unit/extra-listening",

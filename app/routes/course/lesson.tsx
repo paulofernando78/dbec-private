@@ -9,10 +9,19 @@ import { StepRenderer } from "@/components/course/steps/StepRenderer";
 import { levels } from "@/data/learn/course";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
 import { travel } from "@/data/learn/specific-purposes/travel";
-import { completeLesson, completeLessonStep, isLessonStepCompleted } from "@/utils/course-progress";
+import {
+  completeLesson,
+  completeLessonStep,
+  isLessonStepCompleted,
+} from "@/utils/course-progress";
 
 /** Steps com exercícios que contam para concluir a lição. */
-const EXERCISE_STEP_TYPES = new Set(["listen", "concept-check", "try-it", "can-you"]);
+const EXERCISE_STEP_TYPES = new Set([
+  "listen",
+  "concept-check",
+  "try-it",
+  "can-you",
+]);
 
 export function meta() {
   return [
@@ -24,12 +33,7 @@ export function meta() {
 export default function LessonPage() {
   const navigate = useNavigate();
   const location = useLocation();
-  const {
-    level: routeLevel,
-    unit = "1",
-    lesson = "1",
-    step,
-  } = useParams();
+  const { level: routeLevel, unit = "1", lesson = "1", step } = useParams();
   const isTravel = location.pathname.startsWith("/travel/");
   const level = isTravel ? "travel" : (routeLevel ?? "a1");
   const sectionPath = isTravel ? "/travel" : `/course/${level}`;
@@ -128,10 +132,7 @@ export default function LessonPage() {
       description={levelData.description}
       footer={`${levelData.units.length} units available`}
       trail={[
-        {
-          label: isTravel ? "Travel" : "Course",
-          to: isTravel ? "/travel" : "/course",
-        },
+        ...(isTravel ? [{ label: "Travel", to: "/travel" }] : []),
         { label: `${levelData.code} ${levelData.name}`, to: sectionPath },
         ...(step ? [{ label: lessonData.lesson.title, to: basePath }] : []),
       ]}
@@ -198,17 +199,15 @@ export default function LessonPage() {
 
       {nextDisabled && (
         <p className="mt-4 text-sm font-semibold text-slate-500" role="status">
-          Finish every exercise in this lesson and check all the Can You items to
-          complete it.
+          Finish every exercise in this lesson and check all the Can You items
+          to complete it.
         </p>
       )}
 
       <SequenceNavigation
         previousLabel={previous?.label ?? "Table of Contents"}
         nextLabel={next?.label ?? (isTravel ? "Travel" : "Course")}
-        onPrevious={() =>
-          previous ? go(previous.slug) : navigate(basePath)
-        }
+        onPrevious={() => (previous ? go(previous.slug) : navigate(basePath))}
         nextDisabled={nextDisabled}
         onNext={() => {
           if (nextDisabled) return;

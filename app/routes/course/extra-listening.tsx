@@ -17,7 +17,7 @@ export default function ExtraListeningPage() {
   );
   const back = `/course/${level}`;
 
-  if (!activity) return <Navigate to="/course" replace />;
+  if (!activity) return <Navigate to="/course/a1" replace />;
   const isFree = level === "a1" && Number(unit) <= 3;
   if (!isFree && !session) return session === undefined ? null : <Navigate to={back} replace />;
 

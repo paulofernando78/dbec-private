@@ -151,6 +151,14 @@ function AppContent() {
   };
 
   useLayoutEffect(() => {
+    // Âncoras (#section-5) saltam para o alvo; qualquer outra navegação recomeça no topo.
+    const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+    const anchor = hash ? document.getElementById(hash) : null;
+    if (anchor) {
+      anchor.scrollIntoView({ block: "start" });
+      return;
+    }
+
     window.scrollTo(0, 0);
 
     const contentScroll = document.getElementById("content-scroll");
@@ -161,7 +169,7 @@ function AppContent() {
       .forEach((container) => {
         container.scrollTo({ top: 0, behavior: "instant" });
       });
-  }, [location.key]);
+  }, [location.key, location.hash]);
 
   const toggleNav = () => {
     setIsNavBarOpen((prev) => !prev);

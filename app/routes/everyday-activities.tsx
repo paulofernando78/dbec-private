@@ -5,6 +5,7 @@ import { everydaySections } from "@/data/learn/specific-purposes/everyday-activi
 import type { EverydayUnit } from "@/data/learn/specific-purposes/everyday-activities";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import {
@@ -45,11 +46,20 @@ export default function EverydayActivities() {
         variant="default"
       />
 
+      <TableOfContents
+        items={everydaySections.map((section) => ({
+          href: `section-${section.number}`,
+          label: `${section.number}. ${section.title}`,
+          meta: `${section.units.length} units`,
+        }))}
+      />
+
       <div className="grid gap-4">
         {everydaySections.map((section) => (
           <article
             key={section.number}
-            className="overflow-hidden rounded-xl bg-(--surface)"
+            id={`section-${section.number}`}
+            className="scroll-mt-2 overflow-hidden rounded-xl bg-(--surface)"
           >
             <header className="border-b border-gray-200 bg-gray-200 p-4 dark:border-gray-600 dark:bg-gray-700">
               <p className="text-xs font-bold uppercase text-orange-700">
@@ -64,69 +74,74 @@ export default function EverydayActivities() {
             </header>
 
             <div className="grid gap-4 p-4">
-              {groupUnitsBySubsection(section.units).map((group) => (
-                <div key={group.subsection ?? "units"} className="min-w-0">
-                  {group.subsection && (
-                    <h3 className="mb-2 flex items-center gap-3 text-xs font-black uppercase tracking-wider text-orange-700">
-                      {group.subsection}
-                      <span
-                        aria-hidden="true"
-                        className="h-px flex-1 bg-gray-300 dark:bg-gray-600"
-                      />
-                    </h3>
-                  )}
-                  <ol className="grid gap-3">
-                    {group.units.map((unit) => (
-                      <li
-                        key={unit.number}
-                        className="rounded-xl bg-(--background) p-4"
-                      >
-                        <ActionTextRow
-                          as="div"
-                          gap="gap-4"
-                          textAtTop
-                          alignCenter
-                          action={
-                            <Button
-                              href={unit.href}
-                              disabled={!unit.href}
-                              ariaLabel={
-                                unit.href
-                                  ? `${isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? "Completed" : "Open"} Unit ${unit.number}: ${unit.title}`
-                                  : `Unit ${unit.number}: ${unit.title} is not available yet`
-                              }
-                              icon={
-                                unit.href &&
-                                isEverydayUnitCompleted(
-                                  everydayUnitSlug(unit.href),
-                                ) ? (
-                                  <Check aria-hidden="true" />
-                                ) : (
-                                  <BookOpenText aria-hidden="true" />
-                                )
-                              }
-                            />
-                          }
+              {groupUnitsBySubsection(section.units).map(
+                (group, groupIndex) => (
+                  <div
+                    key={group.subsection ?? `units-${groupIndex}`}
+                    className="min-w-0"
+                  >
+                    {group.subsection && (
+                      <h3 className="mb-2 flex items-center gap-3 text-xs font-black uppercase tracking-wider text-orange-700">
+                        {group.subsection}
+                        <span
+                          aria-hidden="true"
+                          className="h-px flex-1 bg-gray-300 dark:bg-gray-600"
+                        />
+                      </h3>
+                    )}
+                    <ol className="grid gap-3">
+                      {group.units.map((unit) => (
+                        <li
+                          key={unit.number}
+                          className="rounded-xl bg-(--background) p-4"
                         >
-                          <div>
-                            <span className="block text-xs font-bold uppercase text-orange-700">
-                              Unit {unit.number}
-                            </span>
-                            <h4 className="text-xl font-black text-black dark:text-(--text-color)">
-                              {unit.title}
-                            </h4>
-                            {unit.group && (
-                              <p className="text-sm text-slate-500">
-                                {unit.group}
-                              </p>
-                            )}
-                          </div>
-                        </ActionTextRow>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              ))}
+                          <ActionTextRow
+                            as="div"
+                            gap="gap-4"
+                            textAtTop
+                            alignCenter
+                            action={
+                              <Button
+                                href={unit.href}
+                                disabled={!unit.href}
+                                ariaLabel={
+                                  unit.href
+                                    ? `${isEverydayUnitCompleted(everydayUnitSlug(unit.href)) ? "Completed" : "Open"} Unit ${unit.number}: ${unit.title}`
+                                    : `Unit ${unit.number}: ${unit.title} is not available yet`
+                                }
+                                icon={
+                                  unit.href &&
+                                  isEverydayUnitCompleted(
+                                    everydayUnitSlug(unit.href),
+                                  ) ? (
+                                    <Check aria-hidden="true" />
+                                  ) : (
+                                    <BookOpenText aria-hidden="true" />
+                                  )
+                                }
+                              />
+                            }
+                          >
+                            <div>
+                              <span className="block text-xs font-bold uppercase text-orange-700">
+                                Unit {unit.number}
+                              </span>
+                              <h4 className="text-xl font-black text-black dark:text-(--text-color)">
+                                {unit.title}
+                              </h4>
+                              {unit.group && (
+                                <p className="text-sm text-slate-500">
+                                  {unit.group}
+                                </p>
+                              )}
+                            </div>
+                          </ActionTextRow>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                ),
+              )}
             </div>
           </article>
         ))}

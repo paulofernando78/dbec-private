@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { TableOfContents } from "@/components/content/TableOfContents";
 import { UnitCard } from "@/components/course/UnitCard";
 import { levels } from "@/data/learn/course";
 
@@ -37,19 +38,31 @@ export default function LevelBuilder() {
         subtitle={level.subtitle}
         description={level.description}
         footer={`${level.units.length} units available`}
-        trail={[{ label: "Course", to: "/course" }]}
         variant="level"
         levelTheme={level.theme}
       />
+      <TableOfContents
+        items={level.units.map((unit) => ({
+          href: `unit-${unit.number}`,
+          label: `${unit.number}. ${unit.title}`,
+          meta: `${unit.lessons.length} lessons`,
+        }))}
+      />
+
       <div className="grid gap-4">
         {level.units.map((unit) => (
-          <UnitCard
+          <div
             key={unit.number}
-            unit={unit}
-            levelSlug={level.slug}
-            levelTheme={level.theme}
-            isAuthenticated={isAuthenticated}
-          />
+            id={`unit-${unit.number}`}
+            className="min-w-0 scroll-mt-2"
+          >
+            <UnitCard
+              unit={unit}
+              levelSlug={level.slug}
+              levelTheme={level.theme}
+              isAuthenticated={isAuthenticated}
+            />
+          </div>
         ))}
       </div>
     </PageContainer>
