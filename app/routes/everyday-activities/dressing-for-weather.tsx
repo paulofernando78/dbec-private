@@ -1,5 +1,10 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
+import {
+  EverydayImageSkeleton,
+  EverydayLessonSkeleton,
+} from "@/components/content/EverydayLessonSkeleton";
+import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import {
@@ -34,8 +39,13 @@ export default function DressingForWeather() {
         description="Aprenda como descrever roupas leves para o calor e roupas pesadas para o frio."
       />
 
+      <EverydayLessonTableOfContents />
+
       {/* Dressing for Hot Weather */}
-      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+      <section
+        id="listen"
+        className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      >
         <div className="mb-4">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Part 1
@@ -46,6 +56,7 @@ export default function DressingForWeather() {
           </p>
         </div>
 
+        <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           unit={hotUnitSlug}
@@ -64,6 +75,7 @@ export default function DressingForWeather() {
               <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
                 {String(index + 1).padStart(2, "0")}
               </span>
+              <EverydayImageSkeleton />
               <div className="p-3">
                 <EverydayStepAudio
                   unit={hotUnitSlug}
@@ -141,6 +153,7 @@ export default function DressingForWeather() {
               <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
                 {String(index + 1).padStart(2, "0")}
               </span>
+              <EverydayImageSkeleton />
               <div className="p-3">
                 <EverydayStepAudio
                   unit={coldUnitSlug}
@@ -175,6 +188,12 @@ export default function DressingForWeather() {
         </div>
       </section>
 
+      <EverydayLessonSkeleton id="practice" title="Practice" />
+      <EverydayLessonSkeleton
+        id="retell-the-steps"
+        title="Retell the steps"
+      />
+      <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref={unitHref} />
     </PageContainer>
   );

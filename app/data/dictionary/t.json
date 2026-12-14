@@ -8518,5 +8518,22 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "tuck",
+        "phonetics": "/tʌk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push the edge of a sheet or fabric under or into something so it stays in place",
+        "ptDefinition": "prender; encaixar a borda de um lençol ou tecido sob algo para mantê-lo no lugar",
+        "examples": [
+          {
+            "enExample": "Tuck the sheet under the mattress.",
+            "ptExample": "Prenda o lençol sob o colchão."
+          }
+        ]
+      }
+    ]
   }
 ]

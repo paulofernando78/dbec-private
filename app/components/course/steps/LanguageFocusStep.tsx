@@ -8,6 +8,7 @@ import type { LanguageFocusData } from "@/data/learn/course/lesson-step-types";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GrammarTopicCards } from "@/features/Grammar";
 import { VocabularyTopicCards } from "@/features/Vocabulary";
+import { portuguese } from "@/helpers/content";
 
 type Accent = "us" | "uk";
 
@@ -425,7 +426,10 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                     {showPortuguese && translationPt ? (
                       <span className="font-normal text-gray-500">
                         {" "}
-                        — {translationPt}
+                        —{" "}
+                        <InlineRichContent
+                          value={[portuguese(translationPt)]}
+                        />
                       </span>
                     ) : null}
                   </h4>

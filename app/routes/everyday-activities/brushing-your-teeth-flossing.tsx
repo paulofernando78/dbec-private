@@ -1,5 +1,7 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonSkeleton } from "@/components/content/EverydayLessonSkeleton";
+import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import {
@@ -28,7 +30,12 @@ export default function BrushingYourTeethFlossing() {
         description="Acompanhe Eric escovando os dentes e usando fio dental, uma ação de cada vez."
       />
 
-      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+      <EverydayLessonTableOfContents />
+
+      <section
+        id="listen"
+        className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 4
@@ -39,6 +46,7 @@ export default function BrushingYourTeethFlossing() {
         </div>
 
         <EverydayLanguageControls {...language} />
+        <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit="unit-4-brushing-your-teeth-flossing"
           accent={accent}
@@ -101,7 +109,11 @@ export default function BrushingYourTeethFlossing() {
         steps={brushingSteps}
         verbs={brushingVerbBlanks}
         sequenceTitle="Put the brushing routine in order"
+        retellTitle="Retell the steps"
+        practiceId="practice"
+        retellId="retell-the-steps"
       />
+      <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref="/everyday-activities/brushing-your-teeth-flossing" />
     </PageContainer>
   );

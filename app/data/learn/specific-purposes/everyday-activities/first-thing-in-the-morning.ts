@@ -110,3 +110,26 @@ export const morningVerbBlanks = {
     },
   ],
 };
+
+export const morningQuestions = [
+  {
+    english: "What time do you usually wake up?",
+    portuguese: "A que horas você costuma acordar?",
+  },
+  {
+    english: "Does your alarm clock ring every morning?",
+    portuguese: "Seu despertador toca todas as manhãs?",
+  },
+  {
+    english: "Do you get up as soon as you wake up?",
+    portuguese: "Você se levanta assim que acorda?",
+  },
+  {
+    english: "What do you do first after you get out of bed?",
+    portuguese: "O que você faz primeiro depois de sair da cama?",
+  },
+  {
+    english: "Do you go to the bathroom before or after breakfast?",
+    portuguese: "Você vai ao banheiro antes ou depois do café da manhã?",
+  },
+] as const;

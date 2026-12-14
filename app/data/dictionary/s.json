@@ -7431,8 +7431,8 @@
         "word": "spread",
         "phonetics": "/spred/",
         "partOfSpeech": "verb",
-        "enDefinition": "open something out, or move to more places",
-        "ptDefinition": "espalhar; passar (manteiga)",
+        "enDefinition": "to open something out, cover a surface with it, or move to more places",
+        "ptDefinition": "espalhar; estender sobre uma superfície; passar (manteiga)",
         "examples": [
           {
             "enExample": "He spread butter on his toast.",
@@ -7441,6 +7441,10 @@
           {
             "enExample": "The news spread quickly through the school.",
             "ptExample": "A notícia se espalhou rapidamente pela escola."
+          },
+          {
+            "enExample": "He spread a blanket over the bed.",
+            "ptExample": "Ele estendeu um cobertor sobre a cama."
           }
         ],
         "synonyms": ["open", "scatter"],
@@ -11087,12 +11091,16 @@
         "word": "slip",
         "phonetics": "/slɪp/",
         "partOfSpeech": "verb",
-        "enDefinition": "to slide by accident and lose your balance or fall",
-        "ptDefinition": "escorregar",
+        "enDefinition": "to slide by accident and lose your balance, or to put something over or into something smoothly and easily",
+        "ptDefinition": "escorregar; colocar algo sobre ou dentro de outra coisa com facilidade",
         "examples": [
           {
             "enExample": "I slipped on the wet stairs and hurt my ankle.",
             "ptExample": "Eu escorreguei na escada molhada e machuquei o tornozelo."
+          },
+          {
+            "enExample": "He slips the fitted sheet over the mattress.",
+            "ptExample": "Ele coloca o lençol com elástico no colchão."
           }
         ],
         "seeAlso": ["fall", "slide"]
@@ -15232,6 +15240,22 @@
           {
             "enNote": "This is a football term. In everyday English, “square up” is far more common.",
             "ptNote": "É um termo do futebol americano. No inglês cotidiano, “square up” é muito mais comum."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "smooth out",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to make a surface flat by removing folds or wrinkles",
+        "ptDefinition": "alisar; deixar uma superfície lisa removendo dobras ou rugas",
+        "examples": [
+          {
+            "enExample": "He smoothed out the sheet with his hands.",
+            "ptExample": "Ele alisou o lençol com as mãos."
           }
         ]
       }

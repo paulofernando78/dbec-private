@@ -1,5 +1,7 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonSkeleton } from "@/components/content/EverydayLessonSkeleton";
+import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import {
@@ -90,8 +92,11 @@ export default function GettingDressed() {
         description="Acompanhe Eric e Laura se vestindo depois da rotina de higiene: a roupa de trabalho, a roupa de festa e um visual casual."
       />
 
+      <EverydayLessonTableOfContents />
+
       <section
-        className="rounded-xl bg-(--surface) p-4 sm:p-6"
+        id="listen"
+        className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
         aria-labelledby="eric-heading"
       >
         <div className="mb-5">
@@ -108,6 +113,7 @@ export default function GettingDressed() {
         </div>
 
         <EverydayLanguageControls {...language} />
+        <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit={manAudio}
           accent={accent}
@@ -175,6 +181,9 @@ export default function GettingDressed() {
         steps={gettingDressedSteps}
         verbs={gettingDressedVerbBlanks}
         sequenceTitle="Put Eric’s dressing routine in order"
+        retellTitle="Retell the steps"
+        practiceId="practice"
+        retellId="retell-the-steps"
       />
 
       <section
@@ -279,8 +288,10 @@ export default function GettingDressed() {
         steps={lauraDressingSteps}
         verbs={lauraDressingVerbBlanks}
         sequenceTitle="Put Laura’s work outfit routine in order"
+        retellTitle="Retell the steps"
       />
 
+      <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref={unitHref} />
     </PageContainer>
   );

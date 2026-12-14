@@ -64,9 +64,11 @@ function SortableStep({ step }: { step: SequenceStep }) {
 
 export function EverydaySequencePractice({
   steps,
+  instruction = "Drag the pictures into the order of Eric’s morning routine.",
   onCompletionChange,
 }: {
   steps: readonly SequenceStep[];
+  instruction?: string;
   onCompletionChange?: (complete: boolean) => void;
 }) {
   const [order, setOrder] = useState(() =>
@@ -93,7 +95,7 @@ export function EverydaySequencePractice({
 
   return (
     <div>
-      <p className="mb-4">Drag the pictures into the order of Eric’s morning routine.</p>
+      <p className="mb-4">{instruction}</p>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
         <SortableContext items={order} strategy={verticalListSortingStrategy}>
           <ol className="space-y-2">

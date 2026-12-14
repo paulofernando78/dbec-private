@@ -2080,12 +2080,16 @@
         "word": "head",
         "phonetics": "/hed/",
         "partOfSpeech": "noun",
-        "enDefinition": "the top part of your body with eyes, mouth and brain",
-        "ptDefinition": "cabeça",
+        "enDefinition": "the top part of your body with eyes, mouth and brain; the end of a bed where the pillows are placed",
+        "ptDefinition": "cabeça; cabeceira, extremidade da cama onde ficam os travesseiros",
         "examples": [
           {
             "enExample": "He hit his head on the low door.",
             "ptExample": "Ele bateu a cabeça na porta baixa."
+          },
+          {
+            "enExample": "She put the pillows at the head of the bed.",
+            "ptExample": "Ela colocou os travesseiros na cabeceira da cama."
           }
         ],
         "seeAlso": ["face", "neck", "brain"]

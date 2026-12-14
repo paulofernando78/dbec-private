@@ -9519,5 +9519,22 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "bedspread",
+        "phonetics": "/ˈbed.spred/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a decorative cover that is spread over a bed",
+        "ptDefinition": "colcha; cobertura decorativa colocada sobre a cama",
+        "examples": [
+          {
+            "enExample": "She spread a clean bedspread over the bed.",
+            "ptExample": "Ela estendeu uma colcha limpa sobre a cama."
+          }
+        ]
+      }
+    ]
   }
 ]

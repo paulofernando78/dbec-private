@@ -7,14 +7,70 @@ export type BedStep = {
    * O caminho definitivo é
    * `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-making-the-bed/{numero}.avif?v=1`.
    */
-  image?: string;
-  alt?: string;
+  image: string;
+  alt: string;
 };
 
 const bedImage = (number: string, version = "6") =>
   `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-making-the-bed/${number}.avif?v=${version}`;
 
 /** Making the Bed: a sequência de arrumar a cama, um gesto por passo. */
+export const bedVocabulary = {
+  verbs: [
+    "fluff up",
+    "have",
+    "lay",
+    "make a bed",
+    "pull",
+    "put",
+    "slip",
+    "smooth out",
+    "spread",
+    "tuck",
+  ],
+  nouns: [
+    "bed",
+    "bedspread",
+    "blanket",
+    "bottom",
+    "foot",
+    "head",
+    "mattress",
+    "pillow",
+    "sheet",
+    "top",
+  ],
+  adjectives: ["fitted", "flat", "tight"],
+} as const;
+
+export const bedSpecialAttention = [
+  {
+    english: "To pull something tight is to pull it until it is tight.",
+    portuguese:
+      "Puxar algo para deixá-lo esticado é continuar puxando até que fique esticado.",
+  },
+  {
+    english:
+      "When you lie on a bed, you put your head near the head of the bed and your feet near the foot of the bed.",
+    portuguese:
+      "Quando você se deita, deixa a cabeça perto da cabeceira e os pés na parte oposta da cama.",
+  },
+  {
+    english: "A pillow goes inside a pillowcase.",
+    portuguese: "Um travesseiro fica dentro de uma fronha.",
+  },
+  {
+    english:
+      "The corners of a fitted sheet are made to fit over the corners of a mattress. Fitted sheets are used only as bottom sheets, not as top sheets.",
+    portuguese:
+      "Os cantos do lençol com elástico são feitos para se ajustar aos cantos do colchão. Esse tipo de lençol é usado apenas por baixo, não como lençol de cima.",
+  },
+  {
+    english: "You smooth out a sheet by removing wrinkles.",
+    portuguese: "Você alisa um lençol removendo as rugas.",
+  },
+] as const;
+
 export const bedSteps: BedStep[] = [
   {
     id: "put-bottom-sheet",
@@ -40,7 +96,7 @@ export const bedSteps: BedStep[] = [
   {
     id: "tuck-top-sheet",
     sentence:
-      "Then he tucks the top sheet under the mattress at the foot of the bed.",
+      "Then, he tucks the top sheet under the mattress at the foot of the bed.",
     translation:
       "Depois, ele prende o lençol de cima sob o colchão, aos pés da cama.",
     image: bedImage("04"),
@@ -48,22 +104,22 @@ export const bedSteps: BedStep[] = [
   },
   {
     id: "pull-top-sheet-tight",
-    sentence: "He pulls the top sheet tight.",
-    translation: "Ele estica bem o lençol de cima.",
+    sentence: "He pulls the top sheet tight,...",
+    translation: "Ele estica bem o lençol de cima,...",
     image: bedImage("05"),
     alt: "Eric pulls the top sheet tight with both hands.",
   },
   {
     id: "spread-blanket",
-    sentence: "He spreads a blanket over the bed.",
-    translation: "Ele estende um cobertor sobre a cama.",
+    sentence: "...and spreads a blanket over the bed, ...",
+    translation: "...e estende um cobertor sobre a cama, ...",
     image: bedImage("06"),
     alt: "Eric spreads a blue striped blanket over the bed.",
   },
   {
     id: "smooth-blanket",
-    sentence: "Then he smooths it out.",
-    translation: "Depois, ele alisa o cobertor.",
+    sentence: "...and smooths it out.",
+    translation: "...e alisa o cobertor.",
     image: bedImage("07", "1"),
     alt: "Eric smooths the blanket flat over the bed.",
   },
@@ -76,30 +132,130 @@ export const bedSteps: BedStep[] = [
   },
   {
     id: "fluff-pillows",
-    sentence: "He fluffs up the pillows.",
-    translation: "Ele afofa os travesseiros.",
+    sentence: "He fluffs up the pillows...",
+    translation: "Ele afofa os travesseiros...",
     image: bedImage("09", "1"),
     alt: "Eric fluffs a white pillow in both hands.",
   },
   {
     id: "lay-pillows",
-    sentence: "He lays them at the head of the bed.",
-    translation: "Ele os coloca na cabeceira da cama.",
+    sentence: "...and lays them at the head of the bed.",
+    translation: "...e os coloca na cabeceira da cama.",
     image: bedImage("10", "1"),
     alt: "Eric lays a pillow at the head of the bed.",
   },
   {
     id: "pull-bedspread",
-    sentence: "He pulls the bedspread over the pillows.",
-    translation: "Ele puxa a colcha sobre os travesseiros.",
+    sentence: "He pulls the bedspread over the pillows...",
+    translation: "Ele puxa a colcha sobre os travesseiros...",
     image: bedImage("11", "1"),
     alt: "Eric pulls the bedspread over the pillows.",
   },
   {
     id: "smooth-bedspread",
-    sentence: "Then he smooths it out.",
-    translation: "Depois, ele alisa a colcha.",
+    sentence: "...and smooths it out.",
+    translation: "...e ele alisa a colcha.",
     image: bedImage("12", "1"),
     alt: "Eric smooths the bedspread over the pillows.",
   },
 ];
+
+/** Fill in the blanks: completar os verbos das etapas de arrumar a cama. */
+export const bedVerbBlanks = {
+  instruction: "Complete the bed-making routine with the verbs in the box.",
+  blocks: [
+    {
+      block: [
+        { text: "Eric " },
+        { blank: "puts" },
+        { text: " a bottom sheet on the mattress." },
+      ],
+    },
+    {
+      block: [
+        { text: "If he " },
+        { blank: "has" },
+        { text: " a fitted sheet, he " },
+        { blank: "slips" },
+        { text: " it over the mattress." },
+      ],
+    },
+    {
+      block: [
+        { text: "If he has a flat sheet, he " },
+        { blank: "tucks" },
+        { text: " it under the mattress." },
+      ],
+    },
+    {
+      block: [
+        { text: "Then, he " },
+        { blank: "tucks" },
+        { text: " the top sheet under the mattress at the foot of the bed." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "pulls" },
+        { text: " the top sheet tight,..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...and " },
+        { blank: "spreads" },
+        { text: " a blanket over the bed, ..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...and " },
+        { blank: "smooths" },
+        { text: " it out." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "spreads" },
+        { text: " a bedspread over the bed." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "fluffs" },
+        { text: " up the pillows..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...and " },
+        { blank: "lays" },
+        { text: " them at the head of the bed." },
+      ],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "pulls" },
+        { text: " the bedspread over the pillows..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...and " },
+        { blank: "smooths" },
+        { text: " it out." },
+      ],
+    },
+  ],
+};
+
+export const bedQuestions = [
+  {
+    english: "Do you make your bed every day?",
+    portuguese: "Você arruma sua cama todos os dias?",
+  },
+] as const;

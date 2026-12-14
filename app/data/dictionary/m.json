@@ -6681,5 +6681,21 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "make a bed",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to arrange the sheets, blankets, and pillows so that a bed is neat and ready to use",
+        "ptDefinition": "arrumar a cama; organizar os lençóis, cobertores e travesseiros para deixá-la pronta para uso",
+        "examples": [
+          {
+            "enExample": "She makes the bed every morning.",
+            "ptExample": "Ela arruma a cama todas as manhãs."
+          }
+        ]
+      }
+    ]
   }
 ]

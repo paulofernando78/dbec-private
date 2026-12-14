@@ -1,5 +1,6 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import {
@@ -12,7 +13,12 @@ import {
   everydaySentenceContent,
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
-import { showerSteps, showerVerbBlanks } from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
+import { portuguese } from "@/helpers/content";
+import {
+  showerQuestions,
+  showerSteps,
+  showerVerbBlanks,
+} from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function TakingAShower() {
@@ -28,7 +34,12 @@ export default function TakingAShower() {
         description="Acompanhe Eric tomando banho e se preparando depois, uma ação de cada vez."
       />
 
-      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+      <EverydayLessonTableOfContents />
+
+      <section
+        id="listen"
+        className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 3
@@ -37,6 +48,7 @@ export default function TakingAShower() {
         </div>
 
         <EverydayLanguageControls {...language} />
+        <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit="unit-3-taking-a-shower"
           accent={accent}
@@ -89,7 +101,33 @@ export default function TakingAShower() {
         steps={showerSteps}
         verbs={showerVerbBlanks}
         sequenceTitle="Put the shower routine in order"
+        retellTitle="Retell the steps"
+        practiceId="practice"
+        retellId="retell-the-steps"
       />
+      <section
+        id="questions"
+        aria-labelledby="questions-heading"
+        className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      >
+        <h2 id="questions-heading" className="mb-3 text-2xl font-black">
+          Questions
+        </h2>
+        <ol className="list-decimal space-y-2 pl-5">
+          {showerQuestions.map((question) => (
+            <li key={question.english}>
+              {question.english}
+              {showPortuguese && (
+                <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                  <InlineRichContent
+                    value={[portuguese(question.portuguese)]}
+                  />
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
       <EverydayLessonNavigation currentHref="/everyday-activities/taking-a-shower" />
     </PageContainer>
   );

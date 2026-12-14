@@ -1,6 +1,8 @@
 import { useState } from "react";
 
 import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonSkeleton } from "@/components/content/EverydayLessonSkeleton";
+import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { PageContainer } from "@/components/layout/PageContainer";
 import {
@@ -88,7 +90,14 @@ export default function Locations() {
         description="Mapa da cidade do Eric e da Laura: as casas, o escritório, a biblioteca, o internet café e o parque."
       />
 
-      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+      <EverydayLessonTableOfContents />
+      <EverydayLessonSkeleton id="listen" title="Listen" />
+
+      <section
+        id="practice"
+        aria-labelledby="practice-heading"
+        className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 40
@@ -97,6 +106,9 @@ export default function Locations() {
             Esboço — mapa ilustrado a seguir
           </p>
         </div>
+        <h2 id="practice-heading" className="mb-4 text-2xl font-black">
+          Practice
+        </h2>
 
         <div className="relative aspect-4/3 w-full overflow-hidden rounded-xl border border-gray-300">
           <MapSketch />
@@ -167,6 +179,11 @@ export default function Locations() {
         </ol>
       </section>
 
+      <EverydayLessonSkeleton
+        id="retell-the-steps"
+        title="Retell the steps"
+      />
+      <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref={unitHref} />
     </PageContainer>
   );

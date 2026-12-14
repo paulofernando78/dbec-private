@@ -22,6 +22,10 @@ type EverydayPracticeProps = {
   steps: readonly PracticeStep[];
   verbs: VerbBlanks;
   sequenceTitle?: string;
+  sequenceInstruction?: string;
+  retellTitle?: string;
+  practiceId?: string;
+  retellId?: string;
 };
 
 /**
@@ -32,6 +36,10 @@ export function EverydayPractice({
   steps,
   verbs,
   sequenceTitle = "Put the routine in order",
+  sequenceInstruction,
+  retellTitle = "Retell the routine",
+  practiceId,
+  retellId,
 }: EverydayPracticeProps) {
   const [sequenceDone, setSequenceDone] = useState(false);
   const [blanksDone, setBlanksDone] = useState(false);
@@ -42,12 +50,16 @@ export function EverydayPractice({
   }, [sequenceDone, blanksDone, unitSlug]);
 
   return (
-    <section className="mt-4 rounded-xl bg-(--surface) p-4 sm:p-6">
+    <section
+      id={practiceId}
+      className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+    >
       <h2 className="mb-4 text-2xl font-black">Practice</h2>
 
       <h3 className="mb-3 text-lg font-bold">{sequenceTitle}</h3>
       <EverydaySequencePractice
         steps={steps}
+        instruction={sequenceInstruction}
         onCompletionChange={setSequenceDone}
       />
 
@@ -58,9 +70,14 @@ export function EverydayPractice({
         onCompletionChange={setBlanksDone}
       />
 
-      <h3 className="mb-3 mt-8 text-lg font-bold">Retell the routine</h3>
+      <h3
+        id={retellId}
+        className="mb-3 mt-8 scroll-mt-4 text-lg font-bold"
+      >
+        {retellTitle}
+      </h3>
       <p className="mb-4">
-        Look at each picture. Say what happens, then flip the card to check.
+        Look at each picture. Say what happens, then, flip the card to check.
       </p>
       <FlipCards
         cards={steps.map((step) => ({

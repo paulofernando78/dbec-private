@@ -3292,12 +3292,16 @@
         "word": "foot",
         "phonetics": "/fʊt/",
         "partOfSpeech": "noun",
-        "enDefinition": "the part of your body at the end of your leg",
-        "ptDefinition": "pé",
+        "enDefinition": "the part of your body at the end of your leg; the end of a bed opposite the headboard",
+        "ptDefinition": "pé; extremidade da cama oposta à cabeceira",
         "examples": [
           {
             "enExample": "My feet hurt after walking around the city all day.",
             "ptExample": "Meus pés doem depois de andar pela cidade o dia todo."
+          },
+          {
+            "enExample": "The blanket covers the foot of the bed.",
+            "ptExample": "O cobertor cobre a extremidade dos pés da cama."
           }
         ],
         "seeAlso": ["leg", "toe", "shoe"],
@@ -5849,6 +5853,35 @@
         "seeAlso": [
           "flaunt",
           "show off"
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "fitted",
+        "phonetics": "/ˈfɪt.ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "made to fit closely around something; a fitted sheet has elastic corners that hold it around a mattress",
+        "ptDefinition": "ajustado; sobre um lençol, com elástico nos cantos para prendê-lo ao colchão",
+        "examples": [
+          {
+            "enExample": "A fitted sheet stays in place on the mattress.",
+            "ptExample": "Um lençol com elástico fica preso ao colchão."
+          }
+        ]
+      },
+      {
+        "word": "fluff up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to make a pillow or another soft object fuller by shaking or arranging it",
+        "ptDefinition": "afofar; dar mais volume a um travesseiro ou a outro objeto macio sacudindo-o ou ajeitando-o",
+        "examples": [
+          {
+            "enExample": "He fluffed up the pillows before making the bed.",
+            "ptExample": "Ele afofou os travesseiros antes de arrumar a cama."
+          }
         ]
       }
     ]
