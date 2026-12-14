@@ -56,6 +56,16 @@ export default function MakingTheBed() {
               <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
                 {String(index + 1).padStart(2, "0")}
               </span>
+              {step.image && (
+                <img
+                  src={step.image}
+                  alt={step.alt ?? ""}
+                  width={768}
+                  height={768}
+                  loading={index < 3 ? "eager" : "lazy"}
+                  className="aspect-square w-full object-cover"
+                />
+              )}
               <div className="p-3">
                 <EverydayStepAudio
                   unit={unitSlug}

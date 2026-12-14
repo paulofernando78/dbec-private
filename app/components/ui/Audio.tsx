@@ -137,6 +137,7 @@ export const Audio = ({
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
   const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
+  const [usingSpeechFallback, setUsingSpeechFallback] = useState(false);
 
   const sources = (typeof src === "string" ? [src] : [...src]).map((source) =>
     typeof source === "string" ? { src: source } : source,
@@ -147,6 +148,7 @@ export const Audio = ({
   const isAudioFile =
     sources.length > 0 &&
     sources.every(({ src: source }) => isAudioFileSource(source));
+  const isSpeechPlayback = !isAudioFile || usingSpeechFallback;
 
   useEffect(() => {
     if (isAudioFile) {
@@ -201,6 +203,11 @@ export const Audio = ({
 
     setLoading(false);
     setPlaying(false);
+    if (isAudioFile && !Number.isFinite(el?.duration)) {
+      setDuration(0);
+      setProgress(0);
+    }
+    setUsingSpeechFallback(false);
   };
 
   const playNextSource = async () => {
@@ -365,11 +372,13 @@ export const Audio = ({
     }
 
     // A missing or broken mp3 still gets a voice: the browser speaks the text.
+    setUsingSpeechFallback(true);
     void playSpeech(sourceFallbackText, () => void playNextSource());
   };
 
   const handlePlay = async (e?: React.MouseEvent<Element>) => {
     e?.stopPropagation();
+    setUsingSpeechFallback(false);
 
     if (!isAudioFile) {
       const speechText = primarySource.trim() || defaultFallbackText;
@@ -420,7 +429,12 @@ export const Audio = ({
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
 
-    if (utteranceRef.current || !isAudioFile) {
+    if (utteranceRef.current || isSpeechPlayback) {
+      if (isAudioFile) {
+        setDuration(0);
+        setProgress(0);
+      }
+      setUsingSpeechFallback(false);
       stopCurrentSpeech();
       return;
     }
@@ -442,7 +456,7 @@ export const Audio = ({
   const handlePauseButton = (e?: React.MouseEvent<Element>) => {
     e?.stopPropagation();
 
-    if (!isAudioFile) {
+    if (utteranceRef.current || isSpeechPlayback) {
       handleStop(e);
       return;
     }
@@ -470,16 +484,22 @@ export const Audio = ({
 
     setLoading(false);
     setPlaying(false);
+    if (isAudioFile && !Number.isFinite(el?.duration)) {
+      setDuration(0);
+      setProgress(0);
+    }
+    setUsingSpeechFallback(false);
   };
 
   const handleSeek = (value: number) => {
     const el = audioRef.current;
 
-    if (!isAudioFile) {
+    if (isSpeechPlayback) {
       const fullText =
         speechFullTextRef.current ||
-        primarySource.trim() ||
-        defaultFallbackText ||
+        (isAudioFile
+          ? defaultFallbackText
+          : primarySource.trim() || defaultFallbackText) ||
         "";
       if (!fullText) return;
 
@@ -583,8 +603,9 @@ export const Audio = ({
 
   const speechDurationText =
     speechFullTextRef.current ||
-    primarySource.trim() ||
-    defaultFallbackText ||
+    (isAudioFile
+      ? defaultFallbackText
+      : primarySource.trim() || defaultFallbackText) ||
     "";
   const estimatedSpeechDuration = Math.max(
     1,
@@ -593,12 +614,14 @@ export const Audio = ({
         60,
     ),
   );
-  const displayedDuration = isAudioFile ? duration : estimatedSpeechDuration;
-  const displayedProgress = isAudioFile
-    ? progress
-    : duration > 0
+  const displayedDuration = isSpeechPlayback
+    ? estimatedSpeechDuration
+    : duration;
+  const displayedProgress = isSpeechPlayback
+    ? duration > 0
       ? (progress / duration) * estimatedSpeechDuration
-      : 0;
+      : 0
+    : progress;
   const formatTime = (seconds: number) => {
     const safeSeconds = Number.isFinite(seconds) ? Math.max(0, seconds) : 0;
     const minutes = Math.floor(safeSeconds / 60);
@@ -623,7 +646,7 @@ export const Audio = ({
         disabled={locked}
         min={0}
         max={Math.max(duration, 1)}
-        step={isAudioFile ? "any" : 1}
+        step={isSpeechPlayback ? 1 : "any"}
         value={Math.min(progress, Math.max(duration, 1))}
         onChange={(event) => handleSeek(Number(event.currentTarget.value))}
         aria-label="Audio progress"

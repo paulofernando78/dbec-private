@@ -34,6 +34,9 @@
 # Local preview screenshots
 /.preview/
 
+# Scratch space for image-model comparisons (never shipped)
+/.image-tests/
+
 # Isolated PDF/OCR toolchain
 /tools/pdf-ocr/node_modules/
 /tools/pdf-ocr/eng.traineddata

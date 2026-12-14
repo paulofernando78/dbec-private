@@ -61,6 +61,10 @@ export default [
       "routes/everyday-activities/getting-dressed.tsx",
     ),
     route(
+      "/everyday-activities/dressing-for-weather",
+      "routes/everyday-activities/dressing-for-weather.tsx",
+    ),
+    route(
       "/everyday-activities/locations",
       "routes/everyday-activities/locations.tsx",
     ),

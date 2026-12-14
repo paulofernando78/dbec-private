@@ -125,7 +125,12 @@ const withSectionAudioPaths = <
   T extends {
     slug: string;
     title: string;
-    sections: readonly { id: string; title: string }[];
+    sections: readonly {
+      id: string;
+      title: string;
+      localAudio?: string;
+      r2Audio?: string;
+    }[];
   },
 >(
   audiobook: T,
@@ -144,8 +149,12 @@ const withSectionAudioPaths = <
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
   sections: audiobook.sections.map((section) => ({
     ...section,
-    localAudio: `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`,
-    r2Audio: `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`,
+    localAudio:
+      section.localAudio ??
+      `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`,
+    r2Audio:
+      section.r2Audio ??
+      `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`,
   })),
 });
 
@@ -164,9 +173,6 @@ export const audiobooks = {
     "starter",
     1,
   ),
-  [marcelAndTheShakespeareLetters.slug]: withSectionAudioPaths(
-    marcelAndTheShakespeareLetters,
-  ),
   [marcelAndTheWhiteStar.slug]: withSectionAudioPaths(marcelAndTheWhiteStar),
   [newspaperChase.slug]: withSectionAudioPaths(newspaperChase),
   [simonAndTheSpy.slug]: withSectionAudioPaths(simonAndTheSpy),
@@ -183,6 +189,10 @@ export const audiobooks = {
   [whoWantsToBeAStar.slug]: withSectionAudioPaths(whoWantsToBeAStar),
 
   // Beginner
+  [marcelAndTheShakespeareLetters.slug]: withSectionAudioPaths(
+    marcelAndTheShakespeareLetters,
+    "beginner",
+  ),
   [motherTeresa.slug]: withSectionAudioPaths(motherTeresa, "beginner"),
   [theAdventuresOfTomSawyer.slug]: withSectionAudioPaths(
     theAdventuresOfTomSawyer,
@@ -199,6 +209,8 @@ export const audiobooks = {
   [mobyDick.slug]: withSectionAudioPaths(mobyDick, "elementary"),
   [projectOmega.slug]: withSectionAudioPaths(projectOmega, "elementary"),
   [robinHood.slug]: withSectionAudioPaths(robinHood, "elementary"),
+
+  // Pre-intermediate
   [hamlet.slug]: withSectionAudioPaths(hamlet, "pre-intermediate"),
   [piratesOfCaribbeanAtWorldsEnd.slug]: withSectionAudioPaths(
     piratesOfCaribbeanAtWorldsEnd,

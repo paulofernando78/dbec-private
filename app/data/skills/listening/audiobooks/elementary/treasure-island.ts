@@ -8,6 +8,10 @@ export const treasureIsland = {
     {
       id: "summary",
       title: "Introduction",
+      localAudio:
+        "local-media/audio/skills/listening/audiobooks/elementary/treasure-island/introduction.mp3",
+      r2Audio:
+        "/media/audio/skills/listening/audiobooks/elementary/treasure-island/introduction.mp3",
       text: [
         {
           text: "'Tomorrow I'm going to Bristol,' said Mr Trelawney. 'I'm going to buy a ship and find sailors. Jim, you and Dr Livesey are going to come with me to look for the treasure!'",

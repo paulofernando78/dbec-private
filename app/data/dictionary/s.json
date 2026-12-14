@@ -15131,5 +15131,110 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "square up",
+        "phonetics": "/skwer ʌp/",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to pay money that you owe; to settle a bill, debt, or account",
+        "ptDefinition": "acertar as contas; pagar o que se deve; quitar uma dívida ou conta",
+        "examples": [
+          {
+            "enExample": "Can I square up with you for the tickets tomorrow?",
+            "ptExample": "Posso te pagar os ingressos amanhã?"
+          },
+          {
+            "enExample": "We squared up with the waiter and left the restaurant.",
+            "ptExample": "Acertamos a conta com o garçom e saímos do restaurante."
+          }
+        ],
+        "synonyms": [
+          "settle up",
+          "pay up",
+          "settle a debt"
+        ],
+        "antonyms": [
+          "owe",
+          "run up a debt"
+        ],
+        "seeAlso": [
+          "square",
+          "settle up",
+          "pay off"
+        ],
+        "notes": [
+          {
+            "enNote": "Also used for numbers that should match: “The totals don’t square up.”",
+            "ptNote": "Também é usado para números que deveriam bater: “The totals don’t square up.”"
+          }
+        ]
+      },
+      {
+        "word": "square up",
+        "phonetics": "/skwer ʌp/",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to get ready to fight, argue, or compete with someone; to face someone directly",
+        "ptDefinition": "preparar-se para brigar, discutir ou competir com alguém; encarar alguém de frente",
+        "examples": [
+          {
+            "enExample": "The two teams square up in the final on Saturday.",
+            "ptExample": "As duas equipes se enfrentam na final no sábado."
+          },
+          {
+            "enExample": "He squared up to the bully instead of walking away.",
+            "ptExample": "Ele encarou o valentão em vez de ir embora."
+          }
+        ],
+        "synonyms": [
+          "face off",
+          "confront",
+          "square off"
+        ],
+        "antonyms": [
+          "back down",
+          "walk away"
+        ],
+        "seeAlso": [
+          "square off",
+          "square up to",
+          "confront"
+        ]
+      },
+      {
+        "word": "square out",
+        "phonetics": "/skwer aʊt/",
+        "partOfSpeech": "noun (American football)",
+        "enDefinition": "a pass pattern in American football in which a receiver runs straight downfield and then cuts sharply toward the sideline",
+        "ptDefinition": "rota de passe no futebol americano em que o recebedor corre em linha reta e corta bruscamente em direção à lateral do campo",
+        "examples": [
+          {
+            "enExample": "The receiver ran a square out and caught the ball near the sideline.",
+            "ptExample": "O recebedor fez uma rota square out e pegou a bola perto da lateral."
+          },
+          {
+            "enExample": "The coach drew a square out on the playboard.",
+            "ptExample": "O técnico desenhou uma rota square out no quadro de jogadas."
+          }
+        ],
+        "synonyms": [
+          "sideline route",
+          "pass route"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "square",
+          "square up",
+          "wide receiver"
+        ],
+        "notes": [
+          {
+            "enNote": "This is a football term. In everyday English, “square up” is far more common.",
+            "ptNote": "É um termo do futebol americano. No inglês cotidiano, “square up” é muito mais comum."
+          }
+        ]
+      }
+    ]
   }
 ]

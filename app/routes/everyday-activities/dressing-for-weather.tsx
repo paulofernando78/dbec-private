@@ -1,0 +1,181 @@
+import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { PageHeader } from "@/components/content/PageHeader";
+import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
+import { PageContainer } from "@/components/layout/PageContainer";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
+import {
+  EverydayLanguageControls,
+  everydaySentence,
+  everydaySentenceContent,
+  useEverydayLanguage,
+} from "@/components/content/EverydayLanguageControls";
+import {
+  coldWeatherSteps,
+  hotWeatherSteps,
+} from "@/data/learn/specific-purposes/everyday-activities/dressing-for-weather";
+
+const unitHref = "/everyday-activities/dressing-for-weather";
+const hotUnitSlug = "unit-6-dressing-for-hot-weather";
+const coldUnitSlug = "unit-6-dressing-for-cold-weather";
+
+export default function DressingForWeather() {
+  const language = useEverydayLanguage();
+  const { accent, showPortuguese } = language;
+
+  return (
+    <PageContainer>
+      <PageHeader
+        eyebrow="Learn • Specific Purposes"
+        title="Dressing for Hot & Cold Weather"
+        subtitle="Section 1 • Starting the Day"
+        description="Aprenda como descrever roupas leves para o calor e roupas pesadas para o frio."
+      />
+
+      {/* Dressing for Hot Weather */}
+      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+        <div className="mb-4">
+          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
+            Part 1
+          </p>
+          <h2 className="text-2xl font-black">Dressing for Hot Weather</h2>
+          <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
+            If it’s hot, Pam wears light clothes:
+          </p>
+        </div>
+
+        <EverydayLanguageControls {...language} />
+        <EverydayFullAudio
+          unit={hotUnitSlug}
+          accent={accent}
+          sentences={[...hotWeatherSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
+
+        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {hotWeatherSteps.map((step, index) => (
+            <li
+              key={step.id}
+              className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+            >
+              <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div className="p-3">
+                <EverydayStepAudio
+                  unit={hotUnitSlug}
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
+                />
+                <p className="font-bold leading-snug">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
+                {showPortuguese && (
+                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                    {step.translation}
+                  </p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+
+        <p className="mt-4 text-sm font-semibold text-slate-600 dark:text-slate-300">
+          Dressing this way keeps her cool.
+        </p>
+
+        <div className="mt-4 grid gap-3 rounded-xl bg-(--background) p-4 sm:grid-cols-3">
+          <div>
+            <p className="text-sm font-black">Cotton</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              A fabric that comes from the cotton plant.
+            </p>
+          </div>
+          <div>
+            <p className="text-sm font-black">Thin vs. Thick clothes</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              Light, thin fabrics for hot days; heavy, thick fabrics for cold days.
+            </p>
+          </div>
+          <div>
+            <p className="text-sm font-black">Indoors vs. Outdoors</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              If something is inside a building, it is indoors.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Dressing for Cold Weather */}
+      <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
+        <div className="mb-4">
+          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
+            Part 2
+          </p>
+          <h2 className="text-2xl font-black">Dressing for Cold Weather</h2>
+          <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
+            If it’s cold, Pam wears heavy clothes:
+          </p>
+        </div>
+
+        <EverydayFullAudio
+          unit={coldUnitSlug}
+          accent={accent}
+          sentences={[...coldWeatherSteps].map((item) =>
+            everydaySentence(item.sentence, accent),
+          )}
+        />
+
+        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {coldWeatherSteps.map((step, index) => (
+            <li
+              key={step.id}
+              className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+            >
+              <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div className="p-3">
+                <EverydayStepAudio
+                  unit={coldUnitSlug}
+                  index={index}
+                  accent={accent}
+                  sentence={everydaySentence(step.sentence, accent)}
+                />
+                <p className="font-bold leading-snug">
+                  <InlineRichContent
+                    value={everydaySentenceContent(step.sentence, accent)}
+                  />
+                </p>
+                {showPortuguese && (
+                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                    {step.translation}
+                  </p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+
+        <p className="mt-4 text-sm font-semibold text-slate-600 dark:text-slate-300">
+          Dressing this way keeps her warm.
+        </p>
+
+        <div className="mt-4 rounded-xl bg-(--background) p-4">
+          <p className="text-sm font-black">Wool</p>
+          <p className="text-sm text-slate-600 dark:text-slate-300">
+            A fabric that comes from a sheep.
+          </p>
+        </div>
+      </section>
+
+      <EverydayLessonNavigation currentHref={unitHref} />
+    </PageContainer>
+  );
+}

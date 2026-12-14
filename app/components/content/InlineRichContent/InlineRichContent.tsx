@@ -98,9 +98,23 @@ export const InlineRichContent = ({ value }: InlineRichContentProps) => {
     return icons;
   };
 
-  return (
-    <>
-      {contentArray.map((part, i) => {
+  const hasRichTokens = contentArray.some((part) => typeof part === "object");
+  const hasInteractiveTokens = contentArray.some(
+    (part) => typeof part === "object" && Boolean(part?.audio),
+  );
+  const useSrOnlySummary = hasRichTokens && !hasInteractiveTokens;
+
+  const plainText = useSrOnlySummary
+    ? contentArray
+        .map((part) => {
+          if (typeof part === "string") return part;
+          if (part.lineBreak) return " ";
+          return part.part ?? "";
+        })
+        .join("")
+    : "";
+
+  const renderedContent = contentArray.map((part, i) => {
         if (typeof part === "string") return part;
 
         if (part.lineBreak) {
@@ -177,7 +191,16 @@ export const InlineRichContent = ({ value }: InlineRichContentProps) => {
             {content}
           </span>
         );
-      })}
-    </>
-  );
+      });
+
+  if (useSrOnlySummary) {
+    return (
+      <>
+        <span className="sr-only">{plainText}</span>
+        <span aria-hidden="true">{renderedContent}</span>
+      </>
+    );
+  }
+
+  return <>{renderedContent}</>;
 };
