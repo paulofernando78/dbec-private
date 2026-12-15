@@ -3399,6 +3399,31 @@
         ]
       },
       {
+        "word": "hunch",
+        "phonetics": "/hʌntʃ/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "Noun: an idea or feeling based on intuition rather than definite evidence. Verb: to bend forward and round your back and shoulders.",
+        "ptDefinition": "Substantivo: palpite ou intuição, sem evidências concretas. Verbo: curvar-se para a frente, arqueando as costas e os ombros.",
+        "examples": [
+          {
+            "enExample": "I have a hunch that the meeting will be canceled.",
+            "ptExample": "Tenho um palpite de que a reunião será cancelada."
+          },
+          {
+            "enExample": "He hunched over his laptop to read the small print.",
+            "ptExample": "Ele se curvou sobre o laptop para ler as letras pequenas."
+          }
+        ],
+        "synonyms": ["intuition", "instinct", "gut feeling"],
+        "seeAlso": ["guess", "intuition", "hunch over", "slouch"],
+        "notes": [
+          {
+            "enNote": "The noun is informal and often appears in “have a hunch (that...)”. The verb is often used in “hunch over”.",
+            "ptNote": "O substantivo é informal e aparece com frequência em “have a hunch (that...)” (“ter um palpite de que...”). O verbo é usado com frequência em “hunch over” (“curvar-se sobre algo”)."
+          }
+        ]
+      },
+      {
         "word": "hundred",
         "phonetics": "/ˈhʌn.drəd/",
         "partOfSpeech": "number",
