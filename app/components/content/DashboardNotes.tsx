@@ -1,4 +1,5 @@
 import { RichTextArea } from "@/components/ui/RichTextArea";
+import { DateTimeCard } from "@/components/content/DateTimeCard";
 import type { NoteAuthor } from "@/utils/note-authors";
 
 type DashboardNotesProps = {
@@ -6,6 +7,7 @@ type DashboardNotesProps = {
   readOnly?: boolean;
   onChange: (value: string) => void;
   onSave: () => void;
+  showDateTime?: boolean;
   author?: NoteAuthor;
   participants?: NoteAuthor[];
 };
@@ -15,6 +17,7 @@ export const DashboardNotes = ({
   readOnly = false,
   onChange,
   onSave,
+  showDateTime = false,
   author,
   participants,
 }: DashboardNotesProps) => {
@@ -29,6 +32,9 @@ export const DashboardNotes = ({
         onBlur={onSave}
         className="min-h-0 max-h-none flex-1"
       />
+      {showDateTime && (
+        <DateTimeCard className="mt-3 rounded-xl bg-(--background) p-3" />
+      )}
     </div>
   );
 };

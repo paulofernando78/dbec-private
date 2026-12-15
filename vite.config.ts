@@ -18,6 +18,7 @@ import { dirname, extname, resolve, sep } from "node:path";
 import { promisify } from "node:util";
 import { defineConfig, type Plugin } from "vite";
 import {
+  isDictionaryFolder,
   isEverydayActivitiesFolder,
   isServerTtsFolder,
   providerOrder,
@@ -976,6 +977,15 @@ const localAuth = (): Plugin => ({
           }
 
           if (!entry) {
+            // Só o dicionário é sintetizado no servidor; lições usam MP3s curados.
+            if (!isDictionaryFolder(folder)) {
+              response.statusCode = 404;
+              response.end(
+                JSON.stringify({ error: "Audio not available." }),
+              );
+              return;
+            }
+
             const ttsProvider = providerOrder({ folder })[0];
             const hasProvider =
               ttsProvider === "gemini"

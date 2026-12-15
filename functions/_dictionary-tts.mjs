@@ -7,8 +7,6 @@ import {
 import {
   defaultModel as defaultElevenLabsModel,
   dictionaryElevenLabs,
-  everydayStability,
-  stabilityFor,
 } from "./_dictionary-elevenlabs.mjs";
 
 export const defaultCooldownSeconds = 300;
@@ -135,20 +133,8 @@ export const resolveTtsVoice = (env, options = {}) => {
   };
 };
 
-/**
- * Estabilidade enviada ao ElevenLabs para a pasta. Entra no `voiceTag` porque
- * mudar esse ajuste muda o áudio gerado.
- *
- * @param {{ folder?: string | null, kind?: "word" | "example" }} [options]
- */
-export const resolveTtsStability = (options = {}) => {
-  if (isEverydayActivitiesFolder(options.folder)) return everydayStability;
-  if (isAudiobookFolder(options.folder)) return undefined;
-  return stabilityFor(options.kind ?? "word");
-};
-
 // Hash curto e estável (FNV-1a). Entra na chave do cache para que trocar voz,
-// estilo, modelo ou estabilidade descarte o áudio sintetizado anterior.
+// estilo ou modelo descarte o áudio sintetizado anterior.
 const shortHash = (value) => {
   let hash = 0x811c9dc5;
   for (let index = 0; index < value.length; index += 1) {
@@ -173,12 +159,9 @@ export const ttsVoiceTag = (env, options = {}) => {
   // O tipo de texto entra na identidade porque muda a estabilidade usada: a
   // mesma string como palavra e como exemplo não soa igual.
   const kind = isAudiobookFolder(options.folder) ? "" : options.kind ?? "word";
-  const stability = resolveTtsStability(options);
 
   return shortHash(
-    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}|${
-      stability ?? ""
-    }`,
+    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}`,
   );
 };
 
@@ -211,24 +194,21 @@ export async function synthesizeDictionaryTts(text, env, hooks = {}, options = {
     return null;
   }
 
-  // Dicionário e Everyday Activities: ElevenLabs, um modelo e uma voz para o
-  // site inteiro.
+  // Só o dicionário é sintetizado no servidor. As lições usam MP3s curados,
+  // servidos diretamente do armazenamento; sem o arquivo, o navegador fala.
+  if (!isDictionaryFolder(options.folder)) return null;
+
   if (hooks.isCoolingDown && (await hooks.isCoolingDown("elevenlabs"))) {
     return null;
   }
-
-  const model = isEverydayActivitiesFolder(options.folder)
-    ? resolveEverydayModel(env)
-    : resolveDictionaryModel(env);
 
   const result = await dictionaryElevenLabs(
     text,
     env.ELEVENLABS_API_KEY,
     voice,
-    model,
+    resolveDictionaryModel(env),
     env.ELEVENLABS_OUTPUT_FORMAT,
     options.kind ?? "word",
-    resolveTtsStability(options),
   );
 
   if (result && "audio" in result) return result;

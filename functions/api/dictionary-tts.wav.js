@@ -1,5 +1,6 @@
 import { readCookie, verifySession } from "../_auth.js";
 import {
+  isDictionaryFolder,
   isEverydayActivitiesFolder,
   isServerTtsFolder,
   providerOrder,
@@ -295,6 +296,15 @@ export async function onRequestGet(context) {
         return response;
       }
     }
+  }
+
+  // Só o dicionário é sintetizado no servidor. Para as lições, um MP3 curado
+  // no caminho já foi servido acima; se falta, a página usa a voz do navegador.
+  if (!isDictionaryFolder(folder)) {
+    return Response.json(
+      { error: "Audio not available." },
+      { status: 404, headers: { "Cache-Control": "no-store" } },
+    );
   }
 
   // Cada pasta tem um provider fixo; sem a chave dele a página usa a voz do

@@ -3,8 +3,7 @@ export const maxTtsTextLength = 2000;
 // v12: dicionário passou a ser sintetizado pelo ElevenLabs.
 // v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
 // v14: força regeneração dos MP3 de Everyday Activities gravados antes da troca.
-// v15: Everyday Activities passam a usar eleven_multilingual_v2 e estabilidade 0.8.
-export const ttsAudioVersion = 15;
+export const ttsAudioVersion = 14;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
@@ -37,8 +36,9 @@ const slug = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
-// Server TTS is generated only for the dictionary and for Everyday Activities.
-// Every other page speaks with the browser voice.
+// Server TTS is synthesized only for the dictionary. Everyday Activities build
+// the same URL so curated MP3s stored under the lesson folder are served as-is,
+// but a missing file is not synthesized; it falls back to the browser voice.
 export const dictionaryTtsFolderPrefix = "dictionary/";
 export const everydayActivitiesTtsFolderPrefix =
   "learn/specific-purposes/everyday-activities/";

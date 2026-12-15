@@ -189,6 +189,7 @@ export default function Dashboard() {
             <div className="grid min-h-0 w-full grid-cols-2 items-stretch gap-4 max-[800px]:grid-cols-1">
               <DashboardNotes
                 value={notes.student}
+                showDateTime
                 author={{ id: studentId, name: student.name, role: "student" }}
                 participants={[
                   { id: "teacher", name: "Professor", role: "teacher" },

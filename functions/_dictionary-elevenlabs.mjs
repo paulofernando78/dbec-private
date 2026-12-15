@@ -13,10 +13,6 @@ const endpoint = "https://api.elevenlabs.io/v1/text-to-speech";
 // frase de exemplo soa natural quando o modelo tem mais liberdade.
 export const wordStability = 0.6;
 export const exampleStability = 0.4;
-// Frases de lição são pedaços de um texto maior e cada uma vira uma requisição
-// isolada: estabilidade mais alta evita que o timbre mude de uma frase para
-// outra, ao custo de uma entrega um pouco menos expressiva.
-export const everydayStability = 0.8;
 
 /**
  * @param {"word" | "example"} kind
@@ -36,7 +32,6 @@ export const stabilityFor = (kind) =>
  * @param {string | undefined} model
  * @param {string | undefined} outputFormat
  * @param {"word" | "example"} kind
- * @param {number} [stability]
  */
 export async function dictionaryElevenLabs(
   input,
@@ -45,7 +40,6 @@ export async function dictionaryElevenLabs(
   model = defaultModel,
   outputFormat = defaultOutputFormat,
   kind = "word",
-  stability = stabilityFor(kind),
 ) {
   if (!apiKey) return null;
 
@@ -79,7 +73,7 @@ export async function dictionaryElevenLabs(
           ? { apply_text_normalization: "on" }
           : {}),
         voice_settings: {
-          stability,
+          stability: stabilityFor(kind),
           similarity_boost: 0.75,
           style: 0,
           use_speaker_boost: true,

@@ -54,8 +54,6 @@ export function resolveTtsVoice(
   options?: DictionaryTtsOptions,
 ): { voice: string | undefined; style: string | undefined; language: string | undefined };
 
-export function resolveTtsStability(options?: DictionaryTtsOptions): number | undefined;
-
 export function ttsVoiceTag(
   env: Record<string, string | undefined>,
   options?: DictionaryTtsOptions,
