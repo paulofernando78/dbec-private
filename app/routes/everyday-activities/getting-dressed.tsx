@@ -40,7 +40,7 @@ type Step = {
 
 export default function GettingDressed() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   const renderSteps = (steps: readonly Step[], unit: string, offset = 0) => (
     <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -64,12 +64,11 @@ export default function GettingDressed() {
             <EverydayStepAudio
               unit={unit}
               index={index + offset}
-              accent={accent}
-              sentence={everydaySentence(step.sentence, accent)}
+              sentence={everydaySentence(step.sentence)}
             />
             <p className="mt-2 font-semibold">
               <InlineRichContent
-                value={everydaySentenceContent(step.sentence, accent)}
+                value={everydaySentenceContent(step.sentence)}
               />
             </p>
             {showPortuguese && (
@@ -116,9 +115,8 @@ export default function GettingDressed() {
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit={manAudio}
-          accent={accent}
           sentences={[...gettingDressedSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -203,12 +201,11 @@ export default function GettingDressed() {
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           unit={womanAudio}
-          accent={accent}
           sentences={[
             ...lauraDressingSteps,
             ...lauraPartySteps,
             ...lauraOtherOutfitSteps,
-          ].map((item) => everydaySentence(item.sentence, accent))}
+          ].map((item) => everydaySentence(item.sentence))}
         />
 
         <h3 className="mb-3 text-xl font-black">Dressing for Work</h3>

@@ -87,7 +87,7 @@ export type LanguageFocusData = StepExtension & {
             example: string;
           }[];
         }[],
-    audio?: { us?: string; uk?: string },
+    audio?: { us?: string },
     translationPt?: string,
     group?: string,
     visuals?: readonly {

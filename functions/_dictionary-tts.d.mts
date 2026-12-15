@@ -23,9 +23,17 @@ export const defaultCooldownSeconds: number;
 
 export const audiobookFolderPrefix: string;
 
+export const everydayActivitiesFolderPrefix: string;
+
 export function providerOrder(options?: DictionaryTtsOptions): DictionaryTtsProvider[];
 
 export function isAudiobookFolder(folder?: string | null): boolean;
+
+export function isEverydayActivitiesFolder(folder?: string | null): boolean;
+
+export function isDictionaryFolder(folder?: string | null): boolean;
+
+export function isServerTtsFolder(folder?: string | null): boolean;
 
 export function resolveAudiobookModel(
   env: Record<string, string | undefined>,

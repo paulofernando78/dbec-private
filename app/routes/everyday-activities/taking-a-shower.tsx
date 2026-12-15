@@ -23,7 +23,7 @@ import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function TakingAShower() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   return (
     <PageContainer>
@@ -51,9 +51,8 @@ export default function TakingAShower() {
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit="unit-3-taking-a-shower"
-          accent={accent}
           sentences={[...showerSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -78,12 +77,11 @@ export default function TakingAShower() {
                 <EverydayStepAudio
                   unit="unit-3-taking-a-shower"
                   index={index}
-                  accent={accent}
-                  sentence={everydaySentence(step.sentence, accent)}
+                  sentence={everydaySentence(step.sentence)}
                 />
                 <p className="mt-2 font-semibold">
                   <InlineRichContent
-                    value={everydaySentenceContent(step.sentence, accent)}
+                    value={everydaySentenceContent(step.sentence)}
                   />
                 </p>
                 {showPortuguese && (

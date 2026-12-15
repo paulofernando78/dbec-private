@@ -28,7 +28,7 @@ const unitSlug = "unit-2-making-a-bed";
 
 export default function MakingTheBed() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   return (
     <PageContainer>
@@ -56,9 +56,8 @@ export default function MakingTheBed() {
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           unit={unitSlug}
-          accent={accent}
           sentences={[...bedSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -83,12 +82,11 @@ export default function MakingTheBed() {
                 <EverydayStepAudio
                   unit={unitSlug}
                   index={index}
-                  accent={accent}
-                  sentence={everydaySentence(step.sentence, accent)}
+                  sentence={everydaySentence(step.sentence)}
                 />
                 <p className="mt-2 font-semibold">
                   <InlineRichContent
-                    value={everydaySentenceContent(step.sentence, accent)}
+                    value={everydaySentenceContent(step.sentence)}
                   />
                 </p>
                 {showPortuguese && (

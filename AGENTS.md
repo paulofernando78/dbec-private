@@ -81,7 +81,9 @@
 
 ## Generated TTS audio
 
-- Server TTS is generated only for the dictionary: the headword and its examples. Every other page speaks with the browser voice, and the server rejects non-dictionary folders.
+- Server TTS is generated only for the dictionary (the headword and its examples) and for Everyday Activities. Every other page speaks with the browser voice, and the server rejects any other folder.
+- Everyday Activities use the same ElevenLabs voice and model as the dictionary (`ELEVENLABS_VOICE_ID` and `ELEVENLABS_MODEL_ID`) and store audio under `audio/learn/specific-purposes/everyday-activities/...`. A curated MP3 in the same path is served as-is; a missing one is synthesized and stored there. Gemini is not used for lessons.
+- The slow button plays the same natural-pace audio at `playbackRate 0.75` (pitch preserved) instead of generating a second slow file. If a truly separate slow recording is ever needed, generate it offline with ffmpeg `atempo=0.75` and store it under `slow/`.
 - Dictionary TTS keeps one fixed ElevenLabs voice and model (`ELEVENLABS_VOICE_ID` and `ELEVENLABS_MODEL_ID`, default `eleven_multilingual_v2`), with no provider or model fallback, so the whole dictionary always sounds the same. Without `ELEVENLABS_VOICE_ID` the synthesis fails and the browser voice speaks instead.
 - TTS audio is stored as MP3 and mirrors the navigation under `audio/`: `audio/dictionary/{letter}/{word}.mp3`, `audio/skills/listening/audiobooks/{level}/{book}/{section}.mp3` and `audio/learn/course/{level}/unit-{n}/lesson-{n}/{step}/{name}.mp3`.
 - In development the generated file lands in `local-media/audio/...`; in production the same key is written straight to R2. Keep names stable and readable, and let the `?h=` text hash in the request URL handle cache invalidation.

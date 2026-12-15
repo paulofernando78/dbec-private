@@ -19,7 +19,7 @@ import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function BrushingYourTeethFlossing() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   return (
     <PageContainer>
@@ -49,9 +49,8 @@ export default function BrushingYourTeethFlossing() {
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
           unit="unit-4-brushing-your-teeth-flossing"
-          accent={accent}
           sentences={[...brushingSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -76,12 +75,11 @@ export default function BrushingYourTeethFlossing() {
                 <EverydayStepAudio
                   unit="unit-4-brushing-your-teeth-flossing"
                   index={index}
-                  accent={accent}
-                  sentence={everydaySentence(step.sentence, accent)}
+                  sentence={everydaySentence(step.sentence)}
                 />
                 <p className="mt-2 font-semibold">
                   <InlineRichContent
-                    value={everydaySentenceContent(step.sentence, accent)}
+                    value={everydaySentenceContent(step.sentence)}
                   />
                 </p>
                 {showPortuguese && (

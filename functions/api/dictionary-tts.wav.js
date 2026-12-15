@@ -1,16 +1,25 @@
 import { readCookie, verifySession } from "../_auth.js";
-import { synthesizeDictionaryTts, ttsVoiceTag } from "../_dictionary-tts.mjs";
+import {
+  isEverydayActivitiesFolder,
+  isServerTtsFolder,
+  providerOrder,
+  synthesizeDictionaryTts,
+  ttsVoiceTag,
+} from "../_dictionary-tts.mjs";
 import { wavToMp3 } from "../_mp3.mjs";
 
-const maxTextLength = 500;
+const maxDictionaryTextLength = 500;
+// Uma lição pode falar todos os passos de uma vez ("áudio completo").
+const maxCourseTextLength = 2000;
 const cacheControl = "public, max-age=31536000, immutable";
 const legacyCachePrefix = "tts-cache/v4";
 
 const encoder = new TextEncoder();
 
 // Pastas e nomes chegam do cliente, então são tratados como entrada não
-// confiável: cada segmento vira [a-z0-9-] e nada pode escapar da raiz.
-const segmentPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// confiável: cada segmento vira [a-z0-9-] (o ponto só aparece em nomes como
+// "1.starting-the-day") e nada pode escapar da raiz.
+const segmentPattern = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
 
 const normalizeFolder = (value) => {
   if (!value) return null;
@@ -26,14 +35,6 @@ const normalizeName = (value) => {
   const name = value.trim().toLowerCase();
   return segmentPattern.test(name) && name.length <= 60 ? name : null;
 };
-
-// TTS exists only for the dictionary: the headword and its examples. Every
-// other page uses the browser voice, so refuse any other folder before
-// spending provider quota.
-const isDictionaryFolder = (folder) =>
-  Boolean(
-    folder && (folder === "dictionary" || folder.startsWith("dictionary/")),
-  );
 
 const normalizeTextHash = (value) => {
   if (!value) return null;
@@ -192,6 +193,21 @@ export async function onRequestGet(context) {
   }
 
   const url = new URL(context.request.url);
+
+  const folder = normalizeFolder(url.searchParams.get("folder"));
+  if (!isServerTtsFolder(folder)) {
+    return Response.json(
+      {
+        error:
+          "TTS is only available for the dictionary and the everyday activities.",
+      },
+      { status: 403, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
+  const maxTextLength = isEverydayActivitiesFolder(folder)
+    ? maxCourseTextLength
+    : maxDictionaryTextLength;
   const rawText = url.searchParams.get("text")?.trim();
   if (!rawText || rawText.length > maxTextLength) {
     return Response.json({ error: "Invalid text." }, { status: 400 });
@@ -200,22 +216,6 @@ export async function onRequestGet(context) {
   const text = normalizeText(rawText);
   if (!text) {
     return Response.json({ error: "Invalid text." }, { status: 400 });
-  }
-
-  const hasProvider = Boolean(context.env.ELEVENLABS_API_KEY);
-  if (!hasProvider) {
-    return Response.json(
-      { error: "Dictionary TTS is not configured." },
-      { status: 503 },
-    );
-  }
-
-  const folder = normalizeFolder(url.searchParams.get("folder"));
-  if (!isDictionaryFolder(folder)) {
-    return Response.json(
-      { error: "TTS is only available for dictionary words and examples." },
-      { status: 403, headers: { "Cache-Control": "no-store" } },
-    );
   }
 
   const name = normalizeName(url.searchParams.get("name"));
@@ -297,6 +297,21 @@ export async function onRequestGet(context) {
     }
   }
 
+  // Cada pasta tem um provider fixo; sem a chave dele a página usa a voz do
+  // navegador em vez de gerar um áudio com outra voz. Só é exigido na geração:
+  // um MP3 já curado no caminho continua sendo servido sem provider.
+  const ttsProvider = providerOrder({ folder })[0];
+  const hasProvider =
+    ttsProvider === "gemini"
+      ? Boolean(context.env.GEMINI_API_KEY)
+      : Boolean(context.env.ELEVENLABS_API_KEY);
+  if (!hasProvider) {
+    return Response.json(
+      { error: "Server TTS is not configured." },
+      { status: 503 },
+    );
+  }
+
   const result = await synthesizeDictionaryTts(
     text,
     context.env,
@@ -309,7 +324,7 @@ export async function onRequestGet(context) {
 
   if (!result) {
     return Response.json(
-      { error: "Dictionary TTS is temporarily unavailable." },
+      { error: "Server TTS is temporarily unavailable." },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
   }

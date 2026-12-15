@@ -4,9 +4,18 @@ const showerImage = (number: string) =>
 export const showerSteps = [
   {
     id: "turn-on-water",
-    sentence: "Eric turns on the water.",
+    sentence: "Eric pulls the shower curtain shut.",
     translation: "Ele liga o chuveiro.",
     image: showerImage("01"),
+    audio:
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/turn-on-water.mp3",
+    alt: "Eric turns on the shower water.",
+  },
+  {
+    id: "turn-on-water",
+    sentence: "Eric turns on the water.",
+    translation: "Ele liga o chuveiro.",
+    image: showerImage("02"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/turn-on-water.mp3",
     alt: "Eric turns on the shower water.",
@@ -15,7 +24,7 @@ export const showerSteps = [
     id: "take-shower",
     sentence: "He takes a shower.",
     translation: "Ele toma banho.",
-    image: showerImage("02"),
+    image: showerImage("03"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/take-shower.mp3",
     alt: "Eric takes a shower.",
@@ -24,7 +33,7 @@ export const showerSteps = [
     id: "wash-hair",
     sentence: "He washes his hair with shampoo.",
     translation: "Ele lava o cabelo com xampu.",
-    image: showerImage("03"),
+    image: showerImage("04"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/wash-hair.mp3",
     alt: "Eric washes his hair with shampoo in the shower.",
@@ -33,7 +42,7 @@ export const showerSteps = [
     id: "wash-body",
     sentence: "He washes his body with soap.",
     translation: "Ele lava o corpo com sabonete.",
-    image: showerImage("04"),
+    image: showerImage("05"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/wash-body.mp3",
     alt: "Eric washes his body with soap in the shower.",
@@ -42,7 +51,7 @@ export const showerSteps = [
     id: "rinse-off",
     sentence: "He rinses off.",
     translation: "Ele enxágua o corpo.",
-    image: showerImage("05"),
+    image: showerImage("06"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/rinse-off.mp3",
     alt: "Eric rinses off under the shower water.",
@@ -51,7 +60,7 @@ export const showerSteps = [
     id: "turn-off-water",
     sentence: "He turns off the water.",
     translation: "Ele desliga o chuveiro.",
-    image: showerImage("06"),
+    image: showerImage("07"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/turn-off-water.mp3",
     alt: "Eric turns off the shower water.",
@@ -60,7 +69,7 @@ export const showerSteps = [
     id: "step-out-of-shower",
     sentence: "He steps out of the shower.",
     translation: "Ele sai do box.",
-    image: showerImage("07"),
+    image: showerImage("08"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/step-out-of-shower.mp3",
     alt: "Eric steps out of the shower onto a bath mat.",
@@ -69,7 +78,7 @@ export const showerSteps = [
     id: "dry-with-towel",
     sentence: "He dries himself with a towel.",
     translation: "Ele se seca com uma toalha.",
-    image: showerImage("08"),
+    image: showerImage("09"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/dry-with-towel.mp3",
     alt: "Eric dries himself with a towel.",
@@ -78,7 +87,7 @@ export const showerSteps = [
     id: "shave",
     sentence: "Then, he shaves.",
     translation: "Ele faz a barba.",
-    image: showerImage("09"),
+    image: showerImage("10"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/shave.mp3",
     alt: "Eric shaves in front of a mirror.",
@@ -87,7 +96,7 @@ export const showerSteps = [
     id: "dry-hair",
     sentence: "He dries his hair with a hair dryer.",
     translation: "Ele seca o cabelo com um secador.",
-    image: showerImage("10"),
+    image: showerImage("11"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/dry-hair.mp3",
     alt: "Eric dries his hair with a hair dryer.",
@@ -96,7 +105,7 @@ export const showerSteps = [
     id: "brush-hair",
     sentence: "He brushes his hair.",
     translation: "Ele escova o cabelo.",
-    image: showerImage("11"),
+    image: showerImage("12"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/brush-hair.mp3",
     alt: "Eric brushes his hair in front of a mirror.",
@@ -105,7 +114,7 @@ export const showerSteps = [
     id: "put-on-deodorant",
     sentence: "He puts on deodorant.",
     translation: "Ele passa desodorante.",
-    image: showerImage("12"),
+    image: showerImage("13"),
     audio:
       "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/put-on-deodorant.mp3",
     alt: "Eric applies deodorant under his arm.",

@@ -25,6 +25,8 @@ type AudioProps = {
   asButton?: boolean;
   showSpeedControl?: boolean;
   speechRate?: 1 | 0.75;
+  /** Velocidade inicial de um arquivo de áudio (ex.: botão de áudio lento). */
+  initialPlaybackRate?: 1 | 0.75;
   pauseAfterFirstMs?: number;
   fallbackText?: string;
   allowSpeechFallback?: boolean;
@@ -119,6 +121,7 @@ export const Audio = ({
   showPlayerControls = false,
   showSpeedControl = false,
   speechRate = 1,
+  initialPlaybackRate = 1,
   locked = false,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -130,13 +133,15 @@ export const Audio = ({
   const fallbackStartedRef = useRef(false);
   const speechFullTextRef = useRef("");
   const speechCompleteRef = useRef<(() => void) | undefined>(undefined);
-  const playbackRateRef = useRef<1 | 0.75>(1);
+  const playbackRateRef = useRef<1 | 0.75>(initialPlaybackRate);
   const [playing, setPlaying] = useState(false);
   const [loading, setLoading] = useState(false);
   const [ready, setReady] = useState(false);
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
-  const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
+  const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(
+    initialPlaybackRate,
+  );
   const [usingSpeechFallback, setUsingSpeechFallback] = useState(false);
 
   const sources = (typeof src === "string" ? [src] : [...src]).map((source) =>

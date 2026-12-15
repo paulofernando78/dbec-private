@@ -28,7 +28,7 @@ const coldUnitSlug = "unit-6-dressing-for-cold-weather";
 
 export default function DressingForWeather() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   return (
     <PageContainer>
@@ -60,9 +60,8 @@ export default function DressingForWeather() {
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           unit={hotUnitSlug}
-          accent={accent}
           sentences={[...hotWeatherSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -80,12 +79,11 @@ export default function DressingForWeather() {
                 <EverydayStepAudio
                   unit={hotUnitSlug}
                   index={index}
-                  accent={accent}
-                  sentence={everydaySentence(step.sentence, accent)}
+                  sentence={everydaySentence(step.sentence)}
                 />
                 <p className="font-bold leading-snug">
                   <InlineRichContent
-                    value={everydaySentenceContent(step.sentence, accent)}
+                    value={everydaySentenceContent(step.sentence)}
                   />
                 </p>
                 {showPortuguese && (
@@ -138,9 +136,8 @@ export default function DressingForWeather() {
 
         <EverydayFullAudio
           unit={coldUnitSlug}
-          accent={accent}
           sentences={[...coldWeatherSteps].map((item) =>
-            everydaySentence(item.sentence, accent),
+            everydaySentence(item.sentence),
           )}
         />
 
@@ -158,12 +155,11 @@ export default function DressingForWeather() {
                 <EverydayStepAudio
                   unit={coldUnitSlug}
                   index={index}
-                  accent={accent}
-                  sentence={everydaySentence(step.sentence, accent)}
+                  sentence={everydaySentence(step.sentence)}
                 />
                 <p className="font-bold leading-snug">
                   <InlineRichContent
-                    value={everydaySentenceContent(step.sentence, accent)}
+                    value={everydaySentenceContent(step.sentence)}
                   />
                 </p>
                 {showPortuguese && (

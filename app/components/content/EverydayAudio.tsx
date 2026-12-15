@@ -1,29 +1,39 @@
 import { Rabbit, Turtle } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
-import type { EnglishVariant } from "@/components/ui/LanguageVariantControls";
+import { useSession } from "@/hooks/useSession";
+import { ttsAudioUrl } from "@/utils/tts-audio-url";
 
+// O TTS do servidor grava em audio/learn/specific-purposes/everyday-activities,
+// então a pasta precisa espelhar essa navegação, não a URL pública /media.
 const audioRoot =
-  "/media/audio/learn/specific-purposes/everyday-activities/1.starting-the-day";
+  "learn/specific-purposes/everyday-activities/1.starting-the-day";
 
 type EverydayStepAudioProps = {
   unit: string;
   index: number;
-  accent: EnglishVariant;
   sentence: string;
 };
 
 export function EverydayStepAudio({
   unit,
   index,
-  accent,
   sentence,
 }: EverydayStepAudioProps) {
+  const session = useSession();
+  const folder = `${audioRoot}/${unit}/fast`;
+  const name = String(index + 1).padStart(2, "0");
+  // O endpoint serve o MP3 curado quando ele existe em local-media/R2; quando
+  // falta, sintetiza a frase e grava no mesmo caminho.
+  const src = session
+    ? ttsAudioUrl(sentence, { folder, name, kind: "example" })
+    : "";
+
   return (
     <div className="flex w-full flex-col gap-2">
       {(["fast", "slow"] as const).map((speed) => {
-        const src = `${audioRoot}/${unit}/${speed}/${String(index + 1).padStart(2, "0")}.mp3`;
-        const Icon = speed === "fast" ? Rabbit : Turtle;
+        const isSlow = speed === "slow";
+        const Icon = isSlow ? Turtle : Rabbit;
         return (
           <div key={speed} className="flex items-center gap-2">
             <span
@@ -36,10 +46,13 @@ export function EverydayStepAudio({
               asButton
               src={src}
               fallbackText={sentence}
-              speechLang={accent === "us" ? "en-US" : "en-GB"}
-              ariaLabel={`Play ${speed === "fast" ? "fast" : "slow"}: ${sentence}`}
+              speechLang="en-US"
+              ariaLabel={`Play ${speed}: ${sentence}`}
               wrapperClassName="min-w-0 flex-1"
-              speechRate={speed === "slow" ? 0.75 : 1}
+              // O áudio é gerado no ritmo natural e o botão lento reproduz a
+              // 0,75×, preservando o tom.
+              speechRate={isSlow ? 0.75 : 1}
+              initialPlaybackRate={isSlow ? 0.75 : 1}
             />
           </div>
         );
@@ -50,25 +63,29 @@ export function EverydayStepAudio({
 
 export function EverydayFullAudio({
   unit,
-  accent,
   sentences,
 }: {
   unit: string;
-  accent: EnglishVariant;
   sentences: string[];
 }) {
-  const src = `${audioRoot}/${unit}/audio.mp3`;
+  const session = useSession();
+  const folder = `${audioRoot}/${unit}`;
+  const text = sentences.join(" ");
+  const src = session
+    ? ttsAudioUrl(text, { folder, name: "audio", kind: "example" })
+    : "";
+
   return (
     <div
       className="mb-4 rounded-xl bg-(--background) p-3"
       aria-label="Áudio completo da aula"
     >
       <Audio
-        key={`${unit}-${accent}`}
+        key={unit}
         showPlayerControls
         src={src}
-        fallbackText={sentences.join(" ")}
-        speechLang={accent === "us" ? "en-US" : "en-GB"}
+        fallbackText={text}
+        speechLang="en-US"
         ariaLabel="Play full lesson audio"
       />
     </div>

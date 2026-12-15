@@ -10,21 +10,6 @@ import { GrammarTopicCards } from "@/features/Grammar";
 import { VocabularyTopicCards } from "@/features/Vocabulary";
 import { portuguese } from "@/helpers/content";
 
-type Accent = "us" | "uk";
-
-const accents: { id: Accent; label: string; image: string }[] = [
-  {
-    id: "us",
-    label: "American English",
-    image: "/media/images/flags/us.png",
-  },
-  {
-    id: "uk",
-    label: "British English",
-    image: "/media/images/flags/uk.png",
-  },
-];
-
 const brazilFlag = "/media/images/flags/br.png";
 
 const normalizeStressWord = (value: string) =>
@@ -308,7 +293,6 @@ const buildLegacyFormBlocks = (form: string, title: string): FormBlock[] => {
 };
 
 export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
-  const [accent, setAccent] = useState<Accent>("us");
   const [showPortuguese, setShowPortuguese] = useState(false);
   const usesPortugueseSupport = data.supportLanguage === "pt-BR";
 
@@ -316,28 +300,8 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
     <div className="rounded-2xl p-4">
       <div
         className="mb-4 flex gap-2"
-        aria-label="Pronunciation and translation options"
+        aria-label="Translation option"
       >
-        {accents.map(({ id, label, image }) => (
-          <Button
-            key={id}
-            ariaLabel={label}
-            pressed={accent === id}
-            onClick={() => setAccent(id)}
-            className={
-              accent === id ? "ring-2 ring-blue-500 text-blue-700!" : ""
-            }
-          >
-            <img
-              width="100"
-              height="100"
-              src={image}
-              alt=""
-              className="size-10 translate-y-[-0.1rem] object-contain"
-            />
-          </Button>
-        ))}
-
         <Button
           ariaLabel="Português do Brasil"
           pressed={showPortuguese}
@@ -380,8 +344,8 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                       typeof part === "string" ? part : (part.part ?? ""),
                     )
                     .join("");
-            const audioSource = audio?.[accent] ?? titleText;
-            const speechLang = accent === "uk" ? "en-GB" : "en-US";
+            const audioSource = audio?.us ?? titleText;
+            const speechLang = "en-US";
             const formBlocks: FormBlock[] =
               !form
                 ? []
@@ -459,7 +423,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                       action={<Audio
                         asButton
                         ariaLabel={`Play ${titleText}`}
-                        key={`${accent}-${audioSource}`}
+                        key={audioSource}
                         src={audioSource}
                         fallbackText={titleText}
                         speechLang={speechLang}

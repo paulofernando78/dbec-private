@@ -1,4 +1,4 @@
-export const maxTtsTextLength = 500;
+export const maxTtsTextLength = 2000;
 // A versão faz parte da URL: suba o número quando a voz ou o formato do áudio
 // mudar, para navegadores e CDN descartarem o áudio sintetizado anterior.
 // v12: dicionário passou a ser sintetizado pelo ElevenLabs.
@@ -35,14 +35,18 @@ const slug = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
-// Server TTS is generated only for the dictionary: the headword and its
-// examples. Every other page speaks with the browser voice.
+// Server TTS is generated only for the dictionary and for Everyday Activities.
+// Every other page speaks with the browser voice.
 export const dictionaryTtsFolderPrefix = "dictionary/";
+export const everydayActivitiesTtsFolderPrefix =
+  "learn/specific-purposes/everyday-activities/";
 
-export const isDictionaryTtsFolder = (folder?: string) =>
+export const isServerTtsFolder = (folder?: string) =>
   Boolean(
     folder &&
-      (folder === "dictionary" || folder.startsWith(dictionaryTtsFolderPrefix)),
+      (folder === "dictionary" ||
+        folder.startsWith(dictionaryTtsFolderPrefix) ||
+        folder.startsWith(everydayActivitiesTtsFolderPrefix)),
   );
 
 /** Hash curto do texto falado; é o `h` da URL e a metadata gravada no R2. */
@@ -75,12 +79,12 @@ export const dictionaryTtsFolder = (word: string) =>
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
 
-  // The server synthesizes only dictionary words and examples, and only up to
-  // maxTtsTextLength. Anything else is spoken by the browser voice.
+  // The server synthesizes only dictionary text and Everyday Activities, and
+  // only up to maxTtsTextLength. Anything else is spoken by the browser voice.
   if (
     !value ||
     value.length > maxTtsTextLength ||
-    !isDictionaryTtsFolder(options.folder)
+    !isServerTtsFolder(options.folder)
   ) {
     return "";
   }

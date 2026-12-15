@@ -25,7 +25,7 @@ const unitHref = "/everyday-activities/first-thing-in-the-morning";
 
 export default function FirstThingInTheMorning() {
   const language = useEverydayLanguage();
-  const { accent, showPortuguese } = language;
+  const { showPortuguese } = language;
 
   return (
     <PageContainer>
@@ -57,9 +57,8 @@ export default function FirstThingInTheMorning() {
           </h3>
           <EverydayFullAudio
             unit="unit-1-first-thing-in-the-morning"
-            accent={accent}
             sentences={[...morningSteps].map((item) =>
-              everydaySentence(item.sentence, accent),
+              everydaySentence(item.sentence),
             )}
           />
 
@@ -84,12 +83,11 @@ export default function FirstThingInTheMorning() {
                   <EverydayStepAudio
                     unit="unit-1-first-thing-in-the-morning"
                     index={index}
-                    accent={accent}
-                    sentence={everydaySentence(step.sentence, accent)}
+                    sentence={everydaySentence(step.sentence)}
                   />
                   <p className="mt-2 font-semibold">
                     <InlineRichContent
-                      value={everydaySentenceContent(step.sentence, accent)}
+                      value={everydaySentenceContent(step.sentence)}
                     />
                   </p>
                   {showPortuguese && (

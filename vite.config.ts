@@ -17,7 +17,13 @@ import { tmpdir } from "node:os";
 import { dirname, extname, resolve, sep } from "node:path";
 import { promisify } from "node:util";
 import { defineConfig, type Plugin } from "vite";
-import { synthesizeDictionaryTts, ttsVoiceTag } from "./functions/_dictionary-tts.mjs";
+import {
+  isEverydayActivitiesFolder,
+  isServerTtsFolder,
+  providerOrder,
+  synthesizeDictionaryTts,
+  ttsVoiceTag,
+} from "./functions/_dictionary-tts.mjs";
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
 import { parseTutorModels, tutorModelsError } from "./shared/ai-tutor-models.mjs";
@@ -142,7 +148,7 @@ const localTtsCacheRoot = () => resolve(process.cwd(), ".local-tts-cache");
 const localTtsMetaRoot = () => resolve(localTtsCacheRoot(), "meta");
 const localMediaAudioRoot = () => resolve(process.cwd(), "local-media", "audio");
 
-const ttsSegmentPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const ttsSegmentPattern = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
 
 const normalizeTtsFolder = (value?: string | null) => {
   if (!value) return null;
@@ -164,14 +170,6 @@ const normalizeTtsTextHash = (value?: string | null) => {
   const hash = value.trim().toLowerCase();
   return /^[0-9a-f]{8,64}$/.test(hash) ? hash : null;
 };
-
-// TTS exists only for the dictionary: the headword and its examples. Every
-// other page uses the browser voice, so refuse any other folder before
-// spending provider quota.
-const isDictionaryTtsFolder = (folder: string | null) =>
-  Boolean(
-    folder && (folder === "dictionary" || folder.startsWith("dictionary/")),
-  );
 
 const localTtsFileBase = (folder: string, name: string) =>
   resolve(localMediaAudioRoot(), folder, name);
@@ -887,24 +885,27 @@ const localAuth = (): Plugin => ({
 
         try {
           const url = new URL(request.url ?? "", "http://localhost");
+
+          const folder = normalizeTtsFolder(url.searchParams.get("folder"));
+          if (!isServerTtsFolder(folder)) {
+            response.statusCode = 403;
+            response.end(
+              JSON.stringify({
+                error:
+                  "TTS is only available for the dictionary and the everyday activities.",
+              }),
+            );
+            return;
+          }
+
+          const maxTextLength = isEverydayActivitiesFolder(folder) ? 2000 : 500;
           const text = url.searchParams
             .get("text")
             ?.replace(/\s+/g, " ")
             .trim();
-          if (!text || text.length > 500) {
+          if (!text || text.length > maxTextLength) {
             response.statusCode = 400;
             response.end(JSON.stringify({ error: "Invalid text." }));
-            return;
-          }
-
-          const folder = normalizeTtsFolder(url.searchParams.get("folder"));
-          if (!isDictionaryTtsFolder(folder)) {
-            response.statusCode = 403;
-            response.end(
-              JSON.stringify({
-                error: "TTS is only available for dictionary words and examples.",
-              }),
-            );
             return;
           }
 
@@ -969,10 +970,15 @@ const localAuth = (): Plugin => ({
           }
 
           if (!entry) {
-            if (!env.ELEVENLABS_API_KEY) {
+            const ttsProvider = providerOrder({ folder })[0];
+            const hasProvider =
+              ttsProvider === "gemini"
+                ? Boolean(env.GEMINI_API_KEY)
+                : Boolean(env.ELEVENLABS_API_KEY);
+            if (!hasProvider) {
               response.statusCode = 503;
               response.end(
-                JSON.stringify({ error: "Dictionary TTS is not configured." }),
+                JSON.stringify({ error: "Server TTS is not configured." }),
               );
               return;
             }
@@ -982,7 +988,7 @@ const localAuth = (): Plugin => ({
               response.statusCode = 503;
               response.end(
                 JSON.stringify({
-                  error: "Dictionary TTS is temporarily unavailable.",
+                  error: "Server TTS is temporarily unavailable.",
                 }),
               );
               return;
