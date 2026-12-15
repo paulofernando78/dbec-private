@@ -4834,5 +4834,44 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "waney",
+        "phonetics": "/ˈweɪ.ni/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "of timber, having a sloping or irregular edge where bark is missing, rather than a square corner",
+        "ptDefinition": "diz-se da madeira que tem uma borda inclinada ou irregular onde falta casca, em vez de um canto reto",
+        "examples": [
+          {
+            "enExample": "They used waney boards to give the fence a rough, rustic look.",
+            "ptExample": "Eles usaram tábuas com borda irregular para dar à cerca um visual rústico."
+          }
+        ],
+        "synonyms": ["uneven", "rough"],
+        "seeAlso": ["timber", "wood", "bark"]
+      },
+      {
+        "word": "wha",
+        "phonetics": "/wɑː/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "a Scottish word for “who” or “what”",
+        "ptDefinition": "palavra escocesa para “quem” ou “o que”",
+        "examples": [
+          {
+            "enExample": "“Wha went to the market today?” she asked in Scots.",
+            "ptExample": "“Quem foi ao mercado hoje?” ela perguntou em escocês."
+          }
+        ],
+        "synonyms": ["who", "what"],
+        "notes": [
+          {
+            "enNote": "Wha is a Scots dialect form and is not standard English.",
+            "ptNote": "Wha é uma forma do dialeto escocês e não é inglês padrão."
+          }
+        ]
+      }
+    ]
   }
 ]

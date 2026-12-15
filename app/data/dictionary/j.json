@@ -1220,5 +1220,47 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "jetty",
+        "phonetics": "/ˈdʒet.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wall or pier built out into water to protect a harbor or to guide the current",
+        "ptDefinition": "molhe ou píer construído na água para proteger um porto ou orientar a correnteza",
+        "examples": [
+          {
+            "enExample": "The wooden jetty stretched out into the lake.",
+            "ptExample": "O píer de madeira se estendia para dentro do lago."
+          },
+          {
+            "enExample": "Stone jetties keep the harbor entrance from filling with sand.",
+            "ptExample": "Os molhes de pedra impedem que a entrada do porto se encha de areia."
+          }
+        ],
+        "synonyms": ["pier", "dock", "wharf"],
+        "seeAlso": ["pier", "harbor", "dock"]
+      },
+      {
+        "word": "jive",
+        "phonetics": "/dʒaɪv/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a lively jazz dance, or the music for it; also to dance the jive or to talk in a joking or misleading way (informal)",
+        "ptDefinition": "jive, uma dança animada de jazz ou a música para ela; também dançar o jive ou falar de forma brincalhona ou enganosa (informal)",
+        "examples": [
+          {
+            "enExample": "They learned to dance the jive at the club.",
+            "ptExample": "Eles aprenderam a dançar o jive no clube."
+          },
+          {
+            "enExample": "Stop jiving with me and tell me the truth.",
+            "ptExample": "Pare de me enrolar e diga a verdade."
+          }
+        ],
+        "synonyms": ["swing", "dance"],
+        "seeAlso": ["dance", "swing"]
+      }
+    ]
   }
 ]

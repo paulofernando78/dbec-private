@@ -7089,5 +7089,24 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "rya",
+        "phonetics": "/ˈriː.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of Scandinavian handwoven rug with a thick pile and geometric patterns",
+        "ptDefinition": "um tipo de tapete escandinavo tecido à mão, com pelo grosso e padrões geométricos",
+        "examples": [
+          {
+            "enExample": "The living room was decorated with a colorful rya on the wooden floor.",
+            "ptExample": "A sala de estar estava decorada com um rya colorido no piso de madeira."
+          }
+        ],
+        "synonyms": ["rug", "carpet"],
+        "seeAlso": ["rug", "carpet"]
+      }
+    ]
   }
 ]

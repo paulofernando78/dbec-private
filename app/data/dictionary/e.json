@@ -6364,5 +6364,23 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "ex",
+        "phonetics": "/eks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a former husband, wife, or partner (informal); also the name of the letter X",
+        "ptDefinition": "ex-marido, ex-mulher ou ex-parceiro(a) (informal); também o nome da letra X",
+        "examples": [
+          {
+            "enExample": "She still talks to her ex every week.",
+            "ptExample": "Ela ainda conversa com o ex dela toda semana."
+          }
+        ],
+        "seeAlso": ["former", "partner"]
+      }
+    ]
   }
 ]

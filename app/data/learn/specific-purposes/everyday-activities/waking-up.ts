@@ -1,7 +1,7 @@
 import { underline } from "@/helpers/content";
 
 const morningImage = (number: string, version = "3") =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-first-thing-in-the-morning/${number}.avif?v=${version}`;
+  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-1-waking-up/${number}.avif?v=${version}`;
 
 export const morningSteps = [
   // 01
@@ -11,7 +11,7 @@ export const morningSteps = [
     translation: "O despertador do Eric toca.",
     image: morningImage("01"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/01.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/01.mp3",
     alt: "An alarm clock rings beside the bed.",
   },
   // 02
@@ -21,7 +21,7 @@ export const morningSteps = [
     translation: "Ele acorda.",
     image: morningImage("02"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/02.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/02.mp3",
     alt: "Eric wakes up in bed.",
   },
   // 03
@@ -31,7 +31,7 @@ export const morningSteps = [
     translation: "Ele sai da cama.",
     image: morningImage("03"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/03.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/03.mp3",
     alt: "Eric gets out of bed.",
   },
   // 04
@@ -41,7 +41,7 @@ export const morningSteps = [
     translation: "Ele entra no banheiro.",
     image: morningImage("04"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/04.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/04.mp3",
     alt: "Eric enters the bathroom.",
   },
   // 05
@@ -51,7 +51,7 @@ export const morningSteps = [
     translation: "Ele dá descarga.",
     image: morningImage("05"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/05.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/05.mp3",
     alt: "Eric flushes the toilet.",
   },
   // 06
@@ -61,7 +61,7 @@ export const morningSteps = [
     translation: "Ele lava as mãos.",
     image: morningImage("06"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-first-thing-in-the-morning/us/06.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/unit-1-waking-up/fast/06.mp3",
     alt: "Eric washes his hands at the sink.",
   },
 ];

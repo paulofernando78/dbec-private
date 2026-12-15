@@ -1,3 +1,8 @@
+import {
+  inflectedFormDetails,
+  type InflectedFormDetailKind,
+} from "../../shared/scrabble/inflections.mjs";
+
 export type DictionaryExample = {
   enExample?: string;
   ptExample?: string;
@@ -56,38 +61,144 @@ type IrregularVerbData = {
   forms?: IrregularVerbFormData[];
 };
 
-type InflectionKind = "past" | "past participle";
+const inflectionKindOrder: InflectedFormDetailKind[] = [
+  "plural",
+  "third-person singular",
+  "present participle",
+  "past",
+  "past participle",
+  "comparative",
+  "superlative",
+];
 
 const inflectionLabels: Record<
-  InflectionKind | "both",
-  { partOfSpeech: string; en: string; pt: string }
+  InflectedFormDetailKind,
+  {
+    partOfSpeech: string;
+    en: string;
+    pt: string;
+    enNoun: "verb" | "adjective" | null;
+    ptNoun: "verbo" | "adjetivo" | null;
+  }
 > = {
+  plural: {
+    partOfSpeech: "plural",
+    en: "plural",
+    pt: "o plural",
+    enNoun: null,
+    ptNoun: null,
+  },
+  "third-person singular": {
+    partOfSpeech: "third-person singular",
+    en: "third-person singular",
+    pt: "a terceira pessoa do singular",
+    enNoun: "verb",
+    ptNoun: "verbo",
+  },
+  "present participle": {
+    partOfSpeech: "present participle",
+    en: "present participle",
+    pt: "o particípio presente",
+    enNoun: "verb",
+    ptNoun: "verbo",
+  },
   past: {
     partOfSpeech: "past tense",
-    en: "The past tense",
-    pt: "O passado",
+    en: "past tense",
+    pt: "o passado",
+    enNoun: "verb",
+    ptNoun: "verbo",
   },
   "past participle": {
     partOfSpeech: "past participle",
-    en: "The past participle",
-    pt: "O particípio passado",
+    en: "past participle",
+    pt: "o particípio passado",
+    enNoun: "verb",
+    ptNoun: "verbo",
   },
-  both: {
-    partOfSpeech: "past tense and past participle",
-    en: "The past tense and past participle",
-    pt: "O passado e o particípio passado",
+  comparative: {
+    partOfSpeech: "comparative",
+    en: "comparative",
+    pt: "o comparativo",
+    enNoun: "adjective",
+    ptNoun: "adjetivo",
+  },
+  superlative: {
+    partOfSpeech: "superlative",
+    en: "superlative",
+    pt: "o superlativo",
+    enNoun: "adjective",
+    ptNoun: "adjetivo",
   },
 };
 
+const capitalize = (value: string) =>
+  value ? `${value[0].toUpperCase()}${value.slice(1)}` : value;
+
+const joinWith = (items: readonly string[], conjunction: string) =>
+  items.length <= 1
+    ? (items[0] ?? "")
+    : `${items.slice(0, -1).join(", ")} ${conjunction} ${items.at(-1)}`;
+
+// Constrói verbetes de flexão (“teeth — plural of tooth”, “took — past tense
+// of take”) sempre com `baseWord`, para a busca exibir também a palavra-base.
+const buildInflectionDefinition = ({
+  word,
+  baseWord,
+  kinds,
+  phonetics,
+}: {
+  word: string;
+  baseWord: string;
+  kinds: readonly InflectedFormDetailKind[];
+  phonetics?: string;
+}): DictionaryDefinition => {
+  const sortedKinds = inflectionKindOrder.filter((kind) =>
+    kinds.includes(kind),
+  );
+  const labels = sortedKinds.map((kind) => inflectionLabels[kind]);
+  const en = joinWith(
+    labels.map((label) => label.en),
+    "and",
+  );
+  const pt = joinWith(
+    labels.map((label) => label.pt),
+    "e",
+  );
+  const sameNoun = (key: "enNoun" | "ptNoun") => {
+    const noun = labels[0]?.[key];
+    return Boolean(noun) && labels.every((label) => label[key] === noun);
+  };
+  const enNoun = sameNoun("enNoun") ? labels[0].enNoun : null;
+  const ptNoun = sameNoun("ptNoun") ? labels[0].ptNoun : null;
+
+  return {
+    word,
+    baseWord,
+    ...(phonetics ? { phonetics } : {}),
+    partOfSpeech: `${en} of “${baseWord}”`,
+    enDefinition: `The ${en} ${enNoun ? `of the ${enNoun} ` : "of "}“${baseWord}”.`,
+    ptDefinition: `${capitalize(pt)} ${ptNoun ? `do ${ptNoun} ` : "de "}“${baseWord}”.`,
+    seeAlso: [baseWord],
+  };
+};
+
+const inflectionKey = (word: string, baseWord: string) =>
+  `${normalizeDictionaryWord(word)}|${normalizeDictionaryWord(baseWord)}`;
+
 // Constrói, a partir da tabela de verbos irregulares, verbetes como “took —
-// past tense of take”. A tabela é a fonte única: incluir uma forma nova lá já
-// a torna pesquisável no dicionário, sem duplicar dados nas letras.
-const buildInflectionDefinitions = (
+// past tense of take”, com a transcrição fonética e o tempo verbal exatos.
+const buildIrregularVerbDefinitions = (
   groups: readonly IrregularVerbData[],
 ): DictionaryDefinition[] => {
   const byForm = new Map<
     string,
-    { base: string; kinds: Set<InflectionKind>; phonetics?: string }
+    {
+      word: string;
+      base: string;
+      kinds: Set<"past" | "past participle">;
+      phonetics?: string;
+    }
   >();
 
   for (const group of groups) {
@@ -98,9 +209,10 @@ const buildInflectionDefinitions = (
       const word = form.form?.trim().toLowerCase();
       if (!word || word === base) continue;
 
-      const kind: InflectionKind =
+      const kind =
         form.kind === "past participle" ? "past participle" : "past";
-      const current = byForm.get(word);
+      const key = inflectionKey(word, base);
+      const current = byForm.get(key);
 
       if (current) {
         current.kinds.add(kind);
@@ -108,7 +220,8 @@ const buildInflectionDefinitions = (
         continue;
       }
 
-      byForm.set(word, {
+      byForm.set(key, {
+        word,
         base,
         kinds: new Set([kind]),
         phonetics: form.phonetics,
@@ -116,43 +229,141 @@ const buildInflectionDefinitions = (
     }
   }
 
-  return [...byForm.entries()].map(([word, { base, kinds, phonetics }]) => {
-    const isParticiple = kinds.has("past participle");
-    const isPast = kinds.has("past");
-    const label =
-      isPast && isParticiple
-        ? inflectionLabels.both
-        : inflectionLabels[isParticiple ? "past participle" : "past"];
-
-    return {
+  return [...byForm.values()].map(({ word, base, kinds, phonetics }) =>
+    buildInflectionDefinition({
       word,
       baseWord: base,
-      ...(phonetics ? { phonetics } : {}),
-      partOfSpeech: `${label.partOfSpeech} of “${base}”`,
-      enDefinition: `${label.en} of the verb “${base}”.`,
-      ptDefinition: `${label.pt} do verbo “${base}”.`,
-      seeAlso: [base],
-    };
-  });
+      kinds: [...kinds],
+      phonetics,
+    }),
+  );
 };
 
-const inflectionDefinitions = buildInflectionDefinitions(
+const irregularInflectionDefinitions = buildIrregularVerbDefinitions(
   irregularVerbs as IrregularVerbData[],
 );
 
-const inflectionDefinitionsByLetter = new Map<
+const irregularInflectionKeys = new Set(
+  irregularInflectionDefinitions.map((definition) =>
+    inflectionKey(definition.word, definition.baseWord ?? ""),
+  ),
+);
+
+const irregularInflectionsByLetter = new Map<
   string,
   DictionaryDefinition[]
 >();
 
-const inflectionDefinitionsForLetter = (letter: string) => {
-  let definitions = inflectionDefinitionsByLetter.get(letter);
+const irregularInflectionsForLetter = (letter: string) => {
+  let definitions = irregularInflectionsByLetter.get(letter);
   if (!definitions) {
-    definitions = inflectionDefinitions.filter((definition) =>
+    definitions = irregularInflectionDefinitions.filter((definition) =>
       definition.word.startsWith(letter),
     );
-    inflectionDefinitionsByLetter.set(letter, definitions);
+    irregularInflectionsByLetter.set(letter, definitions);
   }
+  return definitions;
+};
+
+const inflectionBasePattern =
+  /\b(?:plural|past|past tense|past and past participle|past participle|third-person singular|present participle|comparative|superlative)\s+of\s+(?:the\s+)?(?:verb\s+|adjective\s+|noun\s+)?[“"']?([a-z][a-z'-]*)/i;
+
+const looksLikeInflectionDefinition = (definition: DictionaryDefinition) =>
+  Boolean(definition.baseWord) ||
+  inflectionBasePattern.test(definition.partOfSpeech ?? "") ||
+  inflectionBasePattern.test(definition.enDefinition ?? "");
+
+// Muitos verbetes antigos já descrevem uma flexão no texto (“past tense of
+// ask”) sem declarar a palavra-base. A busca usa `baseWord` para mostrar o
+// verbete completo, então ele é extraído aqui uma vez.
+const withDerivedBaseWord = (
+  definition: DictionaryDefinition,
+): DictionaryDefinition => {
+  if (definition.baseWord) return definition;
+
+  const match =
+    inflectionBasePattern.exec(`${definition.partOfSpeech ?? ""} `) ??
+    inflectionBasePattern.exec(definition.enDefinition ?? "");
+  if (!match?.[1]) return definition;
+
+  const baseWord = match[1].toLowerCase();
+  return baseWord === normalizeDictionaryWord(definition.word)
+    ? definition
+    : { ...definition, baseWord };
+};
+
+const generatedInflectionsByLetter = new Map<
+  string,
+  DictionaryDefinition[]
+>();
+
+const generatedInflectionsForLetter = (
+  letter: string,
+  baseData: unknown,
+): DictionaryDefinition[] => {
+  const cached = generatedInflectionsByLetter.get(letter);
+  if (cached) return cached;
+
+  const rawDefinitions = flattenDictionaryDefinitions(baseData);
+  const knownWords = new Set(
+    rawDefinitions
+      .map((definition) => normalizeDictionaryWord(definition.word))
+      .filter(Boolean),
+  );
+  const rawInflectionKeys = new Set(
+    rawDefinitions
+      .filter((definition) => definition.baseWord)
+      .map((definition) =>
+        inflectionKey(definition.word, definition.baseWord ?? ""),
+      ),
+  );
+  const generated = new Map<string, DictionaryDefinition>();
+
+  for (const definition of irregularInflectionsForLetter(letter)) {
+    const key = inflectionKey(definition.word, definition.baseWord ?? "");
+    if (rawInflectionKeys.has(key) || generated.has(key)) continue;
+    generated.set(key, definition);
+  }
+
+  for (const definition of rawDefinitions) {
+    if (
+      definition.baseWord ||
+      looksLikeInflectionDefinition(definition) ||
+      definition.word.includes(" ")
+    ) {
+      continue;
+    }
+
+    const base = definition.word.trim().toLowerCase();
+    for (const detail of inflectedFormDetails(
+      base,
+      definition.partOfSpeech,
+      knownWords,
+    )) {
+      // Forma que já tem verbete próprio não recebe um segundo cartão igual.
+      if (knownWords.has(detail.form)) continue;
+
+      const key = inflectionKey(detail.form, base);
+      if (
+        rawInflectionKeys.has(key) ||
+        irregularInflectionKeys.has(key) ||
+        generated.has(key)
+      ) {
+        continue;
+      }
+      generated.set(
+        key,
+        buildInflectionDefinition({
+          word: detail.form,
+          baseWord: base,
+          kinds: detail.kinds,
+        }),
+      );
+    }
+  }
+
+  const definitions = [...generated.values()];
+  generatedInflectionsByLetter.set(letter, definitions);
   return definitions;
 };
 
@@ -175,7 +386,10 @@ export const loadDictionaryLetter = async (
   ].filter((definition) =>
     definition.word.toLowerCase().startsWith(normalizedLetter),
   );
-  const inflections = inflectionDefinitionsForLetter(normalizedLetter);
+  const inflections = generatedInflectionsForLetter(
+    normalizedLetter,
+    baseData,
+  );
 
   return [
     ...(Array.isArray(baseData) ? baseData : [baseData]),
@@ -194,7 +408,8 @@ export const flattenDictionaryDefinitions = (
     .filter(
       (definition): definition is DictionaryDefinition =>
         typeof definition?.word === "string",
-    );
+    )
+    .map(withDerivedBaseWord);
 };
 
 const dictionaryAlphabet = [..."abcdefghijklmnopqrstuvwxyz"];

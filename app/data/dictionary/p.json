@@ -10400,5 +10400,29 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "pee",
+        "phonetics": "/piː/",
+        "partOfSpeech": "verb, noun",
+        "enDefinition": "to urinate; the act of urinating (informal)",
+        "ptDefinition": "fazer xixi; xixi (informal)",
+        "examples": [
+          {
+            "enExample": "The little boy needed to pee before the long car ride.",
+            "ptExample": "O menino pequeno precisava fazer xixi antes da longa viagem de carro."
+          }
+        ],
+        "synonyms": ["urinate", "wee"],
+        "notes": [
+          {
+            "enNote": "Pee is an informal word; use urinate in formal writing or medical contexts.",
+            "ptNote": "Pee é uma palavra informal; use urinate em textos formais ou contextos médicos."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -179,10 +179,7 @@ export default function Locations() {
         </ol>
       </section>
 
-      <EverydayLessonSkeleton
-        id="retell-the-steps"
-        title="Retell the steps"
-      />
+      <EverydayLessonSkeleton id="retell-the-steps" title="Retell the steps" />
       <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref={unitHref} />
     </PageContainer>

@@ -9271,5 +9271,44 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "daw",
+        "phonetics": "/dɔː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a jackdaw, a small black and gray bird related to the crow; also a foolish person",
+        "ptDefinition": "gralha, uma ave pequena preta e cinza parente do corvo; também uma pessoa tola",
+        "examples": [
+          {
+            "enExample": "A daw perched on the roof and chattered loudly.",
+            "ptExample": "Uma gralha pousou no telhado e grasnou alto."
+          }
+        ],
+        "synonyms": ["jackdaw", "crow"],
+        "seeAlso": ["bird", "crow"]
+      },
+      {
+        "word": "dim",
+        "phonetics": "/dɪm/",
+        "partOfSpeech": "adjective, verb",
+        "enDefinition": "not bright, with little or weak light; also to make or become less bright",
+        "ptDefinition": "escuro, com pouca luz ou luz fraca; também tornar ou ficar menos brilhante",
+        "examples": [
+          {
+            "enExample": "The room was dim, so she turned on a lamp.",
+            "ptExample": "O quarto estava escuro, então ela acendeu um abajur."
+          },
+          {
+            "enExample": "Please dim the lights when the film starts.",
+            "ptExample": "Por favor, abaixe as luzes quando o filme começar."
+          }
+        ],
+        "synonyms": ["faint", "dark", "weak"],
+        "antonyms": ["bright", "clear"],
+        "seeAlso": ["light", "dark"]
+      }
+    ]
   }
 ]

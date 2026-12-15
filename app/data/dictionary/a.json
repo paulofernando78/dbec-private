@@ -10370,5 +10370,42 @@
         "seeAlso": ["straddle", "sit", "leg"]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "ail",
+        "phonetics": "/eɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cause someone pain, worry, or illness; to trouble or bother someone",
+        "ptDefinition": "afligir; causar dor, preocupação ou doença a alguém; incomodar",
+        "examples": [
+          {
+            "enExample": "The old dog ails from a bad leg, but he still enjoys his walks.",
+            "ptExample": "O cachorro velho sofre de uma perna ruim, mas ainda gosta de seus passeios."
+          },
+          {
+            "enExample": "What ails you? You’ve looked tired all morning.",
+            "ptExample": "O que você tem? Você parece cansado a manhã inteira."
+          }
+        ],
+        "synonyms": ["trouble", "afflict", "hurt"],
+        "seeAlso": ["illness", "pain"]
+      },
+      {
+        "word": "ar",
+        "phonetics": "/ɑːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the name of the letter R, or the sound that the letter represents",
+        "ptDefinition": "o nome da letra R em inglês, ou o som que essa letra representa",
+        "examples": [
+          {
+            "enExample": "The word “car” ends with the letter “ar.”",
+            "ptExample": "A palavra “car” termina com a letra “ar” (R)."
+          }
+        ],
+        "seeAlso": ["letter", "alphabet"]
+      }
+    ]
   }
 ]

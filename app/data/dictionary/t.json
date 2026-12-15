@@ -8616,5 +8616,53 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "tare",
+        "phonetics": "/ter/",
+        "partOfSpeech": "noun, verb",
+        "enDefinition": "a worthless weed that grows among crops, especially darnel; also the weight of an empty container subtracted when weighing goods",
+        "ptDefinition": "erva daninha que cresce entre plantações, especialmente o joio; também o peso da embalagem vazia descontado na pesagem de mercadorias",
+        "examples": [
+          {
+            "enExample": "The farmer pulled the tare from the wheat field before harvest.",
+            "ptExample": "O fazendeiro arrancou o joio do campo de trigo antes da colheita."
+          }
+        ],
+        "seeAlso": ["weed", "weight"]
+      },
+      {
+        "word": "tela",
+        "phonetics": "/ˈtiː.lə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin layer of tissue or membrane in the body; also a web-like structure",
+        "ptDefinition": "uma camada fina de tecido ou membrana no corpo; também uma estrutura semelhante a uma teia",
+        "examples": [
+          {
+            "enExample": "The surgeon carefully separated the tela from the surrounding tissue.",
+            "ptExample": "O cirurgião separou cuidadosamente a tela do tecido ao redor."
+          }
+        ],
+        "synonyms": ["membrane", "tissue"],
+        "seeAlso": ["membrane", "tissue"]
+      },
+      {
+        "word": "triclad",
+        "phonetics": "/ˈtraɪ.klæd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of free-living flatworm with a three-branched intestine, such as a planarian",
+        "ptDefinition": "um tipo de verme plano de vida livre com intestino de três ramificações, como a planária",
+        "examples": [
+          {
+            "enExample": "The biology students watched a triclad glide across the water under the microscope.",
+            "ptExample": "Os estudantes de biologia observaram uma planária deslizar sobre a água no microscópio."
+          }
+        ],
+        "synonyms": ["planarian", "flatworm"],
+        "seeAlso": ["worm", "planarian"]
+      }
+    ]
   }
 ]

@@ -27,8 +27,10 @@ import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/fa
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 const unitHref = "/everyday-activities/getting-dressed";
-const manAudio = "unit-5-getting-dressed/man";
-const womanAudio = "unit-5-getting-dressed/woman";
+const manAudio =
+  "section-1-starting-the-day/1-2-getting-ready/unit-5-getting-dressed/man";
+const womanAudio =
+  "section-1-starting-the-day/1-2-getting-ready/unit-5-getting-dressed/woman";
 
 type Step = {
   id: string;
@@ -62,7 +64,7 @@ export default function GettingDressed() {
           />
           <div className="p-3">
             <EverydayStepAudio
-              unit={unit}
+              folder={unit}
               index={index + offset}
               sentence={everydaySentence(step.sentence)}
             />
@@ -114,7 +116,7 @@ export default function GettingDressed() {
         <EverydayLanguageControls {...language} />
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
-          unit={manAudio}
+          folder={manAudio}
           sentences={[...gettingDressedSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -200,7 +202,7 @@ export default function GettingDressed() {
 
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
-          unit={womanAudio}
+          folder={womanAudio}
           sentences={[
             ...lauraDressingSteps,
             ...lauraPartySteps,

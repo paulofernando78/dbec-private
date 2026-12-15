@@ -35,19 +35,14 @@ const slug = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
-// Server TTS is synthesized only for the dictionary. Everyday Activities build
-// the same URL so curated MP3s stored under the lesson folder are served as-is,
-// but a missing file is not synthesized; it falls back to the browser voice.
+// Server TTS is synthesized only for the dictionary. Everyday Activities use
+// curated MP3s served straight from /media, so they never call this endpoint.
 export const dictionaryTtsFolderPrefix = "dictionary/";
-export const everydayActivitiesTtsFolderPrefix =
-  "learn/specific-purposes/everyday-activities/";
 
 export const isServerTtsFolder = (folder?: string) =>
   Boolean(
     folder &&
-      (folder === "dictionary" ||
-        folder.startsWith(dictionaryTtsFolderPrefix) ||
-        folder.startsWith(everydayActivitiesTtsFolderPrefix)),
+    (folder === "dictionary" || folder.startsWith(dictionaryTtsFolderPrefix)),
   );
 
 /** Hash curto do texto falado; é o `h` da URL e a metadata gravada no R2. */
@@ -68,9 +63,7 @@ export const ttsAudioName = (text: string) => {
   }
 
   const base = picked.join("-") || `audio-${shortHash(text)}`;
-  return words.length > picked.length
-    ? `${base}-${shortHash(text)}`
-    : base;
+  return words.length > picked.length ? `${base}-${shortHash(text)}` : base;
 };
 
 /** Audio compartilhado de uma palavra do dicionário. */
@@ -80,8 +73,8 @@ export const dictionaryTtsFolder = (word: string) =>
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
 
-  // The server synthesizes only dictionary text and Everyday Activities, and
-  // only up to maxTtsTextLength. Anything else is spoken by the browser voice.
+  // The server synthesizes only dictionary text, and only up to
+  // maxTtsTextLength. Anything else is spoken by the browser voice.
   if (
     !value ||
     value.length > maxTtsTextLength ||

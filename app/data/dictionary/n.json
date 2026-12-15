@@ -3479,5 +3479,23 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "neon",
+        "phonetics": "/ˈniː.ɒn/",
+        "partOfSpeech": "noun, adjective",
+        "enDefinition": "a colorless chemical gas used in glowing lights and signs; also a bright fluorescent light",
+        "ptDefinition": "gás químico incolor usado em luzes e letreiros luminosos; também uma luz fluorescente brilhante",
+        "examples": [
+          {
+            "enExample": "The diner’s neon sign glowed pink and blue in the dark.",
+            "ptExample": "O letreiro de neon da lanchonete brilhava em rosa e azul no escuro."
+          }
+        ],
+        "seeAlso": ["light", "sign", "gas"]
+      }
+    ]
   }
 ]

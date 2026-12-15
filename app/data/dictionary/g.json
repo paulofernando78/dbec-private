@@ -5644,5 +5644,24 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "grama",
+        "phonetics": "/ˈɡrɑː.mə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of North American grass, especially blue grama, often used as fodder",
+        "ptDefinition": "um tipo de capim norte-americano, especialmente o blue grama, usado como forragem",
+        "examples": [
+          {
+            "enExample": "Cattle grazed on the grama that covered the hills.",
+            "ptExample": "O gado pastava no capim que cobria as colinas."
+          }
+        ],
+        "synonyms": ["grass", "pasture"],
+        "seeAlso": ["grass", "prairie"]
+      }
+    ]
   }
 ]

@@ -23,8 +23,10 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/dressing-for-weather";
 
 const unitHref = "/everyday-activities/dressing-for-weather";
-const hotUnitSlug = "unit-6-dressing-for-hot-weather";
-const coldUnitSlug = "unit-6-dressing-for-cold-weather";
+const hotUnitSlug =
+  "section-1-starting-the-day/1-2-getting-ready/unit-6-dressing-for-hot-weather";
+const coldUnitSlug =
+  "section-1-starting-the-day/1-2-getting-ready/unit-6-dressing-for-cold-weather";
 
 export default function DressingForWeather() {
   const language = useEverydayLanguage();
@@ -59,7 +61,7 @@ export default function DressingForWeather() {
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
-          unit={hotUnitSlug}
+          folder={hotUnitSlug}
           sentences={[...hotWeatherSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -77,7 +79,7 @@ export default function DressingForWeather() {
               <EverydayImageSkeleton />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit={hotUnitSlug}
+                  folder={hotUnitSlug}
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />
@@ -110,7 +112,8 @@ export default function DressingForWeather() {
           <div>
             <p className="text-sm font-black">Thin vs. Thick clothes</p>
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              Light, thin fabrics for hot days; heavy, thick fabrics for cold days.
+              Light, thin fabrics for hot days; heavy, thick fabrics for cold
+              days.
             </p>
           </div>
           <div>
@@ -135,7 +138,7 @@ export default function DressingForWeather() {
         </div>
 
         <EverydayFullAudio
-          unit={coldUnitSlug}
+          folder={coldUnitSlug}
           sentences={[...coldWeatherSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -153,7 +156,7 @@ export default function DressingForWeather() {
               <EverydayImageSkeleton />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit={coldUnitSlug}
+                  folder={coldUnitSlug}
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />
@@ -185,10 +188,7 @@ export default function DressingForWeather() {
       </section>
 
       <EverydayLessonSkeleton id="practice" title="Practice" />
-      <EverydayLessonSkeleton
-        id="retell-the-steps"
-        title="Retell the steps"
-      />
+      <EverydayLessonSkeleton id="retell-the-steps" title="Retell the steps" />
       <EverydayLessonSkeleton id="questions" title="Questions" />
       <EverydayLessonNavigation currentHref={unitHref} />
     </PageContainer>

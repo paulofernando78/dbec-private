@@ -50,7 +50,7 @@ export default function TakingAShower() {
         <EverydayLanguageControls {...language} />
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
-          unit="unit-3-taking-a-shower"
+          folder="section-1-starting-the-day/1-2-getting-ready/unit-3-taking-a-shower"
           sentences={[...showerSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -75,7 +75,7 @@ export default function TakingAShower() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit="unit-3-taking-a-shower"
+                  folder="section-1-starting-the-day/1-2-getting-ready/unit-3-taking-a-shower"
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />

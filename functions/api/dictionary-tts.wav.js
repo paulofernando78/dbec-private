@@ -1,7 +1,6 @@
 import { readCookie, verifySession } from "../_auth.js";
 import {
   isDictionaryFolder,
-  isEverydayActivitiesFolder,
   isServerTtsFolder,
   providerOrder,
   synthesizeDictionaryTts,
@@ -10,8 +9,6 @@ import {
 import { wavToMp3 } from "../_mp3.mjs";
 
 const maxDictionaryTextLength = 500;
-// Uma lição pode falar todos os passos de uma vez ("áudio completo").
-const maxCourseTextLength = 2000;
 const cacheControl = "public, max-age=31536000, immutable";
 const legacyCachePrefix = "tts-cache/v4";
 
@@ -19,8 +16,11 @@ const encoder = new TextEncoder();
 
 // Pastas e nomes chegam do cliente, então são tratados como entrada não
 // confiável: cada segmento vira [a-z0-9-] (o ponto só aparece em nomes como
-// "1.starting-the-day") e nada pode escapar da raiz.
+// "1.starting-the-day") e nada pode escapar da raiz. O limite de tamanho
+// acomoda a navegação completa (secção / subsecção / unidade).
 const segmentPattern = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
+
+const maxFolderLength = 160;
 
 const normalizeFolder = (value) => {
   if (!value) return null;
@@ -28,7 +28,7 @@ const normalizeFolder = (value) => {
   if (parts.length > 8) return null;
   if (!parts.every((part) => segmentPattern.test(part))) return null;
   const folder = parts.join("/");
-  return folder.length <= 120 ? folder : null;
+  return folder.length <= maxFolderLength ? folder : null;
 };
 
 const normalizeName = (value) => {
@@ -199,18 +199,14 @@ export async function onRequestGet(context) {
   if (!isServerTtsFolder(folder)) {
     return Response.json(
       {
-        error:
-          "TTS is only available for the dictionary and the everyday activities.",
+        error: "TTS is only available for the dictionary.",
       },
       { status: 403, headers: { "Cache-Control": "no-store" } },
     );
   }
 
-  const maxTextLength = isEverydayActivitiesFolder(folder)
-    ? maxCourseTextLength
-    : maxDictionaryTextLength;
   const rawText = url.searchParams.get("text")?.trim();
-  if (!rawText || rawText.length > maxTextLength) {
+  if (!rawText || rawText.length > maxDictionaryTextLength) {
     return Response.json({ error: "Invalid text." }, { status: 400 });
   }
 
@@ -298,8 +294,8 @@ export async function onRequestGet(context) {
     }
   }
 
-  // Só o dicionário é sintetizado no servidor. Para as lições, um MP3 curado
-  // no caminho já foi servido acima; se falta, a página usa a voz do navegador.
+  // Só o dicionário é sintetizado no servidor; as lições usam MP3s curados
+  // servidos em /media, sem passar por aqui.
   if (!isDictionaryFolder(folder)) {
     return Response.json(
       { error: "Audio not available." },

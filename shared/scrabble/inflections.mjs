@@ -411,6 +411,7 @@ const DOUBLE_VERBS = new Set([
   "control",
   "defer",
   "deter",
+  "embed",
   "emit",
   "equip",
   "excel",
@@ -606,6 +607,209 @@ const looksLikeInflectedVerb = (word, knownWords) => {
   return false;
 };
 
+// A maioria das formas irregulares serve como passado e particípio
+// (“made”, “found”). Estas listas guardam as exceções que são só uma coisa.
+const IRREGULAR_VERB_PAST_ONLY = new Set([
+  "arise:arose",
+  "awake:awoke",
+  "be:was",
+  "be:were",
+  "bear:bore",
+  "become:became",
+  "begin:began",
+  "bend:bent",
+  "bind:bound",
+  "bite:bit",
+  "bleed:bled",
+  "blow:blew",
+  "break:broke",
+  "breed:bred",
+  "build:built",
+  "buy:bought",
+  "catch:caught",
+  "choose:chose",
+  "cling:clung",
+  "come:came",
+  "creep:crept",
+  "deal:dealt",
+  "dig:dug",
+  "do:did",
+  "draw:drew",
+  "drink:drank",
+  "drive:drove",
+  "eat:ate",
+  "fall:fell",
+  "feed:fed",
+  "feel:felt",
+  "fight:fought",
+  "find:found",
+  "flee:fled",
+  "fling:flung",
+  "fly:flew",
+  "forbid:forbade",
+  "foresee:foresaw",
+  "forget:forgot",
+  "forgive:forgave",
+  "freeze:froze",
+  "get:got",
+  "give:gave",
+  "go:went",
+  "grind:ground",
+  "grow:grew",
+  "hang:hung",
+  "hear:heard",
+  "hide:hid",
+  "hold:held",
+  "keep:kept",
+  "kneel:knelt",
+  "know:knew",
+  "lay:laid",
+  "lead:led",
+  "leave:left",
+  "lend:lent",
+  "lie:lay",
+  "light:lit",
+  "lose:lost",
+  "make:made",
+  "mean:meant",
+  "meet:met",
+  "mistake:mistook",
+  "overcome:overcame",
+  "overtake:overtook",
+  "pay:paid",
+  "rebuild:rebuilt",
+  "repay:repaid",
+  "retell:retold",
+  "rewrite:rewrote",
+  "ride:rode",
+  "ring:rang",
+  "rise:rose",
+  "run:ran",
+  "say:said",
+  "see:saw",
+  "seek:sought",
+  "sell:sold",
+  "send:sent",
+  "shake:shook",
+  "shine:shone",
+  "shoot:shot",
+  "shrink:shrank",
+  "sing:sang",
+  "sink:sank",
+  "sit:sat",
+  "sleep:slept",
+  "speak:spoke",
+  "speed:sped",
+  "spend:spent",
+  "spring:sprang",
+  "stand:stood",
+  "steal:stole",
+  "stick:stuck",
+  "sting:stung",
+  "stink:stank",
+  "strike:struck",
+  "strive:strove",
+  "swear:swore",
+  "sweep:swept",
+  "swim:swam",
+  "swing:swung",
+  "take:took",
+  "teach:taught",
+  "tear:tore",
+  "tell:told",
+  "think:thought",
+  "throw:threw",
+  "tread:trod",
+  "undergo:underwent",
+  "wake:woke",
+  "wear:wore",
+  "weave:wove",
+  "weep:wept",
+  "win:won",
+  "wind:wound",
+  "withdraw:withdrew",
+  "withhold:withheld",
+  "wring:wrung",
+  "write:wrote",
+]);
+
+const IRREGULAR_VERB_PARTICIPLE_ONLY = new Set([
+  "arise:arisen",
+  "awake:awoken",
+  "be:been",
+  "bear:borne",
+  "beat:beaten",
+  "begin:begun",
+  "bite:bitten",
+  "blow:blown",
+  "break:broken",
+  "choose:chosen",
+  "do:done",
+  "draw:drawn",
+  "drink:drunk",
+  "drive:driven",
+  "eat:eaten",
+  "fall:fallen",
+  "fly:flown",
+  "forbid:forbidden",
+  "foresee:foreseen",
+  "forget:forgotten",
+  "forgive:forgiven",
+  "freeze:frozen",
+  "get:gotten",
+  "give:given",
+  "go:gone",
+  "grow:grown",
+  "hide:hidden",
+  "know:known",
+  "lie:lain",
+  "mistake:mistaken",
+  "overtake:overtaken",
+  "prove:proven",
+  "rewrite:rewritten",
+  "ride:ridden",
+  "ring:rung",
+  "rise:risen",
+  "see:seen",
+  "sew:sewn",
+  "shake:shaken",
+  "shave:shaven",
+  "show:shown",
+  "shrink:shrunk",
+  "sing:sung",
+  "sink:sunk",
+  "sow:sown",
+  "speak:spoken",
+  "spring:sprung",
+  "steal:stolen",
+  "stink:stunk",
+  "strive:striven",
+  "swear:sworn",
+  "swell:swollen",
+  "swim:swum",
+  "take:taken",
+  "tear:torn",
+  "throw:thrown",
+  "tread:trodden",
+  "undergo:undergone",
+  "wake:woken",
+  "wear:worn",
+  "weave:woven",
+  "withdraw:withdrawn",
+  "write:written",
+]);
+
+const IRREGULAR_ADJECTIVE_FORM_WORDS = new Set(
+  [...IRREGULAR_ADJECTIVES.values()].flat(),
+);
+
+const irregularVerbKinds = (base, form) => {
+  const key = `${base}:${form}`;
+  if (IRREGULAR_VERB_PAST_ONLY.has(key)) return ["past"];
+  if (IRREGULAR_VERB_PARTICIPLE_ONLY.has(key)) return ["past participle"];
+  return ["past", "past participle"];
+};
+
 const formsFor = (word, partOfSpeech, knownWords) => {
   const words = tokens(partOfSpeech);
   if (words.some((token) => BLOCKED.has(token))) return [];
@@ -619,17 +823,16 @@ const formsFor = (word, partOfSpeech, knownWords) => {
     return [];
   }
 
-  // Entradas que já são uma forma flexionada (“seemed”, “nitpicks”,
-  // “slipped”) não geram outras formas.
-  if (
-    words.includes("verb") &&
-    !words.includes("noun") &&
-    looksLikeInflectedVerb(word, knownWords)
-  ) {
-    return [];
-  }
-
-  const forms = new Set();
+  const details = new Map();
+  const add = (form, kinds) => {
+    if (!form || form === word || !/^[a-z]{2,15}$/.test(form)) return;
+    const current = details.get(form);
+    if (current) {
+      for (const kind of kinds) current.add(kind);
+    } else {
+      details.set(form, new Set(kinds));
+    }
+  };
 
   if (words.includes("noun")) {
     const looksPlural =
@@ -640,31 +843,48 @@ const formsFor = (word, partOfSpeech, knownWords) => {
         (knownWords?.has(word.slice(0, -1)) ||
           (word.endsWith("ies") && knownWords?.has(`${word.slice(0, -3)}y`))));
     if (!looksPlural && (word.length > 2 || IRREGULAR_NOUNS.has(word))) {
-      forms.add(plural(word));
+      add(plural(word), ["plural"]);
     }
   }
 
-  if (words.includes("verb")) {
-    for (const form of thirdPerson(word)) forms.add(form);
-    forms.add(gerund(word));
+  // Entradas que já são uma forma verbal flexionada (“seemed”, “nitpicks”,
+  // “slipped”) não geram novas formas verbais.
+  if (words.includes("verb") && !looksLikeInflectedVerb(word, knownWords)) {
+    for (const form of thirdPerson(word)) {
+      add(form, ["third-person singular"]);
+    }
+    add(gerund(word), ["present participle"]);
     const irregular = IRREGULAR_VERBS.get(word);
     if (irregular) {
-      for (const form of irregular) forms.add(form);
+      for (const form of irregular) {
+        add(form, irregularVerbKinds(word, form));
+      }
     } else {
-      forms.add(pastSimple(word));
+      add(pastSimple(word), ["past", "past participle"]);
     }
   }
 
-  if (words.includes("adjective")) {
-    for (const form of comparative(word) ?? []) forms.add(form);
+  if (
+    words.includes("adjective") &&
+    !IRREGULAR_ADJECTIVE_FORM_WORDS.has(word)
+  ) {
+    const forms = comparative(word) ?? [];
+    if (forms[0]) add(forms[0], ["comparative"]);
+    if (forms[1]) add(forms[1], ["superlative"]);
   }
 
-  return [...forms].filter(
-    (form) => form && form !== word && /^[a-z]{2,15}$/.test(form),
-  );
+  return [...details.entries()].map(([form, kinds]) => ({
+    form,
+    kinds: [...kinds],
+  }));
 };
 
-export const inflectedForms = (word, partOfSpeech, knownWords) => {
+export const inflectedFormDetails = (word, partOfSpeech, knownWords) => {
   const normalized = String(word ?? "").trim().toLowerCase();
   return formsFor(normalized, partOfSpeech, knownWords);
 };
+
+export const inflectedForms = (word, partOfSpeech, knownWords) =>
+  inflectedFormDetails(word, partOfSpeech, knownWords).map(
+    ({ form }) => form,
+  );

@@ -2,7 +2,7 @@ export type EverydayUnit = {
   number: number;
   title: string;
   group?: string;
-  /** Subsecção desta unidade dentro da secção (ex.: “Waking Up”). */
+  /** Subsecção desta unidade dentro da secção (ex.: “Getting Up”). */
   subsection?: string;
   href?: string;
 };
@@ -20,14 +20,14 @@ export const everydaySections: EverydaySection[] = [
     units: [
       {
         number: 1,
-        title: "First Thing in the Morning",
-        subsection: "Waking Up",
-        href: "/everyday-activities/first-thing-in-the-morning",
+        title: "Waking Up",
+        subsection: "Getting Up",
+        href: "/everyday-activities/waking-up",
       },
       {
         number: 2,
         title: "Making a Bed",
-        subsection: "Waking Up",
+        subsection: "Getting Up",
         href: "/everyday-activities/making-the-bed",
       },
       {

@@ -24,7 +24,8 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/making-the-bed";
 
 const unitHref = "/everyday-activities/making-the-bed";
-const unitSlug = "unit-2-making-a-bed";
+const unitSlug =
+  "section-1-starting-the-day/1-1-getting-up/unit-2-making-a-bed";
 
 export default function MakingTheBed() {
   const language = useEverydayLanguage();
@@ -55,7 +56,7 @@ export default function MakingTheBed() {
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
-          unit={unitSlug}
+          folder={unitSlug}
           sentences={[...bedSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -80,7 +81,7 @@ export default function MakingTheBed() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit={unitSlug}
+                  folder={unitSlug}
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />
@@ -91,9 +92,7 @@ export default function MakingTheBed() {
                 </p>
                 {showPortuguese && (
                   <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                    <InlineRichContent
-                      value={[portuguese(step.translation)]}
-                    />
+                    <InlineRichContent value={[portuguese(step.translation)]} />
                   </p>
                 )}
               </div>
@@ -139,10 +138,7 @@ export default function MakingTheBed() {
           className="mt-5 rounded-xl bg-(--background) p-4"
           aria-labelledby="special-attention-heading"
         >
-          <h3
-            id="special-attention-heading"
-            className="text-xl font-black"
-          >
+          <h3 id="special-attention-heading" className="text-xl font-black">
             For Special Attention
           </h3>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
@@ -151,9 +147,7 @@ export default function MakingTheBed() {
                 {note.english}
                 {showPortuguese && (
                   <p className="mt-1 text-slate-600 dark:text-slate-300">
-                    <InlineRichContent
-                      value={[portuguese(note.portuguese)]}
-                    />
+                    <InlineRichContent value={[portuguese(note.portuguese)]} />
                   </p>
                 )}
               </li>

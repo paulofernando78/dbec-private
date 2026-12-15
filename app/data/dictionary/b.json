@@ -9565,5 +9565,48 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "bacon",
+        "phonetics": "/ˈbeɪ.kən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "salted and smoked meat from a pig, usually cut into thin slices and cooked for breakfast",
+        "ptDefinition": "bacon; carne de porco salgada e defumada, geralmente cortada em fatias finas e frita no café da manhã",
+        "examples": [
+          {
+            "enExample": "We had eggs, toast, and bacon for breakfast.",
+            "ptExample": "Comemos ovos, torradas e bacon no café da manhã."
+          },
+          {
+            "enExample": "The shop sells several kinds of bacon, including smoked and maple-cured.",
+            "ptExample": "A loja vende vários tipos de bacon, incluindo defumado e curado com bordo."
+          }
+        ],
+        "synonyms": ["pork"],
+        "seeAlso": ["pork", "breakfast"]
+      },
+      {
+        "word": "bo",
+        "phonetics": "/boʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a close friend, pal, or boyfriend (informal)",
+        "ptDefinition": "amigo, parceiro ou namorado (informal)",
+        "examples": [
+          {
+            "enExample": "He went to the game with his bo and a few other friends.",
+            "ptExample": "Ele foi ao jogo com o amigo dele e mais alguns amigos."
+          }
+        ],
+        "synonyms": ["pal", "buddy", "friend"],
+        "notes": [
+          {
+            "enNote": "Bo is mainly used in informal American English.",
+            "ptNote": "Bo é usado principalmente no inglês americano informal."
+          }
+        ]
+      }
+    ]
   }
 ]

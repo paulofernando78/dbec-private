@@ -5885,5 +5885,37 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "fipple",
+        "phonetics": "/ˈfɪp.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the small mouthpiece of a recorder or similar wind instrument that directs the player’s breath",
+        "ptDefinition": "a boquilha ou bocal de uma flauta doce ou instrumento semelhante, que direciona o sopro do músico",
+        "examples": [
+          {
+            "enExample": "The fipple of the recorder was chipped, so the note sounded breathy.",
+            "ptExample": "A boquilha da flauta doce estava lascada, então a nota soou com ar."
+          }
+        ],
+        "seeAlso": ["recorder", "flute", "mouthpiece"]
+      },
+      {
+        "word": "fungo",
+        "phonetics": "/ˈfʌŋ.ɡoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "in baseball, a ball hit high into the air for a fielder to catch as practice; also the act of hitting such a ball",
+        "ptDefinition": "no beisebol, uma bola alta lançada para um defensor pegar como treino; também o ato de rebater essa bola",
+        "examples": [
+          {
+            "enExample": "The coach hit a fungo to the shortstop during warm-ups.",
+            "ptExample": "O técnico rebateu uma bola alta para o interbases durante o aquecimento."
+          }
+        ],
+        "seeAlso": ["baseball", "practice"]
+      }
+    ]
   }
 ]

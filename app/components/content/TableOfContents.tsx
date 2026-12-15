@@ -6,7 +6,7 @@ import { InlineRichContent } from "@/components/content/InlineRichContent";
 import type { RichContent } from "@/helpers/content";
 import { ArrowUpRight, BookOpenText, Link2 } from "lucide-react";
 
-type TableOfContentsItem = {
+export type TableOfContentsItem = {
   title?: RichContent | string;
   description?: RichContent | string;
   /** Âncora na mesma página: salta para a secção. */
@@ -47,9 +47,7 @@ export const TableOfContents = ({
 
   return (
     <Card className="mb-4 bg-(--surface) font-oswald text-lg">
-      <div
-        className="flex gap-2"
-      >
+      <div className="flex gap-2">
         {HeaderIcon && (
           <HeaderIcon
             aria-hidden="true"
@@ -79,15 +77,25 @@ export const TableOfContents = ({
                 )}
 
                 {item.href && (
-                  <li className={`flex items-center gap-2 py-1 ${item.className ?? ""}`}>
+                  <li
+                    className={`flex items-center gap-2 py-1 ${item.className ?? ""}`}
+                  >
                     <Button
                       href={`#${item.href}`}
                       ariaLabel={`Go to ${typeof item.label === "string" ? item.label : "section"}`}
-                      icon={ItemIcon ? (
-                        <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                      ) : (
-                        <Link2 aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                      )}
+                      icon={
+                        ItemIcon ? (
+                          <ItemIcon
+                            aria-hidden="true"
+                            className={item.iconClassName ?? itemIconClassName}
+                          />
+                        ) : (
+                          <Link2
+                            aria-hidden="true"
+                            className={item.iconClassName ?? itemIconClassName}
+                          />
+                        )
+                      }
                       className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
                     />
                     {item.label && (
@@ -104,28 +112,54 @@ export const TableOfContents = ({
                 )}
 
                 {item.to && (
-                  <li className={`flex items-center gap-2 py-1 ${item.className ?? ""}`}>
+                  <li
+                    className={`flex items-center gap-2 py-1 ${item.className ?? ""}`}
+                  >
                     {isExternalUrl(item.to) ? (
                       <Button
                         href={item.to}
                         target="_blank"
                         rel="noreferrer"
                         ariaLabel={`Open ${typeof item.label === "string" ? item.label : "page"}`}
-                        icon={ItemIcon ? (
-                          <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                        ) : (
-                          <ArrowUpRight aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                        )}
+                        icon={
+                          ItemIcon ? (
+                            <ItemIcon
+                              aria-hidden="true"
+                              className={
+                                item.iconClassName ?? itemIconClassName
+                              }
+                            />
+                          ) : (
+                            <ArrowUpRight
+                              aria-hidden="true"
+                              className={
+                                item.iconClassName ?? itemIconClassName
+                              }
+                            />
+                          )
+                        }
                         className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
                       />
                     ) : (
                       <Button
                         ariaLabel={`Open ${typeof item.label === "string" ? item.label : "page"}`}
-                        icon={ItemIcon ? (
-                          <ItemIcon aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                        ) : (
-                          <BookOpenText aria-hidden="true" className={item.iconClassName ?? itemIconClassName} />
-                        )}
+                        icon={
+                          ItemIcon ? (
+                            <ItemIcon
+                              aria-hidden="true"
+                              className={
+                                item.iconClassName ?? itemIconClassName
+                              }
+                            />
+                          ) : (
+                            <BookOpenText
+                              aria-hidden="true"
+                              className={
+                                item.iconClassName ?? itemIconClassName
+                              }
+                            />
+                          )
+                        }
                         className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--text-color)"
                         onClick={() => navigate(item.to!)}
                       />
@@ -138,7 +172,9 @@ export const TableOfContents = ({
                       )}
                       {item.description && (
                         <span className="block text-sm uppercase text-slate-500">
-                          <InlineRichContent value={toValue(item.description)} />
+                          <InlineRichContent
+                            value={toValue(item.description)}
+                          />
                         </span>
                       )}
                     </div>

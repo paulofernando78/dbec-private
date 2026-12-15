@@ -14,7 +14,10 @@ import {
   everydaySentenceContent,
   useEverydayLanguage,
 } from "@/components/content/EverydayLanguageControls";
-import { brushingSteps, brushingVerbBlanks } from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
+import {
+  brushingSteps,
+  brushingVerbBlanks,
+} from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function BrushingYourTeethFlossing() {
@@ -48,7 +51,7 @@ export default function BrushingYourTeethFlossing() {
         <EverydayLanguageControls {...language} />
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
-          unit="unit-4-brushing-your-teeth-flossing"
+          folder="section-1-starting-the-day/1-2-getting-ready/unit-4-brushing-your-teeth-flossing"
           sentences={[...brushingSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -73,7 +76,7 @@ export default function BrushingYourTeethFlossing() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  unit="unit-4-brushing-your-teeth-flossing"
+                  folder="section-1-starting-the-day/1-2-getting-ready/unit-4-brushing-your-teeth-flossing"
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />

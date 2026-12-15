@@ -5207,5 +5207,28 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "idol",
+        "phonetics": "/ˈaɪ.dəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an image or statue of a god that is worshipped; also a person who is greatly admired",
+        "ptDefinition": "imagem ou estátua de um deus adorada como ídolo; também uma pessoa muito admirada",
+        "examples": [
+          {
+            "enExample": "The singer is an idol for many young fans.",
+            "ptExample": "O cantor é um ídolo para muitos fãs jovens."
+          },
+          {
+            "enExample": "The ancient temple contained a gold idol.",
+            "ptExample": "O templo antigo continha um ídolo de ouro."
+          }
+        ],
+        "synonyms": ["icon", "hero", "star"],
+        "seeAlso": ["admire", "worship"]
+      }
+    ]
   }
 ]

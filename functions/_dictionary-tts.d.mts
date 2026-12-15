@@ -21,17 +21,13 @@ export type DictionaryTtsOptions = {
 
 export const defaultCooldownSeconds: number;
 
-export const defaultEverydayVoiceId: string;
-
 export const audiobookFolderPrefix: string;
 
-export const everydayActivitiesFolderPrefix: string;
-
-export function providerOrder(options?: DictionaryTtsOptions): DictionaryTtsProvider[];
+export function providerOrder(
+  options?: DictionaryTtsOptions,
+): DictionaryTtsProvider[];
 
 export function isAudiobookFolder(folder?: string | null): boolean;
-
-export function isEverydayActivitiesFolder(folder?: string | null): boolean;
 
 export function isDictionaryFolder(folder?: string | null): boolean;
 
@@ -45,14 +41,14 @@ export function resolveDictionaryModel(
   env: Record<string, string | undefined>,
 ): string | undefined;
 
-export function resolveEverydayModel(
-  env: Record<string, string | undefined>,
-): string | undefined;
-
 export function resolveTtsVoice(
   env: Record<string, string | undefined>,
   options?: DictionaryTtsOptions,
-): { voice: string | undefined; style: string | undefined; language: string | undefined };
+): {
+  voice: string | undefined;
+  style: string | undefined;
+  language: string | undefined;
+};
 
 export function ttsVoiceTag(
   env: Record<string, string | undefined>,

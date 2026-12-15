@@ -161,9 +161,19 @@ export const rankDictionaryMatches = (
     if (!unique.has(key)) unique.set(key, entry);
   }
 
-  // Uma flexão (“took”) aponta para o verbo base (“take”): mostra também o
-  // verbete do base para o aluno ver o significado completo da palavra.
-  for (const entry of [...unique.values()]) {
+  // Uma flexão (“took”) aponta para a palavra-base (“take”): o verbete do
+  // base entra logo depois dela, para o aluno ver o significado completo antes
+  // de qualquer outro resultado e sem depender do limite de cartões.
+  const ordered: DictionaryDefinition[] = [];
+  const emitted = new Set<string>();
+
+  for (const entry of unique.values()) {
+    const key = entryKey(entry);
+    if (emitted.has(key)) continue;
+
+    emitted.add(key);
+    ordered.push(entry);
+
     if (!entry.baseWord) continue;
 
     const base = definitions.find(
@@ -173,9 +183,12 @@ export const rankDictionaryMatches = (
     );
     if (!base) continue;
 
-    const key = entryKey(base);
-    if (!unique.has(key)) unique.set(key, base);
+    const baseKey = entryKey(base);
+    if (emitted.has(baseKey)) continue;
+
+    emitted.add(baseKey);
+    ordered.push(base);
   }
 
-  return [...unique.values()].slice(0, limit);
+  return ordered.slice(0, limit);
 };

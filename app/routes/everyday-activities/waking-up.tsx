@@ -18,12 +18,13 @@ import {
   morningSteps,
   morningQuestions,
   morningVerbBlanks,
-} from "@/data/learn/specific-purposes/everyday-activities/first-thing-in-the-morning";
+} from "@/data/learn/specific-purposes/everyday-activities/waking-up";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
-const unitHref = "/everyday-activities/first-thing-in-the-morning";
+const unitHref = "/everyday-activities/waking-up";
+const unitFolder = "section-1-starting-the-day/1-1-getting-up/unit-1-waking-up";
 
-export default function FirstThingInTheMorning() {
+export default function WakingUp() {
   const language = useEverydayLanguage();
   const { showPortuguese } = language;
 
@@ -31,7 +32,7 @@ export default function FirstThingInTheMorning() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="First Thing in the Morning"
+        title="Waking Up"
         subtitle="Section 1 • Starting the Day"
         description="Acompanhe Eric desde o despertador até ele se preparar para o banho."
       />
@@ -43,7 +44,7 @@ export default function FirstThingInTheMorning() {
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
             Unit 1
           </p>
-          <h2 className="text-2xl font-black">First Thing in the Morning</h2>
+          <h2 className="text-2xl font-black">Waking Up</h2>
         </div>
 
         <EverydayLanguageControls {...language} />
@@ -56,7 +57,7 @@ export default function FirstThingInTheMorning() {
             Listen
           </h3>
           <EverydayFullAudio
-            unit="unit-1-first-thing-in-the-morning"
+            folder={unitFolder}
             sentences={[...morningSteps].map((item) =>
               everydaySentence(item.sentence),
             )}
@@ -81,7 +82,7 @@ export default function FirstThingInTheMorning() {
                 />
                 <div className="p-3">
                   <EverydayStepAudio
-                    unit="unit-1-first-thing-in-the-morning"
+                    folder={unitFolder}
                     index={index}
                     sentence={everydaySentence(step.sentence)}
                   />

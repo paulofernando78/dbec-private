@@ -2078,5 +2078,43 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "uh",
+        "phonetics": "/ʌh/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "an interjection used to express hesitation, uncertainty, or a pause while speaking",
+        "ptDefinition": "interjeição usada para expressar hesitação, incerteza ou uma pausa ao falar; “hã”, “é...”",
+        "examples": [
+          {
+            "enExample": "Uh, I’m not sure where I left my keys.",
+            "ptExample": "Hã, não tenho certeza de onde deixei minhas chaves."
+          }
+        ],
+        "synonyms": ["um", "er"],
+        "seeAlso": ["hesitation", "pause"]
+      },
+      {
+        "word": "umber",
+        "phonetics": "/ˈʌm.bər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a natural dark brown earth pigment used in paint, or a dark brown color made from it",
+        "ptDefinition": "um pigmento natural de terra marrom-escura usado em tinta, ou uma cor marrom-escura feita com ele",
+        "examples": [
+          {
+            "enExample": "The artist used raw umber to paint the shaded hills.",
+            "ptExample": "O artista usou umber cru para pintar as colinas na sombra."
+          },
+          {
+            "enExample": "The painter mixed several umbers to create the shadows in the landscape.",
+            "ptExample": "O pintor misturou vários tons de umber para criar as sombras na paisagem."
+          }
+        ],
+        "synonyms": ["pigment", "brown"],
+        "seeAlso": ["pigment", "brown", "paint"]
+      }
+    ]
   }
 ]

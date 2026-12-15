@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { inflectedForms } from "./inflections.mjs";
+import { inflectedFormDetails, inflectedForms } from "./inflections.mjs";
 
 test("flexiona substantivos regulares e irregulares", () => {
   assert.deepEqual(inflectedForms("cat", "noun"), ["cats"]);
@@ -53,4 +53,31 @@ test("conhecer o singular evita plural em entrada já plural", () => {
   const knownWords = new Set(["arm", "clothes"]);
   assert.deepEqual(inflectedForms("arms", "noun", knownWords), []);
   assert.deepEqual(inflectedForms("bus", "noun", knownWords), ["buses"]);
+});
+
+test("descreve o tipo de cada forma gerada", () => {
+  assert.deepEqual(inflectedFormDetails("tooth", "noun"), [
+    { form: "teeth", kinds: ["plural"] },
+  ]);
+  assert.deepEqual(inflectedFormDetails("zip", "noun, verb"), [
+    { form: "zips", kinds: ["plural", "third-person singular"] },
+    { form: "zipping", kinds: ["present participle"] },
+    { form: "zipped", kinds: ["past", "past participle"] },
+  ]);
+  assert.deepEqual(inflectedFormDetails("take", "verb"), [
+    { form: "takes", kinds: ["third-person singular"] },
+    { form: "taking", kinds: ["present participle"] },
+    { form: "took", kinds: ["past"] },
+    { form: "taken", kinds: ["past participle"] },
+  ]);
+  assert.deepEqual(inflectedFormDetails("good", "adjective"), [
+    { form: "better", kinds: ["comparative"] },
+    { form: "best", kinds: ["superlative"] },
+  ]);
+  assert.deepEqual(inflectedFormDetails("better", "adjective"), []);
+});
+
+test("não flexiona de novo uma entrada que já é flexão", () => {
+  assert.deepEqual(inflectedFormDetails("teeth", "plural of tooth"), []);
+  assert.deepEqual(inflectedFormDetails("asked", "past and past participle"), []);
 });

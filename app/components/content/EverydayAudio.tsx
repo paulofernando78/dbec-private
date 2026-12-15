@@ -1,33 +1,31 @@
 import { Rabbit, Turtle } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
-import { useSession } from "@/hooks/useSession";
-import { ttsAudioUrl } from "@/utils/tts-audio-url";
 
-// O TTS do servidor grava em audio/learn/specific-purposes/everyday-activities,
-// então a pasta precisa espelhar essa navegação, não a URL pública /media.
-const audioRoot =
-  "learn/specific-purposes/everyday-activities/1.starting-the-day";
+// O áudio curado das lições vive em local-media/R2 e é servido em /media, sem
+// sessão nem TTS. Quando o MP3 ainda não existe, o player cai na voz do
+// navegador. Cada unidade recebe a pasta completa (secção / subsecção / unidade).
+const audioRoot = "/media/audio/learn/specific-purposes/everyday-activities";
+
+// As URLs de /media são imutáveis no CDN: suba a versão ao substituir um MP3
+// mantendo o mesmo nome de ficheiro.
+const audioVersion = 1;
+
+const audioUrl = (path: string) => `${audioRoot}/${path}?v=${audioVersion}`;
 
 type EverydayStepAudioProps = {
-  unit: string;
+  /** Caminho dentro de everyday-activities, ex.: `section-1-starting-the-day/1-1-getting-up/unit-1-waking-up`. */
+  folder: string;
   index: number;
   sentence: string;
 };
 
 export function EverydayStepAudio({
-  unit,
+  folder,
   index,
   sentence,
 }: EverydayStepAudioProps) {
-  const session = useSession();
-  const folder = `${audioRoot}/${unit}/fast`;
   const name = String(index + 1).padStart(2, "0");
-  // O endpoint serve o MP3 curado quando ele existe em local-media/R2; quando
-  // falta, sintetiza a frase e grava no mesmo caminho.
-  const src = session
-    ? ttsAudioUrl(sentence, { folder, name, kind: "example" })
-    : "";
 
   return (
     <div className="flex w-full flex-col gap-2">
@@ -44,15 +42,14 @@ export function EverydayStepAudio({
             </span>
             <Audio
               asButton
-              src={src}
+              // O botão lento toca o MP3 gravado em `slow/`; só quando ele não
+              // existe o player cai na voz do navegador, e aí fala a 0,75×.
+              src={audioUrl(`${folder}/${speed}/${name}.mp3`)}
               fallbackText={sentence}
               speechLang="en-US"
               ariaLabel={`Play ${speed}: ${sentence}`}
               wrapperClassName="min-w-0 flex-1"
-              // O áudio é gerado no ritmo natural e o botão lento reproduz a
-              // 0,75×, preservando o tom.
               speechRate={isSlow ? 0.75 : 1}
-              initialPlaybackRate={isSlow ? 0.75 : 1}
             />
           </div>
         );
@@ -62,18 +59,15 @@ export function EverydayStepAudio({
 }
 
 export function EverydayFullAudio({
-  unit,
+  folder,
   sentences,
 }: {
-  unit: string;
+  /** Caminho dentro de everyday-activities, ex.: `section-1-starting-the-day/1-1-getting-up/unit-1-waking-up`. */
+  folder: string;
   sentences: string[];
 }) {
-  const session = useSession();
-  const folder = `${audioRoot}/${unit}`;
   const text = sentences.join(" ");
-  const src = session
-    ? ttsAudioUrl(text, { folder, name: "audio", kind: "example" })
-    : "";
+  const src = audioUrl(`${folder}/audio.mp3`);
 
   return (
     <div
@@ -81,7 +75,7 @@ export function EverydayFullAudio({
       aria-label="Áudio completo da aula"
     >
       <Audio
-        key={unit}
+        key={folder}
         showPlayerControls
         src={src}
         fallbackText={text}

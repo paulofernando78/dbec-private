@@ -19,7 +19,6 @@ import { promisify } from "node:util";
 import { defineConfig, type Plugin } from "vite";
 import {
   isDictionaryFolder,
-  isEverydayActivitiesFolder,
   isServerTtsFolder,
   providerOrder,
   synthesizeDictionaryTts,
@@ -27,7 +26,10 @@ import {
 } from "./functions/_dictionary-tts.mjs";
 import { syncAudiobookDurations } from "./scripts/sync-audiobook-durations.mjs";
 import { SESSION_IDLE_SECONDS } from "./shared/session.mjs";
-import { parseTutorModels, tutorModelsError } from "./shared/ai-tutor-models.mjs";
+import {
+  parseTutorModels,
+  tutorModelsError,
+} from "./shared/ai-tutor-models.mjs";
 import {
   checkPlacementPart,
   publicPlacementTest,
@@ -36,7 +38,12 @@ import {
   validatePlacementSubmission,
 } from "./shared/placement-test.mjs";
 import { rosterSignature } from "./shared/roster-version.mjs";
-import { addDaysToKey, lessonDateKeys, todayDateKey, weekStartKey } from "./shared/school-calendar.mjs";
+import {
+  addDaysToKey,
+  lessonDateKeys,
+  todayDateKey,
+  weekStartKey,
+} from "./shared/school-calendar.mjs";
 
 import { students as developmentStudents } from "./app/data/students";
 
@@ -51,15 +58,7 @@ const localCalendar = new Map<
   string,
   Map<string, { status: string; replacementDate: string | null }>
 >();
-const localCalendarStatuses = new Set([
-  "P",
-  "OK",
-  "ROK",
-  "SC",
-  "TC",
-  "R",
-  "H",
-]);
+const localCalendarStatuses = new Set(["P", "OK", "ROK", "SC", "TC", "R", "H"]);
 const localAiTutorRequests = new Map<string, number[]>();
 const localPlacementAttempts: Array<{
   name: string;
@@ -147,9 +146,13 @@ const wavToMp3 = async (audio: Buffer) => {
 
 const localTtsCacheRoot = () => resolve(process.cwd(), ".local-tts-cache");
 const localTtsMetaRoot = () => resolve(localTtsCacheRoot(), "meta");
-const localMediaAudioRoot = () => resolve(process.cwd(), "local-media", "audio");
+const localMediaAudioRoot = () =>
+  resolve(process.cwd(), "local-media", "audio");
 
 const ttsSegmentPattern = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
+// Mesmo limite do endpoint: a navegação completa (secção / subsecção / unidade)
+// precisa caber no caminho.
+const maxTtsFolderLength = 160;
 
 const normalizeTtsFolder = (value?: string | null) => {
   if (!value) return null;
@@ -157,7 +160,7 @@ const normalizeTtsFolder = (value?: string | null) => {
   if (parts.length > 8) return null;
   if (!parts.every((part) => ttsSegmentPattern.test(part))) return null;
   const folder = parts.join("/");
-  return folder.length <= 120 ? folder : null;
+  return folder.length <= maxTtsFolderLength ? folder : null;
 };
 
 const normalizeTtsName = (value?: string | null) => {
@@ -320,7 +323,11 @@ const sendLocalTtsAudio = (
   const size = audio.length;
   const suffix = !match[1] && match[2] ? Number(match[2]) : null;
   const start =
-    suffix === null ? (match[1] ? Number(match[1]) : 0) : Math.max(size - suffix, 0);
+    suffix === null
+      ? match[1]
+        ? Number(match[1])
+        : 0
+      : Math.max(size - suffix, 0);
   const end =
     suffix === null
       ? match[2]
@@ -420,8 +427,9 @@ const ensureLocalTeacher = (username: string, isAdmin: boolean) => {
 };
 
 const localStudentCountFor = (teacherId: number) =>
-  [...localStudents.values()].filter((student) => student.teacherId === teacherId)
-    .length;
+  [...localStudents.values()].filter(
+    (student) => student.teacherId === teacherId,
+  ).length;
 
 const localTeacherCapacity = (teacherId: number) => {
   const teacher = localTeachersById.get(teacherId);
@@ -459,16 +467,25 @@ const normalizeLocalTeacherInput = (
   const displayName =
     typeof input?.displayName === "string" ? input.displayName.trim() : "";
   const username =
-    typeof input?.username === "string" ? input.username.trim().toLowerCase() : "";
+    typeof input?.username === "string"
+      ? input.username.trim().toLowerCase()
+      : "";
   const studentLimit = input?.studentLimit;
 
   if (displayName.length < 3) {
     return { ok: false, error: "Informe o nome do professor." };
   }
   if (username.length < 3) {
-    return { ok: false, error: "Informe um usuário com pelo menos 3 caracteres." };
+    return {
+      ok: false,
+      error: "Informe um usuário com pelo menos 3 caracteres.",
+    };
   }
-  if (!Number.isInteger(studentLimit) || studentLimit < 0 || studentLimit > 500) {
+  if (
+    !Number.isInteger(studentLimit) ||
+    studentLimit < 0 ||
+    studentLimit > 500
+  ) {
     return { ok: false, error: "Informe um limite de alunos entre 0 e 500." };
   }
 
@@ -496,7 +513,11 @@ const syncLocalPendingLessons = (student: LocalStudent) => {
   const entries = localCalendar.get(student.studentId) ?? new Map();
 
   for (const [lessonDate, entry] of [...entries]) {
-    if (entry.status === "P" && lessonDate >= today && !desired.has(lessonDate)) {
+    if (
+      entry.status === "P" &&
+      lessonDate >= today &&
+      !desired.has(lessonDate)
+    ) {
       entries.delete(lessonDate);
     }
   }
@@ -559,8 +580,10 @@ const localMedia = (): Plugin => ({
       }
 
       try {
-        const mediaPath = decodeURIComponent(request.url.split("?")[0])
-          .replace(/^\/+/, "");
+        const mediaPath = decodeURIComponent(request.url.split("?")[0]).replace(
+          /^\/+/,
+          "",
+        );
         const extension = extname(mediaPath).toLowerCase();
         const mediaRoot = resolve(process.cwd(), "local-media");
         const filePath = resolve(mediaRoot, mediaPath);
@@ -590,7 +613,10 @@ const localMedia = (): Plugin => ({
           }
 
           response.statusCode = 206;
-          response.setHeader("Content-Range", `bytes ${start}-${end}/${file.size}`);
+          response.setHeader(
+            "Content-Range",
+            `bytes ${start}-${end}/${file.size}`,
+          );
           response.setHeader("Content-Length", String(end - start + 1));
           if (request.method === "HEAD") return response.end();
           createReadStream(filePath, { start, end }).pipe(response);
@@ -612,7 +638,8 @@ const localAuth = (): Plugin => ({
   apply: "serve",
   configureServer(server) {
     server.middlewares.use("/api", (_request, _response, next) => {
-      if (localSession && localSession.expiresAt <= Date.now()) localSession = null;
+      if (localSession && localSession.expiresAt <= Date.now())
+        localSession = null;
       next();
     });
     server.middlewares.use("/api/login", async (request, response, next) => {
@@ -627,7 +654,10 @@ const localAuth = (): Plugin => ({
         for await (const chunk of request) body += chunk;
 
         const { username, password } = JSON.parse(body);
-        const variables = await readFile(resolve(process.cwd(), ".dev.vars"), "utf8");
+        const variables = await readFile(
+          resolve(process.cwd(), ".dev.vars"),
+          "utf8",
+        );
         const authUsers = variables.match(/^AUTH_USERS=(.*)$/m)?.[1]?.trim();
 
         // Sem AUTH_USERS o login local fica desligado de propósito: a senha
@@ -660,7 +690,9 @@ const localAuth = (): Plugin => ({
           user.password !== password
         ) {
           response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Usuário ou senha inválidos." }));
+          response.end(
+            JSON.stringify({ error: "Usuário ou senha inválidos." }),
+          );
           return;
         }
 
@@ -684,9 +716,7 @@ const localAuth = (): Plugin => ({
         };
 
         response.statusCode = 200;
-        response.end(
-          JSON.stringify({ ok: true, role: user.role, redirectTo }),
-        );
+        response.end(JSON.stringify({ ok: true, role: user.role, redirectTo }));
       } catch {
         response.statusCode = 503;
         response.end(
@@ -747,71 +777,77 @@ const localAuth = (): Plugin => ({
     });
 
     // Placement test: espelha functions/api/placement.js sem D1 nem Resend.
-    server.middlewares.use("/api/placement", async (request, response, next) => {
-      response.setHeader("Content-Type", "application/json");
-      response.setHeader("Cache-Control", "no-store");
+    server.middlewares.use(
+      "/api/placement",
+      async (request, response, next) => {
+        response.setHeader("Content-Type", "application/json");
+        response.setHeader("Cache-Control", "no-store");
 
-      if (request.method === "GET") {
-        response.statusCode = 200;
-        response.end(JSON.stringify(publicPlacementTest()));
-        return;
-      }
+        if (request.method === "GET") {
+          response.statusCode = 200;
+          response.end(JSON.stringify(publicPlacementTest()));
+          return;
+        }
 
-      if (request.method !== "POST") return next();
+        if (request.method !== "POST") return next();
 
-      try {
-        request.setEncoding("utf8");
-        let body = "";
-        for await (const chunk of request) body += chunk;
+        try {
+          request.setEncoding("utf8");
+          let body = "";
+          for await (const chunk of request) body += chunk;
 
-        const payload = JSON.parse(body);
+          const payload = JSON.parse(body);
 
-        if (payload?.stage === "check") {
-          const check = checkPlacementPart(payload.answers ?? {});
-          response.statusCode = check ? 200 : 400;
-          response.end(
-            JSON.stringify(
-              check ? { check } : { error: "Responda as questões desta parte." },
-            ),
+          if (payload?.stage === "check") {
+            const check = checkPlacementPart(payload.answers ?? {});
+            response.statusCode = check ? 200 : 400;
+            response.end(
+              JSON.stringify(
+                check
+                  ? { check }
+                  : { error: "Responda as questões desta parte." },
+              ),
+            );
+            return;
+          }
+
+          const problem = validatePlacementSubmission(payload);
+
+          if (problem) {
+            response.statusCode = 400;
+            response.end(JSON.stringify({ error: problem }));
+            return;
+          }
+
+          const result = scorePlacement(payload.answers);
+          localPlacementAttempts.push({
+            name: String(payload.name).trim(),
+            email: String(payload.email).trim(),
+            phone:
+              typeof payload.phone === "string" ? payload.phone.trim() : "",
+            wantsContact: payload.wantsContact === true,
+            level: result.level,
+            startLevel: result.startLevel,
+            answered: result.answered,
+            correct: result.correct,
+            answers: payload.answers,
+            createdAtMs: Date.now(),
+          });
+          console.log(
+            `[placement] ${payload.name} → ${result.level} (${result.correct}/${result.answered})`,
           );
-          return;
-        }
 
-        const problem = validatePlacementSubmission(payload);
-
-        if (problem) {
+          response.statusCode = 200;
+          response.end(JSON.stringify({ result }));
+        } catch (error) {
           response.statusCode = 400;
-          response.end(JSON.stringify({ error: problem }));
-          return;
+          response.end(
+            JSON.stringify({ error: "Não foi possível ler as respostas." }),
+          );
+          console.error("[placement]", error);
         }
-
-        const result = scorePlacement(payload.answers);
-        localPlacementAttempts.push({
-          name: String(payload.name).trim(),
-          email: String(payload.email).trim(),
-          phone: typeof payload.phone === "string" ? payload.phone.trim() : "",
-          wantsContact: payload.wantsContact === true,
-          level: result.level,
-          startLevel: result.startLevel,
-          answered: result.answered,
-          correct: result.correct,
-          answers: payload.answers,
-          createdAtMs: Date.now(),
-        });
-        console.log(
-          `[placement] ${payload.name} → ${result.level} (${result.correct}/${result.answered})`,
-        );
-
-        response.statusCode = 200;
-        response.end(JSON.stringify({ result }));
-      } catch (error) {
-        response.statusCode = 400;
-        response.end(
-          JSON.stringify({ error: "Não foi possível ler as respostas." }),
-        );
-        console.error("[placement]", error);
-      }
-    });
+      },
+    );
 
     // Placement tests no painel do professor: lista, revisão e exclusão.
     server.middlewares.use(
@@ -828,7 +864,9 @@ const localAuth = (): Plugin => ({
           return;
         }
 
-        const id = Number(new URL(request.url ?? "", "http://localhost").searchParams.get("id"));
+        const id = Number(
+          new URL(request.url ?? "", "http://localhost").searchParams.get("id"),
+        );
         const index = Number.isInteger(id) && id > 0 ? id - 1 : -1;
         const attempt = localPlacementAttempts[index];
 
@@ -865,10 +903,12 @@ const localAuth = (): Plugin => ({
         response.statusCode = 200;
         response.end(
           JSON.stringify({
-            attempts: [...localPlacementAttempts].reverse().map((entry, position) => ({
-              id: localPlacementAttempts.length - position,
-              ...entry,
-            })),
+            attempts: [...localPlacementAttempts]
+              .reverse()
+              .map((entry, position) => ({
+                id: localPlacementAttempts.length - position,
+                ...entry,
+              })),
           }),
         );
       },
@@ -892,19 +932,17 @@ const localAuth = (): Plugin => ({
             response.statusCode = 403;
             response.end(
               JSON.stringify({
-                error:
-                  "TTS is only available for the dictionary and the everyday activities.",
+                error: "TTS is only available for the dictionary.",
               }),
             );
             return;
           }
 
-          const maxTextLength = isEverydayActivitiesFolder(folder) ? 2000 : 500;
           const text = url.searchParams
             .get("text")
             ?.replace(/\s+/g, " ")
             .trim();
-          if (!text || text.length > maxTextLength) {
+          if (!text || text.length > 500) {
             response.statusCode = 400;
             response.end(JSON.stringify({ error: "Invalid text." }));
             return;
@@ -913,14 +951,18 @@ const localAuth = (): Plugin => ({
           const name = normalizeTtsName(url.searchParams.get("name"));
           const textHash = normalizeTtsTextHash(url.searchParams.get("h"));
           // A palavra isolada e o exemplo usam estabilidades diferentes.
-          const kind = url.searchParams.get("kind") === "example" ? "example" : "word";
+          const kind =
+            url.searchParams.get("kind") === "example" ? "example" : "word";
           const named = folder && name ? { folder, name } : null;
 
           // Audiobooks usam uma voz de narrador. A voz entra na identidade do
           // áudio, então trocar de voz descarta o arquivo gerado antes.
           let variables = "";
           try {
-            variables = await readFile(resolve(process.cwd(), ".dev.vars"), "utf8");
+            variables = await readFile(
+              resolve(process.cwd(), ".dev.vars"),
+              "utf8",
+            );
           } catch {
             // Sem .dev.vars o provider fica desconfigurado e o 503 abaixo cobre.
           }
@@ -929,22 +971,24 @@ const localAuth = (): Plugin => ({
 
           const env = {
             ELEVENLABS_API_KEY: readVariable("ELEVENLABS_API_KEY"),
-            ELEVENLABS_DICTIONARY_VOICE_ID: readVariable("ELEVENLABS_DICTIONARY_VOICE_ID"),
+            ELEVENLABS_DICTIONARY_VOICE_ID: readVariable(
+              "ELEVENLABS_DICTIONARY_VOICE_ID",
+            ),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
-            ELEVENLABS_EVERYDAY_VOICE_ID: readVariable(
-              "ELEVENLABS_EVERYDAY_VOICE_ID",
-            ),
-            ELEVENLABS_EVERYDAY_MODEL_ID: readVariable(
-              "ELEVENLABS_EVERYDAY_MODEL_ID",
-            ),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
             GEMINI_TTS_VOICE: readVariable("GEMINI_TTS_VOICE"),
-            GEMINI_TTS_AUDIOBOOK_VOICE: readVariable("GEMINI_TTS_AUDIOBOOK_VOICE"),
-            GEMINI_TTS_AUDIOBOOK_MODEL: readVariable("GEMINI_TTS_AUDIOBOOK_MODEL"),
-            GEMINI_TTS_AUDIOBOOK_MODELS: readVariable("GEMINI_TTS_AUDIOBOOK_MODELS"),
+            GEMINI_TTS_AUDIOBOOK_VOICE: readVariable(
+              "GEMINI_TTS_AUDIOBOOK_VOICE",
+            ),
+            GEMINI_TTS_AUDIOBOOK_MODEL: readVariable(
+              "GEMINI_TTS_AUDIOBOOK_MODEL",
+            ),
+            GEMINI_TTS_AUDIOBOOK_MODELS: readVariable(
+              "GEMINI_TTS_AUDIOBOOK_MODELS",
+            ),
           };
 
           const voiceTag = ttsVoiceTag(env, { folder, kind });
@@ -958,7 +1002,9 @@ const localAuth = (): Plugin => ({
           // Sem hash gravado o arquivo é tratado como a versão oficial (foi
           // colocado ali à mão); com hash diferente, o texto ou a voz mudou.
           const matchesText = (entry: { textHash?: string }) =>
-            !entry.textHash || !textHash || entry.textHash === withVoice(textHash);
+            !entry.textHash ||
+            !textHash ||
+            entry.textHash === withVoice(textHash);
 
           let entry = localDictionaryTtsCache.get(cacheKey) ?? null;
           if (entry && !matchesText(entry)) entry = null;
@@ -980,9 +1026,7 @@ const localAuth = (): Plugin => ({
             // Só o dicionário é sintetizado no servidor; lições usam MP3s curados.
             if (!isDictionaryFolder(folder)) {
               response.statusCode = 404;
-              response.end(
-                JSON.stringify({ error: "Audio not available." }),
-              );
+              response.end(JSON.stringify({ error: "Audio not available." }));
               return;
             }
 
@@ -999,7 +1043,12 @@ const localAuth = (): Plugin => ({
               return;
             }
 
-            const result = await synthesizeDictionaryTts(text, env, {}, { folder, kind });
+            const result = await synthesizeDictionaryTts(
+              text,
+              env,
+              {},
+              { folder, kind },
+            );
             if (!result) {
               response.statusCode = 503;
               response.end(
@@ -1063,7 +1112,10 @@ const localAuth = (): Plugin => ({
           response.statusCode = 200;
           response.setHeader("X-TTS-Provider", entry.model);
           response.setHeader("X-TTS-Cache", cacheStatus);
-          response.setHeader("X-TTS-Format", ttsFileExtension(entry.contentType));
+          response.setHeader(
+            "X-TTS-Format",
+            ttsFileExtension(entry.contentType),
+          );
           sendLocalTtsAudio(request, response, entry.audio, entry.contentType);
         } catch (error) {
           console.error("Local Dictionary TTS error", error);
@@ -1085,15 +1137,22 @@ const localAuth = (): Plugin => ({
         return;
       }
 
-      const userKey = localSession.role === "student"
-        ? `student:${localSession.studentId}`
-        : `teacher:${localSession.username}`;
+      const userKey =
+        localSession.role === "student"
+          ? `student:${localSession.studentId}`
+          : `teacher:${localSession.username}`;
       if (request.method === "GET") {
-        response.end(JSON.stringify({ account: userKey, messages: localAiTutorHistory.get(userKey) ?? [] }));
+        response.end(
+          JSON.stringify({
+            account: userKey,
+            messages: localAiTutorHistory.get(userKey) ?? [],
+          }),
+        );
         return;
       }
 
-      let localReservation: { userKey: string; createdAt: number } | null = null;
+      let localReservation: { userKey: string; createdAt: number } | null =
+        null;
       try {
         request.setEncoding("utf8");
         let body = "";
@@ -1105,24 +1164,40 @@ const localAuth = (): Plugin => ({
           return;
         }
         if (request.method === "PUT") {
-          if (input.account !== userKey || !Array.isArray(input.messages) ||
-              !input.messages.every((entry: { role?: unknown; text?: unknown }) =>
+          if (
+            input.account !== userKey ||
+            !Array.isArray(input.messages) ||
+            !input.messages.every(
+              (entry: { role?: unknown; text?: unknown }) =>
                 (entry?.role === "user" || entry?.role === "model") &&
-                typeof entry.text === "string" && entry.text.trim(),
-              )) {
+                typeof entry.text === "string" &&
+                entry.text.trim(),
+            )
+          ) {
             response.statusCode = 400;
             response.end(JSON.stringify({ error: "Histórico inválido." }));
             return;
           }
-          if (!localAiTutorHistory.has(userKey)) localAiTutorHistory.set(userKey, input.messages);
-          response.end(JSON.stringify({ account: userKey, messages: localAiTutorHistory.get(userKey) }));
+          if (!localAiTutorHistory.has(userKey))
+            localAiTutorHistory.set(userKey, input.messages);
+          response.end(
+            JSON.stringify({
+              account: userKey,
+              messages: localAiTutorHistory.get(userKey),
+            }),
+          );
           return;
         }
-        const variables = await readFile(resolve(process.cwd(), ".dev.vars"), "utf8");
+        const variables = await readFile(
+          resolve(process.cwd(), ".dev.vars"),
+          "utf8",
+        );
         const apiKey = variables
           .match(/^OPENROUTER_API_KEY=(.*)$/m)?.[1]
           ?.trim();
-        const configuredModels = variables.match(/^OPENROUTER_MODELS=(.*)$/m)?.[1]?.trim();
+        const configuredModels = variables
+          .match(/^OPENROUTER_MODELS=(.*)$/m)?.[1]
+          ?.trim();
         const models = parseTutorModels(configuredModels);
         if (!apiKey) {
           response.statusCode = 503;
@@ -1200,9 +1275,7 @@ const localAuth = (): Plugin => ({
           error?: { message?: string };
           choices?: Array<{
             message?: {
-              content?:
-                | string
-                | Array<{ type?: string; text?: string }>;
+              content?: string | Array<{ type?: string; text?: string }>;
             };
           }>;
         };
@@ -1229,10 +1302,7 @@ const localAuth = (): Plugin => ({
                   messages: [
                     { role: "system", content: aiTutorSystemInstruction },
                     ...messages.map(
-                      (message: {
-                        role: "user" | "model";
-                        text: string;
-                      }) => ({
+                      (message: { role: "user" | "model"; text: string }) => ({
                         role: message.role === "model" ? "assistant" : "user",
                         content: message.text.trim(),
                       }),
@@ -1248,11 +1318,9 @@ const localAuth = (): Plugin => ({
             continue;
           }
 
-          const candidateResult = await openRouterResponse
+          const candidateResult = (await openRouterResponse
             .json()
-            .catch(() => null) as
-            | OpenRouterTextResult
-            | null;
+            .catch(() => null)) as OpenRouterTextResult | null;
           if (openRouterResponse.ok) {
             result = candidateResult;
             usedModel = candidateResult?.model ?? model;
@@ -1288,12 +1356,14 @@ const localAuth = (): Plugin => ({
             recentRequests.filter((createdAt) => createdAt !== now),
           );
           response.statusCode = 503;
-          response.end(JSON.stringify({
-            error:
-              rateLimitedModels.length === models.length
-                ? "All available AI models have reached their usage limits. Please try again later."
-                : "The AI service is temporarily unavailable. Please try again later.",
-          }));
+          response.end(
+            JSON.stringify({
+              error:
+                rateLimitedModels.length === models.length
+                  ? "All available AI models have reached their usage limits. Please try again later."
+                  : "The AI service is temporarily unavailable. Please try again later.",
+            }),
+          );
           return;
         }
 
@@ -1312,7 +1382,9 @@ const localAuth = (): Plugin => ({
             recentRequests.filter((createdAt) => createdAt !== now),
           );
           response.statusCode = 502;
-          response.end(JSON.stringify({ error: "O tutor não gerou uma resposta." }));
+          response.end(
+            JSON.stringify({ error: "O tutor não gerou uma resposta." }),
+          );
           return;
         }
 
@@ -1323,17 +1395,19 @@ const localAuth = (): Plugin => ({
         ];
         localAiTutorHistory.set(userKey, history);
         response.statusCode = 200;
-        response.end(JSON.stringify({
-          message,
-          messages: history,
-          model: usedModel,
-          fallbackNotice:
-            rateLimitedModels.length > 0
-              ? `Some AI models have reached their usage limits. Your request was automatically completed using ${usedModel}.`
-              : skippedModels.length > 0
-                ? `Some AI models were temporarily unavailable. Your request was automatically completed using ${usedModel}.`
-              : null,
-        }));
+        response.end(
+          JSON.stringify({
+            message,
+            messages: history,
+            model: usedModel,
+            fallbackNotice:
+              rateLimitedModels.length > 0
+                ? `Some AI models have reached their usage limits. Your request was automatically completed using ${usedModel}.`
+                : skippedModels.length > 0
+                  ? `Some AI models were temporarily unavailable. Your request was automatically completed using ${usedModel}.`
+                  : null,
+          }),
+        );
       } catch (error) {
         if (localReservation) {
           const { userKey, createdAt } = localReservation;
@@ -1346,7 +1420,9 @@ const localAuth = (): Plugin => ({
         }
         console.error("Local AI Tutor error", error);
         response.statusCode = 500;
-        response.end(JSON.stringify({ error: "Não foi possível acessar o AI Tutor." }));
+        response.end(
+          JSON.stringify({ error: "Não foi possível acessar o AI Tutor." }),
+        );
       }
     });
 
@@ -1398,53 +1474,82 @@ const localAuth = (): Plugin => ({
       );
     });
 
-    server.middlewares.use("/api/calendar-notes", async (request, response, next) => {
-      if (request.method !== "GET" && request.method !== "PUT") return next();
-      response.setHeader("Content-Type", "application/json");
-      response.setHeader("Cache-Control", "no-store");
-      const session = localSession;
-      if (!session) {
-        response.statusCode = 401;
-        response.end(JSON.stringify({ error: "Não autorizado." }));
-        return;
-      }
-      if (request.method === "PUT" && session.role !== "teacher") {
-        response.statusCode = 403;
-        response.end(JSON.stringify({ error: "Somente o professor pode editar estas observações." }));
-        return;
-      }
-      try {
-        let body: { studentId?: string; content?: string } = {};
-        if (request.method === "PUT") {
-          request.setEncoding("utf8");
-          let raw = "";
-          for await (const chunk of request) raw += chunk;
-          body = JSON.parse(raw);
-          if (typeof body?.content !== "string" || body.content.length > 10000) {
-            response.statusCode = 400;
-            response.end(JSON.stringify({ error: "As observações devem ter até 10.000 caracteres." }));
-            return;
-          }
-        }
-        const requestedId = body.studentId ?? new URL(request.url ?? "", "http://localhost").searchParams.get("studentId");
-        const studentId = session.role === "teacher" ? requestedId : session.studentId;
-        const student = typeof studentId === "string" ? localStudents.get(studentId) : undefined;
-        const canReachStudent =
-          student &&
-          (session.role !== "teacher" || ownsLocalStudent(session, student));
-
-        if (!canReachStudent) {
-          response.statusCode = 404;
-          response.end(JSON.stringify({ error: "Aluno não encontrado." }));
+    server.middlewares.use(
+      "/api/calendar-notes",
+      async (request, response, next) => {
+        if (request.method !== "GET" && request.method !== "PUT") return next();
+        response.setHeader("Content-Type", "application/json");
+        response.setHeader("Cache-Control", "no-store");
+        const session = localSession;
+        if (!session) {
+          response.statusCode = 401;
+          response.end(JSON.stringify({ error: "Não autorizado." }));
           return;
         }
-        if (request.method === "PUT") localCalendarNotes.set(student.studentId, body.content!);
-        response.end(JSON.stringify(request.method === "GET" ? { content: localCalendarNotes.get(student.studentId) ?? "" } : { ok: true }));
-      } catch {
-        response.statusCode = 400;
-        response.end(JSON.stringify({ error: "Dados inválidos." }));
-      }
-    });
+        if (request.method === "PUT" && session.role !== "teacher") {
+          response.statusCode = 403;
+          response.end(
+            JSON.stringify({
+              error: "Somente o professor pode editar estas observações.",
+            }),
+          );
+          return;
+        }
+        try {
+          let body: { studentId?: string; content?: string } = {};
+          if (request.method === "PUT") {
+            request.setEncoding("utf8");
+            let raw = "";
+            for await (const chunk of request) raw += chunk;
+            body = JSON.parse(raw);
+            if (
+              typeof body?.content !== "string" ||
+              body.content.length > 10000
+            ) {
+              response.statusCode = 400;
+              response.end(
+                JSON.stringify({
+                  error: "As observações devem ter até 10.000 caracteres.",
+                }),
+              );
+              return;
+            }
+          }
+          const requestedId =
+            body.studentId ??
+            new URL(request.url ?? "", "http://localhost").searchParams.get(
+              "studentId",
+            );
+          const studentId =
+            session.role === "teacher" ? requestedId : session.studentId;
+          const student =
+            typeof studentId === "string"
+              ? localStudents.get(studentId)
+              : undefined;
+          const canReachStudent =
+            student &&
+            (session.role !== "teacher" || ownsLocalStudent(session, student));
+
+          if (!canReachStudent) {
+            response.statusCode = 404;
+            response.end(JSON.stringify({ error: "Aluno não encontrado." }));
+            return;
+          }
+          if (request.method === "PUT")
+            localCalendarNotes.set(student.studentId, body.content!);
+          response.end(
+            JSON.stringify(
+              request.method === "GET"
+                ? { content: localCalendarNotes.get(student.studentId) ?? "" }
+                : { ok: true },
+            ),
+          );
+        } catch {
+          response.statusCode = 400;
+          response.end(JSON.stringify({ error: "Dados inválidos." }));
+        }
+      },
+    );
 
     server.middlewares.use("/api/calendar", async (request, response, next) => {
       if (request.method !== "PUT") return next();
@@ -1488,7 +1593,8 @@ const localAuth = (): Plugin => ({
           !/^\d{4}-\d{2}-\d{2}$/.test(lessonDate) ||
           !localCalendarStatuses.has(status) ||
           (replacementDate !== null &&
-            (typeof replacementDate !== "string" || replacementDate.length > 30))
+            (typeof replacementDate !== "string" ||
+              replacementDate.length > 30))
         ) {
           response.statusCode = 400;
           response.end(JSON.stringify({ error: "Dados inválidos." }));
@@ -1518,74 +1624,71 @@ const localAuth = (): Plugin => ({
       }
     });
 
-    server.middlewares.use(
-      "/api/next-lesson",
-      (request, response, next) => {
-        if (request.method !== "GET") return next();
+    server.middlewares.use("/api/next-lesson", (request, response, next) => {
+      if (request.method !== "GET") return next();
 
-        response.setHeader("Content-Type", "application/json");
-        response.setHeader("Cache-Control", "no-store");
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
 
-        const viewer = localSession;
+      const viewer = localSession;
 
-        if (!viewer || viewer.role !== "teacher") {
-          response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Não autorizado." }));
-          return;
-        }
+      if (!viewer || viewer.role !== "teacher") {
+        response.statusCode = 401;
+        response.end(JSON.stringify({ error: "Não autorizado." }));
+        return;
+      }
 
-        const params = new URL(request.url ?? "", "http://localhost")
-          .searchParams;
-        const requestedToday = params.get("today");
-        const today = /^\d{4}-\d{2}-\d{2}$/.test(requestedToday ?? "")
-          ? requestedToday!
-          : new Date().toISOString().slice(0, 10);
+      const params = new URL(request.url ?? "", "http://localhost")
+        .searchParams;
+      const requestedToday = params.get("today");
+      const today = /^\d{4}-\d{2}-\d{2}$/.test(requestedToday ?? "")
+        ? requestedToday!
+        : new Date().toISOString().slice(0, 10);
 
-        const requestedWeekStart = params.get("weekStart");
-        const weekStart =
-          (/^\d{4}-\d{2}-\d{2}$/.test(requestedWeekStart ?? "")
-            ? weekStartKey(requestedWeekStart!)
-            : null) ??
-          weekStartKey(today) ??
-          weekStartKey(new Date().toISOString().slice(0, 10))!;
-        const weekEnd = addDaysToKey(weekStart, 4);
+      const requestedWeekStart = params.get("weekStart");
+      const weekStart =
+        (/^\d{4}-\d{2}-\d{2}$/.test(requestedWeekStart ?? "")
+          ? weekStartKey(requestedWeekStart!)
+          : null) ??
+        weekStartKey(today) ??
+        weekStartKey(new Date().toISOString().slice(0, 10))!;
+      const weekEnd = addDaysToKey(weekStart, 4);
 
-        const lessons = [...localStudents.values()]
-          .filter((student) => ownsLocalStudent(viewer, student))
-          .flatMap((student) => {
-            // Mesmo efeito de syncPendingLessons na rota de produção: a leitura
-            // cria as datas "P" que faltavam e descarta as que deixaram de ser
-            // dia de aula do aluno.
-            syncLocalPendingLessons(student);
+      const lessons = [...localStudents.values()]
+        .filter((student) => ownsLocalStudent(viewer, student))
+        .flatMap((student) => {
+          // Mesmo efeito de syncPendingLessons na rota de produção: a leitura
+          // cria as datas "P" que faltavam e descarta as que deixaram de ser
+          // dia de aula do aluno.
+          syncLocalPendingLessons(student);
 
-            return [...(localCalendar.get(student.studentId) ?? new Map())].flatMap(
-              ([lessonDate, entry]) =>
-                lessonDate >= weekStart &&
-                lessonDate <= weekEnd
-                  ? [
-                      {
-                        lessonDate,
-                        status: entry.status,
-                        studentId: student.studentId,
-                        name: student.name,
-                        time: student.time,
-                        lastSeenMs: 0,
-                      },
-                    ]
-                  : [],
-            );
-          })
-          .sort(
-            (a, b) =>
-              a.lessonDate.localeCompare(b.lessonDate) ||
-              a.time.localeCompare(b.time) ||
-              a.name.localeCompare(b.name),
+          return [
+            ...(localCalendar.get(student.studentId) ?? new Map()),
+          ].flatMap(([lessonDate, entry]) =>
+            lessonDate >= weekStart && lessonDate <= weekEnd
+              ? [
+                  {
+                    lessonDate,
+                    status: entry.status,
+                    studentId: student.studentId,
+                    name: student.name,
+                    time: student.time,
+                    lastSeenMs: 0,
+                  },
+                ]
+              : [],
           );
+        })
+        .sort(
+          (a, b) =>
+            a.lessonDate.localeCompare(b.lessonDate) ||
+            a.time.localeCompare(b.time) ||
+            a.name.localeCompare(b.name),
+        );
 
-        response.statusCode = 200;
-        response.end(JSON.stringify({ weekStart, lessons }));
-      },
-    );
+      response.statusCode = 200;
+      response.end(JSON.stringify({ weekStart, lessons }));
+    });
 
     server.middlewares.use("/api/notes", async (request, response, next) => {
       if (request.method !== "PUT") return next();
@@ -1604,11 +1707,14 @@ const localAuth = (): Plugin => ({
         let body = "";
         for await (const chunk of request) body += chunk;
 
-        const { studentId, noteType, content, shared = false } = JSON.parse(body);
+        const {
+          studentId,
+          noteType,
+          content,
+          shared = false,
+        } = JSON.parse(body);
         const allowedStudentId =
-          localSession.role === "teacher"
-            ? studentId
-            : localSession.studentId;
+          localSession.role === "teacher" ? studentId : localSession.studentId;
         const canEditNote =
           localSession.role === "teacher"
             ? noteType === "teacher" || noteType === "student"
@@ -1620,11 +1726,7 @@ const localAuth = (): Plugin => ({
           (localSession.role !== "teacher" ||
             ownsLocalStudent(localSession, targetStudent));
 
-        if (
-          !canReachStudent ||
-          !canEditNote ||
-          typeof content !== "string"
-        ) {
+        if (!canReachStudent || !canEditNote || typeof content !== "string") {
           response.statusCode = 403;
           response.end(JSON.stringify({ error: "Operação não permitida." }));
           return;
@@ -1711,166 +1813,80 @@ const localAuth = (): Plugin => ({
       },
     );
 
-    server.middlewares.use(
-      "/api/students",
-      async (request, response, next) => {
-        if (
-          !request.method ||
-          !["GET", "POST", "PUT", "PATCH", "DELETE"].includes(request.method)
-        ) {
-          return next();
-        }
+    server.middlewares.use("/api/students", async (request, response, next) => {
+      if (
+        !request.method ||
+        !["GET", "POST", "PUT", "PATCH", "DELETE"].includes(request.method)
+      ) {
+        return next();
+      }
 
-        response.setHeader("Content-Type", "application/json");
-        response.setHeader("Cache-Control", "no-store");
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
 
-        const viewer = localSession;
+      const viewer = localSession;
 
-        if (!viewer || viewer.role !== "teacher") {
-          response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Não autorizado." }));
-          return;
-        }
+      if (!viewer || viewer.role !== "teacher") {
+        response.statusCode = 401;
+        response.end(JSON.stringify({ error: "Não autorizado." }));
+        return;
+      }
 
-        if (request.method === "GET") {
-          const students = [...localStudents.values()]
-            .filter((student) => ownsLocalStudent(viewer, student))
-            .sort((a, b) => a.name.localeCompare(b.name));
+      if (request.method === "GET") {
+        const students = [...localStudents.values()]
+          .filter((student) => ownsLocalStudent(viewer, student))
+          .sort((a, b) => a.name.localeCompare(b.name));
 
-          response.statusCode = 200;
-          response.end(JSON.stringify({ students }));
-          return;
-        }
+        response.statusCode = 200;
+        response.end(JSON.stringify({ students }));
+        return;
+      }
 
-        try {
-          request.setEncoding("utf8");
-          let body = "";
-          for await (const chunk of request) body += chunk;
+      try {
+        request.setEncoding("utf8");
+        let body = "";
+        for await (const chunk of request) body += chunk;
 
-          const input = JSON.parse(body);
+        const input = JSON.parse(body);
 
-          // Atribuir, transferir ou desvincular: muda apenas o responsável.
-          if (request.method === "PATCH") {
-            const patchStudentId = input.studentId;
-            const hasTeacherId = "teacherId" in input;
-            const targetTeacherId: number | null = hasTeacherId
-              ? (input.teacherId ?? null)
-              : null;
+        // Atribuir, transferir ou desvincular: muda apenas o responsável.
+        if (request.method === "PATCH") {
+          const patchStudentId = input.studentId;
+          const hasTeacherId = "teacherId" in input;
+          const targetTeacherId: number | null = hasTeacherId
+            ? (input.teacherId ?? null)
+            : null;
 
-            if (
-              typeof patchStudentId !== "string" ||
-              !hasTeacherId ||
-              (targetTeacherId !== null && !Number.isInteger(targetTeacherId))
-            ) {
-              response.statusCode = 400;
-              response.end(JSON.stringify({ error: "Dados inválidos." }));
-              return;
-            }
-
-            const target = localStudents.get(patchStudentId);
-
-            if (!target || !ownsLocalStudent(viewer, target)) {
-              response.statusCode = 404;
-              response.end(JSON.stringify({ error: "Aluno não encontrado." }));
-              return;
-            }
-
-            if (targetTeacherId !== null) {
-              const capacity = localTeacherCapacity(targetTeacherId);
-
-              if (!capacity) {
-                response.statusCode = 404;
-                response.end(
-                  JSON.stringify({ error: "Professor não encontrado." }),
-                );
-                return;
-              }
-
-              if (capacity.isFull) {
-                response.statusCode = 409;
-                response.end(
-                  JSON.stringify({
-                    error: `Este professor já está com ${capacity.used}/${capacity.limit} alunos.`,
-                  }),
-                );
-                return;
-              }
-            }
-
-            localStudents.set(patchStudentId, {
-              ...target,
-              teacherId: targetTeacherId,
-            });
-            response.statusCode = 200;
-            response.end(
-              JSON.stringify({
-                ok: true,
-                studentId: patchStudentId,
-                teacherId: targetTeacherId,
-              }),
-            );
+          if (
+            typeof patchStudentId !== "string" ||
+            !hasTeacherId ||
+            (targetTeacherId !== null && !Number.isInteger(targetTeacherId))
+          ) {
+            response.statusCode = 400;
+            response.end(JSON.stringify({ error: "Dados inválidos." }));
             return;
           }
 
-          // Exclusão definitiva: admin-only, porque é destrutiva.
-          if (request.method === "DELETE") {
-            if (!isLocalAdmin(viewer)) {
-              response.statusCode = 403;
+          const target = localStudents.get(patchStudentId);
+
+          if (!target || !ownsLocalStudent(viewer, target)) {
+            response.statusCode = 404;
+            response.end(JSON.stringify({ error: "Aluno não encontrado." }));
+            return;
+          }
+
+          if (targetTeacherId !== null) {
+            const capacity = localTeacherCapacity(targetTeacherId);
+
+            if (!capacity) {
+              response.statusCode = 404;
               response.end(
-                JSON.stringify({
-                  error:
-                    "Somente o admin pode excluir um aluno. Use desvincular para devolvê-lo à fila.",
-                }),
+                JSON.stringify({ error: "Professor não encontrado." }),
               );
               return;
             }
 
-            const deleteStudentId = input.studentId;
-            const target =
-              typeof deleteStudentId === "string"
-                ? localStudents.get(deleteStudentId)
-                : undefined;
-
-            if (!target) {
-              response.statusCode = 404;
-              response.end(JSON.stringify({ error: "Aluno não encontrado." }));
-              return;
-            }
-
-            localStudents.delete(deleteStudentId);
-            localNotes.delete(deleteStudentId);
-            localCalendarNotes.delete(deleteStudentId);
-            localCalendar.delete(deleteStudentId);
-            response.statusCode = 200;
-            response.end(JSON.stringify({ ok: true }));
-            return;
-          }
-
-          const name = input.name?.trim();
-          const username = input.username?.trim().toLowerCase();
-          const schedule = input.schedule;
-          const time = input.time;
-          const plan = input.plan;
-
-          if (
-            !name ||
-            !username ||
-            !schedule ||
-            !time ||
-            (plan !== "free" && plan !== "plus")
-          ) {
-            response.statusCode = 400;
-            response.end(JSON.stringify({ error: "Preencha os dados do aluno." }));
-            return;
-          }
-
-          // Aluno novo entra no roster do professor da sessão. Admin é ilimitado.
-          const ownerId = viewer.userId ?? null;
-
-          if (ownerId !== null) {
-            const capacity = localTeacherCapacity(ownerId);
-
-            if (capacity?.isFull) {
+            if (capacity.isFull) {
               response.statusCode = 409;
               response.end(
                 JSON.stringify({
@@ -1881,292 +1897,306 @@ const localAuth = (): Plugin => ({
             }
           }
 
-          if (request.method === "POST") {
-            if (typeof input.password !== "string" || input.password.length < 8) {
-              response.statusCode = 400;
-              response.end(
-                JSON.stringify({
-                  error: "A senha deve ter pelo menos 8 caracteres.",
-                }),
-              );
-              return;
-            }
+          localStudents.set(patchStudentId, {
+            ...target,
+            teacherId: targetTeacherId,
+          });
+          response.statusCode = 200;
+          response.end(
+            JSON.stringify({
+              ok: true,
+              studentId: patchStudentId,
+              teacherId: targetTeacherId,
+            }),
+          );
+          return;
+        }
 
-            const studentId = createStudentSlug(name);
-            const duplicate = [...localStudents.values()].some(
-              (student) =>
-                student.studentId === studentId || student.username === username,
+        // Exclusão definitiva: admin-only, porque é destrutiva.
+        if (request.method === "DELETE") {
+          if (!isLocalAdmin(viewer)) {
+            response.statusCode = 403;
+            response.end(
+              JSON.stringify({
+                error:
+                  "Somente o admin pode excluir um aluno. Use desvincular para devolvê-lo à fila.",
+              }),
             );
-
-            if (duplicate) {
-              response.statusCode = 409;
-              response.end(
-                JSON.stringify({ error: "Usuário ou aluno já cadastrado." }),
-              );
-              return;
-            }
-
-            const student: LocalStudent = {
-              studentId,
-              username,
-              name,
-              schedule,
-              time,
-              plan,
-              teacherId: ownerId,
-            };
-            localStudents.set(studentId, student);
-            syncLocalPendingLessons(student);
-            response.statusCode = 201;
-            response.end(JSON.stringify({ ok: true, student }));
             return;
           }
 
-          const studentId = input.studentId;
-          const current =
-            typeof studentId === "string"
-              ? localStudents.get(studentId)
+          const deleteStudentId = input.studentId;
+          const target =
+            typeof deleteStudentId === "string"
+              ? localStudents.get(deleteStudentId)
               : undefined;
 
-          if (!current || !ownsLocalStudent(viewer, current)) {
+          if (!target) {
             response.statusCode = 404;
             response.end(JSON.stringify({ error: "Aluno não encontrado." }));
             return;
           }
 
-          const duplicateUsername = [...localStudents.values()].some(
-            (student) =>
-              student.studentId !== studentId && student.username === username,
-          );
+          localStudents.delete(deleteStudentId);
+          localNotes.delete(deleteStudentId);
+          localCalendarNotes.delete(deleteStudentId);
+          localCalendar.delete(deleteStudentId);
+          response.statusCode = 200;
+          response.end(JSON.stringify({ ok: true }));
+          return;
+        }
 
-          if (duplicateUsername) {
+        const name = input.name?.trim();
+        const username = input.username?.trim().toLowerCase();
+        const schedule = input.schedule;
+        const time = input.time;
+        const plan = input.plan;
+
+        if (
+          !name ||
+          !username ||
+          !schedule ||
+          !time ||
+          (plan !== "free" && plan !== "plus")
+        ) {
+          response.statusCode = 400;
+          response.end(
+            JSON.stringify({ error: "Preencha os dados do aluno." }),
+          );
+          return;
+        }
+
+        // Aluno novo entra no roster do professor da sessão. Admin é ilimitado.
+        const ownerId = viewer.userId ?? null;
+
+        if (ownerId !== null) {
+          const capacity = localTeacherCapacity(ownerId);
+
+          if (capacity?.isFull) {
             response.statusCode = 409;
             response.end(
-              JSON.stringify({ error: "Esse usuário já está sendo utilizado." }),
+              JSON.stringify({
+                error: `Este professor já está com ${capacity.used}/${capacity.limit} alunos.`,
+              }),
+            );
+            return;
+          }
+        }
+
+        if (request.method === "POST") {
+          if (typeof input.password !== "string" || input.password.length < 8) {
+            response.statusCode = 400;
+            response.end(
+              JSON.stringify({
+                error: "A senha deve ter pelo menos 8 caracteres.",
+              }),
             );
             return;
           }
 
-          const updatedStudent: LocalStudent = {
-            ...current,
+          const studentId = createStudentSlug(name);
+          const duplicate = [...localStudents.values()].some(
+            (student) =>
+              student.studentId === studentId || student.username === username,
+          );
+
+          if (duplicate) {
+            response.statusCode = 409;
+            response.end(
+              JSON.stringify({ error: "Usuário ou aluno já cadastrado." }),
+            );
+            return;
+          }
+
+          const student: LocalStudent = {
             studentId,
             username,
             name,
             schedule,
             time,
             plan,
+            teacherId: ownerId,
           };
-          localStudents.set(studentId, updatedStudent);
-          syncLocalPendingLessons(updatedStudent);
-          response.statusCode = 200;
-          response.end(JSON.stringify({ ok: true }));
-        } catch {
-          response.statusCode = 400;
-          response.end(JSON.stringify({ error: "JSON inválido." }));
-        }
-      },
-    );
-
-    server.middlewares.use(
-      "/api/student-report",
-      (request, response, next) => {
-        if (request.method !== "GET") return next();
-
-        response.setHeader("Content-Type", "application/json");
-        response.setHeader("Cache-Control", "no-store");
-
-        const viewer = localSession;
-
-        if (!viewer || viewer.role !== "teacher") {
-          response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Não autorizado." }));
+          localStudents.set(studentId, student);
+          syncLocalPendingLessons(student);
+          response.statusCode = 201;
+          response.end(JSON.stringify({ ok: true, student }));
           return;
         }
 
-        const studentId = new URL(
-          request.url ?? "",
-          "http://localhost",
-        ).searchParams.get("studentId");
-        const student =
-          typeof studentId === "string" ? localStudents.get(studentId) : undefined;
+        const studentId = input.studentId;
+        const current =
+          typeof studentId === "string"
+            ? localStudents.get(studentId)
+            : undefined;
 
-        if (!student || !ownsLocalStudent(viewer, student)) {
+        if (!current || !ownsLocalStudent(viewer, current)) {
           response.statusCode = 404;
           response.end(JSON.stringify({ error: "Aluno não encontrado." }));
           return;
         }
 
-        // O dev não registra visitas nem verificações de exercícios.
-        response.statusCode = 200;
-        response.end(JSON.stringify({ visits: [], attempts: [] }));
-      },
-    );
+        const duplicateUsername = [...localStudents.values()].some(
+          (student) =>
+            student.studentId !== studentId && student.username === username,
+        );
 
-    server.middlewares.use(
-      "/api/roster-version",
-      (request, response, next) => {
-        if (request.method !== "GET") return next();
-
-        response.setHeader("Content-Type", "application/json");
-        response.setHeader("Cache-Control", "no-store");
-
-        const viewer = localSession;
-
-        if (!viewer || viewer.role !== "teacher") {
-          response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Não autorizado." }));
-          return;
-        }
-
-        const students = [...localStudents.values()]
-          .filter((student) => ownsLocalStudent(viewer, student))
-          .map(
-            (student) =>
-              `${student.studentId}:${student.teacherId ?? "-"}:${student.name}:${student.schedule ?? "-"}:${student.time ?? "-"}`,
+        if (duplicateUsername) {
+          response.statusCode = 409;
+          response.end(
+            JSON.stringify({ error: "Esse usuário já está sendo utilizado." }),
           );
-
-        const teachers = [...localTeachersById.values()].map(
-          (teacher) =>
-            `${teacher.id}:${teacher.displayName}:${teacher.active}:${teacher.studentLimit}`,
-        );
-
-        response.statusCode = 200;
-        response.end(
-          JSON.stringify({ version: rosterSignature(students, teachers) }),
-        );
-      },
-    );
-
-    server.middlewares.use(
-      "/api/teachers",
-      async (request, response, next) => {
-        if (
-          !request.method ||
-          !["GET", "POST", "PUT", "DELETE"].includes(request.method)
-        ) {
-          return next();
-        }
-
-        response.setHeader("Content-Type", "application/json");
-        response.setHeader("Cache-Control", "no-store");
-
-        const viewer = localSession;
-
-        if (!viewer || viewer.role !== "teacher") {
-          response.statusCode = 401;
-          response.end(JSON.stringify({ error: "Não autorizado." }));
           return;
         }
 
-        const respond = (status: number, body: unknown) => {
-          response.statusCode = status;
-          response.end(JSON.stringify(body));
+        const updatedStudent: LocalStudent = {
+          ...current,
+          studentId,
+          username,
+          name,
+          schedule,
+          time,
+          plan,
         };
+        localStudents.set(studentId, updatedStudent);
+        syncLocalPendingLessons(updatedStudent);
+        response.statusCode = 200;
+        response.end(JSON.stringify({ ok: true }));
+      } catch {
+        response.statusCode = 400;
+        response.end(JSON.stringify({ error: "JSON inválido." }));
+      }
+    });
 
-        if (request.method === "GET") {
-          const teachers = isLocalAdmin(viewer)
-            ? [...localTeachersById.values()]
-            : [...localTeachersById.values()].filter(
-                (teacher) => teacher.id === viewer.userId,
-              );
+    server.middlewares.use("/api/student-report", (request, response, next) => {
+      if (request.method !== "GET") return next();
 
-          respond(200, { teachers: teachers.map(localTeacherPayload) });
-          return;
-        }
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
 
-        if (!isLocalAdmin(viewer)) {
-          respond(403, { error: "Somente o admin pode gerenciar professores." });
-          return;
-        }
+      const viewer = localSession;
 
-        let input: any;
+      if (!viewer || viewer.role !== "teacher") {
+        response.statusCode = 401;
+        response.end(JSON.stringify({ error: "Não autorizado." }));
+        return;
+      }
 
-        try {
-          request.setEncoding("utf8");
-          let raw = "";
-          for await (const chunk of request) raw += chunk;
-          input = JSON.parse(raw);
-        } catch {
-          respond(400, { error: "JSON inválido." });
-          return;
-        }
-
-        const usernameTaken = (username: string, exceptId?: number) =>
-          [...localTeachersById.values()].some(
-            (teacher) =>
-              teacher.username === username && teacher.id !== exceptId,
-          );
-
-        const teacherId = input?.teacherId;
-        const managedTeacher = Number.isInteger(teacherId)
-          ? localTeachersById.get(teacherId)
+      const studentId = new URL(
+        request.url ?? "",
+        "http://localhost",
+      ).searchParams.get("studentId");
+      const student =
+        typeof studentId === "string"
+          ? localStudents.get(studentId)
           : undefined;
 
-        if (request.method === "POST") {
-          const normalized = normalizeLocalTeacherInput(input);
+      if (!student || !ownsLocalStudent(viewer, student)) {
+        response.statusCode = 404;
+        response.end(JSON.stringify({ error: "Aluno não encontrado." }));
+        return;
+      }
 
-          if (!normalized.ok) {
-            respond(400, { error: normalized.error });
-            return;
-          }
+      // O dev não registra visitas nem verificações de exercícios.
+      response.statusCode = 200;
+      response.end(JSON.stringify({ visits: [], attempts: [] }));
+    });
 
-          if (typeof input.password !== "string" || input.password.length < 8) {
-            respond(400, { error: "A senha deve ter pelo menos 8 caracteres." });
-            return;
-          }
+    server.middlewares.use("/api/roster-version", (request, response, next) => {
+      if (request.method !== "GET") return next();
 
-          if (usernameTaken(normalized.value.username)) {
-            respond(409, { error: "Esse usuário já está sendo utilizado." });
-            return;
-          }
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
 
-          const teacher: LocalTeacher = {
-            id: nextLocalUserId++,
-            username: normalized.value.username,
-            displayName: normalized.value.displayName,
-            isAdmin: false,
-            studentLimit: normalized.value.studentLimit,
-            active: 1,
-          };
+      const viewer = localSession;
 
-          localTeachersByUsername.set(teacher.username, teacher);
-          localTeachersById.set(teacher.id, teacher);
-          respond(201, { ok: true, teacher: localTeacherPayload(teacher) });
-          return;
-        }
+      if (!viewer || viewer.role !== "teacher") {
+        response.statusCode = 401;
+        response.end(JSON.stringify({ error: "Não autorizado." }));
+        return;
+      }
 
-        if (!managedTeacher) {
-          respond(404, { error: "Professor não encontrado." });
-          return;
-        }
+      const students = [...localStudents.values()]
+        .filter((student) => ownsLocalStudent(viewer, student))
+        .map(
+          (student) =>
+            `${student.studentId}:${student.teacherId ?? "-"}:${student.name}:${student.schedule ?? "-"}:${student.time ?? "-"}`,
+        );
 
-        if (managedTeacher.isAdmin) {
-          respond(403, {
-            error:
-              request.method === "DELETE"
-                ? "O admin não pode ser removido."
-                : "O admin não pode ser editado por aqui.",
-          });
-          return;
-        }
+      const teachers = [...localTeachersById.values()].map(
+        (teacher) =>
+          `${teacher.id}:${teacher.displayName}:${teacher.active}:${teacher.studentLimit}`,
+      );
 
-        if (request.method === "DELETE") {
-          const unassignedStudents = localStudentCountFor(managedTeacher.id);
+      response.statusCode = 200;
+      response.end(
+        JSON.stringify({ version: rosterSignature(students, teachers) }),
+      );
+    });
 
-          for (const [slug, student] of localStudents) {
-            if (student.teacherId === managedTeacher.id) {
-              localStudents.set(slug, { ...student, teacherId: null });
-            }
-          }
+    server.middlewares.use("/api/teachers", async (request, response, next) => {
+      if (
+        !request.method ||
+        !["GET", "POST", "PUT", "DELETE"].includes(request.method)
+      ) {
+        return next();
+      }
 
-          if (localTeachersByUsername.get(managedTeacher.username) === managedTeacher) {
-            localTeachersByUsername.delete(managedTeacher.username);
-          }
-          localTeachersById.delete(managedTeacher.id);
-          respond(200, { ok: true, unassignedStudents });
-          return;
-        }
+      response.setHeader("Content-Type", "application/json");
+      response.setHeader("Cache-Control", "no-store");
 
+      const viewer = localSession;
+
+      if (!viewer || viewer.role !== "teacher") {
+        response.statusCode = 401;
+        response.end(JSON.stringify({ error: "Não autorizado." }));
+        return;
+      }
+
+      const respond = (status: number, body: unknown) => {
+        response.statusCode = status;
+        response.end(JSON.stringify(body));
+      };
+
+      if (request.method === "GET") {
+        const teachers = isLocalAdmin(viewer)
+          ? [...localTeachersById.values()]
+          : [...localTeachersById.values()].filter(
+              (teacher) => teacher.id === viewer.userId,
+            );
+
+        respond(200, { teachers: teachers.map(localTeacherPayload) });
+        return;
+      }
+
+      if (!isLocalAdmin(viewer)) {
+        respond(403, { error: "Somente o admin pode gerenciar professores." });
+        return;
+      }
+
+      let input: any;
+
+      try {
+        request.setEncoding("utf8");
+        let raw = "";
+        for await (const chunk of request) raw += chunk;
+        input = JSON.parse(raw);
+      } catch {
+        respond(400, { error: "JSON inválido." });
+        return;
+      }
+
+      const usernameTaken = (username: string, exceptId?: number) =>
+        [...localTeachersById.values()].some(
+          (teacher) => teacher.username === username && teacher.id !== exceptId,
+        );
+
+      const teacherId = input?.teacherId;
+      const managedTeacher = Number.isInteger(teacherId)
+        ? localTeachersById.get(teacherId)
+        : undefined;
+
+      if (request.method === "POST") {
         const normalized = normalizeLocalTeacherInput(input);
 
         if (!normalized.ok) {
@@ -2174,104 +2204,177 @@ const localAuth = (): Plugin => ({
           return;
         }
 
-        if (usernameTaken(normalized.value.username, managedTeacher.id)) {
+        if (typeof input.password !== "string" || input.password.length < 8) {
+          respond(400, { error: "A senha deve ter pelo menos 8 caracteres." });
+          return;
+        }
+
+        if (usernameTaken(normalized.value.username)) {
           respond(409, { error: "Esse usuário já está sendo utilizado." });
           return;
         }
 
-        managedTeacher.displayName = normalized.value.displayName;
-        managedTeacher.username = normalized.value.username;
-        managedTeacher.studentLimit = normalized.value.studentLimit;
-        managedTeacher.active =
-          input.active === 0 || input.active === false ? 0 : 1;
-        respond(200, { ok: true });
-      },
-    );
+        const teacher: LocalTeacher = {
+          id: nextLocalUserId++,
+          username: normalized.value.username,
+          displayName: normalized.value.displayName,
+          isAdmin: false,
+          studentLimit: normalized.value.studentLimit,
+          active: 1,
+        };
 
-    server.middlewares.use(
-      "/api/game-save",
-      async (request, response) => {
-        response.setHeader("Cache-Control", "no-store");
-        if (!localSession || localSession.expiresAt <= Date.now()) {
-          response.statusCode = 401;
-          response.end("Não autorizado.");
-          return;
+        localTeachersByUsername.set(teacher.username, teacher);
+        localTeachersById.set(teacher.id, teacher);
+        respond(201, { ok: true, teacher: localTeacherPayload(teacher) });
+        return;
+      }
+
+      if (!managedTeacher) {
+        respond(404, { error: "Professor não encontrado." });
+        return;
+      }
+
+      if (managedTeacher.isAdmin) {
+        respond(403, {
+          error:
+            request.method === "DELETE"
+              ? "O admin não pode ser removido."
+              : "O admin não pode ser editado por aqui.",
+        });
+        return;
+      }
+
+      if (request.method === "DELETE") {
+        const unassignedStudents = localStudentCountFor(managedTeacher.id);
+
+        for (const [slug, student] of localStudents) {
+          if (student.teacherId === managedTeacher.id) {
+            localStudents.set(slug, { ...student, teacherId: null });
+          }
         }
 
-        const gameId = new URL(request.url ?? "", "http://localhost").searchParams.get("gameId") ?? "";
-        const match = gameId.match(gameSaveIdPattern);
-        if (!match) {
-          response.statusCode = 400;
-          response.end("Jogo inválido.");
-          return;
+        if (
+          localTeachersByUsername.get(managedTeacher.username) ===
+          managedTeacher
+        ) {
+          localTeachersByUsername.delete(managedTeacher.username);
         }
+        localTeachersById.delete(managedTeacher.id);
+        respond(200, { ok: true, unassignedStudents });
+        return;
+      }
 
-        const userKey = localSession.role === "student"
+      const normalized = normalizeLocalTeacherInput(input);
+
+      if (!normalized.ok) {
+        respond(400, { error: normalized.error });
+        return;
+      }
+
+      if (usernameTaken(normalized.value.username, managedTeacher.id)) {
+        respond(409, { error: "Esse usuário já está sendo utilizado." });
+        return;
+      }
+
+      managedTeacher.displayName = normalized.value.displayName;
+      managedTeacher.username = normalized.value.username;
+      managedTeacher.studentLimit = normalized.value.studentLimit;
+      managedTeacher.active =
+        input.active === 0 || input.active === false ? 0 : 1;
+      respond(200, { ok: true });
+    });
+
+    server.middlewares.use("/api/game-save", async (request, response) => {
+      response.setHeader("Cache-Control", "no-store");
+      if (!localSession || localSession.expiresAt <= Date.now()) {
+        response.statusCode = 401;
+        response.end("Não autorizado.");
+        return;
+      }
+
+      const gameId =
+        new URL(request.url ?? "", "http://localhost").searchParams.get(
+          "gameId",
+        ) ?? "";
+      const match = gameId.match(gameSaveIdPattern);
+      if (!match) {
+        response.statusCode = 400;
+        response.end("Jogo inválido.");
+        return;
+      }
+
+      const userKey =
+        localSession.role === "student"
           ? `student:${localSession.studentId ?? localSession.username}`
           : `teacher:${localSession.username}`;
-        const userFolder = createHash("sha256").update(userKey).digest("hex");
-        const filePath = resolve(process.cwd(), ".local-game-saves", userFolder, match[1], `${match[2]}.changes`);
+      const userFolder = createHash("sha256").update(userKey).digest("hex");
+      const filePath = resolve(
+        process.cwd(),
+        ".local-game-saves",
+        userFolder,
+        match[1],
+        `${match[2]}.changes`,
+      );
 
-        try {
-          if (request.method === "GET") {
-            try {
-              const data = await readFile(filePath);
-              response.setHeader("Content-Type", "application/octet-stream");
-              response.statusCode = 200;
-              response.end(data);
-            } catch (error) {
-              if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-              response.statusCode = 204;
-              response.end();
-            }
-            return;
+      try {
+        if (request.method === "GET") {
+          try {
+            const data = await readFile(filePath);
+            response.setHeader("Content-Type", "application/octet-stream");
+            response.statusCode = 200;
+            response.end(data);
+          } catch (error) {
+            if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+            response.statusCode = 204;
+            response.end();
           }
+          return;
+        }
 
-          if (request.method === "PUT") {
-            const chunks: Buffer[] = [];
-            let size = 0;
-            for await (const chunk of request) {
-              const bytes = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
-              size += bytes.length;
-              if (size > maxGameSaveSize) {
-                response.statusCode = 413;
-                response.end("Save muito grande.");
-                return;
-              }
-              chunks.push(bytes);
-            }
-            if (size === 0) {
-              response.statusCode = 400;
-              response.end("Save inválido.");
+        if (request.method === "PUT") {
+          const chunks: Buffer[] = [];
+          let size = 0;
+          for await (const chunk of request) {
+            const bytes = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+            size += bytes.length;
+            if (size > maxGameSaveSize) {
+              response.statusCode = 413;
+              response.end("Save muito grande.");
               return;
             }
-            await mkdir(dirname(filePath), { recursive: true });
-            await writeFile(filePath, Buffer.concat(chunks));
-            response.setHeader("Content-Type", "application/json");
-            response.end(JSON.stringify({ ok: true, size }));
+            chunks.push(bytes);
+          }
+          if (size === 0) {
+            response.statusCode = 400;
+            response.end("Save inválido.");
             return;
           }
-
-          if (request.method === "DELETE") {
-            try {
-              await unlink(filePath);
-            } catch (error) {
-              if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-            }
-            response.setHeader("Content-Type", "application/json");
-            response.end(JSON.stringify({ ok: true }));
-            return;
-          }
-
-          response.statusCode = 405;
-          response.end("Método não permitido.");
-        } catch (error) {
-          console.error("Could not process local game save:", error);
-          response.statusCode = 500;
-          response.end("Não foi possível salvar o jogo.");
+          await mkdir(dirname(filePath), { recursive: true });
+          await writeFile(filePath, Buffer.concat(chunks));
+          response.setHeader("Content-Type", "application/json");
+          response.end(JSON.stringify({ ok: true, size }));
+          return;
         }
-      },
-    );
+
+        if (request.method === "DELETE") {
+          try {
+            await unlink(filePath);
+          } catch (error) {
+            if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+          }
+          response.setHeader("Content-Type", "application/json");
+          response.end(JSON.stringify({ ok: true }));
+          return;
+        }
+
+        response.statusCode = 405;
+        response.end("Método não permitido.");
+      } catch (error) {
+        console.error("Could not process local game save:", error);
+        response.statusCode = 500;
+        response.end("Não foi possível salvar o jogo.");
+      }
+    });
 
     server.middlewares.use(
       "/api/lesson-progress",
@@ -2286,12 +2389,16 @@ const localAuth = (): Plugin => ({
         }
 
         const userKey = localSession.username;
-        const localLessonCompletion = localLessonCompletionByUser.get(userKey) ?? new Map<string, boolean>();
+        const localLessonCompletion =
+          localLessonCompletionByUser.get(userKey) ??
+          new Map<string, boolean>();
 
         if (request.method === "GET") {
           response.statusCode = 200;
           response.end(
-            JSON.stringify({ lessons: Object.fromEntries(localLessonCompletion) }),
+            JSON.stringify({
+              lessons: Object.fromEntries(localLessonCompletion),
+            }),
           );
           return;
         }
@@ -2303,15 +2410,20 @@ const localAuth = (): Plugin => ({
             for await (const chunk of request) body += chunk;
 
             const { lessonId, completed, checklist } = JSON.parse(body);
-            const isGame = typeof lessonId === "string" &&
+            const isGame =
+              typeof lessonId === "string" &&
               /^\/games\/(sierra|lucas-arts)\/[a-z0-9-]+$/.test(lessonId);
             if (
               typeof lessonId !== "string" ||
-              (!isGame && !/^\/authentic-content\/ted-ed\/[a-z0-9-]+$/.test(lessonId)) ||
+              (!isGame &&
+                !/^\/authentic-content\/ted-ed\/[a-z0-9-]+$/.test(lessonId)) ||
               (checklist === undefined
                 ? typeof completed !== "boolean"
-                : !isGame || !Array.isArray(checklist) || checklist.length === 0 ||
-                  checklist.length > 500 || !checklist.every((checked) => typeof checked === "boolean"))
+                : !isGame ||
+                  !Array.isArray(checklist) ||
+                  checklist.length === 0 ||
+                  checklist.length > 500 ||
+                  !checklist.every((checked) => typeof checked === "boolean"))
             ) {
               throw new Error("Invalid lesson progress");
             }
@@ -2323,13 +2435,16 @@ const localAuth = (): Plugin => ({
                 if (id.startsWith(prefix)) localLessonCompletion.delete(id);
               }
               (checklist ?? []).forEach((checked: boolean, index: number) => {
-                if (checked) localLessonCompletion.set(`${prefix}${index}`, true);
+                if (checked)
+                  localLessonCompletion.set(`${prefix}${index}`, true);
               });
             }
             localLessonCompletion.set(lessonId, isComplete);
             localLessonCompletionByUser.set(userKey, localLessonCompletion);
             response.statusCode = 200;
-            response.end(JSON.stringify({ ok: true, lessonId, completed: isComplete }));
+            response.end(
+              JSON.stringify({ ok: true, lessonId, completed: isComplete }),
+            );
           } catch {
             response.statusCode = 400;
             response.end(JSON.stringify({ error: "Dados inválidos." }));

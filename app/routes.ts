@@ -45,8 +45,8 @@ export default [
       "routes/everyday-activities/making-the-bed.tsx",
     ),
     route(
-      "/everyday-activities/first-thing-in-the-morning",
-      "routes/everyday-activities/first-thing-in-the-morning.tsx",
+      "/everyday-activities/waking-up",
+      "routes/everyday-activities/waking-up.tsx",
     ),
     route(
       "/everyday-activities/taking-a-shower",
