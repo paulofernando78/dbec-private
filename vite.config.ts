@@ -931,6 +931,9 @@ const localAuth = (): Plugin => ({
             ELEVENLABS_VOICE_ID: readVariable("ELEVENLABS_VOICE_ID"),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
+            ELEVENLABS_EVERYDAY_VOICE_ID: readVariable(
+              "ELEVENLABS_EVERYDAY_VOICE_ID",
+            ),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),

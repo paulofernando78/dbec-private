@@ -21,6 +21,8 @@ export type DictionaryTtsOptions = {
 
 export const defaultCooldownSeconds: number;
 
+export const defaultEverydayVoiceId: string;
+
 export const audiobookFolderPrefix: string;
 
 export const everydayActivitiesFolderPrefix: string;

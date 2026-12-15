@@ -11,12 +11,16 @@ import {
 
 export const defaultCooldownSeconds = 300;
 
+// Voz padrão das lições quando `ELEVENLABS_EVERYDAY_VOICE_ID` não está
+// configurada. Chris (premade, americano) é diferente da voz do dicionário.
+export const defaultEverydayVoiceId = "iP95p4xoKVk53GoZ742B";
+
 // Audiobook narration lives under this prefix, so it can use its own voice
 // without touching the neutral dictionary voice.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
-// Lesson audio lives under its own prefix. The dictionary and the lessons use
-// the same ElevenLabs voice so the whole site keeps one timbre.
+// Lesson audio lives under its own prefix and has its own ElevenLabs voice:
+// a lesson must never sound like the dictionary.
 export const everydayActivitiesFolderPrefix =
   "learn/specific-purposes/everyday-activities/";
 
@@ -71,14 +75,36 @@ export const resolveDictionaryModel = (env) =>
   env?.ELEVENLABS_MODEL_ID?.trim() || defaultElevenLabsModel;
 
 /**
- * Voz e estilo usados na síntese. O dicionário e as lições usam a voz do
- * ElevenLabs (`ELEVENLABS_VOICE_ID`); os audiobooks legados usam a voz de
- * narrador do Gemini.
+ * Voz e estilo usados na síntese. O dicionário usa `ELEVENLABS_VOICE_ID`; as
+ * lições usam `ELEVENLABS_EVERYDAY_VOICE_ID`; os audiobooks legados usam a voz
+ * de narrador do Gemini.
+ *
+ * A voz das lições precisa ser diferente da voz do dicionário: repetir a mesma
+ * voz faria as duas áreas soarem iguais, então a síntese falha e o navegador
+ * fala no lugar.
  *
  * @param {Record<string, string | undefined>} env
  * @param {{ folder?: string | null }} [options]
  */
 export const resolveTtsVoice = (env, options = {}) => {
+  if (isEverydayActivitiesFolder(options.folder)) {
+    const voice =
+      env?.ELEVENLABS_EVERYDAY_VOICE_ID?.trim() || defaultEverydayVoiceId;
+    const dictionaryVoice = env?.ELEVENLABS_VOICE_ID?.trim();
+
+    if (voice === dictionaryVoice) {
+      console.warn(
+        "ELEVENLABS_EVERYDAY_VOICE_ID must differ from ELEVENLABS_VOICE_ID",
+      );
+    }
+
+    return {
+      voice: voice !== dictionaryVoice ? voice : undefined,
+      style: undefined,
+      language: undefined,
+    };
+  }
+
   if (!isAudiobookFolder(options.folder)) {
     return {
       // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
