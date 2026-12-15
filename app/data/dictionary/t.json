@@ -8535,5 +8535,86 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "top off",
+        "phonetics": "/tɑːp ɑːf/",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to fill a container that is already partly full until it is full",
+        "ptDefinition": "completar; encher até o topo um recipiente que já está parcialmente cheio",
+        "examples": [
+          {
+            "enExample": "He topped off the tank before the long drive.",
+            "ptExample": "Ele completou o tanque antes da longa viagem."
+          },
+          {
+            "enExample": "She topped off the kettle and put it back on the stove.",
+            "ptExample": "Ela encheu a chaleira até o topo e a colocou de volta no fogão."
+          }
+        ],
+        "synonyms": ["fill up", "refill", "top up"],
+        "seeAlso": ["fill", "refill", "top up"]
+      },
+      {
+        "word": "top off",
+        "phonetics": "/tɑːp ɑːf/",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to finish something in a pleasant or special way",
+        "ptDefinition": "encerrar algo de forma agradável; finalizar com um toque especial",
+        "examples": [
+          {
+            "enExample": "They topped off the evening with a walk along the beach.",
+            "ptExample": "Eles encerraram a noite com uma caminhada pela praia."
+          },
+          {
+            "enExample": "We topped off the meal with a slice of cake.",
+            "ptExample": "Nós finalizamos a refeição com uma fatia de bolo."
+          }
+        ],
+        "synonyms": ["round off", "finish off", "cap off"],
+        "seeAlso": ["round off", "finish", "cap off"],
+        "notes": [
+          {
+            "enNote": "Top off is common in American English. British English usually prefers top up when filling a container.",
+            "ptNote": "Top off é comum no inglês americano. O inglês britânico costuma preferir top up para encher um recipiente."
+          }
+        ]
+      }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "top it all off",
+        "phonetics": "/ˌtɑp ɪt ɔːl ˈɑːf/",
+        "partOfSpeech": "idiom",
+        "enDefinition": "used before the last of several things to say that it is the worst or most surprising one",
+        "ptDefinition": "e para completar; usado antes da última de várias coisas para dizer que ela é a pior ou a mais surpreendente",
+        "examples": [
+          {
+            "enExample": "“And to top it all off, he cheated on her with her sister.”",
+            "ptExample": "“E para completar, ele a traiu com a irmã dela.”"
+          },
+          {
+            "enExample": "The car broke down, we lost the keys, and to top it all off, it started to rain.",
+            "ptExample": "O carro quebrou, perdemos as chaves e, para completar, começou a chover."
+          }
+        ],
+        "synonyms": [
+          "to make matters worse",
+          "on top of that",
+          "as if that weren’t enough"
+        ],
+        "seeAlso": ["top off", "make matters worse", "on top of"],
+        "notes": [
+          {
+            "enNote": "The phrase is usually to top it all off. It often introduces something bad that comes after other problems.",
+            "ptNote": "A expressão normalmente é to top it all off. Costuma introduzir algo ruim que vem depois de outros problemas."
+          }
+        ]
+      }
+    ]
   }
 ]

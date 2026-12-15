@@ -9536,5 +9536,34 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "bridge",
+        "phonetics": "/brɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to connect two things or to reduce the difference between them",
+        "ptDefinition": "ligar; conectar duas coisas ou reduzir a diferença entre elas",
+        "examples": [
+          {
+            "enExample": "The new path bridges the gap between the two parks.",
+            "ptExample": "A nova trilha liga os dois parques."
+          },
+          {
+            "enExample": "Both sides hope the talks will bridge their differences.",
+            "ptExample": "Os dois lados esperam que as conversas reduzam as diferenças entre eles."
+          }
+        ],
+        "synonyms": ["connect", "link", "span"],
+        "seeAlso": ["gap", "connect", "link"],
+        "notes": [
+          {
+            "enNote": "The common pattern is bridge the gap, meaning to reduce the difference between two people, groups, or ideas.",
+            "ptNote": "O padrão comum é bridge the gap, que significa reduzir a diferença entre duas pessoas, grupos ou ideias."
+          }
+        ]
+      }
+    ]
   }
 ]

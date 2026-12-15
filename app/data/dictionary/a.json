@@ -10347,5 +10347,28 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "astride",
+        "phonetics": "/əˈstraɪd/",
+        "partOfSpeech": "preposition, adverb",
+        "enDefinition": "with one leg on each side of something",
+        "ptDefinition": "montado em; com uma perna de cada lado de algo",
+        "examples": [
+          {
+            "enExample": "She sat astride the motorbike and pulled on her helmet.",
+            "ptExample": "Ela montou na moto e colocou o capacete."
+          },
+          {
+            "enExample": "The village sits astride the border between the two countries.",
+            "ptExample": "O vilarejo fica a cavalo na fronteira entre os dois países."
+          }
+        ],
+        "synonyms": ["straddling", "across"],
+        "seeAlso": ["straddle", "sit", "leg"]
+      }
+    ]
   }
 ]

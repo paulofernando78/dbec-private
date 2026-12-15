@@ -15260,5 +15260,72 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "span",
+        "phonetics": "/spæn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stretch or extend across a distance, area, or period of time",
+        "ptDefinition": "estender-se por; atravessar ou cobrir uma distância, uma área ou um período de tempo",
+        "examples": [
+          {
+            "enExample": "The new bridge spans the river at its widest point.",
+            "ptExample": "A nova ponte atravessa o rio em seu ponto mais largo."
+          },
+          {
+            "enExample": "Her career in teaching spanned more than thirty years.",
+            "ptExample": "A carreira dela como professora se estendeu por mais de trinta anos."
+          }
+        ],
+        "synonyms": ["cross", "stretch across", "cover"],
+        "seeAlso": ["bridge", "stretch", "cover"]
+      },
+      {
+        "word": "span",
+        "phonetics": "/spæn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the distance or the part of a structure between two supports, such as the supports of a bridge",
+        "ptDefinition": "vão; a distância ou a parte de uma estrutura entre dois apoios, como os pilares de uma ponte",
+        "examples": [
+          {
+            "enExample": "The bridge has a main span of two hundred metres.",
+            "ptExample": "A ponte tem um vão principal de duzentos metros."
+          },
+          {
+            "enExample": "The old bridge was rebuilt with a longer span.",
+            "ptExample": "A velha ponte foi reconstruída com um vão maior."
+          }
+        ],
+        "synonyms": ["distance", "reach", "stretch"],
+        "seeAlso": ["bridge", "support", "arch"]
+      },
+      {
+        "word": "straddle",
+        "phonetics": "/ˈstrædl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to sit or stand with one leg on each side of something, or to cross something and exist on both sides of it",
+        "ptDefinition": "montar em; sentar ou ficar com uma perna de cada lado de algo; atravessar algo ou ficar dos dois lados",
+        "examples": [
+          {
+            "enExample": "He straddled the bench and looked out at the river.",
+            "ptExample": "Ele sentou no banco com uma perna de cada lado e olhou para o rio."
+          },
+          {
+            "enExample": "The town straddles the border, so half of it is in each country.",
+            "ptExample": "A cidade fica a cavalo na fronteira, então metade dela está em cada país."
+          }
+        ],
+        "synonyms": ["span", "bestride"],
+        "seeAlso": ["astride", "sit", "bridge"],
+        "notes": [
+          {
+            "enNote": "Straddle is used for sitting or standing over something, and also for something that lies on both sides of a border, road, or line.",
+            "ptNote": "Straddle é usado para sentar ou ficar sobre algo, e também para algo que fica dos dois lados de uma fronteira, estrada ou linha."
+          }
+        ]
+      }
+    ]
   }
 ]

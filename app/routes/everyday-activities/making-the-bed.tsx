@@ -24,7 +24,7 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/making-the-bed";
 
 const unitHref = "/everyday-activities/making-the-bed";
-const unitSlug = "unit-2-making-the-bed";
+const unitSlug = "unit-2-making-a-bed";
 
 export default function MakingTheBed() {
   const language = useEverydayLanguage();

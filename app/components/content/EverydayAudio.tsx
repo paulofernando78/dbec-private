@@ -3,7 +3,8 @@ import { Rabbit, Turtle } from "lucide-react";
 import { Audio } from "@/components/ui/Audio";
 import type { EnglishVariant } from "@/components/ui/LanguageVariantControls";
 
-const audioRoot = "/media/audio/learn/specific-purposes/everyday-activities";
+const audioRoot =
+  "/media/audio/learn/specific-purposes/everyday-activities/1.starting-the-day";
 
 type EverydayStepAudioProps = {
   unit: string;
@@ -21,7 +22,7 @@ export function EverydayStepAudio({
   return (
     <div className="flex w-full flex-col gap-2">
       {(["fast", "slow"] as const).map((speed) => {
-        const src = `${audioRoot}/${unit}/${accent}-${speed}/${String(index + 1).padStart(2, "0")}.mp3`;
+        const src = `${audioRoot}/${unit}/${speed}/${String(index + 1).padStart(2, "0")}.mp3`;
         const Icon = speed === "fast" ? Rabbit : Turtle;
         return (
           <div key={speed} className="flex items-center gap-2">
@@ -56,7 +57,7 @@ export function EverydayFullAudio({
   accent: EnglishVariant;
   sentences: string[];
 }) {
-  const src = `${audioRoot}/${unit}/${unit}.mp3`;
+  const src = `${audioRoot}/${unit}/audio.mp3`;
   return (
     <div
       className="mb-4 rounded-xl bg-(--background) p-3"
@@ -65,7 +66,7 @@ export function EverydayFullAudio({
       <Audio
         key={`${unit}-${accent}`}
         showPlayerControls
-        src={accent === "us" ? src : `${audioRoot}/${unit}/uk/${unit}.mp3`}
+        src={src}
         fallbackText={sentences.join(" ")}
         speechLang={accent === "us" ? "en-US" : "en-GB"}
         ariaLabel="Play full lesson audio"

@@ -1,5 +1,5 @@
 const showerImage = (number: string) =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/${number}.avif?v=1`;
+  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/${number}.avif?v=2`;
 
 export const showerSteps = [
   {
