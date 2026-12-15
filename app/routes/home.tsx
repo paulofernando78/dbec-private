@@ -112,7 +112,10 @@ export default function Home() {
             </ul>
             <div className="mt-auto flex justify-center pt-6">
               <Button
-                onClick={() => navigate(dashboardPath)}
+                href={session ? dashboardPath : undefined}
+                onClick={
+                  session ? undefined : () => navigate("/dashboard")
+                }
                 className="uppercase"
               >
                 {session ? "continuar" : "entrar"}

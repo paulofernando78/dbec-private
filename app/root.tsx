@@ -241,8 +241,8 @@ function AppContent() {
                   <Button
                     ariaLabel="Dashboard"
                     title="Dashboard"
+                    href={session.dashboardPath}
                     icon={<LayoutDashboard />}
-                    onClick={() => navigate(session.dashboardPath)}
                     className="size-10! p-0.75!"
                   />
                 )}
