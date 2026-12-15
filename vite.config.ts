@@ -928,11 +928,14 @@ const localAuth = (): Plugin => ({
 
           const env = {
             ELEVENLABS_API_KEY: readVariable("ELEVENLABS_API_KEY"),
-            ELEVENLABS_VOICE_ID: readVariable("ELEVENLABS_VOICE_ID"),
+            ELEVENLABS_DICTIONARY_VOICE_ID: readVariable("ELEVENLABS_DICTIONARY_VOICE_ID"),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
             ELEVENLABS_EVERYDAY_VOICE_ID: readVariable(
               "ELEVENLABS_EVERYDAY_VOICE_ID",
+            ),
+            ELEVENLABS_EVERYDAY_MODEL_ID: readVariable(
+              "ELEVENLABS_EVERYDAY_MODEL_ID",
             ),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),

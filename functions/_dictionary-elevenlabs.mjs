@@ -47,7 +47,7 @@ export async function dictionaryElevenLabs(
   if (!id) {
     // Sem voice id configurado não existe voz oficial: falhar aqui é melhor do
     // que deixar o ElevenLabs escolher uma voz padrão e misturar timbres.
-    console.warn("ElevenLabs Dictionary TTS requires ELEVENLABS_VOICE_ID");
+    console.warn("ElevenLabs Dictionary TTS requires ELEVENLABS_DICTIONARY_VOICE_ID");
     return null;
   }
 

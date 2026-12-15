@@ -75,7 +75,17 @@ export const resolveDictionaryModel = (env) =>
   env?.ELEVENLABS_MODEL_ID?.trim() || defaultElevenLabsModel;
 
 /**
- * Voz e estilo usados na síntese. O dicionário usa `ELEVENLABS_VOICE_ID`; as
+ * Modelo das lições no ElevenLabs. Segue o modelo do dicionário por padrão;
+ * `ELEVENLABS_EVERYDAY_MODEL_ID` permite trocar o modelo só das lições no
+ * futuro, sem tocar no dicionário.
+ *
+ * @param {Record<string, string | undefined>} env
+ */
+export const resolveEverydayModel = (env) =>
+  env?.ELEVENLABS_EVERYDAY_MODEL_ID?.trim() || resolveDictionaryModel(env);
+
+/**
+ * Voz e estilo usados na síntese. O dicionário usa `ELEVENLABS_DICTIONARY_VOICE_ID`; as
  * lições usam `ELEVENLABS_EVERYDAY_VOICE_ID`; os audiobooks legados usam a voz
  * de narrador do Gemini.
  *
@@ -90,11 +100,11 @@ export const resolveTtsVoice = (env, options = {}) => {
   if (isEverydayActivitiesFolder(options.folder)) {
     const voice =
       env?.ELEVENLABS_EVERYDAY_VOICE_ID?.trim() || defaultEverydayVoiceId;
-    const dictionaryVoice = env?.ELEVENLABS_VOICE_ID?.trim();
+    const dictionaryVoice = env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim();
 
     if (voice === dictionaryVoice) {
       console.warn(
-        "ELEVENLABS_EVERYDAY_VOICE_ID must differ from ELEVENLABS_VOICE_ID",
+        "ELEVENLABS_EVERYDAY_VOICE_ID must differ from ELEVENLABS_DICTIONARY_VOICE_ID",
       );
     }
 
@@ -109,7 +119,7 @@ export const resolveTtsVoice = (env, options = {}) => {
     return {
       // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
       // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
-      voice: env?.ELEVENLABS_VOICE_ID?.trim() || undefined,
+      voice: env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim() || undefined,
       style: undefined,
       language: undefined,
     };
@@ -142,7 +152,9 @@ export const ttsVoiceTag = (env, options = {}) => {
   const { voice, style, language } = resolveTtsVoice(env, options);
   const model = isAudiobookFolder(options.folder)
     ? resolveAudiobookModel(env)
-    : resolveDictionaryModel(env);
+    : isEverydayActivitiesFolder(options.folder)
+      ? resolveEverydayModel(env)
+      : resolveDictionaryModel(env);
 
   // O tipo de texto entra na identidade porque muda a estabilidade usada: a
   // mesma string como palavra e como exemplo não soa igual.

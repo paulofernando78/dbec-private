@@ -45,6 +45,10 @@ export function resolveDictionaryModel(
   env: Record<string, string | undefined>,
 ): string | undefined;
 
+export function resolveEverydayModel(
+  env: Record<string, string | undefined>,
+): string | undefined;
+
 export function resolveTtsVoice(
   env: Record<string, string | undefined>,
   options?: DictionaryTtsOptions,
