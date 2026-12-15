@@ -17,8 +17,7 @@ export type TtsAudioOptions = {
   kind?: "word" | "example";
 };
 
-// Hash curto e estável (FNV-1a). Serve só para invalidar cache quando o texto
-// muda, não para segurança.
+// Hash curto e estável (FNV-1a). Serve só para invalidar cache quando o texto muda, não para segurança.
 const shortHash = (value: string) => {
   let hash = 0x811c9dc5;
   for (let index = 0; index < value.length; index += 1) {

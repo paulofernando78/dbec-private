@@ -26,9 +26,9 @@ import { AccountBar } from "@/components/layout/AccountBar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
 import {
-  Eye,
   House,
   Info,
+  LayoutDashboard,
   LoaderCircle,
   LogIn,
   LogOut,
@@ -240,7 +240,8 @@ function AppContent() {
                 {isAuthenticated && session?.dashboardPath && (
                   <Button
                     ariaLabel="Dashboard"
-                    icon={<Eye />}
+                    title="Dashboard"
+                    icon={<LayoutDashboard />}
                     onClick={() => navigate(session.dashboardPath)}
                     className="size-10! p-0.75!"
                   />
