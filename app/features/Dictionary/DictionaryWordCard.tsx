@@ -155,7 +155,7 @@ export function DictionaryWordCard({
           {entry.notes?.map((note, index) => (
             <div key={index} className="mt-3 text-sm">
               <span className="font-serif font-bold">note: </span>
-              {note.enNote}
+              {note.enNote}{" "}
               {note.ptNote && <Portuguese>{note.ptNote}</Portuguese>}
             </div>
           ))}

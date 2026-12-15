@@ -13,7 +13,7 @@ export const showerSteps = [
   },
   {
     id: "turn-on-water",
-    sentence: "Eric turns on the water.",
+    sentence: "By turning the knob, he turns the water on.",
     translation: "Ele liga o chuveiro.",
     image: showerImage("02"),
     audio:
