@@ -58,32 +58,39 @@ export default function EverydayActivities() {
 
       <TableOfContents
         items={everydaySections.flatMap<TableOfContentsItem>((section) => {
-          const subsections = groupUnitsBySubsection(section.units).flatMap(
-            (group) =>
-              group.subsection && group.ordinal
+          const lessons = groupUnitsBySubsection(
+            section.units,
+          ).flatMap<TableOfContentsItem>((group) => {
+            return [
+              ...(group.subsection
                 ? [
                     {
-                      href: `section-${section.number}-${group.ordinal}`,
-                      label: `${section.number}.${group.ordinal} ${group.subsection}`,
-                      className: "ml-6 text-base",
+                      title: `${section.number}.${group.ordinal} ${group.subsection}`,
+                      titleClassName:
+                        "mt-2 ml-6 text-base font-semibold text-slate-500",
                     },
                   ]
-                : [],
-          );
+                : []),
+              ...group.units.flatMap<TableOfContentsItem>((unit) => {
+                if (!unit.href) return [];
 
-          if (subsections.length === 0) {
-            return [
-              {
-                href: `section-${section.number}`,
-                label: `${section.number}. ${section.title}`,
-                meta: `${section.units.length} units`,
-              },
+                return [
+                  {
+                    href: `unit-${everydayUnitSlug(unit.href)}`,
+                    label: unit.title,
+                    className: group.subsection ? "ml-6" : undefined,
+                  },
+                ];
+              }),
             ];
-          }
+          });
 
           return [
-            { title: `${section.number}. ${section.title}` },
-            ...subsections,
+            {
+              title: `${section.number}. ${section.title}`,
+              titleClassName: "mt-3 font-bold uppercase",
+            },
+            ...lessons,
           ];
         })}
       />
@@ -132,7 +139,12 @@ export default function EverydayActivities() {
                       {group.units.map((unit) => (
                         <li
                           key={unit.number}
-                          className="rounded-xl bg-(--background) p-4"
+                          id={
+                            unit.href
+                              ? `unit-${everydayUnitSlug(unit.href)}`
+                              : undefined
+                          }
+                          className="scroll-mt-2 rounded-xl bg-(--background) p-4"
                         >
                           <ActionTextRow
                             as="div"

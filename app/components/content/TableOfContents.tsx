@@ -18,6 +18,8 @@ export type TableOfContentsItem = {
   meta?: ReactNode;
   iconClassName?: string;
   className?: string;
+  /** Substitui o estilo por defeito do título (ex.: subsecção indentada). */
+  titleClassName?: string;
   contentAfter?: ReactNode;
 };
 
@@ -65,7 +67,9 @@ export const TableOfContents = ({
             return (
               <Fragment key={key}>
                 {item.title && (
-                  <span className="block font-bold uppercase">
+                  <span
+                    className={`block ${item.titleClassName ?? "font-bold uppercase"}`}
+                  >
                     <InlineRichContent value={toValue(item.title)} />
                   </span>
                 )}

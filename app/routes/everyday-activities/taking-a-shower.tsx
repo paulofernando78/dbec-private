@@ -18,7 +18,7 @@ import {
   showerQuestions,
   showerSteps,
   showerVerbBlanks,
-} from "@/data/learn/specific-purposes/everyday-activities/taking-a-shower";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/taking-a-shower";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function TakingAShower() {

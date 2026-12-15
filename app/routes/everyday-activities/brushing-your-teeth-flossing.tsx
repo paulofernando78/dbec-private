@@ -17,7 +17,7 @@ import {
 import {
   brushingSteps,
   brushingVerbBlanks,
-} from "@/data/learn/specific-purposes/everyday-activities/brushing-your-teeth-flossing";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/brushing-your-teeth-flossing";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 export default function BrushingYourTeethFlossing() {

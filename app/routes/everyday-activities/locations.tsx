@@ -9,7 +9,7 @@ import {
   everydayLocations,
   locationKindLabels,
   type EverydayLocationKind,
-} from "@/data/learn/specific-purposes/everyday-activities/locations";
+} from "@/data/learn/specific-purposes/everyday-activities/section-4-getting-around/locations";
 
 const unitHref = "/everyday-activities/locations";
 

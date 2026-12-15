@@ -30,10 +30,7 @@ import { a1Unit15Lesson1 } from "./a1/unit-15/lesson-1";
 import { a1Unit15Lesson2 } from "./a1/unit-15/lesson-2";
 import { a1Unit16Lesson1 } from "./a1/unit-16/lesson-1";
 import { a1Unit16Lesson2 } from "./a1/unit-16/lesson-2";
-import {
-  a1SkeletonLessons,
-  type LessonContent,
-} from "./a1/skeleton-lessons";
+import { a1SkeletonLessons, type LessonContent } from "./a1/skeleton-lessons";
 import { a2SkeletonLessons } from "./a2/skeleton-lessons";
 import { a2Unit1Lesson1 } from "./a2/unit-1/lesson-1";
 import { a2Unit1Lesson2 } from "./a2/unit-1/lesson-2";
@@ -197,7 +194,10 @@ const a1DiscussionImageIndex: Readonly<Record<string, number>> = {
   "13/1": 1,
 };
 
-const selectA1DiscussionImage = (key: string, lesson: LessonContent): LessonContent => {
+const selectA1DiscussionImage = (
+  key: string,
+  lesson: LessonContent,
+): LessonContent => {
   const getReady = lesson.steps.find((step) => step.type === "get-ready");
   if (!getReady?.slides.length) return lesson;
 
@@ -476,8 +476,7 @@ for (const level of Object.values(levels)) {
     const secondLesson = lessonRegistry[`${level.slug}/${unit.number}/2`];
     if (!firstLesson || !secondLesson) continue;
 
-    const checkpointTitle =
-      unit.lessons[2]?.title ?? `Checkpoint ${unit.number}`;
+    const checkpointTitle = unit.lessons[2]?.title ?? `Review ${unit.number}`;
     const sections = [firstLesson, secondLesson].map(makeCheckpointSection);
     const isDetailedLevel =
       level.slug === "a1" ||
@@ -523,19 +522,22 @@ for (const level of Object.values(levels)) {
                   "responds to the partner's meaning rather than only reading a model",
                   "completes the task with a clear and understandable result",
                 ],
-          ...(level.slug === "a1" && unit.number === 3 ? {
-            task: "Interview a partner and introduce them to the class.",
-            taskSteps: [
-              "Ask where your partner is from and what language they speak.",
-              "Ask how old they are and what they are like. Write down their answers.",
-              "Switch roles. Then introduce your partner in two or three sentences.",
-            ],
-            taskExample: "Where are you from? Are you from Brazil? How old are you? What are you like?",
-            successCriteria: [
-              "Say where your partner is from and what language they speak.",
-              "Include their age and one word that describes them.",
-            ],
-          } : {}),
+          ...(level.slug === "a1" && unit.number === 3
+            ? {
+                task: "Interview a partner and introduce them to the class.",
+                taskSteps: [
+                  "Ask where your partner is from and what language they speak.",
+                  "Ask how old they are and what they are like. Write down their answers.",
+                  "Switch roles. Then introduce your partner in two or three sentences.",
+                ],
+                taskExample:
+                  "Where are you from? Are you from Brazil? How old are you? What are you like?",
+                successCriteria: [
+                  "Say where your partner is from and what language they speak.",
+                  "Include their age and one word that describes them.",
+                ],
+              }
+            : {}),
           sections,
         },
       ],

@@ -20,7 +20,7 @@ import {
 import {
   coldWeatherSteps,
   hotWeatherSteps,
-} from "@/data/learn/specific-purposes/everyday-activities/dressing-for-weather";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/dressing-for-weather";
 
 const unitHref = "/everyday-activities/dressing-for-weather";
 const hotUnitSlug =

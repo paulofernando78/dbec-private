@@ -21,7 +21,7 @@ import {
   bedSteps,
   bedVerbBlanks,
   bedVocabulary,
-} from "@/data/learn/specific-purposes/everyday-activities/making-the-bed";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/making-the-bed";
 
 const unitHref = "/everyday-activities/making-the-bed";
 const unitSlug =

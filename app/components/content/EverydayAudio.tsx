@@ -1,6 +1,7 @@
 import { Rabbit, Turtle } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
+import { AudioPlayer } from "@/components/ui/AudioPlayer";
 
 // O áudio curado das lições vive em local-media/R2 e é servido em /media, sem
 // sessão nem TTS. Quando o MP3 ainda não existe, o player cai na voz do
@@ -70,17 +71,15 @@ export function EverydayFullAudio({
   const src = audioUrl(`${folder}/audio.mp3`);
 
   return (
-    <div
-      className="mb-4 rounded-xl bg-(--background) p-3"
-      aria-label="Áudio completo da aula"
-    >
-      <Audio
-        key={folder}
-        showPlayerControls
+    // Como nos audiobooks, o player acompanha a leitura enquanto a secção
+    // "Listen" está visível.
+    <div className="sticky top-0 z-20 mb-4" aria-label="Áudio completo da aula">
+      <AudioPlayer
         src={src}
         fallbackText={text}
-        speechLang="en-US"
         ariaLabel="Play full lesson audio"
+        background="background"
+        withBottomMargin={false}
       />
     </div>
   );

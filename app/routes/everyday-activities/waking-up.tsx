@@ -18,7 +18,7 @@ import {
   morningSteps,
   morningQuestions,
   morningVerbBlanks,
-} from "@/data/learn/specific-purposes/everyday-activities/waking-up";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 const unitHref = "/everyday-activities/waking-up";

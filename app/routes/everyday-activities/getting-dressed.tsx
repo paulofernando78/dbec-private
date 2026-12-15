@@ -22,8 +22,8 @@ import {
   lauraOtherOutfitSteps,
   lauraDressingSteps,
   lauraPartySteps,
-} from "@/data/learn/specific-purposes/everyday-activities/getting-dressed";
-import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/fasteners";
+} from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/getting-dressed";
+import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/fasteners";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
 const unitHref = "/everyday-activities/getting-dressed";
