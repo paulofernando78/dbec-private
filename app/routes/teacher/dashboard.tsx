@@ -18,6 +18,7 @@ import { Modal } from "@/components/ui/Modal";
 import { PlacementAttempts } from "@/components/content/PlacementAttempts";
 import { StudentCalendarCard } from "@/components/content/StudentCalendarCard";
 import { TableOfContents } from "@/components/content/TableOfContents";
+import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { notifyCalendarChanged } from "@/utils/calendar-events";
 import {
@@ -624,6 +625,7 @@ export default function TeacherDashboard() {
                 <span id="teacher-notes" className="absolute top-0" />
                 <span id="student-notes" className="absolute top-0" />
                 <Card title="Notes" className="p-0!">
+                  <DateTimeCard className="mx-4 mb-4 rounded-xl bg-(--background) p-3" />
                   <div className="grid min-h-0 w-full grid-cols-2 items-stretch gap-4 max-[900px]:grid-cols-1">
                     <DashboardNotes
                       value={notes.student}

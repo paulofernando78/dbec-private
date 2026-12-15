@@ -8,6 +8,7 @@ import { Calendar } from "@/components/content/Calendar";
 import { PageHeader } from "@/components/content/PageHeader";
 import { DashboardProgress } from "@/components/content/DashboardProgress";
 import { TableOfContents } from "@/components/content/TableOfContents";
+import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { Card } from "@/components/ui/Card";
 import Emojis from "@/features/Emojis/Emojis";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
@@ -186,10 +187,10 @@ export default function Dashboard() {
           <span id="teacher-notes" className="absolute top-0" />
           <span id="student-notes" className="absolute top-0" />
           <Card title="Notes">
+            <DateTimeCard className="mb-4 rounded-xl bg-(--background) p-3" />
             <div className="grid min-h-0 w-full grid-cols-2 items-stretch gap-4 max-[800px]:grid-cols-1">
               <DashboardNotes
                 value={notes.student}
-                showDateTime
                 author={{ id: studentId, name: student.name, role: "student" }}
                 participants={[
                   { id: "teacher", name: "Professor", role: "teacher" },
