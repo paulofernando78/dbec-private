@@ -2,7 +2,8 @@ export const maxTtsTextLength = 2000;
 // A versão faz parte da URL: suba o número quando a voz ou o formato do áudio
 // mudar, para navegadores e CDN descartarem o áudio sintetizado anterior.
 // v12: dicionário passou a ser sintetizado pelo ElevenLabs.
-export const ttsAudioVersion = 12;
+// v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
+export const ttsAudioVersion = 13;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
