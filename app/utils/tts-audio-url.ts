@@ -3,7 +3,8 @@ export const maxTtsTextLength = 2000;
 // v12: dicionário passou a ser sintetizado pelo ElevenLabs.
 // v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
 // v14: força regeneração dos MP3 de Everyday Activities gravados antes da troca.
-export const ttsAudioVersion = 14;
+// v15: Everyday Activities passam a usar eleven_multilingual_v2 e estabilidade 0.8.
+export const ttsAudioVersion = 15;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
