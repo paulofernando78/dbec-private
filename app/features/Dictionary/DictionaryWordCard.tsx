@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { createPortal } from "react-dom";
 import { Search, X } from "lucide-react";
 
@@ -35,6 +35,49 @@ export function DictionaryWordCard({
     src: string;
     alt: string;
   } | null>(null);
+  const imagesRef = useRef<HTMLDivElement>(null);
+  const imageDragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startScrollLeft: number;
+  } | null>(null);
+  const [isDraggingImages, setIsDraggingImages] = useState(false);
+
+  const startImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch" || event.button !== 0) return;
+    if ((event.target as HTMLElement).closest("button")) return;
+
+    const row = imagesRef.current;
+    if (!row) return;
+
+    imageDragRef.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startScrollLeft: row.scrollLeft,
+    };
+    setIsDraggingImages(true);
+    row.setPointerCapture(event.pointerId);
+  };
+
+  const moveImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const drag = imageDragRef.current;
+    const row = imagesRef.current;
+    if (!drag || !row || drag.pointerId !== event.pointerId) return;
+
+    row.scrollLeft = drag.startScrollLeft - (event.clientX - drag.startX);
+  };
+
+  const endImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const drag = imageDragRef.current;
+    const row = imagesRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+
+    imageDragRef.current = null;
+    setIsDraggingImages(false);
+    if (row?.hasPointerCapture(event.pointerId)) {
+      row.releasePointerCapture(event.pointerId);
+    }
+  };
 
   useEffect(() => {
     if (!expandedImage) return;
@@ -55,7 +98,7 @@ export function DictionaryWordCard({
 
   return (
     <>
-      <article className="rounded-xl bg-(--background) p-4 text-(--text-color)">
+      <article className="min-w-0 max-w-full rounded-xl bg-(--background) p-4 text-(--text-color)">
       <header className="flex flex-wrap items-center gap-x-2 gap-y-1">
         <div className="flex items-center gap-2">
           <Audio
@@ -161,7 +204,17 @@ export function DictionaryWordCard({
           ))}
 
           {entry.imgs?.some((image) => image.src) && (
-            <div className="mt-3 flex flex-wrap gap-3">
+            <div
+              ref={imagesRef}
+              onPointerDown={startImageDrag}
+              onPointerMove={moveImageDrag}
+              onPointerUp={endImageDrag}
+              onPointerCancel={endImageDrag}
+              onDragStart={(event) => event.preventDefault()}
+              className={`mt-3 flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain pb-2 ${
+                isDraggingImages ? "cursor-grabbing" : "cursor-grab"
+              }`}
+            >
               {entry.imgs
                 .filter((image) => Boolean(image.src))
                 .map((image, index) => {
@@ -171,7 +224,7 @@ export function DictionaryWordCard({
                   return (
                     <div
                       key={`${image.src}-${index}`}
-                      className="relative size-[220px] max-w-full"
+                      className="relative size-55 max-w-full shrink-0"
                     >
                       <Image
                         src={src}
