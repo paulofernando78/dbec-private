@@ -399,5 +399,5 @@ export const gettingDressedVocabulary = {
     "socks",
     "sneakers",
   ],
-  others: ["a pair of"],
+  expressions: ["a pair of"],
 } as const;

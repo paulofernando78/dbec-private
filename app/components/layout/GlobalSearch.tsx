@@ -189,7 +189,7 @@ export function GlobalSearch({
         .querySelector("footer")
         ?.getBoundingClientRect().top;
       const mainBottom = container
-        .closest("main")
+        .closest("main, nav")
         ?.getBoundingClientRect().bottom;
       const panelBottom = Math.min(
         viewportBottom,

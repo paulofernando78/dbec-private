@@ -1,4 +1,5 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { KeyVocabulary } from "@/components/content/KeyVocabulary";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonSkeleton } from "@/components/content/EverydayLessonSkeleton";
 import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
@@ -89,11 +90,11 @@ export default function GettingDressed() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Getting Dressed"
-        subtitle="Section 1 • Starting the Day"
+        subtitle="Unit 1 • Starting the Day"
         description="Acompanhe Eric e Laura se vestindo depois da rotina de higiene: a roupa de trabalho, a roupa de festa e um visual casual."
       />
 
-      <EverydayLessonTableOfContents />
+      <EverydayLessonTableOfContents hasKeyVocabulary />
 
       <section
         id="listen"
@@ -102,7 +103,7 @@ export default function GettingDressed() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 5
+            Lesson 1.2.3
           </p>
           <h2 id="eric-heading" className="text-2xl font-black">
             Eric’s Routine
@@ -239,39 +240,14 @@ export default function GettingDressed() {
           {renderSteps(lauraOtherOutfitSteps, womanAudio, 10)}
         </section>
 
-        <section
-          className="mt-6 rounded-xl bg-(--background) p-4"
-          aria-labelledby="key-vocabulary-heading"
-        >
-          <h3 id="key-vocabulary-heading" className="mb-4 text-xl font-black">
-            Key Vocabulary
-          </h3>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {(
-              [
-                ["Verbs", gettingDressedVocabulary.verbs],
-                ["Nouns", gettingDressedVocabulary.nouns],
-                ["Others", gettingDressedVocabulary.others],
-              ] as const
-            ).map(([heading, words]) => (
-              <div
-                key={heading}
-                className="min-w-0 rounded-xl bg-(--surface) p-4"
-              >
-                <h4 className="mb-3 font-black uppercase tracking-wide text-pink-700 dark:text-pink-300">
-                  {heading}
-                </h4>
-                <ul className="columns-2 gap-4 text-sm leading-7 lg:columns-1 xl:columns-2">
-                  {words.map((word) => (
-                    <li key={word} className="break-inside-avoid">
-                      {word}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
+        <KeyVocabulary
+          id="key-vocabulary"
+          groups={[
+            { heading: "Verbs", words: gettingDressedVocabulary.verbs },
+            { heading: "Nouns", words: gettingDressedVocabulary.nouns },
+            { heading: "Expressions", words: gettingDressedVocabulary.expressions },
+          ]}
+        />
 
         <div className="mt-5 rounded-xl bg-(--background) p-4">
           <h3 className="font-bold">Preste atenção</h3>

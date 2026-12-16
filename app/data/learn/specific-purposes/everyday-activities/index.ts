@@ -1,428 +1,396 @@
-export type EverydayUnit = {
-  number: number;
+export type EverydayLesson = {
   title: string;
+  /** Grupo mostrado abaixo do título (ex.: “Making Breakfast 1”). */
   group?: string;
-  /** Subsecção desta unidade dentro da secção (ex.: “Getting Up”). */
-  subsection?: string;
   href?: string;
 };
 
-export type EverydaySection = {
-  number: number;
-  title: string;
-  units: EverydayUnit[];
+export type EverydaySubunit = {
+  /** Título do sub-unit; ausente quando as lessons ficam diretamente no unit. */
+  title?: string;
+  lessons: EverydayLesson[];
 };
 
-export const everydaySections: EverydaySection[] = [
+export type EverydayUnit = {
+  title: string;
+  subunits: EverydaySubunit[];
+};
+
+export const everydayUnits: EverydayUnit[] = [
   {
-    number: 1,
     title: "Starting the Day",
-    units: [
+    subunits: [
       {
-        number: 1,
-        title: "Waking Up",
-        subsection: "Getting Up",
-        href: "/everyday-activities/waking-up",
+        title: "Getting Up",
+        lessons: [
+          { title: "Waking Up", href: "/everyday-activities/waking-up" },
+          { title: "Making a Bed", href: "/everyday-activities/making-the-bed" },
+        ],
       },
       {
-        number: 2,
-        title: "Making a Bed",
-        subsection: "Getting Up",
-        href: "/everyday-activities/making-the-bed",
+        title: "Getting Ready",
+        lessons: [
+          { title: "Taking a Shower / Shaving", href: "/everyday-activities/taking-a-shower" },
+          { title: "Brushing Your Teeth / Flossing", href: "/everyday-activities/brushing-your-teeth-flossing" },
+          { title: "Getting Dressed", href: "/everyday-activities/getting-dressed" },
+          { title: "Dressing for Hot & Cold Weather", href: "/everyday-activities/dressing-for-weather" },
+        ],
       },
       {
-        number: 3,
-        title: "Taking a Shower / Shaving",
-        subsection: "Getting Ready",
-        href: "/everyday-activities/taking-a-shower",
+        title: "Breakfast",
+        lessons: [
+          { title: "Making Coffee / Making Tea", group: "Making Breakfast 1" },
+          { title: "Preparing Cold Cereal / Making Toast", group: "Making Breakfast 2" },
+          { title: "Frying an Egg", group: "Making Breakfast 3" },
+          { title: "Eating Breakfast" },
+        ],
       },
       {
-        number: 4,
-        title: "Brushing Your Teeth / Flossing",
-        subsection: "Getting Ready",
-        href: "/everyday-activities/brushing-your-teeth-flossing",
+        title: "Heading Out",
+        lessons: [
+          { title: "Leaving the House" },
+        ],
       },
-      {
-        number: 5,
-        title: "Getting Dressed",
-        subsection: "Getting Ready",
-        href: "/everyday-activities/getting-dressed",
-      },
-      {
-        number: 6,
-        title: "Dressing for Hot & Cold Weather",
-        subsection: "Getting Ready",
-        href: "/everyday-activities/dressing-for-weather",
-      },
-      {
-        number: 6,
-        title: "Making Coffee / Making Tea",
-        group: "Making Breakfast 1",
-        subsection: "Breakfast",
-      },
-      {
-        number: 7,
-        title: "Preparing Cold Cereal / Making Toast",
-        group: "Making Breakfast 2",
-        subsection: "Breakfast",
-      },
-      {
-        number: 8,
-        title: "Frying an Egg",
-        group: "Making Breakfast 3",
-        subsection: "Breakfast",
-      },
-      { number: 9, title: "Eating Breakfast", subsection: "Breakfast" },
-      { number: 10, title: "Leaving the House", subsection: "Heading Out" },
     ],
   },
   {
-    number: 2,
     title: "At Work",
-    units: [
+    subunits: [
       {
-        number: 11,
-        title: "Arriving at the Office",
-        subsection: "Arriving at Work",
+        title: "Arriving at Work",
+        lessons: [
+          { title: "Arriving at the Office" },
+          { title: "Going through Security" },
+          { title: "Reporting for Work" },
+          { title: "Getting Settled at the Office" },
+        ],
       },
       {
-        number: 12,
-        title: "Going through Security",
-        subsection: "Arriving at Work",
+        title: "Planning the Day",
+        lessons: [
+          { title: "Planning Your Day / Scheduling" },
+          { title: "Checking Voicemail and Email" },
+        ],
       },
       {
-        number: 13,
-        title: "Reporting for Work",
-        subsection: "Arriving at Work",
+        title: "Breaks",
+        lessons: [
+          { title: "Taking a Coffee Break" },
+          { title: "Eating Lunch in a Cafeteria" },
+          { title: "Eating a Bag Lunch" },
+          { title: "Taking a Walk at Lunch" },
+        ],
       },
       {
-        number: 14,
-        title: "Getting Settled at the Office",
-        subsection: "Arriving at Work",
+        title: "End of the Day",
+        lessons: [
+          { title: "Ending the Workday" },
+        ],
       },
-      {
-        number: 15,
-        title: "Planning Your Day / Scheduling",
-        subsection: "Planning the Day",
-      },
-      {
-        number: 16,
-        title: "Checking Voicemail and Email",
-        subsection: "Planning the Day",
-      },
-      { number: 17, title: "Taking a Coffee Break", subsection: "Breaks" },
-      {
-        number: 18,
-        title: "Eating Lunch in a Cafeteria",
-        subsection: "Breaks",
-      },
-      { number: 19, title: "Eating a Bag Lunch", subsection: "Breaks" },
-      { number: 20, title: "Taking a Walk at Lunch", subsection: "Breaks" },
-      { number: 21, title: "Ending the Workday", subsection: "End of the Day" },
     ],
   },
   {
-    number: 3,
     title: "Meeting People",
-    units: [
-      { number: 22, title: "Introductions" },
-      { number: 23, title: "The Visit" },
-      { number: 24, title: "Occupations" },
-      { number: 25, title: "School" },
-      { number: 26, title: "Family" },
-      { number: 27, title: "Saying Goodbye" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Introductions" },
+          { title: "The Visit" },
+          { title: "Occupations" },
+          { title: "School" },
+          { title: "Family" },
+          { title: "Saying Goodbye" },
+        ],
+      },
     ],
   },
   {
-    number: 4,
     title: "Getting Around",
-    units: [
-      { number: 28, title: "Starting Out", subsection: "Driving a Car" },
-      { number: 29, title: "Operating a Car", subsection: "Driving a Car" },
-      { number: 30, title: "Driving Along", subsection: "Driving a Car" },
-      { number: 31, title: "Getting Gas", subsection: "Driving a Car" },
+    subunits: [
       {
-        number: 32,
-        title: "Taking a Bus",
-        subsection: "Public Transportation",
+        title: "Driving a Car",
+        lessons: [
+          { title: "Starting Out" },
+          { title: "Operating a Car" },
+          { title: "Driving Along" },
+          { title: "Getting Gas" },
+        ],
       },
       {
-        number: 33,
-        title: "Taking a Train",
-        subsection: "Public Transportation",
+        title: "Public Transportation",
+        lessons: [
+          { title: "Taking a Bus" },
+          { title: "Taking a Train" },
+          { title: "Taking a Taxi" },
+        ],
       },
       {
-        number: 34,
-        title: "Taking a Taxi",
-        subsection: "Public Transportation",
+        title: "Walking and Cycling",
+        lessons: [
+          { title: "Asking for Directions" },
+          { title: "Walking Somewhere" },
+          { title: "Riding a Bicycle" },
+        ],
       },
       {
-        number: 35,
-        title: "Asking for Directions",
-        subsection: "Walking and Cycling",
-      },
-      {
-        number: 36,
-        title: "Walking Somewhere",
-        subsection: "Walking and Cycling",
-      },
-      {
-        number: 37,
-        title: "Riding a Bicycle",
-        subsection: "Walking and Cycling",
-      },
-      { number: 38, title: "In the Library" },
-      { number: 39, title: "At an Internet Café" },
-      {
-        number: 40,
-        title: "Locations",
-        href: "/everyday-activities/locations",
+        lessons: [
+          { title: "In the Library" },
+          { title: "At an Internet Café" },
+          { title: "Locations", href: "/everyday-activities/locations" },
+        ],
       },
     ],
   },
   {
-    number: 5,
     title: "Keeping in Touch",
-    units: [
-      { number: 41, title: "Getting and Sending Email" },
+    subunits: [
       {
-        number: 42,
-        title: "Using a Cell Phone / Texting",
-        group: "Using the Telephone 1",
+        lessons: [
+          { title: "Getting and Sending Email" },
+          { title: "Using a Cell Phone / Texting", group: "Using the Telephone 1" },
+          { title: "Making a Phone Call", group: "Using the Telephone 2" },
+          { title: "Answering a Telephone", group: "Using the Telephone 3" },
+          { title: "Leaving a Message", group: "Using the Telephone 4" },
+          { title: "Taking a Message", group: "Using the Telephone 5" },
+          { title: "Using an Answering Machine", group: "Using the Telephone 6" },
+          { title: "Writing a Personal Letter" },
+          { title: "Mailing a Letter" },
+        ],
       },
-      {
-        number: 43,
-        title: "Making a Phone Call",
-        group: "Using the Telephone 2",
-      },
-      {
-        number: 44,
-        title: "Answering a Telephone",
-        group: "Using the Telephone 3",
-      },
-      {
-        number: 45,
-        title: "Leaving a Message",
-        group: "Using the Telephone 4",
-      },
-      { number: 46, title: "Taking a Message", group: "Using the Telephone 5" },
-      {
-        number: 47,
-        title: "Using an Answering Machine",
-        group: "Using the Telephone 6",
-      },
-      { number: 48, title: "Writing a Personal Letter" },
-      { number: 49, title: "Mailing a Letter" },
     ],
   },
   {
-    number: 6,
     title: "At Home in the Evening",
-    units: [
-      { number: 50, title: "Returning Home" },
-      { number: 51, title: "Making a Salad", subsection: "In the Kitchen" },
+    subunits: [
       {
-        number: 52,
-        title: "Preparing Vegetables",
-        subsection: "In the Kitchen",
-      },
-      { number: 53, title: "Making Spaghetti", subsection: "In the Kitchen" },
-      { number: 54, title: "Cooking Rice", subsection: "In the Kitchen" },
-      { number: 55, title: "Eating Dinner", subsection: "Dinner and Clean-up" },
-      {
-        number: 56,
-        title: "Clearing the Table",
-        subsection: "Dinner and Clean-up",
-      },
-      { number: 57, title: "Doing Dishes", subsection: "Dinner and Clean-up" },
-      {
-        number: 58,
-        title: "Using the Internet",
-        subsection: "Relaxing at Home",
+        lessons: [
+          { title: "Returning Home" },
+        ],
       },
       {
-        number: 59,
-        title: "Listening to Music",
-        subsection: "Relaxing at Home",
+        title: "In the Kitchen",
+        lessons: [
+          { title: "Making a Salad" },
+          { title: "Preparing Vegetables" },
+          { title: "Making Spaghetti" },
+          { title: "Cooking Rice" },
+        ],
       },
-      { number: 60, title: "Reading", subsection: "Relaxing at Home" },
       {
-        number: 61,
-        title: "Watching Television",
-        subsection: "Relaxing at Home",
+        title: "Dinner and Clean-up",
+        lessons: [
+          { title: "Eating Dinner" },
+          { title: "Clearing the Table" },
+          { title: "Doing Dishes" },
+        ],
       },
-      { number: 62, title: "Streaming a Show", subsection: "Relaxing at Home" },
-      { number: 63, title: "Going to Bed", subsection: "Going to Bed" },
-      { number: 64, title: "A Cooking Lesson" },
+      {
+        title: "Relaxing at Home",
+        lessons: [
+          { title: "Using the Internet" },
+          { title: "Listening to Music" },
+          { title: "Reading" },
+          { title: "Watching Television" },
+          { title: "Streaming a Show" },
+        ],
+      },
+      {
+        title: "Going to Bed",
+        lessons: [
+          { title: "Going to Bed" },
+        ],
+      },
+      {
+        lessons: [
+          { title: "A Cooking Lesson" },
+        ],
+      },
     ],
   },
   {
-    number: 7,
     title: "Managing a Household",
-    units: [
-      { number: 65, title: "Doing Laundry", subsection: "Around the House" },
+    subunits: [
       {
-        number: 66,
-        title: "Cleaning the House",
-        subsection: "Around the House",
-      },
-      { number: 67, title: "Taking Care of a Cat", subsection: "Pets" },
-      { number: 68, title: "Taking Care of a Dog", subsection: "Pets" },
-      { number: 69, title: "Washing the Car", subsection: "The Car" },
-      {
-        number: 70,
-        title: "Taking the Car to the Garage",
-        subsection: "The Car",
+        title: "Around the House",
+        lessons: [
+          { title: "Doing Laundry" },
+          { title: "Cleaning the House" },
+        ],
       },
       {
-        number: 71,
-        title: "Shopping for Groceries",
-        subsection: "At the Supermarket",
+        title: "Pets",
+        lessons: [
+          { title: "Taking Care of a Cat" },
+          { title: "Taking Care of a Dog" },
+        ],
       },
       {
-        number: 72,
-        title: "Arriving at the Supermarket",
-        subsection: "At the Supermarket",
+        title: "The Car",
+        lessons: [
+          { title: "Washing the Car" },
+          { title: "Taking the Car to the Garage" },
+        ],
       },
       {
-        number: 73,
-        title: "In the Produce Section",
-        subsection: "At the Supermarket",
+        title: "At the Supermarket",
+        lessons: [
+          { title: "Shopping for Groceries" },
+          { title: "Arriving at the Supermarket" },
+          { title: "In the Produce Section" },
+          { title: "In the Baked Goods Section" },
+          { title: "At the Deli Counter" },
+          { title: "Shopping in the Aisles" },
+          { title: "Paying for the Groceries" },
+        ],
       },
       {
-        number: 74,
-        title: "In the Baked Goods Section",
-        subsection: "At the Supermarket",
+        title: "Money and Errands",
+        lessons: [
+          { title: "Paying with a Card" },
+          { title: "In the Bank" },
+          { title: "Using an ATM" },
+          { title: "At the Post Office" },
+          { title: "At the Dry Cleaner" },
+          { title: "Getting a Haircut" },
+        ],
       },
       {
-        number: 75,
-        title: "At the Deli Counter",
-        subsection: "At the Supermarket",
+        title: "Parcels",
+        lessons: [
+          { title: "Picking Up a Package" },
+          { title: "Returning an Online Order" },
+        ],
       },
-      {
-        number: 76,
-        title: "Shopping in the Aisles",
-        subsection: "At the Supermarket",
-      },
-      {
-        number: 77,
-        title: "Paying for the Groceries",
-        subsection: "At the Supermarket",
-      },
-      {
-        number: 78,
-        title: "Paying with a Card",
-        subsection: "Money and Errands",
-      },
-      { number: 79, title: "In the Bank", subsection: "Money and Errands" },
-      { number: 80, title: "Using an ATM", subsection: "Money and Errands" },
-      {
-        number: 81,
-        title: "At the Post Office",
-        subsection: "Money and Errands",
-      },
-      {
-        number: 82,
-        title: "At the Dry Cleaner",
-        subsection: "Money and Errands",
-      },
-      {
-        number: 83,
-        title: "Getting a Haircut",
-        subsection: "Money and Errands",
-      },
-      { number: 84, title: "Picking Up a Package", subsection: "Parcels" },
-      { number: 85, title: "Returning an Online Order", subsection: "Parcels" },
     ],
   },
   {
-    number: 8,
     title: "Having Fun with Friends",
-    units: [
-      { number: 86, title: "Going to a Birthday Party" },
-      { number: 87, title: "Going to a Dinner Party" },
-      { number: 88, title: "Going to a Movie" },
-      { number: 89, title: "Eating at a Fast Food Restaurant" },
-      { number: 90, title: "Having Coffee at a Coffee Shop" },
-      { number: 91, title: "Ordering Pizza" },
-      { number: 92, title: "Helping a Neighbor" },
-      { number: 93, title: "At the Museum" },
-      { number: 94, title: "The Date" },
-      { number: 95, title: "A Movie Discussion" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Going to a Birthday Party" },
+          { title: "Going to a Dinner Party" },
+          { title: "Going to a Movie" },
+          { title: "Eating at a Fast Food Restaurant" },
+          { title: "Having Coffee at a Coffee Shop" },
+          { title: "Ordering Pizza" },
+          { title: "Helping a Neighbor" },
+          { title: "At the Museum" },
+          { title: "The Date" },
+          { title: "A Movie Discussion" },
+        ],
+      },
     ],
   },
   {
-    number: 9,
     title: "Shopping",
-    units: [
-      { number: 96, title: "Women’s Clothing" },
-      { number: 97, title: "Sizes and Trying Things On" },
-      { number: 98, title: "Men’s Clothing" },
-      { number: 99, title: "Paying at the Counter" },
-      { number: 100, title: "Electronics" },
-      { number: 101, title: "Returning an Item" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Women’s Clothing" },
+          { title: "Sizes and Trying Things On" },
+          { title: "Men’s Clothing" },
+          { title: "Paying at the Counter" },
+          { title: "Electronics" },
+          { title: "Returning an Item" },
+        ],
+      },
     ],
   },
   {
-    number: 10,
     title: "At a Restaurant",
-    units: [
-      { number: 102, title: "Arriving at the Restaurant" },
-      { number: 103, title: "Ordering Drinks and an Appetizer" },
-      { number: 104, title: "The Waiter Returns" },
-      { number: 105, title: "The Food Arrives" },
-      { number: 106, title: "A Lovely Meal" },
-      { number: 107, title: "Paying the Bill" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Arriving at the Restaurant" },
+          { title: "Ordering Drinks and an Appetizer" },
+          { title: "The Waiter Returns" },
+          { title: "The Food Arrives" },
+          { title: "A Lovely Meal" },
+          { title: "Paying the Bill" },
+        ],
+      },
     ],
   },
   {
-    number: 11,
     title: "At the Airport",
-    units: [
-      { number: 108, title: "Check-in" },
-      { number: 109, title: "Security" },
-      { number: 110, title: "Boarding" },
-      { number: 111, title: "The Flight" },
-      { number: 112, title: "Immigration (Arrival)" },
-      { number: 113, title: "Lost Luggage" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Check-in" },
+          { title: "Security" },
+          { title: "Boarding" },
+          { title: "The Flight" },
+          { title: "Immigration (Arrival)" },
+          { title: "Lost Luggage" },
+        ],
+      },
     ],
   },
   {
-    number: 12,
     title: "Travel",
-    units: [
-      { number: 114, title: "Car Rental" },
-      { number: 115, title: "Hotel Check-In" },
-      { number: 116, title: "A Telephone Call (from the Hotel)" },
-      { number: 117, title: "The Hotel Concierge" },
-      { number: 118, title: "Sightseeing" },
-      { number: 119, title: "Hotel Check-out" },
-      { number: 120, title: "Lost and Found" },
-      { number: 121, title: "Vacation Pictures" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Car Rental" },
+          { title: "Hotel Check-In" },
+          { title: "A Telephone Call (from the Hotel)" },
+          { title: "The Hotel Concierge" },
+          { title: "Sightseeing" },
+          { title: "Hotel Check-out" },
+          { title: "Lost and Found" },
+          { title: "Vacation Pictures" },
+        ],
+      },
     ],
   },
   {
-    number: 13,
     title: "Health",
-    units: [
-      { number: 122, title: "Exercise" },
-      { number: 123, title: "An Accident" },
-      { number: 124, title: "Making a Doctor’s Appointment" },
-      { number: 125, title: "In the Doctor’s Office" },
-      { number: 126, title: "The Examination" },
-      { number: 127, title: "At the Pharmacy" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Exercise" },
+          { title: "An Accident" },
+          { title: "Making a Doctor’s Appointment" },
+          { title: "In the Doctor’s Office" },
+          { title: "The Examination" },
+          { title: "At the Pharmacy" },
+        ],
+      },
     ],
   },
   {
-    number: 14,
     title: "Special Occasions",
-    units: [
-      { number: 128, title: "Planning a Party" },
-      { number: 129, title: "An Invitation" },
-      { number: 130, title: "Other Plans" },
-      { number: 131, title: "Party Preparation" },
-      { number: 132, title: "Wrapping a Gift" },
-      { number: 133, title: "At the Party" },
+    subunits: [
+      {
+        lessons: [
+          { title: "Planning a Party" },
+          { title: "An Invitation" },
+          { title: "Other Plans" },
+          { title: "Party Preparation" },
+          { title: "Wrapping a Gift" },
+          { title: "At the Party" },
+        ],
+      },
     ],
   },
 ];
+
+/** Número do unit (1-based): 1. */
+export function everydayUnitNumber(unitIndex: number) {
+  return unitIndex + 1;
+}
+
+/** Número do sub-unit (1-based): 1.1. */
+export function everydaySubunitNumber(unitIndex: number, subunitIndex: number) {
+  return `${unitIndex + 1}.${subunitIndex + 1}`;
+}
+
+/** Número da lesson (1-based): 1.1.1. */
+export function everydayLessonNumber(
+  unitIndex: number,
+  subunitIndex: number,
+  lessonIndex: number,
+) {
+  return `${unitIndex + 1}.${subunitIndex + 1}.${lessonIndex + 1}`;
+}

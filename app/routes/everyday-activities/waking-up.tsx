@@ -1,4 +1,6 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { KeyVocabulary } from "@/components/content/KeyVocabulary";
+import { SpecialAttention } from "@/components/content/SpecialAttention";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
 import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
@@ -17,7 +19,9 @@ import {
 import {
   morningSteps,
   morningQuestions,
+  morningSpecialAttention,
   morningVerbBlanks,
+  morningVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 
@@ -33,16 +37,16 @@ export default function WakingUp() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Waking Up"
-        subtitle="Section 1 • Starting the Day"
+        subtitle="Unit 1 • Starting the Day"
         description="Acompanhe Eric desde o despertador até ele se preparar para o banho."
       />
 
-      <EverydayLessonTableOfContents />
+      <EverydayLessonTableOfContents hasKeyVocabulary hasSpecialAttention />
 
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 1
+            Lesson 1.1.1
           </p>
           <h2 className="text-2xl font-black">Waking Up</h2>
         </div>
@@ -104,13 +108,20 @@ export default function WakingUp() {
           </ol>
         </section>
 
-        <div className="mt-5 rounded-xl bg-(--background) p-4">
-          <h3 className="font-bold">Preste atenção</h3>
-          <p className="mt-1 text-sm">
-            <strong>Wake up</strong> é acordar. <strong>Get out of bed</strong>{" "}
-            é sair da cama: são duas ações diferentes na sequência.
-          </p>
-        </div>
+        <KeyVocabulary
+          id="key-vocabulary"
+          groups={[
+            { heading: "Verbs", words: morningVocabulary.verbs },
+            { heading: "Nouns", words: morningVocabulary.nouns },
+            { heading: "Expressions", words: morningVocabulary.expressions },
+          ]}
+        />
+
+        <SpecialAttention
+          id="special-attention"
+          notes={morningSpecialAttention}
+          showPortuguese={showPortuguese}
+        />
       </section>
       <EverydayPractice
         unitHref={unitHref}

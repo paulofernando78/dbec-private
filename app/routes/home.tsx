@@ -50,8 +50,7 @@ export default function Home() {
   const [opacity, setOpacity] = useState(1);
 
   const session = useSession();
-  // A home continua acessível para quem já entrou: o botão "Entrar" leva ao
-  // painel, mas o aluno pode voltar aqui sem ser redirecionado de novo.
+  // O botão "Entrar" leva à página de boas-vindas; quem já entrou volta ao painel.
   const dashboardPath = session?.dashboardPath ?? "/dashboard";
 
   useEffect(() => {
@@ -114,7 +113,7 @@ export default function Home() {
               <Button
                 href={session ? dashboardPath : undefined}
                 onClick={
-                  session ? undefined : () => navigate("/dashboard")
+                  session ? undefined : () => navigate("/welcome")
                 }
                 className="uppercase"
               >

@@ -79,7 +79,9 @@ export async function onRequest(context) {
   }
 
   if (url.pathname === "/dashboard") {
-    return context.next();
+    url.pathname = "/welcome";
+    url.search = "";
+    return Response.redirect(url.toString(), 302);
   }
 
   url.pathname = "/";

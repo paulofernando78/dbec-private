@@ -29,7 +29,7 @@ export default function BrushingYourTeethFlossing() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Brushing Your Teeth / Flossing"
-        subtitle="Section 1 • Starting the Day"
+        subtitle="Unit 1 • Starting the Day"
         description="Acompanhe Eric escovando os dentes e usando fio dental, uma ação de cada vez."
       />
 
@@ -41,7 +41,7 @@ export default function BrushingYourTeethFlossing() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 4
+            Lesson 1.2.2
           </p>
           <h2 className="text-2xl font-black">
             Brushing Your Teeth / Flossing

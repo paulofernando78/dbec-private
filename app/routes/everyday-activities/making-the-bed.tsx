@@ -1,4 +1,6 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { KeyVocabulary } from "@/components/content/KeyVocabulary";
+import { SpecialAttention } from "@/components/content/SpecialAttention";
 import { PageHeader } from "@/components/content/PageHeader";
 import { EverydayLessonTableOfContents } from "@/components/content/EverydayLessonTableOfContents";
 import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNavigation";
@@ -36,11 +38,11 @@ export default function MakingTheBed() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Making a Bed"
-        subtitle="Section 1 • Starting the Day"
+        subtitle="Unit 1 • Starting the Day"
         description="Acompanhe Eric arrumando a cama, um gesto de cada vez."
       />
 
-      <EverydayLessonTableOfContents />
+      <EverydayLessonTableOfContents hasKeyVocabulary hasSpecialAttention />
 
       <section
         id="listen"
@@ -48,7 +50,7 @@ export default function MakingTheBed() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Unit 2
+            Lesson 1.1.2
           </p>
           <h2 className="text-2xl font-black">Making a Bed</h2>
         </div>
@@ -100,60 +102,20 @@ export default function MakingTheBed() {
           ))}
         </ol>
 
-        <section
-          className="mt-6 rounded-xl bg-(--background) p-4"
-          aria-labelledby="key-vocabulary-heading"
-        >
-          <h3 id="key-vocabulary-heading" className="mb-4 text-xl font-black">
-            Key Vocabulary
-          </h3>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {(
-              [
-                ["Verbs", bedVocabulary.verbs],
-                ["Nouns", bedVocabulary.nouns],
-                ["Adjectives", bedVocabulary.adjectives],
-              ] as const
-            ).map(([heading, words]) => (
-              <div
-                key={heading}
-                className="min-w-0 rounded-xl bg-(--surface) p-4"
-              >
-                <h4 className="mb-3 font-black uppercase tracking-wide text-pink-700 dark:text-pink-300">
-                  {heading}
-                </h4>
-                <ul className="columns-2 gap-4 text-sm leading-7 lg:columns-1 xl:columns-2">
-                  {words.map((word) => (
-                    <li key={word} className="break-inside-avoid">
-                      {word}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
+        <KeyVocabulary
+          id="key-vocabulary"
+          groups={[
+            { heading: "Verbs", words: bedVocabulary.verbs },
+            { heading: "Nouns", words: bedVocabulary.nouns },
+            { heading: "Adjectives", words: bedVocabulary.adjectives },
+          ]}
+        />
 
-        <section
-          className="mt-5 rounded-xl bg-(--background) p-4"
-          aria-labelledby="special-attention-heading"
-        >
-          <h3 id="special-attention-heading" className="text-xl font-black">
-            For Special Attention
-          </h3>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
-            {bedSpecialAttention.map((note) => (
-              <li key={note.english}>
-                {note.english}
-                {showPortuguese && (
-                  <p className="mt-1 text-slate-600 dark:text-slate-300">
-                    <InlineRichContent value={[portuguese(note.portuguese)]} />
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
+        <SpecialAttention
+          id="special-attention"
+          notes={bedSpecialAttention}
+          showPortuguese={showPortuguese}
+        />
       </section>
       <EverydayPractice
         unitHref={unitHref}

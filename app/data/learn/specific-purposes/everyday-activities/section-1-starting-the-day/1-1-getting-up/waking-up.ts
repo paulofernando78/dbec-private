@@ -7,7 +7,7 @@ export const morningSteps = [
   // 01
   {
     id: "alarm-rings",
-    sentence: "Eric’s alarm clock rings.",
+    sentence: ["Eric’", underline("s a"), "larm clock rings." ],
     translation: "O despertador do Eric toca.",
     image: morningImage("01"),
     audio:
@@ -65,6 +65,57 @@ export const morningSteps = [
     alt: "Eric washes his hands at the sink.",
   },
 ];
+
+/** Key Vocabulary: apenas palavras que aparecem nos passos e nas perguntas. */
+export const morningVocabulary = {
+  verbs: [
+    "flush",
+    "get out of bed",
+    "get up",
+    "go",
+    "ring",
+    "use",
+    "wake up",
+    "wash",
+  ],
+  nouns: [
+    "alarm clock",
+    "bathroom",
+    "bed",
+    "breakfast",
+    "hand",
+    "morning",
+    "toilet",
+  ],
+  expressions: ["as soon as", "every morning", "first"],
+} as const;
+
+export const morningSpecialAttention = [
+  {
+    english: "Eric’s alarm clock rings, and he wakes up.",
+    portuguese: "O despertador do Eric toca, e ele acorda.",
+  },
+  {
+    english: "To get up is to wake up and get out of bed.",
+    portuguese: "Get up é acordar e sair da cama.",
+  },
+  {
+    english: "He goes into the bathroom after he gets out of bed.",
+    portuguese: "Ele entra no banheiro depois de sair da cama.",
+  },
+  {
+    english:
+      "He uses the toilet and flushes it, and then he washes his hands.",
+    portuguese:
+      "Ele usa o vaso sanitário e dá descarga, e depois lava as mãos.",
+  },
+  {
+    english:
+      "“As soon as” means immediately: “He gets up as soon as he wakes up.”",
+    portuguese:
+      "“As soon as” significa imediatamente: “Ele se levanta assim que acorda.”",
+  },
+] as const;
 
 /**
  * Fill in the blanks: só os verbos de cada passo ficam em lacuna.

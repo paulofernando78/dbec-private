@@ -37,7 +37,7 @@ export default function DressingForWeather() {
       <PageHeader
         eyebrow="Learn • Specific Purposes"
         title="Dressing for Hot & Cold Weather"
-        subtitle="Section 1 • Starting the Day"
+        subtitle="Unit 1 • Starting the Day"
         description="Aprenda como descrever roupas leves para o calor e roupas pesadas para o frio."
       />
 
@@ -50,7 +50,7 @@ export default function DressingForWeather() {
       >
         <div className="mb-4">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Part 1
+            Lesson 1.2.4 • Part 1
           </p>
           <h2 className="text-2xl font-black">Dressing for Hot Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
@@ -129,7 +129,7 @@ export default function DressingForWeather() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-4">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Part 2
+            Lesson 1.2.4 • Part 2
           </p>
           <h2 className="text-2xl font-black">Dressing for Cold Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">

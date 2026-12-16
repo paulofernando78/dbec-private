@@ -22,6 +22,7 @@ export default [
 
     route("/lab", "routes/lab.tsx"),
 
+    route("/welcome", "routes/welcome.tsx"),
     route("dashboard/:studentId?", "routes/students/dashboard.tsx"),
     route("/guide", "routes/guide.tsx"),
     route("/teacher/dashboard/:studentId?", "routes/teacher/dashboard.tsx"),

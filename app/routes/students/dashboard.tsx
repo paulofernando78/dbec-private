@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router";
+import { Navigate, useParams } from "react-router";
 
 import { DashboardNotes } from "@/components/content/DashboardNotes";
 import { DashboardSkeleton } from "@/components/content/DashboardSkeleton";
@@ -10,8 +10,8 @@ import { DashboardProgress } from "@/components/content/DashboardProgress";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { Card } from "@/components/ui/Card";
-import Emojis from "@/features/Emojis/Emojis";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
+import { useSession } from "@/hooks/useSession";
 import { combineNotes } from "@/utils/shared-notes";
 import {
   getCourseProgressSummary,
@@ -19,6 +19,7 @@ import {
 } from "@/utils/course-progress";
 
 export default function Dashboard() {
+  const session = useSession();
   const { studentId } = useParams();
   const [data, setData] = useState<any>(null);
   const [notes, setNotes] = useState({ teacher: "", student: "" });
@@ -127,15 +128,13 @@ export default function Dashboard() {
         ? "Good afternoon"
         : "Good evening";
 
+  if (session === undefined) return null;
+  if (session === null) return <Navigate to="/welcome" replace />;
+
   if (!studentId) {
-    return (
-      <>
-        <PageHeader title="Welcome!" showNavigationTrail={false} />
-        <div className="grid gap-4">
-          <Emojis />
-        </div>
-      </>
-    );
+    return session.dashboardPath ? (
+      <Navigate to={session.dashboardPath} replace />
+    ) : null;
   }
 
   const student = data?.student;

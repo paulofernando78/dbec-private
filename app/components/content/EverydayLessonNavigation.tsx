@@ -1,12 +1,32 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { everydaySections } from "@/data/learn/specific-purposes/everyday-activities";
+import {
+  everydayLessonNumber,
+  everydayUnits,
+} from "@/data/learn/specific-purposes/everyday-activities";
 
-const lessons = everydaySections.flatMap((section) => section.units).filter((unit) => unit.href);
+const lessons = everydayUnits.flatMap((unit, unitIndex) =>
+  unit.subunits.flatMap((subunit, subunitIndex) =>
+    subunit.lessons.flatMap((lesson, lessonIndex) =>
+      lesson.href
+        ? [
+            {
+              ...lesson,
+              number: everydayLessonNumber(
+                unitIndex,
+                subunitIndex,
+                lessonIndex,
+              ),
+            },
+          ]
+        : [],
+    ),
+  ),
+);
 
 export function EverydayLessonNavigation({ currentHref }: { currentHref: string }) {
-  const index = lessons.findIndex((unit) => unit.href === currentHref);
+  const index = lessons.findIndex((lesson) => lesson.href === currentHref);
   if (index < 0) return null;
 
   const previous = lessons[index - 1];
@@ -21,10 +41,14 @@ export function EverydayLessonNavigation({ currentHref }: { currentHref: string 
           ariaLabel={previous ? `Aula anterior: ${previous.title}` : "Todas as aulas de Everyday Activities"}
           icon={<ChevronLeft />}
         />
-        <span className="min-w-0 text-sm font-bold">{previous?.title ?? "Everyday Activities"}</span>
+        <span className="min-w-0 text-sm font-bold">
+          {previous ? `${previous.number} ${previous.title}` : "Everyday Activities"}
+        </span>
       </div>
       <div className="flex min-w-0 items-center gap-2 text-right">
-        <span className="min-w-0 text-sm font-bold">{next?.title ?? "Everyday Activities"}</span>
+        <span className="min-w-0 text-sm font-bold">
+          {next ? `${next.number} ${next.title}` : "Everyday Activities"}
+        </span>
         <Button
           href={next?.href ?? "/everyday-activities"}
           ariaLabel={next ? `Próxima aula: ${next.title}` : "Todas as aulas de Everyday Activities"}
