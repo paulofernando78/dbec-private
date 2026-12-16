@@ -71,6 +71,7 @@ const covered = new Set();
 for (const file of readdirSync(dictionaryDir).filter((name) => name.endsWith(".json"))) {
   const entries = JSON.parse(readFileSync(`${dictionaryDir}/${file}`, "utf8"));
   for (const entry of entries) {
+    if (entry?.source === "enable2k") continue;
     for (const definition of entry.definitions || []) {
       if (!definition.word) continue;
       covered.add(key(definition.word));

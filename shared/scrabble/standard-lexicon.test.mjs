@@ -16,7 +16,7 @@ test("o léxico padrão carrega o inglês comum e o dicionário", () => {
   // Inglês comum, mesmo quando não é entrada do dicionário do curso.
   assert.equal(lexicon.hasWord("soy"), true);
   assert.equal(lexicon.hasWord("soya"), true);
-  // Palavras atuais que não estão no ENABLE 2K nem no dicionário.
+  // Palavras atuais que estão no dicionário do curso, fora da lista geral.
   assert.equal(lexicon.hasWord("selfie"), true);
   assert.equal(lexicon.hasWord("emoji"), true);
   assert.equal(lexicon.hasWord("qi"), true);

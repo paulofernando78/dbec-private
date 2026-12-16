@@ -1,17 +1,20 @@
 # Scrabble word list
 
-The game accepts general English words, not only the course vocabulary.
+The game accepts general English words, not only the course vocabulary. Every
+word lives in `app/data/dictionary/*.json`, so there is no separate word list
+file.
 
-- Base: `enable2k.txt`, the ENABLE 2K list (public domain, credited to its
+- General English: each `[a-z].json` file ends with a group marked
+  `"source": "enable2k"` with the ENABLE 2K list (public domain, credited to its
   authors), filtered to single words with letters `a-z` only, 2 to 15
   characters, lowercased and deduplicated
-- Modern words: `shared/scrabble/lexicon-extras.mjs` adds current vocabulary
-  that ENABLE 2K predates (`selfie`, `podcast`, `emoji`, `vlog`, `qi`, `za`)
-- Course words: every entry in `app/data/dictionary/*.json` is always accepted
-- Inflections: ENABLE 2K already lists the common forms (`played`, `studies`,
-  `bigger`). For a dictionary headword that neither ENABLE 2K nor the extras
-  list knows, regular plural, third person, `-ing`, past and comparatives are
-  generated, plus a table of irregular forms
+- Course words: every single-word entry in `app/data/dictionary/*.json` is
+  always accepted, including modern words absent from the general list
+  (`selfie`, `podcast`, `emoji`, `vlog`, `qi`, `za`)
+- Inflections: the general list already includes the common forms (`played`,
+  `studies`, `bigger`). For a dictionary headword not in the general list,
+  regular plural, third person, `-ing`, past and comparatives are generated,
+  plus a table of irregular forms
 - Generated file: `shared/scrabble/lexicon-data.mjs`
 - Rebuild with: `npm run lexicon:scrabble`
 

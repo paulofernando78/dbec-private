@@ -2,71 +2,62 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
 import { inflectedForms } from "../shared/scrabble/inflections.mjs";
-import { SCRABBLE_EXTRAS } from "../shared/scrabble/lexicon-extras.mjs";
 
 // O léxico do Scrabble cobre o inglês comum, não só o vocabulário do curso.
-// A base é o ENABLE 2K (Enhanced North American Benchmark LExicon, domínio
-// público), que já traz as flexões usuais de cada palavra. Somamos o dicionário
-// do curso e a lista curada de palavras atuais (shared/scrabble/lexicon-extras.mjs)
-// para nenhuma palavra ensinada nas lições ficar de fora, e geramos as flexões
-// apenas das entradas que o ENABLE 2K não conhece (palavras novas como
-// “selfie”), evitando formas inventadas para o que o ENABLE 2K já cobre.
-// Rode este script depois de qualquer alteração em app/data/dictionary/ ou em
-// shared/scrabble/lexicon-extras.mjs.
+// Todas as palavras vivem em app/data/dictionary/*.json: os grupos marcados com
+// source "enable2k" guardam a lista pública ENABLE 2K (que já traz as flexões
+// usuais) e os demais verbetes são o dicionário do curso. Geramos flexões apenas
+// para verbetes que não estão na lista ENABLE 2K, evitando formas inventadas
+// para o que a lista já cobre.
+// Rode este script depois de qualquer alteração em app/data/dictionary/.
 const WORD_PATTERN = /^[a-z]{2,15}$/;
+const WORD_LIST_SOURCE = "enable2k";
 
-const enablePath = resolve(
-  "app/data/content/games/scrabble/words/enable2k.txt",
-);
 const dictionaryDir = resolve("app/data/dictionary");
 const targetPath = resolve("shared/scrabble/lexicon-data.mjs");
-
-const parseWords = (text) => {
-  const words = new Set();
-
-  for (const token of String(text ?? "").split(/\s+/)) {
-    const word = token.trim().toLowerCase();
-    if (WORD_PATTERN.test(word)) words.add(word);
-  }
-
-  return words;
-};
-
-const standardWords = parseWords(await readFile(enablePath, "utf8"));
-const extras = parseWords(SCRABBLE_EXTRAS.join(" "));
 
 const files = (await readdir(dictionaryDir)).filter((file) =>
   file.endsWith(".json"),
 );
 
-const entries = [];
+const wordListWords = new Set();
+const dictionaryHeadwords = new Set();
+const inflectableEntries = [];
 
 for (const file of files) {
   const data = JSON.parse(await readFile(resolve(dictionaryDir, file), "utf8"));
   const groups = Array.isArray(data) ? data : [data];
 
   for (const group of groups) {
+    const isWordList = group?.source === WORD_LIST_SOURCE;
+
     for (const definition of group?.definitions ?? []) {
       const word = String(definition?.word ?? "").trim().toLowerCase();
-      if (WORD_PATTERN.test(word)) {
-        entries.push({ word, partOfSpeech: definition?.partOfSpeech });
+      if (!WORD_PATTERN.test(word)) continue;
+
+      if (isWordList) {
+        wordListWords.add(word);
+        continue;
       }
+
+      dictionaryHeadwords.add(word);
+      inflectableEntries.push({
+        word,
+        partOfSpeech: definition?.partOfSpeech,
+      });
     }
   }
 }
 
-const headwords = new Set(entries.map((entry) => entry.word));
-const knownWords = new Set([...standardWords, ...extras]);
-const words = new Set([...knownWords, ...headwords]);
+const words = new Set([...wordListWords, ...dictionaryHeadwords]);
 let generatedCount = 0;
 
-for (const { word, partOfSpeech } of entries) {
-  // O ENABLE 2K (ou a lista de extras) já lista as flexões comuns (played,
-  // studies, bigger). Gerar de novo só duplicaria a lista e produziria formas
-  // como “accuseds”.
-  if (knownWords.has(word)) continue;
+for (const { word, partOfSpeech } of inflectableEntries) {
+  // A lista ENABLE 2K já traz as flexões comuns (played, studies, bigger).
+  // Gerar de novo só duplicaria a lista e produziria formas como “accuseds”.
+  if (wordListWords.has(word)) continue;
 
-  for (const form of inflectedForms(word, partOfSpeech, headwords)) {
+  for (const form of inflectedForms(word, partOfSpeech, dictionaryHeadwords)) {
     if (!words.has(form)) {
       words.add(form);
       generatedCount += 1;
@@ -77,9 +68,8 @@ for (const { word, partOfSpeech } of entries) {
 const sorted = [...words].sort();
 const body = sorted.join("\n");
 const output = `// Gerado por scripts/build-scrabble-lexicon.mjs. Não editar à mão.
-// Fonte: ENABLE 2K (domínio público), shared/scrabble/lexicon-extras.mjs
-// e app/data/dictionary/*.json.
-// Rode \`npm run lexicon:scrabble\` depois de alterar o dicionário ou os extras.
+// Fonte: app/data/dictionary/*.json (inclui a lista pública ENABLE 2K).
+// Rode \`npm run lexicon:scrabble\` depois de alterar o dicionário.
 export const SCRABBLE_WORDS = \`
 ${body}
 \`;
@@ -88,5 +78,5 @@ export const SCRABBLE_WORD_COUNT = ${sorted.length};
 
 await writeFile(targetPath, output, "utf8");
 console.log(
-  `Scrabble lexicon: ${sorted.length} words (${standardWords.size} from ENABLE 2K, ${extras.size} extras, ${headwords.size} dictionary headwords, ${generatedCount} generated forms) written to ${targetPath}.`,
+  `Scrabble lexicon: ${sorted.length} words (${wordListWords.size} from ENABLE 2K, ${dictionaryHeadwords.size} other dictionary headwords, ${generatedCount} generated forms) written to ${targetPath}.`,
 );

@@ -7,6 +7,16 @@ import type { RichContent } from "@/helpers/content";
 
 import { Eye, EyeClosed } from "lucide-react";
 
+// Os scripts não têm botões de áudio individuais: o texto é acompanhado pelo
+// vídeo, então removemos esses tokens antes de renderizar.
+const withoutAudio = (value: RichContent): RichContent =>
+  value.flatMap((part) => {
+    if (typeof part === "string" || !part?.audio) return [part];
+    if (Object.keys(part).length === 1) return [];
+    const { audio: _audio, ...rest } = part;
+    return [rest];
+  });
+
 export interface ScriptProps {
   title?: string;
   content: {
@@ -75,7 +85,7 @@ export const Script = ({
               {/* <AudioPlayer src="" /> */}
               {content.map((line) => (
                 <div key={line.pt} className="mb-4 last:mb-0">
-                  <Paragraph value={line.en} />
+                  <Paragraph value={withoutAudio(line.en)} />
                   <p className="text-gray-500">{line.pt}</p>
                 </div>
               ))}

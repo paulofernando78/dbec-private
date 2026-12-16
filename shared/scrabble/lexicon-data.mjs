@@ -1,7 +1,6 @@
 // Gerado por scripts/build-scrabble-lexicon.mjs. Não editar à mão.
-// Fonte: ENABLE 2K (domínio público), shared/scrabble/lexicon-extras.mjs
-// e app/data/dictionary/*.json.
-// Rode `npm run lexicon:scrabble` depois de alterar o dicionário ou os extras.
+// Fonte: app/data/dictionary/*.json (inclui a lista pública ENABLE 2K).
+// Rode `npm run lexicon:scrabble` depois de alterar o dicionário.
 export const SCRABBLE_WORDS = `
 aa
 aah
@@ -11245,6 +11244,7 @@ banzais
 bao
 baobab
 baobabs
+baos
 bap
 baps
 baptise
@@ -18053,6 +18053,7 @@ brolly
 bromal
 bromals
 bromance
+bromances
 bromate
 bromated
 bromates
@@ -23184,6 +23185,7 @@ chairpersons
 chairs
 chairwoman
 chairwomen
+chais
 chaise
 chaises
 chakra
@@ -26182,6 +26184,7 @@ cliched
 cliches
 click
 clickbait
+clickbaits
 clicked
 clicker
 clickers
@@ -31885,6 +31888,7 @@ cosmopolitisms
 cosmos
 cosmoses
 cosplay
+cosplayed
 cosplaying
 cosplays
 cosponsor
@@ -33791,11 +33795,13 @@ crowdednesses
 crowder
 crowders
 crowdfunding
+crowdfundings
 crowdie
 crowdies
 crowding
 crowds
 crowdsourcing
+crowdsourcings
 crowdy
 crowed
 crower
@@ -54552,6 +54558,7 @@ finochios
 finos
 fins
 fintech
+finteches
 fiord
 fiords
 fioritura
@@ -61227,6 +61234,7 @@ glamourless
 glamourous
 glamours
 glamping
+glampings
 glance
 glanced
 glancer
@@ -65288,6 +65296,8 @@ hangout
 hangouts
 hangover
 hangovers
+hangrier
+hangriest
 hangry
 hangs
 hangtag
@@ -86267,6 +86277,7 @@ manganic
 manganite
 manganites
 manganous
+mangas
 mange
 mangel
 mangels
@@ -87180,6 +87191,7 @@ matambala
 match
 matcha
 matchable
+matchas
 matchboard
 matchboards
 matchbook
@@ -133112,6 +133124,7 @@ seisors
 seisure
 seisures
 seitan
+seitans
 seizable
 seize
 seized
@@ -166703,6 +166716,7 @@ wifely
 wifes
 wifi
 wifing
+wifis
 wiftier
 wiftiest
 wifty
@@ -169431,4 +169445,4 @@ zymurgy
 zyzzyva
 zyzzyvas
 `;
-export const SCRABBLE_WORD_COUNT = 169427;
+export const SCRABBLE_WORD_COUNT = 169442;

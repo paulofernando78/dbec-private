@@ -15,10 +15,19 @@ const isSingleWord = (word) => /^[a-z][a-z'’-]*$/i.test(String(word).trim());
 
 const files = fs.readdirSync(dictionaryDir).filter((file) => file.endsWith(".json"));
 const entries = [];
+let wordListEntries = 0;
 for (const file of files) {
   const data = JSON.parse(fs.readFileSync(path.join(dictionaryDir, file), "utf8"));
-  const definitions = Array.isArray(data) ? data.flatMap((group) => group.definitions ?? []) : [];
-  for (const definition of definitions) entries.push({ ...definition, file });
+  const groups = Array.isArray(data) ? data : [];
+  for (const group of groups) {
+    if (group?.source === "enable2k") {
+      wordListEntries += group.definitions?.length ?? 0;
+      continue;
+    }
+    for (const definition of group.definitions ?? []) {
+      entries.push({ ...definition, file });
+    }
+  }
 }
 
 const errors = [];
@@ -72,7 +81,7 @@ for (const [word, group] of byWord) {
   }
 }
 
-console.log(`Dictionary audit: ${entries.length} entries in ${files.length} files`);
+console.log(`Dictionary audit: ${entries.length} entries in ${files.length} files (${wordListEntries} word-list entries skipped)`);
 for (const warning of warnings) console.warn(`warning: ${warning}`);
 for (const error of errors) console.error(`error: ${error}`);
 

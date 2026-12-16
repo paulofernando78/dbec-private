@@ -20,7 +20,9 @@ const definitionsByLetter = new Map();
 const supplemental = [];
 for (const file of dictionaryFiles) {
   const groups = JSON.parse(fs.readFileSync(path.join(dictionaryDir, file), "utf8"));
-  const definitions = groups.flatMap((group) => group.definitions ?? []);
+  const definitions = groups
+    .filter((group) => group?.source !== "enable2k")
+    .flatMap((group) => group.definitions ?? []);
   if (/^[a-z]\.json$/.test(file)) definitionsByLetter.set(file[0], definitions);
   else supplemental.push(...definitions);
 }

@@ -87,6 +87,7 @@ const buildIndex = (files) => {
   };
 
   for (const file of files) {
+    if (file?.source === "enable2k") continue;
     for (const definition of file?.definitions ?? []) {
       const word = definition?.word?.trim();
       if (!word) continue;

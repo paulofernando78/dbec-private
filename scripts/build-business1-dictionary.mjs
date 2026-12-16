@@ -60,7 +60,10 @@ const previousByWord = new Map(
 const existing = [];
 for (const file of fs.readdirSync(dictionaryDir).filter((name) => /^[a-z]\.json$/.test(name))) {
   const data = JSON.parse(fs.readFileSync(path.join(dictionaryDir, file), "utf8"));
-  for (const entry of data) for (const definition of entry.definitions ?? []) existing.push(definition);
+  for (const group of data) {
+    if (group?.source === "enable2k") continue;
+    for (const definition of group.definitions ?? []) existing.push(definition);
+  }
 }
 const existingByWord = new Map(existing.map((entry) => [normalize(entry.word), entry]));
 const tokens = (value) => new Set(value

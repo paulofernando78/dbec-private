@@ -36,7 +36,18 @@ export type DictionaryDefinition = {
 };
 
 type DictionaryEntry = {
+  source?: string;
   definitions?: DictionaryDefinition[];
+};
+
+// Os grupos marcados com source "enable2k" guardam a lista de palavras gerais
+// usada pelo Scrabble. Elas não têm definição nem tradução, então ficam fora
+// das telas e buscas do dicionário do curso.
+const WORD_LIST_SOURCE = "enable2k";
+
+const withoutWordListGroups = (data: unknown): unknown[] => {
+  const groups = (Array.isArray(data) ? data : [data]) as DictionaryEntry[];
+  return groups.filter((group) => group?.source !== WORD_LIST_SOURCE);
 };
 
 const normalizeDictionaryWord = (word: string) =>
@@ -379,7 +390,7 @@ export const loadDictionaryLetter = async (
   const loadData = dictionaryLetters[`../data/dictionary/${normalizedLetter}.json`];
 
   if (!loadData) throw new Error(`Dictionary letter not found: ${normalizedLetter}`);
-  const baseData = await loadData();
+  const visibleBaseData = withoutWordListGroups(await loadData());
   const supplementalDefinitions = [
     ...flattenDictionaryDefinitions(businessOneDictionary),
     ...flattenDictionaryDefinitions(expressionsDictionary),
@@ -388,11 +399,11 @@ export const loadDictionaryLetter = async (
   );
   const inflections = generatedInflectionsForLetter(
     normalizedLetter,
-    baseData,
+    visibleBaseData,
   );
 
   return [
-    ...(Array.isArray(baseData) ? baseData : [baseData]),
+    ...visibleBaseData,
     { definitions: supplementalDefinitions },
     ...(inflections.length ? [{ definitions: inflections }] : []),
   ];
