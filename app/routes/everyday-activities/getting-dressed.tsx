@@ -26,12 +26,14 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/getting-dressed";
 import { fasteners } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/fasteners";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
 
 const unitHref = "/everyday-activities/getting-dressed";
+const lesson = everydayLessonMeta(unitHref);
 const manAudio =
-  "section-1-starting-the-day/1-2-getting-ready/unit-5-getting-dressed/man";
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man";
 const womanAudio =
-  "section-1-starting-the-day/1-2-getting-ready/unit-5-getting-dressed/woman";
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman";
 
 type Step = {
   id: string;
@@ -89,8 +91,8 @@ export default function GettingDressed() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Getting Dressed"
-        subtitle="Unit 1 • Starting the Day"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Acompanhe Eric e Laura se vestindo depois da rotina de higiene: a roupa de trabalho, a roupa de festa e um visual casual."
       />
 
@@ -103,7 +105,7 @@ export default function GettingDressed() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.2.3
+            Lesson {lesson.lessonNumber}
           </p>
           <h2 id="eric-heading" className="text-2xl font-black">
             Eric’s Routine

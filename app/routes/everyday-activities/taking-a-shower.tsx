@@ -20,6 +20,10 @@ import {
   showerVerbBlanks,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/taking-a-shower";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
+
+const unitHref = "/everyday-activities/taking-a-shower";
+const lesson = everydayLessonMeta(unitHref);
 
 export default function TakingAShower() {
   const language = useEverydayLanguage();
@@ -29,8 +33,8 @@ export default function TakingAShower() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Taking a Shower / Shaving"
-        subtitle="Unit 1 • Starting the Day"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Acompanhe Eric tomando banho e se preparando depois, uma ação de cada vez."
       />
 
@@ -42,15 +46,15 @@ export default function TakingAShower() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.2.1
+            Lesson {lesson.lessonNumber}
           </p>
-          <h2 className="text-2xl font-black">Taking a Shower / Shaving</h2>
+          <h2 className="text-2xl font-black">{lesson.lessonTitle}</h2>
         </div>
 
         <EverydayLanguageControls {...language} />
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
         <EverydayFullAudio
-          folder="section-1-starting-the-day/1-2-getting-ready/unit-3-taking-a-shower"
+          folder="unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower"
           sentences={[...showerSteps].map((item) =>
             everydaySentence(item.sentence),
           )}
@@ -75,7 +79,7 @@ export default function TakingAShower() {
               />
               <div className="p-3">
                 <EverydayStepAudio
-                  folder="section-1-starting-the-day/1-2-getting-ready/unit-3-taking-a-shower"
+                  folder="unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower"
                   index={index}
                   sentence={everydaySentence(step.sentence)}
                 />

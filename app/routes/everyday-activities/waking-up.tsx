@@ -24,9 +24,11 @@ import {
   morningVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
 import { EverydayPractice } from "@/components/content/EverydayPractice";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
 
 const unitHref = "/everyday-activities/waking-up";
-const unitFolder = "section-1-starting-the-day/1-1-getting-up/unit-1-waking-up";
+const unitFolder = "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up";
+const lesson = everydayLessonMeta(unitHref);
 
 export default function WakingUp() {
   const language = useEverydayLanguage();
@@ -36,8 +38,8 @@ export default function WakingUp() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Waking Up"
-        subtitle="Unit 1 • Starting the Day"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Acompanhe Eric desde o despertador até ele se preparar para o banho."
       />
 
@@ -46,9 +48,9 @@ export default function WakingUp() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.1.1
+            Lesson {lesson.lessonNumber}
           </p>
-          <h2 className="text-2xl font-black">Waking Up</h2>
+          <h2 className="text-2xl font-black">{lesson.lessonTitle}</h2>
         </div>
 
         <EverydayLanguageControls {...language} />

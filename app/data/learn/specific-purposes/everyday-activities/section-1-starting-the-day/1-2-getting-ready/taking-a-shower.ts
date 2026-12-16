@@ -5,19 +5,19 @@ export type ShowerStep = {
   /**
    * Ilustração da ação, nomeada apenas pelo número do passo na página.
    * O caminho definitivo é
-   * `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/{numero}.avif?v=1`.
+   * `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower/{numero}.avif?v=1`.
    */
   image: string;
   alt: string;
 };
 
 const showerImage = (number: string, version = "3") =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-3-taking-a-shower/${number}.avif?v=${version}`;
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower/${number}.avif?v=${version}`;
 
 // O player de cada passo usa o número do cartão; o nome do arquivo segue o
 // índice exibido na página.
 const showerAudio = (number: string) =>
-  `/media/audio/learn/specific-purposes/everyday-activities/1.starting-the-day/unit-3-taking-a-shower/fast/${number}.mp3`;
+  `/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower/fast/${number}.mp3`;
 
 /** Taking a Shower / Shaving: a rotina do Eric, um gesto por passo. */
 export const showerSteps = [

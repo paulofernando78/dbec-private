@@ -58,7 +58,7 @@ export default function EverydayActivities() {
 
       return [
         {
-          title: `${unitNumber}. ${unit.title}`,
+          title: `Unit ${unitNumber} • ${unit.title}`,
           titleClassName: "mt-3 font-bold uppercase",
         },
         ...unit.subunits.flatMap<TableOfContentsItem>(
@@ -69,7 +69,7 @@ export default function EverydayActivities() {
               ...(subunit.title
                 ? [
                     {
-                      title: `${subunitNumber} ${subunit.title}`,
+                      title: `${subunitNumber} • ${subunit.title}`,
                       titleClassName:
                         "mt-2 ml-6 text-base font-semibold text-slate-500",
                     },
@@ -82,7 +82,7 @@ export default function EverydayActivities() {
                   return [
                     {
                       href: `unit-${everydayUnitSlug(lesson.href)}`,
-                      label: `${everydayLessonNumber(unitIndex, subunitIndex, lessonIndex)} ${lesson.title}`,
+                      label: `Lesson ${everydayLessonNumber(unitIndex, subunitIndex, lessonIndex)} • ${lesson.title}`,
                       className: subunit.title ? "ml-6" : undefined,
                     },
                   ];
@@ -127,7 +127,7 @@ export default function EverydayActivities() {
                   Unit {unitNumber}
                 </p>
                 <h2 className="text-2xl font-black text-black dark:text-(--text-color)">
-                  {unitNumber}. {unit.title}
+                  Unit {unitNumber} • {unit.title}
                 </h2>
                 <p className="text-sm text-slate-500">
                   {unitLessonCount} lessons
@@ -153,7 +153,7 @@ export default function EverydayActivities() {
                             Sub-unit {subunitNumber}
                           </p>
                           <h3 className="flex items-center gap-3 text-base font-black">
-                            {subunitNumber} {subunit.title}
+                            {subunitNumber} • {subunit.title}
                             <span
                               aria-hidden="true"
                               className="h-px flex-1 bg-gray-300 dark:bg-gray-600"
@@ -208,8 +208,8 @@ export default function EverydayActivities() {
                               >
                                 <div>
                                   <div className="flex flex-wrap items-center gap-2">
-                                    <span className="rounded-lg bg-blue-600 px-2 py-0.5 font-mono text-xs font-bold text-white">
-                                      {lessonNumber}
+                                    <span className="font-mono text-xl font-bold text-black dark:text-(--text-color)">
+                                      {lessonNumber} •
                                     </span>
                                     <h4 className="text-xl font-black text-black dark:text-(--text-color)">
                                       {lesson.title}

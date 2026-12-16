@@ -5,14 +5,14 @@ export type BedStep = {
   /**
    * Ilustração da ação, nomeada apenas pelo número do passo na página.
    * O caminho definitivo é
-   * `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-making-the-bed/{numero}.avif?v=1`.
+   * `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-2-making-a-bed/{numero}.avif?v=1`.
    */
   image: string;
   alt: string;
 };
 
 const bedImage = (number: string, version = "6") =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-2-making-the-bed/${number}.avif?v=${version}`;
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-2-making-a-bed/${number}.avif?v=${version}`;
 
 /** Making the Bed: a sequência de arrumar a cama, um gesto por passo. */
 export const bedVocabulary = {

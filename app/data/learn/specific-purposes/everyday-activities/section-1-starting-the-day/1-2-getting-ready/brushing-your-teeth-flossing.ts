@@ -1,5 +1,5 @@
 const brushingImage = (number: string) =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/${number}.avif?v=3`;
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/${number}.avif?v=3`;
 
 export const brushingSteps = [
   {
@@ -8,7 +8,7 @@ export const brushingSteps = [
     translation: "Eric molha a escova de dentes.",
     image: brushingImage("01"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/wet-toothbrush.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/wet-toothbrush.mp3",
     alt: "Eric holds his toothbrush under the running faucet.",
   },
   {
@@ -17,7 +17,7 @@ export const brushingSteps = [
     translation: "Ele coloca creme dental na escova.",
     image: brushingImage("02"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/add-toothpaste.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/add-toothpaste.mp3",
     alt: "Eric squeezes toothpaste onto his toothbrush.",
   },
   {
@@ -26,7 +26,7 @@ export const brushingSteps = [
     translation: "Ele escova os dentes para cima e para baixo.",
     image: brushingImage("03"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/brush-up-down.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/brush-up-down.mp3",
     alt: "Eric brushes his teeth with an up-and-down motion.",
   },
   {
@@ -35,7 +35,7 @@ export const brushingSteps = [
     translation: "Ele os escova para a frente e para trás.",
     image: brushingImage("04"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/brush-back-forth.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/brush-back-forth.mp3",
     alt: "Eric brushes his teeth with a side-to-side motion.",
   },
   {
@@ -44,7 +44,7 @@ export const brushingSteps = [
     translation: "Ele toma um pouco de água para enxaguar a boca.",
     image: brushingImage("05"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/take-water.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/take-water.mp3",
     alt: "Eric takes a sip of water from a glass.",
   },
   {
@@ -53,7 +53,7 @@ export const brushingSteps = [
     translation: "Ele bochecha a água.",
     image: brushingImage("06"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/swish-water.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/swish-water.mp3",
     alt: "Eric swishes water around in his mouth.",
   },
   {
@@ -62,7 +62,7 @@ export const brushingSteps = [
     translation: "Ele cospe a água na pia.",
     image: brushingImage("07"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/spit-into-sink.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/spit-into-sink.mp3",
     alt: "Eric spits the rinse water into the sink.",
   },
   {
@@ -71,7 +71,7 @@ export const brushingSteps = [
     translation: "Ele enxágua a escova de dentes.",
     image: brushingImage("08"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/rinse-toothbrush.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/rinse-toothbrush.mp3",
     alt: "Eric rinses his toothbrush under the faucet.",
   },
   {
@@ -80,7 +80,7 @@ export const brushingSteps = [
     translation: "Ele guarda a escova de dentes.",
     image: brushingImage("09"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/put-away-toothbrush.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/put-away-toothbrush.mp3",
     alt: "Eric puts his toothbrush in its holder.",
   },
   {
@@ -89,7 +89,7 @@ export const brushingSteps = [
     translation: "Ele puxa um pedaço de fio dental.",
     image: brushingImage("10"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/pull-out-floss.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/pull-out-floss.mp3",
     alt: "Eric pulls dental floss from a dispenser.",
   },
   {
@@ -98,7 +98,7 @@ export const brushingSteps = [
     translation: "Ele passa o fio dental entre os dentes.",
     image: brushingImage("11"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/floss-between-teeth.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/floss-between-teeth.mp3",
     alt: "Eric slides dental floss between his teeth.",
   },
   {
@@ -107,7 +107,7 @@ export const brushingSteps = [
     translation: "Ele move o fio dental suavemente para cima e para baixo.",
     image: brushingImage("12"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-4-brushing-your-teeth-flossing/floss-up-down.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing/floss-up-down.mp3",
     alt: "Eric moves dental floss up and down between his teeth.",
   },
 ];

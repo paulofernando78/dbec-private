@@ -394,3 +394,59 @@ export function everydayLessonNumber(
 ) {
   return `${unitIndex + 1}.${subunitIndex + 1}.${lessonIndex + 1}`;
 }
+
+export type EverydayLessonMeta = {
+  unitNumber: number;
+  unitTitle: string;
+  subunitNumber: string;
+  subunitTitle?: string;
+  lessonNumber: string;
+  lessonTitle: string;
+  /** Ex.: “Unit 1 • STARTING THE DAY”. */
+  unitLabel: string;
+  /** Ex.: “1.1 • Getting Up”. */
+  subunitLabel: string;
+  /** Ex.: “Lesson 1.1.1 • Waking Up”. */
+  lessonLabel: string;
+  /** Ex.: “Unit 1 • STARTING THE DAY, 1.1 • Getting Up, Lesson 1.1.1 • Waking Up”. */
+  subtitle: string;
+};
+
+/** Resolve unit, sub-unit e lesson a partir do href da página. */
+export function everydayLessonMeta(href: string): EverydayLessonMeta {
+  for (const [unitIndex, unit] of everydayUnits.entries()) {
+    for (const [subunitIndex, subunit] of unit.subunits.entries()) {
+      for (const [lessonIndex, lesson] of subunit.lessons.entries()) {
+        if (lesson.href !== href) continue;
+
+        const unitNumber = everydayUnitNumber(unitIndex);
+        const subunitNumber = everydaySubunitNumber(unitIndex, subunitIndex);
+        const lessonNumber = everydayLessonNumber(
+          unitIndex,
+          subunitIndex,
+          lessonIndex,
+        );
+        const unitLabel = `Unit ${unitNumber} • ${unit.title.toUpperCase()}`;
+        const subunitLabel = subunit.title
+          ? `${subunitNumber} • ${subunit.title}`
+          : subunitNumber;
+        const lessonLabel = `Lesson ${lessonNumber} • ${lesson.title}`;
+
+        return {
+          unitNumber,
+          unitTitle: unit.title,
+          subunitNumber,
+          subunitTitle: subunit.title,
+          lessonNumber,
+          lessonTitle: lesson.title,
+          unitLabel,
+          subunitLabel,
+          lessonLabel,
+          subtitle: `${unitLabel}, ${subunitLabel}, ${lessonLabel}`,
+        };
+      }
+    }
+  }
+
+  throw new Error(`Unknown everyday activity lesson: ${href}`);
+}

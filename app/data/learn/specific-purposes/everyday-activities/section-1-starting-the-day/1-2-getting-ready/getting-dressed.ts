@@ -1,8 +1,8 @@
 const manImage = (number: string, version = "4") =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/${number}.avif?v=${version}`;
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/${number}.avif?v=${version}`;
 
 const womanImage = (number: string, version = "4") =>
-  `/media/images/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/${number}.avif?v=${version}`;
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/${number}.avif?v=${version}`;
 
 export const gettingDressedSteps = [
   {
@@ -11,7 +11,7 @@ export const gettingDressedSteps = [
     translation: "Eric veste a cueca.",
     image: manImage("01"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/put-on-underwear.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/put-on-underwear.mp3",
     alt: "Eric pulls on his underwear in his bedroom.",
   },
   {
@@ -20,7 +20,7 @@ export const gettingDressedSteps = [
     translation: "Ele veste uma camiseta.",
     image: manImage("02"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/put-on-tshirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/put-on-tshirt.mp3",
     alt: "Eric pulls a white T-shirt over his head.",
   },
   {
@@ -29,7 +29,7 @@ export const gettingDressedSteps = [
     translation: "Ele calça um par de meias.",
     image: manImage("03"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/put-on-socks.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/put-on-socks.mp3",
     alt: "Eric sits on the bed and puts on socks.",
   },
   {
@@ -38,7 +38,7 @@ export const gettingDressedSteps = [
     translation: "Ele coloca as pernas na calça.",
     image: manImage("04"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/step-into-pants.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/step-into-pants.mp3",
     alt: "Eric steps into his charcoal trousers.",
   },
   {
@@ -47,7 +47,7 @@ export const gettingDressedSteps = [
     translation: "Ele puxa a calça para cima.",
     image: manImage("05"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/pull-up-pants.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/pull-up-pants.mp3",
     alt: "Eric pulls his trousers up to his waist.",
   },
   {
@@ -56,7 +56,7 @@ export const gettingDressedSteps = [
     translation: "Ele fecha o zíper da calça.",
     image: manImage("06"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/zip-pants.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/zip-pants.mp3",
     alt: "Eric zips up his trousers.",
   },
   {
@@ -65,7 +65,7 @@ export const gettingDressedSteps = [
     translation: "Ele passa o cinto pelos passadores da calça.",
     image: manImage("07"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/thread-belt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/thread-belt.mp3",
     alt: "Eric threads a belt through his trouser loops.",
   },
   {
@@ -74,7 +74,7 @@ export const gettingDressedSteps = [
     translation: "Ele afivela o cinto.",
     image: manImage("08"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/buckle-belt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/buckle-belt.mp3",
     alt: "Eric fastens the buckle of his belt.",
   },
   {
@@ -83,7 +83,7 @@ export const gettingDressedSteps = [
     translation: "Ele veste uma camisa.",
     image: manImage("09"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/put-on-shirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/put-on-shirt.mp3",
     alt: "Eric puts his arm into the sleeve of a navy shirt.",
   },
   {
@@ -92,7 +92,7 @@ export const gettingDressedSteps = [
     translation: "Ele abotoa a camisa.",
     image: manImage("10"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/button-shirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/button-shirt.mp3",
     alt: "Eric buttons the front of his navy shirt.",
   },
   {
@@ -101,7 +101,7 @@ export const gettingDressedSteps = [
     translation: "Ele ajeita a gola.",
     image: manImage("11"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/straighten-collar.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/straighten-collar.mp3",
     alt: "Eric straightens the collar of his shirt in a mirror.",
   },
   {
@@ -110,7 +110,7 @@ export const gettingDressedSteps = [
     translation: "Ele coloca a camisa por dentro da calça.",
     image: manImage("12"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/man/tuck-in-shirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/tuck-in-shirt.mp3",
     alt: "Eric tucks his shirt into his trousers.",
   },
 ];
@@ -205,7 +205,7 @@ export const lauraDressingSteps = [
     translation: "Laura veste uma calcinha.",
     image: womanImage("01"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/choose-underwear.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/choose-underwear.mp3",
     alt: "Close view of Laura’s legs and feet as she puts on panties.",
   },
   {
@@ -214,7 +214,7 @@ export const lauraDressingSteps = [
     translation: "Laura veste um sutiã.",
     image: womanImage("02"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/choose-bra.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/choose-bra.mp3",
     alt: "Laura fastens her bra from behind.",
   },
   {
@@ -223,7 +223,7 @@ export const lauraDressingSteps = [
     translation: "Laura veste uma saia.",
     image: womanImage("03"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-skirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-skirt.mp3",
     alt: "Laura pulls on a charcoal skirt in her bedroom.",
   },
   {
@@ -232,7 +232,7 @@ export const lauraDressingSteps = [
     translation: "Laura veste uma blusa.",
     image: womanImage("04"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-blouse.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-blouse.mp3",
     alt: "Laura puts on a navy blouse over a camisole.",
   },
   {
@@ -241,7 +241,7 @@ export const lauraDressingSteps = [
     translation: "Laura veste uma meia-calça.",
     image: womanImage("05"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-tights.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-tights.mp3",
     alt: "Laura pulls on black tights.",
   },
   {
@@ -250,7 +250,7 @@ export const lauraDressingSteps = [
     translation: "Laura calça os sapatos.",
     image: womanImage("06"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-shoes.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-shoes.mp3",
     alt: "Laura puts on black shoes.",
   },
   {
@@ -259,7 +259,7 @@ export const lauraDressingSteps = [
     translation: "Agora ela está vestindo suas roupas.",
     image: womanImage("07"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/wear-formal-outfit.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/wear-formal-outfit.mp3",
     alt: "Laura stands fully dressed in a navy blouse, charcoal skirt and black tights.",
   },
 ];
@@ -271,7 +271,7 @@ export const lauraPartySteps = [
     translation: "Laura se maquia.",
     image: womanImage("08"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-makeup.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-makeup.mp3",
     alt: "Laura applies makeup with a brush while wrapped in a white bath towel.",
   },
   {
@@ -280,7 +280,7 @@ export const lauraPartySteps = [
     translation: "Laura veste um vestido.",
     image: womanImage("09"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/choose-dress.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/choose-dress.mp3",
     alt: "Laura puts on a green dress for the party.",
   },
   {
@@ -289,7 +289,7 @@ export const lauraPartySteps = [
     translation: "Laura coloca os brincos.",
     image: womanImage("10"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-earrings.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-earrings.mp3",
     alt: "Laura puts on gold earrings while wearing the same green dress from the previous step.",
   },
 ];
@@ -301,7 +301,7 @@ export const lauraOtherOutfitSteps = [
     translation: "Laura veste uma camiseta.",
     image: womanImage("11"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-tshirt.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-tshirt.mp3",
     alt: "Laura pulls a white T-shirt down over her torso.",
   },
   {
@@ -310,7 +310,7 @@ export const lauraOtherOutfitSteps = [
     translation: "Laura veste uma calça jeans.",
     image: womanImage("12"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/choose-pants.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/choose-pants.mp3",
     alt: "Laura pulls up blue jeans while wearing a white T-shirt.",
   },
   {
@@ -319,7 +319,7 @@ export const lauraOtherOutfitSteps = [
     translation: "Laura calça um par de meias.",
     image: womanImage("13"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/choose-socks.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/choose-socks.mp3",
     alt: "Laura sits on her bed and pulls a white sock over her foot before putting on her sneakers.",
   },
   {
@@ -328,7 +328,7 @@ export const lauraOtherOutfitSteps = [
     translation: "Laura calça os tênis.",
     image: womanImage("14"),
     audio:
-      "/media/audio/learn/specific-purposes/everyday-activities/section-1-starting-the-day/unit-5-getting-dressed/woman/put-on-sneakers.mp3",
+      "/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/put-on-sneakers.mp3",
     alt: "Laura puts on a brown sneaker in the same bedroom scene as the previous step; the other sneaker is on the floor.",
   },
 ];

@@ -10,8 +10,10 @@ import {
   locationKindLabels,
   type EverydayLocationKind,
 } from "@/data/learn/specific-purposes/everyday-activities/section-4-getting-around/locations";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
 
 const unitHref = "/everyday-activities/locations";
+const lesson = everydayLessonMeta(unitHref);
 
 const pinClasses: Record<EverydayLocationKind, string> = {
   home: "bg-amber-500",
@@ -85,8 +87,8 @@ export default function Locations() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Locations"
-        subtitle="Unit 4 • Getting Around"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Mapa da cidade do Eric e da Laura: as casas, o escritório, a biblioteca, o internet café e o parque."
       />
 
@@ -100,7 +102,7 @@ export default function Locations() {
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 4.4.3
+            Lesson {lesson.lessonNumber}
           </p>
           <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
             Esboço — mapa ilustrado a seguir

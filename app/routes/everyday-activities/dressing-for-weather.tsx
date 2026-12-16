@@ -21,12 +21,14 @@ import {
   coldWeatherSteps,
   hotWeatherSteps,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/dressing-for-weather";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
 
 const unitHref = "/everyday-activities/dressing-for-weather";
+const lesson = everydayLessonMeta(unitHref);
 const hotUnitSlug =
-  "section-1-starting-the-day/1-2-getting-ready/unit-6-dressing-for-hot-weather";
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-4-dressing-for-weather/hot";
 const coldUnitSlug =
-  "section-1-starting-the-day/1-2-getting-ready/unit-6-dressing-for-cold-weather";
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-4-dressing-for-weather/cold";
 
 export default function DressingForWeather() {
   const language = useEverydayLanguage();
@@ -36,8 +38,8 @@ export default function DressingForWeather() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Dressing for Hot & Cold Weather"
-        subtitle="Unit 1 • Starting the Day"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Aprenda como descrever roupas leves para o calor e roupas pesadas para o frio."
       />
 
@@ -50,7 +52,7 @@ export default function DressingForWeather() {
       >
         <div className="mb-4">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.2.4 • Part 1
+            Lesson {lesson.lessonNumber} • Part 1
           </p>
           <h2 className="text-2xl font-black">Dressing for Hot Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
@@ -129,7 +131,7 @@ export default function DressingForWeather() {
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-4">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.2.4 • Part 2
+            Lesson {lesson.lessonNumber} • Part 2
           </p>
           <h2 className="text-2xl font-black">Dressing for Cold Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">

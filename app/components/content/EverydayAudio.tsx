@@ -15,7 +15,7 @@ const audioVersion = 1;
 const audioUrl = (path: string) => `${audioRoot}/${path}?v=${audioVersion}`;
 
 type EverydayStepAudioProps = {
-  /** Caminho dentro de everyday-activities, ex.: `section-1-starting-the-day/1-1-getting-up/unit-1-waking-up`. */
+  /** Caminho dentro de everyday-activities, ex.: `unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up`. */
   folder: string;
   index: number;
   sentence: string;
@@ -63,7 +63,7 @@ export function EverydayFullAudio({
   folder,
   sentences,
 }: {
-  /** Caminho dentro de everyday-activities, ex.: `section-1-starting-the-day/1-1-getting-up/unit-1-waking-up`. */
+  /** Caminho dentro de everyday-activities, ex.: `unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up`. */
   folder: string;
   sentences: string[];
 }) {

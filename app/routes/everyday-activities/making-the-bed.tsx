@@ -7,6 +7,7 @@ import { EverydayLessonNavigation } from "@/components/content/EverydayLessonNav
 import { EverydayPractice } from "@/components/content/EverydayPractice";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { portuguese } from "@/helpers/content";
+import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
 import {
   EverydayFullAudio,
   EverydayStepAudio,
@@ -27,7 +28,8 @@ import {
 
 const unitHref = "/everyday-activities/making-the-bed";
 const unitSlug =
-  "section-1-starting-the-day/1-1-getting-up/unit-2-making-a-bed";
+  "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-2-making-a-bed";
+const lesson = everydayLessonMeta(unitHref);
 
 export default function MakingTheBed() {
   const language = useEverydayLanguage();
@@ -37,8 +39,8 @@ export default function MakingTheBed() {
     <PageContainer>
       <PageHeader
         eyebrow="Learn • Specific Purposes"
-        title="Making a Bed"
-        subtitle="Unit 1 • Starting the Day"
+        title={lesson.lessonTitle}
+        subtitle={lesson.subtitle}
         description="Acompanhe Eric arrumando a cama, um gesto de cada vez."
       />
 
@@ -50,9 +52,9 @@ export default function MakingTheBed() {
       >
         <div className="mb-5">
           <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson 1.1.2
+            Lesson {lesson.lessonNumber}
           </p>
-          <h2 className="text-2xl font-black">Making a Bed</h2>
+          <h2 className="text-2xl font-black">{lesson.lessonTitle}</h2>
         </div>
 
         <h3 className="mb-3 text-lg font-bold">Listen</h3>
