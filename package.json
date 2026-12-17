@@ -21,7 +21,7 @@
     "media:upload": "bash ./scripts/upload-media.sh",
     "media:diff": "node ./scripts/media-diff.mjs",
     "media:delete": "node ./scripts/media-delete.mjs",
-    "deploy": "git add . && git commit -m \"wip\" && git push"
+    "deploy": "npm run lexicon:scrabble && npm run test:scrabble && npm run typecheck && git add . && git commit -m \"wip\" && git push"
   },
   "dependencies": {
     "@breezystack/lamejs": "^1.2.7",
