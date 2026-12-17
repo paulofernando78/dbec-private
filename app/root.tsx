@@ -232,15 +232,6 @@ function AppContent() {
             )}
             {isPresentationPage && (
               <div className="flex gap-2">
-                {!session && (
-                  <Button
-                    ariaLabel="Entrar"
-                    title="Entrar"
-                    icon={<LogIn />}
-                    onClick={() => navigate("/welcome")}
-                    className="size-10! p-0.75!"
-                  />
-                )}
                 <Button
                   ariaLabel="Home"
                   icon={<House />}
@@ -255,6 +246,16 @@ function AppContent() {
                   onClick={() => navigate("/about")}
                   className="size-10! p-0.75!"
                 />
+                <div className="w-[0.15rem] bg-gray-400/50"></div>
+                {!session && (
+                  <Button
+                    ariaLabel="Entrar"
+                    title="Entrar"
+                    icon={<LogIn />}
+                    onClick={() => navigate("/welcome")}
+                    className="size-10! p-0.75!"
+                  />
+                )}
                 {isAuthenticated && session?.dashboardPath && (
                   <Button
                     ariaLabel="Dashboard"
