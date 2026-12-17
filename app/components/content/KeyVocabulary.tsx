@@ -1,3 +1,6 @@
+import { ActionTextRow } from "@/components/content/ActionTextRow";
+import { Audio } from "@/components/ui/Audio";
+
 export type KeyVocabularyGroup = {
   /** Ex.: `"Verbs"`, `"Nouns"`, `"Adjectives"`. */
   heading: string;
@@ -44,9 +47,24 @@ export function KeyVocabulary({
             </h4>
             <ul className="columns-2 gap-4 text-sm leading-7 lg:columns-1 xl:columns-2">
               {group.words.map((word) => (
-                <li key={word} className="break-inside-avoid">
+                <ActionTextRow
+                  key={word}
+                  as="li"
+                  gap="gap-2"
+                  alignCenter
+                  className="break-inside-avoid"
+                  action={
+                    <Audio
+                      asButton
+                      src=""
+                      fallbackText={word}
+                      speechLang="en-US"
+                      ariaLabel={`Play ${word}`}
+                    />
+                  }
+                >
                   {word}
-                </li>
+                </ActionTextRow>
               ))}
             </ul>
           </div>

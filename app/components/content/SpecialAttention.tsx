@@ -1,4 +1,6 @@
+import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
+import { Audio } from "@/components/ui/Audio";
 import { portuguese } from "@/helpers/content";
 
 export type SpecialAttentionNote = {
@@ -36,16 +38,29 @@ export function SpecialAttention({
       <h3 id={headingId} className="text-xl font-black">
         {title}
       </h3>
-      <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
+      <ul className="mt-3 space-y-2 text-sm leading-6">
         {notes.map((note) => (
-          <li key={note.english}>
+          <ActionTextRow
+            key={note.english}
+            as="li"
+            gap="gap-2"
+            action={
+              <Audio
+                asButton
+                src=""
+                fallbackText={note.english}
+                speechLang="en-US"
+                ariaLabel={`Play ${note.english}`}
+              />
+            }
+          >
             {note.english}
             {showPortuguese && (
               <p className="mt-1 text-slate-600 dark:text-slate-300">
                 <InlineRichContent value={[portuguese(note.portuguese)]} />
               </p>
             )}
-          </li>
+          </ActionTextRow>
         ))}
       </ul>
     </section>
