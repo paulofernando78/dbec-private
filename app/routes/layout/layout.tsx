@@ -10,11 +10,20 @@ type LayoutContext = {
   openPanel: SidePanel | null;
   togglePanel: (panel: SidePanel) => void;
   closePanel: () => void;
+  isDarkMode: boolean;
+  toggleDarkMode: () => void;
 };
 
 export default function Layout() {
-  const { isNavBarOpen, closeNavBar, openPanel, togglePanel, closePanel } =
-    useOutletContext<LayoutContext>();
+  const {
+    isNavBarOpen,
+    closeNavBar,
+    openPanel,
+    togglePanel,
+    closePanel,
+    isDarkMode,
+    toggleDarkMode,
+  } = useOutletContext<LayoutContext>();
   return (
     <div
       className="
@@ -33,6 +42,8 @@ export default function Layout() {
         closeNavBar={closeNavBar}
         openPanel={openPanel}
         togglePanel={togglePanel}
+        isDarkMode={isDarkMode}
+        toggleDarkMode={toggleDarkMode}
       />
       <main className="relative flex min-h-0 flex-col">
         <div

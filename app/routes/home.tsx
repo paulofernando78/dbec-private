@@ -1,7 +1,5 @@
-import { useSession } from "@/hooks/useSession";
 import type { Route } from "./+types/home";
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router";
 
 import { Contact } from "@/components/layout/Contact";
 import { Footer } from "@/components/layout/Footer";
@@ -45,13 +43,8 @@ const greetingsList = [
 ];
 
 export default function Home() {
-  const navigate = useNavigate();
   const [greetingIndex, setGreetingIndex] = useState(0);
   const [opacity, setOpacity] = useState(1);
-
-  const session = useSession();
-  // O botão "Entrar" leva à página de boas-vindas; quem já entrou volta ao painel.
-  const dashboardPath = session?.dashboardPath ?? "/dashboard";
 
   useEffect(() => {
     let timeout: ReturnType<typeof setTimeout>;
@@ -109,17 +102,6 @@ export default function Home() {
                 <CheckText plan="free" text="Conteúdos gratuitos" />
               </li>
             </ul>
-            <div className="mt-auto flex justify-center pt-6">
-              <Button
-                href={session ? dashboardPath : undefined}
-                onClick={
-                  session ? undefined : () => navigate("/welcome")
-                }
-                className="uppercase"
-              >
-                {session ? "continuar" : "entrar"}
-              </Button>
-            </div>
           </article>
 
           <article className="flex h-full flex-col rounded-2xl border border-violet-200 bg-violet-50/70 p-6 text-left shadow-[0_8px_24px_rgba(120,53,15,0.08)] dark:border-violet-800 dark:bg-violet-950/40">

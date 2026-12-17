@@ -2,7 +2,15 @@ import { useSession } from "@/hooks/useSession";
 import { Link, useLocation, useNavigate } from "react-router";
 import { links } from "@/data/nav-bar-links";
 import { useEffect, useState, type ElementType } from "react";
-import { Bot, Check, Eye, LockKeyhole, NotebookPen } from "lucide-react";
+import {
+  Bot,
+  Check,
+  Eye,
+  LockKeyhole,
+  MoonStar,
+  NotebookPen,
+  Sun,
+} from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
@@ -18,6 +26,8 @@ type NavBarProps = {
   closeNavBar: () => void;
   openPanel: SidePanel | null;
   togglePanel: (panel: SidePanel) => void;
+  isDarkMode: boolean;
+  toggleDarkMode: () => void;
 };
 
 export function NavBar({
@@ -25,6 +35,8 @@ export function NavBar({
   closeNavBar,
   openPanel,
   togglePanel,
+  isDarkMode,
+  toggleDarkMode,
 }: NavBarProps) {
   const session = useSession();
   const dashboardPath = session
@@ -219,6 +231,25 @@ export function NavBar({
       )}
       <div className={navbarBlockStyle}>
         <div className="space-y-2">
+          <div>
+            <ActionTextRow
+              as="div"
+              gap="gap-3"
+              action={
+                <Button
+                  ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
+                  pressed={isDarkMode}
+                  icon={isDarkMode ? <Sun /> : <MoonStar />}
+                  onClick={toggleDarkMode}
+                  className="size-10! p-0.75!"
+                />
+              }
+            >
+              <span className="font-bold uppercase">
+                {isDarkMode ? "light" : "dark"}
+              </span>
+            </ActionTextRow>
+          </div>
           <div>
             {renderNavigationButton(
               dashboardPath ?? "/dashboard",

@@ -9,6 +9,7 @@ import {
   ScrollRestoration,
   useBlocker,
   useLocation,
+  useMatches,
   useNavigate,
   useNavigation,
 } from "react-router";
@@ -89,12 +90,20 @@ function AppContent() {
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
   const [openPanel, setOpenPanel] = useState<SidePanel | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
+  // Nas páginas com a barra lateral (layout route), o dark mode fica acima do
+  // item Dashboard; nas demais páginas continua no topo global.
+  const hasSidebarNav = useMatches().some(
+    (match) => match.id === "routes/layout/layout",
+  );
   const session = useSession();
   const isAuthenticated = Boolean(session);
   // O “buy me a coffee” é um convite para quem ainda não entrou (“start free”).
   // Depois do login ele sai do topo e, no mesmo lugar, entra a faixa da conta.
   const showCoffee = !session;
-  const showTopBar = location.pathname !== "/" || showCoffee || isAuthenticated;
+  const isWelcomePage = location.pathname === "/welcome";
+  const showTopBar =
+    !isWelcomePage &&
+    (location.pathname !== "/" || showCoffee || isAuthenticated);
 
   // Spinner central enquanto a próxima página carrega. O atraso evita o piscar em navegações rápidas.
   const navigation = useNavigation();
@@ -223,6 +232,15 @@ function AppContent() {
             )}
             {isPresentationPage && (
               <div className="flex gap-2">
+                {!session && (
+                  <Button
+                    ariaLabel="Entrar"
+                    title="Entrar"
+                    icon={<LogIn />}
+                    onClick={() => navigate("/welcome")}
+                    className="size-10! p-0.75!"
+                  />
+                )}
                 <Button
                   ariaLabel="Home"
                   icon={<House />}
@@ -266,13 +284,18 @@ function AppContent() {
               )
             )} */}
 
-            <div className="flex gap-2">
-              <Button
-                ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
-                icon={isDarkMode ? <Sun /> : <MoonStar />}
-                onClick={() => setIsDarkMode((current) => !current)}
-              />
-            </div>
+            {hasSidebarNav ? (
+              <span aria-hidden="true" className="size-10 shrink-0" />
+            ) : (
+              <div className="flex gap-2">
+                <Button
+                  ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
+                  icon={isDarkMode ? <Sun /> : <MoonStar />}
+                  pressed={isDarkMode}
+                  onClick={() => setIsDarkMode((current) => !current)}
+                />
+              </div>
+            )}
           </Card>
         )}
         {(!isPresentationPage || isAuthenticated) && !isGamePage && (
@@ -310,6 +333,8 @@ function AppContent() {
                 openPanel,
                 togglePanel,
                 closePanel,
+                isDarkMode,
+                toggleDarkMode: () => setIsDarkMode((current) => !current),
               }}
             />
           </div>
