@@ -103,10 +103,13 @@ export default function GettingDressed() {
         className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
         aria-labelledby="eric-heading"
       >
+        <h3
+          id="listen-full-audio"
+          className="mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          1. Listen
+        </h3>
         <div className="mb-5">
-          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson {lesson.lessonNumber}
-          </p>
           <h2 id="eric-heading" className="text-2xl font-black">
             Eric’s Routine
           </h2>
@@ -117,12 +120,6 @@ export default function GettingDressed() {
         </div>
 
         <EverydayLanguageControls {...language} />
-        <h3
-          id="listen-full-audio"
-          className="mb-3 scroll-mt-4 text-lg font-bold"
-        >
-          1. Listen Full Audio
-        </h3>
         <EverydayFullAudio
           folder={manAudio}
           sentences={[...gettingDressedSteps].map((item) =>
@@ -134,7 +131,7 @@ export default function GettingDressed() {
           id="listen-steps"
           className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
         >
-          2. Listen Steps
+          Listen Steps
         </h3>
         <div className="scroll-mt-4">
           {renderSteps(gettingDressedSteps, manAudio)}

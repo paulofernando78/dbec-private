@@ -51,21 +51,18 @@ export default function DressingForWeather() {
         className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
       >
         <div className="mb-4">
-          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson {lesson.lessonNumber} • Part 1
-          </p>
+          <h3
+            id="listen-full-audio"
+            className="mb-2 scroll-mt-4 text-lg font-bold"
+          >
+            1. Listen
+          </h3>
           <h2 className="text-2xl font-black">Dressing for Hot Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
             If it’s hot, Pam wears light clothes:
           </p>
         </div>
 
-        <h3
-          id="listen-full-audio"
-          className="mb-3 scroll-mt-4 text-lg font-bold"
-        >
-          1. Listen Full Audio
-        </h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           folder={hotUnitSlug}
@@ -78,7 +75,7 @@ export default function DressingForWeather() {
           id="listen-steps"
           className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
         >
-          2. Listen Steps
+          Listen Steps
         </h3>
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {hotWeatherSteps.map((step, index) => (
@@ -141,9 +138,6 @@ export default function DressingForWeather() {
       {/* Dressing for Cold Weather */}
       <section className="rounded-xl bg-(--surface) p-4 sm:p-6">
         <div className="mb-4">
-          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson {lesson.lessonNumber} • Part 2
-          </p>
           <h2 className="text-2xl font-black">Dressing for Cold Weather</h2>
           <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
             If it’s cold, Pam wears heavy clothes:

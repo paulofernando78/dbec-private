@@ -44,20 +44,13 @@ export default function TakingAShower() {
         id="listen"
         className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
       >
-        <div className="mb-5">
-          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson {lesson.lessonNumber}
-          </p>
-          <h2 className="text-2xl font-black">{lesson.lessonTitle}</h2>
-        </div>
-
-        <EverydayLanguageControls {...language} />
         <h3
           id="listen-full-audio"
           className="mb-3 scroll-mt-4 text-lg font-bold"
         >
-          1. Listen Full Audio
+          1. Listen
         </h3>
+        <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           folder="unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower"
           sentences={[...showerSteps].map((item) =>
@@ -69,7 +62,7 @@ export default function TakingAShower() {
           id="listen-steps"
           className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
         >
-          2. Listen Steps
+          Listen Steps
         </h3>
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {showerSteps.map((step, index) => (

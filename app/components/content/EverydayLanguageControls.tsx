@@ -6,7 +6,7 @@ import type { RichContent } from "@/helpers/content";
 export type EverydaySentence = string | RichContent;
 
 export function useEverydayLanguage() {
-  const [showPortuguese, setShowPortuguese] = useState(false);
+  const [showPortuguese, setShowPortuguese] = useState(true);
   return { showPortuguese, setShowPortuguese };
 }
 

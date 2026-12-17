@@ -93,18 +93,14 @@ export default function Locations() {
       />
 
       <EverydayLessonTableOfContents />
-      <EverydayLessonSkeleton id="listen-full-audio" title="1. Listen Full Audio" />
-      <EverydayLessonSkeleton id="listen-steps" title="2. Listen Steps" />
+      <EverydayLessonSkeleton id="listen" title="1. Listen" />
 
       <section
         id="practice"
         aria-labelledby="practice-heading"
         className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
       >
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Lesson {lesson.lessonNumber}
-          </p>
+        <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
           <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
             Esboço — mapa ilustrado a seguir
           </p>
