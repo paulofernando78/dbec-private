@@ -1,3 +1,5 @@
+import { Power } from "lucide-react";
+
 import { Button } from "@/components/ui/Button";
 
 type LanguageVariantControlsProps = {
@@ -21,17 +23,12 @@ export function LanguageVariantControls({
         ariaLabel="Mostrar tradução em português"
         pressed={showPortuguese}
         onClick={() => onPortugueseChange(!showPortuguese)}
-        className={showPortuguese ? "ring-2 ring-blue-500" : ""}
-        icon={
-          <img
-            src="/media/images/flags/br.png"
-            alt=""
-            width={32}
-            height={32}
-            className="size-7 object-contain"
-          />
+        className={
+          showPortuguese ? "[--button-icon:#16a34a]" : "[--button-icon:#dc2626]"
         }
+        icon={<Power />}
       />
+      <span className="text-sm font-bold">Translation</span>
     </div>
   );
 }

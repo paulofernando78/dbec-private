@@ -6341,6 +6341,25 @@
         "synonyms": ["break", "shatter", "crush"]
       },
       {
+        "word": "smegma",
+        "phonetics": "/ˈsmɛɡ.mə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a whitish, oily substance that naturally collects under the foreskin or around the genitals",
+        "ptDefinition": "esmegma",
+        "examples": [
+          {
+            "enExample": "Smegma can build up under the foreskin if the area is not cleaned regularly.",
+            "ptExample": "O esmegma pode se acumular sob o prepúcio se a região não for limpa regularmente."
+          }
+        ],
+        "notes": [
+          {
+            "enNote": "Smegma is uncountable: say “Smegma can build up”, not “A smegma can build up”.",
+            "ptNote": "Smegma é incontável: diga “Smegma can build up”, não “A smegma can build up”."
+          }
+        ]
+      },
+      {
         "word": "smell",
         "phonetics": "/smel/",
         "partOfSpeech": "verb",
