@@ -51,7 +51,12 @@ export default function BrushingYourTeethFlossing() {
         </div>
 
         <EverydayLanguageControls {...language} />
-        <h3 className="mb-3 text-lg font-bold">Listen</h3>
+        <h3
+          id="listen-full-audio"
+          className="mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          1. Listen Full Audio
+        </h3>
         <EverydayFullAudio
           folder="unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing"
           sentences={[...brushingSteps].map((item) =>
@@ -59,6 +64,12 @@ export default function BrushingYourTeethFlossing() {
           )}
         />
 
+        <h3
+          id="listen-steps"
+          className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          2. Listen Steps
+        </h3>
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {brushingSteps.map((step, index) => (
             <li

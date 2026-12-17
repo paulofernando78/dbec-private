@@ -54,13 +54,12 @@ export default function WakingUp() {
         </div>
 
         <EverydayLanguageControls {...language} />
-        <section
-          id="listen"
-          aria-labelledby="listen-heading"
-          className="scroll-mt-4"
-        >
-          <h3 id="listen-heading" className="mb-3 text-lg font-bold">
-            Listen
+        <section id="listen" className="scroll-mt-4">
+          <h3
+            id="listen-full-audio"
+            className="mb-3 scroll-mt-4 text-lg font-bold"
+          >
+            1. Listen Full Audio
           </h3>
           <EverydayFullAudio
             folder={unitFolder}
@@ -69,6 +68,12 @@ export default function WakingUp() {
             )}
           />
 
+          <h3
+            id="listen-steps"
+            className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
+          >
+            2. Listen Steps
+          </h3>
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {morningSteps.map((step, index) => (
               <li

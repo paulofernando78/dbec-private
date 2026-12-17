@@ -62,10 +62,12 @@ export function EverydayStepAudio({
 export function EverydayFullAudio({
   folder,
   sentences,
+  id,
 }: {
   /** Caminho dentro de everyday-activities, ex.: `unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up`. */
   folder: string;
   sentences: string[];
+  id?: string;
 }) {
   const text = sentences.join(" ");
   const src = audioUrl(`${folder}/audio.mp3`);
@@ -73,7 +75,7 @@ export function EverydayFullAudio({
   return (
     // Como nos audiobooks, o player acompanha a leitura enquanto a secção
     // "Listen" está visível.
-    <div className="sticky top-0 z-20 mb-4" aria-label="Áudio completo da aula">
+    <div id={id} className="sticky top-0 z-20 mb-4 scroll-mt-4" aria-label="Áudio completo da aula">
       <AudioPlayer
         src={src}
         fallbackText={text}

@@ -57,7 +57,12 @@ export default function MakingTheBed() {
           <h2 className="text-2xl font-black">{lesson.lessonTitle}</h2>
         </div>
 
-        <h3 className="mb-3 text-lg font-bold">Listen</h3>
+        <h3
+          id="listen-full-audio"
+          className="mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          1. Listen Full Audio
+        </h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           folder={unitSlug}
@@ -66,6 +71,12 @@ export default function MakingTheBed() {
           )}
         />
 
+        <h3
+          id="listen-steps"
+          className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          2. Listen Steps
+        </h3>
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {bedSteps.map((step, index) => (
             <li

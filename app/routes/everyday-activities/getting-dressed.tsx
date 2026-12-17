@@ -117,7 +117,12 @@ export default function GettingDressed() {
         </div>
 
         <EverydayLanguageControls {...language} />
-        <h3 className="mb-3 text-lg font-bold">Listen</h3>
+        <h3
+          id="listen-full-audio"
+          className="mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          1. Listen Full Audio
+        </h3>
         <EverydayFullAudio
           folder={manAudio}
           sentences={[...gettingDressedSteps].map((item) =>
@@ -125,7 +130,15 @@ export default function GettingDressed() {
           )}
         />
 
-        {renderSteps(gettingDressedSteps, manAudio)}
+        <h3
+          id="listen-steps"
+          className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          2. Listen Steps
+        </h3>
+        <div className="scroll-mt-4">
+          {renderSteps(gettingDressedSteps, manAudio)}
+        </div>
 
         <section
           className="mt-6 rounded-xl bg-(--background) p-4"

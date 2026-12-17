@@ -12,7 +12,8 @@ export function EverydayLessonTableOfContents({
   hasSpecialAttention = false,
 }: EverydayLessonTableOfContentsProps) {
   const sections = [
-    { href: "listen", label: "Listen" },
+    { href: "listen-full-audio", label: "Listen full audio" },
+    { href: "listen-steps", label: "Listen steps" },
     ...(hasKeyVocabulary
       ? [{ href: "key-vocabulary", label: "Key Vocabulary" }]
       : []),

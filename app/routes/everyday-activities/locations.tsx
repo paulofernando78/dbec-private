@@ -93,7 +93,8 @@ export default function Locations() {
       />
 
       <EverydayLessonTableOfContents />
-      <EverydayLessonSkeleton id="listen" title="Listen" />
+      <EverydayLessonSkeleton id="listen-full-audio" title="1. Listen Full Audio" />
+      <EverydayLessonSkeleton id="listen-steps" title="2. Listen Steps" />
 
       <section
         id="practice"

@@ -60,7 +60,12 @@ export default function DressingForWeather() {
           </p>
         </div>
 
-        <h3 className="mb-3 text-lg font-bold">Listen</h3>
+        <h3
+          id="listen-full-audio"
+          className="mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          1. Listen Full Audio
+        </h3>
         <EverydayLanguageControls {...language} />
         <EverydayFullAudio
           folder={hotUnitSlug}
@@ -69,6 +74,12 @@ export default function DressingForWeather() {
           )}
         />
 
+        <h3
+          id="listen-steps"
+          className="mt-6 mb-3 scroll-mt-4 text-lg font-bold"
+        >
+          2. Listen Steps
+        </h3>
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {hotWeatherSteps.map((step, index) => (
             <li
