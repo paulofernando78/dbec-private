@@ -123,8 +123,8 @@ export const showerSteps = [
   // 12
   {
     id: "brush-hair",
-    sentence: "He brushes his hair.",
-    translation: "Ele escova o cabelo.",
+    sentence: "He brushes his hair...",
+    translation: "Ele escova o cabelo...",
     image: showerImage("12", "5"),
     audio: showerAudio("12"),
     alt: "Eric brushes his hair in front of a mirror.",
@@ -132,8 +132,8 @@ export const showerSteps = [
   // 13
   {
     id: "shave",
-    sentence: "Then, he shaves.",
-    translation: "Depois, ele faz a barba.",
+    sentence: "...and he shaves.",
+    translation: "...e ele faz a barba.",
     image: showerImage("13", "5"),
     audio: showerAudio("13"),
     alt: "Eric shaves in front of a mirror.",
@@ -141,8 +141,8 @@ export const showerSteps = [
   // 14
   {
     id: "put-on-deodorant",
-    sentence: "He puts some deodorant under his arms.",
-    translation: "Ele passa desodorante nas axilas.",
+    sentence: "Then, he puts some deodorant under his arms.",
+    translation: "Então, ele passa desodorante nas axilas.",
     image: showerImage("14", "6"),
     audio: showerAudio("14"),
     alt: "Eric puts deodorant under his arm.",
@@ -218,7 +218,7 @@ export const showerVerbBlanks = {
       block: [{ text: "He " }, { blank: "brushes" }, { text: " his hair." }],
     },
     {
-      block: [{ text: "Then, he " }, { blank: "shaves" }, { text: "." }],
+      block: [{ text: "He " }, { blank: "shaves" }, { text: "." }],
     },
     {
       block: [
@@ -238,5 +238,9 @@ export const showerQuestions = [
   {
     english: "Do you usually shave before or after you take a shower?",
     portuguese: "Você costuma fazer a barba antes ou depois de tomar banho?",
+  },
+  {
+    english: "Do you put on deodorent right after taking a shower?",
+    portuguese: "Você passa desodorante logo após o banho?",
   },
 ] as const;
