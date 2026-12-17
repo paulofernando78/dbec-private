@@ -15,6 +15,8 @@ export type TableOfContentsItem = {
   to?: string;
   id?: string;
   label?: RichContent | string;
+  /** Ícone só deste item; cai no `itemIcon` da lista quando ausente. */
+  icon?: ElementType;
   meta?: ReactNode;
   iconClassName?: string;
   className?: string;
@@ -39,7 +41,7 @@ export const TableOfContents = ({
   subtitle,
   items = [],
   headerIcon: HeaderIcon,
-  itemIcon: ItemIcon,
+  itemIcon: DefaultItemIcon,
   headerIconClassName = "text-gray-400",
   itemIconClassName = "text-gray-400",
 }: TableOfContentsProps) => {
@@ -63,6 +65,7 @@ export const TableOfContents = ({
         <ul>
           {items.map((item, index) => {
             const key = item.href || item.to || item.id || `item-${index}`;
+            const ItemIcon = item.icon ?? DefaultItemIcon;
 
             return (
               <Fragment key={key}>
