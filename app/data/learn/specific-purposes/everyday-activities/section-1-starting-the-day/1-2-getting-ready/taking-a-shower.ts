@@ -244,3 +244,28 @@ export const showerQuestions = [
     portuguese: "Você passa desodorante logo após o banho?",
   },
 ] as const;
+
+/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
+export const showerGetReady = [
+  {
+    image: showerImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "Do you take a shower every day?",
+          support: ["Yes, I take a shower every morning."],
+        },
+        {
+          prompt: "Do you usually shave before or after you take a shower?",
+          support: ["I usually shave after I take a shower."],
+        },
+        {
+          prompt: "Do you put on deodorent right after taking a shower?",
+          support: ["Yes, I put on deodorant right after my shower."],
+        },
+      ],
+    },
+  },
+] as const;

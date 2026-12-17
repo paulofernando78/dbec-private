@@ -8,21 +8,21 @@ import {
   WeatherHotListenExtras,
 } from "@/components/content/EverydayLessonExtras";
 import {
-  morningQuestions,
+  morningGetReady,
   morningSpecialAttention,
   morningSteps,
   morningVerbBlanks,
   morningVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
 import {
-  bedQuestions,
+  bedGetReady,
   bedSpecialAttention,
   bedSteps,
   bedVerbBlanks,
   bedVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/making-the-bed";
 import {
-  showerQuestions,
+  showerGetReady,
   showerSteps,
   showerVerbBlanks,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/taking-a-shower";
@@ -48,6 +48,7 @@ const wakingUp: EverydayLessonConfig = {
   description:
     "Acompanhe Eric desde o despertador até ele se preparar para o banho.",
   sections: [
+    { type: "get-ready", slides: morningGetReady },
     {
       type: "key-vocabulary",
       groups: [{ heading: "Nouns", words: morningVocabulary.nouns }],
@@ -73,7 +74,6 @@ const wakingUp: EverydayLessonConfig = {
       practiceId: "practice",
     },
     { type: "retell", steps: morningSteps, id: "retell-the-steps" },
-    { type: "questions", questions: morningQuestions },
   ],
 };
 
@@ -81,6 +81,7 @@ const makingTheBed: EverydayLessonConfig = {
   href: "/everyday-activities/making-the-bed",
   description: "Acompanhe Eric arrumando a cama, um gesto de cada vez.",
   sections: [
+    { type: "get-ready", slides: bedGetReady },
     {
       type: "key-vocabulary",
       groups: [{ heading: "Nouns", words: bedVocabulary.nouns }],
@@ -108,7 +109,6 @@ const makingTheBed: EverydayLessonConfig = {
       practiceId: "practice",
     },
     { type: "retell", steps: bedSteps, id: "retell-the-steps" },
-    { type: "questions", questions: bedQuestions },
   ],
 };
 
@@ -117,6 +117,7 @@ const takingAShower: EverydayLessonConfig = {
   description:
     "Acompanhe Eric tomando banho e se preparando depois, uma ação de cada vez.",
   sections: [
+    { type: "get-ready", slides: showerGetReady },
     {
       type: "listen",
       folder:
@@ -137,7 +138,6 @@ const takingAShower: EverydayLessonConfig = {
       practiceId: "practice",
     },
     { type: "retell", steps: showerSteps, id: "retell-the-steps" },
-    { type: "questions", questions: showerQuestions },
   ],
 };
 
@@ -146,6 +146,7 @@ const brushingYourTeethFlossing: EverydayLessonConfig = {
   description:
     "Acompanhe Eric escovando os dentes e usando fio dental, uma ação de cada vez.",
   sections: [
+    { type: "skeleton", id: "get-ready" },
     {
       type: "listen",
       folder:
@@ -167,7 +168,6 @@ const brushingYourTeethFlossing: EverydayLessonConfig = {
       practiceId: "practice",
     },
     { type: "retell", steps: brushingSteps, id: "retell-the-steps" },
-    { type: "skeleton", id: "questions" },
   ],
 };
 
@@ -176,6 +176,7 @@ const gettingDressed: EverydayLessonConfig = {
   description:
     "Acompanhe Eric e Laura se vestindo depois da rotina de higiene: a roupa de trabalho, a roupa de festa e um visual casual.",
   sections: [
+    { type: "skeleton", id: "get-ready" },
     {
       type: "key-vocabulary",
       groups: [
@@ -218,7 +219,6 @@ const gettingDressed: EverydayLessonConfig = {
       slug: "laura-practice",
       label: "Laura’s Practice",
     },
-    { type: "skeleton", id: "questions" },
   ],
 };
 
@@ -227,6 +227,7 @@ const dressingForWeather: EverydayLessonConfig = {
   description:
     "Aprenda como descrever roupas leves para o calor e roupas pesadas para o frio.",
   sections: [
+    { type: "skeleton", id: "get-ready" },
     {
       type: "listen",
       folder: hotWeatherAudio,
@@ -250,7 +251,6 @@ const dressingForWeather: EverydayLessonConfig = {
     },
     { type: "skeleton", id: "practice" },
     { type: "skeleton", id: "retell-the-steps" },
-    { type: "skeleton", id: "questions" },
   ],
 };
 
@@ -259,6 +259,7 @@ const locations: EverydayLessonConfig = {
   description:
     "Mapa da cidade do Eric e da Laura: as casas, o escritório, a biblioteca, o internet café e o parque.",
   sections: [
+    { type: "skeleton", id: "get-ready" },
     { type: "skeleton", id: "listen" },
     { type: "skeleton", id: "listen-steps" },
     {
@@ -268,7 +269,6 @@ const locations: EverydayLessonConfig = {
       label: "Practice",
     },
     { type: "skeleton", id: "retell-the-steps" },
-    { type: "skeleton", id: "questions" },
   ],
 };
 

@@ -1,17 +1,20 @@
-import { PageContainer } from "@/components/layout/PageContainer";
 import { Navigate, useNavigate, useParams } from "react-router";
-import type { ComponentProps } from "react";
-import { CalendarDays } from "lucide-react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ComponentProps,
+  type ReactNode,
+} from "react";
 
 // Content routes
 import { authenticContentsTedEdRoutes } from "@/data/learn/ted-ed";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 
 import { PageHeader } from "@/components/content/PageHeader";
-import { TableOfContents } from "@/components/content/TableOfContents";
-import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { LessonSteps } from "@/components/content/LessonSteps";
+import { GetReadyStep } from "@/components/course/steps/GetReadyStep";
 import { Card } from "@/components/ui/Card";
-import { Image } from "@/components/ui/Image";
 import { List } from "@/components/content/List";
 import { KeyVocabulary } from "@/components/content/KeyVocabulary";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
@@ -28,7 +31,7 @@ import {
 } from "@/components/authentic-content/VideoSequence";
 
 const lessonSteps = [
-  { slug: "before-watching", label: "Before watching" },
+  { slug: "before-watching", label: "Get Ready" },
   { slug: "vocabulary", label: "Key Vocabulary" },
   { slug: "gist", label: "Gist" },
   { slug: "details", label: "Details" },
@@ -56,6 +59,86 @@ const fullMonthNames: Record<string, string> = {
 const expandMonthName = (date: string) =>
   date.replace(/^([A-Z][a-z]{2})(?=\s)/, (month) => fullMonthNames[month] ?? month);
 
+/** Texto simples de um conteúdo rico, para as perguntas do Get Ready. */
+const richText = (value: unknown): string => {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) return value.map(richText).join("");
+  if (!value || typeof value !== "object") return "";
+
+  const item = value as Record<string, unknown>;
+  if (typeof item.part === "string") return item.part;
+
+  return richText(item.parts ?? item.content ?? "");
+};
+
+type PracticeStepProps = {
+  guess: ComponentProps<typeof Guess>;
+  guessFillInTheBlanks?: ComponentProps<typeof FillInTheBlanks>;
+  fillInTheBlanks: ComponentProps<typeof FillInTheBlanks>;
+  unscramble: ComponentProps<typeof Unscramble>;
+  /** Avisa quando todos os exercícios do passo estão a 100%. */
+  onCompletionChange?: (complete: boolean) => void;
+};
+
+/** Step de Practice do TED-Ed: concluído quando os exercícios com "Check" estão feitos. */
+function PracticeStep({
+  guess,
+  guessFillInTheBlanks,
+  fillInTheBlanks,
+  unscramble,
+  onCompletionChange,
+}: PracticeStepProps) {
+  const [checks, setChecks] = useState<Record<string, boolean>>({});
+  const completionRef = useRef(onCompletionChange);
+  completionRef.current = onCompletionChange;
+
+  const report =
+    (key: string) =>
+    (complete: boolean) =>
+      setChecks((previous) =>
+        previous[key] === complete
+          ? previous
+          : { ...previous, [key]: complete },
+      );
+
+  // O Guess não tem botão "Check", então não conta para concluir a lesson.
+  const keys = [
+    ...(guessFillInTheBlanks ? ["guess-blanks"] : []),
+    "blanks",
+    "unscramble",
+  ];
+  const complete = keys.every((key) => checks[key]);
+
+  useEffect(() => {
+    completionRef.current?.(complete);
+  }, [complete]);
+
+  return (
+    <Card className="grid gap-4">
+      <div className="rounded-xl bg-(--background) p-4">
+        <Guess {...guess} />
+      </div>
+      {guessFillInTheBlanks && (
+        <div className="rounded-xl bg-(--background) p-4">
+          <FillInTheBlanks
+            {...guessFillInTheBlanks}
+            onCompletionChange={report("guess-blanks")}
+          />
+        </div>
+      )}
+      <div className="rounded-xl bg-(--background) p-4">
+        <FillInTheBlanks
+          {...fillInTheBlanks}
+          onCompletionChange={report("blanks")}
+        />
+      </div>
+      <div className="rounded-xl bg-(--background) p-4">
+        <Unscramble {...unscramble} onCompletionChange={report("unscramble")} />
+      </div>
+    </Card>
+  );
+}
+
 export default function AuthenticContents() {
   const navigate = useNavigate();
   const { category, slug, step } = useParams();
@@ -64,6 +147,30 @@ export default function AuthenticContents() {
     category === "ted-ed"
       ? authenticContentTedEdLessons.find((card) => card.href === lessonHref)
       : undefined;
+
+  // Passos que contam: os exercícios com "Check" e o Key Vocabulary.
+  const checkableSteps = ["vocabulary", "practice"];
+  const [stepCompletion, setStepCompletion] = useState<
+    Record<string, boolean>
+  >({});
+  const markedRef = useRef(false);
+  const allCheckableDone = checkableSteps.every(
+    (stepSlug) => stepCompletion[stepSlug],
+  );
+
+  useEffect(() => {
+    if (!allCheckableDone || markedRef.current) return;
+
+    markedRef.current = true;
+    fetch("/api/lesson-progress", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ lessonId: lessonHref, completed: true }),
+    }).catch(() => {
+      markedRef.current = false;
+    });
+  }, [allCheckableDone, lessonHref]);
+
   let contents;
 
   switch (category) {
@@ -100,72 +207,50 @@ export default function AuthenticContents() {
   };
   const hasVideoSequence = Boolean(details.video && details.questions?.length);
 
-  const stepIndex = Math.max(
-    0,
-    lessonSteps.findIndex((item) => item.slug === step),
-  );
-  const current = lessonSteps[stepIndex];
-  const previous = lessonSteps[stepIndex - 1];
-  const next = lessonSteps[stepIndex + 1];
   const basePath = `/authentic-content/${category}/${slug}`;
-  const go = (stepSlug: string) => navigate(`${basePath}/${stepSlug}`);
-  const finish = async () => {
-    if (lessonCard) {
-      try {
-        await fetch("/api/lesson-progress", {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ lessonId: lessonHref, completed: true }),
-        });
-      } finally {
-        navigate("/authentic-content");
-      }
-      return;
-    }
+  const getReadySlides = [
+    {
+      image: beforeWatching.image,
+      audio: false as const,
+      quote: "",
+      discuss: {
+        interaction: ["pairs", "teacher-class"] as const,
+        questions: (beforeWatching.items ?? []).map((item) => ({
+          prompt: richText(item.content),
+          support: item.suggestedAnswer ? [item.suggestedAnswer] : undefined,
+        })),
+      },
+    },
+  ];
+  const reportStep =
+    (stepSlug: string) =>
+    (complete: boolean) =>
+      setStepCompletion((previous) =>
+        previous[stepSlug] === complete
+          ? previous
+          : { ...previous, [stepSlug]: complete },
+      );
+  const finish = () => navigate("/authentic-content");
 
-    navigate("/authentic-content");
-  };
-
-  if (!step || !lessonSteps.some((item) => item.slug === step)) {
-    return (
-      <PageContainer>
-        <PageHeader
-          eyebrow="Learn • TED-Ed"
-          title={lessonCard?.label ?? content.metadata.description}
-          description={lessonCard?.description}
-          trail={[{ label: "TED-Ed", to: "/authentic-content" }]}
-        />
-        <TableOfContents
-          items={lessonSteps.map((item) => ({
-            to: `${basePath}/${item.slug}`,
-            label: item.label,
-          }))}
-        />
-      </PageContainer>
-    );
-  }
-
-  const stepContent = {
+  const stepBlocks: Record<string, ReactNode> = {
     "before-watching": (
-      <Card className="grid gap-4">
-        {beforeWatching.image && (
-          <Image
-            src={beforeWatching.image}
-            alt={beforeWatching.imageAlt ?? "Before watching context"}
-            className="aspect-video object-cover"
-          />
-        )}
-        <div className="rounded-xl bg-(--background) p-4">
-          <List key={basePath} {...beforeWatching} />
-        </div>
-      </Card>
+      <section id="before-watching" className="scroll-mt-4">
+        <GetReadyStep
+          data={{
+            type: "get-ready",
+            slug: "before-watching",
+            label: "Get Ready",
+            slides: getReadySlides,
+          }}
+        />
+      </section>
     ),
     
     vocabulary: (
       <KeyVocabulary
         id="vocabulary"
-        title="Key Vocabulary"
         groups={[{ words: content.sections.vocabulary.words }]}
+        onCompletionChange={reportStep("vocabulary")}
       />
     ),
 
@@ -209,73 +294,50 @@ export default function AuthenticContents() {
     ),
 
     practice: (
-      <Card className="grid gap-4">
-        <div className="rounded-xl bg-(--background) p-4">
-          <Guess {...content.sections.practice.guess} />
-        </div>
-        {guessFillInTheBlanks && (
-          <div className="rounded-xl bg-(--background) p-4">
-            <FillInTheBlanks {...guessFillInTheBlanks} />
-          </div>
-        )}
-        <div className="rounded-xl bg-(--background) p-4">
-          <FillInTheBlanks {...content.sections.practice.fillInTheBlanks} />
-        </div>
-        <div className="rounded-xl bg-(--background) p-4">
-          <Unscramble {...content.sections.practice.unscramble} />
-        </div>
-      </Card>
+      <PracticeStep
+        guess={content.sections.practice.guess}
+        guessFillInTheBlanks={guessFillInTheBlanks}
+        fillInTheBlanks={content.sections.practice.fillInTheBlanks}
+        unscramble={content.sections.practice.unscramble}
+        onCompletionChange={reportStep("practice")}
+      />
     ),
     "follow-up-discussion": (
       <Card inset>
         <List {...content.sections.followUp.list} />
       </Card>
     ),
-  }[current.slug];
+  };
+
+  const currentStepLabel = step
+    ? lessonSteps.find((item) => item.slug === step)?.label
+    : undefined;
+
+  const stepHeader = (
+    <PageHeader
+      eyebrow="Learn • TED-Ed"
+      title={lessonCard?.label ?? content.metadata.description}
+      subtitle={
+        lessonCard
+          ? [expandMonthName(lessonCard.date), "Published TED-Ed lesson"]
+          : undefined
+      }
+      description={lessonCard?.description}
+      trail={[{ label: "TED-Ed", to: "/authentic-content" }]}
+      trailTitle={currentStepLabel}
+    />
+  );
 
   return (
-    <PageContainer>
-      <PageHeader
-        eyebrow="Learn"
-        title="TED-Ed"
-        description="Learn English with authentic videos and real-world topics."
-      />
-
-      {lessonCard && (
-        <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
-          <div className="bg-gray-200 p-4">
-            <p className="text-xs font-bold uppercase text-orange-700">
-              TED-Ed
-            </p>
-            <h2 className="text-xl font-black">{expandMonthName(lessonCard.date)}</h2>
-            <p className="mt-1 flex items-center gap-2 text-sm text-slate-500">
-              <CalendarDays size={18} /> Published lesson
-            </p>
-          </div>
-          <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
-            <p className="text-xs font-bold uppercase text-orange-700">
-              Lesson
-            </p>
-            <h1 className="text-xl font-black">{lessonCard.label}</h1>
-            <p className="text-slate-500">{lessonCard.description}</p>
-          </div>
-        </header>
-      )}
-
-      <p className="mb-12 mt-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
-        {current.label} — Step {stepIndex + 1} of {lessonSteps.length}
-      </p>
-
-      {stepContent}
-
-      <SequenceNavigation
-        previousLabel={previous?.label ?? "Table of Contents"}
-        nextLabel={next?.label ?? "TED-Ed"}
-        onPrevious={() => previous ? go(previous.slug) : navigate(basePath)}
-        onNext={() => next ? go(next.slug) : void finish()}
-        ariaLabel="Lesson steps"
-        dockScrollToTop
-      />
-    </PageContainer>
+    <LessonSteps
+      basePath={basePath}
+      steps={lessonSteps}
+      currentStep={step}
+      header={stepHeader}
+      renderStep={({ slug: stepSlug }) => stepBlocks[stepSlug]}
+      finishLabel="TED-Ed"
+      dockScrollToTop
+      onFinish={() => void finish()}
+    />
   );
 }

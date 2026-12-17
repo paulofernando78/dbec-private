@@ -246,3 +246,20 @@ export const bedQuestions = [
     portuguese: "Você arruma sua cama todos os dias?",
   },
 ] as const;
+
+/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
+export const bedGetReady = [
+  {
+    image: bedImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "Do you make your bed every day?",
+          support: ["Yes, I make my bed every morning after breakfast."],
+        },
+      ],
+    },
+  },
+] as const;

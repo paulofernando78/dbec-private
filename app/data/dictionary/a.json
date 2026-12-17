@@ -20654,5 +20654,33 @@
       { "word": "azygoses" },
       { "word": "azygous" }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "alarm clock",
+        "phonetics": "/əˈlɑːrm ˌklɑːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a clock that rings at the time you set so that you wake up",
+        "ptDefinition": "despertador; relógio que toca na hora marcada para acordar",
+        "examples": [
+          {
+            "enExample": "My alarm clock rings at six every morning.",
+            "ptExample": "Meu despertador toca às seis todas as manhãs."
+          },
+          {
+            "enExample": "I set the alarm clock before I go to bed.",
+            "ptExample": "Eu coloco o despertador antes de dormir."
+          }
+        ],
+        "synonyms": ["alarm"],
+        "imgs": [
+          {
+            "src": "alarm-clock.avif",
+            "alt": "a twin-bell alarm clock ringing in the morning"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -12,7 +12,6 @@ type SpecialAttentionProps = {
   notes: readonly SpecialAttentionNote[];
   /** Mostra a tradução sob cada nota. */
   showPortuguese?: boolean;
-  title?: string;
   id?: string;
   className?: string;
 };
@@ -23,22 +22,15 @@ type SpecialAttentionProps = {
 export function SpecialAttention({
   notes,
   showPortuguese = false,
-  title = "For Special Attention",
   id,
   className = "mt-4",
 }: SpecialAttentionProps) {
-  const headingId = id ? `${id}-heading` : undefined;
-
   return (
     <section
       id={id}
       className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
-      aria-labelledby={headingId}
     >
-      <h3 id={headingId} className="text-2xl font-black">
-        {title}
-      </h3>
-      <ul className="mt-3 space-y-2 text-sm leading-6">
+      <ul className="grid gap-3 leading-6">
         {notes.map((note) => (
           <ActionTextRow
             key={note.english}
@@ -56,7 +48,7 @@ export function SpecialAttention({
           >
             {note.english}
             {showPortuguese && (
-              <p className="mt-1 text-slate-600 dark:text-slate-300">
+              <p className="mt-0.5 text-sm text-slate-600 dark:text-slate-300">
                 <InlineRichContent value={[portuguese(note.portuguese)]} />
               </p>
             )}

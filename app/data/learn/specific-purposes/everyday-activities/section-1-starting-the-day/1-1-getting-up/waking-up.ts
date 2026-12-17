@@ -167,3 +167,36 @@ export const morningQuestions = [
     portuguese: "Você vai ao banheiro antes ou depois do café da manhã?",
   },
 ] as const;
+
+/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
+export const morningGetReady = [
+  {
+    image: morningImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "What time do you usually wake up?",
+          support: ["I usually wake up at seven o’clock."],
+        },
+        {
+          prompt: "Does your alarm clock ring every morning?",
+          support: ["Yes, it rings at half past six every morning."],
+        },
+        {
+          prompt: "Do you get up as soon as you wake up?",
+          support: ["No, I stay in bed for ten more minutes."],
+        },
+        {
+          prompt: "What do you do first after you get out of bed?",
+          support: ["I go to the bathroom and brush my teeth."],
+        },
+        {
+          prompt: "Do you go to the bathroom before or after breakfast?",
+          support: ["I go to the bathroom before breakfast."],
+        },
+      ],
+    },
+  },
+] as const;

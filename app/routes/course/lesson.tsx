@@ -3,8 +3,7 @@ import { useEffect, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
-import { TableOfContents } from "@/components/content/TableOfContents";
-import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { LessonSteps } from "@/components/content/LessonSteps";
 import { StepRenderer } from "@/components/course/steps/StepRenderer";
 import { levels } from "@/data/learn/course";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
@@ -90,9 +89,6 @@ export default function LessonPage() {
     lessonData.steps.findIndex((item) => item.slug === step),
   );
   const current = lessonData.steps[stepIndex];
-  const previous = lessonData.steps[stepIndex - 1];
-  const next = lessonData.steps[stepIndex + 1];
-  const isLastStep = !next;
 
   const reportStepCompletion = (complete: boolean) => {
     const slug = current.slug;
@@ -108,12 +104,7 @@ export default function LessonPage() {
     );
   };
 
-  // O último passo só libera quando todos os exercícios e o Can You estão feitos.
-  const nextDisabled =
-    isLastStep && !lessonData.isCheckpoint && !allRequiredStepsComplete;
-
   const basePath = `${sectionPath}/unit/${unit}/lesson/${lesson}`;
-  const go = (slug: string) => navigate(`${basePath}/${slug}`);
   const finish = () => {
     if (lessonData.isCheckpoint) {
       navigate(sectionPath);
@@ -159,63 +150,29 @@ export default function LessonPage() {
     </header>
   );
 
-  if (!step || !lessonData.steps.some((item) => item.slug === step)) {
-    return (
-      <div className="w-full">
-        {pageHeader}
-        {lessonHeading}
-        <div className="mt-4">
-          <TableOfContents
-            items={lessonData.steps.map((item) => ({
-              to: `${basePath}/${item.slug}`,
-              label: item.label,
-            }))}
-          />
-        </div>
-      </div>
-    );
-  }
-
   return (
-    <div className="w-full">
-      {pageHeader}
-      {lessonHeading}
-
-      <p className="mt-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold mb-12">
-        {current.slug.charAt(0).toUpperCase() +
-          current.slug.slice(1).replaceAll("-", " ")}
-        {" — Step "}
-        {stepIndex + 1} of {lessonData.steps.length}
-      </p>
-
-      <StepRenderer
-        key={location.key}
-        data={current}
-        onReviewComplete={() => {
-          if (lessonData.isCheckpoint) completeLesson(level, unit, lesson);
-        }}
-        onStepCompletionChange={reportStepCompletion}
-      />
-
-      {nextDisabled && (
-        <p className="mt-4 text-sm font-semibold text-slate-500" role="status">
-          Finish every exercise in this lesson and check all the Can You items
-          to complete it.
-        </p>
+    <LessonSteps
+      basePath={basePath}
+      steps={lessonData.steps}
+      currentStep={step}
+      header={
+        <>
+          {pageHeader}
+          {lessonHeading}
+        </>
+      }
+      renderStep={() => (
+        <StepRenderer
+          key={location.key}
+          data={current}
+          onReviewComplete={() => {
+            if (lessonData.isCheckpoint) completeLesson(level, unit, lesson);
+          }}
+          onStepCompletionChange={reportStepCompletion}
+        />
       )}
-
-      <SequenceNavigation
-        previousLabel={previous?.label ?? "Table of Contents"}
-        nextLabel={next?.label ?? (isTravel ? "Travel" : "Course")}
-        onPrevious={() => (previous ? go(previous.slug) : navigate(basePath))}
-        nextDisabled={nextDisabled}
-        onNext={() => {
-          if (nextDisabled) return;
-          if (next) go(next.slug);
-          else finish();
-        }}
-        ariaLabel="Lesson steps"
-      />
-    </div>
+      finishLabel={isTravel ? "Travel" : "Course"}
+      onFinish={finish}
+    />
   );
 }

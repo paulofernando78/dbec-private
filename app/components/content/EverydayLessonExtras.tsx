@@ -328,7 +328,7 @@ export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
     <section
       id="practice"
       aria-labelledby="practice-heading"
-      className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
     >
       <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
         <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">

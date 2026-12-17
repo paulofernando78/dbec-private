@@ -14,7 +14,7 @@ export function EverydayLessonSkeleton({
     <section
       id={id}
       aria-labelledby={headingId}
-      className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
     >
       <h2 id={headingId} className="mb-4 text-2xl font-black">
         {title}

@@ -132,7 +132,7 @@ export const PageHeader = ({
             ) : (
               <p
                 ref={breadcrumb}
-                className={`relative mb-1 w-full overflow-hidden text-[clamp(0.5rem,calc(1rem*var(--breadcrumb-scale,1)),1rem)] leading-6 font-black uppercase tracking-wider mb-4 ${breadcrumbColor}`}
+                className={`relative mb-1 w-full overflow-hidden text-[clamp(0.5rem,calc(1rem*var(--breadcrumb-scale,1)),1rem)] leading-6 font-black uppercase tracking-wider ${breadcrumbColor}`}
               >
                 {breadcrumbLines.map((line, index) => (
                   <span key={index} className="block truncate">

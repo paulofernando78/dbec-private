@@ -1,4 +1,4 @@
-import type { ComponentProps, ComponentType } from "react";
+import { useEffect, useState, type ComponentProps, type ComponentType } from "react";
 import { useNavigate } from "react-router";
 
 import { EverydayFullAudio, EverydayStepAudio } from "@/components/content/EverydayAudio";
@@ -7,13 +7,14 @@ import { EverydayPractice, EverydayRetell } from "@/components/content/EverydayP
 import { PageHeader } from "@/components/content/PageHeader";
 import { KeyVocabulary, type KeyVocabularyGroup } from "@/components/content/KeyVocabulary";
 import { SpecialAttention, type SpecialAttentionNote } from "@/components/content/SpecialAttention";
-import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { LessonSteps } from "@/components/content/LessonSteps";
+import { GetReadyStep } from "@/components/course/steps/GetReadyStep";
+import type { GetReadyData } from "@/data/learn/course/lesson-step-types";
 import {
   EverydayLessonSkeleton,
   EverydayImageSkeleton,
 } from "@/components/content/EverydayLessonSkeleton";
 import {
-  EverydayLessonTableOfContents,
   everydayLessonSectionLabels,
   type EverydayLessonSectionKey,
 } from "@/components/content/EverydayLessonTableOfContents";
@@ -27,6 +28,10 @@ import {
 import { PageContainer } from "@/components/layout/PageContainer";
 import { portuguese } from "@/helpers/content";
 import { everydayLessonMeta } from "@/data/learn/specific-purposes/everyday-activities";
+import {
+  completeEverydayUnit,
+  everydayUnitSlug,
+} from "@/utils/everyday-progress";
 
 export type EverydayLessonStep = {
   id: string;
@@ -34,11 +39,6 @@ export type EverydayLessonStep = {
   translation: string;
   image?: string;
   alt?: string;
-};
-
-export type EverydayLessonQuestion = {
-  english: string;
-  portuguese: string;
 };
 
 type EverydayPracticeProps = ComponentProps<typeof EverydayPractice>;
@@ -94,8 +94,9 @@ export type EverydayLessonSection =
       id?: string;
     })
   | (EverydayLessonSectionMeta & {
-      type: "questions";
-      questions: readonly EverydayLessonQuestion[];
+      type: "get-ready";
+      /** Slides no mesmo formato do Get Ready do Course (imagem + Discuss). */
+      slides: GetReadyData["slides"];
     })
   | (EverydayLessonSectionMeta & { type: "skeleton"; id: EverydayLessonSectionKey })
   | {
@@ -129,7 +130,7 @@ export type EverydayLessonPage = {
   /** Slug da etapa na URL: `/everyday-activities/:lesson/:slug`. */
   slug: string;
   label: string;
-  /** Título numerado mostrado no sumário e no cabeçalho da secção. */
+  /** Título mostrado no cabeçalho da secção. */
   title: string;
   section: EverydayLessonSection;
 };
@@ -138,14 +139,14 @@ export type EverydayLessonPage = {
 export function everydayLessonPages(
   lesson: EverydayLessonConfig,
 ): EverydayLessonPage[] {
-  return lesson.sections.map((section, index) => {
+  return lesson.sections.map((section) => {
     const slug = section.slug ?? defaultSectionSlug(section);
     const label = section.label ?? defaultSectionLabel(section);
 
     return {
       slug,
       label,
-      title: `${index + 1}. ${label}`,
+      title: label,
       section,
     };
   });
@@ -231,6 +232,42 @@ export function EverydayStepGrid({
   );
 }
 
+type EverydayStepImagesProps = {
+  steps: readonly EverydayLessonStep[];
+  columns?: 3 | 4;
+};
+
+/** Sequência só com as imagens dos passos, sem texto nem áudio. */
+export function EverydayStepImages({ steps, columns = 3 }: EverydayStepImagesProps) {
+  return (
+    <ol
+      className={`grid gap-4 sm:grid-cols-2 ${
+        columns === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"
+      }`}
+    >
+      {steps.map((step, index) => (
+        <li
+          key={step.id}
+          className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+        >
+          {step.image ? (
+            <img
+              src={step.image}
+              alt={step.alt ?? ""}
+              width={768}
+              height={768}
+              loading={index < 3 ? "eager" : "lazy"}
+              className="aspect-square w-full object-cover"
+            />
+          ) : (
+            <EverydayImageSkeleton />
+          )}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 /** Componente único que renderiza uma lesson de Everyday Activities. */
 export function EverydayLesson({
   lesson,
@@ -245,8 +282,9 @@ export function EverydayLesson({
   const language = useEverydayLanguage();
   const { showPortuguese } = language;
   const pages = everydayLessonPages(lesson);
-  const stepIndex = step ? pages.findIndex((page) => page.slug === step) : -1;
-  const currentPage = stepIndex >= 0 ? pages[stepIndex] : undefined;
+  const currentPage = step
+    ? pages.find((page) => page.slug === step)
+    : undefined;
   const sectionTitle = (key: EverydayLessonSectionKey) =>
     pages.find((page) => page.slug === key)?.title ?? "";
   const slotProps: EverydayLessonSlotProps = {
@@ -254,6 +292,35 @@ export function EverydayLesson({
     showPortuguese,
     sectionTitle,
   };
+
+  // Contam para concluir a lesson os exercícios com "Check" e o Key Vocabulary.
+  const checkableSteps = pages.filter(
+    (page) =>
+      page.section.type === "practice" ||
+      page.section.type === "key-vocabulary",
+  );
+  const checkableSignature = checkableSteps
+    .map((page) => page.slug)
+    .join("|");
+  const [stepCompletion, setStepCompletion] = useState<
+    Record<string, boolean>
+  >({});
+
+  const reportStepCompletion = (slug: string) => (complete: boolean) =>
+    setStepCompletion((previous) =>
+      previous[slug] === complete
+        ? previous
+        : { ...previous, [slug]: complete },
+    );
+
+  useEffect(() => {
+    if (!checkableSteps.length) return;
+    if (!checkableSteps.every((page) => stepCompletion[page.slug])) return;
+
+    completeEverydayUnit(everydayUnitSlug(lesson.href));
+    // `checkableSignature` resume os passos que contam para a conclusão.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [checkableSignature, stepCompletion, lesson.href]);
 
   const pageHeader = (
     <PageHeader
@@ -271,29 +338,16 @@ export function EverydayLesson({
     />
   );
 
-  if (!currentPage) {
-    return (
-      <PageContainer>
-        {pageHeader}
-        <EverydayLessonTableOfContents basePath={lesson.href} pages={pages} />
-      </PageContainer>
-    );
-  }
-
-  const previous = pages[stepIndex - 1];
-  const next = pages[stepIndex + 1];
-  const go = (slug: string) => navigate(`${lesson.href}/${slug}`);
-
-  const renderSection = () => {
-    const { section, slug, title } = currentPage;
+  const renderSection = (page: EverydayLessonPage) => {
+    const { section, slug, title } = page;
 
     switch (section.type) {
       case "key-vocabulary":
         return (
           <KeyVocabulary
             id={slug}
-            title={title}
             groups={section.groups}
+            onCompletionChange={reportStepCompletion(slug)}
           />
         );
 
@@ -301,14 +355,8 @@ export function EverydayLesson({
         return (
           <section
             id={slug}
-            className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+            className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
           >
-            <h3
-              id={`${slug}-full-audio`}
-              className="mb-3 scroll-mt-4 text-2xl font-black"
-            >
-              {title}
-            </h3>
             {section.title && (
               <div className="mb-5">
                 <h2 className="text-2xl font-black">{section.title}</h2>
@@ -325,6 +373,9 @@ export function EverydayLesson({
                 everydaySentence(item.sentence),
               )}
             />
+            <div className="mt-5">
+              <EverydayStepImages steps={section.steps} />
+            </div>
           </section>
         );
 
@@ -334,9 +385,8 @@ export function EverydayLesson({
         return (
           <section
             id={slug}
-            className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+            className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
           >
-            <h3 className="mb-3 text-2xl font-black">{title}</h3>
             <EverydayLanguageControls {...language} />
             <EverydayStepGrid
               steps={section.steps}
@@ -354,7 +404,6 @@ export function EverydayLesson({
         return (
           <SpecialAttention
             id={slug}
-            title={title}
             notes={section.notes}
             showPortuguese={showPortuguese}
           />
@@ -363,49 +412,31 @@ export function EverydayLesson({
       case "practice":
         return (
           <EverydayPractice
-            unitHref={lesson.href}
             steps={section.steps}
             verbs={section.verbs}
             sequenceTitle={section.sequenceTitle}
             sequenceInstruction={section.sequenceInstruction}
-            practiceTitle={title}
             practiceId={section.practiceId}
+            onCompletionChange={reportStepCompletion(slug)}
           />
         );
 
       case "retell":
         return (
-          <EverydayRetell
-            id={section.id}
-            title={title}
-            steps={section.steps}
-          />
+          <EverydayRetell id={section.id} steps={section.steps} />
         );
 
-      case "questions":
+      case "get-ready":
         return (
-          <section
-            id={slug}
-            aria-labelledby={`${slug}-heading`}
-            className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
-          >
-            <h2 id={`${slug}-heading`} className="mb-3 text-2xl font-black">
-              {title}
-            </h2>
-            <ol className="list-decimal space-y-2 pl-5">
-              {section.questions.map((question) => (
-                <li key={question.english}>
-                  {question.english}
-                  {showPortuguese && (
-                    <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                      <InlineRichContent
-                        value={[portuguese(question.portuguese)]}
-                      />
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ol>
+          <section id={slug} className="scroll-mt-4">
+            <GetReadyStep
+              data={{
+                type: "get-ready",
+                slug,
+                label: title,
+                slides: section.slides,
+              }}
+            />
           </section>
         );
 
@@ -420,23 +451,15 @@ export function EverydayLesson({
   };
 
   return (
-    <PageContainer>
-      {pageHeader}
-      <p className="mt-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
-        {currentPage.label} — Step {stepIndex + 1} of {pages.length}
-      </p>
-      {renderSection()}
-      <SequenceNavigation
-        previousLabel={previous?.label ?? "Table of Contents"}
-        nextLabel={next?.label ?? "Everyday Activities"}
-        onPrevious={() => (previous ? go(previous.slug) : navigate(lesson.href))}
-        onNext={() => {
-          if (next) go(next.slug);
-          else navigate("/everyday-activities");
-        }}
-        ariaLabel="Lesson steps"
-        dockScrollToTop
-      />
-    </PageContainer>
+    <LessonSteps
+      basePath={lesson.href}
+      steps={pages}
+      currentStep={step}
+      header={pageHeader}
+      renderStep={(page) => renderSection(page)}
+      finishLabel="Everyday Activities"
+      dockScrollToTop
+      onFinish={() => navigate("/everyday-activities")}
+    />
   );
 }

@@ -3509,6 +3509,12 @@
           "bath",
           "shower",
           "house"
+        ],
+        "imgs": [
+          {
+            "src": "bathroom.avif",
+            "alt": "a bathroom with a bathtub, a sink with a mirror and towels"
+          }
         ]
       },
       {
@@ -18975,6 +18981,34 @@
       { "word": "byzant" },
       { "word": "byzantine" },
       { "word": "byzants" }
+    ]
+  },
+{
+    "definitions": [
+      {
+        "word": "bed",
+        "phonetics": "/bed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of furniture with a mattress and covers where you sleep",
+        "ptDefinition": "cama; móvel com colchão e cobertas onde se dorme",
+        "examples": [
+          {
+            "enExample": "Eric wakes up in bed when the alarm clock rings.",
+            "ptExample": "Eric acorda na cama quando o despertador toca."
+          },
+          {
+            "enExample": "She makes the bed every morning.",
+            "ptExample": "Ela arruma a cama todas as manhãs."
+          }
+        ],
+        "synonyms": ["cot", "bunk"],
+        "imgs": [
+          {
+            "src": "bed.avif",
+            "alt": "a wooden bed with two pillows and a blanket"
+          }
+        ]
+      }
     ]
   }
 ]

@@ -1,9 +1,16 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { RotateCcw } from "lucide-react";
 
-import { Carousel } from "@/components/ui/Carousel";
-import { ImageQuiz } from "@/features/exercises/ImageQuiz";
-import { wordAudio } from "@/helpers/content";
+import { Audio } from "@/components/ui/Audio";
+import { Button } from "@/components/ui/Button";
+import { useSession } from "@/hooks/useSession";
 import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import { shuffle } from "@/utils/shuffle";
+import {
+  dictionaryTtsFolder,
+  ttsAudioName,
+  ttsAudioUrl,
+} from "@/utils/tts-audio-url";
 
 export type KeyVocabularyWord = {
   word: string;
@@ -19,27 +26,38 @@ export type KeyVocabularyGroup = {
 
 type KeyVocabularyProps = {
   groups: readonly KeyVocabularyGroup[];
-  title?: string;
   id?: string;
   className?: string;
+  /** Avisa quando o aluno acertou todas as palavras (e ao reiniciar). */
+  onCompletionChange?: (complete: boolean) => void;
 };
 
-const vocabularyAudio = (word: string) =>
-  wordAudio(`${word.toLowerCase().replaceAll(" ", "-")}.mp3`);
+type KeyVocabularyOption = {
+  option: string;
+  isCorrect?: boolean;
+};
+
+type KeyVocabularyQuestion = {
+  word: string;
+  imgSrc: string;
+  imgAlt?: string;
+  question?: string;
+  options: KeyVocabularyOption[];
+};
 
 /**
  * Bloco “Key Vocabulary” das lessons: o quiz de imagens, com a imagem da
  * palavra à esquerda, as opções à direita e o significado por baixo.
- * As imagens vêm do dicionário (`imgs` do verbete). Palavras sem imagem no
- * dicionário (por exemplo as das Everyday Activities) continuam no carrossel.
+ * As imagens vêm do dicionário (`imgs` do verbete): a palavra que não tem
+ * imagem no dicionário não vira pergunta.
  */
 export function KeyVocabulary({
   groups,
-  title = "Key Vocabulary",
   id,
-  className = "mt-4",
+  className = "",
+  onCompletionChange,
 }: KeyVocabularyProps) {
-  const headingId = id ? `${id}-heading` : undefined;
+  const session = useSession();
   const words = groups.flatMap((group) =>
     group.words.map((entry) => {
       const { word, img } =
@@ -48,27 +66,132 @@ export function KeyVocabulary({
       return { word, img: img ?? 0 };
     }),
   );
-  const wordsSignature = words
-    .map((item) => `${item.word}:${item.img}`)
-    .join("|");
-  const [hasImages, setHasImages] = useState<boolean | null>(null);
+  const wordsSignature = JSON.stringify(words);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const [isCorrect, setIsCorrect] = useState(false);
+  const [isFeedbackVisible, setIsFeedbackVisible] = useState(false);
+  const [completed, setCompleted] = useState(false);
+  // Palavras que o aluno já acertou: continuam aparecendo como opções nas
+  // perguntas seguintes, mas com opacidade reduzida para mostrar que já foram
+  // escolhidas.
+  const [answeredWords, setAnsweredWords] = useState<Set<string>>(new Set());
+  const [meaning, setMeaning] = useState<string>("");
+  const [questions, setQuestions] = useState<KeyVocabularyQuestion[]>([]);
+  const restartButtonRef = useRef<HTMLDivElement | null>(null);
+  const feedbackTimeoutRef = useRef<number | null>(null);
+  const celebratedRef = useRef(false);
+
+  const currentQuestion = questions[currentIndex];
+  const completedQuestions = Math.min(
+    questions.length,
+    currentIndex + (isCorrect ? 1 : 0),
+  );
+  const progressPercentage = questions.length
+    ? (completedQuestions / questions.length) * 100
+    : 0;
+
+  useEffect(
+    () => () => {
+      if (feedbackTimeoutRef.current) {
+        window.clearTimeout(feedbackTimeoutRef.current);
+      }
+    },
+    [],
+  );
+
+  const completionRef = useRef(onCompletionChange);
+  completionRef.current = onCompletionChange;
 
   useEffect(() => {
+    completionRef.current?.(completed);
+  }, [completed]);
+
+  useEffect(() => {
+    if (!completed) {
+      celebratedRef.current = false;
+      return;
+    }
+
+    if (celebratedRef.current) return;
+    celebratedRef.current = true;
+
+    const frame = window.requestAnimationFrame(async () => {
+      const buttonRect = restartButtonRef.current?.getBoundingClientRect();
+      if (!buttonRect) return;
+
+      const { default: confetti } = await import("@hiseb/confetti");
+
+      confetti({
+        position: {
+          x: buttonRect.left + buttonRect.width / 2,
+          y: buttonRect.top + buttonRect.height / 2,
+        },
+        count: 140,
+        size: 1,
+        velocity: 220,
+        fade: false,
+        color: [
+          "#22c55e",
+          "#3b82f6",
+          "#eab308",
+          "#f97316",
+          "#a855f7",
+        ],
+      });
+    });
+
+    return () => window.cancelAnimationFrame(frame);
+  }, [completed]);
+
+  useEffect(() => {
+    if (!words.length) {
+      setQuestions([]);
+      return;
+    }
+
     let active = true;
 
-    setHasImages(null);
+    const generateQuestions = async () => {
+      const entries = await Promise.all(
+        words.map(({ word }) => loadDictionaryWord(word)),
+      );
 
-    Promise.all(words.map((item) => loadDictionaryWord(item.word))).then(
-      (entries) => {
-        if (!active) return;
+      const nextQuestions = words.flatMap((item, index) => {
+        const dictionaryEntry = entries[index];
+        const image = dictionaryEntry?.imgs?.[item.img ?? 0];
 
-        setHasImages(
-          entries.some((entry, index) =>
-            Boolean(entry?.imgs?.[words[index].img]?.src),
-          ),
-        );
-      },
-    );
+        const optionCount = Math.min(8, words.length);
+        const distractorIndexes = shuffle(
+          words
+            .map((_, wordIndex) => wordIndex)
+            .filter((wordIndex) => wordIndex !== index),
+        ).slice(0, optionCount - 1);
+        const optionIndexes = shuffle([index, ...distractorIndexes]);
+
+        return [
+          {
+            word: item.word,
+            imgSrc: image?.src
+              ? `/media/images/dictionary/${item.word[0].toLowerCase()}/${image.src}`
+              : "",
+            imgAlt: image?.alt ?? item.word,
+            options: optionIndexes.map((wordIndex) => ({
+              option: words[wordIndex].word,
+              isCorrect: wordIndex === index,
+            })),
+          },
+        ];
+      });
+
+      if (active) {
+        setCurrentIndex(0);
+        setAnsweredWords(new Set());
+        setQuestions(shuffle(nextQuestions));
+      }
+    };
+
+    generateQuestions();
 
     return () => {
       active = false;
@@ -77,28 +200,228 @@ export function KeyVocabulary({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wordsSignature]);
 
-  const carouselWords = words.map(({ word }) => ({
-    word,
-    alt: word,
-    content: [{ part: word, audio: vocabularyAudio(word) }],
-  }));
+  useEffect(() => {
+    let active = true;
+
+    const loadMeaning = async () => {
+      if (!currentQuestion?.word) {
+        setMeaning("");
+        return;
+      }
+
+      const dictionaryEntry = await loadDictionaryWord(currentQuestion.word);
+      if (active) setMeaning(dictionaryEntry?.enDefinition ?? "");
+    };
+
+    loadMeaning();
+
+    return () => {
+      active = false;
+    };
+  }, [currentQuestion?.word]);
+
+  useEffect(() => {
+    if (!isCorrect) return;
+
+    const timeout = window.setTimeout(() => {
+      if (currentIndex === questions.length - 1) {
+        setCompleted(true);
+        return;
+      }
+
+      setCurrentIndex((index) => index + 1);
+      setSelectedIndex(null);
+      setIsCorrect(false);
+    }, 1300);
+
+    return () => window.clearTimeout(timeout);
+  }, [currentIndex, isCorrect, questions.length]);
+
+  const selectOption = (optionIndex: number) => {
+    if (!currentQuestion || isCorrect) return;
+
+    const option = currentQuestion.options[optionIndex];
+    const correct = Boolean(option?.isCorrect);
+
+    setSelectedIndex(optionIndex);
+    setIsCorrect(correct);
+    setIsFeedbackVisible(true);
+
+    if (correct) {
+      setAnsweredWords((current) =>
+        new Set(current).add(currentQuestion.word.toLowerCase()),
+      );
+    }
+
+    if (feedbackTimeoutRef.current) {
+      window.clearTimeout(feedbackTimeoutRef.current);
+    }
+    feedbackTimeoutRef.current = window.setTimeout(() => {
+      setIsFeedbackVisible(false);
+    }, 1400);
+  };
+
+  const reset = () => {
+    setCurrentIndex(0);
+    setSelectedIndex(null);
+    setIsCorrect(false);
+    setIsFeedbackVisible(false);
+    setAnsweredWords(new Set());
+    setCompleted(false);
+  };
 
   return (
     <section
       id={id}
       className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
-      aria-labelledby={hasImages === false ? headingId : undefined}
     >
-      {hasImages ? (
-        <ImageQuiz words={words} />
-      ) : hasImages === false ? (
-        <>
-          <h3 id={headingId} className="mb-4 text-2xl font-black">
-            {title}
-          </h3>
-          <Carousel words={carouselWords} />
-        </>
-      ) : null}
+      {!currentQuestion ? null : (
+        <div>
+          {!completed && (
+            <p className="mb-4 font-semibold">
+              {currentQuestion.question ??
+                "Describe what you see and match the picture with the word."}
+            </p>
+          )}
+
+          {completed ? (
+            <div className="flex flex-col items-center gap-4 rounded-lg border border-gray-300 p-6">
+              <p className="font-bold text-green-700">
+                Great job! You completed all {questions.length} questions.
+              </p>
+              <div ref={restartButtonRef}>
+                <Button variant="reset" icon={<RotateCcw />} onClick={reset} />
+              </div>
+            </div>
+          ) : (
+            <div className="grid items-start gap-6 md:grid-cols-2">
+              <div>
+                <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-gray-300 bg-white">
+                  {currentQuestion.imgSrc ? (
+                    <img
+                      src={currentQuestion.imgSrc}
+                      alt={currentQuestion.imgAlt ?? ""}
+                      className="block h-full w-full object-contain"
+                    />
+                  ) : (
+                    <div
+                      aria-hidden="true"
+                      className="h-full w-full animate-pulse rounded-md bg-slate-200 dark:bg-slate-700"
+                    />
+                  )}
+                  {selectedIndex !== null && isFeedbackVisible && (
+                    <div className="pointer-events-none absolute inset-0 grid place-items-center bg-black/10 p-4 backdrop-blur-[1px]">
+                      <div
+                        className={`flex items-center gap-2 rounded-full bg-(--surface) px-5 py-3 text-lg font-black shadow-2xl ring-1 ${
+                          isCorrect
+                            ? "text-green-700 ring-green-300"
+                            : "text-red-700 ring-red-300"
+                        }`}
+                      >
+                        <span>{isCorrect ? "Correct!" : "Try again."}</span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                <div className="mt-3">
+                  <div className="mb-1.5 flex justify-end text-sm font-semibold text-slate-500">
+                    <span>
+                      {completedQuestions} of {questions.length} completed
+                    </span>
+                  </div>
+                  <div
+                    role="progressbar"
+                    aria-label="Quiz progress"
+                    aria-valuemin={0}
+                    aria-valuemax={questions.length}
+                    aria-valuenow={completedQuestions}
+                    className="h-2.5 overflow-hidden rounded-full bg-slate-200"
+                  >
+                    <div
+                      className="h-full rounded-full bg-green-500 transition-[width] duration-500 ease-out"
+                      style={{ width: `${progressPercentage}%` }}
+                    />
+                  </div>
+                </div>
+
+                {meaning && (
+                  <p className="mt-3 rounded-lg border border-gray-300 p-3">
+                    <strong>Meaning:</strong> {meaning}
+                  </p>
+                )}
+              </div>
+
+              <div className="min-w-0">
+                <div className="flex flex-col items-start gap-2">
+                  {currentQuestion.options.map((option, optionIndex) => {
+                    const isSelected = selectedIndex === optionIndex;
+                    const selectedCorrect = isSelected && option.isCorrect;
+                    const selectedWrong = isSelected && !option.isCorrect;
+                    const isAnswered =
+                      answeredWords.has(option.option.toLowerCase()) &&
+                      !isSelected;
+
+                    return (
+                      <div
+                        key={`${option.option}-${optionIndex}`}
+                        className={[
+                          "flex w-full gap-2 transition-opacity duration-200",
+                          isAnswered ? "opacity-45" : "",
+                        ]
+                          .filter(Boolean)
+                          .join(" ")}
+                      >
+                        <Audio
+                          asButton
+                          src={
+                            session
+                              ? ttsAudioUrl(option.option, {
+                                  folder: dictionaryTtsFolder(option.option),
+                                  name: ttsAudioName(option.option),
+                                  kind: "word",
+                                })
+                              : ""
+                          }
+                          fallbackText={option.option}
+                          speechLang="en-US"
+                          ariaLabel={`Play ${option.option}`}
+                          wrapperClassName="shrink-0 size-14!"
+                        />
+                        <Button
+                          ariaLabel={`Choose ${option.option}`}
+                          pressed={isSelected}
+                          onClick={() => selectOption(optionIndex)}
+                          className={[
+                            "h-auto! flex-1! w-auto! min-w-0! justify-start! rounded-xl! p-[3px]! text-left! [&>span]:h-full! [&>span]:w-full! [&>span]:rounded-lg! [&>span]:px-4! [&>span]:py-3! [&>span>span]:w-full!",
+                            selectedCorrect
+                              ? "border-green-600! ring-2 ring-green-300"
+                              : selectedWrong
+                                ? "border-red-600! ring-2 ring-red-300"
+                                : "hover:brightness-[1.03]",
+                          ].join(" ")}
+                        >
+                          <span className="flex min-w-0 flex-1 items-center">
+                            <span>{option.option}</span>
+                          </span>
+                        </Button>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <span className="sr-only" aria-live="polite">
+                  {selectedIndex !== null
+                    ? isCorrect
+                      ? "Correct!"
+                      : "Try again."
+                    : ""}
+                </span>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
     </section>
   );
 }
