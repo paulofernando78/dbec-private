@@ -42,32 +42,8 @@ export default [
     route("/phrasal-verbs", "routes/phrasal-verbs.tsx"),
     route("/everyday-activities", "routes/everyday-activities.tsx"),
     route(
-      "/everyday-activities/making-the-bed",
-      "routes/everyday-activities/making-the-bed.tsx",
-    ),
-    route(
-      "/everyday-activities/waking-up",
-      "routes/everyday-activities/waking-up.tsx",
-    ),
-    route(
-      "/everyday-activities/taking-a-shower",
-      "routes/everyday-activities/taking-a-shower.tsx",
-    ),
-    route(
-      "/everyday-activities/brushing-your-teeth-flossing",
-      "routes/everyday-activities/brushing-your-teeth-flossing.tsx",
-    ),
-    route(
-      "/everyday-activities/getting-dressed",
-      "routes/everyday-activities/getting-dressed.tsx",
-    ),
-    route(
-      "/everyday-activities/dressing-for-weather",
-      "routes/everyday-activities/dressing-for-weather.tsx",
-    ),
-    route(
-      "/everyday-activities/locations",
-      "routes/everyday-activities/locations.tsx",
+      "/everyday-activities/:lesson/:step?",
+      "routes/everyday-activities/lesson.tsx",
     ),
     route(
       "/travel/unit/:unit/lesson/:lesson/:step?",

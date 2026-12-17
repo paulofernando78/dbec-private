@@ -274,7 +274,7 @@ export const Carousel = ({
           icon={<ChevronLeft />}
           disabled={currentIndex === 0}
           onClick={scrollLeft}
-          className="absolute left-3 top-1/2 z-10 size-10! -translate-y-1/2 rounded-full! p-[3px]! opacity-75 transition-opacity hover:opacity-100 [&>span]:rounded-full!"
+          className="absolute! left-3 top-1/2 z-10 size-10! -translate-y-1/2 rounded-full! p-[3px]! opacity-75 transition-opacity hover:opacity-100 [&>span]:rounded-full!"
         />
 
         <div
@@ -378,7 +378,7 @@ export const Carousel = ({
           icon={<ChevronRight />}
           disabled={currentIndex === finalWords.length - 1}
           onClick={scrollRight}
-          className="absolute right-3 top-1/2 z-10 size-10! -translate-y-1/2 rounded-full! p-[3px]! opacity-75 transition-opacity hover:opacity-100 [&>span]:rounded-full!"
+          className="absolute! right-3 top-1/2 z-10 size-10! -translate-y-1/2 rounded-full! p-[3px]! opacity-75 transition-opacity hover:opacity-100 [&>span]:rounded-full!"
         />
       </div>
       {paginationElement}

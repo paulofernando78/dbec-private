@@ -1,34 +1,43 @@
 import { TableOfContents } from "@/components/content/TableOfContents";
 
-type EverydayLessonTableOfContentsProps = {
-  /** Atalhos só aparecem nas lessons que têm estes blocos na página. */
-  hasKeyVocabulary?: boolean;
-  hasSpecialAttention?: boolean;
+export type EverydayLessonSectionKey =
+  | "key-vocabulary"
+  | "listen"
+  | "listen-steps"
+  | "special-attention"
+  | "practice"
+  | "retell-the-steps"
+  | "questions";
+
+export const everydayLessonSectionLabels: Record<
+  EverydayLessonSectionKey,
+  string
+> = {
+  "key-vocabulary": "Key Vocabulary",
+  listen: "Listen",
+  "listen-steps": "Listen Steps",
+  "special-attention": "For Special Attention",
+  practice: "Practice",
+  "retell-the-steps": "Retell the steps",
+  questions: "Questions",
+};
+
+export type EverydayLessonTableOfContentsProps = {
+  /** Rota da lesson; cada secção abre em `${basePath}/${slug}`. */
+  basePath: string;
+  pages: readonly { slug: string; title: string }[];
 };
 
 /** O mesmo sumário usado em todas as lessons de Everyday Activities. */
 export function EverydayLessonTableOfContents({
-  hasKeyVocabulary = false,
-  hasSpecialAttention = false,
+  basePath,
+  pages,
 }: EverydayLessonTableOfContentsProps) {
-  const sections = [
-    { href: "listen", label: "Listen" },
-    ...(hasKeyVocabulary
-      ? [{ href: "key-vocabulary", label: "Key Vocabulary" }]
-      : []),
-    ...(hasSpecialAttention
-      ? [{ href: "special-attention", label: "For Special Attention" }]
-      : []),
-    { href: "practice", label: "Practice" },
-    { href: "retell-the-steps", label: "Retell the steps" },
-    { href: "questions", label: "Questions" },
-  ];
-
   return (
     <TableOfContents
-      items={sections.map((section, index) => ({
-        ...section,
-        label: `${index + 1}. ${section.label}`,
+      items={pages.map((page) => ({
+        to: `${basePath}/${page.slug}`,
+        label: page.title,
       }))}
     />
   );

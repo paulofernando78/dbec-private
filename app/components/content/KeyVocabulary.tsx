@@ -1,10 +1,20 @@
-import { ActionTextRow } from "@/components/content/ActionTextRow";
-import { Audio } from "@/components/ui/Audio";
+import { useEffect, useState } from "react";
+
+import { Carousel } from "@/components/ui/Carousel";
+import { ImageQuiz } from "@/features/exercises/ImageQuiz";
+import { wordAudio } from "@/helpers/content";
+import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+
+export type KeyVocabularyWord = {
+  word: string;
+  /** Índice da imagem do verbete no dicionário (padrão `0`). */
+  img?: number;
+};
 
 export type KeyVocabularyGroup = {
   /** Ex.: `"Verbs"`, `"Nouns"`, `"Adjectives"`. */
-  heading: string;
-  words: readonly string[];
+  heading?: string;
+  words: readonly (string | KeyVocabularyWord)[];
 };
 
 type KeyVocabularyProps = {
@@ -14,62 +24,81 @@ type KeyVocabularyProps = {
   className?: string;
 };
 
+const vocabularyAudio = (word: string) =>
+  wordAudio(`${word.toLowerCase().replaceAll(" ", "-")}.mp3`);
+
 /**
- * Bloco “Key Vocabulary” das lessons: uma coluna por classe de palavra, com as palavras em duas colunas.
+ * Bloco “Key Vocabulary” das lessons: o quiz de imagens, com a imagem da
+ * palavra à esquerda, as opções à direita e o significado por baixo.
+ * As imagens vêm do dicionário (`imgs` do verbete). Palavras sem imagem no
+ * dicionário (por exemplo as das Everyday Activities) continuam no carrossel.
  */
 export function KeyVocabulary({
   groups,
   title = "Key Vocabulary",
   id,
-  className = "mt-6",
+  className = "mt-4",
 }: KeyVocabularyProps) {
   const headingId = id ? `${id}-heading` : undefined;
+  const words = groups.flatMap((group) =>
+    group.words.map((entry) => {
+      const { word, img } =
+        typeof entry === "string" ? { word: entry, img: 0 } : entry;
+
+      return { word, img: img ?? 0 };
+    }),
+  );
+  const wordsSignature = words
+    .map((item) => `${item.word}:${item.img}`)
+    .join("|");
+  const [hasImages, setHasImages] = useState<boolean | null>(null);
+
+  useEffect(() => {
+    let active = true;
+
+    setHasImages(null);
+
+    Promise.all(words.map((item) => loadDictionaryWord(item.word))).then(
+      (entries) => {
+        if (!active) return;
+
+        setHasImages(
+          entries.some((entry, index) =>
+            Boolean(entry?.imgs?.[words[index].img]?.src),
+          ),
+        );
+      },
+    );
+
+    return () => {
+      active = false;
+    };
+    // `wordsSignature` resume a lista de palavras da secção.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wordsSignature]);
+
+  const carouselWords = words.map(({ word }) => ({
+    word,
+    alt: word,
+    content: [{ part: word, audio: vocabularyAudio(word) }],
+  }));
 
   return (
     <section
       id={id}
-      className={`${className} scroll-mt-4 rounded-xl bg-(--background) p-4`}
-      aria-labelledby={headingId}
+      className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
+      aria-labelledby={hasImages === false ? headingId : undefined}
     >
-      <h3 id={headingId} className="mb-4 text-xl font-black">
-        {title}
-      </h3>
-      <div
-        className={`grid gap-5 sm:grid-cols-2 ${groups.length >= 3 ? "lg:grid-cols-3" : ""}`}
-      >
-        {groups.map((group) => (
-          <div
-            key={group.heading}
-            className="min-w-0 rounded-xl bg-(--surface) p-4"
-          >
-            <h4 className="mb-3 font-black uppercase tracking-wide text-pink-700 dark:text-pink-300">
-              {group.heading}
-            </h4>
-            <ul className="columns-2 gap-4 text-sm leading-7 lg:columns-1 xl:columns-2">
-              {group.words.map((word) => (
-                <ActionTextRow
-                  key={word}
-                  as="li"
-                  gap="gap-2"
-                  alignCenter
-                  className="break-inside-avoid"
-                  action={
-                    <Audio
-                      asButton
-                      src=""
-                      fallbackText={word}
-                      speechLang="en-US"
-                      ariaLabel={`Play ${word}`}
-                    />
-                  }
-                >
-                  {word}
-                </ActionTextRow>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+      {hasImages ? (
+        <ImageQuiz words={words} />
+      ) : hasImages === false ? (
+        <>
+          <h3 id={headingId} className="mb-4 text-2xl font-black">
+            {title}
+          </h3>
+          <Carousel words={carouselWords} />
+        </>
+      ) : null}
     </section>
   );
 }

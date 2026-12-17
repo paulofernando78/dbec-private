@@ -66,28 +66,14 @@ export const morningSteps = [
   },
 ];
 
-/** Key Vocabulary: apenas palavras que aparecem nos passos e nas perguntas. */
+/** Key Vocabulary: nouns que aparecem nos passos e nas perguntas. */
 export const morningVocabulary = {
-  verbs: [
-    "flush",
-    "get out of bed",
-    "get up",
-    "go",
-    "ring",
-    "use",
-    "wake up",
-    "wash",
-  ],
   nouns: [
     "alarm clock",
-    "bathroom",
     "bed",
-    "breakfast",
-    "hand",
-    "morning",
+    "bathroom",
     "toilet",
   ],
-  expressions: ["as soon as", "every morning", "first"],
 } as const;
 
 export const morningSpecialAttention = [

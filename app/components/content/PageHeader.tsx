@@ -6,7 +6,8 @@ import { levelGradientClasses, type LevelTheme } from "@/utils/level-theme";
 export type PageHeaderProps = {
   eyebrow?: string;
   title?: string;
-  subtitle?: string;
+  /** Uma string, ou uma lista em que cada item ocupa uma linha própria. */
+  subtitle?: string | string[];
   description?: string;
   descriptions?: string[];
   footer?: string;
@@ -131,7 +132,7 @@ export const PageHeader = ({
             ) : (
               <p
                 ref={breadcrumb}
-                className={`relative mb-1 w-full overflow-hidden text-[clamp(0.5rem,calc(1rem*var(--breadcrumb-scale,1)),1rem)] leading-6 font-black uppercase tracking-wider ${breadcrumbColor}`}
+                className={`relative mb-1 w-full overflow-hidden text-[clamp(0.5rem,calc(1rem*var(--breadcrumb-scale,1)),1rem)] leading-6 font-black uppercase tracking-wider mb-4 ${breadcrumbColor}`}
               >
                 {breadcrumbLines.map((line, index) => (
                   <span key={index} className="block truncate">
@@ -149,6 +150,7 @@ export const PageHeader = ({
                 </span>
               </p>
             ))}
+          {/* Title */}
           {title && (
             <h1
               className={
@@ -156,19 +158,27 @@ export const PageHeader = ({
                   ? "whitespace-nowrap text-[clamp(1.125rem,calc(0.75rem+1.2vw),1.75rem)] font-black"
                   : isLevel
                     ? "text-3xl font-black md:text-4xl"
-                    : "text-4xl font-black"
+                    : "text-4xl font-black mb-4"
               }
             >
               {title}
             </h1>
           )}
+          {/* Subtitle */}
           {subtitle && (
             <p
-              className={`${contentDescriptions.length > 0 || footer || date || time ? "mb-1" : "mb-0"} text-xl`}
+              className={`mb-2 ${contentDescriptions.length > 0 || footer || date || time ? "mb-1" : "mb-0"} text-xl`}
             >
-              {subtitle}
+              {(Array.isArray(subtitle) ? subtitle : [subtitle]).map(
+                (line, index) => (
+                  <span key={`${line}-${index}`} className="block">
+                    {line}
+                  </span>
+                ),
+              )}
             </p>
           )}
+          {/* Descriptions */}
           {contentDescriptions.map((item, index) => (
             <p key={`${item}-${index}`} className="text-base md:text-lg">
               {item}

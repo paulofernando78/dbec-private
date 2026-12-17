@@ -26,12 +26,13 @@ export function everydaySentenceContent(
 export function EverydayLanguageControls({
   showPortuguese,
   setShowPortuguese,
-}: ReturnType<typeof useEverydayLanguage>) {
+  className = "mb-4",
+}: ReturnType<typeof useEverydayLanguage> & { className?: string }) {
   return (
     <LanguageVariantControls
       showPortuguese={showPortuguese}
       onPortugueseChange={setShowPortuguese}
-      className="mb-4"
+      className={className}
     />
   );
 }

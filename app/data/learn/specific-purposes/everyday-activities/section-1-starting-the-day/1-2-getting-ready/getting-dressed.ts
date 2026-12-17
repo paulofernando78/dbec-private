@@ -1,3 +1,8 @@
+export const gettingDressedManAudio =
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man";
+export const gettingDressedWomanAudio =
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman";
+
 const manImage = (number: string, version = "4") =>
   `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/man/${number}.avif?v=${version}`;
 
@@ -382,7 +387,6 @@ export const lauraDressingVerbBlanks = {
 };
 
 export const gettingDressedVocabulary = {
-  verbs: ["puts on", "is wearing"],
   nouns: [
     "panties",
     "bra",
@@ -399,5 +403,4 @@ export const gettingDressedVocabulary = {
     "socks",
     "sneakers",
   ],
-  expressions: ["a pair of"],
 } as const;

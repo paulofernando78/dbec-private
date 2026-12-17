@@ -408,8 +408,8 @@ export type EverydayLessonMeta = {
   subunitLabel: string;
   /** Ex.: “Lesson 1.1.1 • Waking Up”. */
   lessonLabel: string;
-  /** Ex.: “Unit 1 • STARTING THE DAY, 1.1 • Getting Up, Lesson 1.1.1 • Waking Up”. */
-  subtitle: string;
+  /** Ex.: [“Unit 1 • STARTING THE DAY”, “1.1 • Getting Up”, “Lesson 1.1.1 • Waking Up”]. */
+  subtitleLines: string[];
 };
 
 /** Resolve unit, sub-unit e lesson a partir do href da página. */
@@ -442,7 +442,7 @@ export function everydayLessonMeta(href: string): EverydayLessonMeta {
           unitLabel,
           subunitLabel,
           lessonLabel,
-          subtitle: `${unitLabel}, ${subunitLabel}, ${lessonLabel}`,
+          subtitleLines: [unitLabel, subunitLabel, lessonLabel],
         };
       }
     }

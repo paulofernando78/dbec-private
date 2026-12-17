@@ -2,9 +2,14 @@ import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/Button";
 import { Audio } from "@/components/ui/Audio";
-import { Phonetics } from "@/components/content/Phonetics";
+import { useSession } from "@/hooks/useSession";
 import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
 import { shuffle } from "@/utils/shuffle";
+import {
+  dictionaryTtsFolder,
+  ttsAudioName,
+  ttsAudioUrl,
+} from "@/utils/tts-audio-url";
 
 import { RotateCcw } from "lucide-react";
 
@@ -29,15 +34,13 @@ export type ImageQuizWord = {
 export type ImageQuizProps = {
   questions?: ImageQuizQuestion[];
   words?: ImageQuizWord[];
-  hideInstruction?: boolean;
 };
 
 export const ImageQuiz = ({
   questions: explicitQuestions = [],
   words = [],
-  hideInstruction = false,
 }: ImageQuizProps) => {
-  const explicitQuestionsSignature = JSON.stringify(explicitQuestions);
+  const session = useSession();
   const wordsSignature = JSON.stringify(words);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
@@ -49,9 +52,6 @@ export const ImageQuiz = ({
   // escolhidas.
   const [answeredWords, setAnsweredWords] = useState<Set<string>>(new Set());
   const [meaning, setMeaning] = useState<string>("");
-  const [optionPhonetics, setOptionPhonetics] = useState<
-    Record<string, string>
-  >({});
   const [generatedQuestions, setGeneratedQuestions] = useState<
     ImageQuizQuestion[]
   >([]);
@@ -192,27 +192,6 @@ export const ImageQuiz = ({
   }, [currentQuestion?.word]);
 
   useEffect(() => {
-    let active = true;
-
-    const loadOptionPhonetics = async () => {
-      const entries = await Promise.all(
-        (currentQuestion?.options ?? []).map(async ({ option }) => {
-          const dictionaryEntry = await loadDictionaryWord(option);
-          return [option.toLowerCase(), dictionaryEntry?.phonetics ?? ""] as const;
-        }),
-      );
-
-      if (active) setOptionPhonetics(Object.fromEntries(entries));
-    };
-
-    loadOptionPhonetics();
-
-    return () => {
-      active = false;
-    };
-  }, [currentQuestion?.word, explicitQuestionsSignature]);
-
-  useEffect(() => {
     if (!isCorrect) return;
 
     const timeout = window.setTimeout(() => {
@@ -266,9 +245,10 @@ export const ImageQuiz = ({
 
   return (
     <div>
-      {!hideInstruction && (
-        <p className="mb-4 font-bold">
-          Look at the pictures. Describe what you see.
+      {!completed && (
+        <p className="mb-4 font-semibold">
+          {currentQuestion.question ??
+            "Describe what you see and match the picture with the word."}
         </p>
       )}
 
@@ -335,10 +315,6 @@ export const ImageQuiz = ({
             </div>
 
             <div className="min-w-0">
-              <p className="mb-4 font-semibold">
-                {currentQuestion.question ?? "Which word matches the picture?"}
-              </p>
-
               <div className="flex flex-col items-start gap-2">
                 {currentQuestion.options.map((option, optionIndex) => {
                   const isSelected = selectedIndex === optionIndex;
@@ -360,10 +336,19 @@ export const ImageQuiz = ({
                     >
                       <Audio
                         asButton
-                        src={option.option}
+                        src={
+                          session
+                            ? ttsAudioUrl(option.option, {
+                                folder: dictionaryTtsFolder(option.option),
+                                name: ttsAudioName(option.option),
+                                kind: "word",
+                              })
+                            : ""
+                        }
                         fallbackText={option.option}
+                        speechLang="en-US"
                         ariaLabel={`Play ${option.option}`}
-                        wrapperClassName="shrink-0"
+                        wrapperClassName="shrink-0 size-14!"
                       />
                       <Button
                         ariaLabel={`Choose ${option.option}`}
@@ -378,13 +363,8 @@ export const ImageQuiz = ({
                               : "hover:brightness-[1.03]",
                         ].join(" ")}
                       >
-                        <span className="flex min-w-0 flex-1 flex-col items-start justify-center">
+                        <span className="flex min-w-0 flex-1 items-center">
                           <span>{option.option}</span>
-                          {optionPhonetics[option.option.toLowerCase()] && (
-                            <Phonetics>
-                              {optionPhonetics[option.option.toLowerCase()]}
-                            </Phonetics>
-                          )}
                         </span>
                       </Button>
                     </div>

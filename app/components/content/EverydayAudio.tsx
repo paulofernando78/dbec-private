@@ -73,9 +73,7 @@ export function EverydayFullAudio({
   const src = audioUrl(`${folder}/audio.mp3`);
 
   return (
-    // Como nos audiobooks, o player acompanha a leitura enquanto a secção
-    // "Listen" está visível.
-    <div id={id} className="sticky top-0 z-20 mb-4 scroll-mt-4" aria-label="Áudio completo da aula">
+    <div id={id} className="mb-4 scroll-mt-4" aria-label="Áudio completo da aula">
       <AudioPlayer
         src={src}
         fallbackText={text}

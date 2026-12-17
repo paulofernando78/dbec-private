@@ -52,7 +52,7 @@ export function VocabularyModal(quizProps: ComponentProps<typeof ImageQuiz>) {
           />
         </div>
         <div className="rounded-xl bg-(--surface) p-4">
-          <ImageQuiz {...quizProps} hideInstruction />
+          <ImageQuiz {...quizProps} />
         </div>
       </div>
     </div>

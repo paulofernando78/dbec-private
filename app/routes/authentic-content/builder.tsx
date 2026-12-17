@@ -13,7 +13,7 @@ import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { Card } from "@/components/ui/Card";
 import { Image } from "@/components/ui/Image";
 import { List } from "@/components/content/List";
-import { VocabularyModal } from "@/components/authentic-content/VocabularyModal";
+import { KeyVocabulary } from "@/components/content/KeyVocabulary";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
 import { Script } from "@/components/content/Script";
 import { Radio } from "@/features/exercises/Radio";
@@ -29,7 +29,7 @@ import {
 
 const lessonSteps = [
   { slug: "before-watching", label: "Before watching" },
-  { slug: "vocabulary", label: "Vocabulary" },
+  { slug: "vocabulary", label: "Key Vocabulary" },
   { slug: "gist", label: "Gist" },
   { slug: "details", label: "Details" },
   { slug: "review", label: "Review" },
@@ -162,11 +162,11 @@ export default function AuthenticContents() {
     ),
     
     vocabulary: (
-      <Card className="grid gap-4">
-        <div className="rounded-xl bg-(--background) p-4">
-          <VocabularyModal {...content.sections.vocabulary} />
-        </div>
-      </Card>
+      <KeyVocabulary
+        id="vocabulary"
+        title="Key Vocabulary"
+        groups={[{ words: content.sections.vocabulary.words }]}
+      />
     ),
 
     gist: (

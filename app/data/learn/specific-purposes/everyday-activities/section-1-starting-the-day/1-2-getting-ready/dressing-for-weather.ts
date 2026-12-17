@@ -1,3 +1,8 @@
+export const hotWeatherAudio =
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-4-dressing-for-weather/hot";
+export const coldWeatherAudio =
+  "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-4-dressing-for-weather/cold";
+
 export type WeatherDressingStep = {
   id: string;
   sentence: string;

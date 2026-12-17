@@ -25,17 +25,17 @@ export function SpecialAttention({
   showPortuguese = false,
   title = "For Special Attention",
   id,
-  className = "mt-5",
+  className = "mt-4",
 }: SpecialAttentionProps) {
   const headingId = id ? `${id}-heading` : undefined;
 
   return (
     <section
       id={id}
-      className={`${className} scroll-mt-4 rounded-xl bg-(--background) p-4`}
+      className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
       aria-labelledby={headingId}
     >
-      <h3 id={headingId} className="text-xl font-black">
+      <h3 id={headingId} className="text-2xl font-black">
         {title}
       </h3>
       <ul className="mt-3 space-y-2 text-sm leading-6">

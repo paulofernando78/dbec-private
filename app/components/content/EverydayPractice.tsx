@@ -21,25 +21,23 @@ type EverydayPracticeProps = {
   unitHref: string;
   steps: readonly PracticeStep[];
   verbs: VerbBlanks;
+  practiceTitle?: string;
   sequenceTitle?: string;
   sequenceInstruction?: string;
-  retellTitle?: string;
   practiceId?: string;
-  retellId?: string;
 };
 
 /**
- * Exercícios de uma unidade do Everyday Activities: ordenar a rotina, completar as lacunas dos verbos e o retell final. A unidade só conta como concluída com os dois exercícios a 100%; o retell fica de fora.
+ * Exercícios de uma unidade do Everyday Activities: ordenar a rotina e completar as lacunas dos verbos. A unidade só conta como concluída com os dois exercícios a 100%; o retell fica de fora.
  */
 export function EverydayPractice({
   unitHref,
   steps,
   verbs,
+  practiceTitle = "Practice",
   sequenceTitle = "Put the routine in order",
   sequenceInstruction,
-  retellTitle = "Retell the routine",
   practiceId,
-  retellId,
 }: EverydayPracticeProps) {
   const [sequenceDone, setSequenceDone] = useState(false);
   const [blanksDone, setBlanksDone] = useState(false);
@@ -54,7 +52,7 @@ export function EverydayPractice({
       id={practiceId}
       className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
     >
-      <h2 className="mb-4 text-2xl font-black">Practice</h2>
+      <h2 className="mb-4 text-2xl font-black">{practiceTitle}</h2>
 
       <h3 className="mb-3 text-lg font-bold">{sequenceTitle}</h3>
       <EverydaySequencePractice
@@ -69,13 +67,28 @@ export function EverydayPractice({
         exercise={{ blocks: verbs.blocks }}
         onCompletionChange={setBlanksDone}
       />
+    </section>
+  );
+}
 
-      <h3
-        id={retellId}
-        className="mb-3 mt-8 scroll-mt-4 text-lg font-bold"
-      >
-        {retellTitle}
-      </h3>
+type EverydayRetellProps = {
+  steps: readonly PracticeStep[];
+  title?: string;
+  id?: string;
+};
+
+/** Retell the steps: virar cada cartão para conferir a frase da imagem. */
+export function EverydayRetell({
+  steps,
+  title = "Retell the routine",
+  id,
+}: EverydayRetellProps) {
+  return (
+    <section
+      id={id}
+      className="mt-4 scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+    >
+      <h2 className="mb-4 text-2xl font-black">{title}</h2>
       <p className="mb-4">
         Look at each picture. Say what happens, then, flip the card to check.
       </p>

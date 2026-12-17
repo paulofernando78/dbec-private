@@ -16,18 +16,6 @@ const bedImage = (number: string, version = "6") =>
 
 /** Making the Bed: a sequência de arrumar a cama, um gesto por passo. */
 export const bedVocabulary = {
-  verbs: [
-    "fluff up",
-    "have",
-    "lay",
-    "make a bed",
-    "pull",
-    "put",
-    "slip",
-    "smooth out",
-    "spread",
-    "tuck",
-  ],
   nouns: [
     "bed",
     "bedspread",
@@ -40,7 +28,6 @@ export const bedVocabulary = {
     "sheet",
     "top",
   ],
-  adjectives: ["fitted", "flat", "tight"],
 } as const;
 
 export const bedSpecialAttention = [
