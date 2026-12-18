@@ -9,8 +9,6 @@ import {
   ScrollRestoration,
   useBlocker,
   useLocation,
-  useMatches,
-  useNavigate,
   useNavigation,
 } from "react-router";
 
@@ -26,18 +24,7 @@ import { Header } from "@/components/layout/Header";
 import { AccountBar } from "@/components/layout/AccountBar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
-import {
-  House,
-  Info,
-  LayoutDashboard,
-  LoaderCircle,
-  LogIn,
-  LogOut,
-  Menu,
-  MoonStar,
-  Sun,
-} from "lucide-react";
-import { BrandLogo } from "./components/layout/BrandLogo";
+import { House, Info, LoaderCircle, LogIn, LogOut, Menu, MoonStar, Sun } from "lucide-react";
 import { Card } from "./components/ui/Card";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
@@ -77,7 +64,6 @@ function showExpiredLogin(next: string) {
 
 function AppContent() {
   const location = useLocation();
-  const navigate = useNavigate();
   const isPresentationPage =
     location.pathname === "/" ||
     location.pathname === "/about" ||
@@ -90,21 +76,8 @@ function AppContent() {
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
   const [openPanel, setOpenPanel] = useState<SidePanel | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
-  // Nas páginas com a barra lateral (layout route), o dark mode fica acima do
-  // item Dashboard; nas demais páginas continua no topo global.
-  const hasSidebarNav = useMatches().some(
-    (match) => match.id === "routes/layout/layout",
-  );
   const session = useSession();
   const isAuthenticated = Boolean(session);
-  // O “buy me a coffee” é um convite para quem ainda não entrou (“start free”).
-  // Depois do login ele sai do topo e, no mesmo lugar, entra a faixa da conta.
-  const showCoffee = !session;
-  const isWelcomePage = location.pathname === "/welcome";
-  const showTopBar =
-    !isWelcomePage &&
-    (location.pathname !== "/" || showCoffee || isAuthenticated);
-
   // Spinner central enquanto a próxima página carrega. O atraso evita o piscar em navegações rápidas.
   const navigation = useNavigation();
   const [isPageLoading, setIsPageLoading] = useState(false);
@@ -219,84 +192,20 @@ function AppContent() {
   return (
     <div className="app">
       <div className="app-container">
-        {showTopBar && (
+        {location.pathname === "/" && !isAuthenticated && (
           <Card className="flex min-h-10.25 items-center justify-between gap-2">
-            {/* A Home fica acessível mesmo com a sessão ativa: quem está logado
-                pode passear pelo site e voltar ao painel pelo atalho. */}
-            {!isPresentationPage && (
-              <Button
-                ariaLabel="Home"
-                icon={<House />}
-                onClick={() => navigate("/")}
-              />
-            )}
-            {isPresentationPage && (
-              <div className="flex gap-2">
-                <Button
-                  ariaLabel="Home"
-                  icon={<House />}
-                  pressed={location.pathname === "/"}
-                  onClick={() => navigate("/")}
-                  className="size-10! p-0.75!"
-                />
-                <Button
-                  ariaLabel="About"
-                  icon={<Info />}
-                  pressed={location.pathname === "/about"}
-                  onClick={() => navigate("/about")}
-                  className="size-10! p-0.75!"
-                />
-                <div className="w-[0.15rem] bg-gray-400/50"></div>
-                {!session && (
-                  <Button
-                    ariaLabel="Entrar"
-                    title="Entrar"
-                    icon={<LogIn />}
-                    onClick={() => navigate("/welcome")}
-                    className="size-10! p-0.75!"
-                  />
-                )}
-                {isAuthenticated && session?.dashboardPath && (
-                  <Button
-                    ariaLabel="Dashboard"
-                    title="Dashboard"
-                    href={session.dashboardPath}
-                    icon={<LayoutDashboard />}
-                    className="size-10! p-0.75!"
-                  />
-                )}
-              </div>
-            )}
-            {isPresentationPage && !isAuthenticated && location.pathname !== "/" && (
-              <BrandLogo
-                variant="header"
-                className=" max-w-full translate-y-[0.1rem] dark:invert"
-              />
-            )}
-            {/* {session === undefined ? null : isAuthenticated ? (
-              <div
-                className={`flex shrink-0 items-center justify-end gap-2 ${isPresentationPage ? "w-10" : "w-22"}`}
-              ></div>
-            ) : (
-              showCoffee && (
-                <div className="ml-auto shrink-0">
-                  <Contact />
-                </div>
-              )
-            )} */}
-
-            {hasSidebarNav ? (
-              <span aria-hidden="true" className="size-10 shrink-0" />
-            ) : (
-              <div className="flex gap-2">
-                <Button
-                  ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
-                  icon={isDarkMode ? <Sun /> : <MoonStar />}
-                  pressed={isDarkMode}
-                  onClick={() => setIsDarkMode((current) => !current)}
-                />
-              </div>
-            )}
+            <div className="flex items-center gap-2">
+              <Button ariaLabel="Home" icon={<House />} href="/" pressed />
+              <Button ariaLabel="Info" icon={<Info />} href="/about" />
+              <div aria-hidden="true" className="h-10 w-[0.15rem] shrink-0 bg-gray-400/50" />
+              <Button ariaLabel="Entrar" title="Entrar" icon={<LogIn />} href="/welcome" />
+            </div>
+            <Button
+              ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
+              icon={isDarkMode ? <Sun /> : <MoonStar />}
+              pressed={isDarkMode}
+              onClick={() => setIsDarkMode((current) => !current)}
+            />
           </Card>
         )}
         {(!isPresentationPage || isAuthenticated) && !isGamePage && (
@@ -343,6 +252,27 @@ function AppContent() {
         {location.pathname !== "/" && <Footer />}
       </div>
 
+        {location.pathname === "/" && (
+          <div className="fixed bottom-4 right-4 z-20">
+            <a
+              href="https://wa.me/55944776901"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Fale comigo pelo WhatsApp"
+              className="group relative grid h-15 w-15 shrink-0 cursor-pointer place-items-center rounded-full border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 hover:-translate-y-0.5 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)]"
+            >
+              <span className="grid size-full place-items-center rounded-full bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
+                {/* Whataspp */}
+                <img
+                  src="/media/images/icons/contacts/whatsapp.png"
+                  alt="WhatsApp"
+                  width={35}
+                  height={35}
+                />
+              </span>
+            </a>
+          </div>
+        )}
       {isPageLoading && (
         <div
           className="pointer-events-none fixed inset-0 z-50 grid place-items-center"

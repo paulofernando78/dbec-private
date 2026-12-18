@@ -56,7 +56,7 @@ export default function Home() {
         setGreetingIndex((prev) => (prev + 1) % greetingsList.length);
         setOpacity(1); // to fade in
       }, 500);
-    }, 1000);
+    }, 3000);
 
     return () => {
       clearInterval(interval);
@@ -84,17 +84,18 @@ export default function Home() {
         </p>
 
         <section
-          className="grid grid-cols-3 gap-4 max-[890px]:grid-cols-2"
+          className="grid grid-cols-3 gap-4 max-[890px]:grid-cols-2  max-[610px]:grid-cols-1"
           aria-label="Course options"
         >
-          <article className="flex h-full flex-col rounded-2xl border border-amber-200 bg-amber-50/70 p-6 text-left shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-amber-800 dark:bg-amber-950/40">
+          {/* Acesso Gratuito */}
+          <article className="flex flex-col gap-4 h-full rounded-2xl border border-amber-200 bg-amber-50/70 p-6 text-left shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-amber-800 dark:bg-amber-950/40">
             <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-amber-100">
               Acesso gratuito
             </h2>
-            <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-200">
+            <p className="text-sm leading-6 text-slate-600 dark:text-slate-200">
               Conheça a plataforma
             </p>
-            <ul className="mt-5 grid gap-2 text-sm text-slate-700 dark:text-slate-100">
+            <ul className="grid gap-2 text-sm text-slate-700 dark:text-slate-100">
               <li>
                 <CheckText plan="free" text="Prévia do curso" />
               </li>
@@ -104,14 +105,15 @@ export default function Home() {
             </ul>
           </article>
 
-          <article className="flex h-full flex-col rounded-2xl border border-violet-200 bg-violet-50/70 p-6 text-left shadow-[0_8px_24px_rgba(120,53,15,0.08)] dark:border-violet-800 dark:bg-violet-950/40">
+          {/* Acompanhaento Personalizado */}
+          <article className="flex flex-col gap-4 h-full rounded-2xl border border-violet-200 bg-violet-50/70 p-6 text-left shadow-[0_8px_24px_rgba(120,53,15,0.08)] dark:border-violet-800 dark:bg-violet-950/40">
             <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-violet-100">
               Acompanhamento personalizado
             </h2>
-            <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-200">
+            <p className="text-sm leading-6 text-slate-600 dark:text-slate-200">
               Quer acompanhamento mais próximo?
             </p>
-            <ul className="mt-5 grid gap-2 text-sm text-slate-700 dark:text-slate-100">
+            <ul className="grid gap-2 text-sm text-slate-700 dark:text-slate-100">
               <li>
                 <CheckText
                   plan="plus"
@@ -128,47 +130,26 @@ export default function Home() {
                 <CheckText plan="plus" text="Audio com vozes mais naturais" />
               </li>
             </ul>
-            <div className="mt-auto flex justify-center pt-6">
-              <a
-                href="https://wa.me/55944776901"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Fale comigo pelo WhatsApp"
-                className="group relative grid h-15 w-15 shrink-0 cursor-pointer place-items-center rounded-[12px] border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 hover:-translate-y-0.5 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)]"
-              >
-                <span className="grid size-full place-items-center rounded-lg bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
-                  {/* Whataspp */}
-                  <img
-                    src="/media/images/icons/contacts/whatsapp.png"
-                    alt="WhatsApp"
-                    width={35}
-                    height={35}
-                  />
-                </span>
-              </a>
-            </div>
           </article>
 
           {/* Placement Test */}
-          <section
-            className="border border-emerald-200 bg-emerald-50/70 p-6 rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-emerald-800 dark:bg-emerald-950/40"
+          <article
+            className="flex flex-col gap-4 border border-emerald-200 bg-emerald-50/70 p-6 rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] dark:border-emerald-800 dark:bg-emerald-950/40
+            max-[890px]:col-span-2
+            max-[610px]:col-span-1"
             aria-label="Placement test"
           >
-            <div className="text-center md:flex-row md:justify-between md:text-left">
-              <div>
-                <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-emerald-100">
-                  Não sabe o seu nível?
-                </h2>
-                <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-200">
-                  Faça o placement test gratuito e descubra, em poucos minutos,
-                  por onde começar no curso.
-                </p>
-              </div>
-              <Button href="/placement-test" className="uppercase">
-                fazer o teste
-              </Button>
-            </div>
-          </section>
+            <h2 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-emerald-100">
+              Não sabe o seu nível?
+            </h2>
+            <p className="text-sm leading-6 text-slate-600 dark:text-slate-200">
+              Faça o placement test gratuito e descubra, em poucos minutos, por
+              onde começar no curso.
+            </p>
+            <Button href="/placement-test" className=" uppercase">
+              fazer o teste
+            </Button>
+          </article>
         </section>
       </div>
 
