@@ -267,7 +267,7 @@ function AppContent() {
                 )}
               </div>
             )}
-            {location.pathname !== "/" && (
+            {isPresentationPage && !isAuthenticated && location.pathname !== "/" && (
               <BrandLogo
                 variant="header"
                 className=" max-w-full translate-y-[0.1rem] dark:invert"

@@ -3,6 +3,7 @@ import { RotateCcw } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
 import { Button } from "@/components/ui/Button";
+import { dictionary } from "@/helpers/content";
 import { useSession } from "@/hooks/useSession";
 import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
 import { shuffle } from "@/utils/shuffle";
@@ -14,7 +15,7 @@ import {
 
 export type KeyVocabularyWord = {
   word: string;
-  /** Índice da imagem do verbete no dicionário (padrão `0`). */
+  /** Índice do exemplo no dicionário (padrão `0`). */
   img?: number;
 };
 
@@ -48,8 +49,7 @@ type KeyVocabularyQuestion = {
 /**
  * Bloco “Key Vocabulary” das lessons: o quiz de imagens, com a imagem da
  * palavra à esquerda, as opções à direita e o significado por baixo.
- * As imagens vêm do dicionário (`imgs` do verbete): a palavra que não tem
- * imagem no dicionário não vira pergunta.
+ * A imagem vem de `examples[img].img` do verbete, com índice padrão `0`.
  */
 export function KeyVocabulary({
   groups,
@@ -159,7 +159,7 @@ export function KeyVocabulary({
 
       const nextQuestions = words.flatMap((item, index) => {
         const dictionaryEntry = entries[index];
-        const image = dictionaryEntry?.imgs?.[item.img ?? 0];
+        const image = dictionaryEntry?.examples?.[item.img ?? 0]?.img;
 
         const optionCount = Math.min(8, words.length);
         const distractorIndexes = shuffle(
@@ -172,9 +172,7 @@ export function KeyVocabulary({
         return [
           {
             word: item.word,
-            imgSrc: image?.src
-              ? `/media/images/dictionary/${item.word[0].toLowerCase()}/${image.src}`
-              : "",
+            imgSrc: image?.src ? dictionary(image.src) : "",
             imgAlt: image?.alt ?? item.word,
             options: optionIndexes.map((wordIndex) => ({
               option: words[wordIndex].word,
