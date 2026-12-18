@@ -16,7 +16,7 @@ import {
   verticalListSortingStrategy,
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import { GripVertical } from "lucide-react";
+import { Eye, EyeClosed, GripVertical } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 
@@ -37,9 +37,15 @@ const buildInitialOrder = (length: number) => {
   return order;
 };
 
-function SortableStep({ step }: { step: SequenceStep }) {
+function SortableStep({
+  step,
+  disabled = false,
+}: {
+  step: SequenceStep;
+  disabled?: boolean;
+}) {
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } =
-    useSortable({ id: step.id });
+    useSortable({ id: step.id, disabled });
 
   return (
     <li
@@ -50,7 +56,8 @@ function SortableStep({ step }: { step: SequenceStep }) {
       <button
         type="button"
         aria-label={`Move ${step.alt}`}
-        className="grid size-10 shrink-0 cursor-grab touch-none place-items-center rounded-lg focus-visible:outline-2 focus-visible:outline-blue-500 active:cursor-grabbing"
+        disabled={disabled}
+        className="grid size-10 shrink-0 cursor-grab touch-none place-items-center rounded-lg focus-visible:outline-2 focus-visible:outline-blue-500 active:cursor-grabbing disabled:cursor-not-allowed disabled:opacity-55"
         {...attributes}
         {...listeners}
       >
@@ -75,12 +82,18 @@ export function EverydaySequencePractice({
     buildInitialOrder(steps.length).map((index) => steps[index].id),
   );
   const [checked, setChecked] = useState(false);
+  const [showAnswers, setShowAnswers] = useState(false);
   const sensors = useSensors(
     useSensor(PointerSensor),
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
   );
   const isCorrect = order.every((id, index) => id === steps[index].id);
   const stepsById = new Map(steps.map((step) => [step.id, step]));
+  // Ao mostrar as respostas, a lista exibe a ordem correta sem perder a ordem
+  // que o aluno montou: desligar o olho devolve o exercício como estava.
+  const displayedOrder = showAnswers
+    ? steps.map((step) => step.id)
+    : order;
 
   const handleDragEnd = ({ active, over }: DragEndEvent) => {
     if (!over || active.id === over.id) return;
@@ -97,11 +110,13 @@ export function EverydaySequencePractice({
     <div>
       <p className="mb-4">{instruction}</p>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
-        <SortableContext items={order} strategy={verticalListSortingStrategy}>
+        <SortableContext items={displayedOrder} strategy={verticalListSortingStrategy}>
           <ol className="space-y-2">
-            {order.map((id) => {
+            {displayedOrder.map((id) => {
               const step = stepsById.get(id);
-              return step ? <SortableStep key={id} step={step} /> : null;
+              return step ? (
+                <SortableStep key={id} step={step} disabled={showAnswers} />
+              ) : null;
             })}
           </ol>
         </SortableContext>
@@ -112,10 +127,16 @@ export function EverydaySequencePractice({
             setChecked(true);
             onCompletionChange?.(isCorrect);
           }}
+          disabled={showAnswers}
         >
           Check order
         </Button>
-        {checked && (
+        <Button
+          ariaLabel={showAnswers ? "Ocultar respostas" : "Mostrar respostas"}
+          icon={showAnswers ? <EyeClosed /> : <Eye />}
+          onClick={() => setShowAnswers((current) => !current)}
+        />
+        {checked && !showAnswers && (
           <p role="status" className={isCorrect ? "font-semibold text-green-700" : "font-semibold text-red-700"}>
             {isCorrect ? "That’s the correct order!" : "Not yet. Try moving the pictures again."}
           </p>
