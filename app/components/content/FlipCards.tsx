@@ -148,18 +148,33 @@ const SingleFlipCard = ({
           )}
         </div>
         <div className="absolute inset-0 w-full h-full overflow-hidden rounded-lg grid place-items-center bg-slate-200 backface-hidden transform-[rotateY(180deg)]">
-          {backContent ? (
-            <span className="block p-2 text-center text-black text-[1rem]">{backContent}</span>
-          ) : backLine ? (
-            <div className="p-2 text-center text-black text-[1rem]">
-              <Text value={backLine} />
-            </div>
-          ) : resolvedBackImg ? (
+          {resolvedBackImg && (
             <img
               src={resolvedBackImg.src}
               alt={resolvedBackImg.alt}
               loading="lazy"
               className="absolute inset-0 block w-full h-full object-cover"/>
+          )}
+          {backContent ? (
+            <span
+              className={`block p-2 text-center text-black text-[1rem] ${
+                resolvedBackImg
+                  ? "absolute inset-x-0 bottom-0 z-2 bg-white/90 text-sm"
+                  : ""
+              }`}
+            >
+              {backContent}
+            </span>
+          ) : backLine ? (
+            <div
+              className={`p-2 text-center text-black text-[1rem] ${
+                resolvedBackImg
+                  ? "absolute inset-x-0 bottom-0 z-2 bg-white/90 text-sm"
+                  : ""
+              }`}
+            >
+              <Text value={backLine} />
+            </div>
           ) : null}
         </div>
       </button>

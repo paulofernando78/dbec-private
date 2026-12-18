@@ -179,14 +179,14 @@ export function EverydayStepGrid({
       }`}
     >
       {steps.map((step, index) => {
-        const number = String(index + 1).padStart(2, "0");
+        const number = String(index + 1);
 
         return (
           <li
             key={step.id}
             className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
           >
-            <span className="absolute right-2 top-2 z-10 rounded-lg bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
+            <span className="absolute right-2 top-2 z-10 rounded-full bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
               {number}
             </span>
             {step.image ? (

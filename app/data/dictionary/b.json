@@ -19010,5 +19010,35 @@
         ]
       }
     ]
+  },
+{
+    "definitions": [
+      {
+        "word": "bask",
+        "phonetics": "/bæsk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to lie or sit somewhere warm, especially in the sun, and enjoy the heat",
+        "ptDefinition": "ficar deitado ou sentado no calor, especialmente ao sol, aproveitando-o",
+        "examples": [
+          {
+            "enExample": "Eric basks in the sun on the balcony after breakfast.",
+            "ptExample": "Eric fica ao sol na varanda depois do café da manhã."
+          },
+          {
+            "enExample": "The cat basks on the warm windowsill all afternoon.",
+            "ptExample": "O gato fica ao sol no parapeito quente a tarde toda."
+          }
+        ],
+        "synonyms": ["sunbathe", "soak up the sun", "lie in the sun"],
+        "antonyms": ["freeze", "shiver"],
+        "seeAlso": ["sunbathe", "sun", "warmth", "lounge"],
+        "notes": [
+          {
+            "enNote": "Bask is usually followed by “in”: bask in the sun, bask in the warmth. It can also be figurative: bask in the glow of success.",
+            "ptNote": "Bask normalmente vem seguido de “in”: bask in the sun, bask in the warmth. Também pode ser figurado: bask in the glow of success."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -70,7 +70,7 @@ type EverydayRetellProps = {
   id?: string;
 };
 
-/** Retell the steps: virar cada cartão para conferir a frase da imagem. */
+/** Retell the steps: virar cada cartão para conferir a imagem do passo. */
 export function EverydayRetell({ steps, id }: EverydayRetellProps) {
   return (
     <section
@@ -78,13 +78,18 @@ export function EverydayRetell({ steps, id }: EverydayRetellProps) {
       className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
     >
       <p className="mb-4">
-        Look at each picture. Say what happens, then, flip the card to check.
+        Look at each number. Say what happens in that step, then flip the card
+        to check.
       </p>
       <FlipCards
-        cards={steps.map((step) => ({
-          frontImg: step.image,
-          frontAlt: step.alt,
-          backContent: step.alt,
+        cards={steps.map((step, index) => ({
+          frontContent: (
+            <span className="font-luckiest-guy text-5xl leading-none text-slate-700">
+              {String(index + 1)}
+            </span>
+          ),
+          backImg: step.image,
+          backAlt: step.alt,
         }))}
       />
     </section>
