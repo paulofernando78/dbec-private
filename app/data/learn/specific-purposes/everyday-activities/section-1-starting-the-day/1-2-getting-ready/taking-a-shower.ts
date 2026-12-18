@@ -149,7 +149,7 @@ export const showerSteps = [
   },
 ] as const;
 
-/** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
+/** Fill in the blanks: as mesmas frases do LISTEN, só os verbos em lacuna. */
 export const showerVerbBlanks = {
   instruction: "Complete the shower routine with the verbs in the box.",
   blocks: [
@@ -161,33 +161,41 @@ export const showerVerbBlanks = {
       ],
     },
     {
-      block: [{ text: "He " }, { blank: "turns" }, { text: " the water on." }],
-    },
-    {
       block: [
-        { text: "He " },
-        { blank: "washes" },
-        { text: " his hair with shampoo." },
+        { text: "By turning the knob, he " },
+        { blank: "turns" },
+        { text: " the water on." },
       ],
     },
     {
       block: [
         { text: "He " },
         { blank: "washes" },
-        { text: " his body with soap." },
+        { text: " his hair with shampoo..." },
       ],
     },
     {
-      block: [{ text: "He " }, { blank: "rinses" }, { text: " off with water." }],
-    },
-    {
-      block: [{ text: "He " }, { blank: "turns" }, { text: " the water off." }],
+      block: [{ text: "...and the rest of his body with soap." }],
     },
     {
       block: [
-        { text: "He " },
+        { text: "Then, he " },
+        { blank: "rinses" },
+        { text: " off with water." },
+      ],
+    },
+    {
+      block: [
+        { text: "After " },
+        { blank: "turning" },
+        { text: " the water off, ..." },
+      ],
+    },
+    {
+      block: [
+        { text: "...he " },
         { blank: "steps" },
-        { text: " out of the shower." },
+        { text: " out of the shower onto a bath mat." },
       ],
     },
     {
@@ -204,25 +212,25 @@ export const showerVerbBlanks = {
       block: [
         { text: "He " },
         { blank: "wraps" },
-        { text: " a towel around himself." },
+        { text: " a towel around himself,..." },
       ],
     },
     {
       block: [
-        { text: "He " },
+        { text: "...and he " },
         { blank: "dries" },
         { text: " his hair with a hair dryer." },
       ],
     },
     {
-      block: [{ text: "He " }, { blank: "brushes" }, { text: " his hair." }],
+      block: [{ text: "He " }, { blank: "brushes" }, { text: " his hair..." }],
     },
     {
-      block: [{ text: "He " }, { blank: "shaves" }, { text: "." }],
+      block: [{ text: "...and he " }, { blank: "shaves" }, { text: "." }],
     },
     {
       block: [
-        { text: "He " },
+        { text: "Then, he " },
         { blank: "puts" },
         { text: " some deodorant under his arms." },
       ],

@@ -16,11 +16,21 @@ import {
   verticalListSortingStrategy,
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import { Eye, EyeClosed, GripVertical } from "lucide-react";
+import { Check, Eye, GripVertical } from "lucide-react";
 
+import {
+  everydaySentence,
+  type EverydaySentence,
+} from "@/components/content/EverydayLanguageControls";
 import { Button } from "@/components/ui/Button";
+import { Modal } from "@/components/ui/Modal";
 
-type SequenceStep = { id: string; image: string; alt: string };
+type SequenceStep = {
+  id: string;
+  image: string;
+  alt: string;
+  sentence: EverydaySentence;
+};
 
 /**
  * Ordem inicial embaralhada de forma determinística: intercala a segunda metade com a primeira e começa pela segunda metade, para nunca coincidir com a ordem correta.
@@ -37,15 +47,10 @@ const buildInitialOrder = (length: number) => {
   return order;
 };
 
-function SortableStep({
-  step,
-  disabled = false,
-}: {
-  step: SequenceStep;
-  disabled?: boolean;
-}) {
+function SortableStep({ step }: { step: SequenceStep }) {
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } =
-    useSortable({ id: step.id, disabled });
+    useSortable({ id: step.id });
+  const sentence = everydaySentence(step.sentence);
 
   return (
     <li
@@ -55,27 +60,24 @@ function SortableStep({
     >
       <button
         type="button"
-        aria-label={`Move ${step.alt}`}
-        disabled={disabled}
-        className="grid size-10 shrink-0 cursor-grab touch-none place-items-center rounded-lg focus-visible:outline-2 focus-visible:outline-blue-500 active:cursor-grabbing disabled:cursor-not-allowed disabled:opacity-55"
+        aria-label={`Move ${sentence}`}
+        className="grid size-10 shrink-0 cursor-grab touch-none place-items-center rounded-lg focus-visible:outline-2 focus-visible:outline-blue-500 active:cursor-grabbing"
         {...attributes}
         {...listeners}
       >
         <GripVertical aria-hidden="true" className="size-5" />
       </button>
       <img src={step.image} alt="" className="size-16 shrink-0 rounded-lg object-cover" />
-      <span className="text-sm font-semibold">{step.alt}</span>
+      <span className="text-sm font-semibold">{sentence}</span>
     </li>
   );
 }
 
 export function EverydaySequencePractice({
   steps,
-  instruction = "Drag the pictures into the order of Eric’s morning routine.",
   onCompletionChange,
 }: {
   steps: readonly SequenceStep[];
-  instruction?: string;
   onCompletionChange?: (complete: boolean) => void;
 }) {
   const [order, setOrder] = useState(() =>
@@ -89,11 +91,6 @@ export function EverydaySequencePractice({
   );
   const isCorrect = order.every((id, index) => id === steps[index].id);
   const stepsById = new Map(steps.map((step) => [step.id, step]));
-  // Ao mostrar as respostas, a lista exibe a ordem correta sem perder a ordem
-  // que o aluno montou: desligar o olho devolve o exercício como estava.
-  const displayedOrder = showAnswers
-    ? steps.map((step) => step.id)
-    : order;
 
   const handleDragEnd = ({ active, over }: DragEndEvent) => {
     if (!over || active.id === over.id) return;
@@ -108,40 +105,68 @@ export function EverydaySequencePractice({
 
   return (
     <div>
-      <p className="mb-4">{instruction}</p>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
-        <SortableContext items={displayedOrder} strategy={verticalListSortingStrategy}>
+        <SortableContext items={order} strategy={verticalListSortingStrategy}>
           <ol className="space-y-2">
-            {displayedOrder.map((id) => {
+            {order.map((id) => {
               const step = stepsById.get(id);
-              return step ? (
-                <SortableStep key={id} step={step} disabled={showAnswers} />
-              ) : null;
+              return step ? <SortableStep key={id} step={step} /> : null;
             })}
           </ol>
         </SortableContext>
       </DndContext>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Button
+          variant="check"
+          ariaLabel="Check order"
+          icon={<Check />}
           onClick={() => {
             setChecked(true);
             onCompletionChange?.(isCorrect);
           }}
-          disabled={showAnswers}
-        >
-          Check order
-        </Button>
-        <Button
-          ariaLabel={showAnswers ? "Ocultar respostas" : "Mostrar respostas"}
-          icon={showAnswers ? <EyeClosed /> : <Eye />}
-          onClick={() => setShowAnswers((current) => !current)}
         />
-        {checked && !showAnswers && (
+        <Button
+          ariaLabel="Mostrar respostas"
+          icon={<Eye />}
+          onClick={() => setShowAnswers(true)}
+        />
+        {checked && (
           <p role="status" className={isCorrect ? "font-semibold text-green-700" : "font-semibold text-red-700"}>
             {isCorrect ? "That’s the correct order!" : "Not yet. Try moving the pictures again."}
           </p>
         )}
       </div>
+
+      {showAnswers && (
+        <Modal
+          title="Correct order"
+          onClose={() => setShowAnswers(false)}
+          className="max-w-2xl"
+        >
+          <ol className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {steps.map((step, index) => (
+              <li
+                key={step.id}
+                className="flex flex-col gap-2 rounded-xl bg-(--background) p-2"
+              >
+                <div className="relative">
+                  <img
+                    src={step.image}
+                    alt={step.alt}
+                    className="aspect-4/3 w-full rounded-lg object-cover"
+                  />
+                  <span className="absolute top-1.5 left-1.5 grid size-7 place-items-center rounded-full bg-white/90 text-xs font-bold text-slate-700">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                </div>
+                <span className="text-sm font-semibold">
+                  {everydaySentence(step.sentence)}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </Modal>
+      )}
     </div>
   );
 }

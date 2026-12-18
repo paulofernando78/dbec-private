@@ -85,7 +85,6 @@ export type EverydayLessonSection =
       steps: EverydayPracticeProps["steps"];
       verbs: EverydayPracticeProps["verbs"];
       sequenceTitle: string;
-      sequenceInstruction?: string;
       practiceId?: string;
     })
   | (EverydayLessonSectionMeta & {
@@ -415,7 +414,6 @@ export function EverydayLesson({
             steps={section.steps}
             verbs={section.verbs}
             sequenceTitle={section.sequenceTitle}
-            sequenceInstruction={section.sequenceInstruction}
             practiceId={section.practiceId}
             onCompletionChange={reportStepCompletion(slug)}
           />

@@ -104,8 +104,6 @@ const makingTheBed: EverydayLessonConfig = {
       steps: bedSteps,
       verbs: bedVerbBlanks,
       sequenceTitle: "Put the bed-making steps in order",
-      sequenceInstruction:
-        "Drag the pictures into the order of Eric’s bed-making routine.",
       practiceId: "practice",
     },
     { type: "retell", steps: bedSteps, id: "retell-the-steps" },

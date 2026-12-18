@@ -3,8 +3,14 @@ import { useEffect, useRef, useState, type ComponentProps } from "react";
 import { EverydaySequencePractice } from "@/components/content/EverydaySequencePractice";
 import { FlipCards } from "@/components/content/FlipCards";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
+import type { EverydaySentence } from "@/components/content/EverydayLanguageControls";
 
-type PracticeStep = { id: string; image: string; alt: string };
+type PracticeStep = {
+  id: string;
+  image: string;
+  alt: string;
+  sentence: EverydaySentence;
+};
 type VerbBlanks = {
   instruction: string;
   blocks: NonNullable<
@@ -17,7 +23,6 @@ type EverydayPracticeProps = {
   verbs: VerbBlanks;
   practiceTitle?: string;
   sequenceTitle?: string;
-  sequenceInstruction?: string;
   practiceId?: string;
   /** Avisa quando a ordem e as lacunas estão 100% completas. */
   onCompletionChange?: (complete: boolean) => void;
@@ -30,7 +35,6 @@ export function EverydayPractice({
   steps,
   verbs,
   sequenceTitle = "Put the routine in order",
-  sequenceInstruction,
   practiceId,
   onCompletionChange,
 }: EverydayPracticeProps) {
@@ -51,7 +55,6 @@ export function EverydayPractice({
       <h3 className="mb-3 text-lg font-bold">{sequenceTitle}</h3>
       <EverydaySequencePractice
         steps={steps}
-        instruction={sequenceInstruction}
         onCompletionChange={setSequenceDone}
       />
 
