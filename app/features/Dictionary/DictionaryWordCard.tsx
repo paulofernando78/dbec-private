@@ -219,8 +219,7 @@ export function DictionaryWordCard({
                         </>
                       )}
                     </div>
-                    {!compact && exampleImage &&
-                      renderImage(exampleImage, index)}
+                    {exampleImage?.src && renderImage(exampleImage, index)}
                   </div>
                 </ActionTextRow>
               );
