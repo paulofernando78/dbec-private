@@ -132,88 +132,87 @@ export function ProgressCollectionCard({
         {items.length > 0 && (
           <ol className="px-4 py-4">
             {itemGroups.map((group) => (
-              <div
-                key={group[0].id}
-                className="mb-4 rounded-xl bg-(--background) p-4"
-              >
-                {group.map((item, index) => (
-                  <Fragment key={item.id}>
-                    {item.groupTitle && (
-                      <div className="mb-3 mt-5 flex items-center gap-3 first:mt-0">
-                        <span className="text-sm font-bold uppercase tracking-wide text-orange-700!">
-                          {item.groupTitle}
-                        </span>
-                        <span className="h-px flex-1 bg-gray-300 dark:bg-gray-600" />
-                      </div>
-                    )}
-                    <div
-                      id={item.anchorId}
-                      className={`scroll-mt-2 ${index > 0 ? "mt-4" : ""}`}
-                    >
-                      <ActionTextRow
-                        className="pb-5 last:pb-0"
-                        gap="gap-4"
-                        textAtTop
-                        action={
-                          <>
-                            <Button
-                              ariaLabel={item.ariaLabel}
-                              ariaDisabled={item.isLocked}
-                              disabled={item.isDisabled}
-                              icon={
-                                item.isLocked ? (
-                                  <LockKeyhole aria-hidden="true" />
-                                ) : item.listening ? (
-                                  <Headphones aria-hidden="true" />
-                                ) : item.isCompleted ? (
-                                  <Check aria-hidden="true" />
-                                ) : (
-                                  (itemIcon ?? (
-                                    <BookOpenText aria-hidden="true" />
-                                  ))
-                                )
-                              }
-                              onClick={item.onClick}
-                              className={`z-10 ${
-                                item.isCompleted && !item.isLocked
-                                  ? levelTheme
-                                    ? levelButtonClasses[levelTheme]
-                                    : "brightness-90"
-                                  : ""
-                              }`}
-                            />
-                          </>
-                        }
+              <Fragment key={group[0].id}>
+                {group[0].groupTitle && (
+                  <div className="mb-2 flex items-center gap-3">
+                    <span className="text-xs font-bold uppercase tracking-wider text-orange-700!">
+                      {group[0].groupTitle}
+                    </span>
+                    <span className="h-px flex-1 bg-gray-300 dark:bg-gray-600" />
+                  </div>
+                )}
+                <div className="mb-4 rounded-xl bg-(--background) p-4">
+                  {group.map((item, index) => (
+                    <Fragment key={item.id}>
+                      <div
+                        id={item.anchorId}
+                        className={`scroll-mt-2 ${index > 0 ? "mt-4" : ""}`}
                       >
-                        <div>
-                          {item.eyebrow && (
-                            <span className="block text-xs font-bold uppercase text-orange-700!">
-                              {item.eyebrow}
-                            </span>
-                          )}
-                          <h3 className="text-xl font-black text-black dark:text-(--text-color)">
-                            {item.title}
-                          </h3>
-                          {item.description && (
-                            <p
-                              className={`text-base md:text-lg ${item.descriptionItalic ? "italic" : ""}`}
-                            >
-                              {item.description}
-                            </p>
-                          )}
-                          {item.meta && (
-                            <p
-                              className={`text-lg text-slate-500 ${item.metaItalic ? "italic" : ""}`}
-                            >
-                              {item.meta}
-                            </p>
-                          )}
-                        </div>
-                      </ActionTextRow>
-                    </div>
-                  </Fragment>
-                ))}
-              </div>
+                        <ActionTextRow
+                          className="pb-5 last:pb-0"
+                          gap="gap-4"
+                          textAtTop
+                          action={
+                            <>
+                              <Button
+                                ariaLabel={item.ariaLabel}
+                                ariaDisabled={item.isLocked}
+                                disabled={item.isDisabled}
+                                icon={
+                                  item.isLocked ? (
+                                    <LockKeyhole aria-hidden="true" />
+                                  ) : item.listening ? (
+                                    <Headphones aria-hidden="true" />
+                                  ) : item.isCompleted ? (
+                                    <Check aria-hidden="true" />
+                                  ) : (
+                                    (itemIcon ?? (
+                                      <BookOpenText aria-hidden="true" />
+                                    ))
+                                  )
+                                }
+                                onClick={item.onClick}
+                                className={`z-10 ${
+                                  item.isCompleted && !item.isLocked
+                                    ? levelTheme
+                                      ? levelButtonClasses[levelTheme]
+                                      : "brightness-90"
+                                    : ""
+                                }`}
+                              />
+                            </>
+                          }
+                        >
+                          <div>
+                            {item.eyebrow && (
+                              <span className="block text-xs font-bold uppercase text-orange-700!">
+                                {item.eyebrow}
+                              </span>
+                            )}
+                            <h3 className="text-xl font-black text-black dark:text-(--text-color)">
+                              {item.title}
+                            </h3>
+                            {item.description && (
+                              <p
+                                className={`text-base md:text-lg ${item.descriptionItalic ? "italic" : ""}`}
+                              >
+                                {item.description}
+                              </p>
+                            )}
+                            {item.meta && (
+                              <p
+                                className={`text-lg text-slate-500 ${item.metaItalic ? "italic" : ""}`}
+                              >
+                                {item.meta}
+                              </p>
+                            )}
+                          </div>
+                        </ActionTextRow>
+                      </div>
+                    </Fragment>
+                  ))}
+                </div>
+              </Fragment>
             ))}
           </ol>
         )}

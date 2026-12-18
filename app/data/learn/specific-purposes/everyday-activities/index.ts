@@ -386,13 +386,18 @@ export function everydaySubunitNumber(unitIndex: number, subunitIndex: number) {
   return `${unitIndex + 1}.${subunitIndex + 1}`;
 }
 
-/** Número da lesson (1-based): 1.1.1. */
+/** Número sequencial da lesson dentro do unit (1-based): 1, 2, 3... */
 export function everydayLessonNumber(
   unitIndex: number,
   subunitIndex: number,
   lessonIndex: number,
 ) {
-  return `${unitIndex + 1}.${subunitIndex + 1}.${lessonIndex + 1}`;
+  const lessonsBeforeSubunit =
+    everydayUnits[unitIndex]?.subunits
+      .slice(0, subunitIndex)
+      .reduce((count, subunit) => count + subunit.lessons.length, 0) ?? 0;
+
+  return `${lessonsBeforeSubunit + lessonIndex + 1}`;
 }
 
 export type EverydayLessonMeta = {
@@ -406,9 +411,9 @@ export type EverydayLessonMeta = {
   unitLabel: string;
   /** Ex.: “1.1 • Getting Up”. */
   subunitLabel: string;
-  /** Ex.: “Lesson 1.1.1 • Waking Up”. */
+  /** Ex.: “Lesson 1 • Waking Up”. */
   lessonLabel: string;
-  /** Ex.: [“Unit 1 • STARTING THE DAY”, “1.1 • Getting Up”, “Lesson 1.1.1 • Waking Up”]. */
+  /** Ex.: [“Unit 1 • STARTING THE DAY”, “1.1 • Getting Up”, “Lesson 1 • Waking Up”]. */
   subtitleLines: string[];
 };
 

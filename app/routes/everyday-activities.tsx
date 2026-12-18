@@ -3,7 +3,6 @@ import { BookOpenText, Check } from "lucide-react";
 
 import {
   everydayLessonNumber,
-  everydaySubunitNumber,
   everydayUnitNumber,
   everydayUnits,
 } from "@/data/learn/specific-purposes/everyday-activities";
@@ -80,7 +79,7 @@ export default function EverydayActivities() {
                   Unit {unitNumber}
                 </p>
                 <h2 className="text-2xl font-black text-black dark:text-(--text-color)">
-                  Unit {unitNumber} • {unit.title}
+                  {unit.title}
                 </h2>
                 <p className="text-sm text-slate-500">
                   {unitLessonCount} lessons
@@ -89,11 +88,6 @@ export default function EverydayActivities() {
 
               <div className="grid gap-4 p-4">
                 {unit.subunits.map((subunit, subunitIndex) => {
-                  const subunitNumber = everydaySubunitNumber(
-                    unitIndex,
-                    subunitIndex,
-                  );
-
                   return (
                     <div
                       key={subunit.title ?? `subunit-${subunitIndex + 1}`}
@@ -102,11 +96,8 @@ export default function EverydayActivities() {
                     >
                       {subunit.title && (
                         <div className="mb-2">
-                          <p className="text-xs font-bold uppercase tracking-wider text-orange-700">
-                            Sub-unit {subunitNumber}
-                          </p>
-                          <h3 className="flex items-center gap-3 text-base font-black">
-                            {subunitNumber} • {subunit.title}
+                          <h3 className="flex items-center gap-3 text-xs font-bold uppercase tracking-wider text-orange-700">
+                            {subunit.title}
                             <span
                               aria-hidden="true"
                               className="h-px flex-1 bg-gray-300 dark:bg-gray-600"
@@ -162,7 +153,7 @@ export default function EverydayActivities() {
                                 <div>
                                   <div className="flex flex-wrap items-center gap-2">
                                     <span className="font-mono text-xl font-bold text-black dark:text-(--text-color)">
-                                      {lessonNumber} •
+                                      Lesson {lessonNumber} •
                                     </span>
                                     <h4 className="text-xl font-black text-black dark:text-(--text-color)">
                                       {lesson.title}
