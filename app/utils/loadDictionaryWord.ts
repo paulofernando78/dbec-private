@@ -6,6 +6,7 @@ import {
 export type DictionaryExample = {
   enExample?: string;
   ptExample?: string;
+  img?: DictionaryImage;
 };
 
 export type DictionaryNote = {

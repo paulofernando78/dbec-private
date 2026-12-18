@@ -17,20 +17,9 @@
             "ptExample": "Precisamos de um plano B caso o evento ao ar livre seja cancelado."
           }
         ],
-        "synonyms": [
-          "contingency plan",
-          "alternative plan",
-          "plan B"
-        ],
-        "antonyms": [
-          "primary plan",
-          "original plan"
-        ],
-        "seeAlso": [
-          "fallback",
-          "precaution",
-          "contingency"
-        ],
+        "synonyms": ["contingency plan", "alternative plan", "plan B"],
+        "antonyms": ["primary plan", "original plan"],
+        "seeAlso": ["fallback", "precaution", "contingency"],
         "notes": [
           {
             "enNote": "Backup is written as one word when it modifies a noun, as in backup plan.",
@@ -60,20 +49,9 @@
             "ptExample": "Proteger florestas é importante para a biodiversidade global."
           }
         ],
-        "synonyms": [
-          "biological diversity",
-          "ecosystem variety"
-        ],
-        "antonyms": [
-          "monoculture",
-          "uniformity"
-        ],
-        "seeAlso": [
-          "ecosystem",
-          "species",
-          "habitat",
-          "conservation"
-        ],
+        "synonyms": ["biological diversity", "ecosystem variety"],
+        "antonyms": ["monoculture", "uniformity"],
+        "seeAlso": ["ecosystem", "species", "habitat", "conservation"],
         "notes": [
           {
             "enNote": "Biodiversity includes the variety of genes, species, and ecosystems in an area.",
@@ -103,13 +81,8 @@
             "ptExample": "Doenças transmitidas por mosquitos são mais comuns em algumas regiões tropicais."
           }
         ],
-        "synonyms": [
-          "transmitted disease",
-          "carrier-borne disease"
-        ],
-        "antonyms": [
-          "noncommunicable disease"
-        ],
+        "synonyms": ["transmitted disease", "carrier-borne disease"],
+        "antonyms": ["noncommunicable disease"],
         "seeAlso": [
           "animal-borne",
           "foodborne",
@@ -140,10 +113,7 @@
             "ptExample": "Os visitantes fizeram um tour pela cervejaria para aprender como a cerveja é produzida."
           }
         ],
-        "synonyms": [
-          "beer factory",
-          "brewhouse"
-        ],
+        "synonyms": ["beer factory", "brewhouse"],
         "antonyms": [],
         "seeAlso": [
           "brew",
@@ -183,21 +153,9 @@
             "ptExample": "As civilizações antigas cultivavam cevada há milhares de anos."
           }
         ],
-        "synonyms": [
-          "cereal",
-          "grain"
-        ],
-        "antonyms": [
-          ""
-        ],
-        "seeAlso": [
-          "grain",
-          "malt",
-          "yeast",
-          "fermentation",
-          "brew",
-          "beer"
-        ],
+        "synonyms": ["cereal", "grain"],
+        "antonyms": [""],
+        "seeAlso": ["grain", "malt", "yeast", "fermentation", "brew", "beer"],
         "notes": [
           {
             "enNote": "Barley is commonly malted before brewing. During malting, the grain begins to germinate, producing enzymes that convert starch into sugars used during fermentation.",
@@ -227,15 +185,8 @@
             "ptExample": "Aprender novas habilidades ajuda a manter o cérebro ativo."
           }
         ],
-        "synonyms": [
-          "mind",
-          "intellect",
-          "head"
-        ],
-        "antonyms": [
-          "mindlessness",
-          "stupidity"
-        ],
+        "synonyms": ["mind", "intellect", "head"],
+        "antonyms": ["mindlessness", "stupidity"],
         "seeAlso": [
           "memory",
           "mind",
@@ -272,15 +223,8 @@
             "ptExample": "Ele não evacuava há três dias."
           }
         ],
-        "synonyms": [
-          "defecation",
-          "stool passage",
-          "pooping"
-        ],
-        "antonyms": [
-          "constipation",
-          "retention"
-        ],
+        "synonyms": ["defecation", "stool passage", "pooping"],
+        "antonyms": ["constipation", "retention"],
         "seeAlso": [
           "constipation",
           "stool",
@@ -316,20 +260,9 @@
             "ptExample": "Não preciso do número exato, apenas uma estimativa aproximada."
           }
         ],
-        "synonyms": [
-          "rough estimate",
-          "approximation",
-          "guesstimate"
-        ],
-        "antonyms": [
-          "exact figure",
-          "precise calculation"
-        ],
-        "seeAlso": [
-          "estimate",
-          "rough estimate",
-          "approximate"
-        ],
+        "synonyms": ["rough estimate", "approximation", "guesstimate"],
+        "antonyms": ["exact figure", "precise calculation"],
+        "seeAlso": ["estimate", "rough estimate", "approximate"],
         "notes": [
           {
             "enNote": "Common in business and informal conversations when an exact number is not yet available.",
@@ -353,21 +286,9 @@
             "ptExample": "Este é de longe o teste mais difícil que eu já fiz."
           }
         ],
-        "synonyms": [
-          "by a long way",
-          "easily",
-          "far and away"
-        ],
-        "antonyms": [
-          "slightly",
-          "barely",
-          "just"
-        ],
-        "seeAlso": [
-          "far and away",
-          "much",
-          "to a great extent"
-        ],
+        "synonyms": ["by a long way", "easily", "far and away"],
+        "antonyms": ["slightly", "barely", "just"],
+        "seeAlso": ["far and away", "much", "to a great extent"],
         "notes": [
           {
             "enNote": "Commonly used before superlatives or with expressions like 'the best', 'the most', or 'the worst' to add strong emphasis.",
@@ -390,21 +311,13 @@
             "ptExample": "Ele não enrolou — disse a verdade imediatamente."
           }
         ],
-        "synonyms": [
-          "avoid the point",
-          "be evasive",
-          "hem and haw"
-        ],
+        "synonyms": ["avoid the point", "be evasive", "hem and haw"],
         "antonyms": [
           "get straight to the point",
           "be direct",
           "come right out and say it"
         ],
-        "seeAlso": [
-          "get to the point",
-          "come straight out",
-          "speak plainly"
-        ],
+        "seeAlso": ["get to the point", "come straight out", "speak plainly"],
         "notes": [
           {
             "enNote": "Often used in negative or imperative forms (e.g. 'don’t beat around the bush').",
@@ -458,23 +371,9 @@
             "ptExample": "A explosão arrancou o telhado do prédio."
           }
         ],
-        "synonyms": [
-          "ruin",
-          "destroy",
-          "waste",
-          "lose",
-          "mess up"
-        ],
-        "antonyms": [
-          "preserve",
-          "save",
-          "maintain"
-        ],
-        "seeAlso": [
-          "blow up",
-          "blow off",
-          "mess up"
-        ],
+        "synonyms": ["ruin", "destroy", "waste", "lose", "mess up"],
+        "antonyms": ["preserve", "save", "maintain"],
+        "seeAlso": ["blow up", "blow off", "mess up"],
         "notes": [
           {
             "enNote": "‘Blow something’ can mean either a literal explosion or a figurative failure, depending on the context.",
@@ -497,21 +396,9 @@
             "ptExample": "A opinião pessoal dele não vem ao caso; precisamos focar nos fatos."
           }
         ],
-        "synonyms": [
-          "irrelevant",
-          "off-topic",
-          "immaterial"
-        ],
-        "antonyms": [
-          "relevant",
-          "pertinent",
-          "to the point"
-        ],
-        "seeAlso": [
-          "off the topic",
-          "beside the mark",
-          "not the issue"
-        ],
+        "synonyms": ["irrelevant", "off-topic", "immaterial"],
+        "antonyms": ["relevant", "pertinent", "to the point"],
+        "seeAlso": ["off the topic", "beside the mark", "not the issue"],
         "notes": [
           {
             "enNote": "Commonly used to dismiss comments that do not relate to the main issue being discussed.",
@@ -561,22 +448,9 @@
             "ptExample": "Ele colocou suas roupas em uma bolsa de viagem."
           }
         ],
-        "synonyms": [
-          "sack",
-          "pouch",
-          "satchel",
-          "tote"
-        ],
-        "antonyms": [
-          "box",
-          "case",
-          "container"
-        ],
-        "seeAlso": [
-          "backpack",
-          "purse",
-          "suitcase"
-        ],
+        "synonyms": ["sack", "pouch", "satchel", "tote"],
+        "antonyms": ["box", "case", "container"],
+        "seeAlso": ["backpack", "purse", "suitcase"],
         "notes": [
           {
             "enNote": "Bags come in many forms, such as plastic bags, paper bags, handbags, and backpacks.",
@@ -600,11 +474,7 @@
             "ptExample": "A estante no escritório dele está cheia de materiais de referência."
           }
         ],
-        "synonyms": [
-          "bookshelf",
-          "shelving unit",
-          "library shelf"
-        ],
+        "synonyms": ["bookshelf", "shelving unit", "library shelf"],
         "notes": [
           {
             "enNote": "Bookcases can be made of wood, metal, or other materials and come in various sizes.",
@@ -628,21 +498,9 @@
             "ptExample": "A garrafa de vinho estava vazia depois da festa."
           }
         ],
-        "synonyms": [
-          "container",
-          "flask",
-          "vial"
-        ],
-        "antonyms": [
-          "can",
-          "box",
-          "jar"
-        ],
-        "seeAlso": [
-          "jar",
-          "flask",
-          "jug"
-        ],
+        "synonyms": ["container", "flask", "vial"],
+        "antonyms": ["can", "box", "jar"],
+        "seeAlso": ["jar", "flask", "jug"],
         "notes": [
           {
             "enNote": "Bottles are commonly used for beverages, chemicals, and other liquids.",
@@ -666,23 +524,9 @@
             "ptExample": "Comprar em grande quantidade geralmente é mais barato."
           }
         ],
-        "synonyms": [
-          "majority",
-          "mass",
-          "volume",
-          "main",
-          "part"
-        ],
-        "antonyms": [
-          "minority",
-          "small",
-          "portion"
-        ],
-        "seeAlso": [
-          "mass",
-          "majority",
-          "wholesale"
-        ],
+        "synonyms": ["majority", "mass", "volume", "main", "part"],
+        "antonyms": ["minority", "small", "portion"],
+        "seeAlso": ["mass", "majority", "wholesale"],
         "notes": [
           {
             "enNote": "Often used in contexts involving large quantities or sizes, such as bulk buying or bulk materials.",
@@ -706,17 +550,8 @@
             "ptExample": "As crianças construíram um castelo de areia na praia."
           }
         ],
-        "synonyms": [
-          "seashore",
-          "coast",
-          "shore",
-          "sandy area"
-        ],
-        "seeAlso": [
-          "sea",
-          "ocean",
-          "coastline"
-        ],
+        "synonyms": ["seashore", "coast", "shore", "sandy area"],
+        "seeAlso": ["sea", "ocean", "coastline"],
         "notes": [
           {
             "enNote": "Beaches can be made of sand, pebbles, or rocks, and are often popular recreational areas.",
@@ -765,20 +600,9 @@
             "ptExample": "Ela fez um curso para aprimorar suas habilidades em informática."
           }
         ],
-        "synonyms": [
-          "refresh",
-          "revise",
-          "improve",
-          "polish up"
-        ],
-        "antonyms": [
-          "forget",
-          "neglect"
-        ],
-        "seeAlso": [
-          "brush up on",
-          "review"
-        ],
+        "synonyms": ["refresh", "revise", "improve", "polish up"],
+        "antonyms": ["forget", "neglect"],
+        "seeAlso": ["brush up on", "review"],
         "notes": [
           {
             "enNote": "Often used with 'on' to indicate the specific subject, e.g., 'brush up on math'.",
@@ -801,20 +625,9 @@
             "ptExample": "Eles achavam que o jogo estava ganho, mas perderam no último minuto."
           }
         ],
-        "synonyms": [
-          "guaranteed",
-          "secured",
-          "certain"
-        ],
-        "antonyms": [
-          "uncertain",
-          "at risk",
-          "doubtful"
-        ],
-        "seeAlso": [
-          "sure thing",
-          "done deal"
-        ],
+        "synonyms": ["guaranteed", "secured", "certain"],
+        "antonyms": ["uncertain", "at risk", "doubtful"],
+        "seeAlso": ["sure thing", "done deal"],
         "notes": [
           {
             "enNote": "Used to express high confidence that a success or result is already secured.",
@@ -837,20 +650,9 @@
             "ptExample": "Ela tende a focar nos detalhes, mas ele sempre considera a visão geral."
           }
         ],
-        "synonyms": [
-          "overview",
-          "broad view",
-          "general perspective"
-        ],
-        "antonyms": [
-          "details",
-          "specifics",
-          "narrow view"
-        ],
-        "seeAlso": [
-          "zoom out",
-          "long-term view"
-        ],
+        "synonyms": ["overview", "broad view", "general perspective"],
+        "antonyms": ["details", "specifics", "narrow view"],
+        "seeAlso": ["zoom out", "long-term view"],
         "notes": [
           {
             "enNote": "Used to remind people to think broadly and consider all factors.",
@@ -874,21 +676,9 @@
             "ptExample": "O plano de investimento deles quebrou durante a crise do mercado."
           }
         ],
-        "synonyms": [
-          "go bankrupt",
-          "fail",
-          "collapse"
-        ],
-        "antonyms": [
-          "succeed",
-          "thrive",
-          "prosper"
-        ],
-        "seeAlso": [
-          "go under",
-          "fold",
-          "go bust"
-        ],
+        "synonyms": ["go bankrupt", "fail", "collapse"],
+        "antonyms": ["succeed", "thrive", "prosper"],
+        "seeAlso": ["go under", "fold", "go bust"],
         "notes": [
           {
             "enNote": "This expression is informal and often used in financial or business contexts.",
@@ -912,21 +702,9 @@
             "ptExample": "Ela comprou um presente para a amiga."
           }
         ],
-        "synonyms": [
-          "purchase",
-          "acquire",
-          "get"
-        ],
-        "antonyms": [
-          "sell",
-          "return",
-          "give away"
-        ],
-        "seeAlso": [
-          "buy out",
-          "buy up",
-          "buy into"
-        ]
+        "synonyms": ["purchase", "acquire", "get"],
+        "antonyms": ["sell", "return", "give away"],
+        "seeAlso": ["buy out", "buy up", "buy into"]
       },
       {
         "word": "buy out",
@@ -944,21 +722,9 @@
             "ptExample": "A corporação maior planeja adquirir completamente sua concorrente menor."
           }
         ],
-        "synonyms": [
-          "acquire",
-          "purchase",
-          "take over"
-        ],
-        "antonyms": [
-          "sell out",
-          "divest",
-          "give up ownership"
-        ],
-        "seeAlso": [
-          "take over",
-          "buy up",
-          "merger"
-        ],
+        "synonyms": ["acquire", "purchase", "take over"],
+        "antonyms": ["sell out", "divest", "give up ownership"],
+        "seeAlso": ["take over", "buy up", "merger"],
         "notes": [
           {
             "enNote": "Often used in business contexts when one party gains full ownership by purchasing the other's share.",
@@ -980,20 +746,9 @@
             "ptExample": "Esta casa foi construída para durar."
           }
         ],
-        "synonyms": [
-          "constructed",
-          "created",
-          "assembled"
-        ],
-        "antonyms": [
-          "demolished",
-          "destroyed",
-          "dismantled"
-        ],
-        "seeAlso": [
-          "build",
-          "rebuilt"
-        ],
+        "synonyms": ["constructed", "created", "assembled"],
+        "antonyms": ["demolished", "destroyed", "dismantled"],
+        "seeAlso": ["build", "rebuilt"],
         "notes": [
           {
             "enNote": "‘Built’ is the regular past form of the irregular verb ‘build’.",
@@ -1019,21 +774,9 @@
             "ptExample": "Ela construiu uma reputação sólida ao longo dos anos."
           }
         ],
-        "synonyms": [
-          "construct",
-          "create",
-          "assemble",
-          "develop"
-        ],
-        "antonyms": [
-          "destroy",
-          "demolish",
-          "tear down"
-        ],
-        "seeAlso": [
-          "construct",
-          "establish"
-        ],
+        "synonyms": ["construct", "create", "assemble", "develop"],
+        "antonyms": ["destroy", "demolish", "tear down"],
+        "seeAlso": ["construct", "establish"],
         "notes": [
           {
             "enNote": "Can be used both literally (build a house) and figuratively (build a career).",
@@ -1061,15 +804,8 @@
           "create from zero",
           "construct completely"
         ],
-        "antonyms": [
-          "inherit",
-          "modify",
-          "remodel"
-        ],
-        "seeAlso": [
-          "start from scratch",
-          "lay the foundation"
-        ],
+        "antonyms": ["inherit", "modify", "remodel"],
+        "seeAlso": ["start from scratch", "lay the foundation"],
         "notes": [
           {
             "enNote": "Often used for businesses, systems, or projects that are started entirely anew.",
@@ -1092,20 +828,9 @@
             "ptExample": "Muitos profissionais sofrem de esgotamento em empregos de alta pressão."
           }
         ],
-        "synonyms": [
-          "exhausted",
-          "overworked",
-          "fatigued"
-        ],
-        "antonyms": [
-          "energized",
-          "refreshed",
-          "rested"
-        ],
-        "seeAlso": [
-          "burnout syndrome",
-          "stress"
-        ],
+        "synonyms": ["exhausted", "overworked", "fatigued"],
+        "antonyms": ["energized", "refreshed", "rested"],
+        "seeAlso": ["burnout syndrome", "stress"],
         "notes": [
           {
             "enNote": "Commonly used in workplace and mental health contexts.",
@@ -1128,20 +853,9 @@
             "ptExample": "Ele não sabia como dar a notícia do fechamento da empresa aos funcionários."
           }
         ],
-        "synonyms": [
-          "inform",
-          "announce",
-          "reveal"
-        ],
-        "antonyms": [
-          "hide",
-          "conceal",
-          "withhold"
-        ],
-        "seeAlso": [
-          "deliver the news",
-          "break it to someone gently"
-        ],
+        "synonyms": ["inform", "announce", "reveal"],
+        "antonyms": ["hide", "conceal", "withhold"],
+        "seeAlso": ["deliver the news", "break it to someone gently"],
         "notes": [
           {
             "enNote": "Often used when the news is difficult, emotional, or unexpected.",
@@ -1164,17 +878,9 @@
             "ptExample": "A dedicação dela foi realmente além do dever."
           }
         ],
-        "synonyms": [
-          "go the extra mile",
-          "exceed expectations"
-        ],
-        "antonyms": [
-          "bare minimum",
-          "neglect responsibility"
-        ],
-        "seeAlso": [
-          "above and beyond"
-        ],
+        "synonyms": ["go the extra mile", "exceed expectations"],
+        "antonyms": ["bare minimum", "neglect responsibility"],
+        "seeAlso": ["above and beyond"],
         "notes": [
           {
             "enNote": "Often used to praise someone for exceptional effort, especially in service roles.",
@@ -1197,19 +903,9 @@
             "ptExample": "Eles conseguiram planejar um casamento com um orçamento apertado."
           }
         ],
-        "synonyms": [
-          "low on funds",
-          "financially limited",
-          "on a shoestring"
-        ],
-        "antonyms": [
-          "flush with cash",
-          "financially comfortable"
-        ],
-        "seeAlso": [
-          "tighten the belt",
-          "on a shoestring budget"
-        ],
+        "synonyms": ["low on funds", "financially limited", "on a shoestring"],
+        "antonyms": ["flush with cash", "financially comfortable"],
+        "seeAlso": ["tighten the belt", "on a shoestring budget"],
         "notes": [
           {
             "enNote": "Often used when discussing financial constraints or frugal living.",
@@ -1232,19 +928,9 @@
             "ptExample": "Os serviços de streaming estão oferecendo mais valor pelo dinheiro hoje em dia."
           }
         ],
-        "synonyms": [
-          "value for money",
-          "good deal",
-          "cost-effective"
-        ],
-        "antonyms": [
-          "overpriced",
-          "poor value"
-        ],
-        "seeAlso": [
-          "worth every penny",
-          "get your money’s worth"
-        ],
+        "synonyms": ["value for money", "good deal", "cost-effective"],
+        "antonyms": ["overpriced", "poor value"],
+        "seeAlso": ["worth every penny", "get your money’s worth"],
         "notes": [
           {
             "enNote": "Originally from marketing and military jargon.",
@@ -1267,19 +953,9 @@
             "ptExample": "Eles queriam um casamento grande, mas não queriam ultrapassar o orçamento."
           }
         ],
-        "synonyms": [
-          "go over budget",
-          "overspend",
-          "exceed budget"
-        ],
-        "antonyms": [
-          "stay within budget",
-          "be economical"
-        ],
-        "seeAlso": [
-          "on a tight budget",
-          "cut costs"
-        ],
+        "synonyms": ["go over budget", "overspend", "exceed budget"],
+        "antonyms": ["stay within budget", "be economical"],
+        "seeAlso": ["on a tight budget", "cut costs"],
         "notes": [
           {
             "enNote": "Often used in financial or shopping contexts to describe overspending.",
@@ -1303,18 +979,9 @@
             "ptExample": "Usar o cinto de segurança é uma decisão óbvia — ele te mantém seguro."
           }
         ],
-        "synonyms": [
-          "obvious choice",
-          "easy decision"
-        ],
-        "antonyms": [
-          "dilemma",
-          "tough call"
-        ],
-        "seeAlso": [
-          "slam dunk",
-          "walk in the park"
-        ],
+        "synonyms": ["obvious choice", "easy decision"],
+        "antonyms": ["dilemma", "tough call"],
+        "seeAlso": ["slam dunk", "walk in the park"],
         "notes": [
           {
             "enNote": "Often used in casual conversation to describe easy decisions.",
@@ -1351,12 +1018,8 @@
             "ptExample": "Vamos começar a reunião às 9 da manhã."
           }
         ],
-        "synonyms": [
-          "start, commence, initiate"
-        ],
-        "antonyms": [
-          "end, finish, conclude"
-        ],
+        "synonyms": ["start, commence, initiate"],
+        "antonyms": ["end, finish, conclude"],
         "seeAlso": "get started"
       },
       {
@@ -1374,12 +1037,8 @@
             "ptExample": "Não tente me enganar – eu não nasci ontem."
           }
         ],
-        "synonyms": [
-          "I’m not stupid, I know what’s going on"
-        ],
-        "antonyms": [
-          "naive, gullible"
-        ],
+        "synonyms": ["I’m not stupid, I know what’s going on"],
+        "antonyms": ["naive, gullible"],
         "seeAlso": "pull the wool over someone’s eyes, fool me once",
         "notes": [
           {
@@ -1404,12 +1063,8 @@
             "ptExample": "Não me puxe o saco; apenas me diga a verdade."
           }
         ],
-        "synonyms": [
-          "flatter, ingratiate oneself, suck up to"
-        ],
-        "antonyms": [
-          "criticize, offend, insult"
-        ],
+        "synonyms": ["flatter, ingratiate oneself, suck up to"],
+        "antonyms": ["criticize, offend, insult"],
         "seeAlso": "brown-nose, kiss up, suck up",
         "notes": [
           {
@@ -1434,12 +1089,8 @@
             "ptExample": "Ajudar nas tarefas de casa vai te render alguns pontos com seus pais."
           }
         ],
-        "synonyms": [
-          "credit, approval, recognition"
-        ],
-        "antonyms": [
-          "disapproval, criticism"
-        ],
+        "synonyms": ["credit, approval, recognition"],
+        "antonyms": ["disapproval, criticism"],
         "seeAlso": "kudos, praise, recognition",
         "notes": [
           {
@@ -1463,21 +1114,9 @@
             "ptExample": "As pessoas acham que ele é antipático, mas sinceramente, ele não é uma má pessoa."
           }
         ],
-        "synonyms": [
-          "decent person",
-          "good person",
-          "nice guy"
-        ],
-        "antonyms": [
-          "bad person",
-          "villain",
-          "wrongdoer"
-        ],
-        "seeAlso": [
-          "good guy",
-          "not so bad",
-          "decent"
-        ],
+        "synonyms": ["decent person", "good person", "nice guy"],
+        "antonyms": ["bad person", "villain", "wrongdoer"],
+        "seeAlso": ["good guy", "not so bad", "decent"],
         "notes": [
           {
             "enNote": "This phrase is often used to defend or excuse someone who may be misunderstood or judged harshly.",
@@ -1506,15 +1145,8 @@
           "irritate",
           "get under someone's skin"
         ],
-        "antonyms": [
-          "calm",
-          "soothe",
-          "comfort"
-        ],
-        "seeAlso": [
-          "wind up",
-          "get on someone's nerves"
-        ],
+        "antonyms": ["calm", "soothe", "comfort"],
+        "seeAlso": ["wind up", "get on someone's nerves"],
         "notes": [
           {
             "enNote": "This idiom is often used when someone intentionally tries to elicit a reaction, especially negative, from another person.",
@@ -1538,22 +1170,9 @@
             "ptExample": "Precisamos garantir que todos estejam a bordo com as mudanças antes de seguir em frente."
           }
         ],
-        "synonyms": [
-          "in agreement",
-          "supportive",
-          "aligned",
-          "with us"
-        ],
-        "antonyms": [
-          "opposed",
-          "against",
-          "disagreeing"
-        ],
-        "seeAlso": [
-          "team",
-          "collaboration",
-          "agreement"
-        ],
+        "synonyms": ["in agreement", "supportive", "aligned", "with us"],
+        "antonyms": ["opposed", "against", "disagreeing"],
+        "seeAlso": ["team", "collaboration", "agreement"],
         "notes": [
           {
             "enNote": "'On board' is often used in business and team settings to describe someone's agreement or readiness to participate in a plan or project.",
@@ -1576,20 +1195,13 @@
             "ptExample": "Cuidado para não fechar as portas com antigos colegas — você pode precisar da ajuda deles no futuro."
           }
         ],
-        "synonyms": [
-          "cut ties",
-          "leave no way back",
-          "sever connections"
-        ],
+        "synonyms": ["cut ties", "leave no way back", "sever connections"],
         "antonyms": [
           "keep options open",
           "maintain relationships",
           "leave the door open"
         ],
-        "seeAlso": [
-          "cross the Rubicon",
-          "point of no return"
-        ],
+        "seeAlso": ["cross the Rubicon", "point of no return"],
         "notes": [
           {
             "enNote": "This idiom comes from the military practice of burning bridges after crossing them to prevent retreat.",
@@ -1612,20 +1224,9 @@
             "ptExample": "A equipe passou uma hora discutindo ideias para o projeto."
           }
         ],
-        "synonyms": [
-          "brainstorm",
-          "discuss",
-          "bounce ideas"
-        ],
-        "antonyms": [
-          "decide",
-          "conclude",
-          "finalize"
-        ],
-        "seeAlso": [
-          "brainstorming",
-          "think tank"
-        ],
+        "synonyms": ["brainstorm", "discuss", "bounce ideas"],
+        "antonyms": ["decide", "conclude", "finalize"],
+        "seeAlso": ["brainstorming", "think tank"],
         "notes": [
           {
             "enNote": "This informal phrase suggests a casual, collaborative discussion of possibilities without making immediate decisions.",
@@ -1648,19 +1249,9 @@
             "ptExample": "A empresa está em uma situação difícil - deve cortar empregos ou enfrentar a falência."
           }
         ],
-        "synonyms": [
-          "in a dilemma",
-          "in a bind",
-          "caught in the middle"
-        ],
-        "antonyms": [
-          "in an easy situation",
-          "having clear choices"
-        ],
-        "seeAlso": [
-          "catch-22",
-          "no-win situation"
-        ],
+        "synonyms": ["in a dilemma", "in a bind", "caught in the middle"],
+        "antonyms": ["in an easy situation", "having clear choices"],
+        "seeAlso": ["catch-22", "no-win situation"],
         "notes": [
           {
             "enNote": "This idiom emphasizes being faced with two equally undesirable alternatives with no good outcome.",
@@ -1684,20 +1275,9 @@
             "ptExample": "A família teve que fazer algumas reduções de gastos após a perda de renda."
           }
         ],
-        "synonyms": [
-          "austerity",
-          "budget cuts",
-          "cost reduction"
-        ],
-        "antonyms": [
-          "spending increase",
-          "expansion"
-        ],
-        "seeAlso": [
-          "budget",
-          "economize",
-          "cost-cutting"
-        ],
+        "synonyms": ["austerity", "budget cuts", "cost reduction"],
+        "antonyms": ["spending increase", "expansion"],
+        "seeAlso": ["budget", "economize", "cost-cutting"],
         "notes": [
           {
             "enNote": "This metaphorical expression comes from the act of tightening one's belt when losing weight, suggesting having to make do with less.",
@@ -1720,19 +1300,9 @@
             "ptExample": "Quando se trata do que realmente importa, qualidade é mais importante que quantidade."
           }
         ],
-        "synonyms": [
-          "final result",
-          "ultimate outcome",
-          "essential point"
-        ],
-        "antonyms": [
-          "preliminary result",
-          "initial consideration"
-        ],
-        "seeAlso": [
-          "net profit",
-          "final analysis"
-        ],
+        "synonyms": ["final result", "ultimate outcome", "essential point"],
+        "antonyms": ["preliminary result", "initial consideration"],
+        "seeAlso": ["net profit", "final analysis"],
         "notes": [
           {
             "enNote": "This phrase originated from accounting, where the bottom line refers to the final line of a financial statement showing the net profit or loss.",
@@ -1755,20 +1325,9 @@
             "ptExample": "Ele frequentemente queima o óleo da meia-noite para cumprir seus prazos."
           }
         ],
-        "synonyms": [
-          "work late",
-          "stay up late",
-          "work overtime"
-        ],
-        "antonyms": [
-          "rest",
-          "relax",
-          "take it easy"
-        ],
-        "seeAlso": [
-          "pull an all-nighter",
-          "work around the clock"
-        ],
+        "synonyms": ["work late", "stay up late", "work overtime"],
+        "antonyms": ["rest", "relax", "take it easy"],
+        "seeAlso": ["pull an all-nighter", "work around the clock"],
         "notes": [
           {
             "enNote": "This idiom originates from the time when oil lamps were used for lighting, and working late into the night required burning more oil.",
@@ -1791,18 +1350,9 @@
             "ptExample": "A notícia da falência da empresa foi uma verdade difícil de aceitar para os funcionários."
           }
         ],
-        "synonyms": [
-          "hard truth",
-          "unpleasant reality"
-        ],
-        "antonyms": [
-          "pleasant surprise",
-          "easy to accept"
-        ],
-        "seeAlso": [
-          "hard to take",
-          "tough to accept"
-        ],
+        "synonyms": ["hard truth", "unpleasant reality"],
+        "antonyms": ["pleasant surprise", "easy to accept"],
+        "seeAlso": ["hard to take", "tough to accept"],
         "notes": [
           {
             "enNote": "This idiom is often used to describe situations where acceptance is necessary despite the difficulty.",
@@ -1825,20 +1375,9 @@
             "ptExample": "Não exagere as coisas; não é tão ruim quanto parece."
           }
         ],
-        "synonyms": [
-          "exaggerate",
-          "overstate",
-          "overreact"
-        ],
-        "antonyms": [
-          "understate",
-          "downplay",
-          "minimize"
-        ],
-        "seeAlso": [
-          "make a mountain out of a molehill",
-          "overblow"
-        ],
+        "synonyms": ["exaggerate", "overstate", "overreact"],
+        "antonyms": ["understate", "downplay", "minimize"],
+        "seeAlso": ["make a mountain out of a molehill", "overblow"],
         "notes": [
           {
             "enNote": "This idiom is often used to describe situations where someone reacts excessively to a relatively minor issue.",
@@ -1862,20 +1401,9 @@
             "ptExample": "Ela tem grandes sonhos para o seu futuro."
           }
         ],
-        "synonyms": [
-          "large",
-          "huge",
-          "enormous"
-        ],
-        "antonyms": [
-          "small",
-          "tiny",
-          "little"
-        ],
-        "seeAlso": [
-          "large",
-          "massive"
-        ],
+        "synonyms": ["large", "huge", "enormous"],
+        "antonyms": ["small", "tiny", "little"],
+        "seeAlso": ["large", "massive"],
         "notes": [
           {
             "enNote": "The word 'big' can describe physical size as well as abstract concepts like dreams or ideas.",
@@ -1899,20 +1427,9 @@
             "ptExample": "Ele sempre me entedia com suas intermináveis histórias sobre seu trabalho."
           }
         ],
-        "synonyms": [
-          "dull",
-          "weary",
-          "tire"
-        ],
-        "antonyms": [
-          "interest",
-          "excite",
-          "entertain"
-        ],
-        "seeAlso": [
-          "tedious",
-          "monotonous"
-        ]
+        "synonyms": ["dull", "weary", "tire"],
+        "antonyms": ["interest", "excite", "entertain"],
+        "seeAlso": ["tedious", "monotonous"]
       },
       {
         "word": "bored",
@@ -1930,20 +1447,9 @@
             "ptExample": "Ele se sentiu entediado depois de terminar todo o seu trabalho cedo."
           }
         ],
-        "synonyms": [
-          "uninterested",
-          "weary",
-          "disinterested"
-        ],
-        "antonyms": [
-          "engaged",
-          "interested",
-          "entertained"
-        ],
-        "seeAlso": [
-          "bore",
-          "boring"
-        ],
+        "synonyms": ["uninterested", "weary", "disinterested"],
+        "antonyms": ["engaged", "interested", "entertained"],
+        "seeAlso": ["bore", "boring"],
         "notes": [
           {
             "enNote": "The feeling of boredom can often lead to a desire for new or stimulating activities.",
@@ -1967,20 +1473,9 @@
             "ptExample": "Ele achou a palestra chata e lutou para ficar acordado."
           }
         ],
-        "synonyms": [
-          "tedious",
-          "dull",
-          "uninteresting"
-        ],
-        "antonyms": [
-          "exciting",
-          "interesting",
-          "engaging"
-        ],
-        "seeAlso": [
-          "bore",
-          "bored"
-        ],
+        "synonyms": ["tedious", "dull", "uninteresting"],
+        "antonyms": ["exciting", "interesting", "engaging"],
+        "seeAlso": ["bore", "bored"],
         "notes": [
           {
             "enNote": "Something that is boring fails to hold attention or interest.",
@@ -2010,16 +1505,8 @@
           "influential figure",
           "VIP"
         ],
-        "antonyms": [
-          "ordinary person",
-          "subordinate",
-          "underling"
-        ],
-        "seeAlso": [
-          "executive",
-          "leader",
-          "authority"
-        ],
+        "antonyms": ["ordinary person", "subordinate", "underling"],
+        "seeAlso": ["executive", "leader", "authority"],
         "notes": [
           {
             "enNote": "This term originally referred to the elaborate wigs worn by high-ranking individuals in the past, signifying their status.",
@@ -2042,16 +1529,8 @@
             "ptExample": "Às vezes, você precisa apenas enfrentar a situação e lidar com as consequências de suas ações."
           }
         ],
-        "synonyms": [
-          "face the music",
-          "tough it out",
-          "take the plunge"
-        ],
-        "antonyms": [
-          "avoid",
-          "run away",
-          "evade"
-        ],
+        "synonyms": ["face the music", "tough it out", "take the plunge"],
+        "antonyms": ["avoid", "run away", "evade"],
         "notes": [
           {
             "enNote": "It has been suggested that it is derived historically from the practice of having a patient clench a bullet in their teeth as a way to cope with the pain of a surgical procedure without anesthetic."
@@ -2077,15 +1556,8 @@
             "ptExample": "Para reforçar sua estratégia de marketing, contrataram uma das melhores agências de publicidade."
           }
         ],
-        "synonyms": [
-          "strengthen",
-          "enhance",
-          "improve"
-        ],
-        "antonyms": [
-          "weaken",
-          "diminish"
-        ],
+        "synonyms": ["strengthen", "enhance", "improve"],
+        "antonyms": ["weaken", "diminish"],
         "notes": [
           {
             "enNote": "The phrase can be applied to various situations, from security to marketing or even physical training."
@@ -2106,18 +1578,9 @@
             "ptExample": "Ele fez alguns cálculos rápidos para estimar o custo do projeto."
           }
         ],
-        "synonyms": [
-          "rough estimate",
-          "quick calculation"
-        ],
-        "antonyms": [
-          "detailed analysis",
-          "precise calculation"
-        ],
-        "seeAlso": [
-          "ballpark figure",
-          "guesstimate"
-        ]
+        "synonyms": ["rough estimate", "quick calculation"],
+        "antonyms": ["detailed analysis", "precise calculation"],
+        "seeAlso": ["ballpark figure", "guesstimate"]
       },
       {
         "word": "back and forth on an issue",
@@ -2134,14 +1597,8 @@
             "ptExample": "As negociações se arrastaram por horas antes que um acordo fosse finalmente alcançado."
           }
         ],
-        "synonyms": [
-          "alternately"
-        ],
-        "antonyms": [
-          "settled",
-          "resolved",
-          "straightforward"
-        ],
+        "synonyms": ["alternately"],
+        "antonyms": ["settled", "resolved", "straightforward"],
         "notes": [
           {
             "enNote": "This idiom is often used to describe discussions, debates, or movements that are repetitive or constantly shifting between two points."
@@ -2190,16 +1647,8 @@
             "ptExample": "Eles estão planejando lançar uma linha de produtos ecológicos no mercado no próximo ano."
           }
         ],
-        "synonyms": [
-          "launch",
-          "introduce",
-          "roll out"
-        ],
-        "antonyms": [
-          "withdraw",
-          "recall",
-          "discontinue"
-        ],
+        "synonyms": ["launch", "introduce", "roll out"],
+        "antonyms": ["withdraw", "recall", "discontinue"],
         "notes": [
           {
             "enNote": "This phrase is commonly used in business and product development contexts to describe the process of making a product available to consumers."
@@ -2270,20 +1719,9 @@
             "ptExample": "A vista deslumbrante das montanhas realmente me impressionou."
           }
         ],
-        "synonyms": [
-          "amaze",
-          "astonish",
-          "overwhelm"
-        ],
-        "antonyms": [
-          "bore",
-          "disappoint",
-          "underwhelm"
-        ],
-        "seeAlso": [
-          "leave speechless",
-          "take one's breath away"
-        ]
+        "synonyms": ["amaze", "astonish", "overwhelm"],
+        "antonyms": ["bore", "disappoint", "underwhelm"],
+        "seeAlso": ["leave speechless", "take one's breath away"]
       },
       {
         "word": "break even",
@@ -2300,19 +1738,9 @@
             "ptExample": "Após o investimento inicial, o negócio finalmente conseguiu atingir o ponto de equilíbrio."
           }
         ],
-        "synonyms": [
-          "balance",
-          "reach equilibrium",
-          "make no profit or loss"
-        ],
-        "antonyms": [
-          "lose money",
-          "make a profit"
-        ],
-        "seeAlso": [
-          "in the black",
-          "in the red"
-        ]
+        "synonyms": ["balance", "reach equilibrium", "make no profit or loss"],
+        "antonyms": ["lose money", "make a profit"],
+        "seeAlso": ["in the black", "in the red"]
       },
       {
         "word": "better late than never",
@@ -2397,21 +1825,9 @@
             "ptExample": "Não culpe seus colegas pelo seu erro."
           }
         ],
-        "synonyms": [
-          "fault",
-          "responsibility",
-          "accuse"
-        ],
-        "antonyms": [
-          "credit",
-          "praise",
-          "absolve"
-        ],
-        "seeAlso": [
-          "take the blame",
-          "shift the blame",
-          "blame game"
-        ]
+        "synonyms": ["fault", "responsibility", "accuse"],
+        "antonyms": ["credit", "praise", "absolve"],
+        "seeAlso": ["take the blame", "shift the blame", "blame game"]
       },
       {
         "word": "Brazil",
@@ -2429,11 +1845,7 @@
             "ptExample": "O Brasil é famoso pelo carnaval e pelo futebol."
           }
         ],
-        "seeAlso": [
-          "Brazilian",
-          "Brasília",
-          "South America"
-        ]
+        "seeAlso": ["Brazilian", "Brasília", "South America"]
       }
     ]
   },
@@ -2752,15 +2164,8 @@
             "ptExample": "O bebê está dormindo no quarto ao lado."
           }
         ],
-        "synonyms": [
-          "infant",
-          "newborn",
-          "child"
-        ],
-        "seeAlso": [
-          "child",
-          "toddler"
-        ]
+        "synonyms": ["infant", "newborn", "child"],
+        "seeAlso": ["child", "toddler"]
       },
       {
         "word": "back",
@@ -2774,18 +2179,9 @@
             "ptExample": "Minhas costas doem depois de tudo o que carreguei."
           }
         ],
-        "synonyms": [
-          "spine",
-          "rear"
-        ],
-        "antonyms": [
-          "front"
-        ],
-        "seeAlso": [
-          "back up",
-          "backward",
-          "backwards"
-        ],
+        "synonyms": ["spine", "rear"],
+        "antonyms": ["front"],
+        "seeAlso": ["back up", "backward", "backwards"],
         "notes": [
           {
             "enNote": "Back is also an adverb meaning “to the original place”, as in “I’ll be back at six.”",
@@ -2805,17 +2201,9 @@
             "ptExample": "Há montanhas no fundo da foto."
           }
         ],
-        "synonyms": [
-          "backdrop",
-          "setting"
-        ],
-        "antonyms": [
-          "foreground"
-        ],
-        "seeAlso": [
-          "back",
-          "experience"
-        ]
+        "synonyms": ["backdrop", "setting"],
+        "antonyms": ["foreground"],
+        "seeAlso": ["back", "experience"]
       },
       {
         "word": "back up",
@@ -2829,15 +2217,8 @@
             "ptExample": "Faça backup das suas fotos antes de atualizar o celular."
           }
         ],
-        "synonyms": [
-          "save",
-          "copy",
-          "archive"
-        ],
-        "seeAlso": [
-          "background",
-          "back"
-        ],
+        "synonyms": ["save", "copy", "archive"],
+        "seeAlso": ["background", "back"],
         "notes": [
           {
             "enNote": "The verb is two words (back up), but the noun is one word: a backup.",
@@ -2857,17 +2238,9 @@
             "ptExample": "Ele deu um passo para trás quando o cachorro latiu."
           }
         ],
-        "synonyms": [
-          "reverse",
-          "rearward"
-        ],
-        "antonyms": [
-          "forward"
-        ],
-        "seeAlso": [
-          "backwards",
-          "back"
-        ]
+        "synonyms": ["reverse", "rearward"],
+        "antonyms": ["forward"],
+        "seeAlso": ["backwards", "back"]
       },
       {
         "word": "backwards",
@@ -2881,18 +2254,9 @@
             "ptExample": "Ela andou para trás para tirar a foto."
           }
         ],
-        "synonyms": [
-          "in reverse",
-          "rearward"
-        ],
-        "antonyms": [
-          "forwards",
-          "forward"
-        ],
-        "seeAlso": [
-          "backward",
-          "back"
-        ],
+        "synonyms": ["in reverse", "rearward"],
+        "antonyms": ["forwards", "forward"],
+        "seeAlso": ["backward", "back"],
         "notes": [
           {
             "enNote": "Americans usually write the adverb as backward; backwards is common in British English.",
@@ -2912,15 +2276,8 @@
             "ptExample": "Lave as mãos para evitar a disseminação de bactérias."
           }
         ],
-        "synonyms": [
-          "microbes",
-          "germs",
-          "microorganisms"
-        ],
-        "seeAlso": [
-          "virus",
-          "hygiene"
-        ],
+        "synonyms": ["microbes", "germs", "microorganisms"],
+        "seeAlso": ["virus", "hygiene"],
         "notes": [
           {
             "enNote": "Bacteria is plural; the singular is bacterium, so we say “bacteria are”.",
@@ -2940,20 +2297,9 @@
             "ptExample": "Tive um dia ruim no trabalho."
           }
         ],
-        "synonyms": [
-          "poor",
-          "awful",
-          "terrible"
-        ],
-        "antonyms": [
-          "good",
-          "excellent"
-        ],
-        "seeAlso": [
-          "badly",
-          "worse",
-          "worst"
-        ],
+        "synonyms": ["poor", "awful", "terrible"],
+        "antonyms": ["good", "excellent"],
+        "seeAlso": ["badly", "worse", "worst"],
         "notes": [
           {
             "enNote": "The comparative is worse and the superlative is worst, never “badder”.",
@@ -2973,17 +2319,9 @@
             "ptExample": "Ele canta mal, mas adora cantar."
           }
         ],
-        "synonyms": [
-          "poorly",
-          "wrongly"
-        ],
-        "antonyms": [
-          "well"
-        ],
-        "seeAlso": [
-          "bad",
-          "worse"
-        ],
+        "synonyms": ["poorly", "wrongly"],
+        "antonyms": ["well"],
+        "seeAlso": ["bad", "worse"],
         "notes": [
           {
             "enNote": "Badly means “in a bad way”, but with need or want it means “very much”: “I need it badly.”",
@@ -3003,19 +2341,9 @@
             "ptExample": "Ele fica mal-humorado quando está com fome."
           }
         ],
-        "synonyms": [
-          "grumpy",
-          "irritable",
-          "moody"
-        ],
-        "antonyms": [
-          "good-tempered",
-          "cheerful"
-        ],
-        "seeAlso": [
-          "mood",
-          "temper"
-        ]
+        "synonyms": ["grumpy", "irritable", "moody"],
+        "antonyms": ["good-tempered", "cheerful"],
+        "seeAlso": ["mood", "temper"]
       },
       {
         "word": "baggage",
@@ -3029,15 +2357,8 @@
             "ptExample": "Nossa bagagem estava pesada demais para o voo."
           }
         ],
-        "synonyms": [
-          "luggage",
-          "bags",
-          "suitcases"
-        ],
-        "seeAlso": [
-          "bag",
-          "airport"
-        ],
+        "synonyms": ["luggage", "bags", "suitcases"],
+        "seeAlso": ["bag", "airport"],
         "notes": [
           {
             "enNote": "Baggage is uncountable: say “a lot of baggage”, never “baggages”.",
@@ -3057,15 +2378,8 @@
             "ptExample": "Minha avó assa pão todo domingo."
           }
         ],
-        "synonyms": [
-          "cook",
-          "roast"
-        ],
-        "seeAlso": [
-          "oven",
-          "baker",
-          "bakery"
-        ]
+        "synonyms": ["cook", "roast"],
+        "seeAlso": ["oven", "baker", "bakery"]
       },
       {
         "word": "balance",
@@ -3079,18 +2393,9 @@
             "ptExample": "Ela manteve o equilíbrio na ponte estreita."
           }
         ],
-        "synonyms": [
-          "steadiness",
-          "stability",
-          "equilibrium"
-        ],
-        "antonyms": [
-          "imbalance"
-        ],
-        "seeAlso": [
-          "balanced",
-          "account"
-        ]
+        "synonyms": ["steadiness", "stability", "equilibrium"],
+        "antonyms": ["imbalance"],
+        "seeAlso": ["balanced", "account"]
       },
       {
         "word": "ball",
@@ -3104,15 +2409,8 @@
             "ptExample": "As crianças chutaram a bola pelo campo."
           }
         ],
-        "synonyms": [
-          "sphere",
-          "globe"
-        ],
-        "seeAlso": [
-          "game",
-          "sport",
-          "play"
-        ]
+        "synonyms": ["sphere", "globe"],
+        "seeAlso": ["game", "sport", "play"]
       },
       {
         "word": "ban",
@@ -3126,20 +2424,9 @@
             "ptExample": "A cidade proibiu carros no centro histórico."
           }
         ],
-        "synonyms": [
-          "prohibit",
-          "forbid",
-          "outlaw"
-        ],
-        "antonyms": [
-          "allow",
-          "permit"
-        ],
-        "seeAlso": [
-          "rule",
-          "law",
-          "permit"
-        ],
+        "synonyms": ["prohibit", "forbid", "outlaw"],
+        "antonyms": ["allow", "permit"],
+        "seeAlso": ["rule", "law", "permit"],
         "notes": [
           {
             "enNote": "Ban is followed by a direct object or by -ing: “They banned smoking”, not “banned to smoke”.",
@@ -3159,16 +2446,8 @@
             "ptExample": "A banda deles toca no bar às sextas-feiras."
           }
         ],
-        "synonyms": [
-          "group",
-          "ensemble",
-          "troupe"
-        ],
-        "seeAlso": [
-          "music",
-          "singer",
-          "concert"
-        ]
+        "synonyms": ["group", "ensemble", "troupe"],
+        "seeAlso": ["music", "singer", "concert"]
       },
       {
         "word": "bandage",
@@ -3182,16 +2461,8 @@
             "ptExample": "A enfermeira colocou uma atadura no joelho dele."
           }
         ],
-        "synonyms": [
-          "dressing",
-          "gauze",
-          "wrap"
-        ],
-        "seeAlso": [
-          "wound",
-          "injury",
-          "hospital"
-        ]
+        "synonyms": ["dressing", "gauze", "wrap"],
+        "seeAlso": ["wound", "injury", "hospital"]
       },
       {
         "word": "bank",
@@ -3205,15 +2476,8 @@
             "ptExample": "Preciso ir ao banco para abrir uma conta."
           }
         ],
-        "synonyms": [
-          "financial institution",
-          "credit union"
-        ],
-        "seeAlso": [
-          "account",
-          "loan",
-          "money"
-        ],
+        "synonyms": ["financial institution", "credit union"],
+        "seeAlso": ["account", "loan", "money"],
         "notes": [
           {
             "enNote": "Bank is also the side of a river, and the verb to bank means to keep money in a bank.",
@@ -3233,16 +2497,8 @@
             "ptExample": "Nos encontramos em um bar pequeno perto da praia."
           }
         ],
-        "synonyms": [
-          "pub",
-          "tavern",
-          "lounge"
-        ],
-        "seeAlso": [
-          "drink",
-          "beer",
-          "restaurant"
-        ],
+        "synonyms": ["pub", "tavern", "lounge"],
+        "seeAlso": ["drink", "beer", "restaurant"],
         "notes": [
           {
             "enNote": "Bar also means a long piece of metal or chocolate, as in “a bar of chocolate”.",
@@ -3262,19 +2518,9 @@
             "ptExample": "Esta jaqueta foi uma verdadeira pechincha por vinte dólares."
           }
         ],
-        "synonyms": [
-          "deal",
-          "discount",
-          "steal"
-        ],
-        "antonyms": [
-          "rip-off"
-        ],
-        "seeAlso": [
-          "price",
-          "sale",
-          "cheap"
-        ]
+        "synonyms": ["deal", "discount", "steal"],
+        "antonyms": ["rip-off"],
+        "seeAlso": ["price", "sale", "cheap"]
       },
       {
         "word": "barrier",
@@ -3288,15 +2534,8 @@
             "ptExample": "O idioma pode ser uma barreira no trabalho."
           }
         ],
-        "synonyms": [
-          "obstacle",
-          "block",
-          "fence"
-        ],
-        "seeAlso": [
-          "wall",
-          "limit"
-        ]
+        "synonyms": ["obstacle", "block", "fence"],
+        "seeAlso": ["wall", "limit"]
       },
       {
         "word": "base",
@@ -3310,19 +2549,9 @@
             "ptExample": "O abajur tem uma base pesada de metal."
           }
         ],
-        "synonyms": [
-          "bottom",
-          "foundation",
-          "foot"
-        ],
-        "antonyms": [
-          "top"
-        ],
-        "seeAlso": [
-          "basic",
-          "basis",
-          "base on"
-        ]
+        "synonyms": ["bottom", "foundation", "foot"],
+        "antonyms": ["top"],
+        "seeAlso": ["basic", "basis", "base on"]
       },
       {
         "word": "based",
@@ -3336,16 +2565,8 @@
             "ptExample": "Ela é sediada em Chicago, mas viaja muito."
           }
         ],
-        "synonyms": [
-          "located",
-          "situated",
-          "rooted"
-        ],
-        "seeAlso": [
-          "base",
-          "base on",
-          "basis"
-        ],
+        "synonyms": ["located", "situated", "rooted"],
+        "seeAlso": ["base", "base on", "basis"],
         "notes": [
           {
             "enNote": "Use based in for a place and based on for an idea or source.",
@@ -3365,16 +2586,8 @@
             "ptExample": "O filme é baseado em uma história real."
           }
         ],
-        "synonyms": [
-          "build on",
-          "found on",
-          "model on"
-        ],
-        "seeAlso": [
-          "based",
-          "basis",
-          "base"
-        ],
+        "synonyms": ["build on", "found on", "model on"],
+        "seeAlso": ["based", "basis", "base"],
         "notes": [
           {
             "enNote": "The fixed preposition is on: “based on”, never “based in” for sources.",
@@ -3394,20 +2607,9 @@
             "ptExample": "Você precisa de algumas ferramentas básicas para consertar uma bicicleta."
           }
         ],
-        "synonyms": [
-          "simple",
-          "essential",
-          "fundamental"
-        ],
-        "antonyms": [
-          "advanced",
-          "complex"
-        ],
-        "seeAlso": [
-          "basically",
-          "basis",
-          "base"
-        ]
+        "synonyms": ["simple", "essential", "fundamental"],
+        "antonyms": ["advanced", "complex"],
+        "seeAlso": ["basically", "basis", "base"]
       },
       {
         "word": "basically",
@@ -3421,15 +2623,8 @@
             "ptExample": "Basicamente, o plano é sair cedo."
           }
         ],
-        "synonyms": [
-          "essentially",
-          "fundamentally",
-          "in short"
-        ],
-        "seeAlso": [
-          "basic",
-          "basis"
-        ]
+        "synonyms": ["essentially", "fundamentally", "in short"],
+        "seeAlso": ["basic", "basis"]
       },
       {
         "word": "basis",
@@ -3443,16 +2638,8 @@
             "ptExample": "Eles se encontram semanalmente."
           }
         ],
-        "synonyms": [
-          "foundation",
-          "base",
-          "grounds"
-        ],
-        "seeAlso": [
-          "base",
-          "basic",
-          "base on"
-        ],
+        "synonyms": ["foundation", "base", "grounds"],
+        "seeAlso": ["base", "basic", "base on"],
         "notes": [
           {
             "enNote": "The plural is bases, pronounced /ˈbeɪ.siːz/, like the plural of base.",
@@ -3472,15 +2659,8 @@
             "ptExample": "Ela toma um banho quente depois do trabalho."
           }
         ],
-        "synonyms": [
-          "soak",
-          "wash"
-        ],
-        "seeAlso": [
-          "bathroom",
-          "shower",
-          "tub"
-        ],
+        "synonyms": ["soak", "wash"],
+        "seeAlso": ["bathroom", "shower", "tub"],
         "notes": [
           {
             "enNote": "In American English a bath is in a tub; a quick wash standing up is a shower.",
@@ -3500,16 +2680,8 @@
             "ptExample": "Com licença, onde fica o banheiro?"
           }
         ],
-        "synonyms": [
-          "restroom",
-          "washroom",
-          "toilet"
-        ],
-        "seeAlso": [
-          "bath",
-          "shower",
-          "house"
-        ],
+        "synonyms": ["restroom", "washroom", "toilet"],
+        "seeAlso": ["bath", "shower", "house"],
         "imgs": [
           {
             "src": "bathroom.avif",
@@ -3529,15 +2701,8 @@
             "ptExample": "A bateria do meu celular acaba muito rápido."
           }
         ],
-        "synonyms": [
-          "cell",
-          "power pack"
-        ],
-        "seeAlso": [
-          "charge",
-          "device",
-          "electricity"
-        ]
+        "synonyms": ["cell", "power pack"],
+        "seeAlso": ["charge", "device", "electricity"]
       },
       {
         "word": "battle",
@@ -3551,19 +2716,9 @@
             "ptExample": "A cidade foi destruída em uma longa batalha."
           }
         ],
-        "synonyms": [
-          "fight",
-          "combat",
-          "struggle"
-        ],
-        "antonyms": [
-          "peace"
-        ],
-        "seeAlso": [
-          "war",
-          "soldier",
-          "fight"
-        ]
+        "synonyms": ["fight", "combat", "struggle"],
+        "antonyms": ["peace"],
+        "seeAlso": ["war", "soldier", "fight"]
       },
       {
         "word": "bay",
@@ -3577,16 +2732,8 @@
             "ptExample": "Barcos pequenos estavam pescando na baía."
           }
         ],
-        "synonyms": [
-          "gulf",
-          "cove",
-          "inlet"
-        ],
-        "seeAlso": [
-          "beach",
-          "coast",
-          "sea"
-        ]
+        "synonyms": ["gulf", "cove", "inlet"],
+        "seeAlso": ["beach", "coast", "sea"]
       },
       {
         "word": "be",
@@ -3600,17 +2747,8 @@
             "ptExample": "Eu estou cansado, mas as crianças estão bem."
           }
         ],
-        "synonyms": [
-          "exist",
-          "remain"
-        ],
-        "seeAlso": [
-          "am",
-          "is",
-          "are",
-          "was",
-          "were"
-        ],
+        "synonyms": ["exist", "remain"],
+        "seeAlso": ["am", "is", "are", "was", "were"],
         "notes": [
           {
             "enNote": "Be has many forms: am, is, are, was, were, been, being. Portuguese splits it into “ser” and “estar”.",
@@ -3630,15 +2768,8 @@
             "ptExample": "O pássaro segurava uma semente no bico."
           }
         ],
-        "synonyms": [
-          "bill",
-          "mandible"
-        ],
-        "seeAlso": [
-          "bird",
-          "feather",
-          "wing"
-        ]
+        "synonyms": ["bill", "mandible"],
+        "seeAlso": ["bird", "feather", "wing"]
       },
       {
         "word": "bear",
@@ -3652,15 +2783,8 @@
             "ptExample": "Não aguento mais esse barulho."
           }
         ],
-        "synonyms": [
-          "endure",
-          "stand",
-          "tolerate"
-        ],
-        "seeAlso": [
-          "beard",
-          "born"
-        ],
+        "synonyms": ["endure", "stand", "tolerate"],
+        "seeAlso": ["beard", "born"],
         "notes": [
           {
             "enNote": "Bear is a verb with the past bore and the past participle borne. As a noun it means the animal.",
@@ -3680,15 +2804,8 @@
             "ptExample": "Eric tem uma barba curta e bem aparada."
           }
         ],
-        "synonyms": [
-          "facial hair",
-          "whiskers"
-        ],
-        "seeAlso": [
-          "bear",
-          "moustache",
-          "hair"
-        ]
+        "synonyms": ["facial hair", "whiskers"],
+        "seeAlso": ["bear", "moustache", "hair"]
       },
       {
         "word": "beat",
@@ -3702,19 +2819,9 @@
             "ptExample": "Nosso time venceu o deles por três a um."
           }
         ],
-        "synonyms": [
-          "defeat",
-          "hit",
-          "strike"
-        ],
-        "antonyms": [
-          "lose"
-        ],
-        "seeAlso": [
-          "beat up",
-          "win",
-          "match"
-        ],
+        "synonyms": ["defeat", "hit", "strike"],
+        "antonyms": ["lose"],
+        "seeAlso": ["beat up", "win", "match"],
         "notes": [
           {
             "enNote": "The past is beat and the past participle is beaten: “they beat us”, “they have beaten us”.",
@@ -3734,16 +2841,8 @@
             "ptExample": "Dois homens o espancaram na porta do bar."
           }
         ],
-        "synonyms": [
-          "attack",
-          "assault",
-          "punch"
-        ],
-        "seeAlso": [
-          "beat",
-          "fight",
-          "violence"
-        ]
+        "synonyms": ["attack", "assault", "punch"],
+        "seeAlso": ["beat", "fight", "violence"]
       },
       {
         "word": "beautiful",
@@ -3757,18 +2856,9 @@
             "ptExample": "Que vista linda do lago!"
           }
         ],
-        "synonyms": [
-          "lovely",
-          "gorgeous",
-          "pretty"
-        ],
-        "antonyms": [
-          "ugly"
-        ],
-        "seeAlso": [
-          "beauty",
-          "beautifully"
-        ]
+        "synonyms": ["lovely", "gorgeous", "pretty"],
+        "antonyms": ["ugly"],
+        "seeAlso": ["beauty", "beautifully"]
       },
       {
         "word": "beautifully",
@@ -3782,19 +2872,9 @@
             "ptExample": "Ela cantou lindamente no casamento."
           }
         ],
-        "synonyms": [
-          "lovely",
-          "gracefully",
-          "well"
-        ],
-        "antonyms": [
-          "badly",
-          "ugly"
-        ],
-        "seeAlso": [
-          "beautiful",
-          "beauty"
-        ]
+        "synonyms": ["lovely", "gracefully", "well"],
+        "antonyms": ["badly", "ugly"],
+        "seeAlso": ["beautiful", "beauty"]
       },
       {
         "word": "beauty",
@@ -3808,18 +2888,9 @@
             "ptExample": "A beleza deste lugar surpreende todos os visitantes."
           }
         ],
-        "synonyms": [
-          "loveliness",
-          "charm",
-          "splendor"
-        ],
-        "antonyms": [
-          "ugliness"
-        ],
-        "seeAlso": [
-          "beautiful",
-          "beautifully"
-        ],
+        "synonyms": ["loveliness", "charm", "splendor"],
+        "antonyms": ["ugliness"],
+        "seeAlso": ["beautiful", "beautifully"],
         "notes": [
           {
             "enNote": "Beauty is usually uncountable; the plural beauties means beautiful things or people.",
@@ -3839,15 +2910,8 @@
             "ptExample": "Ficamos em casa porque estava chovendo."
           }
         ],
-        "synonyms": [
-          "since",
-          "as"
-        ],
-        "seeAlso": [
-          "because of",
-          "so",
-          "why"
-        ],
+        "synonyms": ["since", "as"],
+        "seeAlso": ["because of", "so", "why"],
         "notes": [
           {
             "enNote": "Because introduces a clause with a verb; for a noun use because of: “because it rained” but “because of the rain”.",
@@ -3867,14 +2931,8 @@
             "ptExample": "O voo atrasou por causa da tempestade."
           }
         ],
-        "synonyms": [
-          "due to",
-          "owing to",
-          "thanks to"
-        ],
-        "seeAlso": [
-          "because"
-        ],
+        "synonyms": ["due to", "owing to", "thanks to"],
+        "seeAlso": ["because"],
         "notes": [
           {
             "enNote": "Because of comes before a noun or -ing form, never before a full clause.",
@@ -3894,15 +2952,8 @@
             "ptExample": "Ela se tornou enfermeira depois da faculdade."
           }
         ],
-        "synonyms": [
-          "turn into",
-          "grow",
-          "get"
-        ],
-        "seeAlso": [
-          "change",
-          "grow"
-        ],
+        "synonyms": ["turn into", "grow", "get"],
+        "seeAlso": ["change", "grow"],
         "notes": [
           {
             "enNote": "Become is followed by a noun or adjective, never by “to”: “She became famous”, not “became to be famous”.",
@@ -3922,15 +2973,8 @@
             "ptExample": "O apartamento tem dois quartos pequenos."
           }
         ],
-        "synonyms": [
-          "room",
-          "sleeping room"
-        ],
-        "seeAlso": [
-          "bed",
-          "bathroom",
-          "house"
-        ]
+        "synonyms": ["room", "sleeping room"],
+        "seeAlso": ["bed", "bathroom", "house"]
       },
       {
         "word": "beef",
@@ -3944,15 +2988,8 @@
             "ptExample": "Jantamos carne bovina com batatas."
           }
         ],
-        "synonyms": [
-          "cattle meat",
-          "steak"
-        ],
-        "seeAlso": [
-          "meat",
-          "pork",
-          "chicken"
-        ],
+        "synonyms": ["cattle meat", "steak"],
+        "seeAlso": ["meat", "pork", "chicken"],
         "notes": [
           {
             "enNote": "Beef is uncountable, and the animal is a cow, not a beef.",
@@ -3972,16 +3009,8 @@
             "ptExample": "Ele pediu uma cerveja gelada depois do jogo."
           }
         ],
-        "synonyms": [
-          "ale",
-          "lager",
-          "brew"
-        ],
-        "seeAlso": [
-          "bar",
-          "drink",
-          "wine"
-        ]
+        "synonyms": ["ale", "lager", "brew"],
+        "seeAlso": ["bar", "drink", "wine"]
       },
       {
         "word": "before",
@@ -3995,17 +3024,9 @@
             "ptExample": "Lave as mãos antes do jantar."
           }
         ],
-        "synonyms": [
-          "prior to",
-          "earlier than"
-        ],
-        "antonyms": [
-          "after"
-        ],
-        "seeAlso": [
-          "beginning",
-          "behind"
-        ],
+        "synonyms": ["prior to", "earlier than"],
+        "antonyms": ["after"],
+        "seeAlso": ["beginning", "behind"],
         "notes": [
           {
             "enNote": "Before a verb use before -ing: “before leaving”. Before a clause it is a conjunction: “before you leave”.",
@@ -4025,20 +3046,9 @@
             "ptExample": "No começo da aula, ela leu uma história."
           }
         ],
-        "synonyms": [
-          "start",
-          "opening",
-          "outset"
-        ],
-        "antonyms": [
-          "end",
-          "ending"
-        ],
-        "seeAlso": [
-          "begin",
-          "began",
-          "end"
-        ],
+        "synonyms": ["start", "opening", "outset"],
+        "antonyms": ["end", "ending"],
+        "seeAlso": ["begin", "began", "end"],
         "notes": [
           {
             "enNote": "Beginning has a double n. Use “at the beginning” and “in the beginning” differently: at the beginning of the class, in the beginning means “at first”.",
@@ -4058,14 +3068,8 @@
             "ptExample": "Estou ligando em nome da minha gerente."
           }
         ],
-        "synonyms": [
-          "in the name of",
-          "for"
-        ],
-        "seeAlso": [
-          "represent",
-          "because of"
-        ],
+        "synonyms": ["in the name of", "for"],
+        "seeAlso": ["represent", "because of"],
         "notes": [
           {
             "enNote": "Behalf almost always appears in the fixed phrase on behalf of someone; it is not used alone.",
@@ -4085,14 +3089,8 @@
             "ptExample": "As crianças se comportaram muito bem na festa."
           }
         ],
-        "synonyms": [
-          "act",
-          "conduct yourself"
-        ],
-        "seeAlso": [
-          "behavior",
-          "manners"
-        ],
+        "synonyms": ["act", "conduct yourself"],
+        "seeAlso": ["behavior", "manners"],
         "notes": [
           {
             "enNote": "Behave is not reflexive in English: say “he behaved well”, not “he behaved himself well” unless you mean he controlled himself.",
@@ -4112,15 +3110,8 @@
             "ptExample": "O comportamento dele na aula melhorou este mês."
           }
         ],
-        "synonyms": [
-          "conduct",
-          "manners",
-          "actions"
-        ],
-        "seeAlso": [
-          "behave",
-          "attitude"
-        ],
+        "synonyms": ["conduct", "manners", "actions"],
+        "seeAlso": ["behave", "attitude"],
         "notes": [
           {
             "enNote": "American spelling is behavior; British English writes behaviour.",
@@ -4140,18 +3131,9 @@
             "ptExample": "As chaves estavam atrás do notebook."
           }
         ],
-        "synonyms": [
-          "at the back of",
-          "in back of"
-        ],
-        "antonyms": [
-          "in front of"
-        ],
-        "seeAlso": [
-          "back",
-          "below",
-          "beneath"
-        ],
+        "synonyms": ["at the back of", "in back of"],
+        "antonyms": ["in front of"],
+        "seeAlso": ["back", "below", "beneath"],
         "notes": [
           {
             "enNote": "Behind also means late or less advanced: “We are behind schedule.”",
@@ -4171,16 +3153,8 @@
             "ptExample": "Sobrou um pouco de sopa do almoço."
           }
         ],
-        "synonyms": [
-          "remain",
-          "be left",
-          "stay"
-        ],
-        "seeAlso": [
-          "leftover",
-          "extra",
-          "remain"
-        ],
+        "synonyms": ["remain", "be left", "stay"],
+        "seeAlso": ["leftover", "extra", "remain"],
         "notes": [
           {
             "enNote": "The verb phrase is be left over; the noun and adjective are one word: leftovers, leftover food.",
@@ -4200,19 +3174,9 @@
             "ptExample": "É minha convicção que todos podem aprender."
           }
         ],
-        "synonyms": [
-          "conviction",
-          "opinion",
-          "faith"
-        ],
-        "antonyms": [
-          "doubt",
-          "disbelief"
-        ],
-        "seeAlso": [
-          "believe",
-          "believe in"
-        ],
+        "synonyms": ["conviction", "opinion", "faith"],
+        "antonyms": ["doubt", "disbelief"],
+        "seeAlso": ["believe", "believe in"],
         "notes": [
           {
             "enNote": "The plural is beliefs, and the verb is believe with -ve.",
@@ -4232,19 +3196,9 @@
             "ptExample": "Acredito que a história dele é verdadeira."
           }
         ],
-        "synonyms": [
-          "think",
-          "trust",
-          "accept"
-        ],
-        "antonyms": [
-          "doubt",
-          "disbelieve"
-        ],
-        "seeAlso": [
-          "belief",
-          "believe in"
-        ],
+        "synonyms": ["think", "trust", "accept"],
+        "antonyms": ["doubt", "disbelieve"],
+        "seeAlso": ["belief", "believe in"],
         "notes": [
           {
             "enNote": "Believe ends in -ve, unlike the noun belief. Brazilian learners often write “belive”.",
@@ -4264,15 +3218,8 @@
             "ptExample": "Meus pais sempre acreditaram em mim."
           }
         ],
-        "synonyms": [
-          "trust",
-          "have faith in",
-          "support"
-        ],
-        "seeAlso": [
-          "believe",
-          "belief"
-        ]
+        "synonyms": ["trust", "have faith in", "support"],
+        "seeAlso": ["believe", "belief"]
       },
       {
         "word": "bell",
@@ -4286,16 +3233,8 @@
             "ptExample": "A campainha tocou no fim da aula."
           }
         ],
-        "synonyms": [
-          "chime",
-          "ringer",
-          "gong"
-        ],
-        "seeAlso": [
-          "ring",
-          "door",
-          "sound"
-        ]
+        "synonyms": ["chime", "ringer", "gong"],
+        "seeAlso": ["ring", "door", "sound"]
       },
       {
         "word": "belong",
@@ -4309,14 +3248,8 @@
             "ptExample": "Esta jaqueta pertence ao meu irmão."
           }
         ],
-        "synonyms": [
-          "be owned by",
-          "fit in"
-        ],
-        "seeAlso": [
-          "belong to",
-          "owner"
-        ],
+        "synonyms": ["be owned by", "fit in"],
+        "seeAlso": ["belong to", "owner"],
         "notes": [
           {
             "enNote": "Belong needs the preposition to before the owner: “It belongs to me.”",
@@ -4336,14 +3269,8 @@
             "ptExample": "Ela faz parte de um clube de corrida local."
           }
         ],
-        "synonyms": [
-          "be owned by",
-          "be part of"
-        ],
-        "seeAlso": [
-          "belong",
-          "member"
-        ]
+        "synonyms": ["be owned by", "be part of"],
+        "seeAlso": ["belong", "member"]
       },
       {
         "word": "below",
@@ -4357,19 +3284,9 @@
             "ptExample": "Escreva seu nome abaixo da linha."
           }
         ],
-        "synonyms": [
-          "under",
-          "underneath",
-          "beneath"
-        ],
-        "antonyms": [
-          "above"
-        ],
-        "seeAlso": [
-          "beneath",
-          "behind",
-          "under"
-        ]
+        "synonyms": ["under", "underneath", "beneath"],
+        "antonyms": ["above"],
+        "seeAlso": ["beneath", "behind", "under"]
       },
       {
         "word": "belt",
@@ -4383,15 +3300,8 @@
             "ptExample": "Ele usa um cinto de couro marrom com jeans."
           }
         ],
-        "synonyms": [
-          "strap",
-          "waistband"
-        ],
-        "seeAlso": [
-          "trousers",
-          "waist",
-          "wear"
-        ]
+        "synonyms": ["strap", "waistband"],
+        "seeAlso": ["trousers", "waist", "wear"]
       },
       {
         "word": "bend",
@@ -4405,18 +3315,9 @@
             "ptExample": "Dobre os joelhos quando levantar a caixa."
           }
         ],
-        "synonyms": [
-          "curve",
-          "flex",
-          "stoop"
-        ],
-        "antonyms": [
-          "straighten"
-        ],
-        "seeAlso": [
-          "bent",
-          "curve"
-        ],
+        "synonyms": ["curve", "flex", "stoop"],
+        "antonyms": ["straighten"],
+        "seeAlso": ["bent", "curve"],
         "notes": [
           {
             "enNote": "The past and past participle are both bent.",
@@ -4436,18 +3337,9 @@
             "ptExample": "O gato estava escondido debaixo da mesa."
           }
         ],
-        "synonyms": [
-          "under",
-          "below",
-          "underneath"
-        ],
-        "antonyms": [
-          "above"
-        ],
-        "seeAlso": [
-          "below",
-          "under"
-        ],
+        "synonyms": ["under", "below", "underneath"],
+        "antonyms": ["above"],
+        "seeAlso": ["below", "under"],
         "notes": [
           {
             "enNote": "Beneath is more formal or literary than under; in speech, under is far more common.",
@@ -4467,19 +3359,9 @@
             "ptExample": "Exercício regular traz muitos benefícios à saúde."
           }
         ],
-        "synonyms": [
-          "advantage",
-          "gain",
-          "profit"
-        ],
-        "antonyms": [
-          "drawback",
-          "disadvantage"
-        ],
-        "seeAlso": [
-          "beneficial",
-          "help"
-        ],
+        "synonyms": ["advantage", "gain", "profit"],
+        "antonyms": ["drawback", "disadvantage"],
+        "seeAlso": ["beneficial", "help"],
         "notes": [
           {
             "enNote": "The verb is benefit from: “We benefit from the change.”",
@@ -4499,17 +3381,9 @@
             "ptExample": "A colher está torta, então é difícil usá-la."
           }
         ],
-        "synonyms": [
-          "curved",
-          "crooked",
-          "twisted"
-        ],
-        "antonyms": [
-          "straight"
-        ],
-        "seeAlso": [
-          "bend"
-        ],
+        "synonyms": ["curved", "crooked", "twisted"],
+        "antonyms": ["straight"],
+        "seeAlso": ["bend"],
         "notes": [
           {
             "enNote": "Bent is also the past of bend: “He bent down to pick it up.”",
@@ -4529,16 +3403,8 @@
             "ptExample": "Sente-se ao meu lado no banco."
           }
         ],
-        "synonyms": [
-          "next to",
-          "alongside",
-          "by"
-        ],
-        "seeAlso": [
-          "besides",
-          "between",
-          "behind"
-        ],
+        "synonyms": ["next to", "alongside", "by"],
+        "seeAlso": ["besides", "between", "behind"],
         "notes": [
           {
             "enNote": "Beside means “next to”. Besides means “in addition to” — a different word.",
@@ -4558,18 +3424,9 @@
             "ptExample": "Este é o melhor café da cidade."
           }
         ],
-        "synonyms": [
-          "finest",
-          "top",
-          "greatest"
-        ],
-        "antonyms": [
-          "worst"
-        ],
-        "seeAlso": [
-          "better",
-          "good"
-        ],
+        "synonyms": ["finest", "top", "greatest"],
+        "antonyms": ["worst"],
+        "seeAlso": ["better", "good"],
         "notes": [
           {
             "enNote": "Best is the superlative of good: good – better – best.",
@@ -4614,16 +3471,8 @@
             "ptExample": "Ele apostou dez dólares no time da casa."
           }
         ],
-        "synonyms": [
-          "wager",
-          "gamble",
-          "stake"
-        ],
-        "seeAlso": [
-          "betting",
-          "gamble",
-          "odds"
-        ],
+        "synonyms": ["wager", "gamble", "stake"],
+        "seeAlso": ["betting", "gamble", "odds"],
         "notes": [
           {
             "enNote": "The past and past participle are bet: “I bet”, “I have bet”.",
@@ -4643,19 +3492,9 @@
             "ptExample": "Me sinto melhor hoje do que ontem."
           }
         ],
-        "synonyms": [
-          "superior",
-          "improved",
-          "finer"
-        ],
-        "antonyms": [
-          "worse"
-        ],
-        "seeAlso": [
-          "best",
-          "good",
-          "well"
-        ],
+        "synonyms": ["superior", "improved", "finer"],
+        "antonyms": ["worse"],
+        "seeAlso": ["best", "good", "well"],
         "notes": [
           {
             "enNote": "Better is the comparative of both good and well. For health, use “I feel better”, not “I feel more good”.",
@@ -4675,15 +3514,8 @@
             "ptExample": "Apostas não são permitidas neste estado."
           }
         ],
-        "synonyms": [
-          "gambling",
-          "wagering"
-        ],
-        "seeAlso": [
-          "bet",
-          "odds",
-          "casino"
-        ]
+        "synonyms": ["gambling", "wagering"],
+        "seeAlso": ["bet", "odds", "casino"]
       },
       {
         "word": "between",
@@ -4697,15 +3529,8 @@
             "ptExample": "O café fica entre o banco e a farmácia."
           }
         ],
-        "synonyms": [
-          "among",
-          "in the middle of"
-        ],
-        "seeAlso": [
-          "among",
-          "beside",
-          "beyond"
-        ],
+        "synonyms": ["among", "in the middle of"],
+        "seeAlso": ["among", "beside", "beyond"],
         "notes": [
           {
             "enNote": "Use between for two things and among for three or more in a group.",
@@ -4725,16 +3550,8 @@
             "ptExample": "A fazenda fica logo depois do rio."
           }
         ],
-        "synonyms": [
-          "past",
-          "further than",
-          "over"
-        ],
-        "seeAlso": [
-          "behind",
-          "between",
-          "above"
-        ]
+        "synonyms": ["past", "further than", "over"],
+        "seeAlso": ["behind", "between", "above"]
       },
       {
         "word": "bicycle",
@@ -4748,15 +3565,8 @@
             "ptExample": "Ele vai de bicicleta ao trabalho todos os dias."
           }
         ],
-        "synonyms": [
-          "bike",
-          "cycle"
-        ],
-        "seeAlso": [
-          "bike",
-          "wheel",
-          "ride"
-        ],
+        "synonyms": ["bike", "cycle"],
+        "seeAlso": ["bike", "wheel", "ride"],
         "notes": [
           {
             "enNote": "Bicycle is the full, formal word; bike is the everyday short form.",
@@ -4776,16 +3586,8 @@
             "ptExample": "Ela deu um lance de duzentos dólares pela pintura."
           }
         ],
-        "synonyms": [
-          "offer",
-          "tender",
-          "propose"
-        ],
-        "seeAlso": [
-          "auction",
-          "offer",
-          "price"
-        ],
+        "synonyms": ["offer", "tender", "propose"],
+        "seeAlso": ["auction", "offer", "price"],
         "notes": [
           {
             "enNote": "In the word list this entry appears as “bid 1”; the number is only a list marker, so the dictionary word is bid.",
@@ -4805,16 +3607,8 @@
             "ptExample": "Deixei minha bicicleta do lado de fora da loja."
           }
         ],
-        "synonyms": [
-          "bicycle",
-          "cycle",
-          "motorbike"
-        ],
-        "seeAlso": [
-          "bicycle",
-          "ride",
-          "helmet"
-        ]
+        "synonyms": ["bicycle", "cycle", "motorbike"],
+        "seeAlso": ["bicycle", "ride", "helmet"]
       },
       {
         "word": "bill",
@@ -4828,16 +3622,8 @@
             "ptExample": "Poderia trazer a conta, por favor?"
           }
         ],
-        "synonyms": [
-          "check",
-          "invoice",
-          "statement"
-        ],
-        "seeAlso": [
-          "pay",
-          "receipt",
-          "banknote"
-        ],
+        "synonyms": ["check", "invoice", "statement"],
+        "seeAlso": ["pay", "receipt", "banknote"],
         "notes": [
           {
             "enNote": "In a restaurant Americans ask for the check; bill is more common in British English there.",
@@ -4857,15 +3643,8 @@
             "ptExample": "A empresa vale mais de um bilhão de dólares."
           }
         ],
-        "synonyms": [
-          "a thousand million",
-          "1,000,000,000"
-        ],
-        "seeAlso": [
-          "million",
-          "trillion",
-          "number"
-        ],
+        "synonyms": ["a thousand million", "1,000,000,000"],
+        "seeAlso": ["million", "trillion", "number"],
         "notes": [
           {
             "enNote": "An American billion is 1,000,000,000. Do not confuse it with the old British “billion”, which was a million million.",
@@ -4885,16 +3664,8 @@
             "ptExample": "Jogue o papel na lixeira, por favor."
           }
         ],
-        "synonyms": [
-          "trash can",
-          "container",
-          "basket"
-        ],
-        "seeAlso": [
-          "trash",
-          "recycling",
-          "waste"
-        ],
+        "synonyms": ["trash can", "container", "basket"],
+        "seeAlso": ["trash", "recycling", "waste"],
         "notes": [
           {
             "enNote": "Bin for rubbish is common in British English; Americans usually say trash can or garbage can.",
@@ -4914,15 +3685,8 @@
             "ptExample": "Ela está estudando biologia na universidade."
           }
         ],
-        "synonyms": [
-          "life science",
-          "biological science"
-        ],
-        "seeAlso": [
-          "science",
-          "biologist",
-          "bacteria"
-        ]
+        "synonyms": ["life science", "biological science"],
+        "seeAlso": ["science", "biologist", "bacteria"]
       },
       {
         "word": "bird",
@@ -4936,15 +3700,8 @@
             "ptExample": "Um pássaro pequeno pousou na cerca."
           }
         ],
-        "synonyms": [
-          "fowl",
-          "creature"
-        ],
-        "seeAlso": [
-          "beak",
-          "feather",
-          "wing"
-        ]
+        "synonyms": ["fowl", "creature"],
+        "seeAlso": ["beak", "feather", "wing"]
       },
       {
         "word": "birth",
@@ -4958,18 +3715,9 @@
             "ptExample": "Por favor, escreva sua data de nascimento aqui."
           }
         ],
-        "synonyms": [
-          "delivery",
-          "nativity"
-        ],
-        "antonyms": [
-          "death"
-        ],
-        "seeAlso": [
-          "birthday",
-          "born",
-          "baby"
-        ]
+        "synonyms": ["delivery", "nativity"],
+        "antonyms": ["death"],
+        "seeAlso": ["birthday", "born", "baby"]
       },
       {
         "word": "birthday",
@@ -4983,15 +3731,8 @@
             "ptExample": "Meu aniversário é no próximo sábado."
           }
         ],
-        "synonyms": [
-          "date of birth",
-          "celebration"
-        ],
-        "seeAlso": [
-          "birth",
-          "party",
-          "cake"
-        ]
+        "synonyms": ["date of birth", "celebration"],
+        "seeAlso": ["birth", "party", "cake"]
       },
       {
         "word": "biscuit",
@@ -5005,15 +3746,8 @@
             "ptExample": "Ele comeu um biscoito com o chá."
           }
         ],
-        "synonyms": [
-          "cookie",
-          "cracker"
-        ],
-        "seeAlso": [
-          "cookie",
-          "cake",
-          "snack"
-        ],
+        "synonyms": ["cookie", "cracker"],
+        "seeAlso": ["cookie", "cake", "snack"],
         "notes": [
           {
             "enNote": "In American English a sweet biscuit is usually a cookie; biscuit there means a soft bread roll.",
@@ -5033,16 +3767,8 @@
             "ptExample": "Posso comer um pedacinho do seu bolo?"
           }
         ],
-        "synonyms": [
-          "piece",
-          "little",
-          "fragment"
-        ],
-        "seeAlso": [
-          "bite",
-          "little",
-          "piece"
-        ],
+        "synonyms": ["piece", "little", "fragment"],
+        "seeAlso": ["bite", "little", "piece"],
         "notes": [
           {
             "enNote": "“A bit” means “a little” and is uncountable: “a bit of bread”, not “a bit bread”.",
@@ -5062,16 +3788,8 @@
             "ptExample": "O cachorro tentou morder meu sapato."
           }
         ],
-        "synonyms": [
-          "chew",
-          "nip",
-          "snap"
-        ],
-        "seeAlso": [
-          "bit",
-          "teeth",
-          "chew"
-        ],
+        "synonyms": ["chew", "nip", "snap"],
+        "seeAlso": ["bit", "teeth", "chew"],
         "notes": [
           {
             "enNote": "The past is bit and the past participle is bitten: “it bit me”, “it has bitten me”.",
@@ -5091,20 +3809,9 @@
             "ptExample": "Este café é amargo demais para mim."
           }
         ],
-        "synonyms": [
-          "sour",
-          "sharp",
-          "resentful"
-        ],
-        "antonyms": [
-          "sweet",
-          "mild"
-        ],
-        "seeAlso": [
-          "bitterly",
-          "sweet",
-          "sour"
-        ]
+        "synonyms": ["sour", "sharp", "resentful"],
+        "antonyms": ["sweet", "mild"],
+        "seeAlso": ["bitterly", "sweet", "sour"]
       },
       {
         "word": "bitterly",
@@ -5118,16 +3825,8 @@
             "ptExample": "Ela chorou amargamente depois da discussão."
           }
         ],
-        "synonyms": [
-          "angrily",
-          "sadly",
-          "resentfully"
-        ],
-        "seeAlso": [
-          "bitter",
-          "cold",
-          "disappointed"
-        ],
+        "synonyms": ["angrily", "sadly", "resentfully"],
+        "seeAlso": ["bitter", "cold", "disappointed"],
         "notes": [
           {
             "enNote": "There is a common fixed phrase: “It was bitterly cold”, meaning extremely cold.",
@@ -5147,19 +3846,9 @@
             "ptExample": "Ele usou um casaco preto na reunião."
           }
         ],
-        "synonyms": [
-          "dark",
-          "jet-black",
-          "ebony"
-        ],
-        "antonyms": [
-          "white"
-        ],
-        "seeAlso": [
-          "white",
-          "dark",
-          "color"
-        ]
+        "synonyms": ["dark", "jet-black", "ebony"],
+        "antonyms": ["white"],
+        "seeAlso": ["white", "dark", "color"]
       }
     ]
   },
@@ -5177,15 +3866,8 @@
             "ptExample": "A faca tem uma lâmina afiada."
           }
         ],
-        "synonyms": [
-          "edge",
-          "cutter",
-          "sharp part"
-        ],
-        "seeAlso": [
-          "knife",
-          "sharp"
-        ]
+        "synonyms": ["edge", "cutter", "sharp part"],
+        "seeAlso": ["knife", "sharp"]
       },
       {
         "word": "blank",
@@ -5199,19 +3881,9 @@
             "ptExample": "Por favor, escreva seu nome no espaço em branco."
           }
         ],
-        "synonyms": [
-          "empty",
-          "clear",
-          "unfilled"
-        ],
-        "antonyms": [
-          "filled",
-          "completed"
-        ],
-        "seeAlso": [
-          "empty",
-          "form"
-        ]
+        "synonyms": ["empty", "clear", "unfilled"],
+        "antonyms": ["filled", "completed"],
+        "seeAlso": ["empty", "form"]
       },
       {
         "word": "blind",
@@ -5225,17 +3897,9 @@
             "ptExample": "O homem cego usa uma bengala branca para andar."
           }
         ],
-        "synonyms": [
-          "sightless",
-          "unsighted"
-        ],
-        "antonyms": [
-          "sighted"
-        ],
-        "seeAlso": [
-          "see",
-          "cane"
-        ],
+        "synonyms": ["sightless", "unsighted"],
+        "antonyms": ["sighted"],
+        "seeAlso": ["see", "cane"],
         "notes": [
           {
             "enNote": "Say “a blind person” or “a person who is blind”. Avoid using “the blind” as a noun in everyday speech.",
@@ -5255,19 +3919,9 @@
             "ptExample": "Uma árvore caída bloqueou a estrada."
           }
         ],
-        "synonyms": [
-          "obstruct",
-          "stop",
-          "jam"
-        ],
-        "antonyms": [
-          "clear",
-          "open"
-        ],
-        "seeAlso": [
-          "road",
-          "traffic"
-        ],
+        "synonyms": ["obstruct", "stop", "jam"],
+        "antonyms": ["clear", "open"],
+        "seeAlso": ["road", "traffic"],
         "notes": [
           {
             "enNote": "The same word is a noun meaning a section of a city street or a solid piece of material.",
@@ -5287,15 +3941,8 @@
             "ptExample": "Ela tem cabelo loiro comprido."
           }
         ],
-        "synonyms": [
-          "fair-haired",
-          "golden",
-          "light"
-        ],
-        "seeAlso": [
-          "hair",
-          "brunette"
-        ],
+        "synonyms": ["fair-haired", "golden", "light"],
+        "seeAlso": ["hair", "brunette"],
         "notes": [
           {
             "enNote": "In American English, “blond” is often used for men and “blonde” for women, but “blonde” is also common for everyone.",
@@ -5315,14 +3962,8 @@
             "ptExample": "A enfermeira limpou o sangue do corte pequeno."
           }
         ],
-        "synonyms": [
-          "gore",
-          "lifeblood"
-        ],
-        "seeAlso": [
-          "body",
-          "cut"
-        ],
+        "synonyms": ["gore", "lifeblood"],
+        "seeAlso": ["body", "cut"],
         "notes": [
           {
             "enNote": "“Blood” is uncountable: say “blood is red” and “a drop of blood”, not “a blood”.",
@@ -5342,14 +3983,8 @@
             "ptExample": "Ele soprou a sopa quente para esfriá-la."
           }
         ],
-        "synonyms": [
-          "puff",
-          "breathe out"
-        ],
-        "seeAlso": [
-          "wind",
-          "air"
-        ],
+        "synonyms": ["puff", "breathe out"],
+        "seeAlso": ["wind", "air"],
         "notes": [
           {
             "enNote": "The past tense is “blew” and the past participle is “blown”.",
@@ -5369,19 +4004,9 @@
             "ptExample": "Ela apagou a vela soprando e foi dormir."
           }
         ],
-        "synonyms": [
-          "extinguish",
-          "put out",
-          "snuff out"
-        ],
-        "antonyms": [
-          "light",
-          "ignite"
-        ],
-        "seeAlso": [
-          "candle",
-          "flame"
-        ],
+        "synonyms": ["extinguish", "put out", "snuff out"],
+        "antonyms": ["light", "ignite"],
+        "seeAlso": ["candle", "flame"],
         "notes": [
           {
             "enNote": "It is separable: “blow the candle out” or “blow out the candle”. The one-word noun “blowout” means a big party or a flat tire.",
@@ -5401,18 +4026,9 @@
             "ptExample": "As crianças ajudaram a encher os balões para a festa."
           }
         ],
-        "synonyms": [
-          "explode",
-          "inflate",
-          "pump up"
-        ],
-        "antonyms": [
-          "deflate"
-        ],
-        "seeAlso": [
-          "balloon",
-          "explosion"
-        ],
+        "synonyms": ["explode", "inflate", "pump up"],
+        "antonyms": ["deflate"],
+        "seeAlso": ["balloon", "explosion"],
         "notes": [
           {
             "enNote": "It has two common meanings: to explode and to inflate. The situation tells you which one.",
@@ -5432,15 +4048,8 @@
             "ptExample": "Ele usou uma camisa azul na reunião."
           }
         ],
-        "synonyms": [
-          "azure",
-          "navy",
-          "sky-colored"
-        ],
-        "seeAlso": [
-          "color",
-          "sky"
-        ],
+        "synonyms": ["azure", "navy", "sky-colored"],
+        "seeAlso": ["color", "sky"],
         "notes": [
           {
             "enNote": "In informal English, “I feel blue” means “I feel sad”, not a color.",
@@ -5460,15 +4069,8 @@
             "ptExample": "A professora escreveu as palavras novas no quadro."
           }
         ],
-        "synonyms": [
-          "plank",
-          "panel",
-          "sheet"
-        ],
-        "seeAlso": [
-          "wood",
-          "blackboard"
-        ],
+        "synonyms": ["plank", "panel", "sheet"],
+        "seeAlso": ["wood", "blackboard"],
         "notes": [
           {
             "enNote": "“On board” means on a ship, plane, or bus. “Board” is also the group of people who lead a company.",
@@ -5488,19 +4090,9 @@
             "ptExample": "Exercício regular faz bem ao seu corpo."
           }
         ],
-        "synonyms": [
-          "figure",
-          "frame",
-          "physique"
-        ],
-        "antonyms": [
-          "mind",
-          "soul"
-        ],
-        "seeAlso": [
-          "health",
-          "head"
-        ],
+        "synonyms": ["figure", "frame", "physique"],
+        "antonyms": ["mind", "soul"],
+        "seeAlso": ["health", "head"],
         "notes": [
           {
             "enNote": "The plural is “bodies”: change the “y” to “i” and add “-es”.",
@@ -5520,19 +4112,9 @@
             "ptExample": "Ferva a água antes de colocar o macarrão."
           }
         ],
-        "synonyms": [
-          "simmer",
-          "cook",
-          "heat"
-        ],
-        "antonyms": [
-          "freeze",
-          "chill"
-        ],
-        "seeAlso": [
-          "water",
-          "pot"
-        ]
+        "synonyms": ["simmer", "cook", "heat"],
+        "antonyms": ["freeze", "chill"],
+        "seeAlso": ["water", "pot"]
       },
       {
         "word": "bomb",
@@ -5546,15 +4128,8 @@
             "ptExample": "A polícia encontrou uma bomba antiga no campo."
           }
         ],
-        "synonyms": [
-          "explosive",
-          "device",
-          "grenade"
-        ],
-        "seeAlso": [
-          "explode",
-          "war"
-        ],
+        "synonyms": ["explosive", "device", "grenade"],
+        "seeAlso": ["explode", "war"],
         "notes": [
           {
             "enNote": "The final “b” is silent: “bomb” sounds like “bom”.",
@@ -5574,14 +4149,8 @@
             "ptExample": "O cachorro enterrou um osso no jardim."
           }
         ],
-        "synonyms": [
-          "skeletal part",
-          "ossicle"
-        ],
-        "seeAlso": [
-          "body",
-          "skeleton"
-        ]
+        "synonyms": ["skeletal part", "ossicle"],
+        "seeAlso": ["body", "skeleton"]
       },
       {
         "word": "book",
@@ -5595,15 +4164,8 @@
             "ptExample": "Peguei emprestado um livro sobre a história do Brasil na biblioteca."
           }
         ],
-        "synonyms": [
-          "volume",
-          "title",
-          "publication"
-        ],
-        "seeAlso": [
-          "read",
-          "library"
-        ],
+        "synonyms": ["volume", "title", "publication"],
+        "seeAlso": ["read", "library"],
         "notes": [
           {
             "enNote": "As a verb, “book” means to reserve: “book a table” or “book a hotel room”.",
@@ -5623,14 +4185,8 @@
             "ptExample": "Ela calçou as botas antes de andar na neve."
           }
         ],
-        "synonyms": [
-          "ankle boot",
-          "walking boot"
-        ],
-        "seeAlso": [
-          "shoe",
-          "sock"
-        ],
+        "synonyms": ["ankle boot", "walking boot"],
+        "seeAlso": ["shoe", "sock"],
         "notes": [
           {
             "enNote": "In British English, “boot” is also the luggage space of a car. Americans call it the “trunk”.",
@@ -5650,15 +4206,8 @@
             "ptExample": "Eles cruzaram a fronteira entre a França e a Espanha de trem."
           }
         ],
-        "synonyms": [
-          "frontier",
-          "boundary",
-          "edge"
-        ],
-        "seeAlso": [
-          "country",
-          "line"
-        ],
+        "synonyms": ["frontier", "boundary", "edge"],
+        "seeAlso": ["country", "line"],
         "notes": [
           {
             "enNote": "“Border” is the line between places. “Boarder” sounds the same but means a person who rents a room.",
@@ -5678,14 +4227,8 @@
             "ptExample": "Ela nasceu em São Paulo em 1998."
           }
         ],
-        "synonyms": [
-          "brought into the world",
-          "delivered"
-        ],
-        "seeAlso": [
-          "birth",
-          "baby"
-        ],
+        "synonyms": ["brought into the world", "delivered"],
+        "seeAlso": ["birth", "baby"],
         "notes": [
           {
             "enNote": "Use “be born”: born in a place, born on a date. Never say “I born”.",
@@ -5705,18 +4248,9 @@
             "ptExample": "Posso pegar sua caneta emprestada por um minuto?"
           }
         ],
-        "synonyms": [
-          "take on loan",
-          "use temporarily"
-        ],
-        "antonyms": [
-          "lend",
-          "return"
-        ],
-        "seeAlso": [
-          "lend",
-          "loan"
-        ],
+        "synonyms": ["take on loan", "use temporarily"],
+        "antonyms": ["lend", "return"],
+        "seeAlso": ["lend", "loan"],
         "notes": [
           {
             "enNote": "“Borrow” is pegar emprestado; “lend” is emprestar (dar). Don’t say “borrow me” — say “lend me”.",
@@ -5736,15 +4270,8 @@
             "ptExample": "Meu chefe pediu que eu terminasse o relatório hoje."
           }
         ],
-        "synonyms": [
-          "manager",
-          "supervisor",
-          "employer"
-        ],
-        "seeAlso": [
-          "employee",
-          "office"
-        ],
+        "synonyms": ["manager", "supervisor", "employer"],
+        "seeAlso": ["employee", "office"],
         "notes": [
           {
             "enNote": "The plural is “bosses”: add “-es” after the double “s”.",
@@ -5764,14 +4291,8 @@
             "ptExample": "As minhas duas irmãs moram no Canadá."
           }
         ],
-        "synonyms": [
-          "the two",
-          "the pair"
-        ],
-        "seeAlso": [
-          "all",
-          "two"
-        ],
+        "synonyms": ["the two", "the pair"],
+        "seeAlso": ["all", "two"],
         "notes": [
           {
             "enNote": "Use “both … and” and “both of + the/my/these + plural noun”. The verb is plural: “Both are ready”.",
@@ -5791,19 +4312,9 @@
             "ptExample": "A música alta não o incomodou nem um pouco."
           }
         ],
-        "synonyms": [
-          "annoy",
-          "disturb",
-          "trouble"
-        ],
-        "antonyms": [
-          "please",
-          "comfort"
-        ],
-        "seeAlso": [
-          "worry",
-          "annoy"
-        ],
+        "synonyms": ["annoy", "disturb", "trouble"],
+        "antonyms": ["please", "comfort"],
+        "seeAlso": ["worry", "annoy"],
         "notes": [
           {
             "enNote": "“Don’t bother” means “não precisa” or “deixa”. “Sorry to bother you” is a polite way to interrupt.",
@@ -5823,19 +4334,9 @@
             "ptExample": "As chaves estavam no fundo da minha bolsa."
           }
         ],
-        "synonyms": [
-          "base",
-          "foot",
-          "lowest part"
-        ],
-        "antonyms": [
-          "top",
-          "summit"
-        ],
-        "seeAlso": [
-          "top",
-          "base"
-        ],
+        "synonyms": ["base", "foot", "lowest part"],
+        "antonyms": ["top", "summit"],
+        "seeAlso": ["top", "base"],
         "notes": [
           {
             "enNote": "The fixed phrase is “at the bottom of” something.",
@@ -5855,19 +4356,9 @@
             "ptExample": "Os preços certamente vão subir no ano que vem."
           }
         ],
-        "synonyms": [
-          "certain",
-          "sure",
-          "destined"
-        ],
-        "antonyms": [
-          "unlikely",
-          "uncertain"
-        ],
-        "seeAlso": [
-          "likely",
-          "sure"
-        ],
+        "synonyms": ["certain", "sure", "destined"],
+        "antonyms": ["unlikely", "uncertain"],
+        "seeAlso": ["likely", "sure"],
         "notes": [
           {
             "enNote": "It is usually used in “be bound to + verb”. “Bound for” means traveling toward a place.",
@@ -5887,14 +4378,8 @@
             "ptExample": "Ele comeu uma tigela de sopa no almoço."
           }
         ],
-        "synonyms": [
-          "dish",
-          "basin"
-        ],
-        "seeAlso": [
-          "plate",
-          "soup"
-        ]
+        "synonyms": ["dish", "basin"],
+        "seeAlso": ["plate", "soup"]
       },
       {
         "word": "box",
@@ -5908,15 +4393,8 @@
             "ptExample": "Coloque as fotos antigas numa caixa embaixo da cama."
           }
         ],
-        "synonyms": [
-          "carton",
-          "case",
-          "container"
-        ],
-        "seeAlso": [
-          "lid",
-          "package"
-        ],
+        "synonyms": ["carton", "case", "container"],
+        "seeAlso": ["lid", "package"],
         "notes": [
           {
             "enNote": "The plural is “boxes”: add “-es” after “x”.",
@@ -5936,18 +4414,9 @@
             "ptExample": "O menino da casa ao lado joga futebol toda tarde."
           }
         ],
-        "synonyms": [
-          "lad",
-          "kid",
-          "youngster"
-        ],
-        "antonyms": [
-          "girl"
-        ],
-        "seeAlso": [
-          "child",
-          "girl"
-        ]
+        "synonyms": ["lad", "kid", "youngster"],
+        "antonyms": ["girl"],
+        "seeAlso": ["child", "girl"]
       },
       {
         "word": "boyfriend",
@@ -5961,17 +4430,9 @@
             "ptExample": "Ela vai ao cinema com o namorado."
           }
         ],
-        "synonyms": [
-          "partner",
-          "companion"
-        ],
-        "antonyms": [
-          "girlfriend"
-        ],
-        "seeAlso": [
-          "relationship",
-          "girlfriend"
-        ],
+        "synonyms": ["partner", "companion"],
+        "antonyms": ["girlfriend"],
+        "seeAlso": ["relationship", "girlfriend"],
         "notes": [
           {
             "enNote": "It does not mean “a friend who is a boy”; it means a romantic partner.",
@@ -5991,15 +4452,8 @@
             "ptExample": "Um pássaro cantava no galho mais alto da árvore."
           }
         ],
-        "synonyms": [
-          "bough",
-          "limb",
-          "offshoot"
-        ],
-        "seeAlso": [
-          "tree",
-          "leaf"
-        ],
+        "synonyms": ["bough", "limb", "offshoot"],
+        "seeAlso": ["tree", "leaf"],
         "notes": [
           {
             "enNote": "It is also a local office of a company or bank: “a bank branch”.",
@@ -6019,15 +4473,8 @@
             "ptExample": "Esta marca de café é mais barata que a outra."
           }
         ],
-        "synonyms": [
-          "make",
-          "label",
-          "trademark"
-        ],
-        "seeAlso": [
-          "product",
-          "logo"
-        ]
+        "synonyms": ["make", "label", "trademark"],
+        "seeAlso": ["product", "logo"]
       },
       {
         "word": "brave",
@@ -6041,19 +4488,9 @@
             "ptExample": "O bombeiro corajoso entrou na casa em chamas."
           }
         ],
-        "synonyms": [
-          "courageous",
-          "fearless",
-          "bold"
-        ],
-        "antonyms": [
-          "afraid",
-          "cowardly"
-        ],
-        "seeAlso": [
-          "courage",
-          "danger"
-        ]
+        "synonyms": ["courageous", "fearless", "bold"],
+        "antonyms": ["afraid", "cowardly"],
+        "seeAlso": ["courage", "danger"]
       },
       {
         "word": "bread",
@@ -6067,14 +4504,8 @@
             "ptExample": "Compramos pão fresquinho na padaria hoje de manhã."
           }
         ],
-        "synonyms": [
-          "loaf",
-          "baked goods"
-        ],
-        "seeAlso": [
-          "bakery",
-          "flour"
-        ],
+        "synonyms": ["loaf", "baked goods"],
+        "seeAlso": ["bakery", "flour"],
         "notes": [
           {
             "enNote": "“Bread” is uncountable: say “a loaf of bread” or “two slices of bread”, not “a bread”.",
@@ -6094,19 +4525,9 @@
             "ptExample": "Cuidado para não quebrar o copo."
           }
         ],
-        "synonyms": [
-          "smash",
-          "crack",
-          "snap"
-        ],
-        "antonyms": [
-          "fix",
-          "repair"
-        ],
-        "seeAlso": [
-          "broken",
-          "glass"
-        ],
+        "synonyms": ["smash", "crack", "snap"],
+        "antonyms": ["fix", "repair"],
+        "seeAlso": ["broken", "glass"],
         "notes": [
           {
             "enNote": "The past is “broke” and the past participle is “broken”. As a noun, “break” means a short rest.",
@@ -6126,19 +4547,9 @@
             "ptExample": "Nosso carro quebrou no caminho para o aeroporto."
           }
         ],
-        "synonyms": [
-          "fail",
-          "stop working",
-          "crash"
-        ],
-        "antonyms": [
-          "work",
-          "function"
-        ],
-        "seeAlso": [
-          "car",
-          "repair"
-        ],
+        "synonyms": ["fail", "stop working", "crash"],
+        "antonyms": ["work", "function"],
+        "seeAlso": ["car", "repair"],
         "notes": [
           {
             "enNote": "Use it for machines. For a person, “break down” means to lose emotional control and cry.",
@@ -6158,14 +4569,8 @@
             "ptExample": "Eu costumo tomar café da manhã às sete."
           }
         ],
-        "synonyms": [
-          "morning meal",
-          "first meal"
-        ],
-        "seeAlso": [
-          "lunch",
-          "dinner"
-        ],
+        "synonyms": ["morning meal", "first meal"],
+        "seeAlso": ["lunch", "dinner"],
         "notes": [
           {
             "enNote": "Say “have breakfast” with no article: “I have breakfast”, not “I have a breakfast”.",
@@ -6185,15 +4590,8 @@
             "ptExample": "Ladrões arrombaram a janela da cozinha."
           }
         ],
-        "synonyms": [
-          "burgle",
-          "intrude",
-          "force entry"
-        ],
-        "seeAlso": [
-          "thief",
-          "window"
-        ],
+        "synonyms": ["burgle", "intrude", "force entry"],
+        "seeAlso": ["thief", "window"],
         "notes": [
           {
             "enNote": "“Break in” has no object. With a place, use “break into”: “break into a house”.",
@@ -6213,19 +4611,9 @@
             "ptExample": "Eles terminaram o noivado no mês passado."
           }
         ],
-        "synonyms": [
-          "end",
-          "stop",
-          "cut off"
-        ],
-        "antonyms": [
-          "continue",
-          "begin"
-        ],
-        "seeAlso": [
-          "engagement",
-          "end"
-        ],
+        "synonyms": ["end", "stop", "cut off"],
+        "antonyms": ["continue", "begin"],
+        "seeAlso": ["engagement", "end"],
         "notes": [
           {
             "enNote": "It can mean ending a relationship or stopping speaking suddenly in the middle of a sentence.",
@@ -6245,19 +4633,9 @@
             "ptExample": "Um incêndio começou na cozinha ontem à noite."
           }
         ],
-        "synonyms": [
-          "start",
-          "erupt",
-          "begin suddenly"
-        ],
-        "antonyms": [
-          "end",
-          "stop"
-        ],
-        "seeAlso": [
-          "fire",
-          "war"
-        ]
+        "synonyms": ["start", "erupt", "begin suddenly"],
+        "antonyms": ["end", "stop"],
+        "seeAlso": ["fire", "war"]
       },
       {
         "word": "break up",
@@ -6271,19 +4649,9 @@
             "ptExample": "Eles terminaram o namoro depois de três anos juntos."
           }
         ],
-        "synonyms": [
-          "split up",
-          "separate",
-          "part"
-        ],
-        "antonyms": [
-          "get together",
-          "reconcile"
-        ],
-        "seeAlso": [
-          "relationship",
-          "divorce"
-        ]
+        "synonyms": ["split up", "separate", "part"],
+        "antonyms": ["get together", "reconcile"],
+        "seeAlso": ["relationship", "divorce"]
       },
       {
         "word": "breast",
@@ -6297,14 +4665,8 @@
             "ptExample": "A mãe segurou o bebê contra o peito."
           }
         ],
-        "synonyms": [
-          "chest",
-          "bosom"
-        ],
-        "seeAlso": [
-          "body",
-          "baby"
-        ],
+        "synonyms": ["chest", "bosom"],
+        "seeAlso": ["body", "baby"],
         "notes": [
           {
             "enNote": "“Breast” is the anatomical word; “chest” is the general word for the front of the body. “Chicken breast” means peito de frango.",
@@ -6324,14 +4686,8 @@
             "ptExample": "Respire fundo e relaxe."
           }
         ],
-        "synonyms": [
-          "inhalation",
-          "respiration"
-        ],
-        "seeAlso": [
-          "breathe",
-          "lung"
-        ],
+        "synonyms": ["inhalation", "respiration"],
+        "seeAlso": ["breathe", "lung"],
         "notes": [
           {
             "enNote": "“Breath” is the noun /breθ/; “breathe” is the verb /briːð/. Say “take a breath” and “out of breath”.",
@@ -6351,17 +4707,9 @@
             "ptExample": "É difícil respirar com um ar tão quente."
           }
         ],
-        "synonyms": [
-          "respire",
-          "inhale"
-        ],
-        "antonyms": [
-          "suffocate"
-        ],
-        "seeAlso": [
-          "breath",
-          "lung"
-        ],
+        "synonyms": ["respire", "inhale"],
+        "antonyms": ["suffocate"],
+        "seeAlso": ["breath", "lung"],
         "notes": [
           {
             "enNote": "The verb ends in a silent “e” and has a long /iː/ sound. The noun is “breath” /breθ/.",
@@ -6381,18 +4729,9 @@
             "ptExample": "Inspire devagar pelo nariz."
           }
         ],
-        "synonyms": [
-          "inhale",
-          "inspire"
-        ],
-        "antonyms": [
-          "breathe out",
-          "exhale"
-        ],
-        "seeAlso": [
-          "lung",
-          "nose"
-        ]
+        "synonyms": ["inhale", "inspire"],
+        "antonyms": ["breathe out", "exhale"],
+        "seeAlso": ["lung", "nose"]
       },
       {
         "word": "breathe out",
@@ -6406,18 +4745,9 @@
             "ptExample": "Solte o ar pela boca e depois relaxe."
           }
         ],
-        "synonyms": [
-          "exhale",
-          "expire"
-        ],
-        "antonyms": [
-          "breathe in",
-          "inhale"
-        ],
-        "seeAlso": [
-          "lung",
-          "mouth"
-        ]
+        "synonyms": ["exhale", "expire"],
+        "antonyms": ["breathe in", "inhale"],
+        "seeAlso": ["lung", "mouth"]
       },
       {
         "word": "breathing",
@@ -6431,14 +4761,8 @@
             "ptExample": "A respiração dela ficou lenta e calma."
           }
         ],
-        "synonyms": [
-          "respiration",
-          "breath"
-        ],
-        "seeAlso": [
-          "lung",
-          "calm"
-        ],
+        "synonyms": ["respiration", "breath"],
+        "seeAlso": ["lung", "calm"],
         "notes": [
           {
             "enNote": "It is uncountable: say “his breathing was quiet”, not “a breathing”.",
@@ -6458,15 +4782,8 @@
             "ptExample": "Eles criam cavalos na fazenda deles no interior."
           }
         ],
-        "synonyms": [
-          "raise",
-          "reproduce",
-          "keep"
-        ],
-        "seeAlso": [
-          "animal",
-          "farm"
-        ],
+        "synonyms": ["raise", "reproduce", "keep"],
+        "seeAlso": ["animal", "farm"],
         "notes": [
           {
             "enNote": "The past is “bred”. As a noun, “breed” means a type of animal, like a dog breed.",
@@ -6486,14 +4803,8 @@
             "ptExample": "A casa antiga foi construída de tijolo vermelho."
           }
         ],
-        "synonyms": [
-          "block",
-          "building block"
-        ],
-        "seeAlso": [
-          "wall",
-          "house"
-        ],
+        "synonyms": ["block", "building block"],
+        "seeAlso": ["wall", "house"],
         "notes": [
           {
             "enNote": "“A brick” is countable, but as a material “brick” is uncountable: “built of brick”.",
@@ -6513,19 +4824,9 @@
             "ptExample": "Tivemos uma conversa breve antes da reunião."
           }
         ],
-        "synonyms": [
-          "short",
-          "quick",
-          "momentary"
-        ],
-        "antonyms": [
-          "long",
-          "lengthy"
-        ],
-        "seeAlso": [
-          "briefly",
-          "short"
-        ],
+        "synonyms": ["short", "quick", "momentary"],
+        "antonyms": ["long", "lengthy"],
+        "seeAlso": ["briefly", "short"],
         "notes": [
           {
             "enNote": "“In brief” means “em resumo”. As a noun, a “brief” is a summary, often for a lawyer.",
@@ -6545,19 +4846,9 @@
             "ptExample": "Ela parou por um instante e depois continuou a história."
           }
         ],
-        "synonyms": [
-          "shortly",
-          "quickly",
-          "for a moment"
-        ],
-        "antonyms": [
-          "lengthily",
-          "at length"
-        ],
-        "seeAlso": [
-          "brief",
-          "short"
-        ]
+        "synonyms": ["shortly", "quickly", "for a moment"],
+        "antonyms": ["lengthily", "at length"],
+        "seeAlso": ["brief", "short"]
       },
       {
         "word": "bright",
@@ -6571,19 +4862,9 @@
             "ptExample": "A cozinha fica clara com o sol da manhã."
           }
         ],
-        "synonyms": [
-          "shining",
-          "luminous",
-          "vivid"
-        ],
-        "antonyms": [
-          "dark",
-          "dull"
-        ],
-        "seeAlso": [
-          "brightly",
-          "light"
-        ],
+        "synonyms": ["shining", "luminous", "vivid"],
+        "antonyms": ["dark", "dull"],
+        "seeAlso": ["brightly", "light"],
         "notes": [
           {
             "enNote": "For a person, “bright” means intelligent. Americans usually say “smart” in everyday speech.",
@@ -6603,19 +4884,9 @@
             "ptExample": "As estrelas brilhavam intensamente no céu."
           }
         ],
-        "synonyms": [
-          "vividly",
-          "brilliantly",
-          "radiantly"
-        ],
-        "antonyms": [
-          "dimly",
-          "dully"
-        ],
-        "seeAlso": [
-          "bright",
-          "shine"
-        ]
+        "synonyms": ["vividly", "brilliantly", "radiantly"],
+        "antonyms": ["dimly", "dully"],
+        "seeAlso": ["bright", "shine"]
       },
       {
         "word": "brilliant",
@@ -6629,19 +4900,9 @@
             "ptExample": "Ela teve uma ideia genial para o projeto da escola."
           }
         ],
-        "synonyms": [
-          "excellent",
-          "outstanding",
-          "clever"
-        ],
-        "antonyms": [
-          "stupid",
-          "dull"
-        ],
-        "seeAlso": [
-          "bright",
-          "clever"
-        ],
+        "synonyms": ["excellent", "outstanding", "clever"],
+        "antonyms": ["stupid", "dull"],
+        "seeAlso": ["bright", "clever"],
         "notes": [
           {
             "enNote": "In British informal English “brilliant” means “great” or “very good”. In American English it usually means very intelligent or impressive.",
@@ -6661,19 +4922,9 @@
             "ptExample": "Por favor, traga seu caderno para a aula amanhã."
           }
         ],
-        "synonyms": [
-          "carry",
-          "take",
-          "deliver"
-        ],
-        "antonyms": [
-          "take away",
-          "remove"
-        ],
-        "seeAlso": [
-          "bring up",
-          "take"
-        ],
+        "synonyms": ["carry", "take", "deliver"],
+        "antonyms": ["take away", "remove"],
+        "seeAlso": ["bring up", "take"],
         "notes": [
           {
             "enNote": "“Bring” is movement toward the speaker; “take” is movement away. The past is “brought”.",
@@ -6693,19 +4944,9 @@
             "ptExample": "Esta música traz lembranças felizes da minha infância."
           }
         ],
-        "synonyms": [
-          "return",
-          "restore",
-          "recall"
-        ],
-        "antonyms": [
-          "take away",
-          "remove"
-        ],
-        "seeAlso": [
-          "memory",
-          "return"
-        ],
+        "synonyms": ["return", "restore", "recall"],
+        "antonyms": ["take away", "remove"],
+        "seeAlso": ["memory", "return"],
         "notes": [
           {
             "enNote": "It is separable: “bring it back”, not “bring back it”.",
@@ -6725,19 +4966,9 @@
             "ptExample": "As novas leis ajudaram a reduzir os preços."
           }
         ],
-        "synonyms": [
-          "reduce",
-          "lower",
-          "cut"
-        ],
-        "antonyms": [
-          "raise",
-          "increase"
-        ],
-        "seeAlso": [
-          "prices",
-          "reduce"
-        ]
+        "synonyms": ["reduce", "lower", "cut"],
+        "antonyms": ["raise", "increase"],
+        "seeAlso": ["prices", "reduce"]
       },
       {
         "word": "bring forward",
@@ -6751,19 +4982,9 @@
             "ptExample": "Eles adiantaram a reunião para as dez horas."
           }
         ],
-        "synonyms": [
-          "advance",
-          "move up",
-          "reschedule earlier"
-        ],
-        "antonyms": [
-          "postpone",
-          "put back"
-        ],
-        "seeAlso": [
-          "meeting",
-          "date"
-        ],
+        "synonyms": ["advance", "move up", "reschedule earlier"],
+        "antonyms": ["postpone", "put back"],
+        "seeAlso": ["meeting", "date"],
         "notes": [
           {
             "enNote": "It is the opposite of “postpone”. In Portuguese, “adiantar” is not “adiar”.",
@@ -6783,18 +5004,9 @@
             "ptExample": "A empresa vai lançar um celular novo no mês que vem."
           }
         ],
-        "synonyms": [
-          "release",
-          "launch",
-          "publish"
-        ],
-        "antonyms": [
-          "withdraw"
-        ],
-        "seeAlso": [
-          "product",
-          "launch"
-        ],
+        "synonyms": ["release", "launch", "publish"],
+        "antonyms": ["withdraw"],
+        "seeAlso": ["product", "launch"],
         "notes": [
           {
             "enNote": "It also means to make a quality easier to see: “The music brings out her voice”.",
@@ -6814,18 +5026,9 @@
             "ptExample": "Ela foi criada pelos avós no interior."
           }
         ],
-        "synonyms": [
-          "raise",
-          "mention",
-          "introduce"
-        ],
-        "antonyms": [
-          "ignore"
-        ],
-        "seeAlso": [
-          "child",
-          "topic"
-        ],
+        "synonyms": ["raise", "mention", "introduce"],
+        "antonyms": ["ignore"],
+        "seeAlso": ["child", "topic"],
         "notes": [
           {
             "enNote": "“Bring up” a child means “raise” in American English. It is not the same as “educate”, which is about school.",
@@ -6845,19 +5048,9 @@
             "ptExample": "O rio é bem largo perto da cidade."
           }
         ],
-        "synonyms": [
-          "wide",
-          "extensive",
-          "general"
-        ],
-        "antonyms": [
-          "narrow",
-          "limited"
-        ],
-        "seeAlso": [
-          "width",
-          "wide"
-        ]
+        "synonyms": ["wide", "extensive", "general"],
+        "antonyms": ["narrow", "limited"],
+        "seeAlso": ["width", "wide"]
       },
       {
         "word": "broadcast",
@@ -6871,18 +5064,9 @@
             "ptExample": "A emissora vai transmitir o jogo ao vivo hoje à noite."
           }
         ],
-        "synonyms": [
-          "air",
-          "transmit",
-          "show"
-        ],
-        "antonyms": [
-          "receive"
-        ],
-        "seeAlso": [
-          "radio",
-          "television"
-        ],
+        "synonyms": ["air", "transmit", "show"],
+        "antonyms": ["receive"],
+        "seeAlso": ["radio", "television"],
         "notes": [
           {
             "enNote": "The past tense is usually “broadcast” with no change. “Broadcasted” also exists but is less common.",
@@ -6902,19 +5086,9 @@
             "ptExample": "De modo geral, o plano é bom."
           }
         ],
-        "synonyms": [
-          "generally",
-          "largely",
-          "roughly"
-        ],
-        "antonyms": [
-          "narrowly",
-          "specifically"
-        ],
-        "seeAlso": [
-          "broad",
-          "general"
-        ]
+        "synonyms": ["generally", "largely", "roughly"],
+        "antonyms": ["narrowly", "specifically"],
+        "seeAlso": ["broad", "general"]
       },
       {
         "word": "broken",
@@ -6928,19 +5102,9 @@
             "ptExample": "A tela do meu celular está quebrada."
           }
         ],
-        "synonyms": [
-          "damaged",
-          "faulty",
-          "cracked"
-        ],
-        "antonyms": [
-          "fixed",
-          "working"
-        ],
-        "seeAlso": [
-          "break",
-          "repair"
-        ],
+        "synonyms": ["damaged", "faulty", "cracked"],
+        "antonyms": ["fixed", "working"],
+        "seeAlso": ["break", "repair"],
         "notes": [
           {
             "enNote": "“Broken” describes the state. “Broke” is the past of “break” and, informally, means “without money”.",
@@ -6960,17 +5124,9 @@
             "ptExample": "Meu irmão é dois anos mais velho que eu."
           }
         ],
-        "synonyms": [
-          "sibling",
-          "male sibling"
-        ],
-        "antonyms": [
-          "sister"
-        ],
-        "seeAlso": [
-          "family",
-          "sister"
-        ]
+        "synonyms": ["sibling", "male sibling"],
+        "antonyms": ["sister"],
+        "seeAlso": ["family", "sister"]
       },
       {
         "word": "brown",
@@ -6984,15 +5140,8 @@
             "ptExample": "Ele tem olhos castanhos e cabelo escuro."
           }
         ],
-        "synonyms": [
-          "chestnut",
-          "hazel",
-          "tan"
-        ],
-        "seeAlso": [
-          "color",
-          "hair"
-        ]
+        "synonyms": ["chestnut", "hazel", "tan"],
+        "seeAlso": ["color", "hair"]
       },
       {
         "word": "brush",
@@ -7006,15 +5155,8 @@
             "ptExample": "Escove os dentes antes de ir para a cama."
           }
         ],
-        "synonyms": [
-          "comb",
-          "sweep",
-          "clean"
-        ],
-        "seeAlso": [
-          "toothbrush",
-          "hair"
-        ],
+        "synonyms": ["comb", "sweep", "clean"],
+        "seeAlso": ["toothbrush", "hair"],
         "notes": [
           {
             "enNote": "As a noun, “brush” is the object you hold: “a hair brush”. The plural is “brushes”.",
@@ -7034,14 +5176,8 @@
             "ptExample": "Bolhas de sabão flutuavam no ar."
           }
         ],
-        "synonyms": [
-          "air ball",
-          "globule"
-        ],
-        "seeAlso": [
-          "soap",
-          "water"
-        ]
+        "synonyms": ["air ball", "globule"],
+        "seeAlso": ["soap", "water"]
       },
       {
         "word": "budget",
@@ -7055,15 +5191,8 @@
             "ptExample": "Nosso orçamento mensal para comida é bem pequeno."
           }
         ],
-        "synonyms": [
-          "allowance",
-          "funds",
-          "plan"
-        ],
-        "seeAlso": [
-          "money",
-          "spend"
-        ],
+        "synonyms": ["allowance", "funds", "plan"],
+        "seeAlso": ["money", "spend"],
         "notes": [
           {
             "enNote": "“On a budget” means having little money to spend. “Budget” is countable: “a small budget”.",
@@ -7083,15 +5212,8 @@
             "ptExample": "O prédio novo tem doze andares."
           }
         ],
-        "synonyms": [
-          "structure",
-          "edifice",
-          "house"
-        ],
-        "seeAlso": [
-          "floor",
-          "office"
-        ]
+        "synonyms": ["structure", "edifice", "house"],
+        "seeAlso": ["floor", "office"]
       },
       {
         "word": "build up",
@@ -7105,19 +5227,9 @@
             "ptExample": "Ele recuperou a força aos poucos depois do acidente."
           }
         ],
-        "synonyms": [
-          "increase",
-          "develop",
-          "strengthen"
-        ],
-        "antonyms": [
-          "reduce",
-          "weaken"
-        ],
-        "seeAlso": [
-          "strength",
-          "grow"
-        ],
+        "synonyms": ["increase", "develop", "strengthen"],
+        "antonyms": ["reduce", "weaken"],
+        "seeAlso": ["strength", "grow"],
         "notes": [
           {
             "enNote": "It is separable: “build up your strength” or “build your strength up”.",
@@ -7137,15 +5249,8 @@
             "ptExample": "A bala errou completamente o alvo."
           }
         ],
-        "synonyms": [
-          "shot",
-          "slug",
-          "round"
-        ],
-        "seeAlso": [
-          "gun",
-          "shoot"
-        ],
+        "synonyms": ["shot", "slug", "round"],
+        "seeAlso": ["gun", "shoot"],
         "notes": [
           {
             "enNote": "It is not “bilhete”. A “bullet” is a piece of ammunition.",
@@ -7165,15 +5270,8 @@
             "ptExample": "Ele deu um buquê de flores para ela."
           }
         ],
-        "synonyms": [
-          "cluster",
-          "bundle",
-          "group"
-        ],
-        "seeAlso": [
-          "flowers",
-          "grapes"
-        ],
+        "synonyms": ["cluster", "bundle", "group"],
+        "seeAlso": ["flowers", "grapes"],
         "notes": [
           {
             "enNote": "Use “a bunch of” with a plural noun: a bunch of flowers, a bunch of keys. Informally it can mean “many people”.",
@@ -7193,19 +5291,9 @@
             "ptExample": "Cuidado para não queimar o arroz."
           }
         ],
-        "synonyms": [
-          "scorch",
-          "singe",
-          "blaze"
-        ],
-        "antonyms": [
-          "cool",
-          "extinguish"
-        ],
-        "seeAlso": [
-          "fire",
-          "heat"
-        ],
+        "synonyms": ["scorch", "singe", "blaze"],
+        "antonyms": ["cool", "extinguish"],
+        "seeAlso": ["fire", "heat"],
         "notes": [
           {
             "enNote": "The past “burned” is usual in American English. “Burnt” is more common in British English.",
@@ -7225,18 +5313,9 @@
             "ptExample": "O hotel antigo foi destruído pelo fogo no inverno passado."
           }
         ],
-        "synonyms": [
-          "destroy by fire",
-          "go up in flames"
-        ],
-        "antonyms": [
-          "build",
-          "rebuild"
-        ],
-        "seeAlso": [
-          "fire",
-          "building"
-        ]
+        "synonyms": ["destroy by fire", "go up in flames"],
+        "antonyms": ["build", "rebuild"],
+        "seeAlso": ["fire", "building"]
       },
       {
         "word": "burnt",
@@ -7250,19 +5329,9 @@
             "ptExample": "A torrada estava completamente queimada."
           }
         ],
-        "synonyms": [
-          "charred",
-          "scorched",
-          "blackened"
-        ],
-        "antonyms": [
-          "raw",
-          "fresh"
-        ],
-        "seeAlso": [
-          "burn",
-          "toast"
-        ],
+        "synonyms": ["charred", "scorched", "blackened"],
+        "antonyms": ["raw", "fresh"],
+        "seeAlso": ["burn", "toast"],
         "notes": [
           {
             "enNote": "American English usually uses “burned” for the past and the adjective. “Burnt” is common in British English and in phrases like “burnt toast”.",
@@ -7282,18 +5351,9 @@
             "ptExample": "O balão estourou com um barulho alto."
           }
         ],
-        "synonyms": [
-          "explode",
-          "pop",
-          "rupture"
-        ],
-        "antonyms": [
-          "implode"
-        ],
-        "seeAlso": [
-          "burst into",
-          "balloon"
-        ],
+        "synonyms": ["explode", "pop", "rupture"],
+        "antonyms": ["implode"],
+        "seeAlso": ["burst into", "balloon"],
         "notes": [
           {
             "enNote": "The past tense is also “burst”, with no change: burst – burst – burst.",
@@ -7313,15 +5373,8 @@
             "ptExample": "Ela caiu no choro quando soube da notícia."
           }
         ],
-        "synonyms": [
-          "break into",
-          "explode into",
-          "start suddenly"
-        ],
-        "seeAlso": [
-          "tears",
-          "laughter"
-        ],
+        "synonyms": ["break into", "explode into", "start suddenly"],
+        "seeAlso": ["tears", "laughter"],
         "notes": [
           {
             "enNote": "The pattern is fixed: “burst into tears” or “burst into laughter”. Do not say “burst into cry”.",
@@ -7341,15 +5394,8 @@
             "ptExample": "Todo mundo caiu na risada com a piada."
           }
         ],
-        "synonyms": [
-          "break out",
-          "erupt",
-          "start suddenly"
-        ],
-        "seeAlso": [
-          "laugh",
-          "cry"
-        ],
+        "synonyms": ["break out", "erupt", "start suddenly"],
+        "seeAlso": ["laugh", "cry"],
         "notes": [
           {
             "enNote": "It is usually followed by “laughing” or “crying”.",
@@ -7369,19 +5415,9 @@
             "ptExample": "O cachorro enterrou o osso no jardim."
           }
         ],
-        "synonyms": [
-          "inter",
-          "cover",
-          "hide"
-        ],
-        "antonyms": [
-          "dig up",
-          "exhume"
-        ],
-        "seeAlso": [
-          "ground",
-          "grave"
-        ],
+        "synonyms": ["inter", "cover", "hide"],
+        "antonyms": ["dig up", "exhume"],
+        "seeAlso": ["ground", "grave"],
         "notes": [
           {
             "enNote": "The “u” sounds like “e”: /ˈber.i/, not /ˈbuːri/.",
@@ -7401,15 +5437,8 @@
             "ptExample": "Eu pego o ônibus para o trabalho todos os dias."
           }
         ],
-        "synonyms": [
-          "coach",
-          "minibus",
-          "shuttle"
-        ],
-        "seeAlso": [
-          "stop",
-          "driver"
-        ],
+        "synonyms": ["coach", "minibus", "shuttle"],
+        "seeAlso": ["stop", "driver"],
         "notes": [
           {
             "enNote": "The plural is “buses” with one “s”. “Buss” is an old-fashioned word for a kiss.",
@@ -7429,14 +5458,8 @@
             "ptExample": "Há um pé de rosa na frente da casa."
           }
         ],
-        "synonyms": [
-          "shrub",
-          "plant"
-        ],
-        "seeAlso": [
-          "tree",
-          "garden"
-        ],
+        "synonyms": ["shrub", "plant"],
+        "seeAlso": ["tree", "garden"],
         "notes": [
           {
             "enNote": "The plural is “bushes”: add “-es” after “sh”.",
@@ -7456,15 +5479,8 @@
             "ptExample": "Ela administra uma pequena empresa de casa."
           }
         ],
-        "synonyms": [
-          "company",
-          "trade",
-          "commerce"
-        ],
-        "seeAlso": [
-          "money",
-          "office"
-        ],
+        "synonyms": ["company", "trade", "commerce"],
+        "seeAlso": ["money", "office"],
         "notes": [
           {
             "enNote": "It is uncountable for the activity (“business is good”) and countable for a company (“two businesses”). The spelling is “business”, not “buisness”.",
@@ -7484,15 +5500,8 @@
             "ptExample": "O empresário viajou para Tóquio para uma reunião."
           }
         ],
-        "synonyms": [
-          "entrepreneur",
-          "executive",
-          "merchant"
-        ],
-        "seeAlso": [
-          "company",
-          "manager"
-        ],
+        "synonyms": ["entrepreneur", "executive", "merchant"],
+        "seeAlso": ["company", "manager"],
         "notes": [
           {
             "enNote": "The plural is “businessmen”. Today people often use “businessperson” or “business owner” for anyone.",
@@ -7512,19 +5521,9 @@
             "ptExample": "Estou ocupado hoje à tarde, então vamos nos encontrar amanhã."
           }
         ],
-        "synonyms": [
-          "occupied",
-          "engaged",
-          "hectic"
-        ],
-        "antonyms": [
-          "free",
-          "idle"
-        ],
-        "seeAlso": [
-          "work",
-          "time"
-        ],
+        "synonyms": ["occupied", "engaged", "hectic"],
+        "antonyms": ["free", "idle"],
+        "seeAlso": ["work", "time"],
         "notes": [
           {
             "enNote": "Use “busy with + noun” or “busy doing + verb-ing”. Do not say “busy to do”.",
@@ -7544,15 +5543,8 @@
             "ptExample": "Eu queria sair, mas estava chovendo."
           }
         ],
-        "synonyms": [
-          "however",
-          "yet",
-          "although"
-        ],
-        "seeAlso": [
-          "and",
-          "so"
-        ],
+        "synonyms": ["however", "yet", "although"],
+        "seeAlso": ["and", "so"],
         "notes": [
           {
             "enNote": "“But” joins two clauses, usually with a comma. Do not use “but” after “although” in the same sentence.",
@@ -7572,15 +5564,8 @@
             "ptExample": "Aperte o botão vermelho para ligar a máquina."
           }
         ],
-        "synonyms": [
-          "fastener",
-          "control",
-          "switch"
-        ],
-        "seeAlso": [
-          "shirt",
-          "press"
-        ]
+        "synonyms": ["fastener", "control", "switch"],
+        "seeAlso": ["shirt", "press"]
       },
       {
         "word": "buyer",
@@ -7594,19 +5579,9 @@
             "ptExample": "O comprador ofereceu um preço mais baixo pela casa."
           }
         ],
-        "synonyms": [
-          "customer",
-          "purchaser",
-          "client"
-        ],
-        "antonyms": [
-          "seller",
-          "vendor"
-        ],
-        "seeAlso": [
-          "buy",
-          "customer"
-        ]
+        "synonyms": ["customer", "purchaser", "client"],
+        "antonyms": ["seller", "vendor"],
+        "seeAlso": ["buy", "customer"]
       },
       {
         "word": "by",
@@ -7620,15 +5595,8 @@
             "ptExample": "Este livro foi escrito por uma jornalista famosa."
           }
         ],
-        "synonyms": [
-          "via",
-          "through",
-          "near"
-        ],
-        "seeAlso": [
-          "with",
-          "from"
-        ],
+        "synonyms": ["via", "through", "near"],
+        "seeAlso": ["with", "from"],
         "notes": [
           {
             "enNote": "For transport, use “by” with no article: by car, by bus, by train.",
@@ -7648,19 +5616,9 @@
             "ptExample": "Tchau, até amanhã!"
           }
         ],
-        "synonyms": [
-          "goodbye",
-          "farewell",
-          "see you"
-        ],
-        "antonyms": [
-          "hello",
-          "hi"
-        ],
-        "seeAlso": [
-          "hello",
-          "goodbye"
-        ],
+        "synonyms": ["goodbye", "farewell", "see you"],
+        "antonyms": ["hello", "hi"],
+        "seeAlso": ["hello", "goodbye"],
         "notes": [
           {
             "enNote": "It is informal. “Bye-bye” is used with children or in a friendly, playful tone.",
@@ -7670,7 +5628,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "backdrop",
@@ -8885,7 +6843,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "backpack",
@@ -9430,14 +7388,8 @@
             "ptExample": "A brema é um peixe comum em lagos europeus."
           }
         ],
-        "synonyms": [
-          "fish"
-        ],
-        "seeAlso": [
-          "carp",
-          "trout",
-          "fishing"
-        ]
+        "synonyms": ["fish"],
+        "seeAlso": ["carp", "trout", "fishing"]
       },
       {
         "word": "begot",
@@ -9455,14 +7407,8 @@
             "ptExample": "Textos antigos costumam usar begot em vez de fathered."
           }
         ],
-        "synonyms": [
-          "fathered",
-          "sired"
-        ],
-        "seeAlso": [
-          "beget",
-          "begotten"
-        ]
+        "synonyms": ["fathered", "sired"],
+        "seeAlso": ["beget", "begotten"]
       }
     ]
   },
@@ -9484,17 +7430,9 @@
             "ptExample": "A tentativa deles de ganhar o contrato fracassou."
           }
         ],
-        "synonyms": [
-          "offer",
-          "tender",
-          "attempt"
-        ],
+        "synonyms": ["offer", "tender", "attempt"],
         "antonyms": [],
-        "seeAlso": [
-          "auction",
-          "tender",
-          "offer"
-        ]
+        "seeAlso": ["auction", "tender", "offer"]
       },
       {
         "word": "bid",
@@ -9512,15 +7450,8 @@
             "ptExample": "Ele nos desejou bom dia e saiu."
           }
         ],
-        "synonyms": [
-          "wish",
-          "greet",
-          "say goodbye"
-        ],
-        "seeAlso": [
-          "bid farewell",
-          "greet"
-        ],
+        "synonyms": ["wish", "greet", "say goodbye"],
+        "seeAlso": ["bid farewell", "greet"],
         "notes": [
           {
             "enNote": "In this sense the past tense is usually “bade”, as in “she bade us goodbye”. The auction sense keeps “bid” as the past tense.",
@@ -9547,7 +7478,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "bridge",
@@ -9576,7 +7507,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "bacon",
@@ -9633,9 +7564,7 @@
             "ptExample": "O bao estava macio e quente quando chegou."
           }
         ],
-        "synonyms": [
-          "steamed bun"
-        ]
+        "synonyms": ["steamed bun"]
       },
       {
         "word": "bitcoin",
@@ -9653,10 +7582,7 @@
             "ptExample": "Algumas lojas agora aceitam bitcoin como pagamento."
           }
         ],
-        "synonyms": [
-          "cryptocurrency",
-          "digital currency"
-        ]
+        "synonyms": ["cryptocurrency", "digital currency"]
       },
       {
         "word": "blockchain",
@@ -9674,9 +7600,7 @@
             "ptExample": "A tecnologia blockchain pode tornar registros mais seguros."
           }
         ],
-        "synonyms": [
-          "distributed ledger"
-        ]
+        "synonyms": ["distributed ledger"]
       },
       {
         "word": "bromance",
@@ -9694,9 +7618,7 @@
             "ptExample": "Todo mundo brinca com a amizade próxima entre os dois colegas de equipe."
           }
         ],
-        "synonyms": [
-          "close friendship"
-        ]
+        "synonyms": ["close friendship"]
       }
     ]
   },
@@ -18983,7 +16905,7 @@
       { "word": "byzants" }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "bed",
@@ -19011,7 +16933,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "bask",
@@ -19026,7 +16948,11 @@
           },
           {
             "enExample": "The cat basks on the warm windowsill all afternoon.",
-            "ptExample": "O gato fica ao sol no parapeito quente a tarde toda."
+            "ptExample": "O gato fica ao sol no parapeito quente a tarde toda.",
+            "img": {
+              "src": "bask.avif",
+              "alt": "An orange cat basking in the sun on a windowsill."
+            }
           }
         ],
         "synonyms": ["sunbathe", "soak up the sun", "lie in the sun"],

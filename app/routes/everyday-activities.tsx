@@ -151,14 +151,12 @@ export default function EverydayActivities() {
                                 }
                               >
                                 <div>
-                                  <div className="flex flex-wrap items-center gap-2">
-                                    <span className="font-mono text-xl font-bold text-black dark:text-(--text-color)">
-                                      Lesson {lessonNumber} •
-                                    </span>
-                                    <h4 className="text-xl font-black text-black dark:text-(--text-color)">
-                                      {lesson.title}
-                                    </h4>
-                                  </div>
+                                  <span className="block text-xs font-bold uppercase text-orange-700">
+                                    Lesson {lessonNumber}
+                                  </span>
+                                  <h4 className="text-xl font-black text-black dark:text-(--text-color)">
+                                    {lesson.title}
+                                  </h4>
                                   {lesson.group && (
                                     <p className="text-sm text-slate-500">
                                       {lesson.group}

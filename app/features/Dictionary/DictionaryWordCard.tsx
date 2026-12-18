@@ -9,7 +9,10 @@ import { Button } from "@/components/ui/Button";
 import { Image } from "@/components/ui/Image";
 import { dictionary } from "@/helpers/content";
 import { useSession } from "@/hooks/useSession";
-import type { DictionaryDefinition } from "@/utils/loadDictionaryWord";
+import type {
+  DictionaryDefinition,
+  DictionaryImage,
+} from "@/utils/loadDictionaryWord";
 import {
   dictionaryTtsFolder,
   ttsAudioName,
@@ -42,6 +45,37 @@ export function DictionaryWordCard({
     startScrollLeft: number;
   } | null>(null);
   const [isDraggingImages, setIsDraggingImages] = useState(false);
+  const galleryImages = (entry.imgs ?? [])
+    .map((image, index) => ({ image, index }))
+    .filter(({ image }) => Boolean(image.src));
+
+  const renderImage = (image: DictionaryImage, index: number) => {
+    if (!image.src) return null;
+
+    const src = dictionary(image.src);
+    const alt = image.alt || entry.word;
+
+    return (
+      <div
+        key={`${image.src}-${index}`}
+        className="relative size-55 max-w-full shrink-0"
+      >
+        <Image
+          src={src}
+          alt={alt}
+          width={220}
+          height={220}
+          className="object-contain"
+        />
+        <Button
+          ariaLabel={`Ampliar imagem de ${entry.word}`}
+          icon={<Search />}
+          onClick={() => setExpandedImage({ src, alt })}
+          className="absolute! right-2 top-2 z-10 size-9! bg-white/90! shadow-md"
+        />
+      </div>
+    );
+  };
 
   const startImageDrag = (event: PointerEvent<HTMLDivElement>) => {
     if (event.pointerType === "touch" || event.button !== 0) return;
@@ -142,42 +176,55 @@ export function DictionaryWordCard({
 
       {entry.examples?.length ? (
         <div className="mt-3 grid gap-2">
-          {entry.examples.slice(0, compact ? 2 : undefined).map((example, index) => (
-            <ActionTextRow
-              key={index}
-              as="div"
-              gap="gap-2"
-              className="text-sm"
-              action={example.enExample ? (
-                <Audio
-                  asButton
-                  src={
-                    session
-                      ? ttsAudioUrl(example.enExample, {
-                          folder: ttsFolder,
-                          name: `${ttsName}-example${index === 0 ? "" : `-${index + 1}`}`,
-                          kind: "example",
-                        })
-                      : ""
+          {entry.examples
+            .slice(0, compact ? 2 : undefined)
+            .map((example, index) => {
+              const exampleImage = example.img;
+
+              return (
+                <ActionTextRow
+                  key={index}
+                  as="div"
+                  gap="gap-2"
+                  className="text-sm"
+                  textAtTop
+                  action={
+                    example.enExample ? (
+                      <Audio
+                        asButton
+                        src={
+                          session
+                            ? ttsAudioUrl(example.enExample, {
+                                folder: ttsFolder,
+                                name: `${ttsName}-example${index === 0 ? "" : `-${index + 1}`}`,
+                                kind: "example",
+                              })
+                            : ""
+                        }
+                        fallbackText={example.enExample}
+                        speechLang="en-US"
+                        ariaLabel={`Play example: ${example.enExample}`}
+                        wrapperClassName="shrink-0"
+                      />
+                    ) : null
                   }
-                  fallbackText={example.enExample}
-                  speechLang="en-US"
-                  ariaLabel={`Play example: ${example.enExample}`}
-                  wrapperClassName="shrink-0"
-                />
-              ) : null}
-            >
-                {example.enExample && (
-                  <span>{example.enExample}</span>
-                )}
-                {example.ptExample && (
-                  <>
-                    <span> — </span>
-                    <Portuguese>{example.ptExample}</Portuguese>
-                  </>
-                )}
-            </ActionTextRow>
-          ))}
+                >
+                  <div className="grid gap-2">
+                    <div>
+                      {example.enExample && <span>{example.enExample}</span>}
+                      {example.ptExample && (
+                        <>
+                          <span> — </span>
+                          <Portuguese>{example.ptExample}</Portuguese>
+                        </>
+                      )}
+                    </div>
+                    {!compact && exampleImage &&
+                      renderImage(exampleImage, index)}
+                  </div>
+                </ActionTextRow>
+              );
+            })}
         </div>
       ) : null}
 
@@ -203,7 +250,7 @@ export function DictionaryWordCard({
             </div>
           ))}
 
-          {entry.imgs?.some((image) => image.src) && (
+          {galleryImages.length > 0 && (
             <div
               ref={imagesRef}
               onPointerDown={startImageDrag}
@@ -215,33 +262,9 @@ export function DictionaryWordCard({
                 isDraggingImages ? "cursor-grabbing" : "cursor-grab"
               }`}
             >
-              {entry.imgs
-                .filter((image) => Boolean(image.src))
-                .map((image, index) => {
-                  const src = dictionary(image.src!);
-                  const alt = image.alt || entry.word;
-
-                  return (
-                    <div
-                      key={`${image.src}-${index}`}
-                      className="relative size-55 max-w-full shrink-0"
-                    >
-                      <Image
-                        src={src}
-                        alt={alt}
-                        width={220}
-                        height={220}
-                        className="object-contain"
-                      />
-                      <Button
-                        ariaLabel={`Ampliar imagem de ${entry.word}`}
-                        icon={<Search />}
-                        onClick={() => setExpandedImage({ src, alt })}
-                        className="absolute! right-2 top-2 z-10 size-9! bg-white/90! shadow-md"
-                      />
-                    </div>
-                  );
-                })}
+              {galleryImages.map(({ image, index }) =>
+                renderImage(image, index),
+              )}
             </div>
           )}
         </>
