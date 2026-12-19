@@ -19251,5 +19251,57 @@
       { "word": "dyvour" },
       { "word": "dyvours" }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "dollop",
+        "phonetics": "/ˈdɒl.əp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, soft, shapeless amount of something, especially food such as cream, sauce, or butter",
+        "ptDefinition": "uma pequena porção irregular e macia de algo, especialmente comida como creme, molho ou manteiga",
+        "imgs": {
+          "src": "dollop.avif?v=1",
+          "alt": "Four spoons holding a dollop each of jam, cream, butter, and ice cream."
+        },
+        "examples": [
+          {
+            "enExample": "She added a dollop of jam to her toast.",
+            "ptExample": "Ela colocou uma colherada de geleia na torrada.",
+            "img": {
+              "src": "dollop-jam.avif?v=1",
+              "alt": "A hand spooning a dollop of jam onto a slice of toast at a kitchen table."
+            }
+          }
+        ],
+        "synonyms": ["blob", "lump", "spoonful"],
+        "seeAlso": ["scoop", "spoonful", "dab"],
+        "notes": [
+          {
+            "enNote": "Dollop is informal and usually describes soft food served with a spoon, like cream, yogurt, or sauce.",
+            "ptNote": "Dollop é informal e normalmente descreve comida macia servida com colher, como creme, iogurte ou molho."
+          }
+        ]
+      },
+      {
+        "word": "dollop",
+        "phonetics": "/ˈdɒl.əp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put a small, soft amount of something onto food or into a dish",
+        "ptDefinition": "colocar uma pequena porção macia de algo sobre a comida ou dentro de um prato",
+        "examples": [
+          {
+            "enExample": "Dollop the yogurt on top of the fruit and serve.",
+            "ptExample": "Coloque o iogurte por cima da fruta e sirva."
+          },
+          {
+            "enExample": "He dolloped sour cream onto each baked potato.",
+            "ptExample": "Ele colocou creme azedo em cada batata assada."
+          }
+        ],
+        "synonyms": ["spoon", "spread"],
+        "seeAlso": ["scoop", "spoonful"]
+      }
+    ]
   }
 ]

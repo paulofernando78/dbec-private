@@ -9,9 +9,10 @@ import { Button } from "@/components/ui/Button";
 import { Image } from "@/components/ui/Image";
 import { dictionary } from "@/helpers/content";
 import { useSession } from "@/hooks/useSession";
-import type {
-  DictionaryDefinition,
-  DictionaryImage,
+import {
+  dictionaryImages,
+  type DictionaryDefinition,
+  type DictionaryImage,
 } from "@/utils/loadDictionaryWord";
 import {
   dictionaryTtsFolder,
@@ -21,16 +22,12 @@ import {
 
 type DictionaryWordCardProps = {
   entry: DictionaryDefinition;
-  compact?: boolean;
 };
 
 const list = (value?: string[] | string) =>
   Array.isArray(value) ? value.filter(Boolean).join(", ") : value;
 
-export function DictionaryWordCard({
-  entry,
-  compact = false,
-}: DictionaryWordCardProps) {
+export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   const session = useSession();
   const ttsFolder = dictionaryTtsFolder(entry.word);
   const ttsName = ttsAudioName(entry.word);
@@ -45,7 +42,7 @@ export function DictionaryWordCard({
     startScrollLeft: number;
   } | null>(null);
   const [isDraggingImages, setIsDraggingImages] = useState(false);
-  const galleryImages = (entry.imgs ?? [])
+  const galleryImages = dictionaryImages(entry)
     .map((image, index) => ({ image, index }))
     .filter(({ image }) => Boolean(image.src));
 
@@ -132,53 +129,71 @@ export function DictionaryWordCard({
 
   return (
     <>
-      <article className="min-w-0 max-w-full rounded-xl bg-(--background) p-4 text-(--text-color)">
-      <header className="flex flex-wrap items-center gap-x-2 gap-y-1">
-        <div className="flex items-center gap-2">
-          <Audio
-            asButton
-            src={
-              session
-                ? ttsAudioUrl(entry.word, {
-                    folder: ttsFolder,
-                    name: ttsName,
-                    kind: "word",
-                  })
-                : ""
-            }
-            fallbackText={entry.word}
-            speechLang="en-US"
-            ariaLabel={`Play ${entry.word}`}
-            wrapperClassName="shrink-0"
-          />
-          <h3 className="font-black">{entry.word}</h3>
-        </div>
-        {entry.partOfSpeech && (
-          <span className="font-serif italic text-slate-500">
-            {entry.partOfSpeech}
-          </span>
-        )}
-        {entry.phonetics && (
-          <span className="font-serif text-blue-600 dark:text-blue-400">
-            {entry.phonetics}
-          </span>
-        )}
-      </header>
-
-      {(entry.enDefinition || entry.ptDefinition) && (
-        <div className="mt-2">
-          {entry.enDefinition && <p>{entry.enDefinition}</p>}
-          {entry.ptDefinition && (
-            <Portuguese>{entry.ptDefinition}</Portuguese>
+      <article className="flex flex-col gap-2 min-w-0 max-w-full rounded-xl bg-(--background) p-4 text-(--text-color)">
+        {/* word */}
+        <header className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <div className="flex items-center gap-2">
+            <Audio
+              asButton
+              src={
+                session
+                  ? ttsAudioUrl(entry.word, {
+                      folder: ttsFolder,
+                      name: ttsName,
+                      kind: "word",
+                    })
+                  : ""
+              }
+              fallbackText={entry.word}
+              speechLang="en-US"
+              ariaLabel={`Play ${entry.word}`}
+              wrapperClassName="shrink-0"
+            />
+            <h3 className="font-black">{entry.word}</h3>
+          </div>
+          {entry.partOfSpeech && (
+            <span className="font-serif italic text-slate-500">
+              {entry.partOfSpeech}
+            </span>
           )}
-        </div>
-      )}
+          {entry.phonetics && (
+            <span className="font-serif text-blue-600 dark:text-blue-400">
+              {entry.phonetics}
+            </span>
+          )}
+        </header>
 
-      {entry.examples?.length ? (
-        <div className="mt-3 grid gap-2">
-          {entry.examples
-            .slice(0, compact ? 2 : undefined)
-            .map((example, index) => {
+        {/* definitions */}
+        {(entry.enDefinition || entry.ptDefinition) && (
+          <div>
+            {entry.enDefinition && <p>{entry.enDefinition}</p>}
+            {entry.ptDefinition && (
+              <Portuguese>{entry.ptDefinition}</Portuguese>
+            )}
+          </div>
+        )}
+
+        {/* imgs */}
+        {galleryImages.length > 0 && (
+          <div
+            ref={imagesRef}
+            onPointerDown={startImageDrag}
+            onPointerMove={moveImageDrag}
+            onPointerUp={endImageDrag}
+            onPointerCancel={endImageDrag}
+            onDragStart={(event) => event.preventDefault()}
+            className={`mb-4 flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
+              isDraggingImages ? "cursor-grabbing" : "cursor-grab"
+            }`}
+          >
+            {galleryImages.map(({ image, index }) => renderImage(image, index))}
+          </div>
+        )}
+
+        {/* examples */}
+        {entry.examples?.length ? (
+          <div className="mb-3.25 grid gap-2">
+            {entry.examples.map((example, index) => {
               const exampleImage = example.img;
 
               return (
@@ -186,7 +201,6 @@ export function DictionaryWordCard({
                   key={index}
                   as="div"
                   gap="gap-2"
-                  className="text-sm"
                   textAtTop
                   action={
                     example.enExample ? (
@@ -224,50 +238,41 @@ export function DictionaryWordCard({
                 </ActionTextRow>
               );
             })}
-        </div>
-      ) : null}
-
-      {!compact && (
-        <>
-          <div className="mt-3 grid gap-1 text-sm">
-            {list(entry.synonyms) && (
-              <p><span className="font-serif font-bold">synonyms:</span> {list(entry.synonyms)}</p>
-            )}
-            {list(entry.antonyms) && (
-              <p><span className="font-serif font-bold">antonyms:</span> {list(entry.antonyms)}</p>
-            )}
-            {list(entry.seeAlso) && (
-              <p><span className="font-serif font-bold">see also:</span> {list(entry.seeAlso)}</p>
-            )}
           </div>
+        ) : null}
 
+        {/* synonyms / antonyms / see also / notes */}
+        <div className="flex flex-col gap-2 text-sm">
+          {/* synonyms */}
+          {list(entry.synonyms) && (
+            <p>
+              <span className="font-serif font-bold">synonyms:</span>{" "}
+              {list(entry.synonyms)}
+            </p>
+          )}
+          {/* antonyms */}
+          {list(entry.antonyms) && (
+            <p>
+              <span className="font-serif font-bold">antonyms:</span>{" "}
+              {list(entry.antonyms)}
+            </p>
+          )}
+          {/* see also */}
+          {list(entry.seeAlso) && (
+            <p>
+              <span className="font-serif font-bold">see also:</span>{" "}
+              {list(entry.seeAlso)}
+            </p>
+          )}
+          {/* notes */}
           {entry.notes?.map((note, index) => (
-            <div key={index} className="mt-3 text-sm">
+            <div key={index}>
               <span className="font-serif font-bold">note: </span>
               {note.enNote}{" "}
               {note.ptNote && <Portuguese>{note.ptNote}</Portuguese>}
             </div>
           ))}
-
-          {galleryImages.length > 0 && (
-            <div
-              ref={imagesRef}
-              onPointerDown={startImageDrag}
-              onPointerMove={moveImageDrag}
-              onPointerUp={endImageDrag}
-              onPointerCancel={endImageDrag}
-              onDragStart={(event) => event.preventDefault()}
-              className={`mt-3 flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain pb-2 ${
-                isDraggingImages ? "cursor-grabbing" : "cursor-grab"
-              }`}
-            >
-              {galleryImages.map(({ image, index }) =>
-                renderImage(image, index),
-              )}
-            </div>
-          )}
-        </>
-      )}
+        </div>
       </article>
 
       {expandedImage &&

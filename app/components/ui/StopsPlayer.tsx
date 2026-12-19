@@ -513,6 +513,7 @@ function SingleMediaStopsPlayer({
     null,
   );
   const replayEndRef = useRef<number | null>(null);
+  const replayStartRef = useRef<number | null>(null);
   const [error, setError] = useState(false);
   const [playbackRate, setPlaybackRate] = useState<1 | 0.75>(1);
   const playbackRateRef = useRef<1 | 0.75>(1);
@@ -631,6 +632,7 @@ function SingleMediaStopsPlayer({
     setIsReplaying(false);
     setReplayingStopIndex(null);
     replayEndRef.current = null;
+    replayStartRef.current = null;
 
     const stop = sortedStops[index];
 
@@ -732,6 +734,7 @@ function SingleMediaStopsPlayer({
       setIsReplaying(false);
       setReplayingStopIndex(null);
       replayEndRef.current = null;
+      replayStartRef.current = null;
     };
     const handleError = () => setError(true);
 
@@ -782,8 +785,18 @@ function SingleMediaStopsPlayer({
           replayEndRef.current = null;
           setIsReplaying(false);
           setReplayingStopIndex(null);
-          seek(replayEnd);
-          onTimeUpdateRef.current?.(replayEnd, total);
+          // Para no fim do trecho repetido, não no início do próximo: assim o
+          // destaque continua na passagem atual e o botão de repetir toca a
+          // mesma passagem outra vez. No áudio paramos um pouco antes, como na
+          // pausa de stop normal, para o trecho atual seguir ativo.
+          const replayStart = replayStartRef.current ?? 0;
+          replayStartRef.current = null;
+          const hold =
+            media.kind === "audio"
+              ? Math.max(replayStart, replayEnd - 0.05)
+              : replayEnd;
+          seek(hold);
+          onTimeUpdateRef.current?.(hold, total);
           return;
         }
 
@@ -809,6 +822,7 @@ function SingleMediaStopsPlayer({
         setIsReplaying(false);
         setReplayingStopIndex(null);
         replayEndRef.current = null;
+        replayStartRef.current = null;
         seek(pauseTime);
         onTimeUpdateRef.current?.(pauseTime, total);
         onStopRef.current?.(stop, crossed);
@@ -874,6 +888,7 @@ function SingleMediaStopsPlayer({
     setReplayingStopIndex(index);
     setIsReplaying(true);
     replayEndRef.current = end;
+    replayStartRef.current = start;
     seekAndPlay(Math.max(0, Math.min(start, end - 0.1)));
   };
 
@@ -968,6 +983,7 @@ function SingleMediaStopsPlayer({
               setIsReplaying(false);
               setReplayingStopIndex(null);
               replayEndRef.current = null;
+              replayStartRef.current = null;
               seekAndPlay(seconds);
             }}
           />

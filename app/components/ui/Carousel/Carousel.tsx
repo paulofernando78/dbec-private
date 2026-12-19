@@ -5,7 +5,11 @@ import {
   phonetics,
   type ContentValue,
 } from "@/helpers/content";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import {
+  loadDictionaryWord,
+  dictionaryImages,
+  type DictionaryImages,
+} from "@/utils/loadDictionaryWord";
 import { Text } from "@/components/content/Text";
 import { ChevronLeft, ChevronRight, Dot } from "lucide-react";
 import { Image } from "@/components/ui/Image";
@@ -28,9 +32,7 @@ type CarouselWord = {
 type ResolvedWord = {
   enDefinition?: string;
   phonetics?: string;
-  imgs?: {
-    src?: string;
-  }[];
+  imgs?: DictionaryImages;
 };
 
 const toPlainText = (value: unknown): string => {
@@ -136,7 +138,7 @@ export const Carousel = ({
 
   const currentResolvedSrc =
     currentImg?.word &&
-    resolvedWords[currentImg.word]?.imgs?.[currentImg.img ?? 0]?.src;
+    dictionaryImages(resolvedWords[currentImg.word])[currentImg.img ?? 0]?.src;
   const currentHasVisual = Boolean(
     currentImg?.src || currentImg?.dictionary || currentResolvedSrc,
   );
@@ -312,7 +314,8 @@ export const Carousel = ({
         >
           {finalWords.map((word, index) => {
             const resolvedSrc =
-              resolvedWords[word.word ?? ""]?.imgs?.[word.img ?? 0]?.src;
+              dictionaryImages(resolvedWords[word.word ?? ""])[word.img ?? 0]
+                ?.src;
             const hasVisual = Boolean(
               word.src || word.dictionary || (word.word && resolvedSrc),
             );

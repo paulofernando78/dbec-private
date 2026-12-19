@@ -3,7 +3,10 @@
 import styles from "./Carousel.module.css";
 
 import { dictionary } from "@/helpers/content";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import {
+  loadDictionaryWord,
+  dictionaryImages,
+} from "@/utils/loadDictionaryWord";
 import { Image } from "@/components/atoms/Image";
 
 import { useState, useRef, useEffect } from "react";
@@ -96,7 +99,7 @@ export const Carousel = ({ imgs = [] }) => {
               {img.word && resolvedWords[img.word] && (
                 <Image
                   src={dictionary(
-                    resolvedWords[img.word]?.imgs?.[
+                    dictionaryImages(resolvedWords[img.word])[
                       img.img ?? 0
                     ]?.src
                   )}

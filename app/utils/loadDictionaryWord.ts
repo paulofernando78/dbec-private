@@ -19,6 +19,20 @@ export type DictionaryImage = {
   alt?: string;
 };
 
+// O verbete aceita uma imagem única (`"imgs": { "src": "", "alt": "" }`,
+// declarada logo depois de `ptDefinition` e antes de `examples`) ou a lista
+// usada pelos verbetes que têm mais de uma imagem.
+export type DictionaryImages = DictionaryImage | DictionaryImage[];
+
+// Normaliza `imgs` para lista, já que o mesmo campo aparece nos dois formatos.
+export const dictionaryImages = (
+  entry?: { imgs?: DictionaryImages } | null,
+): DictionaryImage[] => {
+  const images = entry?.imgs;
+  if (!images) return [];
+  return Array.isArray(images) ? images.filter(Boolean) : [images];
+};
+
 export type DictionaryDefinition = {
   word: string;
   // Quando o verbete é uma flexão (“took”, “taken”), guarda o verbo base
@@ -33,7 +47,7 @@ export type DictionaryDefinition = {
   antonyms?: string[] | string;
   seeAlso?: string[] | string;
   notes?: DictionaryNote[];
-  imgs?: DictionaryImage[];
+  imgs?: DictionaryImages;
 };
 
 type DictionaryEntry = {

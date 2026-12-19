@@ -4,7 +4,11 @@ import { Button } from "@/components/ui/Button";
 import { Image } from "@/components/ui/Image/";
 import { dictionary } from "@/helpers/content";
 
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import {
+  loadDictionaryWord,
+  dictionaryImages,
+  type DictionaryImages,
+} from "@/utils/loadDictionaryWord";
 
 import { RotateCcw } from "lucide-react";
 
@@ -16,15 +20,10 @@ export type GuessWord = {
   meaning?: string;
 };
 
-type DictionaryImage = {
-  src?: string;
-  alt?: string;
-};
-
 type DictionaryWord = {
   word: string;
   enDefinition?: string;
-  imgs?: DictionaryImage[];
+  imgs?: DictionaryImages;
 };
 
 export type GuessProps = {
@@ -175,7 +174,7 @@ export const Guess = ({ words }: GuessProps) => {
   if (!words.length) return null;
   if (!selected || !currentWord) return <span>Loading...</span>;
 
-  const dictionaryImage = selected.imgs?.[currentWord.img ?? 0];
+  const dictionaryImage = dictionaryImages(selected)[currentWord.img ?? 0];
   const imageSrc = currentWord.src ?? dictionaryImage?.src;
   const imageAlt = currentWord.alt ?? dictionaryImage?.alt ?? selected.word;
   const meaning = currentWord.meaning ?? selected.enDefinition;

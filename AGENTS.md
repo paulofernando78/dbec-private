@@ -52,6 +52,7 @@
 - Every inflected form in the dictionary shows its base word: `teeth` appears as “plural of tooth” and the `tooth` entry follows it. Generated forms are built at runtime from `shared/scrabble/inflections.mjs` plus `app/data/dictionary/irregular-verbs.json`; never add a raw entry that only repeats an inflection.
 - Older entries that already describe an inflection in `partOfSpeech` or `enDefinition` (“past tense of ask”) get `baseWord` derived automatically, so a new inflection entry only needs the headword, `baseWord`, phonetics, part of speech, definitions and examples.
 - After changing `shared/scrabble/inflections.mjs`, run `npm run lexicon:scrabble`, `npm run test:scrabble` and `npm run typecheck`.
+- A dictionary entry declares `imgs` right after `ptDefinition` and before `examples`. `imgs` accepts either one image object (`"imgs": { "src": "", "alt": "" }`, one image per word) or the older array for words with more than one image; read it through `dictionaryImages()` from `app/utils/loadDictionaryWord.ts`. Each example keeps its own single `img`.
 
 # Content data
 

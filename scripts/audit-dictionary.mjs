@@ -55,7 +55,13 @@ for (const entry of entries) {
     errors.push(`${label}: phonetics fora do padrão /.../: ${entry.phonetics}`);
   }
 
-  for (const image of entry.imgs ?? []) {
+  // `imgs` aceita uma imagem única (`{ src, alt }`) ou uma lista delas.
+  const images = Array.isArray(entry.imgs)
+    ? entry.imgs
+    : entry.imgs
+      ? [entry.imgs]
+      : [];
+  for (const image of images) {
     if (!image.src?.trim()) continue;
     if (!image.alt?.trim()) errors.push(`${label}: imagem sem alt`);
     const src = image.src.split("?")[0];

@@ -6,7 +6,7 @@ import {
 
 import { Image } from "@/components/ui/Image";
 import { dictionary } from "@/helpers/content";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import { loadDictionaryWord, dictionaryImages } from "@/utils/loadDictionaryWord";
 
 import { FlipHorizontal2 } from "lucide-react";
 
@@ -59,7 +59,7 @@ const resolveCardImage = async (
   }
 
   const entry = await loadDictionaryWord(value);
-  const firstImage = entry?.imgs?.[0];
+  const firstImage = dictionaryImages(entry)[0];
 
   if (!firstImage?.src) {
     return null;

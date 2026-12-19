@@ -6,7 +6,7 @@ import { Image } from "@/components/atoms/Image";
 
 import { Flip } from "@/lib/svg-imports";
 import { dictionary } from "@/helpers/content";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import { loadDictionaryWord, dictionaryImages } from "@/utils/loadDictionaryWord";
 
 const isDirectImageSrc = (value = "") => value.startsWith("/");
 
@@ -21,7 +21,7 @@ const resolveCardImage = async (value, fallbackAlt) => {
   }
 
   const entry = await loadDictionaryWord(value);
-  const firstImage = entry?.imgs?.[0];
+  const firstImage = dictionaryImages(entry)[0];
 
   if (!firstImage?.src) {
     return null;

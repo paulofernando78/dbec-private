@@ -5,7 +5,10 @@ import { Phonetics } from "@/components/content/Phonetics";
 import { FlipCards, type FlipCardItem } from "@/components/content/FlipCards";
 import { Button } from "@/components/ui/Button";
 import { dictionary } from "@/helpers/content";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import {
+  loadDictionaryWord,
+  dictionaryImages,
+} from "@/utils/loadDictionaryWord";
 import { shuffle } from "@/utils/shuffle";
 
 type ReviewWord = {
@@ -49,7 +52,7 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
     Promise.all(
       words.map(async (item): Promise<FlipCardItem> => {
         const entry = await loadDictionaryWord(item.word);
-        const image = entry?.imgs?.[item.img ?? 0];
+        const image = dictionaryImages(entry)[item.img ?? 0];
         const phonetic = item.phonetic ?? entry?.phonetics ?? "";
         const meaning =
           entry?.enDefinition ?? `Review the meaning of “${item.word}”.`;
