@@ -148,11 +148,18 @@ function ActivityBlock({
   );
 }
 
-export function GetReadyStep({ data }: { data: GetReadyData }) {
+export function GetReadyStep({
+  data,
+  groupPossibleAnswers = false,
+}: {
+  data: GetReadyData;
+  groupPossibleAnswers?: boolean;
+}) {
   const [currentImage, setCurrentImage] = useState(0);
-  const [visibleDiscussAnswers, setVisibleDiscussAnswers] = useState<Set<string>>(
-    new Set(),
-  );
+  const [visibleDiscussAnswers, setVisibleDiscussAnswers] = useState<
+    Set<string>
+  >(new Set());
+  const [showPossibleAnswers, setShowPossibleAnswers] = useState(false);
   const carouselRef = useRef<HTMLDivElement>(null);
   const drag = useRef({ active: false, startX: 0, scrollLeft: 0 });
 
@@ -291,64 +298,149 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
               <div className="mb-4 flex items-center gap-4">
                 <h4 className="font-black uppercase tracking-wide">Discuss</h4>
                 {data.slides[currentImage].discuss.interaction?.length ? (
-                  <div className="flex items-center gap-1.5" aria-label="Interaction">
-                    {data.slides[currentImage].discuss.interaction.map((interaction, index) => {
-                      const interactionDetails = {
-                        pairs: { label: "Pairs or small groups", Icon: Users },
-                        "teacher-class": { label: "Teacher and class", Icon: Presentation },
-                      } as const;
-                      const { label, Icon } = interactionDetails[interaction];
-                      const tooltipId = `get-ready-discuss-${interaction}`;
-                      return (
-                        <div key={interaction} className="flex items-center gap-1.5">
-                          {index > 0 ? <ChevronRight aria-hidden="true" className="size-3.5 text-slate-400" /> : null}
-                          <span className="group relative">
-                            <span tabIndex={0} aria-label={label} aria-describedby={tooltipId} className="grid size-7 place-items-center rounded-full bg-slate-200 text-slate-600 outline-none transition-colors hover:bg-slate-300 focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2">
-                              <Icon aria-hidden="true" className="size-4" />
+                  <div
+                    className="flex items-center gap-1.5"
+                    aria-label="Interaction"
+                  >
+                    {data.slides[currentImage].discuss.interaction.map(
+                      (interaction, index) => {
+                        const interactionDetails = {
+                          pairs: {
+                            label: "Pairs or small groups",
+                            Icon: Users,
+                          },
+                          "teacher-class": {
+                            label: "Teacher and class",
+                            Icon: Presentation,
+                          },
+                        } as const;
+                        const { label, Icon } = interactionDetails[interaction];
+                        const tooltipId = `get-ready-discuss-${interaction}`;
+                        return (
+                          <div
+                            key={interaction}
+                            className="flex items-center gap-1.5"
+                          >
+                            {index > 0 ? (
+                              <ChevronRight
+                                aria-hidden="true"
+                                className="size-3.5 text-slate-400"
+                              />
+                            ) : null}
+                            <span className="group relative">
+                              <span
+                                tabIndex={0}
+                                aria-label={label}
+                                aria-describedby={tooltipId}
+                                className="grid size-7 place-items-center rounded-full bg-slate-200 text-slate-600 outline-none transition-colors hover:bg-slate-300 focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2"
+                              >
+                                <Icon aria-hidden="true" className="size-4" />
+                              </span>
+                              <span
+                                id={tooltipId}
+                                role="tooltip"
+                                className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 rounded-md bg-slate-800 px-2 py-1 text-xs font-semibold whitespace-nowrap text-white opacity-0 shadow-md transition-opacity duration-100 group-hover:opacity-100 group-focus-within:opacity-100"
+                              >
+                                {label}
+                              </span>
                             </span>
-                            <span id={tooltipId} role="tooltip" className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 rounded-md bg-slate-800 px-2 py-1 text-xs font-semibold whitespace-nowrap text-white opacity-0 shadow-md transition-opacity duration-100 group-hover:opacity-100 group-focus-within:opacity-100">{label}</span>
-                          </span>
-                        </div>
-                      );
-                    })}
+                          </div>
+                        );
+                      },
+                    )}
                   </div>
                 ) : null}
               </div>
-              <ul className="grid gap-3">
+              <ul className="grid bg-(--background) p-2 rounded-xl">
                 {data.slides[currentImage].discuss.questions.map((question) => {
-                  const answerVisible = visibleDiscussAnswers.has(question.prompt);
+                  const answerVisible = groupPossibleAnswers
+                    ? showPossibleAnswers
+                    : visibleDiscussAnswers.has(question.prompt);
                   const supportIsAlwaysVisible = question.support
                     ? isAlwaysVisibleSupport(question.support)
                     : false;
                   return (
-                    <li key={question.prompt} className="rounded-xl bg-(--background) p-3 text-slate-800">
+                    <li
+                      key={question.prompt}
+                      className="rounded-xl p-2 text-slate-800"
+                    >
                       <div className="grid grid-cols-[auto_1fr] items-center gap-x-2 gap-y-3">
-                        <Audio asButton src="" fallbackText={question.prompt} speechLang="en-US" ariaLabel={`Play ${question.prompt}`} />
+                        <Audio
+                          asButton
+                          src=""
+                          fallbackText={question.prompt}
+                          speechLang="en-US"
+                          ariaLabel={`Play ${question.prompt}`}
+                        />
                         <p className="font-semibold">{question.prompt}</p>
-                        {question.support?.length && !supportIsAlwaysVisible ? (
+                        {!groupPossibleAnswers &&
+                        question.support?.length &&
+                        !supportIsAlwaysVisible ? (
                           <Button
-                            ariaLabel={answerVisible ? "Hide answer" : "Show answer"}
+                            ariaLabel={
+                              answerVisible ? "Hide answer" : "Show answer"
+                            }
                             pressed={answerVisible}
-                            onClick={() => setVisibleDiscussAnswers((current) => {
-                              const next = new Set(current);
-                              if (answerVisible) next.delete(question.prompt);
-                              else next.add(question.prompt);
-                              return next;
-                            })}
-                            icon={answerVisible ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
+                            onClick={() =>
+                              setVisibleDiscussAnswers((current) => {
+                                const next = new Set(current);
+                                if (answerVisible) next.delete(question.prompt);
+                                else next.add(question.prompt);
+                                return next;
+                              })
+                            }
+                            icon={
+                              answerVisible ? (
+                                <EyeOff aria-hidden="true" />
+                              ) : (
+                                <Eye aria-hidden="true" />
+                              )
+                            }
                           />
-                        ) : question.support?.length ? (
+                        ) : !groupPossibleAnswers &&
+                          question.support?.length ? (
                           <span aria-hidden="true" />
                         ) : null}
                         {question.support?.length &&
                         (answerVisible || supportIsAlwaysVisible) ? (
-                          <p>{question.support.join(" / ")}</p>
+                          <p className="col-start-2">
+                            {question.support.join(" / ")}
+                          </p>
                         ) : null}
                       </div>
                     </li>
                   );
                 })}
               </ul>
+              {groupPossibleAnswers &&
+              data.slides[currentImage].discuss.questions.some(
+                (question) =>
+                  question.support?.length &&
+                  !isAlwaysVisibleSupport(question.support),
+              ) ? (
+                <div className="mt-3">
+                  <Button
+                    ariaLabel={
+                      showPossibleAnswers
+                        ? "Hide possible answers"
+                        : "Show possible answers"
+                    }
+                    pressed={showPossibleAnswers}
+                    onClick={() =>
+                      setShowPossibleAnswers((current) => !current)
+                    }
+                    icon={
+                      showPossibleAnswers ? (
+                        <EyeOff aria-hidden="true" />
+                      ) : (
+                        <Eye aria-hidden="true" />
+                      )
+                    }
+                  >
+                    Possible answers
+                  </Button>
+                </div>
+              ) : null}
             </section>
           ) : null}
         </div>
@@ -358,7 +450,10 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
           <h4 className="mb-2 font-black">Discuss</h4>
           <ul className="grid gap-3">
             {data.slides[currentImage].questions.map((question) => (
-              <li key={question.prompt} className="rounded-xl bg-(--background) p-3">
+              <li
+                key={question.prompt}
+                className="rounded-xl bg-(--background) p-3"
+              >
                 <p className="font-semibold">{question.prompt}</p>
                 {question.support?.length &&
                 question.supportDisplay === "bullets" ? (

@@ -1,12 +1,29 @@
-import { useEffect, useState, type ComponentProps, type ComponentType } from "react";
+import {
+  useEffect,
+  useState,
+  type ComponentProps,
+  type ComponentType,
+} from "react";
 import { useNavigate } from "react-router";
 
-import { EverydayFullAudio, EverydayStepAudio } from "@/components/content/EverydayAudio";
+import {
+  EverydayFullAudio,
+  EverydayStepAudio,
+} from "@/components/content/EverydayAudio";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
-import { EverydayPractice, EverydayRetell } from "@/components/content/EverydayPractice";
+import {
+  EverydayPractice,
+  EverydayRetell,
+} from "@/components/content/EverydayPractice";
 import { PageHeader } from "@/components/content/PageHeader";
-import { KeyVocabulary, type KeyVocabularyGroup } from "@/components/content/KeyVocabulary";
-import { SpecialAttention, type SpecialAttentionNote } from "@/components/content/SpecialAttention";
+import {
+  KeyVocabulary,
+  type KeyVocabularyGroup,
+} from "@/components/content/KeyVocabulary";
+import {
+  SpecialAttention,
+  type SpecialAttentionNote,
+} from "@/components/content/SpecialAttention";
 import { LessonSteps } from "@/components/content/LessonSteps";
 import { GetReadyStep } from "@/components/course/steps/GetReadyStep";
 import type { GetReadyData } from "@/data/learn/course/lesson-step-types";
@@ -98,7 +115,10 @@ export type EverydayLessonSection =
       /** Slides no mesmo formato do Get Ready do Course (imagem + Discuss). */
       slides: GetReadyData["slides"];
     })
-  | (EverydayLessonSectionMeta & { type: "skeleton"; id: EverydayLessonSectionKey })
+  | (EverydayLessonSectionMeta & {
+      type: "skeleton";
+      id: EverydayLessonSectionKey;
+    })
   | {
       type: "custom";
       component: ComponentType<EverydayLessonSlotProps>;
@@ -207,7 +227,11 @@ export function EverydayStepGrid({
                 index={index + offset}
                 sentence={everydaySentence(step.sentence)}
               />
-              <p className={isWeather ? "font-bold leading-snug" : "mt-2 font-semibold"}>
+              <p
+                className={
+                  isWeather ? "font-bold leading-snug" : "mt-2 font-semibold"
+                }
+              >
                 <span className="mr-2">{number}.</span>
                 <InlineRichContent
                   value={everydaySentenceContent(step.sentence)}
@@ -238,7 +262,10 @@ type EverydayStepImagesProps = {
 };
 
 /** Sequência só com as imagens dos passos, sem texto nem áudio. */
-export function EverydayStepImages({ steps, columns = 3 }: EverydayStepImagesProps) {
+export function EverydayStepImages({
+  steps,
+  columns = 3,
+}: EverydayStepImagesProps) {
   return (
     <ol
       className={`grid gap-4 sm:grid-cols-2 ${
@@ -299,12 +326,10 @@ export function EverydayLesson({
       page.section.type === "practice" ||
       page.section.type === "key-vocabulary",
   );
-  const checkableSignature = checkableSteps
-    .map((page) => page.slug)
-    .join("|");
-  const [stepCompletion, setStepCompletion] = useState<
-    Record<string, boolean>
-  >({});
+  const checkableSignature = checkableSteps.map((page) => page.slug).join("|");
+  const [stepCompletion, setStepCompletion] = useState<Record<string, boolean>>(
+    {},
+  );
 
   const reportStepCompletion = (slug: string) => (complete: boolean) =>
     setStepCompletion((previous) =>
@@ -330,9 +355,7 @@ export function EverydayLesson({
       description={lesson.description}
       trail={[
         { label: "Everyday Activities", to: "/everyday-activities" },
-        ...(currentPage
-          ? [{ label: meta.lessonTitle, to: lesson.href }]
-          : []),
+        ...(currentPage ? [{ label: meta.lessonTitle, to: lesson.href }] : []),
       ]}
       trailTitle={currentPage?.label}
     />
@@ -422,14 +445,13 @@ export function EverydayLesson({
         );
 
       case "retell":
-        return (
-          <EverydayRetell id={section.id} steps={section.steps} />
-        );
+        return <EverydayRetell id={section.id} steps={section.steps} />;
 
       case "get-ready":
         return (
           <section id={slug} className="scroll-mt-4">
             <GetReadyStep
+              groupPossibleAnswers
               data={{
                 type: "get-ready",
                 slug,
