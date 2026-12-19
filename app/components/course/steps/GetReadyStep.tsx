@@ -1,11 +1,4 @@
-import {
-  ChevronLeft,
-  ChevronRight,
-  Eye,
-  EyeOff,
-  Presentation,
-  Users,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight, Presentation, Users } from "lucide-react";
 import { Fragment, useRef, useState, type PointerEvent } from "react";
 
 import { Audio } from "@/components/ui/Audio";
@@ -32,7 +25,7 @@ function ActivityBlock({
   title: "Answer" | "Discuss";
   activity: GetReadyActivity;
 }) {
-  const [visibleAnswers, setVisibleAnswers] = useState<Set<string>>(new Set());
+  const [showAnswers, setShowAnswers] = useState(false);
   const interactionDetails = {
     pairs: {
       label: "Pairs or small groups",
@@ -86,7 +79,7 @@ function ActivityBlock({
       </div>
       <ul className="grid gap-3">
         {activity.questions.map((question, index) => {
-          const answerIsVisible = visibleAnswers.has(question.prompt);
+          const answerIsVisible = showAnswers;
           const supportIsAlwaysVisible = question.support
             ? isAlwaysVisibleSupport(question.support)
             : false;
@@ -102,39 +95,12 @@ function ActivityBlock({
                     ariaLabel={`Play ${question.prompt}`}
                   />
                   <p className="font-semibold">{question.prompt}</p>
-                  {question.support?.length && !supportIsAlwaysVisible ? (
-                    <Button
-                      ariaLabel={
-                        answerIsVisible ? "Hide answer" : "Show answer"
-                      }
-                      pressed={answerIsVisible}
-                      onClick={() => {
-                        setVisibleAnswers((current) => {
-                          const next = new Set(current);
-                          if (answerIsVisible) next.delete(question.prompt);
-                          else next.add(question.prompt);
-                          return next;
-                        });
-                      }}
-                      icon={
-                        answerIsVisible ? (
-                          <EyeOff aria-hidden="true" />
-                        ) : (
-                          <Eye aria-hidden="true" />
-                        )
-                      }
-                    />
-                  ) : question.support?.length ? (
-                    <span aria-hidden="true" />
-                  ) : null}
                   {(answerIsVisible || supportIsAlwaysVisible) &&
                   question.support?.length ? (
-                    <p className="font-normal">
+                    <p className="col-start-2 font-normal">
                       {question.support.join(" / ")}
                     </p>
-                  ) : (
-                    <span aria-hidden="true" />
-                  )}
+                  ) : null}
                 </div>
               </li>
               {title === "Answer" && index < activity.questions.length - 1 ? (
@@ -144,21 +110,28 @@ function ActivityBlock({
           );
         })}
       </ul>
+      {activity.questions.some(
+        (question) =>
+          question.support?.length && !isAlwaysVisibleSupport(question.support),
+      ) ? (
+        <div className="mt-3">
+          <Button
+            ariaLabel={
+              showAnswers ? "Hide possible answers" : "Show possible answers"
+            }
+            pressed={showAnswers}
+            onClick={() => setShowAnswers((current) => !current)}
+          >
+            Possible answers
+          </Button>
+        </div>
+      ) : null}
     </section>
   );
 }
 
-export function GetReadyStep({
-  data,
-  groupPossibleAnswers = false,
-}: {
-  data: GetReadyData;
-  groupPossibleAnswers?: boolean;
-}) {
+export function GetReadyStep({ data }: { data: GetReadyData }) {
   const [currentImage, setCurrentImage] = useState(0);
-  const [visibleDiscussAnswers, setVisibleDiscussAnswers] = useState<
-    Set<string>
-  >(new Set());
   const [showPossibleAnswers, setShowPossibleAnswers] = useState(false);
   const carouselRef = useRef<HTMLDivElement>(null);
   const drag = useRef({ active: false, startX: 0, scrollLeft: 0 });
@@ -353,9 +326,7 @@ export function GetReadyStep({
               </div>
               <ul className="grid bg-(--background) p-2 rounded-xl mb-4">
                 {data.slides[currentImage].discuss.questions.map((question) => {
-                  const answerVisible = groupPossibleAnswers
-                    ? showPossibleAnswers
-                    : visibleDiscussAnswers.has(question.prompt);
+                  const answerVisible = showPossibleAnswers;
                   const supportIsAlwaysVisible = question.support
                     ? isAlwaysVisibleSupport(question.support)
                     : false;
@@ -373,34 +344,6 @@ export function GetReadyStep({
                           ariaLabel={`Play ${question.prompt}`}
                         />
                         <p className="font-semibold">{question.prompt}</p>
-                        {!groupPossibleAnswers &&
-                        question.support?.length &&
-                        !supportIsAlwaysVisible ? (
-                          <Button
-                            ariaLabel={
-                              answerVisible ? "Hide answer" : "Show answer"
-                            }
-                            pressed={answerVisible}
-                            onClick={() =>
-                              setVisibleDiscussAnswers((current) => {
-                                const next = new Set(current);
-                                if (answerVisible) next.delete(question.prompt);
-                                else next.add(question.prompt);
-                                return next;
-                              })
-                            }
-                            icon={
-                              answerVisible ? (
-                                <EyeOff aria-hidden="true" />
-                              ) : (
-                                <Eye aria-hidden="true" />
-                              )
-                            }
-                          />
-                        ) : !groupPossibleAnswers &&
-                          question.support?.length ? (
-                          <span aria-hidden="true" />
-                        ) : null}
                         {question.support?.length &&
                         (answerVisible || supportIsAlwaysVisible) ? (
                           <p className="col-start-2">
@@ -412,8 +355,7 @@ export function GetReadyStep({
                   );
                 })}
               </ul>
-              {groupPossibleAnswers &&
-              data.slides[currentImage].discuss.questions.some(
+              {data.slides[currentImage].discuss.questions.some(
                 (question) =>
                   question.support?.length &&
                   !isAlwaysVisibleSupport(question.support),
@@ -428,13 +370,6 @@ export function GetReadyStep({
                     pressed={showPossibleAnswers}
                     onClick={() =>
                       setShowPossibleAnswers((current) => !current)
-                    }
-                    icon={
-                      showPossibleAnswers ? (
-                        <EyeOff aria-hidden="true" />
-                      ) : (
-                        <Eye aria-hidden="true" />
-                      )
                     }
                   >
                     Possible answers

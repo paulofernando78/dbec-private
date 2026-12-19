@@ -451,7 +451,6 @@ export function EverydayLesson({
         return (
           <section id={slug} className="scroll-mt-4">
             <GetReadyStep
-              groupPossibleAnswers
               data={{
                 type: "get-ready",
                 slug,
