@@ -294,7 +294,7 @@ export function GetReadyStep({
             />
           ) : null}
           {data.slides[currentImage].discuss ? (
-            <section className="rounded-xl bg-(--surface) p-4">
+            <section className="rounded-xl bg-(--surface)">
               <div className="mb-4 flex items-center gap-4">
                 <h4 className="font-black uppercase tracking-wide">Discuss</h4>
                 {data.slides[currentImage].discuss.interaction?.length ? (
@@ -351,7 +351,7 @@ export function GetReadyStep({
                   </div>
                 ) : null}
               </div>
-              <ul className="grid bg-(--background) p-2 rounded-xl">
+              <ul className="grid bg-(--background) p-2 rounded-xl mb-4">
                 {data.slides[currentImage].discuss.questions.map((question) => {
                   const answerVisible = groupPossibleAnswers
                     ? showPossibleAnswers
@@ -418,7 +418,7 @@ export function GetReadyStep({
                   question.support?.length &&
                   !isAlwaysVisibleSupport(question.support),
               ) ? (
-                <div className="mt-3">
+                <div>
                   <Button
                     ariaLabel={
                       showPossibleAnswers
