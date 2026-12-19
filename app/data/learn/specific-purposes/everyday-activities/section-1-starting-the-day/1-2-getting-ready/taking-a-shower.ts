@@ -151,7 +151,6 @@ export const showerSteps = [
 
 /** Fill in the blanks: as mesmas frases do LISTEN, só os verbos em lacuna. */
 export const showerVerbBlanks = {
-  instruction: "Complete the shower routine with the verbs in the box.",
   blocks: [
     {
       block: [

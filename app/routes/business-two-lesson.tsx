@@ -58,7 +58,6 @@ export default function BusinessTwoLesson() {
           {reviewFillInTheBlanks && hasFillInTheBlanks(reviewFillInTheBlanks) && (
             <Card title="Complete the Sentences" className="mt-4">
               <FillInTheBlanks
-                instruction="Complete each sentence by typing the missing word or words."
                 exercise={reviewFillInTheBlanks}
               />
             </Card>
@@ -85,7 +84,6 @@ export default function BusinessTwoLesson() {
             {dialogueFillInTheBlanks && hasFillInTheBlanks(dialogueFillInTheBlanks) && (
               <Card title="Complete the Expressions" className="mt-4">
                 <FillInTheBlanks
-                  instruction="Complete each line by typing the expression you heard."
                   exercise={dialogueFillInTheBlanks}
                 />
               </Card>

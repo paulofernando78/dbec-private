@@ -1,4 +1,11 @@
-import { useEffect, useState, type ChangeEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ChangeEvent,
+  type ReactNode,
+} from "react";
 
 import { Card } from "@/components/ui/Card";
 import { Audio } from "@/components/ui/Audio";
@@ -25,9 +32,10 @@ type FillInTheBlanksExercise = {
 
 type FillInTheBlanksProps = {
   showWordBank?: boolean;
-  instruction: string;
   numbered?: boolean;
   exercise?: FillInTheBlanksExercise;
+  /** MP3s por bloco; quando ausentes ou com erro, cai na voz do navegador. */
+  audioSources?: readonly (string | undefined)[];
   onCompletionChange?: (complete: boolean) => void;
 };
 
@@ -80,11 +88,71 @@ const buildDescription = (
   return shuffleItems([...new Set(items)]).join(" • ");
 };
 
+/**
+ * Alinha o play ao centro quando a frase ocupa uma linha e ao topo quando
+ * quebra em mais de uma linha.
+ */
+function FillBlankRow({
+  play,
+  children,
+}: {
+  play?: ReactNode;
+  children: ReactNode;
+}) {
+  const textRef = useRef<HTMLDivElement>(null);
+  const [wrapped, setWrapped] = useState(false);
+
+  useLayoutEffect(() => {
+    const element = textRef.current;
+    if (!element) return;
+
+    const measure = () => {
+      const lineHeight = Number.parseFloat(
+        window.getComputedStyle(element).lineHeight,
+      );
+
+      if (!Number.isFinite(lineHeight)) return;
+
+      const range = document.createRange();
+      range.selectNodeContents(element);
+
+      const tops = [...range.getClientRects()]
+        .map((rect) => rect.top)
+        .sort((a, b) => a - b);
+
+      const lineCount = tops.filter(
+        (top, index) => index === 0 || top - tops[index - 1] > lineHeight / 2,
+      ).length;
+
+      setWrapped(lineCount > 1);
+    };
+
+    measure();
+
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      className={`flex ${wrapped ? "items-start" : "items-center"} gap-1 rounded-xl bg-white p-4`}
+    >
+      {play && <div>{play}</div>}
+
+      <div ref={textRef} className="ml-1 min-w-0 flex-1 leading-relaxed translate-y-[0.15rem]">
+        {children}
+      </div>
+    </div>
+  );
+}
+
 export const FillInTheBlanks = ({
   showWordBank = true,
-  instruction,
   numbered = true,
   exercise,
+  audioSources,
   onCompletionChange,
 }: FillInTheBlanksProps) => {
   const descriptionText = exercise?.description;
@@ -169,21 +237,32 @@ export const FillInTheBlanks = ({
 
     setResults(newResults);
     setTotalScore(score);
-    setCrossWords(correctWords)
+    setCrossWords(correctWords);
     setChecked(true);
     onCompletionChange?.(totalBlanks > 0 && score === totalBlanks);
-    recordExerciseAttempt(`${instruction} · ${blocks[0]?.block?.find((item) => item.text)?.text ?? ""}`, blocks.flatMap((block, blockIndex) =>
-      (block.block || []).flatMap((item, itemIndex) => {
-        if (!item.blank) return [];
-        const key = `${blockIndex}-${itemIndex}`;
-        return [{
-          question: (block.block || []).map((part) => part.blank ? "___" : part.text || "").join("").slice(0, 500),
-          response: answers[key]?.trim() || "No answer",
-          correctAnswer: (Array.isArray(item.blank) ? item.blank : [item.blank]).join(" / "),
-          correct: newResults[key],
-        }];
-      }),
-    ));
+    recordExerciseAttempt(
+      `Complete the sentences with the verbs in the box. · ${blocks[0]?.block?.find((item) => item.text)?.text ?? ""}`,
+      blocks.flatMap((block, blockIndex) =>
+        (block.block || []).flatMap((item, itemIndex) => {
+          if (!item.blank) return [];
+          const key = `${blockIndex}-${itemIndex}`;
+          return [
+            {
+              question: (block.block || [])
+                .map((part) => (part.blank ? "___" : part.text || ""))
+                .join("")
+                .slice(0, 500),
+              response: answers[key]?.trim() || "No answer",
+              correctAnswer: (Array.isArray(item.blank)
+                ? item.blank
+                : [item.blank]
+              ).join(" / "),
+              correct: newResults[key],
+            },
+          ];
+        }),
+      ),
+    );
   };
 
   const handleReset = () => {
@@ -205,7 +284,12 @@ export const FillInTheBlanks = ({
 
   return (
     <div className="flex flex-col gap-4 mb-4">
-      <p className="font-bold">{instruction}</p>
+      <header className="mb-">
+        <h3 className="mb-4 text-lg font-bold">Fill in the Blanks</h3>
+        <p className="font-bold">
+          Complete the sentences with the verbs in the box.
+        </p>
+      </header>
       {showWordBank && description && (
         <Card maxContent>
           <div className="flex flex-wrap">
@@ -257,73 +341,73 @@ export const FillInTheBlanks = ({
             .join("");
 
           return (
-            <div key={bsIndex} className="block">
-              <div className="flex items-start gap-1 rounded-xl bg-white p-4">
-                {checked && results[blankKey] && audioSentence && (
-                  <Audio src={audioSentence} className="mt-[0.38rem]" />
-                )}
+            <FillBlankRow
+              key={bsIndex}
+              play={
+                checked && results[blankKey] && audioSentence ? (
+                  <Audio
+                    asButton
+                    src={audioSources?.[bsIndex] ?? audioSentence}
+                    fallbackText={audioSentence}
+                    ariaLabel={`Play ${audioSentence}`}
+                  />
+                ) : undefined
+              }
+            >
+              {(bs.block || []).map((b, bIndex) => {
+                const key = `${bsIndex}-${bIndex}`;
 
-                <div className="ml-1 min-w-0 flex-1 leading-relaxed">
-                  {(bs.block || []).map((b, bIndex) => {
-                    const key = `${bsIndex}-${bIndex}`;
+                const maxLength = b.blank
+                  ? Array.isArray(b.blank)
+                    ? Math.max(...b.blank.map((answer) => answer.length))
+                    : b.blank.length
+                  : 2;
 
-                    const maxLength = b.blank
-                      ? Array.isArray(b.blank)
-                        ? Math.max(...b.blank.map((answer) => answer.length))
-                        : b.blank.length
-                      : 2;
+                return (
+                  <span key={key} className="inline">
+                    {numbered && bIndex === 0 && <span>{bsIndex + 1}. </span>}
 
-                    return (
-                      <span key={key} className="inline">
-                        {numbered && bIndex === 0 && (
-                          <span>{bsIndex + 1}. </span>
-                        )}
+                    {b.text && <span>{b.text}</span>}
 
-                        {b.text && <span>{b.text}</span>}
-
-                        {b.blank && (
-                          <input
-                            type="text"
-                            placeholder={b.placeholder}
-                            value={
-                              showAnswers
-                                ? Array.isArray(b.blank)
-                                  ? b.blank[0]
-                                  : b.blank
-                                : answers[key] || ""
-                            }
-                            readOnly={showAnswers}
-                            onChange={(event: ChangeEvent<HTMLInputElement>) =>
-                              {
-                                onCompletionChange?.(false);
-                                setAnswers((previous) => ({
-                                  ...previous,
-                                  [key]: event.target.value,
-                                }));
-                              }
-                            }
-                            className={[
-                              "font-mono text-gray-900 box-content mx-1.25 mb-0.5 px-1 py-0.5 border rounded-lg",
-                              "focus:outline-none focus:border-slate-400",
-                              showAnswers
-                                ? "border-green-300 bg-green-100"
-                                : checked
-                                ? results[key]
-                                  ? "border-green-200 bg-green-100"
-                                  : "border-red-200 bg-red-100"
-                                : "border-slate-300 bg-white",
-                            ]
-                              .filter(Boolean)
-                              .join(" ")}
-                            style={{ width: `${Math.max(maxLength, 2)}ch` }}
-                          />
-                        )}
-                      </span>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
+                    {b.blank && (
+                      <input
+                        type="text"
+                        placeholder={b.placeholder}
+                        value={
+                          showAnswers
+                            ? Array.isArray(b.blank)
+                              ? b.blank[0]
+                              : b.blank
+                            : answers[key] || ""
+                        }
+                        readOnly={showAnswers}
+                        onChange={(event: ChangeEvent<HTMLInputElement>) => {
+                          onCompletionChange?.(false);
+                          setAnswers((previous) => ({
+                            ...previous,
+                            [key]: event.target.value,
+                          }));
+                        }}
+                        className={[
+                          "font-mono text-gray-900 box-content mx-1.25 mb-0.5 px-1 py-0.5 border rounded-lg",
+                          "focus:outline-none focus:border-slate-400",
+                          showAnswers
+                            ? "border-green-300 bg-green-100"
+                            : checked
+                              ? results[key]
+                                ? "border-green-200 bg-green-100"
+                                : "border-red-200 bg-red-100"
+                              : "border-slate-300 bg-white",
+                        ]
+                          .filter(Boolean)
+                          .join(" ")}
+                        style={{ width: `${Math.max(maxLength, 2)}ch` }}
+                      />
+                    )}
+                  </span>
+                );
+              })}
+            </FillBlankRow>
           );
         })}
       </div>

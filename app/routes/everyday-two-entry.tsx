@@ -45,11 +45,6 @@ export default function EverydayTwoEntry() {
         title={current.dialogue ? "Complete the Expressions" : "Complete the Sentences"}
       >
         <FillInTheBlanks
-          instruction={
-            current.dialogue
-              ? "Complete each line by typing the expression you heard."
-              : "Complete each sentence by typing the missing word or words."
-          }
           exercise={fillInTheBlanks}
         />
       </Card>,

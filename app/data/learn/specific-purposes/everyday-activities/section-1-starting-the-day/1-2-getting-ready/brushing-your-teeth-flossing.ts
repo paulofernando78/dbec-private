@@ -114,7 +114,6 @@ export const brushingSteps = [
 
 /** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
 export const brushingVerbBlanks = {
-  instruction: "Complete the brushing routine with the verbs in the box.",
   blocks: [
     {
       block: [

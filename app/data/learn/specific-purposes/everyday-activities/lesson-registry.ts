@@ -11,6 +11,7 @@ import {
   morningGetReady,
   morningSpecialAttention,
   morningSteps,
+  morningTrueFalse,
   morningVerbBlanks,
   morningVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
@@ -32,6 +33,7 @@ import {
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/brushing-your-teeth-flossing";
 import {
   gettingDressedManAudio,
+  gettingDressedWomanAudio,
   gettingDressedSteps,
   gettingDressedVerbBlanks,
   gettingDressedVocabulary,
@@ -70,8 +72,10 @@ const wakingUp: EverydayLessonConfig = {
       type: "practice",
       steps: morningSteps,
       verbs: morningVerbBlanks,
-      sequenceTitle: "Put the morning routine in order",
+      trueFalse: morningTrueFalse,
       practiceId: "practice",
+      audioFolder:
+        "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up",
     },
     { type: "retell", steps: morningSteps, id: "retell-the-steps" },
   ],
@@ -103,8 +107,9 @@ const makingTheBed: EverydayLessonConfig = {
       type: "practice",
       steps: bedSteps,
       verbs: bedVerbBlanks,
-      sequenceTitle: "Put the bed-making steps in order",
       practiceId: "practice",
+      audioFolder:
+        "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-2-making-a-bed",
     },
     { type: "retell", steps: bedSteps, id: "retell-the-steps" },
   ],
@@ -132,8 +137,9 @@ const takingAShower: EverydayLessonConfig = {
       type: "practice",
       steps: showerSteps,
       verbs: showerVerbBlanks,
-      sequenceTitle: "Put the shower routine in order",
       practiceId: "practice",
+      audioFolder:
+        "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower",
     },
     { type: "retell", steps: showerSteps, id: "retell-the-steps" },
   ],
@@ -162,8 +168,9 @@ const brushingYourTeethFlossing: EverydayLessonConfig = {
       type: "practice",
       steps: brushingSteps,
       verbs: brushingVerbBlanks,
-      sequenceTitle: "Put the brushing routine in order",
       practiceId: "practice",
+      audioFolder:
+        "unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-2-brushing-your-teeth-flossing",
     },
     { type: "retell", steps: brushingSteps, id: "retell-the-steps" },
   ],
@@ -199,8 +206,8 @@ const gettingDressed: EverydayLessonConfig = {
       type: "practice",
       steps: gettingDressedSteps,
       verbs: gettingDressedVerbBlanks,
-      sequenceTitle: "Put Eric’s dressing routine in order",
       practiceId: "practice",
+      audioFolder: gettingDressedManAudio,
     },
     { type: "retell", steps: gettingDressedSteps, id: "retell-the-steps" },
     {
@@ -213,8 +220,8 @@ const gettingDressed: EverydayLessonConfig = {
       type: "practice",
       steps: lauraDressingSteps,
       verbs: lauraDressingVerbBlanks,
-      sequenceTitle: "Put Laura’s work outfit routine in order",
       slug: "laura-practice",
+      audioFolder: gettingDressedWomanAudio,
       label: "Laura’s Practice",
     },
   ],

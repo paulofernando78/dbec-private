@@ -29,6 +29,7 @@ const isExternalUrl = (value?: string) =>
   Boolean(value && /^https?:\/\//i.test(value));
 
 type TableOfContentsProps = {
+  title?: ReactNode | string;
   subtitle?: ReactNode;
   items?: TableOfContentsItem[];
   headerIcon?: ElementType;
@@ -38,6 +39,7 @@ type TableOfContentsProps = {
 };
 
 export const TableOfContents = ({
+  title = "Table of Contents",
   subtitle,
   items = [],
   headerIcon: HeaderIcon,
@@ -58,7 +60,7 @@ export const TableOfContents = ({
             className={`size-6 shrink-0 ${headerIconClassName}`}
           />
         )}
-        <h2 className="mb-4 text-2xl font-bold">Table of Contents</h2>
+        <h2 className="mb-4 text-2xl font-bold">{title}</h2>
       </div>
       <nav className="rounded-xl bg-(--background) p-4">
         {subtitle && <div className="mb-2 font-bold">{subtitle}</div>}

@@ -3,6 +3,9 @@ import { underline } from "@/helpers/content";
 const morningImage = (number: string, version = "3") =>
   `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up/${number}.avif?v=${version}`;
 
+const morningNamedImage = (name: string, version = "1") =>
+  `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up/${name}.avif?v=${version}`;
+
 export const morningSteps = [
   // 01
   {
@@ -108,7 +111,6 @@ export const morningSpecialAttention = [
  * As frases seguem exatamente as mesmas de `morningSteps`.
  */
 export const morningVerbBlanks = {
-  instruction: "Complete the routine with the verbs in the box.",
   blocks: [
     {
       block: [
@@ -143,6 +145,86 @@ export const morningVerbBlanks = {
       block: [{ text: "...he " }, { blank: "washes" }, { text: " his hands." }],
     },
   ],
+};
+
+/** True / False: uma imagem por pergunta, usando todas as cenas da lição. */
+export const morningTrueFalse = {
+  exercise: {
+    questions: [
+      {
+        statement: "Eric is waking up.",
+        imgSrc: morningNamedImage("wake-up"),
+        imgAlt: "Eric wakes up in bed and stretches.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is waking up.",
+        imgSrc: morningNamedImage("get-out-of-bed"),
+        imgAlt: "Eric sits on the edge of the bed and gets out of bed.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric’s alarm clock is ringing.",
+        imgSrc: morningNamedImage("alarm-rings"),
+        imgAlt: "Eric’s alarm clock rings on the nightstand.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is going into the kitchen.",
+        imgSrc: morningNamedImage("go-into-bathroom"),
+        imgAlt: "Eric walks into the bathroom.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric is flushing the toilet.",
+        imgSrc: morningNamedImage("flush-toilet"),
+        imgAlt: "Eric flushes the toilet.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is washing his face.",
+        imgSrc: morningNamedImage("wash-hands"),
+        imgAlt: "Eric washes his hands at the sink.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric is taking a shower.",
+        imgSrc: morningNamedImage("take-shower"),
+        imgAlt: "Eric takes a shower.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is shaving.",
+        imgSrc: morningNamedImage("brush-teeth"),
+        imgAlt: "Eric brushes his teeth in front of the mirror.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric is getting dressed.",
+        imgSrc: morningNamedImage("get-dressed"),
+        imgAlt: "Eric gets dressed in his bedroom.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is eating breakfast.",
+        imgSrc: morningNamedImage("make-breakfast"),
+        imgAlt: "Eric fries an egg at the stove.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric is eating breakfast.",
+        imgSrc: morningNamedImage("eat-breakfast"),
+        imgAlt: "Eric eats breakfast at the table.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is going to bed.",
+        imgSrc: morningNamedImage("leave-home"),
+        imgAlt: "Eric leaves home with his backpack.",
+        isTrue: false,
+      },
+    ],
+  },
 };
 
 export const morningQuestions = [

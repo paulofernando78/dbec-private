@@ -14,6 +14,16 @@ const audioVersion = 1;
 
 const audioUrl = (path: string) => `${audioRoot}/${path}?v=${audioVersion}`;
 
+/** URL do MP3 curado de um passo (`fast/01.mp3` ou `slow/01.mp3`). */
+export const everydayStepAudioUrl = (
+  folder: string,
+  index: number,
+  speed: "fast" | "slow" = "fast",
+) =>
+  audioUrl(
+    `${folder}/${speed}/${String(index + 1).padStart(2, "0")}.mp3`,
+  );
+
 type EverydayStepAudioProps = {
   /** Caminho dentro de everyday-activities, ex.: `unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up`. */
   folder: string;
@@ -26,8 +36,6 @@ export function EverydayStepAudio({
   index,
   sentence,
 }: EverydayStepAudioProps) {
-  const name = String(index + 1).padStart(2, "0");
-
   return (
     <div className="flex w-full flex-col gap-2">
       {(["fast", "slow"] as const).map((speed) => {
@@ -45,7 +53,7 @@ export function EverydayStepAudio({
               asButton
               // O botão lento toca o MP3 gravado em `slow/`; só quando ele não
               // existe o player cai na voz do navegador, e aí fala a 0,75×.
-              src={audioUrl(`${folder}/${speed}/${name}.mp3`)}
+              src={everydayStepAudioUrl(folder, index, speed)}
               fallbackText={sentence}
               speechLang="en-US"
               ariaLabel={`Play ${speed}: ${sentence}`}

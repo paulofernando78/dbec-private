@@ -16,6 +16,7 @@ import { ColumnDrag } from "@/components/content/Column";
 import { List } from "@/components/content/List";
 import { Guess } from "@/features/exercises/Guess";
 import { Radio } from "@/features/exercises/Radio";
+import { TrueFalse } from "@/features/exercises/TrueFalse";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { Unscramble } from "@/features/exercises/Unscramble";
 
@@ -34,6 +35,7 @@ import {
   list,
   guess,
   radio,
+  trueFalse,
   fillInTheBlanks,
   scramble,
 } from "@/data/lab";
@@ -269,6 +271,11 @@ export default function Playground() {
           {/* Radio */}
           <Section id="radio" heading={3}>
             <Radio {...radio} />
+          </Section>
+
+          {/* True / False */}
+          <Section id="true-false" heading={3}>
+            <TrueFalse {...trueFalse} />
           </Section>
 
           {/* Fill in the Blanks */}

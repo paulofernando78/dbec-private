@@ -513,7 +513,6 @@ export default function BusinessExpression() {
         <Card className="mt-4">
           <h2 className="mb-2 text-xl font-black">Complete the Expressions</h2>
           <FillInTheBlanks
-            instruction="Complete each line by typing the expression you heard."
             exercise={fillInTheBlanks}
           />
         </Card>

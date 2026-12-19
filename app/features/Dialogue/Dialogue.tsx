@@ -1,7 +1,3 @@
-import { useState } from "react";
-import { Eye, EyeClosed } from "lucide-react";
-
-import { Button } from "@/components/ui/Button";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
 
@@ -18,8 +14,6 @@ type DialogueProps = {
   lines: DialogueLine[];
   context?: RichContent | string;
   segmented?: boolean;
-  /** Keep the transcript hidden until the learner asks for it. */
-  collapsibleTranscript?: boolean;
 };
 
 const lineToSpeech = (line: RichContent) =>
@@ -52,9 +46,7 @@ const DialogueLines = ({
   if (!boxed) return <>{content}</>;
 
   return (
-    <div className="grid gap-4 rounded-xl bg-(--background) p-4">
-      {content}
-    </div>
+    <div className="grid gap-4 rounded-xl bg-(--background) p-4">{content}</div>
   );
 };
 
@@ -64,44 +56,51 @@ export const Dialogue = ({
   lines = [],
   context,
   segmented = false,
-  collapsibleTranscript = false,
 }: DialogueProps) => {
-  const [showTranscript, setShowTranscript] = useState(false);
   const speechText = lines
     .map(({ line }) => lineToSpeech(line))
     .filter(Boolean)
     .join(" ");
 
-  if (segmented) return (
-    <div className="mb-4 grid gap-4">
-      {instruction && <div className="flex items-center gap-2">
-          <b><InlineRichContent value={instruction}/></b>
-        </div>}
-      {(audioSrc || speechText) && (
-        <div className="sticky top-0 z-10">
-          <AudioPlayer
-            src={audioSrc}
-            fallbackText={speechText}
-            ariaLabel="Play dialogue"
-            withBottomMargin={false}
-            background="background"
-          />
-        </div>
-      )}
-      {context && (
-        <p className="rounded-xl bg-white p-3 text-lg leading-8 text-gray-900">
-          <InlineRichContent value={context} />
-        </p>
-      )}
-      <DialogueLines lines={lines} />
-    </div>
-  );
+  if (segmented)
+    return (
+      <div className="mb-4 grid gap-4">
+        {instruction && (
+          <div className="flex items-center gap-2">
+            <b>
+              <InlineRichContent value={instruction} />
+            </b>
+          </div>
+        )}
+        {(audioSrc || speechText) && (
+          <div className="sticky top-0 z-10">
+            <AudioPlayer
+              src={audioSrc}
+              fallbackText={speechText}
+              ariaLabel="Play dialogue"
+              withBottomMargin={false}
+              background="background"
+            />
+          </div>
+        )}
+        {context && (
+          <p className="rounded-xl bg-white p-3 text-lg leading-8 text-gray-900">
+            <InlineRichContent value={context} />
+          </p>
+        )}
+        <DialogueLines lines={lines} />
+      </div>
+    );
 
   return (
     <div className="space-y-4 mb-0.5">
-      {instruction && <div className="flex items-center gap-2">
-        <b><InlineRichContent value={instruction}/></b>
-      </div>}
+      {instruction && (
+        <div className="flex items-center gap-2">
+          <b>
+            <InlineRichContent value={instruction} />
+          </b>
+        </div>
+      )}
       {(audioSrc || speechText) && (
         <AudioPlayer
           src={audioSrc}
@@ -114,19 +113,7 @@ export const Dialogue = ({
           <InlineRichContent value={context} />
         </p>
       )}
-      {collapsibleTranscript ? (
-        <>
-          <Button
-            ariaLabel={showTranscript ? "Hide transcript" : "Show transcript"}
-            pressed={showTranscript}
-            icon={showTranscript ? <EyeClosed /> : <Eye />}
-            onClick={() => setShowTranscript((current) => !current)}
-          />
-          {showTranscript ? <DialogueLines lines={lines} /> : null}
-        </>
-      ) : (
-        <DialogueLines lines={lines} boxed={false} />
-      )}
+      <DialogueLines lines={lines} boxed={false} />
     </div>
   );
 };

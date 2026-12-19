@@ -51,7 +51,6 @@ export function ListenStep({
         <Dialogue
           instruction={data.instruction}
           audioSrc={data.audio}
-          collapsibleTranscript
           lines={data.dialogue.map(([speaker, line]) => ({ speaker, line }))}
         />
       </section>
@@ -134,9 +133,7 @@ export function ListenStep({
               }
               pressed={showExtraConversation}
               icon={showExtraConversation ? <EyeClosed /> : <Eye />}
-              onClick={() =>
-                setShowExtraConversation((current) => !current)
-              }
+              onClick={() => setShowExtraConversation((current) => !current)}
             />
           </div>
 

@@ -122,7 +122,6 @@ export const gettingDressedSteps = [
 
 /** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
 export const gettingDressedVerbBlanks = {
-  instruction: "Complete the dressing routine with the verbs in the box.",
   blocks: [
     {
       block: [
@@ -340,7 +339,6 @@ export const lauraOtherOutfitSteps = [
 
 /** Fill in the blanks: só os verbos de cada passo ficam em lacuna. */
 export const lauraDressingVerbBlanks = {
-  instruction: "Complete the dressing routine with the verbs in the box.",
   blocks: [
     {
       block: [

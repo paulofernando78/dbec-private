@@ -1,9 +1,14 @@
 import { useEffect, useRef, useState, type ComponentProps } from "react";
 
 import { EverydaySequencePractice } from "@/components/content/EverydaySequencePractice";
+import { everydayStepAudioUrl } from "@/components/content/EverydayAudio";
 import { FlipCards } from "@/components/content/FlipCards";
+import { TableOfContents } from "@/components/content/TableOfContents";
+import { Card } from "@/components/ui/Card";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import type { EverydaySentence } from "@/components/content/EverydayLanguageControls";
+
+import { TrueFalse, type TrueFalseExercise } from "@/features/exercises/TrueFalse";
 
 type PracticeStep = {
   id: string;
@@ -12,18 +17,23 @@ type PracticeStep = {
   sentence: EverydaySentence;
 };
 type VerbBlanks = {
-  instruction: string;
   blocks: NonNullable<
     NonNullable<ComponentProps<typeof FillInTheBlanks>["exercise"]>["blocks"]
   >;
 };
 
+type TrueFalsePractice = {
+  exercise: TrueFalseExercise;
+};
+
 type EverydayPracticeProps = {
   steps: readonly PracticeStep[];
   verbs: VerbBlanks;
+  trueFalse?: TrueFalsePractice;
   practiceTitle?: string;
-  sequenceTitle?: string;
   practiceId?: string;
+  /** Pasta com os MP3s curados da lição para o Fill in the Blanks. */
+  audioFolder?: string;
   /** Avisa quando a ordem e as lacunas estão 100% completas. */
   onCompletionChange?: (complete: boolean) => void;
 };
@@ -34,36 +44,75 @@ type EverydayPracticeProps = {
 export function EverydayPractice({
   steps,
   verbs,
-  sequenceTitle = "Put the routine in order",
+  trueFalse,
   practiceId,
+  audioFolder,
   onCompletionChange,
 }: EverydayPracticeProps) {
   const [sequenceDone, setSequenceDone] = useState(false);
   const [blanksDone, setBlanksDone] = useState(false);
+  const [trueFalseDone, setTrueFalseDone] = useState(!trueFalse);
   const completionRef = useRef(onCompletionChange);
   completionRef.current = onCompletionChange;
+  const baseId = practiceId ?? "practice";
+  const trueFalseId = `${baseId}-true-false`;
+  const sequenceId = `${baseId}-sequence`;
+  const blanksId = `${baseId}-blanks`;
 
   useEffect(() => {
-    completionRef.current?.(sequenceDone && blanksDone);
-  }, [sequenceDone, blanksDone]);
+    completionRef.current?.(sequenceDone && blanksDone && trueFalseDone);
+  }, [sequenceDone, blanksDone, trueFalseDone]);
 
   return (
     <section
       id={practiceId}
-      className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      className="scroll-mt-4 flex flex-col gap-4"
     >
-      <h3 className="mb-3 text-lg font-bold">{sequenceTitle}</h3>
-      <EverydaySequencePractice
-        steps={steps}
-        onCompletionChange={setSequenceDone}
+      <TableOfContents
+        title="Practice Activities"
+        items={[
+          ...(trueFalse
+            ? [
+                {
+                  href: trueFalseId,
+                  label: "True or False",
+                },
+              ]
+            : []),
+          { href: sequenceId, label: "Put in Order" },
+          { href: blanksId, label: "Fill in the Blanks" },
+        ]}
       />
 
-      <h3 className="mb-3 mt-8 text-lg font-bold">Fill in the blanks</h3>
-      <FillInTheBlanks
-        instruction={verbs.instruction}
-        exercise={{ blocks: verbs.blocks }}
-        onCompletionChange={setBlanksDone}
-      />
+      {trueFalse && (
+        <Card id={trueFalseId} className="scroll-mt-4">
+          <TrueFalse
+            exercise={trueFalse.exercise}
+            onCompletionChange={setTrueFalseDone}
+          />
+        </Card>
+      )}
+
+      <Card id={sequenceId} className="scroll-mt-4">
+        <EverydaySequencePractice
+          steps={steps}
+          onCompletionChange={setSequenceDone}
+        />
+      </Card>
+
+      <Card id={blanksId} className="scroll-mt-4">
+        <FillInTheBlanks
+          audioSources={
+            audioFolder
+              ? verbs.blocks.map((_, index) =>
+                  everydayStepAudioUrl(audioFolder, index),
+                )
+              : undefined
+          }
+          exercise={{ blocks: verbs.blocks }}
+          onCompletionChange={setBlanksDone}
+        />
+      </Card>
     </section>
   );
 }

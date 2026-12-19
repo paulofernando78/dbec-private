@@ -520,7 +520,6 @@ export const radio = {
 
 export const fillInTheBlanks = {
   showWordBank: true,
-  instruction: "...",
   numbered: true,
   exercise: {
     blocks: [
@@ -548,5 +547,24 @@ export const scramble = {
   numbered: true,
   exercise: {
     items: [{ prompt: "... / ...", answer: "..." }],
+  },
+};
+
+export const trueFalse = {
+  exercise: {
+    questions: [
+      {
+        statement: "This is a square.",
+        imgSrc: "/media/images/lab/aspect-ratio-square.png",
+        imgAlt: "A square",
+        isTrue: true,
+      },
+      {
+        statement: "This is a triangle.",
+        imgSrc: "/media/images/lab/aspect-ratio-square.png",
+        imgAlt: "A square",
+        isTrue: false,
+      },
+    ],
   },
 };

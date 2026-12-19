@@ -84,8 +84,9 @@ export type EverydayLessonSection =
       type: "practice";
       steps: EverydayPracticeProps["steps"];
       verbs: EverydayPracticeProps["verbs"];
-      sequenceTitle: string;
+      trueFalse?: EverydayPracticeProps["trueFalse"];
       practiceId?: string;
+      audioFolder?: EverydayPracticeProps["audioFolder"];
     })
   | (EverydayLessonSectionMeta & {
       type: "retell";
@@ -413,8 +414,9 @@ export function EverydayLesson({
           <EverydayPractice
             steps={section.steps}
             verbs={section.verbs}
-            sequenceTitle={section.sequenceTitle}
+            trueFalse={section.trueFalse}
             practiceId={section.practiceId}
+            audioFolder={section.audioFolder}
             onCompletionChange={reportStepCompletion(slug)}
           />
         );

@@ -84,7 +84,6 @@ function ExerciseRenderer({
     case "fill":
       return (
         <FillInTheBlanks
-          instruction={exercise.instruction}
           showWordBank={exercise.showWordBank}
           exercise={{
             blocks: fillBlocks.map((block) => ({

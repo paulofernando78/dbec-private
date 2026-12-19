@@ -290,7 +290,6 @@ export function TryItStep({
             >
               {task.exercise === "gap-fill" ? (
                 <FillInTheBlanks
-                  instruction="Complete each sentence with the target language."
                   showWordBank={task.showWordBank ?? false}
                   onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
                   exercise={{

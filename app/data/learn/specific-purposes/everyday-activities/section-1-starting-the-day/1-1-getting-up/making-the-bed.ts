@@ -149,7 +149,6 @@ export const bedSteps: BedStep[] = [
 
 /** Fill in the blanks: completar os verbos das etapas de arrumar a cama. */
 export const bedVerbBlanks = {
-  instruction: "Complete the bed-making routine with the verbs in the box.",
   blocks: [
     {
       block: [

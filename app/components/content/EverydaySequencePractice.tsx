@@ -105,6 +105,10 @@ export function EverydaySequencePractice({
 
   return (
     <div>
+      <header className="mb-4">
+        <h3 className="mb-4 text-lg font-bold">Drag & Order</h3>
+        <p>Put in the right sequence.</p>
+      </header>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
         <SortableContext items={order} strategy={verticalListSortingStrategy}>
           <ol className="space-y-2">
