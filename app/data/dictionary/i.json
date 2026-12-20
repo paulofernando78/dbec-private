@@ -1173,6 +1173,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "water that has frozen and become solid",
         "ptDefinition": "gelo",
+        "imgs": {
+          "src": "ice.avif?v=1",
+          "alt": "A single clear, pale blue-gray ice cube with rounded edges and small bubbles."
+        },
         "examples": [
           {
             "enExample": "She put a few pieces of ice in her glass of water.",

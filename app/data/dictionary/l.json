@@ -3408,6 +3408,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small solid piece of something",
         "ptDefinition": "pedaço; caroço",
+        "imgs": {
+          "src": "lump.avif?v=1",
+          "alt": "Four lumps in a two-by-two grid labeled butter, clay, coal, and dough."
+        },
         "examples": [
           {
             "enExample": "He put two lumps of sugar in his coffee.",

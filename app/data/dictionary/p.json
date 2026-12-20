@@ -2941,6 +2941,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "thin material used for writing, printing or wrapping",
         "ptDefinition": "papel",
+        "imgs": {
+          "src": "paper.avif?v=1",
+          "alt": "A blank white sheet of paper with curled corners and a soft shadow."
+        },
         "examples": [
           {
             "enExample": "Could you give me some paper to write this down?",

@@ -10946,5 +10946,38 @@
       { "word": "hysterotomy" },
       { "word": "hyte" }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "hunk",
+        "phonetics": "/hʌŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large, thick piece of something solid, especially food such as meat, bread, or cheese",
+        "ptDefinition": "pedaço grande e grosso de algo sólido, especialmente comida como carne, pão ou queijo",
+        "imgs": {
+          "src": "hunk.avif?v=1",
+          "alt": "Four hunks of food in a two-by-two grid labeled bread, cheese, meat, and chocolate."
+        },
+        "examples": [
+          {
+            "enExample": "He cut a thick hunk of bread to go with the soup.",
+            "ptExample": "Ele cortou um pedaço grosso de pão para acompanhar a sopa."
+          },
+          {
+            "enExample": "The dog gulped down a hunk of meat.",
+            "ptExample": "O cachorro engoliu um pedaço grande de carne."
+          }
+        ],
+        "synonyms": ["chunk", "lump", "slab"],
+        "seeAlso": ["piece", "chunk", "slab", "lump"],
+        "notes": [
+          {
+            "enNote": "In informal English, hunk can also mean an attractive, muscular man.",
+            "ptNote": "No inglês informal, hunk também pode significar um homem atraente e musculoso."
+          }
+        ]
+      }
+    ]
   }
 ]

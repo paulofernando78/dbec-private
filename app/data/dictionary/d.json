@@ -19303,5 +19303,38 @@
         "seeAlso": ["scoop", "spoonful"]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "dough",
+        "phonetics": "/doʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick, soft mixture of flour and water used to make bread, cakes, or pastry",
+        "ptDefinition": "massa (de pão, bolo, etc.)",
+        "imgs": {
+          "src": "dough.avif?v=1",
+          "alt": "A soft, pale mound of bread dough with folds and a dusting of flour."
+        },
+        "examples": [
+          {
+            "enExample": "She kneaded the dough until it was smooth.",
+            "ptExample": "Ela sovou a massa até ficar lisa."
+          },
+          {
+            "enExample": "Leave the dough to rise for an hour.",
+            "ptExample": "Deixe a massa descansar para crescer por uma hora."
+          }
+        ],
+        "synonyms": ["batter", "paste"],
+        "seeAlso": ["flour", "bread", "bake", "knead"],
+        "notes": [
+          {
+            "enNote": "“Dough” is uncountable: say “some dough”, not “a dough”. In informal English, dough also means money.",
+            "ptNote": "“Dough” é incontável: diga “some dough”, não “a dough”. No inglês informal, dough também significa dinheiro."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -90,14 +90,14 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     return (
       <div
         key={`${image.src}-${index}`}
-        className="relative size-55 max-w-full shrink-0"
+        className="relative max-w-full shrink-0 p-[0.1rem]"
       >
         <Image
           src={src}
           alt={alt}
           width={220}
           height={220}
-          className="object-contain"
+          className="object-contain shadow-[0_0_1px]"
         />
         <Button
           ariaLabel={`Ampliar imagem de ${entry.word}`}
@@ -203,6 +203,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
                 </span>
               )}
             </div>
+
             {/* inflections (plural / verb forms) */}
             {inflectionRows.map(({ label, value }) => (
               <div key={label} className="flex gap-2">

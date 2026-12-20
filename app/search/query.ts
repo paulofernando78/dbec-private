@@ -1,5 +1,7 @@
 import type { DictionaryDefinition } from "@/utils/loadDictionaryWord";
 
+import { inflectedFormDetails } from "../../shared/scrabble/inflections.mjs";
+
 import type { SearchItem, SearchResult } from "./types";
 
 export const normalize = (value: string) =>
@@ -121,27 +123,53 @@ export const rankDictionaryMatches = (
     .map(({ word }) => word)
     .map(wordForms);
 
-  const matches = definitions.flatMap((entry) => {
+  // Flexões (“lumps”, “took”) não viram card próprio: o card da palavra-base
+  // já mostra plural, passado etc. Resolvemos a flexão para o verbete-base
+  // (preferindo a classe de palavra cuja flexão gera essa forma). Se a base
+  // não estiver no espaço carregado, mantemos o card da flexão.
+  const resolveBase = (entry: DictionaryDefinition) => {
+    if (!entry.baseWord) return entry;
+
+    const baseWord = normalizeDictionaryTerm(entry.baseWord);
     const word = normalizeDictionaryTerm(entry.word);
-    const paddedWord = ` ${word} `;
-    if (word === searchedWord) return [{ entry, rank: 0 }];
-    if (paddedWord.includes(` ${searchedWord} `))
-      return [{ entry, rank: 1 }];
+    const candidates = definitions.filter(
+      (item) =>
+        !item.baseWord && normalizeDictionaryTerm(item.word) === baseWord,
+    );
+    if (!candidates.length) return entry;
 
-    const words = searchWords(entry.word);
-    if (
-      forms.length > 0 &&
-      words.some((_, index) =>
-        forms.every((termForms, offset) =>
-          termForms.has(words[index + offset]?.word ?? ""),
-        ),
-      )
-    ) {
-      return [{ entry, rank: 2 }];
-    }
+    const matching = candidates.find((candidate) =>
+      inflectedFormDetails(
+        candidate.word,
+        candidate.partOfSpeech ?? "",
+      ).some((detail) => detail.form === word),
+    );
+    return matching ?? candidates[0];
+  };
 
-    return [];
-  });
+  const matches = definitions
+    .flatMap((entry) => {
+      const word = normalizeDictionaryTerm(entry.word);
+      const paddedWord = ` ${word} `;
+      if (word === searchedWord) return [{ entry, rank: 0 }];
+      if (paddedWord.includes(` ${searchedWord} `))
+        return [{ entry, rank: 1 }];
+
+      const words = searchWords(entry.word);
+      if (
+        forms.length > 0 &&
+        words.some((_, index) =>
+          forms.every((termForms, offset) =>
+            termForms.has(words[index + offset]?.word ?? ""),
+          ),
+        )
+      ) {
+        return [{ entry, rank: 2 }];
+      }
+
+      return [];
+    })
+    .map(({ entry, rank }) => ({ entry: resolveBase(entry), rank }));
 
   matches.sort(
     (a, b) =>

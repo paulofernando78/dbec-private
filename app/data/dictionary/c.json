@@ -6774,6 +6774,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a hard black substance dug from the ground and burned for heat or power",
         "ptDefinition": "carvão mineral",
+        "imgs": {
+          "src": "coal.avif?v=1",
+          "alt": "A rough, dark gray lump of coal with angular broken faces."
+        },
         "examples": [
           {
             "enExample": "The old factory burned coal for many years.",
@@ -11860,6 +11864,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet brown food made from cocoa",
         "ptDefinition": "chocolate",
+        "imgs": {
+          "src": "chocolate.avif?v=1",
+          "alt": "A brown chocolate bar divided into a grid of raised squares."
+        },
         "examples": [
           {
             "enExample": "She gave me a box of chocolate.",
@@ -32546,6 +32554,39 @@
           {
             "enNote": "“Clod” can also insultingly mean a stupid or clumsy person, but that use is old-fashioned.",
             "ptNote": "“Clod” também pode significar de forma insultuosa uma pessoa estúpida ou desastrada, mas esse uso é antiquado."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "clay",
+        "phonetics": "/kleɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a heavy, sticky earth that becomes hard when it is baked or dried, used for making pots and bricks",
+        "ptDefinition": "argila; barro",
+        "imgs": {
+          "src": "clay.avif?v=1",
+          "alt": "A soft gray-beige lump of clay with rounded hollows pressed into it."
+        },
+        "examples": [
+          {
+            "enExample": "The children made a small bowl out of clay.",
+            "ptExample": "As crianças fizeram uma tigela pequena de argila."
+          },
+          {
+            "enExample": "The potter shaped the wet clay on the wheel.",
+            "ptExample": "O oleiro moldou a argila úmida na roda."
+          }
+        ],
+        "synonyms": ["earth", "mud"],
+        "seeAlso": ["pottery", "brick", "soil", "mud"],
+        "notes": [
+          {
+            "enNote": "“Clay” is usually uncountable: say “some clay”, not “a clay”.",
+            "ptNote": "“Clay” normalmente é incontável: diga “some clay”, não “a clay”."
           }
         ]
       }

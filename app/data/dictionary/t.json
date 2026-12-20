@@ -17294,5 +17294,38 @@
       { "word": "tzitzith" },
       { "word": "tzuris" }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "trickle",
+        "phonetics": "/ˈtrɪk.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to flow slowly in drops or a thin stream",
+        "ptDefinition": "escorrer; pingar; fluir em fio fino",
+        "imgs": {
+          "src": "trickle.avif?v=1",
+          "alt": "Thin streams of water trickling down with scattered droplets."
+        },
+        "examples": [
+          {
+            "enExample": "Water trickled down the window after the rain.",
+            "ptExample": "A água escorreu pela janela depois da chuva."
+          },
+          {
+            "enExample": "A few drops of honey trickled onto the toast.",
+            "ptExample": "Algumas gotas de mel escorreram sobre a torrada."
+          }
+        ],
+        "synonyms": ["drip", "seep", "flow"],
+        "seeAlso": ["drop", "leak", "stream", "water"],
+        "notes": [
+          {
+            "enNote": "Trickle can also be a noun: “The water came out in a trickle.”",
+            "ptNote": "Trickle também pode ser substantivo: “A água saiu em um fiozinho.”"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -6290,6 +6290,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick cover made of wool or cotton that keeps you warm",
         "ptDefinition": "cobertor; manta",
+        "imgs": {
+          "src": "blanket.avif?v=1",
+          "alt": "A neatly folded thick cream-yellow blanket with stitched edges."
+        },
         "examples": [
           {
             "enExample": "She pulled the blanket up to her chin and slept.",
@@ -6839,6 +6843,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a soft yellow food made from cream, spread on bread",
         "ptDefinition": "manteiga",
+        "imgs": {
+          "src": "butter.avif?v=1",
+          "alt": "A pale yellow block of butter with a knife spreading a little of it."
+        },
         "examples": [
           {
             "enExample": "He spread butter on his toast.",
