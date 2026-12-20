@@ -193,7 +193,7 @@ function AppContent() {
     <div className="app">
       <div className="app-container">
         {location.pathname === "/" && !isAuthenticated && (
-          <Surface className="flex min-h-10.25 items-center justify-between gap-2">
+          <Surface className="flex min-h-10.25 items-center justify-between gap-2 p-4">
             <div className="flex items-center gap-2">
               <Button ariaLabel="Home" icon={<House />} href="/" pressed />
               <Button ariaLabel="Info" icon={<Info />} href="/about" />
@@ -209,7 +209,7 @@ function AppContent() {
           </Surface>
         )}
         {(!isPresentationPage || isAuthenticated) && !isGamePage && (
-          <Surface className="flex items-center justify-between gap-3">
+          <Surface className="flex items-center justify-between gap-3 p-4">
             <div className="flex min-w-0 items-center gap-3">
               {!isPresentationPage && (
                 <Button

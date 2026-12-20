@@ -221,7 +221,7 @@ export function NavBar({
   return (
     <Surface
       as="nav"
-      className={`space-y-4 h-full min-h-0 w-max! overflow-y-auto text-gray-500! transition-transform duration-500 ease-in-out z-20
+      className={`p-4 space-y-4 h-full min-h-0 w-max! overflow-y-auto text-gray-500! transition-transform duration-500 ease-in-out z-20
       max-[920px]:absolute max-[920px]:left-0 max-[920px]:top-0 max-[920px]:max-w-full
       max-[420px]:w-full
       ${isOpen ? "max-[920px]:translate-x-0" : "max-[920px]:-translate-x-full max-[920px]:invisible"}`}
