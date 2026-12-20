@@ -187,7 +187,10 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
               />
               {/* word */}
               <h3 className="font-black">{entry.word}</h3>
-              {/* partOFSpeech */}
+            </div>
+
+            {/* partOFSpeech */}
+            <div className="flex gap-2">
               {entry.partOfSpeech && (
                 <span className="font-serif italic text-slate-500">
                   {entry.partOfSpeech}
@@ -200,7 +203,6 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
                 </span>
               )}
             </div>
-
             {/* inflections (plural / verb forms) */}
             {inflectionRows.map(({ label, value }) => (
               <div key={label} className="flex gap-2">
