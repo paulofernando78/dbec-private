@@ -3,6 +3,29 @@
     "definitions": [
       {
         "word": "nag",
+        "partOfSpeech": "noun",
+        "enDefinition": "an old or weak horse; informally, a person who repeatedly complains or reminds others about things",
+        "ptDefinition": "cavalo velho ou fraco; informalmente, pessoa que vive reclamando ou cobrando os outros",
+        "examples": [
+          {
+            "enExample": "The cartoon shows a nag beside a past-due notice.",
+            "ptExample": "O desenho mostra um cavalo ao lado de um aviso de cobrança vencida."
+          }
+        ],
+        "seeAlso": [
+          "horse",
+          "past due"
+        ],
+        "notes": [
+          {
+            "enNote": "The past-due illustration plays on the two meanings: a horse and the verb meaning to keep reminding someone.",
+            "ptNote": "A imagem de past due brinca com os dois sentidos: cavalo e o verbo de insistir com lembretes."
+          }
+        ],
+        "phonetics": "/næɡ/"
+      },
+      {
+        "word": "nag",
         "partOfSpeech": "verb",
         "enDefinition": "to repeatedly complain to or remind someone about something, often in an annoying way",
         "ptDefinition": "importunar; pegar no pé; insistir repetidamente com reclamações ou lembretes",
@@ -25,29 +48,6 @@
           "past due",
           "pester",
           "remind"
-        ],
-        "phonetics": "/næɡ/"
-      },
-      {
-        "word": "nag",
-        "partOfSpeech": "noun",
-        "enDefinition": "an old or weak horse; informally, a person who repeatedly complains or reminds others about things",
-        "ptDefinition": "cavalo velho ou fraco; informalmente, pessoa que vive reclamando ou cobrando os outros",
-        "examples": [
-          {
-            "enExample": "The cartoon shows a nag beside a past-due notice.",
-            "ptExample": "O desenho mostra um cavalo ao lado de um aviso de cobrança vencida."
-          }
-        ],
-        "seeAlso": [
-          "horse",
-          "past due"
-        ],
-        "notes": [
-          {
-            "enNote": "The past-due illustration plays on the two meanings: a horse and the verb meaning to keep reminding someone.",
-            "ptNote": "A imagem de past due brinca com os dois sentidos: cavalo e o verbo de insistir com lembretes."
-          }
         ],
         "phonetics": "/næɡ/"
       },
@@ -528,14 +528,39 @@
       {
         "word": "nickel-and-dime",
         "phonetics": "/ˌnɪk.əl.ənˈdaɪm/",
-        "partOfSpeech": "adjective / verb / idiom",
-        "enDefinition": "involving very small amounts of money or trivial matters, especially in a way that is annoying or petty",
-        "ptDefinition": "envolvendo pequenas quantias de dinheiro ou questões triviais, especialmente de forma irritante ou mesquinha",
+        "partOfSpeech": "verb",
+        "enDefinition": "to treat someone unfairly by charging many small amounts",
+        "ptDefinition": "cobrar pequenas quantias de forma injusta; tratar alguém com muitas taxas pequenas",
         "examples": [
           {
             "enExample": "The company kept nickel-and-diming its employees with unnecessary charges.",
             "ptExample": "A empresa continuava cobrando pequenas taxas desnecessárias dos funcionários."
-          },
+          }
+        ],
+        "synonyms": [
+          "overcharge",
+          "cheat",
+          "penny-pinch"
+        ],
+        "antonyms": [
+          "treat generously",
+          "give away"
+        ],
+        "seeAlso": "penny-pinching",
+        "notes": [
+          {
+            "enNote": "Can also be used as a verb meaning to treat someone unfairly by charging many small amounts.",
+            "ptNote": "Também pode ser usado como verbo, significando tratar alguém de forma injusta cobrando pequenas quantias."
+          }
+        ]
+      },
+      {
+        "word": "nickel-and-dime",
+        "phonetics": "/ˌnɪk.əl.ənˈdaɪm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "involving very small amounts of money or trivial matters, especially in a way that is annoying or petty",
+        "ptDefinition": "envolvendo pequenas quantias de dinheiro ou questões triviais, especialmente de forma irritante ou mesquinha",
+        "examples": [
           {
             "enExample": "I’m tired of all these nickel-and-dime expenses adding up.",
             "ptExample": "Estou cansado de todas essas despesas pequenas se acumulando."
@@ -550,6 +575,34 @@
           "major",
           "significant",
           "substantial"
+        ],
+        "seeAlso": "penny-pinching",
+        "notes": [
+          {
+            "enNote": "Can also be used as a verb meaning to treat someone unfairly by charging many small amounts.",
+            "ptNote": "Também pode ser usado como verbo, significando tratar alguém de forma injusta cobrando pequenas quantias."
+          }
+        ]
+      },
+      {
+        "word": "nickel-and-dime",
+        "phonetics": "/ˌnɪk.əl.ənˈdaɪm/",
+        "partOfSpeech": "idiom",
+        "enDefinition": "an expression describing petty treatment or minor matters involving small amounts of money",
+        "ptDefinition": "expressão para descrever mesquinharia ou questões pequenas envolvendo pouco dinheiro",
+        "examples": [
+          {
+            "enExample": "Their complaints were just nickel-and-dime issues.",
+            "ptExample": "As reclamações deles eram só questões pequenas e mesquinhas."
+          }
+        ],
+        "synonyms": [
+          "petty",
+          "minor"
+        ],
+        "antonyms": [
+          "major",
+          "important"
         ],
         "seeAlso": "penny-pinching",
         "notes": [
@@ -3485,16 +3538,47 @@
       {
         "word": "neon",
         "phonetics": "/ˈniː.ɒn/",
-        "partOfSpeech": "noun, adjective",
-        "enDefinition": "a colorless chemical gas used in glowing lights and signs; also a bright fluorescent light",
-        "ptDefinition": "gás químico incolor usado em luzes e letreiros luminosos; também uma luz fluorescente brilhante",
+        "partOfSpeech": "noun",
+        "enDefinition": "a colorless chemical gas used in glowing lights and signs",
+        "ptDefinition": "neônio; gás químico incolor usado em luzes e letreiros luminosos",
+        "examples": [
+          {
+            "enExample": "Neon is a gas used in bright signs and lights.",
+            "ptExample": "O neônio é um gás usado em letreiros e luzes brilhantes."
+          }
+        ],
+        "synonyms": [
+          "gas",
+          "inert gas"
+        ],
+        "seeAlso": [
+          "light",
+          "sign",
+          "gas"
+        ]
+      },
+      {
+        "word": "neon",
+        "phonetics": "/ˈniː.ɒn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very bright or fluorescent, like neon lights; made using neon lights",
+        "ptDefinition": "neon; muito brilhante; fluorescente",
         "examples": [
           {
             "enExample": "The diner’s neon sign glowed pink and blue in the dark.",
             "ptExample": "O letreiro de neon da lanchonete brilhava em rosa e azul no escuro."
           }
         ],
-        "seeAlso": ["light", "sign", "gas"]
+        "synonyms": [
+          "fluorescent",
+          "bright",
+          "glowing"
+        ],
+        "seeAlso": [
+          "light",
+          "sign",
+          "gas"
+        ]
       }
     ]
   },

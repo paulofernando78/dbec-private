@@ -54,6 +54,7 @@
 - After changing `shared/scrabble/inflections.mjs`, run `npm run lexicon:scrabble`, `npm run test:scrabble` and `npm run typecheck`.
 - A dictionary entry declares `imgs` right after `ptDefinition` and before `examples`. `imgs` accepts either one image object (`"imgs": { "src": "", "alt": "" }`, one image per word) or the older array for words with more than one image; read it through `dictionaryImages()` from `app/utils/loadDictionaryWord.ts`. Each example keeps its own single `img`.
 - A word with more than one meaning under the same part of speech stays in a single entry, with the definitions translated in `;`-separated parts (`enDefinition`, `ptDefinition`), like `rock` and `bill`; the search keeps one card per word and part of speech, so a second same-word entry would be hidden.
+- A word with more than one lexical part of speech always gets separate entries, ordered noun, verb, then the remaining classes, each with its own phonetics, definitions, examples, synonyms and antonyms; this keeps pronunciation and usage differences visible, as in `use` (/juːs/ noun, /juːz/ verb), `clock`, and `present` (/ˈprez.ənt/ noun and adjective, /prɪˈzent/ verb).
 
 # Content data
 

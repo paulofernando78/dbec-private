@@ -633,32 +633,51 @@
       {
         "word": "meanwhile",
         "phonetics": "/ˈmiːn.waɪl/",
-        "partOfSpeech": "adverb, noun",
-        "enDefinition": "adverb: at the same time; in the time between two events; noun: the period of time between two events",
-        "ptDefinition": "advérbio: ao mesmo tempo; durante o intervalo entre dois eventos; substantivo: o período de tempo entre dois eventos",
+        "partOfSpeech": "noun",
+        "enDefinition": "the period of time between two events",
+        "ptDefinition": "o período de tempo entre dois eventos; enquanto isso",
         "examples": [
-          {
-            "enExample": "She was preparing dinner; meanwhile, he set the table.",
-            "ptExample": "Ela estava preparando o jantar; enquanto isso, ele arrumou a mesa."
-          },
           {
             "enExample": "The new system is being installed. In the meanwhile, we are using the old one.",
             "ptExample": "O novo sistema está sendo instalado. Enquanto isso, estamos usando o antigo."
           }
         ],
-        "synonyms": "at the same time, in the meantime",
-        "antonyms": "—",
+        "synonyms": [
+          "meantime",
+          "interval",
+          "interim"
+        ],
         "seeAlso": "while, meantime",
         "notes": [
           {
             "enNote": "‘Meanwhile’ is often interchangeable with ‘in the meantime’, though ‘meanwhile’ is slightly more formal in writing.",
             "ptNote": "‘Meanwhile’ muitas vezes é intercambiável com ‘in the meantime’, embora ‘meanwhile’ seja um pouco mais formal na escrita."
           }
+        ]
+      },
+      {
+        "word": "meanwhile",
+        "phonetics": "/ˈmiːn.waɪl/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at the same time; in the time between two events",
+        "ptDefinition": "enquanto isso; ao mesmo tempo; durante o intervalo entre dois eventos",
+        "examples": [
+          {
+            "enExample": "She was preparing dinner; meanwhile, he set the table.",
+            "ptExample": "Ela estava preparando o jantar; enquanto isso, ele arrumou a mesa."
+          }
         ],
-        "videoPlayer": {
-          "sticky": false,
-          "src": "https://www.youtube.com/embed/SDIxknWzT9w?rel=0"
-        }
+        "synonyms": [
+          "at the same time",
+          "in the meantime"
+        ],
+        "seeAlso": "while, meantime",
+        "notes": [
+          {
+            "enNote": "‘Meanwhile’ is often interchangeable with ‘in the meantime’, though ‘meanwhile’ is slightly more formal in writing.",
+            "ptNote": "‘Meanwhile’ muitas vezes é intercambiável com ‘in the meantime’, embora ‘meanwhile’ seja um pouco mais formal na escrita."
+          }
+        ]
       },
       {
         "word": "meadow",
@@ -1323,6 +1342,24 @@
         ]
       },
       {
+        "word": "mess",
+        "phonetics": "/mɛs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something untidy or disorganized; to spoil something",
+        "ptDefinition": "bagunçar; desorganizar; estragar",
+        "examples": [
+          {
+            "enExample": "He messed up the plan by forgetting the tickets.",
+            "ptExample": "Ele estragou o plano por esquecer os ingressos."
+          }
+        ],
+        "synonyms": [
+          "untidy",
+          "spoil",
+          "confuse"
+        ]
+      },
+      {
         "word": "mad",
         "phonetics": "/mæd/",
         "partOfSpeech": "adjective",
@@ -1579,41 +1616,6 @@
       },
       {
         "word": "moderate",
-        "phonetics": "/ˈmɑː.dɚ.ət/",
-        "partOfSpeech": "adjective",
-        "enDefinition": "average in amount, intensity, or degree; not extreme",
-        "ptDefinition": "médio em quantidade, intensidade ou grau; não extremo",
-        "examples": [
-          {
-            "enExample": "She exercises at a moderate intensity for better health.",
-            "ptExample": "Ela se exercita com intensidade moderada para melhorar a saúde."
-          }
-        ],
-        "synonyms": [
-          "average",
-          "medium",
-          "mild"
-        ],
-        "antonyms": [
-          "extreme",
-          "intense"
-        ]
-      },
-      {
-        "word": "miscarriage",
-        "phonetics": "/ˈmɪsˌker.ɪdʒ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "an early, unintentional end to a pregnancy when the foetus is born too early and dies because it has not developed enough",
-        "ptDefinition": "aborto espontâneo",
-        "examples": [
-          {
-            "enExample": "The amniocentesis test carries a significant risk of miscarriage.",
-            "ptExample": "O teste de amniocentese carrega um risco significativo de aborto espontâneo."
-          }
-        ]
-      },
-      {
-        "word": "moderate",
         "phonetics": "/ˈmɑː.dɚ.reɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to make or become less extreme, intense, or severe",
@@ -1632,6 +1634,41 @@
         "antonyms": [
           "intensify",
           "escalate"
+        ]
+      },
+      {
+        "word": "miscarriage",
+        "phonetics": "/ˈmɪsˌker.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an early, unintentional end to a pregnancy when the foetus is born too early and dies because it has not developed enough",
+        "ptDefinition": "aborto espontâneo",
+        "examples": [
+          {
+            "enExample": "The amniocentesis test carries a significant risk of miscarriage.",
+            "ptExample": "O teste de amniocentese carrega um risco significativo de aborto espontâneo."
+          }
+        ]
+      },
+      {
+        "word": "moderate",
+        "phonetics": "/ˈmɑː.dɚ.ət/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "average in amount, intensity, or degree; not extreme",
+        "ptDefinition": "médio em quantidade, intensidade ou grau; não extremo",
+        "examples": [
+          {
+            "enExample": "She exercises at a moderate intensity for better health.",
+            "ptExample": "Ela se exercita com intensidade moderada para melhorar a saúde."
+          }
+        ],
+        "synonyms": [
+          "average",
+          "medium",
+          "mild"
+        ],
+        "antonyms": [
+          "extreme",
+          "intense"
         ]
       },
       {
@@ -3773,13 +3810,45 @@
             "ptExample": "Uma caminhada curta no parque limpa minha mente."
           }
         ],
-        "synonyms": ["brain", "thoughts"],
-        "seeAlso": ["mental", "thought"],
+        "synonyms": [
+          "brain",
+          "thoughts"
+        ],
+        "seeAlso": [
+          "mental",
+          "thought"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “mind” means to be bothered: “Do you mind if I open the window?”",
             "ptNote": "Como verbo, “mind” significa incomodar-se: “Do you mind if I open the window?”"
           }
+        ]
+      },
+      {
+        "word": "mind",
+        "phonetics": "/maɪnd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to be bothered or annoyed by something; to take care of something",
+        "ptDefinition": "importar-se; incomodar-se; tomar conta de",
+        "examples": [
+          {
+            "enExample": "Do you mind if I open the window?",
+            "ptExample": "Você se importa se eu abrir a janela?"
+          },
+          {
+            "enExample": "Could you mind my bag for a minute?",
+            "ptExample": "Você poderia tomar conta da minha bolsa por um minuto?"
+          }
+        ],
+        "synonyms": [
+          "object",
+          "care",
+          "watch"
+        ],
+        "antonyms": [
+          "ignore",
+          "neglect"
         ]
       },
       {
@@ -3907,13 +3976,41 @@
             "ptExample": "O ônibus parte em cinco minutos da plataforma três."
           }
         ],
-        "synonyms": ["moment", "second"],
-        "seeAlso": ["hour", "second"],
+        "synonyms": [
+          "moment",
+          "second"
+        ],
+        "seeAlso": [
+          "hour",
+          "second"
+        ],
         "notes": [
           {
             "enNote": "As an adjective meaning “very small”, “minute” is pronounced /maɪˈnuːt/.",
             "ptNote": "Como adjetivo que significa “muito pequeno”, “minute” se pronuncia /maɪˈnuːt/."
           }
+        ]
+      },
+      {
+        "word": "minute",
+        "phonetics": "/maɪˈnuːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely small; very detailed",
+        "ptDefinition": "minúsculo; muito pequeno; minucioso",
+        "examples": [
+          {
+            "enExample": "The scientist examined the minute details of the sample.",
+            "ptExample": "O cientista examinou os detalhes minuciosos da amostra."
+          }
+        ],
+        "synonyms": [
+          "tiny",
+          "small",
+          "detailed"
+        ],
+        "antonyms": [
+          "huge",
+          "large"
         ]
       },
       {

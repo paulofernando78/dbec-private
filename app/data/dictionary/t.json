@@ -3,17 +3,14 @@
     "definitions": [
       {
         "word": "tit-for-tat",
-        "partOfSpeech": "noun, adjective",
+        "phonetics": "/ˌtɪt.fərˈtæt/",
+        "partOfSpeech": "noun",
         "enDefinition": "an action taken in response to a similar action by someone else, especially an unfriendly one",
-        "ptDefinition": "troca de ações equivalentes, especialmente provocações ou retaliações; 'na mesma moeda'",
+        "ptDefinition": "troca de ações equivalentes; retaliação; “na mesma moeda”",
         "examples": [
           {
-            "enExample": "The argument became a series of tit-for-tat insults.",
-            "ptExample": "A discussão virou uma troca de insultos na mesma moeda."
-          },
-          {
-            "enExample": "The two companies engaged in a tit-for-tat dispute over prices.",
-            "ptExample": "As duas empresas entraram em uma disputa de retaliações sobre preços."
+            "enExample": "His tit-for-tat only made the argument worse.",
+            "ptExample": "A retaliação dele só piorou a discussão."
           }
         ],
         "synonyms": [
@@ -25,33 +22,92 @@
           "retaliate",
           "revenge",
           "payback"
+        ]
+      },
+      {
+        "word": "tit-for-tat",
+        "phonetics": "/ˌtɪt.fərˈtæt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "done or given in response to a similar action",
+        "ptDefinition": "de retaliação; em represália; na mesma moeda",
+        "examples": [
+          {
+            "enExample": "The argument became a series of tit-for-tat insults.",
+            "ptExample": "A discussão virou uma troca de insultos na mesma moeda."
+          },
+          {
+            "enExample": "The two companies engaged in a tit-for-tat dispute over prices.",
+            "ptExample": "As duas empresas entraram em uma disputa de retaliações sobre preços."
+          }
         ],
-        "phonetics": "/ˌtɪt.fərˈtæt/"
+        "synonyms": [
+          "reciprocal",
+          "retaliatory",
+          "matching"
+        ],
+        "seeAlso": [
+          "retaliate",
+          "revenge",
+          "payback"
+        ]
       },
       {
         "word": "trade",
         "phonetics": "/ˈtreɪd/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "Noun: The action of buying and selling goods and services; a particular job or skill. Verb: To buy, sell, or exchange goods and services.",
-        "ptDefinition": "Substantivo: A ação de comprar e vender bens e serviços; um trabalho ou habilidade particular; comércio. Verbo: Comprar, vender ou trocar bens e serviços; negociar.",
+        "partOfSpeech": "noun",
+        "enDefinition": "the action of buying and selling goods and services; a particular job or skill",
+        "ptDefinition": "comércio; ação de comprar e vender bens e serviços; um trabalho ou habilidade particular",
+        "imgs": [
+          {
+            "src": "trade-1.avif",
+            "alt": "An illustrated scene of goods being exchanged at a frontier trading post"
+          }
+        ],
         "examples": [
           {
             "enExample": "The silk road facilitated trade between Asia and Europe.",
             "ptExample": "A rota da seda facilitou o comércio entre a Ásia e a Europa."
-          },
+          }
+        ],
+        "synonyms": [
+          "commerce",
+          "business",
+          "exchange",
+          "occupation",
+          "craft"
+        ],
+        "seeAlso": [
+          "commodity",
+          "market",
+          "tariff",
+          "export",
+          "import",
+          "free trade"
+        ],
+        "notes": [
+          {
+            "enNote": "Can be used as an adjective, e.g., “trade agreement” or “trade route”.",
+            "ptNote": "Pode ser usado como adjetivo, por exemplo, “acordo comercial” ou “rota comercial”."
+          }
+        ]
+      },
+      {
+        "word": "trade",
+        "phonetics": "/ˈtreɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to buy, sell, or exchange goods and services",
+        "ptDefinition": "negociar; comprar, vender ou trocar bens e serviços",
+        "examples": [
           {
             "enExample": "I would like to trade my old bike for your new camera.",
             "ptExample": "Eu gostaria de trocar minha bicicleta antiga pela sua câmera nova."
           }
         ],
         "synonyms": [
-          "commerce",
           "exchange",
+          "swap",
           "barter",
-          "traffic",
-          "business",
-          "deal",
-          "swap"
+          "deal"
         ],
         "antonyms": [
           "keep",
@@ -67,14 +123,8 @@
         ],
         "notes": [
           {
-            "enNote": "Can be used as an adjective, e.g., 'trade agreement' or 'trade route'.",
-            "ptNote": "Pode ser usado como adjetivo, por exemplo, 'acordo comercial' ou 'rota comercial'."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "trade-1.avif",
-            "alt": "An illustrated scene of goods being exchanged at a frontier trading post"
+            "enNote": "Can be used as an adjective, e.g., “trade agreement” or “trade route”.",
+            "ptNote": "Pode ser usado como adjetivo, por exemplo, “acordo comercial” ou “rota comercial”."
           }
         ]
       },
@@ -172,23 +222,50 @@
       {
         "word": "tackle",
         "phonetics": "/ˈtæk.əl/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "1) In sports, especially football (soccer), an attempt to take the ball away from an opponent by using the feet or body. 2) To deal with or try to solve a problem or difficult situation.",
-        "ptDefinition": "1) No futebol, uma entrada ou desarme feito para tirar a bola do adversário. 2) Enfrentar ou tentar resolver um problema ou situação difícil.",
+        "partOfSpeech": "noun",
+        "enDefinition": "in sports, especially football (soccer), an attempt to take the ball away from an opponent by using the feet or body",
+        "ptDefinition": "no futebol, uma entrada ou desarme feito para tirar a bola do adversário",
+        "imgs": [
+          {
+            "src": "tackle.avif",
+            "alt": "A soccer player making a tackle on an opponent during a football match"
+          }
+        ],
         "examples": [
           {
             "enExample": "The defender made a perfect tackle and won the ball back.",
             "ptExample": "O defensor fez um desarme perfeito e recuperou a bola."
-          },
+          }
+        ],
+        "synonyms": [
+          "challenge",
+          "block",
+          "interception"
+        ],
+        "seeAlso": [
+          "slide tackle",
+          "foul",
+          "defender",
+          "challenge"
+        ]
+      },
+      {
+        "word": "tackle",
+        "phonetics": "/ˈtæk.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to deal with or try to solve a problem or difficult situation",
+        "ptDefinition": "enfrentar ou tentar resolver um problema ou situação difícil",
+        "examples": [
           {
             "enExample": "We need to tackle the issue before it becomes a bigger problem.",
             "ptExample": "Precisamos enfrentar o problema antes que ele se torne maior."
           }
         ],
         "synonyms": [
-          "challenge",
           "deal with",
-          "address"
+          "address",
+          "handle",
+          "face"
         ],
         "antonyms": [
           "avoid",
@@ -200,12 +277,6 @@
           "foul",
           "defender",
           "challenge"
-        ],
-        "imgs": [
-          {
-            "src": "tackle.avif",
-            "alt": "A soccer player making a tackle on an opponent during a football match"
-          }
         ]
       },
       {
@@ -570,17 +641,41 @@
       {
         "word": "tweak",
         "phonetics": "/twiːk/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to make a small change to improve something, or a slight adjustment or improvement itself",
-        "ptDefinition": "fazer uma pequena mudança para melhorar algo, ou um pequeno ajuste ou melhoria em si",
+        "partOfSpeech": "noun",
+        "enDefinition": "a slight adjustment or improvement",
+        "ptDefinition": "pequeno ajuste ou melhoria",
+        "examples": [
+          {
+            "enExample": "After a few tweaks, the program worked perfectly.",
+            "ptExample": "Depois de alguns ajustes, o programa funcionou perfeitamente."
+          }
+        ],
+        "synonyms": [
+          "adjustment",
+          "modification",
+          "improvement"
+        ],
+        "seeAlso": [
+          "adjustment",
+          "modification"
+        ],
+        "notes": [
+          {
+            "enNote": "Commonly used in contexts of software, design, or mechanics when small improvements are made.",
+            "ptNote": "Comumente usado em contextos de software, design ou mecânica quando pequenas melhorias são feitas."
+          }
+        ]
+      },
+      {
+        "word": "tweak",
+        "phonetics": "/twiːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a small change to improve something",
+        "ptDefinition": "fazer uma pequena mudança para melhorar algo; ajustar",
         "examples": [
           {
             "enExample": "She tweaked the design to make it more user-friendly.",
             "ptExample": "Ela ajustou o design para deixá-lo mais fácil de usar."
-          },
-          {
-            "enExample": "After a few tweaks, the program worked perfectly.",
-            "ptExample": "Depois de alguns ajustes, o programa funcionou perfeitamente."
           }
         ],
         "synonyms": [
@@ -3458,27 +3553,6 @@
       },
       {
         "word": "tear",
-        "phonetics": "/ter/",
-        "partOfSpeech": "irregular verb (past: tore / participle: torn)",
-        "enDefinition": "to pull paper or cloth so that it breaks into pieces",
-        "ptDefinition": "rasgar",
-        "examples": [
-          {
-            "enExample": "Be careful with that old map; it tears very easily.",
-            "ptExample": "Cuidado com esse mapa velho; ele rasga com muita facilidade."
-          }
-        ],
-        "synonyms": ["rip", "split"],
-        "seeAlso": ["cut", "rip"],
-        "notes": [
-          {
-            "enNote": "The verb is /ter/, but a tear from your eye is /tɪr/.",
-            "ptNote": "O verbo é /ter/, mas a lágrima do olho é /tɪr/."
-          }
-        ]
-      },
-      {
-        "word": "tear",
         "phonetics": "/tɪr/",
         "partOfSpeech": "noun",
         "enDefinition": "a drop of water that comes from your eye when you cry",
@@ -3495,6 +3569,27 @@
           {
             "enNote": "The plural “tears” is much more common: “She left the room in tears.”",
             "ptNote": "O plural “tears” é muito mais comum: “She left the room in tears.”"
+          }
+        ]
+      },
+      {
+        "word": "tear",
+        "phonetics": "/ter/",
+        "partOfSpeech": "irregular verb (past: tore / participle: torn)",
+        "enDefinition": "to pull paper or cloth so that it breaks into pieces",
+        "ptDefinition": "rasgar",
+        "examples": [
+          {
+            "enExample": "Be careful with that old map; it tears very easily.",
+            "ptExample": "Cuidado com esse mapa velho; ele rasga com muita facilidade."
+          }
+        ],
+        "synonyms": ["rip", "split"],
+        "seeAlso": ["cut", "rip"],
+        "notes": [
+          {
+            "enNote": "The verb is /ter/, but a tear from your eye is /tɪr/.",
+            "ptNote": "O verbo é /ter/, mas a lágrima do olho é /tɪr/."
           }
         ]
       },
@@ -6411,20 +6506,77 @@
       {
         "word": "that",
         "phonetics": "/ðæt/",
-        "partOfSpeech": "determiner / pronoun / conjunction",
-        "enDefinition": "used to point to something further away, or to introduce a clause",
-        "ptDefinition": "esse; essa; aquele; aquela; que",
+        "partOfSpeech": "determiner",
+        "enDefinition": "used to point to something further away",
+        "ptDefinition": "aquele; aquela; esse; essa",
         "examples": [
           {
             "enExample": "That book on the shelf is mine.",
             "ptExample": "Aquele livro na estante é meu."
-          },
+          }
+        ],
+        "synonyms": [
+          "the one there"
+        ],
+        "antonyms": [
+          "this"
+        ],
+        "seeAlso": [
+          "this",
+          "those"
+        ],
+        "notes": [
+          {
+            "enNote": "“That” points to something far; “this” points to something near.",
+            "ptNote": "“That” aponta para algo distante; “this” aponta para algo próximo."
+          }
+        ]
+      },
+      {
+        "word": "that",
+        "phonetics": "/ðæt/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "used instead of a noun to point to something further away",
+        "ptDefinition": "aquele; aquela; isso; esse; essa",
+        "examples": [
+          {
+            "enExample": "That is my favorite song.",
+            "ptExample": "Essa é minha música favorita."
+          }
+        ],
+        "synonyms": [
+          "the one there"
+        ],
+        "antonyms": [
+          "this"
+        ],
+        "seeAlso": [
+          "this",
+          "those"
+        ],
+        "notes": [
+          {
+            "enNote": "“That” points to something far; “this” points to something near.",
+            "ptNote": "“That” aponta para algo distante; “this” aponta para algo próximo."
+          }
+        ]
+      },
+      {
+        "word": "that",
+        "phonetics": "/ðæt/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to introduce a clause",
+        "ptDefinition": "que; para introduzir uma oração",
+        "examples": [
           {
             "enExample": "I know that she is busy today.",
             "ptExample": "Eu sei que ela está ocupada hoje."
           }
         ],
-        "seeAlso": ["this", "those"],
+        "seeAlso": [
+          "this",
+          "those"
+        ],
         "notes": [
           {
             "enNote": "“That” points to something far; “this” points to something near.",
@@ -6435,7 +6587,7 @@
       {
         "word": "these",
         "phonetics": "/ðiːz/",
-        "partOfSpeech": "determiner / pronoun",
+        "partOfSpeech": "determiner",
         "enDefinition": "the plural of “this”; used for things near you",
         "ptDefinition": "estes; estas; esses; essas",
         "examples": [
@@ -6444,7 +6596,39 @@
             "ptExample": "Estes sapatos são pequenos demais para mim."
           }
         ],
-        "seeAlso": ["this", "those"],
+        "antonyms": [
+          "those"
+        ],
+        "seeAlso": [
+          "this",
+          "those"
+        ],
+        "notes": [
+          {
+            "enNote": "“These” is plural and takes a plural verb: “These books are new”.",
+            "ptNote": "“These” é plural e pede verbo no plural: “These books are new”."
+          }
+        ]
+      },
+      {
+        "word": "these",
+        "phonetics": "/ðiːz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the plural of “this”; used to refer to things near you",
+        "ptDefinition": "estes; estas; isso; esses",
+        "examples": [
+          {
+            "enExample": "These are my favorite shoes.",
+            "ptExample": "Estes são meus sapatos favoritos."
+          }
+        ],
+        "antonyms": [
+          "those"
+        ],
+        "seeAlso": [
+          "this",
+          "those"
+        ],
         "notes": [
           {
             "enNote": "“These” is plural and takes a plural verb: “These books are new”.",
@@ -6455,7 +6639,7 @@
       {
         "word": "those",
         "phonetics": "/ðoʊz/",
-        "partOfSpeech": "determiner / pronoun",
+        "partOfSpeech": "determiner",
         "enDefinition": "the plural of “that”; used for things further away",
         "ptDefinition": "aqueles; aquelas",
         "examples": [
@@ -6464,7 +6648,33 @@
             "ptExample": "Aquelas casas do outro lado da rua são muito antigas."
           }
         ],
-        "seeAlso": ["that", "these"]
+        "antonyms": [
+          "these"
+        ],
+        "seeAlso": [
+          "that",
+          "these"
+        ]
+      },
+      {
+        "word": "those",
+        "phonetics": "/ðoʊz/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the plural of “that”; used to refer to things further away",
+        "ptDefinition": "aqueles; aquelas; esses; essas",
+        "examples": [
+          {
+            "enExample": "Those are my friends from school.",
+            "ptExample": "Aqueles são meus amigos da escola."
+          }
+        ],
+        "antonyms": [
+          "these"
+        ],
+        "seeAlso": [
+          "that",
+          "these"
+        ]
       },
       {
         "word": "toward",
@@ -8628,16 +8838,46 @@
       {
         "word": "tare",
         "phonetics": "/ter/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a worthless weed that grows among crops, especially darnel; also the weight of an empty container subtracted when weighing goods",
-        "ptDefinition": "erva daninha que cresce entre plantações, especialmente o joio; também o peso da embalagem vazia descontado na pesagem de mercadorias",
+        "partOfSpeech": "noun",
+        "enDefinition": "a worthless weed that grows among crops, especially darnel; the weight of an empty container subtracted when weighing goods",
+        "ptDefinition": "erva daninha que cresce entre plantações, especialmente o joio; peso da embalagem vazia descontado na pesagem de mercadorias",
         "examples": [
           {
             "enExample": "The farmer pulled the tare from the wheat field before harvest.",
             "ptExample": "O fazendeiro arrancou o joio do campo de trigo antes da colheita."
           }
         ],
-        "seeAlso": ["weed", "weight"]
+        "synonyms": [
+          "weed",
+          "darnel",
+          "container weight"
+        ],
+        "seeAlso": [
+          "weed",
+          "weight"
+        ]
+      },
+      {
+        "word": "tare",
+        "phonetics": "/ter/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to find or allow for the weight of an empty container when weighing goods",
+        "ptDefinition": "calcular ou descontar a tara de uma embalagem ao pesar mercadorias",
+        "examples": [
+          {
+            "enExample": "The seller tared the empty box before weighing the apples.",
+            "ptExample": "O vendedor descontou a tara da caixa vazia antes de pesar as maçãs."
+          }
+        ],
+        "synonyms": [
+          "weigh",
+          "deduct",
+          "allow for"
+        ],
+        "seeAlso": [
+          "weed",
+          "weight"
+        ]
       },
       {
         "word": "tela",
@@ -17300,6 +17540,24 @@
       {
         "word": "trickle",
         "phonetics": "/ˈtrɪk.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a slow, thin stream of liquid or a small number of people or things arriving slowly",
+        "ptDefinition": "fio de água; fluxo fraco; gotejamento",
+        "examples": [
+          {
+            "enExample": "The water came out in a trickle.",
+            "ptExample": "A água saiu em um fiozinho."
+          }
+        ],
+        "synonyms": [
+          "drip",
+          "stream",
+          "seep"
+        ]
+      },
+      {
+        "word": "trickle",
+        "phonetics": "/ˈtrɪk.əl/",
         "partOfSpeech": "verb",
         "enDefinition": "to flow slowly in drops or a thin stream",
         "ptDefinition": "escorrer; pingar; fluir em fio fino",
@@ -17317,8 +17575,17 @@
             "ptExample": "Algumas gotas de mel escorreram sobre a torrada."
           }
         ],
-        "synonyms": ["drip", "seep", "flow"],
-        "seeAlso": ["drop", "leak", "stream", "water"],
+        "synonyms": [
+          "drip",
+          "seep",
+          "flow"
+        ],
+        "seeAlso": [
+          "drop",
+          "leak",
+          "stream",
+          "water"
+        ],
         "notes": [
           {
             "enNote": "Trickle can also be a noun: “The water came out in a trickle.”",

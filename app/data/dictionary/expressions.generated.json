@@ -1062,16 +1062,37 @@
       },
       {
         "word": "cherry-picked",
-        "partOfSpeech": "adjective / verb",
-        "ptDefinition": "selecionados a dedo",
+        "phonetics": "/ˈtʃer.iˌpɪkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "selected the best ones for oneself",
+        "ptDefinition": "selecionou a dedo; escolheu os melhores para si",
         "examples": [
           {
             "enExample": "Len, I’m having a hard time working with Keith. He’s cherry-picked all the best accounts.",
             "ptExample": "Len, está difícil trabalhar com o Keith. Ele ficou com as melhores contas para si."
           }
         ],
-        "enDefinition": "selected the best ones for oneself",
-        "phonetics": "/ˈtʃer.iˌpɪkt/"
+        "synonyms": [
+          "handpicked",
+          "picked"
+        ]
+      },
+      {
+        "word": "cherry-picked",
+        "phonetics": "/ˈtʃer.iˌpɪkt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "selected carefully to include only the best or most desirable ones",
+        "ptDefinition": "selecionado a dedo; escolhido a dedo",
+        "examples": [
+          {
+            "enExample": "The article gives a cherry-picked view of the results.",
+            "ptExample": "O artigo oferece uma visão selecionada a dedo dos resultados."
+          }
+        ],
+        "synonyms": [
+          "selected",
+          "handpicked"
+        ]
       },
       {
         "word": "chugging along",
@@ -1841,15 +1862,28 @@
       },
       {
         "word": "downsizing",
-        "partOfSpeech": "noun / verb",
-        "ptDefinition": "reduzindo o quadro de funcionários",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of reducing the number of employees in a company",
+        "ptDefinition": "redução do quadro de funcionários; enxugamento",
+        "examples": [
+          {
+            "enExample": "The company announced downsizing after a difficult year.",
+            "ptExample": "A empresa anunciou uma redução do quadro de funcionários depois de um ano difícil."
+          }
+        ],
+        "phonetics": "/ˈdaʊn.saɪ.zɪŋ/"
+      },
+      {
+        "word": "downsizing",
+        "partOfSpeech": "verb",
+        "enDefinition": "to reduce the number of employees in a company",
+        "ptDefinition": "reduzir o quadro de funcionários; enxugar o quadro",
         "examples": [
           {
             "enExample": "Yes, I heard we’ll be downsizing.",
             "ptExample": "Sim, ouvi dizer que vamos reduzir o quadro de funcionários."
           }
         ],
-        "enDefinition": "reducing the number of employees in a company",
         "phonetics": "/ˈdaʊn.saɪ.zɪŋ/"
       },
       {
@@ -2921,16 +2955,37 @@
       },
       {
         "word": "globetrotting",
-        "partOfSpeech": "adjective / noun",
-        "ptDefinition": "viajando pelo mundo",
+        "phonetics": "/ˈɡloʊbˌtrɑː.tɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of travelling widely around the world",
+        "ptDefinition": "vida de viajar pelo mundo; turismo global",
         "examples": [
           {
             "enExample": "Right. We need to stop all this globetrotting.",
             "ptExample": "Certo. Precisamos parar com toda essa vida de viajar pelo mundo."
           }
         ],
+        "synonyms": [
+          "world travel",
+          "travelling"
+        ]
+      },
+      {
+        "word": "globetrotting",
+        "phonetics": "/ˈɡloʊbˌtrɑː.tɪŋ/",
+        "partOfSpeech": "adjective",
         "enDefinition": "travelling widely around the world",
-        "phonetics": "/ˈɡloʊbˌtrɑː.tɪŋ/"
+        "ptDefinition": "que viaja pelo mundo; viajante",
+        "examples": [
+          {
+            "enExample": "The globetrotting couple has visited thirty countries together.",
+            "ptExample": "O casal viajante já visitou trinta países juntos."
+          }
+        ],
+        "synonyms": [
+          "well-travelled",
+          "world-travelling"
+        ]
       },
       {
         "word": "go along with it",
@@ -4334,16 +4389,34 @@
       },
       {
         "word": "knockout",
-        "partOfSpeech": "noun / adjective",
+        "phonetics": "/ˈnɑːk.aʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very attractive person",
         "ptDefinition": "pessoa muito atraente",
         "examples": [
           {
             "enExample": "She’s a knockout! If you’re not dating her anymore, can you set me up with her?",
             "ptExample": "Ela é muito atraente! Se você não está mais saindo com ela, pode me apresentar?"
           }
+        ]
+      },
+      {
+        "word": "knockout",
+        "phonetics": "/ˈnɑːk.aʊt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely attractive or impressive",
+        "ptDefinition": "de tirar o fôlego; arrasador(a); impressionante",
+        "examples": [
+          {
+            "enExample": "She wore a knockout dress to the party.",
+            "ptExample": "Ela usou um vestido de tirar o fôlego na festa."
+          }
         ],
-        "enDefinition": "a very attractive person",
-        "phonetics": "/ˈnɑːk.aʊt/"
+        "synonyms": [
+          "stunning",
+          "gorgeous",
+          "impressive"
+        ]
       },
       {
         "word": "ladies’ man",
@@ -5855,16 +5928,42 @@
       },
       {
         "word": "plum",
-        "partOfSpeech": "noun / adjective",
+        "phonetics": "/plʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a highly desirable job or opportunity",
         "ptDefinition": "cargo ou oportunidade muito desejável",
+        "examples": [
+          {
+            "enExample": "Getting that position was a real plum for her.",
+            "ptExample": "Conseguir aquele cargo foi uma verdadeira oportunidade dos sonhos para ela."
+          }
+        ],
+        "synonyms": [
+          "prize",
+          "catch"
+        ]
+      },
+      {
+        "word": "plum",
+        "phonetics": "/plʌm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "highly desirable or advantageous",
+        "ptDefinition": "muito desejável; excelente; dos sonhos",
         "examples": [
           {
             "enExample": "You’re so lucky with your new position in new product development. That’s a plum assignment!",
             "ptExample": "Você tem muita sorte com seu novo cargo no desenvolvimento de novos produtos. É uma oportunidade muito desejável!"
           }
         ],
-        "enDefinition": "a highly desirable job or opportunity",
-        "phonetics": "/plʌm/"
+        "synonyms": [
+          "desirable",
+          "choice",
+          "excellent"
+        ],
+        "antonyms": [
+          "undesirable",
+          "poor"
+        ]
       },
       {
         "word": "PO’ed",

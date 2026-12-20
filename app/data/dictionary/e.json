@@ -3035,6 +3035,24 @@
       },
       {
         "word": "estimate",
+        "phonetics": "/ˈes.tə.mət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a guess or calculation of the size, cost, or amount of something",
+        "ptDefinition": "estimativa; cálculo aproximado",
+        "examples": [
+          {
+            "enExample": "The mechanic gave us an estimate of the repair cost.",
+            "ptExample": "O mecânico nos deu uma estimativa do custo do conserto."
+          }
+        ],
+        "synonyms": [
+          "calculation",
+          "approximation",
+          "guess"
+        ]
+      },
+      {
+        "word": "estimate",
         "phonetics": "/ˈes.tə.meɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to guess the size, cost or amount of something",
@@ -3045,7 +3063,11 @@
             "ptExample": "Os especialistas estimam que os reparos custarão dez mil reais."
           }
         ],
-        "synonyms": ["calculate", "guess", "judge"],
+        "synonyms": [
+          "calculate",
+          "guess",
+          "judge"
+        ],
         "notes": [
           {
             "enNote": "The verb ends in /eɪt/ and the noun in /ət/: “to estimate” but “an estimate”.",
@@ -3588,6 +3610,24 @@
       },
       {
         "word": "excuse",
+        "phonetics": "/ɪkˈskjuːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a reason you give to explain why you did something wrong or why something happened",
+        "ptDefinition": "desculpa; justificativa",
+        "examples": [
+          {
+            "enExample": "That is no excuse for being late.",
+            "ptExample": "Isso não é desculpa para chegar atrasado."
+          }
+        ],
+        "synonyms": [
+          "reason",
+          "justification",
+          "explanation"
+        ]
+      },
+      {
+        "word": "excuse",
         "phonetics": "/ɪkˈskjuːz/",
         "partOfSpeech": "verb",
         "enDefinition": "to forgive someone for something small they did",
@@ -3602,8 +3642,13 @@
             "ptExample": "Com licença, este lugar está livre?"
           }
         ],
-        "synonyms": ["forgive", "pardon"],
-        "seeAlso": ["sorry"],
+        "synonyms": [
+          "forgive",
+          "pardon"
+        ],
+        "seeAlso": [
+          "sorry"
+        ],
         "notes": [
           {
             "enNote": "The verb ends in /z/ and the noun in /s/: “to excuse” but “a good excuse”.",
@@ -3972,6 +4017,26 @@
       },
       {
         "word": "export",
+        "phonetics": "/ˈek.spɔːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a product or service sold to another country; the act of selling abroad",
+        "ptDefinition": "exportação; produto exportado",
+        "examples": [
+          {
+            "enExample": "Coffee is one of the country’s main exports.",
+            "ptExample": "O café é uma das principais exportações do país."
+          }
+        ],
+        "synonyms": [
+          "sale abroad",
+          "shipment"
+        ],
+        "antonyms": [
+          "import"
+        ]
+      },
+      {
+        "word": "export",
         "phonetics": "/ɪkˈspɔːrt/",
         "partOfSpeech": "verb",
         "enDefinition": "to sell goods to another country",
@@ -3982,9 +4047,16 @@
             "ptExample": "O Brasil exporta café, soja e minério de ferro."
           }
         ],
-        "synonyms": ["ship", "sell abroad"],
-        "antonyms": ["import"],
-        "seeAlso": ["import"],
+        "synonyms": [
+          "ship",
+          "sell abroad"
+        ],
+        "antonyms": [
+          "import"
+        ],
+        "seeAlso": [
+          "import"
+        ],
         "notes": [
           {
             "enNote": "The verb is stressed at the end (ex-PORT); the noun at the start (EX-port).",
@@ -4186,20 +4258,44 @@
       {
         "word": "empty",
         "phonetics": "/ˈemp.ti/",
-        "partOfSpeech": "adjective / verb",
-        "enDefinition": "with nothing inside, or to remove everything from something",
-        "ptDefinition": "vazio; esvaziar",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove everything from something",
+        "ptDefinition": "esvaziar; tirar tudo de algo",
         "examples": [
-          {
-            "enExample": "The bottle is empty, so please buy another one.",
-            "ptExample": "A garrafa está vazia, então compre outra, por favor."
-          },
           {
             "enExample": "We emptied the cupboard before moving house.",
             "ptExample": "Esvaziamos o armário antes de mudar de casa."
           }
         ],
-        "antonyms": ["full"]
+        "synonyms": [
+          "clear",
+          "drain",
+          "unload"
+        ],
+        "antonyms": [
+          "fill"
+        ]
+      },
+      {
+        "word": "empty",
+        "phonetics": "/ˈemp.ti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "with nothing inside",
+        "ptDefinition": "vazio; sem nada dentro",
+        "examples": [
+          {
+            "enExample": "The bottle is empty, so please buy another one.",
+            "ptExample": "A garrafa está vazia, então compre outra, por favor."
+          }
+        ],
+        "synonyms": [
+          "vacant",
+          "hollow",
+          "bare"
+        ],
+        "antonyms": [
+          "full"
+        ]
       }
     ]
   },
@@ -4443,6 +4539,24 @@
       },
       {
         "word": "elaborate",
+        "phonetics": "/ɪˈlæb.ɚ.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to explain or give more details about something",
+        "ptDefinition": "detalhar; explicar melhor; aprofundar",
+        "examples": [
+          {
+            "enExample": "Could you elaborate on your plan for the new course?",
+            "ptExample": "Você poderia detalhar seu plano para o novo curso?"
+          }
+        ],
+        "synonyms": [
+          "expand",
+          "detail",
+          "explain"
+        ]
+      },
+      {
+        "word": "elaborate",
         "phonetics": "/ɪˈlæb.ɚ.ət/",
         "partOfSpeech": "adjective",
         "enDefinition": "having many details and carefully planned",
@@ -4453,8 +4567,14 @@
             "ptExample": "Eles prepararam um jantar elaborado para o aniversário dos pais."
           }
         ],
-        "synonyms": ["detailed", "complex", "complicated"],
-        "antonyms": ["simple"],
+        "synonyms": [
+          "detailed",
+          "complex",
+          "complicated"
+        ],
+        "antonyms": [
+          "simple"
+        ],
         "notes": [
           {
             "enNote": "As a verb it means “to explain more” and is pronounced /ɪˈlæb.ɚ.eɪt/.",
@@ -5501,13 +5621,40 @@
             "ptExample": "Um excesso de sal na alimentação pode causar problemas de saúde."
           }
         ],
-        "synonyms": ["surplus", "extra"],
-        "antonyms": ["shortage"],
+        "synonyms": [
+          "surplus",
+          "extra"
+        ],
+        "antonyms": [
+          "shortage"
+        ],
         "notes": [
           {
             "enNote": "The noun is stressed /ɪkˈses/; as an adjective it is /ˈek.ses/.",
             "ptNote": "O substantivo tem a tonicidade em /ɪkˈses/; como adjetivo é /ˈek.ses/."
           }
+        ]
+      },
+      {
+        "word": "excess",
+        "phonetics": "/ˈek.ses/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "more than is needed, usual, or allowed",
+        "ptDefinition": "excedente; em excesso; adicional",
+        "examples": [
+          {
+            "enExample": "Excess sugar can be harmful to your teeth.",
+            "ptExample": "Açúcar em excesso pode fazer mal aos seus dentes."
+          }
+        ],
+        "synonyms": [
+          "extra",
+          "surplus",
+          "additional"
+        ],
+        "antonyms": [
+          "insufficient",
+          "limited"
         ]
       },
       {
@@ -5790,6 +5937,24 @@
       },
       {
         "word": "exploit",
+        "phonetics": "/ˈek.splɔɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a brave or impressive act, often in a story or film",
+        "ptDefinition": "feito heroico; proeza; façanha",
+        "examples": [
+          {
+            "enExample": "The film tells the exploits of a young explorer.",
+            "ptExample": "O filme conta as façanhas de um jovem explorador."
+          }
+        ],
+        "synonyms": [
+          "feat",
+          "adventure",
+          "deed"
+        ]
+      },
+      {
+        "word": "exploit",
         "phonetics": "/ɪkˈsplɔɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to treat someone unfairly for your own benefit; to use well",
@@ -5800,7 +5965,11 @@
             "ptExample": "Algumas empresas exploram trabalhadores jovens com salários baixos."
           }
         ],
-        "synonyms": ["abuse", "take advantage of", "use"],
+        "synonyms": [
+          "abuse",
+          "take advantage of",
+          "use"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “exploit” means a brave act and is stressed /ˈek.splɔɪt/.",
@@ -5906,6 +6075,28 @@
       },
       {
         "word": "extract",
+        "phonetics": "/ˈek.strækt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a concentrated substance taken from something; a short piece of text",
+        "ptDefinition": "extrato; trecho; trecho selecionado",
+        "examples": [
+          {
+            "enExample": "The recipe uses vanilla extract.",
+            "ptExample": "A receita usa extrato de baunilha."
+          },
+          {
+            "enExample": "The teacher read a short extract from the novel.",
+            "ptExample": "A professora leu um pequeno trecho do romance."
+          }
+        ],
+        "synonyms": [
+          "concentrate",
+          "essence",
+          "excerpt"
+        ]
+      },
+      {
+        "word": "extract",
         "phonetics": "/ɪkˈstrækt/",
         "partOfSpeech": "verb",
         "enDefinition": "to remove something from inside something else",
@@ -5916,7 +6107,11 @@
             "ptExample": "O dentista teve que extrair dois dentes meus."
           }
         ],
-        "synonyms": ["remove", "take out", "pull"],
+        "synonyms": [
+          "remove",
+          "take out",
+          "pull"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “extract” is stressed /ˈek.strækt/ and means a concentrated substance or a short text.",

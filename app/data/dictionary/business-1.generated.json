@@ -3426,18 +3426,45 @@
       },
       {
         "word": "on board with",
-        "partOfSpeech": "adjective / preposition",
-        "enDefinition": "1. being a member of a team or group 2. to agree or support a plan or idea.",
-        "ptDefinition": "1. ser membro de uma equipe ou grupo 2. concordar ou apoiar um plano ou ideia.",
+        "partOfSpeech": "adjective",
+        "enDefinition": "being a member of a team or group; agreeing with or supporting a plan or idea",
+        "ptDefinition": "fazendo parte da equipe; de acordo; apoiando uma ideia",
         "examples": [
           {
             "enExample": "The new employee is on board with our project and ready to contribute.",
             "ptExample": "O novo funcionário está a bordo com nosso projeto e pronto para contribuir."
-          },
+          }
+        ],
+        "synonyms": [
+          "in agreement",
+          "supportive",
+          "aligned"
+        ],
+        "antonyms": [
+          "opposed",
+          "against"
+        ],
+        "notes": [
+          {
+            "enNote": "Used in Business 1, Lesson 11.",
+            "ptNote": "Usado em Business 1, Lição 11."
+          }
+        ]
+      },
+      {
+        "word": "on board with",
+        "partOfSpeech": "preposition",
+        "enDefinition": "in agreement with or supporting a plan, idea, or person",
+        "ptDefinition": "de acordo com; apoiando",
+        "examples": [
           {
             "enExample": "We need to make sure everyone is on board with the changes before moving forward.",
             "ptExample": "Precisamos garantir que todos estejam a bordo com as mudanças antes de seguir em frente."
           }
+        ],
+        "synonyms": [
+          "in agreement with",
+          "supporting"
         ],
         "notes": [
           {

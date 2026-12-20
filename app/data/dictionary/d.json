@@ -544,24 +544,53 @@
       {
         "word": "deal",
         "phonetics": "/diːl/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "as a noun: an agreement or arrangement, especially in business or negotiation. As a verb: to distribute or manage",
-        "ptDefinition": "como substantivo: um acordo ou arranjo, especialmente em negócios ou negociações. Como verbo: distribuir ou administrar",
+        "partOfSpeech": "noun",
+        "enDefinition": "an agreement or arrangement, especially in business or negotiation",
+        "ptDefinition": "acordo; negócio; transação",
         "examples": [
           {
             "enExample": "They closed a deal to sell the company.",
             "ptExample": "Eles fecharam um acordo para vender a empresa."
-          },
+          }
+        ],
+        "synonyms": [
+          "agreement",
+          "contract",
+          "transaction"
+        ],
+        "antonyms": [
+          "disagreement",
+          "refusal"
+        ],
+        "seeAlso": [
+          "bargain, negotiate, trade"
+        ],
+        "notes": [
+          {
+            "enNote": "Commonly used both as a noun and a verb with different meanings.",
+            "ptNote": "Comumente usado como substantivo e verbo com significados diferentes."
+          }
+        ]
+      },
+      {
+        "word": "deal",
+        "phonetics": "/diːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to distribute cards in a game, or to manage or handle a situation",
+        "ptDefinition": "distribuir cartas; lidar com; tratar",
+        "examples": [
           {
             "enExample": "He deals cards at the poker table.",
             "ptExample": "Ele distribui as cartas na mesa de pôquer."
           }
         ],
         "synonyms": [
-          "agreement, contract, transaction, distribute, manage"
+          "distribute",
+          "manage",
+          "handle"
         ],
         "antonyms": [
-          "disagreement, refusal, withhold"
+          "withhold"
         ],
         "seeAlso": [
           "bargain, negotiate, trade"
@@ -2580,6 +2609,28 @@
       },
       {
         "word": "decrease",
+        "phonetics": "/ˈdiː.kriːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a reduction in number, amount, or size",
+        "ptDefinition": "diminuição; redução; queda",
+        "examples": [
+          {
+            "enExample": "There was a small decrease in sales last month.",
+            "ptExample": "Houve uma pequena diminuição nas vendas no mês passado."
+          }
+        ],
+        "synonyms": [
+          "reduction",
+          "drop",
+          "decline"
+        ],
+        "antonyms": [
+          "increase",
+          "rise"
+        ]
+      },
+      {
+        "word": "decrease",
         "phonetics": "/dɪˈkriːs/",
         "partOfSpeech": "verb",
         "enDefinition": "to become smaller in number or amount",
@@ -2878,6 +2929,24 @@
         "seeAlso": [
           "late",
           "postpone"
+        ]
+      },
+      {
+        "word": "deliberate",
+        "phonetics": "/dɪˈlɪb.ɚ.eɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to think or discuss carefully before making a decision",
+        "ptDefinition": "deliberar; ponderar; discutir com cuidado",
+        "examples": [
+          {
+            "enExample": "The committee deliberated for hours before reaching a decision.",
+            "ptExample": "O comitê deliberou por horas antes de tomar uma decisão."
+          }
+        ],
+        "synonyms": [
+          "consider",
+          "discuss",
+          "weigh"
         ]
       },
       {
@@ -3487,6 +3556,28 @@
             "enNote": "The noun is “DESert” (stress on the first syllable); the verb “to desert” (to leave someone) is “deSERT”.",
             "ptNote": "O substantivo é “DESert” (acento na primeira sílaba); o verbo “to desert” (abandonar) é “deSERT”."
           }
+        ]
+      },
+      {
+        "word": "desert",
+        "phonetics": "/dɪˈzɝːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to leave someone or a place without intending to return; to abandon",
+        "ptDefinition": "abandonar; desertar; deixar",
+        "examples": [
+          {
+            "enExample": "He deserted his family many years ago.",
+            "ptExample": "Ele abandonou a família há muitos anos."
+          }
+        ],
+        "synonyms": [
+          "abandon",
+          "leave",
+          "forsake"
+        ],
+        "antonyms": [
+          "stay",
+          "support"
         ]
       },
       {
@@ -5644,6 +5735,24 @@
         ]
       },
       {
+        "word": "document",
+        "phonetics": "/ˈdɑː.kjə.ment/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to record details or proof of something in writing, photos, or video",
+        "ptDefinition": "documentar; registrar; comprovar com documentos",
+        "examples": [
+          {
+            "enExample": "The researchers documented the changes in the local wildlife.",
+            "ptExample": "Os pesquisadores documentaram as mudanças na vida selvagem local."
+          }
+        ],
+        "synonyms": [
+          "record",
+          "report",
+          "log"
+        ]
+      },
+      {
         "word": "dollar",
         "phonetics": "/ˈdɑː.lɚ/",
         "partOfSpeech": "noun",
@@ -7278,6 +7387,24 @@
       },
       {
         "word": "delegate",
+        "phonetics": "/ˈdel.ə.ɡət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person chosen to speak or vote for a group at a meeting",
+        "ptDefinition": "delegado(a); representante",
+        "examples": [
+          {
+            "enExample": "Each country sent two delegates to the conference.",
+            "ptExample": "Cada país enviou dois delegados à conferência."
+          }
+        ],
+        "synonyms": [
+          "representative",
+          "envoy",
+          "spokesperson"
+        ]
+      },
+      {
+        "word": "delegate",
         "phonetics": "/ˈdel.ə.ɡeɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to give a job or power to someone else",
@@ -7288,8 +7415,13 @@
             "ptExample": "Um bom gerente delega tarefas pequenas e mantém as grandes."
           }
         ],
-        "synonyms": ["assign", "hand over"],
-        "seeAlso": ["delegation"],
+        "synonyms": [
+          "assign",
+          "hand over"
+        ],
+        "seeAlso": [
+          "delegation"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “delegate” is a person at a meeting and sounds like “DEL-uh-guht”.",
@@ -8842,6 +8974,23 @@
       },
       {
         "word": "download",
+        "phonetics": "/ˈdaʊn.loʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a file or piece of data copied from the internet or another computer",
+        "ptDefinition": "download; arquivo baixado",
+        "examples": [
+          {
+            "enExample": "The app is a free download for new users.",
+            "ptExample": "O aplicativo é um download gratuito para novos usuários."
+          }
+        ],
+        "synonyms": [
+          "file",
+          "transfer"
+        ]
+      },
+      {
+        "word": "download",
         "phonetics": "/ˌdaʊnˈloʊd/",
         "partOfSpeech": "verb",
         "enDefinition": "to copy files from the internet to your computer",
@@ -8852,9 +9001,17 @@
             "ptExample": "Baixei o mapa antes de perdermos o sinal."
           }
         ],
-        "synonyms": ["transfer", "save"],
-        "antonyms": ["upload"],
-        "seeAlso": ["file", "internet"],
+        "synonyms": [
+          "transfer",
+          "save"
+        ],
+        "antonyms": [
+          "upload"
+        ],
+        "seeAlso": [
+          "file",
+          "internet"
+        ],
         "notes": [
           {
             "enNote": "As a verb the stress is on “load”: “down-LOAD”; as a noun it is “DOWN-load”.",
@@ -9292,22 +9449,54 @@
       {
         "word": "dim",
         "phonetics": "/dɪm/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "not bright, with little or weak light; also to make or become less bright",
-        "ptDefinition": "escuro, com pouca luz ou luz fraca; também tornar ou ficar menos brilhante",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make or become less bright",
+        "ptDefinition": "escurecer; diminuir a luz de; ficar menos brilhante",
         "examples": [
-          {
-            "enExample": "The room was dim, so she turned on a lamp.",
-            "ptExample": "O quarto estava escuro, então ela acendeu um abajur."
-          },
           {
             "enExample": "Please dim the lights when the film starts.",
             "ptExample": "Por favor, abaixe as luzes quando o filme começar."
           }
         ],
-        "synonyms": ["faint", "dark", "weak"],
-        "antonyms": ["bright", "clear"],
-        "seeAlso": ["light", "dark"]
+        "synonyms": [
+          "darken",
+          "fade",
+          "soften"
+        ],
+        "antonyms": [
+          "brighten",
+          "light"
+        ],
+        "seeAlso": [
+          "light",
+          "dark"
+        ]
+      },
+      {
+        "word": "dim",
+        "phonetics": "/dɪm/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not bright, with little or weak light",
+        "ptDefinition": "escuro; fraco; com pouca luz",
+        "examples": [
+          {
+            "enExample": "The room was dim, so she turned on a lamp.",
+            "ptExample": "O quarto estava escuro, então ela acendeu um abajur."
+          }
+        ],
+        "synonyms": [
+          "faint",
+          "dark",
+          "weak"
+        ],
+        "antonyms": [
+          "bright",
+          "clear"
+        ],
+        "seeAlso": [
+          "light",
+          "dark"
+        ]
       },
       {
         "word": "deepfake",

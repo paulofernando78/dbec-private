@@ -137,9 +137,50 @@
       {
         "word": "lunge",
         "phonetics": "/lʌndʒ/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "To move suddenly and quickly toward someone or something, usually with force or in an attempt to catch or attack it.",
-        "ptDefinition": "Avançar ou se lançar repentinamente em direção a alguém ou algo, geralmente com força ou na tentativa de pegar ou atacar.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden, forceful movement forward toward someone or something",
+        "ptDefinition": "investida; avanço repentino em direção a alguém ou algo",
+        "examples": [
+          {
+            "enExample": "The defender made a sudden lunge toward the ball.",
+            "ptExample": "O defensor fez uma investida repentina em direção à bola."
+          }
+        ],
+        "synonyms": [
+          "rush",
+          "leap",
+          "charge",
+          "pounce"
+        ],
+        "antonyms": [
+          "retreat",
+          "withdraw"
+        ],
+        "seeAlso": [
+          "pounce",
+          "dash",
+          "jump",
+          "attack"
+        ],
+        "notes": [
+          {
+            "enNote": "Lunge often suggests a sudden, aggressive, or uncontrolled movement toward something.",
+            "ptNote": "Lunge geralmente sugere um movimento repentino, agressivo ou descontrolado em direção a algo."
+          }
+        ]
+      },
+      {
+        "word": "lunge",
+        "phonetics": "/lʌndʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move suddenly and quickly toward someone or something, usually with force or in an attempt to catch or attack it",
+        "ptDefinition": "avançar ou se lançar repentinamente em direção a alguém ou algo, geralmente com força ou na tentativa de pegar ou atacar",
+        "imgs": [
+          {
+            "src": "lunge.avif",
+            "alt": "A soccer player lunging forward to tackle the ball."
+          }
+        ],
         "examples": [
           {
             "enExample": "The defender lunged at the ball and made an incredible tackle.",
@@ -154,7 +195,8 @@
           "rush",
           "leap",
           "charge",
-          "spring"
+          "spring",
+          "pounce"
         ],
         "antonyms": [
           "retreat",
@@ -171,12 +213,6 @@
           {
             "enNote": "Lunge often suggests a sudden, aggressive, or uncontrolled movement toward something.",
             "ptNote": "Lunge geralmente sugere um movimento repentino, agressivo ou descontrolado em direção a algo."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "lunge.avif",
-            "alt": "A soccer player lunging forward to tackle the ball."
           }
         ]
       },
@@ -442,14 +478,10 @@
       {
         "word": "land",
         "phonetics": "/lænd/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "noun: the solid part of the earth's surface; verb: to arrive on the ground, especially after moving through air or water",
-        "ptDefinition": "substantivo: a parte sólida da superfície da Terra; verbo: chegar ao solo, especialmente após se mover pelo ar ou pela água",
+        "partOfSpeech": "noun",
+        "enDefinition": "the solid part of the earth’s surface",
+        "ptDefinition": "a parte sólida da superfície da Terra; terra; terreno",
         "examples": [
-          {
-            "enExample": "The plane will land in Paris at 8 a.m.",
-            "ptExample": "O avião vai aterrissar em Paris às 8h."
-          },
           {
             "enExample": "They bought a piece of land to build their house.",
             "ptExample": "Eles compraram um terreno para construir a casa."
@@ -459,12 +491,44 @@
           "ground",
           "soil",
           "earth",
-          "touch down",
-          "arrive"
+          "terrain",
+          "property"
         ],
         "antonyms": [
           "sea",
-          "water",
+          "water"
+        ],
+        "seeAlso": [
+          "terrain",
+          "territory",
+          "property",
+          "touch down"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, “land” is often used in aviation and travel. As a noun, it refers to physical ground or property.",
+            "ptNote": "Como verbo, “land” é frequentemente usado em aviação e viagens. Como substantivo, refere-se ao solo físico ou propriedade."
+          }
+        ]
+      },
+      {
+        "word": "land",
+        "phonetics": "/lænd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to arrive on the ground, especially after moving through air or water",
+        "ptDefinition": "chegar ao solo, especialmente após se mover pelo ar ou pela água; aterrissar; pousar",
+        "examples": [
+          {
+            "enExample": "The plane will land in Paris at 8 a.m.",
+            "ptExample": "O avião vai aterrissar em Paris às 8h."
+          }
+        ],
+        "synonyms": [
+          "touch down",
+          "arrive",
+          "come down"
+        ],
+        "antonyms": [
           "take off",
           "depart"
         ],
@@ -476,8 +540,8 @@
         ],
         "notes": [
           {
-            "enNote": "As a verb, 'land' is often used in aviation and travel. As a noun, it refers to physical ground or property.",
-            "ptNote": "Como verbo, 'land' é frequentemente usado em aviação e viagens. Como substantivo, refere-se ao solo físico ou propriedade."
+            "enNote": "As a verb, “land” is often used in aviation and travel. As a noun, it refers to physical ground or property.",
+            "ptNote": "Como verbo, “land” é frequentemente usado em aviação e viagens. Como substantivo, refere-se ao solo físico ou propriedade."
           }
         ]
       },
@@ -846,6 +910,32 @@
       {
         "word": "look",
         "phonetics": "/lʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an act of directing one's gaze in a particular direction",
+        "ptDefinition": "ato de direcionar o olhar para uma direção específica",
+        "examples": [
+          {
+            "enExample": "He gave me a strange look.",
+            "ptExample": "Ele me lançou um olhar estranho."
+          },
+          {
+            "enExample": "She has a unique look.",
+            "ptExample": "Ela tem um visual único."
+          }
+        ],
+        "synonyms": [
+          "glance",
+          "gaze",
+          "stare",
+          "appearance",
+          "expression"
+        ],
+        "antonyms": [],
+        "seeAlso": "get a look, take a look"
+      },
+      {
+        "word": "look",
+        "phonetics": "/lʊk/",
         "partOfSpeech": "verb",
         "enDefinition": "to direct your eyes in order to see",
         "ptDefinition": "direcionar os olhos para ver",
@@ -912,32 +1002,6 @@
             "ptNote": "'Look', nesse sentido, é usado para descrever a aparência de alguém ou algo."
           }
         ]
-      },
-      {
-        "word": "look",
-        "phonetics": "/lʊk/",
-        "partOfSpeech": "noun",
-        "enDefinition": "an act of directing one's gaze in a particular direction",
-        "ptDefinition": "ato de direcionar o olhar para uma direção específica",
-        "examples": [
-          {
-            "enExample": "He gave me a strange look.",
-            "ptExample": "Ele me lançou um olhar estranho."
-          },
-          {
-            "enExample": "She has a unique look.",
-            "ptExample": "Ela tem um visual único."
-          }
-        ],
-        "synonyms": [
-          "glance",
-          "gaze",
-          "stare",
-          "appearance",
-          "expression"
-        ],
-        "antonyms": [],
-        "seeAlso": "get a look, take a look"
       },
       {
         "word": "let down",
@@ -1597,6 +1661,44 @@
       {
         "word": "last",
         "phonetics": "/læst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the person or thing at the end; the final one",
+        "ptDefinition": "o último; a última coisa ou pessoa",
+        "examples": [
+          {
+            "enExample": "That was the last of the cookies.",
+            "ptExample": "Aquele era o último dos biscoitos."
+          }
+        ],
+        "synonyms": [
+          "final one",
+          "end"
+        ],
+        "antonyms": [
+          "first"
+        ]
+      },
+      {
+        "word": "last",
+        "phonetics": "/læst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to continue for a period of time; to remain in good condition",
+        "ptDefinition": "durar; continuar; permanecer",
+        "examples": [
+          {
+            "enExample": "The film lasts two hours.",
+            "ptExample": "O filme dura duas horas."
+          }
+        ],
+        "synonyms": [
+          "continue",
+          "endure",
+          "persist"
+        ]
+      },
+      {
+        "word": "last",
+        "phonetics": "/læst/",
         "partOfSpeech": "adjective",
         "enDefinition": "final, or the most recent one",
         "ptDefinition": "último; passado",
@@ -1610,12 +1712,36 @@
             "ptExample": "Eu a vi na semana passada no mercado."
           }
         ],
-        "synonyms": ["final", "latest"],
+        "synonyms": [
+          "final",
+          "latest"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “last” means to continue: “The film lasts two hours.”",
             "ptNote": "Como verbo, “last” significa durar: “The film lasts two hours.”"
           }
+        ]
+      },
+      {
+        "word": "last",
+        "phonetics": "/læst/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "after all other people or things; most recently",
+        "ptDefinition": "por último; em último lugar; recentemente",
+        "examples": [
+          {
+            "enExample": "She arrived last at the party.",
+            "ptExample": "Ela chegou por último à festa."
+          }
+        ],
+        "synonyms": [
+          "finally",
+          "lastly",
+          "most recently"
+        ],
+        "antonyms": [
+          "first"
         ]
       },
       {
@@ -4973,18 +5099,35 @@
       {
         "word": "livestream",
         "phonetics": "/ˈlaɪv.striːm/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a video broadcast sent live over the internet; to broadcast in this way",
-        "ptDefinition": "transmissão ao vivo; transmitir vídeo ao vivo pela internet",
+        "partOfSpeech": "noun",
+        "enDefinition": "a video broadcast sent live over the internet",
+        "ptDefinition": "transmissão ao vivo pela internet",
         "examples": [
           {
             "enExample": "Thousands of fans watched the livestream of the concert.",
             "ptExample": "Milhares de fãs assistiram à transmissão ao vivo do show."
-          },
+          }
+        ],
+        "synonyms": [
+          "live broadcast",
+          "live stream"
+        ]
+      },
+      {
+        "word": "livestream",
+        "phonetics": "/ˈlaɪv.striːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to broadcast a video live over the internet",
+        "ptDefinition": "transmitir vídeo ao vivo pela internet",
+        "examples": [
           {
             "enExample": "The band plans to livestream its next performance.",
             "ptExample": "A banda planeja transmitir ao vivo sua próxima apresentação."
           }
+        ],
+        "synonyms": [
+          "broadcast live",
+          "stream live"
         ]
       }
     ]

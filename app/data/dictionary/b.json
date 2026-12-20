@@ -1157,9 +1157,9 @@
       {
         "word": "on board",
         "phonetics": "/ɒn bɔːrd/",
-        "partOfSpeech": "adjective / adverb",
-        "enDefinition": "1. being a member of a team or group 2. to agree or support a plan or idea.",
-        "ptDefinition": "1. ser membro de uma equipe ou grupo 2. concordar ou apoiar um plano ou ideia.",
+        "partOfSpeech": "adjective",
+        "enDefinition": "being a member of a team or group; agreeing with or supporting a plan or idea",
+        "ptDefinition": "fazendo parte da equipe; de acordo; apoiando uma ideia",
         "examples": [
           {
             "enExample": "The new employee is on board with our project and ready to contribute.",
@@ -1170,13 +1170,53 @@
             "ptExample": "Precisamos garantir que todos estejam a bordo com as mudanças antes de seguir em frente."
           }
         ],
-        "synonyms": ["in agreement", "supportive", "aligned", "with us"],
-        "antonyms": ["opposed", "against", "disagreeing"],
-        "seeAlso": ["team", "collaboration", "agreement"],
+        "synonyms": [
+          "in agreement",
+          "supportive",
+          "aligned"
+        ],
+        "antonyms": [
+          "opposed",
+          "against",
+          "disagreeing"
+        ],
+        "seeAlso": [
+          "team",
+          "collaboration",
+          "agreement"
+        ],
         "notes": [
           {
-            "enNote": "'On board' is often used in business and team settings to describe someone's agreement or readiness to participate in a plan or project.",
-            "ptNote": "'On board' é frequentemente usado em ambientes de negócios e equipes para descrever o acordo ou disposição de alguém em participar de um plano ou projeto."
+            "enNote": "“On board” is often used in business and team settings to describe someone’s agreement or readiness to participate in a plan or project.",
+            "ptNote": "“On board” é frequentemente usado em ambientes de negócios e equipes para descrever o acordo ou disposição de alguém em participar de um plano ou projeto."
+          }
+        ]
+      },
+      {
+        "word": "on board",
+        "phonetics": "/ɒn bɔːrd/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "onto or into a team, group, or project; on a ship, plane, or train",
+        "ptDefinition": "a bordo; para fazer parte de uma equipe ou projeto",
+        "examples": [
+          {
+            "enExample": "She came on board last month and already knows the team.",
+            "ptExample": "Ela entrou para a equipe no mês passado e já conhece todos."
+          }
+        ],
+        "synonyms": [
+          "aboard",
+          "in agreement"
+        ],
+        "seeAlso": [
+          "team",
+          "collaboration",
+          "agreement"
+        ],
+        "notes": [
+          {
+            "enNote": "“On board” is often used in business and team settings to describe someone’s agreement or readiness to participate in a plan or project.",
+            "ptNote": "“On board” é frequentemente usado em ambientes de negócios e equipes para descrever o acordo ou disposição de alguém em participar de um plano ou projeto."
           }
         ]
       },
@@ -1812,22 +1852,56 @@
       {
         "word": "blame",
         "phonetics": "/bleɪm/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "responsibility for something bad, or to say that someone or something is responsible for it",
-        "ptDefinition": "culpa; culpar ou responsabilizar alguém ou alguma coisa por algo ruim",
+        "partOfSpeech": "noun",
+        "enDefinition": "responsibility for something bad",
+        "ptDefinition": "culpa",
         "examples": [
           {
             "enExample": "The manager took the blame for the failed project.",
             "ptExample": "O gerente assumiu a culpa pelo projeto fracassado."
-          },
+          }
+        ],
+        "synonyms": [
+          "fault",
+          "responsibility"
+        ],
+        "antonyms": [
+          "credit",
+          "praise"
+        ],
+        "seeAlso": [
+          "take the blame",
+          "shift the blame",
+          "blame game"
+        ]
+      },
+      {
+        "word": "blame",
+        "phonetics": "/bleɪm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that someone or something is responsible for something bad",
+        "ptDefinition": "culpar; responsabilizar",
+        "examples": [
           {
-            "enExample": "Don't blame your co-workers for your mistake.",
+            "enExample": "Don’t blame your co-workers for your mistake.",
             "ptExample": "Não culpe seus colegas pelo seu erro."
           }
         ],
-        "synonyms": ["fault", "responsibility", "accuse"],
-        "antonyms": ["credit", "praise", "absolve"],
-        "seeAlso": ["take the blame", "shift the blame", "blame game"]
+        "synonyms": [
+          "accuse",
+          "fault",
+          "condemn"
+        ],
+        "antonyms": [
+          "credit",
+          "praise",
+          "absolve"
+        ],
+        "seeAlso": [
+          "take the blame",
+          "shift the blame",
+          "blame game"
+        ]
       },
       {
         "word": "Brazil",
@@ -2179,14 +2253,93 @@
             "ptExample": "Minhas costas doem depois de tudo o que carreguei."
           }
         ],
-        "synonyms": ["spine", "rear"],
-        "antonyms": ["front"],
-        "seeAlso": ["back up", "backward", "backwards"],
+        "synonyms": [
+          "spine",
+          "rear"
+        ],
+        "antonyms": [
+          "front"
+        ],
+        "seeAlso": [
+          "back up",
+          "backward",
+          "backwards"
+        ],
         "notes": [
           {
             "enNote": "Back is also an adverb meaning “to the original place”, as in “I’ll be back at six.”",
             "ptNote": "Back também é advérbio com sentido de “de volta”, como em “I’ll be back at six” (Volto às seis)."
           }
+        ]
+      },
+      {
+        "word": "back",
+        "phonetics": "/bæk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to support or help someone or something; to move backward",
+        "ptDefinition": "apoiar; dar suporte a; recuar",
+        "examples": [
+          {
+            "enExample": "Her parents backed her decision to study abroad.",
+            "ptExample": "Os pais dela apoiaram a decisão de ela estudar no exterior."
+          }
+        ],
+        "synonyms": [
+          "support",
+          "help",
+          "endorse"
+        ],
+        "antonyms": [
+          "oppose",
+          "block"
+        ]
+      },
+      {
+        "word": "back",
+        "phonetics": "/bæk/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "to or toward the original place, person, or state",
+        "ptDefinition": "de volta; para trás; ao lugar original",
+        "examples": [
+          {
+            "enExample": "Please put the book back on the shelf.",
+            "ptExample": "Por favor, coloque o livro de volta na prateleira."
+          },
+          {
+            "enExample": "I’ll be back at six.",
+            "ptExample": "Volto às seis."
+          }
+        ],
+        "synonyms": [
+          "again",
+          "returning",
+          "backward"
+        ],
+        "antonyms": [
+          "forward",
+          "away"
+        ]
+      },
+      {
+        "word": "back",
+        "phonetics": "/bæk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "at or in the rear; further away from the front",
+        "ptDefinition": "traseiro; de trás; dos fundos",
+        "examples": [
+          {
+            "enExample": "We sat in the back seat of the car.",
+            "ptExample": "Sentamos no banco de trás do carro."
+          }
+        ],
+        "synonyms": [
+          "rear",
+          "hind",
+          "rearward"
+        ],
+        "antonyms": [
+          "front",
+          "forward"
         ]
       },
       {
@@ -2774,17 +2927,51 @@
       {
         "word": "bear",
         "phonetics": "/ber/",
-        "partOfSpeech": "verb / noun",
-        "enDefinition": "verb: to accept something difficult or carry the weight of something; noun: the large wild animal with thick fur",
-        "ptDefinition": "suportar; aguentar algo difícil; também urso, quando substantivo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild animal with thick fur that eats meat, fish, and plants",
+        "ptDefinition": "urso",
+        "examples": [
+          {
+            "enExample": "We saw a brown bear near the river.",
+            "ptExample": "Vimos um urso perto do rio."
+          }
+        ],
+        "synonyms": [
+          "grizzly",
+          "wild animal"
+        ],
+        "seeAlso": [
+          "beard",
+          "born"
+        ],
+        "notes": [
+          {
+            "enNote": "Bear is a verb with the past bore and the past participle borne. As a noun it means the animal.",
+            "ptNote": "Bear como verbo tem passado bore e particípio borne. Como substantivo, significa o urso."
+          }
+        ]
+      },
+      {
+        "word": "bear",
+        "phonetics": "/ber/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to accept something difficult or carry the weight of something",
+        "ptDefinition": "suportar; aguentar; carregar",
         "examples": [
           {
             "enExample": "I can’t bear this noise any longer.",
             "ptExample": "Não aguento mais esse barulho."
           }
         ],
-        "synonyms": ["endure", "stand", "tolerate"],
-        "seeAlso": ["beard", "born"],
+        "synonyms": [
+          "endure",
+          "stand",
+          "tolerate"
+        ],
+        "seeAlso": [
+          "beard",
+          "born"
+        ],
         "notes": [
           {
             "enNote": "Bear is a verb with the past bore and the past participle borne. As a noun it means the animal.",
@@ -3359,14 +3546,46 @@
             "ptExample": "Exercício regular traz muitos benefícios à saúde."
           }
         ],
-        "synonyms": ["advantage", "gain", "profit"],
-        "antonyms": ["drawback", "disadvantage"],
-        "seeAlso": ["beneficial", "help"],
+        "synonyms": [
+          "advantage",
+          "gain",
+          "profit"
+        ],
+        "antonyms": [
+          "drawback",
+          "disadvantage"
+        ],
+        "seeAlso": [
+          "beneficial",
+          "help"
+        ],
         "notes": [
           {
             "enNote": "The verb is benefit from: “We benefit from the change.”",
             "ptNote": "Como verbo, usa-se benefit from: “We benefit from the change” (Nos beneficiamos com a mudança)."
           }
+        ]
+      },
+      {
+        "word": "benefit",
+        "phonetics": "/ˈben.ə.fɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get help or an advantage from something",
+        "ptDefinition": "beneficiar-se; tirar proveito de; aproveitar",
+        "examples": [
+          {
+            "enExample": "Small businesses will benefit from the new tax rules.",
+            "ptExample": "Pequenos negócios vão se beneficiar das novas regras tributárias."
+          }
+        ],
+        "synonyms": [
+          "profit",
+          "gain",
+          "help"
+        ],
+        "antonyms": [
+          "suffer",
+          "lose"
         ]
       },
       {
@@ -3900,6 +4119,24 @@
       {
         "word": "blind",
         "phonetics": "/blaɪnd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone unable to see for a short time, especially with a bright light",
+        "ptDefinition": "cegar; ofuscar; deixar momentaneamente sem visão",
+        "examples": [
+          {
+            "enExample": "The bright headlights blinded the driver for a moment.",
+            "ptExample": "Os faróis fortes ofuscaram o motorista por um instante."
+          }
+        ],
+        "synonyms": [
+          "dazzle",
+          "block",
+          "obscure"
+        ]
+      },
+      {
+        "word": "blind",
+        "phonetics": "/blaɪnd/",
         "partOfSpeech": "adjective",
         "enDefinition": "not able to see",
         "ptDefinition": "cego",
@@ -3909,9 +4146,17 @@
             "ptExample": "O homem cego usa uma bengala branca para andar."
           }
         ],
-        "synonyms": ["sightless", "unsighted"],
-        "antonyms": ["sighted"],
-        "seeAlso": ["see", "cane"],
+        "synonyms": [
+          "sightless",
+          "unsighted"
+        ],
+        "antonyms": [
+          "sighted"
+        ],
+        "seeAlso": [
+          "see",
+          "cane"
+        ],
         "notes": [
           {
             "enNote": "Say “a blind person” or “a person who is blind”. Avoid using “the blind” as a noun in everyday speech.",
@@ -4176,13 +4421,38 @@
             "ptExample": "Peguei emprestado um livro sobre a história do Brasil na biblioteca."
           }
         ],
-        "synonyms": ["volume", "title", "publication"],
-        "seeAlso": ["read", "library"],
+        "synonyms": [
+          "volume",
+          "title",
+          "publication"
+        ],
+        "seeAlso": [
+          "read",
+          "library"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “book” means to reserve: “book a table” or “book a hotel room”.",
             "ptNote": "Como verbo, “book” significa reservar: “book a table” ou “book a hotel room”."
           }
+        ]
+      },
+      {
+        "word": "book",
+        "phonetics": "/bʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to reserve a room, table, seat, or ticket in advance",
+        "ptDefinition": "reservar; fazer reserva de",
+        "examples": [
+          {
+            "enExample": "I booked a table for four at the new restaurant.",
+            "ptExample": "Reservei uma mesa para quatro no restaurante novo."
+          }
+        ],
+        "synonyms": [
+          "reserve",
+          "schedule",
+          "order"
         ]
       },
       {
@@ -4528,6 +4798,24 @@
       {
         "word": "break",
         "phonetics": "/breɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short period of rest or time away from work or study",
+        "ptDefinition": "pausa; intervalo; descanso",
+        "examples": [
+          {
+            "enExample": "Let’s take a short break after this chapter.",
+            "ptExample": "Vamos fazer uma pausa curta depois deste capítulo."
+          }
+        ],
+        "synonyms": [
+          "pause",
+          "rest",
+          "interval"
+        ]
+      },
+      {
+        "word": "break",
+        "phonetics": "/breɪk/",
         "partOfSpeech": "verb",
         "enDefinition": "to make something separate into pieces, often by accident",
         "ptDefinition": "quebrar",
@@ -4537,9 +4825,19 @@
             "ptExample": "Cuidado para não quebrar o copo."
           }
         ],
-        "synonyms": ["smash", "crack", "snap"],
-        "antonyms": ["fix", "repair"],
-        "seeAlso": ["broken", "glass"],
+        "synonyms": [
+          "smash",
+          "crack",
+          "snap"
+        ],
+        "antonyms": [
+          "fix",
+          "repair"
+        ],
+        "seeAlso": [
+          "broken",
+          "glass"
+        ],
         "notes": [
           {
             "enNote": "The past is “broke” and the past participle is “broken”. As a noun, “break” means a short rest.",
@@ -4785,6 +5083,24 @@
       {
         "word": "breed",
         "phonetics": "/briːd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a particular type of animal, especially one developed by humans",
+        "ptDefinition": "raça (de animal)",
+        "examples": [
+          {
+            "enExample": "What breed is your dog?",
+            "ptExample": "Qual é a raça do seu cachorro?"
+          }
+        ],
+        "synonyms": [
+          "type",
+          "variety",
+          "strain"
+        ]
+      },
+      {
+        "word": "breed",
+        "phonetics": "/briːd/",
         "partOfSpeech": "verb",
         "enDefinition": "to keep animals so that they produce young",
         "ptDefinition": "criar; reproduzir",
@@ -4794,8 +5110,15 @@
             "ptExample": "Eles criam cavalos na fazenda deles no interior."
           }
         ],
-        "synonyms": ["raise", "reproduce", "keep"],
-        "seeAlso": ["animal", "farm"],
+        "synonyms": [
+          "raise",
+          "reproduce",
+          "keep"
+        ],
+        "seeAlso": [
+          "animal",
+          "farm"
+        ],
         "notes": [
           {
             "enNote": "The past is “bred”. As a noun, “breed” means a type of animal, like a dog breed.",
@@ -4827,6 +5150,42 @@
       {
         "word": "brief",
         "phonetics": "/briːf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short written summary of facts or instructions, especially for a lawyer or worker",
+        "ptDefinition": "resumo; relatório breve; instruções",
+        "examples": [
+          {
+            "enExample": "The lawyer prepared a brief for the court case.",
+            "ptExample": "O advogado preparou um resumo para o processo judicial."
+          }
+        ],
+        "synonyms": [
+          "summary",
+          "report",
+          "outline"
+        ]
+      },
+      {
+        "word": "brief",
+        "phonetics": "/briːf/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give someone information or instructions about a task",
+        "ptDefinition": "informar; passar instruções; briefar",
+        "examples": [
+          {
+            "enExample": "The manager briefed the team before the product launch.",
+            "ptExample": "O gerente passou instruções à equipe antes do lançamento do produto."
+          }
+        ],
+        "synonyms": [
+          "inform",
+          "instruct",
+          "update"
+        ]
+      },
+      {
+        "word": "brief",
+        "phonetics": "/briːf/",
         "partOfSpeech": "adjective",
         "enDefinition": "lasting only a short time",
         "ptDefinition": "breve; curto",
@@ -4836,9 +5195,19 @@
             "ptExample": "Tivemos uma conversa breve antes da reunião."
           }
         ],
-        "synonyms": ["short", "quick", "momentary"],
-        "antonyms": ["long", "lengthy"],
-        "seeAlso": ["briefly", "short"],
+        "synonyms": [
+          "short",
+          "quick",
+          "momentary"
+        ],
+        "antonyms": [
+          "long",
+          "lengthy"
+        ],
+        "seeAlso": [
+          "briefly",
+          "short"
+        ],
         "notes": [
           {
             "enNote": "“In brief” means “em resumo”. As a noun, a “brief” is a summary, often for a lawyer.",
@@ -5158,6 +5527,24 @@
       {
         "word": "brush",
         "phonetics": "/brʌʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with bristles used for cleaning, painting, or arranging hair",
+        "ptDefinition": "escova; pincel; escova de cabelo",
+        "examples": [
+          {
+            "enExample": "Use a soft brush to clean the boots.",
+            "ptExample": "Use uma escova macia para limpar as botas."
+          }
+        ],
+        "synonyms": [
+          "broom",
+          "hairbrush",
+          "paintbrush"
+        ]
+      },
+      {
+        "word": "brush",
+        "phonetics": "/brʌʃ/",
         "partOfSpeech": "verb",
         "enDefinition": "to clean or arrange something with a brush",
         "ptDefinition": "escovar",
@@ -5167,8 +5554,15 @@
             "ptExample": "Escove os dentes antes de ir para a cama."
           }
         ],
-        "synonyms": ["comb", "sweep", "clean"],
-        "seeAlso": ["toothbrush", "hair"],
+        "synonyms": [
+          "comb",
+          "sweep",
+          "clean"
+        ],
+        "seeAlso": [
+          "toothbrush",
+          "hair"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “brush” is the object you hold: “a hair brush”. The plural is “brushes”.",
@@ -6389,20 +6783,44 @@
       {
         "word": "blog",
         "phonetics": "/blɑːɡ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a website where someone writes regularly about their life or a subject; to write regularly on such a website",
-        "ptDefinition": "blog; escrever regularmente em um blog",
+        "partOfSpeech": "noun",
+        "enDefinition": "a website where someone writes regularly about their life or a subject",
+        "ptDefinition": "blog",
         "examples": [
           {
             "enExample": "She writes a travel blog about cheap places to visit.",
             "ptExample": "Ela escreve um blog de viagens sobre lugares baratos para visitar."
-          },
+          }
+        ],
+        "synonyms": [
+          "website",
+          "web log"
+        ],
+        "seeAlso": [
+          "website",
+          "post"
+        ]
+      },
+      {
+        "word": "blog",
+        "phonetics": "/blɑːɡ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to write regularly on such a website",
+        "ptDefinition": "escrever em um blog",
+        "examples": [
           {
             "enExample": "He blogs about his experiences living abroad.",
             "ptExample": "Ele escreve em seu blog sobre suas experiências morando no exterior."
           }
         ],
-        "seeAlso": ["website", "post"]
+        "synonyms": [
+          "write",
+          "post"
+        ],
+        "seeAlso": [
+          "website",
+          "post"
+        ]
       },
       {
         "word": "boast",
@@ -16933,6 +17351,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a piece of furniture with a mattress and covers where you sleep",
         "ptDefinition": "cama; móvel com colchão e cobertas onde se dorme",
+        "imgs": {
+          "src": "bed.avif?v=1",
+          "alt": "A wooden bed made with white pillows and a blue plaid blanket."
+        },
         "examples": [
           {
             "enExample": "Eric wakes up in bed when the alarm clock rings.",

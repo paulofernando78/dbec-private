@@ -6,11 +6,41 @@ const morningImage = (number: string, version = "3") =>
 const morningNamedImage = (name: string, version = "1") =>
   `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up/${name}.avif?v=${version}`;
 
+// Gt Ready
+export const morningGetReady = [
+  {
+    image: morningImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "What time do you usually wake up?",
+          support: ["I usually wake up at seven o’clock."],
+        },
+      ],
+    },
+  },
+] as const;
+
+// Key Vocabulary
+export default {
+  nouns: [
+    "alarm clock",
+    "bed", "bathroom",
+    "toilet",
+    "hand",
+    "soap",
+    "soap dispenser"
+  ],
+} as const;
+
+// Listen
 export const morningSteps = [
   // 01
   {
     id: "alarm-rings",
-    sentence: ["Eric’", underline("s a"), "larm clock rings." ],
+    sentence: ["Eric’", underline("s a"), "larm clock rings."],
     translation: "O despertador do Eric toca.",
     image: morningImage("01"),
     audio:
@@ -69,16 +99,7 @@ export const morningSteps = [
   },
 ];
 
-/** Key Vocabulary: nouns que aparecem nos passos e nas perguntas. */
-export const morningVocabulary = {
-  nouns: [
-    "alarm clock",
-    "bed",
-    "bathroom",
-    "toilet",
-  ],
-} as const;
-
+// For Special Attention
 export const morningSpecialAttention = [
   {
     english: "Eric’s alarm clock rings, and he wakes up.",
@@ -93,8 +114,7 @@ export const morningSpecialAttention = [
     portuguese: "Ele entra no banheiro depois de sair da cama.",
   },
   {
-    english:
-      "He uses the toilet and flushes it, and then he washes his hands.",
+    english: "He uses the toilet and flushes it, and then he washes his hands.",
     portuguese:
       "Ele usa o vaso sanitário e dá descarga, e depois lava as mãos.",
   },
@@ -106,48 +126,9 @@ export const morningSpecialAttention = [
   },
 ] as const;
 
-/**
- * Fill in the blanks: só os verbos de cada passo ficam em lacuna.
- * As frases seguem exatamente as mesmas de `morningSteps`.
- */
-export const morningVerbBlanks = {
-  blocks: [
-    {
-      block: [
-        { text: "Eric’s alarm clock " },
-        { blank: "rings" },
-        { text: "." },
-      ],
-    },
-    {
-      block: [{ text: "...and he " }, { blank: "wakes" }, { text: " up" }],
-    },
-    {
-      block: [{ text: "He " }, { blank: "gets" }, { text: " out of bed." }],
-    },
-    {
-      block: [
-        { text: "He " },
-        { blank: "goes" },
-        { text: " into the bathroom." },
-      ],
-    },
-    {
-      block: [
-        { text: "After " },
-        { blank: "using" },
-        { text: " the toilet and " },
-        { blank: "flushing" },
-        { text: " it,..." },
-      ],
-    },
-    {
-      block: [{ text: "...he " }, { blank: "washes" }, { text: " his hands." }],
-    },
-  ],
-};
+// Practice Activities
 
-/** True / False: uma imagem por pergunta, usando todas as cenas da lição. */
+// True / False
 export const morningTrueFalse = {
   exercise: {
     questions: [
@@ -227,58 +208,40 @@ export const morningTrueFalse = {
   },
 };
 
-export const morningQuestions = [
-  {
-    english: "What time do you usually wake up?",
-    portuguese: "A que horas você costuma acordar?",
-  },
-  {
-    english: "Does your alarm clock ring every morning?",
-    portuguese: "Seu despertador toca todas as manhãs?",
-  },
-  {
-    english: "Do you get up as soon as you wake up?",
-    portuguese: "Você se levanta assim que acorda?",
-  },
-  {
-    english: "What do you do first after you get out of bed?",
-    portuguese: "O que você faz primeiro depois de sair da cama?",
-  },
-  {
-    english: "Do you go to the bathroom before or after breakfast?",
-    portuguese: "Você vai ao banheiro antes ou depois do café da manhã?",
-  },
-] as const;
-
-/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
-export const morningGetReady = [
-  {
-    image: morningImage("01"),
-    quote: "",
-    discuss: {
-      interaction: ["pairs"] as const,
-      questions: [
-        {
-          prompt: "What time do you usually wake up?",
-          support: ["I usually wake up at seven o’clock."],
-        },
-        {
-          prompt: "Does your alarm clock ring every morning?",
-          support: ["Yes, it rings at half past six every morning."],
-        },
-        {
-          prompt: "Do you get up as soon as you wake up?",
-          support: ["No, I stay in bed for ten more minutes."],
-        },
-        {
-          prompt: "What do you do first after you get out of bed?",
-          support: ["I go to the bathroom and brush my teeth."],
-        },
-        {
-          prompt: "Do you go to the bathroom before or after breakfast?",
-          support: ["I go to the bathroom before breakfast."],
-        },
+// Fill in the Blanks
+export const morningVerbBlanks = {
+  blocks: [
+    {
+      block: [
+        { text: "Eric’s alarm clock " },
+        { blank: "rings" },
+        { text: "." },
       ],
     },
-  },
-] as const;
+    {
+      block: [{ text: "...and he " }, { blank: "wakes" }, { text: " up" }],
+    },
+    {
+      block: [{ text: "He " }, { blank: "gets" }, { text: " out of bed." }],
+    },
+    {
+      block: [
+        { text: "He " },
+        { blank: "goes" },
+        { text: " into the bathroom." },
+      ],
+    },
+    {
+      block: [
+        { text: "After " },
+        { blank: "using" },
+        { text: " the toilet and " },
+        { blank: "flushing" },
+        { text: " it,..." },
+      ],
+    },
+    {
+      block: [{ text: "...he " }, { blank: "washes" }, { text: " his hands." }],
+    },
+  ],
+};

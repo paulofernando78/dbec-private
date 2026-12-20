@@ -462,26 +462,28 @@
       {
         "word": "fast",
         "phonetics": "/fæst/",
-        "partOfSpeech": "adjective",
-        "enDefinition": "moving quickly or able to move quickly; taking a short time",
-        "ptDefinition": "que se move rapidamente ou é capaz de se mover rapidamente; que acontece em pouco tempo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a period of not eating food, especially for religious or health reasons",
+        "ptDefinition": "jejum",
         "examples": [
           {
-            "enExample": "She is a fast runner and always wins the races.",
-            "ptExample": "Ela é uma corredora rápida e sempre vence as corridas."
-          },
-          {
-            "enExample": "This computer is really fast compared to my old one.",
-            "ptExample": "Este computador é realmente rápido em comparação com o meu antigo."
+            "enExample": "During Ramadan, Muslims observe a daily fast from sunrise to sunset.",
+            "ptExample": "Durante o Ramadã, os muçulmanos observam um jejum diário do nascer ao pôr do sol."
           }
         ],
-        "synonyms": "quick, speedy, rapid, swift",
-        "antonyms": "slow, sluggish",
-        "seeAlso": "quick, rapid",
+        "synonyms": [
+          "abstinence",
+          "self-denial"
+        ],
+        "antonyms": [
+          "feast",
+          "eating"
+        ],
+        "seeAlso": "intermittent fasting, hunger strike",
         "notes": [
           {
-            "enNote": "‘Fast’ as an adjective is unrelated to the meaning of ‘fast’ as a noun/verb for ‘jejum’. It usually describes speed or efficiency.",
-            "ptNote": "‘Fast’ como adjetivo não tem relação com o substantivo/verbo ‘fast’ (jejum). Normalmente descreve velocidade ou eficiência."
+            "enNote": "‘Fast’ can be both a noun and a verb. It is often used in religious, spiritual, or health-related contexts.",
+            "ptNote": "‘Fast’ pode ser tanto substantivo quanto verbo. É frequentemente usado em contextos religiosos, espirituais ou relacionados à saúde."
           }
         ]
       },
@@ -514,26 +516,54 @@
       {
         "word": "fast",
         "phonetics": "/fæst/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "a period of not eating food, especially for religious or health reasons. As a verb, it means to abstain from food for a certain period of time",
-        "ptDefinition": "período em que não se come, especialmente por razões religiosas ou de saúde. Como verbo, significa abster-se de comer por um determinado período de tempo",
+        "partOfSpeech": "verb",
+        "enDefinition": "to not eat food for a period of time",
+        "ptDefinition": "jejuar; abster-se de comida",
         "examples": [
-          {
-            "enExample": "During Ramadan, Muslims observe a daily fast from sunrise to sunset.",
-            "ptExample": "Durante o Ramadã, os muçulmanos observam um jejum diário do nascer ao pôr do sol."
-          },
           {
             "enExample": "He decided to fast for 24 hours as part of a health cleanse.",
             "ptExample": "Ele decidiu fazer um jejum de 24 horas como parte de uma limpeza de saúde."
           }
         ],
-        "synonyms": "abstinence, self-denial",
-        "antonyms": "feast, eating",
+        "synonyms": [
+          "abstain",
+          "go without food"
+        ],
+        "antonyms": [
+          "feast",
+          "eat"
+        ],
         "seeAlso": "intermittent fasting, hunger strike",
         "notes": [
           {
             "enNote": "‘Fast’ can be both a noun and a verb. It is often used in religious, spiritual, or health-related contexts.",
             "ptNote": "‘Fast’ pode ser tanto substantivo quanto verbo. É frequentemente usado em contextos religiosos, espirituais ou relacionados à saúde."
+          }
+        ]
+      },
+      {
+        "word": "fast",
+        "phonetics": "/fæst/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "moving quickly or able to move quickly; taking a short time",
+        "ptDefinition": "que se move rapidamente ou é capaz de se mover rapidamente; que acontece em pouco tempo",
+        "examples": [
+          {
+            "enExample": "She is a fast runner and always wins the races.",
+            "ptExample": "Ela é uma corredora rápida e sempre vence as corridas."
+          },
+          {
+            "enExample": "This computer is really fast compared to my old one.",
+            "ptExample": "Este computador é realmente rápido em comparação com o meu antigo."
+          }
+        ],
+        "synonyms": "quick, speedy, rapid, swift",
+        "antonyms": "slow, sluggish",
+        "seeAlso": "quick, rapid",
+        "notes": [
+          {
+            "enNote": "‘Fast’ as an adjective is unrelated to the meaning of ‘fast’ as a noun/verb for ‘jejum’. It usually describes speed or efficiency.",
+            "ptNote": "‘Fast’ como adjetivo não tem relação com o substantivo/verbo ‘fast’ (jejum). Normalmente descreve velocidade ou eficiência."
           }
         ]
       },
@@ -1207,21 +1237,38 @@
       {
         "word": "fuel",
         "phonetics": "/ˈfjuː.əl/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "a substance used to produce energy, or to make a situation, feeling, or activity stronger",
-        "ptDefinition": "combustível; alimentar, intensificar ou fortalecer uma situação, sentimento ou atividade",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance used to produce energy, such as gas, coal, or wood",
+        "ptDefinition": "combustível",
         "examples": [
           {
             "enExample": "The company is trying to reduce its fuel costs.",
             "ptExample": "A empresa está tentando reduzir seus custos com combustível."
-          },
+          }
+        ],
+        "synonyms": [
+          "energy source",
+          "power"
+        ],
+        "seeAlso": [
+          "fossil fuel",
+          "gasoline",
+          "energy"
+        ]
+      },
+      {
+        "word": "fuel",
+        "phonetics": "/ˈfjuː.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to supply with fuel, or to make a situation, feeling, or activity stronger",
+        "ptDefinition": "abastecer; alimentar; intensificar",
+        "examples": [
           {
             "enExample": "The announcement fueled rumors about the merger.",
             "ptExample": "O anúncio alimentou rumores sobre a fusão."
           }
         ],
         "synonyms": [
-          "energy source",
           "power",
           "feed",
           "intensify"
@@ -1507,12 +1554,38 @@
             "ptExample": "Ela lavou o rosto com água fria depois da corrida."
           }
         ],
-        "seeAlso": ["eye", "nose", "mouth"],
+        "seeAlso": [
+          "eye",
+          "nose",
+          "mouth"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “face” means to deal with something difficult: “We must face the truth.”",
             "ptNote": "Como verbo, “face” significa enfrentar algo difícil: “We must face the truth.”"
           }
+        ]
+      },
+      {
+        "word": "face",
+        "phonetics": "/feɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to deal with something difficult; to turn toward someone or something",
+        "ptDefinition": "enfrentar; encarar; lidar com",
+        "examples": [
+          {
+            "enExample": "We must face the truth and make a decision.",
+            "ptExample": "Precisamos encarar a verdade e tomar uma decisão."
+          }
+        ],
+        "synonyms": [
+          "confront",
+          "deal with",
+          "meet"
+        ],
+        "antonyms": [
+          "avoid",
+          "ignore"
         ]
       },
       {
@@ -2766,6 +2839,24 @@
       {
         "word": "firm",
         "phonetics": "/fɝːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a business or company, especially one providing professional services",
+        "ptDefinition": "empresa; firma",
+        "examples": [
+          {
+            "enExample": "She works for a small law firm in the city.",
+            "ptExample": "Ela trabalha em um pequeno escritório de advocacia na cidade."
+          }
+        ],
+        "synonyms": [
+          "company",
+          "business",
+          "practice"
+        ]
+      },
+      {
+        "word": "firm",
+        "phonetics": "/fɝːm/",
         "partOfSpeech": "adjective",
         "enDefinition": "solid and not soft; strong and decided",
         "ptDefinition": "firme",
@@ -2775,8 +2866,14 @@
             "ptExample": "A cama é firme demais para mim, mas meu marido adora."
           }
         ],
-        "synonyms": ["solid", "steady"],
-        "antonyms": ["soft", "weak"],
+        "synonyms": [
+          "solid",
+          "steady"
+        ],
+        "antonyms": [
+          "soft",
+          "weak"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “firm” means a company: “She works for a law firm.”",
@@ -5919,18 +6016,33 @@
       {
         "word": "facepalm",
         "phonetics": "/ˈfeɪs.pɑːm/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "the act of covering your face with your hand to show embarrassment or frustration; to do this",
-        "ptDefinition": "facepalm; gesto de cobrir o rosto com a mão demonstrando vergonha ou frustração; fazer esse gesto",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of covering your face with your hand to show embarrassment or frustration",
+        "ptDefinition": "facepalm; gesto de cobrir o rosto com a mão demonstrando vergonha ou frustração",
         "examples": [
           {
             "enExample": "His silly mistake made everyone do a facepalm.",
             "ptExample": "O erro bobo dele fez todo mundo fazer um facepalm."
-          },
+          }
+        ],
+        "synonyms": [
+          "face palm"
+        ]
+      },
+      {
+        "word": "facepalm",
+        "phonetics": "/ˈfeɪs.pɑːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cover your face with your hand to show embarrassment or frustration",
+        "ptDefinition": "fazer o gesto de facepalm; cobrir o rosto com a mão",
+        "examples": [
           {
             "enExample": "I wanted to facepalm when I heard the excuse.",
             "ptExample": "Tive vontade de fazer facepalm quando ouvi a desculpa."
           }
+        ],
+        "synonyms": [
+          "facepalm"
         ]
       },
       {
@@ -12788,13 +12900,39 @@
             "ptExample": "Ela despejou a farinha por um funil dentro do pote."
           }
         ],
-        "synonyms": ["cone", "tube"],
-        "seeAlso": ["pour", "bottle", "liquid", "tube"],
+        "synonyms": [
+          "cone",
+          "tube"
+        ],
+        "seeAlso": [
+          "pour",
+          "bottle",
+          "liquid",
+          "tube"
+        ],
         "notes": [
           {
             "enNote": "Funnel is also a verb: “They funneled water into the tank.”",
             "ptNote": "Funnel também é um verbo: “Eles canalizaram a água para o tanque.”"
           }
+        ]
+      },
+      {
+        "word": "funnel",
+        "phonetics": "/ˈfʌn.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something through a funnel; to send money or resources in one direction",
+        "ptDefinition": "canalizar; passar por funil; direcionar",
+        "examples": [
+          {
+            "enExample": "They funneled water into the tank through a hose.",
+            "ptExample": "Eles canalizaram água para o tanque por uma mangueira."
+          }
+        ],
+        "synonyms": [
+          "channel",
+          "direct",
+          "pour"
         ]
       }
     ]

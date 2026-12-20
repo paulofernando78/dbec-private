@@ -1606,23 +1606,40 @@
       {
         "word": "about",
         "phonetics": "/əˈbaʊt/",
-        "partOfSpeech": "preposition / adverb",
-        "enDefinition": "preposition: on the subject of something; adverb: a little more or less than a number or amount",
-        "ptDefinition": "preposição: sobre um assunto; advérbio: mais ou menos, aproximadamente, em relação a uma quantidade",
+        "partOfSpeech": "preposition",
+        "enDefinition": "on the subject of something",
+        "ptDefinition": "sobre; a respeito de; acerca de",
         "examples": [
           {
             "enExample": "We talked about the new project for an hour.",
             "ptExample": "Conversamos sobre o novo projeto por uma hora."
-          },
+          }
+        ],
+        "synonyms": [
+          "regarding",
+          "concerning",
+          "on"
+        ],
+        "seeAlso": [
+          "about to"
+        ]
+      },
+      {
+        "word": "about",
+        "phonetics": "/əˈbaʊt/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "a little more or less than a number or amount",
+        "ptDefinition": "mais ou menos; aproximadamente; cerca de",
+        "examples": [
           {
             "enExample": "It takes about twenty minutes to get there.",
             "ptExample": "Leva mais ou menos vinte minutos para chegar lá."
           }
         ],
         "synonyms": [
-          "regarding",
-          "concerning",
-          "approximately"
+          "approximately",
+          "around",
+          "roughly"
         ],
         "seeAlso": [
           "about to"
@@ -1631,7 +1648,7 @@
       {
         "word": "above",
         "phonetics": "/əˈbʌv/",
-        "partOfSpeech": "preposition / adverb",
+        "partOfSpeech": "preposition",
         "enDefinition": "in or to a higher position than something or someone",
         "ptDefinition": "acima de; em posição mais alta que algo ou alguém",
         "examples": [
@@ -1647,6 +1664,30 @@
         "antonyms": [
           "below",
           "under"
+        ],
+        "seeAlso": [
+          "over"
+        ]
+      },
+      {
+        "word": "above",
+        "phonetics": "/əˈbʌv/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "at or to a higher position or level",
+        "ptDefinition": "acima; em cima; para cima",
+        "examples": [
+          {
+            "enExample": "We looked up at the stars above.",
+            "ptExample": "Olhamos para as estrelas lá em cima."
+          }
+        ],
+        "synonyms": [
+          "overhead",
+          "high up"
+        ],
+        "antonyms": [
+          "below",
+          "underneath"
         ],
         "seeAlso": [
           "over"
@@ -4378,10 +4419,38 @@
     "definitions": [
       {
         "word": "abuse",
-        "phonetics": "/əˈbjuːs/ (noun), /əˈbjuːz/ (verb)",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "to treat someone or something badly, or the act of doing this",
-        "ptDefinition": "abusar; maltratar; abuso",
+        "phonetics": "/əˈbjuːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of treating someone badly or using something wrongly",
+        "ptDefinition": "abuso; mau uso; maus-tratos",
+        "examples": [
+          {
+            "enExample": "The abuse of power can hurt everyone in a company.",
+            "ptExample": "O abuso de poder pode prejudicar todos em uma empresa."
+          }
+        ],
+        "synonyms": [
+          "mistreatment",
+          "misuse",
+          "cruelty"
+        ],
+        "seeAlso": [
+          "abusive",
+          "misuse"
+        ],
+        "notes": [
+          {
+            "enNote": "The noun ends with an /s/ sound and the verb with a /z/ sound: abuse (noun) sounds like “a-byoos”, abuse (verb) like “a-byooz”.",
+            "ptNote": "O substantivo termina com som de /s/ e o verbo com som de /z/: abuse (substantivo) soa como “a-bius”, abuse (verbo) como “a-bius” com z."
+          }
+        ]
+      },
+      {
+        "word": "abuse",
+        "phonetics": "/əˈbjuːz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to treat someone or something badly, or to use something wrongly",
+        "ptDefinition": "abusar; maltratar; usar de forma errada",
         "examples": [
           {
             "enExample": "He was accused of abusing his power at work.",
@@ -4390,8 +4459,8 @@
         ],
         "synonyms": [
           "mistreat",
-          "harm",
-          "misuse"
+          "misuse",
+          "harm"
         ],
         "seeAlso": [
           "abusive",
@@ -4407,9 +4476,31 @@
       {
         "word": "academic",
         "phonetics": "/ˌæk.əˈdem.ɪk/",
-        "partOfSpeech": "adjective / noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a teacher or researcher who works at a college or university",
+        "ptDefinition": "acadêmico; professor ou pesquisador universitário",
+        "examples": [
+          {
+            "enExample": "She is a respected academic at the university.",
+            "ptExample": "Ela é uma acadêmica respeitada na universidade."
+          }
+        ],
+        "synonyms": [
+          "scholar",
+          "professor",
+          "researcher"
+        ],
+        "seeAlso": [
+          "academy",
+          "academically"
+        ]
+      },
+      {
+        "word": "academic",
+        "phonetics": "/ˌæk.əˈdem.ɪk/",
+        "partOfSpeech": "adjective",
         "enDefinition": "relating to education and study, especially at a college or university",
-        "ptDefinition": "acadêmico; relacionado a estudos e à universidade",
+        "ptDefinition": "acadêmico; relacionado a educação e estudo, especialmente na universidade",
         "examples": [
           {
             "enExample": "She has a strong academic background.",
@@ -4515,7 +4606,7 @@
       {
         "word": "access",
         "phonetics": "/ˈæk.ses/",
-        "partOfSpeech": "noun / verb",
+        "partOfSpeech": "noun",
         "enDefinition": "the right or chance to use something or enter a place",
         "ptDefinition": "acesso",
         "examples": [
@@ -4527,6 +4618,33 @@
         "synonyms": [
           "entry",
           "admission",
+          "use"
+        ],
+        "seeAlso": [
+          "accessible"
+        ],
+        "notes": [
+          {
+            "enNote": "Use access to, not “access of”: access to the internet. As a noun it is uncountable, so don’t say “an access”.",
+            "ptNote": "Use access to, e não “access of”: access to the internet. Como substantivo é incontável, então não diga “an access”."
+          }
+        ]
+      },
+      {
+        "word": "access",
+        "phonetics": "/ˈæk.ses/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to reach, enter, or use something, especially a place, system, or service",
+        "ptDefinition": "acessar; ter acesso a",
+        "examples": [
+          {
+            "enExample": "Students can access the online library from home.",
+            "ptExample": "Os alunos podem acessar a biblioteca on-line de casa."
+          }
+        ],
+        "synonyms": [
+          "reach",
+          "enter",
           "use"
         ],
         "seeAlso": [
@@ -4878,9 +4996,9 @@
       {
         "word": "acid",
         "phonetics": "/ˈæs.ɪd/",
-        "partOfSpeech": "noun / adjective",
-        "enDefinition": "a chemical substance that can burn things, or something sour in taste",
-        "ptDefinition": "ácido",
+        "partOfSpeech": "noun",
+        "enDefinition": "a chemical substance that can burn things",
+        "ptDefinition": "ácido; substância química que pode queimar coisas",
         "examples": [
           {
             "enExample": "Lemon juice contains a natural acid.",
@@ -4888,9 +5006,30 @@
           }
         ],
         "synonyms": [
-          "sour",
+          "chemical",
+          "corrosive"
+        ],
+        "seeAlso": [
           "acidic",
-          "chemical"
+          "acidity"
+        ]
+      },
+      {
+        "word": "acid",
+        "phonetics": "/ˈæs.ɪd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sour in taste",
+        "ptDefinition": "ácido; azedo; com gosto forte",
+        "examples": [
+          {
+            "enExample": "The sauce had a sharp, acid taste.",
+            "ptExample": "O molho tinha um sabor ácido e forte."
+          }
+        ],
+        "synonyms": [
+          "sour",
+          "sharp",
+          "acidic"
         ],
         "seeAlso": [
           "acidic",
@@ -4989,9 +5128,9 @@
       {
         "word": "across",
         "phonetics": "/əˈkrɔːs/",
-        "partOfSpeech": "preposition / adverb",
+        "partOfSpeech": "preposition",
         "enDefinition": "from one side of something to the other",
-        "ptDefinition": "através de; do outro lado de",
+        "ptDefinition": "através de; de um lado ao outro de",
         "examples": [
           {
             "enExample": "We walked across the bridge together.",
@@ -5015,11 +5154,61 @@
         ]
       },
       {
+        "word": "across",
+        "phonetics": "/əˈkrɔːs/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "from one side to the other",
+        "ptDefinition": "para o outro lado; de um lado ao outro",
+        "examples": [
+          {
+            "enExample": "The water was cold, but we swam across.",
+            "ptExample": "A água estava fria, mas atravessamos a nado."
+          }
+        ],
+        "synonyms": [
+          "over",
+          "to the other side"
+        ],
+        "seeAlso": [
+          "come across",
+          "across from"
+        ],
+        "notes": [
+          {
+            "enNote": "Across is a preposition or adverb; the verb “to cross” is a different word: we walked across the street / we crossed the street.",
+            "ptNote": "Across é preposição ou advérbio; o verbo “to cross” é outra palavra: we walked across the street / we crossed the street."
+          }
+        ]
+      },
+      {
         "word": "act",
         "phonetics": "/ækt/",
-        "partOfSpeech": "verb / noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thing that someone does, or a part of a play or film",
+        "ptDefinition": "ato; ação; parte de uma peça ou filme",
+        "examples": [
+          {
+            "enExample": "The final act of the play was very exciting.",
+            "ptExample": "O último ato da peça foi muito emocionante."
+          }
+        ],
+        "synonyms": [
+          "deed",
+          "action",
+          "performance"
+        ],
+        "seeAlso": [
+          "action",
+          "actor",
+          "active"
+        ]
+      },
+      {
+        "word": "act",
+        "phonetics": "/ækt/",
+        "partOfSpeech": "verb",
         "enDefinition": "to do something, or to perform in a play or film",
-        "ptDefinition": "agir; atuar; ato",
+        "ptDefinition": "agir; atuar; comportar-se",
         "examples": [
           {
             "enExample": "She acts in a popular TV series.",
@@ -5416,10 +5605,10 @@
       },
       {
         "word": "address",
-        "phonetics": "/ˈæd.res/ (noun), /əˈdres/ (verb)",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "the details of where someone lives, or to deal with a problem",
-        "ptDefinition": "endereço; abordar (um problema)",
+        "phonetics": "/ˈæd.res/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the details of where someone lives or where a place is",
+        "ptDefinition": "endereço",
         "examples": [
           {
             "enExample": "Please write your address on the form.",
@@ -5429,7 +5618,34 @@
         "synonyms": [
           "location",
           "home",
-          "speak to"
+          "street"
+        ],
+        "seeAlso": [
+          "email address"
+        ],
+        "notes": [
+          {
+            "enNote": "The noun is stressed on the first syllable (/ˈæd.res/); the verb is stressed on the second (/əˈdres/).",
+            "ptNote": "O substantivo tem a tônica na primeira sílaba (/ˈæd.res/); o verbo tem a tônica na segunda (/əˈdres/)."
+          }
+        ]
+      },
+      {
+        "word": "address",
+        "phonetics": "/əˈdres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to deal with a problem, or to speak to someone",
+        "ptDefinition": "abordar; tratar; dirigir-se a",
+        "examples": [
+          {
+            "enExample": "The manager will address the problem at the meeting.",
+            "ptExample": "O gerente vai tratar do problema na reunião."
+          }
+        ],
+        "synonyms": [
+          "deal with",
+          "speak to",
+          "tackle"
         ],
         "seeAlso": [
           "email address"
@@ -5675,9 +5891,9 @@
       {
         "word": "adult",
         "phonetics": "/əˈdʌlt/",
-        "partOfSpeech": "noun / adjective",
-        "enDefinition": "a person who is fully grown, or related to grown people",
-        "ptDefinition": "adulto",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who is fully grown",
+        "ptDefinition": "adulto; pessoa que já cresceu",
         "examples": [
           {
             "enExample": "Children must come with an adult.",
@@ -5686,8 +5902,27 @@
         ],
         "synonyms": [
           "grown-up",
-          "mature person",
-          "man or woman"
+          "grown person"
+        ],
+        "seeAlso": [
+          "adulthood"
+        ]
+      },
+      {
+        "word": "adult",
+        "phonetics": "/əˈdʌlt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "related to grown people or fully grown",
+        "ptDefinition": "adulto; relacionado a pessoas crescidas",
+        "examples": [
+          {
+            "enExample": "The movie is for an adult audience.",
+            "ptExample": "O filme é para um público adulto."
+          }
+        ],
+        "synonyms": [
+          "grown-up",
+          "mature"
         ],
         "seeAlso": [
           "adulthood"
@@ -5696,9 +5931,41 @@
       {
         "word": "advance",
         "phonetics": "/ədˈvæns/",
-        "partOfSpeech": "verb / noun",
-        "enDefinition": "to move forward or make progress; progress or an improvement",
-        "ptDefinition": "avançar; avanço; adiantar",
+        "partOfSpeech": "noun",
+        "enDefinition": "progress or an improvement, or a movement forward",
+        "ptDefinition": "avanço; progresso; melhoria",
+        "examples": [
+          {
+            "enExample": "There has been a big advance in medical technology.",
+            "ptExample": "Houve um grande avanço na tecnologia médica."
+          }
+        ],
+        "synonyms": [
+          "progress",
+          "improvement",
+          "development"
+        ],
+        "antonyms": [
+          "retreat",
+          "delay"
+        ],
+        "seeAlso": [
+          "advanced",
+          "in advance"
+        ],
+        "notes": [
+          {
+            "enNote": "The expression “in advance” means “com antecedência”: book your ticket in advance.",
+            "ptNote": "A expressão “in advance” significa “com antecedência”: book your ticket in advance."
+          }
+        ]
+      },
+      {
+        "word": "advance",
+        "phonetics": "/ədˈvæns/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move forward, make progress, or help something develop",
+        "ptDefinition": "avançar; progredir; adiantar",
         "examples": [
           {
             "enExample": "Technology advances very quickly these days.",
@@ -5708,7 +5975,7 @@
         "synonyms": [
           "progress",
           "move forward",
-          "improvement"
+          "develop"
         ],
         "antonyms": [
           "retreat",
@@ -6070,7 +6337,7 @@
       {
         "word": "after",
         "phonetics": "/ˈæf.tɚ/",
-        "partOfSpeech": "preposition / conjunction",
+        "partOfSpeech": "preposition",
         "enDefinition": "later than something, or following something in time",
         "ptDefinition": "depois de; após",
         "examples": [
@@ -6081,11 +6348,42 @@
         ],
         "synonyms": [
           "following",
-          "later than",
-          "behind"
+          "later than"
         ],
         "antonyms": [
           "before"
+        ],
+        "seeAlso": [
+          "afterwards",
+          "afternoon"
+        ],
+        "notes": [
+          {
+            "enNote": "After can be followed by a noun (after dinner) or a verb in -ing (after eating), but not by a bare infinitive.",
+            "ptNote": "After pode ser seguido de substantivo (after dinner) ou de verbo com -ing (after eating), mas não de infinitivo sem “to”."
+          }
+        ]
+      },
+      {
+        "word": "after",
+        "phonetics": "/ˈæf.tɚ/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "following a time or event; later than the time that",
+        "ptDefinition": "depois que; após",
+        "examples": [
+          {
+            "enExample": "We went home after the movie ended.",
+            "ptExample": "Fomos para casa depois que o filme acabou."
+          }
+        ],
+        "synonyms": [
+          "once",
+          "when",
+          "as soon as"
+        ],
+        "antonyms": [
+          "before",
+          "until"
         ],
         "seeAlso": [
           "afterwards",
@@ -6210,7 +6508,7 @@
       {
         "word": "age",
         "phonetics": "/eɪdʒ/",
-        "partOfSpeech": "noun / verb",
+        "partOfSpeech": "noun",
         "enDefinition": "the number of years someone has lived, or a period in history",
         "ptDefinition": "idade; época",
         "examples": [
@@ -6223,6 +6521,33 @@
           "years",
           "era",
           "period"
+        ],
+        "seeAlso": [
+          "aged",
+          "old age"
+        ],
+        "notes": [
+          {
+            "enNote": "In English you say “I am 30 years old”, not “I have 30 years”.",
+            "ptNote": "Em inglês se diz “I am 30 years old”, e não “I have 30 years”."
+          }
+        ]
+      },
+      {
+        "word": "age",
+        "phonetics": "/eɪdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become older, or to make someone or something look older",
+        "ptDefinition": "envelhecer; amadurecer",
+        "examples": [
+          {
+            "enExample": "As people age, they often need more sleep.",
+            "ptExample": "À medida que as pessoas envelhecem, muitas vezes precisam de mais sono."
+          }
+        ],
+        "synonyms": [
+          "grow older",
+          "mature"
         ],
         "seeAlso": [
           "aged",
@@ -6446,7 +6771,7 @@
       {
         "word": "aid",
         "phonetics": "/eɪd/",
-        "partOfSpeech": "noun / verb",
+        "partOfSpeech": "noun",
         "enDefinition": "help, especially money or supplies given to people in need",
         "ptDefinition": "ajuda; auxílio",
         "examples": [
@@ -6463,6 +6788,37 @@
         "antonyms": [
           "harm",
           "obstruction"
+        ],
+        "seeAlso": [
+          "first aid"
+        ],
+        "notes": [
+          {
+            "enNote": "Aid is formal and often uncountable: “send aid”, not “send an aid”. In everyday speech, “help” is more common.",
+            "ptNote": "Aid é formal e geralmente incontável: “send aid”, e não “send an aid”. Na fala do dia a dia, “help” é mais comum."
+          }
+        ]
+      },
+      {
+        "word": "aid",
+        "phonetics": "/eɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to help someone or something",
+        "ptDefinition": "ajudar; auxiliar",
+        "examples": [
+          {
+            "enExample": "The charity will aid families after the storm.",
+            "ptExample": "A instituição de caridade vai ajudar famílias depois da tempestade."
+          }
+        ],
+        "synonyms": [
+          "help",
+          "assist",
+          "support"
+        ],
+        "antonyms": [
+          "harm",
+          "hinder"
         ],
         "seeAlso": [
           "first aid"
@@ -6532,7 +6888,7 @@
       {
         "word": "alarm",
         "phonetics": "/əˈlɑːrm/",
-        "partOfSpeech": "noun / verb",
+        "partOfSpeech": "noun",
         "enDefinition": "a loud sound or device that warns people of danger",
         "ptDefinition": "alarme; alerta",
         "examples": [
@@ -6545,6 +6901,28 @@
           "warning",
           "siren",
           "alert"
+        ],
+        "seeAlso": [
+          "alarmed",
+          "alarming"
+        ]
+      },
+      {
+        "word": "alarm",
+        "phonetics": "/əˈlɑːrm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to warn someone of danger, or to make someone feel worried",
+        "ptDefinition": "alertar; alarmar; preocupar",
+        "examples": [
+          {
+            "enExample": "The loud noise alarmed the sleeping children.",
+            "ptExample": "O barulho alto assustou as crianças que dormiam."
+          }
+        ],
+        "synonyms": [
+          "warn",
+          "frighten",
+          "startle"
         ],
         "seeAlso": [
           "alarmed",
@@ -6637,9 +7015,35 @@
       {
         "word": "alcoholic",
         "phonetics": "/ˌæl.kəˈhɑː.lɪk/",
-        "partOfSpeech": "adjective / noun",
-        "enDefinition": "containing alcohol, or a person who cannot stop drinking alcohol",
-        "ptDefinition": "alcoólico; alcoólatra",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who cannot stop drinking alcohol",
+        "ptDefinition": "alcoólatra; pessoa que não consegue parar de beber álcool",
+        "examples": [
+          {
+            "enExample": "An alcoholic needs professional help to stop drinking.",
+            "ptExample": "Uma pessoa alcoólatra precisa de ajuda profissional para parar de beber."
+          }
+        ],
+        "synonyms": [
+          "problem drinker",
+          "drinker"
+        ],
+        "seeAlso": [
+          "alcohol"
+        ],
+        "notes": [
+          {
+            "enNote": "As a noun, “an alcoholic” can sound judgmental; “a person with alcohol problems” is softer.",
+            "ptNote": "Como substantivo, “an alcoholic” pode soar preconceituoso; “a person with alcohol problems” é mais respeitoso."
+          }
+        ]
+      },
+      {
+        "word": "alcoholic",
+        "phonetics": "/ˌæl.kəˈhɑː.lɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "containing alcohol",
+        "ptDefinition": "alcoólico; que contém álcool",
         "examples": [
           {
             "enExample": "They serve alcoholic drinks at the bar.",
@@ -6696,9 +7100,9 @@
       {
         "word": "all",
         "phonetics": "/ɔːl/",
-        "partOfSpeech": "determiner / pronoun",
+        "partOfSpeech": "determiner",
         "enDefinition": "every one or the whole of something",
-        "ptDefinition": "todo(s); tudo",
+        "ptDefinition": "todo(s); toda(s); o(a) inteiro(a)",
         "examples": [
           {
             "enExample": "All the students passed the test.",
@@ -6713,6 +7117,34 @@
         "antonyms": [
           "none",
           "no"
+        ],
+        "seeAlso": [
+          "all right",
+          "after all"
+        ],
+        "notes": [
+          {
+            "enNote": "Use all + the/my + noun: all the students, all my friends. With a pronoun, use “all of us”, not “all us”.",
+            "ptNote": "Use all + the/my + substantivo: all the students, all my friends. Com pronome, use “all of us”, e não “all us”."
+          }
+        ]
+      },
+      {
+        "word": "all",
+        "phonetics": "/ɔːl/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "every one of a group of people or things",
+        "ptDefinition": "todos; todas; tudo",
+        "examples": [
+          {
+            "enExample": "All of us helped clean the room.",
+            "ptExample": "Todos nós ajudamos a limpar a sala."
+          }
+        ],
+        "synonyms": [
+          "everyone",
+          "everything",
+          "everybody"
         ],
         "seeAlso": [
           "all right",
@@ -6780,9 +7212,40 @@
       {
         "word": "all right",
         "phonetics": "/ˌɔːl ˈraɪt/",
-        "partOfSpeech": "adverb / adjective",
-        "enDefinition": "good enough, safe, or okay; also used to check if someone agrees",
-        "ptDefinition": "tudo bem; bem; aceitável",
+        "partOfSpeech": "adverb",
+        "enDefinition": "good enough; in an acceptable way",
+        "ptDefinition": "bem; suficientemente bem; de forma aceitável",
+        "examples": [
+          {
+            "enExample": "She sings all right, but she needs more practice.",
+            "ptExample": "Ela canta razoavelmente bem, mas precisa de mais prática."
+          }
+        ],
+        "synonyms": [
+          "okay",
+          "fine",
+          "well enough"
+        ],
+        "antonyms": [
+          "badly",
+          "poorly"
+        ],
+        "seeAlso": [
+          "alright"
+        ],
+        "notes": [
+          {
+            "enNote": "“All right” is the standard spelling; “alright” is informal and some teachers consider it incorrect.",
+            "ptNote": "“All right” é a grafia padrão; “alright” é informal e alguns professores consideram incorreta."
+          }
+        ]
+      },
+      {
+        "word": "all right",
+        "phonetics": "/ˌɔːl ˈraɪt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "safe, healthy, or okay",
+        "ptDefinition": "bem; seguro; saudável; tudo bem",
         "examples": [
           {
             "enExample": "Are you all right after the fall?",
@@ -6791,12 +7254,12 @@
         ],
         "synonyms": [
           "okay",
-          "fine",
-          "safe"
+          "safe",
+          "well"
         ],
         "antonyms": [
-          "wrong",
-          "hurt"
+          "hurt",
+          "sick"
         ],
         "seeAlso": [
           "alright"
@@ -6810,10 +7273,10 @@
       },
       {
         "word": "ally",
-        "phonetics": "/ˈæl.aɪ/ (noun), /əˈlaɪ/ (verb)",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "a country or person that supports you, or to join with someone",
-        "ptDefinition": "aliado; aliar-se",
+        "phonetics": "/ˈæl.aɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a country or person that supports you",
+        "ptDefinition": "aliado; aliada",
         "examples": [
           {
             "enExample": "The two nations became close allies.",
@@ -6828,6 +7291,36 @@
         "antonyms": [
           "enemy",
           "opponent"
+        ],
+        "seeAlso": [
+          "allied"
+        ],
+        "notes": [
+          {
+            "enNote": "The noun is stressed on the first syllable (/ˈæl.aɪ/); the verb is stressed on the second (/əˈlaɪ/).",
+            "ptNote": "O substantivo tem a tônica na primeira sílaba (/ˈæl.aɪ/); o verbo tem a tônica na segunda (/əˈlaɪ/)."
+          }
+        ]
+      },
+      {
+        "word": "ally",
+        "phonetics": "/əˈlaɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to join with someone in order to help them",
+        "ptDefinition": "aliar-se; unir-se",
+        "examples": [
+          {
+            "enExample": "Small businesses often ally with each other to compete.",
+            "ptExample": "Pequenas empresas muitas vezes se aliam para competir."
+          }
+        ],
+        "synonyms": [
+          "unite",
+          "join",
+          "combine"
+        ],
+        "antonyms": [
+          "oppose"
         ],
         "seeAlso": [
           "allied"
@@ -6869,9 +7362,35 @@
       {
         "word": "alone",
         "phonetics": "/əˈloʊn/",
-        "partOfSpeech": "adjective / adverb",
+        "partOfSpeech": "adjective",
         "enDefinition": "without other people; by yourself",
-        "ptDefinition": "sozinho; sozinha",
+        "ptDefinition": "sozinho; sozinha; sem companhia",
+        "examples": [
+          {
+            "enExample": "The child was alone in the room.",
+            "ptExample": "A criança estava sozinha no quarto."
+          }
+        ],
+        "synonyms": [
+          "on your own",
+          "solitary"
+        ],
+        "seeAlso": [
+          "lonely"
+        ],
+        "notes": [
+          {
+            "enNote": "Alone means “sem companhia”; lonely means “sentindo-se só”. You can be alone and still be happy.",
+            "ptNote": "Alone significa “sem companhia”; lonely significa “sentindo-se só”. Você pode estar alone e ainda assim feliz."
+          }
+        ]
+      },
+      {
+        "word": "alone",
+        "phonetics": "/əˈloʊn/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "without other people or help; by yourself",
+        "ptDefinition": "sozinho; sozinha; por conta própria",
         "examples": [
           {
             "enExample": "She lives alone in a small apartment.",
@@ -6880,7 +7399,6 @@
         ],
         "synonyms": [
           "by yourself",
-          "solo",
           "on your own"
         ],
         "seeAlso": [
@@ -7127,9 +7645,9 @@
       {
         "word": "alternative",
         "phonetics": "/ɔːlˈtɝː.nə.tɪv/",
-        "partOfSpeech": "noun / adjective",
-        "enDefinition": "another choice or possibility; different from the usual",
-        "ptDefinition": "alternativa",
+        "partOfSpeech": "noun",
+        "enDefinition": "another choice or possibility",
+        "ptDefinition": "alternativa; outra opção ou possibilidade",
         "examples": [
           {
             "enExample": "Is there an alternative to driving?",
@@ -7140,6 +7658,37 @@
           "option",
           "choice",
           "substitute"
+        ],
+        "seeAlso": [
+          "alternatively"
+        ],
+        "notes": [
+          {
+            "enNote": "An alternative is another option. In American English, “alternate” usually means “every other” (alternate days).",
+            "ptNote": "An alternative é outra opção. No inglês americano, “alternate” geralmente significa “um sim, um não” (alternate days)."
+          }
+        ]
+      },
+      {
+        "word": "alternative",
+        "phonetics": "/ɔːlˈtɝː.nə.tɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "different from the usual or traditional",
+        "ptDefinition": "alternativo; diferente do usual",
+        "examples": [
+          {
+            "enExample": "We need an alternative plan if the train is late.",
+            "ptExample": "Precisamos de um plano alternativo se o trem atrasar."
+          }
+        ],
+        "synonyms": [
+          "different",
+          "other",
+          "unconventional"
+        ],
+        "antonyms": [
+          "standard",
+          "usual"
         ],
         "seeAlso": [
           "alternatively"
@@ -7717,6 +8266,24 @@
       },
       {
         "word": "articulate",
+        "phonetics": "/ɑːrˈtɪk.jə.leɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to express thoughts or feelings clearly in words",
+        "ptDefinition": "articular; expressar claramente",
+        "examples": [
+          {
+            "enExample": "He articulates his ideas clearly in every meeting.",
+            "ptExample": "Ele articula suas ideias com clareza em todas as reuniões."
+          }
+        ],
+        "synonyms": [
+          "express",
+          "voice",
+          "state"
+        ]
+      },
+      {
+        "word": "articulate",
         "phonetics": "/ɑːrˈtɪk.jə.lət/",
         "partOfSpeech": "adjective",
         "enDefinition": "able to express ideas clearly in words",
@@ -7727,7 +8294,11 @@
             "ptExample": "Ela é uma palestrante articulada que explica ideias difíceis de forma simples."
           }
         ],
-        "synonyms": ["clear", "fluent", "expressive"],
+        "synonyms": [
+          "clear",
+          "fluent",
+          "expressive"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “articulate” ends with /leɪt/: /ɑːrˈtɪk.jə.leɪt/.",
@@ -8150,6 +8721,24 @@
       },
       {
         "word": "attribute",
+        "phonetics": "/ˈæt.rə.bjuːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a quality or feature of a person or thing",
+        "ptDefinition": "atributo; qualidade; característica",
+        "examples": [
+          {
+            "enExample": "Patience is an important attribute for a good teacher.",
+            "ptExample": "Paciência é uma qualidade importante para um bom professor."
+          }
+        ],
+        "synonyms": [
+          "quality",
+          "feature",
+          "characteristic"
+        ]
+      },
+      {
+        "word": "attribute",
         "phonetics": "/əˈtrɪb.juːt/",
         "partOfSpeech": "verb",
         "enDefinition": "to say that something is caused by or belongs to something",
@@ -8160,8 +8749,13 @@
             "ptExample": "Ela atribui seu sucesso ao trabalho duro e a bons professores."
           }
         ],
-        "synonyms": ["credit", "connect"],
-        "seeAlso": ["contribute"],
+        "synonyms": [
+          "credit",
+          "connect"
+        ],
+        "seeAlso": [
+          "contribute"
+        ],
         "notes": [
           {
             "enNote": "The verb has stress on the second syllable; the noun is /ˈæt.rə.bjuːt/.",
@@ -8386,6 +8980,42 @@
       {
         "word": "abstract",
         "phonetics": "/ˈæb.strækt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short summary of a research paper or article; an idea that exists only in the mind",
+        "ptDefinition": "resumo; sinopse; ideia abstrata",
+        "examples": [
+          {
+            "enExample": "Please read the abstract before the full article.",
+            "ptExample": "Por favor, leia o resumo antes do artigo completo."
+          }
+        ],
+        "synonyms": [
+          "summary",
+          "synopsis",
+          "outline"
+        ]
+      },
+      {
+        "word": "abstract",
+        "phonetics": "/æbˈstrækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove or take something out; to think about something as a general idea separate from details",
+        "ptDefinition": "abstrair; extrair; separar uma ideia dos detalhes",
+        "examples": [
+          {
+            "enExample": "It is hard to abstract the main idea from all these details.",
+            "ptExample": "É difícil abstrair a ideia principal de todos esses detalhes."
+          }
+        ],
+        "synonyms": [
+          "extract",
+          "separate",
+          "remove"
+        ]
+      },
+      {
+        "word": "abstract",
+        "phonetics": "/ˈæb.strækt/",
         "partOfSpeech": "adjective",
         "enDefinition": "existing as an idea rather than as a real object",
         "ptDefinition": "abstrato",
@@ -8395,8 +9025,14 @@
             "ptExample": "A liberdade é uma ideia abstrata difícil de medir."
           }
         ],
-        "synonyms": ["theoretical", "conceptual"],
-        "antonyms": ["concrete", "physical"],
+        "synonyms": [
+          "theoretical",
+          "conceptual"
+        ],
+        "antonyms": [
+          "concrete",
+          "physical"
+        ],
         "notes": [
           {
             "enNote": "The adjective is stressed on the first syllable, but the verb is /æbˈstrækt/.",
@@ -9081,6 +9717,27 @@
       },
       {
         "word": "advocate",
+        "phonetics": "/ˈæd.və.kət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who publicly supports a cause, idea, or group",
+        "ptDefinition": "defensor(a); advogado(a); ativista",
+        "examples": [
+          {
+            "enExample": "She is a strong advocate for cleaner public transport.",
+            "ptExample": "Ela é uma forte defensora de um transporte público mais limpo."
+          }
+        ],
+        "synonyms": [
+          "supporter",
+          "campaigner",
+          "champion"
+        ],
+        "antonyms": [
+          "opponent"
+        ]
+      },
+      {
+        "word": "advocate",
         "phonetics": "/ˈæd.və.keɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to publicly support an idea, plan or way of doing something",
@@ -9091,9 +9748,17 @@
             "ptExample": "O médico defende uma dieta simples e mais caminhadas."
           }
         ],
-        "synonyms": ["support", "promote", "recommend"],
-        "antonyms": ["oppose"],
-        "seeAlso": ["supporter"],
+        "synonyms": [
+          "support",
+          "promote",
+          "recommend"
+        ],
+        "antonyms": [
+          "oppose"
+        ],
+        "seeAlso": [
+          "supporter"
+        ],
         "notes": [
           {
             "enNote": "As a verb it ends with /keɪt/; the noun “advocate” ends with /kət/.",
@@ -10353,7 +11018,7 @@
       {
         "word": "astride",
         "phonetics": "/əˈstraɪd/",
-        "partOfSpeech": "preposition, adverb",
+        "partOfSpeech": "preposition",
         "enDefinition": "with one leg on each side of something",
         "ptDefinition": "montado em; com uma perna de cada lado de algo",
         "examples": [
@@ -10366,8 +11031,37 @@
             "ptExample": "O vilarejo fica a cavalo na fronteira entre os dois países."
           }
         ],
-        "synonyms": ["straddling", "across"],
-        "seeAlso": ["straddle", "sit", "leg"]
+        "synonyms": [
+          "straddling",
+          "across"
+        ],
+        "seeAlso": [
+          "straddle",
+          "sit",
+          "leg"
+        ]
+      },
+      {
+        "word": "astride",
+        "phonetics": "/əˈstraɪd/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "with the legs on opposite sides of something",
+        "ptDefinition": "com as pernas afastadas; a cavalo",
+        "examples": [
+          {
+            "enExample": "He stood with his legs astride.",
+            "ptExample": "Ele ficou com as pernas afastadas."
+          }
+        ],
+        "synonyms": [
+          "straddling",
+          "with legs apart"
+        ],
+        "seeAlso": [
+          "straddle",
+          "sit",
+          "leg"
+        ]
       }
     ]
   },
@@ -20661,8 +21355,12 @@
         "word": "alarm clock",
         "phonetics": "/əˈlɑːrm ˌklɑːk/",
         "partOfSpeech": "noun",
-        "enDefinition": "a clock that rings at the time you set so that you wake up",
+        "enDefinition": "a clock that goes off at the time you set so that you wake up",
         "ptDefinition": "despertador; relógio que toca na hora marcada para acordar",
+        "imgs": {
+          "src": "alarm-clock.avif?v=1",
+          "alt": "A silver digital alarm clock showing 07:00 with sound lines around it."
+        },
         "examples": [
           {
             "enExample": "My alarm clock rings at six every morning.",
@@ -20674,12 +21372,7 @@
           }
         ],
         "synonyms": ["alarm"],
-        "imgs": [
-          {
-            "src": "alarm-clock.avif",
-            "alt": "a twin-bell alarm clock ringing in the morning"
-          }
-        ]
+        "seeAlso": ["clock", "wake", "morning", "sleep"]
       }
     ]
   }

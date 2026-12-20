@@ -19,6 +19,30 @@ const showerImage = (number: string, version = "3") =>
 const showerAudio = (number: string) =>
   `/media/audio/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-1-taking-a-shower/fast/${number}.mp3`;
 
+/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
+export const showerGetReady = [
+  {
+    image: showerImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "Do you take a shower every day?",
+          support: ["Yes, I take a shower every morning."],
+        },
+        {
+          prompt: "Do you usually shave before or after you take a shower?",
+          support: ["I usually shave after I take a shower."],
+        },
+        {
+          prompt: "Do you put on deodorent right after taking a shower?",
+          support: ["Yes, I put on deodorant right after my shower."],
+        },
+      ],
+    },
+  },
+] as const;
 /** Taking a Shower / Shaving: a rotina do Eric, um gesto por passo. */
 export const showerSteps = [
   // 01
@@ -237,42 +261,3 @@ export const showerVerbBlanks = {
   ],
 };
 
-export const showerQuestions = [
-  {
-    english: "Do you take a shower every day?",
-    portuguese: "Você toma banho todos os dias?",
-  },
-  {
-    english: "Do you usually shave before or after you take a shower?",
-    portuguese: "Você costuma fazer a barba antes ou depois de tomar banho?",
-  },
-  {
-    english: "Do you put on deodorent right after taking a shower?",
-    portuguese: "Você passa desodorante logo após o banho?",
-  },
-] as const;
-
-/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
-export const showerGetReady = [
-  {
-    image: showerImage("01"),
-    quote: "",
-    discuss: {
-      interaction: ["pairs"] as const,
-      questions: [
-        {
-          prompt: "Do you take a shower every day?",
-          support: ["Yes, I take a shower every morning."],
-        },
-        {
-          prompt: "Do you usually shave before or after you take a shower?",
-          support: ["I usually shave after I take a shower."],
-        },
-        {
-          prompt: "Do you put on deodorent right after taking a shower?",
-          support: ["Yes, I put on deodorant right after my shower."],
-        },
-      ],
-    },
-  },
-] as const;

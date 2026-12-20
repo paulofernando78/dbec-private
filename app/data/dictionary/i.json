@@ -3495,6 +3495,24 @@
       {
         "word": "implement",
         "phonetics": "/ˈɪm.plə.ment/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool or simple object used for a particular job",
+        "ptDefinition": "implemento; ferramenta; utensílio",
+        "examples": [
+          {
+            "enExample": "Farmers use simple implements to prepare the soil.",
+            "ptExample": "Os agricultores usam implementos simples para preparar o solo."
+          }
+        ],
+        "synonyms": [
+          "tool",
+          "instrument",
+          "utensil"
+        ]
+      },
+      {
+        "word": "implement",
+        "phonetics": "/ˈɪm.plə.ment/",
         "partOfSpeech": "verb",
         "enDefinition": "to put a plan or decision into action",
         "ptDefinition": "implementar; pôr em prática",
@@ -3504,8 +3522,14 @@
             "ptExample": "A escola vai implementar as novas regras no mês que vem."
           }
         ],
-        "synonyms": ["carry out", "apply", "introduce"],
-        "seeAlso": ["implementation"],
+        "synonyms": [
+          "carry out",
+          "apply",
+          "introduce"
+        ],
+        "seeAlso": [
+          "implementation"
+        ],
         "notes": [
           {
             "enNote": "As a verb the stress is on the first syllable: “IM-pluh-ment”. The noun for a tool sounds the same.",
@@ -4897,6 +4921,24 @@
       },
       {
         "word": "intimate",
+        "phonetics": "/ˈɪn.t̬ə.meɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to suggest or make known something indirectly",
+        "ptDefinition": "insinuar; sugerir; dar a entender",
+        "examples": [
+          {
+            "enExample": "He intimated that he might leave the company soon.",
+            "ptExample": "Ele deu a entender que poderia sair da empresa em breve."
+          }
+        ],
+        "synonyms": [
+          "hint",
+          "suggest",
+          "imply"
+        ]
+      },
+      {
+        "word": "intimate",
         "phonetics": "/ˈɪn.t̬ə.mət/",
         "partOfSpeech": "adjective",
         "enDefinition": "very close and personal, or private and small",
@@ -4911,8 +4953,15 @@
             "ptExample": "A carta descreve detalhes íntimos da vida familiar dele."
           }
         ],
-        "synonyms": ["close", "personal", "private"],
-        "antonyms": ["distant", "public"],
+        "synonyms": [
+          "close",
+          "personal",
+          "private"
+        ],
+        "antonyms": [
+          "distant",
+          "public"
+        ],
         "notes": [
           {
             "enNote": "The adjective ends with a weak “-mət” sound; the verb “intimate” (to hint) sounds different.",

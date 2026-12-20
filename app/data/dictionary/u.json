@@ -591,20 +591,55 @@
       {
         "word": "underground",
         "phonetics": "/ˈʌn.dɚ.ɡraʊnd/",
-        "partOfSpeech": "adjective, noun",
-        "enDefinition": "below the surface of the ground, or a railway under a city",
-        "ptDefinition": "subterrâneo; metrô",
+        "partOfSpeech": "noun",
+        "enDefinition": "a railway under a city",
+        "ptDefinition": "metrô; ferrovia subterrânea",
         "examples": [
-          {
-            "enExample": "Most of the cables in this neighborhood are underground.",
-            "ptExample": "A maioria dos cabos neste bairro é subterrânea."
-          },
           {
             "enExample": "We took the underground from the station to the museum.",
             "ptExample": "Pegamos o metrô da estação até o museu."
           }
         ],
-        "seeAlso": ["subway", "tunnel"],
+        "synonyms": [
+          "subway",
+          "metro",
+          "tube"
+        ],
+        "seeAlso": [
+          "subway",
+          "tunnel"
+        ],
+        "notes": [
+          {
+            "enNote": "In London the city railway is “the underground”; Americans call it “the subway”.",
+            "ptNote": "Em Londres o metrô é “the underground”; nos Estados Unidos é “the subway”."
+          }
+        ]
+      },
+      {
+        "word": "underground",
+        "phonetics": "/ˈʌn.dɚ.ɡraʊnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "below the surface of the ground",
+        "ptDefinition": "subterrâneo; abaixo da superfície do solo",
+        "examples": [
+          {
+            "enExample": "Most of the cables in this neighborhood are underground.",
+            "ptExample": "A maioria dos cabos neste bairro é subterrânea."
+          }
+        ],
+        "synonyms": [
+          "subterranean",
+          "below ground"
+        ],
+        "antonyms": [
+          "aboveground",
+          "surface"
+        ],
+        "seeAlso": [
+          "subway",
+          "tunnel"
+        ],
         "notes": [
           {
             "enNote": "In London the city railway is “the underground”; Americans call it “the subway”.",
@@ -615,16 +650,46 @@
       {
         "word": "underneath",
         "phonetics": "/ˌʌn.dɚˈniːθ/",
-        "partOfSpeech": "preposition, adverb",
+        "partOfSpeech": "preposition",
         "enDefinition": "directly below something, often hidden by it",
-        "ptDefinition": "embaixo; por baixo",
+        "ptDefinition": "embaixo de; por baixo de; sob",
         "examples": [
           {
             "enExample": "I found my keys underneath a pile of papers.",
             "ptExample": "Achei minhas chaves embaixo de uma pilha de papéis."
           }
         ],
-        "synonyms": ["beneath", "below"]
+        "synonyms": [
+          "beneath",
+          "below",
+          "under"
+        ],
+        "antonyms": [
+          "above",
+          "over"
+        ]
+      },
+      {
+        "word": "underneath",
+        "phonetics": "/ˌʌn.dɚˈniːθ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in a position directly below something",
+        "ptDefinition": "embaixo; por baixo; na parte de baixo",
+        "examples": [
+          {
+            "enExample": "He lifted the rock and found a worm underneath.",
+            "ptExample": "Ele levantou a pedra e encontrou um verme embaixo."
+          }
+        ],
+        "synonyms": [
+          "beneath",
+          "below",
+          "under"
+        ],
+        "antonyms": [
+          "above",
+          "over"
+        ]
       },
       {
         "word": "understand",
@@ -663,16 +728,50 @@
       {
         "word": "underwater",
         "phonetics": "/ˌʌn.dɚˈwɑː.t̬ɚ/",
-        "partOfSpeech": "adjective, adverb",
+        "partOfSpeech": "adjective",
         "enDefinition": "below the surface of the water",
-        "ptDefinition": "submerso; debaixo d’água",
+        "ptDefinition": "subaquático; submerso; debaixo d’água",
+        "examples": [
+          {
+            "enExample": "The underwater plants grow near the ocean floor.",
+            "ptExample": "As plantas subaquáticas crescem perto do fundo do oceano."
+          }
+        ],
+        "synonyms": [
+          "submerged",
+          "subaquatic"
+        ],
+        "antonyms": [
+          "above water"
+        ],
+        "seeAlso": [
+          "dive",
+          "swim"
+        ]
+      },
+      {
+        "word": "underwater",
+        "phonetics": "/ˌʌn.dɚˈwɑː.t̬ɚ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or into the water, below its surface",
+        "ptDefinition": "debaixo d’água; para dentro da água",
         "examples": [
           {
             "enExample": "This camera works underwater down to ten meters.",
             "ptExample": "Esta câmera funciona debaixo d’água até dez metros."
           }
         ],
-        "seeAlso": ["dive", "swim"]
+        "synonyms": [
+          "beneath the water",
+          "below water"
+        ],
+        "antonyms": [
+          "above water"
+        ],
+        "seeAlso": [
+          "dive",
+          "swim"
+        ]
       },
       {
         "word": "underwear",
@@ -1214,18 +1313,41 @@
       {
         "word": "until",
         "phonetics": "/ənˈtɪl/",
-        "partOfSpeech": "preposition, conjunction",
-        "enDefinition": "up to a time, or before a time",
-        "ptDefinition": "até",
+        "partOfSpeech": "preposition",
+        "enDefinition": "up to a particular time",
+        "ptDefinition": "até; até um determinado momento",
         "examples": [
           {
             "enExample": "The shop is open until eight on weekdays.",
             "ptExample": "A loja fica aberta até as oito nos dias de semana."
-          },
+          }
+        ],
+        "synonyms": [
+          "till",
+          "up to"
+        ],
+        "notes": [
+          {
+            "enNote": "“Until” is one word; the short form is “till”, never “untill”.",
+            "ptNote": "“Until” é uma palavra só; a forma curta é “till”, nunca “untill”."
+          }
+        ]
+      },
+      {
+        "word": "until",
+        "phonetics": "/ənˈtɪl/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "before a particular time or event; up to the time that",
+        "ptDefinition": "até que; até o momento em que",
+        "examples": [
           {
             "enExample": "Wait here until I come back.",
             "ptExample": "Espere aqui até eu voltar."
           }
+        ],
+        "synonyms": [
+          "till",
+          "before"
         ],
         "notes": [
           {
@@ -1337,20 +1459,52 @@
       {
         "word": "upset",
         "phonetics": "/ʌpˈset/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "unhappy or worried, or to make someone feel that way",
-        "ptDefinition": "chateado; chatear",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel unhappy or worried",
+        "ptDefinition": "chatear; aborrecer; preocupar",
         "examples": [
-          {
-            "enExample": "She was upset about the letter from the bank.",
-            "ptExample": "Ela ficou chateada com a carta do banco."
-          },
           {
             "enExample": "Don’t upset your sister before the exam.",
             "ptExample": "Não chateie sua irmã antes da prova."
           }
         ],
-        "synonyms": ["sad", "worried", "distressed"],
+        "synonyms": [
+          "distress",
+          "worry",
+          "bother"
+        ],
+        "antonyms": [
+          "calm",
+          "please"
+        ],
+        "notes": [
+          {
+            "enNote": "The past form is “upset”, not “upsetted”: “The news upset him”.",
+            "ptNote": "O passado é “upset”, não “upsetted”: “The news upset him”."
+          }
+        ]
+      },
+      {
+        "word": "upset",
+        "phonetics": "/ʌpˈset/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unhappy or worried",
+        "ptDefinition": "chateado; preocupado; triste",
+        "examples": [
+          {
+            "enExample": "She was upset about the letter from the bank.",
+            "ptExample": "Ela ficou chateada com a carta do banco."
+          }
+        ],
+        "synonyms": [
+          "sad",
+          "worried",
+          "distressed"
+        ],
+        "antonyms": [
+          "happy",
+          "calm"
+        ],
         "notes": [
           {
             "enNote": "The past form is “upset”, not “upsetted”: “The news upset him”.",
@@ -1393,30 +1547,92 @@
       {
         "word": "upstairs",
         "phonetics": "/ˌʌpˈsterz/",
-        "partOfSpeech": "adverb, adjective",
+        "partOfSpeech": "adverb",
         "enDefinition": "on or to a higher floor of a building",
-        "ptDefinition": "lá em cima; no andar de cima",
+        "ptDefinition": "lá em cima; no andar de cima; para o andar de cima",
         "examples": [
           {
             "enExample": "The bathroom is upstairs, next to the bedroom.",
             "ptExample": "O banheiro fica lá em cima, ao lado do quarto."
           }
         ],
-        "antonyms": ["downstairs"]
+        "synonyms": [
+          "above",
+          "up the stairs"
+        ],
+        "antonyms": [
+          "downstairs"
+        ]
+      },
+      {
+        "word": "upstairs",
+        "phonetics": "/ˌʌpˈsterz/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "on a higher floor of a building",
+        "ptDefinition": "de cima; do andar superior",
+        "examples": [
+          {
+            "enExample": "The upstairs rooms are smaller than the ones downstairs.",
+            "ptExample": "Os quartos do andar de cima são menores que os de baixo."
+          }
+        ],
+        "synonyms": [
+          "upper-floor",
+          "upper"
+        ],
+        "antonyms": [
+          "downstairs",
+          "lower"
+        ]
       },
       {
         "word": "upward",
         "phonetics": "/ˈʌp.wɚd/",
-        "partOfSpeech": "adjective, adverb",
+        "partOfSpeech": "adjective",
         "enDefinition": "moving or pointing towards a higher place or level",
-        "ptDefinition": "para cima; ascendente",
+        "ptDefinition": "ascendente; para cima; voltado para cima",
         "examples": [
           {
             "enExample": "Prices show an upward trend this month.",
             "ptExample": "Os preços mostram uma tendência de alta este mês."
           }
         ],
-        "antonyms": ["downward"],
+        "synonyms": [
+          "rising",
+          "ascending",
+          "up"
+        ],
+        "antonyms": [
+          "downward",
+          "falling"
+        ],
+        "notes": [
+          {
+            "enNote": "Americans write “upward”; British English often adds “s”: “upwards”.",
+            "ptNote": "Nos Estados Unidos se escreve “upward”; o inglês britânico costuma usar “upwards”."
+          }
+        ]
+      },
+      {
+        "word": "upward",
+        "phonetics": "/ˈʌp.wɚd/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "towards a higher place or level",
+        "ptDefinition": "para cima; em direção a um nível mais alto",
+        "examples": [
+          {
+            "enExample": "The balloon floated upward into the sky.",
+            "ptExample": "O balão subiu para o céu."
+          }
+        ],
+        "synonyms": [
+          "up",
+          "upwards"
+        ],
+        "antonyms": [
+          "downward",
+          "downwards"
+        ],
         "notes": [
           {
             "enNote": "Americans write “upward”; British English often adds “s”: “upwards”.",
@@ -1456,20 +1672,49 @@
       {
         "word": "urge",
         "phonetics": "/ɝːdʒ/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to advise someone strongly, or a strong wish to do something",
-        "ptDefinition": "pedir com insistência; impulso",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong wish to do something",
+        "ptDefinition": "impulso; desejo forte; vontade súbita",
         "examples": [
-          {
-            "enExample": "Doctors urge people to drink more water in the heat.",
-            "ptExample": "Médicos pedem que as pessoas bebam mais água no calor."
-          },
           {
             "enExample": "She felt a sudden urge to laugh.",
             "ptExample": "Ela sentiu um impulso súbito de rir."
           }
         ],
-        "synonyms": ["encourage", "press", "impulse"],
+        "synonyms": [
+          "impulse",
+          "desire",
+          "need"
+        ],
+        "notes": [
+          {
+            "enNote": "Use “urge somebody to do”: “They urged us to stay”.",
+            "ptNote": "Use “urge somebody to do”: “They urged us to stay”."
+          }
+        ]
+      },
+      {
+        "word": "urge",
+        "phonetics": "/ɝːdʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to advise someone strongly",
+        "ptDefinition": "pedir com insistência; aconselhar insistentemente",
+        "examples": [
+          {
+            "enExample": "Doctors urge people to drink more water in the heat.",
+            "ptExample": "Médicos pedem que as pessoas bebam mais água no calor."
+          }
+        ],
+        "synonyms": [
+          "encourage",
+          "press",
+          "push",
+          "advise"
+        ],
+        "antonyms": [
+          "discourage",
+          "deter"
+        ],
         "notes": [
           {
             "enNote": "Use “urge somebody to do”: “They urged us to stay”.",
@@ -1507,25 +1752,51 @@
       },
       {
         "word": "use",
+        "phonetics": "/juːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of using something, or a purpose for which something is used",
+        "ptDefinition": "uso; utilização; finalidade",
+        "examples": [
+          {
+            "enExample": "This tool has many uses in the kitchen.",
+            "ptExample": "Esta ferramenta tem muitos usos na cozinha."
+          },
+          {
+            "enExample": "The use of phones in class is not allowed.",
+            "ptExample": "O uso de celulares na aula não é permitido."
+          }
+        ],
+        "synonyms": ["purpose", "function", "application"],
+        "seeAlso": ["useful", "user", "usage"],
+        "notes": [
+          {
+            "enNote": "The noun ends with an /s/ sound: “a use” /juːs/.",
+            "ptNote": "O substantivo termina com som de /s/: “a use” /juːs/."
+          }
+        ]
+      },
+      {
+        "word": "use",
         "phonetics": "/juːz/",
-        "partOfSpeech": "verb, noun",
+        "partOfSpeech": "verb",
         "enDefinition": "to do something with a thing for a purpose",
-        "ptDefinition": "usar; uso",
+        "ptDefinition": "usar; utilizar",
         "examples": [
           {
             "enExample": "May I use your phone for a minute?",
             "ptExample": "Posso usar seu telefone por um minuto?"
           },
           {
-            "enExample": "This tool has many uses in the kitchen.",
-            "ptExample": "Esta ferramenta tem muitos usos na cozinha."
+            "enExample": "We use this app to learn English.",
+            "ptExample": "Usamos este aplicativo para aprender inglês."
           }
         ],
         "synonyms": ["employ", "apply"],
+        "seeAlso": ["useful", "user", "usage"],
         "notes": [
           {
-            "enNote": "The verb ends with a /z/ sound; the noun ends with /s/: “to use” /juːz/, “a use” /juːs/.",
-            "ptNote": "O verbo termina com som de /z/; o substantivo com /s/: “to use” /juːz/, “a use” /juːs/."
+            "enNote": "The verb ends with a /z/ sound: “to use” /juːz/.",
+            "ptNote": "O verbo termina com som de /z/: “to use” /juːz/."
           }
         ]
       },
@@ -1935,6 +2206,24 @@
       },
       {
         "word": "update",
+        "phonetics": "/ˈʌp.deɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the newest information or a report that brings something up to date",
+        "ptDefinition": "atualização; novidade; informe",
+        "examples": [
+          {
+            "enExample": "The website has a useful weekly update about the schedule.",
+            "ptExample": "O site tem uma atualização semanal útil sobre a programação."
+          }
+        ],
+        "synonyms": [
+          "revision",
+          "news",
+          "report"
+        ]
+      },
+      {
+        "word": "update",
         "phonetics": "/ˌʌpˈdeɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to add the newest information to something",
@@ -1949,8 +2238,15 @@
             "ptExample": "Nós atualizamos o site toda segunda-feira de manhã."
           }
         ],
-        "synonyms": ["refresh", "renew", "revise"],
-        "seeAlso": ["upgrade", "news"],
+        "synonyms": [
+          "refresh",
+          "renew",
+          "revise"
+        ],
+        "seeAlso": [
+          "upgrade",
+          "news"
+        ],
         "notes": [
           {
             "enNote": "As a verb the stress falls on “date”; the noun is said /ˈʌp.deɪt/.",

@@ -4,12 +4,12 @@
       {
         "word": "jam",
         "phonetics": "/dʒæm/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "1. Noun: A sweet spread made from fruit. 2. Noun: A situation in which traffic cannot move freely. 3. Verb: To get stuck or cause something to get stuck. 4. Verb: To play music informally, often improvising. 5. Noun (informal): Something you particularly enjoy or do well, such as a favorite song or activity.",
-        "ptDefinition": "1. Geleia. 2. Congestionamento ou engarrafamento. 3. Emperrar, travar ou atolar. 4. Tocar de improviso. 5. Algo que você adora ou que é a sua praia.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet spread made from fruit; a situation in which traffic cannot move freely; something you particularly enjoy or do well (informal)",
+        "ptDefinition": "geleia; congestionamento ou engarrafamento; algo que você adora ou que é a sua praia (informal)",
         "examples": [
           {
-            "enExample": "Turn it up! That's my jam.",
+            "enExample": "Turn it up! That’s my jam.",
             "ptExample": "Aumenta o volume! Adoro essa música."
           },
           {
@@ -19,7 +19,23 @@
           {
             "enExample": "We got stuck in a traffic jam.",
             "ptExample": "Ficamos presos em um engarrafamento."
-          },
+          }
+        ],
+        "synonyms": [
+          "preserve",
+          "jelly",
+          "gridlock",
+          "congestion",
+          "favorite"
+        ]
+      },
+      {
+        "word": "jam",
+        "phonetics": "/dʒæm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to get stuck or cause something to get stuck; to play music informally, often improvising",
+        "ptDefinition": "emperrar, travar ou atolar; tocar de improviso",
+        "examples": [
           {
             "enExample": "The printer jammed again.",
             "ptExample": "O papel atolou na impressora de novo."
@@ -28,6 +44,13 @@
             "enExample": "We jammed together for an hour.",
             "ptExample": "Tocamos juntos de improviso por uma hora."
           }
+        ],
+        "synonyms": [
+          "stick",
+          "clog",
+          "block",
+          "improvise",
+          "play"
         ]
       },
       {
@@ -1245,21 +1268,46 @@
       {
         "word": "jive",
         "phonetics": "/dʒaɪv/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a lively jazz dance, or the music for it; also to dance the jive or to talk in a joking or misleading way (informal)",
-        "ptDefinition": "jive, uma dança animada de jazz ou a música para ela; também dançar o jive ou falar de forma brincalhona ou enganosa (informal)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lively jazz dance, or the music for it",
+        "ptDefinition": "jive, uma dança animada de jazz ou a música para ela",
         "examples": [
           {
             "enExample": "They learned to dance the jive at the club.",
             "ptExample": "Eles aprenderam a dançar o jive no clube."
-          },
+          }
+        ],
+        "synonyms": [
+          "swing",
+          "dance"
+        ],
+        "seeAlso": [
+          "dance",
+          "swing"
+        ]
+      },
+      {
+        "word": "jive",
+        "phonetics": "/dʒaɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to dance the jive, or to talk in a joking or misleading way (informal)",
+        "ptDefinition": "dançar o jive, ou falar de forma brincalhona ou enganosa (informal)",
+        "examples": [
           {
             "enExample": "Stop jiving with me and tell me the truth.",
             "ptExample": "Pare de me enrolar e diga a verdade."
           }
         ],
-        "synonyms": ["swing", "dance"],
-        "seeAlso": ["dance", "swing"]
+        "synonyms": [
+          "dance",
+          "swing",
+          "tease",
+          "fool"
+        ],
+        "seeAlso": [
+          "dance",
+          "swing"
+        ]
       }
     ]
   },

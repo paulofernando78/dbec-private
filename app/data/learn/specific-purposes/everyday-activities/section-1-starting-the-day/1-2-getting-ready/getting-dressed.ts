@@ -9,6 +9,24 @@ const manImage = (number: string, version = "4") =>
 const womanImage = (number: string, version = "4") =>
   `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-2-getting-ready/lesson-1-2-3-getting-dressed/woman/${number}.avif?v=${version}`;
 
+export const gettingDressedVocabulary = {
+  nouns: [
+    "panties",
+    "bra",
+    "skirt",
+    "blouse",
+    "tights",
+    "shoes",
+    "clothes",
+    "makeup",
+    "dress",
+    "earrings",
+    "T-shirt",
+    "jeans",
+    "socks",
+    "sneakers",
+  ],
+} as const;
 export const gettingDressedSteps = [
   {
     id: "put-on-underwear",
@@ -384,21 +402,3 @@ export const lauraDressingVerbBlanks = {
   ],
 };
 
-export const gettingDressedVocabulary = {
-  nouns: [
-    "panties",
-    "bra",
-    "skirt",
-    "blouse",
-    "tights",
-    "shoes",
-    "clothes",
-    "makeup",
-    "dress",
-    "earrings",
-    "T-shirt",
-    "jeans",
-    "socks",
-    "sneakers",
-  ],
-} as const;

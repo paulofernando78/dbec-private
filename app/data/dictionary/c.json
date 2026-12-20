@@ -4,23 +4,53 @@
       {
         "word": "cushion",
         "phonetics": "/ˈkʊʃ.ən/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "A soft object used to make a seat more comfortable; as a verb, to soften the effect of an impact or difficulty.",
-        "ptDefinition": "Almofada; como verbo, amortecer ou reduzir o efeito de um impacto ou dificuldade.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft object used to make a seat more comfortable",
+        "ptDefinition": "almofada",
+        "imgs": [
+          {
+            "src": "cushion.avif",
+            "alt": "A soft cushion providing comfort and support on a seat."
+          }
+        ],
         "examples": [
           {
             "enExample": "She placed a cushion behind her back for support.",
             "ptExample": "Ela colocou uma almofada atrás das costas para dar apoio."
-          },
+          }
+        ],
+        "synonyms": [
+          "pillow",
+          "pad"
+        ],
+        "seeAlso": [
+          "padding",
+          "support",
+          "shock absorber"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, cushion commonly means to protect someone or something from a sudden impact, loss, or difficulty.",
+            "ptNote": "Como verbo, cushion geralmente significa proteger alguém ou algo de um impacto, perda ou dificuldade repentina."
+          }
+        ]
+      },
+      {
+        "word": "cushion",
+        "phonetics": "/ˈkʊʃ.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to soften the effect of an impact or difficulty",
+        "ptDefinition": "amortecer; suavizar",
+        "examples": [
           {
             "enExample": "The savings helped cushion the impact of the unexpected expense.",
             "ptExample": "As economias ajudaram a amortecer o impacto da despesa inesperada."
           }
         ],
         "synonyms": [
-          "pillow",
-          "pad",
-          "buffer"
+          "soften",
+          "buffer",
+          "protect"
         ],
         "antonyms": [
           "intensify",
@@ -35,12 +65,6 @@
           {
             "enNote": "As a verb, cushion commonly means to protect someone or something from a sudden impact, loss, or difficulty.",
             "ptNote": "Como verbo, cushion geralmente significa proteger alguém ou algo de um impacto, perda ou dificuldade repentina."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "cushion.avif",
-            "alt": "A soft cushion providing comfort and support on a seat."
           }
         ]
       },
@@ -1788,6 +1812,16 @@
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to record or register one's arrival time at work, typically by using a time clock or similar system",
         "ptDefinition": "registrar o horário de chegada no trabalho, geralmente usando um relógio de ponto ou sistema similar",
+        "imgs": [
+          {
+            "src": "clock-in-1.avif?v=1",
+            "alt": "A mechanical time clock on the wall with a paper time card and a lever."
+          },
+          {
+            "src": "clock-in-2.avif?v=1",
+            "alt": "A modern electronic time clock with a screen showing 09:00 and a fingerprint sensor."
+          }
+        ],
         "examples": [
           {
             "enExample": "I have to clock in by 9 AM every morning.",
@@ -1858,14 +1892,10 @@
       {
         "word": "clockwise",
         "phonetics": "/ˈklɒkwaɪz/",
-        "partOfSpeech": "adjective/adverb",
+        "partOfSpeech": "adjective",
         "enDefinition": "moving in the same direction as the hands of a clock",
-        "ptDefinition": "no sentido dos ponteiros do relógio",
+        "ptDefinition": "no sentido dos ponteiros do relógio; horário",
         "examples": [
-          {
-            "enExample": "Turn the lid clockwise to tighten it.",
-            "ptExample": "Gire a tampa no sentido horário para apertá-la."
-          },
           {
             "enExample": "The carousel rotates in a clockwise direction.",
             "ptExample": "O carrossel gira no sentido horário."
@@ -1874,6 +1904,37 @@
         "synonyms": [
           "dextrorotary",
           "dextrorotatory"
+        ],
+        "antonyms": [
+          "counterclockwise",
+          "anticlockwise"
+        ],
+        "seeAlso": [
+          "rotation",
+          "direction"
+        ],
+        "notes": [
+          {
+            "enNote": "Often used in instructions and technical descriptions to specify direction of rotation.",
+            "ptNote": "Frequentemente usado em instruções e descrições técnicas para especificar direção de rotação."
+          }
+        ]
+      },
+      {
+        "word": "clockwise",
+        "phonetics": "/ˈklɒkwaɪz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in the same direction as the hands of a clock",
+        "ptDefinition": "no sentido horário; no sentido dos ponteiros do relógio",
+        "examples": [
+          {
+            "enExample": "Turn the lid clockwise to tighten it.",
+            "ptExample": "Gire a tampa no sentido horário para apertá-la."
+          }
+        ],
+        "synonyms": [
+          "clockwise",
+          "in a clockwise direction"
         ],
         "antonyms": [
           "counterclockwise",
@@ -2364,6 +2425,34 @@
       {
         "word": "can",
         "phonetics": "/kæn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cylindrical metal container used for storing food or liquids",
+        "ptDefinition": "um recipiente cilíndrico de metal usado para armazenar alimentos ou líquidos",
+        "examples": [
+          {
+            "enExample": "He opened a can of soup for dinner.",
+            "ptExample": "Ele abriu uma lata de sopa para o jantar."
+          },
+          {
+            "enExample": "She recycled a pile of empty cans.",
+            "ptExample": "Ela reciclou uma pilha de latas vazias."
+          }
+        ],
+        "synonyms": [
+          "tin",
+          "container",
+          "drum"
+        ],
+        "notes": [
+          {
+            "enNote": "Commonly used for storing beverages or food.",
+            "ptNote": "Comumente usado para armazenar bebidas ou alimentos."
+          }
+        ]
+      },
+      {
+        "word": "can",
+        "phonetics": "/kæn/",
         "partOfSpeech": "modal verb",
         "enDefinition": "to be able to do something or have the ability to do it",
         "ptDefinition": "ser capaz de fazer algo ou ter a habilidade de fazê-lo",
@@ -2391,34 +2480,6 @@
           "could",
           "may",
           "might"
-        ]
-      },
-      {
-        "word": "can",
-        "phonetics": "/kæn/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a cylindrical metal container used for storing food or liquids",
-        "ptDefinition": "um recipiente cilíndrico de metal usado para armazenar alimentos ou líquidos",
-        "examples": [
-          {
-            "enExample": "He opened a can of soup for dinner.",
-            "ptExample": "Ele abriu uma lata de sopa para o jantar."
-          },
-          {
-            "enExample": "She recycled a pile of empty cans.",
-            "ptExample": "Ela reciclou uma pilha de latas vazias."
-          }
-        ],
-        "synonyms": [
-          "tin",
-          "container",
-          "drum"
-        ],
-        "notes": [
-          {
-            "enNote": "Commonly used for storing beverages or food.",
-            "ptNote": "Comumente usado para armazenar bebidas ou alimentos."
-          }
         ]
       },
       {
@@ -3083,15 +3144,36 @@
       },
       {
         "word": "chitchat",
-        "enDefinition": "Casual conversation; gossip.",
-        "partOfSpeech": "verb / noun",
-        "ptDefinition": "bate-papo; conversa informal",
         "phonetics": "/ˈtʃɪt.tʃæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "casual conversation; gossip",
+        "ptDefinition": "bate-papo; conversa informal",
         "examples": [
           {
             "enExample": "We had a little chitchat before the meeting.",
             "ptExample": "Tivemos um bate-papo rápido antes da reunião."
           }
+        ],
+        "synonyms": [
+          "chat",
+          "gossip"
+        ]
+      },
+      {
+        "word": "chitchat",
+        "phonetics": "/ˈtʃɪt.tʃæt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have a casual conversation",
+        "ptDefinition": "conversar informalmente; bater papo",
+        "examples": [
+          {
+            "enExample": "My neighbors often chitchat in the morning.",
+            "ptExample": "Meus vizinhos costumam bater papo de manhã."
+          }
+        ],
+        "synonyms": [
+          "chat",
+          "talk"
         ]
       },
       {
@@ -3794,6 +3876,32 @@
         ]
       },
       {
+        "word": "contract",
+        "phonetics": "/kənˈtrækt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to become smaller or make something smaller; to catch a disease",
+        "ptDefinition": "contrair; encolher; pegar (doença)",
+        "examples": [
+          {
+            "enExample": "Metal contracts as it gets colder.",
+            "ptExample": "O metal se contrai quando esfria."
+          },
+          {
+            "enExample": "She contracted a bad cold last winter.",
+            "ptExample": "Ela pegou um resfriado forte no inverno passado."
+          }
+        ],
+        "synonyms": [
+          "shrink",
+          "tighten",
+          "catch"
+        ],
+        "antonyms": [
+          "expand",
+          "stretch"
+        ]
+      },
+      {
         "word": "contrast",
         "phonetics": "/ˈkɑːn.træst/",
         "partOfSpeech": "noun",
@@ -4386,6 +4494,28 @@
             "enNote": "As a verb, “cost” does not change: “It cost ten dollars yesterday.”",
             "ptNote": "Como verbo, “cost” não muda: “It cost ten dollars yesterday”."
           }
+        ]
+      },
+      {
+        "word": "cost",
+        "phonetics": "/kɔːst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have a particular price; to cause someone to lose or suffer something",
+        "ptDefinition": "custar; representar perda ou sofrimento para",
+        "examples": [
+          {
+            "enExample": "How much does this jacket cost?",
+            "ptExample": "Quanto custa esta jaqueta?"
+          },
+          {
+            "enExample": "The delay cost us an hour.",
+            "ptExample": "O atraso nos custou uma hora."
+          }
+        ],
+        "synonyms": [
+          "be priced at",
+          "sell for",
+          "come to"
         ]
       },
       {
@@ -5776,6 +5906,24 @@
       {
         "word": "current",
         "phonetics": "/ˈkɝː.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a continuous flow of water, air, or electricity; a general tendency or trend",
+        "ptDefinition": "corrente; fluxo; tendência atual",
+        "examples": [
+          {
+            "enExample": "The current in the river is strong after the rain.",
+            "ptExample": "A corrente do rio está forte depois da chuva."
+          }
+        ],
+        "synonyms": [
+          "flow",
+          "stream",
+          "trend"
+        ]
+      },
+      {
+        "word": "current",
+        "phonetics": "/ˈkɝː.ənt/",
         "partOfSpeech": "adjective",
         "enDefinition": "happening or existing now",
         "ptDefinition": "atual; corrente",
@@ -6123,9 +6271,36 @@
       {
         "word": "classic",
         "phonetics": "/ˈklæs.ɪk/",
-        "partOfSpeech": "adjective, noun",
-        "enDefinition": "of the best quality and lasting value; a work or thing of this kind",
-        "ptDefinition": "clássico; de qualidade reconhecida e que dura; uma obra ou coisa assim",
+        "partOfSpeech": "noun",
+        "enDefinition": "a work or thing of this kind",
+        "ptDefinition": "clássico; obra ou coisa de grande valor duradouro",
+        "examples": [
+          {
+            "enExample": "This film is a classic of Brazilian cinema.",
+            "ptExample": "Este filme é um clássico do cinema brasileiro."
+          }
+        ],
+        "synonyms": [
+          "masterpiece",
+          "standard"
+        ],
+        "seeAlso": [
+          "classical",
+          "classically"
+        ],
+        "notes": [
+          {
+            "enNote": "Classic means typical or of lasting quality. Classical refers to ancient Greece and Rome or to serious music.",
+            "ptNote": "Classic significa típico ou de qualidade duradoura. Classical se refere à Grécia e Roma antigas ou à música erudita."
+          }
+        ]
+      },
+      {
+        "word": "classic",
+        "phonetics": "/ˈklæs.ɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "of the best quality and lasting value; very typical of its kind",
+        "ptDefinition": "clássico; de qualidade reconhecida e duradoura; típico",
         "examples": [
           {
             "enExample": "This car is a classic example of good design.",
@@ -6175,9 +6350,9 @@
       {
         "word": "clean",
         "phonetics": "/kliːn/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "free from dirt; to remove dirt from something",
-        "ptDefinition": "limpo; limpar",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove dirt from something",
+        "ptDefinition": "limpar; remover a sujeira de algo",
         "examples": [
           {
             "enExample": "Please clean the table before dinner.",
@@ -6185,9 +6360,31 @@
           }
         ],
         "synonyms": [
+          "wash",
+          "wipe",
+          "scrub"
+        ],
+        "seeAlso": [
+          "clean up",
+          "cleaner"
+        ]
+      },
+      {
+        "word": "clean",
+        "phonetics": "/kliːn/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "free from dirt",
+        "ptDefinition": "limpo; sem sujeira",
+        "examples": [
+          {
+            "enExample": "The kitchen is clean after we finished washing the dishes.",
+            "ptExample": "A cozinha está limpa depois que terminamos de lavar a louça."
+          }
+        ],
+        "synonyms": [
           "tidy",
           "spotless",
-          "wash"
+          "neat"
         ],
         "antonyms": [
           "dirty",
@@ -6225,9 +6422,35 @@
       {
         "word": "clear",
         "phonetics": "/klɪr/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "easy to understand or see through; to remove things that block something",
-        "ptDefinition": "claro; transparente; fácil de entender; limpar ou liberar",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove things that block something",
+        "ptDefinition": "limpar; liberar; remover coisas que bloqueiam algo",
+        "examples": [
+          {
+            "enExample": "Please clear the table after dinner.",
+            "ptExample": "Por favor, limpe a mesa depois do jantar."
+          }
+        ],
+        "synonyms": [
+          "remove",
+          "clear away",
+          "empty"
+        ],
+        "antonyms": [
+          "block",
+          "clutter"
+        ],
+        "seeAlso": [
+          "clearly",
+          "clarity"
+        ]
+      },
+      {
+        "word": "clear",
+        "phonetics": "/klɪr/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "easy to understand or see through",
+        "ptDefinition": "claro; transparente; fácil de entender",
         "examples": [
           {
             "enExample": "Her instructions were clear and simple.",
@@ -6346,9 +6569,36 @@
       {
         "word": "click",
         "phonetics": "/klɪk/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to press a button on a mouse or screen; the short sound or action of this",
-        "ptDefinition": "clicar; clique",
+        "partOfSpeech": "noun",
+        "enDefinition": "the short sound or action of pressing a button on a mouse or screen",
+        "ptDefinition": "clique; estalo",
+        "examples": [
+          {
+            "enExample": "I heard a click when I pressed the mouse button.",
+            "ptExample": "Ouvi um clique quando apertei o botão do mouse."
+          }
+        ],
+        "synonyms": [
+          "tap",
+          "sound"
+        ],
+        "seeAlso": [
+          "click on",
+          "double-click"
+        ],
+        "notes": [
+          {
+            "enNote": "Click takes on before a link or button: click on the link, or simply click the link.",
+            "ptNote": "Click pede on antes de um link ou botão: click on the link, ou apenas click the link."
+          }
+        ]
+      },
+      {
+        "word": "click",
+        "phonetics": "/klɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to press a button on a mouse or screen",
+        "ptDefinition": "clicar",
         "examples": [
           {
             "enExample": "Click on the blue button to continue.",
@@ -6422,7 +6672,34 @@
       {
         "word": "climb",
         "phonetics": "/klaɪm/",
-        "partOfSpeech": "verb, noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a journey up something, especially a mountain",
+        "ptDefinition": "escalada; subida",
+        "examples": [
+          {
+            "enExample": "The climb to the top of the mountain took four hours.",
+            "ptExample": "A subida até o topo da montanha levou quatro horas."
+          }
+        ],
+        "synonyms": [
+          "ascent",
+          "scaling"
+        ],
+        "seeAlso": [
+          "climbing",
+          "climber"
+        ],
+        "notes": [
+          {
+            "enNote": "The b in climb is silent: /klaɪm/.",
+            "ptNote": "O b de climb é mudo: /klaɪm/."
+          }
+        ]
+      },
+      {
+        "word": "climb",
+        "phonetics": "/klaɪm/",
+        "partOfSpeech": "verb",
         "enDefinition": "to go up something, using your hands and feet or a lot of effort",
         "ptDefinition": "subir; escalar",
         "examples": [
@@ -6475,9 +6752,19 @@
       {
         "word": "clock",
         "phonetics": "/klɑːk/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a device that shows the time; to measure or record time",
-        "ptDefinition": "relógio de parede ou de mesa; cronometrar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a device that shows the time",
+        "ptDefinition": "relógio de parede ou de mesa",
+        "imgs": [
+          {
+            "src": "clock-digital.avif?v=1",
+            "alt": "A silver digital clock with buttons on top, showing 07:00."
+          },
+          {
+            "src": "clock-wall.avif?v=1",
+            "alt": "A round silver wall clock with black hands and hour marks."
+          }
+        ],
         "examples": [
           {
             "enExample": "The clock in the hall is ten minutes fast.",
@@ -6485,8 +6772,7 @@
           }
         ],
         "synonyms": [
-          "timepiece",
-          "timer"
+          "timepiece"
         ],
         "seeAlso": [
           "watch",
@@ -6500,11 +6786,36 @@
         ]
       },
       {
+        "word": "clock",
+        "phonetics": "/klɑːk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to measure or record the time something takes, or to record an arrival or departure",
+        "ptDefinition": "cronometrar; medir ou registrar o tempo",
+        "examples": [
+          {
+            "enExample": "The coach clocked the runner at under ten seconds.",
+            "ptExample": "O técnico cronometrou o corredor em menos de dez segundos."
+          }
+        ],
+        "synonyms": [
+          "time",
+          "measure",
+          "record"
+        ],
+        "seeAlso": [
+          "time",
+          "measure",
+          "record",
+          "clock in",
+          "clock out"
+        ]
+      },
+      {
         "word": "close",
-        "phonetics": "/kloʊz/ (verb), /kloʊs/ (adjective)",
-        "partOfSpeech": "verb / adjective / adverb",
-        "enDefinition": "to shut something; also, near in distance or time",
-        "ptDefinition": "fechar; também, perto em distância ou tempo",
+        "phonetics": "/kloʊz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to shut something",
+        "ptDefinition": "fechar; encerrar",
         "examples": [
           {
             "enExample": "Please close the window; the bus stop is close.",
@@ -6513,11 +6824,75 @@
         ],
         "synonyms": [
           "shut",
-          "near",
-          "nearby"
+          "lock",
+          "seal"
         ],
         "antonyms": [
           "open",
+          "unlock"
+        ],
+        "seeAlso": [
+          "closed",
+          "closely",
+          "closet"
+        ],
+        "notes": [
+          {
+            "enNote": "The verb is pronounced /kloʊz/. The adjective and adverb meaning “near” are pronounced /kloʊs/.",
+            "ptNote": "O verbo se pronuncia /kloʊz/. O adjetivo e o advérbio com sentido de “perto” se pronunciam /kloʊs/."
+          }
+        ]
+      },
+      {
+        "word": "close",
+        "phonetics": "/kloʊs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "near in distance or time",
+        "ptDefinition": "perto; próximo; íntimo",
+        "examples": [
+          {
+            "enExample": "The school is close to our house.",
+            "ptExample": "A escola fica perto da nossa casa."
+          }
+        ],
+        "synonyms": [
+          "near",
+          "nearby",
+          "close by"
+        ],
+        "antonyms": [
+          "far",
+          "distant"
+        ],
+        "seeAlso": [
+          "closed",
+          "closely",
+          "closet"
+        ],
+        "notes": [
+          {
+            "enNote": "The verb is pronounced /kloʊz/. The adjective and adverb meaning “near” are pronounced /kloʊs/.",
+            "ptNote": "O verbo se pronuncia /kloʊz/. O adjetivo e o advérbio com sentido de “perto” se pronunciam /kloʊs/."
+          }
+        ]
+      },
+      {
+        "word": "close",
+        "phonetics": "/kloʊs/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "near in distance or time",
+        "ptDefinition": "perto; proximamente",
+        "examples": [
+          {
+            "enExample": "She stood close to the window and looked outside.",
+            "ptExample": "Ela ficou perto da janela e olhou para fora."
+          }
+        ],
+        "synonyms": [
+          "near",
+          "closely"
+        ],
+        "antonyms": [
           "far"
         ],
         "seeAlso": [
@@ -6743,9 +7118,9 @@
       {
         "word": "coach",
         "phonetics": "/koʊtʃ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a person who trains a sports team or a student; to train someone",
-        "ptDefinition": "técnico; treinador; treinar ou orientar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who trains a sports team or a student",
+        "ptDefinition": "técnico; treinador",
         "examples": [
           {
             "enExample": "Our coach showed us a new way to train.",
@@ -6754,8 +7129,35 @@
         ],
         "synonyms": [
           "trainer",
-          "instructor",
-          "teach"
+          "instructor"
+        ],
+        "seeAlso": [
+          "bus",
+          "team"
+        ],
+        "notes": [
+          {
+            "enNote": "In American English a coach is a sports trainer. The vehicle is a bus, not a coach.",
+            "ptNote": "No inglês americano, coach é o técnico esportivo. O veículo é bus, e não coach."
+          }
+        ]
+      },
+      {
+        "word": "coach",
+        "phonetics": "/koʊtʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to train or teach someone",
+        "ptDefinition": "treinar; orientar",
+        "examples": [
+          {
+            "enExample": "She coaches a youth soccer team on weekends.",
+            "ptExample": "Ela treina um time de futebol infantil nos finais de semana."
+          }
+        ],
+        "synonyms": [
+          "train",
+          "teach",
+          "instruct"
         ],
         "seeAlso": [
           "bus",
@@ -6796,9 +7198,9 @@
       {
         "word": "coast",
         "phonetics": "/koʊst/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "the land next to the sea; to move without much effort",
-        "ptDefinition": "costa; litoral; também, avançar sem esforço",
+        "partOfSpeech": "noun",
+        "enDefinition": "the land next to the sea",
+        "ptDefinition": "costa; litoral",
         "examples": [
           {
             "enExample": "We drove along the coast for two hours.",
@@ -6816,11 +7218,33 @@
         ]
       },
       {
+        "word": "coast",
+        "phonetics": "/koʊst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move without much effort, especially after another force starts the movement",
+        "ptDefinition": "avançar sem esforço; deslizar",
+        "examples": [
+          {
+            "enExample": "The bike coasted down the hill without any pedaling.",
+            "ptExample": "A bicicleta desceu a colina sem pedalar."
+          }
+        ],
+        "synonyms": [
+          "glide",
+          "cruise",
+          "drift"
+        ],
+        "seeAlso": [
+          "beach",
+          "seaside"
+        ]
+      },
+      {
         "word": "coat",
         "phonetics": "/koʊt/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a piece of outer clothing with sleeves; to cover something with a layer",
-        "ptDefinition": "casaco; cobrir com uma camada",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of outer clothing with sleeves",
+        "ptDefinition": "casaco",
         "examples": [
           {
             "enExample": "Take a coat; it is cold outside.",
@@ -6829,8 +7253,29 @@
         ],
         "synonyms": [
           "jacket",
-          "layer",
-          "cover"
+          "overcoat"
+        ],
+        "seeAlso": [
+          "jacket",
+          "clothing"
+        ]
+      },
+      {
+        "word": "coat",
+        "phonetics": "/koʊt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cover something with a layer",
+        "ptDefinition": "cobrir; revestir",
+        "examples": [
+          {
+            "enExample": "Dust coated the shelves after the renovation.",
+            "ptExample": "A poeira cobriu as prateleiras depois da reforma."
+          }
+        ],
+        "synonyms": [
+          "cover",
+          "spread",
+          "layer"
         ],
         "seeAlso": [
           "jacket",
@@ -6840,9 +7285,9 @@
       {
         "word": "code",
         "phonetics": "/koʊd/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a set of rules, letters or symbols; to write computer programs",
-        "ptDefinition": "código; codificar; programar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of rules, letters, or symbols",
+        "ptDefinition": "código",
         "examples": [
           {
             "enExample": "The school has a strict dress code.",
@@ -6851,8 +7296,29 @@
         ],
         "synonyms": [
           "rules",
-          "cipher",
-          "program"
+          "cipher"
+        ],
+        "seeAlso": [
+          "encode",
+          "password"
+        ]
+      },
+      {
+        "word": "code",
+        "phonetics": "/koʊd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to write computer programs, or to put information into a special form",
+        "ptDefinition": "programar; codificar",
+        "examples": [
+          {
+            "enExample": "He learned to code simple games in Python.",
+            "ptExample": "Ele aprendeu a programar jogos simples em Python."
+          }
+        ],
+        "synonyms": [
+          "program",
+          "encode",
+          "encrypt"
         ],
         "seeAlso": [
           "encode",
@@ -6889,9 +7355,9 @@
       {
         "word": "coin",
         "phonetics": "/kɔɪn/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a small piece of metal money; to invent a new word or phrase",
-        "ptDefinition": "moeda; cunhar; criar uma palavra ou expressão",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of metal money",
+        "ptDefinition": "moeda",
         "examples": [
           {
             "enExample": "He put a coin in the machine.",
@@ -6900,8 +7366,35 @@
         ],
         "synonyms": [
           "token",
-          "piece",
-          "invent"
+          "piece"
+        ],
+        "seeAlso": [
+          "bill",
+          "cash"
+        ],
+        "notes": [
+          {
+            "enNote": "In American English paper money is a bill, not a note.",
+            "ptNote": "No inglês americano, dinheiro de papel é bill, e não note."
+          }
+        ]
+      },
+      {
+        "word": "coin",
+        "phonetics": "/kɔɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to invent a new word or phrase",
+        "ptDefinition": "cunhar; criar uma palavra ou expressão",
+        "examples": [
+          {
+            "enExample": "The writer coined a new term in her article.",
+            "ptExample": "A escritora cunhou um novo termo em seu artigo."
+          }
+        ],
+        "synonyms": [
+          "invent",
+          "create",
+          "mint"
         ],
         "seeAlso": [
           "bill",
@@ -6917,9 +7410,37 @@
       {
         "word": "cold",
         "phonetics": "/koʊld/",
-        "partOfSpeech": "adjective, noun",
-        "enDefinition": "having a low temperature; a common illness that makes you sneeze and cough",
-        "ptDefinition": "frio; também, resfriado",
+        "partOfSpeech": "noun",
+        "enDefinition": "a common illness that makes you sneeze and cough",
+        "ptDefinition": "resfriado; gripe leve",
+        "examples": [
+          {
+            "enExample": "I caught a cold and stayed home yesterday.",
+            "ptExample": "Peguei um resfriado e fiquei em casa ontem."
+          }
+        ],
+        "synonyms": [
+          "flu",
+          "illness",
+          "bug"
+        ],
+        "seeAlso": [
+          "coldly",
+          "flu"
+        ],
+        "notes": [
+          {
+            "enNote": "A cold is an illness: I have a cold. Do not say I have cold.",
+            "ptNote": "A cold é uma doença: I have a cold. Não diga I have cold."
+          }
+        ]
+      },
+      {
+        "word": "cold",
+        "phonetics": "/koʊld/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a low temperature",
+        "ptDefinition": "frio; com temperatura baixa",
         "examples": [
           {
             "enExample": "The water is too cold for swimming.",
@@ -6974,7 +7495,29 @@
       {
         "word": "collapse",
         "phonetics": "/kəˈlæps/",
-        "partOfSpeech": "verb, noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden fall, or a failure of a system, business, or person’s health",
+        "ptDefinition": "colapso; desabamento; falência",
+        "examples": [
+          {
+            "enExample": "The sudden collapse of the roof caused a lot of damage.",
+            "ptExample": "O desabamento repentino do telhado causou muitos danos."
+          }
+        ],
+        "synonyms": [
+          "fall",
+          "breakdown",
+          "failure"
+        ],
+        "seeAlso": [
+          "fall",
+          "faint"
+        ]
+      },
+      {
+        "word": "collapse",
+        "phonetics": "/kəˈlæps/",
+        "partOfSpeech": "verb",
         "enDefinition": "to fall down suddenly, or to become unconscious or fail completely",
         "ptDefinition": "desabar; entrar em colapso; desmaiar",
         "examples": [
@@ -7113,9 +7656,9 @@
       {
         "word": "color",
         "phonetics": "/ˈkʌl.ɚ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "the quality of red, blue, green and so on; to add color to something",
-        "ptDefinition": "cor; colorir",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quality of red, blue, green and so on, or a particular shade of it",
+        "ptDefinition": "cor",
         "examples": [
           {
             "enExample": "What color is your new car?",
@@ -7129,6 +7672,34 @@
         ],
         "antonyms": [
           "colorlessness"
+        ],
+        "seeAlso": [
+          "colored",
+          "colorful"
+        ],
+        "notes": [
+          {
+            "enNote": "American English writes color. British English writes colour, but the pronunciation is the same.",
+            "ptNote": "O inglês americano escreve color. O britânico escreve colour, mas a pronúncia é a mesma."
+          }
+        ]
+      },
+      {
+        "word": "color",
+        "phonetics": "/ˈkʌl.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to add color to something",
+        "ptDefinition": "colorir; pintar",
+        "examples": [
+          {
+            "enExample": "The children colored the flowers with bright crayons.",
+            "ptExample": "As crianças coloriram as flores com giz de cera."
+          }
+        ],
+        "synonyms": [
+          "tint",
+          "paint",
+          "dye"
         ],
         "seeAlso": [
           "colored",
@@ -7221,6 +7792,24 @@
         "seeAlso": [
           "combine",
           "mixed"
+        ]
+      },
+      {
+        "word": "combine",
+        "phonetics": "/ˈkɑːm.baɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of people or companies working together",
+        "ptDefinition": "grupo; aliança; associação de empresas",
+        "examples": [
+          {
+            "enExample": "The two stores formed a combine to offer lower prices.",
+            "ptExample": "As duas lojas formaram uma aliança para oferecer preços mais baixos."
+          }
+        ],
+        "synonyms": [
+          "alliance",
+          "group",
+          "partnership"
         ]
       },
       {
@@ -7554,9 +8143,34 @@
       {
         "word": "comfort",
         "phonetics": "/ˈkʌm.fɚt/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a pleasant feeling of being relaxed; to make someone feel better when they are sad",
-        "ptDefinition": "conforto; consolar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pleasant feeling of being relaxed, or something that makes you feel better",
+        "ptDefinition": "conforto; bem-estar",
+        "examples": [
+          {
+            "enExample": "The soft blanket gave her a lot of comfort.",
+            "ptExample": "O cobertor macio deu muito conforto a ela."
+          }
+        ],
+        "synonyms": [
+          "ease",
+          "relief"
+        ],
+        "antonyms": [
+          "discomfort",
+          "distress"
+        ],
+        "seeAlso": [
+          "comfortable",
+          "comfortably"
+        ]
+      },
+      {
+        "word": "comfort",
+        "phonetics": "/ˈkʌm.fɚt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel better when they are sad or worried",
+        "ptDefinition": "consolar; confortar",
         "examples": [
           {
             "enExample": "She comforted the child after the storm.",
@@ -7564,13 +8178,9 @@
           }
         ],
         "synonyms": [
-          "ease",
-          "relief",
-          "console"
-        ],
-        "antonyms": [
-          "discomfort",
-          "distress"
+          "console",
+          "soothe",
+          "reassure"
         ],
         "seeAlso": [
           "comfortable",
@@ -7635,9 +8245,9 @@
       {
         "word": "command",
         "phonetics": "/kəˈmænd/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "an order given by someone in authority; to order or control",
-        "ptDefinition": "ordem; comando; ordenar; comandar",
+        "partOfSpeech": "noun",
+        "enDefinition": "an order given by someone in authority, or control over a group",
+        "ptDefinition": "ordem; comando",
         "examples": [
           {
             "enExample": "The captain gave the command to stop.",
@@ -7661,11 +8271,67 @@
         ]
       },
       {
+        "word": "command",
+        "phonetics": "/kəˈmænd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to order or control someone or something",
+        "ptDefinition": "ordenar; comandar",
+        "examples": [
+          {
+            "enExample": "The captain commanded the crew to return to the ship.",
+            "ptExample": "O capitão ordenou à tripulação que voltasse ao navio."
+          }
+        ],
+        "synonyms": [
+          "order",
+          "instruct",
+          "control"
+        ],
+        "seeAlso": [
+          "commander",
+          "order"
+        ],
+        "notes": [
+          {
+            "enNote": "Command is stronger and more formal than ask or tell.",
+            "ptNote": "Command é mais forte e mais formal que ask ou tell."
+          }
+        ]
+      },
+      {
         "word": "comment",
         "phonetics": "/ˈkɑː.ment/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "something you say to give an opinion; to give an opinion about something",
-        "ptDefinition": "comentário; comentar",
+        "partOfSpeech": "noun",
+        "enDefinition": "something you say to give an opinion",
+        "ptDefinition": "comentário",
+        "examples": [
+          {
+            "enExample": "Her comment on the photo made everyone laugh.",
+            "ptExample": "O comentário dela na foto fez todo mundo rir."
+          }
+        ],
+        "synonyms": [
+          "remark",
+          "note",
+          "statement"
+        ],
+        "seeAlso": [
+          "remark",
+          "mention"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, comment takes on: comment on something.",
+            "ptNote": "Como verbo, comment pede on: comment on something."
+          }
+        ]
+      },
+      {
+        "word": "comment",
+        "phonetics": "/ˈkɑː.ment/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give an opinion about something",
+        "ptDefinition": "comentar",
         "examples": [
           {
             "enExample": "The teacher commented on my essay.",
@@ -7674,8 +8340,8 @@
         ],
         "synonyms": [
           "remark",
-          "note",
-          "observe"
+          "observe",
+          "mention"
         ],
         "seeAlso": [
           "remark",
@@ -7691,9 +8357,37 @@
       {
         "word": "commercial",
         "phonetics": "/kəˈmɝː.ʃəl/",
-        "partOfSpeech": "adjective, noun",
-        "enDefinition": "related to business and making money; an advertisement on TV or radio",
+        "partOfSpeech": "noun",
+        "enDefinition": "an advertisement on TV or radio",
         "ptDefinition": "comercial; anúncio de TV ou rádio",
+        "examples": [
+          {
+            "enExample": "I saw a funny commercial during the game.",
+            "ptExample": "Vi um comercial engraçado durante o jogo."
+          }
+        ],
+        "synonyms": [
+          "advertisement",
+          "ad",
+          "spot"
+        ],
+        "seeAlso": [
+          "advertisement",
+          "business"
+        ],
+        "notes": [
+          {
+            "enNote": "As a noun, a commercial is an advertisement on TV or radio.",
+            "ptNote": "Como substantivo, commercial é um anúncio de TV ou rádio."
+          }
+        ]
+      },
+      {
+        "word": "commercial",
+        "phonetics": "/kəˈmɝː.ʃəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "related to business and making money",
+        "ptDefinition": "comercial; relacionado a negócios e lucro",
         "examples": [
           {
             "enExample": "The film was a big commercial success.",
@@ -7703,7 +8397,7 @@
         "synonyms": [
           "business",
           "trade",
-          "advertisement"
+          "economic"
         ],
         "seeAlso": [
           "advertisement",
@@ -7719,9 +8413,9 @@
       {
         "word": "commission",
         "phonetics": "/kəˈmɪʃ.ən/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "money paid to someone for selling something; a formal group or task; to order work to be done",
-        "ptDefinition": "comissão; percentual de venda; grupo oficial; encomendar",
+        "partOfSpeech": "noun",
+        "enDefinition": "money paid to someone for selling something, or a formal group or task",
+        "ptDefinition": "comissão; percentual de venda; grupo oficial",
         "examples": [
           {
             "enExample": "She earns a commission on every sale.",
@@ -7731,7 +8425,29 @@
         "synonyms": [
           "fee",
           "percentage",
-          "assignment"
+          "committee"
+        ],
+        "seeAlso": [
+          "committee",
+          "salary"
+        ]
+      },
+      {
+        "word": "commission",
+        "phonetics": "/kəˈmɪʃ.ən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to formally ask someone to do work, or to order work to be done",
+        "ptDefinition": "comissionar; encomendar; contratar",
+        "examples": [
+          {
+            "enExample": "The city commissioned an artist to paint a mural.",
+            "ptExample": "A cidade contratou um artista para pintar um mural."
+          }
+        ],
+        "synonyms": [
+          "order",
+          "authorize",
+          "contract"
         ],
         "seeAlso": [
           "committee",
@@ -8171,9 +8887,9 @@
       {
         "word": "complete",
         "phonetics": "/kəmˈpliːt/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "whole or finished; to finish something",
-        "ptDefinition": "completo; concluído; completar; concluir",
+        "partOfSpeech": "verb",
+        "enDefinition": "to finish something",
+        "ptDefinition": "completar; concluir; terminar",
         "examples": [
           {
             "enExample": "Please complete the form in blue ink.",
@@ -8182,8 +8898,30 @@
         ],
         "synonyms": [
           "finish",
+          "fill in",
+          "accomplish"
+        ],
+        "seeAlso": [
+          "completely",
+          "completion"
+        ]
+      },
+      {
+        "word": "complete",
+        "phonetics": "/kəmˈpliːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "whole or finished",
+        "ptDefinition": "completo; inteiro; terminado",
+        "examples": [
+          {
+            "enExample": "The report is complete and ready to send.",
+            "ptExample": "O relatório está completo e pronto para enviar."
+          }
+        ],
+        "synonyms": [
           "whole",
-          "entire"
+          "entire",
+          "finished"
         ],
         "antonyms": [
           "incomplete",
@@ -8221,10 +8959,38 @@
       },
       {
         "word": "complex",
+        "phonetics": "/ˈkɑːm.pleks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of connected buildings",
+        "ptDefinition": "complexo; conjunto de edifícios ligados",
+        "examples": [
+          {
+            "enExample": "The new hospital is a large complex of buildings.",
+            "ptExample": "O novo hospital é um grande complexo de edifícios."
+          }
+        ],
+        "synonyms": [
+          "building",
+          "development",
+          "center"
+        ],
+        "seeAlso": [
+          "complicated",
+          "complexity"
+        ],
+        "notes": [
+          {
+            "enNote": "The adjective is stressed at the end: /kəmˈpleks/. The noun is /ˈkɑːm.pleks/.",
+            "ptNote": "O adjetivo tem a tônica no fim: /kəmˈpleks/. O substantivo é /ˈkɑːm.pleks/."
+          }
+        ]
+      },
+      {
+        "word": "complex",
         "phonetics": "/kəmˈpleks/",
-        "partOfSpeech": "adjective, noun",
-        "enDefinition": "having many parts and difficult to understand; a group of connected buildings",
-        "ptDefinition": "complexo; complicado; também, conjunto de prédios",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having many parts and difficult to understand",
+        "ptDefinition": "complexo; complicado; difícil de entender",
         "examples": [
           {
             "enExample": "The problem is more complex than it looks.",
@@ -8429,9 +9195,9 @@
       {
         "word": "concern",
         "phonetics": "/kənˈsɝːn/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a feeling of worry; to worry someone or to be about something",
-        "ptDefinition": "preocupação; preocupar; dizer respeito a",
+        "partOfSpeech": "noun",
+        "enDefinition": "a feeling of worry, or something that worries you",
+        "ptDefinition": "preocupação",
         "examples": [
           {
             "enExample": "My main concern is the cost.",
@@ -8441,7 +9207,35 @@
         "synonyms": [
           "worry",
           "care",
-          "involve"
+          "issue"
+        ],
+        "seeAlso": [
+          "concerned",
+          "concerning"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, concern can mean to be about something: the report concerns safety.",
+            "ptNote": "Como verbo, concern pode significar tratar de algo: the report concerns safety."
+          }
+        ]
+      },
+      {
+        "word": "concern",
+        "phonetics": "/kənˈsɝːn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to worry someone, or to be about something",
+        "ptDefinition": "preocupar; dizer respeito a",
+        "examples": [
+          {
+            "enExample": "The rising cost of food concerns many families.",
+            "ptExample": "O aumento do custo da comida preocupa muitas famílias."
+          }
+        ],
+        "synonyms": [
+          "worry",
+          "involve",
+          "trouble"
         ],
         "seeAlso": [
           "concerned",
@@ -8489,9 +9283,9 @@
       {
         "word": "concerning",
         "phonetics": "/kənˈsɝː.nɪŋ/",
-        "partOfSpeech": "preposition, adjective",
-        "enDefinition": "about a subject; also, making you feel worried",
-        "ptDefinition": "sobre; a respeito de; também, preocupante",
+        "partOfSpeech": "preposition",
+        "enDefinition": "about a subject",
+        "ptDefinition": "sobre; a respeito de; acerca de",
         "examples": [
           {
             "enExample": "I have a question concerning the schedule.",
@@ -8501,7 +9295,35 @@
         "synonyms": [
           "about",
           "regarding",
-          "worrying"
+          "on"
+        ],
+        "seeAlso": [
+          "concern",
+          "concerned"
+        ],
+        "notes": [
+          {
+            "enNote": "Concerning as a preposition is formal; in speech, about is more common.",
+            "ptNote": "Concerning como preposição é formal; na fala, about é mais comum."
+          }
+        ]
+      },
+      {
+        "word": "concerning",
+        "phonetics": "/kənˈsɝː.nɪŋ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "making you feel worried",
+        "ptDefinition": "preocupante; que causa preocupação",
+        "examples": [
+          {
+            "enExample": "The news about the accident was very concerning.",
+            "ptExample": "A notícia sobre o acidente foi muito preocupante."
+          }
+        ],
+        "synonyms": [
+          "worrying",
+          "alarming",
+          "troubling"
         ],
         "seeAlso": [
           "concern",
@@ -8595,9 +9417,36 @@
       {
         "word": "concrete",
         "phonetics": "/ˈkɑːn.kriːt/",
-        "partOfSpeech": "noun, adjective",
-        "enDefinition": "a hard building material; also, real and specific, not general",
-        "ptDefinition": "concreto; também, concreto no sentido de real e específico",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard building material",
+        "ptDefinition": "concreto; material duro usado na construção",
+        "examples": [
+          {
+            "enExample": "The workers poured concrete to build the bridge.",
+            "ptExample": "Os trabalhadores despejaram concreto para construir a ponte."
+          }
+        ],
+        "synonyms": [
+          "cement",
+          "building material"
+        ],
+        "seeAlso": [
+          "abstract",
+          "specific"
+        ],
+        "notes": [
+          {
+            "enNote": "As an adjective, concrete means real and specific. Its opposite is abstract.",
+            "ptNote": "Como adjetivo, concrete significa real e específico. Seu oposto é abstract."
+          }
+        ]
+      },
+      {
+        "word": "concrete",
+        "phonetics": "/ˈkɑːn.kriːt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "real and specific, not general",
+        "ptDefinition": "concreto; real e específico",
         "examples": [
           {
             "enExample": "Give me a concrete example, please.",
@@ -8605,9 +9454,9 @@
           }
         ],
         "synonyms": [
-          "solid",
           "real",
-          "specific"
+          "specific",
+          "solid"
         ],
         "antonyms": [
           "abstract",
@@ -8648,10 +9497,37 @@
       },
       {
         "word": "conduct",
-        "phonetics": "/kənˈdʌkt/ (verb), /ˈkɑːn.dʌkt/ (noun)",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to organize and carry out an activity; the way someone behaves",
-        "ptDefinition": "conduzir; realizar; comportamento",
+        "phonetics": "/ˈkɑːn.dʌkt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way someone behaves, especially in public or at work",
+        "ptDefinition": "comportamento; conduta",
+        "examples": [
+          {
+            "enExample": "The school expects good conduct from every student.",
+            "ptExample": "A escola espera boa conduta de todos os alunos."
+          }
+        ],
+        "synonyms": [
+          "behavior",
+          "manner"
+        ],
+        "seeAlso": [
+          "behavior",
+          "experiment"
+        ],
+        "notes": [
+          {
+            "enNote": "The verb is stressed at the end: /kənˈdʌkt/. The noun is /ˈkɑːn.dʌkt/ and means behavior.",
+            "ptNote": "O verbo tem a tônica no fim: /kənˈdʌkt/. O substantivo é /ˈkɑːn.dʌkt/ e significa comportamento."
+          }
+        ]
+      },
+      {
+        "word": "conduct",
+        "phonetics": "/kənˈdʌkt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to organize and carry out an activity, or to lead someone somewhere",
+        "ptDefinition": "conduzir; realizar; levar",
         "examples": [
           {
             "enExample": "They conducted a survey of five hundred people.",
@@ -8661,7 +9537,7 @@
         "synonyms": [
           "carry out",
           "lead",
-          "behavior"
+          "manage"
         ],
         "seeAlso": [
           "behavior",
@@ -9223,9 +10099,40 @@
       {
         "word": "conservative",
         "phonetics": "/kənˈsɝː.və.tɪv/",
-        "partOfSpeech": "adjective, noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who prefers traditional ideas and is cautious about change",
+        "ptDefinition": "conservador; pessoa que prefere ideias tradicionais",
+        "examples": [
+          {
+            "enExample": "He is a conservative and prefers traditional ideas.",
+            "ptExample": "Ele é um conservador e prefere ideias tradicionais."
+          }
+        ],
+        "synonyms": [
+          "traditionalist",
+          "moderate"
+        ],
+        "antonyms": [
+          "liberal",
+          "radical"
+        ],
+        "seeAlso": [
+          "traditional",
+          "moderate"
+        ],
+        "notes": [
+          {
+            "enNote": "With a capital C, Conservative refers to a political party. With a small c it means cautious or traditional.",
+            "ptNote": "Com C maiúsculo, Conservative se refere a um partido político. Com c minúsculo, significa cauteloso ou tradicional."
+          }
+        ]
+      },
+      {
+        "word": "conservative",
+        "phonetics": "/kənˈsɝː.və.tɪv/",
+        "partOfSpeech": "adjective",
         "enDefinition": "preferring traditional ideas and cautious about change",
-        "ptDefinition": "conservador; cauteloso",
+        "ptDefinition": "conservador; tradicional; cauteloso em relação a mudanças",
         "examples": [
           {
             "enExample": "They made a conservative estimate of the costs.",
@@ -11331,28 +12238,6 @@
       {
         "word": "check",
         "phonetics": "/tʃɛk/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to look at something to make sure it is correct or safe",
-        "ptDefinition": "verificar; checar",
-        "examples": [
-          {
-            "enExample": "Check your answers before you hand in the test.",
-            "ptExample": "Verifique suas respostas antes de entregar a prova."
-          }
-        ],
-        "synonyms": [
-          "verify",
-          "examine",
-          "inspect"
-        ],
-        "seeAlso": [
-          "check in",
-          "check on"
-        ]
-      },
-      {
-        "word": "check",
-        "phonetics": "/tʃɛk/",
         "partOfSpeech": "noun",
         "enDefinition": "a printed bill showing how much you must pay for something, especially a meal in a restaurant (American English)",
         "ptDefinition": "conta; fatura; comprovante com o valor a pagar, especialmente de uma refeição em restaurante (inglês americano)",
@@ -11382,6 +12267,28 @@
             "enNote": "In British English people usually say “bill” for a restaurant check.",
             "ptNote": "No inglês britânico as pessoas geralmente dizem “bill” para a conta do restaurante."
           }
+        ]
+      },
+      {
+        "word": "check",
+        "phonetics": "/tʃɛk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at something to make sure it is correct or safe",
+        "ptDefinition": "verificar; checar",
+        "examples": [
+          {
+            "enExample": "Check your answers before you hand in the test.",
+            "ptExample": "Verifique suas respostas antes de entregar a prova."
+          }
+        ],
+        "synonyms": [
+          "verify",
+          "examine",
+          "inspect"
+        ],
+        "seeAlso": [
+          "check in",
+          "check on"
         ]
       },
       {
@@ -15665,14 +16572,45 @@
             "ptExample": "Os soldados ficaram feridos em combate corpo a corpo."
           }
         ],
-        "synonyms": ["fighting", "battle", "war"],
-        "antonyms": ["peace"],
-        "seeAlso": ["war", "battle"],
+        "synonyms": [
+          "fighting",
+          "battle",
+          "war"
+        ],
+        "antonyms": [
+          "peace"
+        ],
+        "seeAlso": [
+          "war",
+          "battle"
+        ],
         "notes": [
           {
             "enNote": "The noun is stressed on the first syllable /ˈkɑːm.bæt/; the verb is /kəmˈbæt/.",
             "ptNote": "O substantivo tem a tônica na primeira sílaba /ˈkɑːm.bæt/; o verbo é /kəmˈbæt/."
           }
+        ]
+      },
+      {
+        "word": "combat",
+        "phonetics": "/kəmˈbæt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fight against or actively try to stop something bad",
+        "ptDefinition": "combater; lutar contra",
+        "examples": [
+          {
+            "enExample": "The city is taking new steps to combat air pollution.",
+            "ptExample": "A cidade está tomando novas medidas para combater a poluição do ar."
+          }
+        ],
+        "synonyms": [
+          "fight",
+          "battle",
+          "oppose"
+        ],
+        "antonyms": [
+          "support",
+          "encourage"
         ]
       },
       {
@@ -16651,18 +17589,33 @@
       {
         "word": "cosplay",
         "phonetics": "/ˈkɑːz.pleɪ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "the activity of dressing as a character from a film, comic, or game; to dress in this way",
-        "ptDefinition": "cosplay; fantasia-se como personagem de filme, quadrinho ou jogo; fazer cosplay",
+        "partOfSpeech": "noun",
+        "enDefinition": "the activity of dressing as a character from a film, comic, or game",
+        "ptDefinition": "cosplay",
         "examples": [
           {
             "enExample": "She loves cosplay and makes her own costumes.",
             "ptExample": "Ela adora cosplay e faz as próprias fantasias."
-          },
+          }
+        ],
+        "synonyms": [
+          "costume play"
+        ]
+      },
+      {
+        "word": "cosplay",
+        "phonetics": "/ˈkɑːz.pleɪ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to dress as a character from a film, comic, or game",
+        "ptDefinition": "fazer cosplay; fantasiar-se como um personagem",
+        "examples": [
           {
             "enExample": "They cosplay as heroes at the comic convention every year.",
             "ptExample": "Eles fazem cosplay de heróis na convenção de quadrinhos todos os anos."
           }
+        ],
+        "synonyms": [
+          "dress up"
         ]
       },
       {

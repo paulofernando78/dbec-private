@@ -182,14 +182,40 @@
       {
         "word": "key",
         "phonetics": "/kiː/",
-        "partOfSpeech": "noun, adjective",
-        "enDefinition": "a small piece of metal used to open or lock something; something important or crucial",
-        "ptDefinition": "um pequeno pedaço de metal usado para abrir ou trancar algo; algo importante ou crucial",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of metal used to open or lock something",
+        "ptDefinition": "chave; pequeno pedaço de metal usado para abrir ou trancar algo",
         "examples": [
           {
             "enExample": "She lost the key to her apartment.",
             "ptExample": "Ela perdeu a chave do apartamento."
-          },
+          }
+        ],
+        "synonyms": [
+          "lock opener",
+          "opener",
+          "password"
+        ],
+        "seeAlso": [
+          "lock",
+          "crucial",
+          "essential",
+          "password"
+        ],
+        "notes": [
+          {
+            "enNote": "‘Key’ can refer to both a physical object and something of great importance.",
+            "ptNote": "‘Key’ pode se referir tanto a um objeto físico quanto a algo de grande importância."
+          }
+        ]
+      },
+      {
+        "word": "key",
+        "phonetics": "/kiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "something important or crucial",
+        "ptDefinition": "fundamental; crucial; importante",
+        "examples": [
           {
             "enExample": "Communication is key to a successful relationship.",
             "ptExample": "A comunicação é fundamental para um relacionamento bem-sucedido."
@@ -198,8 +224,7 @@
         "synonyms": [
           "crucial",
           "essential",
-          "important",
-          "lock opener"
+          "important"
         ],
         "antonyms": [
           "unimportant",
@@ -940,13 +965,41 @@
             "ptExample": "Esta loja vende todos os tipos de pão fresco."
           }
         ],
-        "synonyms": ["type", "sort", "variety"],
-        "seeAlso": ["type"],
+        "synonyms": [
+          "type",
+          "sort",
+          "variety"
+        ],
+        "seeAlso": [
+          "type"
+        ],
         "notes": [
           {
             "enNote": "As an adjective, “kind” means friendly and caring: “She is very kind”.",
             "ptNote": "Como adjetivo, “kind” significa gentil e atencioso: “She is very kind”."
           }
+        ]
+      },
+      {
+        "word": "kind",
+        "phonetics": "/kaɪnd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "friendly, caring, and helpful toward other people",
+        "ptDefinition": "gentil; amável; bondoso",
+        "examples": [
+          {
+            "enExample": "She is very kind to her new classmates.",
+            "ptExample": "Ela é muito gentil com os novos colegas."
+          }
+        ],
+        "synonyms": [
+          "friendly",
+          "caring",
+          "thoughtful"
+        ],
+        "antonyms": [
+          "unkind",
+          "cruel"
         ]
       },
       {

@@ -476,6 +476,28 @@
       {
         "word": "quote",
         "phonetics": "/kwoʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "words repeated exactly from a person or text; an estimate of the price for a job",
+        "ptDefinition": "citação; frase citada; orçamento",
+        "examples": [
+          {
+            "enExample": "That is a famous quote from the book.",
+            "ptExample": "Essa é uma citação famosa do livro."
+          },
+          {
+            "enExample": "We asked for a quote for the repairs.",
+            "ptExample": "Pedimos um orçamento para os reparos."
+          }
+        ],
+        "synonyms": [
+          "citation",
+          "quotation",
+          "estimate"
+        ]
+      },
+      {
+        "word": "quote",
+        "phonetics": "/kwoʊt/",
         "partOfSpeech": "verb",
         "enDefinition": "to repeat exactly the words that someone else said or wrote",
         "ptDefinition": "citar; repetir as palavras de alguém",
@@ -489,8 +511,15 @@
             "ptExample": "Você pode informar o preço de duas diárias?"
           }
         ],
-        "synonyms": ["cite", "repeat", "mention"],
-        "seeAlso": ["quotation", "quotation mark"],
+        "synonyms": [
+          "cite",
+          "repeat",
+          "mention"
+        ],
+        "seeAlso": [
+          "quotation",
+          "quotation mark"
+        ],
         "notes": [
           {
             "enNote": "The noun is usually “quotation” in British English and “quote” in informal American English.",

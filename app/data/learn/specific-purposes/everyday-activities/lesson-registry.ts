@@ -7,13 +7,12 @@ import {
   WeatherColdSection,
   WeatherHotListenExtras,
 } from "@/components/content/EverydayLessonExtras";
-import {
+import morningVocabulary, {
   morningGetReady,
   morningSpecialAttention,
   morningSteps,
   morningTrueFalse,
   morningVerbBlanks,
-  morningVocabulary,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-1-getting-up/waking-up";
 import {
   bedGetReady,
@@ -57,14 +56,12 @@ const wakingUp: EverydayLessonConfig = {
     },
     {
       type: "listen",
-      folder:
-        "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up",
+      folder: "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up",
       steps: morningSteps,
     },
     {
       type: "listen-steps",
-      folder:
-        "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up",
+      folder: "unit-1-starting-the-day/1-1-getting-up/lesson-1-1-1-waking-up",
       steps: morningSteps,
     },
     { type: "special-attention", notes: morningSpecialAttention },
@@ -184,9 +181,7 @@ const gettingDressed: EverydayLessonConfig = {
     { type: "skeleton", id: "get-ready" },
     {
       type: "key-vocabulary",
-      groups: [
-        { heading: "Nouns", words: gettingDressedVocabulary.nouns },
-      ],
+      groups: [{ heading: "Nouns", words: gettingDressedVocabulary.nouns }],
     },
     {
       type: "listen",

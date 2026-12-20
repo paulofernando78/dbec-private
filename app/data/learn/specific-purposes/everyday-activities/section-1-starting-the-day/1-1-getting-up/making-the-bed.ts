@@ -14,7 +14,22 @@ export type BedStep = {
 const bedImage = (number: string, version = "6") =>
   `/media/images/learn/specific-purposes/everyday-activities/unit-1-starting-the-day/1-1-getting-up/lesson-1-1-2-making-a-bed/${number}.avif?v=${version}`;
 
-/** Making the Bed: a sequência de arrumar a cama, um gesto por passo. */
+/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
+export const bedGetReady = [
+  {
+    image: bedImage("01"),
+    quote: "",
+    discuss: {
+      interaction: ["pairs"] as const,
+      questions: [
+        {
+          prompt: "Do you make your bed every day?",
+          support: ["Yes, I make my bed every morning after breakfast."],
+        },
+      ],
+    },
+  },
+] as const;/** Making the Bed: a sequência de arrumar a cama, um gesto por passo. */
 export const bedVocabulary = {
   nouns: [
     "bed",
@@ -29,34 +44,6 @@ export const bedVocabulary = {
     "top",
   ],
 } as const;
-
-export const bedSpecialAttention = [
-  {
-    english: "To pull something tight is to pull it until it is tight.",
-    portuguese:
-      "Puxar algo para deixá-lo esticado é continuar puxando até que fique esticado.",
-  },
-  {
-    english:
-      "When you lie on a bed, you put your head near the head of the bed and your feet near the foot of the bed.",
-    portuguese:
-      "Quando você se deita, deixa a cabeça perto da cabeceira e os pés na parte oposta da cama.",
-  },
-  {
-    english: "A pillow goes inside a pillowcase.",
-    portuguese: "Um travesseiro fica dentro de uma fronha.",
-  },
-  {
-    english:
-      "The corners of a fitted sheet are made to fit over the corners of a mattress. Fitted sheets are used only as bottom sheets, not as top sheets.",
-    portuguese:
-      "Os cantos do lençol com elástico são feitos para se ajustar aos cantos do colchão. Esse tipo de lençol é usado apenas por baixo, não como lençol de cima.",
-  },
-  {
-    english: "You smooth out a sheet by removing wrinkles.",
-    portuguese: "Você alisa um lençol removendo as rugas.",
-  },
-] as const;
 
 export const bedSteps: BedStep[] = [
   {
@@ -146,6 +133,34 @@ export const bedSteps: BedStep[] = [
     alt: "Eric smooths the bedspread over the pillows.",
   },
 ];
+
+export const bedSpecialAttention = [
+  {
+    english: "To pull something tight is to pull it until it is tight.",
+    portuguese:
+      "Puxar algo para deixá-lo esticado é continuar puxando até que fique esticado.",
+  },
+  {
+    english:
+      "When you lie on a bed, you put your head near the head of the bed and your feet near the foot of the bed.",
+    portuguese:
+      "Quando você se deita, deixa a cabeça perto da cabeceira e os pés na parte oposta da cama.",
+  },
+  {
+    english: "A pillow goes inside a pillowcase.",
+    portuguese: "Um travesseiro fica dentro de uma fronha.",
+  },
+  {
+    english:
+      "The corners of a fitted sheet are made to fit over the corners of a mattress. Fitted sheets are used only as bottom sheets, not as top sheets.",
+    portuguese:
+      "Os cantos do lençol com elástico são feitos para se ajustar aos cantos do colchão. Esse tipo de lençol é usado apenas por baixo, não como lençol de cima.",
+  },
+  {
+    english: "You smooth out a sheet by removing wrinkles.",
+    portuguese: "Você alisa um lençol removendo as rugas.",
+  },
+] as const;
 
 /** Fill in the blanks: completar os verbos das etapas de arrumar a cama. */
 export const bedVerbBlanks = {
@@ -239,26 +254,3 @@ export const bedVerbBlanks = {
   ],
 };
 
-export const bedQuestions = [
-  {
-    english: "Do you make your bed every day?",
-    portuguese: "Você arruma sua cama todos os dias?",
-  },
-] as const;
-
-/** Get Ready: uma imagem da cena e as perguntas de conversa (Discuss). */
-export const bedGetReady = [
-  {
-    image: bedImage("01"),
-    quote: "",
-    discuss: {
-      interaction: ["pairs"] as const,
-      questions: [
-        {
-          prompt: "Do you make your bed every day?",
-          support: ["Yes, I make my bed every morning after breakfast."],
-        },
-      ],
-    },
-  },
-] as const;

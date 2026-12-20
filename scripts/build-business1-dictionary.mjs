@@ -54,9 +54,13 @@ const generatedPath = path.join(dictionaryDir, "business-1.generated.json");
 const previousGenerated = fs.existsSync(generatedPath)
   ? JSON.parse(fs.readFileSync(generatedPath, "utf8"))
   : [];
-const previousByWord = new Map(
-  previousGenerated.flatMap((entry) => entry.definitions ?? []).map((entry) => [normalize(entry.word), entry]),
-);
+const previousByWord = new Map();
+for (const entry of previousGenerated.flatMap((entry) => entry.definitions ?? [])) {
+  const word = normalize(entry.word);
+  const list = previousByWord.get(word) ?? [];
+  list.push(entry);
+  previousByWord.set(word, list);
+}
 const existing = [];
 for (const file of fs.readdirSync(dictionaryDir).filter((name) => /^[a-z]\.json$/.test(name))) {
   const data = JSON.parse(fs.readFileSync(path.join(dictionaryDir, file), "utf8"));
@@ -222,25 +226,30 @@ const generated = [];
 const missingDefinitions = [];
 for (const [term, lessonNumbers] of termLessons) {
   if (existingByWord.has(term) || skipTerms.has(term)) continue;
-  const previous = previousByWord.get(term);
-  const base = closest(term);
-  const enDefinition = meanings[term] ?? previous?.enDefinition ?? base?.enDefinition;
-  if (!enDefinition) {
-    missingDefinitions.push(term);
-    continue;
+  const previousEntries = previousByWord.get(term) ?? [];
+  for (const previous of previousEntries.length > 1 ? previousEntries : [previousEntries[0]]) {
+    const base = closest(term);
+    const enDefinition = meanings[term] ?? previous?.enDefinition ?? base?.enDefinition;
+    if (!enDefinition) {
+      missingDefinitions.push(term);
+      continue;
+    }
+    const ptDefinition = translations[term] ?? previous?.ptDefinition ?? base?.ptDefinition;
+    const examples = previous?.examples ?? base?.examples;
+    generated.push({
+      word: term,
+      ...(previous?.phonetics ? { phonetics: previous.phonetics } : {}),
+      partOfSpeech: previous?.partOfSpeech ?? base?.partOfSpeech ?? termKinds.get(term) ?? "idiom",
+      enDefinition,
+      ...(ptDefinition ? { ptDefinition } : {}),
+      ...(examples ? { examples } : {}),
+      ...(previous?.imgs ? { imgs: previous.imgs } : {}),
+      ...(previous?.synonyms ? { synonyms: previous.synonyms } : {}),
+      ...(previous?.antonyms ? { antonyms: previous.antonyms } : {}),
+      ...(previous?.seeAlso ? { seeAlso: previous.seeAlso } : {}),
+      notes: [{ enNote: `Used in Business 1, ${lessonNumbers.map((number) => `Lesson ${number}`).join(", ")}.` }],
+    });
   }
-  const ptDefinition = translations[term] ?? previous?.ptDefinition ?? base?.ptDefinition;
-  const examples = previous?.examples ?? base?.examples;
-  generated.push({
-    word: term,
-    ...(previous?.phonetics ? { phonetics: previous.phonetics } : {}),
-    partOfSpeech: previous?.partOfSpeech ?? base?.partOfSpeech ?? termKinds.get(term) ?? "idiom",
-    enDefinition,
-    ...(ptDefinition ? { ptDefinition } : {}),
-    ...(examples ? { examples } : {}),
-    ...(previous?.imgs ? { imgs: previous.imgs } : {}),
-    notes: [{ enNote: `Used in Business 1, ${lessonNumbers.map((number) => `Lesson ${number}`).join(", ")}.` }],
-  });
 }
 if (missingDefinitions.length) {
   throw new Error(`Missing definitions for:\n${missingDefinitions.join("\n")}`);

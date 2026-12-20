@@ -368,37 +368,38 @@
       {
         "word": "open",
         "phonetics": "/ˈoʊ.pən/",
-        "partOfSpeech": "adjective",
-        "enDefinition": "not closed or blocked; allowing passage or access",
-        "ptDefinition": "não fechado ou bloqueado; permitindo passagem ou acesso",
+        "partOfSpeech": "noun",
+        "enDefinition": "a public or unrestricted space or condition",
+        "ptDefinition": "um espaço ou condição público ou irrestrito",
         "examples": [
           {
-            "enExample": "The door was left open all night.",
-            "ptExample": "A porta ficou aberta a noite toda."
+            "enExample": "The event was held in the open for everyone to attend.",
+            "ptExample": "O evento foi realizado ao ar livre para todos participarem."
           },
           {
-            "enExample": "The store is open from 9 AM to 9 PM.",
-            "ptExample": "A loja está aberta das 9h às 21h."
+            "enExample": "They camped in the open under the stars.",
+            "ptExample": "Eles acamparam ao ar livre sob as estrelas."
           }
         ],
         "synonyms": [
-          "unlocked",
-          "accessible",
-          "clear"
+          "outdoors",
+          "open air",
+          "clear space"
         ],
         "antonyms": [
-          "closed",
-          "shut",
-          "blocked"
+          "enclosed",
+          "confined",
+          "indoor"
         ],
         "seeAlso": [
-          "accessible",
-          "unlocked"
+          "nature",
+          "wilderness",
+          "exterior"
         ],
         "notes": [
           {
-            "enNote": "Often used to describe accessibility or availability.",
-            "ptNote": "Frequentemente usado para descrever acessibilidade ou disponibilidade."
+            "enNote": "Often associated with outdoor or unrestricted environments.",
+            "ptNote": "Frequentemente associado a ambientes ao ar livre ou irrestritos."
           }
         ]
       },
@@ -443,38 +444,37 @@
       {
         "word": "open",
         "phonetics": "/ˈoʊ.pən/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a public or unrestricted space or condition",
-        "ptDefinition": "um espaço ou condição público ou irrestrito",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not closed or blocked; allowing passage or access",
+        "ptDefinition": "não fechado ou bloqueado; permitindo passagem ou acesso",
         "examples": [
           {
-            "enExample": "The event was held in the open for everyone to attend.",
-            "ptExample": "O evento foi realizado ao ar livre para todos participarem."
+            "enExample": "The door was left open all night.",
+            "ptExample": "A porta ficou aberta a noite toda."
           },
           {
-            "enExample": "They camped in the open under the stars.",
-            "ptExample": "Eles acamparam ao ar livre sob as estrelas."
+            "enExample": "The store is open from 9 AM to 9 PM.",
+            "ptExample": "A loja está aberta das 9h às 21h."
           }
         ],
         "synonyms": [
-          "outdoors",
-          "open air",
-          "clear space"
+          "unlocked",
+          "accessible",
+          "clear"
         ],
         "antonyms": [
-          "enclosed",
-          "confined",
-          "indoor"
+          "closed",
+          "shut",
+          "blocked"
         ],
         "seeAlso": [
-          "nature",
-          "wilderness",
-          "exterior"
+          "accessible",
+          "unlocked"
         ],
         "notes": [
           {
-            "enNote": "Often associated with outdoor or unrestricted environments.",
-            "ptNote": "Frequentemente associado a ambientes ao ar livre ou irrestritos."
+            "enNote": "Often used to describe accessibility or availability.",
+            "ptNote": "Frequentemente usado para descrever acessibilidade ou disponibilidade."
           }
         ]
       },
@@ -858,13 +858,40 @@
             "ptExample": "Havia um objeto estranho na mesa da cozinha."
           }
         ],
-        "synonyms": ["item", "thing"],
-        "seeAlso": ["subject"],
+        "synonyms": [
+          "item",
+          "thing"
+        ],
+        "seeAlso": [
+          "subject"
+        ],
         "notes": [
           {
             "enNote": "The noun is stressed on the first syllable: OB-ject. The verb is ob-JECT.",
             "ptNote": "O substantivo tem a força na primeira sílaba: OB-ject. O verbo é ob-JECT."
           }
+        ]
+      },
+      {
+        "word": "object",
+        "phonetics": "/əbˈdʒekt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say or show that you disagree with or oppose something",
+        "ptDefinition": "opor-se; objetar; protestar contra",
+        "examples": [
+          {
+            "enExample": "Several residents objected to the new building plan.",
+            "ptExample": "Vários moradores se opuseram ao novo plano de construção."
+          }
+        ],
+        "synonyms": [
+          "oppose",
+          "protest",
+          "disagree"
+        ],
+        "antonyms": [
+          "agree",
+          "approve"
         ]
       },
       {
@@ -2204,9 +2231,9 @@
       {
         "word": "on",
         "phonetics": "/ɑːn/",
-        "partOfSpeech": "preposition / adverb",
-        "enDefinition": "touching the surface of something, or about a subject",
-        "ptDefinition": "em; sobre; ligado",
+        "partOfSpeech": "preposition",
+        "enDefinition": "touching the surface of something; about a subject",
+        "ptDefinition": "em; sobre; a respeito de; tocando a superfície de algo",
         "examples": [
           {
             "enExample": "The book is on the table.",
@@ -2217,7 +2244,49 @@
             "ptExample": "Assistimos a um programa sobre mudanças climáticas."
           }
         ],
-        "seeAlso": ["in", "at"],
+        "synonyms": [
+          "upon",
+          "about",
+          "regarding"
+        ],
+        "antonyms": [
+          "off"
+        ],
+        "seeAlso": [
+          "in",
+          "at"
+        ],
+        "notes": [
+          {
+            "enNote": "Use “on” for surfaces and days: on the wall, on Monday.",
+            "ptNote": "Use “on” para superfícies e dias: on the wall, on Monday."
+          }
+        ]
+      },
+      {
+        "word": "on",
+        "phonetics": "/ɑːn/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in or into a working or connected state; in the position of being worn or attached",
+        "ptDefinition": "ligado; em funcionamento; vestido; conectado",
+        "examples": [
+          {
+            "enExample": "She put her coat on and left the house.",
+            "ptExample": "Ela vestiu o casaco e saiu de casa."
+          }
+        ],
+        "synonyms": [
+          "connected",
+          "working",
+          "worn"
+        ],
+        "antonyms": [
+          "off"
+        ],
+        "seeAlso": [
+          "in",
+          "at"
+        ],
         "notes": [
           {
             "enNote": "Use “on” for surfaces and days: on the wall, on Monday.",
@@ -2242,20 +2311,88 @@
       {
         "word": "okay",
         "phonetics": "/ˌoʊˈkeɪ/",
-        "partOfSpeech": "adjective / adverb / exclamation",
-        "enDefinition": "fine, acceptable, or agreed",
-        "ptDefinition": "ok; tudo bem; aceitável",
+        "partOfSpeech": "adjective",
+        "enDefinition": "fine or acceptable; safe and well",
+        "ptDefinition": "bem; certo; aceitável; em boas condições",
         "examples": [
           {
             "enExample": "Are you okay after the accident?",
             "ptExample": "Você está bem depois do acidente?"
-          },
+          }
+        ],
+        "synonyms": [
+          "fine",
+          "all right",
+          "well"
+        ],
+        "antonyms": [
+          "bad",
+          "unwell"
+        ],
+        "seeAlso": [
+          "ok",
+          "fine"
+        ],
+        "notes": [
+          {
+            "enNote": "“Okay” is the full spelling; “OK” is also common and means the same.",
+            "ptNote": "“Okay” é a grafia completa; “OK” também é comum e significa o mesmo."
+          }
+        ]
+      },
+      {
+        "word": "okay",
+        "phonetics": "/ˌoʊˈkeɪ/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in an acceptable or satisfactory way",
+        "ptDefinition": "bem; de forma aceitável; satisfatoriamente",
+        "examples": [
+          {
+            "enExample": "The meeting went okay, but it was long.",
+            "ptExample": "A reunião correu bem, mas foi longa."
+          }
+        ],
+        "synonyms": [
+          "well",
+          "fine",
+          "acceptably"
+        ],
+        "antonyms": [
+          "badly",
+          "poorly"
+        ],
+        "seeAlso": [
+          "ok",
+          "fine"
+        ],
+        "notes": [
+          {
+            "enNote": "“Okay” is the full spelling; “OK” is also common and means the same.",
+            "ptNote": "“Okay” é a grafia completa; “OK” também é comum e significa o mesmo."
+          }
+        ]
+      },
+      {
+        "word": "okay",
+        "phonetics": "/ˌoʊˈkeɪ/",
+        "partOfSpeech": "exclamation",
+        "enDefinition": "used to agree to something or to start a conversation",
+        "ptDefinition": "tudo bem!; certo!; ok!",
+        "examples": [
           {
             "enExample": "Okay, let’s start the meeting.",
             "ptExample": "Tudo bem, vamos começar a reunião."
           }
         ],
-        "seeAlso": ["ok", "fine"],
+        "synonyms": [
+          "all right",
+          "sure",
+          "fine"
+        ],
+        "seeAlso": [
+          "ok",
+          "fine"
+        ],
         "notes": [
           {
             "enNote": "“Okay” is the full spelling; “OK” is also common and means the same.",
@@ -3007,12 +3144,35 @@
             "ptExample": "Viagens ao exterior podem ser caras para uma família grande."
           }
         ],
-        "synonyms": ["foreign", "abroad"],
+        "synonyms": [
+          "foreign",
+          "abroad"
+        ],
         "notes": [
           {
             "enNote": "“Overseas” is used before a noun; as an adverb it means “abroad”: “work overseas”.",
             "ptNote": "“Overseas” é usado antes de substantivo; como advérbio significa “no exterior”."
           }
+        ]
+      },
+      {
+        "word": "overseas",
+        "phonetics": "/ˌoʊ.vɚˈsiːz/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "in, to, or from a foreign country across the sea",
+        "ptDefinition": "no exterior; para o exterior; além-mar",
+        "examples": [
+          {
+            "enExample": "She often travels overseas for work.",
+            "ptExample": "Ela costuma viajar para o exterior a trabalho."
+          }
+        ],
+        "synonyms": [
+          "abroad",
+          "beyond the sea"
+        ],
+        "antonyms": [
+          "at home"
         ]
       },
       {

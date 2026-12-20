@@ -48,32 +48,74 @@
       {
         "word": "shade",
         "phonetics": "/ʃeɪd/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "A cooler, darker area created when light is blocked; as a verb, to protect something from strong light or heat.",
-        "ptDefinition": "Sombra; uma área mais fresca e escura criada quando a luz é bloqueada; como verbo, proteger algo da luz ou do calor fortes.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cooler, darker area created when light is blocked",
+        "ptDefinition": "sombra; uma área mais fresca e escura criada quando a luz é bloqueada",
+        "imgs": [
+          {
+            "src": "shade.avif",
+            "alt": "A person resting comfortably in the cool shade of a large tree on a sunny day."
+          }
+        ],
         "examples": [
           {
             "enExample": "We sat in the shade of the tree to stay cool.",
             "ptExample": "Sentamos na sombra da árvore para ficar mais frescos."
-          },
-          {
-            "enExample": "Trees shade the sidewalk during the hottest part of the day.",
-            "ptExample": "As árvores fazem sombra na calçada durante a parte mais quente do dia."
           }
         ],
-        "synonyms": ["shadow", "shelter", "cover"],
-        "antonyms": ["sunlight", "exposure"],
-        "seeAlso": ["shadow", "sunlight", "cool", "tree"],
+        "synonyms": [
+          "shadow",
+          "shelter",
+          "coolness"
+        ],
+        "antonyms": [
+          "sunlight",
+          "exposure"
+        ],
+        "seeAlso": [
+          "shadow",
+          "sunlight",
+          "cool",
+          "tree"
+        ],
         "notes": [
           {
             "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
             "ptNote": "Em contextos urbanos, a sombra ajuda a reduzir o calor e tornar os espaços externos mais confortáveis."
           }
-        ],
-        "imgs": [
+        ]
+      },
+      {
+        "word": "shade",
+        "phonetics": "/ʃeɪd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to protect something from strong light or heat",
+        "ptDefinition": "proteger algo da luz ou do calor fortes; fazer sombra em",
+        "examples": [
           {
-            "src": "shade.avif",
-            "alt": "A person resting comfortably in the cool shade of a large tree on a sunny day."
+            "enExample": "Trees shade the sidewalk during the hottest part of the day.",
+            "ptExample": "As árvores fazem sombra na calçada durante a parte mais quente do dia."
+          }
+        ],
+        "synonyms": [
+          "shield",
+          "screen",
+          "cover",
+          "protect"
+        ],
+        "antonyms": [
+          "expose"
+        ],
+        "seeAlso": [
+          "shadow",
+          "sunlight",
+          "cool",
+          "tree"
+        ],
+        "notes": [
+          {
+            "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
+            "ptNote": "Em contextos urbanos, a sombra ajuda a reduzir o calor e tornar os espaços externos mais confortáveis."
           }
         ]
       },
@@ -178,41 +220,132 @@
       {
         "word": "support",
         "phonetics": "/səˈpɔːrt/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to help, encourage, or provide assistance to someone or something; noun: help, encouragement, or assistance given to a person, group, or idea",
-        "ptDefinition": "verbo: ajudar, incentivar ou dar assistência a alguém ou algo; substantivo: ajuda, apoio ou assistência dada a uma pessoa, grupo ou ideia.",
-        "examples": [
+        "partOfSpeech": "noun",
+        "enDefinition": "help, encouragement, or assistance given to a person, group, or idea",
+        "ptDefinition": "apoio; ajuda, incentivo ou assistência dada a uma pessoa, grupo ou ideia",
+        "imgs": [
           {
-            "enExample": "Her friends supported her through a difficult time.",
-            "ptExample": "Os amigos dela a apoiaram durante um momento difícil"
-          },
+            "src": "support.avif",
+            "alt": "Two friends comforting and supporting a sad person, illustrating emotional support."
+          }
+        ],
+        "examples": [
           {
             "enExample": "Having a strong support system can improve your mental health.",
             "ptExample": "Ter uma boa rede de apoio pode melhorar sua saúde mental."
           }
         ],
-        "synonyms": ["help", "assist", "encourage", "back", "aid"],
-        "antonyms": ["oppose", "discourage", "abandon", "hinder"],
-        "seeAlso": ["support system", "encourage", "assist", "help", "back"],
+        "synonyms": [
+          "help",
+          "assistance",
+          "encouragement",
+          "backing"
+        ],
+        "antonyms": [
+          "opposition",
+          "discouragement"
+        ],
+        "seeAlso": [
+          "support system",
+          "encourage",
+          "assist",
+          "help",
+          "back"
+        ],
         "notes": [
           {
-            "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as 'support system', 'support someone', and 'show support'.",
-            "ptNote": "Support pode se referir a apoio emocional, físico, financeiro ou prático. É muito comum em expressões como 'support system', 'support someone' e 'show support'."
+            "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as “support system”, “support someone”, and “show support”.",
+            "ptNote": "Support pode se referir a apoio emocional, físico, financeiro ou prático. É muito comum em expressões como “support system”, “support someone” e “show support”."
+          }
+        ]
+      },
+      {
+        "word": "support",
+        "phonetics": "/səˈpɔːrt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to help, encourage, or provide assistance to someone or something",
+        "ptDefinition": "apoiar; ajudar, incentivar ou dar assistência a alguém ou algo",
+        "examples": [
+          {
+            "enExample": "Her friends supported her through a difficult time.",
+            "ptExample": "Os amigos dela a apoiaram durante um momento difícil"
           }
         ],
-        "imgs": [
+        "synonyms": [
+          "help",
+          "assist",
+          "encourage",
+          "back",
+          "aid"
+        ],
+        "antonyms": [
+          "oppose",
+          "discourage",
+          "abandon",
+          "hinder"
+        ],
+        "seeAlso": [
+          "support system",
+          "encourage",
+          "assist",
+          "help",
+          "back"
+        ],
+        "notes": [
           {
-            "src": "support.avif",
-            "alt": "Two friends comforting and supporting a sad person, illustrating emotional support."
+            "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as “support system”, “support someone”, and “show support”.",
+            "ptNote": "Support pode se referir a apoio emocional, físico, financeiro ou prático. É muito comum em expressões como “support system”, “support someone” e “show support”."
           }
         ]
       },
       {
         "word": "shift",
         "phonetics": "/ʃɪft/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to move or change from one position, place, direction, or focus to another; noun: a change in position, direction, attention, or way of thinking.",
-        "ptDefinition": "verbo: mover ou mudar de posição, lugar, direção ou foco; substantivo: uma mudança de posição, direção, atenção ou forma de pensar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a change in position, direction, attention, or way of thinking",
+        "ptDefinition": "mudança de posição, direção, atenção ou forma de pensar",
+        "examples": [
+          {
+            "enExample": "The new policy caused a major shift in people’s thinking.",
+            "ptExample": "A nova política causou uma grande mudança na forma de pensar das pessoas."
+          }
+        ],
+        "synonyms": [
+          "change",
+          "move",
+          "switch",
+          "transfer"
+        ],
+        "antonyms": [
+          "stability",
+          "continuity"
+        ],
+        "seeAlso": [
+          "switch",
+          "change",
+          "move",
+          "redirect",
+          "attention"
+        ],
+        "notes": [
+          {
+            "enNote": "Shift is commonly used with words like “attention”, “focus”, “blame”, “responsibility”, and “gears”. It can describe both physical movement and mental or emotional changes.",
+            "ptNote": "Shift é frequentemente usado com palavras como “attention”, “focus”, “blame”, “responsibility” e “gears”. Pode descrever tanto um movimento físico quanto mudanças mentais ou emocionais."
+          }
+        ]
+      },
+      {
+        "word": "shift",
+        "phonetics": "/ʃɪft/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move or change from one position, place, direction, or focus to another",
+        "ptDefinition": "mover ou mudar de posição, lugar, direção ou foco",
+        "imgs": [
+          {
+            "src": "shift.avif",
+            "alt": "A student looking away from stressful thoughts and focusing on the bright view outside the window, illustrating shifting attention."
+          }
+        ],
         "examples": [
           {
             "enExample": "When you feel anxious, try to shift your attention to something positive.",
@@ -223,19 +356,30 @@
             "ptExample": "A opinião pública mudou depois que as novas evidências foram apresentadas"
           }
         ],
-        "synonyms": ["move", "change", "switch", "redirect", "transfer"],
-        "antonyms": ["stay", "remain", "keep", "maintain"],
-        "seeAlso": ["switch", "change", "move", "redirect", "attention"],
+        "synonyms": [
+          "move",
+          "change",
+          "switch",
+          "redirect",
+          "transfer"
+        ],
+        "antonyms": [
+          "stay",
+          "remain",
+          "keep",
+          "maintain"
+        ],
+        "seeAlso": [
+          "switch",
+          "change",
+          "move",
+          "redirect",
+          "attention"
+        ],
         "notes": [
           {
-            "enNote": "Shift is commonly used with words like 'attention', 'focus', 'blame', 'responsibility', and 'gears'. It can describe both physical movement and mental or emotional changes.",
-            "ptNote": "Shift é frequentemente usado com palavras como 'attention', 'focus', 'blame', 'responsibility' e 'gears'. Pode descrever tanto um movimento físico quanto mudanças mentais ou emocionais."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "shift.avif",
-            "alt": "A student looking away from stressful thoughts and focusing on the bright view outside the window, illustrating shifting attention."
+            "enNote": "Shift is commonly used with words like “attention”, “focus”, “blame”, “responsibility”, and “gears”. It can describe both physical movement and mental or emotional changes.",
+            "ptNote": "Shift é frequentemente usado com palavras como “attention”, “focus”, “blame”, “responsibility” e “gears”. Pode descrever tanto um movimento físico quanto mudanças mentais ou emocionais."
           }
         ]
       },
@@ -341,28 +485,45 @@
       {
         "word": "strain",
         "phonetics": "/streɪn/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to make a great physical or mental effort, or to injure by overstretching; noun: pressure, tension, or a particular type of plant, animal, or disease",
-        "ptDefinition": "verbo: fazer grande esforço físico ou mental, ou machucar ao forçar demais; substantivo: pressão, tensão, ou um tipo específico de planta, animal ou doença",
+        "partOfSpeech": "noun",
+        "enDefinition": "pressure, tension, or a particular type of plant, animal, or disease",
+        "ptDefinition": "pressão, tensão, ou um tipo específico de planta, animal ou doença",
         "examples": [
-          {
-            "enExample": "Don't strain your back when lifting that heavy box.",
-            "ptExample": "Não force as costas ao levantar aquela caixa pesada."
-          },
           {
             "enExample": "The long hours at work put a strain on his health.",
             "ptExample": "As longas horas de trabalho colocaram pressão na saúde dele."
           }
         ],
-        "synonyms": ["stress", "pressure", "overexert", "tension"],
-        "antonyms": ["relax", "ease", "comfort"],
-        "seeAlso": ["stress", "sprain", "effort", "pressure"],
+        "synonyms": [
+          "pressure",
+          "tension",
+          "stress",
+          "variety",
+          "type"
+        ],
+        "antonyms": [
+          "relief",
+          "ease"
+        ],
+        "seeAlso": [
+          "stress",
+          "sprain",
+          "effort",
+          "pressure"
+        ],
         "notes": [
           {
             "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
             "ptNote": "Usado com frequência para músculos, relacionamentos, finanças e situações envolvendo pressão ou excesso de esforço."
           }
-        ],
+        ]
+      },
+      {
+        "word": "strain",
+        "phonetics": "/streɪn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a great physical or mental effort, or to injure by overstretching",
+        "ptDefinition": "fazer grande esforço físico ou mental, ou machucar ao forçar demais",
         "imgs": [
           {
             "src": "strain-back-pain.avif",
@@ -371,6 +532,35 @@
           {
             "src": "strain-constipation.avif",
             "alt": "a man sitting on a toilet with stomach pain and constipation, sweating and grimacing in discomfort"
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "Don’t strain your back when lifting that heavy box.",
+            "ptExample": "Não force as costas ao levantar aquela caixa pesada."
+          }
+        ],
+        "synonyms": [
+          "overexert",
+          "exert",
+          "stretch",
+          "injure",
+          "struggle"
+        ],
+        "antonyms": [
+          "relax",
+          "ease"
+        ],
+        "seeAlso": [
+          "stress",
+          "sprain",
+          "effort",
+          "pressure"
+        ],
+        "notes": [
+          {
+            "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
+            "ptNote": "Usado com frequência para músculos, relacionamentos, finanças e situações envolvendo pressão ou excesso de esforço."
           }
         ]
       },
@@ -468,26 +658,61 @@
       {
         "word": "stammer",
         "phonetics": "/ˈstæmər/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to speak with involuntary repetition, prolongation, or blocks of sounds or syllables; noun: a speech disorder or an instance of such disrupted speech.",
-        "ptDefinition": "verbo: falar com repetições involuntárias, prolongamentos ou bloqueios de sons ou sílabas; substantivo: um distúrbio de fala ou um caso de fala interrompida",
+        "partOfSpeech": "noun",
+        "enDefinition": "a speech disorder involving involuntary repetitions, prolongations, or blocks of sounds or syllables; an instance of such disrupted speech",
+        "ptDefinition": "gagueira; distúrbio de fala ou um caso de fala interrompida",
         "examples": [
-          {
-            "enExample": "He tends to stammer when he's nervous",
-            "ptExample": "Ele tende a gaguejar quando está nervoso."
-          },
           {
             "enExample": "With practice and therapy her stammer became much less noticeable.",
             "ptExample": "Com prática e terapia, a gagueira dela ficou muito menos perceptível."
           },
           {
-            "enExample": "Don't finish his sentences for him — it can make his stammer worse.",
+            "enExample": "Don’t finish his sentences for him — it can make his stammer worse.",
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": ["stutter"],
-        "antonyms": ["speak fluently", "articulate"],
-        "seeAlso": ["stutter", "speech therapy", "fluency"],
+        "synonyms": [
+          "stutter",
+          "speech impediment"
+        ],
+        "seeAlso": [
+          "stutter",
+          "speech therapy",
+          "fluency"
+        ],
+        "notes": [
+          {
+            "enNote": "Stammering can be developmental (beginning in childhood) or acquired; treatment often includes speech therapy and strategies to manage anxiety and fluency.",
+            "ptNote": "A gagueira pode ser desenvolvimental (iniciando na infância) ou adquirida; o tratamento frequentemente inclui terapia da fala e estratégias para controlar a ansiedade e a fluência."
+          }
+        ]
+      },
+      {
+        "word": "stammer",
+        "phonetics": "/ˈstæmər/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak with involuntary repetition, prolongation, or blocks of sounds or syllables",
+        "ptDefinition": "falar com repetições involuntárias, prolongamentos ou bloqueios de sons ou sílabas; gaguejar",
+        "examples": [
+          {
+            "enExample": "He tends to stammer when he’s nervous",
+            "ptExample": "Ele tende a gaguejar quando está nervoso."
+          }
+        ],
+        "synonyms": [
+          "stutter",
+          "falter",
+          "hesitate"
+        ],
+        "antonyms": [
+          "speak fluently",
+          "articulate"
+        ],
+        "seeAlso": [
+          "stutter",
+          "speech therapy",
+          "fluency"
+        ],
         "notes": [
           {
             "enNote": "Stammering can be developmental (beginning in childhood) or acquired; treatment often includes speech therapy and strategies to manage anxiety and fluency.",
@@ -498,14 +723,10 @@
       {
         "word": "stutter",
         "phonetics": "/ˈstʌtər/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to speak with involuntary repetition, prolongation, or blocks of sounds or syllables; noun: a speech disorder characterized by such disruptions in fluency",
-        "ptDefinition": "verbo: falar com repetições involuntárias, prolongamento ou bloqueios de sons ou sílabas; substantivo: um distúrbio de fala caracterizado por essas interrupções na fluência",
+        "partOfSpeech": "noun",
+        "enDefinition": "a speech disorder characterized by involuntary disruptions in fluency",
+        "ptDefinition": "gagueira; distúrbio de fala caracterizado por interrupções involuntárias na fluência",
         "examples": [
-          {
-            "enExample": "He tends to stutter when he's nervous.",
-            "ptExample": "Ele tende a gaguejar quando está nervoso."
-          },
           {
             "enExample": "With speech therapy she reduced her stutter significantly.",
             "ptExample": "Com terapia da fala, ela reduziu bastante a gagueira."
@@ -515,9 +736,48 @@
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": ["stammer"],
-        "antonyms": ["speak fluently", "articulate"],
-        "seeAlso": ["stammer", "speech therapy", "fluency"],
+        "synonyms": [
+          "stammer",
+          "speech impediment"
+        ],
+        "seeAlso": [
+          "stammer",
+          "speech therapy",
+          "fluency"
+        ],
+        "notes": [
+          {
+            "enNote": "Stuttering can be developmental (beginning in childhood) or acquired; environmental and emotional factors influence severity and treatment.",
+            "ptNote": "A gagueira pode ser desenvolvimental (iniciando na infância) ou adquirida; fatores ambientais e emocionais influenciam a gravidade e o tratamento."
+          }
+        ]
+      },
+      {
+        "word": "stutter",
+        "phonetics": "/ˈstʌtər/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to speak with involuntary repetition, prolongation, or blocks of sounds or syllables",
+        "ptDefinition": "falar com repetições involuntárias, prolongamento ou bloqueios de sons ou sílabas; gaguejar",
+        "examples": [
+          {
+            "enExample": "He tends to stutter when he’s nervous.",
+            "ptExample": "Ele tende a gaguejar quando está nervoso."
+          }
+        ],
+        "synonyms": [
+          "stammer",
+          "falter",
+          "hesitate"
+        ],
+        "antonyms": [
+          "speak fluently",
+          "articulate"
+        ],
+        "seeAlso": [
+          "stammer",
+          "speech therapy",
+          "fluency"
+        ],
         "notes": [
           {
             "enNote": "Stuttering can be developmental (beginning in childhood) or acquired; environmental and emotional factors influence severity and treatment.",
@@ -558,9 +818,43 @@
       {
         "word": "struggle",
         "phonetics": "/ˈstrʌɡ(ə)l/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to make a great effort to overcome difficulty; noun: a forceful or determined effort to achieve or resist something",
-        "ptDefinition": "verbo: fazer um grande esforço para superar uma dificuldade; substantivo: um esforço determinado para alcançar ou resistir a algo",
+        "partOfSpeech": "noun",
+        "enDefinition": "a forceful or determined effort to achieve or resist something",
+        "ptDefinition": "luta; esforço determinado para alcançar ou resistir a algo",
+        "examples": [
+          {
+            "enExample": "Their struggle for better working conditions lasted months.",
+            "ptExample": "A luta deles por melhores condições de trabalho durou meses."
+          }
+        ],
+        "synonyms": [
+          "fight",
+          "battle",
+          "effort",
+          "campaign"
+        ],
+        "antonyms": [
+          "surrender",
+          "ease"
+        ],
+        "seeAlso": [
+          "strive",
+          "battle",
+          "cope"
+        ],
+        "notes": [
+          {
+            "enNote": "Used in physical, emotional, financial, and political contexts; can be transitive or intransitive as a verb.",
+            "ptNote": "Usado em contextos físicos, emocionais, financeiros e políticos; pode ser verbo transitivo ou intransitivo."
+          }
+        ]
+      },
+      {
+        "word": "struggle",
+        "phonetics": "/ˈstrʌɡ(ə)l/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a great effort to overcome difficulty",
+        "ptDefinition": "fazer um grande esforço para superar uma dificuldade; lutar; debater-se",
         "examples": [
           {
             "enExample": "She struggled to lift the heavy box.",
@@ -569,15 +863,24 @@
           {
             "enExample": "The small business struggled during the economic downturn.",
             "ptExample": "A pequena empresa enfrentou dificuldades durante a recessão."
-          },
-          {
-            "enExample": "Their struggle for better working conditions lasted months.",
-            "ptExample": "A luta deles por melhores condições de trabalho durou meses."
           }
         ],
-        "synonyms": ["fight", "strive", "battle", "work hard"],
-        "antonyms": ["succeed easily", "coast", "give up"],
-        "seeAlso": ["strive", "battle", "cope"],
+        "synonyms": [
+          "fight",
+          "strive",
+          "battle",
+          "work hard"
+        ],
+        "antonyms": [
+          "succeed easily",
+          "coast",
+          "give up"
+        ],
+        "seeAlso": [
+          "strive",
+          "battle",
+          "cope"
+        ],
         "notes": [
           {
             "enNote": "Used in physical, emotional, financial, and political contexts; can be transitive or intransitive as a verb.",
@@ -803,6 +1106,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "A substance used with water for washing and cleaning, made of natural oils or fats mixed with sodium or potassium compounds.",
         "ptDefinition": "Substância usada com água para lavar e limpar, feita de óleos ou gorduras naturais misturados com compostos de sódio ou potássio.",
+        "imgs": {
+          "src": "soap.avif?v=1",
+          "alt": "A bar of cream-colored soap with a leaf design resting in a green dish with bubbles."
+        },
         "examples": [
           {
             "enExample": "She washed her hands with soap and warm water.",
@@ -822,6 +1129,29 @@
             "ptNote": "A palavra 'soap' também pode ser usada informalmente para se referir a uma 'novela' (soap opera)."
           }
         ]
+      },
+      {
+        "word": "soap dispenser",
+        "phonetics": "/ˈsoʊp dɪˌspen.sɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a container with a pump that holds liquid soap and releases it when pressed",
+        "ptDefinition": "saboneteira; dispensador de sabonete líquido",
+        "imgs": {
+          "src": "soap-dispenser.avif?v=1",
+          "alt": "A pump bottle of liquid soap with bubbles coming out of the spout."
+        },
+        "examples": [
+          {
+            "enExample": "He presses the soap dispenser to get some liquid soap.",
+            "ptExample": "Ele aperta o dispensador de sabonete para pegar um pouco de sabonete líquido."
+          },
+          {
+            "enExample": "The soap dispenser on the bathroom wall is almost empty.",
+            "ptExample": "O dispensador de sabonete na parede do banheiro está quase vazio."
+          }
+        ],
+        "synonyms": ["soap pump", "liquid soap dispenser"],
+        "seeAlso": ["soap", "sink", "bathroom"]
       },
       {
         "word": "sunglasses",
@@ -852,26 +1182,69 @@
       {
         "word": "steal",
         "phonetics": "/stiːl/",
-        "partOfSpeech": "verb, noun (informal)",
-        "enDefinition": "verb: to take something that does not belong to you without permission or legal right; noun (informal): a thing that is bought or obtained at a very low price, a bargain",
-        "ptDefinition": "verbo: pegar algo que não lhe pertence sem permissão ou direito legal; substantivo (informal): algo comprado ou obtido por um preço muito baixo, uma pechincha",
+        "partOfSpeech": "noun (informal)",
+        "enDefinition": "a thing that is bought or obtained at a very low price; a bargain",
+        "ptDefinition": "pechincha; algo comprado ou obtido por um preço muito baixo",
         "examples": [
-          {
-            "enExample": "Someone tried to steal my bike last night.",
-            "ptExample": "Alguém tentou roubar minha bicicleta ontem à noite."
-          },
           {
             "enExample": "This designer bag was a steal at only $20.",
             "ptExample": "Essa bolsa de grife foi uma pechincha por apenas 20 dólares."
           }
         ],
-        "synonyms": ["take", "rob", "snatch", "bargain (noun)"],
-        "antonyms": ["return", "give", "pay full price"],
-        "seeAlso": ["theft", "rob", "burglar", "bargain"],
+        "synonyms": [
+          "bargain",
+          "good deal"
+        ],
+        "antonyms": [
+          "rip-off",
+          "overpriced item"
+        ],
+        "seeAlso": [
+          "theft",
+          "rob",
+          "burglar",
+          "bargain"
+        ],
         "notes": [
           {
-            "enNote": "As a verb, 'steal' refers to taking without permission. As a noun (informal), it means something is a great bargain.",
-            "ptNote": "Como verbo, 'steal' refere-se a pegar sem permissão. Como substantivo (informal), significa que algo é uma grande pechincha."
+            "enNote": "As a verb, “steal” refers to taking without permission. As a noun (informal), it means something is a great bargain.",
+            "ptNote": "Como verbo, “steal” refere-se a pegar sem permissão. Como substantivo (informal), significa que algo é uma grande pechincha."
+          }
+        ]
+      },
+      {
+        "word": "steal",
+        "phonetics": "/stiːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take something that does not belong to you without permission or legal right",
+        "ptDefinition": "roubar; pegar algo que não lhe pertence sem permissão ou direito legal",
+        "examples": [
+          {
+            "enExample": "Someone tried to steal my bike last night.",
+            "ptExample": "Alguém tentou roubar minha bicicleta ontem à noite."
+          }
+        ],
+        "synonyms": [
+          "take",
+          "rob",
+          "snatch",
+          "shoplift"
+        ],
+        "antonyms": [
+          "return",
+          "give",
+          "pay full price"
+        ],
+        "seeAlso": [
+          "theft",
+          "rob",
+          "burglar",
+          "bargain"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, “steal” refers to taking without permission. As a noun (informal), it means something is a great bargain.",
+            "ptNote": "Como verbo, “steal” refere-se a pegar sem permissão. Como substantivo (informal), significa que algo é uma grande pechincha."
           }
         ]
       },
@@ -1012,21 +1385,56 @@
       {
         "word": "steady",
         "phonetics": "/ˈsted.i/",
-        "partOfSpeech": "adjective, verb",
-        "enDefinition": "adjective: firmly fixed, not shaking or changing; regular, continuous, and not likely to change; verb: to make something become balanced, controlled, or less likely to change",
-        "ptDefinition": "adjetivo: firme, estável, contínuo, regular e pouco sujeito a mudanças; verbo: tornar algo equilibrado, controlado ou menos propenso a mudar.",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make something become balanced, controlled, or less likely to change",
+        "ptDefinition": "estabilizar; firmar; tornar algo equilibrado ou controlado",
         "examples": [
-          {
-            "enExample": "He has a steady job as a teacher.",
-            "ptExample": "Ele tem um emprego estável como professor."
-          },
           {
             "enExample": "She put out a hand to steady herself.",
             "ptExample": "Ela estendeu a mão para se firmar."
           }
         ],
-        "synonyms": "stable, constant, regular, firm, reliable",
-        "antonyms": "unsteady, unstable, irregular, shaky",
+        "synonyms": [
+          "stabilize",
+          "balance",
+          "support"
+        ],
+        "antonyms": [
+          "destabilize",
+          "shake"
+        ],
+        "seeAlso": "balance, consistent, secure",
+        "notes": [
+          {
+            "enNote": "Can describe people (a steady character), jobs (steady work), or movements (to steady a ladder).",
+            "ptNote": "Pode descrever pessoas (um caráter firme), empregos (trabalho estável) ou movimentos (firmar uma escada)."
+          }
+        ]
+      },
+      {
+        "word": "steady",
+        "phonetics": "/ˈsted.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "firmly fixed, not shaking or changing; regular, continuous, and not likely to change",
+        "ptDefinition": "firme; estável; contínuo; regular",
+        "examples": [
+          {
+            "enExample": "He has a steady job as a teacher.",
+            "ptExample": "Ele tem um emprego estável como professor."
+          }
+        ],
+        "synonyms": [
+          "stable",
+          "constant",
+          "regular",
+          "firm"
+        ],
+        "antonyms": [
+          "unsteady",
+          "unstable",
+          "irregular",
+          "shaky"
+        ],
         "seeAlso": "balance, consistent, secure",
         "notes": [
           {
@@ -1192,26 +1600,63 @@
       {
         "word": "shred",
         "phonetics": "/ʃred/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "verb: to cut or tear something into thin strips; noun: a very small thin piece that has been torn or cut from something.",
-        "ptDefinition": "verbo: cortar ou rasgar algo em tiras finas; substantivo: um pedaço muito pequeno e fino que foi rasgado ou cortado de algo.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small thin piece that has been torn or cut from something; a very small amount",
+        "ptDefinition": "tira fina; fragmento; fiapo; quantidade mínima",
         "examples": [
-          {
-            "enExample": "She shredded the documents before throwing them away.",
-            "ptExample": "Ela triturou os documentos antes de jogá-los fora."
-          },
           {
             "enExample": "There isn’t a shred of evidence against him.",
             "ptExample": "Não há um fiapo de evidência contra ele."
           }
         ],
-        "synonyms": ["tear", "rip", "fragment", "slice"],
-        "antonyms": ["assemble", "unite", "mend"],
-        "seeAlso": ["shredder", "fragment"],
+        "synonyms": [
+          "strip",
+          "scrap",
+          "fragment",
+          "bit"
+        ],
+        "seeAlso": [
+          "shredder",
+          "fragment"
+        ],
         "notes": [
           {
-            "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean 'a very small amount'.",
-            "ptNote": "Como verbo, é usado frequentemente para documentos, papel, queijo ou vegetais. Como substantivo, também pode significar 'uma quantidade mínima'."
+            "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean “a very small amount”.",
+            "ptNote": "Como verbo, é usado frequentemente para documentos, papel, queijo ou vegetais. Como substantivo, também pode significar “uma quantidade mínima”."
+          }
+        ]
+      },
+      {
+        "word": "shred",
+        "phonetics": "/ʃred/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut or tear something into thin strips",
+        "ptDefinition": "cortar ou rasgar algo em tiras finas; triturar",
+        "examples": [
+          {
+            "enExample": "She shredded the documents before throwing them away.",
+            "ptExample": "Ela triturou os documentos antes de jogá-los fora."
+          }
+        ],
+        "synonyms": [
+          "tear",
+          "rip",
+          "slice",
+          "grate"
+        ],
+        "antonyms": [
+          "assemble",
+          "unite",
+          "mend"
+        ],
+        "seeAlso": [
+          "shredder",
+          "fragment"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean “a very small amount”.",
+            "ptNote": "Como verbo, é usado frequentemente para documentos, papel, queijo ou vegetais. Como substantivo, também pode significar “uma quantidade mínima”."
           }
         ]
       },
@@ -2612,6 +3057,24 @@
       {
         "word": "scare",
         "phonetics": "/skɛr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden feeling of fear or a frightening experience",
+        "ptDefinition": "susto; medo súbito",
+        "examples": [
+          {
+            "enExample": "You gave me a terrible scare!",
+            "ptExample": "Você me deu um susto terrível!"
+          }
+        ],
+        "synonyms": [
+          "fright",
+          "shock",
+          "start"
+        ]
+      },
+      {
+        "word": "scare",
+        "phonetics": "/skɛr/",
         "partOfSpeech": "verb",
         "enDefinition": "to cause someone to feel frightened or alarmed",
         "ptDefinition": "causar medo ou alarme em alguém; assustar",
@@ -2625,9 +3088,19 @@
             "ptExample": "Ela ficou assustada com o filme de terror."
           }
         ],
-        "synonyms": ["frighten", "alarm", "terrify"],
-        "antonyms": ["calm", "reassure"],
-        "seeAlso": ["frighten", "startle"],
+        "synonyms": [
+          "frighten",
+          "alarm",
+          "terrify"
+        ],
+        "antonyms": [
+          "calm",
+          "reassure"
+        ],
+        "seeAlso": [
+          "frighten",
+          "startle"
+        ],
         "notes": [
           {
             "enNote": "The word 'scare' can be used both as a verb and a noun.",
@@ -5006,6 +5479,32 @@
       },
       {
         "word": "separate",
+        "phonetics": "/ˈsep.ə.reɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to divide two or more things into parts, or to stop people or things being together",
+        "ptDefinition": "separar; dividir; apartar",
+        "examples": [
+          {
+            "enExample": "Separate the eggs and beat the whites.",
+            "ptExample": "Separe os ovos e bata as claras."
+          },
+          {
+            "enExample": "The teacher separated the students into two groups.",
+            "ptExample": "O professor separou os alunos em dois grupos."
+          }
+        ],
+        "synonyms": [
+          "divide",
+          "split",
+          "part"
+        ],
+        "antonyms": [
+          "join",
+          "combine"
+        ]
+      },
+      {
+        "word": "separate",
         "phonetics": "/ˈsep.ər.ət/",
         "partOfSpeech": "adjective",
         "enDefinition": "not together; different or apart from each other",
@@ -5016,8 +5515,14 @@
             "ptExample": "Os gêmeos dormem em quartos separados."
           }
         ],
-        "synonyms": ["apart", "distinct"],
-        "antonyms": ["together", "joined"],
+        "synonyms": [
+          "apart",
+          "distinct"
+        ],
+        "antonyms": [
+          "together",
+          "joined"
+        ],
         "notes": [
           {
             "enNote": "The adjective sounds like “SEP-rit”; the verb “to separate” ends with “-rate”.",
@@ -11435,12 +11940,37 @@
             "ptExample": "Ela toma um suplemento de vitaminas toda manhã."
           }
         ],
-        "synonyms": ["addition", "extra"],
+        "synonyms": [
+          "addition",
+          "extra"
+        ],
         "notes": [
           {
             "enNote": "The noun ends /mənt/; the verb ends /ment/ and means “to add to”.",
             "ptNote": "O substantivo termina em /mənt/; o verbo termina em /ment/ e significa “acrescentar”."
           }
+        ]
+      },
+      {
+        "word": "supplement",
+        "phonetics": "/ˈsʌp.lə.ment/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to add something extra to improve or complete something",
+        "ptDefinition": "suplementar; acrescentar; complementar",
+        "examples": [
+          {
+            "enExample": "She supplements her income with weekend tutoring.",
+            "ptExample": "Ela complementa a renda dando aulas particulares nos fins de semana."
+          }
+        ],
+        "synonyms": [
+          "add to",
+          "increase",
+          "complement"
+        ],
+        "antonyms": [
+          "reduce",
+          "remove"
         ]
       },
       {
@@ -12982,6 +13512,23 @@
       {
         "word": "sole",
         "phonetics": "/soʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bottom part of your foot, or the bottom surface of a shoe",
+        "ptDefinition": "sola (do pé ou do sapato)",
+        "examples": [
+          {
+            "enExample": "He wore through the sole of his right shoe.",
+            "ptExample": "O solado do sapato direito dele gastou."
+          }
+        ],
+        "synonyms": [
+          "foot bottom",
+          "shoe bottom"
+        ]
+      },
+      {
+        "word": "sole",
+        "phonetics": "/soʊl/",
         "partOfSpeech": "adjective",
         "enDefinition": "only, or belonging to just one person or group",
         "ptDefinition": "único, exclusivo",
@@ -12991,8 +13538,15 @@
             "ptExample": "Ela é a única dona da pequena livraria."
           }
         ],
-        "synonyms": ["only", "single", "exclusive"],
-        "seeAlso": ["only", "alone"],
+        "synonyms": [
+          "only",
+          "single",
+          "exclusive"
+        ],
+        "seeAlso": [
+          "only",
+          "alone"
+        ],
         "notes": [
           {
             "enNote": "“Sole” sounds exactly like “soul”. The noun is also the bottom of a shoe.",
@@ -14227,6 +14781,22 @@
     "definitions": [
       {
         "word": "sow",
+        "phonetics": "/saʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult female pig",
+        "ptDefinition": "porca; fêmea do porco",
+        "examples": [
+          {
+            "enExample": "The sow kept her piglets close in the straw.",
+            "ptExample": "A porca manteve seus leitões por perto na palha."
+          }
+        ],
+        "synonyms": ["female pig", "breeding pig"],
+        "antonyms": ["boar"],
+        "seeAlso": ["pig", "piglet", "boar"]
+      },
+      {
+        "word": "sow",
         "phonetics": "/soʊ/",
         "partOfSpeech": "verb (past: sowed / participle: sown)",
         "enDefinition": "to plant seeds in the ground, especially by scattering them",
@@ -14350,25 +14920,6 @@
       {
         "word": "span",
         "phonetics": "/spæn/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to stretch or extend across a distance, area, or period of time",
-        "ptDefinition": "estender-se por; atravessar ou cobrir uma distância, uma área ou um período de tempo",
-        "examples": [
-          {
-            "enExample": "The new bridge spans the river at its widest point.",
-            "ptExample": "A nova ponte atravessa o rio em seu ponto mais largo."
-          },
-          {
-            "enExample": "Her career in teaching spanned more than thirty years.",
-            "ptExample": "A carreira dela como professora se estendeu por mais de trinta anos."
-          }
-        ],
-        "synonyms": ["cross", "stretch across", "cover"],
-        "seeAlso": ["bridge", "stretch", "cover"]
-      },
-      {
-        "word": "span",
-        "phonetics": "/spæn/",
         "partOfSpeech": "noun",
         "enDefinition": "the distance or the part of a structure between two supports, such as the supports of a bridge",
         "ptDefinition": "vão; a distância ou a parte de uma estrutura entre dois apoios, como os pilares de uma ponte",
@@ -14384,6 +14935,25 @@
         ],
         "synonyms": ["distance", "reach", "stretch"],
         "seeAlso": ["bridge", "support", "arch"]
+      },
+      {
+        "word": "span",
+        "phonetics": "/spæn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to stretch or extend across a distance, area, or period of time",
+        "ptDefinition": "estender-se por; atravessar ou cobrir uma distância, uma área ou um período de tempo",
+        "examples": [
+          {
+            "enExample": "The new bridge spans the river at its widest point.",
+            "ptExample": "A nova ponte atravessa o rio em seu ponto mais largo."
+          },
+          {
+            "enExample": "Her career in teaching spanned more than thirty years.",
+            "ptExample": "A carreira dela como professora se estendeu por mais de trinta anos."
+          }
+        ],
+        "synonyms": ["cross", "stretch across", "cover"],
+        "seeAlso": ["bridge", "stretch", "cover"]
       },
       {
         "word": "straddle",
@@ -33236,6 +33806,24 @@
       {
         "word": "squirt",
         "phonetics": "/skwɜːrt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a quick, thin stream of liquid, or a small amount of liquid pushed out",
+        "ptDefinition": "jato; esguicho; pequena quantidade esguichada",
+        "examples": [
+          {
+            "enExample": "Give the bottle a quick squirt.",
+            "ptExample": "Dê uma apertada rápida na garrafa."
+          }
+        ],
+        "synonyms": [
+          "jet",
+          "spray",
+          "splash"
+        ]
+      },
+      {
+        "word": "squirt",
+        "phonetics": "/skwɜːrt/",
         "partOfSpeech": "verb",
         "enDefinition": "to force liquid out of a container in a thin, fast stream",
         "ptDefinition": "esguichar; apertar um recipiente para sair um jato fino de líquido",
@@ -33253,8 +33841,17 @@
             "ptExample": "A garrafa esguichou água pela mesa."
           }
         ],
-        "synonyms": ["spray", "jet", "spurt"],
-        "seeAlso": ["stream", "spray", "bottle", "liquid"],
+        "synonyms": [
+          "spray",
+          "jet",
+          "spurt"
+        ],
+        "seeAlso": [
+          "stream",
+          "spray",
+          "bottle",
+          "liquid"
+        ],
         "notes": [
           {
             "enNote": "Squirt can also be a noun: “Give the bottle a quick squirt.”",

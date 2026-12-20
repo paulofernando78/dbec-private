@@ -5,7 +5,10 @@ import { Audio } from "@/components/ui/Audio";
 import { Button } from "@/components/ui/Button";
 import { dictionary } from "@/helpers/content";
 import { useSession } from "@/hooks/useSession";
-import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
+import {
+  dictionaryImages,
+  loadDictionaryWord,
+} from "@/utils/loadDictionaryWord";
 import { shuffle } from "@/utils/shuffle";
 import {
   dictionaryTtsFolder,
@@ -15,7 +18,7 @@ import {
 
 export type KeyVocabularyWord = {
   word: string;
-  /** Índice do exemplo no dicionário (padrão `0`). */
+  /** Índice da imagem do verbete no dicionário (padrão `0`). */
   img?: number;
 };
 
@@ -46,10 +49,40 @@ type KeyVocabularyQuestion = {
   options: KeyVocabularyOption[];
 };
 
+const skeletonPulse = "animate-pulse rounded-md bg-slate-200 dark:bg-slate-700";
+
+/** Placeholder com a mesma altura do quiz para não haver shift ao carregar. */
+function KeyVocabularySkeleton({ optionCount }: { optionCount: number }) {
+  return (
+    <div aria-hidden="true" className="grid items-start gap-6 md:grid-cols-2">
+      <div>
+        <div className={`${skeletonPulse} aspect-square w-full rounded-lg`} />
+        <div className="mt-3">
+          <div className="mb-1.5 flex justify-end">
+            <div className={`${skeletonPulse} h-5 w-32`} />
+          </div>
+          <div className="h-2.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700" />
+        </div>
+        <div className={`${skeletonPulse} mt-3 h-32 rounded-lg`} />
+      </div>
+
+      <div className="flex flex-col items-start gap-2">
+        {Array.from({ length: optionCount }, (_, index) => (
+          <div key={index} className="flex w-full gap-2">
+            <div className={`${skeletonPulse} size-14 shrink-0 rounded-xl`} />
+            <div className={`${skeletonPulse} h-14 flex-1 rounded-xl`} />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /**
  * Bloco “Key Vocabulary” das lessons: o quiz de imagens, com a imagem da
  * palavra à esquerda, as opções à direita e o significado por baixo.
- * A imagem vem de `examples[img].img` do verbete, com índice padrão `0`.
+ * A imagem vem de `imgs` do verbete (imagem geral, normalizada por
+ * `dictionaryImages`) ou, se não houver, de `examples[img].img`.
  */
 export function KeyVocabulary({
   groups,
@@ -131,13 +164,7 @@ export function KeyVocabulary({
         size: 1,
         velocity: 220,
         fade: false,
-        color: [
-          "#22c55e",
-          "#3b82f6",
-          "#eab308",
-          "#f97316",
-          "#a855f7",
-        ],
+        color: ["#22c55e", "#3b82f6", "#eab308", "#f97316", "#a855f7"],
       });
     });
 
@@ -159,7 +186,10 @@ export function KeyVocabulary({
 
       const nextQuestions = words.flatMap((item, index) => {
         const dictionaryEntry = entries[index];
-        const image = dictionaryEntry?.examples?.[item.img ?? 0]?.img;
+        const imageIndex = item.img ?? 0;
+        const image =
+          dictionaryImages(dictionaryEntry)[imageIndex] ??
+          dictionaryEntry?.examples?.[imageIndex]?.img;
 
         const optionCount = Math.min(8, words.length);
         const distractorIndexes = shuffle(
@@ -273,151 +303,151 @@ export function KeyVocabulary({
       id={id}
       className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
     >
-      {!currentQuestion ? null : (
-        <div>
-          {!completed && (
-            <p className="mb-4 font-semibold">
-              {currentQuestion.question ??
-                "Describe what you see and match the picture with the word."}
-            </p>
-          )}
+      {!completed && (
+        <p className="mb-4 font-semibold">
+          {currentQuestion?.question ??
+            "Describe what you see and match the picture with the word."}
+        </p>
+      )}
 
-          {completed ? (
-            <div className="flex flex-col items-center gap-4 rounded-lg border border-gray-300 p-6">
-              <p className="font-bold text-green-700">
-                Great job! You completed all {questions.length} questions.
-              </p>
-              <div ref={restartButtonRef}>
-                <Button variant="reset" icon={<RotateCcw />} onClick={reset} />
-              </div>
-            </div>
-          ) : (
-            <div className="grid items-start gap-6 md:grid-cols-2">
-              <div>
-                <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-gray-300 bg-white">
-                  {currentQuestion.imgSrc ? (
-                    <img
-                      src={currentQuestion.imgSrc}
-                      alt={currentQuestion.imgAlt ?? ""}
-                      className="block h-full w-full object-contain"
-                    />
-                  ) : (
-                    <div
-                      aria-hidden="true"
-                      className="h-full w-full animate-pulse rounded-md bg-slate-200 dark:bg-slate-700"
-                    />
-                  )}
-                  {selectedIndex !== null && isFeedbackVisible && (
-                    <div className="pointer-events-none absolute inset-0 grid place-items-center bg-black/10 p-4 backdrop-blur-[1px]">
-                      <div
-                        className={`flex items-center gap-2 rounded-full bg-(--surface) px-5 py-3 text-lg font-black shadow-2xl ring-1 ${
-                          isCorrect
-                            ? "text-green-700 ring-green-300"
-                            : "text-red-700 ring-red-300"
-                        }`}
-                      >
-                        <span>{isCorrect ? "Correct!" : "Try again."}</span>
-                      </div>
-                    </div>
-                  )}
-                </div>
-
-                <div className="mt-3">
-                  <div className="mb-1.5 flex justify-end text-sm font-semibold text-slate-500">
-                    <span>
-                      {completedQuestions} of {questions.length} completed
-                    </span>
-                  </div>
+      {!currentQuestion ? (
+        <KeyVocabularySkeleton optionCount={Math.min(8, words.length)} />
+      ) : completed ? (
+        <div className="flex flex-col items-center gap-4 rounded-lg border border-gray-300 p-6">
+          <p className="font-bold text-green-700">
+            Great job! You completed all {questions.length} questions.
+          </p>
+          <div ref={restartButtonRef}>
+            <Button variant="reset" icon={<RotateCcw />} onClick={reset} />
+          </div>
+        </div>
+      ) : (
+        <div className="grid items-start gap-6 md:grid-cols-2">
+          <div>
+            <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-gray-300 bg-white">
+              {currentQuestion.imgSrc ? (
+                <img
+                  src={currentQuestion.imgSrc}
+                  alt={currentQuestion.imgAlt ?? ""}
+                  className="block h-full w-full object-contain"
+                />
+              ) : (
+                <div
+                  aria-hidden="true"
+                  className="h-full w-full animate-pulse rounded-md bg-slate-200 dark:bg-slate-700"
+                />
+              )}
+              {selectedIndex !== null && isFeedbackVisible && (
+                <div className="pointer-events-none absolute inset-0 grid place-items-center bg-black/10 p-4 backdrop-blur-[1px]">
                   <div
-                    role="progressbar"
-                    aria-label="Quiz progress"
-                    aria-valuemin={0}
-                    aria-valuemax={questions.length}
-                    aria-valuenow={completedQuestions}
-                    className="h-2.5 overflow-hidden rounded-full bg-slate-200"
+                    className={`flex items-center gap-2 rounded-full bg-(--surface) px-5 py-3 text-lg font-black shadow-2xl ring-1 ${
+                      isCorrect
+                        ? "text-green-700 ring-green-300"
+                        : "text-red-700 ring-red-300"
+                    }`}
                   >
-                    <div
-                      className="h-full rounded-full bg-green-500 transition-[width] duration-500 ease-out"
-                      style={{ width: `${progressPercentage}%` }}
-                    />
+                    <span>{isCorrect ? "Correct!" : "Try again."}</span>
                   </div>
                 </div>
+              )}
+            </div>
 
-                {meaning && (
-                  <p className="mt-3 rounded-lg border border-gray-300 p-3">
-                    <strong>Meaning:</strong> {meaning}
-                  </p>
-                )}
-              </div>
-
-              <div className="min-w-0">
-                <div className="flex flex-col items-start gap-2">
-                  {currentQuestion.options.map((option, optionIndex) => {
-                    const isSelected = selectedIndex === optionIndex;
-                    const selectedCorrect = isSelected && option.isCorrect;
-                    const selectedWrong = isSelected && !option.isCorrect;
-                    const isAnswered =
-                      answeredWords.has(option.option.toLowerCase()) &&
-                      !isSelected;
-
-                    return (
-                      <div
-                        key={`${option.option}-${optionIndex}`}
-                        className={[
-                          "flex w-full gap-2 transition-opacity duration-200",
-                          isAnswered ? "opacity-45" : "",
-                        ]
-                          .filter(Boolean)
-                          .join(" ")}
-                      >
-                        <Audio
-                          asButton
-                          src={
-                            session
-                              ? ttsAudioUrl(option.option, {
-                                  folder: dictionaryTtsFolder(option.option),
-                                  name: ttsAudioName(option.option),
-                                  kind: "word",
-                                })
-                              : ""
-                          }
-                          fallbackText={option.option}
-                          speechLang="en-US"
-                          ariaLabel={`Play ${option.option}`}
-                          wrapperClassName="shrink-0 size-14!"
-                        />
-                        <Button
-                          ariaLabel={`Choose ${option.option}`}
-                          pressed={isSelected}
-                          onClick={() => selectOption(optionIndex)}
-                          className={[
-                            "h-auto! flex-1! w-auto! min-w-0! justify-start! rounded-xl! p-[3px]! text-left! [&>span]:h-full! [&>span]:w-full! [&>span]:rounded-lg! [&>span]:px-4! [&>span]:py-3! [&>span>span]:w-full!",
-                            selectedCorrect
-                              ? "border-green-600! ring-2 ring-green-300"
-                              : selectedWrong
-                                ? "border-red-600! ring-2 ring-red-300"
-                                : "hover:brightness-[1.03]",
-                          ].join(" ")}
-                        >
-                          <span className="flex min-w-0 flex-1 items-center">
-                            <span>{option.option}</span>
-                          </span>
-                        </Button>
-                      </div>
-                    );
-                  })}
-                </div>
-
-                <span className="sr-only" aria-live="polite">
-                  {selectedIndex !== null
-                    ? isCorrect
-                      ? "Correct!"
-                      : "Try again."
-                    : ""}
+            <div className="mt-3">
+              <div className="mb-1.5 flex justify-end text-sm font-semibold text-slate-500">
+                <span>
+                  {completedQuestions} of {questions.length} completed
                 </span>
               </div>
+              <div
+                role="progressbar"
+                aria-label="Quiz progress"
+                aria-valuemin={0}
+                aria-valuemax={questions.length}
+                aria-valuenow={completedQuestions}
+                className="h-2.5 overflow-hidden rounded-full bg-slate-200"
+              >
+                <div
+                  className="h-full rounded-full bg-green-500 transition-[width] duration-500 ease-out"
+                  style={{ width: `${progressPercentage}%` }}
+                />
+              </div>
             </div>
-          )}
+
+            {/* Altura fixa para o quiz não mudar de altura entre palavras. */}
+            <p className="mt-3 h-29.25 overflow-y-auto rounded-lg border border-gray-300 p-3">
+              {meaning && (
+                <>
+                  <strong>Meaning:</strong> {meaning}
+                </>
+              )}
+            </p>
+          </div>
+
+          <div className="min-w-0">
+            <div className="flex flex-col items-start gap-2">
+              {currentQuestion.options.map((option, optionIndex) => {
+                const isSelected = selectedIndex === optionIndex;
+                const selectedCorrect = isSelected && option.isCorrect;
+                const selectedWrong = isSelected && !option.isCorrect;
+                const isAnswered =
+                  answeredWords.has(option.option.toLowerCase()) && !isSelected;
+
+                return (
+                  <div
+                    key={`${option.option}-${optionIndex}`}
+                    className={[
+                      "flex w-full gap-2 transition-opacity duration-200",
+                      isAnswered ? "opacity-45" : "",
+                    ]
+                      .filter(Boolean)
+                      .join(" ")}
+                  >
+                    <Audio
+                      asButton
+                      src={
+                        session
+                          ? ttsAudioUrl(option.option, {
+                              folder: dictionaryTtsFolder(option.option),
+                              name: ttsAudioName(option.option),
+                              kind: "word",
+                            })
+                          : ""
+                      }
+                      fallbackText={option.option}
+                      speechLang="en-US"
+                      ariaLabel={`Play ${option.option}`}
+                      wrapperClassName="shrink-0 size-14!"
+                    />
+                    <Button
+                      ariaLabel={`Choose ${option.option}`}
+                      pressed={isSelected}
+                      onClick={() => selectOption(optionIndex)}
+                      className={[
+                        "h-auto! flex-1! w-auto! min-w-0! justify-start! rounded-xl! p-[3px]! text-left! [&>span]:h-full! [&>span]:w-full! [&>span]:rounded-lg! [&>span]:px-4! [&>span]:py-3! [&>span>span]:w-full!",
+                        selectedCorrect
+                          ? "border-green-600! ring-2 ring-green-300"
+                          : selectedWrong
+                            ? "border-red-600! ring-2 ring-red-300"
+                            : "hover:brightness-[1.03]",
+                      ].join(" ")}
+                    >
+                      <span className="flex min-w-0 flex-1 items-center">
+                        <span>{option.option}</span>
+                      </span>
+                    </Button>
+                  </div>
+                );
+              })}
+            </div>
+
+            <span className="sr-only" aria-live="polite">
+              {selectedIndex !== null
+                ? isCorrect
+                  ? "Correct!"
+                  : "Try again."
+                : ""}
+            </span>
+          </div>
         </div>
       )}
     </section>

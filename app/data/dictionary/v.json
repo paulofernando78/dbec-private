@@ -1792,35 +1792,68 @@
       {
         "word": "vape",
         "phonetics": "/veɪp/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "to breathe in and out vapor from an electronic cigarette; the act of doing this",
-        "ptDefinition": "vaporizar; usar cigarro eletrônico; o ato de vaporizar",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of breathing in and out vapor from an electronic cigarette; an electronic cigarette",
+        "ptDefinition": "vape; ato de vaporizar; cigarro eletrônico",
         "examples": [
-          {
-            "enExample": "He started to vape after trying a friend's device.",
-            "ptExample": "Ele começou a vaporizar depois de experimentar o dispositivo de um amigo."
-          },
           {
             "enExample": "The shop sells different vape flavours.",
             "ptExample": "A loja vende diferentes sabores de vape."
           }
+        ],
+        "synonyms": [
+          "e-cigarette",
+          "vaporizer"
+        ]
+      },
+      {
+        "word": "vape",
+        "phonetics": "/veɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to breathe in and out vapor from an electronic cigarette",
+        "ptDefinition": "vaporizar; usar cigarro eletrônico",
+        "examples": [
+          {
+            "enExample": "He started to vape after trying a friend’s device.",
+            "ptExample": "Ele começou a vaporizar depois de experimentar o dispositivo de um amigo."
+          }
+        ],
+        "synonyms": [
+          "smoke",
+          "vaporize"
         ]
       },
       {
         "word": "vlog",
         "phonetics": "/vlɑːɡ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a video blog in which a person records parts of their life; to make such a video",
-        "ptDefinition": "vlog; blog em vídeo em que uma pessoa registra partes de sua vida; gravar um vlog",
+        "partOfSpeech": "noun",
+        "enDefinition": "a video blog in which a person records parts of their life",
+        "ptDefinition": "vlog; blog em vídeo em que uma pessoa registra partes de sua vida",
         "examples": [
           {
             "enExample": "She posted a vlog about her trip to Japan.",
             "ptExample": "Ela postou um vlog sobre a viagem dela ao Japão."
-          },
+          }
+        ],
+        "synonyms": [
+          "video blog"
+        ]
+      },
+      {
+        "word": "vlog",
+        "phonetics": "/vlɑːɡ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make such a video",
+        "ptDefinition": "gravar um vlog",
+        "examples": [
           {
             "enExample": "They vlog about cooking simple meals at home.",
             "ptExample": "Eles gravam vlogs sobre como cozinhar refeições simples em casa."
           }
+        ],
+        "synonyms": [
+          "record",
+          "film"
         ]
       },
       {

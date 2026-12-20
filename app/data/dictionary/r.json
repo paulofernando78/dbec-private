@@ -296,6 +296,24 @@
         ]
       },
       {
+        "word": "risk",
+        "phonetics": "/rɪsk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put something in danger of loss or harm; to take the chance of something bad happening",
+        "ptDefinition": "arriscar; pôr em risco; correr o risco de",
+        "examples": [
+          {
+            "enExample": "If you don’t wear a helmet, you risk serious injury.",
+            "ptExample": "Se você não usar capacete, corre o risco de sofrer ferimentos graves."
+          }
+        ],
+        "synonyms": [
+          "endanger",
+          "gamble",
+          "chance"
+        ]
+      },
+      {
         "word": "refrigeration",
         "phonetics": "/rɪˌfrɪdʒ.əˈreɪ.ʃən/",
         "partOfSpeech": "noun",
@@ -472,9 +490,50 @@
       {
         "word": "recall",
         "phonetics": "/rɪˈkɔːl/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to remember or bring information back into your mind; the ability or act of remembering something",
-        "ptDefinition": "lembrar; trazer uma informação de volta à mente; capacidade ou ato de recordar algo",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability or act of remembering something",
+        "ptDefinition": "capacidade ou ato de recordar algo; memória",
+        "examples": [
+          {
+            "enExample": "Her recall of the event was clear and detailed.",
+            "ptExample": "A memória dela sobre o evento era clara e detalhada."
+          }
+        ],
+        "synonyms": [
+          "memory",
+          "recollection",
+          "remembrance"
+        ],
+        "antonyms": [
+          "forgetfulness",
+          "amnesia"
+        ],
+        "seeAlso": [
+          "memory",
+          "remember",
+          "recollection",
+          "forget",
+          "memorize"
+        ],
+        "notes": [
+          {
+            "enNote": "Recall is often used in psychology and education to describe the ability to retrieve information from memory. As a noun, it refers to the act or power of remembering.",
+            "ptNote": "Recall é frequentemente usado em psicologia e educação para descrever a capacidade de recuperar informações da memória. Como substantivo, refere-se ao ato ou à capacidade de recordar."
+          }
+        ]
+      },
+      {
+        "word": "recall",
+        "phonetics": "/rɪˈkɔːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remember or bring information back into your mind",
+        "ptDefinition": "lembrar; recordar; trazer uma informação de volta à mente",
+        "imgs": [
+          {
+            "src": "recall.avif",
+            "alt": "a person recalling information from memory"
+          }
+        ],
         "examples": [
           {
             "enExample": "I can clearly recall my first day at school.",
@@ -507,12 +566,6 @@
           {
             "enNote": "Recall is often used in psychology and education to describe the ability to retrieve information from memory. As a noun, it refers to the act or power of remembering.",
             "ptNote": "Recall é frequentemente usado em psicologia e educação para descrever a capacidade de recuperar informações da memória. Como substantivo, refere-se ao ato ou à capacidade de recordar."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "recall.avif",
-            "alt": "a person recalling information from memory"
           }
         ]
       },
@@ -599,29 +652,48 @@
       {
         "word": "ring",
         "phonetics": "/rɪŋ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "noun: a small circular band, typically of metal, worn on a finger as jewelry; verb: to make a clear resonant or vibrating sound; to call by telephone",
-        "ptDefinition": "substantivo: uma pequena faixa circular, geralmente de metal, usada no dedo como joia; verbo: emitir um som claro e ressonante; telefonar para alguém",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small circular band, typically of metal, worn on a finger as jewelry",
+        "ptDefinition": "anel; pequena faixa circular, geralmente de metal, usada no dedo como joia",
         "examples": [
           {
             "enExample": "She wore a gold ring on her left hand.",
             "ptExample": "Ela usava um anel de ouro na mão esquerda."
-          },
-          {
-            "enExample": "The church bells ring every hour.",
-            "ptExample": "Os sinos da igreja tocam a cada hora."
-          },
-          {
-            "enExample": "I'll ring you later to discuss the details.",
-            "ptExample": "Eu vou te ligar mais tarde para discutir os detalhes."
           }
         ],
         "synonyms": [
           "band",
           "circle",
+          "jewelry"
+        ],
+        "seeAlso": [
+          "circle",
+          "jewelry",
           "call",
+          "bell"
+        ]
+      },
+      {
+        "word": "ring",
+        "phonetics": "/rɪŋ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make a clear resonant or vibrating sound; to call someone by telephone",
+        "ptDefinition": "tocar; soar; telefonar para alguém",
+        "examples": [
+          {
+            "enExample": "The church bells ring every hour.",
+            "ptExample": "Os sinos da igreja tocam a cada hora."
+          },
+          {
+            "enExample": "I’ll ring you later to discuss the details.",
+            "ptExample": "Eu vou te ligar mais tarde para discutir os detalhes."
+          }
+        ],
+        "synonyms": [
           "chime",
-          "sound"
+          "sound",
+          "call",
+          "phone"
         ],
         "antonyms": [
           "silence",
@@ -673,21 +745,13 @@
       {
         "word": "range",
         "phonetics": "/reɪndʒ/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "noun: a set of similar things or the distance between limits; verb: to vary within limits or to move freely across an area",
-        "ptDefinition": "substantivo: um conjunto de coisas semelhantes ou a distância entre limites; verbo: variar dentro de limites ou mover-se livremente por uma área",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of similar things or the distance between limits",
+        "ptDefinition": "conjunto de coisas semelhantes; variedade; distância entre limites; intervalo",
         "examples": [
           {
             "enExample": "The store sells a wide range of products.",
             "ptExample": "A loja vende uma ampla variedade de produtos."
-          },
-          {
-            "enExample": "Temperatures in the desert can range from very hot during the day to very cold at night.",
-            "ptExample": "As temperaturas no deserto podem variar de muito quentes durante o dia a muito frias à noite."
-          },
-          {
-            "enExample": "Deer range freely in the forest.",
-            "ptExample": "Os cervos andam livremente pela floresta."
           }
         ],
         "synonyms": [
@@ -708,8 +772,42 @@
         ],
         "notes": [
           {
-            "enNote": "As a noun, 'range' can refer to products, distances, mountains, or even a cooking stove. As a verb, it means to vary or to roam.",
-            "ptNote": "Como substantivo, 'range' pode se referir a produtos, distâncias, montanhas ou até um fogão. Como verbo, significa variar ou vagar."
+            "enNote": "As a noun, “range” can refer to products, distances, mountains, or even a cooking stove. As a verb, it means to vary or to roam.",
+            "ptNote": "Como substantivo, “range” pode se referir a produtos, distâncias, montanhas ou até um fogão. Como verbo, significa variar ou vagar."
+          }
+        ]
+      },
+      {
+        "word": "range",
+        "phonetics": "/reɪndʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to vary within limits or to move freely across an area",
+        "ptDefinition": "variar dentro de limites ou mover-se livremente por uma área",
+        "examples": [
+          {
+            "enExample": "Temperatures in the desert can range from very hot during the day to very cold at night.",
+            "ptExample": "As temperaturas no deserto podem variar de muito quentes durante o dia a muito frias à noite."
+          },
+          {
+            "enExample": "Deer range freely in the forest.",
+            "ptExample": "Os cervos andam livremente pela floresta."
+          }
+        ],
+        "synonyms": [
+          "vary",
+          "extend",
+          "roam",
+          "wander"
+        ],
+        "seeAlso": [
+          "scope",
+          "extent",
+          "spectrum"
+        ],
+        "notes": [
+          {
+            "enNote": "As a noun, “range” can refer to products, distances, mountains, or even a cooking stove. As a verb, it means to vary or to roam.",
+            "ptNote": "Como substantivo, “range” pode se referir a produtos, distâncias, montanhas ou até um fogão. Como verbo, significa variar ou vagar."
           }
         ]
       },
@@ -741,12 +839,42 @@
       {
         "word": "ramble",
         "phonetics": "/ˈræm.bəl/",
-        "partOfSpeech": "verb / noun",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long walk for pleasure, especially in the countryside without a fixed route; a confused or aimless talk or piece of writing",
+        "ptDefinition": "caminhada sem rumo; passeio pelo campo; fala ou texto confuso e sem foco",
+        "examples": [
+          {
+            "enExample": "We went for a long ramble through the hills.",
+            "ptExample": "Fizemos uma longa caminhada sem rumo pelas colinas."
+          }
+        ],
+        "synonyms": [
+          "stroll",
+          "walk",
+          "wander",
+          "digression"
+        ],
+        "seeAlso": [
+          "digress",
+          "meander",
+          "stray"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, “ramble” can refer to both speech and walking; context determines the meaning.",
+            "ptNote": "Como verbo, “ramble” pode se referir tanto à fala quanto à caminhada; o contexto determina o significado."
+          }
+        ]
+      },
+      {
+        "word": "ramble",
+        "phonetics": "/ˈræm.bəl/",
+        "partOfSpeech": "verb",
         "enDefinition": "to talk or write in a confused or aimless way, often going off topic; to walk for pleasure, especially in the countryside without a fixed route",
         "ptDefinition": "falar ou escrever de forma confusa ou sem foco, frequentemente desviando do assunto; caminhar por prazer, especialmente no campo, sem rota definida",
         "examples": [
           {
-            "enExample": "He tends to ramble when he's nervous, making it hard to follow his point.",
+            "enExample": "He tends to ramble when he’s nervous, making it hard to follow his point.",
             "ptExample": "Ele tende a divagar quando está nervoso, tornando difícil entender seu ponto."
           },
           {
@@ -772,8 +900,8 @@
         ],
         "notes": [
           {
-            "enNote": "As a verb, 'ramble' can refer to both speech and walking; context determines the meaning.",
-            "ptNote": "Como verbo, 'ramble' pode se referir tanto à fala quanto à caminhada; o contexto determina o significado."
+            "enNote": "As a verb, “ramble” can refer to both speech and walking; context determines the meaning.",
+            "ptNote": "Como verbo, “ramble” pode se referir tanto à fala quanto à caminhada; o contexto determina o significado."
           }
         ]
       },
@@ -4198,12 +4326,41 @@
             "ptExample": "A escola guarda um registro das notas de cada aluno."
           }
         ],
-        "synonyms": ["best result", "note"],
+        "synonyms": [
+          "best result",
+          "note"
+        ],
         "notes": [
           {
             "enNote": "The noun is /ˈrek.ɚd/ with stress on the first syllable; the verb is /rɪˈkɔːrd/.",
             "ptNote": "O substantivo é /ˈrek.ɚd/, com acento na primeira sílaba; o verbo é /rɪˈkɔːrd/."
           }
+        ]
+      },
+      {
+        "word": "record",
+        "phonetics": "/rɪˈkɔːrd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to write down or save information for future use; to store sound or video",
+        "ptDefinition": "registrar; anotar; gravar",
+        "examples": [
+          {
+            "enExample": "The nurse recorded the patient’s temperature.",
+            "ptExample": "A enfermeira registrou a temperatura do paciente."
+          },
+          {
+            "enExample": "They recorded a new song in the studio.",
+            "ptExample": "Eles gravaram uma nova música no estúdio."
+          }
+        ],
+        "synonyms": [
+          "write down",
+          "register",
+          "tape"
+        ],
+        "antonyms": [
+          "erase",
+          "delete"
         ]
       },
       {
@@ -5423,13 +5580,41 @@
             "ptExample": "Os rebeldes assumiram o controle da cidade do norte."
           }
         ],
-        "synonyms": ["revolutionary", "insurgent"],
-        "seeAlso": ["rebellion", "protest"],
+        "synonyms": [
+          "revolutionary",
+          "insurgent"
+        ],
+        "seeAlso": [
+          "rebellion",
+          "protest"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “rebel” has the stress on the first syllable; the verb is /rɪˈbel/.",
             "ptNote": "Como substantivo, “rebel” tem a tônica na primeira sílaba; o verbo é /rɪˈbel/."
           }
+        ]
+      },
+      {
+        "word": "rebel",
+        "phonetics": "/rɪˈbel/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fight against a government, leader, or rules; to refuse to obey",
+        "ptDefinition": "rebelar-se; revoltar-se; desobedecer",
+        "examples": [
+          {
+            "enExample": "Many students rebelled against the strict new rules.",
+            "ptExample": "Muitos alunos se rebelaram contra as novas regras rigorosas."
+          }
+        ],
+        "synonyms": [
+          "revolt",
+          "resist",
+          "defy"
+        ],
+        "antonyms": [
+          "obey",
+          "submit"
         ]
       },
       {
@@ -7114,18 +7299,36 @@
       {
         "word": "retweet",
         "phonetics": "/ˌriːˈtwiːt/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "to share another user's post again on X, formerly Twitter; an instance of this",
-        "ptDefinition": "retweet; republicar a postagem de outro usuário no X, antigo Twitter; uma republicação",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instance of sharing another user’s post again on X, formerly Twitter",
+        "ptDefinition": "retweet; republicação da postagem de outro usuário no X, antigo Twitter",
         "examples": [
-          {
-            "enExample": "She retweeted the announcement so her friends would see it.",
-            "ptExample": "Ela repostou o anúncio para que os amigos vissem."
-          },
           {
             "enExample": "The post received thousands of retweets in one day.",
             "ptExample": "A postagem recebeu milhares de retweets em um dia."
           }
+        ],
+        "synonyms": [
+          "repost",
+          "share"
+        ]
+      },
+      {
+        "word": "retweet",
+        "phonetics": "/ˌriːˈtwiːt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to share another user’s post again on X, formerly Twitter",
+        "ptDefinition": "retweetar; republicar a postagem de outro usuário no X, antigo Twitter",
+        "examples": [
+          {
+            "enExample": "She retweeted the announcement so her friends would see it.",
+            "ptExample": "Ela repostou o anúncio para que os amigos vissem."
+          }
+        ],
+        "synonyms": [
+          "repost",
+          "share",
+          "forward"
         ]
       }
     ]

@@ -161,14 +161,10 @@
       {
         "word": "watch",
         "phonetics": "/wɑːtʃ/",
-        "partOfSpeech": "verb / noun",
-        "enDefinition": "Verb: to look at or observe attentively over a period of time; to monitor. Noun: a small timepiece worn typically on the wrist; the act of observing.",
-        "ptDefinition": "Verbo: olhar ou observar atentamente por um período de tempo; monitorar. Substantivo: um pequeno relógio geralmente usado no pulso; o ato de observar.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small timepiece worn typically on the wrist; the act of observing or keeping guard",
+        "ptDefinition": "relógio de pulso; ato de observar; vigia",
         "examples": [
-          {
-            "enExample": "She likes to watch movies on weekends.",
-            "ptExample": "Ela gosta de assistir filmes nos finais de semana."
-          },
           {
             "enExample": "He checked his watch to see the time.",
             "ptExample": "Ele olhou para o relógio para ver as horas."
@@ -179,10 +175,41 @@
           }
         ],
         "synonyms": [
+          "timepiece",
+          "wristwatch",
+          "guard",
+          "lookout"
+        ],
+        "seeAlso": [
+          "look",
+          "see",
+          "view",
+          "clock"
+        ],
+        "notes": [
+          {
+            "enNote": "As a verb, “watch” often implies paying close attention for a period of time. As a noun, it refers to a device for telling time or the act of keeping guard.",
+            "ptNote": "Como verbo, “watch” geralmente implica prestar atenção por um período de tempo. Como substantivo, refere-se a um dispositivo para marcar o tempo ou ao ato de vigiar."
+          }
+        ]
+      },
+      {
+        "word": "watch",
+        "phonetics": "/wɑːtʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look at or observe attentively over a period of time; to monitor",
+        "ptDefinition": "olhar ou observar atentamente por um período de tempo; assistir; monitorar",
+        "examples": [
+          {
+            "enExample": "She likes to watch movies on weekends.",
+            "ptExample": "Ela gosta de assistir filmes nos finais de semana."
+          }
+        ],
+        "synonyms": [
           "observe",
           "monitor",
           "look at",
-          "timepiece"
+          "view"
         ],
         "antonyms": [
           "ignore",
@@ -197,8 +224,8 @@
         ],
         "notes": [
           {
-            "enNote": "As a verb, 'watch' often implies paying close attention for a period of time. As a noun, it refers to a device for telling time or the act of keeping guard.",
-            "ptNote": "Como verbo, 'watch' geralmente implica prestar atenção por um período de tempo. Como substantivo, refere-se a um dispositivo para marcar o tempo ou ao ato de vigiar."
+            "enNote": "As a verb, “watch” often implies paying close attention for a period of time. As a noun, it refers to a device for telling time or the act of keeping guard.",
+            "ptNote": "Como verbo, “watch” geralmente implica prestar atenção por um período de tempo. Como substantivo, refere-se a um dispositivo para marcar o tempo ou ao ato de vigiar."
           }
         ]
       },
@@ -316,9 +343,9 @@
       {
         "word": "patch",
         "phonetics": "/pætʃ/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "Noun: a small piece of material used to mend or cover a hole; a small area that is different from the surrounding area. Verb: to mend or cover a hole with a piece of material.",
-        "ptDefinition": "Substantivo: um pequeno pedaço de material usado para remendar ou cobrir um buraco; uma pequena área diferente do entorno. Verbo: remendar ou cobrir um buraco com um pedaço de material.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of material used to mend or cover a hole; a small area that is different from the surrounding area; a software update that fixes a bug",
+        "ptDefinition": "remendo; retalho; pequena área diferente do entorno; atualização de software que corrige um erro",
         "examples": [
           {
             "enExample": "She sewed a patch onto her torn jeans.",
@@ -329,19 +356,47 @@
             "ptExample": "O jardim tinha um canteiro de flores coloridas."
           },
           {
-            "enExample": "He patched the hole in the roof before the rain came.",
-            "ptExample": "Ele remendou o buraco no telhado antes da chuva chegar."
-          },
-          {
             "enExample": "The software company released a patch to fix the security bug.",
             "ptExample": "A empresa de software lançou uma atualização para corrigir o bug de segurança."
           }
         ],
         "synonyms": [
-          "mend, repair, fix, piece, area"
+          "piece",
+          "area",
+          "plot",
+          "update",
+          "fix"
+        ],
+        "seeAlso": "mend, fix, repair",
+        "notes": [
+          {
+            "enNote": "Can refer to physical material, areas of land, or software updates.",
+            "ptNote": "Pode se referir a material físico, áreas de terra ou atualizações de software."
+          }
+        ]
+      },
+      {
+        "word": "patch",
+        "phonetics": "/pætʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to mend or cover a hole with a piece of material; to repair or fix something, especially software",
+        "ptDefinition": "remendar ou cobrir um buraco com um pedaço de material; corrigir ou consertar algo, especialmente software",
+        "examples": [
+          {
+            "enExample": "He patched the hole in the roof before the rain came.",
+            "ptExample": "Ele remendou o buraco no telhado antes da chuva chegar."
+          }
+        ],
+        "synonyms": [
+          "mend",
+          "repair",
+          "fix",
+          "cover"
         ],
         "antonyms": [
-          "tear, damage, break"
+          "tear",
+          "damage",
+          "break"
         ],
         "seeAlso": "mend, fix, repair",
         "notes": [
@@ -497,33 +552,82 @@
       {
         "word": "while",
         "phonetics": "/waɪl/",
-        "partOfSpeech": "conjunction, noun, verb",
-        "enDefinition": "As a conjunction: during the time that; although; whereas. As a noun: a short time. As a verb (rare/archaic): to spend time in a leisurely way.",
-        "ptDefinition": "Como conjunção: durante o tempo em que; embora; ao passo que. Como substantivo: um curto período de tempo. Como verbo (raro/arcaico): passar o tempo de forma agradável.",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short period of time",
+        "ptDefinition": "um curto período de tempo; algum tempo",
         "examples": [
-          {
-            "enExample": "She was reading while he cooked dinner.",
-            "ptExample": "Ela estava lendo enquanto ele preparava o jantar."
-          },
           {
             "enExample": "It’s been a while since we last met.",
             "ptExample": "Faz um tempo desde a última vez que nos encontramos."
-          },
-          {
-            "enExample": "He whiled away the afternoon by listening to music.",
-            "ptExample": "Ele passou a tarde ouvindo música."
           }
         ],
         "synonyms": [
-          "during, although, whereas, time, moment"
+          "time",
+          "period",
+          "spell"
         ],
         "seeAlso": [
           "meanwhile, worthwhile, awhile"
         ],
         "notes": [
           {
-            "enNote": "‘While’ as a conjunction is very common in both spoken and written English. The noun form usually appears with 'a' (e.g., 'a while').",
-            "ptNote": "‘While’ como conjunção é muito comum no inglês falado e escrito. A forma substantiva geralmente aparece com o artigo 'a' (ex.: 'a while')."
+            "enNote": "‘While’ as a conjunction is very common in both spoken and written English. The noun form usually appears with “a” (e.g., “a while”).",
+            "ptNote": "‘While’ como conjunção é muito comum no inglês falado e escrito. A forma substantiva geralmente aparece com o artigo “a” (ex.: “a while”)."
+          }
+        ]
+      },
+      {
+        "word": "while",
+        "phonetics": "/waɪl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to spend time in a leisurely way (rare or archaic)",
+        "ptDefinition": "passar o tempo de forma agradável (raro ou arcaico)",
+        "examples": [
+          {
+            "enExample": "He whiled away the afternoon by listening to music.",
+            "ptExample": "Ele passou a tarde ouvindo música."
+          }
+        ],
+        "synonyms": [
+          "spend",
+          "pass",
+          "linger"
+        ],
+        "seeAlso": [
+          "meanwhile, worthwhile, awhile"
+        ],
+        "notes": [
+          {
+            "enNote": "‘While’ as a conjunction is very common in both spoken and written English. The noun form usually appears with “a” (e.g., “a while”).",
+            "ptNote": "‘While’ como conjunção é muito comum no inglês falado e escrito. A forma substantiva geralmente aparece com o artigo “a” (ex.: “a while”)."
+          }
+        ]
+      },
+      {
+        "word": "while",
+        "phonetics": "/waɪl/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "during the time that; although; whereas",
+        "ptDefinition": "enquanto; durante o tempo em que; embora; ao passo que",
+        "examples": [
+          {
+            "enExample": "She was reading while he cooked dinner.",
+            "ptExample": "Ela estava lendo enquanto ele preparava o jantar."
+          }
+        ],
+        "synonyms": [
+          "during",
+          "although",
+          "whereas",
+          "as"
+        ],
+        "seeAlso": [
+          "meanwhile, worthwhile, awhile"
+        ],
+        "notes": [
+          {
+            "enNote": "‘While’ as a conjunction is very common in both spoken and written English. The noun form usually appears with “a” (e.g., “a while”).",
+            "ptNote": "‘While’ como conjunção é muito comum no inglês falado e escrito. A forma substantiva geralmente aparece com o artigo “a” (ex.: “a while”)."
           }
         ]
       },
@@ -665,24 +769,55 @@
       {
         "word": "wiped out",
         "phonetics": "/waɪpt aʊt/",
-        "partOfSpeech": "adjective / phrasal verb",
-        "enDefinition": "extremely tired or exhausted; completely destroyed or defeated",
-        "ptDefinition": "extremamente cansado ou exausto; completamente destruído ou derrotado",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to destroy or remove something completely; to make someone very tired",
+        "ptDefinition": "eliminar completamente; destruir; exaurir",
         "examples": [
           {
-            "enExample": "After the marathon, I was completely wiped out.",
-            "ptExample": "Depois da maratona, eu estava completamente exausto."
-          },
-          {
-            "enExample": "The company's profits were wiped out by the recent crisis.",
+            "enExample": "The company’s profits were wiped out by the recent crisis.",
             "ptExample": "Os lucros da empresa foram completamente eliminados pela recente crise."
           }
         ],
         "synonyms": [
-          "exhausted, drained, defeated"
+          "destroy",
+          "eliminate",
+          "exhaust"
         ],
         "antonyms": [
-          "energized, refreshed, victorious"
+          "create",
+          "restore",
+          "refresh"
+        ],
+        "seeAlso": [
+          "burned out, worn out"
+        ],
+        "notes": [
+          {
+            "enNote": "Used informally to express extreme fatigue or total loss.",
+            "ptNote": "Usado informalmente para expressar fadiga extrema ou perda total."
+          }
+        ]
+      },
+      {
+        "word": "wiped out",
+        "phonetics": "/waɪpt aʊt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely tired or exhausted",
+        "ptDefinition": "exausto; extremamente cansado",
+        "examples": [
+          {
+            "enExample": "After the marathon, I was completely wiped out.",
+            "ptExample": "Depois da maratona, eu estava completamente exausto."
+          }
+        ],
+        "synonyms": [
+          "exhausted",
+          "drained",
+          "tired out"
+        ],
+        "antonyms": [
+          "energized",
+          "refreshed"
         ],
         "seeAlso": [
           "burned out, worn out"
@@ -1069,6 +1204,42 @@
       {
         "word": "well",
         "phonetics": "/wɛl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a deep hole dug in the ground to get water or oil",
+        "ptDefinition": "poço (de água ou petróleo)",
+        "examples": [
+          {
+            "enExample": "The village gets its water from an old well.",
+            "ptExample": "A vila obtém água de um poço antigo."
+          }
+        ],
+        "synonyms": [
+          "water hole",
+          "shaft",
+          "spring"
+        ]
+      },
+      {
+        "word": "well",
+        "phonetics": "/wɛl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to rise up or flow out, especially of water or tears from a strong feeling",
+        "ptDefinition": "brotar; aflorar; jorrar (lágrimas)",
+        "examples": [
+          {
+            "enExample": "Tears welled in her eyes as she read the letter.",
+            "ptExample": "Lágrimas brotaram nos olhos dela ao ler a carta."
+          }
+        ],
+        "synonyms": [
+          "rise",
+          "flow",
+          "surge"
+        ]
+      },
+      {
+        "word": "well",
+        "phonetics": "/wɛl/",
         "partOfSpeech": "adverb",
         "enDefinition": "in a good or satisfactory way",
         "ptDefinition": "de uma maneira boa ou satisfatória",
@@ -1101,6 +1272,45 @@
             "enNote": "The word 'well' can also be used as an adjective, noun, interjection, and verb, depending on the context.",
             "ptNote": "A palavra 'well' também pode ser usada como adjetivo, substantivo, interjeição e verbo, dependendo do contexto."
           }
+        ]
+      },
+      {
+        "word": "well",
+        "phonetics": "/wɛl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "healthy; in good condition",
+        "ptDefinition": "bem; saudável; em boas condições",
+        "examples": [
+          {
+            "enExample": "She is not feeling well today.",
+            "ptExample": "Ela não está se sentindo bem hoje."
+          }
+        ],
+        "synonyms": [
+          "healthy",
+          "fine",
+          "fit"
+        ],
+        "antonyms": [
+          "ill",
+          "sick"
+        ]
+      },
+      {
+        "word": "well",
+        "phonetics": "/wɛl/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "used to express surprise, relief, or to begin a conversation",
+        "ptDefinition": "bem...; ué!; ora...",
+        "examples": [
+          {
+            "enExample": "Well, I didn’t expect to see you here!",
+            "ptExample": "Bem, eu não esperava ver você aqui!"
+          }
+        ],
+        "synonyms": [
+          "so",
+          "hmm"
         ]
       },
       {
@@ -3761,16 +3971,44 @@
       {
         "word": "whichever",
         "phonetics": "/wɪtʃˈev.ɚ/",
-        "partOfSpeech": "determiner / pronoun",
+        "partOfSpeech": "determiner",
         "enDefinition": "any one of a group, no matter which",
-        "ptDefinition": "qualquer que seja; o que preferir",
+        "ptDefinition": "qualquer; qualquer que seja",
         "examples": [
           {
             "enExample": "Choose whichever colour you prefer.",
             "ptExample": "Escolha qualquer cor que você preferir."
           }
         ],
-        "seeAlso": ["which", "whatever"]
+        "synonyms": [
+          "any",
+          "whatever"
+        ],
+        "seeAlso": [
+          "which",
+          "whatever"
+        ]
+      },
+      {
+        "word": "whichever",
+        "phonetics": "/wɪtʃˈev.ɚ/",
+        "partOfSpeech": "pronoun",
+        "enDefinition": "the one or ones chosen from a group, no matter which",
+        "ptDefinition": "qualquer um; aquele que preferir",
+        "examples": [
+          {
+            "enExample": "You can take whichever you like.",
+            "ptExample": "Você pode levar o que preferir."
+          }
+        ],
+        "synonyms": [
+          "anyone",
+          "whatever"
+        ],
+        "seeAlso": [
+          "which",
+          "whatever"
+        ]
       }
     ]
   },
@@ -4554,18 +4792,42 @@
       {
         "word": "wo",
         "phonetics": "/woʊ/",
-        "partOfSpeech": "noun, interjection",
-        "enDefinition": "an old spelling of woe, meaning great sadness or trouble; also a command used to stop a horse",
-        "ptDefinition": "grafia antiga de woe (tristeza, aflição); também uma ordem para parar um cavalo",
+        "partOfSpeech": "noun",
+        "enDefinition": "an old spelling of woe, meaning great sadness or trouble",
+        "ptDefinition": "grafia antiga de woe (tristeza, aflição, sofrimento)",
         "examples": [
           {
             "enExample": "The poem is full of wo and sorrow.",
             "ptExample": "O poema está cheio de dor e tristeza."
-          },
+          }
+        ],
+        "synonyms": [
+          "woe",
+          "sorrow",
+          "misery"
+        ],
+        "notes": [
+          {
+            "enNote": "Archaic. The horse command survives today as whoa.",
+            "ptNote": "Arcaica. A ordem para o cavalo sobrevive hoje como whoa."
+          }
+        ]
+      },
+      {
+        "word": "wo",
+        "phonetics": "/woʊ/",
+        "partOfSpeech": "interjection",
+        "enDefinition": "a command used to stop a horse",
+        "ptDefinition": "interjeição usada para parar um cavalo",
+        "examples": [
           {
             "enExample": "The driver shouted “wo” to stop the horse.",
             "ptExample": "O condutor gritou “wo” para parar o cavalo."
           }
+        ],
+        "synonyms": [
+          "whoa",
+          "stop"
         ],
         "notes": [
           {

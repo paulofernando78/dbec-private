@@ -81,17 +81,13 @@
       {
         "word": "patent",
         "phonetics": "/ˈpæt.ənt/",
-        "partOfSpeech": "noun, adjective, verb",
-        "enDefinition": "An official legal right that protects an invention; as an adjective, it can describe something protected by such a right or something clearly evident; as a verb, it means to obtain legal protection for an invention.",
-        "ptDefinition": "Direito legal oficial que protege uma invenção; como adjetivo, pode indicar algo protegido por esse direito ou algo evidente; como verbo, significa obter proteção legal para uma invenção.",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official legal right that protects an invention",
+        "ptDefinition": "patente; direito legal oficial que protege uma invenção",
         "examples": [
           {
             "enExample": "The inventor received a patent for the new machine.",
             "ptExample": "O inventor recebeu uma patente pela nova máquina."
-          },
-          {
-            "enExample": "Many patent medicines were promoted with exaggerated claims.",
-            "ptExample": "Muitos medicamentos patenteados eram promovidos com alegações exageradas."
           }
         ],
         "synonyms": [
@@ -114,11 +110,79 @@
             "enNote": "Historically, the expression “patent medicine” referred to commercially promoted remedies with secret or proprietary formulas. Many were not protected by actual patents.",
             "ptNote": "Historicamente, a expressão “patent medicine” designava medicamentos comerciais promovidos como fórmulas secretas ou exclusivas. Muitos não eram protegidos por patentes verdadeiras."
           }
+        ]
+      },
+      {
+        "word": "patent",
+        "phonetics": "/ˈpæt.ənt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to obtain legal protection for an invention",
+        "ptDefinition": "patentear; obter proteção legal para uma invenção",
+        "examples": [
+          {
+            "enExample": "The company plans to patent its new battery design.",
+            "ptExample": "A empresa planeja patentear o projeto de sua nova bateria."
+          }
         ],
+        "synonyms": [
+          "license",
+          "register",
+          "protect"
+        ],
+        "antonyms": [
+          "unprotect",
+          "abandon"
+        ],
+        "seeAlso": [
+          "invention",
+          "trademark",
+          "copyright",
+          "patent medicine"
+        ],
+        "notes": [
+          {
+            "enNote": "Historically, the expression “patent medicine” referred to commercially promoted remedies with secret or proprietary formulas. Many were not protected by actual patents.",
+            "ptNote": "Historicamente, a expressão “patent medicine” designava medicamentos comerciais promovidos como fórmulas secretas ou exclusivas. Muitos não eram protegidos por patentes verdadeiras."
+          }
+        ]
+      },
+      {
+        "word": "patent",
+        "phonetics": "/ˈpæt.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "protected by a patent, or clearly evident; used in the historical term “patent medicine”",
+        "ptDefinition": "patenteado; protegido por patente; evidente; usado na expressão histórica “patent medicine”",
         "imgs": [
           {
             "src": "patent-1.avif",
             "alt": "A Victorian-style advertisement showing a traveling medicine seller, tonic bottles, exaggerated health claims, customer testimonials, an exclusive-formula seal, and a registration certificate."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "Many patent medicines were promoted with exaggerated claims.",
+            "ptExample": "Muitos medicamentos patenteados eram promovidos com alegações exageradas."
+          }
+        ],
+        "synonyms": [
+          "licensed",
+          "protected",
+          "evident"
+        ],
+        "antonyms": [
+          "unprotected",
+          "unpatented"
+        ],
+        "seeAlso": [
+          "invention",
+          "trademark",
+          "copyright",
+          "patent medicine"
+        ],
+        "notes": [
+          {
+            "enNote": "Historically, the expression “patent medicine” referred to commercially promoted remedies with secret or proprietary formulas. Many were not protected by actual patents.",
+            "ptNote": "Historicamente, a expressão “patent medicine” designava medicamentos comerciais promovidos como fórmulas secretas ou exclusivas. Muitos não eram protegidos por patentes verdadeiras."
           }
         ]
       },
@@ -348,6 +412,23 @@
             "enNote": "‘Perfume’ can also be used as a verb meaning to fill something with a pleasant smell.",
             "ptNote": "‘Perfume’ também pode ser usado como verbo, significando perfumar algo."
           }
+        ]
+      },
+      {
+        "word": "perfume",
+        "phonetics": "/pɚˈfjuːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fill something with a pleasant smell",
+        "ptDefinition": "perfumar; deixar perfumado",
+        "examples": [
+          {
+            "enExample": "The flowers perfumed the whole room.",
+            "ptExample": "As flores perfumaram o quarto inteiro."
+          }
+        ],
+        "synonyms": [
+          "scent",
+          "freshen"
         ]
       },
       {
@@ -612,26 +693,55 @@
       {
         "word": "peel",
         "phonetics": "/piːl/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "Verb: to remove the outer covering or skin of a fruit, vegetable, or other object. Noun: the outer covering or skin of certain fruits or vegetables.",
-        "ptDefinition": "Verbo: remover a casca ou pele de uma fruta, vegetal ou outro objeto. Substantivo: a casca ou pele de certas frutas ou vegetais.",
+        "partOfSpeech": "noun",
+        "enDefinition": "the outer covering or skin of certain fruits or vegetables",
+        "ptDefinition": "casca ou pele de certas frutas ou vegetais",
         "examples": [
-          {
-            "enExample": "Can you peel the potatoes for dinner?",
-            "ptExample": "Você pode descascar as batatas para o jantar?"
-          },
           {
             "enExample": "Orange peel is often used in cakes.",
             "ptExample": "A casca de laranja é frequentemente usada em bolos."
           }
         ],
-        "synonyms": "strip, skin, flay",
-        "antonyms": "cover, coat",
+        "synonyms": [
+          "skin",
+          "rind",
+          "zest"
+        ],
         "seeAlso": "peeler, peeling",
         "notes": [
           {
-            "enNote": "Commonly used for fruits and vegetables, but also metaphorically (e.g., 'peel away layers of an onion').",
-            "ptNote": "Usado comumente para frutas e vegetais, mas também de forma metafórica (ex.: 'retirar camadas como de uma cebola')."
+            "enNote": "Commonly used for fruits and vegetables, but also metaphorically (e.g., “peel away layers of an onion”).",
+            "ptNote": "Usado comumente para frutas e vegetais, mas também de forma metafórica (ex.: “retirar camadas como de uma cebola”)."
+          }
+        ]
+      },
+      {
+        "word": "peel",
+        "phonetics": "/piːl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove the outer covering or skin of a fruit, vegetable, or other object",
+        "ptDefinition": "descascar; remover a casca ou pele de uma fruta, vegetal ou outro objeto",
+        "examples": [
+          {
+            "enExample": "Can you peel the potatoes for dinner?",
+            "ptExample": "Você pode descascar as batatas para o jantar?"
+          }
+        ],
+        "synonyms": [
+          "pare",
+          "strip",
+          "skin",
+          "flay"
+        ],
+        "antonyms": [
+          "cover",
+          "coat"
+        ],
+        "seeAlso": "peeler, peeling",
+        "notes": [
+          {
+            "enNote": "Commonly used for fruits and vegetables, but also metaphorically (e.g., “peel away layers of an onion”).",
+            "ptNote": "Usado comumente para frutas e vegetais, mas também de forma metafórica (ex.: “retirar camadas como de uma cebola”)."
           }
         ]
       },
@@ -3744,6 +3854,24 @@
       },
       {
         "word": "permit",
+        "phonetics": "/ˈpɚ.mɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an official document that allows you to do something",
+        "ptDefinition": "licença; autorização; permissão",
+        "examples": [
+          {
+            "enExample": "You need a permit to park in this area.",
+            "ptExample": "Você precisa de uma licença para estacionar nesta área."
+          }
+        ],
+        "synonyms": [
+          "license",
+          "authorization",
+          "pass"
+        ]
+      },
+      {
+        "word": "permit",
         "phonetics": "/pɚˈmɪt/",
         "partOfSpeech": "verb",
         "enDefinition": "to officially allow someone to do something",
@@ -3754,9 +3882,18 @@
             "ptExample": "O museu não permite que visitantes tirem fotos."
           }
         ],
-        "synonyms": ["allow", "let", "authorize"],
-        "antonyms": ["forbid", "ban"],
-        "seeAlso": ["permission"],
+        "synonyms": [
+          "allow",
+          "let",
+          "authorize"
+        ],
+        "antonyms": [
+          "forbid",
+          "ban"
+        ],
+        "seeAlso": [
+          "permission"
+        ],
         "notes": [
           {
             "enNote": "The verb is stressed at the end (/pɚˈmɪt/); the noun is stressed first (/ˈpɚ.mɪt/).",
@@ -4328,21 +4465,46 @@
       {
         "word": "plan",
         "phonetics": "/plæn/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a set of things you will do to reach a goal, or to decide them",
-        "ptDefinition": "plano; planejar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of things you will do to reach a goal",
+        "ptDefinition": "plano; conjunto de coisas que você fará para alcançar um objetivo",
         "examples": [
           {
             "enExample": "Our plan is to leave before six in the morning.",
             "ptExample": "Nosso plano é sair antes das seis da manhã."
-          },
+          }
+        ],
+        "synonyms": [
+          "scheme",
+          "strategy",
+          "program",
+          "design"
+        ],
+        "seeAlso": [
+          "planning"
+        ]
+      },
+      {
+        "word": "plan",
+        "phonetics": "/plæn/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to decide what you will do to reach a goal",
+        "ptDefinition": "planejar; decidir o que fazer para alcançar um objetivo",
+        "examples": [
           {
             "enExample": "They plan to open a small café next year.",
             "ptExample": "Eles planejam abrir um pequeno café no ano que vem."
           }
         ],
-        "synonyms": ["scheme", "strategy", "program"],
-        "seeAlso": ["planning"]
+        "synonyms": [
+          "arrange",
+          "organize",
+          "intend",
+          "scheme"
+        ],
+        "seeAlso": [
+          "planning"
+        ]
       },
       {
         "word": "planet",
@@ -4381,21 +4543,50 @@
       {
         "word": "plant",
         "phonetics": "/plænt/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a living thing that grows in soil, or to put a seed in the ground",
-        "ptDefinition": "planta; plantar",
+        "partOfSpeech": "noun",
+        "enDefinition": "a living thing that grows in soil",
+        "ptDefinition": "planta; ser vivo que cresce no solo",
         "examples": [
           {
             "enExample": "I water the plants on the balcony every morning.",
             "ptExample": "Eu rego as plantas da varanda toda manhã."
-          },
+          }
+        ],
+        "synonyms": [
+          "flower",
+          "vegetation",
+          "greenery"
+        ],
+        "seeAlso": [
+          "tree",
+          "garden"
+        ]
+      },
+      {
+        "word": "plant",
+        "phonetics": "/plænt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put a seed or young plant in the ground",
+        "ptDefinition": "plantar; colocar uma semente ou muda na terra",
+        "examples": [
           {
             "enExample": "They planted a mango tree behind the house.",
             "ptExample": "Eles plantaram um pé de manga atrás da casa."
           }
         ],
-        "synonyms": ["flower", "vegetation"],
-        "seeAlso": ["tree", "garden"]
+        "synonyms": [
+          "sow",
+          "seed",
+          "grow"
+        ],
+        "antonyms": [
+          "pull up",
+          "uproot"
+        ],
+        "seeAlso": [
+          "tree",
+          "garden"
+        ]
       },
       {
         "word": "plastic",
@@ -5272,21 +5463,52 @@
       {
         "word": "post",
         "phonetics": "/poʊst/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "letters and packages sent by mail, or to put something online",
-        "ptDefinition": "correio; correspondência; postar",
+        "partOfSpeech": "noun",
+        "enDefinition": "letters and packages sent by mail",
+        "ptDefinition": "correspondência; cartas e encomendas enviadas pelo correio",
         "examples": [
           {
             "enExample": "The post arrives at our street before ten.",
             "ptExample": "A correspondência chega à nossa rua antes das dez."
-          },
+          }
+        ],
+        "synonyms": [
+          "mail",
+          "letters",
+          "correspondence"
+        ],
+        "seeAlso": [
+          "post office",
+          "letter"
+        ],
+        "notes": [
+          {
+            "enNote": "British English uses “post” for mail; American English usually says “mail”.",
+            "ptNote": "O inglês britânico usa “post” para correspondência; o americano costuma dizer “mail”."
+          }
+        ]
+      },
+      {
+        "word": "post",
+        "phonetics": "/poʊst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put something online",
+        "ptDefinition": "publicar; postar algo na internet",
+        "examples": [
           {
             "enExample": "She posted the photos on her profile.",
             "ptExample": "Ela postou as fotos no perfil dela."
           }
         ],
-        "synonyms": ["mail", "publish"],
-        "seeAlso": ["post office", "letter"],
+        "synonyms": [
+          "publish",
+          "upload",
+          "share"
+        ],
+        "seeAlso": [
+          "post office",
+          "letter"
+        ],
         "notes": [
           {
             "enNote": "British English uses “post” for mail; American English usually says “mail”.",
@@ -5546,22 +5768,54 @@
       {
         "word": "praise",
         "phonetics": "/preɪz/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to say that someone or something is good, or words that do this",
-        "ptDefinition": "elogiar; elogio",
+        "partOfSpeech": "noun",
+        "enDefinition": "words that express approval or admiration for someone or something",
+        "ptDefinition": "elogio; palavras de aprovação ou admiração",
         "examples": [
-          {
-            "enExample": "The teacher praised her for helping the new student.",
-            "ptExample": "A professora a elogiou por ajudar o aluno novo."
-          },
           {
             "enExample": "Her work won praise from the whole team.",
             "ptExample": "O trabalho dela ganhou elogios de toda a equipe."
           }
         ],
-        "synonyms": ["compliment", "applaud", "commend"],
-        "antonyms": ["criticize"],
-        "seeAlso": ["blame"]
+        "synonyms": [
+          "compliment",
+          "approval",
+          "credit",
+          "applause"
+        ],
+        "antonyms": [
+          "criticism",
+          "blame"
+        ],
+        "seeAlso": [
+          "blame"
+        ]
+      },
+      {
+        "word": "praise",
+        "phonetics": "/preɪz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to say that someone or something is good",
+        "ptDefinition": "elogiar; dizer que alguém ou algo é bom",
+        "examples": [
+          {
+            "enExample": "The teacher praised her for helping the new student.",
+            "ptExample": "A professora a elogiou por ajudar o aluno novo."
+          }
+        ],
+        "synonyms": [
+          "compliment",
+          "applaud",
+          "commend",
+          "flatter"
+        ],
+        "antonyms": [
+          "criticize",
+          "condemn"
+        ],
+        "seeAlso": [
+          "blame"
+        ]
       },
       {
         "word": "pray",
@@ -5803,7 +6057,7 @@
       {
         "word": "present",
         "phonetics": "/ˈprez.ənt/",
-        "partOfSpeech": "noun, adjective",
+        "partOfSpeech": "noun",
         "enDefinition": "a gift, or the time that is happening now",
         "ptDefinition": "presente (prenda); momento atual",
         "examples": [
@@ -5816,8 +6070,78 @@
             "ptExample": "No momento, a loja abre às nove."
           }
         ],
-        "synonyms": ["gift", "current"],
-        "seeAlso": ["gift", "now"],
+        "synonyms": [
+          "gift",
+          "now"
+        ],
+        "seeAlso": [
+          "gift",
+          "now"
+        ],
+        "notes": [
+          {
+            "enNote": "The verb “present” is stressed differently: /prɪˈzent/.",
+            "ptNote": "O verbo “present” tem a sílaba tônica diferente: /prɪˈzent/."
+          }
+        ]
+      },
+      {
+        "word": "present",
+        "phonetics": "/prɪˈzent/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to give or show something to people, or to introduce someone formally",
+        "ptDefinition": "apresentar; mostrar; entregar formalmente; apresentar alguém",
+        "examples": [
+          {
+            "enExample": "The students will present their projects to the class tomorrow.",
+            "ptExample": "Os alunos vão apresentar seus projetos para a turma amanhã."
+          }
+        ],
+        "synonyms": [
+          "show",
+          "give",
+          "introduce"
+        ],
+        "antonyms": [
+          "hide",
+          "withhold"
+        ],
+        "seeAlso": [
+          "gift",
+          "now"
+        ],
+        "notes": [
+          {
+            "enNote": "The verb “present” is stressed differently: /prɪˈzent/.",
+            "ptNote": "O verbo “present” tem a sílaba tônica diferente: /prɪˈzent/."
+          }
+        ]
+      },
+      {
+        "word": "present",
+        "phonetics": "/ˈprez.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing or happening now; being in a particular place",
+        "ptDefinition": "presente; atual; que está em determinado lugar",
+        "examples": [
+          {
+            "enExample": "Everyone was present at the meeting yesterday.",
+            "ptExample": "Todos estavam presentes na reunião ontem."
+          }
+        ],
+        "synonyms": [
+          "current",
+          "existing",
+          "attending"
+        ],
+        "antonyms": [
+          "absent",
+          "past"
+        ],
+        "seeAlso": [
+          "gift",
+          "now"
+        ],
         "notes": [
           {
             "enNote": "The verb “present” is stressed differently: /prɪˈzent/.",
@@ -5856,21 +6180,50 @@
       {
         "word": "press",
         "phonetics": "/pres/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to push something firmly, or newspapers and journalists as a group",
-        "ptDefinition": "pressionar; imprensa",
+        "partOfSpeech": "noun",
+        "enDefinition": "newspapers and journalists as a group",
+        "ptDefinition": "imprensa; jornais e jornalistas em conjunto",
         "examples": [
-          {
-            "enExample": "Press this button to start the machine.",
-            "ptExample": "Aperte este botão para ligar a máquina."
-          },
           {
             "enExample": "The story was all over the press the next day.",
             "ptExample": "A história estava em toda a imprensa no dia seguinte."
           }
         ],
-        "synonyms": ["push", "media", "newspapers"],
-        "seeAlso": ["button", "newspaper"]
+        "synonyms": [
+          "media",
+          "newspapers",
+          "journalists"
+        ],
+        "seeAlso": [
+          "button",
+          "newspaper"
+        ]
+      },
+      {
+        "word": "press",
+        "phonetics": "/pres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push something firmly",
+        "ptDefinition": "pressionar; apertar algo com firmeza",
+        "examples": [
+          {
+            "enExample": "Press this button to start the machine.",
+            "ptExample": "Aperte este botão para ligar a máquina."
+          }
+        ],
+        "synonyms": [
+          "push",
+          "squeeze",
+          "compress"
+        ],
+        "antonyms": [
+          "release",
+          "pull"
+        ],
+        "seeAlso": [
+          "button",
+          "newspaper"
+        ]
       },
       {
         "word": "pressure",
@@ -5930,22 +6283,51 @@
       {
         "word": "pretty",
         "phonetics": "/ˈprɪt̬.i/",
-        "partOfSpeech": "adjective, adverb",
-        "enDefinition": "attractive to look at, or fairly but not very",
-        "ptDefinition": "bonito; bastante (advérbio)",
+        "partOfSpeech": "adjective",
+        "enDefinition": "attractive to look at",
+        "ptDefinition": "bonito; atraente",
         "examples": [
           {
             "enExample": "They stayed in a pretty village near the mountains.",
             "ptExample": "Eles ficaram num vilarejo bonito perto das montanhas."
-          },
+          }
+        ],
+        "synonyms": [
+          "attractive",
+          "lovely",
+          "good-looking"
+        ],
+        "antonyms": [
+          "ugly"
+        ],
+        "seeAlso": [
+          "beautiful"
+        ]
+      },
+      {
+        "word": "pretty",
+        "phonetics": "/ˈprɪt̬.i/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "fairly but not very",
+        "ptDefinition": "bastante; razoavelmente; meio",
+        "examples": [
           {
             "enExample": "The exam was pretty easy, to be honest.",
             "ptExample": "A prova foi bastante fácil, para ser sincero."
           }
         ],
-        "synonyms": ["attractive", "lovely", "fairly"],
-        "antonyms": ["ugly"],
-        "seeAlso": ["beautiful"]
+        "synonyms": [
+          "fairly",
+          "quite",
+          "rather"
+        ],
+        "antonyms": [
+          "very",
+          "extremely"
+        ],
+        "seeAlso": [
+          "beautiful"
+        ]
       },
       {
         "word": "prevent",
@@ -6394,6 +6776,24 @@
       },
       {
         "word": "produce",
+        "phonetics": "/ˈproʊ.duːs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "fresh fruit and vegetables grown for sale, especially on a farm",
+        "ptDefinition": "produtos hortícolas; frutas e legumes frescos",
+        "examples": [
+          {
+            "enExample": "The market sells local produce every Saturday.",
+            "ptExample": "A feira vende produtos frescos locais todos os sábados."
+          }
+        ],
+        "synonyms": [
+          "crops",
+          "harvest",
+          "vegetables"
+        ]
+      },
+      {
+        "word": "produce",
         "phonetics": "/prəˈduːs/",
         "partOfSpeech": "verb",
         "enDefinition": "to make or grow something, especially in large amounts",
@@ -6404,8 +6804,15 @@
             "ptExample": "Esta região produz a maior parte do café que bebemos."
           }
         ],
-        "synonyms": ["make", "create", "manufacture"],
-        "seeAlso": ["product", "production"],
+        "synonyms": [
+          "make",
+          "create",
+          "manufacture"
+        ],
+        "seeAlso": [
+          "product",
+          "production"
+        ],
         "notes": [
           {
             "enNote": "The verb is /prəˈduːs/; the noun “produce” is /ˈproʊ.duːs/.",
@@ -6565,12 +6972,38 @@
             "ptExample": "Seu inglês mostra um progresso real desde setembro."
           }
         ],
-        "synonyms": ["advance", "improvement", "development"],
+        "synonyms": [
+          "advance",
+          "improvement",
+          "development"
+        ],
         "notes": [
           {
             "enNote": "The noun is /ˈprɑː.ɡres/; the verb is /prəˈɡres/.",
             "ptNote": "O substantivo é /ˈprɑː.ɡres/; o verbo é /prəˈɡres/."
           }
+        ]
+      },
+      {
+        "word": "progress",
+        "phonetics": "/prəˈɡres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move forward or improve over time",
+        "ptDefinition": "progredir; avançar; melhorar",
+        "examples": [
+          {
+            "enExample": "The students progressed quickly in reading.",
+            "ptExample": "Os alunos progrediram rapidamente na leitura."
+          }
+        ],
+        "synonyms": [
+          "advance",
+          "improve",
+          "develop"
+        ],
+        "antonyms": [
+          "regress",
+          "decline"
         ]
       },
       {
@@ -8780,13 +9213,36 @@
             "ptExample": "Adolescentes muitas vezes se importam muito com o que os colegas pensam."
           }
         ],
-        "synonyms": ["equal", "colleague"],
-        "seeAlso": ["colleague"],
+        "synonyms": [
+          "equal",
+          "colleague"
+        ],
+        "seeAlso": [
+          "colleague"
+        ],
         "notes": [
           {
             "enNote": "As a verb, “peer at” means to look closely at something.",
             "ptNote": "Como verbo, “peer at” significa olhar de perto para algo."
           }
+        ]
+      },
+      {
+        "word": "peer",
+        "phonetics": "/pɪr/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to look closely at something, often with difficulty",
+        "ptDefinition": "espiar; olhar fixamente; examinar com atenção",
+        "examples": [
+          {
+            "enExample": "She peered at the small print through her glasses.",
+            "ptExample": "Ela olhou atentamente a letra miúda através dos óculos."
+          }
+        ],
+        "synonyms": [
+          "look",
+          "peek",
+          "examine"
         ]
       },
       {
@@ -10297,6 +10753,24 @@
         ]
       },
       {
+        "word": "pip",
+        "phonetics": "/pɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to beat someone by a very small amount in a race or competition",
+        "ptDefinition": "vencer por pouco; derrotar por pequena margem",
+        "examples": [
+          {
+            "enExample": "She pipped her rival at the finish line.",
+            "ptExample": "Ela venceu a rival por pouco na linha de chegada."
+          }
+        ],
+        "synonyms": [
+          "beat",
+          "edge out",
+          "defeat"
+        ]
+      },
+      {
         "word": "pirogues",
         "phonetics": "/pɪˈroʊɡz/",
         "partOfSpeech": "noun",
@@ -10378,7 +10852,7 @@
       {
         "word": "poop",
         "phonetics": "/puːp/",
-        "partOfSpeech": "noun, verb",
+        "partOfSpeech": "noun",
         "enDefinition": "solid waste from the body, used mainly by or with children; also the raised deck at the back of a ship",
         "ptDefinition": "cocô; resíduo sólido do corpo, usado principalmente com crianças; também a popa de um navio",
         "examples": [
@@ -10402,6 +10876,29 @@
             "ptNote": "A palavra infantil é informal. O sentido náutico é técnico e não tem relação."
           }
         ]
+      },
+      {
+        "word": "poop",
+        "phonetics": "/puːp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to pass solid waste from the body (used mainly with children)",
+        "ptDefinition": "fazer cocô (usado principalmente com crianças)",
+        "examples": [
+          {
+            "enExample": "The puppy pooped on the carpet again.",
+            "ptExample": "O filhote fez cocô no tapete de novo."
+          }
+        ],
+        "synonyms": [
+          "poo",
+          "defecate"
+        ],
+        "notes": [
+          {
+            "enNote": "The child word is informal. The ship sense is technical and unrelated.",
+            "ptNote": "A palavra infantil é informal. O sentido náutico é técnico e não tem relação."
+          }
+        ]
       }
     ]
   },
@@ -10410,16 +10907,42 @@
       {
         "word": "pee",
         "phonetics": "/piː/",
-        "partOfSpeech": "verb, noun",
-        "enDefinition": "to urinate; the act of urinating (informal)",
-        "ptDefinition": "fazer xixi; xixi (informal)",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of urinating (informal)",
+        "ptDefinition": "xixi; ato de urinar (informal)",
+        "examples": [
+          {
+            "enExample": "The little boy needed a pee before the long car ride.",
+            "ptExample": "O menino pequeno precisava fazer xixi antes da longa viagem de carro."
+          }
+        ],
+        "synonyms": [
+          "urine",
+          "wee"
+        ],
+        "notes": [
+          {
+            "enNote": "Pee is an informal word; use urinate in formal writing or medical contexts.",
+            "ptNote": "Pee é uma palavra informal; use urinate em textos formais ou contextos médicos."
+          }
+        ]
+      },
+      {
+        "word": "pee",
+        "phonetics": "/piː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to urinate (informal)",
+        "ptDefinition": "fazer xixi; urinar (informal)",
         "examples": [
           {
             "enExample": "The little boy needed to pee before the long car ride.",
             "ptExample": "O menino pequeno precisava fazer xixi antes da longa viagem de carro."
           }
         ],
-        "synonyms": ["urinate", "wee"],
+        "synonyms": [
+          "urinate",
+          "wee"
+        ],
         "notes": [
           {
             "enNote": "Pee is an informal word; use urinate in formal writing or medical contexts.",
@@ -10430,14 +10953,10 @@
       {
         "word": "photobomb",
         "phonetics": "/ˈfoʊ.toʊ.bɑːm/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "to appear unexpectedly in someone else's photograph, often as a joke; an instance of this",
-        "ptDefinition": "photobomb; aparecer de surpresa na foto de outra pessoa, muitas vezes como brincadeira; uma aparição assim",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instance of appearing unexpectedly in someone else’s photograph, often as a joke",
+        "ptDefinition": "photobomb; aparição inesperada na foto de outra pessoa, muitas vezes como brincadeira",
         "examples": [
-          {
-            "enExample": "His little brother tried to photobomb the wedding picture.",
-            "ptExample": "O irmão mais novo dele tentou aparecer de surpresa na foto do casamento."
-          },
           {
             "enExample": "The funny photobomb made everyone laugh.",
             "ptExample": "O photobomb engraçado fez todo mundo rir."
@@ -10445,20 +10964,50 @@
         ]
       },
       {
+        "word": "photobomb",
+        "phonetics": "/ˈfoʊ.toʊ.bɑːm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to appear unexpectedly in someone else’s photograph, often as a joke",
+        "ptDefinition": "aparecer de surpresa na foto de outra pessoa, muitas vezes como brincadeira",
+        "examples": [
+          {
+            "enExample": "His little brother tried to photobomb the wedding picture.",
+            "ptExample": "O irmão mais novo dele tentou aparecer de surpresa na foto do casamento."
+          }
+        ]
+      },
+      {
         "word": "podcast",
         "phonetics": "/ˈpɑːd.kæst/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a series of audio or video recordings that people can download or listen to online; to record such a series",
-        "ptDefinition": "podcast; série de gravações de áudio ou vídeo disponível on-line; gravar um podcast",
+        "partOfSpeech": "noun",
+        "enDefinition": "a series of audio or video recordings that people can download or listen to online",
+        "ptDefinition": "podcast; série de gravações de áudio ou vídeo disponível on-line",
         "examples": [
           {
             "enExample": "I listen to a podcast about history while I walk to work.",
             "ptExample": "Eu ouço um podcast sobre história enquanto caminho para o trabalho."
-          },
+          }
+        ],
+        "synonyms": [
+          "audio show",
+          "webcast"
+        ]
+      },
+      {
+        "word": "podcast",
+        "phonetics": "/ˈpɑːd.kæst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to record such a series",
+        "ptDefinition": "gravar um podcast",
+        "examples": [
           {
             "enExample": "They plan to podcast their conversations about travel.",
             "ptExample": "Eles planejam transformar suas conversas sobre viagens em um podcast."
           }
+        ],
+        "synonyms": [
+          "record",
+          "broadcast"
         ]
       },
       {
@@ -24612,13 +25161,40 @@
             "ptExample": "Ela borrifou uma baforada de perfume no pulso."
           }
         ],
-        "synonyms": ["gust", "blast", "cloud"],
-        "seeAlso": ["smoke", "steam", "spray", "breath"],
+        "synonyms": [
+          "gust",
+          "blast",
+          "cloud"
+        ],
+        "seeAlso": [
+          "smoke",
+          "steam",
+          "spray",
+          "breath"
+        ],
         "notes": [
           {
             "enNote": "Puff is also a verb: “The train puffed smoke as it left.”",
             "ptNote": "Puff também é um verbo: “O trem soltou fumaça ao partir.”"
           }
+        ]
+      },
+      {
+        "word": "puff",
+        "phonetics": "/pʌf/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to blow or breathe out smoke, air, or steam in short bursts; to swell",
+        "ptDefinition": "soltar fumaça; soprar; bufar; inchar",
+        "examples": [
+          {
+            "enExample": "The train puffed smoke as it left the station.",
+            "ptExample": "O trem soltou fumaça ao sair da estação."
+          }
+        ],
+        "synonyms": [
+          "blow",
+          "breathe",
+          "swell"
         ]
       }
     ]

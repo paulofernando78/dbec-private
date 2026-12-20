@@ -475,18 +475,50 @@
       {
         "word": "yet",
         "phonetics": "/jet/",
-        "partOfSpeech": "adverb / conjunction",
-        "enDefinition": "until now, or used to contrast two ideas",
-        "ptDefinition": "ainda; já; mas; contudo",
+        "partOfSpeech": "adverb",
+        "enDefinition": "until now; up to a particular time",
+        "ptDefinition": "ainda; até agora",
         "examples": [
           {
             "enExample": "I haven’t finished the report yet.",
             "ptExample": "Ainda não terminei o relatório."
-          },
+          }
+        ],
+        "synonyms": [
+          "so far",
+          "still",
+          "until now"
+        ],
+        "antonyms": [
+          "already"
+        ],
+        "notes": [
+          {
+            "enNote": "In questions and negatives, “yet” usually means “until now” and goes at the end.",
+            "ptNote": "Em perguntas e negativas, “yet” geralmente significa “até agora” e vai no fim."
+          }
+        ]
+      },
+      {
+        "word": "yet",
+        "phonetics": "/jet/",
+        "partOfSpeech": "conjunction",
+        "enDefinition": "used to contrast two ideas; but",
+        "ptDefinition": "mas; contudo; porém",
+        "examples": [
           {
             "enExample": "The flat is small, yet it feels comfortable.",
             "ptExample": "O apartamento é pequeno, mas é aconchegante."
           }
+        ],
+        "synonyms": [
+          "but",
+          "however",
+          "nevertheless"
+        ],
+        "antonyms": [
+          "and",
+          "so"
         ],
         "notes": [
           {

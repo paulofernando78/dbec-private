@@ -194,21 +194,52 @@
       {
         "word": "zip",
         "phonetics": "/zɪp/",
-        "partOfSpeech": "noun, verb",
-        "enDefinition": "a zipper; also energy and speed, or to fasten with a zipper or move quickly",
-        "ptDefinition": "zíper; também energia e rapidez, ou fechar com zíper ou mover-se rapidamente",
+        "partOfSpeech": "noun",
+        "enDefinition": "a zipper; also energy and speed",
+        "ptDefinition": "zíper; também energia e rapidez",
         "examples": [
           {
             "enExample": "The zip on my coat is broken.",
             "ptExample": "O zíper do meu casaco está quebrado."
-          },
+          }
+        ],
+        "synonyms": [
+          "zipper",
+          "energy",
+          "speed",
+          "vigor"
+        ],
+        "seeAlso": [
+          "zipper",
+          "fasten"
+        ]
+      },
+      {
+        "word": "zip",
+        "phonetics": "/zɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to fasten with a zipper, or to move quickly",
+        "ptDefinition": "fechar com zíper, ou mover-se rapidamente",
+        "examples": [
           {
             "enExample": "The children zipped down the slide one after another.",
             "ptExample": "As crianças desceram rapidamente pelo escorregador uma depois da outra."
           }
         ],
-        "synonyms": ["zipper", "energy", "speed"],
-        "seeAlso": ["zipper", "fasten"]
+        "synonyms": [
+          "zip up",
+          "fasten",
+          "hurry",
+          "dash"
+        ],
+        "antonyms": [
+          "unzip",
+          "slow down"
+        ],
+        "seeAlso": [
+          "zipper",
+          "fasten"
+        ]
       }
     ]
   },

@@ -459,28 +459,53 @@
       {
         "word": "garden",
         "phonetics": "/ˈɡɑːr.dən/",
-        "partOfSpeech": "noun / verb",
-        "enDefinition": "noun: a piece of ground, often near a house, used for growing flowers, vegetables, or fruit; verb: to cultivate or take care of a garden",
-        "ptDefinition": "substantivo: um pedaço de terra, geralmente perto de uma casa, usado para cultivar flores, vegetais ou frutas; verbo: cultivar ou cuidar de um jardim",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of ground, often near a house, used for growing flowers, vegetables, or fruit",
+        "ptDefinition": "jardim; horta",
         "examples": [
           {
             "enExample": "She spends her weekends working in the garden.",
             "ptExample": "Ela passa os fins de semana trabalhando no jardim."
-          },
+          }
+        ],
+        "synonyms": [
+          "yard",
+          "plot",
+          "park"
+        ],
+        "antonyms": [
+          "wasteland"
+        ],
+        "seeAlso": [
+          "gardener",
+          "greenhouse",
+          "landscape"
+        ],
+        "notes": [
+          {
+            "enNote": "Gardens can be ornamental or used for growing food. The verb “to garden” means to engage in gardening activities.",
+            "ptNote": "Jardins podem ser ornamentais ou usados para cultivo de alimentos. O verbo “cuidar do jardim” refere-se a atividades de jardinagem."
+          }
+        ]
+      },
+      {
+        "word": "garden",
+        "phonetics": "/ˈɡɑːr.dən/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cultivate or take care of a garden",
+        "ptDefinition": "cuidar de um jardim; cultivar",
+        "examples": [
           {
             "enExample": "They garden together every spring, planting new flowers.",
             "ptExample": "Eles cuidam do jardim juntos toda primavera, plantando novas flores."
           }
         ],
         "synonyms": [
-          "yard",
-          "plot",
-          "park",
           "cultivate",
-          "grow"
+          "grow",
+          "plant"
         ],
         "antonyms": [
-          "wasteland",
           "neglect"
         ],
         "seeAlso": [
@@ -490,17 +515,46 @@
         ],
         "notes": [
           {
-            "enNote": "Gardens can be ornamental or used for growing food. The verb 'to garden' means to engage in gardening activities.",
-            "ptNote": "Jardins podem ser ornamentais ou usados para cultivo de alimentos. O verbo 'cuidar do jardim' refere-se a atividades de jardinagem."
+            "enNote": "Gardens can be ornamental or used for growing food. The verb “to garden” means to engage in gardening activities.",
+            "ptNote": "Jardins podem ser ornamentais ou usados para cultivo de alimentos. O verbo “cuidar do jardim” refere-se a atividades de jardinagem."
           }
         ]
       },
       {
         "word": "gush",
         "phonetics": "/ɡʌʃ/",
-        "partOfSpeech": "verb / noun",
-        "enDefinition": "verb: to flow out suddenly and in large amounts; to express feelings or praise in an enthusiastic or excessive way; noun: a sudden, rapid flow or outpouring",
-        "ptDefinition": "verbo: jorrar ou fluir repentinamente em grande quantidade; expressar sentimentos ou elogios de forma entusiasmada ou exagerada; substantivo: um fluxo ou jorro repentino",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden, rapid flow or outpouring",
+        "ptDefinition": "jorro; fluxo repentino; despejo de emoções",
+        "examples": [
+          {
+            "enExample": "A gush of water came out of the broken pipe.",
+            "ptExample": "Um jorro de água saiu do cano quebrado."
+          }
+        ],
+        "synonyms": [
+          "spurt",
+          "stream",
+          "outpouring"
+        ],
+        "antonyms": [
+          "dribble",
+          "trickle"
+        ],
+        "seeAlso": "burst, overflow, effuse",
+        "notes": [
+          {
+            "enNote": "Often used for liquids or for people expressing strong emotions or praise.",
+            "ptNote": "Frequentemente usado para líquidos ou para pessoas que expressam emoções ou elogios intensos."
+          }
+        ]
+      },
+      {
+        "word": "gush",
+        "phonetics": "/ɡʌʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to flow out suddenly and in large amounts, or to express feelings or praise in an enthusiastic or excessive way",
+        "ptDefinition": "jorrar; fluir de repente; falar com entusiasmo exagerado",
         "examples": [
           {
             "enExample": "Water gushed from the broken pipe, flooding the basement.",
@@ -511,8 +565,18 @@
             "ptExample": "Ela falou entusiasmada sobre o novo emprego para todos que encontrava."
           }
         ],
-        "synonyms": "spurt, stream, pour, rave, enthuse",
-        "antonyms": "dribble, trickle, restrain, understate",
+        "synonyms": [
+          "spurt",
+          "stream",
+          "rave",
+          "enthuse"
+        ],
+        "antonyms": [
+          "dribble",
+          "trickle",
+          "restrain",
+          "understate"
+        ],
         "seeAlso": "burst, overflow, effuse",
         "notes": [
           {
@@ -524,9 +588,37 @@
       {
         "word": "grasp",
         "phonetics": "/ɡræsp/",
-        "partOfSpeech": "verb / noun",
-        "enDefinition": "verb: to take and hold something firmly with your hands; to understand something fully; noun: a firm hold or understanding",
-        "ptDefinition": "verbo: segurar algo firmemente com as mãos; compreender completamente algo; substantivo: um aperto firme ou compreensão",
+        "partOfSpeech": "noun",
+        "enDefinition": "a firm hold, or a clear understanding of something",
+        "ptDefinition": "aperto firme; compreensão",
+        "examples": [
+          {
+            "enExample": "The child kept a firm grasp on the rope.",
+            "ptExample": "A criança manteve um aperto firme na corda."
+          }
+        ],
+        "synonyms": [
+          "grip",
+          "hold",
+          "understanding"
+        ],
+        "antonyms": [
+          "release"
+        ],
+        "seeAlso": "hold, clutch, comprehend",
+        "notes": [
+          {
+            "enNote": "Can be used both physically (holding something) and mentally (understanding something).",
+            "ptNote": "Pode ser usado tanto fisicamente (segurar algo) quanto mentalmente (compreender algo)."
+          }
+        ]
+      },
+      {
+        "word": "grasp",
+        "phonetics": "/ɡræsp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to take and hold something firmly, or to understand something fully",
+        "ptDefinition": "segurar firmemente; compreender",
         "examples": [
           {
             "enExample": "She grasped the rope tightly to avoid falling.",
@@ -537,8 +629,17 @@
             "ptExample": "Ele finalmente compreendeu o conceito após horas de explicação."
           }
         ],
-        "synonyms": "seize, grip, understand, comprehend",
-        "antonyms": "release, let go, misunderstand",
+        "synonyms": [
+          "seize",
+          "grip",
+          "understand",
+          "comprehend"
+        ],
+        "antonyms": [
+          "release",
+          "let go",
+          "misunderstand"
+        ],
         "seeAlso": "hold, clutch, comprehend",
         "notes": [
           {
@@ -4150,12 +4251,37 @@
             "ptExample": "Eles colocaram flores no túmulo do avô."
           }
         ],
-        "seeAlso": ["cemetery", "bury"],
+        "seeAlso": [
+          "cemetery",
+          "bury"
+        ],
         "notes": [
           {
             "enNote": "As an adjective “grave” means very serious, as in “a grave mistake”.",
             "ptNote": "Como adjetivo, “grave” significa muito sério, como em “a grave mistake”."
           }
+        ]
+      },
+      {
+        "word": "grave",
+        "phonetics": "/ɡreɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very serious and worrying",
+        "ptDefinition": "grave; sério; preocupante",
+        "examples": [
+          {
+            "enExample": "The accident caused grave concern among the parents.",
+            "ptExample": "O acidente causou grave preocupação entre os pais."
+          }
+        ],
+        "synonyms": [
+          "serious",
+          "severe",
+          "critical"
+        ],
+        "antonyms": [
+          "minor",
+          "trivial"
         ]
       },
       {
@@ -5160,6 +5286,24 @@
       {
         "word": "grip",
         "phonetics": "/ɡrɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a firm hold or strong control over something",
+        "ptDefinition": "aperto firme; controle; domínio",
+        "examples": [
+          {
+            "enExample": "He kept a firm grip on the handle.",
+            "ptExample": "Ele manteve um aperto firme na manopla."
+          }
+        ],
+        "synonyms": [
+          "hold",
+          "grasp",
+          "control"
+        ]
+      },
+      {
+        "word": "grip",
+        "phonetics": "/ɡrɪp/",
         "partOfSpeech": "verb",
         "enDefinition": "to hold something very tightly",
         "ptDefinition": "segurar com força; agarrar",
@@ -5173,7 +5317,11 @@
             "ptExample": "O medo tomou conta da cidade inteira durante a longa tempestade."
           }
         ],
-        "synonyms": ["hold", "clutch", "grab"],
+        "synonyms": [
+          "hold",
+          "clutch",
+          "grab"
+        ],
         "notes": [
           {
             "enNote": "As a noun, “grip” is a firm hold or control: “get a grip on the problem”.",
