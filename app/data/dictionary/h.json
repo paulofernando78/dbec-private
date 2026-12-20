@@ -11736,5 +11736,34 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "hit up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to contact someone, especially to ask for something, arrange to meet, or start a conversation",
+        "ptDefinition": "entrar em contato com alguém, especialmente para pedir algo, combinar um encontro ou começar uma conversa; chamar",
+        "examples": [
+          {
+            "enExample": "I’ll hit you up in the morning.",
+            "ptExample": "Eu te chamo de manhã."
+          },
+          {
+            "enExample": "Feel free to hit me up if you have any questions.",
+            "ptExample": "Fique à vontade para me chamar se tiver alguma dúvida."
+          }
+        ],
+        "synonyms": ["contact", "reach out to", "call", "text", "get in touch with"],
+        "antonyms": ["avoid", "ignore"],
+        "seeAlso": ["reach out", "check in", "call up"],
+        "notes": [
+          {
+            "enNote": "Informal and very common in casual conversation and text messages. It can also mean to ask someone for money or a favor, especially in “hit someone up for something”.",
+            "ptNote": "Informal e muito comum em conversas casuais e mensagens de texto. Também pode significar pedir dinheiro ou um favor a alguém, especialmente na estrutura “hit someone up for something”."
+          }
+        ]
+      }
+    ]
   }
 ]

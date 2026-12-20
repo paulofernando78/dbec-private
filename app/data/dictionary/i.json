@@ -11750,5 +11750,34 @@
       { "word": "izzard" },
       { "word": "izzards" }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "in a pickle",
+        "partOfSpeech": "idiom",
+        "enDefinition": "in a difficult or unpleasant situation, especially one that is hard to get out of",
+        "ptDefinition": "em apuros; em uma situação difícil ou complicada, especialmente da qual é difícil sair",
+        "examples": [
+          {
+            "enExample": "I’m in a pickle because my car broke down and I have an important meeting in an hour.",
+            "ptExample": "Estou em apuros porque meu carro quebrou e tenho uma reunião importante daqui a uma hora."
+          },
+          {
+            "enExample": "The company was in a pickle after losing its biggest client.",
+            "ptExample": "A empresa ficou em apuros depois de perder seu maior cliente."
+          }
+        ],
+        "synonyms": ["in trouble", "in a bind", "in a jam", "in hot water"],
+        "antonyms": ["out of trouble", "in a good position"],
+        "seeAlso": ["in hot water", "in deep trouble"],
+        "notes": [
+          {
+            "enNote": "Informal and common in everyday conversation. It usually describes an awkward or inconvenient problem rather than a truly disastrous one.",
+            "ptNote": "Informal e comum em conversas do dia a dia. Normalmente descreve um problema embaraçoso ou inconveniente, e não necessariamente um desastre."
+          }
+        ]
+      }
+    ]
   }
 ]

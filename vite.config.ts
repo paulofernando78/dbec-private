@@ -2499,6 +2499,32 @@ const audiobookDurationWatcher = (): Plugin => ({
   },
 });
 
+// O dicionário é carregado por imports dinâmicos; quando um arquivo de letra
+// muda, o Vite não recarrega sozinho a aba que já tinha carregado aquele JSON.
+// Sem isso, verbetes novos só apareciam depois de um refresh manual.
+const dictionaryReloadWatcher = (): Plugin => ({
+  name: "dictionary-reload-watcher",
+  apply: "serve",
+  configureServer(server) {
+    const dictionaryDir = resolve(process.cwd(), "app/data/dictionary");
+    const prefix = `${dictionaryDir}${sep}`;
+    let reloadTimer: NodeJS.Timeout | null = null;
+
+    const scheduleReload = (file: string) => {
+      if (!file.startsWith(prefix) || !file.endsWith(".json")) return;
+      if (reloadTimer) clearTimeout(reloadTimer);
+      reloadTimer = setTimeout(() => {
+        reloadTimer = null;
+        server.ws.send({ type: "full-reload", path: "*" });
+      }, 150);
+    };
+
+    server.watcher.on("change", scheduleReload);
+    server.watcher.on("add", scheduleReload);
+    server.watcher.on("unlink", scheduleReload);
+  },
+});
+
 export default defineConfig({
   server: {
     watch: {
@@ -2507,6 +2533,7 @@ export default defineConfig({
   },
   plugins: [
     audiobookDurationWatcher(),
+    dictionaryReloadWatcher(),
     localMedia(),
     localAuth(),
     tailwindcss(),

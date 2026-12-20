@@ -13492,5 +13492,34 @@
       { "word": "eyrir" },
       { "word": "eyry" }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "egg on your face",
+        "partOfSpeech": "idiom",
+        "enDefinition": "to be embarrassed or made to look foolish because of a mistake, failure, or badly judged action",
+        "ptDefinition": "pagar mico; ficar em uma situação vergonhosa ou parecer tolo por causa de um erro, fracasso ou atitude mal avaliada",
+        "examples": [
+          {
+            "enExample": "If you make another wrong prediction, you’ll have egg on your face.",
+            "ptExample": "Se você fizer outra previsão errada, vai pagar mico."
+          },
+          {
+            "enExample": "The company had egg on its face after the ad campaign offended customers.",
+            "ptExample": "A empresa pagou mico depois que a campanha publicitária ofendeu os clientes."
+          }
+        ],
+        "synonyms": ["be embarrassed", "lose face", "look foolish", "be humiliated"],
+        "antonyms": ["save face", "look good", "be vindicated"],
+        "seeAlso": ["lose face", "be caught out", "humiliation"],
+        "notes": [
+          {
+            "enNote": "Usually used in the patterns “have egg on your face” or “be left with egg on your face”.",
+            "ptNote": "Normalmente usado nas estruturas “have egg on your face” ou “be left with egg on your face”. Em português do Brasil, “pagar mico” é um equivalente informal comum."
+          }
+        ]
+      }
+    ]
   }
 ]

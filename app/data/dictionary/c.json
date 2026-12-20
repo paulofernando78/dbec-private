@@ -33577,5 +33577,34 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "cool as a cucumber",
+        "partOfSpeech": "idiom",
+        "enDefinition": "very calm and relaxed, especially in a difficult or stressful situation",
+        "ptDefinition": "calmo como um pepino; muito calmo e tranquilo, especialmente diante de uma situação difícil ou estressante",
+        "examples": [
+          {
+            "enExample": "She was cool as a cucumber before the interview, even though she was nervous inside.",
+            "ptExample": "Ela estava calma como um pepino antes da entrevista, embora estivesse nervosa por dentro."
+          },
+          {
+            "enExample": "The pilot stayed as cool as a cucumber during the emergency.",
+            "ptExample": "O piloto permaneceu calmo como um pepino durante a emergência."
+          }
+        ],
+        "synonyms": ["calm", "composed", "unflappable", "relaxed"],
+        "antonyms": ["nervous", "panicked", "anxious", "on edge"],
+        "seeAlso": ["keep your cool", "calm down", "stay calm"],
+        "notes": [
+          {
+            "enNote": "Often used with “stay” or “remain”, and sometimes intensified as “as cool as a cucumber”.",
+            "ptNote": "Frequentemente usado com “stay” ou “remain” e às vezes reforçado como “as cool as a cucumber”."
+          }
+        ]
+      }
+    ]
   }
 ]

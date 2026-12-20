@@ -111,13 +111,18 @@ export const searchSite = (
     }));
 };
 
-// Entradas do dicionário para o termo digitado: palavra exata, termo dentro de
-// uma expressão e, por último, as formas (plural/passado/gerúndio).
+// Entradas do dicionário para o termo digitado, nesta ordem:
+// 1. palavra exata (os sentidos de “hit”, por exemplo);
+// 2. phrasal verb que começa com o termo (“hit up”);
+// 3. demais expressões que começam com o termo;
+// 4. termo no meio de uma expressão;
+// 5. formas flexionadas (plural/passado/gerúndio).
+// Dentro de cada faixa a ordem é alfabética.
 export const rankDictionaryMatches = (
   definitions: readonly DictionaryDefinition[],
   searchedWord: string,
   query: string,
-  limit = 6,
+  limit = Number.POSITIVE_INFINITY,
 ): DictionaryDefinition[] => {
   const forms = searchWords(query)
     .map(({ word }) => word)
@@ -152,8 +157,14 @@ export const rankDictionaryMatches = (
       const word = normalizeDictionaryTerm(entry.word);
       const paddedWord = ` ${word} `;
       if (word === searchedWord) return [{ entry, rank: 0 }];
+      if (word.startsWith(`${searchedWord} `)) {
+        const isPhrasalVerb = normalize(entry.partOfSpeech ?? "").includes(
+          "phrasal verb",
+        );
+        return [{ entry, rank: isPhrasalVerb ? 1 : 2 }];
+      }
       if (paddedWord.includes(` ${searchedWord} `))
-        return [{ entry, rank: 1 }];
+        return [{ entry, rank: 3 }];
 
       const words = searchWords(entry.word);
       if (
@@ -164,7 +175,7 @@ export const rankDictionaryMatches = (
           ),
         )
       ) {
-        return [{ entry, rank: 2 }];
+        return [{ entry, rank: 4 }];
       }
 
       return [];

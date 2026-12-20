@@ -9,7 +9,6 @@ import {
 // Espera o aluno parar de digitar antes de carregar o dicionário: sem isso, cada
 // tecla disparava a leitura das 26 letras.
 const DICTIONARY_DEBOUNCE_MS = 250;
-const MAX_DICTIONARY_ENTRIES = 6;
 
 export const useDictionaryLookup = (query: string) => {
   const [entries, setEntries] = useState<DictionaryDefinition[]>([]);
@@ -31,14 +30,7 @@ export const useDictionaryLookup = (query: string) => {
       loadDictionarySearchSpace(searchedWord)
         .then((definitions) => {
           if (cancelled) return;
-          setEntries(
-            rankDictionaryMatches(
-              definitions,
-              searchedWord,
-              query,
-              MAX_DICTIONARY_ENTRIES,
-            ),
-          );
+          setEntries(rankDictionaryMatches(definitions, searchedWord, query));
         })
         .catch(() => {
           if (!cancelled) setEntries([]);

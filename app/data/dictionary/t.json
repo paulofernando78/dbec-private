@@ -17594,5 +17594,34 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "the big cheese",
+        "partOfSpeech": "idiom",
+        "enDefinition": "the most important, powerful, or influential person in a group or organization",
+        "ptDefinition": "o chefão; a pessoa mais importante, poderosa ou influente de um grupo ou organização",
+        "examples": [
+          {
+            "enExample": "The big cheese is visiting our office tomorrow, so everyone wants to make a good impression.",
+            "ptExample": "O chefão vai visitar nosso escritório amanhã, então todo mundo quer causar uma boa impressão."
+          },
+          {
+            "enExample": "She used to be a junior manager, but now she’s the big cheese in the sales department.",
+            "ptExample": "Ela era gerente júnior, mas agora é a chefona do departamento de vendas."
+          }
+        ],
+        "synonyms": ["boss", "chief", "top dog", "head honcho"],
+        "antonyms": ["underling", "junior employee", "nobody"],
+        "seeAlso": ["bigwig", "top dog", "boss"],
+        "notes": [
+          {
+            "enNote": "Informal and often used humorously or slightly ironically, especially in the workplace.",
+            "ptNote": "Informal e frequentemente usado com humor ou um pouco de ironia, especialmente no ambiente de trabalho."
+          }
+        ]
+      }
+    ]
   }
 ]

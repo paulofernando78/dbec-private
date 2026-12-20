@@ -33893,5 +33893,34 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "small potatoes",
+        "partOfSpeech": "idiom",
+        "enDefinition": "something or someone that is unimportant, insignificant, or not worth much compared with other things",
+        "ptDefinition": "pequena coisa; algo ou alguém sem importância ou pouco significativo em comparação com outras coisas",
+        "examples": [
+          {
+            "enExample": "The money was small potatoes compared with the profit the company expected to make.",
+            "ptExample": "O dinheiro era pouca coisa comparado ao lucro que a empresa esperava obter."
+          },
+          {
+            "enExample": "His latest mistake is small potatoes compared with the problems we had last year.",
+            "ptExample": "O erro mais recente dele é fichinha comparado aos problemas que tivemos no ano passado."
+          }
+        ],
+        "synonyms": ["insignificant", "minor", "trivial", "small change"],
+        "antonyms": ["important", "significant", "big deal", "major"],
+        "seeAlso": ["small change", "a drop in the bucket", "peanuts"],
+        "notes": [
+          {
+            "enNote": "Often follows a linking verb and is commonly used in the pattern “small potatoes compared with…” to emphasize how unimportant something is by contrast.",
+            "ptNote": "Costuma vir depois de um verbo de ligação e é comum na estrutura “small potatoes compared with…” para enfatizar que algo é pouco importante em comparação."
+          }
+        ]
+      }
+    ]
   }
 ]

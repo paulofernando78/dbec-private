@@ -1,4 +1,11 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type UIEvent,
+} from "react";
 import { useNavigate } from "react-router";
 import { LockKeyhole, Search, X } from "lucide-react";
 
@@ -8,6 +15,8 @@ import { useSession } from "@/hooks/useSession";
 import { searchSite, searchWords, wordForms } from "@/search/query";
 import type { SearchItem } from "@/search/types";
 import { useDictionaryLookup } from "@/hooks/useDictionaryLookup";
+
+const DICTIONARY_PAGE_SIZE = 6;
 
 function HighlightedSnippet({ text, query }: { text: string; query: string }) {
   const forms = new Set(
@@ -39,6 +48,9 @@ export function GlobalSearch({
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
+  const [visibleDictionaryCount, setVisibleDictionaryCount] = useState(
+    DICTIONARY_PAGE_SIZE,
+  );
   // O índice é grande e só serve quando alguém busca: carrega no primeiro uso.
   const [index, setIndex] = useState<readonly SearchItem[] | null>(null);
   const [isIndexLoading, setIsIndexLoading] = useState(false);
@@ -48,11 +60,19 @@ export function GlobalSearch({
   const [panelTop, setPanelTop] = useState<number>();
   // Guarda a requisição em andamento: fechar o painel não cancela o download.
   const isIndexRequested = useRef(false);
+  // Só rola até o resultado ativo quando o aluno navega com as setas; ao
+  // carregar os resultados, o painel precisa continuar no topo.
+  const scrollActiveResultIntoViewRef = useRef(false);
   const { entries: dictionaryEntries, isLoading: isDictionaryLoading } =
     useDictionaryLookup(query);
+  const visibleDictionaryEntries = useMemo(
+    () => dictionaryEntries.slice(0, visibleDictionaryCount),
+    [dictionaryEntries, visibleDictionaryCount],
+  );
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
   const navigate = useNavigate();
 
@@ -77,8 +97,12 @@ export function GlobalSearch({
     [query, index],
   );
 
-  // A navegação por setas não pode deixar o item ativo fora da área visível.
+  // A navegação por setas não pode deixar o item ativo fora da área visível,
+  // mas a chegada de novos resultados não pode puxar o scroll para o fim.
   useEffect(() => {
+    if (!scrollActiveResultIntoViewRef.current) return;
+    scrollActiveResultIntoViewRef.current = false;
+
     const items = resultsRef.current?.querySelectorAll<HTMLElement>(
       "button, a",
     );
@@ -144,7 +168,30 @@ export function GlobalSearch({
     return () => window.removeEventListener("keydown", handleShortcut);
   }, []);
 
-  useEffect(() => setActiveIndex(0), [query]);
+  useEffect(() => {
+    setActiveIndex(0);
+    setVisibleDictionaryCount(DICTIONARY_PAGE_SIZE);
+    scrollActiveResultIntoViewRef.current = false;
+    scrollContainerRef.current?.scrollTo({ top: 0 });
+  }, [query]);
+
+  const handleResultsScroll = (event: UIEvent<HTMLDivElement>) => {
+    const container = event.currentTarget;
+    const isNearBottom =
+      container.scrollHeight - container.scrollTop - container.clientHeight <
+      120;
+
+    if (
+      !isNearBottom ||
+      visibleDictionaryCount >= dictionaryEntries.length
+    ) {
+      return;
+    }
+
+    setVisibleDictionaryCount((count) =>
+      Math.min(count + DICTIONARY_PAGE_SIZE, dictionaryEntries.length),
+    );
+  };
 
   const isPanelOpen = isOpen && Boolean(query.trim());
 
@@ -244,13 +291,26 @@ export function GlobalSearch({
             }
             if (event.key === "ArrowDown") {
               event.preventDefault();
-              setActiveIndex((index) =>
-                Math.min(index + 1, results.length - 1),
-              );
+              if (results.length) {
+                const nextIndex = Math.min(
+                  activeIndex + 1,
+                  results.length - 1,
+                );
+                if (nextIndex !== activeIndex) {
+                  scrollActiveResultIntoViewRef.current = true;
+                  setActiveIndex(nextIndex);
+                }
+              }
             }
             if (event.key === "ArrowUp") {
               event.preventDefault();
-              setActiveIndex((index) => Math.max(index - 1, 0));
+              if (results.length) {
+                const nextIndex = Math.max(activeIndex - 1, 0);
+                if (nextIndex !== activeIndex) {
+                  scrollActiveResultIntoViewRef.current = true;
+                  setActiveIndex(nextIndex);
+                }
+              }
             }
             if (event.key === "Enter" && results[activeIndex])
               selectResult(results[activeIndex]);
@@ -274,7 +334,11 @@ export function GlobalSearch({
           style={{ top: panelTop, height: panelHeight }}
           className="absolute -left-4 -right-4 z-60 mt-4 mb-8 flex flex-col overflow-hidden rounded-2xl bg-(--surface) shadow-2xl ring-1 ring-slate-300 dark:ring-slate-700"
         >
-          <div className="min-h-0 flex-1 overflow-y-auto p-2">
+          <div
+            ref={scrollContainerRef}
+            onScroll={handleResultsScroll}
+            className="min-h-0 flex-1 overflow-y-auto p-2"
+          >
             {isIndexLoading && (
               <p className="px-4 py-2 text-sm text-slate-500">
                 Loading the search index…
@@ -291,13 +355,18 @@ export function GlobalSearch({
                   Dictionary
                 </h2>
                 <div className="grid gap-2">
-                  {dictionaryEntries.map((entry, index) => (
+                  {visibleDictionaryEntries.map((entry, index) => (
                     <DictionaryWordCard
                       key={`${entry.word}-${entry.baseWord ?? ""}-${entry.partOfSpeech ?? ""}-${index}`}
                       entry={entry}
                     />
                   ))}
                 </div>
+                {visibleDictionaryCount < dictionaryEntries.length && (
+                  <p className="px-2 py-2 text-center text-xs text-slate-400">
+                    Scroll down to see more dictionary results.
+                  </p>
+                )}
               </section>
             )}
             {index &&

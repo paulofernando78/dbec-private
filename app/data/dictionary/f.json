@@ -12936,5 +12936,34 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "full of beans",
+        "partOfSpeech": "idiom",
+        "enDefinition": "full of energy and enthusiasm; lively and cheerful",
+        "ptDefinition": "cheio de energia; animado, agitado e cheio de vitalidade",
+        "examples": [
+          {
+            "enExample": "The children were full of beans after spending the morning at the park.",
+            "ptExample": "As crianças estavam cheias de energia depois de passar a manhã no parque."
+          },
+          {
+            "enExample": "Even though he’s in his seventies, my grandfather is still full of beans.",
+            "ptExample": "Embora esteja na casa dos setenta anos, meu avô ainda está cheio de energia."
+          }
+        ],
+        "synonyms": ["energetic", "lively", "cheerful", "full of life"],
+        "antonyms": ["tired", "exhausted", "listless", "run-down"],
+        "seeAlso": ["full of energy", "on the go", "in high spirits"],
+        "notes": [
+          {
+            "enNote": "Informal and especially common in British English. It usually describes someone who is lively and energetic, especially a child.",
+            "ptNote": "Informal e especialmente comum no inglês britânico. Normalmente descreve alguém animado e cheio de energia, sobretudo uma criança."
+          }
+        ]
+      }
+    ]
   }
 ]
