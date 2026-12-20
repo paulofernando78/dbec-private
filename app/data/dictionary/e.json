@@ -6620,6 +6620,44 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "equid",
+        "phonetics": "/ˈek.wɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a mammal of the horse family, such as a horse, a donkey or a zebra",
+        "ptDefinition": "equídeo; mamífero da família dos cavalos, como o cavalo, o burro ou a zebra",
+        "examples": [
+          {
+            "enExample": "Zebras and donkeys are equids, just like horses.",
+            "ptExample": "Zebras e burros são equídeos, assim como os cavalos."
+          },
+          {
+            "enExample": "The museum mounted an equid skeleton beside the ancient tools.",
+            "ptExample": "O museu montou um esqueleto de equídeo ao lado das ferramentas antigas."
+          }
+        ],
+        "synonyms": [
+          "equine",
+          "horse-family mammal"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "horse",
+          "donkey",
+          "zebra",
+          "Equidae"
+        ],
+        "notes": [
+          {
+            "enNote": "Equid is the general word for any member of the family Equidae, while equine often refers to horses specifically or to anything related to them.",
+            "ptNote": "Equídeo é a palavra geral para qualquer membro da família Equidae, enquanto equino costuma se referir especificamente aos cavalos ou a tudo o que se relaciona com eles."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "each" },

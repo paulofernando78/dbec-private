@@ -3196,10 +3196,10 @@
       },
       {
         "word": "id",
-        "phonetics": "/ˌaɪˈdiː/",
+        "phonetics": "/ˌaɪˈdiː/ (ID), /ɪd/ (psychoanalysis)",
         "partOfSpeech": "noun",
-        "enDefinition": "a document or number that shows who you are",
-        "ptDefinition": "documento de identidade; RG",
+        "enDefinition": "a document or number that shows who you are; in psychoanalysis, the part of the mind that holds basic instinctual drives and demands instant satisfaction",
+        "ptDefinition": "documento de identidade; RG; na psicanálise, o id, a parte da mente que guarda os impulsos instintivos básicos e exige satisfação imediata",
         "examples": [
           {
             "enExample": "The security guard asked to see my ID at the entrance.",
@@ -3208,14 +3208,28 @@
           {
             "enExample": "You need an ID to open a bank account here.",
             "ptExample": "Você precisa de um documento para abrir uma conta bancária aqui."
+          },
+          {
+            "enExample": "According to Freud, the id wants instant satisfaction.",
+            "ptExample": "Segundo Freud, o id quer satisfação imediata."
           }
         ],
         "synonyms": ["identification", "papers"],
-        "seeAlso": ["passport", "identification"],
+        "seeAlso": [
+          "passport",
+          "identification",
+          "ego",
+          "superego",
+          "psychoanalysis"
+        ],
         "notes": [
           {
             "enNote": "“ID” is almost always written in capitals, even though it comes from “identity”.",
             "ptNote": "“ID” quase sempre se escreve em maiúsculas, apesar de vir de “identity”."
+          },
+          {
+            "enNote": "The psychoanalytic id is a different word: it is always written in lowercase and pronounced /ɪd/.",
+            "ptNote": "O id da psicanálise é outra palavra: escreve-se sempre em minúsculas e pronuncia-se /ɪd/."
           }
         ]
       },

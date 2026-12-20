@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { DndContext, DragOverlay, PointerSensor, pointerWithin, useSensor, useSensors, type DragEndEvent } from "@dnd-kit/core";
 
 import type {
@@ -88,6 +88,11 @@ export function ScrabbleGame({
   const [playerToRemove, setPlayerToRemove] =
     useState<PlayersPanelPlayer | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [boardZoom, setBoardZoom] = useState(100);
+  const boardViewportRef = useRef<HTMLDivElement>(null);
+  const boardContentRef = useRef<HTMLDivElement>(null);
+  const boardZoomRef = useRef(100);
+  const zoomAnchorRef = useRef<{ x: number; y: number; offsetX: number; offsetY: number } | null>(null);
   const [dragTileId, setDragTileId] = useState<string | null>(null);
   const sensors = useSensors(useSensor(PointerSensor, {
     activationConstraint: { distance: 5 },
@@ -98,6 +103,72 @@ export function ScrabbleGame({
     Boolean(game) &&
     game?.status === "playing" &&
     game?.currentPlayerId === myId;
+
+  useLayoutEffect(() => {
+    const viewport = boardViewportRef.current;
+    const content = boardContentRef.current;
+    const anchor = zoomAnchorRef.current;
+    if (!viewport || !content || !anchor) return;
+    viewport.scrollLeft = anchor.x * content.offsetWidth - anchor.offsetX;
+    viewport.scrollTop = anchor.y * content.offsetHeight - anchor.offsetY;
+    zoomAnchorRef.current = null;
+  }, [boardZoom]);
+
+  useEffect(() => {
+    const viewport = boardViewportRef.current;
+    const content = boardContentRef.current;
+    if (!viewport || !content) return;
+
+    let pinch: { distance: number; zoom: number; x: number; y: number } | null = null;
+    const measure = (touches: TouchList) => {
+      const first = touches[0];
+      const second = touches[1];
+      return {
+        distance: Math.hypot(first.clientX - second.clientX, first.clientY - second.clientY),
+        x: (first.clientX + second.clientX) / 2,
+        y: (first.clientY + second.clientY) / 2,
+      };
+    };
+    const start = (event: TouchEvent) => {
+      if (event.touches.length < 2 || !window.matchMedia("(max-width: 805px)").matches) return;
+      event.preventDefault();
+      const touch = measure(event.touches);
+      const rect = content.getBoundingClientRect();
+      pinch = {
+        distance: Math.max(1, touch.distance),
+        zoom: boardZoomRef.current,
+        x: (touch.x - rect.left) / rect.width,
+        y: (touch.y - rect.top) / rect.height,
+      };
+    };
+    const move = (event: TouchEvent) => {
+      if (!pinch || event.touches.length < 2) return;
+      event.preventDefault();
+      const touch = measure(event.touches);
+      const rect = viewport.getBoundingClientRect();
+      const nextZoom = Math.max(100, Math.min(300, Math.round(pinch.zoom * touch.distance / pinch.distance)));
+      const anchor = { x: pinch.x, y: pinch.y, offsetX: touch.x - rect.left, offsetY: touch.y - rect.top };
+      if (nextZoom === boardZoomRef.current) {
+        viewport.scrollLeft = anchor.x * content.offsetWidth - anchor.offsetX;
+        viewport.scrollTop = anchor.y * content.offsetHeight - anchor.offsetY;
+        return;
+      }
+      zoomAnchorRef.current = anchor;
+      boardZoomRef.current = nextZoom;
+      setBoardZoom(nextZoom);
+    };
+    const end = () => { pinch = null; };
+    viewport.addEventListener("touchstart", start, { passive: false });
+    viewport.addEventListener("touchmove", move, { passive: false });
+    viewport.addEventListener("touchend", end);
+    viewport.addEventListener("touchcancel", end);
+    return () => {
+      viewport.removeEventListener("touchstart", start);
+      viewport.removeEventListener("touchmove", move);
+      viewport.removeEventListener("touchend", end);
+      viewport.removeEventListener("touchcancel", end);
+    };
+  }, [game?.status]);
 
   useEffect(() => {
     setRackView(myRack);
@@ -360,8 +431,15 @@ export function ScrabbleGame({
               janela, então o rack nunca fica abaixo da dobra. Em uma coluna só
               (telas estreitas) ela passa a crescer com o tabuleiro e a página
               rola normalmente. */}
-          <div className="grid min-h-80 flex-1 place-items-center [container-type:size] max-[805px]:block max-[805px]:[container-type:inline-size]">
-            <div className="aspect-square w-[min(100cqw,100cqh)] max-w-full max-[805px]:w-full">
+          <div
+            ref={boardViewportRef}
+            className="grid min-h-80 flex-1 place-items-center [container-type:size] max-[805px]:block max-[805px]:min-h-0 max-[805px]:max-h-[min(65dvh,42rem)] max-[805px]:overflow-auto max-[805px]:[touch-action:pan-x_pan-y] max-[805px]:[container-type:inline-size]"
+          >
+            <div
+              ref={boardContentRef}
+              className="aspect-square w-[min(100cqw,100cqh)] max-w-full max-[805px]:w-(--board-zoom) max-[805px]:max-w-none"
+              style={{ "--board-zoom": `${boardZoom}%` } as CSSProperties}
+            >
               <ScrabbleBoard
                 board={game.board}
                 placements={placements}

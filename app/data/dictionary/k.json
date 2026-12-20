@@ -1496,6 +1496,44 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "kunzite",
+        "phonetics": "/ˈkʊnz.aɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a transparent pink to lilac gemstone, a variety of the mineral spodumene",
+        "ptDefinition": "kunzita; gema transparente de cor rosa a lilás, uma variedade do mineral espodumênio",
+        "examples": [
+          {
+            "enExample": "The jeweller set a large kunzite into the pendant.",
+            "ptExample": "O joalheiro encaixou uma kunzita grande no pingente."
+          },
+          {
+            "enExample": "Kunzite fades in strong sunlight, so the ring is kept in a dark box.",
+            "ptExample": "A kunzita desbota sob luz solar forte, por isso o anel fica guardado em uma caixa escura."
+          }
+        ],
+        "synonyms": [
+          "pink spodumene",
+          "lilac spodumene"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "spodumene",
+          "hiddenite",
+          "gemstone",
+          "lithium"
+        ],
+        "notes": [
+          {
+            "enNote": "Kunzite is named after the American gemologist George F. Kunz. Its colour comes from manganese, and it can lose that colour after long exposure to sunlight.",
+            "ptNote": "A kunzita leva o nome do gemólogo americano George F. Kunz. Sua cor vem do manganês e pode desaparecer após longa exposição à luz solar."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "ka" },

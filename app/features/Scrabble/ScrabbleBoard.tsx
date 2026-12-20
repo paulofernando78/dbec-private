@@ -150,6 +150,10 @@ export function ScrabbleBoard({
                 label={`Row ${rowIndex + 1}, column ${colIndex + 1}, ${label}`}
                 className={[
                   "relative grid aspect-square min-w-0 place-items-center overflow-hidden rounded-[3px] text-[clamp(0.35rem,2.1cqw,0.72rem)] font-black leading-none transition-transform",
+                  bonus === BONUS.TRIPLE_WORD && rowIndex === 0 && colIndex === 0 ? "rounded-tl-lg" : "",
+                  bonus === BONUS.TRIPLE_WORD && rowIndex === 0 && colIndex === row.length - 1 ? "rounded-tr-lg" : "",
+                  bonus === BONUS.TRIPLE_WORD && rowIndex === board.length - 1 && colIndex === 0 ? "rounded-bl-lg" : "",
+                  bonus === BONUS.TRIPLE_WORD && rowIndex === board.length - 1 && colIndex === row.length - 1 ? "rounded-br-lg" : "",
                   tile
                     ? "bg-amber-200 text-slate-900 shadow-sm"
                     : bonus

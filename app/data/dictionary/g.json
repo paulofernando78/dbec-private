@@ -5847,6 +5847,54 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "gamey",
+        "phonetics": "/ˈɡeɪ.mi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having the strong flavour or smell of game, especially meat that has been hung or is slightly old; in informal use, spirited, plucky, or eager to compete",
+        "ptDefinition": "com sabor ou cheiro forte de caça, especialmente carne maturada ou um pouco passada; no uso informal, animado, aguerrido ou competitivo",
+        "examples": [
+          {
+            "enExample": "The stew tasted a little gamey, so I added more herbs.",
+            "ptExample": "O ensopado tinha um gosto ligeiramente de caça, então coloquei mais temperos."
+          },
+          {
+            "enExample": "The team put in a gamey performance and refused to give up.",
+            "ptExample": "A equipe fez uma atuação aguerrida e se recusou a desistir."
+          }
+        ],
+        "synonyms": [
+          "gamy",
+          "high",
+          "pungent",
+          "strong",
+          "plucky",
+          "feisty"
+        ],
+        "antonyms": [
+          "fresh",
+          "mild",
+          "bland",
+          "timid",
+          "half-hearted"
+        ],
+        "seeAlso": [
+          "game",
+          "venison",
+          "flavour",
+          "high meat"
+        ],
+        "notes": [
+          {
+            "enNote": "Usually spelled gamey in British English and gamy in American English. The “spirited” sense is informal and much rarer than the flavour sense.",
+            "ptNote": "Geralmente escrito gamey no inglês britânico e gamy no inglês americano. O sentido de “aguerrido” é informal e bem mais raro que o de sabor."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "gab" },

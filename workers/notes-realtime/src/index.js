@@ -912,9 +912,11 @@ export class DrawRoom {
       } else if (message.type === "draw:draft-start") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
         const stroke = message.stroke;
-        const validStroke = ["brush", "eraser"].includes(stroke?.tool)
+        const isShape = ["line", "rectangle", "ellipse"].includes(stroke?.tool);
+        const validStroke = (["brush", "eraser"].includes(stroke?.tool) || isShape)
           && isValidDrawColor(stroke.color)
           && Array.isArray(stroke.points) && stroke.points.length >= 2
+          && (!isShape || stroke.points.length === 2)
           && stroke.points.every(isValidDrawPoint)
           && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
         if (!validStroke) throw new Error("Invalid drawing action.");
@@ -923,7 +925,13 @@ export class DrawRoom {
           points: stroke.points.slice(0, MAX_DRAFT_POINTS),
           color: stroke.color,
           width: stroke.width,
+          ...(isShape ? { filled: stroke.filled === true } : {}),
         };
+        persist = false;
+      } else if (message.type === "draw:draft-shape") {
+        if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
+        if (!room.draft || !["line", "rectangle", "ellipse"].includes(room.draft.tool) || !isValidDrawPoint(message.end)) throw new Error("Invalid drawing action.");
+        room.draft.points[1] = message.end;
         persist = false;
       } else if (message.type === "draw:draft-points") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
@@ -936,9 +944,10 @@ export class DrawRoom {
       } else if (message.type === "draw:stroke") {
         if (room.status !== "playing" || room.players[room.drawerIndex]?.id !== playerId) throw new Error("Only the artist can draw.");
         const stroke = message.stroke;
+        const isShape = ["line", "rectangle", "ellipse"].includes(stroke?.tool);
         const validStroke = stroke?.tool === "bucket"
           ? isValidDrawPoint(stroke.point) && isValidDrawColor(stroke.color)
-          : ["brush", "eraser"].includes(stroke?.tool) && isValidDrawColor(stroke.color) && Array.isArray(stroke.points) && stroke.points.length >= 2 && stroke.points.length <= MAX_STROKE_POINTS && stroke.points.every(isValidDrawPoint) && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
+          : (["brush", "eraser"].includes(stroke?.tool) || isShape) && isValidDrawColor(stroke.color) && Array.isArray(stroke.points) && stroke.points.length >= 2 && stroke.points.length <= MAX_STROKE_POINTS && (!isShape || stroke.points.length === 2) && stroke.points.every(isValidDrawPoint) && Number.isFinite(stroke.width) && stroke.width >= 1 && stroke.width <= 24;
         if (!validStroke) throw new Error("Invalid drawing action.");
         room.strokes.push(stroke);
         // Qualquer traço novo começa uma nova linha do tempo: o que foi desfeito

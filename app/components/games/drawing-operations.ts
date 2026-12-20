@@ -1,8 +1,10 @@
 import { MAX_STROKE_POINTS } from "../../../shared/draw.mjs";
 
 export type Point = [number, number];
+export type ShapeTool = "line" | "rectangle" | "ellipse";
+export type DrawTool = "brush" | "eraser" | "bucket" | ShapeTool;
 export type DrawOperation =
-  | { tool: "brush" | "eraser"; points: Point[]; color: string; width: number }
+  | { tool: "brush" | "eraser" | ShapeTool; points: Point[]; color: string; width: number; filled?: boolean }
   | { tool: "bucket"; point: Point; color: string };
 
 export const CANVAS_WIDTH = 1000;
@@ -112,6 +114,31 @@ export function renderDrawing(canvas: HTMLCanvasElement, operations: DrawOperati
   for (const operation of operations) {
     if (operation.tool === "bucket") {
       fillRegion(context, operation.point, operation.color);
+      continue;
+    }
+    if (operation.tool === "line" || operation.tool === "rectangle" || operation.tool === "ellipse") {
+      const [start, end] = operation.points;
+      if (!start || !end) continue;
+      const x1 = start[0] * CANVAS_WIDTH;
+      const y1 = start[1] * CANVAS_HEIGHT;
+      const x2 = end[0] * CANVAS_WIDTH;
+      const y2 = end[1] * CANVAS_HEIGHT;
+      context.strokeStyle = operation.color;
+      context.fillStyle = operation.color;
+      context.lineWidth = operation.width;
+      context.lineCap = "round";
+      context.lineJoin = "round";
+      context.beginPath();
+      if (operation.tool === "line") {
+        context.moveTo(x1, y1);
+        context.lineTo(x2, y2);
+      } else if (operation.tool === "rectangle") {
+        context.rect(Math.min(x1, x2), Math.min(y1, y2), Math.abs(x2 - x1), Math.abs(y2 - y1));
+      } else {
+        context.ellipse((x1 + x2) / 2, (y1 + y2) / 2, Math.abs(x2 - x1) / 2, Math.abs(y2 - y1) / 2, 0, 0, Math.PI * 2);
+      }
+      if (operation.filled && operation.tool !== "line") context.fill();
+      context.stroke();
       continue;
     }
     context.strokeStyle = operation.tool === "eraser" ? "#ffffff" : operation.color;

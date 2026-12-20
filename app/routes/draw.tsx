@@ -4,6 +4,10 @@ import {
   Brush,
   Eraser,
   PaintBucket,
+  Minus,
+  Square,
+  Circle,
+  Paintbrush,
   Plus,
   Redo2,
   Send,
@@ -30,6 +34,8 @@ import {
   renderDrawing,
   type DrawOperation,
   type Point,
+  type DrawTool,
+  type ShapeTool,
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
@@ -45,7 +51,8 @@ import {
 import { leaveGame } from "@/utils/game-navigation";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 
-type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" }>;
+type Stroke = Extract<DrawOperation, { tool: "brush" | "eraser" | ShapeTool }>;
+const isShapeTool = (tool: string): tool is ShapeTool => ["line", "rectangle", "ellipse"].includes(tool);
 type Difficulty = "a1" | "a2" | "b1" | "b2" | "c1";
 const difficulties: {
   id: Difficulty;
@@ -111,7 +118,8 @@ const colors = [
   "#92400e",
 ];
 
-const toolCursor = (tool: "brush" | "eraser" | "bucket") => {
+const toolCursor = (tool: DrawTool) => {
+  if (isShapeTool(tool)) return "crosshair";
   const icon =
     tool === "brush"
       ? '<path d="M21 3 9 15m-2 2-3 3-1-1 3-4 2 2Z"/>'
@@ -146,7 +154,8 @@ export default function DrawAndGuess() {
   const [guess, setGuess] = useState("");
   const [color, setColor] = useState(colors[0]);
   const [width, setWidth] = useState(5);
-  const [tool, setTool] = useState<"brush" | "eraser" | "bucket">("brush");
+  const [tool, setTool] = useState<DrawTool>("brush");
+  const [filled, setFilled] = useState(false);
   const [draft, setDraft] = useState<Stroke | null>(null);
   const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
   const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
@@ -381,6 +390,7 @@ export default function DrawAndGuess() {
       points: [point, point],
       color,
       width: tool === "eraser" ? 24 : width,
+      ...(isShapeTool(tool) ? { filled: tool !== "line" && filled } : {}),
     };
     setDraft({ ...drawingRef.current });
     sentPointsRef.current = drawingRef.current.points.length;
@@ -391,13 +401,19 @@ export default function DrawAndGuess() {
   function moveStroke(event: React.PointerEvent<HTMLCanvasElement>) {
     const stroke = drawingRef.current;
     if (!stroke) return;
-    stroke.points.push(pointFromEvent(event));
+    const point = pointFromEvent(event);
+    if (isShapeTool(stroke.tool)) stroke.points[1] = point;
+    else stroke.points.push(point);
     setDraft({ ...stroke, points: [...stroke.points] });
 
     // Envia o preview em lotes: o outro lado vê o traço crescer enquanto o dedo/mouse ainda está na tela, sem uma mensagem por pixel.
     const now = performance.now();
     if (now - lastDraftSendRef.current < 60) return;
     lastDraftSendRef.current = now;
+    if (isShapeTool(stroke.tool)) {
+      send({ type: "draw:draft-shape", end: point });
+      return;
+    }
     const unsent = stroke.points.slice(sentPointsRef.current);
     if (!unsent.length) return;
     sentPointsRef.current = stroke.points.length;
@@ -424,10 +440,13 @@ export default function DrawAndGuess() {
       });
   }
 
-  function finishStroke() {
+  function finishStroke(event?: React.PointerEvent<HTMLCanvasElement>) {
     const stroke = drawingRef.current;
     if (!stroke) return;
-    const unsent = stroke.points.slice(sentPointsRef.current);
+    if (isShapeTool(stroke.tool) && event?.type === "pointerup") {
+      stroke.points[1] = pointFromEvent(event);
+    }
+    const unsent = isShapeTool(stroke.tool) ? [] : stroke.points.slice(sentPointsRef.current);
     if (unsent.length) send({ type: "draw:draft-points", points: unsent });
     send({
       type: "draw:stroke",
@@ -715,6 +734,16 @@ export default function DrawAndGuess() {
                           icon={<PaintBucket />}
                           pressed={tool === "bucket"}
                           onClick={() => setTool("bucket")}
+                        />
+                        <Button ariaLabel="Line" icon={<Minus />} pressed={tool === "line"} onClick={() => setTool("line")} />
+                        <Button ariaLabel="Rectangle" icon={<Square />} pressed={tool === "rectangle"} onClick={() => setTool("rectangle")} />
+                        <Button ariaLabel="Ellipse" icon={<Circle />} pressed={tool === "ellipse"} onClick={() => setTool("ellipse")} />
+                        <Button
+                          ariaLabel="Fill shapes"
+                          icon={<Paintbrush />}
+                          pressed={filled}
+                          disabled={tool !== "rectangle" && tool !== "ellipse"}
+                          onClick={() => setFilled((current) => !current)}
                         />
                         <Button
                           ariaLabel="Undo last stroke"

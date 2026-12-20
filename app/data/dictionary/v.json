@@ -1876,6 +1876,48 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "vicarial",
+        "phonetics": "/vɪˈkeə.ri.əl/ (UK), /vaɪˈker.i.əl/ (US)",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relating to a vicar; acting as a substitute or deputy for someone else",
+        "ptDefinition": "vicarial; relativo a um vigário ou que age como substituto ou representante de outra pessoa",
+        "examples": [
+          {
+            "enExample": "He was given vicarial authority to act on the bishop’s behalf.",
+            "ptExample": "Ele recebeu autoridade vicarial para agir em nome do bispo."
+          },
+          {
+            "enExample": "The manager worked in a vicarial capacity while the director was away.",
+            "ptExample": "O gerente trabalhou em caráter vicarial enquanto o diretor estava ausente."
+          }
+        ],
+        "synonyms": [
+          "delegated",
+          "deputized",
+          "substitute"
+        ],
+        "antonyms": [
+          "direct",
+          "personal"
+        ],
+        "seeAlso": [
+          "vicar",
+          "vicarious",
+          "deputy",
+          "delegate"
+        ],
+        "notes": [
+          {
+            "enNote": "Vicarial is rare outside church and legal writing. Do not confuse it with vicarious, which means experienced through someone else rather than done as their deputy.",
+            "ptNote": "Vicarial é raro fora da linguagem eclesiástica e jurídica. Não confunda com vicarious, que significa vivido por meio de outra pessoa, e não feito em nome dela."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "vac" },
