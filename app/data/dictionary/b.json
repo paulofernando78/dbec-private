@@ -3614,20 +3614,32 @@
         "word": "bill",
         "phonetics": "/bɪl/",
         "partOfSpeech": "noun",
-        "enDefinition": "a paper showing how much you must pay for something",
-        "ptDefinition": "conta; fatura; papel com o valor a pagar",
+        "enDefinition": "a paper showing how much you must pay for something; a banknote; a piece of paper money",
+        "ptDefinition": "conta; fatura; papel com o valor a pagar; nota de dinheiro; cédula",
+        "imgs": {
+          "src": "bill.avif?v=1",
+          "alt": "A thick stack of dollar bills held together by a paper band."
+        },
         "examples": [
           {
             "enExample": "Could we have the bill, please?",
             "ptExample": "Poderia trazer a conta, por favor?"
+          },
+          {
+            "enExample": "He paid for the coffee with a ten-dollar bill.",
+            "ptExample": "Ele pagou o café com uma nota de dez dólares."
           }
         ],
-        "synonyms": ["check", "invoice", "statement"],
-        "seeAlso": ["pay", "receipt", "banknote"],
+        "synonyms": ["check", "invoice", "statement", "banknote", "note"],
+        "seeAlso": ["pay", "receipt", "banknote", "cash", "money"],
         "notes": [
           {
             "enNote": "In a restaurant Americans ask for the check; bill is more common in British English there.",
             "ptNote": "Em restaurantes, os americanos pedem the check; bill é mais comum nesse contexto no inglês britânico."
+          },
+          {
+            "enNote": "“Bill” for paper money is common in American English; in British English people usually say “note” or “banknote”.",
+            "ptNote": "“Bill” para papel-moeda é comum no inglês americano; no inglês britânico as pessoas costumam dizer “note” ou “banknote”."
           }
         ]
       },

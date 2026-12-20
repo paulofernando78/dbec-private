@@ -149,12 +149,16 @@ export const rankDictionaryMatches = (
   );
 
   const unique = new Map<string, DictionaryDefinition>();
-  // O mesmo verbete pode ter mais de um sentido e uma flexão pode dividir a
-  // grafia com uma palavra comum (“saw”), por isso a chave inclui o verbo base.
-  const entryKey = (entry: DictionaryDefinition) =>
-    entry.baseWord
-      ? `${normalize(entry.word)}|${normalizeDictionaryTerm(entry.baseWord)}`
-      : normalize(entry.word);
+  // O mesmo verbete pode ter mais de um sentido (ou mais de uma classe, como
+  // “dollop” noun/verb) e uma flexão pode dividir a grafia com uma palavra
+  // comum (“saw”), por isso a chave inclui classe de palavra e verbo base.
+  const entryKey = (entry: DictionaryDefinition) => {
+    const word = normalize(entry.word);
+    const partOfSpeech = normalize(entry.partOfSpeech ?? "");
+    return entry.baseWord
+      ? `${word}|${normalizeDictionaryTerm(entry.baseWord)}|${partOfSpeech}`
+      : `${word}|${partOfSpeech}`;
+  };
 
   for (const { entry } of matches) {
     const key = entryKey(entry);

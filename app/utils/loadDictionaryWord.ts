@@ -33,6 +33,35 @@ export const dictionaryImages = (
   return Array.isArray(images) ? images.filter(Boolean) : [images];
 };
 
+export type DictionaryInflections = Partial<
+  Record<InflectedFormDetailKind, string>
+>;
+
+// Flexões regulares/irregulares do verbete para exibir no card (plural dos
+// substantivos; 3ª pessoa, progressivo, passado e particípio dos verbos).
+export const dictionaryInflections = (
+  entry?: Pick<DictionaryDefinition, "word" | "partOfSpeech"> | null,
+): DictionaryInflections => {
+  if (!entry?.word) return {};
+
+  const byKind = new Map<InflectedFormDetailKind, string[]>();
+
+  for (const detail of inflectedFormDetails(
+    entry.word,
+    entry.partOfSpeech ?? "",
+  )) {
+    for (const kind of detail.kinds) {
+      const forms = byKind.get(kind);
+      if (!forms) byKind.set(kind, [detail.form]);
+      else if (!forms.includes(detail.form)) forms.push(detail.form);
+    }
+  }
+
+  return Object.fromEntries(
+    [...byKind.entries()].map(([kind, forms]) => [kind, forms.join(", ")]),
+  ) as DictionaryInflections;
+};
+
 export type DictionaryDefinition = {
   word: string;
   // Quando o verbete é uma flexão (“took”, “taken”), guarda o verbo base

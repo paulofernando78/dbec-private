@@ -11,6 +11,7 @@ import { dictionary } from "@/helpers/content";
 import { useSession } from "@/hooks/useSession";
 import {
   dictionaryImages,
+  dictionaryInflections,
   type DictionaryDefinition,
   type DictionaryImage,
 } from "@/utils/loadDictionaryWord";
@@ -45,6 +46,40 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   const galleryImages = dictionaryImages(entry)
     .map((image, index) => ({ image, index }))
     .filter(({ image }) => Boolean(image.src));
+
+  const inflections = dictionaryInflections(entry);
+  const partsOfSpeech = (entry.partOfSpeech ?? "")
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter(Boolean);
+  const inflectionRows: { label: string; value: string }[] = [];
+
+  if (partsOfSpeech.includes("noun") && inflections.plural) {
+    inflectionRows.push({ label: "plural", value: inflections.plural });
+  }
+  if (partsOfSpeech.includes("verb")) {
+    if (inflections["present participle"]) {
+      inflectionRows.push({
+        label: "progressive",
+        value: inflections["present participle"],
+      });
+    }
+    if (inflections.past) {
+      inflectionRows.push({ label: "past", value: inflections.past });
+    }
+    if (inflections["past participle"]) {
+      inflectionRows.push({
+        label: "participle",
+        value: inflections["past participle"],
+      });
+    }
+    if (inflections["third-person singular"]) {
+      inflectionRows.push({
+        label: "3rd person",
+        value: inflections["third-person singular"],
+      });
+    }
+  }
 
   const renderImage = (image: DictionaryImage, index: number) => {
     if (!image.src) return null;
@@ -132,35 +167,50 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
       <article className="flex flex-col gap-2 min-w-0 max-w-full rounded-xl bg-(--background) p-4 text-(--text-color)">
         {/* word */}
         <header className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <div className="flex items-center gap-2">
-            <Audio
-              asButton
-              src={
-                session
-                  ? ttsAudioUrl(entry.word, {
-                      folder: ttsFolder,
-                      name: ttsName,
-                      kind: "word",
-                    })
-                  : ""
-              }
-              fallbackText={entry.word}
-              speechLang="en-US"
-              ariaLabel={`Play ${entry.word}`}
-              wrapperClassName="shrink-0"
-            />
-            <h3 className="font-black">{entry.word}</h3>
+          <div>
+            <div className="flex items-center gap-2 mb-2">
+              <Audio
+                asButton
+                src={
+                  session
+                    ? ttsAudioUrl(entry.word, {
+                        folder: ttsFolder,
+                        name: ttsName,
+                        kind: "word",
+                      })
+                    : ""
+                }
+                fallbackText={entry.word}
+                speechLang="en-US"
+                ariaLabel={`Play ${entry.word}`}
+                wrapperClassName="shrink-0"
+              />
+              {/* word */}
+              <h3 className="font-black">{entry.word}</h3>
+              {/* partOFSpeech */}
+              {entry.partOfSpeech && (
+                <span className="font-serif italic text-slate-500">
+                  {entry.partOfSpeech}
+                </span>
+              )}
+              {/* phonetics */}
+              {entry.phonetics && (
+                <span className="font-serif text-blue-600 dark:text-blue-400">
+                  {entry.phonetics}
+                </span>
+              )}
+            </div>
+
+            {/* inflections (plural / verb forms) */}
+            {inflectionRows.map(({ label, value }) => (
+              <div key={label} className="flex gap-2">
+                <span className="font-serif italic text-slate-500">
+                  {label}
+                </span>{" "}
+                <span className="font-black">{value}</span>
+              </div>
+            ))}
           </div>
-          {entry.partOfSpeech && (
-            <span className="font-serif italic text-slate-500">
-              {entry.partOfSpeech}
-            </span>
-          )}
-          {entry.phonetics && (
-            <span className="font-serif text-blue-600 dark:text-blue-400">
-              {entry.phonetics}
-            </span>
-          )}
         </header>
 
         {/* definitions */}

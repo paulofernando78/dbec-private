@@ -53,6 +53,7 @@
 - Older entries that already describe an inflection in `partOfSpeech` or `enDefinition` (“past tense of ask”) get `baseWord` derived automatically, so a new inflection entry only needs the headword, `baseWord`, phonetics, part of speech, definitions and examples.
 - After changing `shared/scrabble/inflections.mjs`, run `npm run lexicon:scrabble`, `npm run test:scrabble` and `npm run typecheck`.
 - A dictionary entry declares `imgs` right after `ptDefinition` and before `examples`. `imgs` accepts either one image object (`"imgs": { "src": "", "alt": "" }`, one image per word) or the older array for words with more than one image; read it through `dictionaryImages()` from `app/utils/loadDictionaryWord.ts`. Each example keeps its own single `img`.
+- A word with more than one meaning under the same part of speech stays in a single entry, with the definitions translated in `;`-separated parts (`enDefinition`, `ptDefinition`), like `rock` and `bill`; the search keeps one card per word and part of speech, so a second same-word entry would be hidden.
 
 # Content data
 

@@ -2889,6 +2889,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large stone, or a type of loud popular music",
         "ptDefinition": "rocha; pedra; rock",
+        "imgs": {
+          "src": "rock.avif?v=1",
+          "alt": "A single large gray rock with a rough, cracked surface."
+        },
         "examples": [
           {
             "enExample": "We sat on a flat rock and watched the sunset.",

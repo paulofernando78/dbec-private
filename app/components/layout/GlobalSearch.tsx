@@ -291,9 +291,9 @@ export function GlobalSearch({
                   Dictionary
                 </h2>
                 <div className="grid gap-2">
-                  {dictionaryEntries.map((entry) => (
+                  {dictionaryEntries.map((entry, index) => (
                     <DictionaryWordCard
-                      key={`${entry.word}-${entry.baseWord ?? entry.partOfSpeech ?? ""}`}
+                      key={`${entry.word}-${entry.baseWord ?? ""}-${entry.partOfSpeech ?? ""}-${index}`}
                       entry={entry}
                     />
                   ))}

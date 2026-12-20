@@ -11347,6 +11347,40 @@
         ]
       },
       {
+        "word": "check",
+        "phonetics": "/tʃɛk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a printed bill showing how much you must pay for something, especially a meal in a restaurant (American English)",
+        "ptDefinition": "conta; fatura; comprovante com o valor a pagar, especialmente de uma refeição em restaurante (inglês americano)",
+        "examples": [
+          {
+            "enExample": "Could we have the check, please?",
+            "ptExample": "Poderia trazer a conta, por favor?"
+          },
+          {
+            "enExample": "The waiter brought the check in a small folder.",
+            "ptExample": "O garçom trouxe a conta em uma pequena pasta."
+          }
+        ],
+        "synonyms": [
+          "bill",
+          "invoice",
+          "statement"
+        ],
+        "seeAlso": [
+          "bill",
+          "pay",
+          "receipt",
+          "restaurant"
+        ],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “bill” for a restaurant check.",
+            "ptNote": "No inglês britânico as pessoas geralmente dizem “bill” para a conta do restaurante."
+          }
+        ]
+      },
+      {
         "word": "check in",
         "phonetics": "/tʃɛk ɪn/",
         "partOfSpeech": "phrasal verb",
@@ -11540,6 +11574,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a food made from milk",
         "ptDefinition": "queijo",
+        "imgs": {
+          "src": "cheese.avif?v=1",
+          "alt": "A pale yellow wedge of cheese with round holes and a rough rind."
+        },
         "examples": [
           {
             "enExample": "I’d like a sandwich with cheese.",
@@ -32478,6 +32516,39 @@
       { "word": "czaritza" },
       { "word": "czaritzas" },
       { "word": "czars" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "clod",
+        "phonetics": "/klɒd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lump of earth or clay, especially a hard or compact one",
+        "ptDefinition": "um torrão de terra ou barro, especialmente duro ou compacto",
+        "imgs": {
+          "src": "clod-earth.avif?v=1",
+          "alt": "A large lump of brown earth with grass growing on top and small roots around it."
+        },
+        "examples": [
+          {
+            "enExample": "The farmer broke up every clod of earth before planting.",
+            "ptExample": "O fazendeiro desfez cada torrão de terra antes de plantar."
+          },
+          {
+            "enExample": "She kicked a clod of dirt off her boots.",
+            "ptExample": "Ela chutou um torrão de terra das botas."
+          }
+        ],
+        "synonyms": ["lump", "clump", "chunk"],
+        "seeAlso": ["soil", "dirt", "mud"],
+        "notes": [
+          {
+            "enNote": "“Clod” can also insultingly mean a stupid or clumsy person, but that use is old-fashioned.",
+            "ptNote": "“Clod” também pode significar de forma insultuosa uma pessoa estúpida ou desastrada, mas esse uso é antiquado."
+          }
+        ]
+      }
     ]
   }
 ]
