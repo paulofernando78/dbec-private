@@ -1,5 +1,5 @@
 import { Text } from "./Text";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Audio } from "@/components/ui/Audio";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 
@@ -17,7 +17,7 @@ export type NotesProps = {
 
 export const Notes = ({ value = [] }: NotesProps) => {
   return (
-    <Card title="Notes" inset className="mb-4">
+    <Surface title="Notes" inset className="mb-4">
       <div className="grid gap-3">
         {value.map((note, index) => {
           const audio = note.parts.find(
@@ -56,6 +56,6 @@ export const Notes = ({ value = [] }: NotesProps) => {
           );
         })}
       </div>
-    </Card>
+    </Surface>
   );
 };

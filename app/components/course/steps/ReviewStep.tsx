@@ -2,6 +2,7 @@ import { Radio } from "@/features/exercises/Radio";
 import { useEffect, useRef, useState } from "react";
 import { Unscramble } from "@/features/exercises/Unscramble";
 import type { ReviewData } from "@/data/learn/course/lesson-step-types";
+import { Surface } from "@/components/ui/Surface";
 
 export function ReviewStep({ data, onComplete }: { data: ReviewData; onComplete: () => void }) {
   const [results, setResults] = useState<Record<string, boolean>>({});
@@ -31,13 +32,13 @@ export function ReviewStep({ data, onComplete }: { data: ReviewData; onComplete:
   };
 
   return (
-    <div className="rounded-2xl bg-(--surface) p-4">
+    <Surface className="rounded-2xl!">
       <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
       <div className="grid gap-4">
         {data.sections.map((section, index) => (
           <section
             key={section.lessonTitle}
-            className="rounded-xl bg-(--background) p-4"
+            className="rounded-xl bg-(--white) p-4"
           >
             <h4 className="mb-4 text-lg font-black">{section.lessonTitle}</h4>
             {section.questions.length > 0 && (
@@ -98,6 +99,6 @@ export function ReviewStep({ data, onComplete }: { data: ReviewData; onComplete:
         </div>
       )}
       <div ref={endRef} className="h-px" aria-hidden="true" />
-    </div>
+    </Surface>
   );
 }

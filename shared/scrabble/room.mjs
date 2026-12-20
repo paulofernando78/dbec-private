@@ -1,4 +1,5 @@
 import { MAX_PLAYERS, MIN_PLAYERS, turnSecondsForLevel } from "./constants.mjs";
+import { refillRack } from "./rack.mjs";
 
 export const ROOM_STATUS = Object.freeze({
   LOBBY: "lobby",
@@ -89,12 +90,43 @@ export const addHumanSeat = (room, player) => {
     };
   }
 
-  if (room.status !== ROOM_STATUS.LOBBY) {
-    return { ok: false, code: "GAME_ALREADY_STARTED" };
+  if (room.status === ROOM_STATUS.FINISHED) {
+    return { ok: false, code: "GAME_ALREADY_FINISHED" };
   }
 
   if (room.seats.length >= room.maxPlayers) {
     return { ok: false, code: "ROOM_FULL" };
+  }
+
+  if (room.status === ROOM_STATUS.PLAYING) {
+    if (!room.game || room.game.status !== "playing") {
+      return { ok: false, code: "GAME_ALREADY_FINISHED" };
+    }
+    if (room.game.bag.length === 0) {
+      return { ok: false, code: "NO_TILES" };
+    }
+
+    const refill = refillRack([], room.game.bag);
+    const seat = { id: player.id, name: player.name, kind: "human", connected: true };
+    return {
+      ok: true,
+      room: {
+        ...room,
+        seats: [...room.seats, seat],
+        game: {
+          ...room.game,
+          bag: refill.bag,
+          players: [
+            ...room.game.players,
+            { id: player.id, name: player.name, kind: "human", rack: refill.rack, score: 0 },
+          ],
+        },
+      },
+    };
+  }
+
+  if (room.status !== ROOM_STATUS.LOBBY) {
+    return { ok: false, code: "GAME_ALREADY_STARTED" };
   }
 
   return {

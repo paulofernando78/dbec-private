@@ -1,6 +1,6 @@
 import { Fragment, type ElementType, type ReactNode } from "react";
 import { useNavigate } from "react-router";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Button } from "@/components/ui/Button";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import type { RichContent } from "@/helpers/content";
@@ -52,7 +52,7 @@ export const TableOfContents = ({
     Array.isArray(value) ? value : [value];
 
   return (
-    <Card className="mb-4 bg-(--surface) font-oswald text-lg">
+    <Surface className="mb-4 bg-(--surface) font-oswald text-lg p-4">
       <div className="flex gap-2">
         {HeaderIcon && (
           <HeaderIcon
@@ -62,7 +62,7 @@ export const TableOfContents = ({
         )}
         <h2 className="mb-4 text-2xl font-bold">{title}</h2>
       </div>
-      <nav className="rounded-xl bg-(--background) p-4">
+      <nav className="rounded-xl bg-(--white) p-4">
         {subtitle && <div className="mb-2 font-bold">{subtitle}</div>}
         <ul>
           {items.map((item, index) => {
@@ -113,7 +113,7 @@ export const TableOfContents = ({
                       </span>
                     )}
                     {item.meta && (
-                      <span className="ml-auto rounded-lg border border-gray-300 bg-white px-2 py-0.5 text-xs text-black dark:bg-(--background) dark:text-(--text-color)">
+                      <span className="ml-auto rounded-lg border border-gray-300 bg-white px-2 py-0.5 text-xs text-black dark:bg-(--white) dark:text-(--text-color)">
                         {item.meta}
                       </span>
                     )}
@@ -196,6 +196,6 @@ export const TableOfContents = ({
           })}
         </ul>
       </nav>
-    </Card>
+    </Surface>
   );
 };

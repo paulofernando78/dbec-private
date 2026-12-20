@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const groups = [
@@ -48,7 +48,7 @@ const audioFile = (word: string) =>
   );
 
 export const BodyParts = () => (
-  <Card title="Parts of the Body" inset className="mb-4">
+  <Surface title="Parts of the Body" inset className="mb-4">
     <p className="mb-4">Listen to words for parts of the body.</p>
 
     <div className="grid gap-4">
@@ -59,7 +59,7 @@ export const BodyParts = () => (
             {group.words.map((word) => (
               <ActionTextRow
                 key={word}
-                className="rounded-xl bg-(--background) p-2"
+                className="rounded-xl bg-(--white) p-2"
                 action={
                   <Audio
                     asButton
@@ -77,5 +77,5 @@ export const BodyParts = () => (
         </section>
       ))}
     </div>
-  </Card>
+  </Surface>
 );

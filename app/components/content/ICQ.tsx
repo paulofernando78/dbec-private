@@ -1,5 +1,5 @@
 import { Text } from "./Text";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 import type { RichContent } from "@/helpers/content";
 
@@ -16,7 +16,7 @@ type ICQProps = {
 
 export const ICQ = ({ value = [] }: ICQProps) => {
   return (
-    <Card className="bg-amber-100 border">
+    <Surface className="bg-amber-100 border">
       <div className="flex gap-2">
         <ClipboardList className="text-gray-400" />
         <span className="block mb-4 relative top-0.5">
@@ -26,6 +26,6 @@ export const ICQ = ({ value = [] }: ICQProps) => {
       {value.map((note, index) => (
         <Text key={index} as={note.as} value={note.parts} />
       ))}
-    </Card>
+    </Surface>
   );
 };

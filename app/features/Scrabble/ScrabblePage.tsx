@@ -4,7 +4,7 @@ import { useNavigate } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { notifySessionActivity } from "@/hooks/useSession";
 import { leaveGame } from "@/utils/game-navigation";
@@ -69,7 +69,7 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
     <div
       className={
         isFullscreen
-          ? "fixed inset-0 z-100 overflow-y-auto overscroll-contain bg-(--background) text-(--text-color) mb-"
+          ? "fixed inset-0 z-100 overflow-y-auto overscroll-contain bg-(--white) text-(--text-color) mb-"
           : ""
       }
       role={isFullscreen ? "dialog" : undefined}
@@ -119,15 +119,15 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
         )}
 
         {room && connection === "reconnecting" && (
-          <Card className="mb-3 shrink-0 bg-amber-50 text-center shadow-sm">
+          <Surface className="mb-3 shrink-0 bg-amber-50 text-center shadow-sm">
             <p role="status" className="text-sm font-bold text-amber-900">
               Connection lost. Reconnecting…
             </p>
-          </Card>
+          </Surface>
         )}
 
         {isRoomClosed || wasRemoved ? (
-          <Card className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
+          <Surface className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
             <h2 className="text-2xl font-black">
               {isRoomClosed ? "Room closed" : "Removed from the room"}
             </h2>
@@ -139,7 +139,7 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
             <Button className="mt-4" onClick={leave}>
               Back to lobby
             </Button>
-          </Card>
+          </Surface>
         ) : !room || room.status === "lobby" ? (
           <ScrabbleLobby
             session={session}

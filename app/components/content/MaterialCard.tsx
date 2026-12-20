@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { List } from "@/components/content/List";
 
 import type { ListProps } from "@/components/content/List";
@@ -20,7 +20,7 @@ export const MaterialCard = ({
 }: MaterialCardProps) => {
   return (
     <>
-      <Card className="bg-gray-300 mb-4">
+      <Surface className="bg-gray-300 mb-4">
         {task && (
           <div className="mb-2">
             <b>
@@ -46,7 +46,7 @@ export const MaterialCard = ({
             </div>
           )}
         </div>
-      </Card>
+      </Surface>
     </>
   );
 };

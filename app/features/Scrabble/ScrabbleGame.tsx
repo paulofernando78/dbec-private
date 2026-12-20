@@ -15,7 +15,7 @@ import { GlobalSearch } from "@/components/layout/GlobalSearch";
 import { GameRoomLayout } from "@/components/games/GameRoomLayout";
 import { type PlayersPanelPlayer } from "@/components/games/PlayersPanel";
 import { RemovePlayerDialog } from "@/components/games/RemovePlayerDialog";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { Modal } from "@/components/ui/Modal";
 
@@ -317,9 +317,9 @@ export function ScrabbleGame({
         }
       >
         <div className="flex min-w-0 flex-1 flex-col gap-2">
-          <Card className="shrink-0 bg-(--surface) p-3! shadow-sm">
+          <Surface className="shrink-0 bg-(--surface) p-3! shadow-sm">
             <GlobalSearch closeNavBar={() => {}} />
-          </Card>
+          </Surface>
 
           {/* A stage é um container de tamanho: o tabuleiro é quadrado e usa o
               menor lado entre a largura da coluna e a altura que sobra na

@@ -16,7 +16,7 @@ export const SearchField = ({
   onChange,
   placeholder,
   ariaLabel,
-  className = "border-slate-200 bg-(--background) dark:border-slate-700",
+  className = "border-slate-200 bg-(--white) dark:border-slate-700",
 }: SearchFieldProps) => (
   <div
     className={`flex min-w-0 items-center gap-3 rounded-xl border px-3 ${className}`}

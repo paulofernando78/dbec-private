@@ -6,7 +6,7 @@ import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { albumId, findBand } from "@/data/content/songs/index";
 
 export default function SongsBand() {
@@ -26,11 +26,11 @@ export default function SongsBand() {
 
   if (!band) {
     return (
-      <Card inset title="Band not found">
+      <Surface inset title="Band not found">
         <Link className="font-bold underline" to="/songs">
           Back to bands
         </Link>
-      </Card>
+      </Surface>
     );
   }
 
@@ -85,14 +85,14 @@ export default function SongsBand() {
       />
 
       {albums.length > 0 && (
-        <div className="mb-4 rounded-xl bg-(--surface) p-4">
+        <Surface className="mb-4">
           <input
             type="search"
             aria-label="Search albums or songs"
             placeholder="Search albums or songs"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            className="w-full rounded-lg bg-(--background) px-3 py-2"
+            className="w-full rounded-lg bg-(--white) px-3 py-2"
           />
           {term && (
             matches.length > 0 ? (
@@ -102,7 +102,7 @@ export default function SongsBand() {
                     <Link
                       to={to}
                       onClick={() => setQuery("")}
-                      className="block rounded-lg px-3 py-2 hover:bg-(--background)"
+                      className="block rounded-lg px-3 py-2 hover:bg-(--white)"
                     >
                       <span className="font-semibold">{title}</span>
                       <span className="ml-2 text-sm">{detail}</span>
@@ -112,7 +112,7 @@ export default function SongsBand() {
               </ul>
             ) : <p role="status" className="mt-2 px-3">No albums or songs found.</p>
           )}
-        </div>
+        </Surface>
       )}
 
       {albumCovers.length > 0 ? (
@@ -128,13 +128,13 @@ export default function SongsBand() {
           }}
         />
       ) : (
-        <Card inset title="Songs">
+        <Surface inset title="Songs">
           <p className="text-slate-500">No songs added yet.</p>
-        </Card>
+        </Surface>
       )}
 
       {selectedAlbum && (
-        <Card inset title="Tracks">
+        <Surface inset title="Tracks">
           <ol ref={tracksRef} className="grid divide-y divide-slate-300">
             {(albums.find((album) => album.id === selectedAlbum)?.songs ?? []).map((song) => (
               <ActionTextRow
@@ -168,7 +168,7 @@ export default function SongsBand() {
               </ActionTextRow>
             ))}
           </ol>
-        </Card>
+        </Surface>
       )}
     </div>
   );

@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const activities = [
@@ -18,14 +18,14 @@ const audioFile = (activity: string) =>
   wordAudio(`${activity.toLowerCase().replaceAll(" ", "-")}.mp3`);
 
 export const CelebrationActivities = () => (
-  <Card title="Celebration Activities" inset className="mb-4">
+  <Surface title="Celebration Activities" inset className="mb-4">
     <p className="mb-4">Listen to activities people do at celebrations.</p>
 
     <ul className="grid grid-cols-1 gap-2 lg:grid-cols-2">
       {activities.map((activity) => (
         <ActionTextRow
           key={activity}
-          className="rounded-xl bg-(--background) p-2"
+          className="rounded-xl bg-(--white) p-2"
           action={
             <Audio
               asButton
@@ -40,5 +40,5 @@ export const CelebrationActivities = () => (
         </ActionTextRow>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );

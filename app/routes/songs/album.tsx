@@ -6,7 +6,7 @@ import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { albumId, findBand } from "@/data/content/songs/index";
 
 export default function SongsAlbum() {
@@ -35,11 +35,11 @@ export default function SongsAlbum() {
 
   if (!band || !firstTrack) {
     return (
-      <Card inset title="Album not found">
+      <Surface inset title="Album not found">
         <Link className="font-bold underline" to={bandPath}>
           Back to {band?.name ?? "Songs"}
         </Link>
-      </Card>
+      </Surface>
     );
   }
 
@@ -66,7 +66,7 @@ export default function SongsAlbum() {
         kind="album"
         onSelect={(id) => setSelection({ navigationKey, id })}
       />
-      <Card inset title="Tracks">
+      <Surface inset title="Tracks">
         <ol ref={tracksRef} className="grid divide-y divide-slate-300">
           {selected.songs.map((song) => (
             <ActionTextRow
@@ -100,7 +100,7 @@ export default function SongsAlbum() {
             </ActionTextRow>
           ))}
         </ol>
-      </Card>
+      </Surface>
     </div>
   );
 }

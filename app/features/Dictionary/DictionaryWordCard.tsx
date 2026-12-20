@@ -164,7 +164,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
 
   return (
     <>
-      <article className="flex flex-col gap-2 min-w-0 max-w-full rounded-xl bg-(--background) p-4 text-(--text-color)">
+      <article className="flex flex-col gap-2 min-w-0 max-w-full rounded-xl bg-(--white) p-4 text-(--text-color)">
         {/* word */}
         <header className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <div>

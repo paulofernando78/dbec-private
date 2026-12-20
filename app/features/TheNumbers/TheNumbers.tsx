@@ -1,5 +1,5 @@
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Phonetics } from "@/components/content/Phonetics";
 
 const numbers = [
@@ -50,7 +50,7 @@ const moreNumbers = [
 ] as const;
 
 export const TheNumbers = () => (
-  <Card title="Numbers" inset className="mb-4">
+  <Surface title="Numbers" inset className="mb-4">
     <div className="flex items-center gap-3">
       <Audio
         asButton
@@ -66,7 +66,7 @@ export const TheNumbers = () => (
       {numbers.map(({ numeral, word, phonetics }) => (
         <li
           key={numeral}
-          className="flex min-w-0 items-center gap-3 rounded-xl bg-(--background) p-2"
+          className="flex min-w-0 items-center gap-3 rounded-xl bg-(--white) p-2"
         >
           <span className="w-8 shrink-0 text-right font-bold">{numeral}</span>
           <Audio
@@ -87,11 +87,11 @@ export const TheNumbers = () => (
         </li>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );
 
 export const MoreNumbers = () => (
-  <Card title="Numbers" inset className="mb-4">
+  <Surface title="Numbers" inset className="mb-4">
     <div className="flex items-center gap-3">
       <Audio
         asButton
@@ -107,7 +107,7 @@ export const MoreNumbers = () => (
       {moreNumbers.map(([numeral, word]) => (
         <li
           key={numeral}
-          className="flex min-w-0 items-center gap-3 rounded-xl bg-(--background) p-2"
+          className="flex min-w-0 items-center gap-3 rounded-xl bg-(--white) p-2"
         >
           <span className="w-9 shrink-0 text-right font-bold">{numeral}</span>
           <Audio
@@ -123,5 +123,5 @@ export const MoreNumbers = () => (
         </li>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );

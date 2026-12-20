@@ -121,7 +121,7 @@ export function Matching({
                   !isSelected &&
                     !isCorrect &&
                     !isWrong &&
-                    "border-slate-300 bg-(--background)",
+                    "border-slate-300 bg-(--white)",
                 ]
                   .filter(Boolean)
                   .join(" ")}
@@ -173,7 +173,7 @@ export function Matching({
                     ? "border-green-700 bg-green-600 text-white"
                     : isWrongMatch
                       ? "border-red-700 bg-red-600 text-white"
-                      : "border-slate-300 bg-(--background) disabled:opacity-70",
+                      : "border-slate-300 bg-(--white) disabled:opacity-70",
                 ].join(" ")}
               >
                 {!showAnswers && connectedPosition !== undefined && (

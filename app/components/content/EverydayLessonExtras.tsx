@@ -22,11 +22,12 @@ import {
   lauraOtherOutfitSteps,
   lauraPartySteps,
 } from "@/data/learn/specific-purposes/everyday-activities/section-1-starting-the-day/1-2-getting-ready/getting-dressed";
+import { Surface } from "@/components/ui/Surface";
 
 /** Nota extra mostrada no fim do Listen Steps de brushing. */
 export function BrushingListenExtras() {
   return (
-    <div className="mt-5 rounded-xl bg-(--background) p-4">
+    <div className="mt-5 rounded-xl bg-(--white) p-4">
       <h3 className="font-bold">Preste atenção</h3>
       <p className="mt-1 text-sm">
         <strong>Brush your teeth</strong> é escovar os dentes.{" "}
@@ -45,7 +46,7 @@ export function GettingDressedListenExtras({
   return (
     <>
       <section
-        className="mt-6 rounded-xl bg-(--background) p-4"
+        className="mt-6 rounded-xl bg-(--white) p-4"
         aria-labelledby="fasteners-heading"
       >
         <h3 id="fasteners-heading" className="text-xl font-black">
@@ -87,7 +88,7 @@ export function GettingDressedListenExtras({
         </ul>
       </section>
 
-      <div className="mt-5 rounded-xl bg-(--background) p-4">
+      <div className="mt-5 rounded-xl bg-(--white) p-4">
         <h3 className="font-bold">Preste atenção</h3>
         <p className="mt-1 text-sm">
           <strong>Put on</strong> descreve a ação de vestir uma peça.{" "}
@@ -104,8 +105,9 @@ export function GettingDressedLauraSection({
   showPortuguese,
 }: EverydayLessonSlotProps) {
   return (
-    <section
-      className="mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+    <Surface
+      as="section"
+      className="mt-4"
       aria-labelledby="laura-heading"
     >
       <div className="mb-5">
@@ -171,14 +173,14 @@ export function GettingDressedLauraSection({
         />
       </section>
 
-      <div className="mt-5 rounded-xl bg-(--background) p-4">
+      <div className="mt-5 rounded-xl bg-(--white) p-4">
         <h3 className="font-bold">Preste atenção</h3>
         <p className="mt-1 text-sm">
           <strong>Put on</strong> é a ação de vestir ou calçar uma peça.{" "}
           <strong>Wear</strong> descreve a roupa que a pessoa já está usando.
         </p>
       </div>
-    </section>
+    </Surface>
   );
 }
 
@@ -190,7 +192,7 @@ export function WeatherHotListenExtras() {
         Dressing this way keeps her cool.
       </p>
 
-      <div className="mt-4 grid gap-3 rounded-xl bg-(--background) p-4 sm:grid-cols-3">
+      <div className="mt-4 grid gap-3 rounded-xl bg-(--white) p-4 sm:grid-cols-3">
         <div>
           <p className="text-sm font-black">Cotton</p>
           <p className="text-sm text-slate-600 dark:text-slate-300">
@@ -218,7 +220,7 @@ export function WeatherHotListenExtras() {
 /** Secção extra de Dressing for Cold Weather. */
 export function WeatherColdSection({ showPortuguese }: EverydayLessonSlotProps) {
   return (
-    <section className="mt-4 rounded-xl bg-(--surface) p-4 sm:p-6">
+    <Surface as="section" className="mt-4">
       <div className="mb-4">
         <h2 className="text-2xl font-black">Dressing for Cold Weather</h2>
         <p className="mt-1 text-base text-slate-600 dark:text-slate-300">
@@ -245,13 +247,13 @@ export function WeatherColdSection({ showPortuguese }: EverydayLessonSlotProps) 
         Dressing this way keeps her warm.
       </p>
 
-      <div className="mt-4 rounded-xl bg-(--background) p-4">
+      <div className="mt-4 rounded-xl bg-(--white) p-4">
         <p className="text-sm font-black">Wool</p>
         <p className="text-sm text-slate-600 dark:text-slate-300">
           A fabric that comes from a sheep.
         </p>
       </div>
-    </section>
+    </Surface>
   );
 }
 
@@ -325,10 +327,11 @@ export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
   const current = everydayLocations.find((item) => item.id === selected);
 
   return (
-    <section
+    <Surface
+      as="section"
       id="practice"
       aria-labelledby="practice-heading"
-      className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
+      className="scroll-mt-4"
     >
       <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
         <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
@@ -364,7 +367,7 @@ export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
         })}
       </div>
 
-      <div className="mt-4 rounded-xl bg-(--background) p-4">
+      <div className="mt-4 rounded-xl bg-(--white) p-4">
         {current && (
           <>
             <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
@@ -388,7 +391,7 @@ export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
                 type="button"
                 aria-pressed={isSelected}
                 onClick={() => setSelected(location.id)}
-                className={`flex w-full items-center gap-3 rounded-xl p-3 text-left transition-colors ${isSelected ? "bg-(--background) ring-2 ring-sky-600" : "bg-(--background) hover:bg-(--surface)"}`}
+                className={`flex w-full items-center gap-3 rounded-xl p-3 text-left transition-colors ${isSelected ? "bg-(--white) ring-2 ring-sky-600" : "bg-(--white) hover:bg-(--surface)"}`}
               >
                 <span
                   className={`flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-black text-white ${pinClasses[location.kind]}`}
@@ -406,6 +409,6 @@ export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
           );
         })}
       </ol>
-    </section>
+    </Surface>
   );
 }

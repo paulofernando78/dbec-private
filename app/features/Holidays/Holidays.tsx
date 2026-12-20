@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const holidays = [
@@ -18,14 +18,14 @@ const audioFile = (holiday: string) =>
   );
 
 export const Holidays = () => (
-  <Card title="Holidays in the U.S." inset className="mb-4">
+  <Surface title="Holidays in the U.S." inset className="mb-4">
     <p className="mb-4">Listen to the names of common holidays in the United States.</p>
 
     <ul className="grid grid-cols-1 gap-2 lg:grid-cols-2">
       {holidays.map((holiday) => (
         <ActionTextRow
           key={holiday}
-          className="rounded-xl bg-(--background) p-2"
+          className="rounded-xl bg-(--white) p-2"
           action={
             <Audio
               asButton
@@ -40,5 +40,5 @@ export const Holidays = () => (
         </ActionTextRow>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );

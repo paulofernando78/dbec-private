@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const expressions = [
@@ -23,14 +23,14 @@ const audioFile = (expression: string) =>
   wordAudio(`${expression.toLowerCase().replaceAll(" ", "-").replaceAll(":", "")}.mp3`);
 
 export const TimeExpressions = () => (
-  <Card title="Time Expressions" inset className="mb-4">
+  <Surface title="Time Expressions" inset className="mb-4">
     <p className="mb-4">Listen to expressions for routines and time.</p>
 
     <ul className="grid grid-cols-1 gap-2 lg:grid-cols-2">
       {expressions.map((expression) => (
         <ActionTextRow
           key={expression}
-          className="rounded-xl bg-(--background) p-2"
+          className="rounded-xl bg-(--white) p-2"
           action={
             <Audio
               asButton
@@ -45,5 +45,5 @@ export const TimeExpressions = () => (
         </ActionTextRow>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );

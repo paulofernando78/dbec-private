@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 export function CalendarNotes({ studentId, readOnly }: { studentId: string; readOnly: boolean }) {
   const [content, setContent] = useState("");
@@ -65,7 +65,7 @@ export function CalendarNotes({ studentId, readOnly }: { studentId: string; read
   return (
     <>
       <span className="mb-2 block font-bold">Important Notes</span>
-      <Card className="mb-4 bg-(--background)">
+      <Surface className="mb-4 bg-(--white)">
         <textarea
           aria-label="Important Notes"
           value={content}
@@ -79,7 +79,7 @@ export function CalendarNotes({ studentId, readOnly }: { studentId: string; read
           maxLength={10000}
           rows={3}
           placeholder={loading ? "Loading…" : readOnly ? "No notes yet." : "..."}
-          className="block min-h-24 w-full resize-y rounded-lg border border-gray-300 bg-(--background) p-3 text-(--text-color) focus-visible:outline-2 disabled:opacity-60"
+          className="block min-h-24 w-full resize-y rounded-lg border border-gray-300 bg-(--white) p-3 text-(--text-color) focus-visible:outline-2 disabled:opacity-60"
         />
         {error && (
           <p role="alert" className="mt-2 text-sm text-red-600">
@@ -94,7 +94,7 @@ export function CalendarNotes({ studentId, readOnly }: { studentId: string; read
             </button>
           </p>
         )}
-      </Card>
+      </Surface>
     </>
   );
 }

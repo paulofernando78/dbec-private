@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 import type { ScrabbleMove, ScrabblePlayerView } from "./types";
 
@@ -15,7 +15,7 @@ export function ScrabbleLastMove({
   className = "",
 }: ScrabbleLastMoveProps) {
   return (
-    <Card title="Last move" className={`bg-(--surface) shadow-sm ${className}`}>
+    <Surface title="Last move" className={`bg-(--surface) shadow-sm ${className}`}>
       {!lastMove ? (
         <p className="text-sm text-slate-500">No moves yet.</p>
       ) : lastMove.type === "play" ? (
@@ -47,6 +47,6 @@ export function ScrabbleLastMove({
       ) : (
         <p className="text-sm text-slate-500">Passed the turn.</p>
       )}
-    </Card>
+    </Surface>
   );
 }

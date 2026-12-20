@@ -21,6 +21,7 @@ export type TrueFalseExercise = {
 };
 
 type TrueFalseProps = {
+  showTitle?: boolean;
   exercise?: TrueFalseExercise;
   score?: boolean;
   onCompletionChange?: (complete: boolean) => void;
@@ -36,6 +37,7 @@ const OPTIONS = [
 ] as const;
 
 export const TrueFalse = ({
+  showTitle = true,
   exercise = {},
   score = true,
   onCompletionChange,
@@ -155,7 +157,7 @@ export const TrueFalse = ({
 
   const header = (
     <header className="mb-4">
-      <h3 className="text-lg font-bold mb-4">True or False</h3>
+      {showTitle && <h3 className="text-lg font-bold mb-4">True or False</h3>}
       <p className="font-bold">
         Look at the picture. Is the sentence true or false?
       </p>

@@ -1,6 +1,6 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { CollectionLinkList } from "@/components/content/CollectionLinkList";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { pronunciationSectionLinks } from "@/data/language/pronunciation/sections";
 
 export default function PronunciationIndex() {
@@ -12,7 +12,7 @@ export default function PronunciationIndex() {
         description="Sounds, stress, linking and accents to speak more clearly."
       />
 
-      <Card>
+      <Surface>
         <CollectionLinkList
           items={pronunciationSectionLinks.map((section) => ({
             href: `/pronunciation/${section.slug}`,
@@ -20,7 +20,7 @@ export default function PronunciationIndex() {
             description: section.description,
           }))}
         />
-      </Card>
+      </Surface>
     </div>
   );
 }

@@ -5,7 +5,7 @@ import { useNavigate, useParams } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Section } from "@/components/ui/Section";
 import { List } from "@/components/content/List";
 import { JsDosPlayer } from "@/components/games/JsDosPlayer";
@@ -98,10 +98,10 @@ export default function GameBuilder() {
 
   return (
     <main
-      className="fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)"
+      className="fixed inset-0 z-100 overflow-y-auto bg-(--white) text-(--text-color)"
       data-scroll-container
     >
-      <div className="mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6">
+      <div className="mx-auto min-h-full w-full max-w-7xl p-4">
         <PageHeader
           eyebrow="Content • Games"
           title={gameCard?.label ?? game?.whiteboard.subtitle ?? game?.whiteboard.title ?? "Game not found"}
@@ -121,11 +121,11 @@ export default function GameBuilder() {
         {game && (
           <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
             <div className="sticky top-4 z-10 flex min-w-0 flex-col gap-4 self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <Card className="ml-auto w-full max-w-xl! lg:max-w-4xl!">
+              <Surface className="ml-auto w-full max-w-xl! lg:max-w-4xl!">
                 <GlobalSearch closeNavBar={() => {}} />
-              </Card>
+              </Surface>
               <div className="flex min-w-0 justify-end">
-                <Card className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
+                <Surface className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
                   {game.bundleUrl ? (
                     <JsDosPlayer
                       bundleUrl={game.bundleUrl}
@@ -139,7 +139,7 @@ export default function GameBuilder() {
                       Coming soon
                     </div>
                   )}
-                </Card>
+                </Surface>
               </div>
             </div>
 

@@ -5,7 +5,7 @@ import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
 import { VocabularyExample } from "@/components/content/VocabularyExample";
 import { PageContainer } from "@/components/layout/PageContainer";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { acabar } from "@/data/language/vocabulary/como-se-diz/acabar";
 
 const sectionPath = "/vocabulary/como-se-diz";
@@ -27,20 +27,20 @@ export default function ComoSeDiz() {
           <>
             <p>{topic.introduction}</p>
             {topic.uses.map(({ word, meaning, examples }) => (
-              <Card key={word} title={word}>
+              <Surface key={word} title={word}>
                 <p>{meaning}</p>
                 <ul className="mt-3 grid gap-2">
                   {examples.map(([english, portuguese]) => (
                     <VocabularyExample key={english} english={english} portuguese={portuguese} />
                   ))}
                 </ul>
-              </Card>
+              </Surface>
             ))}
-            <Card title="Compare">{topic.contrast}</Card>
+            <Surface title="Compare">{topic.contrast}</Surface>
             <Link className="font-semibold underline" to={sectionPath}>Voltar para Como se diz?</Link>
           </>
         ) : (
-          <Card>
+          <Surface>
             <p className="mb-4">Parta do português e descubra como dizer em inglês, de acordo com o contexto.</p>
             <ul className="grid gap-2">
               {entries.map(({ id, title, summary }) => (
@@ -60,7 +60,7 @@ export default function ComoSeDiz() {
                 </li>
               ))}
             </ul>
-          </Card>
+          </Surface>
         )}
       </div>
     </PageContainer>

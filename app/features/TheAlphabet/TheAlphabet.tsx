@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Audio } from "@/components/ui/Audio";
 import { content } from "@/helpers/content";
 import { Notes } from "@/components/content/Notes";
@@ -193,7 +193,7 @@ const notes = [
 export const TheAlphabet = () => {
   return (
     <>
-      <Card title="The Alphabet" inset className="mb-4">
+      <Surface title="The Alphabet" inset className="mb-4">
         <div className="flex items-center gap-3">
           <Audio
             asButton
@@ -228,7 +228,7 @@ export const TheAlphabet = () => {
             </div>
           ))}
         </div>
-      </Card>
+      </Surface>
       <Notes
         value={notes.map((n) => ({
           as: "p",

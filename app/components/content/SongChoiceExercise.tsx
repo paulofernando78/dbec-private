@@ -421,7 +421,7 @@ export function SongChoiceExercise({
       className={
         started
           ? "fixed inset-0 z-100 flex items-center justify-center p-4"
-          : "rounded-xl bg-(--background) p-4"
+          : "rounded-xl bg-(--white) p-4"
       }
       role={started ? "dialog" : undefined}
       aria-modal={started ? true : undefined}
@@ -440,7 +440,7 @@ export function SongChoiceExercise({
       <div
         className={
           started
-            ? "relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col overflow-y-auto overscroll-contain rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl"
+            ? "relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col overflow-y-auto overscroll-contain rounded-xl bg-(--white) p-4 text-(--text-color) shadow-xl"
             : ""
         }
       >

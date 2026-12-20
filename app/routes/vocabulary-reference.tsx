@@ -2,7 +2,7 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { PhoneticText, VocabularyExample } from "@/components/content/VocabularyExample";
 import { PageContainer } from "@/components/layout/PageContainer";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { falseCognates } from "@/data/language/vocabulary/false-cognates";
 import { homophonesHomographsHomonyms } from "@/data/language/vocabulary/homophones-homographs-homonyms";
 import { Navigate, useParams } from "react-router";
@@ -32,7 +32,7 @@ export default function VocabularyReference() {
           ]}
         />
         {data.sections.map((section, index) => (
-          <Card
+          <Surface
             key={section.title}
             id={`vocabulary-section-${index + 1}`}
             className="scroll-mt-4"
@@ -45,18 +45,18 @@ export default function VocabularyReference() {
                 return <VocabularyExample key={example} english={english} portuguese={portuguese} />;
               })}
             </ul>
-          </Card>
+          </Surface>
         ))}
-        <Card id="vocabulary-practice" className="scroll-mt-4" title="Practice">
+        <Surface id="vocabulary-practice" className="scroll-mt-4" title="Practice">
           <div className="grid gap-3">
             {data.practice.map(({ question, answer }) => (
-              <details key={question} className="rounded-lg bg-(--background) p-3">
+              <details key={question} className="rounded-lg bg-(--white) p-3">
                 <summary className="cursor-pointer font-semibold">{question}</summary>
                 <p className="mt-2"><PhoneticText text={answer} /></p>
               </details>
             ))}
           </div>
-        </Card>
+        </Surface>
       </div>
     </PageContainer>
   );

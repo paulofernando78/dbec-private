@@ -1,6 +1,8 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Audio } from "@/components/ui/Audio";
+import { LanguageVariantControls } from "@/components/ui/LanguageVariantControls";
+import { Surface } from "@/components/ui/Surface";
 import { portuguese } from "@/helpers/content";
 
 export type SpecialAttentionNote = {
@@ -12,6 +14,8 @@ type SpecialAttentionProps = {
   notes: readonly SpecialAttentionNote[];
   /** Mostra a tradução sob cada nota. */
   showPortuguese?: boolean;
+  /** Quando presente, mostra o botão de tradução no topo da secção. */
+  onPortugueseChange?: (show: boolean) => void;
   id?: string;
   className?: string;
 };
@@ -22,14 +26,19 @@ type SpecialAttentionProps = {
 export function SpecialAttention({
   notes,
   showPortuguese = false,
+  onPortugueseChange,
   id,
   className = "mt-4",
 }: SpecialAttentionProps) {
   return (
-    <section
-      id={id}
-      className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
-    >
+    <Surface id={id} className={`${className} scroll-mt-4`}>
+      {onPortugueseChange && (
+        <LanguageVariantControls
+          showPortuguese={showPortuguese}
+          onPortugueseChange={onPortugueseChange}
+          className="mb-4"
+        />
+      )}
       <ul className="grid gap-3 leading-6">
         {notes.map((note) => (
           <ActionTextRow
@@ -55,6 +64,6 @@ export function SpecialAttention({
           </ActionTextRow>
         ))}
       </ul>
-    </section>
+    </Surface>
   );
 }

@@ -2,7 +2,7 @@ import { RotateCcw } from "lucide-react";
 
 import type { GameResult } from "../../../shared/scrabble/index.mjs";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 import type { ScrabblePlayerView } from "./types";
 
@@ -29,7 +29,7 @@ export function ScrabbleGameOver({
       .join(", ") ?? "";
 
   return (
-    <Card title="Game over" className={`bg-amber-50 shadow-sm ${className}`}>
+    <Surface title="Game over" className={`bg-amber-50 shadow-sm ${className}`}>
       <p className="text-lg font-black">
         {winners ? `${winners} won!` : "Game finished"}
       </p>
@@ -56,6 +56,6 @@ export function ScrabbleGameOver({
           Play again
         </Button>
       )}
-    </Card>
+    </Surface>
   );
 }

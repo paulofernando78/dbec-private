@@ -7,6 +7,7 @@ import { extraListeningByUnit } from "@/data/learn/course/extra-listening";
 import { levels } from "@/data/learn/course";
 import { Radio } from "@/features/exercises/Radio";
 import { useSession } from "@/hooks/useSession";
+import { Surface } from "@/components/ui/Surface";
 
 export default function ExtraListeningPage() {
   const { level, unit } = useParams();
@@ -29,7 +30,7 @@ export default function ExtraListeningPage() {
           const title = dialogueTitle ?? unitData?.lessons[index]?.title ?? `Dialogue ${index + 1}`;
           const speech = lines.map(({ text }) => text).join(" ");
           return (
-            <section key={title} className="rounded-xl bg-(--surface) p-4">
+            <Surface as="section" key={title}>
               <h2 className="mb-3 text-xl font-bold">{title}</h2>
               <AudioPlayer
                 src=""
@@ -38,7 +39,7 @@ export default function ExtraListeningPage() {
                 background="background"
               />
               <Radio
-                className="rounded-xl bg-(--background) p-4"
+                className="rounded-xl bg-(--white) p-4"
                 instruction="Listen and choose the correct answers."
                 exercise={{
                   questions: questions.map(({ question, choices, correct }) => ({
@@ -47,13 +48,13 @@ export default function ExtraListeningPage() {
                   })),
                 }}
               />
-              <details className="mt-3 rounded-xl bg-(--background) p-4">
+              <details className="mt-3 rounded-xl bg-(--white) p-4">
                 <summary className="cursor-pointer font-semibold">Transcript</summary>
                 <div className="mt-3 grid gap-2">
                   {lines.map(({ speaker, text }) => <p key={text}><strong>{speaker}:</strong> {text}</p>)}
                 </div>
               </details>
-            </section>
+            </Surface>
           );
         })}
         <Link className="font-semibold underline" to={back}>Back to Course</Link>

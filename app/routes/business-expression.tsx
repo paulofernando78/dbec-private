@@ -2,7 +2,7 @@ import { Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Dialogue } from "@/features/Dialogue";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { Radio } from "@/features/exercises/Radio";
@@ -237,7 +237,7 @@ export default function BusinessExpression() {
         title={title}
       />
 
-      <ExpressionLessonSteps key={lesson} backTo="/expressions/business" listen={<Card>
+      <ExpressionLessonSteps key={lesson} backTo="/expressions/business" listen={<Surface>
         <section>
           <Dialogue
             audioSrc={`/media/audio/language/expressions/business-1/lesson-${lessonNumber}.mp3`}
@@ -248,7 +248,7 @@ export default function BusinessExpression() {
         </section>
 
         {isLessonTwo && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <h2 className="mb-3 text-lg font-black">Abbreviations</h2>
             <dl className="grid gap-2">
               <div><dt className="inline font-bold">P&amp;L</dt><dd className="inline"> = Profit and Loss</dd></div>
@@ -259,26 +259,26 @@ export default function BusinessExpression() {
         )}
 
         {isLessonEleven && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* c'mon — This casual expression is short for “come on” and here means “listen to me.”</p>
             <p>(to) work one's tail off</p>
           </section>
         )}
 
         {isLessonFifteen && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* grand — thousand</p>
           </section>
         )}
 
         {isLessonSeventeen && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* reference — a recommendation by a past employer to a future employer regarding a person's character and qualifications</p>
           </section>
         )}
 
         {isLessonEighteen && (
-          <section className="grid gap-2 rounded-xl bg-(--background) p-4">
+          <section className="grid gap-2 rounded-xl bg-(--white) p-4">
             <p>* sexual harassment — unwelcome verbal or physical contact of a sexual nature that affects one's employment or creates an unpleasant work environment</p>
             <p>* company offsite — a trip in which employees of a company leave the office together and go to another location, frequently for fun or to discuss broad company goals for the future</p>
             <p>* strip joint — a bar in which women remove their clothes on stage for the entertainment of male clientele</p>
@@ -286,236 +286,236 @@ export default function BusinessExpression() {
         )}
 
         {isLessonNineteen && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* This is a nice way of saying: Many of the people working here have strange and/or unusual personalities, and it may be difficult to work with them.</p>
           </section>
         )}
 
         {isLessonTwentySix && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* perks — short for perquisites: benefits other than salary</p>
           </section>
         )}
 
         {isLessonTwentySeven && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* severance package — the benefits offered to an employee being laid off</p>
           </section>
         )}
 
         {isLessonThirty && (
-          <section className="rounded-xl bg-(--background) p-4">
+          <section className="rounded-xl bg-(--white) p-4">
             <p>* base salary — the salary not including bonuses or any other benefits</p>
           </section>
         )}
-      </Card>} practice={<>
+      </Surface>} practice={<>
 
       {isLessonOne && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonOneExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonTwo && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the most appropriate response to each sentence."
             exercise={businessLessons.lessonTwoExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonThree && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonThreeExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonFour && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonFourExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonFive && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonFiveExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonSix && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the most appropriate response to each sentence."
             exercise={businessLessons.lessonSixExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonSeven && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonSevenExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonEight && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonEightExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonNine && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonNineExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonTen && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonTenExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonEleven && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonElevenExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonTwelve && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
           <Radio
             instruction="Choose the best substitute for the phrase or sentence highlighted."
             exercise={businessLessons.lessonTwelveExercise}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
-        </Card>
+        </Surface>
       )}
 
       {isLessonThirteen && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirteenExercise} questionClassName="rounded-xl bg-(--background) p-4" />
-        </Card>
+          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
+        </Surface>
       )}
 
       {isLessonFourteen && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonFourteenExercise} questionClassName="rounded-xl bg-(--background) p-4" />
-        </Card>
+          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonFourteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
+        </Surface>
       )}
 
       {isLessonFifteen && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonFifteenExercise} questionClassName="rounded-xl bg-(--background) p-4" />
-        </Card>
+          <Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonFifteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
+        </Surface>
       )}
 
       {isLessonSixteen && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSixteenExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSixteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonSeventeen && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSeventeenExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSeventeenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonEighteen && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonEighteenExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonEighteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonNineteen && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonNineteenExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonNineteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwenty && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonTwentyExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonTwentyExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyOne && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyOneExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyOneExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyTwo && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyTwoExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyTwoExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyThree && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyThreeExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyThreeExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyFour && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFourExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFourExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyFive && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFiveExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFiveExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentySix && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySixExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySixExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentySeven && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySevenExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySevenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyEight && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyEightExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyEightExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonTwentyNine && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to each sentence." exercise={businessLessons.lessonTwentyNineExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to each sentence." exercise={businessLessons.lessonTwentyNineExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
       {isLessonThirty && (
-        <Card className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirtyExercise} questionClassName="rounded-xl bg-(--background) p-4" /></Card>
+        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirtyExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
       )}
 
       {hasFillInTheBlanks(fillInTheBlanks) && (
-        <Card className="mt-4">
+        <Surface className="mt-4">
           <h2 className="mb-2 text-xl font-black">Complete the Expressions</h2>
           <FillInTheBlanks
             exercise={fillInTheBlanks}
           />
-        </Card>
+        </Surface>
       )}
       </>} />
     </div>

@@ -7,7 +7,7 @@ import {
   type ReactNode,
 } from "react";
 
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Audio } from "@/components/ui/Audio";
 import { Button } from "@/components/ui/Button";
 
@@ -31,6 +31,7 @@ type FillInTheBlanksExercise = {
 };
 
 type FillInTheBlanksProps = {
+  showTitle?: boolean;
   showWordBank?: boolean;
   numbered?: boolean;
   exercise?: FillInTheBlanksExercise;
@@ -149,6 +150,7 @@ function FillBlankRow({
 }
 
 export const FillInTheBlanks = ({
+  showTitle = true,
   showWordBank = true,
   numbered = true,
   exercise,
@@ -284,14 +286,14 @@ export const FillInTheBlanks = ({
 
   return (
     <div className="flex flex-col gap-4 mb-4">
-      <header className="mb-">
-        <h3 className="mb-4 text-lg font-bold">Fill in the Blanks</h3>
+      <header>
+        {showTitle && <h3 className="mb-4 text-lg font-bold">Fill in the Blanks</h3>}
         <p className="font-bold">
           Complete the sentences with the verbs in the box.
         </p>
       </header>
       {showWordBank && description && (
-        <Card maxContent>
+        <Surface maxContent>
           <div className="flex flex-wrap">
             {description.split("•").map((word, index, arr) => {
               const trimmed = word.trim();
@@ -317,7 +319,7 @@ export const FillInTheBlanks = ({
               );
             })}
           </div>
-        </Card>
+        </Surface>
       )}
 
       <div className="grid gap-2">

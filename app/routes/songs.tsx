@@ -4,7 +4,7 @@ import { Link, useLocation, useSearchParams } from "react-router";
 import { AlbumCoverCarousel } from "@/components/content/AlbumCoverCarousel";
 import { PageHeader } from "@/components/content/PageHeader";
 import { albumId, bands } from "@/data/content/songs/index";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 export function meta() {
   return [{ title: "Songs | Daily Basis English Course" }];
@@ -58,14 +58,14 @@ export default function Songs() {
         description="Learn English through bands and songs."
       />
 
-      <div className="mb-4 rounded-xl bg-(--surface) p-4">
+      <Surface className="mb-4">
         <input
           type="search"
           aria-label="Search artists, albums, or songs"
           placeholder="Search artists, albums, or songs"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          className="w-full rounded-lg bg-(--background) px-3 py-2"
+          className="w-full rounded-lg bg-(--white) px-3 py-2"
         />
         {term && (
           matches.length > 0 ? (
@@ -75,7 +75,7 @@ export default function Songs() {
                   <Link
                     to={to}
                     onClick={() => setQuery("")}
-                    className="block rounded-lg px-3 py-2 hover:bg-(--background)"
+                    className="block rounded-lg px-3 py-2 hover:bg-(--white)"
                   >
                     {context.length > 0 && (
                       <span className="text-sm">{context.join(" — ")}{" — "}</span>
@@ -87,10 +87,10 @@ export default function Songs() {
             </ul>
           ) : <p role="status" className="mt-2 px-3">No artists, albums, or songs found.</p>
         )}
-      </div>
+      </Surface>
 
       {artistCovers.length > 0 && (
-        <Card id="artist-covers">
+        <Surface id="artist-covers">
           <AlbumCoverCarousel
             key={locationKey}
             albums={artistCovers}
@@ -98,7 +98,7 @@ export default function Songs() {
             title="Artists & Bands"
             kind="artist"
           />
-        </Card>
+        </Surface>
       )}
     </div>
   );

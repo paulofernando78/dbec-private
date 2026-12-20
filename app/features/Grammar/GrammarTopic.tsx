@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { QuickRule } from "@/components/content/QuickRule";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
@@ -45,7 +45,7 @@ export function GrammarUsageSection({ usage, id }: { usage: GrammarUsage; id?: s
   return (
     <section
       id={id}
-      className={usage.image ? "scroll-mt-4" : "scroll-mt-4 rounded-xl bg-(--background) p-4"}
+      className={usage.image ? "scroll-mt-4" : "scroll-mt-4 rounded-xl bg-(--white) p-4"}
     >
       <h3 className="text-xl font-black text-(--text-color)">
         {usage.title}
@@ -176,10 +176,10 @@ export function GrammarTopicCards({ topicIds }: { topicIds: readonly GrammarTopi
         const topic = grammarTopicsById[topicId];
 
         return (
-          <Card key={topic.id} title={topic.title}>
+          <Surface key={topic.id} title={topic.title}>
             <p className="mb-4 text-slate-500">{topic.description}</p>
             <GrammarTopic topic={topic} />
-          </Card>
+          </Surface>
         );
       })}
     </div>

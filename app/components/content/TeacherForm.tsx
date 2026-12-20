@@ -21,7 +21,7 @@ import {
   type Teacher,
 } from "@/utils/teachers";
 import type { RosterStudent } from "@/utils/students";
-import { Card } from "../ui/Card";
+import { Surface } from "../ui/Surface";
 
 type TeacherFormProps = {
   teachers: Teacher[];
@@ -189,7 +189,7 @@ export const TeacherForm = ({
         ref={formRef}
         onSubmit={handleCreate}
         autoComplete="off"
-        className="grid content-start gap-4 rounded-xl bg-(--background) p-4"
+        className="grid content-start gap-4 rounded-xl bg-(--white) p-4"
       >
         <label className="grid min-w-0 gap-1">
           <span className="text-sm font-semibold">Name</span>
@@ -285,7 +285,7 @@ export const TeacherForm = ({
         className="relative min-w-0 max-[710px]:static min-[921px]:max-[1130px]:static"
         style={formHeight ? { height: formHeight } : undefined}
       >
-        <div className="absolute inset-0 flex min-h-0 min-w-0 flex-col gap-4 overflow-hidden rounded-xl bg-(--background) p-4 max-[710px]:static max-[710px]:h-full min-[921px]:max-[1130px]:static min-[921px]:max-[1130px]:h-full">
+        <div className="absolute inset-0 flex min-h-0 min-w-0 flex-col gap-4 overflow-hidden rounded-xl bg-(--white) p-4 max-[710px]:static max-[710px]:h-full min-[921px]:max-[1130px]:static min-[921px]:max-[1130px]:h-full">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="block text-sm font-semibold">Teachers</span>
           </div>
@@ -321,7 +321,7 @@ export const TeacherForm = ({
 
             return (
               <div key={teacher.id} className="min-w-0">
-                <Card className="flex w-full min-w-0 flex-wrap items-center gap-x-1 gap-y-2 rounded-xl transition-colors bg-(--surface)">
+                <Surface className="flex w-full min-w-0 flex-wrap items-center gap-x-1 gap-y-2 rounded-xl transition-colors bg-(--surface)">
                   {teacher.isAdmin ? (
                     <div className="flex min-w-64 flex-1 items-center gap-3">
                       <TeacherAvatar
@@ -406,7 +406,7 @@ export const TeacherForm = ({
                       onClick={() => openTeacher(teacher)}
                     />
                   )}
-                </Card>
+                </Surface>
               </div>
             );
           })}
@@ -476,7 +476,7 @@ export const TeacherForm = ({
 
               <ul className="grid gap-2">
                 {viewedStudents.length === 0 && (
-                  <li className="rounded-lg bg-(--background) px-3 py-2 text-sm text-gray-500">
+                  <li className="rounded-lg bg-(--white) px-3 py-2 text-sm text-gray-500">
                     {viewingTeacher.isAdmin
                       ? "You have no students yet."
                       : "This teacher has no students yet."}
@@ -486,7 +486,7 @@ export const TeacherForm = ({
                 {viewedStudents.map((student) => (
                   <li
                     key={student.studentId}
-                    className="flex min-w-0 items-center gap-3 rounded-lg bg-(--background) px-3 py-2"
+                    className="flex min-w-0 items-center gap-3 rounded-lg bg-(--white) px-3 py-2"
                   >
                     <span
                       className={`flex size-10 shrink-0 items-center justify-center rounded-full ${onlineAvatarClasses.student.container} ${onlineAvatarClasses.student.icon}`}
@@ -572,7 +572,7 @@ const TeacherEditFields = ({
     <form
       onSubmit={handleSubmit}
       autoComplete="off"
-      className="grid gap-3 rounded-xl bg-(--background) p-4"
+      className="grid gap-3 rounded-xl bg-(--white) p-4"
     >
       <label className="grid min-w-0 gap-1">
         <span className="text-sm font-semibold">Name</span>

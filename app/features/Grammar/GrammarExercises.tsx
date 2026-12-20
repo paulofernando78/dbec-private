@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 
 import { SentenceBuilder } from "@/components/course/steps/TryItStep";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { grammarExercisesByTopicId, type GrammarExercise } from "@/data/language/grammar/exercises";
 import { ErrorCorrection } from "@/features/exercises/ErrorCorrection";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
@@ -74,7 +74,7 @@ function ExerciseRenderer({
               options: question.options.map((option) => ({ ...option })),
             })),
           }}
-          questionClassName="rounded-xl bg-(--background) p-4"
+          questionClassName="rounded-xl bg-(--white) p-4"
           onCompletionChange={(complete) =>
             onExerciseCompletionChange(exercise.id, complete)
           }
@@ -175,7 +175,7 @@ export function GrammarExercises({
   };
 
   return (
-    <Card title="Exercícios" className="mt-4">
+    <Surface title="Exercícios" className="mt-4">
       <div className="grid gap-6">
         {exercises.map((exercise) => (
           <section key={exercise.id}>
@@ -187,6 +187,6 @@ export function GrammarExercises({
           </section>
         ))}
       </div>
-    </Card>
+    </Surface>
   );
 }

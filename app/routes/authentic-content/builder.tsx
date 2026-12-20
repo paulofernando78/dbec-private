@@ -14,7 +14,7 @@ import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons
 import { PageHeader } from "@/components/content/PageHeader";
 import { LessonSteps } from "@/components/content/LessonSteps";
 import { GetReadyStep } from "@/components/course/steps/GetReadyStep";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { List } from "@/components/content/List";
 import { KeyVocabulary } from "@/components/content/KeyVocabulary";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
@@ -114,28 +114,28 @@ function PracticeStep({
   }, [complete]);
 
   return (
-    <Card className="grid gap-4">
-      <div className="rounded-xl bg-(--background) p-4">
+    <Surface className="grid gap-4">
+      <div className="rounded-xl bg-(--white) p-4">
         <Guess {...guess} />
       </div>
       {guessFillInTheBlanks && (
-        <div className="rounded-xl bg-(--background) p-4">
+        <div className="rounded-xl bg-(--white) p-4">
           <FillInTheBlanks
             {...guessFillInTheBlanks}
             onCompletionChange={report("guess-blanks")}
           />
         </div>
       )}
-      <div className="rounded-xl bg-(--background) p-4">
+      <div className="rounded-xl bg-(--white) p-4">
         <FillInTheBlanks
           {...fillInTheBlanks}
           onCompletionChange={report("blanks")}
         />
       </div>
-      <div className="rounded-xl bg-(--background) p-4">
+      <div className="rounded-xl bg-(--white) p-4">
         <Unscramble {...unscramble} onCompletionChange={report("unscramble")} />
       </div>
-    </Card>
+    </Surface>
   );
 }
 
@@ -255,19 +255,19 @@ export default function AuthenticContents() {
     ),
 
     gist: (
-      <Card className="grid gap-4">
-        <div className="rounded-xl bg-(--background) p-4">
+      <Surface className="grid gap-4">
+        <div className="rounded-xl bg-(--white) p-4">
           <VideoPlayer {...content.sections.gist.videoPlayer} />
         </div>
-        <div className="rounded-xl bg-(--background) p-4">
+        <div className="rounded-xl bg-(--white) p-4">
           <Radio {...content.sections.gist.radio} />
         </div>
-      </Card>
+      </Surface>
     ),
 
     details: (
-      <Card className="grid gap-4">
-        <div className="rounded-xl bg-(--background) p-4">
+      <Surface className="grid gap-4">
+        <div className="rounded-xl bg-(--white) p-4">
           {hasVideoSequence ? (
             <VideoSequence
               video={details.video!}
@@ -280,17 +280,17 @@ export default function AuthenticContents() {
           )}
         </div>
         {!hasVideoSequence && (
-          <div className="rounded-xl bg-(--background) p-4">
+          <div className="rounded-xl bg-(--white) p-4">
             <Script {...content.sections.script} />
           </div>
         )}
-      </Card>
+      </Surface>
     ),
 
     review: (
-      <Card inset>
+      <Surface inset>
         <VocabularyReview words={content.sections.vocabulary.words} />
-      </Card>
+      </Surface>
     ),
 
     practice: (
@@ -303,9 +303,9 @@ export default function AuthenticContents() {
       />
     ),
     "follow-up-discussion": (
-      <Card inset>
+      <Surface inset>
         <List {...content.sections.followUp.list} />
-      </Card>
+      </Surface>
     ),
   };
 

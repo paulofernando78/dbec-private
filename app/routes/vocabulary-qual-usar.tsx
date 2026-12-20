@@ -1,6 +1,6 @@
 import { CollectionLinkList } from "@/components/content/CollectionLinkList";
 import { PageHeader } from "@/components/content/PageHeader";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { vocabularyTopics } from "@/data/language/vocabulary/which-one";
 
 const alphabeticalTopics = [...vocabularyTopics].sort((a, b) =>
@@ -12,14 +12,14 @@ export default function VocabularyQualUsar() {
     <div>
       <PageHeader eyebrow="Language • Vocabulary" title="Qual usar?" />
 
-      <Card>
+      <Surface>
         <CollectionLinkList
           items={alphabeticalTopics.map((topic) => ({
             href: `/vocabulary/${topic.id}`,
             title: topic.title,
           }))}
         />
-      </Card>
+      </Surface>
     </div>
   );
 }

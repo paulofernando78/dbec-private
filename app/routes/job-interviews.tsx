@@ -4,7 +4,7 @@ import { TableOfContents } from "@/components/content/TableOfContents";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Audio } from "@/components/ui/Audio";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { TextArea } from "@/components/ui/TextArea";
 import {
   jobInterviewClosing,
@@ -76,7 +76,7 @@ function DialogueBubble({
     <div className={`flex ${isCandidate ? "justify-end" : "justify-start"}`}>
       <div
         className={`max-w-[90%] rounded-xl p-4 sm:max-w-[80%] ${
-          isCandidate ? "bg-orange-100 dark:bg-orange-950" : "bg-(--background)"
+          isCandidate ? "bg-orange-100 dark:bg-orange-950" : "bg-(--white)"
         }`}
       >
         <p className="text-xs font-bold uppercase text-orange-700">
@@ -181,7 +181,7 @@ export default function JobInterviews() {
                   começar.
                 </p>
 
-                <div className="mt-4 rounded-xl bg-(--surface) p-4">
+                <Surface className="mt-4">
                   <p className="text-xs font-bold uppercase text-orange-700">
                     Formas de começar
                   </p>
@@ -190,7 +190,7 @@ export default function JobInterviews() {
                     encontra as aberturas específicas dela.
                   </p>
                   <StarterList starters={questionStarters} />
-                </div>
+                </Surface>
 
                 <div className="mt-2 grid gap-2">
                   {areas.map((area, areaIndex) => {
@@ -205,10 +205,7 @@ export default function JobInterviews() {
                           {area.examples.map((example, exampleIndex) => {
                             const label = `Exemplo ${exampleIndex + 1}`;
                             return (
-                              <div
-                                key={label}
-                                className="rounded-xl bg-(--surface) p-4"
-                              >
+                              <Surface key={label}>
                                 <p className="text-xs font-bold uppercase text-slate-500 mb-4">
                                   {label}
                                 </p>
@@ -216,17 +213,17 @@ export default function JobInterviews() {
                                   {...example}
                                   ariaLabel={`Ouvir o ${label.toLowerCase()} de ${title}`}
                                 />
-                              </div>
+                              </Surface>
                             );
                           })}
 
                           {area.starters && area.starters.length > 0 && (
-                            <div className="rounded-xl bg-(--surface) p-4">
+                            <Surface>
                               <p className="text-xs font-bold uppercase text-orange-700">
                                 Formas de começar desta área
                               </p>
                               <StarterList starters={area.starters} />
-                            </div>
+                            </Surface>
                           )}
                         </div>
                       </Collapsible>
@@ -234,7 +231,7 @@ export default function JobInterviews() {
                   })}
                 </div>
 
-                <div className="mt-4 rounded-xl bg-(--background) p-4">
+                <div className="mt-4 rounded-xl bg-(--white) p-4">
                   <p className="text-xs font-bold uppercase text-orange-700">
                     Expressões úteis
                   </p>
@@ -257,7 +254,7 @@ export default function JobInterviews() {
       </div>
 
       <div className="mt-4 grid gap-4">
-        <Card
+        <Surface
           id="job-interview-notes"
           title="Notas para brasileiros"
           className="scroll-mt-4"
@@ -267,24 +264,24 @@ export default function JobInterviews() {
               <li key={note}>{note}</li>
             ))}
           </ul>
-        </Card>
+        </Surface>
 
-        <Card
+        <Surface
           id="job-interview-vocabulary"
           title="Vocabulário essencial"
           className="scroll-mt-4"
         >
           <dl className="grid gap-2 sm:grid-cols-2">
             {jobInterviewVocabulary.map(({ en, pt }) => (
-              <div key={en} className="rounded-xl bg-(--background) p-3">
+              <div key={en} className="rounded-xl bg-(--white) p-3">
                 <dt className="font-bold">{en}</dt>
                 <dd className="text-sm text-slate-500">{pt}</dd>
               </div>
             ))}
           </dl>
-        </Card>
+        </Surface>
 
-        <Card
+        <Surface
           id="job-interview-dialogue"
           title="Diálogo completo com o entrevistador"
           className="scroll-mt-4"
@@ -309,7 +306,7 @@ export default function JobInterviews() {
                     translation={translation}
                   />
 
-                  <div className="rounded-xl border border-dashed border-orange-300 bg-(--background) p-4">
+                  <div className="rounded-xl border border-dashed border-orange-300 bg-(--white) p-4">
                     <label
                       htmlFor={`dialogue-answer-${id}`}
                       className="text-xs font-bold uppercase text-orange-700"
@@ -342,7 +339,7 @@ export default function JobInterviews() {
               <DialogueBubble key={line.text} {...line} />
             ))}
           </div>
-        </Card>
+        </Surface>
       </div>
     </PageContainer>
   );

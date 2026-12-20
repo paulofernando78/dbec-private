@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Copy } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 type GameRoomHeaderProps = {
   roomCode: string;
@@ -28,7 +28,7 @@ export const GameRoomHeader = ({
   children,
   className = "",
 }: GameRoomHeaderProps) => (
-  <Card className={`bg-(--surface) shadow-sm ${className}`}>
+  <Surface className={`bg-(--surface) shadow-sm ${className}`}>
     <div className="flex items-start justify-between gap-2">
       <div className="min-w-0">
         <p className="text-xs font-black uppercase tracking-widest text-slate-400">
@@ -56,5 +56,5 @@ export const GameRoomHeader = ({
       )}
     </div>
     {children}
-  </Card>
+  </Surface>
 );

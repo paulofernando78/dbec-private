@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const groups = [
@@ -15,7 +15,7 @@ const groups = [
 ] as const;
 
 export const PeopleAdjectives = () => (
-  <Card title="Appearance and Personality" inset className="mb-4">
+  <Surface title="Appearance and Personality" inset className="mb-4">
     <p className="mb-4">Listen to words that describe people.</p>
 
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
@@ -26,7 +26,7 @@ export const PeopleAdjectives = () => (
             {group.words.map((word) => (
               <ActionTextRow
                 key={word}
-                className="rounded-xl bg-(--background) p-2"
+                className="rounded-xl bg-(--white) p-2"
                 action={
                   <Audio
                     asButton
@@ -44,5 +44,5 @@ export const PeopleAdjectives = () => (
         </section>
       ))}
     </div>
-  </Card>
+  </Surface>
 );

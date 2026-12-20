@@ -162,7 +162,7 @@ export function AiTutor({
     <section
       id="ai-tutor"
       aria-labelledby="ai-tutor-title"
-      className={`${className} flex w-full scroll-mt-4 flex-col overflow-hidden rounded-xl bg-(--background) ring-1 ring-slate-200`}
+      className={`${className} flex w-full scroll-mt-4 flex-col overflow-hidden rounded-xl bg-(--white) ring-1 ring-slate-200`}
     >
       <header className="flex items-center gap-3 border-b border-slate-200 px-4 py-3">
         <div className="grid size-9 place-items-center rounded-xl bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
@@ -231,7 +231,7 @@ export function AiTutor({
             placeholder="Ask a question or write a sentence…"
             aria-label="Message to AI Tutor"
             rows={2}
-            className="max-h-32 min-h-13 w-full flex-1 resize-y rounded-xl border border-slate-300 bg-(--background) px-3 py-2 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20"
+            className="max-h-32 min-h-13 w-full flex-1 resize-y rounded-xl border border-slate-300 bg-(--white) px-3 py-2 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20"
           />
           <Button
             type="submit"

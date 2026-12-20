@@ -9,6 +9,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GrammarTopicCards } from "@/features/Grammar";
 import { VocabularyTopicCards } from "@/features/Vocabulary";
 import { portuguese } from "@/helpers/content";
+import { Surface } from "@/components/ui/Surface";
 
 const brazilFlag = "/media/images/flags/br.png";
 
@@ -358,7 +359,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                 {group && group !== previousGroup && (
                   <h4 className="text-lg font-black">{group}</h4>
                 )}
-                <article className="space-y-4 rounded-xl bg-(--surface) p-4 shadow-sm">
+                <Surface as="article" className="space-y-4 shadow-sm">
                   {!data.hideVisuals && (
                     <div className="overflow-hidden rounded-xl">
                       {itemVisuals?.[0] ? (
@@ -399,7 +400,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                   </h4>
                 </div>
                 {meaning ? (
-                  <section className="rounded-lg bg-(--background) p-3">
+                  <section className="rounded-lg bg-(--white) p-3">
                     <h5
                       className={`mb-1 font-black ${usesPortugueseSupport ? "text-gray-500" : ""}`}
                     >
@@ -411,7 +412,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                   </section>
                 ) : null}
                 {pronunciation ? (
-                  <section className="rounded-lg bg-(--background) p-3">
+                  <section className="rounded-lg bg-(--white) p-3">
                     <h5
                       className={`mb-1 font-black ${usesPortugueseSupport ? "text-gray-500" : ""}`}
                     >
@@ -442,7 +443,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                   </section>
                 ) : null}
                 {formBlocks.length ? (
-                <section className="space-y-3 rounded-lg bg-(--background) p-3">
+                <section className="space-y-3 rounded-lg bg-(--white) p-3">
                   <h5
                     className={`font-black ${usesPortugueseSupport ? "text-gray-500" : ""}`}
                   >
@@ -523,7 +524,7 @@ export function LanguageFocusStep({ data }: { data: LanguageFocusData }) {
                   })}
                 </section>
                 ) : null}
-                </article>
+                </Surface>
               </div>
             );
           },

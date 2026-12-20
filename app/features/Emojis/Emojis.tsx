@@ -1,6 +1,6 @@
 import { Image } from "@/components/ui/Image";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import {
   dictionaryTtsFolder,
   ttsAudioName,
@@ -379,7 +379,7 @@ export default function Emojis() {
       <div className="grid grid-cols-[repeat(auto-fill,9rem)] gap-2 justify-center">
         {emojis.map((emoji, emojiIndex) => (
           <div key={emojiIndex}>
-            <Card className="p-2!">
+            <Surface className="p-2!">
               <div className="flex flex-col gap-4  p-2">
                 <Image src={emoji.img} alt={emoji.alt} width={60} height={60} />
                 {emoji.words &&
@@ -399,7 +399,7 @@ export default function Emojis() {
                     </Audio>
                   ))}
               </div>
-            </Card>
+            </Surface>
           </div>
         ))}
       </div>

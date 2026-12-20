@@ -32,7 +32,7 @@ import {
   type Point,
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { Modal } from "@/components/ui/Modal";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
@@ -446,13 +446,13 @@ export default function DrawAndGuess() {
 
   return (
     <div
-      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" : ""}
+      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--white) text-(--text-color)" : ""}
       role={isFullscreen ? "dialog" : undefined}
       aria-modal={isFullscreen ? true : undefined}
       aria-label="Draw and guess online game"
       onPointerMove={notifySessionActivity}
     >
-      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6" : "mx-auto w-full max-w-7xl"}>
+      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4" : "mx-auto w-full max-w-7xl"}>
         <PageHeader
           eyebrow="Online classroom game"
           title="Draw & Guess"
@@ -466,12 +466,12 @@ export default function DrawAndGuess() {
           }
         />
         {session && (
-          <Card className="flex justify-end mb-4 shadow-sm">
+          <Surface className="flex justify-end mb-4 shadow-sm">
             <DateTimeCard />
-          </Card>
+          </Surface>
         )}
         {wasRemoved ? (
-          <Card className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
+          <Surface className="mx-auto max-w-md bg-(--surface) text-center shadow-sm">
             <h2 className="text-2xl font-black">Removed from the room</h2>
             <p className="mt-2 text-sm text-slate-500">
               The host removed you from the room.
@@ -479,7 +479,7 @@ export default function DrawAndGuess() {
             <Button className="mt-4" onClick={leave}>
               Back to lobby
             </Button>
-          </Card>
+          </Surface>
         ) : !room ? (
           <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
           <GameHowToPlay
@@ -609,7 +609,7 @@ export default function DrawAndGuess() {
                   error={error || undefined}
                 />
               ) : (
-                <Card
+                <Surface
                   title={
                     room.status === "playing"
                       ? `Round ${room.round} · ${drawerName} is drawing`
@@ -867,7 +867,7 @@ export default function DrawAndGuess() {
                       {error}
                     </p>
                   )}
-                </Card>
+                </Surface>
               )}
             </GameRoomLayout>
           </div>

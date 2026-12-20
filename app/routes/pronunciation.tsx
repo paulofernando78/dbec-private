@@ -9,7 +9,7 @@ import { Phonetics } from "@/components/content/Phonetics";
 import { Audio } from "@/components/ui/Audio";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { VocabularyExample } from "@/components/content/VocabularyExample";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Section } from "@/components/ui/Section";
 import { accentSections } from "@/data/language/pronunciation/accents";
 import { pronunciationSections } from "@/data/language/pronunciation/linking-sounds";
@@ -149,7 +149,7 @@ function PronunciationRow({ item }: { item: PronunciationItem }) {
 
 function WordStressFormCard({ form }: { form: WordStressForm }) {
   return (
-    <section className="rounded-xl bg-(--background) p-4">
+    <section className="rounded-xl bg-(--white) p-4">
       <h3 lang="en" className="text-xl font-black">
         <InlineRichContent value={form.syllables.map((syllable, index) =>
           index === form.stressedSyllable ? mark(syllable) : syllable,
@@ -226,7 +226,7 @@ export default function Pronunciation() {
         {isWordStress &&
           wordStressPairs.map((pair) => (
               <Section key={pair.word} id={pair.word} label={pair.word} heading={2} showHeader={false} className="mb-4">
-                <Card title={pair.word}>
+                <Surface title={pair.word}>
                   <div className="grid gap-4 text-black dark:text-white">
                     <img
                       src={pair.image}
@@ -239,7 +239,7 @@ export default function Pronunciation() {
                     <WordStressFormCard form={pair.noun} />
                     <WordStressFormCard form={pair.verb} />
                   </div>
-                </Card>
+                </Surface>
               </Section>
           ))}
         {isPhonetics &&
@@ -252,9 +252,9 @@ export default function Pronunciation() {
               showHeader={false}
               className="mb-4"
             >
-              <Card title={section.title} inset>
+              <Surface title={section.title} inset>
                 <PhoneticSoundRows sounds={section.sounds} />
-              </Card>
+              </Surface>
             </Section>
           ))}
         {isLinkingSounds &&
@@ -270,11 +270,11 @@ export default function Pronunciation() {
               showHeader={false}
               className="mb-4"
             >
-              <Card title={section.title} className="grid gap-4">
+              <Surface title={section.title} className="grid gap-4">
                 {section.items.map((item, itemIndex) => (
                   <ul
                     key={`${section.title}-group-${itemIndex}`}
-                    className="grid gap-2 rounded-xl bg-(--background) p-4"
+                    className="grid gap-2 rounded-xl bg-(--white) p-4"
                   >
                     {item.title && (
                       <li>
@@ -292,7 +292,7 @@ export default function Pronunciation() {
                     ))}
                   </ul>
                 ))}
-              </Card>
+              </Surface>
             </Section>
           ))}
         {isAccents &&
@@ -305,12 +305,12 @@ export default function Pronunciation() {
               showHeader={false}
               className="mb-4"
             >
-              <Card title={section.title} className="grid gap-4">
+              <Surface title={section.title} className="grid gap-4">
                 <p className="text-slate-600">{section.note}</p>
                 {section.examples.map((example) => (
                   <div
                     key={example}
-                    className="grid gap-2 rounded-xl bg-(--background) p-3 text-base text-slate-700"
+                    className="grid gap-2 rounded-xl bg-(--white) p-3 text-base text-slate-700"
                   >
                     <div className="flex items-center gap-2">
                       <Audio
@@ -345,7 +345,7 @@ export default function Pronunciation() {
                     <span className="min-w-0">{example}</span>
                   </div>
                 ))}
-              </Card>
+              </Surface>
             </Section>
           ))}
         {isSites && (
@@ -356,7 +356,7 @@ export default function Pronunciation() {
             showHeader={false}
             className="mb-4"
           >
-            <Card title="Sites" inset>
+            <Surface title="Sites" inset>
               <ul className="grid gap-3">
                 {pronunciationSites.map((site) => (
                   <li key={site.href}>
@@ -374,7 +374,7 @@ export default function Pronunciation() {
                   </li>
                 ))}
               </ul>
-            </Card>
+            </Surface>
           </Section>
         )}
       </PageSections>

@@ -2,7 +2,7 @@ import { Link, Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { businessTwoGroups, businessTwoPath, businessTwoReviewElevenToFifteen, businessTwoReviewOneToFive, businessTwoReviewSixteenToTwenty, businessTwoReviewSixToTen, businessTwoReviewTwentyOneToTwentyFive, businessTwoReviewTwentySixToThirty } from "@/data/language/expressions/business-2/business-two";
 import { Dialogue } from "@/features/Dialogue";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
@@ -46,47 +46,47 @@ export default function BusinessTwoLesson() {
         title={entry.title}
       />
       {!content && !reviewExercise ? (
-        <Card>
+        <Surface>
           <p className="mb-4 italic">Coming soon.</p>
           <Link to={businessTwoPath} className="font-bold underline">Back to Business 2</Link>
-        </Card>
+        </Surface>
       ) : reviewExercise ? (
         <>
-          <Card title="Practice the Idioms">
-            <Radio instruction={reviewExercise.instruction} exercise={reviewExercise} questionClassName="rounded-xl bg-(--background) p-4" />
-          </Card>
+          <Surface title="Practice the Idioms">
+            <Radio instruction={reviewExercise.instruction} exercise={reviewExercise} questionClassName="rounded-xl bg-(--white) p-4" />
+          </Surface>
           {reviewFillInTheBlanks && hasFillInTheBlanks(reviewFillInTheBlanks) && (
-            <Card title="Complete the Sentences" className="mt-4">
+            <Surface title="Complete the Sentences" className="mt-4">
               <FillInTheBlanks
                 exercise={reviewFillInTheBlanks}
               />
-            </Card>
+            </Surface>
           )}
         </>
       ) : (
-        <ExpressionLessonSteps key={entry.slug} backTo={businessTwoPath} listen={<Card>
+        <ExpressionLessonSteps key={entry.slug} backTo={businessTwoPath} listen={<Surface>
             <Dialogue
               audioSrc={`/media/audio/language/expressions/business-2/${entry.slug}.mp3`}
               context={content!.context}
               lines={content!.lines}
               segmented
             />
-          </Card>} practice={<>
+          </Surface>} practice={<>
             {content!.exercise && (
-              <Card title="Practice the Idioms">
+              <Surface title="Practice the Idioms">
                 <Radio
                   instruction={content!.exercise.instruction ?? "Choose the most appropriate response to each question."}
                   exercise={content!.exercise}
-                  questionClassName="rounded-xl bg-(--background) p-4"
+                  questionClassName="rounded-xl bg-(--white) p-4"
                 />
-              </Card>
+              </Surface>
             )}
             {dialogueFillInTheBlanks && hasFillInTheBlanks(dialogueFillInTheBlanks) && (
-              <Card title="Complete the Expressions" className="mt-4">
+              <Surface title="Complete the Expressions" className="mt-4">
                 <FillInTheBlanks
                   exercise={dialogueFillInTheBlanks}
                 />
-              </Card>
+              </Surface>
             )}
           </>} />
       )}

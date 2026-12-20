@@ -1,6 +1,6 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { CollectionLinkList } from "@/components/content/CollectionLinkList";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { expressionsCollectionLinks } from "@/data/language/expressions/collections";
 
 export default function ExpressionsIndex() {
@@ -12,9 +12,9 @@ export default function ExpressionsIndex() {
         description="Business and everyday English expressions, lesson by lesson."
       />
 
-      <Card>
+      <Surface>
         <CollectionLinkList items={expressionsCollectionLinks} />
-      </Card>
+      </Surface>
     </div>
   );
 }

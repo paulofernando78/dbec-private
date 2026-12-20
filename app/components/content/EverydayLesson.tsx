@@ -39,7 +39,8 @@ import {
   EverydayLanguageControls,
   everydaySentence,
   everydaySentenceContent,
-  useEverydayLanguage,
+  useEverydayLanguageBySlug,
+  type EverydayLanguage,
   type EverydaySentence,
 } from "@/components/content/EverydayLanguageControls";
 import { PageContainer } from "@/components/layout/PageContainer";
@@ -49,6 +50,7 @@ import {
   completeEverydayUnit,
   everydayUnitSlug,
 } from "@/utils/everyday-progress";
+import { Surface } from "@/components/ui/Surface";
 
 export type EverydayLessonStep = {
   id: string;
@@ -61,7 +63,7 @@ export type EverydayLessonStep = {
 type EverydayPracticeProps = ComponentProps<typeof EverydayPractice>;
 
 export type EverydayLessonSlotProps = {
-  language: ReturnType<typeof useEverydayLanguage>;
+  language: EverydayLanguage;
   showPortuguese: boolean;
   sectionTitle: (key: EverydayLessonSectionKey) => string;
 };
@@ -204,7 +206,7 @@ export function EverydayStepGrid({
         return (
           <li
             key={step.id}
-            className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+            className="relative min-w-0 overflow-hidden rounded-xl bg-(--white)"
           >
             <span className="absolute right-2 top-2 z-10 rounded-full bg-white/90 px-2 py-1 text-xs font-black text-slate-700 shadow-sm">
               {number}
@@ -275,7 +277,7 @@ export function EverydayStepImages({
       {steps.map((step, index) => (
         <li
           key={step.id}
-          className="relative min-w-0 overflow-hidden rounded-xl bg-(--background)"
+          className="relative min-w-0 overflow-hidden rounded-xl bg-(--white)"
         >
           {step.image ? (
             <img
@@ -306,19 +308,13 @@ export function EverydayLesson({
 }) {
   const navigate = useNavigate();
   const meta = everydayLessonMeta(lesson.href);
-  const language = useEverydayLanguage();
-  const { showPortuguese } = language;
+  const languageForStep = useEverydayLanguageBySlug();
   const pages = everydayLessonPages(lesson);
   const currentPage = step
     ? pages.find((page) => page.slug === step)
     : undefined;
   const sectionTitle = (key: EverydayLessonSectionKey) =>
     pages.find((page) => page.slug === key)?.title ?? "";
-  const slotProps: EverydayLessonSlotProps = {
-    language,
-    showPortuguese,
-    sectionTitle,
-  };
 
   // Contam para concluir a lesson os exercícios com "Check" e o Key Vocabulary.
   const checkableSteps = pages.filter(
@@ -363,6 +359,13 @@ export function EverydayLesson({
 
   const renderSection = (page: EverydayLessonPage) => {
     const { section, slug, title } = page;
+    const language = languageForStep(slug);
+    const { showPortuguese } = language;
+    const slotProps: EverydayLessonSlotProps = {
+      language,
+      showPortuguese,
+      sectionTitle,
+    };
 
     switch (section.type) {
       case "key-vocabulary":
@@ -376,10 +379,7 @@ export function EverydayLesson({
 
       case "listen":
         return (
-          <section
-            id={slug}
-            className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
-          >
+          <Surface as="section" id={slug} className="scroll-mt-4">
             {section.title && (
               <div className="mb-5">
                 <h2 className="text-2xl font-black">{section.title}</h2>
@@ -399,17 +399,14 @@ export function EverydayLesson({
             <div className="mt-5">
               <EverydayStepImages steps={section.steps} />
             </div>
-          </section>
+          </Surface>
         );
 
       case "listen-steps": {
         const After = section.after;
 
         return (
-          <section
-            id={slug}
-            className="scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6"
-          >
+          <Surface as="section" id={slug} className="scroll-mt-4">
             <EverydayLanguageControls {...language} />
             <EverydayStepGrid
               steps={section.steps}
@@ -419,7 +416,7 @@ export function EverydayLesson({
               columns={section.columns}
             />
             {After && <After {...slotProps} />}
-          </section>
+          </Surface>
         );
       }
 
@@ -429,6 +426,7 @@ export function EverydayLesson({
             id={slug}
             notes={section.notes}
             showPortuguese={showPortuguese}
+            onPortugueseChange={language.setShowPortuguese}
           />
         );
 

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
 import { IconAction } from "@/components/ui/IconAction";
 import { useSession } from "@/hooks/useSession";
@@ -275,7 +275,7 @@ export const StudentCalendarCard = ({
     : "";
 
   return (
-    <Card className={`min-w-0 flex-1 ${className}`}>
+    <Surface className={`min-w-0 flex-1 ${className}`}>
       {/* Title + Date Time Card */}
       <div className="mb-4 flex flex-wrap justify-between gap-2">
         <h2 className="text-lg font-bold">Calendar</h2>
@@ -339,7 +339,7 @@ export const StudentCalendarCard = ({
                   return (
                     <li
                       key={day.key}
-                      className={`min-w-0 rounded-lg border bg-(--background) px-1.5 py-1 ${
+                      className={`min-w-0 rounded-lg border bg-(--white) px-1.5 py-1 ${
                         isToday
                           ? "border-2 border-red-300 shadow-sm shadow-amber-600"
                           : "border-transparent"
@@ -450,6 +450,6 @@ export const StudentCalendarCard = ({
           </>
         )}
       </div>
-    </Card>
+    </Surface>
   );
 };

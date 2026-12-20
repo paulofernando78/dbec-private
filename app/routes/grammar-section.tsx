@@ -4,7 +4,7 @@ import { Navigate, useParams } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { QuickRule } from "@/components/content/QuickRule";
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { grammarTopicsById, type GrammarTopicId } from "@/data/language/grammar";
 import { findGrammarSection } from "@/data/language/grammar/sections";
 import { findGrammarTopicSection } from "@/data/language/grammar/topic-sections";
@@ -57,14 +57,14 @@ export default function GrammarSectionPage() {
           { label: topic.title, to: indexHref },
         ]}
       />
-      <Card>
+      <Surface>
         {content}
         <div className="mt-4 flex justify-end">
           <Button href={indexHref} icon={<ArrowLeft aria-hidden="true" />}>
             Table of Contents
           </Button>
         </div>
-      </Card>
+      </Surface>
       <GrammarTopicExercises topicId={topic.id} />
     </div>
   );

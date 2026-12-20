@@ -16,7 +16,7 @@ const variantStyles: Record<
   { details: string; summary: string; icon: string; content: string }
 > = {
   default: {
-    details: "rounded-xl bg-(--background) p-4 leading-relaxed",
+    details: "rounded-xl bg-(--white) p-4 leading-relaxed",
     summary:
       "flex cursor-pointer list-none items-center gap-2 font-bold [&::-webkit-details-marker]:hidden",
     icon: "size-5",

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 import { formatSectionLabel } from "@/utils/formatSectionLabel";
 
@@ -36,9 +36,9 @@ export const Section = ({
   return (
     <section id={id} className={`scroll-mt-2 ${className}`}>
       {showHeader ? (
-        <Card title={resolvedLabel} titleAs={`h${heading}`} titleClassName={titleClassName} className="mb-4" inset={inset}>
+        <Surface title={resolvedLabel} titleAs={`h${heading}`} titleClassName={titleClassName} className="mb-4" inset={inset}>
           {children}
-        </Card>
+        </Surface>
       ) : (
         <div>{children}</div>
       )}

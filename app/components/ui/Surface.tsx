@@ -1,6 +1,19 @@
-import { Children, Fragment, isValidElement, type ReactNode } from "react";
+import {
+  Children,
+  Fragment,
+  isValidElement,
+  type ComponentPropsWithoutRef,
+  type ElementType,
+  type ReactNode,
+} from "react";
 
-type CardProps = {
+type SurfaceElement = "div" | "section" | "article" | "details" | "nav";
+
+type SurfaceProps = Omit<
+  ComponentPropsWithoutRef<"div">,
+  "children" | "className" | "id" | "title"
+> & {
+  as?: SurfaceElement;
   id?: string;
   title?: ReactNode;
   titleAs?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
@@ -25,7 +38,8 @@ const getLastChild = (children: ReactNode): ReactNode => {
   return lastChild;
 };
 
-export const Card = ({
+export const Surface = ({
+  as = "div",
   id,
   title,
   titleAs: Title = "h2",
@@ -35,7 +49,9 @@ export const Card = ({
   className = "",
   contentClassName = "",
   titleClassName = "",
-}: CardProps) => {
+  ...rest
+}: SurfaceProps) => {
+  const Component = as as ElementType;
   const hasCustomBackground = /(?:^|\s)bg-/.test(className ?? "");
   const lastChild = getLastChild(children);
   const lastChildType = isValidElement(lastChild) ? lastChild.type : undefined;
@@ -46,28 +62,28 @@ export const Card = ({
     lastChildType.compactCardBottom === true;
 
   return (
-    <div
+    <Component
       id={id}
       className={`
       w-full
-      p-4
       min-w-0
       max-w-full
       text-(--text-color)
       rounded-xl
       ${hasCustomBackground ? "" : "bg-(--surface)"}
       ${maxContent ? "w-fit max-w-full" : ""} ${className}`}
+      {...rest}
     >
-      {title && <Title className={`text-lg font-bold mb-4 ${titleClassName}`}>{title}</Title>}
+      {title && <Title className={`text-lg font-bold mb-4 p-4 pb-3 border-b-4 border-white ${titleClassName}`}>{title}</Title>}
       {inset ? (
         <div
-          className={`rounded-xl bg-(--background) p-4 ${contentClassName}`}
+          className={`rounded-xl bg-(--white) p-4 ${contentClassName}`}
         >
           {children}
         </div>
       ) : (
         children
       )}
-    </div>
+    </Component>
   );
 };

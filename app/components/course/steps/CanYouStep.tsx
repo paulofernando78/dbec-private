@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import { Checkbox } from "@/components/ui/Checkbox";
 import type { CanYouData } from "@/data/learn/course/lesson-step-types";
+import { Surface } from "@/components/ui/Surface";
 
 export function CanYouStep({
   data,
@@ -13,9 +14,9 @@ export function CanYouStep({
   const [checks, setChecks] = useState(() => data.checks.map(() => false));
 
   return (
-    <div className="rounded-2xl bg-(--surface) p-4">
+    <Surface className="rounded-2xl!">
       <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
-      <div className="grid gap-3 rounded-xl bg-(--background) p-4">
+      <div className="grid gap-3 rounded-xl bg-(--white) p-4">
         {data.checks.map((label, index) => (
           <div key={label} className="flex items-start gap-3">
             <Checkbox
@@ -32,6 +33,6 @@ export function CanYouStep({
           </div>
         ))}
       </div>
-    </div>
+    </Surface>
   );
 }

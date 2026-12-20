@@ -1,5 +1,5 @@
 import { Banknote, GraduationCap } from "lucide-react";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { useState } from "react";
 import { Checkbox } from "@/components/ui/Checkbox";
@@ -130,8 +130,8 @@ export const Calendar = ({
           readOnly={readOnly}
         />
       )}
-      <Card title="Legend" className="max-[420px]:[contain:inline-size] p-0!">
-        <Card className="bg-(--background) max-[420px]:overflow-x-auto">
+      <Surface title="Legend" className="max-[420px]:[contain:inline-size] p-0!">
+        <Surface className="bg-(--white) max-[420px]:overflow-x-auto">
           <ul
             className="
             grid
@@ -173,10 +173,10 @@ export const Calendar = ({
               </li>
             ))}
           </ul>
-        </Card>
-      </Card>
+        </Surface>
+      </Surface>
 
-      <Card
+      <Surface
         title="Calendar"
         className="mt-4 w-full min-w-0 overflow-hidden [contain:inline-size] p-0!"
       >
@@ -234,10 +234,10 @@ export const Calendar = ({
               }).length;
 
               return (
-                <Card
+                <Surface
                   key={month}
                   title={month}
-                  className="w-max! shrink-0 bg-(--background)"
+                  className="w-max! shrink-0 bg-(--white)"
                 >
                   <div className="flex flex-col gap-2 mb-4">
                     <span
@@ -317,12 +317,12 @@ export const Calendar = ({
                       );
                     })}
                   </ol>
-                </Card>
+                </Surface>
               );
             })}
           </div>
         </div>
-      </Card>
+      </Surface>
     </>
   );
 };

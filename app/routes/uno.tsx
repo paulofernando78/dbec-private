@@ -3,7 +3,7 @@ import { Plus, RefreshCw, UserX, X } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
@@ -342,13 +342,13 @@ export default function Uno() {
 
   return (
     <div
-      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--background) text-(--text-color)" : ""}
+      className={isFullscreen ? "fixed inset-0 z-100 overflow-y-auto bg-(--white) text-(--text-color)" : ""}
       role={isFullscreen ? "dialog" : undefined}
       aria-modal={isFullscreen ? true : undefined}
       aria-label="UNO online game"
       onPointerMove={notifySessionActivity}
     >
-      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4 sm:p-6" : "mx-auto w-full max-w-7xl"}>
+      <div className={isFullscreen ? "mx-auto min-h-full w-full max-w-7xl p-4" : "mx-auto w-full max-w-7xl"}>
         <PageHeader
           eyebrow="Online classroom game"
           title="UNO"
@@ -467,7 +467,7 @@ export default function Uno() {
                 error={error || undefined}
               />
             ) : (
-              <Card
+              <Surface
                 title={
                   room.status === "finished" ? "Game over" :
                   isMyTurn ? <span className="uno-turn-attention">Your turn</span> :
@@ -494,7 +494,7 @@ export default function Uno() {
                 )}
                 {room.status === "finished" && <div className="mt-auto rounded-xl bg-white/15 p-5 text-center text-2xl font-black">{room.players.find((player) => player.id === room.winnerId)?.name} wins! 🎉</div>}
                 {error && <p className="mt-3 rounded-lg bg-red-950/60 p-3 font-semibold text-white">{error}</p>}
-              </Card>
+              </Surface>
             )}
           </GameRoomLayout>
         </div>

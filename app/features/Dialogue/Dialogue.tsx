@@ -46,7 +46,7 @@ const DialogueLines = ({
   if (!boxed) return <>{content}</>;
 
   return (
-    <div className="grid gap-4 rounded-xl bg-(--background) p-4">{content}</div>
+    <div className="grid gap-4 rounded-xl bg-(--white) p-4">{content}</div>
   );
 };
 

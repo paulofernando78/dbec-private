@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { Radio } from "@/features/exercises/Radio";
 import type { ConceptCheckData } from "@/data/learn/course/lesson-step-types";
+import { Surface } from "@/components/ui/Surface";
 
 export function ConceptCheckStep({
   data,
@@ -23,13 +24,13 @@ export function ConceptCheckStep({
   }, [allComplete, onCompletionChange]);
 
   return (
-    <div className="rounded-2xl bg-(--surface) p-4">
+    <Surface className="rounded-2xl!">
       <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
       <div className="grid gap-4">
         {data.questions.map(({ context, question, options, answer }, index) => (
           <section
             key={`${question}-${index}`}
-            className="rounded-xl bg-(--background) p-4"
+            className="rounded-xl bg-(--white) p-4"
           >
             {context ? (
               <p className="mb-3 text-lg font-black">“{context}”</p>
@@ -58,6 +59,6 @@ export function ConceptCheckStep({
           </section>
         ))}
       </div>
-    </div>
+    </Surface>
   );
 }

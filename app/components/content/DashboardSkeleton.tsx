@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Surface } from "@/components/ui/Surface";
 
 const pulse = "animate-pulse rounded-md bg-slate-200 dark:bg-slate-700";
 
@@ -9,11 +10,9 @@ const SkeletonPanel = ({
   className?: string;
   children: ReactNode;
 }) => (
-  <div
-    className={`w-full min-w-0 rounded-xl bg-(--surface) p-4 ${className}`}
-  >
+  <Surface className={className}>
     {children}
-  </div>
+  </Surface>
 );
 
 const SkeletonLine = ({ className = "" }: { className?: string }) => (

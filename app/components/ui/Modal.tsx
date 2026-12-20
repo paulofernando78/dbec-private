@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { Surface } from "@/components/ui/Surface";
 
 type ModalProps = {
   title: string;
@@ -57,9 +58,7 @@ export const Modal = ({
         onClick={onClose}
       />
 
-      <div
-        className={`relative z-10 max-h-[85vh] w-full overflow-y-auto rounded-xl bg-(--surface) p-4 shadow-xl ${className}`}
-      >
+      <Surface className={`relative z-10 max-h-[85vh] overflow-y-auto shadow-xl ${className}`}>
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
             <h3 className="truncate text-lg font-bold" title={title}>
@@ -72,7 +71,7 @@ export const Modal = ({
         </div>
 
         <div className="mt-4">{children}</div>
-      </div>
+      </Surface>
     </div>,
     document.body,
   );

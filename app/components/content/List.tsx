@@ -33,7 +33,7 @@ export const List = ({ instruction, checklist, items = [], type = "none" }: List
 
         <div className="space-y-4">
           {items.map((item, index) => (
-            <div key={index} className="rounded-xl bg-(--background) p-4">
+            <div key={index} className="rounded-xl bg-(--white) p-4">
               <label className="flex items-start gap-2">
                 <Checkbox
                   checked={checklist?.checked[index] ?? checkedItems[index] ?? false}

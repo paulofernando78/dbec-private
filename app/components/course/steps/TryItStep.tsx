@@ -7,6 +7,7 @@ import { ErrorCorrection } from "@/features/exercises/ErrorCorrection";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { SentenceTransformation } from "@/features/exercises/SentenceTransformation";
 import { recordExerciseAttempt } from "@/utils/student-report";
+import { Surface } from "@/components/ui/Surface";
 
 type Token = { id: string; word: string };
 type ContainerName = "bank" | "answer";
@@ -80,7 +81,7 @@ function WordContainer({
           }}
           onDragEnd={onDragFinish}
           onClick={() => onTokenClick(token)}
-          className="cursor-grab touch-manipulation rounded-lg border border-gray-300 bg-(--background) px-3 py-2 select-none active:cursor-grabbing"
+          className="cursor-grab touch-manipulation rounded-lg border border-gray-300 bg-(--white) px-3 py-2 select-none active:cursor-grabbing"
         >
           {token.word}
         </button>
@@ -201,7 +202,7 @@ export function SentenceBuilder({
   };
 
   return (
-    <article className="rounded-xl bg-(--background) p-4">
+    <article className="rounded-xl bg-(--white) p-4">
       {prompt && <p className="mb-3 font-semibold">{prompt}</p>}
       <div className="mb-3 flex items-start gap-2">
         <b className="pt-3">{number}.</b>
@@ -280,7 +281,7 @@ export function TryItStep({
 
   if ("tasks" in data) {
     return (
-      <div className="rounded-2xl bg-(--surface) p-4">
+      <Surface className="rounded-2xl!">
         <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
         <div className="grid gap-8">
           {data.tasks.map((task, taskIndex) => (
@@ -334,12 +335,12 @@ export function TryItStep({
             </section>
           ))}
         </div>
-      </div>
+      </Surface>
     );
   }
 
   return (
-    <div className="rounded-2xl bg-(--surface) p-4">
+    <Surface className="rounded-2xl!">
       <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
       <div className="grid gap-6">
         {data.items.map((item, index) => (
@@ -352,6 +353,6 @@ export function TryItStep({
           />
         ))}
       </div>
-    </div>
+    </Surface>
   );
 }

@@ -1,6 +1,6 @@
 import { PageHeader } from "@/components/content/PageHeader";
 import { TableOfContents } from "@/components/content/TableOfContents";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import type { ReactNode } from "react";
 import { grammarTopicsById, type GrammarTopicId } from "@/data/language/grammar";
 import { findGrammarSection } from "@/data/language/grammar/sections";
@@ -47,15 +47,15 @@ export default function Grammar() {
   );
 
   let content: ReactNode = (
-    <Card title={topic.title}>
+    <Surface title={topic.title}>
       {introduction}
       {body}
-    </Card>
+    </Surface>
   );
 
   if (hasTableOfContents) {
     // O intro fica antes do índice; o corpo só aparece nas páginas com âncoras.
-    content = hasAnchors ? <Card>{body}</Card> : null;
+    content = hasAnchors ? <Surface>{body}</Surface> : null;
   } else if (topic.id === "punctuation") {
     content = (
       <>
@@ -85,9 +85,9 @@ export default function Grammar() {
         }
       />
       {hasTableOfContents && (
-        <Card title={topic.title} className="mb-4">
+        <Surface title={topic.title} className="mb-4">
           {introduction}
-        </Card>
+        </Surface>
       )}
       {isPaged && (
         <TableOfContents

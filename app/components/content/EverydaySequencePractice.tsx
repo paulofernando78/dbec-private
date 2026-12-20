@@ -56,7 +56,7 @@ function SortableStep({ step }: { step: SequenceStep }) {
     <li
       ref={setNodeRef}
       style={{ transform: CSS.Transform.toString(transform), transition }}
-      className={`flex items-center gap-3 rounded-xl bg-(--background) p-2 ${isDragging ? "relative z-10 shadow-lg" : ""}`}
+      className={`flex items-center gap-3 rounded-xl bg-(--white) p-2 ${isDragging ? "relative z-10 shadow-lg" : ""}`}
     >
       <button
         type="button"
@@ -106,7 +106,6 @@ export function EverydaySequencePractice({
   return (
     <div>
       <header className="mb-4">
-        <h3 className="mb-4 text-lg font-bold">Drag & Order</h3>
         <p>Put in the right sequence.</p>
       </header>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
@@ -151,7 +150,7 @@ export function EverydaySequencePractice({
             {steps.map((step, index) => (
               <li
                 key={step.id}
-                className="flex flex-col gap-2 rounded-xl bg-(--background) p-2"
+                className="flex flex-col gap-2 rounded-xl bg-(--white) p-2"
               >
                 <div className="relative">
                   <img

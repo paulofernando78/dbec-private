@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 type GameHowToPlayProps = {
   intro?: string;
@@ -7,13 +7,13 @@ type GameHowToPlayProps = {
 };
 
 /**
- * Card de instruções compartilhado pelos jogos online. O título vem do `Card`
+ * Card de instruções compartilhado pelos jogos online. O título vem do `Surface`
  * (como no card “Online classroom game”) e o corpo usa os mesmos tamanhos de
  * fonte em todos os jogos.
  */
 export function GameHowToPlay({ intro, steps, className }: GameHowToPlayProps) {
   return (
-    <Card
+    <Surface
       maxContent
       title="How to play"
       className={`bg-(--surface) shadow-sm${className ? ` ${className}` : ""}`}
@@ -24,6 +24,6 @@ export function GameHowToPlay({ intro, steps, className }: GameHowToPlayProps) {
           <li key={index}>{`${index + 1}. ${step}`}</li>
         ))}
       </ol>
-    </Card>
+    </Surface>
   );
 }

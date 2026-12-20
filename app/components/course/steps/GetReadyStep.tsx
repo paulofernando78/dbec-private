@@ -7,6 +7,7 @@ import type {
   GetReadyActivity,
   GetReadyData,
 } from "@/data/learn/course/lesson-step-types";
+import { Surface } from "@/components/ui/Surface";
 
 function isAlwaysVisibleSupport(support: readonly string[]) {
   return support.every((item) => {
@@ -38,7 +39,7 @@ function ActivityBlock({
   } as const;
 
   return (
-    <section className="rounded-xl bg-(--surface) p-4">
+    <Surface as="section">
       <div className="mb-4 flex items-center gap-4">
         <h4 className="font-black uppercase tracking-wide">{title}</h4>
         {activity.interaction?.length ? (
@@ -85,7 +86,7 @@ function ActivityBlock({
             : false;
           return (
             <Fragment key={question.prompt}>
-              <li className="rounded-xl bg-(--background) p-3 text-slate-800">
+              <li className="rounded-xl bg-(--white) p-3 text-slate-800">
                 <div className="grid grid-cols-[auto_1fr] items-center gap-x-3">
                   <Audio
                     asButton
@@ -126,7 +127,7 @@ function ActivityBlock({
           </Button>
         </div>
       ) : null}
-    </section>
+    </Surface>
   );
 }
 
@@ -176,8 +177,8 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
   };
 
   return (
-    <div className="rounded-2xl bg-(--surface) p-4 pb-5.5">
-      <h3 className="mb-4 text-lg font-bold">Look at the picture.</h3>
+    <Surface className="rounded-2xl! pb-5.5">
+      <h3 className="mb-4 font-bold">Look at the picture.</h3>
       <div className="relative">
         <div
           ref={carouselRef}
@@ -269,7 +270,7 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
           {data.slides[currentImage].discuss ? (
             <section className="rounded-xl bg-(--surface)">
               <div className="mb-4 flex items-center gap-4">
-                <h4 className="font-black uppercase tracking-wide">Discuss</h4>
+                <h4 className="font-bold tracking-wide">Discuss</h4>
                 {data.slides[currentImage].discuss.interaction?.length ? (
                   <div
                     className="flex items-center gap-1.5"
@@ -324,7 +325,7 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
                   </div>
                 ) : null}
               </div>
-              <ul className="grid bg-(--background) p-2 rounded-xl mb-4">
+              <ul className="grid bg-(--white) p-2 rounded-xl mb-4">
                 {data.slides[currentImage].discuss.questions.map((question) => {
                   const answerVisible = showPossibleAnswers;
                   const supportIsAlwaysVisible = question.support
@@ -381,13 +382,13 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
         </div>
       ) : null}
       {data.slides[currentImage].questions?.length ? (
-        <div className="mt-4 rounded-xl bg-(--surface) p-4 text-slate-800">
+        <Surface className="mt-4 text-slate-800!">
           <h4 className="mb-2 font-black">Discuss</h4>
           <ul className="grid gap-3">
             {data.slides[currentImage].questions.map((question) => (
               <li
                 key={question.prompt}
-                className="rounded-xl bg-(--background) p-3"
+                className="rounded-xl bg-(--white) p-3"
               >
                 <p className="font-semibold">{question.prompt}</p>
                 {question.support?.length &&
@@ -405,8 +406,8 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
               </li>
             ))}
           </ul>
-        </div>
+        </Surface>
       ) : null}
-    </div>
+    </Surface>
   );
 }

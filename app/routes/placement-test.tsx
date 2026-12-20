@@ -301,7 +301,7 @@ export default function PlacementTestPage() {
                       "flex w-full items-center gap-3 rounded-xl border p-3 text-left transition-colors",
                       isSelected
                         ? "border-amber-500 bg-amber-100 text-slate-900 dark:border-amber-400 dark:bg-amber-900/50 dark:text-amber-50"
-                        : "border-slate-300 bg-(--background) text-slate-800 hover:border-slate-400 hover:shadow-sm dark:border-slate-700 dark:text-slate-100",
+                        : "border-slate-300 bg-(--white) text-slate-800 hover:border-slate-400 hover:shadow-sm dark:border-slate-700 dark:text-slate-100",
                     ].join(" ")}
                   >
                     <span

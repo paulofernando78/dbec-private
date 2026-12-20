@@ -113,7 +113,7 @@ export const StudentEditFields = ({
     <form
       onSubmit={handleSubmit}
       autoComplete="off"
-      className="grid gap-3 rounded-xl bg-(--background) p-4"
+      className="grid gap-3 rounded-xl bg-(--white) p-4"
     >
       <label className="grid min-w-0 gap-1">
         <span className="text-sm font-semibold">Name</span>

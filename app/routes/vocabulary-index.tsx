@@ -1,6 +1,6 @@
 import { CollectionLinkList } from "@/components/content/CollectionLinkList";
 import { PageHeader } from "@/components/content/PageHeader";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { vocabularyTopicsById } from "@/data/language/vocabulary/which-one";
 import { Navigate, useLocation } from "react-router";
 
@@ -44,9 +44,9 @@ export default function VocabularyIndex() {
         description="Palavras parecidas, expressões e armadilhas para ampliar seu vocabulário."
       />
 
-      <Card>
+      <Surface>
         <CollectionLinkList items={sections} />
-      </Card>
+      </Surface>
     </div>
   );
 }

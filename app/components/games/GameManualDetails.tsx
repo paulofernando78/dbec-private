@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BookOpenText, ChevronLeft, ChevronRight, Minus, Plus, Search, ZoomIn, ZoomOut } from "lucide-react";
+import { Surface } from "@/components/ui/Surface";
 
 type ReactPdfModule = typeof import("react-pdf");
 
@@ -126,7 +127,7 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
   const Page = pdfModule?.Page;
 
   return (
-    <details className="group mb-4 rounded-xl bg-(--surface) p-4">
+    <Surface as="details" className="group mb-4">
       <summary className="flex cursor-pointer list-none items-center gap-3 font-bold marker:content-none">
         <BookOpenText aria-hidden="true" className="size-5 shrink-0" />
         {title} Manual
@@ -148,7 +149,7 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
         >
           <input
             aria-label="Find in manual"
-            className="min-w-0 flex-1 rounded-lg bg-(--background) px-3 py-2 text-sm outline-none"
+            className="min-w-0 flex-1 rounded-lg bg-(--white) px-3 py-2 text-sm outline-none"
             onChange={(event) => setSearchQuery(event.target.value)}
             placeholder="Find in manual…"
             type="search"
@@ -186,7 +187,7 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
           <ZoomIn aria-hidden="true" className="size-5" />
         </button>
       </div>
-      <div ref={viewportRef} className="h-96 overflow-auto rounded-xl bg-(--background) p-2">
+      <div ref={viewportRef} className="h-96 overflow-auto rounded-xl bg-(--white) p-2">
         {Document && Page ? (
           <Document file={manualUrl} loading={<p className="p-4 text-sm text-slate-500">Loading manual…</p>} onLoadSuccess={(document) => setTotalPages(Math.max(1, document.numPages - pageOffset))}>
             <div className="flex w-max min-w-full flex-col items-center gap-4">
@@ -204,6 +205,6 @@ export function GameManualDetails({ manualUrl, pageCount = 1, pageOffset = 0, se
           <p className="p-4 text-sm text-slate-500">Loading manual…</p>
         )}
       </div>
-    </details>
+    </Surface>
   );
 }

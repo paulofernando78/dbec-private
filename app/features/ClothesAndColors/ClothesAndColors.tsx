@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const groups = [
@@ -75,7 +75,7 @@ const WordList = ({ words }: { words: readonly string[] }) => (
     {words.map((word) => (
       <ActionTextRow
         key={word}
-        className="rounded-xl bg-(--background) p-2"
+        className="rounded-xl bg-(--white) p-2"
         action={
           <Audio
             asButton
@@ -94,7 +94,7 @@ const WordList = ({ words }: { words: readonly string[] }) => (
 
 export const ClothesAndColors = () => (
   <>
-    <Card title="Clothes" inset className="mb-4">
+    <Surface title="Clothes" inset className="mb-4">
       <p className="mb-4">Listen to words for clothes.</p>
       <div className="grid gap-4">
         {groups.slice(0, 2).map((group) => (
@@ -104,15 +104,15 @@ export const ClothesAndColors = () => (
           </section>
         ))}
       </div>
-    </Card>
+    </Surface>
 
-    <Card title="Colors" inset className="mb-4">
+    <Surface title="Colors" inset className="mb-4">
       <p className="mb-4">Listen to words for colors.</p>
       {groups.slice(2).map((group) => (
         <section key={group.title}>
           <WordList words={group.words} />
         </section>
       ))}
-    </Card>
+    </Surface>
   </>
 );

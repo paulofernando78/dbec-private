@@ -117,7 +117,7 @@ export function ProgressCollectionCard({
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
-            <span className="rounded-lg border border-gray-300 bg-white px-2 py-1 text-xs text-black dark:bg-(--background) dark:text-(--text-color)">
+            <span className="rounded-lg border border-gray-300 bg-white px-2 py-1 text-xs text-black dark:bg-(--white) dark:text-(--text-color)">
               {completedCount} / {totalCount}
             </span>
             <Button
@@ -141,7 +141,7 @@ export function ProgressCollectionCard({
                     <span className="h-px flex-1 bg-gray-300 dark:bg-gray-600" />
                   </div>
                 )}
-                <div className="mb-4 rounded-xl bg-(--background) p-4">
+                <div className="mb-4 rounded-xl bg-(--white) p-4">
                   {group.map((item, index) => (
                     <Fragment key={item.id}>
                       <div

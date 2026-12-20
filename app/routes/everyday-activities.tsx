@@ -121,7 +121,7 @@ export default function EverydayActivities() {
                                   ? `unit-${everydayUnitSlug(lesson.href)}`
                                   : undefined
                               }
-                              className="scroll-mt-2 rounded-xl bg-(--background) p-4"
+                              className="scroll-mt-2 rounded-xl bg-(--white) p-4"
                             >
                               <ActionTextRow
                                 as="div"

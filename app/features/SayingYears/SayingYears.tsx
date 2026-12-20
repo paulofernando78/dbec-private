@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const years = [
@@ -13,14 +13,14 @@ const years = [
 ] as const;
 
 export const SayingYears = () => (
-  <Card title="Saying Years" inset className="mb-4">
+  <Surface title="Saying Years" inset className="mb-4">
     <p className="mb-4">Listen to common ways to say years.</p>
 
     <ul className="grid grid-cols-1 gap-2 lg:grid-cols-2">
       {years.map(([year, spoken]) => (
         <ActionTextRow
           key={year}
-          className="rounded-xl bg-(--background) p-2"
+          className="rounded-xl bg-(--white) p-2"
           action={
             <Audio
               asButton
@@ -36,5 +36,5 @@ export const SayingYears = () => (
         </ActionTextRow>
       ))}
     </ul>
-  </Card>
+  </Surface>
 );

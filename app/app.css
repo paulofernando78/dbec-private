@@ -31,7 +31,7 @@ body {
   height: 100%;
   overflow: hidden;
   font-family: var(--font-montserrat);
-  background: var(--background);
+  background: var(--white);
   color: var(--text-color);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

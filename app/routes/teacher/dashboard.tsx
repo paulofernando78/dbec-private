@@ -12,7 +12,7 @@ import { StudentEditFields } from "@/components/content/StudentEditFields";
 import { StudentReport } from "@/components/content/StudentReport";
 import { TeacherForm } from "@/components/content/TeacherForm";
 import { UnassignedStudents } from "@/components/content/UnassignedStudents";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { PlacementAttempts } from "@/components/content/PlacementAttempts";
@@ -523,18 +523,18 @@ export default function TeacherDashboard() {
 
         {isAdmin && (
           <div id="teacher-registration" className="scroll-mt-4">
-            <Card title="Teacher Registration">
+            <Surface title="Teacher Registration">
               <TeacherForm
                 teachers={teachers}
                 students={students}
                 onTeacherSaved={refreshRoster}
               />
-            </Card>
+            </Surface>
           </div>
         )}
 
         <div id="student-registration" className="scroll-mt-4">
-          <Card title="Student Registration">
+          <Surface title="Student Registration">
             {isAdmin && (
               <UnassignedStudents
                 students={unassignedStudents}
@@ -555,13 +555,13 @@ export default function TeacherDashboard() {
               onStudentSaved={refreshRoster}
               onStudentAssign={assignStudent}
             />
-          </Card>
+          </Surface>
         </div>
 
         <div id="placement-tests" className="min-w-0 scroll-mt-4">
-          <Card title="Placement Tests">
+          <Surface title="Placement Tests">
             <PlacementAttempts />
-          </Card>
+          </Surface>
         </div>
 
       </div>
@@ -616,16 +616,16 @@ export default function TeacherDashboard() {
               )}
 
               <div id="report" className="scroll-mt-4">
-                <Card title="Report" className="p-0!">
+                <Surface title="Report" className="p-0!">
                   <StudentReport studentId={studentId} />
-                </Card>
+                </Surface>
               </div>
 
               <div id="notes" className="relative scroll-mt-4">
                 <span id="teacher-notes" className="absolute top-0" />
                 <span id="student-notes" className="absolute top-0" />
-                <Card title="Notes" className="p-0!">
-                  <DateTimeCard className="mx-4 mb-4 rounded-xl bg-(--background) p-3" />
+                <Surface title="Notes" className="p-0!">
+                  <DateTimeCard className="mx-4 mb-4 rounded-xl bg-(--white) p-3" />
                   <div className="grid min-h-0 w-full grid-cols-2 items-stretch gap-4 max-[900px]:grid-cols-1">
                     <DashboardNotes
                       value={notes.student}
@@ -661,7 +661,7 @@ export default function TeacherDashboard() {
                       fill
                     />
                   </div>
-                </Card>
+                </Surface>
               </div>
             </div>
           ) : null}

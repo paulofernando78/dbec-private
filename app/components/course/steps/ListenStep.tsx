@@ -8,6 +8,7 @@ import { Image } from "@/components/ui/Image";
 import type { ListenData } from "@/data/learn/course/lesson-step-types";
 import { Dialogue } from "@/features/Dialogue";
 import { Radio } from "@/features/exercises/Radio";
+import { Surface } from "@/components/ui/Surface";
 
 export function ListenStep({
   data,
@@ -31,7 +32,7 @@ export function ListenStep({
     .join(" ");
 
   return (
-    <div className="space-y-4 rounded-2xl bg-(--surface) p-4">
+    <Surface className="space-y-4 rounded-2xl!">
       {data.image ? (
         <Image
           src={data.image}
@@ -47,7 +48,7 @@ export function ListenStep({
           Listen image placeholder
         </div>
       )}
-      <section className="rounded-xl bg-(--background) p-4">
+      <section className="rounded-xl bg-(--white) p-4">
         <Dialogue
           instruction={data.instruction}
           audioSrc={data.audio}
@@ -55,7 +56,7 @@ export function ListenStep({
         />
       </section>
 
-      <section className="rounded-xl bg-(--background) p-4">
+      <section className="rounded-xl bg-(--white) p-4">
         <Radio
           instruction={data.questionInstruction}
           score={false}
@@ -75,7 +76,7 @@ export function ListenStep({
       </section>
 
       {followUp.length > 0 && (
-        <section className="rounded-xl bg-(--background) p-4">
+        <section className="rounded-xl bg-(--white) p-4">
           <div>
             {data.followUpInstruction && (
               <h4 className="mb-2 font-bold">{data.followUpInstruction}</h4>
@@ -104,7 +105,7 @@ export function ListenStep({
       )}
 
       {data.extraDialogue && (
-        <section className="rounded-xl bg-(--background) p-4">
+        <section className="rounded-xl bg-(--white) p-4">
           <h4 className="mb-4 font-bold">{data.extraDialogue.instruction}</h4>
 
           <AudioPlayer
@@ -138,7 +139,7 @@ export function ListenStep({
           </div>
 
           {showExtraConversation && (
-            <div className="mt-4 space-y-3 rounded-xl bg-(--surface) p-4">
+            <Surface className="mt-4 space-y-3">
               {data.extraDialogue.dialogue.map(([speaker, line], index) => (
                 <p key={`${speaker}-${index}`}>
                   <b className="rounded-lg border border-gray-400 px-1 py-1">
@@ -147,10 +148,10 @@ export function ListenStep({
                   <InlineRichContent value={line} />
                 </p>
               ))}
-            </div>
+            </Surface>
           )}
         </section>
       )}
-    </div>
+    </Surface>
   );
 }

@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Phonetics } from "@/components/content/Phonetics";
 import { mark } from "@/helpers/content";
@@ -111,7 +111,7 @@ export function AudioSequencePlayer({
   );
 
   return (
-    <Card className={`mt-3 bg-(--background) ${className}`}>
+    <Surface className={`mt-3 bg-(--white) ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
       {sentenceNav}
       {segments.length > 0 && (
@@ -138,9 +138,9 @@ export function AudioSequencePlayer({
         placement="below"
         renderCompanion={({ activeIndex, goToStop }) => (
           <div>
-            <div
+            <Surface
               key={sentence.audio}
-              className={`min-h-24 rounded-lg bg-(--surface) p-4 text-lg leading-8 ${
+              className={`min-h-24 rounded-lg! text-lg leading-8 ${
                 direction === "next"
                   ? "sentence-slide-next"
                   : "sentence-slide-previous"
@@ -193,10 +193,10 @@ export function AudioSequencePlayer({
                     );
                   })
                 : sentence.text}
-            </div>
+            </Surface>
           </div>
         )}
       />
-    </Card>
+    </Surface>
   );
 }

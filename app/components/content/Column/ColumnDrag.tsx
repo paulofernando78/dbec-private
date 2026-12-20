@@ -1,7 +1,7 @@
 import styles from "./Column.module.css";
 
 import { useRef } from "react";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Text } from "@/components/content/Text";
 import { Portuguese } from "@/components/content/Portuguese";
 import { useDragScroll } from "@/hooks/useDragScroll";
@@ -62,7 +62,7 @@ export const ColumnDrag = ({
           }}
         >
           {visibleCols.map((c, cIndex) => (
-            <Card key={cIndex} title={c.column} titleAs="h4" inset>
+            <Surface key={cIndex} title={c.column} titleAs="h4" inset>
               {(c.items || []).map((item, index) => {
                 if (isSpacerItem(item)) {
                   return <div key={index} className="h-4" />;
@@ -89,7 +89,7 @@ export const ColumnDrag = ({
                   </div>
                 );
               })}
-            </Card>
+            </Surface>
           ))}
         </div>
       </div>

@@ -3,7 +3,7 @@ import { Navigate, useParams } from "react-router";
 
 import { CollectionLinkList } from "@/components/content/CollectionLinkList";
 import { PageHeader } from "@/components/content/PageHeader";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { grammarTopicsById } from "@/data/language/grammar";
 import { grammarSectionsBySlug } from "@/data/language/grammar/sections";
 import {
@@ -34,7 +34,7 @@ export default function GrammarCollection() {
         description={section.description}
       />
 
-      <Card>
+      <Surface>
         <CollectionLinkList
           items={section.topics.flatMap((topicId) => {
             const topic = grammarTopicsById[topicId];
@@ -50,7 +50,7 @@ export default function GrammarCollection() {
             ];
           })}
         />
-      </Card>
+      </Surface>
     </div>
   );
 }

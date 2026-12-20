@@ -279,7 +279,7 @@ export function GlobalSearch({
           aria-expanded={isPanelOpen}
           aria-controls="global-search-results"
           aria-autocomplete="list"
-          className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-(--background) px-3 py-2 text-sm outline-none transition-shadow placeholder:text-slate-400 focus:ring-2 focus:ring-blue-500/40 dark:border-slate-700"
+          className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-(--white) px-3 py-2 text-sm outline-none transition-shadow placeholder:text-slate-400 focus:ring-2 focus:ring-blue-500/40 dark:border-slate-700"
           onKeyDown={(event) => {
             if (event.key === "Escape") {
               if (query) {
@@ -399,7 +399,7 @@ export function GlobalSearch({
                     pressed={resultIndex === activeIndex}
                     ariaDisabled={isLocked}
                     onClick={() => selectResult(item)}
-                    className={`bg-(--background) p-3! ${isLocked ? "opacity-70" : ""}`}
+                    className={`bg-(--white) p-3! ${isLocked ? "opacity-70" : ""}`}
                   >
                     <span
                       onMouseEnter={() => setActiveIndex(resultIndex)}

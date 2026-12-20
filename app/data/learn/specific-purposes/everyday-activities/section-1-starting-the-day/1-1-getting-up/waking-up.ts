@@ -101,23 +101,7 @@ export const morningSteps = [
 
 // For Special Attention
 export const morningSpecialAttention = [
-  {
-    english: "Eric’s alarm clock rings, and he wakes up.",
-    portuguese: "O despertador do Eric toca, e ele acorda.",
-  },
-  {
-    english: "To get up is to wake up and get out of bed.",
-    portuguese: "Get up é acordar e sair da cama.",
-  },
-  {
-    english: "He goes into the bathroom after he gets out of bed.",
-    portuguese: "Ele entra no banheiro depois de sair da cama.",
-  },
-  {
-    english: "He uses the toilet and flushes it, and then he washes his hands.",
-    portuguese:
-      "Ele usa o vaso sanitário e dá descarga, e depois lava as mãos.",
-  },
+  
   {
     english:
       "“As soon as” means immediately: “He gets up as soon as he wakes up.”",
@@ -133,21 +117,21 @@ export const morningTrueFalse = {
   exercise: {
     questions: [
       {
-        statement: "Eric is waking up.",
-        imgSrc: morningNamedImage("wake-up"),
-        imgAlt: "Eric wakes up in bed and stretches.",
-        isTrue: true,
-      },
-      {
-        statement: "Eric is waking up.",
-        imgSrc: morningNamedImage("get-out-of-bed"),
-        imgAlt: "Eric sits on the edge of the bed and gets out of bed.",
-        isTrue: false,
-      },
-      {
         statement: "Eric’s alarm clock is ringing.",
         imgSrc: morningNamedImage("alarm-rings"),
         imgAlt: "Eric’s alarm clock rings on the nightstand.",
+        isTrue: true,
+      },
+      {
+        statement: "Eric is getting out of bed.",
+        imgSrc: morningNamedImage("wake-up"),
+        imgAlt: "Eric wakes up in bed and stretches.",
+        isTrue: false,
+      },
+      {
+        statement: "Eric is getting out of bed.",
+        imgSrc: morningNamedImage("get-out-of-bed"),
+        imgAlt: "Eric sits on the edge of the bed and gets out of bed.",
         isTrue: true,
       },
       {
@@ -166,42 +150,6 @@ export const morningTrueFalse = {
         statement: "Eric is washing his face.",
         imgSrc: morningNamedImage("wash-hands"),
         imgAlt: "Eric washes his hands at the sink.",
-        isTrue: false,
-      },
-      {
-        statement: "Eric is taking a shower.",
-        imgSrc: morningNamedImage("take-shower"),
-        imgAlt: "Eric takes a shower.",
-        isTrue: true,
-      },
-      {
-        statement: "Eric is shaving.",
-        imgSrc: morningNamedImage("brush-teeth"),
-        imgAlt: "Eric brushes his teeth in front of the mirror.",
-        isTrue: false,
-      },
-      {
-        statement: "Eric is getting dressed.",
-        imgSrc: morningNamedImage("get-dressed"),
-        imgAlt: "Eric gets dressed in his bedroom.",
-        isTrue: true,
-      },
-      {
-        statement: "Eric is eating breakfast.",
-        imgSrc: morningNamedImage("make-breakfast"),
-        imgAlt: "Eric fries an egg at the stove.",
-        isTrue: false,
-      },
-      {
-        statement: "Eric is eating breakfast.",
-        imgSrc: morningNamedImage("eat-breakfast"),
-        imgAlt: "Eric eats breakfast at the table.",
-        isTrue: true,
-      },
-      {
-        statement: "Eric is going to bed.",
-        imgSrc: morningNamedImage("leave-home"),
-        imgAlt: "Eric leaves home with his backpack.",
         isTrue: false,
       },
     ],

@@ -25,7 +25,7 @@ import { AccountBar } from "@/components/layout/AccountBar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
 import { House, Info, LoaderCircle, LogIn, LogOut, Menu, MoonStar, Sun } from "lucide-react";
-import { Card } from "./components/ui/Card";
+import { Surface } from "./components/ui/Surface";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
 import type { SidePanel } from "@/utils/side-panel";
@@ -193,7 +193,7 @@ function AppContent() {
     <div className="app">
       <div className="app-container">
         {location.pathname === "/" && !isAuthenticated && (
-          <Card className="flex min-h-10.25 items-center justify-between gap-2">
+          <Surface className="flex min-h-10.25 items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Button ariaLabel="Home" icon={<House />} href="/" pressed />
               <Button ariaLabel="Info" icon={<Info />} href="/about" />
@@ -206,10 +206,10 @@ function AppContent() {
               pressed={isDarkMode}
               onClick={() => setIsDarkMode((current) => !current)}
             />
-          </Card>
+          </Surface>
         )}
         {(!isPresentationPage || isAuthenticated) && !isGamePage && (
-          <Card className="flex items-center justify-between gap-3">
+          <Surface className="flex items-center justify-between gap-3">
             <div className="flex min-w-0 items-center gap-3">
               {!isPresentationPage && (
                 <Button
@@ -228,7 +228,7 @@ function AppContent() {
               )}
               <AccountBar className="self-start translate-y-px" />
             </div>
-          </Card>
+          </Surface>
         )}
         <Header />
         <div className="app-content">

@@ -12,6 +12,7 @@ import { recordExerciseAttempt } from "@/utils/student-report";
 import { shuffleOptions as randomizeOptions } from "@/utils/shuffle";
 
 import type { RichContent } from "@/helpers/content";
+import { Surface } from "@/components/ui/Surface";
 
 export type VideoSequenceVideo =
   | { videoId: string; src?: never; title?: string }
@@ -111,32 +112,33 @@ function VideoQuestion({
     state.duration > 0 && state.currentTime >= state.duration - 0.5;
 
   return (
-    <Radio
-      embedded
-      className="rounded-xl bg-(--surface) p-4"
-      questionLabel={`Question ${index + 1} of ${total}`}
-      exercise={{ questions: [question] }}
-      shuffleOptions={false}
-      initiallySolved={isSolved}
-      initialWrongOptions={wrongOptions}
-      onCorrect={onCorrect}
-      onWrongOption={onWrongOption}
-      solvedContent={
-        state.isPlaying ? (
-          <span className="text-green-700">
-            Correct — the video is continuing.
-          </span>
-        ) : allSolved && atEnd ? (
-          <span className="text-green-700">
-            You answered all the questions.
-          </span>
-        ) : (
-          <Button icon={<Play />} onClick={state.play}>
-            Continue
-          </Button>
-        )
-      }
-    />
+    <Surface>
+      <Radio
+        embedded
+        questionLabel={`Question ${index + 1} of ${total}`}
+        exercise={{ questions: [question] }}
+        shuffleOptions={false}
+        initiallySolved={isSolved}
+        initialWrongOptions={wrongOptions}
+        onCorrect={onCorrect}
+        onWrongOption={onWrongOption}
+        solvedContent={
+          state.isPlaying ? (
+            <span className="text-green-700">
+              Correct — the video is continuing.
+            </span>
+          ) : allSolved && atEnd ? (
+            <span className="text-green-700">
+              You answered all the questions.
+            </span>
+          ) : (
+            <Button icon={<Play />} onClick={state.play}>
+              Continue
+            </Button>
+          )
+        }
+      />
+    </Surface>
   );
 }
 
@@ -278,7 +280,7 @@ export function VideoSequence({
   const renderCompanion = (state: StopsPlayerState) => {
     if (state.activeIndex < 0) {
       return (
-        <div className="rounded-xl bg-(--surface) p-4">
+        <Surface>
           <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
             Video questions
           </p>
@@ -300,7 +302,7 @@ export function VideoSequence({
               </Button>
             </div>
           )}
-        </div>
+        </Surface>
       );
     }
 
@@ -361,7 +363,7 @@ export function VideoSequence({
       {/* `overflow-hidden` + `max-h`: o modal nunca passa da janela. Em duas
           colunas o conteúdo encolhe para caber; em telas estreitas é o painel
           do player que rola, por dentro. */}
-      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-hidden overscroll-contain rounded-xl bg-(--background) p-4 shadow-xl">
+      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-hidden overscroll-contain rounded-xl bg-(--white) p-4 shadow-xl">
         <div className="flex shrink-0 justify-end">
           <Button
             icon={<X />}
@@ -373,7 +375,7 @@ export function VideoSequence({
 
         {/* Em duas colunas o painel preenche o modal e o vídeo encolhe para o
             script caber sem rolagem; em telas estreitas é o painel que rola. */}
-        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto rounded-xl bg-(--surface) p-4">
+        <Surface className="flex min-h-0 flex-1 flex-col overflow-y-auto">
           <StopsPlayer
             media={media}
             className="lg:min-h-0 lg:flex-1"
@@ -412,7 +414,7 @@ export function VideoSequence({
               ) : null
             }
           />
-        </div>
+        </Surface>
       </div>
     </div>
   );

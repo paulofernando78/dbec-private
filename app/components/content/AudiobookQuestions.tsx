@@ -41,7 +41,7 @@ export function AudiobookQuestions({ questions, answers }: {
 
   if (questions.every(hasOptions)) {
     return (
-      <div className="mt-3 rounded-lg bg-(--background) p-3">
+      <div className="mt-3 rounded-lg bg-(--white) p-3">
         <h3 className="mb-2 text-lg font-black">Answer</h3>
         <Radio
           exercise={{
@@ -59,7 +59,7 @@ export function AudiobookQuestions({ questions, answers }: {
   }
 
   return (
-    <div className="mt-3 rounded-lg bg-(--background) p-3">
+    <div className="mt-3 rounded-lg bg-(--white) p-3">
       <h3 className="mb-2 text-lg font-black">Answer</h3>
       <ul className="space-y-1">
         {questions.map((question, index) => (

@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import type { ReactNode } from "react";
 
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { PageHeader } from "@/components/content/PageHeader";
 import { XP_BY_LEVEL } from "@/utils/course-progress";
 
@@ -50,7 +50,7 @@ export default function Guide() {
       />
 
       <div className="grid gap-4">
-        <Card>
+        <Surface>
           <GuideTitle icon={<Star className="text-orange-500" />}>
             XP by level
           </GuideTitle>
@@ -72,9 +72,9 @@ export default function Guide() {
               </div>
             ))}
           </div>
-        </Card>
+        </Surface>
 
-        <Card>
+        <Surface>
           <GuideTitle icon={<Flame className="text-orange-600" />}>
             Day streak
           </GuideTitle>
@@ -83,9 +83,9 @@ export default function Guide() {
             streak. Completing several lessons on the same day still counts as
             one active day.
           </p>
-        </Card>
+        </Surface>
 
-        <Card>
+        <Surface>
           <GuideTitle icon={<LockKeyholeOpen className="text-green-600" />}>
             Unlocking lessons
           </GuideTitle>
@@ -94,9 +94,9 @@ export default function Guide() {
             open its padlock and add one to your Lessons total. Review lessons
             do not enter the lesson or XP totals.
           </p>
-        </Card>
+        </Surface>
 
-        <Card>
+        <Surface>
           <GuideTitle icon={<BookOpenCheck className="text-blue-600" />}>
             Completing a lesson
           </GuideTitle>
@@ -111,7 +111,7 @@ export default function Guide() {
               keeps your study-day history.
             </p>
           </div>
-        </Card>
+        </Surface>
       </div>
     </PageContainer>
   );

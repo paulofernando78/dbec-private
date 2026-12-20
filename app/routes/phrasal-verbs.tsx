@@ -2,7 +2,7 @@ import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
 import { QuickRule } from "@/components/content/QuickRule";
 import { TableOfContents } from "@/components/content/TableOfContents";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Audio } from "@/components/ui/Audio";
 import {
   phrasalVerbGroups,
@@ -14,7 +14,7 @@ const sectionId = (slug: string) => `phrasal-verbs-${slug}`;
 
 function PhrasalVerbItem({ entry }: { entry: PhrasalVerbEntry }) {
   return (
-    <li className="rounded-xl bg-(--background) p-4">
+    <li className="rounded-xl bg-(--white) p-4">
       <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
         <h3 lang="en" className="text-lg font-black text-(--text-color)">
           {entry.verb}
@@ -88,7 +88,7 @@ export default function PhrasalVerbs() {
           ]}
         />
 
-        <Card
+        <Surface
           id="phrasal-verbs-como-funcionam"
           className="scroll-mt-4"
           title="Como funcionam"
@@ -102,7 +102,7 @@ export default function PhrasalVerbs() {
 
           <ul className="grid gap-3">
             {phrasalVerbRules.map((rule) => (
-              <li key={rule.title} className="rounded-xl bg-(--background) p-4">
+              <li key={rule.title} className="rounded-xl bg-(--white) p-4">
                 <h3 className="font-black text-(--text-color)">
                   {rule.title}
                 </h3>
@@ -117,10 +117,10 @@ export default function PhrasalVerbs() {
               </li>
             ))}
           </ul>
-        </Card>
+        </Surface>
 
         {phrasalVerbGroups.map((group) => (
-          <Card
+          <Surface
             key={group.slug}
             id={sectionId(group.slug)}
             className="scroll-mt-4"
@@ -132,7 +132,7 @@ export default function PhrasalVerbs() {
                 <PhrasalVerbItem key={entry.verb} entry={entry} />
               ))}
             </ul>
-          </Card>
+          </Surface>
         ))}
 
         <QuickRule>

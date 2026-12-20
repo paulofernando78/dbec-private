@@ -19,7 +19,7 @@ export const DashboardNotes = ({
   participants,
 }: DashboardNotesProps) => {
   return (
-    <div className="flex h-[min(44rem,calc(100dvh-12rem))] min-h-[32rem] w-full min-w-0 flex-col rounded-xl bg-(--background) p-4">
+    <div className="flex h-[min(44rem,calc(100dvh-12rem))] min-h-[32rem] w-full min-w-0 flex-col rounded-xl bg-(--white) p-4">
       <RichTextArea
         value={value}
         readOnly={readOnly}

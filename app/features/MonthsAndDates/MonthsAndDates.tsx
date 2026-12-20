@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const months = [
@@ -56,7 +56,7 @@ const audioFile = (text: string) =>
   wordAudio(`${text.toLowerCase().replaceAll(" ", "-")}.mp3`);
 
 export const MonthsAndDates = () => (
-  <Card title="Months and Dates" inset className="mb-4">
+  <Surface title="Months and Dates" inset className="mb-4">
     <section className="mb-4">
       <h4 className="mb-2 text-lg font-black">Months</h4>
       <p className="mb-4">Listen to the months of the year.</p>
@@ -64,7 +64,7 @@ export const MonthsAndDates = () => (
         {months.map((month) => (
           <ActionTextRow
             key={month}
-            className="rounded-xl bg-(--background) p-2"
+            className="rounded-xl bg-(--white) p-2"
             action={
               <Audio
                 asButton
@@ -88,7 +88,7 @@ export const MonthsAndDates = () => (
         {dates.map(([date, word]) => (
           <ActionTextRow
             key={date}
-            className="rounded-xl bg-(--background) p-2"
+            className="rounded-xl bg-(--white) p-2"
             action={
               <Audio
                 asButton
@@ -105,5 +105,5 @@ export const MonthsAndDates = () => (
         ))}
       </ul>
     </section>
-  </Card>
+  </Surface>
 );

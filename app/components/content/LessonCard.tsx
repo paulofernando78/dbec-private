@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Checkbox } from "@/components/ui/Checkbox";
 import { Link } from "react-router";
 import {
@@ -212,7 +212,7 @@ export const LessonCard = ({
   );
 
   return (
-    <Card className="mb-4">
+    <Surface className="mb-4">
       {collapsible ? (
         <div>
           <div
@@ -263,6 +263,6 @@ export const LessonCard = ({
           {cardDetails}
         </>
       )}
-    </Card>
+    </Surface>
   );
 };

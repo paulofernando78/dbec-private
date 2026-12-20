@@ -1,7 +1,7 @@
 import { Sparkles } from "lucide-react";
 
 import type { AnalyzePlayResult } from "../../../shared/scrabble/index.mjs";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 type ScrabbleMoveSummaryProps = {
   isLexiconReady: boolean;
@@ -18,7 +18,7 @@ export function ScrabbleMoveSummary({
   className = "",
 }: ScrabbleMoveSummaryProps) {
   return (
-    <Card title="Your move" className={`bg-(--surface) shadow-sm ${className}`}>
+    <Surface title="Your move" className={`bg-(--surface) shadow-sm ${className}`}>
       {!isLexiconReady ? (
         <p className="text-sm text-slate-500">Loading the word list…</p>
       ) : !hasPlacements ? (
@@ -66,6 +66,6 @@ export function ScrabbleMoveSummary({
             )}
         </div>
       )}
-    </Card>
+    </Surface>
   );
 }

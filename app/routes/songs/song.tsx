@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { SongChoiceExercise } from "@/components/content/SongChoiceExercise";
 import { SongKaraokeVideo } from "@/components/content/SongKaraokeVideo";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Button } from "@/components/ui/Button";
 import { VideoPlayer } from "@/components/ui/VideoPlayer";
 import { albumId, findBand, findSong } from "@/data/content/songs/index";
@@ -89,11 +89,11 @@ export default function SongsSong() {
 
   if (!band || !song) {
     return (
-      <Card inset title="Song not found">
+      <Surface inset title="Song not found">
         <Link className="font-bold underline" to={band ? `/songs/${band.slug}` : "/songs"}>
           Back to {band ? band.name : "bands"}
         </Link>
-      </Card>
+      </Surface>
     );
   }
   if (song.locked) {
@@ -104,12 +104,12 @@ export default function SongsSong() {
           title={song.title}
           description={`${song.album} (${song.year})`}
         />
-        <Card inset title="Coming soon">
+        <Surface inset title="Coming soon">
           <p className="text-slate-500">This song is not available yet.</p>
           <Link className="mt-2 inline-block font-bold underline" to={`/songs/${band.slug}`}>
             Back to {band.name}
           </Link>
-        </Card>
+        </Surface>
       </div>
     );
   }
@@ -157,22 +157,22 @@ export default function SongsSong() {
       </p>
 
       <div className={step.slug === "practice" ? "" : "hidden"} aria-hidden={step.slug !== "practice"}>
-        {practiceMounted && (step.slug === "practice" || Boolean(song.choiceExercise)) && <Card className="grid gap-4">
+        {practiceMounted && (step.slug === "practice" || Boolean(song.choiceExercise)) && <Surface className="grid gap-4">
         {youtubeUrl && !song.choiceExercise ? <section ref={videoRef} className="relative mx-auto aspect-video w-full max-w-[65dvh]">
             <div className={floating ? "fixed z-40 aspect-video" : "absolute inset-0"} style={floating ?? undefined}>
-              <Card className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
+              <Surface className={floating ? "shadow-xl" : "bg-transparent p-0!"}>
                 <VideoPlayer
                   src={youtubeUrl}
                   withBottomMargin={false}
                 />
-              </Card>
+              </Surface>
             </div>
         </section> : !youtubeUrl ? (
           <a
             href={youtubeSearchUrl.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-xl bg-(--background) p-4 font-bold underline"
+            className="rounded-xl bg-(--white) p-4 font-bold underline"
           >
             Search on YouTube
           </a>
@@ -182,13 +182,13 @@ export default function SongsSong() {
         {song.practiceYoutubeUrl && youtubeUrl && (
           <div><Button href={youtubeUrl}>Watch the music video</Button></div>
         )}
-        </Card>}
+        </Surface>}
       </div>
 
       {step.slug === "karaoke" && (
         <section className="fixed inset-0 z-100 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={`Karaoke: ${song.title}`}>
           <button type="button" aria-label="Close Karaoke" className="absolute inset-0 bg-black/50" onClick={() => goToStep("practice")} />
-          <div className="relative z-10 flex max-h-[95dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto rounded-xl bg-(--background) p-4 text-(--text-color) shadow-xl">
+          <div className="relative z-10 flex max-h-[95dvh] w-full max-w-6xl flex-col gap-4 overflow-y-auto rounded-xl bg-(--white) p-4 text-(--text-color) shadow-xl">
             <div className="[&>div]:mb-0">
               <PageHeader
                 eyebrow="Karaoke"
@@ -214,7 +214,7 @@ export default function SongsSong() {
               />
             </div>
             {youtubeUrl && <div className="mx-auto w-full max-w-4xl"><SongKaraokeVideo src={youtubeUrl} segments={timedLines} onTimeUpdate={setKaraokeTime} /></div>}
-            <div className="flex h-44 flex-col items-center justify-center gap-2 overflow-hidden rounded-xl bg-(--surface) p-4 text-center sm:h-32" aria-live="off">
+            <Surface className="flex h-44 flex-col items-center justify-center gap-2 overflow-hidden text-center sm:h-32" aria-live="off">
               {visibleLines.map((segment, offset) => {
                 const lineIndex = visibleLineStart + offset;
                 if (!segment.text) return null;
@@ -227,7 +227,7 @@ export default function SongsSong() {
                   </p>
                 );
               })}
-            </div>
+            </Surface>
             <SequenceNavigation
               previousLabel="Listen & choose"
               nextLabel="Album"

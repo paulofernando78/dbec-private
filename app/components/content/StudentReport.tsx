@@ -61,10 +61,10 @@ export function StudentReport({ studentId }: { studentId: string }) {
 
   return (
     <div className="grid gap-4">
-      {error && <p className="rounded-lg bg-(--background) p-3 text-red-600">{error}</p>}
+      {error && <p className="rounded-lg bg-(--white) p-3 text-red-600">{error}</p>}
       {!report && !error && <p className="text-gray-500">Carregando relatório…</p>}
       {report && pages.length === 0 && (
-        <p className="rounded-lg bg-(--background) p-3 text-gray-500">Nenhuma página acessada ou exercício verificado ainda.</p>
+        <p className="rounded-lg bg-(--white) p-3 text-gray-500">Nenhuma página acessada ou exercício verificado ainda.</p>
       )}
       {pages.length > 0 && (
         <div className="grid gap-4">
@@ -78,7 +78,7 @@ export function StudentReport({ studentId }: { studentId: string }) {
             const total = latestAttempts.reduce((sum, attempt) => sum + attempt.total, 0);
 
             return (
-              <section key={page.path} className="min-w-0 rounded-lg bg-(--background) p-4">
+              <section key={page.path} className="min-w-0 rounded-lg bg-(--white) p-4">
                 <h3 className="font-bold"><Link to={page.path} className="hover:underline focus-visible:outline-2">{page.title}</Link></h3>
                 <p className="truncate text-xs text-gray-500" title={page.path}>{page.path}</p>
                 <div className="mt-3 grid gap-2 sm:grid-cols-3">

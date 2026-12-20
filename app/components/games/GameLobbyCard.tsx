@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Copy, Play, Users } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 type GameLobbyCardProps = {
   roomCode: string;
@@ -34,7 +34,7 @@ export const GameLobbyCard = ({
   error,
   className = "",
 }: GameLobbyCardProps) => (
-  <Card className={`flex min-h-112 flex-col bg-(--surface) shadow-sm ${className}`}>
+  <Surface className={`flex min-h-112 flex-col bg-(--surface) shadow-sm ${className}`}>
     <div className="grid min-h-80 flex-1 place-items-center text-center">
       <div className="w-full max-w-md">
         <Users className="mx-auto mb-4 size-12 text-slate-400" aria-hidden="true" />
@@ -75,5 +75,5 @@ export const GameLobbyCard = ({
         )}
       </div>
     </div>
-  </Card>
+  </Surface>
 );

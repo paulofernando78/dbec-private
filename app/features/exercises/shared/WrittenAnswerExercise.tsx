@@ -95,7 +95,7 @@ export function WrittenAnswerExercise({
         {shuffledItems.map((item, index) => (
           <li
             key={`${item.prompt}-${index}`}
-            className="rounded-xl bg-(--background) p-4"
+            className="rounded-xl bg-(--white) p-4"
           >
             <p>
               <span className="mr-1 font-bold">{index + 1}.</span>

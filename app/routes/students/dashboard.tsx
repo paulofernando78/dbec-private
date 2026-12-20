@@ -9,7 +9,7 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { DashboardProgress } from "@/components/content/DashboardProgress";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { DateTimeCard } from "@/components/content/DateTimeCard";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { useNotesRealtime } from "@/hooks/useNotesRealtime";
 import { useSession } from "@/hooks/useSession";
 import { combineNotes } from "@/utils/shared-notes";
@@ -185,8 +185,8 @@ export default function Dashboard() {
         <div id="notes" className="relative scroll-mt-4">
           <span id="teacher-notes" className="absolute top-0" />
           <span id="student-notes" className="absolute top-0" />
-          <Card title="Notes">
-            <DateTimeCard className="mb-4 rounded-xl bg-(--background) p-3" />
+          <Surface title="Notes">
+            <DateTimeCard className="mb-4 rounded-xl bg-(--white) p-3" />
             <div className="grid min-h-0 w-full grid-cols-2 items-stretch gap-4 max-[800px]:grid-cols-1">
               <DashboardNotes
                 value={notes.student}
@@ -206,7 +206,7 @@ export default function Dashboard() {
                 fill
               />
             </div>
-          </Card>
+          </Surface>
         </div>
       </div>
     </>

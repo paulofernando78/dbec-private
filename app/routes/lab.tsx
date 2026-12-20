@@ -40,6 +40,7 @@ import {
   scramble,
 } from "@/data/lab";
 import { Subsection } from "@/components/ui/Subsection";
+import { Surface } from "@/components/ui/Surface";
 
 const stopsDemoMedia = {
   kind: "youtube" as const,
@@ -148,7 +149,7 @@ export default function Playground() {
                 isPlaying,
                 play,
               }) => (
-                <div className="rounded-xl bg-(--surface) p-4">
+                <Surface>
                   <p className="text-xs font-bold uppercase text-slate-400">
                     Question {Math.max(0, activeIndex) + 1}
                   </p>
@@ -163,7 +164,7 @@ export default function Playground() {
                   <div className="mt-3 flex flex-wrap gap-2">
                     <Button onClick={play}>Continue</Button>
                   </div>
-                </div>
+                </Surface>
               )}
             />
           </Section>
@@ -173,7 +174,7 @@ export default function Playground() {
             label="Stops player: below the paragraph (audiobook style)"
             heading={3}
           >
-            <div className="mb-4 rounded-lg bg-(--background) p-3 text-lg leading-8">
+            <div className="mb-4 rounded-lg bg-(--white) p-3 text-lg leading-8">
               <p>
                 The paragraph text stays as it is. The stops player goes below
                 it, and the sentences to repeat appear below the player.

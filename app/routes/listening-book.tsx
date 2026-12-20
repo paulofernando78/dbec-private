@@ -26,6 +26,7 @@ import {
 import { Checkbox } from "@/components/ui/Checkbox";
 
 import { type ContentToken } from "@/helpers/content";
+import { Surface } from "@/components/ui/Surface";
 
 const TOKEN_TAG: Partial<
   Record<NonNullable<ContentToken["type"]>, "em" | "strong" | "mark">
@@ -94,11 +95,11 @@ function SectionImage({
       className={`w-full overflow-hidden rounded-xl ${isFullWidth ? "" : "sm:w-60 sm:shrink-0"} ${className}`}
     >
       {missing ? (
-        <div className="grid min-h-48 place-items-center rounded-xl bg-(--surface) p-4 text-center text-sm text-slate-500">
+        <Surface className="grid min-h-48 place-items-center text-center text-sm text-slate-500!">
           Add image to
           <br />
           {section.localMedia}
-        </div>
+        </Surface>
       ) : (
         <img
           src={section.r2}
@@ -189,7 +190,7 @@ export default function ListeningBookPage() {
         className="rounded-xl bg-(--surface) p-3 sm:p-4"
       >
         {openingImage && (
-          <div className="rounded-lg bg-(--background)">
+          <div className="rounded-lg bg-(--white)">
             <SectionImage
               section={{ ...openingImage, mediaPosition: "top" }}
               className={chapterImageSize}
@@ -221,7 +222,7 @@ export default function ListeningBookPage() {
                   </div>
                 )}
                 {(openingImage ? blocks.slice(1) : blocks).length > 0 && (
-                  <div className="space-y-2 rounded-lg bg-(--background) p-3 text-lg leading-8">
+                  <div className="space-y-2 rounded-lg bg-(--white) p-3 text-lg leading-8">
                     {(openingImage ? blocks.slice(1) : blocks).map(
                       (block, index) => {
                         if (block.r2) {
@@ -254,7 +255,7 @@ export default function ListeningBookPage() {
           )}
           {section.footnotes && section.footnotes.length > 0 && (
             <aside
-              className="mt-3 rounded-lg bg-(--background) p-3"
+              className="mt-3 rounded-lg bg-(--white) p-3"
               aria-label="Footnotes"
             >
               <h3 className="mb-2 text-lg font-black">Footnotes</h3>
@@ -272,7 +273,7 @@ export default function ListeningBookPage() {
           />
 
           {section.retell && (
-            <div className="mt-3 rounded-lg bg-(--background) p-3">
+            <div className="mt-3 rounded-lg bg-(--white) p-3">
               <p className="mb-4">{retellIntro}</p>
               <FlipCards
                 cards={section.retell.cards.map((card) => ({
@@ -285,7 +286,7 @@ export default function ListeningBookPage() {
             </div>
           )}
           {section.id !== summary?.id && (
-            <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--background) p-3 text-left text-sm font-bold">
+            <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
               <Checkbox
                 ariaLabel={`${section.title} done`}
                 checked={Boolean(completedSections[section.id])}

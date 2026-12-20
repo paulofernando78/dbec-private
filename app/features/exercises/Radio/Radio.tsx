@@ -357,8 +357,8 @@ const RadioComponent = ({
                       : isWrongChoice
                         ? "border-red-700! bg-red-600! text-white! hover:bg-red-600!"
                         : isMuted
-                          ? "border-slate-200! bg-(--background)! opacity-55 hover:bg-(--background)!"
-                          : "border-(--button-border) bg-(--background) hover:border-slate-400 hover:shadow-sm",
+                          ? "border-slate-200! bg-(--white)! opacity-55 hover:bg-(--white)!"
+                          : "border-(--button-border) bg-(--white) hover:border-slate-400 hover:shadow-sm",
                   ]
                     .filter(Boolean)
                     .join(" ")}

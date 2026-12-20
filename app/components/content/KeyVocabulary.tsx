@@ -15,6 +15,7 @@ import {
   ttsAudioName,
   ttsAudioUrl,
 } from "@/utils/tts-audio-url";
+import { Surface } from "@/components/ui/Surface";
 
 export type KeyVocabularyWord = {
   word: string;
@@ -63,7 +64,7 @@ function KeyVocabularySkeleton({ optionCount }: { optionCount: number }) {
           </div>
           <div className="h-2.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700" />
         </div>
-        <div className={`${skeletonPulse} mt-3 h-32 rounded-lg`} />
+        <div className={`${skeletonPulse} mt-3 h-29.25 rounded-lg`} />
       </div>
 
       <div className="flex flex-col items-start gap-2">
@@ -299,9 +300,10 @@ export function KeyVocabulary({
   };
 
   return (
-    <section
+    <Surface
+      as="section"
       id={id}
-      className={`${className} scroll-mt-4 rounded-xl bg-(--surface) p-4 sm:p-6`}
+      className={`${className} scroll-mt-4`}
     >
       {!completed && (
         <p className="mb-4 font-semibold">
@@ -450,6 +452,6 @@ export function KeyVocabulary({
           </div>
         </div>
       )}
-    </section>
+    </Surface>
   );
 }

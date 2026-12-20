@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { BookOpenText, Check, Flame } from "lucide-react";
 import { Link } from "react-router";
 
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 import { travel } from "@/data/learn/specific-purposes/travel";
 import {
@@ -79,8 +79,8 @@ export function DashboardProgress({
   ];
 
   return (
-    <Card title="Progress" className="min-w-0 p-0!">
-      <div className="mb-4 flex flex-col items-center gap-1 rounded-xl bg-(--background) p-4 text-center">
+    <Surface title="Progress" className="min-w-0 p-0!">
+      <div className="mb-4 flex flex-col items-center gap-1 rounded-xl bg-(--white) p-4 text-center">
         <Flame aria-hidden="true" className="mb-2 size-7 text-orange-600" />
         <span className="font-bold">Day Streak</span>
         <strong className="text-xl">{progress.dayStreak}</strong>
@@ -92,7 +92,7 @@ export function DashboardProgress({
             <Link
               key={href}
               to={href}
-              className="flex min-w-0 flex-col items-center gap-1 rounded-xl bg-(--background) p-4 text-center focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="flex min-w-0 flex-col items-center gap-1 rounded-xl bg-(--white) p-4 text-center focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <Icon aria-hidden="true" className="mb-2 size-7 text-green-600" />
               <span className="font-bold">{title}</span>
@@ -127,6 +127,6 @@ export function DashboardProgress({
           );
         })}
       </div>
-    </Card>
+    </Surface>
   );
 }

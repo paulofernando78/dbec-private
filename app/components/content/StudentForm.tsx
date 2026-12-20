@@ -26,7 +26,7 @@ import {
   scheduleOptions,
   timeOptions,
 } from "@/utils/students";
-import { Card } from "../ui/Card";
+import { Surface } from "../ui/Surface";
 
 type StudentPlan = "free" | "plus";
 
@@ -260,7 +260,7 @@ export const StudentForm = ({
     >
       <div
         ref={formRef}
-        className="grid content-start gap-4 rounded-xl bg-(--background) p-4"
+        className="grid content-start gap-4 rounded-xl bg-(--white) p-4"
       >
         {/* Name */}
         <label className="grid min-w-0 gap-1">
@@ -475,7 +475,7 @@ export const StudentForm = ({
         className="relative min-w-0 max-[710px]:static min-[921px]:max-[1130px]:static"
         style={formHeight ? { height: formHeight } : undefined}
       >
-        <div className="absolute inset-0 flex min-h-0 min-w-0 flex-col gap-4 overflow-hidden rounded-xl bg-(--background) p-4 max-[710px]:static max-[710px]:h-full min-[921px]:max-[1130px]:static min-[921px]:max-[1130px]:h-full">
+        <div className="absolute inset-0 flex min-h-0 min-w-0 flex-col gap-4 overflow-hidden rounded-xl bg-(--white) p-4 max-[710px]:static max-[710px]:h-full min-[921px]:max-[1130px]:static min-[921px]:max-[1130px]:h-full">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="block text-sm font-semibold">Students</span>
             <span className="text-xs font-semibold text-gray-500">
@@ -519,7 +519,7 @@ export const StudentForm = ({
                   onMouseEnter={() => onStudentPreview?.(student.studentId)}
                   onFocus={() => onStudentPreview?.(student.studentId)}
                 >
-                  <Card
+                  <Surface
                     className={`flex w-full min-w-0 flex-wrap items-center gap-x-1 gap-y-2`}
                   >
                     <div className="flex min-w-64 flex-1 items-center gap-3">
@@ -626,7 +626,7 @@ export const StudentForm = ({
                         />
                       )}
                     </div>
-                  </Card>
+                  </Surface>
                 </div>
               );
             })}

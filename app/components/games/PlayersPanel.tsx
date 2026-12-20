@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Bot, UserX } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 export type PlayersPanelPlayer = {
   id: string;
@@ -38,7 +38,7 @@ export const PlayersList = ({ players, onRemove }: PlayersListProps) => (
           className={`rounded-lg p-2 ${
             player.isCurrent
               ? "bg-amber-100 text-slate-900 ring-2 ring-amber-400"
-              : "bg-(--background)"
+              : "bg-(--white)"
           }`}
         >
           <div className="flex items-cente gap-2">
@@ -82,7 +82,7 @@ export const PlayersPanel = ({
   footer,
   className = "",
 }: PlayersPanelProps) => (
-  <Card className={`bg-(--surface) shadow-sm ${className}`}>
+  <Surface className={`bg-(--surface) shadow-sm ${className}`}>
     <div className="mb-4 flex items-baseline justify-between gap-2">
       <h2 className="text-lg font-bold">Players</h2>
       <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
@@ -92,5 +92,5 @@ export const PlayersPanel = ({
     </div>
     <PlayersList players={players} onRemove={onRemove} />
     {footer}
-  </Card>
+  </Surface>
 );

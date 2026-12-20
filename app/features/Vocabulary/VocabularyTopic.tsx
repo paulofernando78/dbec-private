@@ -1,7 +1,7 @@
 import { InlineRichContent } from "@/components/content/InlineRichContent/InlineRichContent";
 import { VocabularyExample } from "@/components/content/VocabularyExample";
 import { QuickRule } from "@/components/content/QuickRule";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { Radio } from "@/features/exercises/Radio";
 import {
   vocabularyTopicsById,
@@ -19,7 +19,7 @@ export function VocabularyTopic({ topic }: { topic: VocabularyTopicData }) {
         {topic.usages.map((usage) => (
           <section
             key={usage.word}
-            className="rounded-xl bg-(--background) p-4"
+            className="rounded-xl bg-(--white) p-4"
           >
             <h3 lang="en" className="text-xl font-black">
               {usage.word}
@@ -48,7 +48,7 @@ export function VocabularyTopic({ topic }: { topic: VocabularyTopicData }) {
                 options: choices.map((option) => ({ option, isCorrect: option === answer })),
               })),
             }}
-            questionClassName="rounded-xl bg-(--background) p-4"
+            questionClassName="rounded-xl bg-(--white) p-4"
           />
         </section>
       ) : null}
@@ -67,12 +67,12 @@ export function VocabularyTopicCards({
         const topic = vocabularyTopicsById[topicId];
 
         return (
-          <Card key={topic.id} title={topic.title}>
+          <Surface key={topic.id} title={topic.title}>
             <p lang="pt-BR" className="mb-4 text-black dark:text-white">
               <InlineRichContent value={topic.description} />
             </p>
             <VocabularyTopic topic={topic} />
-          </Card>
+          </Surface>
         );
       })}
     </div>

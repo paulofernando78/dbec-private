@@ -1,6 +1,6 @@
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { Audio } from "@/components/ui/Audio";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 import { wordAudio } from "@/helpers/content";
 
 const groups = [
@@ -22,7 +22,7 @@ const audioFile = (phrase: string) =>
   wordAudio(`${phrase.toLowerCase().replaceAll(" ", "-")}.mp3`);
 
 export const PrepositionalPhrases = () => (
-  <Card title="Prepositional Phrases" inset className="mb-4">
+  <Surface title="Prepositional Phrases" inset className="mb-4">
     <p className="mb-4">Listen to common phrases with at, in, and on.</p>
 
     <div className="grid gap-4">
@@ -33,7 +33,7 @@ export const PrepositionalPhrases = () => (
             {group.phrases.map((phrase) => (
               <ActionTextRow
                 key={phrase}
-                className="rounded-xl bg-(--background) p-2"
+                className="rounded-xl bg-(--white) p-2"
                 action={
                   <Audio
                     asButton
@@ -51,5 +51,5 @@ export const PrepositionalPhrases = () => (
         </section>
       ))}
     </div>
-  </Card>
+  </Surface>
 );

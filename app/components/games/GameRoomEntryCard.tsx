@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 interface GameRoomEntryCardProps {
   /** Frase de abertura do jogo, sempre com o mesmo tamanho de fonte. */
@@ -58,7 +58,7 @@ export function GameRoomEntryCard({
   }, []);
 
   return (
-    <Card
+    <Surface
       title="Online classroom game"
       className={`max-w-sm bg-(--surface) shadow-sm ${className ? ` ${className}` : ""}`}
     >
@@ -77,6 +77,6 @@ export function GameRoomEntryCard({
           </p>
         )}
       </div>
-    </Card>
+    </Surface>
   );
 }

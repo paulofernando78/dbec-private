@@ -7,6 +7,7 @@ import {
   botCountOf,
   canStartGame,
   configureBots,
+  createGame,
   createLobbyRoom,
   findSeat,
   humanSeatCount,
@@ -88,12 +89,13 @@ test("entrar, sair e sala cheia", () => {
   assert.equal(removeHumanSeat(dan.room, host.id).code, "CANNOT_REMOVE_HOST");
 });
 
-test("reconexão durante a partida mantém o assento", () => {
+test("reconexão mantém o assento e novos jogadores podem entrar durante a partida", () => {
   const room = createLobbyRoom({ host, botCount: 1 });
   const joined = addHumanSeat(room, human("student:bia", "Bia"));
   const playing = {
     ...joined.room,
     status: ROOM_STATUS.PLAYING,
+    game: createGame({ players: seatPlayerSeeds(joined.room), seed: 42 }),
   };
 
   const rejoined = addHumanSeat(playing, human("student:bia", "Bia"));
@@ -102,8 +104,12 @@ test("reconexão durante a partida mantém o assento", () => {
   assert.equal(findSeat(rejoined.room, "student:bia").connected, true);
 
   const late = addHumanSeat(playing, human("student:caio", "Caio"));
-  assert.equal(late.ok, false);
-  assert.equal(late.code, "GAME_ALREADY_STARTED");
+  assert.equal(late.ok, true);
+  assert.equal(late.room.seats.length, 4);
+  assert.equal(late.room.game.players.at(-1).id, "student:caio");
+  assert.equal(late.room.game.players.at(-1).rack.length, 7);
+  assert.equal(late.room.game.bag.length, playing.game.bag.length - 7);
+  assert.equal(late.room.game.currentPlayerIndex, playing.game.currentPlayerIndex);
 });
 
 test("jogador desconectado passa a ser controlado pelo bot", () => {

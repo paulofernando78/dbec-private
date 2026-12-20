@@ -1,5 +1,5 @@
 import { Image } from "@/components/ui/Image";
-import { Card } from "@/components/ui/Card";
+import { Surface } from "@/components/ui/Surface";
 
 const formation = [
   {
@@ -86,7 +86,7 @@ export default function About() {
         className="rounded-[50%] border-[5px] border-slate-300"
         rounded={false}
       />
-      <Card>
+      <Surface>
         <p className="text-justify">
           Fundador do <b>Daily Basis English Course</b>, é apaixonado pelos
           estudos da língua inglesa desde 96. Começou a lecionar aulas de inglês
@@ -94,10 +94,10 @@ export default function About() {
           web development e programação desde 2022 com o objetivo de criar a sua
           própria plataforma de ensino.
         </p>
-      </Card>
+      </Surface>
       {backgroundSections.map(({ id, label, items }) => (
         <section key={id} id={id}>
-          <Card title={label} inset>
+          <Surface title={label} inset>
             <ul className="grid gap-3">
               {items.map((item) => (
                 <li key={`${item.institution}-${item.period}`}>
@@ -107,7 +107,7 @@ export default function About() {
                 </li>
               ))}
             </ul>
-          </Card>
+          </Surface>
         </section>
       ))}
     </div>
