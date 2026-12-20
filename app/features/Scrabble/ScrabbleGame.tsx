@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { DndContext, DragOverlay, PointerSensor, pointerWithin, useSensor, useSensors, type DragEndEvent } from "@dnd-kit/core";
 
 import type {
   AnalyzePlayResult,
@@ -87,6 +88,10 @@ export function ScrabbleGame({
   const [playerToRemove, setPlayerToRemove] =
     useState<PlayersPanelPlayer | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [dragTileId, setDragTileId] = useState<string | null>(null);
+  const sensors = useSensors(useSensor(PointerSensor, {
+    activationConstraint: { distance: 5 },
+  }));
   const [rackView, setRackView] = useState<TileView[]>(myRack);
 
   const isMyTurn =
@@ -197,6 +202,26 @@ export function ScrabbleGame({
     placeTile(tile, row, col, tile.letter ?? "");
   };
 
+  const handleDragEnd = ({ active, over }: DragEndEvent) => {
+    setDragTileId(null);
+    if (!isMyTurn || exchangeMode || !over) return;
+
+    const tileId = active.data.current?.tileId as string | undefined;
+    const row = over.data.current?.row as number | undefined;
+    const col = over.data.current?.col as number | undefined;
+    if (!tileId || row === undefined || col === undefined || game.board[row]?.[col]) return;
+    if (placements.some((placement) => placement.row === row && placement.col === col)) return;
+
+    const draft = placements.find((placement) => placement.tile.id === tileId);
+    const tile = game.myRack.find((candidate) => candidate.id === tileId);
+    if (!tile) return;
+    if (tile.isBlank && !draft) {
+      setBlankTarget({ tile, row, col });
+      return;
+    }
+    placeTile(tile, row, col, draft?.tile.letter ?? tile.letter ?? "");
+  };
+
   const handleSelectTile = (tileId: string) => {
     if (!isMyTurn) return;
     setSelectedTileId((current) =>
@@ -258,9 +283,18 @@ export function ScrabbleGame({
 
   const lastMove = game.lastMove;
   const result = game.result;
+  const draggedTile = placements.find((placement) => placement.tile.id === dragTileId)?.tile
+    ?? game.myRack.find((tile) => tile.id === dragTileId);
 
   return (
     <>
+      <DndContext
+        sensors={sensors}
+        collisionDetection={pointerWithin}
+        onDragStart={({ active }) => setDragTileId(active.data.current?.tileId ?? null)}
+        onDragEnd={handleDragEnd}
+        onDragCancel={() => setDragTileId(null)}
+      >
       <GameRoomLayout
         fill
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
@@ -378,6 +412,14 @@ export function ScrabbleGame({
           )}
         </div>
       </GameRoomLayout>
+      <DragOverlay dropAnimation={null}>
+        {draggedTile && (
+          <div className="grid size-11 place-items-center rounded-md border border-amber-500 bg-amber-200 text-xl font-black text-slate-900 shadow-lg">
+            {draggedTile.letter ?? "?"}
+          </div>
+        )}
+      </DragOverlay>
+      </DndContext>
 
       {isPassConfirmOpen && (
         <ConfirmDialog

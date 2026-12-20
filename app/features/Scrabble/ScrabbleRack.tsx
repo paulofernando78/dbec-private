@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+import { useDraggable } from "@dnd-kit/core";
 import {
   Flag,
   Play,
@@ -10,6 +12,30 @@ import type { Placement } from "../../../shared/scrabble/index.mjs";
 import { Button } from "@/components/ui/Button";
 
 import type { TileView } from "./types";
+
+function DraggableRackTile({
+  tileId, disabled, children,
+}: {
+  tileId: string;
+  disabled: boolean;
+  children: ReactNode;
+}) {
+  const { setNodeRef, listeners } = useDraggable({
+    id: `tile:${tileId}`,
+    data: { tileId },
+    disabled,
+  });
+
+  return (
+    <div
+      ref={setNodeRef}
+      {...listeners}
+      className={`min-w-0 flex-1 basis-0 max-w-10 sm:max-w-12 ${disabled ? "" : "touch-none cursor-grab active:cursor-grabbing"}`}
+    >
+      {children}
+    </div>
+  );
+}
 
 type ScrabbleRackProps = {
   rack: TileView[];
@@ -69,8 +95,8 @@ export function ScrabbleRack({
       <div className="flex items-end justify-center gap-1.5 sm:min-w-64 sm:flex-1 sm:gap-2">
         {slots.map((tile, index) =>
           tile ? (
+            <DraggableRackTile key={tile.id} tileId={tile.id} disabled={disabled || exchangeMode}>
             <button
-              key={tile.id}
               type="button"
               disabled={disabled}
               onClick={() =>
@@ -85,7 +111,7 @@ export function ScrabbleRack({
               }
               aria-label={`Tile ${tile.isBlank ? "blank" : tile.letter}, value ${tile.value}`}
               className={[
-                "relative grid @container aspect-square w-auto min-w-0 flex-1 basis-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform max-w-10 sm:max-w-12",
+                "relative grid @container aspect-square w-full min-w-0 place-items-center rounded-md border border-amber-500 bg-amber-200 font-black text-slate-900 shadow-md transition-transform max-w-10 sm:max-w-12",
                 selectedTileId === tile.id
                   ? "-translate-y-1 ring-2 ring-emerald-500"
                   : "",
@@ -109,6 +135,7 @@ export function ScrabbleRack({
                 </span>
               )}
             </button>
+            </DraggableRackTile>
           ) : (
             <span
               key={`empty-${index}`}

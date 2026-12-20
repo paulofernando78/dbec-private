@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+import { useDraggable, useDroppable } from "@dnd-kit/core";
 import type { Placement } from "../../../shared/scrabble/index.mjs";
 import {
   BONUS,
@@ -16,6 +18,48 @@ type ScrabbleBoardProps = {
   invalid?: boolean;
   onCellClick: (row: number, col: number) => void;
 };
+
+function BoardCell({
+  row, col, draftTileId, disabled, canDrop, label, className, onClick, children,
+}: {
+  row: number;
+  col: number;
+  draftTileId?: string;
+  disabled: boolean;
+  canDrop: boolean;
+  label: string;
+  className: string;
+  onClick: () => void;
+  children: ReactNode;
+}) {
+  const { setNodeRef: setDropRef, isOver } = useDroppable({
+    id: `cell:${row}:${col}`,
+    data: { row, col },
+    disabled: disabled || !canDrop,
+  });
+  const { setNodeRef: setDragRef, listeners, attributes } = useDraggable({
+    id: `tile:${draftTileId ?? `empty-${row}-${col}`}`,
+    data: { tileId: draftTileId },
+    disabled: disabled || !draftTileId,
+  });
+
+  return (
+    <div ref={setDropRef} className={`relative min-w-0 ${isOver ? "z-20 rounded-[3px] ring-2 ring-emerald-400" : ""}`}>
+      <button
+        ref={setDragRef}
+        type="button"
+        disabled={disabled}
+        {...(draftTileId && !disabled ? attributes : {})}
+        {...(draftTileId && !disabled ? listeners : {})}
+        onClick={onClick}
+        aria-label={label}
+        className={`${className} w-full ${draftTileId && !disabled ? "touch-none cursor-grab active:cursor-grabbing" : ""}`}
+      >
+        {children}
+      </button>
+    </div>
+  );
+}
 
 const bonusLabels: Record<string, string> = {
   [BONUS.DOUBLE_LETTER]: "DL",
@@ -95,12 +139,15 @@ export function ScrabbleBoard({
                   : "empty";
 
             return (
-              <button
+              <BoardCell
                 key={key}
-                type="button"
+                row={rowIndex}
+                col={colIndex}
+                draftTileId={draft?.tile.id}
                 disabled={disabled}
+                canDrop={!committedTile && !draft}
                 onClick={() => onCellClick(rowIndex, colIndex)}
-                aria-label={`Row ${rowIndex + 1}, column ${colIndex + 1}, ${label}`}
+                label={`Row ${rowIndex + 1}, column ${colIndex + 1}, ${label}`}
                 className={[
                   "relative grid aspect-square min-w-0 place-items-center overflow-hidden rounded-[3px] text-[clamp(0.35rem,2.1cqw,0.72rem)] font-black leading-none transition-transform",
                   tile
@@ -138,7 +185,7 @@ export function ScrabbleBoard({
                 ) : (
                   premiumLabel
                 )}
-              </button>
+              </BoardCell>
             );
           }),
         )}
