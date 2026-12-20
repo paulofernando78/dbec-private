@@ -6790,7 +6790,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "dairy",
@@ -9072,7 +9072,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "darts",
@@ -9272,7 +9272,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "daw",
@@ -19332,6 +19332,109 @@
           {
             "enNote": "“Dough” is uncountable: say “some dough”, not “a dough”. In informal English, dough also means money.",
             "ptNote": "“Dough” é incontável: diga “some dough”, não “a dough”. No inglês informal, dough também significa dinheiro."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "dash",
+        "phonetics": "/dæʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount of something added quickly, especially a liquid; a short, quick run; the punctuation mark (—) used to separate parts of a sentence",
+        "ptDefinition": "pitada; um pouco de algo adicionado rapidamente, especialmente líquido; corrida rápida; travessão (—) usado para separar partes de uma frase",
+        "imgs": {
+          "src": "dash-sauce.avif?v=1",
+          "alt": "A bottle pouring a quick dash of dark sauce into a frying pan."
+        },
+        "examples": [
+          {
+            "enExample": "Add a dash of soy sauce to the vegetables.",
+            "ptExample": "Adicione um pouco de molho de soja aos legumes."
+          },
+          {
+            "enExample": "He put a dash of milk in his coffee.",
+            "ptExample": "Ele colocou um pouco de leite no café."
+          },
+          {
+            "enExample": "He made a quick dash for the bus.",
+            "ptExample": "Ele deu uma corrida rápida para pegar o ônibus."
+          },
+          {
+            "enExample": "Use a dash, not a hyphen, to separate these two ideas.",
+            "ptExample": "Use um travessão, não um hífen, para separar estas duas ideias."
+          }
+        ],
+        "synonyms": ["splash", "drop", "touch", "sprint"],
+        "seeAlso": ["pour", "sauce", "run", "punctuation"],
+        "notes": [
+          {
+            "enNote": "A dash (—) is longer than a hyphen (-).",
+            "ptNote": "Um travessão (—) é mais longo que um hífen (-)."
+          }
+        ]
+      },
+      {
+        "word": "drop",
+        "phonetics": "/drɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round amount of liquid",
+        "ptDefinition": "gota; pequena quantidade redonda de líquido",
+        "imgs": {
+          "src": "drop-sauce.avif?v=1",
+          "alt": "A bottle pouring dark sauce, with a single drop falling toward a small pool below."
+        },
+        "examples": [
+          {
+            "enExample": "A drop of rain landed on the window.",
+            "ptExample": "Uma gota de chuva caiu na janela."
+          },
+          {
+            "enExample": "He added a few drops of lemon to the tea.",
+            "ptExample": "Ele adicionou algumas gotas de limão ao chá."
+          }
+        ],
+        "synonyms": ["droplet", "bead", "dash"],
+        "seeAlso": ["drip", "trickle", "liquid", "rain"],
+        "notes": [
+          {
+            "enNote": "Drop is also a verb meaning to let something fall.",
+            "ptNote": "Drop também é um verbo que significa deixar algo cair."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "dash",
+        "phonetics": "/dæʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to run somewhere quickly and suddenly; to hit something with force, or to destroy someone’s hopes",
+        "ptDefinition": "correr rapidamente; arremessar com força; destruir as esperanças de alguém",
+        "examples": [
+          {
+            "enExample": "She dashed to the station to catch the train.",
+            "ptExample": "Ela correu para a estação para pegar o trem."
+          },
+          {
+            "enExample": "He dashed the cup against the wall.",
+            "ptExample": "Ele arremessou a xícara contra a parede."
+          },
+          {
+            "enExample": "The injury dashed her hopes of playing in the final.",
+            "ptExample": "A lesão destruiu as esperanças dela de jogar na final."
+          }
+        ],
+        "synonyms": ["rush", "sprint", "smash"],
+        "seeAlso": ["run", "hurry", "smash", "hope"],
+        "notes": [
+          {
+            "enNote": "Dash is also a noun: a small amount, a short run, or the punctuation mark (—).",
+            "ptNote": "Dash também é um substantivo: uma pitada, uma corrida rápida ou o travessão (—)."
           }
         ]
       }

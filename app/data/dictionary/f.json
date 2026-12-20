@@ -1493,7 +1493,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "face",
@@ -3136,7 +3136,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "flower",
@@ -4337,7 +4337,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "fabric",
@@ -5506,7 +5506,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "fedora",
@@ -5886,7 +5886,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "fipple",
@@ -12735,6 +12735,68 @@
       { "word": "fylfots" },
       { "word": "fytte" },
       { "word": "fyttes" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "fire extinguisher",
+        "phonetics": "/ˈfaɪr ɪkˌstɪŋ.ɡwɪ.ʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal container with a chemical inside that is sprayed onto a fire to put it out",
+        "ptDefinition": "extintor de incêndio",
+        "examples": [
+          {
+            "enExample": "Grab the fire extinguisher and call the fire department.",
+            "ptExample": "Pegue o extintor de incêndio e chame os bombeiros."
+          },
+          {
+            "enExample": "They used a fire extinguisher to put out the kitchen fire.",
+            "ptExample": "Eles usaram um extintor de incêndio para apagar o fogo na cozinha."
+          }
+        ],
+        "synonyms": ["extinguisher"],
+        "seeAlso": ["fire", "smoke", "safety", "emergency"],
+        "notes": [
+          {
+            "enNote": "Fire extinguisher is often shortened to extinguisher.",
+            "ptNote": "Fire extinguisher costuma ser abreviado para extinguisher."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "funnel",
+        "phonetics": "/ˈfʌn.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with a wide top and a narrow tube, used for pouring liquids or powders into a small opening",
+        "ptDefinition": "funil",
+        "imgs": {
+          "src": "funnel.avif?v=1",
+          "alt": "A silver metal funnel with a wide cone, a narrow tube, and a small handle."
+        },
+        "examples": [
+          {
+            "enExample": "Use a funnel to pour the oil into the bottle.",
+            "ptExample": "Use um funil para colocar o óleo na garrafa."
+          },
+          {
+            "enExample": "She poured the flour through a funnel into the jar.",
+            "ptExample": "Ela despejou a farinha por um funil dentro do pote."
+          }
+        ],
+        "synonyms": ["cone", "tube"],
+        "seeAlso": ["pour", "bottle", "liquid", "tube"],
+        "notes": [
+          {
+            "enNote": "Funnel is also a verb: “They funneled water into the tank.”",
+            "ptNote": "Funnel também é um verbo: “Eles canalizaram a água para o tanque.”"
+          }
+        ]
+      }
     ]
   }
 ]

@@ -4231,16 +4231,34 @@
         "word": "scale",
         "phonetics": "/skeɪl/",
         "partOfSpeech": "noun",
-        "enDefinition": "the size or level of something, especially when it is large",
-        "ptDefinition": "escala; proporção",
+        "enDefinition": "the size or level of something, especially when it is large; a device used for weighing things",
+        "ptDefinition": "escala; proporção; balança",
+        "imgs": {
+          "src": "scale.avif?v=1",
+          "alt": "A silver digital kitchen scale with a square weighing platform and display."
+        },
         "examples": [
           {
             "enExample": "The scale of the damage shocked everyone in the village.",
             "ptExample": "A escala dos danos chocou todos na vila."
+          },
+          {
+            "enExample": "Put the flour on the scale to weigh it.",
+            "ptExample": "Coloque a farinha na balança para pesá-la."
+          },
+          {
+            "enExample": "The kitchen scale showed 250 grams of sugar.",
+            "ptExample": "A balança de cozinha mostrou 250 gramas de açúcar."
           }
         ],
-        "synonyms": ["size", "extent", "level"],
-        "seeAlso": ["large", "measure"]
+        "synonyms": ["size", "extent", "level", "balance", "weighing machine"],
+        "seeAlso": ["large", "measure", "weigh", "weight", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In British English a device for weighing is often called scales in the plural: “the kitchen scales”.",
+            "ptNote": "No inglês britânico, um aparelho de pesar costuma ser chamado de scales no plural: “the kitchen scales”."
+          }
+        ]
       },
       {
         "word": "scare off",
@@ -33210,6 +33228,72 @@
         ],
         "synonyms": ["block", "plate", "chunk"],
         "seeAlso": ["stone", "concrete", "marble", "wood"]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "squirt",
+        "phonetics": "/skwɜːrt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to force liquid out of a container in a thin, fast stream",
+        "ptDefinition": "esguichar; apertar um recipiente para sair um jato fino de líquido",
+        "imgs": {
+          "src": "squirt-liquid.avif?v=1",
+          "alt": "A plastic bottle squirting a thin stream of clear liquid."
+        },
+        "examples": [
+          {
+            "enExample": "She squirted some ketchup onto her plate.",
+            "ptExample": "Ela esguichou um pouco de ketchup no prato."
+          },
+          {
+            "enExample": "The bottle squirted water across the table.",
+            "ptExample": "A garrafa esguichou água pela mesa."
+          }
+        ],
+        "synonyms": ["spray", "jet", "spurt"],
+        "seeAlso": ["stream", "spray", "bottle", "liquid"],
+        "notes": [
+          {
+            "enNote": "Squirt can also be a noun: “Give the bottle a quick squirt.”",
+            "ptNote": "Squirt também pode ser substantivo: “Dê uma apertada rápida na garrafa.”"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "spatula",
+        "phonetics": "/ˈspætʃ.ə.lə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat kitchen tool with a wide blade and a handle, used for lifting, turning, or spreading food",
+        "ptDefinition": "espátula",
+        "imgs": {
+          "src": "spatula.avif?v=1",
+          "alt": "A metal slotted spatula with a long handle."
+        },
+        "examples": [
+          {
+            "enExample": "My sister used a spatula to turn the pancakes.",
+            "ptExample": "Minha irmã usou uma espátula para virar as panquecas."
+          },
+          {
+            "enExample": "He spread the icing on the cake with a spatula.",
+            "ptExample": "Ele espalhou a cobertura no bolo com uma espátula."
+          }
+        ],
+        "synonyms": ["turner", "spreader"],
+        "seeAlso": ["pan", "kitchen", "utensil", "spread"],
+        "notes": [
+          {
+            "enNote": "A spatula can also be a soft rubber tool used for mixing or scraping a bowl.",
+            "ptNote": "Uma spatula também pode ser uma ferramenta macia de borracha usada para misturar ou raspar uma tigela."
+          }
+        ]
       }
     ]
   }

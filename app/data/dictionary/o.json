@@ -829,7 +829,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "obey",
@@ -2199,7 +2199,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "on",
@@ -2265,7 +2265,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "obesity",
@@ -3120,7 +3120,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "oasis",
@@ -9105,6 +9105,39 @@
       { "word": "ozonosphere" },
       { "word": "ozonospheres" },
       { "word": "ozonous" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "oven glove",
+        "phonetics": "/ˈʌv.ən ɡlʌv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick padded glove used for handling hot dishes and pans from the oven",
+        "ptDefinition": "luva térmica; luva de forno",
+        "imgs": {
+          "src": "oven-glove.avif?v=1",
+          "alt": "A cream-colored quilted oven mitt with a small hanging loop."
+        },
+        "examples": [
+          {
+            "enExample": "Put on an oven glove before you take the hot tray out.",
+            "ptExample": "Coloque uma luva térmica antes de tirar a assadeira quente."
+          },
+          {
+            "enExample": "She bought a new pair of oven gloves.",
+            "ptExample": "Ela comprou um par novo de luvas de forno."
+          }
+        ],
+        "synonyms": ["oven mitt", "mitt"],
+        "seeAlso": ["oven", "hot", "kitchen", "tray"],
+        "notes": [
+          {
+            "enNote": "In American English a single one is usually called an oven mitt.",
+            "ptNote": "No inglês americano, uma luva individual costuma ser chamada de oven mitt."
+          }
+        ]
+      }
     ]
   }
 ]

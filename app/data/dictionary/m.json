@@ -2279,7 +2279,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "machinery",
@@ -4060,7 +4060,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "mixture",
@@ -4872,7 +4872,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "magical",
@@ -6408,7 +6408,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "magician",
@@ -16155,6 +16155,72 @@
       { "word": "myxoviral" },
       { "word": "myxovirus" },
       { "word": "myxoviruses" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "measuring jug",
+        "phonetics": "/ˈmeʒ.ɚ.ɪŋ dʒʌɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a glass or plastic container with marks on the side, used for measuring liquids when cooking",
+        "ptDefinition": "jarra medidora",
+        "imgs": {
+          "src": "measuring-jug.avif?v=1",
+          "alt": "A clear glass measuring jug with measurement marks and a handle."
+        },
+        "examples": [
+          {
+            "enExample": "Pour the milk into a measuring jug before you add it.",
+            "ptExample": "Coloque o leite em uma jarra medidora antes de adicioná-lo."
+          },
+          {
+            "enExample": "The measuring jug shows 200 ml of water.",
+            "ptExample": "A jarra medidora mostra 200 ml de água."
+          }
+        ],
+        "synonyms": ["measuring cup"],
+        "seeAlso": ["jug", "measure", "cup", "liquid"],
+        "notes": [
+          {
+            "enNote": "In British English people say measuring jug; in American English they usually say measuring cup.",
+            "ptNote": "No inglês britânico diz-se measuring jug; no inglês americano, normalmente measuring cup."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "muffin tin",
+        "phonetics": "/ˈmʌf.ɪn tɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal tray with small round cups, used for baking muffins or cupcakes",
+        "ptDefinition": "forma de muffin; forma para bolinhos",
+        "imgs": {
+          "src": "muffin-tin.avif?v=1",
+          "alt": "A silver metal muffin tin with six round cups."
+        },
+        "examples": [
+          {
+            "enExample": "Spoon the batter into the muffin tin.",
+            "ptExample": "Coloque a massa com uma colher na forma de muffin."
+          },
+          {
+            "enExample": "Grease the muffin tin before you add the batter.",
+            "ptExample": "Unte a forma de muffin antes de colocar a massa."
+          }
+        ],
+        "synonyms": ["muffin pan", "muffin tray", "cupcake tin"],
+        "seeAlso": ["muffin", "bake", "pan", "oven"],
+        "notes": [
+          {
+            "enNote": "In American English people usually say muffin tin or muffin pan; in British English muffin tray is also common.",
+            "ptNote": "No inglês americano costuma-se dizer muffin tin ou muffin pan; no inglês britânico muffin tray também é comum."
+          }
+        ]
+      }
     ]
   }
 ]

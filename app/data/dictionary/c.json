@@ -12265,7 +12265,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "correspondent",
@@ -12939,7 +12939,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "competence",
@@ -14359,7 +14359,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "cabin",
@@ -15903,7 +15903,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "cable car",
@@ -32587,6 +32587,39 @@
           {
             "enNote": "“Clay” is usually uncountable: say “some clay”, not “a clay”.",
             "ptNote": "“Clay” normalmente é incontável: diga “some clay”, não “a clay”."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "colander",
+        "phonetics": "/ˈkɑː.lən.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bowl with many small holes in it and handles, used for draining water off food such as pasta or vegetables",
+        "ptDefinition": "escorredor; coador de macarrão",
+        "imgs": {
+          "src": "colander.avif?v=1",
+          "alt": "A silver metal colander with small holes, two handles, and a round base."
+        },
+        "examples": [
+          {
+            "enExample": "Drain the pasta in a colander.",
+            "ptExample": "Escorra o macarrão no escorredor."
+          },
+          {
+            "enExample": "She washed the lettuce in a colander.",
+            "ptExample": "Ela lavou a alface no escorredor."
+          }
+        ],
+        "synonyms": ["strainer", "sieve"],
+        "seeAlso": ["pasta", "drain", "strainer", "kitchen"],
+        "notes": [
+          {
+            "enNote": "A colander has larger holes than a sieve and is usually used in the kitchen.",
+            "ptNote": "Um colander tem furos maiores que uma peneira e costuma ser usado na cozinha."
           }
         ]
       }

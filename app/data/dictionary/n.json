@@ -1403,7 +1403,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "nail",
@@ -2637,7 +2637,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "nope",
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "namely",
@@ -3310,7 +3310,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "narwhal",
@@ -3480,7 +3480,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "neon",
@@ -7732,6 +7732,39 @@
       { "word": "nystagmuses" },
       { "word": "nystatin" },
       { "word": "nystatins" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "napkin",
+        "phonetics": "/ˈnæp.kɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of cloth or paper used at a meal for wiping your mouth or hands",
+        "ptDefinition": "guardanapo",
+        "imgs": {
+          "src": "napkin.avif?v=1",
+          "alt": "A stack of folded white paper napkins in a cream-colored tabletop dispenser."
+        },
+        "examples": [
+          {
+            "enExample": "She put a paper napkin on her lap.",
+            "ptExample": "Ela colocou um guardanapo de papel no colo."
+          },
+          {
+            "enExample": "There were folded napkins in a dispenser on the table.",
+            "ptExample": "Havia guardanapos dobrados em um porta-guardanapos na mesa."
+          }
+        ],
+        "synonyms": ["serviette", "tissue"],
+        "seeAlso": ["fork", "spoon", "plate", "table"],
+        "notes": [
+          {
+            "enNote": "In British English a napkin is also called a serviette.",
+            "ptNote": "No inglês britânico, napkin também é chamado de serviette."
+          }
+        ]
+      }
     ]
   }
 ]

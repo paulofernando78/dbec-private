@@ -2666,7 +2666,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "pace",
@@ -4214,7 +4214,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "pint",
@@ -6017,7 +6017,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "pride",
@@ -7506,7 +7506,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "prey",
@@ -8317,7 +8317,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "pad",
@@ -9844,7 +9844,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "paintbrush",
@@ -10405,7 +10405,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "pee",
@@ -24588,6 +24588,39 @@
       { "word": "pyxie" },
       { "word": "pyxies" },
       { "word": "pyxis" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "puff",
+        "phonetics": "/pʌf/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short, sudden burst of air, smoke, or steam",
+        "ptDefinition": "baforada; sopro curto de ar, fumaça ou vapor",
+        "imgs": {
+          "src": "puff-perfume.avif?v=1",
+          "alt": "A glass perfume bottle with a squeeze bulb spraying a soft white puff of mist."
+        },
+        "examples": [
+          {
+            "enExample": "A puff of smoke came from the old car.",
+            "ptExample": "Uma baforada de fumaça saiu do carro velho."
+          },
+          {
+            "enExample": "She sprayed a puff of perfume on her wrist.",
+            "ptExample": "Ela borrifou uma baforada de perfume no pulso."
+          }
+        ],
+        "synonyms": ["gust", "blast", "cloud"],
+        "seeAlso": ["smoke", "steam", "spray", "breath"],
+        "notes": [
+          {
+            "enNote": "Puff is also a verb: “The train puffed smoke as it left.”",
+            "ptNote": "Puff também é um verbo: “O trem soltou fumaça ao partir.”"
+          }
+        ]
+      }
     ]
   }
 ]

@@ -16982,5 +16982,71 @@
         ]
       }
     ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "blob",
+        "phonetics": "/blɑːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round mass of a thick liquid or soft substance",
+        "ptDefinition": "pingo grosso; gota; massa pequena e arredondada de líquido grosso ou substância mole",
+        "imgs": {
+          "src": "blob-paint.avif?v=1",
+          "alt": "A glossy pink blob of paint with rounded, uneven edges."
+        },
+        "examples": [
+          {
+            "enExample": "A blob of paint fell onto the floor.",
+            "ptExample": "Uma gota grossa de tinta caiu no chão."
+          },
+          {
+            "enExample": "She wiped a blob of jam off the table.",
+            "ptExample": "Ela limpou uma porção de geleia da mesa."
+          }
+        ],
+        "synonyms": ["drop", "dollop", "lump"],
+        "seeAlso": ["paint", "jam", "drop", "dollop"],
+        "notes": [
+          {
+            "enNote": "A blob is usually thicker and less regular than a drop.",
+            "ptNote": "Um blob geralmente é mais grosso e menos regular que uma gota."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "burner",
+        "phonetics": "/ˈbɝː.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a stove or cooker that produces the flame or heat used for cooking",
+        "ptDefinition": "boca do fogão; queimador",
+        "imgs": {
+          "src": "burner.avif?v=1",
+          "alt": "A metal gas stove burner with four prongs around a circular ring."
+        },
+        "examples": [
+          {
+            "enExample": "Put the pot on the front burner and turn the heat to low.",
+            "ptExample": "Coloque a panela na boca da frente do fogão e abaixe o fogo."
+          },
+          {
+            "enExample": "One burner on the stove is not working.",
+            "ptExample": "Uma das bocas do fogão não está funcionando."
+          }
+        ],
+        "synonyms": ["ring", "heater", "element"],
+        "seeAlso": ["stove", "cooker", "gas", "flame"],
+        "notes": [
+          {
+            "enNote": "A burner can also be the part of a furnace or water heater where fuel is burned.",
+            "ptNote": "Um burner também pode ser a parte de um aquecedor ou caldeira onde o combustível é queimado."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -1612,7 +1612,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "wage",
@@ -3756,7 +3756,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "whichever",
@@ -3774,7 +3774,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "ward",
@@ -4351,7 +4351,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "wagon",
@@ -4835,7 +4835,7 @@
       }
     ]
   },
-{
+  {
     "definitions": [
       {
         "word": "waney",
@@ -8624,6 +8624,39 @@
       { "word": "wyting" },
       { "word": "wyvern" },
       { "word": "wyverns" }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "wisp",
+        "phonetics": "/wɪsp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin, delicate strand of smoke, cloud, or hair",
+        "ptDefinition": "fio; tênue de fumaça, nuvem ou cabelo",
+        "imgs": {
+          "src": "wisp-smoke.avif?v=1",
+          "alt": "A thin wisp of smoke rising from a small incense stick."
+        },
+        "examples": [
+          {
+            "enExample": "A wisp of smoke rose from the candle.",
+            "ptExample": "Um fio de fumaça subiu da vela."
+          },
+          {
+            "enExample": "A wisp of hair fell across her face.",
+            "ptExample": "Uma mecha de cabelo caiu sobre o rosto dela."
+          }
+        ],
+        "synonyms": ["strand", "thread", "trace"],
+        "seeAlso": ["smoke", "cloud", "hair"],
+        "notes": [
+          {
+            "enNote": "A wisp is very thin and light, not a thick cloud or a large amount.",
+            "ptNote": "Um wisp é muito fino e leve, não uma nuvem grossa nem uma grande quantidade."
+          }
+        ]
+      }
     ]
   }
 ]
