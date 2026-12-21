@@ -12741,27 +12741,82 @@
         "word": "chip",
         "phonetics": "/tʃɪp/",
         "partOfSpeech": "noun",
-        "enDefinition": "a small piece of potato fried until crisp; a tiny piece of something",
-        "ptDefinition": "batata frita de pacote; lasca",
+        "enDefinition": "a small piece of potato fried until crisp; a tiny piece or flake of something; a microchip; a token used in games such as poker",
+        "ptDefinition": "batata frita de pacote; lasca ou pedacinho pequeno de algo; chip de computador; ficha usada em jogos como o pôquer",
+        "imgs": {
+          "src": "chip.avif?v=1",
+          "alt": "A four-panel illustration of chipped objects labelled ceramic, glass, tooth and wood: a blue-and-white bowl, a green glass bowl, a cracked tooth and split wood."
+        },
         "examples": [
           {
             "enExample": "We shared a bag of chips.",
             "ptExample": "Dividimos um pacote de batatas fritas."
+          },
+          {
+            "enExample": "A tiny chip broke off the edge of the cup.",
+            "ptExample": "Uma pequena lasca quebrou da borda da xícara."
+          },
+          {
+            "enExample": "The new phone uses a faster chip.",
+            "ptExample": "O novo celular usa um chip mais rápido."
+          },
+          {
+            "enExample": "He pushed all his chips to the middle of the poker table.",
+            "ptExample": "Ele empurrou todas as fichas para o meio da mesa de pôquer."
           }
         ],
         "synonyms": [
           "crisp",
           "fragment",
-          "flake"
+          "flake",
+          "microchip",
+          "token"
         ],
         "seeAlso": [
           "food",
-          "computer"
+          "computer",
+          "microchip",
+          "processor",
+          "poker"
         ],
         "notes": [
           {
             "enNote": "American “chips” are British “crisps”; American “fries” are British “chips”.",
             "ptNote": "“Chips” no inglês americano são “crisps” no britânico; “fries” no americano são “chips” no britânico."
+          }
+        ]
+      },
+      {
+        "word": "chip",
+        "phonetics": "/tʃɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break off a small piece from something, or to become damaged in this way",
+        "ptDefinition": "lascar; quebrar um pequeno pedaço de algo ou sofrer esse tipo de dano",
+        "examples": [
+          {
+            "enExample": "Be careful not to chip the glass when you wash it.",
+            "ptExample": "Cuidado para não lascar o copo quando for lavá-lo."
+          },
+          {
+            "enExample": "The paint had chipped around the window frame.",
+            "ptExample": "A tinta havia descascado ao redor da moldura da janela."
+          }
+        ],
+        "synonyms": [
+          "nick",
+          "crack",
+          "flake",
+          "damage"
+        ],
+        "seeAlso": [
+          "chip in",
+          "flake",
+          "crack"
+        ],
+        "notes": [
+          {
+            "enNote": "The phrasal verb “chip in” means to share the cost of something or to pitch in and help.",
+            "ptNote": "O phrasal verb “chip in” significa dividir o custo de algo ou ajudar."
           }
         ]
       },
@@ -17671,6 +17726,74 @@
         "synonyms": [
           "crypto",
           "digital currency"
+        ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "crumb",
+        "phonetics": "/krʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small piece of bread, cake or biscuit; a small amount of something",
+        "ptDefinition": "migalha; pedaço muito pequeno de pão, bolo ou biscoito; também, uma pequena quantidade de algo",
+        "examples": [
+          {
+            "enExample": "She brushed the crumbs off the table.",
+            "ptExample": "Ela tirou as migalhas da mesa."
+          },
+          {
+            "enExample": "Not a crumb was left on the plate.",
+            "ptExample": "Não sobrou nenhuma migalha no prato."
+          }
+        ],
+        "synonyms": [
+          "morsel",
+          "bit",
+          "fragment",
+          "scrap"
+        ],
+        "antonyms": [
+          "loaf",
+          "whole"
+        ],
+        "seeAlso": [
+          "bread",
+          "breadcrumbs",
+          "crumbly"
+        ],
+        "notes": [
+          {
+            "enNote": "The plural crumbs usually means the small pieces left on the plate after eating, while breadcrumbs are the dried crumbs used to coat food before frying.",
+            "ptNote": "O plural crumbs costuma indicar os pedacinhos que sobram no prato depois da refeição, enquanto breadcrumbs são as migalhas secas usadas para empanar alimentos antes de fritar."
+          }
+        ]
+      },
+      {
+        "word": "crumb",
+        "phonetics": "/krʌm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cover food with breadcrumbs before cooking",
+        "ptDefinition": "empanar; cobrir o alimento com farinha de rosca antes de cozinhar",
+        "examples": [
+          {
+            "enExample": "Crumb the fish fillets before frying them.",
+            "ptExample": "Empane os filés de peixe antes de fritá-los."
+          },
+          {
+            "enExample": "The recipe tells you to crumb the chicken and bake it.",
+            "ptExample": "A receita manda empanar o frango e assá-lo."
+          }
+        ],
+        "synonyms": [
+          "coat",
+          "bread"
+        ],
+        "seeAlso": [
+          "breadcrumbs",
+          "breading",
+          "fry"
         ]
       }
     ]
