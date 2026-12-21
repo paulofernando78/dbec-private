@@ -8383,6 +8383,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small brush used for cleaning your teeth",
         "ptDefinition": "escova de dentes",
+        "imgs": {
+          "src": "toothbrush.avif?v=1",
+          "alt": "A blue and white toothbrush with a blue grip and white bristles."
+        },
         "examples": [
           {
             "enExample": "Don’t forget to pack your toothbrush.",
@@ -8909,6 +8913,28 @@
             "ptNote": "Informal e frequentemente usado com humor ou um pouco de ironia, especialmente no ambiente de trabalho."
           }
         ]
+      },
+      {
+        "word": "toothpaste",
+        "phonetics": "/ˈtuːθ.peɪst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft paste used with a toothbrush to clean your teeth",
+        "ptDefinition": "creme dental; pasta de dente",
+        "imgs": {
+          "src": "toothpaste.avif?v=1",
+          "alt": "A red and white tube of whitening toothpaste."
+        },
+        "examples": [
+          {
+            "enExample": "Squeeze a little toothpaste onto your toothbrush.",
+            "ptExample": "Coloque um pouco de creme dental na escova de dentes."
+          },
+          {
+            "enExample": "We need to buy toothpaste on the way home.",
+            "ptExample": "Precisamos comprar pasta de dente no caminho de casa."
+          }
+        ],
+        "seeAlso": ["toothbrush", "tooth", "brush"]
       }
     ]
   },

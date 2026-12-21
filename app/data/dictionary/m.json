@@ -3979,6 +3979,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a piece of special glass in which you can see yourself",
         "ptDefinition": "espelho",
+        "imgs": {
+          "src": "mirror.avif?v=1",
+          "alt": "A wooden-framed mirror reflecting a tiled bathroom wall, a hook, and a towel."
+        },
         "examples": [
           {
             "enExample": "She checked her hair in the mirror by the door.",

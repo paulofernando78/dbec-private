@@ -7286,6 +7286,29 @@
           "share",
           "forward"
         ]
+      },
+      {
+        "word": "razor",
+        "phonetics": "/ˈreɪ.zɚ/ (US), /ˈreɪ.zər/ (UK)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sharp tool with a blade used for shaving hair from the skin",
+        "ptDefinition": "navalha; aparelho de barbear",
+        "imgs": {
+          "src": "razor.avif?v=1",
+          "alt": "A silver-gray safety razor with a long ridged handle and a shiny blade."
+        },
+        "examples": [
+          {
+            "enExample": "He bought a new razor before his trip.",
+            "ptExample": "Ele comprou um aparelho de barbear novo antes da viagem."
+          },
+          {
+            "enExample": "Be careful with that razor near the sink.",
+            "ptExample": "Cuidado com essa navalha perto da pia."
+          }
+        ],
+        "synonyms": ["shaver"],
+        "seeAlso": ["shave", "blade"]
       }
     ]
   },

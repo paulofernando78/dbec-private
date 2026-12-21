@@ -11068,6 +11068,28 @@
           "breathe",
           "swell"
         ]
+      },
+      {
+        "word": "pane",
+        "phonetics": "/peɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a single sheet of glass fitted in a window or door",
+        "ptDefinition": "vidraça; painel de vidro de uma janela ou porta",
+        "imgs": {
+          "src": "pane-glass.avif?v=1",
+          "alt": "A rectangular sheet of clear glass lying flat, with pale diagonal reflections."
+        },
+        "examples": [
+          {
+            "enExample": "The ball broke a pane of glass in the kitchen window.",
+            "ptExample": "A bola quebrou uma vidraça da janela da cozinha."
+          },
+          {
+            "enExample": "He cleaned each pane with a soft cloth.",
+            "ptExample": "Ele limpou cada vidraça com um pano macio."
+          }
+        ],
+        "seeAlso": ["glass", "window"]
       }
     ]
   },

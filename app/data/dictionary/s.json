@@ -1375,8 +1375,33 @@
         "seeAlso": ["sieve", "filter"],
         "notes": [
           {
-            "enNote": "Used literally in cooking, and figuratively when analyzing information or evidence.",
-            "ptNote": "Usado literalmente na culinária, e figurativamente ao analisar informações ou provas."
+            "enNote": "Used literally in cooking, and figuratively when analyzing information or evidence. In everyday American English, sift is the usual verb; sieve is the noun for the mesh tool (though British English also commonly uses sieve as a verb).",
+            "ptNote": "Usado literalmente na culinária, e figurativamente ao analisar informações ou provas. No inglês americano cotidiano, sift é o verbo usual; sieve é o substantivo para a peneira (embora o inglês britânico também use sieve comumente como verbo)."
+          }
+        ]
+      },
+      {
+        "word": "sieve",
+        "phonetics": "/sɪv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with a fine mesh or perforated surface, used to separate large pieces from small ones or to strain liquids",
+        "ptDefinition": "peneira; utensílio com malha fina ou superfície perfurada usado para separar pedaços grandes dos pequenos ou coar líquidos",
+        "examples": [
+          {
+            "enExample": "She poured the flour through a sieve to remove any lumps.",
+            "ptExample": "Ela passou a farinha por uma peneira para remover qualquer caroço."
+          },
+          {
+            "enExample": "Use a fine sieve to strain the sauce.",
+            "ptExample": "Use uma peneira fina para coar o molho."
+          }
+        ],
+        "synonyms": ["strainer", "filter"],
+        "seeAlso": ["sift", "filter"],
+        "notes": [
+          {
+            "enNote": "Sieve is the noun for the mesh tool. In everyday American English, sift is the usual verb; in British English, sieve is also commonly used as a verb.",
+            "ptNote": "Sieve é o substantivo para a peneira. No inglês americano cotidiano, sift é o verbo usual; no inglês britânico, sieve também é comumente usado como verbo."
           }
         ]
       },
@@ -9548,6 +9573,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a place where you wash under water falling from above",
         "ptDefinition": "chuveiro; banho",
+        "imgs": {
+          "src": "shower.avif?v=1",
+          "alt": "A chrome shower fixture with a round rainfall shower head, a handheld wand, and a flexible hose."
+        },
         "examples": [
           {
             "enExample": "I take a cold shower every day after running.",
@@ -14905,6 +14934,50 @@
             "ptNote": "Costuma vir depois de um verbo de ligação e é comum na estrutura “small potatoes compared with…” para enfatizar que algo é pouco importante em comparação."
           }
         ]
+      },
+      {
+        "word": "shampoo",
+        "phonetics": "/ʃæmˈpuː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a liquid soap used for washing your hair",
+        "ptDefinition": "xampu; shampoo",
+        "imgs": {
+          "src": "shampoo.avif?v=1",
+          "alt": "A white bottle of shampoo with a blue cap and a blue swirl on the label."
+        },
+        "examples": [
+          {
+            "enExample": "She washes her hair with shampoo every morning.",
+            "ptExample": "Ela lava o cabelo com xampu todas as manhãs."
+          },
+          {
+            "enExample": "We need to buy more shampoo.",
+            "ptExample": "Precisamos comprar mais xampu."
+          }
+        ],
+        "seeAlso": ["hair", "shower", "soap"]
+      },
+      {
+        "word": "shower curtain",
+        "phonetics": "/ˈʃaʊ.ɚ ˌkɝː.tən/ (US), /ˈʃaʊə ˌkɜː.tən/ (UK)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a waterproof curtain hung around a shower to keep water from splashing out",
+        "ptDefinition": "cortina de banho; cortina de chuveiro",
+        "imgs": {
+          "src": "shower-curtain.avif?v=1",
+          "alt": "A cream-colored shower curtain hanging from a metal rod with rings."
+        },
+        "examples": [
+          {
+            "enExample": "Please pull the shower curtain closed before you turn on the water.",
+            "ptExample": "Por favor, feche a cortina de banho antes de ligar a água."
+          },
+          {
+            "enExample": "She washed the shower curtain because it had mold on it.",
+            "ptExample": "Ela lavou a cortina de banho porque estava com mofo."
+          }
+        ],
+        "seeAlso": ["shower", "bathroom", "curtain"]
       }
     ]
   },

@@ -17956,7 +17956,29 @@
               "alt": "A clock beside a brain to show how cortisol follows a daily rhythm."
             }
           ]
-        }
+        },
+      {
+        "word": "comb",
+        "phonetics": "/koʊm/ (US), /kəʊm/ (UK)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a flat tool with a row of teeth used for arranging and untangling hair",
+        "ptDefinition": "pente",
+        "imgs": {
+          "src": "comb.avif?v=1",
+          "alt": "A silver metal comb with two rows of fine teeth."
+        },
+        "examples": [
+          {
+            "enExample": "She ran a comb through her wet hair.",
+            "ptExample": "Ela passou um pente no cabelo molhado."
+          },
+          {
+            "enExample": "I keep a small comb in my bag.",
+            "ptExample": "Eu guardo um pente pequeno na bolsa."
+          }
+        ],
+        "seeAlso": ["hair", "brush"]
+      }
     ]
   },
   {
