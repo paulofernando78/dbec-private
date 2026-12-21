@@ -173,7 +173,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         slug: "project-omega",
         title: "Project Omega",
         description: "Eight-chapter audiobook.",
-        duration: "--",
+        duration: "38:24",
       },
       {
         slug: "treasure-island",

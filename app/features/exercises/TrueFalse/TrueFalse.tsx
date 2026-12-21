@@ -201,7 +201,7 @@ export const TrueFalse = ({
 
       {showProgress && (
         <div className="mb-4">
-          <div className="mb-1.5 flex items-center justify-between text-xs font-bold uppercase tracking-wide text-slate-500">
+          <div className="mb-1.5 flex items-center justify-between text-xs font-semibold uppercase tracking-wide text-slate-500">
             <span>
               Question {currentIndex + 1} of {total}
             </span>
@@ -212,7 +212,7 @@ export const TrueFalse = ({
             aria-valuemin={0}
             aria-valuemax={total}
             aria-valuenow={solvedCount}
-            className="h-2 overflow-hidden rounded-full bg-(--surface)"
+            className="h-2 overflow-hidden rounded-full bg-slate-200"
           >
             <div
               className="h-full rounded-full bg-(--green-7) transition-[width] duration-500 ease-out"

@@ -1,18 +1,21 @@
-import { Link, Navigate, useParams } from "react-router";
+import { Link, Navigate, useNavigate, useParams } from "react-router";
 import { BookOpenText } from "lucide-react";
 
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { PageHeader } from "@/components/content/PageHeader";
+import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { VocabularyExample } from "@/components/content/VocabularyExample";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Surface } from "@/components/ui/Surface";
 import { acabar } from "@/data/language/vocabulary/como-se-diz/acabar";
+import { miolo } from "@/data/language/vocabulary/como-se-diz/miolo";
 
 const sectionPath = "/vocabulary/como-se-diz";
-const entries = [acabar];
+const entries = [acabar, miolo];
 
 export default function ComoSeDiz() {
   const { entry } = useParams();
+  const navigate = useNavigate();
   const topic = entries.find(({ id }) => id === entry);
   if (entry && !topic) return <Navigate to={sectionPath} replace />;
 
@@ -37,7 +40,11 @@ export default function ComoSeDiz() {
               </Surface>
             ))}
             <Surface title="Compare">{topic.contrast}</Surface>
-            <Link className="font-semibold underline" to={sectionPath}>Voltar para Como se diz?</Link>
+            <SequenceNavigation
+              previousLabel="Como se diz?"
+              onPrevious={() => navigate(sectionPath)}
+              ariaLabel="Como se diz?"
+            />
           </>
         ) : (
           <Surface>

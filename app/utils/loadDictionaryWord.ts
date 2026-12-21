@@ -20,8 +20,8 @@ export type DictionaryImage = {
 };
 
 // O verbete aceita uma imagem única (`"imgs": { "src": "", "alt": "" }`,
-// declarada logo depois de `ptDefinition` e antes de `examples`) ou a lista
-// usada pelos verbetes que têm mais de uma imagem.
+// declarada depois de `ptDefinition` e antes de `examples`, ou depois de
+// `seeAlso`) ou a lista usada pelos verbetes que têm mais de uma imagem.
 export type DictionaryImages = DictionaryImage | DictionaryImage[];
 
 // Normaliza `imgs` para lista, já que o mesmo campo aparece nos dois formatos.

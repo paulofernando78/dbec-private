@@ -11030,6 +11030,84 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "pinch",
+        "phonetics": "/pɪntʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount of something, especially salt or a spice, that you can hold between your thumb and finger; a tight squeeze of skin",
+        "ptDefinition": "pitada; pequena quantidade de sal ou tempero que cabe entre o polegar e o dedo; beliscão",
+        "imgs": {
+          "src": "pinch-salt.avif?v=1",
+          "alt": "A hand pinching a small pinch of white salt between thumb and finger, with a few grains falling below."
+        },
+        "examples": [
+          {
+            "enExample": "Add a pinch of salt to the boiling water.",
+            "ptExample": "Adicione uma pitada de sal à água fervendo."
+          },
+          {
+            "enExample": "My mother gave my cheek a playful pinch.",
+            "ptExample": "Minha mãe deu um beliscão brincalhão na minha bochecha."
+          }
+        ],
+        "synonyms": [
+          "bit",
+          "dash",
+          "touch",
+          "nip"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "salt",
+          "dash",
+          "drop",
+          "seasoning"
+        ],
+        "notes": [
+          {
+            "enNote": "A pinch is the amount you can hold between your thumb and first finger, much smaller than a dash or a handful.",
+            "ptNote": "Uma pitada é a quantidade que cabe entre o polegar e o indicador, muito menor que um dash ou um punhado."
+          }
+        ]
+      },
+      {
+        "word": "pinch",
+        "phonetics": "/pɪntʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to squeeze skin or another soft part tightly between the fingers; to press something tightly",
+        "ptDefinition": "beliscar; apertar algo com força entre os dedos",
+        "examples": [
+          {
+            "enExample": "He pinched his little brother’s arm.",
+            "ptExample": "Ele beliscou o braço do irmãozinho."
+          },
+          {
+            "enExample": "Pinch the edges of the pastry together to seal it.",
+            "ptExample": "Aperte as bordas da massa para fechá-la."
+          }
+        ],
+        "synonyms": [
+          "squeeze",
+          "nip",
+          "grip"
+        ],
+        "seeAlso": [
+          "squeeze",
+          "nip",
+          "grip",
+          "pinch pennies"
+        ],
+        "notes": [
+          {
+            "enNote": "The expression pinch pennies means to spend as little money as possible.",
+            "ptNote": "A expressão pinch pennies significa gastar o mínimo de dinheiro possível."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "pa" },

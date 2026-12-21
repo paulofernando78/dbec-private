@@ -47,6 +47,16 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     .map((image, index) => ({ image, index }))
     .filter(({ image }) => Boolean(image.src));
 
+  // O verbete pode declarar `imgs` depois de `ptDefinition` (exibido antes dos
+  // exemplos) ou depois de `seeAlso` (exibido no bloco final, antes das notas).
+  const entryKeyOrder = Object.keys(entry);
+  const imgsKeyIndex = entryKeyOrder.indexOf("imgs");
+  const seeAlsoKeyIndex = entryKeyOrder.indexOf("seeAlso");
+  const imgsAfterSeeAlso =
+    imgsKeyIndex !== -1 &&
+    seeAlsoKeyIndex !== -1 &&
+    imgsKeyIndex > seeAlsoKeyIndex;
+
   const inflections = dictionaryInflections(entry);
   const partsOfSpeech = (entry.partOfSpeech ?? "")
     .toLowerCase()
@@ -162,6 +172,22 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     };
   }, [expandedImage]);
 
+  const gallery = galleryImages.length > 0 && (
+    <div
+      ref={imagesRef}
+      onPointerDown={startImageDrag}
+      onPointerMove={moveImageDrag}
+      onPointerUp={endImageDrag}
+      onPointerCancel={endImageDrag}
+      onDragStart={(event) => event.preventDefault()}
+      className={`flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
+        isDraggingImages ? "cursor-grabbing" : "cursor-grab"
+      }`}
+    >
+      {galleryImages.map(({ image, index }) => renderImage(image, index))}
+    </div>
+  );
+
   return (
     <>
       <article className="flex flex-col gap-2 min-w-0 max-w-full rounded-xl bg-(--white) p-4 text-(--text-color)">
@@ -227,20 +253,8 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
         )}
 
         {/* imgs */}
-        {galleryImages.length > 0 && (
-          <div
-            ref={imagesRef}
-            onPointerDown={startImageDrag}
-            onPointerMove={moveImageDrag}
-            onPointerUp={endImageDrag}
-            onPointerCancel={endImageDrag}
-            onDragStart={(event) => event.preventDefault()}
-            className={`mb-4 flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
-              isDraggingImages ? "cursor-grabbing" : "cursor-grab"
-            }`}
-          >
-            {galleryImages.map(({ image, index }) => renderImage(image, index))}
-          </div>
+        {!imgsAfterSeeAlso && galleryImages.length > 0 && (
+          <div className="mb-4">{gallery}</div>
         )}
 
         {/* examples */}
@@ -316,6 +330,10 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
               <span className="font-serif font-bold">see also:</span>{" "}
               {list(entry.seeAlso)}
             </p>
+          )}
+          {/* imgs declared after see also */}
+          {imgsAfterSeeAlso && galleryImages.length > 0 && (
+            <div className="my-2">{gallery}</div>
           )}
           {/* notes */}
           {entry.notes?.map((note, index) => (

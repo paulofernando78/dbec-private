@@ -63,21 +63,9 @@
             "ptExample": "Sentamos na sombra da árvore para ficar mais frescos."
           }
         ],
-        "synonyms": [
-          "shadow",
-          "shelter",
-          "coolness"
-        ],
-        "antonyms": [
-          "sunlight",
-          "exposure"
-        ],
-        "seeAlso": [
-          "shadow",
-          "sunlight",
-          "cool",
-          "tree"
-        ],
+        "synonyms": ["shadow", "shelter", "coolness"],
+        "antonyms": ["sunlight", "exposure"],
+        "seeAlso": ["shadow", "sunlight", "cool", "tree"],
         "notes": [
           {
             "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
@@ -97,21 +85,9 @@
             "ptExample": "As árvores fazem sombra na calçada durante a parte mais quente do dia."
           }
         ],
-        "synonyms": [
-          "shield",
-          "screen",
-          "cover",
-          "protect"
-        ],
-        "antonyms": [
-          "expose"
-        ],
-        "seeAlso": [
-          "shadow",
-          "sunlight",
-          "cool",
-          "tree"
-        ],
+        "synonyms": ["shield", "screen", "cover", "protect"],
+        "antonyms": ["expose"],
+        "seeAlso": ["shadow", "sunlight", "cool", "tree"],
         "notes": [
           {
             "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
@@ -235,23 +211,9 @@
             "ptExample": "Ter uma boa rede de apoio pode melhorar sua saúde mental."
           }
         ],
-        "synonyms": [
-          "help",
-          "assistance",
-          "encouragement",
-          "backing"
-        ],
-        "antonyms": [
-          "opposition",
-          "discouragement"
-        ],
-        "seeAlso": [
-          "support system",
-          "encourage",
-          "assist",
-          "help",
-          "back"
-        ],
+        "synonyms": ["help", "assistance", "encouragement", "backing"],
+        "antonyms": ["opposition", "discouragement"],
+        "seeAlso": ["support system", "encourage", "assist", "help", "back"],
         "notes": [
           {
             "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as “support system”, “support someone”, and “show support”.",
@@ -271,26 +233,9 @@
             "ptExample": "Os amigos dela a apoiaram durante um momento difícil"
           }
         ],
-        "synonyms": [
-          "help",
-          "assist",
-          "encourage",
-          "back",
-          "aid"
-        ],
-        "antonyms": [
-          "oppose",
-          "discourage",
-          "abandon",
-          "hinder"
-        ],
-        "seeAlso": [
-          "support system",
-          "encourage",
-          "assist",
-          "help",
-          "back"
-        ],
+        "synonyms": ["help", "assist", "encourage", "back", "aid"],
+        "antonyms": ["oppose", "discourage", "abandon", "hinder"],
+        "seeAlso": ["support system", "encourage", "assist", "help", "back"],
         "notes": [
           {
             "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as “support system”, “support someone”, and “show support”.",
@@ -310,23 +255,9 @@
             "ptExample": "A nova política causou uma grande mudança na forma de pensar das pessoas."
           }
         ],
-        "synonyms": [
-          "change",
-          "move",
-          "switch",
-          "transfer"
-        ],
-        "antonyms": [
-          "stability",
-          "continuity"
-        ],
-        "seeAlso": [
-          "switch",
-          "change",
-          "move",
-          "redirect",
-          "attention"
-        ],
+        "synonyms": ["change", "move", "switch", "transfer"],
+        "antonyms": ["stability", "continuity"],
+        "seeAlso": ["switch", "change", "move", "redirect", "attention"],
         "notes": [
           {
             "enNote": "Shift is commonly used with words like “attention”, “focus”, “blame”, “responsibility”, and “gears”. It can describe both physical movement and mental or emotional changes.",
@@ -356,26 +287,9 @@
             "ptExample": "A opinião pública mudou depois que as novas evidências foram apresentadas"
           }
         ],
-        "synonyms": [
-          "move",
-          "change",
-          "switch",
-          "redirect",
-          "transfer"
-        ],
-        "antonyms": [
-          "stay",
-          "remain",
-          "keep",
-          "maintain"
-        ],
-        "seeAlso": [
-          "switch",
-          "change",
-          "move",
-          "redirect",
-          "attention"
-        ],
+        "synonyms": ["move", "change", "switch", "redirect", "transfer"],
+        "antonyms": ["stay", "remain", "keep", "maintain"],
+        "seeAlso": ["switch", "change", "move", "redirect", "attention"],
         "notes": [
           {
             "enNote": "Shift is commonly used with words like “attention”, “focus”, “blame”, “responsibility”, and “gears”. It can describe both physical movement and mental or emotional changes.",
@@ -494,23 +408,9 @@
             "ptExample": "As longas horas de trabalho colocaram pressão na saúde dele."
           }
         ],
-        "synonyms": [
-          "pressure",
-          "tension",
-          "stress",
-          "variety",
-          "type"
-        ],
-        "antonyms": [
-          "relief",
-          "ease"
-        ],
-        "seeAlso": [
-          "stress",
-          "sprain",
-          "effort",
-          "pressure"
-        ],
+        "synonyms": ["pressure", "tension", "stress", "variety", "type"],
+        "antonyms": ["relief", "ease"],
+        "seeAlso": ["stress", "sprain", "effort", "pressure"],
         "notes": [
           {
             "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
@@ -540,23 +440,9 @@
             "ptExample": "Não force as costas ao levantar aquela caixa pesada."
           }
         ],
-        "synonyms": [
-          "overexert",
-          "exert",
-          "stretch",
-          "injure",
-          "struggle"
-        ],
-        "antonyms": [
-          "relax",
-          "ease"
-        ],
-        "seeAlso": [
-          "stress",
-          "sprain",
-          "effort",
-          "pressure"
-        ],
+        "synonyms": ["overexert", "exert", "stretch", "injure", "struggle"],
+        "antonyms": ["relax", "ease"],
+        "seeAlso": ["stress", "sprain", "effort", "pressure"],
         "notes": [
           {
             "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
@@ -671,15 +557,8 @@
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": [
-          "stutter",
-          "speech impediment"
-        ],
-        "seeAlso": [
-          "stutter",
-          "speech therapy",
-          "fluency"
-        ],
+        "synonyms": ["stutter", "speech impediment"],
+        "seeAlso": ["stutter", "speech therapy", "fluency"],
         "notes": [
           {
             "enNote": "Stammering can be developmental (beginning in childhood) or acquired; treatment often includes speech therapy and strategies to manage anxiety and fluency.",
@@ -699,20 +578,9 @@
             "ptExample": "Ele tende a gaguejar quando está nervoso."
           }
         ],
-        "synonyms": [
-          "stutter",
-          "falter",
-          "hesitate"
-        ],
-        "antonyms": [
-          "speak fluently",
-          "articulate"
-        ],
-        "seeAlso": [
-          "stutter",
-          "speech therapy",
-          "fluency"
-        ],
+        "synonyms": ["stutter", "falter", "hesitate"],
+        "antonyms": ["speak fluently", "articulate"],
+        "seeAlso": ["stutter", "speech therapy", "fluency"],
         "notes": [
           {
             "enNote": "Stammering can be developmental (beginning in childhood) or acquired; treatment often includes speech therapy and strategies to manage anxiety and fluency.",
@@ -736,15 +604,8 @@
             "ptExample": "Não termine as frases por ele — isso pode piorar a gagueira."
           }
         ],
-        "synonyms": [
-          "stammer",
-          "speech impediment"
-        ],
-        "seeAlso": [
-          "stammer",
-          "speech therapy",
-          "fluency"
-        ],
+        "synonyms": ["stammer", "speech impediment"],
+        "seeAlso": ["stammer", "speech therapy", "fluency"],
         "notes": [
           {
             "enNote": "Stuttering can be developmental (beginning in childhood) or acquired; environmental and emotional factors influence severity and treatment.",
@@ -764,20 +625,9 @@
             "ptExample": "Ele tende a gaguejar quando está nervoso."
           }
         ],
-        "synonyms": [
-          "stammer",
-          "falter",
-          "hesitate"
-        ],
-        "antonyms": [
-          "speak fluently",
-          "articulate"
-        ],
-        "seeAlso": [
-          "stammer",
-          "speech therapy",
-          "fluency"
-        ],
+        "synonyms": ["stammer", "falter", "hesitate"],
+        "antonyms": ["speak fluently", "articulate"],
+        "seeAlso": ["stammer", "speech therapy", "fluency"],
         "notes": [
           {
             "enNote": "Stuttering can be developmental (beginning in childhood) or acquired; environmental and emotional factors influence severity and treatment.",
@@ -827,21 +677,9 @@
             "ptExample": "A luta deles por melhores condições de trabalho durou meses."
           }
         ],
-        "synonyms": [
-          "fight",
-          "battle",
-          "effort",
-          "campaign"
-        ],
-        "antonyms": [
-          "surrender",
-          "ease"
-        ],
-        "seeAlso": [
-          "strive",
-          "battle",
-          "cope"
-        ],
+        "synonyms": ["fight", "battle", "effort", "campaign"],
+        "antonyms": ["surrender", "ease"],
+        "seeAlso": ["strive", "battle", "cope"],
         "notes": [
           {
             "enNote": "Used in physical, emotional, financial, and political contexts; can be transitive or intransitive as a verb.",
@@ -865,22 +703,9 @@
             "ptExample": "A pequena empresa enfrentou dificuldades durante a recessão."
           }
         ],
-        "synonyms": [
-          "fight",
-          "strive",
-          "battle",
-          "work hard"
-        ],
-        "antonyms": [
-          "succeed easily",
-          "coast",
-          "give up"
-        ],
-        "seeAlso": [
-          "strive",
-          "battle",
-          "cope"
-        ],
+        "synonyms": ["fight", "strive", "battle", "work hard"],
+        "antonyms": ["succeed easily", "coast", "give up"],
+        "seeAlso": ["strive", "battle", "cope"],
         "notes": [
           {
             "enNote": "Used in physical, emotional, financial, and political contexts; can be transitive or intransitive as a verb.",
@@ -1191,20 +1016,9 @@
             "ptExample": "Essa bolsa de grife foi uma pechincha por apenas 20 dólares."
           }
         ],
-        "synonyms": [
-          "bargain",
-          "good deal"
-        ],
-        "antonyms": [
-          "rip-off",
-          "overpriced item"
-        ],
-        "seeAlso": [
-          "theft",
-          "rob",
-          "burglar",
-          "bargain"
-        ],
+        "synonyms": ["bargain", "good deal"],
+        "antonyms": ["rip-off", "overpriced item"],
+        "seeAlso": ["theft", "rob", "burglar", "bargain"],
         "notes": [
           {
             "enNote": "As a verb, “steal” refers to taking without permission. As a noun (informal), it means something is a great bargain.",
@@ -1224,23 +1038,9 @@
             "ptExample": "Alguém tentou roubar minha bicicleta ontem à noite."
           }
         ],
-        "synonyms": [
-          "take",
-          "rob",
-          "snatch",
-          "shoplift"
-        ],
-        "antonyms": [
-          "return",
-          "give",
-          "pay full price"
-        ],
-        "seeAlso": [
-          "theft",
-          "rob",
-          "burglar",
-          "bargain"
-        ],
+        "synonyms": ["take", "rob", "snatch", "shoplift"],
+        "antonyms": ["return", "give", "pay full price"],
+        "seeAlso": ["theft", "rob", "burglar", "bargain"],
         "notes": [
           {
             "enNote": "As a verb, “steal” refers to taking without permission. As a noun (informal), it means something is a great bargain.",
@@ -1394,15 +1194,8 @@
             "ptExample": "Ela estendeu a mão para se firmar."
           }
         ],
-        "synonyms": [
-          "stabilize",
-          "balance",
-          "support"
-        ],
-        "antonyms": [
-          "destabilize",
-          "shake"
-        ],
+        "synonyms": ["stabilize", "balance", "support"],
+        "antonyms": ["destabilize", "shake"],
         "seeAlso": "balance, consistent, secure",
         "notes": [
           {
@@ -1423,18 +1216,8 @@
             "ptExample": "Ele tem um emprego estável como professor."
           }
         ],
-        "synonyms": [
-          "stable",
-          "constant",
-          "regular",
-          "firm"
-        ],
-        "antonyms": [
-          "unsteady",
-          "unstable",
-          "irregular",
-          "shaky"
-        ],
+        "synonyms": ["stable", "constant", "regular", "firm"],
+        "antonyms": ["unsteady", "unstable", "irregular", "shaky"],
         "seeAlso": "balance, consistent, secure",
         "notes": [
           {
@@ -1603,22 +1386,18 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very small thin piece that has been torn or cut from something; a very small amount",
         "ptDefinition": "tira fina; fragmento; fiapo; quantidade mínima",
+        "imgs": {
+          "src": "shred-cloth.avif?v=1",
+          "alt": "A torn strip of grey cloth with frayed edges and loose threads curling around it."
+        },
         "examples": [
           {
             "enExample": "There isn’t a shred of evidence against him.",
             "ptExample": "Não há um fiapo de evidência contra ele."
           }
         ],
-        "synonyms": [
-          "strip",
-          "scrap",
-          "fragment",
-          "bit"
-        ],
-        "seeAlso": [
-          "shredder",
-          "fragment"
-        ],
+        "synonyms": ["strip", "scrap", "fragment", "bit"],
+        "seeAlso": ["shredder", "fragment"],
         "notes": [
           {
             "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean “a very small amount”.",
@@ -1638,21 +1417,9 @@
             "ptExample": "Ela triturou os documentos antes de jogá-los fora."
           }
         ],
-        "synonyms": [
-          "tear",
-          "rip",
-          "slice",
-          "grate"
-        ],
-        "antonyms": [
-          "assemble",
-          "unite",
-          "mend"
-        ],
-        "seeAlso": [
-          "shredder",
-          "fragment"
-        ],
+        "synonyms": ["tear", "rip", "slice", "grate"],
+        "antonyms": ["assemble", "unite", "mend"],
+        "seeAlso": ["shredder", "fragment"],
         "notes": [
           {
             "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean “a very small amount”.",
@@ -3066,11 +2833,7 @@
             "ptExample": "Você me deu um susto terrível!"
           }
         ],
-        "synonyms": [
-          "fright",
-          "shock",
-          "start"
-        ]
+        "synonyms": ["fright", "shock", "start"]
       },
       {
         "word": "scare",
@@ -3088,19 +2851,9 @@
             "ptExample": "Ela ficou assustada com o filme de terror."
           }
         ],
-        "synonyms": [
-          "frighten",
-          "alarm",
-          "terrify"
-        ],
-        "antonyms": [
-          "calm",
-          "reassure"
-        ],
-        "seeAlso": [
-          "frighten",
-          "startle"
-        ],
+        "synonyms": ["frighten", "alarm", "terrify"],
+        "antonyms": ["calm", "reassure"],
+        "seeAlso": ["frighten", "startle"],
         "notes": [
           {
             "enNote": "The word 'scare' can be used both as a verb and a noun.",
@@ -5493,15 +5246,8 @@
             "ptExample": "O professor separou os alunos em dois grupos."
           }
         ],
-        "synonyms": [
-          "divide",
-          "split",
-          "part"
-        ],
-        "antonyms": [
-          "join",
-          "combine"
-        ]
+        "synonyms": ["divide", "split", "part"],
+        "antonyms": ["join", "combine"]
       },
       {
         "word": "separate",
@@ -5515,14 +5261,8 @@
             "ptExample": "Os gêmeos dormem em quartos separados."
           }
         ],
-        "synonyms": [
-          "apart",
-          "distinct"
-        ],
-        "antonyms": [
-          "together",
-          "joined"
-        ],
+        "synonyms": ["apart", "distinct"],
+        "antonyms": ["together", "joined"],
         "notes": [
           {
             "enNote": "The adjective sounds like “SEP-rit”; the verb “to separate” ends with “-rate”.",
@@ -11940,10 +11680,7 @@
             "ptExample": "Ela toma um suplemento de vitaminas toda manhã."
           }
         ],
-        "synonyms": [
-          "addition",
-          "extra"
-        ],
+        "synonyms": ["addition", "extra"],
         "notes": [
           {
             "enNote": "The noun ends /mənt/; the verb ends /ment/ and means “to add to”.",
@@ -11963,15 +11700,8 @@
             "ptExample": "Ela complementa a renda dando aulas particulares nos fins de semana."
           }
         ],
-        "synonyms": [
-          "add to",
-          "increase",
-          "complement"
-        ],
-        "antonyms": [
-          "reduce",
-          "remove"
-        ]
+        "synonyms": ["add to", "increase", "complement"],
+        "antonyms": ["reduce", "remove"]
       },
       {
         "word": "supportive",
@@ -13521,10 +13251,7 @@
             "ptExample": "O solado do sapato direito dele gastou."
           }
         ],
-        "synonyms": [
-          "foot bottom",
-          "shoe bottom"
-        ]
+        "synonyms": ["foot bottom", "shoe bottom"]
       },
       {
         "word": "sole",
@@ -13538,15 +13265,8 @@
             "ptExample": "Ela é a única dona da pequena livraria."
           }
         ],
-        "synonyms": [
-          "only",
-          "single",
-          "exclusive"
-        ],
-        "seeAlso": [
-          "only",
-          "alone"
-        ],
+        "synonyms": ["only", "single", "exclusive"],
+        "seeAlso": ["only", "alone"],
         "notes": [
           {
             "enNote": "“Sole” sounds exactly like “soul”. The noun is also the bottom of a shoe.",
@@ -15030,6 +14750,168 @@
             "ptExample": "Um staycation pode ser uma forma relaxante de descobrir a própria cidade."
           }
         ]
+      }
+    ]
+  },
+  {
+    "definitions": [
+      {
+        "word": "shard",
+        "phonetics": "/ʃɑːd/ (UK), /ʃɑːrd/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sharp piece of broken glass, metal, pottery or stone",
+        "ptDefinition": "caco; pedaço afiado de vidro, metal, cerâmica ou pedra quebrados",
+        "imgs": {
+          "src": "shard-glass.avif?v=1",
+          "alt": "A sharp, triangular shard of broken glass lying on a plain background."
+        },
+        "examples": [
+          {
+            "enExample": "Shards of glass covered the floor after the window broke.",
+            "ptExample": "Cacos de vidro cobriram o chão depois que a janela quebrou."
+          },
+          {
+            "enExample": "He picked up a sharp shard of pottery from the garden.",
+            "ptExample": "Ele pegou um caco afiado de cerâmica do jardim."
+          }
+        ],
+        "synonyms": ["piece", "fragment", "sliver"],
+        "antonyms": [],
+        "seeAlso": ["glass", "sliver", "splinter", "broken"],
+        "notes": [
+          {
+            "enNote": "A shard is a broken piece of something hard and brittle, such as glass, pottery or metal. A long, thin piece of the same material can also be called a sliver.",
+            "ptNote": "Um shard é um pedaço quebrado de algo duro e quebradiço, como vidro, cerâmica ou metal. Um pedaço longo e fino do mesmo material também pode ser chamado de sliver."
+          }
+        ]
+      },
+      {
+        "word": "sliver",
+        "phonetics": "/ˈslɪv.ər/ (UK), /ˈslɪv.ɚ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very thin, narrow piece cut or broken off from something",
+        "ptDefinition": "lasca fina; pedaço ou tira muito estreita cortada ou quebrada de algo",
+        "imgs": {
+          "src": "sliver-glass.avif?v=1",
+          "alt": "A long, thin, pointed sliver of glass lying diagonally on a plain background."
+        },
+        "examples": [
+          {
+            "enExample": "The doctor removed a tiny sliver of glass from her foot.",
+            "ptExample": "O médico retirou uma pequena lasca de vidro do pé dela."
+          },
+          {
+            "enExample": "He cut a thin sliver of cake for himself.",
+            "ptExample": "Ele cortou uma fatia fininha de bolo para si."
+          }
+        ],
+        "synonyms": ["shaving", "splinter", "strip", "shard"],
+        "antonyms": [],
+        "seeAlso": ["shard", "splinter", "slice", "glass"],
+        "notes": [
+          {
+            "enNote": "A sliver is usually long and very thin, while a shard is a broken piece of something brittle and often has sharp edges.",
+            "ptNote": "Um sliver costuma ser longo e muito fino, enquanto um shard é um pedaço quebrado de algo quebradiço e geralmente tem bordas afiadas."
+          }
+        ]
+      },
+      {
+        "word": "sliver",
+        "phonetics": "/ˈslɪv.ər/ (UK), /ˈslɪv.ɚ/ (US)",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut or break something into thin, narrow pieces",
+        "ptDefinition": "cortar ou quebrar algo em lascas ou tiras muito finas",
+        "examples": [
+          {
+            "enExample": "Sliver the almonds and toast them in a dry pan.",
+            "ptExample": "Corte as amêndoas em lascas finas e toste-as em uma frigideira seca."
+          },
+          {
+            "enExample": "Sliver the chicken breast into thin strips for the stir-fry.",
+            "ptExample": "Corte o peito de frango em tiras bem finas para o refogado."
+          }
+        ],
+        "synonyms": ["slice", "shave", "cut"],
+        "seeAlso": ["slice", "shaving", "shard", "splinter"]
+      },
+      {
+        "word": "speck",
+        "phonetics": "/spek/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small spot or piece of dirt or dust; a tiny amount of something",
+        "ptDefinition": "partícula; pontinho ou pedacinho muito pequeno de sujeira ou poeira; quantidade mínima",
+        "examples": [
+          {
+            "enExample": "There was a speck of dust on the mirror.",
+            "ptExample": "Havia um pontinho de poeira no espelho."
+          },
+          {
+            "enExample": "John brushed a tiny speck of dirt off his sleeve.",
+            "ptExample": "John tirou um pontinho de sujeira da manga.",
+            "img": {
+              "src": "speck-dirt.avif?v=1",
+              "alt": "A man in a jacket brushing a tiny speck of dirt off his sleeve."
+            }
+          }
+        ],
+        "synonyms": ["dot", "spot", "particle", "mote"],
+        "antonyms": [],
+        "seeAlso": ["dirt", "dust", "dot", "crumb"],
+        "notes": [
+          {
+            "enNote": "Speck is often followed by of: a speck of dust, a speck of dirt.",
+            "ptNote": "Speck costuma ser seguido de of: a speck of dust, a speck of dirt."
+          }
+        ]
+      },
+      {
+        "word": "splinter",
+        "phonetics": "/ˈsplɪn.tər/ (UK), /ˈsplɪn.tɚ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, thin, sharp piece of wood or other material that has broken off",
+        "ptDefinition": "lasca de madeira; pedaço pequeno, fino e pontiagudo que se solta de algo",
+        "imgs": {
+          "src": "splinter.avif?v=1",
+          "alt": "A long, sharp splinter of wood lying diagonally on a plain background."
+        },
+        "examples": [
+          {
+            "enExample": "She got a splinter in her finger from the old wooden fence.",
+            "ptExample": "Ela ficou com uma lasca de madeira no dedo por causa da cerca velha."
+          },
+          {
+            "enExample": "He pulled a splinter of wood out of his foot.",
+            "ptExample": "Ele tirou uma lasca de madeira do pé."
+          }
+        ],
+        "synonyms": ["sliver", "chip", "shard"],
+        "antonyms": [],
+        "seeAlso": ["wood", "sliver", "shard", "chip"],
+        "notes": [
+          {
+            "enNote": "A splinter is often a sharp piece of wood or metal that gets stuck in the skin.",
+            "ptNote": "Um splinter costuma ser um pedaço afiado de madeira ou metal que fica espetado na pele."
+          }
+        ]
+      },
+      {
+        "word": "splinter",
+        "phonetics": "/ˈsplɪn.tər/ (UK), /ˈsplɪn.tɚ/ (US)",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break into small, sharp pieces",
+        "ptDefinition": "estilhaçar; quebrar-se em lascas ou estilhaços",
+        "examples": [
+          {
+            "enExample": "The old board splintered when he stepped on it.",
+            "ptExample": "A tábua velha estilhaçou quando ele pisou nela."
+          },
+          {
+            "enExample": "The dry wood splintered easily under the hammer.",
+            "ptExample": "A madeira seca estilhaçou facilmente com o martelo."
+          }
+        ],
+        "synonyms": ["shatter", "break", "crack"],
+        "seeAlso": ["shatter", "break", "crack"]
       }
     ]
   },
@@ -33796,7 +33678,7 @@
             "ptExample": "Ele cortou um pedaço grosso de bolo de chocolate para cada criança."
           }
         ],
-        "synonyms": ["block", "plate", "chunk"],
+        "synonym": ["block", "plate", "chunk"],
         "seeAlso": ["stone", "concrete", "marble", "wood"]
       }
     ]
@@ -33815,11 +33697,7 @@
             "ptExample": "Dê uma apertada rápida na garrafa."
           }
         ],
-        "synonyms": [
-          "jet",
-          "spray",
-          "splash"
-        ]
+        "synonyms": ["jet", "spray", "splash"]
       },
       {
         "word": "squirt",
@@ -33841,17 +33719,8 @@
             "ptExample": "A garrafa esguichou água pela mesa."
           }
         ],
-        "synonyms": [
-          "spray",
-          "jet",
-          "spurt"
-        ],
-        "seeAlso": [
-          "stream",
-          "spray",
-          "bottle",
-          "liquid"
-        ],
+        "synonyms": ["spray", "jet", "spurt"],
+        "seeAlso": ["stream", "spray", "bottle", "liquid"],
         "notes": [
           {
             "enNote": "Squirt can also be a noun: “Give the bottle a quick squirt.”",

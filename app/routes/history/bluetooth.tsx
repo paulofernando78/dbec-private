@@ -1,15 +1,15 @@
-import { Link } from "react-router";
+import { useNavigate } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
+import { SequenceNavigation } from "@/components/content/SequenceNavigation";
 import { bluetoothHistory } from "@/data/content/culture/history/bluetooth";
 import { Surface } from "@/components/ui/Surface";
 
 export default function BluetoothHistory() {
+  const navigate = useNavigate();
+
   return (
     <article className="space-y-6" lang="pt-BR">
       <PageHeader eyebrow="Culture • History" title={bluetoothHistory.title} />
-      <Link to="/culture/history" className="inline-block underline underline-offset-4 focus-visible:outline-2">
-        Voltar para History
-      </Link>
 
       <p className="leading-7">{bluetoothHistory.introduction}</p>
 
@@ -38,6 +38,12 @@ export default function BluetoothHistory() {
       <p className="text-sm">
         Fonte: <a href={bluetoothHistory.sourceUrl} className="underline underline-offset-4 focus-visible:outline-2" target="_blank" rel="noopener noreferrer">Bluetooth SIG — Origin of the name</a>.
       </p>
+
+      <SequenceNavigation
+        previousLabel="History"
+        onPrevious={() => navigate("/culture/history")}
+        ariaLabel="History"
+      />
     </article>
   );
 }

@@ -17736,8 +17736,18 @@
         "word": "crumb",
         "phonetics": "/krʌm/",
         "partOfSpeech": "noun",
-        "enDefinition": "a very small piece of bread, cake or biscuit; a small amount of something",
-        "ptDefinition": "migalha; pedaço muito pequeno de pão, bolo ou biscoito; também, uma pequena quantidade de algo",
+        "enDefinition": "a very small piece of bread, cake or biscuit; a small amount of something; the soft inner part of bread, as opposed to the crust",
+        "ptDefinition": "migalha; pedaço muito pequeno de pão, bolo ou biscoito; também, uma pequena quantidade de algo; miolo, a parte macia interna do pão em oposição à casca",
+        "imgs": [
+          {
+            "src": "crumb-bread.avif?v=1",
+            "alt": "A close-up illustration of the soft, porous interior (crumb) of bread with a few tiny crumbs scattered around it."
+          },
+          {
+            "src": "crumbs.avif?v=1",
+            "alt": "Four labelled panels showing crumbs of bread, biscuits, potato chips and a cookie."
+          }
+        ],
         "examples": [
           {
             "enExample": "She brushed the crumbs off the table.",
@@ -17746,13 +17756,18 @@
           {
             "enExample": "Not a crumb was left on the plate.",
             "ptExample": "Não sobrou nenhuma migalha no prato."
+          },
+          {
+            "enExample": "This loaf has a soft crumb and a crisp crust.",
+            "ptExample": "Este pão tem um miolo macio e uma casca crocante."
           }
         ],
         "synonyms": [
           "morsel",
           "bit",
           "fragment",
-          "scrap"
+          "scrap",
+          "interior"
         ],
         "antonyms": [
           "loaf",
@@ -17761,12 +17776,13 @@
         "seeAlso": [
           "bread",
           "breadcrumbs",
-          "crumbly"
+          "crumbly",
+          "crust"
         ],
         "notes": [
           {
-            "enNote": "The plural crumbs usually means the small pieces left on the plate after eating, while breadcrumbs are the dried crumbs used to coat food before frying.",
-            "ptNote": "O plural crumbs costuma indicar os pedacinhos que sobram no prato depois da refeição, enquanto breadcrumbs são as migalhas secas usadas para empanar alimentos antes de fritar."
+            "enNote": "The plural crumbs usually means the small pieces left on the plate after eating, while breadcrumbs are the dried crumbs used to coat food before frying. In baking, the crumb is the soft inside of bread, contrasted with the crust.",
+            "ptNote": "O plural crumbs costuma indicar os pedacinhos que sobram no prato depois da refeição, enquanto breadcrumbs são as migalhas secas usadas para empanar alimentos antes de fritar. Na panificação, o crumb é o miolo macio do pão, em oposição à casca."
           }
         ]
       },
@@ -17794,6 +17810,70 @@
           "breadcrumbs",
           "breading",
           "fry"
+        ]
+      },
+      {
+        "word": "cube",
+        "phonetics": "/kjuːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a solid shape with six equal square faces; a small block of something in this shape, such as sugar or ice",
+        "ptDefinition": "cubo; pequeno bloco com essa forma, como um cubo de açúcar ou de gelo",
+        "imgs": {
+          "src": "cube-sugar.avif?v=1",
+          "alt": "A single white sugar cube on a plain, off-white background."
+        },
+        "examples": [
+          {
+            "enExample": "She dropped a sugar cube into her coffee.",
+            "ptExample": "Ela colocou um cubo de açúcar no café."
+          },
+          {
+            "enExample": "Add a few ice cubes to keep the drink cold.",
+            "ptExample": "Adicione alguns cubos de gelo para manter a bebida gelada."
+          }
+        ],
+        "synonyms": [
+          "block",
+          "die"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "sugar",
+          "ice",
+          "square",
+          "sugar cube"
+        ],
+        "notes": [
+          {
+            "enNote": "In geometry, a cube is a three-dimensional shape with six equal square faces; in the kitchen, the word usually means a small block of sugar, ice or food.",
+            "ptNote": "Na geometria, um cubo é uma forma tridimensional com seis faces quadradas iguais; na cozinha, a palavra costuma significar um pequeno bloco de açúcar, gelo ou alimento."
+          }
+        ]
+      },
+      {
+        "word": "cube",
+        "phonetics": "/kjuːb/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut food into small cubes",
+        "ptDefinition": "cortar em cubos; cortar alimentos em cubinhos",
+        "examples": [
+          {
+            "enExample": "Cube the mango and add it to the salad.",
+            "ptExample": "Corte a manga em cubos e acrescente à salada."
+          },
+          {
+            "enExample": "The recipe asks you to cube the cheese before melting it.",
+            "ptExample": "A receita pede para cortar o queijo em cubinhos antes de derreter."
+          }
+        ],
+        "synonyms": [
+          "dice",
+          "chop"
+        ],
+        "seeAlso": [
+          "chop",
+          "dice",
+          "cut"
         ]
       }
     ]

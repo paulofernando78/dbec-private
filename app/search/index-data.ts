@@ -118,6 +118,12 @@ const pageItems: readonly SearchItem[] = [
     href: "/vocabulary/como-se-diz/acabar",
   },
   {
+    title: "Como se diz “miolo” em inglês?",
+    category: "Language · Vocabulary · Como se diz?",
+    description: "Entenda quando usar core, crumb, text block, marrow ou brains.",
+    href: "/vocabulary/como-se-diz/miolo",
+  },
+  {
     title: "Phrasal Verbs",
     category: "Language",
     description:

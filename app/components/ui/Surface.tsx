@@ -65,16 +65,15 @@ export const Surface = ({
     <Component
       id={id}
       className={`
-      w-full
       min-w-0
       max-w-full
       text-(--text-color)
       rounded-xl
-      ${hasCustomBackground ? "" : "bg-(--surface)"}
-      ${maxContent ? "w-fit max-w-full" : ""} ${className}`}
+      ${hasCustomBackground ? "" : "bg-(--surface) p-4"}
+      ${maxContent ? "w-fit" : "w-full"} ${className}`}
       {...rest}
     >
-      {title && <Title className={`text-lg font-bold mb-4 p-4 pb-3 border-b-4 border-white ${titleClassName}`}>{title}</Title>}
+      {title && <Title className={`text-lg font-bold mb-4 ${titleClassName}`}>{title}</Title>}
       {inset ? (
         <div
           className={`rounded-xl bg-(--white) p-4 ${contentClassName}`}

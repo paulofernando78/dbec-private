@@ -6085,6 +6085,84 @@
     ]
   },
   {
+    "definitions": [
+      {
+        "word": "flake",
+        "phonetics": "/fleɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, thin, flat piece that has come off something, such as paint, skin, wood or snow",
+        "ptDefinition": "floco; lasca fina e pequena que se solta de algo, como tinta, pele, madeira ou neve",
+        "imgs": {
+          "src": "flake-paint.avif?v=1",
+          "alt": "A curled flake of old white paint resting on a cracked, peeling surface."
+        },
+        "examples": [
+          {
+            "enExample": "A flake of paint fell from the old door.",
+            "ptExample": "Uma lasca de tinta caiu da porta velha."
+          },
+          {
+            "enExample": "A flake of rust came off the pipe.",
+            "ptExample": "Um floco de ferrugem se soltou do cano."
+          }
+        ],
+        "synonyms": [
+          "chip",
+          "shaving",
+          "scale",
+          "sliver"
+        ],
+        "antonyms": [],
+        "seeAlso": [
+          "paint",
+          "snow",
+          "peel",
+          "chip",
+          "shred"
+        ],
+        "notes": [
+          {
+            "enNote": "Flake is also a verb: paint flakes when it comes off in small, thin pieces. A single piece of snow is a snowflake.",
+            "ptNote": "Flake também é um verbo: a tinta descama quando se solta em pedaços pequenos e finos. Um único pedaço de neve é um snowflake."
+          }
+        ]
+      },
+      {
+        "word": "flake",
+        "phonetics": "/fleɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to come off in small, thin pieces, or to break into such pieces",
+        "ptDefinition": "descamar; soltar-se ou quebrar em lascas ou flocos pequenos e finos",
+        "examples": [
+          {
+            "enExample": "The paint on the fence is starting to flake.",
+            "ptExample": "A tinta da cerca está começando a descamar."
+          },
+          {
+            "enExample": "Her skin flaked after the sunburn.",
+            "ptExample": "A pele dela descamou depois da queimadura de sol."
+          }
+        ],
+        "synonyms": [
+          "peel",
+          "chip",
+          "scale"
+        ],
+        "seeAlso": [
+          "peel",
+          "chip",
+          "crumble"
+        ],
+        "notes": [
+          {
+            "enNote": "The phrasal verb flake off means to come away in small, thin pieces.",
+            "ptNote": "O phrasal verb flake off significa soltar-se em pedaços pequenos e finos."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "source": "enable2k",
     "definitions": [
       { "word": "fa" },

@@ -19,6 +19,10 @@
 - Links accompanied by a button-style icon must not underline their labels, including on hover or keyboard focus. Preserve a visible keyboard focus outline. Apply this pattern consistently throughout the project.
 - Collection lists (`ProgressCollectionCard`, `ActionTextRow`) use the shared `Button` at its default size (`size-10`). Do not enlarge it with `size-15` and do not draw connector lines between rows.
 
+# Navigation
+
+- Back/return links such as “Voltar para …” always use the shared `SequenceNavigation` component instead of a plain link, even when there is only the previous action: omit `nextLabel` and `onNext` to render just the left chevron (`<`).
+
 # Confirmation dialogs
 
 - Every "are you sure?" step in the app uses the shared `ConfirmDialog` (`app/components/ui/ConfirmDialog.tsx`): centered title, gray sentence, and two side-by-side buttons — the cancel action on the left and the action on the right. Never hand-roll a confirmation overlay or reuse `Modal` for one.
@@ -52,7 +56,7 @@
 - Every inflected form in the dictionary shows its base word: `teeth` appears as “plural of tooth” and the `tooth` entry follows it. Generated forms are built at runtime from `shared/scrabble/inflections.mjs` plus `app/data/dictionary/irregular-verbs.json`; never add a raw entry that only repeats an inflection.
 - Older entries that already describe an inflection in `partOfSpeech` or `enDefinition` (“past tense of ask”) get `baseWord` derived automatically, so a new inflection entry only needs the headword, `baseWord`, phonetics, part of speech, definitions and examples.
 - After changing `shared/scrabble/inflections.mjs`, run `npm run lexicon:scrabble`, `npm run test:scrabble` and `npm run typecheck`.
-- A dictionary entry declares `imgs` right after `ptDefinition` and before `examples`. `imgs` accepts either one image object (`"imgs": { "src": "", "alt": "" }`, one image per word) or the older array for words with more than one image; read it through `dictionaryImages()` from `app/utils/loadDictionaryWord.ts`. Each example keeps its own single `img`.
+- A dictionary entry declares `imgs` after `ptDefinition` (before `examples`) or after `seeAlso`; both positions are accepted, and the card renders the gallery in the matching position (after the definitions, or after the “see also” row and before the notes). `imgs` accepts either one image object (`"imgs": { "src": "", "alt": "" }`, one image per word) or the older array for words with more than one image; read it through `dictionaryImages()` from `app/utils/loadDictionaryWord.ts`. Each example keeps its own single `img`.
 - A word with more than one meaning under the same part of speech stays in a single entry, with the definitions translated in `;`-separated parts (`enDefinition`, `ptDefinition`), like `rock` and `bill`; the search keeps one card per word and part of speech, so a second same-word entry would be hidden.
 - A word with more than one lexical part of speech always gets separate entries, ordered noun, verb, then the remaining classes, each with its own phonetics, definitions, examples, synonyms and antonyms; this keeps pronunciation and usage differences visible, as in `use` (/juːs/ noun, /juːz/ verb), `clock`, and `present` (/ˈprez.ənt/ noun and adjective, /prɪˈzent/ verb).
 

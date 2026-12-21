@@ -3531,7 +3531,13 @@
             "ptExample": "Eu poderia tomar um copo de água, por favor?"
           }
         ],
-        "seeAlso": ["cup", "bottle"],
+        "seeAlso": ["cup", "bottle", "shard", "sliver"],
+        "imgs": [
+          {
+            "src": "glass-shard-sliver.avif?v=1",
+            "alt": "Two labelled panels of broken glass: a flat shard on the left and a long, thin sliver on the right."
+          }
+        ],
         "notes": [
           {
             "enNote": "As a material “glass” is uncountable, but a cup is “a glass”.",

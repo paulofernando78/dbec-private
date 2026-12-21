@@ -1,14 +1,14 @@
 import { PageHeader } from "@/components/content/PageHeader";
-import { Link } from "react-router";
+import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { useNavigate } from "react-router";
 import { ukGreatBritainAndIreland } from "@/data/content/culture/history/uk-great-britain-and-ireland";
 
 export default function UKGreatBritainAndIreland() {
+  const navigate = useNavigate();
+
   return (
     <article className="space-y-6">
       <PageHeader eyebrow="Culture • History" title={ukGreatBritainAndIreland.title} />
-      <Link lang="pt-BR" to="/culture/history" className="inline-block underline underline-offset-4">
-        Voltar para History
-      </Link>
 
       <section lang="pt-BR" className="space-y-3">
         <h2 className="text-xl font-bold">Inglaterra, Grã-Bretanha, Reino Unido e Irlanda</h2>
@@ -55,6 +55,12 @@ export default function UKGreatBritainAndIreland() {
           {" "}<a className="underline" href="https://www.royal.uk/union-jack">História da Union Jack</a>
         </p>
       </section>
+
+      <SequenceNavigation
+        previousLabel="History"
+        onPrevious={() => navigate("/culture/history")}
+        ariaLabel="History"
+      />
     </article>
   );
 }

@@ -355,7 +355,7 @@ export function KeyVocabulary({
             </div>
 
             <div className="mt-3">
-              <div className="mb-1.5 flex justify-end text-sm font-semibold text-slate-500">
+              <div className="mb-1.5 flex text-xs font-semibold text-slate-500 uppercase">
                 <span>
                   {completedQuestions} of {questions.length} completed
                 </span>
