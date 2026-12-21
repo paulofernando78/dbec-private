@@ -2871,11 +2871,7 @@
           "ignore the data",
           "disregard the numbers"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "call the shots",
         "partOfSpeech": "idiom",
@@ -2937,11 +2933,7 @@
             "ptExample": "A decisão não era clara e definida; discutimos por horas."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "catch someone off guard",
         "partOfSpeech": "idiom",
@@ -2965,11 +2957,7 @@
             "ptExample": "Vamos retomar este assunto depois do almoço."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "calculated risk",
         "partOfSpeech": "noun phrase",
@@ -2981,11 +2969,7 @@
             "ptExample": "Investir na startup foi um risco calculado."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "change tack",
         "partOfSpeech": "idiom",
@@ -2997,11 +2981,7 @@
             "ptExample": "As vendas estão caindo, então precisamos mudar de estratégia."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "class-action lawsuit",
         "partOfSpeech": "noun phrase",
@@ -3037,11 +3017,7 @@
             "ptExample": "O membro do conselho renunciou por causa de um conflito de interesses."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "core competency",
         "partOfSpeech": "noun phrase",
@@ -3053,11 +3029,7 @@
             "ptExample": "Nossa competência central é o atendimento ao cliente."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "call it a night",
         "enDefinition": "To stop an activity for the rest of the night.",
@@ -3247,11 +3219,7 @@
             "ptExample": "Pare com isso! Você está fazendo o bebê chorar."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "capsaicin",
         "phonetics": "/kæpˈseɪ.ɪ.sɪn/",
@@ -3287,11 +3255,7 @@
             "ptNote": "Imagem da estrutura: PubChem (domínio público)."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "CD",
         "phonetics": "/ˌsiːˈdiː/",
@@ -3313,11 +3277,7 @@
           "music",
           "album"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "considerable",
         "phonetics": "/kənˈsɪd.ɚ.ə.bəl/",
@@ -6263,11 +6223,7 @@
         "seeAlso": [
           "cycle"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "classic",
         "phonetics": "/ˈklæs.ɪk/",
@@ -10190,11 +10146,7 @@
             "ptNote": "Consider pede verbo com -ing, e não to: consider moving, e não consider to move."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "cabinet",
         "phonetics": "/ˈkæb.ə.nɪt/",
@@ -13224,11 +13176,7 @@
           "school",
           "teacher"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "correspondent",
         "phonetics": "/ˌkɔːr.əˈspɑːn.dənt/",
@@ -13898,11 +13846,7 @@
             "ptNote": "Em inglês significa desconfiar das pessoas, não “sem vergonha” como em português."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "competence",
         "phonetics": "/ˈkɑːm.pə.təns/",
@@ -15318,11 +15262,7 @@
         ],
         "synonyms": ["letters", "mail"],
         "seeAlso": ["correspond"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "cabin",
         "phonetics": "/ˈkæb.ɪn/",
@@ -16893,11 +16833,7 @@
         ],
         "synonyms": ["payment", "damages", "reward"],
         "seeAlso": ["compensate", "insurance"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "cable car",
         "partOfSpeech": "noun phrase",
@@ -17727,11 +17663,7 @@
           "crypto",
           "digital currency"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "crumb",
         "phonetics": "/krʌm/",
@@ -17875,7 +17807,156 @@
           "dice",
           "cut"
         ]
-      }
+      },
+      {
+        "word": "clod",
+        "phonetics": "/klɒd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a lump of earth or clay, especially a hard or compact one",
+        "ptDefinition": "um torrão de terra ou barro, especialmente duro ou compacto",
+        "imgs": {
+          "src": "clod-earth.avif?v=1",
+          "alt": "A large lump of brown earth with grass growing on top and small roots around it."
+        },
+        "examples": [
+          {
+            "enExample": "The farmer broke up every clod of earth before planting.",
+            "ptExample": "O fazendeiro desfez cada torrão de terra antes de plantar."
+          },
+          {
+            "enExample": "She kicked a clod of dirt off her boots.",
+            "ptExample": "Ela chutou um torrão de terra das botas."
+          }
+        ],
+        "synonyms": ["lump", "clump", "chunk"],
+        "seeAlso": ["soil", "dirt", "mud"],
+        "notes": [
+          {
+            "enNote": "“Clod” can also insultingly mean a stupid or clumsy person, but that use is old-fashioned.",
+            "ptNote": "“Clod” também pode significar de forma insultuosa uma pessoa estúpida ou desastrada, mas esse uso é antiquado."
+          }
+        ]
+      },
+      {
+        "word": "clay",
+        "phonetics": "/kleɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a heavy, sticky earth that becomes hard when it is baked or dried, used for making pots and bricks",
+        "ptDefinition": "argila; barro",
+        "imgs": {
+          "src": "clay.avif?v=1",
+          "alt": "A soft gray-beige lump of clay with rounded hollows pressed into it."
+        },
+        "examples": [
+          {
+            "enExample": "The children made a small bowl out of clay.",
+            "ptExample": "As crianças fizeram uma tigela pequena de argila."
+          },
+          {
+            "enExample": "The potter shaped the wet clay on the wheel.",
+            "ptExample": "O oleiro moldou a argila úmida na roda."
+          }
+        ],
+        "synonyms": ["earth", "mud"],
+        "seeAlso": ["pottery", "brick", "soil", "mud"],
+        "notes": [
+          {
+            "enNote": "“Clay” is usually uncountable: say “some clay”, not “a clay”.",
+            "ptNote": "“Clay” normalmente é incontável: diga “some clay”, não “a clay”."
+          }
+        ]
+      },
+      {
+        "word": "colander",
+        "phonetics": "/ˈkɑː.lən.dɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bowl with many small holes in it and handles, used for draining water off food such as pasta or vegetables",
+        "ptDefinition": "escorredor; coador de macarrão",
+        "imgs": {
+          "src": "colander.avif?v=1",
+          "alt": "A silver metal colander with small holes, two handles, and a round base."
+        },
+        "examples": [
+          {
+            "enExample": "Drain the pasta in a colander.",
+            "ptExample": "Escorra o macarrão no escorredor."
+          },
+          {
+            "enExample": "She washed the lettuce in a colander.",
+            "ptExample": "Ela lavou a alface no escorredor."
+          }
+        ],
+        "synonyms": ["strainer", "sieve"],
+        "seeAlso": ["pasta", "drain", "strainer", "kitchen"],
+        "notes": [
+          {
+            "enNote": "A colander has larger holes than a sieve and is usually used in the kitchen.",
+            "ptNote": "Um colander tem furos maiores que uma peneira e costuma ser usado na cozinha."
+          }
+        ]
+      },
+      {
+        "word": "cool as a cucumber",
+        "partOfSpeech": "idiom",
+        "enDefinition": "very calm and relaxed, especially in a difficult or stressful situation",
+        "ptDefinition": "calmo como um pepino; muito calmo e tranquilo, especialmente diante de uma situação difícil ou estressante",
+        "examples": [
+          {
+            "enExample": "She was cool as a cucumber before the interview, even though she was nervous inside.",
+            "ptExample": "Ela estava calma como um pepino antes da entrevista, embora estivesse nervosa por dentro."
+          },
+          {
+            "enExample": "The pilot stayed as cool as a cucumber during the emergency.",
+            "ptExample": "O piloto permaneceu calmo como um pepino durante a emergência."
+          }
+        ],
+        "synonyms": ["calm", "composed", "unflappable", "relaxed"],
+        "antonyms": ["nervous", "panicked", "anxious", "on edge"],
+        "seeAlso": ["keep your cool", "calm down", "stay calm"],
+        "notes": [
+          {
+            "enNote": "Often used with “stay” or “remain”, and sometimes intensified as “as cool as a cucumber”.",
+            "ptNote": "Frequentemente usado com “stay” ou “remain” e às vezes reforçado como “as cool as a cucumber”."
+          }
+        ]
+      },
+      {
+          "word": "cortisol",
+          "phonetics": "/ˈkɔːr.t̬ə.sɑːl/",
+          "partOfSpeech": "noun",
+          "enDefinition": "A hormone produced by the body that helps regulate wakefulness, stress responses and energy levels.",
+          "ptDefinition": "Cortisol; hormônio produzido pelo corpo que ajuda a regular o estado de alerta, as respostas ao estresse e os níveis de energia.",
+          "examples": [
+            {
+              "enExample": "Fluctuating cortisol levels help regulate wakefulness throughout the day and night.",
+              "ptExample": "Os níveis flutuantes de cortisol ajudam a regular o estado de alerta ao longo do dia e da noite."
+            },
+            {
+              "enExample": "A disruption in cortisol during a hangover may make people feel groggy or disoriented.",
+              "ptExample": "Uma alteração no cortisol durante uma ressaca pode fazer as pessoas se sentirem lentas ou desorientadas."
+            }
+          ],
+          "synonyms": [
+            "stress hormone"
+          ],
+          "seeAlso": [
+            "hormone",
+            "vasopressin",
+            "wakefulness"
+          ],
+          "notes": [
+            {
+              "enNote": "Cortisol is often called the stress hormone, but its levels also follow a daily rhythm that helps us wake up and fall asleep.",
+              "ptNote": "O cortisol costuma ser chamado de hormônio do estresse, mas seus níveis também seguem um ritmo diário que ajuda a acordar e a adormecer."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "cortisol.avif",
+              "alt": "A clock beside a brain to show how cortisol follows a daily rhythm."
+            }
+          ]
+        }
     ]
   },
   {
@@ -33680,134 +33761,6 @@
       { "word": "czaritza" },
       { "word": "czaritzas" },
       { "word": "czars" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "clod",
-        "phonetics": "/klɒd/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a lump of earth or clay, especially a hard or compact one",
-        "ptDefinition": "um torrão de terra ou barro, especialmente duro ou compacto",
-        "imgs": {
-          "src": "clod-earth.avif?v=1",
-          "alt": "A large lump of brown earth with grass growing on top and small roots around it."
-        },
-        "examples": [
-          {
-            "enExample": "The farmer broke up every clod of earth before planting.",
-            "ptExample": "O fazendeiro desfez cada torrão de terra antes de plantar."
-          },
-          {
-            "enExample": "She kicked a clod of dirt off her boots.",
-            "ptExample": "Ela chutou um torrão de terra das botas."
-          }
-        ],
-        "synonyms": ["lump", "clump", "chunk"],
-        "seeAlso": ["soil", "dirt", "mud"],
-        "notes": [
-          {
-            "enNote": "“Clod” can also insultingly mean a stupid or clumsy person, but that use is old-fashioned.",
-            "ptNote": "“Clod” também pode significar de forma insultuosa uma pessoa estúpida ou desastrada, mas esse uso é antiquado."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "clay",
-        "phonetics": "/kleɪ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a heavy, sticky earth that becomes hard when it is baked or dried, used for making pots and bricks",
-        "ptDefinition": "argila; barro",
-        "imgs": {
-          "src": "clay.avif?v=1",
-          "alt": "A soft gray-beige lump of clay with rounded hollows pressed into it."
-        },
-        "examples": [
-          {
-            "enExample": "The children made a small bowl out of clay.",
-            "ptExample": "As crianças fizeram uma tigela pequena de argila."
-          },
-          {
-            "enExample": "The potter shaped the wet clay on the wheel.",
-            "ptExample": "O oleiro moldou a argila úmida na roda."
-          }
-        ],
-        "synonyms": ["earth", "mud"],
-        "seeAlso": ["pottery", "brick", "soil", "mud"],
-        "notes": [
-          {
-            "enNote": "“Clay” is usually uncountable: say “some clay”, not “a clay”.",
-            "ptNote": "“Clay” normalmente é incontável: diga “some clay”, não “a clay”."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "colander",
-        "phonetics": "/ˈkɑː.lən.dɚ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a bowl with many small holes in it and handles, used for draining water off food such as pasta or vegetables",
-        "ptDefinition": "escorredor; coador de macarrão",
-        "imgs": {
-          "src": "colander.avif?v=1",
-          "alt": "A silver metal colander with small holes, two handles, and a round base."
-        },
-        "examples": [
-          {
-            "enExample": "Drain the pasta in a colander.",
-            "ptExample": "Escorra o macarrão no escorredor."
-          },
-          {
-            "enExample": "She washed the lettuce in a colander.",
-            "ptExample": "Ela lavou a alface no escorredor."
-          }
-        ],
-        "synonyms": ["strainer", "sieve"],
-        "seeAlso": ["pasta", "drain", "strainer", "kitchen"],
-        "notes": [
-          {
-            "enNote": "A colander has larger holes than a sieve and is usually used in the kitchen.",
-            "ptNote": "Um colander tem furos maiores que uma peneira e costuma ser usado na cozinha."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "cool as a cucumber",
-        "partOfSpeech": "idiom",
-        "enDefinition": "very calm and relaxed, especially in a difficult or stressful situation",
-        "ptDefinition": "calmo como um pepino; muito calmo e tranquilo, especialmente diante de uma situação difícil ou estressante",
-        "examples": [
-          {
-            "enExample": "She was cool as a cucumber before the interview, even though she was nervous inside.",
-            "ptExample": "Ela estava calma como um pepino antes da entrevista, embora estivesse nervosa por dentro."
-          },
-          {
-            "enExample": "The pilot stayed as cool as a cucumber during the emergency.",
-            "ptExample": "O piloto permaneceu calmo como um pepino durante a emergência."
-          }
-        ],
-        "synonyms": ["calm", "composed", "unflappable", "relaxed"],
-        "antonyms": ["nervous", "panicked", "anxious", "on edge"],
-        "seeAlso": ["keep your cool", "calm down", "stay calm"],
-        "notes": [
-          {
-            "enNote": "Often used with “stay” or “remain”, and sometimes intensified as “as cool as a cucumber”.",
-            "ptNote": "Frequentemente usado com “stay” ou “remain” e às vezes reforçado como “as cool as a cucumber”."
-          }
-        ]
-      }
     ]
   }
 ]

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Play, SquareText, X } from "lucide-react";
+import { Play, RotateCcw, SkipForward, SquareText, X } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import {
@@ -78,10 +78,13 @@ type VideoQuestionProps = {
   index: number;
   total: number;
   isSolved: boolean;
+  isSkipped: boolean;
   wrongOptions: number[];
   allSolved: boolean;
+  allResolved: boolean;
   onCorrect: (optionIndex: number) => void;
   onWrongOption: (optionIndex: number) => void;
+  onSkip: () => void;
 };
 
 /**
@@ -95,21 +98,82 @@ function VideoQuestion({
   index,
   total,
   isSolved,
+  isSkipped,
   wrongOptions,
   allSolved,
+  allResolved,
   onCorrect,
   onWrongOption,
+  onSkip,
 }: VideoQuestionProps) {
   // Se o aluno pular direto para uma pergunta pela barra/marcador, o player
-  // começa a tocar; segura o vídeo até a pergunta ser respondida.
+  // começa a tocar; segura o vídeo até a pergunta ser respondida ou pulada.
   useEffect(() => {
-    if (isSolved || !state.isPlaying || state.isReplaying) return;
+    if (
+      isSolved ||
+      isSkipped ||
+      !state.isPlaying ||
+      state.isReplaying
+    ) {
+      return;
+    }
     if (state.currentTime + 0.05 >= question.time) state.pause();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isSolved, state.isPlaying, state.isReplaying, state.currentTime, question.time]);
+  }, [
+    isSolved,
+    isSkipped,
+    state.isPlaying,
+    state.isReplaying,
+    state.currentTime,
+    question.time,
+  ]);
 
   const atEnd =
     state.duration > 0 && state.currentTime >= state.duration - 0.5;
+  const finished = allResolved && atEnd;
+
+  const finishedMessage = allSolved
+    ? "You answered all the questions."
+    : "You finished the questions.";
+
+  if (isSkipped) {
+    return (
+      <Surface>
+        <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
+          Question {index + 1} of {total}
+        </p>
+        {state.isPlaying ? (
+          <p className="mt-2 font-semibold">
+            Skipped — the video is continuing.
+          </p>
+        ) : finished ? (
+          <p className="mt-2 font-semibold text-green-700">
+            {finishedMessage}
+          </p>
+        ) : (
+          <>
+            <p className="mt-2 font-semibold">This question was skipped.</p>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <Button
+                icon={<RotateCcw />}
+                onClick={state.replay}
+                disabled={!state.isReady || state.isReplaying}
+              >
+                Rewatch
+              </Button>
+              <Button
+                icon={<Play />}
+                onClick={state.play}
+                disabled={!state.isReady}
+              >
+                Continue
+              </Button>
+            </div>
+          </>
+        )}
+      </Surface>
+    );
+  }
 
   return (
     <Surface>
@@ -122,19 +186,59 @@ function VideoQuestion({
         initialWrongOptions={wrongOptions}
         onCorrect={onCorrect}
         onWrongOption={onWrongOption}
+        unsolvedContent={
+          <div className="flex flex-col items-start gap-2">
+            {wrongOptions.length > 0 && (
+              <span className="text-red-600">Try again.</span>
+            )}
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                icon={<RotateCcw />}
+                onClick={state.replay}
+                disabled={!state.isReady || state.isReplaying}
+              >
+                Rewatch
+              </Button>
+              <Button
+                icon={<SkipForward />}
+                onClick={() => {
+                  onSkip();
+                  // Retoma do ponto da pergunta e cancela um Rewatch em curso.
+                  state.goToStop(index);
+                }}
+                disabled={!state.isReady}
+              >
+                Skip
+              </Button>
+            </div>
+          </div>
+        }
         solvedContent={
           state.isPlaying ? (
             <span className="text-green-700">
-              Correct — the video is continuing.
+              {state.isReplaying
+                ? "Correct — rewatching the segment…"
+                : "Correct — the video is continuing."}
             </span>
-          ) : allSolved && atEnd ? (
-            <span className="text-green-700">
-              You answered all the questions.
-            </span>
+          ) : finished ? (
+            <span className="text-green-700">{finishedMessage}</span>
           ) : (
-            <Button icon={<Play />} onClick={state.play}>
-              Continue
-            </Button>
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                icon={<RotateCcw />}
+                onClick={state.replay}
+                disabled={!state.isReady || state.isReplaying}
+              >
+                Rewatch
+              </Button>
+              <Button
+                icon={<Play />}
+                onClick={state.play}
+                disabled={!state.isReady}
+              >
+                Continue
+              </Button>
+            </div>
           )
         }
       />
@@ -212,12 +316,14 @@ export function VideoSequence({
   const questionsKey = orderedQuestions.map((question) => question.time).join("|");
 
   const [solved, setSolved] = useState<Set<number>>(() => new Set());
+  const [skipped, setSkipped] = useState<Set<number>>(() => new Set());
   const [wrong, setWrong] = useState<Record<number, number[]>>({});
   const [firstAnswers, setFirstAnswers] = useState<Record<number, number>>({});
   const recordedRef = useRef(false);
 
   useEffect(() => {
     setSolved(new Set());
+    setSkipped(new Set());
     setWrong({});
     setFirstAnswers({});
     recordedRef.current = false;
@@ -227,9 +333,14 @@ export function VideoSequence({
 
   const allSolved =
     orderedQuestions.length > 0 && solved.size === orderedQuestions.length;
+  const allResolved =
+    orderedQuestions.length > 0 &&
+    orderedQuestions.every(
+      (_, index) => solved.has(index) || skipped.has(index),
+    );
 
   useEffect(() => {
-    if (!allSolved || recordedRef.current) return;
+    if (!allResolved || recordedRef.current) return;
 
     recordedRef.current = true;
     recordExerciseAttempt(
@@ -249,7 +360,7 @@ export function VideoSequence({
     );
     onCompletionChange?.(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [allSolved]);
+  }, [allResolved]);
 
   const media =
     video.videoId != null
@@ -318,8 +429,10 @@ export function VideoSequence({
         index={index}
         total={orderedQuestions.length}
         isSolved={solved.has(index)}
+        isSkipped={skipped.has(index)}
         wrongOptions={wrong[index] ?? []}
         allSolved={allSolved}
+        allResolved={allResolved}
         onCorrect={(optionIndex) => {
           recordFirstAnswer(index, optionIndex);
           setSolved((previous) => new Set(previous).add(index));
@@ -330,6 +443,9 @@ export function VideoSequence({
             ...previous,
             [index]: [...(previous[index] ?? []), optionIndex],
           }));
+        }}
+        onSkip={() => {
+          setSkipped((previous) => new Set(previous).add(index));
         }}
       />
     );
@@ -360,10 +476,10 @@ export function VideoSequence({
         className="absolute inset-0 cursor-default bg-black/40"
         onClick={() => setIsFullScreen(false)}
       />
-      {/* `overflow-hidden` + `max-h`: o modal nunca passa da janela. Em duas
-          colunas o conteúdo encolhe para caber; em telas estreitas é o painel
-          do player que rola, por dentro. */}
-      <div className="relative z-10 flex max-h-[90dvh] w-full max-w-6xl flex-col gap-4 overflow-hidden overscroll-contain rounded-xl bg-(--white) p-4 shadow-xl">
+      {/* Altura fixa (limitada pela janela) para o modal não crescer nem
+          deslocar o vídeo quando a pergunta ou as alternativas são longas.
+          O que passar da altura disponível rola dentro do painel. */}
+      <div className="relative z-10 flex h-[min(90dvh,40rem)] w-full max-w-6xl flex-col gap-4 overflow-hidden overscroll-contain rounded-xl bg-(--white) p-4 shadow-xl">
         <div className="flex shrink-0 justify-end">
           <Button
             icon={<X />}
@@ -384,8 +500,10 @@ export function VideoSequence({
             placement="right"
             stopLabel="question"
             // Sem play/pause no player: o vídeo começa pelo botão Start e
-            // retoma pelo Continue da pergunta. O Repeat do trecho continua.
+            // retoma pelo Continue da pergunta. Sem o Repeat também: o
+            // Rewatch da pergunta repete o trecho.
             showPlayPause={false}
+            showReplay={false}
             stackControlsOnMobile
             renderCompanion={renderCompanion}
             // O script fica na coluna do vídeo, abaixo dos controles, para

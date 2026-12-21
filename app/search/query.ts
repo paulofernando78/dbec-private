@@ -1,4 +1,7 @@
-import type { DictionaryDefinition } from "@/utils/loadDictionaryWord";
+import {
+  compareDictionaryPartOfSpeech,
+  type DictionaryDefinition,
+} from "@/utils/loadDictionaryWord";
 
 import { inflectedFormDetails } from "../../shared/scrabble/inflections.mjs";
 
@@ -184,7 +187,9 @@ export const rankDictionaryMatches = (
 
   matches.sort(
     (a, b) =>
-      a.rank - b.rank || a.entry.word.localeCompare(b.entry.word, "en"),
+      a.rank - b.rank ||
+      a.entry.word.localeCompare(b.entry.word, "en") ||
+      compareDictionaryPartOfSpeech(a.entry, b.entry),
   );
 
   const unique = new Map<string, DictionaryDefinition>();

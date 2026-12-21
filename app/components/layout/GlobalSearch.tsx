@@ -15,6 +15,7 @@ import { useSession } from "@/hooks/useSession";
 import { searchSite, searchWords, wordForms } from "@/search/query";
 import type { SearchItem } from "@/search/types";
 import { useDictionaryLookup } from "@/hooks/useDictionaryLookup";
+import { DICTIONARY_SEARCH_EVENT } from "@/utils/dictionary-search";
 
 const DICTIONARY_PAGE_SIZE = 6;
 
@@ -166,6 +167,27 @@ export function GlobalSearch({
     };
     window.addEventListener("keydown", handleShortcut);
     return () => window.removeEventListener("keydown", handleShortcut);
+  }, []);
+
+  useEffect(() => {
+    const handleDictionarySearch = (event: Event) => {
+      const term = (event as CustomEvent<string>).detail;
+      if (!term?.trim()) return;
+
+      setIsOpen(true);
+      setQuery(term);
+      requestAnimationFrame(() => {
+        inputRef.current?.focus();
+        inputRef.current?.select();
+      });
+    };
+
+    window.addEventListener(DICTIONARY_SEARCH_EVENT, handleDictionarySearch);
+    return () =>
+      window.removeEventListener(
+        DICTIONARY_SEARCH_EVENT,
+        handleDictionarySearch,
+      );
   }, []);
 
   useEffect(() => {

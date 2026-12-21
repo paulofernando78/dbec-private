@@ -1,5 +1,5 @@
 [
-{
+  {
     "definitions": [
       {
         "word": "zero",
@@ -36,11 +36,7 @@
         ],
         "synonyms": ["area", "region", "district"],
         "seeAlso": ["area", "region"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "zebra",
         "partOfSpeech": "noun",
@@ -186,11 +182,7 @@
           "zip",
           "zest"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "zip",
         "phonetics": "/zɪp/",

@@ -1220,11 +1220,7 @@
             "ptExample": "A hidrofobia do paciente tornava difícil beber água."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "have your work cut out for you",
         "partOfSpeech": "idiom",
@@ -1236,11 +1232,7 @@
             "ptExample": "Com esse prazo, você tem uma tarefa difícil pela frente."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "head up",
         "partOfSpeech": "phrasal verb",
@@ -1276,11 +1268,7 @@
             "ptExample": "Ele se comporta mal sempre que pedem ajuda."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "have a word with",
         "partOfSpeech": "idiom",
@@ -1292,11 +1280,7 @@
             "ptExample": "Preciso falar rapidamente com você sobre o relatório."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "hot button",
         "partOfSpeech": "noun",
@@ -1308,11 +1292,7 @@
             "ptExample": "Impostos são um tema que provoca forte reação nesta eleição."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "have a thick skin",
         "partOfSpeech": "idiom",
@@ -1324,11 +1304,7 @@
             "ptExample": "Você precisa de resistência a críticas para trabalhar na política."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "hit the glass ceiling",
         "partOfSpeech": "idiom",
@@ -1340,11 +1316,7 @@
             "ptExample": "Muitas mulheres atingem a barreira invisível nesta indústria."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "higher-ups",
         "partOfSpeech": "noun",
@@ -1357,11 +1329,7 @@
             "ptExample": "A cúpula aprovou o orçamento."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "have legs",
         "partOfSpeech": "idiom",
@@ -1373,11 +1341,7 @@
             "ptExample": "A ideia tem potencial para continuar e virar um produto real."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "hang around",
         "enDefinition": "To spend time idly; to linger.",
@@ -1533,11 +1497,7 @@
             "ptExample": "Ei, como vai?"
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "habit",
         "phonetics": "/ˈhæb.ɪt/",
@@ -4305,11 +4265,7 @@
           }
         ],
         "seeAlso": ["wife", "marriage"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "hey",
         "phonetics": "/heɪ/",
@@ -4344,11 +4300,7 @@
             "ptNote": "O inglês britânico costuma escrever “hard-working” com hífen; as duas formas estão corretas."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "habitat",
         "phonetics": "/ˈhæb.ɪ.tæt/",
@@ -5161,11 +5113,7 @@
             "ptNote": "O plural é “hypotheses”, pronunciado /haɪˈpɑː.θə.siːz/."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "hamburger",
         "partOfSpeech": "noun",
@@ -5476,11 +5424,7 @@
           "mortar",
           "builder"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "het",
         "phonetics": "/hɛt/",
@@ -5533,7 +5477,99 @@
             "ptExample": "Vamos comer logo antes que todo mundo fique hangry."
           }
         ]
-      }
+      },
+      {
+        "word": "hunk",
+        "phonetics": "/hʌŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large, thick piece of something solid, especially food such as meat, bread, or cheese",
+        "ptDefinition": "pedaço grande e grosso de algo sólido, especialmente comida como carne, pão ou queijo",
+        "imgs": {
+          "src": "hunk.avif?v=1",
+          "alt": "Four hunks of food in a two-by-two grid labeled bread, cheese, meat, and chocolate."
+        },
+        "examples": [
+          {
+            "enExample": "He cut a thick hunk of bread to go with the soup.",
+            "ptExample": "Ele cortou um pedaço grosso de pão para acompanhar a sopa."
+          },
+          {
+            "enExample": "The dog gulped down a hunk of meat.",
+            "ptExample": "O cachorro engoliu um pedaço grande de carne."
+          }
+        ],
+        "synonyms": ["chunk", "lump", "slab"],
+        "seeAlso": ["piece", "chunk", "slab", "lump"],
+        "notes": [
+          {
+            "enNote": "In informal English, hunk can also mean an attractive, muscular man.",
+            "ptNote": "No inglês informal, hunk também pode significar um homem atraente e musculoso."
+          }
+        ]
+      },
+      {
+        "word": "hit up",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to contact someone, especially to ask for something, arrange to meet, or start a conversation",
+        "ptDefinition": "entrar em contato com alguém, especialmente para pedir algo, combinar um encontro ou começar uma conversa; chamar",
+        "examples": [
+          {
+            "enExample": "I’ll hit you up in the morning.",
+            "ptExample": "Eu te chamo de manhã."
+          },
+          {
+            "enExample": "Feel free to hit me up if you have any questions.",
+            "ptExample": "Fique à vontade para me chamar se tiver alguma dúvida."
+          }
+        ],
+        "synonyms": ["contact", "reach out to", "call", "text", "get in touch with"],
+        "antonyms": ["avoid", "ignore"],
+        "seeAlso": ["reach out", "check in", "call up"],
+        "notes": [
+          {
+            "enNote": "Informal and very common in casual conversation and text messages. It can also mean to ask someone for money or a favor, especially in “hit someone up for something”.",
+            "ptNote": "Informal e muito comum em conversas casuais e mensagens de texto. Também pode significar pedir dinheiro ou um favor a alguém, especialmente na estrutura “hit someone up for something”."
+          }
+        ]
+      },
+      {
+          "word": "hangover",
+          "phonetics": "/ˈhæŋ.oʊ.vɚ/",
+          "partOfSpeech": "noun",
+          "enDefinition": "The unpleasant symptoms—such as headache, nausea, thirst and tiredness—that a person feels after drinking too much alcohol.",
+          "ptDefinition": "Ressaca; os sintomas desagradáveis — como dor de cabeça, náusea, sede e cansaço — que uma pessoa sente depois de beber álcool em excesso.",
+          "examples": [
+            {
+              "enExample": "She woke up with a terrible hangover after the party.",
+              "ptExample": "Ela acordou com uma ressaca terrível depois da festa."
+            },
+            {
+              "enExample": "Dehydration is one contributor to a hangover.",
+              "ptExample": "A desidratação é um dos fatores que contribuem para uma ressaca."
+            }
+          ],
+          "synonyms": [
+            "the morning after (informal)"
+          ],
+          "seeAlso": [
+            "ethanol",
+            "dehydration",
+            "headache",
+            "metabolize"
+          ],
+          "notes": [
+            {
+              "enNote": "A hangover generally begins after the alcohol has left the bloodstream. The severity varies with body weight, age, genetics and how much a person drank.",
+              "ptNote": "Uma ressaca geralmente começa depois que o álcool saiu da corrente sanguínea. A gravidade varia conforme o peso corporal, a idade, a genética e a quantidade de álcool ingerida."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "hangover.avif",
+              "alt": "A tired person resting in bed with a headache and a glass of water after drinking alcohol."
+            }
+          ]
+        }
     ]
   },
   {
@@ -11702,68 +11738,6 @@
       { "word": "hysterotomies" },
       { "word": "hysterotomy" },
       { "word": "hyte" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "hunk",
-        "phonetics": "/hʌŋk/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a large, thick piece of something solid, especially food such as meat, bread, or cheese",
-        "ptDefinition": "pedaço grande e grosso de algo sólido, especialmente comida como carne, pão ou queijo",
-        "imgs": {
-          "src": "hunk.avif?v=1",
-          "alt": "Four hunks of food in a two-by-two grid labeled bread, cheese, meat, and chocolate."
-        },
-        "examples": [
-          {
-            "enExample": "He cut a thick hunk of bread to go with the soup.",
-            "ptExample": "Ele cortou um pedaço grosso de pão para acompanhar a sopa."
-          },
-          {
-            "enExample": "The dog gulped down a hunk of meat.",
-            "ptExample": "O cachorro engoliu um pedaço grande de carne."
-          }
-        ],
-        "synonyms": ["chunk", "lump", "slab"],
-        "seeAlso": ["piece", "chunk", "slab", "lump"],
-        "notes": [
-          {
-            "enNote": "In informal English, hunk can also mean an attractive, muscular man.",
-            "ptNote": "No inglês informal, hunk também pode significar um homem atraente e musculoso."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "hit up",
-        "partOfSpeech": "phrasal verb",
-        "enDefinition": "to contact someone, especially to ask for something, arrange to meet, or start a conversation",
-        "ptDefinition": "entrar em contato com alguém, especialmente para pedir algo, combinar um encontro ou começar uma conversa; chamar",
-        "examples": [
-          {
-            "enExample": "I’ll hit you up in the morning.",
-            "ptExample": "Eu te chamo de manhã."
-          },
-          {
-            "enExample": "Feel free to hit me up if you have any questions.",
-            "ptExample": "Fique à vontade para me chamar se tiver alguma dúvida."
-          }
-        ],
-        "synonyms": ["contact", "reach out to", "call", "text", "get in touch with"],
-        "antonyms": ["avoid", "ignore"],
-        "seeAlso": ["reach out", "check in", "call up"],
-        "notes": [
-          {
-            "enNote": "Informal and very common in casual conversation and text messages. It can also mean to ask someone for money or a favor, especially in “hit someone up for something”.",
-            "ptNote": "Informal e muito comum em conversas casuais e mensagens de texto. Também pode significar pedir dinheiro ou um favor a alguém, especialmente na estrutura “hit someone up for something”."
-          }
-        ]
-      }
     ]
   }
 ]

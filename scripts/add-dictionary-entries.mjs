@@ -35,8 +35,9 @@ const normalize = (word) =>
     .trim();
 
 const existing = new Map();
-for (const entry of JSON.parse(readFileSync(dictionaryPath, "utf8"))) {
-  for (const definition of entry.definitions || []) {
+for (const group of JSON.parse(readFileSync(dictionaryPath, "utf8"))) {
+  if (group.source === "enable2k") continue;
+  for (const definition of group.definitions || []) {
     if (!definition.word) continue;
     const key = normalize(definition.word);
     if (!existing.has(key)) existing.set(key, new Set());
@@ -114,15 +115,101 @@ const serialize = (value, indent = 0) => {
   return JSON.stringify(value);
 };
 
+// O arquivo tem um único grupo visível de definições (além da lista de
+// palavras enable2k, que fica à parte): acrescentamos ao mesmo array em vez
+// de criar outro grupo `{ "definitions": [...] }`.
+const findMatching = (text, openIndex, open, close) => {
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+
+  for (let i = openIndex; i < text.length; i++) {
+    const char = text[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === "\\") escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+    if (char === '"') {
+      inString = true;
+      continue;
+    }
+    if (char === open) depth += 1;
+    else if (char === close) {
+      depth -= 1;
+      if (depth === 0) return i;
+    }
+  }
+  throw new Error(`Bracket ${open} sem fechamento`);
+};
+
+const splitTopLevelGroups = (text) => {
+  const open = text.indexOf("[");
+  const close = findMatching(text, open, "[", "]");
+  const body = text.slice(open + 1, close);
+  const groups = [];
+  let i = 0;
+
+  while (i < body.length) {
+    while (i < body.length && /[\s,]/.test(body[i])) i += 1;
+    if (i >= body.length) break;
+    if (body[i] !== "{") throw new Error(`Objeto inválido na raiz: ${body[i]}`);
+    const end = findMatching(body, i, "{", "}");
+    groups.push(body.slice(i, end + 1));
+    i = end + 1;
+  }
+
+  return groups;
+};
+
+const serializeItems = (items) =>
+  items.map((item) => `      ${serialize(item, 3)}`).join(",\n");
+
 const current = readFileSync(dictionaryPath, "utf8");
-const closingIndex = current.lastIndexOf("]");
-if (closingIndex === -1) throw new Error(`${dictionaryPath} não termina com ]`);
+const groups = splitTopLevelGroups(current);
+const visibleIndex = groups.findIndex((raw) => JSON.parse(raw).source !== "enable2k");
 
-const body = current.slice(0, closingIndex).trimEnd();
-const separator = body.endsWith("[") ? "\n" : ",\n";
-const nextBody = body + separator + serialize({ definitions: accepted }, 1) + "\n]\n";
+let nextGroups;
+if (visibleIndex === -1) {
+  nextGroups = [
+    `{\n    "definitions": [\n${serializeItems(accepted)}\n    ]\n  }`,
+    ...groups,
+  ];
+} else {
+  const raw = groups[visibleIndex];
+  const keyIndex = raw.indexOf('"definitions"');
+  if (keyIndex === -1) throw new Error("Grupo visível sem definitions");
 
-JSON.parse(nextBody);
+  const arrayOpen = raw.indexOf("[", keyIndex);
+  const arrayClose = findMatching(raw, arrayOpen, "[", "]");
+  const hasDefinitions = JSON.parse(raw).definitions?.length > 0;
+  const before = raw.slice(0, arrayClose).trimEnd();
+  const after = raw.slice(arrayClose);
+  const updated =
+    before +
+    (hasDefinitions ? ",\n" : "\n") +
+    serializeItems(accepted) +
+    "\n    " +
+    after;
+
+  nextGroups = groups.map((group, index) =>
+    index === visibleIndex ? updated : group,
+  );
+}
+
+const nextBody = `[\n${nextGroups.map((group) => `  ${group}`).join(",\n")}\n]\n`;
+
+const previousCount = groups
+  .map((group) => JSON.parse(group))
+  .filter((group) => group.source !== "enable2k")
+  .reduce((sum, group) => sum + (group.definitions?.length ?? 0), 0);
+const nextCount = JSON.parse(nextBody)
+  .filter((group) => group.source !== "enable2k")
+  .reduce((sum, group) => sum + (group.definitions?.length ?? 0), 0);
+if (nextCount !== previousCount + accepted.length) {
+  throw new Error("Falha ao acrescentar definições");
+}
 writeFileSync(dictionaryPath, nextBody);
 console.log(
   `${accepted.length} definições adicionadas a ${letter}.json` +

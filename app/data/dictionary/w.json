@@ -1610,11 +1610,7 @@
             "alt": "A playful cloud-like snack transformation in an imaginative educational scene."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "weed out",
         "partOfSpeech": "phrasal verb",
@@ -1626,11 +1622,7 @@
             "ptExample": "As entrevistas ajudam a eliminar candidatos inadequados."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "Wharton",
         "partOfSpeech": "proper noun",
@@ -1643,11 +1635,7 @@
             "ptExample": "Ele estudou finanças na Wharton."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "walk all over someone",
         "partOfSpeech": "idiom",
@@ -1659,11 +1647,7 @@
             "ptExample": "Não deixe o cliente tirar vantagem de você."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wiggle room",
         "partOfSpeech": "noun",
@@ -1675,11 +1659,7 @@
             "ptExample": "Há certa margem para negociar o prazo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wave of the future",
         "partOfSpeech": "noun phrase",
@@ -1691,11 +1671,7 @@
             "ptExample": "Os carros elétricos são a tendência do futuro."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "way to go!",
         "enDefinition": "Good work!",
@@ -1791,11 +1767,7 @@
             "ptExample": "A equipe está em uma sequência de cinco vitórias."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "Wednesday",
         "phonetics": "/ˈwenz.deɪ/",
@@ -1819,11 +1791,7 @@
             "ptNote": "O primeiro d de Wednesday é mudo, por isso a pronúncia soa como Wenz-day."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wage",
         "phonetics": "/weɪdʒ/",
@@ -3963,11 +3931,7 @@
         ],
         "synonyms": ["incorrectly", "mistakenly"],
         "antonyms": ["correctly"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "whichever",
         "phonetics": "/wɪtʃˈev.ɚ/",
@@ -4009,11 +3973,7 @@
           "which",
           "whatever"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "ward",
         "phonetics": "/wɔːrd/",
@@ -4586,11 +4546,7 @@
         ],
         "synonyms": ["amazing"],
         "seeAlso": ["surprise", "amazing"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wagon",
         "partOfSpeech": "noun",
@@ -4920,11 +4876,7 @@
           "skin",
           "swelling"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "waxy",
         "phonetics": "/ˈwæk.si/",
@@ -4961,11 +4913,7 @@
             "ptNote": "Uma camada cerosa em frutas e folhas é natural e ajuda a manter a umidade. Aplicado à pele, “waxy” costuma sugerir palidez ou doença."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wax",
         "phonetics": "/wæks/",
@@ -5056,11 +5004,7 @@
             "ptNote": "O oposto deste sentido é “wane”, como em “the moon waxes and wanes”. O substantivo e o verbo de polir não têm esse par."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "wig",
         "phonetics": "/wɪɡ/",
@@ -5094,11 +5038,7 @@
             "ptNote": "Informalmente, “to wig out” significa ficar muito ansioso ou agitado, mas isso é um phrasal verb diferente."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "waney",
         "phonetics": "/ˈweɪ.ni/",
@@ -5165,6 +5105,35 @@
           {
             "enExample": "I can't connect to the wifi in my room.",
             "ptExample": "Não consigo conectar ao wifi do meu quarto."
+          }
+        ]
+      },
+      {
+        "word": "wisp",
+        "phonetics": "/wɪsp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin, delicate strand of smoke, cloud, or hair",
+        "ptDefinition": "fio; tênue de fumaça, nuvem ou cabelo",
+        "imgs": {
+          "src": "wisp-smoke.avif?v=1",
+          "alt": "A thin wisp of smoke rising from a small incense stick."
+        },
+        "examples": [
+          {
+            "enExample": "A wisp of smoke rose from the candle.",
+            "ptExample": "Um fio de fumaça subiu da vela."
+          },
+          {
+            "enExample": "A wisp of hair fell across her face.",
+            "ptExample": "Uma mecha de cabelo caiu sobre o rosto dela."
+          }
+        ],
+        "synonyms": ["strand", "thread", "trace"],
+        "seeAlso": ["smoke", "cloud", "hair"],
+        "notes": [
+          {
+            "enNote": "A wisp is very thin and light, not a thick cloud or a large amount.",
+            "ptNote": "Um wisp é muito fino e leve, não uma nuvem grossa nem uma grande quantidade."
           }
         ]
       }
@@ -8886,39 +8855,6 @@
       { "word": "wyting" },
       { "word": "wyvern" },
       { "word": "wyverns" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "wisp",
-        "phonetics": "/wɪsp/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a thin, delicate strand of smoke, cloud, or hair",
-        "ptDefinition": "fio; tênue de fumaça, nuvem ou cabelo",
-        "imgs": {
-          "src": "wisp-smoke.avif?v=1",
-          "alt": "A thin wisp of smoke rising from a small incense stick."
-        },
-        "examples": [
-          {
-            "enExample": "A wisp of smoke rose from the candle.",
-            "ptExample": "Um fio de fumaça subiu da vela."
-          },
-          {
-            "enExample": "A wisp of hair fell across her face.",
-            "ptExample": "Uma mecha de cabelo caiu sobre o rosto dela."
-          }
-        ],
-        "synonyms": ["strand", "thread", "trace"],
-        "seeAlso": ["smoke", "cloud", "hair"],
-        "notes": [
-          {
-            "enNote": "A wisp is very thin and light, not a thick cloud or a large amount.",
-            "ptNote": "Um wisp é muito fino e leve, não uma nuvem grossa nem uma grande quantidade."
-          }
-        ]
-      }
     ]
   }
 ]

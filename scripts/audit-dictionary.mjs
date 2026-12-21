@@ -56,11 +56,19 @@ for (const entry of entries) {
   }
 
   // `imgs` aceita uma imagem única (`{ src, alt }`) ou uma lista delas.
-  const images = Array.isArray(entry.imgs)
-    ? entry.imgs
-    : entry.imgs
-      ? [entry.imgs]
+  // O `seeAlso` em objeto pode ter a própria galeria em `seeAlso.imgs`.
+  const toImageList = (value) =>
+    Array.isArray(value) ? value : value ? [value] : [];
+  const seeAlsoImages =
+    entry.seeAlso &&
+    typeof entry.seeAlso === "object" &&
+    !Array.isArray(entry.seeAlso)
+      ? toImageList(entry.seeAlso.imgs)
       : [];
+  const images = [
+    ...toImageList(entry.imgs),
+    ...seeAlsoImages,
+  ];
   for (const image of images) {
     if (!image.src?.trim()) continue;
     if (!image.alt?.trim()) errors.push(`${label}: imagem sem alt`);

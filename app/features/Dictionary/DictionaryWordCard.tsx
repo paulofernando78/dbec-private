@@ -12,6 +12,8 @@ import { useSession } from "@/hooks/useSession";
 import {
   dictionaryImages,
   dictionaryInflections,
+  dictionarySeeAlsoImages,
+  dictionarySeeAlsoWords,
   type DictionaryDefinition,
   type DictionaryImage,
 } from "@/utils/loadDictionaryWord";
@@ -20,6 +22,7 @@ import {
   ttsAudioName,
   ttsAudioUrl,
 } from "@/utils/tts-audio-url";
+import { requestDictionarySearch } from "@/utils/dictionary-search";
 
 type DictionaryWordCardProps = {
   entry: DictionaryDefinition;
@@ -27,6 +30,102 @@ type DictionaryWordCardProps = {
 
 const list = (value?: string[] | string) =>
   Array.isArray(value) ? value.filter(Boolean).join(", ") : value;
+
+function DictionaryImageGallery({
+  images,
+  word,
+  onExpand,
+}: {
+  images: DictionaryImage[];
+  word: string;
+  onExpand: (image: { src: string; alt: string }) => void;
+}) {
+  const imagesRef = useRef<HTMLDivElement>(null);
+  const imageDragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startScrollLeft: number;
+  } | null>(null);
+  const [isDraggingImages, setIsDraggingImages] = useState(false);
+
+  const startImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch" || event.button !== 0) return;
+    if ((event.target as HTMLElement).closest("button")) return;
+
+    const row = imagesRef.current;
+    if (!row) return;
+
+    imageDragRef.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startScrollLeft: row.scrollLeft,
+    };
+    setIsDraggingImages(true);
+    row.setPointerCapture(event.pointerId);
+  };
+
+  const moveImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const drag = imageDragRef.current;
+    const row = imagesRef.current;
+    if (!drag || !row || drag.pointerId !== event.pointerId) return;
+
+    row.scrollLeft = drag.startScrollLeft - (event.clientX - drag.startX);
+  };
+
+  const endImageDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const drag = imageDragRef.current;
+    const row = imagesRef.current;
+    if (!drag || !row || drag.pointerId !== event.pointerId) return;
+
+    imageDragRef.current = null;
+    setIsDraggingImages(false);
+    if (row?.hasPointerCapture(event.pointerId)) {
+      row.releasePointerCapture(event.pointerId);
+    }
+  };
+
+  return (
+    <div
+      ref={imagesRef}
+      onPointerDown={startImageDrag}
+      onPointerMove={moveImageDrag}
+      onPointerUp={endImageDrag}
+      onPointerCancel={endImageDrag}
+      onDragStart={(event) => event.preventDefault()}
+      className={`flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
+        isDraggingImages ? "cursor-grabbing" : "cursor-grab"
+      }`}
+    >
+      {images.map((image, index) => {
+        if (!image.src) return null;
+
+        const src = dictionary(image.src);
+        const alt = image.alt || word;
+
+        return (
+          <div
+            key={`${image.src}-${index}`}
+            className="relative max-w-full shrink-0 p-[0.1rem]"
+          >
+            <Image
+              src={src}
+              alt={alt}
+              width={220}
+              height={220}
+              className="object-contain shadow-[0_0_1px]"
+            />
+            <Button
+              ariaLabel={`Ampliar imagem de ${word}`}
+              icon={<Search />}
+              onClick={() => onExpand({ src, alt })}
+              className="absolute! right-2 top-2 z-10 size-9! bg-white/90! shadow-md"
+            />
+          </div>
+        );
+      })}
+    </div>
+  );
+}
 
 export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   const session = useSession();
@@ -36,16 +135,13 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     src: string;
     alt: string;
   } | null>(null);
-  const imagesRef = useRef<HTMLDivElement>(null);
-  const imageDragRef = useRef<{
-    pointerId: number;
-    startX: number;
-    startScrollLeft: number;
-  } | null>(null);
-  const [isDraggingImages, setIsDraggingImages] = useState(false);
-  const galleryImages = dictionaryImages(entry)
-    .map((image, index) => ({ image, index }))
-    .filter(({ image }) => Boolean(image.src));
+  const galleryImages = dictionaryImages(entry).filter((image) =>
+    Boolean(image.src),
+  );
+  const seeAlsoTerms = dictionarySeeAlsoWords(entry);
+  const seeAlsoGalleryImages = dictionarySeeAlsoImages(entry).filter((image) =>
+    Boolean(image.src),
+  );
 
   // O verbete pode declarar `imgs` depois de `ptDefinition` (exibido antes dos
   // exemplos) ou depois de `seeAlso` (exibido no bloco final, antes das notas).
@@ -119,42 +215,6 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     );
   };
 
-  const startImageDrag = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType === "touch" || event.button !== 0) return;
-    if ((event.target as HTMLElement).closest("button")) return;
-
-    const row = imagesRef.current;
-    if (!row) return;
-
-    imageDragRef.current = {
-      pointerId: event.pointerId,
-      startX: event.clientX,
-      startScrollLeft: row.scrollLeft,
-    };
-    setIsDraggingImages(true);
-    row.setPointerCapture(event.pointerId);
-  };
-
-  const moveImageDrag = (event: PointerEvent<HTMLDivElement>) => {
-    const drag = imageDragRef.current;
-    const row = imagesRef.current;
-    if (!drag || !row || drag.pointerId !== event.pointerId) return;
-
-    row.scrollLeft = drag.startScrollLeft - (event.clientX - drag.startX);
-  };
-
-  const endImageDrag = (event: PointerEvent<HTMLDivElement>) => {
-    const drag = imageDragRef.current;
-    const row = imagesRef.current;
-    if (!drag || drag.pointerId !== event.pointerId) return;
-
-    imageDragRef.current = null;
-    setIsDraggingImages(false);
-    if (row?.hasPointerCapture(event.pointerId)) {
-      row.releasePointerCapture(event.pointerId);
-    }
-  };
-
   useEffect(() => {
     if (!expandedImage) return;
 
@@ -173,19 +233,11 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   }, [expandedImage]);
 
   const gallery = galleryImages.length > 0 && (
-    <div
-      ref={imagesRef}
-      onPointerDown={startImageDrag}
-      onPointerMove={moveImageDrag}
-      onPointerUp={endImageDrag}
-      onPointerCancel={endImageDrag}
-      onDragStart={(event) => event.preventDefault()}
-      className={`flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
-        isDraggingImages ? "cursor-grabbing" : "cursor-grab"
-      }`}
-    >
-      {galleryImages.map(({ image, index }) => renderImage(image, index))}
-    </div>
+    <DictionaryImageGallery
+      images={galleryImages}
+      word={entry.word}
+      onExpand={setExpandedImage}
+    />
   );
 
   return (
@@ -325,11 +377,33 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
             </p>
           )}
           {/* see also */}
-          {list(entry.seeAlso) && (
-            <p>
-              <span className="font-serif font-bold">see also:</span>{" "}
-              {list(entry.seeAlso)}
-            </p>
+          {seeAlsoTerms.length > 0 && (
+            <div className="flex flex-col gap-2">
+              <p>
+                <span className="font-serif font-bold">see also:</span>{" "}
+                {seeAlsoTerms.map((term, index) => (
+                  <span key={`${term}-${index}`}>
+                    {index > 0 && ", "}
+                    <button
+                      type="button"
+                      onClick={() => requestDictionarySearch(term)}
+                      className="inline cursor-pointer text-left underline decoration-dotted underline-offset-2 transition-colors hover:text-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:hover:text-blue-400"
+                    >
+                      {term}
+                    </button>
+                  </span>
+                ))}
+              </p>
+              {seeAlsoGalleryImages.length > 0 && (
+                <div className="my-2">
+                  <DictionaryImageGallery
+                    images={seeAlsoGalleryImages}
+                    word={entry.word}
+                    onExpand={setExpandedImage}
+                  />
+                </div>
+              )}
+            </div>
           )}
           {/* imgs declared after see also */}
           {imgsAfterSeeAlso && galleryImages.length > 0 && (

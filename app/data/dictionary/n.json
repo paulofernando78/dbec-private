@@ -1125,11 +1125,7 @@
           "cut off",
           "cut short"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nest egg",
         "partOfSpeech": "noun",
@@ -1141,11 +1137,7 @@
             "ptExample": "Eles juntaram uma reserva para a aposentadoria."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nitpicker",
         "partOfSpeech": "noun",
@@ -1171,11 +1163,7 @@
             "ptExample": "Pare de implicar com detalhes e olhe o quadro geral."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "no-nonsense",
         "partOfSpeech": "adjective",
@@ -1188,11 +1176,7 @@
             "ptExample": "Ela tem uma abordagem prática e direta para administrar."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "needless to say",
         "enDefinition": "Obviously.",
@@ -1384,11 +1368,7 @@
             "ptExample": "Não tenho a menor ideia de como consertar isso."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nuclear magnetic resonance",
         "phonetics": "/ˈnuː.kli.ɚ mæɡˈnet̬.ɪk ˈrez.ən.əns/",
@@ -1425,11 +1405,7 @@
             "alt": "A patient enters an MRI scanner in a medical imaging room."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "November",
         "phonetics": "/noʊˈvem.bɚ/",
@@ -1453,11 +1429,7 @@
             "ptNote": "Os meses são sempre escritos com maiúscula em inglês, mesmo no meio da frase."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nail",
         "phonetics": "/neɪl/",
@@ -2687,11 +2659,7 @@
             "ptNote": "No inglês britânico informal, “nuts” significa louco: “He’s nuts!”"
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nope",
         "phonetics": "/noʊp/",
@@ -2705,11 +2673,7 @@
           }
         ],
         "seeAlso": ["no", "yep"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "namely",
         "phonetics": "/ˈneɪm.li/",
@@ -3360,11 +3324,7 @@
         ],
         "synonyms": ["diet", "nourishment"],
         "seeAlso": ["nutrient", "healthy"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "narwhal",
         "partOfSpeech": "noun",
@@ -3489,11 +3449,7 @@
             "ptNote": "Regional. Na química, Na é o símbolo do sódio."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "nil",
         "phonetics": "/nɪl/",
@@ -3530,11 +3486,7 @@
             "ptNote": "Comum no inglês britânico para placares, como em “three–nil”. No inglês americano, o mais usual é “three–nothing”."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "neon",
         "phonetics": "/ˈniː.ɒn/",
@@ -3579,7 +3531,74 @@
           "sign",
           "gas"
         ]
-      }
+      },
+      {
+        "word": "napkin",
+        "phonetics": "/ˈnæp.kɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of cloth or paper used at a meal for wiping your mouth or hands",
+        "ptDefinition": "guardanapo",
+        "imgs": {
+          "src": "napkin.avif?v=1",
+          "alt": "A stack of folded white paper napkins in a cream-colored tabletop dispenser."
+        },
+        "examples": [
+          {
+            "enExample": "She put a paper napkin on her lap.",
+            "ptExample": "Ela colocou um guardanapo de papel no colo."
+          },
+          {
+            "enExample": "There were folded napkins in a dispenser on the table.",
+            "ptExample": "Havia guardanapos dobrados em um porta-guardanapos na mesa."
+          }
+        ],
+        "synonyms": ["serviette", "tissue"],
+        "seeAlso": ["fork", "spoon", "plate", "table"],
+        "notes": [
+          {
+            "enNote": "In British English a napkin is also called a serviette.",
+            "ptNote": "No inglês britânico, napkin também é chamado de serviette."
+          }
+        ]
+      },
+      {
+          "word": "neurotransmitter",
+          "phonetics": "/ˌnʊr.oʊˈtrænz.mɪt̬.ɚ/",
+          "partOfSpeech": "noun",
+          "enDefinition": "A chemical substance that carries signals between nerve cells, such as signals involved in pain or mood.",
+          "ptDefinition": "Neurotransmissor; substância química que transmite sinais entre células nervosas, como os sinais envolvidos na dor ou no humor.",
+          "examples": [
+            {
+              "enExample": "Alcohol can affect neurotransmitters involved in pain signaling.",
+              "ptExample": "O álcool pode afetar neurotransmissores envolvidos na sinalização da dor."
+            },
+            {
+              "enExample": "Neurotransmitters carry chemical messages from one nerve cell to another.",
+              "ptExample": "Os neurotransmissores levam mensagens químicas de uma célula nervosa a outra."
+            }
+          ],
+          "synonyms": [
+            "chemical messenger"
+          ],
+          "seeAlso": [
+            "nerve cell",
+            "brain",
+            "signaling",
+            "hormone"
+          ],
+          "notes": [
+            {
+              "enNote": "Common neurotransmitters include dopamine, serotonin and endorphins.",
+              "ptNote": "Neurotransmissores comuns incluem dopamina, serotonina e endorfinas."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "neurotransmitter.avif",
+              "alt": "A chemical messenger crosses the gap between two nerve cells."
+            }
+          ]
+        }
     ]
   },
   {
@@ -7816,39 +7835,6 @@
       { "word": "nystagmuses" },
       { "word": "nystatin" },
       { "word": "nystatins" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "napkin",
-        "phonetics": "/ˈnæp.kɪn/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a small piece of cloth or paper used at a meal for wiping your mouth or hands",
-        "ptDefinition": "guardanapo",
-        "imgs": {
-          "src": "napkin.avif?v=1",
-          "alt": "A stack of folded white paper napkins in a cream-colored tabletop dispenser."
-        },
-        "examples": [
-          {
-            "enExample": "She put a paper napkin on her lap.",
-            "ptExample": "Ela colocou um guardanapo de papel no colo."
-          },
-          {
-            "enExample": "There were folded napkins in a dispenser on the table.",
-            "ptExample": "Havia guardanapos dobrados em um porta-guardanapos na mesa."
-          }
-        ],
-        "synonyms": ["serviette", "tissue"],
-        "seeAlso": ["fork", "spoon", "plate", "table"],
-        "notes": [
-          {
-            "enNote": "In British English a napkin is also called a serviette.",
-            "ptNote": "No inglês britânico, napkin também é chamado de serviette."
-          }
-        ]
-      }
     ]
   }
 ]

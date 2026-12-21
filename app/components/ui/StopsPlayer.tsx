@@ -60,6 +60,8 @@ export type StopsPlayerState = {
   pause: () => void;
   toggle: () => void;
   goToStop: (index: number) => void;
+  /** Repete o trecho do stop ativo (`replayStart`–`replayEnd`) e pausa no fim. */
+  replay: () => void;
 };
 
 type SharedProps = {
@@ -72,6 +74,11 @@ type SharedProps = {
   renderCompanion?: (state: StopsPlayerState) => ReactNode;
   showPlayPause?: boolean;
   showStopControls?: boolean;
+  /**
+   * Mostra o botão de repetir o trecho do stop ativo. Desligue quando a tela
+   * já oferece um botão Rewatch próprio (ex.: perguntas do vídeo TED-Ed).
+   */
+  showReplay?: boolean;
   /**
    * Mostra o botão de velocidade (coelho: normal, tartaruga: 0,75x). Ligado
    * por padrão só em áudio único (parágrafo/capítulo); vídeos e frases usam
@@ -136,6 +143,7 @@ type PlayerControlsProps = {
   error: boolean;
   showPlayPause: boolean;
   showStopControls: boolean;
+  showReplay: boolean;
   /** Mostra o índice do stop num círculo sobre a barra; desligue para um thumb comum. */
   showStopNumber: boolean;
   markerStyle: "pin" | "number";
@@ -165,6 +173,7 @@ function PlayerControls({
   error,
   showPlayPause,
   showStopControls,
+  showReplay,
   showStopNumber,
   markerStyle,
   showPlaybackRate,
@@ -277,7 +286,7 @@ function PlayerControls({
           disabled={!isReady || error}
         />
       )}
-      {showStopControls && hasStops && (
+      {showReplay && showStopControls && hasStops && (
         <Button
           ariaLabel={`Replay ${stopLabel} ${visibleStopIndex + 1}`}
           icon={<RotateCcw />}
@@ -431,7 +440,16 @@ function PlayerLayout({
           {afterControls}
           {errorMessage}
         </div>
-        {companion && <div className="min-h-0 min-w-0">{companion}</div>}
+        {/* Em duas colunas a altura da linha vem só do vídeo/controles; a
+            pergunta fica absoluta dentro da própria coluna e rola por dentro.
+            Assim alternativas longas não aumentam o modal nem deslocam o vídeo. */}
+        {companion && (
+          <div className="min-h-0 min-w-0 lg:relative">
+            <div className="lg:absolute lg:inset-0 lg:overflow-y-auto">
+              {companion}
+            </div>
+          </div>
+        )}
       </div>
     );
   }
@@ -490,6 +508,7 @@ function SingleMediaStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
+  showReplay = true,
   showStopNumber = false,
   markerStyle = "number",
   showPlaybackRate = media.kind === "audio",
@@ -904,6 +923,7 @@ function SingleMediaStopsPlayer({
     pause,
     toggle,
     goToStop,
+    replay,
   };
 
   const mediaView =
@@ -965,6 +985,7 @@ function SingleMediaStopsPlayer({
             error={error}
             showPlayPause={showPlayPause}
             showStopControls={showStopControls}
+            showReplay={showReplay}
             showStopNumber={showStopNumber}
             markerStyle={markerStyle}
             showPlaybackRate={showPlaybackRate}
@@ -1010,6 +1031,7 @@ function ClipsStopsPlayer({
   renderCompanion,
   showPlayPause = true,
   showStopControls = true,
+  showReplay = true,
   showStopNumber = false,
   markerStyle = "number",
   showPlaybackRate = false,
@@ -1338,6 +1360,7 @@ function ClipsStopsPlayer({
     pause,
     toggle,
     goToStop,
+    replay,
   };
 
   const activeClip = clips[activeIndex];
@@ -1385,6 +1408,7 @@ function ClipsStopsPlayer({
           error={error}
           showPlayPause={showPlayPause}
           showStopControls={showStopControls}
+          showReplay={showReplay}
           showStopNumber={showStopNumber}
           markerStyle={markerStyle}
           showPlaybackRate={showPlaybackRate}

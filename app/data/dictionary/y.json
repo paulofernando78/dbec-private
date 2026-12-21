@@ -168,11 +168,7 @@
             "ptNote": "Frequentemente usado de forma negativa para descrever falta de julgamento independente."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "your all",
         "partOfSpeech": "noun phrase",
@@ -184,11 +180,7 @@
             "ptExample": "Dê o seu melhor na rodada final."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "your guess is as good as mine",
         "enDefinition": "I don't know any more about it than you do.",
@@ -200,11 +192,7 @@
             "ptExample": "Onde ele foi? Não sei mais do que você."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "yard",
         "phonetics": "/jɑːrd/",
@@ -467,11 +455,7 @@
             "ptNote": "O “th” final é surdo, como em “think”, não como em “this”."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "yet",
         "phonetics": "/jet/",
@@ -540,11 +524,7 @@
           }
         ],
         "seeAlso": ["yes", "nope"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "yell",
         "phonetics": "/jel/",
@@ -609,11 +589,7 @@
         ],
         "synonyms": ["child", "kid", "youth"],
         "seeAlso": ["teenager"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "yogurt",
         "partOfSpeech": "noun",

@@ -1283,11 +1283,7 @@
           "gasoline",
           "energy"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "from the get-go",
         "partOfSpeech": "idiom",
@@ -1299,11 +1295,7 @@
             "ptExample": "O projeto teve problemas desde o início."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "feedback",
         "partOfSpeech": "noun",
@@ -1316,11 +1308,7 @@
             "ptExample": "A professora me deu comentários úteis sobre minha redação."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "far from it",
         "partOfSpeech": "expression",
@@ -1332,11 +1320,7 @@
             "ptExample": "Você acha que estou irritado? Muito pelo contrário!"
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "fledgling",
         "partOfSpeech": "adjective",
@@ -1349,11 +1333,7 @@
             "ptExample": "A empresa nova e ainda em desenvolvimento precisa de mais investimento."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "face it",
         "enDefinition": "Accept a difficult reality.",
@@ -1485,11 +1465,7 @@
             "ptExample": "Primeiro o mais importante: vamos marcar a reunião."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "February",
         "phonetics": "/ˈfeb.ju.er.i/",
@@ -1537,11 +1513,7 @@
             "ptNote": "Os dias da semana são sempre escritos com maiúscula em inglês."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "face",
         "phonetics": "/feɪs/",
@@ -3230,11 +3202,7 @@
         ],
         "synonyms": ["run", "stream"],
         "seeAlso": ["river", "water"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "flower",
         "phonetics": "/ˈflaʊ.ɚ/",
@@ -4431,11 +4399,7 @@
         ],
         "antonyms": ["past"],
         "seeAlso": ["past", "present"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "fabric",
         "phonetics": "/ˈfæb.rɪk/",
@@ -5600,11 +5564,7 @@
           }
         ],
         "synonyms": ["moreover", "also", "besides"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "fedora",
         "partOfSpeech": "noun",
@@ -5951,11 +5911,7 @@
           "flaunt",
           "show off"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "fitted",
         "phonetics": "/ˈfɪt.ɪd/",
@@ -5980,11 +5936,7 @@
             "ptExample": "Ele afofou os travesseiros antes de arrumar a cama."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "fipple",
         "phonetics": "/ˈfɪp.əl/",
@@ -6081,11 +6033,7 @@
         "synonyms": [
           "rival friend"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "flake",
         "phonetics": "/fleɪk/",
@@ -6157,6 +6105,111 @@
           {
             "enNote": "The phrasal verb flake off means to come away in small, thin pieces.",
             "ptNote": "O phrasal verb flake off significa soltar-se em pedaços pequenos e finos."
+          }
+        ]
+      },
+      {
+        "word": "fire extinguisher",
+        "phonetics": "/ˈfaɪr ɪkˌstɪŋ.ɡwɪ.ʃɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal container with a chemical inside that is sprayed onto a fire to put it out",
+        "ptDefinition": "extintor de incêndio",
+        "examples": [
+          {
+            "enExample": "Grab the fire extinguisher and call the fire department.",
+            "ptExample": "Pegue o extintor de incêndio e chame os bombeiros."
+          },
+          {
+            "enExample": "They used a fire extinguisher to put out the kitchen fire.",
+            "ptExample": "Eles usaram um extintor de incêndio para apagar o fogo na cozinha."
+          }
+        ],
+        "synonyms": ["extinguisher"],
+        "seeAlso": ["fire", "smoke", "safety", "emergency"],
+        "notes": [
+          {
+            "enNote": "Fire extinguisher is often shortened to extinguisher.",
+            "ptNote": "Fire extinguisher costuma ser abreviado para extinguisher."
+          }
+        ]
+      },
+      {
+        "word": "funnel",
+        "phonetics": "/ˈfʌn.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with a wide top and a narrow tube, used for pouring liquids or powders into a small opening",
+        "ptDefinition": "funil",
+        "imgs": {
+          "src": "funnel.avif?v=1",
+          "alt": "A silver metal funnel with a wide cone, a narrow tube, and a small handle."
+        },
+        "examples": [
+          {
+            "enExample": "Use a funnel to pour the oil into the bottle.",
+            "ptExample": "Use um funil para colocar o óleo na garrafa."
+          },
+          {
+            "enExample": "She poured the flour through a funnel into the jar.",
+            "ptExample": "Ela despejou a farinha por um funil dentro do pote."
+          }
+        ],
+        "synonyms": [
+          "cone",
+          "tube"
+        ],
+        "seeAlso": [
+          "pour",
+          "bottle",
+          "liquid",
+          "tube"
+        ],
+        "notes": [
+          {
+            "enNote": "Funnel is also a verb: “They funneled water into the tank.”",
+            "ptNote": "Funnel também é um verbo: “Eles canalizaram a água para o tanque.”"
+          }
+        ]
+      },
+      {
+        "word": "funnel",
+        "phonetics": "/ˈfʌn.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move something through a funnel; to send money or resources in one direction",
+        "ptDefinition": "canalizar; passar por funil; direcionar",
+        "examples": [
+          {
+            "enExample": "They funneled water into the tank through a hose.",
+            "ptExample": "Eles canalizaram água para o tanque por uma mangueira."
+          }
+        ],
+        "synonyms": [
+          "channel",
+          "direct",
+          "pour"
+        ]
+      },
+      {
+        "word": "full of beans",
+        "partOfSpeech": "idiom",
+        "enDefinition": "full of energy and enthusiasm; lively and cheerful",
+        "ptDefinition": "cheio de energia; animado, agitado e cheio de vitalidade",
+        "examples": [
+          {
+            "enExample": "The children were full of beans after spending the morning at the park.",
+            "ptExample": "As crianças estavam cheias de energia depois de passar a manhã no parque."
+          },
+          {
+            "enExample": "Even though he’s in his seventies, my grandfather is still full of beans.",
+            "ptExample": "Embora esteja na casa dos setenta anos, meu avô ainda está cheio de energia."
+          }
+        ],
+        "synonyms": ["energetic", "lively", "cheerful", "full of life"],
+        "antonyms": ["tired", "exhausted", "listless", "run-down"],
+        "seeAlso": ["full of energy", "on the go", "in high spirits"],
+        "notes": [
+          {
+            "enNote": "Informal and especially common in British English. It usually describes someone who is lively and energetic, especially a child.",
+            "ptNote": "Informal e especialmente comum no inglês britânico. Normalmente descreve alguém animado e cheio de energia, sobretudo uma criança."
           }
         ]
       }
@@ -12925,123 +12978,6 @@
       { "word": "fylfots" },
       { "word": "fytte" },
       { "word": "fyttes" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "fire extinguisher",
-        "phonetics": "/ˈfaɪr ɪkˌstɪŋ.ɡwɪ.ʃɚ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a metal container with a chemical inside that is sprayed onto a fire to put it out",
-        "ptDefinition": "extintor de incêndio",
-        "examples": [
-          {
-            "enExample": "Grab the fire extinguisher and call the fire department.",
-            "ptExample": "Pegue o extintor de incêndio e chame os bombeiros."
-          },
-          {
-            "enExample": "They used a fire extinguisher to put out the kitchen fire.",
-            "ptExample": "Eles usaram um extintor de incêndio para apagar o fogo na cozinha."
-          }
-        ],
-        "synonyms": ["extinguisher"],
-        "seeAlso": ["fire", "smoke", "safety", "emergency"],
-        "notes": [
-          {
-            "enNote": "Fire extinguisher is often shortened to extinguisher.",
-            "ptNote": "Fire extinguisher costuma ser abreviado para extinguisher."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "funnel",
-        "phonetics": "/ˈfʌn.əl/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a tool with a wide top and a narrow tube, used for pouring liquids or powders into a small opening",
-        "ptDefinition": "funil",
-        "imgs": {
-          "src": "funnel.avif?v=1",
-          "alt": "A silver metal funnel with a wide cone, a narrow tube, and a small handle."
-        },
-        "examples": [
-          {
-            "enExample": "Use a funnel to pour the oil into the bottle.",
-            "ptExample": "Use um funil para colocar o óleo na garrafa."
-          },
-          {
-            "enExample": "She poured the flour through a funnel into the jar.",
-            "ptExample": "Ela despejou a farinha por um funil dentro do pote."
-          }
-        ],
-        "synonyms": [
-          "cone",
-          "tube"
-        ],
-        "seeAlso": [
-          "pour",
-          "bottle",
-          "liquid",
-          "tube"
-        ],
-        "notes": [
-          {
-            "enNote": "Funnel is also a verb: “They funneled water into the tank.”",
-            "ptNote": "Funnel também é um verbo: “Eles canalizaram a água para o tanque.”"
-          }
-        ]
-      },
-      {
-        "word": "funnel",
-        "phonetics": "/ˈfʌn.əl/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to move something through a funnel; to send money or resources in one direction",
-        "ptDefinition": "canalizar; passar por funil; direcionar",
-        "examples": [
-          {
-            "enExample": "They funneled water into the tank through a hose.",
-            "ptExample": "Eles canalizaram água para o tanque por uma mangueira."
-          }
-        ],
-        "synonyms": [
-          "channel",
-          "direct",
-          "pour"
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "full of beans",
-        "partOfSpeech": "idiom",
-        "enDefinition": "full of energy and enthusiasm; lively and cheerful",
-        "ptDefinition": "cheio de energia; animado, agitado e cheio de vitalidade",
-        "examples": [
-          {
-            "enExample": "The children were full of beans after spending the morning at the park.",
-            "ptExample": "As crianças estavam cheias de energia depois de passar a manhã no parque."
-          },
-          {
-            "enExample": "Even though he’s in his seventies, my grandfather is still full of beans.",
-            "ptExample": "Embora esteja na casa dos setenta anos, meu avô ainda está cheio de energia."
-          }
-        ],
-        "synonyms": ["energetic", "lively", "cheerful", "full of life"],
-        "antonyms": ["tired", "exhausted", "listless", "run-down"],
-        "seeAlso": ["full of energy", "on the go", "in high spirits"],
-        "notes": [
-          {
-            "enNote": "Informal and especially common in British English. It usually describes someone who is lively and energetic, especially a child.",
-            "ptNote": "Informal e especialmente comum no inglês britânico. Normalmente descreve alguém animado e cheio de energia, sobretudo uma criança."
-          }
-        ]
-      }
     ]
   }
 ]

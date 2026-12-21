@@ -5,6 +5,7 @@ import styles from "./Dictionary.module.css";
 import { Button } from "@/components/ui/Button";
 import { DictionaryWordCard } from "./DictionaryWordCard";
 import {
+  compareDictionaryPartOfSpeech,
   flattenDictionaryDefinitions,
   loadDictionaryLetter,
   type DictionaryDefinition,
@@ -67,6 +68,9 @@ export const Dictionary = () => {
             // startsWith next
             if (wa.startsWith(q) && !wb.startsWith(q)) return -1;
             if (wb.startsWith(q) && !wa.startsWith(q)) return 1;
+
+            // mesma palavra: noun, verb e depois as demais classes
+            if (wa === wb) return compareDictionaryPartOfSpeech(a, b);
 
             return 0;
           });

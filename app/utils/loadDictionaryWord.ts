@@ -24,6 +24,17 @@ export type DictionaryImage = {
 // `seeAlso`) ou a lista usada pelos verbetes que têm mais de uma imagem.
 export type DictionaryImages = DictionaryImage | DictionaryImage[];
 
+// `seeAlso` normalmente é só a lista de termos (string ou string[]). Também
+// aceita um objeto com os termos em `words` e uma galeria própria em `imgs`,
+// exibida logo abaixo da linha “see also”.
+export type DictionarySeeAlso =
+  | string
+  | string[]
+  | {
+      words?: string | string[];
+      imgs?: DictionaryImages;
+    };
+
 // Normaliza `imgs` para lista, já que o mesmo campo aparece nos dois formatos.
 export const dictionaryImages = (
   entry?: { imgs?: DictionaryImages } | null,
@@ -31,6 +42,31 @@ export const dictionaryImages = (
   const images = entry?.imgs;
   if (!images) return [];
   return Array.isArray(images) ? images.filter(Boolean) : [images];
+};
+
+export const dictionarySeeAlsoWords = (
+  entry?: Pick<DictionaryDefinition, "seeAlso"> | null,
+): string[] => {
+  const seeAlso = entry?.seeAlso;
+  if (!seeAlso) return [];
+
+  const words =
+    typeof seeAlso === "string" || Array.isArray(seeAlso)
+      ? seeAlso
+      : seeAlso.words;
+
+  if (Array.isArray(words)) return words.filter(Boolean);
+  return words ? [words] : [];
+};
+
+export const dictionarySeeAlsoImages = (
+  entry?: Pick<DictionaryDefinition, "seeAlso"> | null,
+): DictionaryImage[] => {
+  const seeAlso = entry?.seeAlso;
+  if (!seeAlso || typeof seeAlso === "string" || Array.isArray(seeAlso)) {
+    return [];
+  }
+  return dictionaryImages({ imgs: seeAlso.imgs });
 };
 
 export type DictionaryInflections = Partial<
@@ -74,10 +110,54 @@ export type DictionaryDefinition = {
   examples?: DictionaryExample[];
   synonyms?: string[] | string;
   antonyms?: string[] | string;
-  seeAlso?: string[] | string;
+  seeAlso?: DictionarySeeAlso;
   notes?: DictionaryNote[];
   imgs?: DictionaryImages;
 };
+
+// Ordem de exibição quando a mesma palavra tem mais de um verbete: substantivo,
+// verbo e depois as demais classes. Variações como “plural noun”, “phrasal
+// verb” ou “modal verb” contam pela classe principal.
+const dictionaryPartOfSpeechOrder = [
+  ["noun"],
+  ["verb", "verbs"],
+  ["adjective"],
+  ["adverb"],
+  ["pronoun"],
+  ["determiner"],
+  ["article"],
+  ["number"],
+  ["preposition"],
+  ["conjunction"],
+  ["interjection", "exclamation"],
+  ["prefix"],
+  ["abbreviation"],
+  ["phrase"],
+  ["expression"],
+  ["idiom"],
+  ["proverb"],
+];
+
+export const dictionaryPartOfSpeechRank = (partOfSpeech?: string): number => {
+  const tokens = (partOfSpeech ?? "")
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter(Boolean);
+
+  const rank = dictionaryPartOfSpeechOrder.findIndex((group) =>
+    group.some((term) => tokens.includes(term)),
+  );
+
+  return rank === -1 ? dictionaryPartOfSpeechOrder.length : rank;
+};
+
+export const compareDictionaryPartOfSpeech = (
+  a: Pick<DictionaryDefinition, "partOfSpeech">,
+  b: Pick<DictionaryDefinition, "partOfSpeech">,
+): number =>
+  dictionaryPartOfSpeechRank(a.partOfSpeech) -
+    dictionaryPartOfSpeechRank(b.partOfSpeech) ||
+  (a.partOfSpeech ?? "").localeCompare(b.partOfSpeech ?? "", "en");
 
 type DictionaryEntry = {
   source?: string;

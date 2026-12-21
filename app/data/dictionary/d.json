@@ -1553,11 +1553,7 @@
           }
         ],
         "ptDefinition": "doce de leite"
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "downsize",
         "partOfSpeech": "verb",
@@ -1570,11 +1566,7 @@
             "ptExample": "A empresa teve que reduzir o quadro de funcionários depois de perder o contrato."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "detail-oriented",
         "partOfSpeech": "adjective",
@@ -1587,11 +1579,7 @@
             "ptExample": "Ela é atenta aos detalhes e raramente deixa passar um erro."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "dash off",
         "partOfSpeech": "phrasal verb",
@@ -1603,11 +1591,7 @@
             "ptExample": "Vou escrever um e-mail rápido antes da ligação."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "downplay",
         "partOfSpeech": "verb",
@@ -1620,11 +1604,7 @@
             "ptExample": "A empresa minimizou a gravidade do recall."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "dip your toes into",
         "partOfSpeech": "idiom",
@@ -1636,11 +1616,7 @@
             "ptExample": "Estamos entrando com cautela no mercado europeu."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "down in the dumps",
         "enDefinition": "To feel sad; to be depressed.",
@@ -1736,11 +1712,7 @@
             "ptExample": "Passe no meu escritório quando tiver um minuto."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "December",
         "phonetics": "/dɪˈsem.bɚ/",
@@ -1787,11 +1759,7 @@
           "movie",
           "player"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "dad",
         "phonetics": "/dæd/",
@@ -4378,11 +4346,7 @@
             "ptNote": "Use “have difficulty” + forma -ing: “I had difficulty understanding him.”"
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "dig",
         "phonetics": "/dɪɡ/",
@@ -6896,11 +6860,7 @@
             "ptNote": "“dying” vem de “die”; “dyeing” significa tingir tecido ou cabelo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "dairy",
         "phonetics": "/ˈder.i/",
@@ -9226,11 +9186,7 @@
         "synonyms": ["energetic", "active"],
         "antonyms": ["static", "dull"],
         "seeAlso": ["energy"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "darts",
         "partOfSpeech": "noun",
@@ -9426,11 +9382,7 @@
             "ptNote": "O inglês mantém de em muitos nomes próprios emprestados, como de Souza e de la Cruz."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "daw",
         "phonetics": "/dɔː/",
@@ -9529,6 +9481,178 @@
           {
             "enExample": "She tried to stop doomscrolling late at night.",
             "ptExample": "Ela tentou parar de consumir notícias ruins tarde da noite."
+          }
+        ]
+      },
+      {
+        "word": "dollop",
+        "phonetics": "/ˈdɒl.əp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, soft, shapeless amount of something, especially food such as cream, sauce, or butter",
+        "ptDefinition": "uma pequena porção irregular e macia de algo, especialmente comida como creme, molho ou manteiga",
+        "imgs": {
+          "src": "dollop.avif?v=1",
+          "alt": "Four spoons holding a dollop each of jam, cream, butter, and ice cream."
+        },
+        "examples": [
+          {
+            "enExample": "She added a dollop of jam to her toast.",
+            "ptExample": "Ela colocou uma colherada de geleia na torrada.",
+            "img": {
+              "src": "dollop-jam.avif?v=1",
+              "alt": "A hand spooning a dollop of jam onto a slice of toast at a kitchen table."
+            }
+          }
+        ],
+        "synonyms": ["blob", "lump", "spoonful"],
+        "seeAlso": ["scoop", "spoonful", "dab"],
+        "notes": [
+          {
+            "enNote": "Dollop is informal and usually describes soft food served with a spoon, like cream, yogurt, or sauce.",
+            "ptNote": "Dollop é informal e normalmente descreve comida macia servida com colher, como creme, iogurte ou molho."
+          }
+        ]
+      },
+      {
+        "word": "dollop",
+        "phonetics": "/ˈdɒl.əp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put a small, soft amount of something onto food or into a dish",
+        "ptDefinition": "colocar uma pequena porção macia de algo sobre a comida ou dentro de um prato",
+        "examples": [
+          {
+            "enExample": "Dollop the yogurt on top of the fruit and serve.",
+            "ptExample": "Coloque o iogurte por cima da fruta e sirva."
+          },
+          {
+            "enExample": "He dolloped sour cream onto each baked potato.",
+            "ptExample": "Ele colocou creme azedo em cada batata assada."
+          }
+        ],
+        "synonyms": ["spoon", "spread"],
+        "seeAlso": ["scoop", "spoonful"]
+      },
+      {
+        "word": "dough",
+        "phonetics": "/doʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick, soft mixture of flour and water used to make bread, cakes, or pastry",
+        "ptDefinition": "massa (de pão, bolo, etc.)",
+        "imgs": {
+          "src": "dough.avif?v=1",
+          "alt": "A soft, pale mound of bread dough with folds and a dusting of flour."
+        },
+        "examples": [
+          {
+            "enExample": "She kneaded the dough until it was smooth.",
+            "ptExample": "Ela sovou a massa até ficar lisa."
+          },
+          {
+            "enExample": "Leave the dough to rise for an hour.",
+            "ptExample": "Deixe a massa descansar para crescer por uma hora."
+          }
+        ],
+        "synonyms": ["batter", "paste"],
+        "seeAlso": ["flour", "bread", "bake", "knead"],
+        "notes": [
+          {
+            "enNote": "“Dough” is uncountable: say “some dough”, not “a dough”. In informal English, dough also means money.",
+            "ptNote": "“Dough” é incontável: diga “some dough”, não “a dough”. No inglês informal, dough também significa dinheiro."
+          }
+        ]
+      },
+      {
+        "word": "dash",
+        "phonetics": "/dæʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small amount of something added quickly, especially a liquid; a short, quick run; the punctuation mark (—) used to separate parts of a sentence",
+        "ptDefinition": "pitada; um pouco de algo adicionado rapidamente, especialmente líquido; corrida rápida; travessão (—) usado para separar partes de uma frase",
+        "imgs": {
+          "src": "dash-sauce.avif?v=1",
+          "alt": "A bottle pouring a quick dash of dark sauce into a frying pan."
+        },
+        "examples": [
+          {
+            "enExample": "Add a dash of soy sauce to the vegetables.",
+            "ptExample": "Adicione um pouco de molho de soja aos legumes."
+          },
+          {
+            "enExample": "He put a dash of milk in his coffee.",
+            "ptExample": "Ele colocou um pouco de leite no café."
+          },
+          {
+            "enExample": "He made a quick dash for the bus.",
+            "ptExample": "Ele deu uma corrida rápida para pegar o ônibus."
+          },
+          {
+            "enExample": "Use a dash, not a hyphen, to separate these two ideas.",
+            "ptExample": "Use um travessão, não um hífen, para separar estas duas ideias."
+          }
+        ],
+        "synonyms": ["splash", "drop", "touch", "sprint"],
+        "seeAlso": ["pour", "sauce", "run", "punctuation"],
+        "notes": [
+          {
+            "enNote": "A dash (—) is longer than a hyphen (-).",
+            "ptNote": "Um travessão (—) é mais longo que um hífen (-)."
+          }
+        ]
+      },
+      {
+        "word": "drop",
+        "phonetics": "/drɑːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round amount of liquid",
+        "ptDefinition": "gota; pequena quantidade redonda de líquido",
+        "imgs": {
+          "src": "drop-sauce.avif?v=1",
+          "alt": "A bottle pouring dark sauce, with a single drop falling toward a small pool below."
+        },
+        "examples": [
+          {
+            "enExample": "A drop of rain landed on the window.",
+            "ptExample": "Uma gota de chuva caiu na janela."
+          },
+          {
+            "enExample": "He added a few drops of lemon to the tea.",
+            "ptExample": "Ele adicionou algumas gotas de limão ao chá."
+          }
+        ],
+        "synonyms": ["droplet", "bead", "dash"],
+        "seeAlso": ["drip", "trickle", "liquid", "rain"],
+        "notes": [
+          {
+            "enNote": "Drop is also a verb meaning to let something fall.",
+            "ptNote": "Drop também é um verbo que significa deixar algo cair."
+          }
+        ]
+      },
+      {
+        "word": "dash",
+        "phonetics": "/dæʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to run somewhere quickly and suddenly; to hit something with force, or to destroy someone’s hopes",
+        "ptDefinition": "correr rapidamente; arremessar com força; destruir as esperanças de alguém",
+        "examples": [
+          {
+            "enExample": "She dashed to the station to catch the train.",
+            "ptExample": "Ela correu para a estação para pegar o trem."
+          },
+          {
+            "enExample": "He dashed the cup against the wall.",
+            "ptExample": "Ele arremessou a xícara contra a parede."
+          },
+          {
+            "enExample": "The injury dashed her hopes of playing in the final.",
+            "ptExample": "A lesão destruiu as esperanças dela de jogar na final."
+          }
+        ],
+        "synonyms": ["rush", "sprint", "smash"],
+        "seeAlso": ["run", "hurry", "smash", "hope"],
+        "notes": [
+          {
+            "enNote": "Dash is also a noun: a small amount, a short run, or the punctuation mark (—).",
+            "ptNote": "Dash também é um substantivo: uma pitada, uma corrida rápida ou o travessão (—)."
           }
         ]
       }
@@ -19439,194 +19563,6 @@
       { "word": "dysuric" },
       { "word": "dyvour" },
       { "word": "dyvours" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "dollop",
-        "phonetics": "/ˈdɒl.əp/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a small, soft, shapeless amount of something, especially food such as cream, sauce, or butter",
-        "ptDefinition": "uma pequena porção irregular e macia de algo, especialmente comida como creme, molho ou manteiga",
-        "imgs": {
-          "src": "dollop.avif?v=1",
-          "alt": "Four spoons holding a dollop each of jam, cream, butter, and ice cream."
-        },
-        "examples": [
-          {
-            "enExample": "She added a dollop of jam to her toast.",
-            "ptExample": "Ela colocou uma colherada de geleia na torrada.",
-            "img": {
-              "src": "dollop-jam.avif?v=1",
-              "alt": "A hand spooning a dollop of jam onto a slice of toast at a kitchen table."
-            }
-          }
-        ],
-        "synonyms": ["blob", "lump", "spoonful"],
-        "seeAlso": ["scoop", "spoonful", "dab"],
-        "notes": [
-          {
-            "enNote": "Dollop is informal and usually describes soft food served with a spoon, like cream, yogurt, or sauce.",
-            "ptNote": "Dollop é informal e normalmente descreve comida macia servida com colher, como creme, iogurte ou molho."
-          }
-        ]
-      },
-      {
-        "word": "dollop",
-        "phonetics": "/ˈdɒl.əp/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to put a small, soft amount of something onto food or into a dish",
-        "ptDefinition": "colocar uma pequena porção macia de algo sobre a comida ou dentro de um prato",
-        "examples": [
-          {
-            "enExample": "Dollop the yogurt on top of the fruit and serve.",
-            "ptExample": "Coloque o iogurte por cima da fruta e sirva."
-          },
-          {
-            "enExample": "He dolloped sour cream onto each baked potato.",
-            "ptExample": "Ele colocou creme azedo em cada batata assada."
-          }
-        ],
-        "synonyms": ["spoon", "spread"],
-        "seeAlso": ["scoop", "spoonful"]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "dough",
-        "phonetics": "/doʊ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a thick, soft mixture of flour and water used to make bread, cakes, or pastry",
-        "ptDefinition": "massa (de pão, bolo, etc.)",
-        "imgs": {
-          "src": "dough.avif?v=1",
-          "alt": "A soft, pale mound of bread dough with folds and a dusting of flour."
-        },
-        "examples": [
-          {
-            "enExample": "She kneaded the dough until it was smooth.",
-            "ptExample": "Ela sovou a massa até ficar lisa."
-          },
-          {
-            "enExample": "Leave the dough to rise for an hour.",
-            "ptExample": "Deixe a massa descansar para crescer por uma hora."
-          }
-        ],
-        "synonyms": ["batter", "paste"],
-        "seeAlso": ["flour", "bread", "bake", "knead"],
-        "notes": [
-          {
-            "enNote": "“Dough” is uncountable: say “some dough”, not “a dough”. In informal English, dough also means money.",
-            "ptNote": "“Dough” é incontável: diga “some dough”, não “a dough”. No inglês informal, dough também significa dinheiro."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "dash",
-        "phonetics": "/dæʃ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a small amount of something added quickly, especially a liquid; a short, quick run; the punctuation mark (—) used to separate parts of a sentence",
-        "ptDefinition": "pitada; um pouco de algo adicionado rapidamente, especialmente líquido; corrida rápida; travessão (—) usado para separar partes de uma frase",
-        "imgs": {
-          "src": "dash-sauce.avif?v=1",
-          "alt": "A bottle pouring a quick dash of dark sauce into a frying pan."
-        },
-        "examples": [
-          {
-            "enExample": "Add a dash of soy sauce to the vegetables.",
-            "ptExample": "Adicione um pouco de molho de soja aos legumes."
-          },
-          {
-            "enExample": "He put a dash of milk in his coffee.",
-            "ptExample": "Ele colocou um pouco de leite no café."
-          },
-          {
-            "enExample": "He made a quick dash for the bus.",
-            "ptExample": "Ele deu uma corrida rápida para pegar o ônibus."
-          },
-          {
-            "enExample": "Use a dash, not a hyphen, to separate these two ideas.",
-            "ptExample": "Use um travessão, não um hífen, para separar estas duas ideias."
-          }
-        ],
-        "synonyms": ["splash", "drop", "touch", "sprint"],
-        "seeAlso": ["pour", "sauce", "run", "punctuation"],
-        "notes": [
-          {
-            "enNote": "A dash (—) is longer than a hyphen (-).",
-            "ptNote": "Um travessão (—) é mais longo que um hífen (-)."
-          }
-        ]
-      },
-      {
-        "word": "drop",
-        "phonetics": "/drɑːp/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a small round amount of liquid",
-        "ptDefinition": "gota; pequena quantidade redonda de líquido",
-        "imgs": {
-          "src": "drop-sauce.avif?v=1",
-          "alt": "A bottle pouring dark sauce, with a single drop falling toward a small pool below."
-        },
-        "examples": [
-          {
-            "enExample": "A drop of rain landed on the window.",
-            "ptExample": "Uma gota de chuva caiu na janela."
-          },
-          {
-            "enExample": "He added a few drops of lemon to the tea.",
-            "ptExample": "Ele adicionou algumas gotas de limão ao chá."
-          }
-        ],
-        "synonyms": ["droplet", "bead", "dash"],
-        "seeAlso": ["drip", "trickle", "liquid", "rain"],
-        "notes": [
-          {
-            "enNote": "Drop is also a verb meaning to let something fall.",
-            "ptNote": "Drop também é um verbo que significa deixar algo cair."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "dash",
-        "phonetics": "/dæʃ/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to run somewhere quickly and suddenly; to hit something with force, or to destroy someone’s hopes",
-        "ptDefinition": "correr rapidamente; arremessar com força; destruir as esperanças de alguém",
-        "examples": [
-          {
-            "enExample": "She dashed to the station to catch the train.",
-            "ptExample": "Ela correu para a estação para pegar o trem."
-          },
-          {
-            "enExample": "He dashed the cup against the wall.",
-            "ptExample": "Ele arremessou a xícara contra a parede."
-          },
-          {
-            "enExample": "The injury dashed her hopes of playing in the final.",
-            "ptExample": "A lesão destruiu as esperanças dela de jogar na final."
-          }
-        ],
-        "synonyms": ["rush", "sprint", "smash"],
-        "seeAlso": ["run", "hurry", "smash", "hope"],
-        "notes": [
-          {
-            "enNote": "Dash is also a noun: a small amount, a short run, or the punctuation mark (—).",
-            "ptNote": "Dash também é um substantivo: uma pitada, uma corrida rápida ou o travessão (—)."
-          }
-        ]
-      }
     ]
   }
 ]

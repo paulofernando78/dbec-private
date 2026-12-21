@@ -399,11 +399,7 @@
             "alt": "A mosquito quickly evading a hand trying to swat it."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "push the envelope",
         "partOfSpeech": "idiom",
@@ -873,11 +869,7 @@
           "inspire",
           "provoke"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "entry-level position",
         "partOfSpeech": "noun phrase",
@@ -901,11 +893,7 @@
             "ptExample": "Ela provou sua capacidade administrando equipes pequenas primeiro."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "easier said than done",
         "enDefinition": "More difficult than you think.",
@@ -917,11 +905,7 @@
             "ptExample": "Economizar dinheiro é mais fácil falar do que fazer."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "each",
         "phonetics": "/iːtʃ/",
@@ -2767,11 +2751,7 @@
         ],
         "antonyms": ["exit"],
         "seeAlso": ["enter", "exit", "door"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "entry",
         "phonetics": "/ˈen.tri/",
@@ -4250,11 +4230,7 @@
           }
         ],
         "seeAlso": ["ear", "face"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "empty",
         "phonetics": "/ˈemp.ti/",
@@ -4296,11 +4272,7 @@
         "antonyms": [
           "full"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "eager",
         "phonetics": "/ˈiː.ɡɚ/",
@@ -6132,11 +6104,7 @@
           }
         ],
         "seeAlso": ["extreme", "radical"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "eardrum",
         "partOfSpeech": "noun",
@@ -6557,11 +6525,7 @@
           "letter",
           "alphabet"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "ex",
         "phonetics": "/eks/",
@@ -6616,11 +6580,7 @@
           "competitive gaming",
           "electronic sports"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "equid",
         "phonetics": "/ˈek.wɪd/",
@@ -6654,7 +6614,71 @@
             "ptNote": "Equídeo é a palavra geral para qualquer membro da família Equidae, enquanto equino costuma se referir especificamente aos cavalos ou a tudo o que se relaciona com eles."
           }
         ]
-      }
+      },
+      {
+        "word": "egg on your face",
+        "partOfSpeech": "idiom",
+        "enDefinition": "to be embarrassed or made to look foolish because of a mistake, failure, or badly judged action",
+        "ptDefinition": "pagar mico; ficar em uma situação vergonhosa ou parecer tolo por causa de um erro, fracasso ou atitude mal avaliada",
+        "examples": [
+          {
+            "enExample": "If you make another wrong prediction, you’ll have egg on your face.",
+            "ptExample": "Se você fizer outra previsão errada, vai pagar mico."
+          },
+          {
+            "enExample": "The company had egg on its face after the ad campaign offended customers.",
+            "ptExample": "A empresa pagou mico depois que a campanha publicitária ofendeu os clientes."
+          }
+        ],
+        "synonyms": ["be embarrassed", "lose face", "look foolish", "be humiliated"],
+        "antonyms": ["save face", "look good", "be vindicated"],
+        "seeAlso": ["lose face", "be caught out", "humiliation"],
+        "notes": [
+          {
+            "enNote": "Usually used in the patterns “have egg on your face” or “be left with egg on your face”.",
+            "ptNote": "Normalmente usado nas estruturas “have egg on your face” ou “be left with egg on your face”. Em português do Brasil, “pagar mico” é um equivalente informal comum."
+          }
+        ]
+      },
+      {
+          "word": "ethanol",
+          "phonetics": "/ˈiː.θə.nɑːl/",
+          "partOfSpeech": "noun",
+          "enDefinition": "A colourless alcohol produced by fermentation; the main psychoactive ingredient in alcoholic drinks.",
+          "ptDefinition": "Etanol; álcool incolor produzido por fermentação; o principal ingrediente psicoativo das bebidas alcoólicas.",
+          "examples": [
+            {
+              "enExample": "Ethanol is present in all alcoholic beverages.",
+              "ptExample": "O etanol está presente em todas as bebidas alcoólicas."
+            },
+            {
+              "enExample": "The more ethanol a drink contains, the greater the potential for a hangover.",
+              "ptExample": "Quanto mais etanol uma bebida contém, maior o potencial de ressaca."
+            }
+          ],
+          "synonyms": [
+            "ethyl alcohol",
+            "alcohol"
+          ],
+          "seeAlso": [
+            "alcohol",
+            "fermentation",
+            "methanol",
+            "hangover"
+          ],
+          "notes": [
+            {
+              "enNote": "In everyday English people usually say alcohol rather than ethanol. In chemistry and public health, ethanol is the precise name for the molecule.",
+              "ptNote": "No inglês cotidiano, as pessoas costumam dizer alcohol em vez de ethanol. Em química e saúde pública, ethanol é o nome preciso da molécula."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "ethanol.avif",
+              "alt": "A bottle of spirits beside the chemical structure of ethanol."
+            }
+          ]
+        }
     ]
   },
   {
@@ -13529,35 +13553,6 @@
       { "word": "eyries" },
       { "word": "eyrir" },
       { "word": "eyry" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "egg on your face",
-        "partOfSpeech": "idiom",
-        "enDefinition": "to be embarrassed or made to look foolish because of a mistake, failure, or badly judged action",
-        "ptDefinition": "pagar mico; ficar em uma situação vergonhosa ou parecer tolo por causa de um erro, fracasso ou atitude mal avaliada",
-        "examples": [
-          {
-            "enExample": "If you make another wrong prediction, you’ll have egg on your face.",
-            "ptExample": "Se você fizer outra previsão errada, vai pagar mico."
-          },
-          {
-            "enExample": "The company had egg on its face after the ad campaign offended customers.",
-            "ptExample": "A empresa pagou mico depois que a campanha publicitária ofendeu os clientes."
-          }
-        ],
-        "synonyms": ["be embarrassed", "lose face", "look foolish", "be humiliated"],
-        "antonyms": ["save face", "look good", "be vindicated"],
-        "seeAlso": ["lose face", "be caught out", "humiliation"],
-        "notes": [
-          {
-            "enNote": "Usually used in the patterns “have egg on your face” or “be left with egg on your face”.",
-            "ptNote": "Normalmente usado nas estruturas “have egg on your face” ou “be left with egg on your face”. Em português do Brasil, “pagar mico” é um equivalente informal comum."
-          }
-        ]
-      }
     ]
   }
 ]

@@ -67,6 +67,8 @@ type RadioProps = {
   onWrongOption?: (optionIndex: number) => void;
   /** Conteúdo mostrado quando a pergunta está resolvida (ex.: Continue). */
   solvedContent?: ReactNode;
+  /** Conteúdo mostrado quando a pergunta ainda não foi resolvida (ex.: Rewatch e Skip). */
+  unsolvedContent?: ReactNode;
 };
 
 const plainText = (question: RadioQuestion | undefined, index: number) => {
@@ -97,6 +99,7 @@ const RadioComponent = ({
   onCorrect,
   onWrongOption,
   solvedContent,
+  unsolvedContent,
 }: RadioProps) => {
   const sourceQuestions = Array.isArray(exercise.questions)
     ? exercise.questions
@@ -363,9 +366,12 @@ const RadioComponent = ({
                     .filter(Boolean)
                     .join(" ")}
                 >
+                  {/* `self-start` mantém o selo alinhado ao topo da alternativa.
+                      Com `items-center`, alternativas de 1, 2 ou 3 linhas
+                      deixariam o A/B/C em alturas diferentes entre si. */}
                   <span
                     className={[
-                      "grid size-9 shrink-0 place-items-center rounded-full border text-sm font-black [--button-icon:currentColor]",
+                      "grid size-9 shrink-0 self-start place-items-center rounded-full border text-sm font-black [--button-icon:currentColor]",
                       isCorrectChoice
                         ? "border-transparent bg-white text-green-700"
                         : isWrongChoice
@@ -383,7 +389,9 @@ const RadioComponent = ({
                       LETTERS[optionIndex] ?? optionIndex + 1
                     )}
                   </span>
-                  <span className="min-w-0 flex-1">{option.option}</span>
+                  <span className="min-w-0 flex-1 leading-6">
+                    {option.option}
+                  </span>
                 </Button>
               );
             })}
@@ -398,6 +406,8 @@ const RadioComponent = ({
                 (solvedContent ?? (
                   <span className="text-green-700">Correct!</span>
                 ))
+              ) : unsolvedContent != null ? (
+                unsolvedContent
               ) : currentWrong.length > 0 ? (
                 <span className="text-red-600">Try again.</span>
               ) : null}

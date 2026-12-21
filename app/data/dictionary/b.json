@@ -1920,11 +1920,7 @@
           }
         ],
         "seeAlso": ["Brazilian", "Brasília", "South America"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "BBA",
         "partOfSpeech": "abbreviation",
@@ -1937,11 +1933,7 @@
             "ptExample": "Ela obteve um bacharelado em Administração antes de abrir a própria empresa."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bark orders",
         "partOfSpeech": "verb phrase",
@@ -1953,11 +1945,7 @@
             "ptExample": "O gerente deu ordens aos berros para a equipe nova a manhã toda."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bad call",
         "partOfSpeech": "noun phrase",
@@ -2005,11 +1993,7 @@
             "ptExample": "O tamanho do universo pode deixar sua mente perplexa."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "business model",
         "partOfSpeech": "noun phrase",
@@ -2021,11 +2005,7 @@
             "ptExample": "O modelo de negócios deles depende de assinaturas."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "branch out",
         "partOfSpeech": "phrasal verb",
@@ -2037,11 +2017,7 @@
             "ptExample": "A padaria decidiu expandir para o ramo de catering."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "basket case",
         "enDefinition": "Someone or something in a useless or hopeless condition.",
@@ -2221,11 +2197,7 @@
             "ptExample": "É difícil entrar na indústria da moda."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "baby",
         "phonetics": "/ˈbeɪ.bi/",
@@ -4080,11 +4052,7 @@
         "synonyms": ["dark", "jet-black", "ebony"],
         "antonyms": ["white"],
         "seeAlso": ["white", "dark", "color"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "blade",
         "phonetics": "/bleɪd/",
@@ -6031,11 +5999,7 @@
             "ptNote": "É informal. “Bye-bye” é usado com crianças ou em um tom amigável e brincalhão."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "backdrop",
         "phonetics": "/ˈbæk.drɑːp/",
@@ -7278,11 +7242,7 @@
             "ptNote": "“Butter” é incontável: diga “some butter”, não “a butter”."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "backpack",
         "partOfSpeech": "noun",
@@ -7847,11 +7807,7 @@
         ],
         "synonyms": ["fathered", "sired"],
         "seeAlso": ["beget", "begotten"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bid",
         "phonetics": "/bɪd/",
@@ -7896,11 +7852,7 @@
             "ptNote": "Neste sentido, o passado geralmente é “bade”, como em “she bade us goodbye”. No sentido de leilão, o passado continua “bid”."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bedspread",
         "phonetics": "/ˈbed.spred/",
@@ -7913,11 +7865,7 @@
             "ptExample": "Ela estendeu uma colcha limpa sobre a cama."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bridge",
         "phonetics": "/brɪdʒ/",
@@ -7942,11 +7890,7 @@
             "ptNote": "O padrão comum é bridge the gap, que significa reduzir a diferença entre duas pessoas, grupos ou ideias."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "bacon",
         "phonetics": "/ˈbeɪ.kən/",
@@ -8057,6 +8001,118 @@
           }
         ],
         "synonyms": ["close friendship"]
+      },
+      {
+        "word": "bed",
+        "phonetics": "/bed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of furniture with a mattress and covers where you sleep",
+        "ptDefinition": "cama; móvel com colchão e cobertas onde se dorme",
+        "imgs": {
+          "src": "bed.avif?v=1",
+          "alt": "A wooden bed made with white pillows and a blue plaid blanket."
+        },
+        "examples": [
+          {
+            "enExample": "Eric wakes up in bed when the alarm clock rings.",
+            "ptExample": "Eric acorda na cama quando o despertador toca."
+          },
+          {
+            "enExample": "She makes the bed every morning.",
+            "ptExample": "Ela arruma a cama todas as manhãs."
+          }
+        ],
+        "synonyms": ["cot", "bunk"],
+        "imgs": [
+          {
+            "src": "bed.avif",
+            "alt": "a wooden bed with two pillows and a blanket"
+          }
+        ]
+      },
+      {
+        "word": "bask",
+        "phonetics": "/bæsk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to lie or sit somewhere warm, especially in the sun, and enjoy the heat",
+        "ptDefinition": "ficar deitado ou sentado no calor, especialmente ao sol, aproveitando-o",
+        "examples": [
+          {
+            "enExample": "The cat basks on the warm windowsill all afternoon.",
+            "ptExample": "O gato fica ao sol no parapeito quente a tarde toda.",
+            "img": {
+              "src": "bask-cat-windowsill.avif",
+              "alt": "An orange cat basking in the sun on a windowsill."
+            }
+          }
+        ],
+        "synonyms": ["sunbathe", "soak up the sun", "lie in the sun"],
+        "antonyms": ["freeze", "shiver"],
+        "seeAlso": ["sunbathe", "sun", "warmth", "lounge"],
+        "notes": [
+          {
+            "enNote": "Bask is usually followed by “in”: bask in the sun, bask in the warmth. It can also be figurative: bask in the glow of success.",
+            "ptNote": "Bask normalmente vem seguido de “in”: bask in the sun, bask in the warmth. Também pode ser figurado: bask in the glow of success."
+          }
+        ]
+      },
+      {
+        "word": "blob",
+        "phonetics": "/blɑːb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round mass of a thick liquid or soft substance",
+        "ptDefinition": "pingo grosso; gota; massa pequena e arredondada de líquido grosso ou substância mole",
+        "imgs": {
+          "src": "blob-paint.avif?v=1",
+          "alt": "A glossy pink blob of paint with rounded, uneven edges."
+        },
+        "examples": [
+          {
+            "enExample": "A blob of paint fell onto the floor.",
+            "ptExample": "Uma gota grossa de tinta caiu no chão."
+          },
+          {
+            "enExample": "She wiped a blob of jam off the table.",
+            "ptExample": "Ela limpou uma porção de geleia da mesa."
+          }
+        ],
+        "synonyms": ["drop", "dollop", "lump"],
+        "seeAlso": ["paint", "jam", "drop", "dollop"],
+        "notes": [
+          {
+            "enNote": "A blob is usually thicker and less regular than a drop.",
+            "ptNote": "Um blob geralmente é mais grosso e menos regular que uma gota."
+          }
+        ]
+      },
+      {
+        "word": "burner",
+        "phonetics": "/ˈbɝː.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a stove or cooker that produces the flame or heat used for cooking",
+        "ptDefinition": "boca do fogão; queimador",
+        "imgs": {
+          "src": "burner.avif?v=1",
+          "alt": "A metal gas stove burner with four prongs around a circular ring."
+        },
+        "examples": [
+          {
+            "enExample": "Put the pot on the front burner and turn the heat to low.",
+            "ptExample": "Coloque a panela na boca da frente do fogão e abaixe o fogo."
+          },
+          {
+            "enExample": "One burner on the stove is not working.",
+            "ptExample": "Uma das bocas do fogão não está funcionando."
+          }
+        ],
+        "synonyms": ["ring", "heater", "element"],
+        "seeAlso": ["stove", "cooker", "gas", "flame"],
+        "notes": [
+          {
+            "enNote": "A burner can also be the part of a furnace or water heater where fuel is burned.",
+            "ptNote": "Um burner também pode ser a parte de um aquecedor ou caldeira onde o combustível é queimado."
+          }
+        ]
       }
     ]
   },
@@ -17341,134 +17397,6 @@
       { "word": "byzant" },
       { "word": "byzantine" },
       { "word": "byzants" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "bed",
-        "phonetics": "/bed/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a piece of furniture with a mattress and covers where you sleep",
-        "ptDefinition": "cama; móvel com colchão e cobertas onde se dorme",
-        "imgs": {
-          "src": "bed.avif?v=1",
-          "alt": "A wooden bed made with white pillows and a blue plaid blanket."
-        },
-        "examples": [
-          {
-            "enExample": "Eric wakes up in bed when the alarm clock rings.",
-            "ptExample": "Eric acorda na cama quando o despertador toca."
-          },
-          {
-            "enExample": "She makes the bed every morning.",
-            "ptExample": "Ela arruma a cama todas as manhãs."
-          }
-        ],
-        "synonyms": ["cot", "bunk"],
-        "imgs": [
-          {
-            "src": "bed.avif",
-            "alt": "a wooden bed with two pillows and a blanket"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "bask",
-        "phonetics": "/bæsk/",
-        "partOfSpeech": "verb",
-        "enDefinition": "to lie or sit somewhere warm, especially in the sun, and enjoy the heat",
-        "ptDefinition": "ficar deitado ou sentado no calor, especialmente ao sol, aproveitando-o",
-        "examples": [
-          {
-            "enExample": "The cat basks on the warm windowsill all afternoon.",
-            "ptExample": "O gato fica ao sol no parapeito quente a tarde toda.",
-            "img": {
-              "src": "bask-cat-windowsill.avif",
-              "alt": "An orange cat basking in the sun on a windowsill."
-            }
-          }
-        ],
-        "synonyms": ["sunbathe", "soak up the sun", "lie in the sun"],
-        "antonyms": ["freeze", "shiver"],
-        "seeAlso": ["sunbathe", "sun", "warmth", "lounge"],
-        "notes": [
-          {
-            "enNote": "Bask is usually followed by “in”: bask in the sun, bask in the warmth. It can also be figurative: bask in the glow of success.",
-            "ptNote": "Bask normalmente vem seguido de “in”: bask in the sun, bask in the warmth. Também pode ser figurado: bask in the glow of success."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "blob",
-        "phonetics": "/blɑːb/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a small round mass of a thick liquid or soft substance",
-        "ptDefinition": "pingo grosso; gota; massa pequena e arredondada de líquido grosso ou substância mole",
-        "imgs": {
-          "src": "blob-paint.avif?v=1",
-          "alt": "A glossy pink blob of paint with rounded, uneven edges."
-        },
-        "examples": [
-          {
-            "enExample": "A blob of paint fell onto the floor.",
-            "ptExample": "Uma gota grossa de tinta caiu no chão."
-          },
-          {
-            "enExample": "She wiped a blob of jam off the table.",
-            "ptExample": "Ela limpou uma porção de geleia da mesa."
-          }
-        ],
-        "synonyms": ["drop", "dollop", "lump"],
-        "seeAlso": ["paint", "jam", "drop", "dollop"],
-        "notes": [
-          {
-            "enNote": "A blob is usually thicker and less regular than a drop.",
-            "ptNote": "Um blob geralmente é mais grosso e menos regular que uma gota."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "burner",
-        "phonetics": "/ˈbɝː.nɚ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "the part of a stove or cooker that produces the flame or heat used for cooking",
-        "ptDefinition": "boca do fogão; queimador",
-        "imgs": {
-          "src": "burner.avif?v=1",
-          "alt": "A metal gas stove burner with four prongs around a circular ring."
-        },
-        "examples": [
-          {
-            "enExample": "Put the pot on the front burner and turn the heat to low.",
-            "ptExample": "Coloque a panela na boca da frente do fogão e abaixe o fogo."
-          },
-          {
-            "enExample": "One burner on the stove is not working.",
-            "ptExample": "Uma das bocas do fogão não está funcionando."
-          }
-        ],
-        "synonyms": ["ring", "heater", "element"],
-        "seeAlso": ["stove", "cooker", "gas", "flame"],
-        "notes": [
-          {
-            "enNote": "A burner can also be the part of a furnace or water heater where fuel is burned.",
-            "ptNote": "Um burner também pode ser a parte de um aquecedor ou caldeira onde o combustível é queimado."
-          }
-        ]
-      }
     ]
   }
 ]

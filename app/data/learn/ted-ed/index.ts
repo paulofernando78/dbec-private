@@ -15,6 +15,7 @@ import { theAccidentalMainstay } from "./the-accidental-mainstay";
 import { theSilentRaceToTheBrain } from "./the-silent-race-to-the-brain";
 import { howDidPepperEndUpOnEveryDinnerTable } from "./how-did-pepper-end-up-on-every-dinner-table";
 import { thePhysicsOfMagnets } from "./the-physics-of-magnets";
+import { howDoesAlcoholCauseHangovers } from "./how-does-alcohol-cause-hangovers";
 
 export const authenticContentsTedEdRoutes = {
   // ...
@@ -40,4 +41,6 @@ export const authenticContentsTedEdRoutes = {
     howDidPepperEndUpOnEveryDinnerTable,
   // Sep 24, 2026
   "the-physics-of-magnets": thePhysicsOfMagnets,
+  // Jul 5, 2022
+  "how-does-alcohol-cause-hangovers": howDoesAlcoholCauseHangovers,
 };

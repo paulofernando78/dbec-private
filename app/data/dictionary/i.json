@@ -843,11 +843,7 @@
             "ptExample": "Se perdermos este ônibus, não será o fim do mundo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "in the black",
         "partOfSpeech": "idiom",
@@ -859,11 +855,7 @@
             "ptExample": "A empresa finalmente está dando lucro."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "interpersonal skills",
         "partOfSpeech": "noun phrase",
@@ -875,11 +867,7 @@
             "ptExample": "O cargo exige fortes habilidades interpessoais."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "immediate supervisor",
         "partOfSpeech": "noun phrase",
@@ -891,11 +879,7 @@
             "ptExample": "Comunique o problema ao seu supervisor direto."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "issues",
         "partOfSpeech": "noun",
@@ -908,11 +892,7 @@
             "ptExample": "Precisamos discutir vários problemas antes de sexta-feira."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "infighting",
         "partOfSpeech": "noun",
@@ -925,11 +905,7 @@
             "ptExample": "As brigas internas estão prejudicando o desempenho da equipe."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "iron out",
         "partOfSpeech": "phrasal verb",
@@ -941,11 +917,7 @@
             "ptExample": "Ainda precisamos acertar os detalhes do contrato."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "if worst comes to worst",
         "enDefinition": "In the worst case; if absolutely necessary.",
@@ -1089,11 +1061,7 @@
             "ptExample": "Ela estava de bom humor depois da boa notícia."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "I'll say",
         "enDefinition": "Yes, definitely!",
@@ -1105,11 +1073,7 @@
             "ptExample": "O filme era bom? Com certeza!"
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "I",
         "phonetics": "/aɪ/",
@@ -1162,11 +1126,7 @@
             "ptNote": "O inglês americano costuma escrever Internet com I maiúsculo, enquanto o português escreve internet em minúscula."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "ice",
         "phonetics": "/aɪs/",
@@ -3164,11 +3124,7 @@
             "ptExample": "A porta se fechou sozinha quando o vento soprou."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "icon",
         "phonetics": "/ˈaɪ.kɑːn/",
@@ -5220,11 +5176,7 @@
         "synonyms": ["loneliness", "separation"],
         "antonyms": ["company"],
         "seeAlso": ["isolate"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "iguana",
         "partOfSpeech": "noun",
@@ -5272,11 +5224,7 @@
           "flower",
           "bulb"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "idol",
         "phonetics": "/ˈaɪ.dəl/",
@@ -5315,6 +5263,31 @@
         "synonyms": [
           "content creator",
           "digital influencer"
+        ]
+      },
+      {
+        "word": "in a pickle",
+        "partOfSpeech": "idiom",
+        "enDefinition": "in a difficult or unpleasant situation, especially one that is hard to get out of",
+        "ptDefinition": "em apuros; em uma situação difícil ou complicada, especialmente da qual é difícil sair",
+        "examples": [
+          {
+            "enExample": "I’m in a pickle because my car broke down and I have an important meeting in an hour.",
+            "ptExample": "Estou em apuros porque meu carro quebrou e tenho uma reunião importante daqui a uma hora."
+          },
+          {
+            "enExample": "The company was in a pickle after losing its biggest client.",
+            "ptExample": "A empresa ficou em apuros depois de perder seu maior cliente."
+          }
+        ],
+        "synonyms": ["in trouble", "in a bind", "in a jam", "in hot water"],
+        "antonyms": ["out of trouble", "in a good position"],
+        "seeAlso": ["in hot water", "in deep trouble"],
+        "notes": [
+          {
+            "enNote": "Informal and common in everyday conversation. It usually describes an awkward or inconvenient problem rather than a truly disastrous one.",
+            "ptNote": "Informal e comum em conversas do dia a dia. Normalmente descreve um problema embaraçoso ou inconveniente, e não necessariamente um desastre."
+          }
         ]
       }
     ]
@@ -11763,35 +11736,6 @@
       { "word": "izars" },
       { "word": "izzard" },
       { "word": "izzards" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "in a pickle",
-        "partOfSpeech": "idiom",
-        "enDefinition": "in a difficult or unpleasant situation, especially one that is hard to get out of",
-        "ptDefinition": "em apuros; em uma situação difícil ou complicada, especialmente da qual é difícil sair",
-        "examples": [
-          {
-            "enExample": "I’m in a pickle because my car broke down and I have an important meeting in an hour.",
-            "ptExample": "Estou em apuros porque meu carro quebrou e tenho uma reunião importante daqui a uma hora."
-          },
-          {
-            "enExample": "The company was in a pickle after losing its biggest client.",
-            "ptExample": "A empresa ficou em apuros depois de perder seu maior cliente."
-          }
-        ],
-        "synonyms": ["in trouble", "in a bind", "in a jam", "in hot water"],
-        "antonyms": ["out of trouble", "in a good position"],
-        "seeAlso": ["in hot water", "in deep trouble"],
-        "notes": [
-          {
-            "enNote": "Informal and common in everyday conversation. It usually describes an awkward or inconvenient problem rather than a truly disastrous one.",
-            "ptNote": "Informal e comum em conversas do dia a dia. Normalmente descreve um problema embaraçoso ou inconveniente, e não necessariamente um desastre."
-          }
-        ]
-      }
     ]
   }
 ]

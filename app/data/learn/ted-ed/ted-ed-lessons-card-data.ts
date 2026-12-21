@@ -242,6 +242,26 @@ export const authenticContentTedEdLessonsCardData = {
     publishedAt: "2026-09-24",
     duration: "05:47",
   },
+  // Jul 5, 2022
+  howDoesAlcoholCauseHangovers: {
+    href: "/authentic-content/ted-ed/how-does-alcohol-cause-hangovers",
+    label: "How Does Alcohol Cause Hangovers?",
+    description:
+      "How ethanol triggers a chain of effects across the brain, hormones, and immune system—and why moderation is the only reliable prevention.",
+    objective:
+      "Explain how alcohol produces hangover symptoms and evaluate common remedies and prevention advice.",
+    usefulLanguage:
+      "This disrupts…; As a result…; This may lead to…; The evidence suggests…; The only sure way is to…",
+    vocabulary:
+      "Ethanol, hangover, cortisol, vasopressin, neurotransmitter, methanol, metabolize, fermentation",
+    skills:
+      "Prediction, authentic listening for cause and effect, scientific explanation, and evidence-based discussion",
+    finalTask:
+      "Explain the biological causes of a hangover and justify the most effective way to prevent one.",
+    date: "Jul 5, 2022",
+    publishedAt: "2022-07-05",
+    duration: "04:52",
+  },
 };
 
 export const authenticContentTedEdLessons = Object.values(

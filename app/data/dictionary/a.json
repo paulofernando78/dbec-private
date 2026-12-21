@@ -1294,11 +1294,7 @@
             "ptExample": "O axônio conduz sinais elétricos para longe do corpo da célula nervosa."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "a thorn in your side",
         "partOfSpeech": "idiom",
@@ -1310,11 +1306,7 @@
             "ptExample": "A impressora quebrada tem sido um incômodo constante para você a semana toda."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "at your wit’s end",
         "partOfSpeech": "idiom",
@@ -1326,11 +1318,7 @@
             "ptExample": "Eu estava no limite da paciência tentando consertar o computador."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "all for it",
         "partOfSpeech": "idiom",
@@ -1342,11 +1330,7 @@
             "ptExample": "Se você quer começar o projeto hoje, sou totalmente a favor."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "avoid legal pitfalls",
         "partOfSpeech": "verb phrase",
@@ -1370,11 +1354,7 @@
             "ptExample": "O senador tem muita influência na região."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "attaboy",
         "partOfSpeech": "interjection / informal expression",
@@ -1392,11 +1372,7 @@
           "way to go"
         ],
         "phonetics": "/ˈæt.ə.bɔɪ/"
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "all the rage",
         "enDefinition": "The latest fashion; popular right now.",
@@ -1468,11 +1444,7 @@
             "ptExample": "Havia papéis por toda parte no escritório."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "align",
         "phonetics": "/əˈlaɪn/",
@@ -1507,11 +1479,7 @@
             "alt": "Compass needles point in the same direction near a magnet."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "abandon",
         "phonetics": "/əˈbæn.dən/",
@@ -1844,11 +1812,7 @@
         "seeAlso": [
           "absorption"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "amount to",
         "phonetics": "/əˈmaʊnt tuː/",
@@ -4412,11 +4376,7 @@
           "uncomfortably",
           "uneasily"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "abuse",
         "phonetics": "/əˈbjuːs/",
@@ -8014,11 +7974,7 @@
             "ptNote": "Use amount com substantivos incontáveis (an amount of money) e number com contáveis (a number of people)."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "April",
         "phonetics": "/ˈeɪ.prəl/",
@@ -8066,11 +8022,7 @@
             "ptNote": "August é um mês e é sempre escrito com maiúscula; não confunda com o adjetivo august, raro e sem relação com o mês."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "a",
         "phonetics": "/ə/",
@@ -8094,11 +8046,7 @@
             "ptNote": "Use “a” antes de som de consoante e “an” antes de som de vogal: a book, an apple."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "appreciation",
         "phonetics": "/əˌpriː.ʃiˈeɪ.ʃən/",
@@ -8942,11 +8890,7 @@
             "ptNote": "Use “awareness of” antes de um substantivo: “awareness of the risks”."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "abolish",
         "phonetics": "/əˈbɑː.lɪʃ/",
@@ -10566,11 +10510,7 @@
         ],
         "synonyms": ["candidate", "job-seeker"],
         "seeAlso": ["apply", "application"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "abacus",
         "partOfSpeech": "noun",
@@ -11010,11 +10950,7 @@
           "volcano",
           "lava"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "astride",
         "phonetics": "/əˈstraɪd/",
@@ -11062,11 +10998,7 @@
           "sit",
           "leg"
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "ail",
         "phonetics": "/eɪl/",
@@ -11099,6 +11031,29 @@
           }
         ],
         "seeAlso": ["letter", "alphabet"]
+      },
+      {
+        "word": "alarm clock",
+        "phonetics": "/əˈlɑːrm ˌklɑːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a clock that goes off at the time you set so that you wake up",
+        "ptDefinition": "despertador; relógio que toca na hora marcada para acordar",
+        "imgs": {
+          "src": "alarm-clock.avif?v=1",
+          "alt": "A silver digital alarm clock showing 07:00 with sound lines around it."
+        },
+        "examples": [
+          {
+            "enExample": "My alarm clock rings at six every morning.",
+            "ptExample": "Meu despertador toca às seis todas as manhãs."
+          },
+          {
+            "enExample": "I set the alarm clock before I go to bed.",
+            "ptExample": "Eu coloco o despertador antes de dormir."
+          }
+        ],
+        "synonyms": ["alarm"],
+        "seeAlso": ["clock", "wake", "morning", "sleep"]
       }
     ]
   },
@@ -21347,33 +21302,6 @@
       { "word": "azygos" },
       { "word": "azygoses" },
       { "word": "azygous" }
-    ]
-  },
-{
-    "definitions": [
-      {
-        "word": "alarm clock",
-        "phonetics": "/əˈlɑːrm ˌklɑːk/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a clock that goes off at the time you set so that you wake up",
-        "ptDefinition": "despertador; relógio que toca na hora marcada para acordar",
-        "imgs": {
-          "src": "alarm-clock.avif?v=1",
-          "alt": "A silver digital alarm clock showing 07:00 with sound lines around it."
-        },
-        "examples": [
-          {
-            "enExample": "My alarm clock rings at six every morning.",
-            "ptExample": "Meu despertador toca às seis todas as manhãs."
-          },
-          {
-            "enExample": "I set the alarm clock before I go to bed.",
-            "ptExample": "Eu coloco o despertador antes de dormir."
-          }
-        ],
-        "synonyms": ["alarm"],
-        "seeAlso": ["clock", "wake", "morning", "sleep"]
-      }
     ]
   }
 ]

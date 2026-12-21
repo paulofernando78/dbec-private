@@ -1846,11 +1846,7 @@
             "ptExample": "A baleia é um mamífero, não um peixe."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "marching orders",
         "partOfSpeech": "noun phrase",
@@ -1862,11 +1858,7 @@
             "ptExample": "A equipe recebeu suas instruções esta manhã."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "make your case",
         "partOfSpeech": "idiom",
@@ -1878,11 +1870,7 @@
             "ptExample": "Você terá cinco minutos para apresentar seus argumentos."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "marketing mix",
         "partOfSpeech": "noun phrase",
@@ -1894,11 +1882,7 @@
             "ptExample": "O mix de marketing inclui produto, preço, praça e promoção."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "make do with",
         "partOfSpeech": "idiom",
@@ -1922,11 +1906,7 @@
             "ptExample": "O desconto os ajudou a vender alguns produtos."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "make ends meet",
         "enDefinition": "To manage one’s money so as to have enough to live on; to be okay financially.",
@@ -2034,11 +2014,7 @@
             "ptExample": "Tenho sentimentos contraditórios sobre me mudar para o exterior."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "magnetism",
         "phonetics": "/ˈmæɡ.nə.tɪz.əm/",
@@ -2075,11 +2051,7 @@
             "alt": "A horseshoe magnet attracts small iron objects."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "magnetic field",
         "phonetics": "/mæɡˈnet̬.ɪk fiːld/",
@@ -2116,11 +2088,7 @@
             "alt": "Curved field lines loop around a bar magnet."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "magnetize",
         "phonetics": "/ˈmæɡ.nə.taɪz/",
@@ -2157,11 +2125,7 @@
             "alt": "A magnet makes an iron needle attract paper clips."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "March",
         "phonetics": "/mɑːrtʃ/",
@@ -2313,11 +2277,7 @@
             "ptNote": "Ms é pronunciado como miz e não informa se a mulher é casada."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "machinery",
         "phonetics": "/məˈʃiː.nɚ.i/",
@@ -4154,11 +4114,7 @@
         ],
         "synonyms": ["varied", "assorted"],
         "seeAlso": ["mix", "mixed feelings"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "mixture",
         "phonetics": "/ˈmɪks.tʃɚ/",
@@ -4966,11 +4922,7 @@
         ],
         "synonyms": ["puzzle", "secret", "riddle"],
         "seeAlso": ["mysterious", "detective"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "magical",
         "phonetics": "/ˈmædʒ.ɪ.kəl/",
@@ -6502,11 +6454,7 @@
         ],
         "synonyms": ["legend", "story", "false belief"],
         "antonyms": ["fact", "truth"]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "magician",
         "partOfSpeech": "noun",
@@ -6776,11 +6724,7 @@
             "ptNote": "Informal; também escrito ma'."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "make a bed",
         "partOfSpeech": "verb phrase",
@@ -6843,7 +6787,142 @@
             "ptExample": "O matchá é muito usado em bolos e sorvetes."
           }
         ]
-      }
+      },
+      {
+        "word": "measuring jug",
+        "phonetics": "/ˈmeʒ.ɚ.ɪŋ dʒʌɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a glass or plastic container with marks on the side, used for measuring liquids when cooking",
+        "ptDefinition": "jarra medidora",
+        "imgs": {
+          "src": "measuring-jug.avif?v=1",
+          "alt": "A clear glass measuring jug with measurement marks and a handle."
+        },
+        "examples": [
+          {
+            "enExample": "Pour the milk into a measuring jug before you add it.",
+            "ptExample": "Coloque o leite em uma jarra medidora antes de adicioná-lo."
+          },
+          {
+            "enExample": "The measuring jug shows 200 ml of water.",
+            "ptExample": "A jarra medidora mostra 200 ml de água."
+          }
+        ],
+        "synonyms": ["measuring cup"],
+        "seeAlso": ["jug", "measure", "cup", "liquid"],
+        "notes": [
+          {
+            "enNote": "In British English people say measuring jug; in American English they usually say measuring cup.",
+            "ptNote": "No inglês britânico diz-se measuring jug; no inglês americano, normalmente measuring cup."
+          }
+        ]
+      },
+      {
+        "word": "muffin tin",
+        "phonetics": "/ˈmʌf.ɪn tɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a metal tray with small round cups, used for baking muffins or cupcakes",
+        "ptDefinition": "forma de muffin; forma para bolinhos",
+        "imgs": {
+          "src": "muffin-tin.avif?v=1",
+          "alt": "A silver metal muffin tin with six round cups."
+        },
+        "examples": [
+          {
+            "enExample": "Spoon the batter into the muffin tin.",
+            "ptExample": "Coloque a massa com uma colher na forma de muffin."
+          },
+          {
+            "enExample": "Grease the muffin tin before you add the batter.",
+            "ptExample": "Unte a forma de muffin antes de colocar a massa."
+          }
+        ],
+        "synonyms": ["muffin pan", "muffin tray", "cupcake tin"],
+        "seeAlso": ["muffin", "bake", "pan", "oven"],
+        "notes": [
+          {
+            "enNote": "In American English people usually say muffin tin or muffin pan; in British English muffin tray is also common.",
+            "ptNote": "No inglês americano costuma-se dizer muffin tin ou muffin pan; no inglês britânico muffin tray também é comum."
+          }
+        ]
+      },
+      {
+          "word": "methanol",
+          "phonetics": "/ˈmeθ.ə.nɑːl/",
+          "partOfSpeech": "noun",
+          "enDefinition": "A simple, toxic alcohol produced during fermentation; it is found in small amounts in alcoholic drinks and is linked to worse hangover symptoms.",
+          "ptDefinition": "Metanol; álcool simples e tóxico produzido durante a fermentação; aparece em pequenas quantidades nas bebidas alcoólicas e está associado a sintomas de ressaca mais fortes.",
+          "examples": [
+            {
+              "enExample": "Some evidence suggests that methanol is particularly bad for hangovers.",
+              "ptExample": "Algumas evidências sugerem que o metanol é especialmente ruim para as ressacas."
+            },
+            {
+              "enExample": "The body does not metabolize methanol until it has processed ethanol.",
+              "ptExample": "O corpo não metaboliza o metanol até ter processado o etanol."
+            }
+          ],
+          "synonyms": [
+            "wood alcohol"
+          ],
+          "seeAlso": [
+            "ethanol",
+            "fermentation",
+            "metabolize",
+            "hangover"
+          ],
+          "notes": [
+            {
+              "enNote": "Methanol is much more toxic than ethanol. In alcoholic drinks it occurs in small amounts, but the body converts it into toxic metabolites after ethanol has been processed.",
+              "ptNote": "O metanol é muito mais tóxico que o etanol. Nas bebidas alcoólicas, aparece em pequenas quantidades, mas o corpo o converte em metabólitos tóxicos depois de processar o etanol."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "methanol.avif",
+              "alt": "A bottle of spirits beside the chemical structure of methanol."
+            }
+          ]
+        },
+      {
+          "word": "metabolize",
+          "phonetics": "/məˈtæb.əl.aɪz/",
+          "partOfSpeech": "verb",
+          "enDefinition": "To break down a substance in the body through chemical processes so that it can be used or removed.",
+          "ptDefinition": "Metabolizar; decompor uma substância no corpo por meio de processos químicos para que ela possa ser usada ou eliminada.",
+          "examples": [
+            {
+              "enExample": "The liver metabolizes most of the alcohol a person drinks.",
+              "ptExample": "O fígado metaboliza a maior parte do álcool que uma pessoa bebe."
+            },
+            {
+              "enExample": "The body does not start metabolizing methanol until it is done with ethanol.",
+              "ptExample": "O corpo não começa a metabolizar o metanol até terminar de processar o etanol."
+            }
+          ],
+          "synonyms": [
+            "process",
+            "break down"
+          ],
+          "seeAlso": [
+            "metabolism",
+            "ethanol",
+            "methanol",
+            "liver"
+          ],
+          "notes": [
+            {
+              "enNote": "Metabolize is the verb; metabolism is the noun for all the chemical reactions that break down and build substances in the body.",
+              "ptNote": "Metabolize é o verbo; metabolism é o substantivo que designa todas as reações químicas que decompõem e constroem substâncias no corpo."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "metabolize.avif",
+              "alt": "A liver breaking down an ethanol molecule into smaller products."
+            }
+          ]
+        }
     ]
   },
   {
@@ -16252,72 +16331,6 @@
       { "word": "myxoviral" },
       { "word": "myxovirus" },
       { "word": "myxoviruses" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "measuring jug",
-        "phonetics": "/ˈmeʒ.ɚ.ɪŋ dʒʌɡ/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a glass or plastic container with marks on the side, used for measuring liquids when cooking",
-        "ptDefinition": "jarra medidora",
-        "imgs": {
-          "src": "measuring-jug.avif?v=1",
-          "alt": "A clear glass measuring jug with measurement marks and a handle."
-        },
-        "examples": [
-          {
-            "enExample": "Pour the milk into a measuring jug before you add it.",
-            "ptExample": "Coloque o leite em uma jarra medidora antes de adicioná-lo."
-          },
-          {
-            "enExample": "The measuring jug shows 200 ml of water.",
-            "ptExample": "A jarra medidora mostra 200 ml de água."
-          }
-        ],
-        "synonyms": ["measuring cup"],
-        "seeAlso": ["jug", "measure", "cup", "liquid"],
-        "notes": [
-          {
-            "enNote": "In British English people say measuring jug; in American English they usually say measuring cup.",
-            "ptNote": "No inglês britânico diz-se measuring jug; no inglês americano, normalmente measuring cup."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "muffin tin",
-        "phonetics": "/ˈmʌf.ɪn tɪn/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a metal tray with small round cups, used for baking muffins or cupcakes",
-        "ptDefinition": "forma de muffin; forma para bolinhos",
-        "imgs": {
-          "src": "muffin-tin.avif?v=1",
-          "alt": "A silver metal muffin tin with six round cups."
-        },
-        "examples": [
-          {
-            "enExample": "Spoon the batter into the muffin tin.",
-            "ptExample": "Coloque a massa com uma colher na forma de muffin."
-          },
-          {
-            "enExample": "Grease the muffin tin before you add the batter.",
-            "ptExample": "Unte a forma de muffin antes de colocar a massa."
-          }
-        ],
-        "synonyms": ["muffin pan", "muffin tray", "cupcake tin"],
-        "seeAlso": ["muffin", "bake", "pan", "oven"],
-        "notes": [
-          {
-            "enNote": "In American English people usually say muffin tin or muffin pan; in British English muffin tray is also common.",
-            "ptNote": "No inglês americano costuma-se dizer muffin tin ou muffin pan; no inglês britânico muffin tray também é comum."
-          }
-        ]
-      }
     ]
   }
 ]

@@ -169,11 +169,7 @@
             "ptExample": "Um vírion pode infectar uma célula hospedeira."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "venture funding",
         "partOfSpeech": "noun phrase",
@@ -185,11 +181,7 @@
             "ptExample": "A startup levantou capital de risco no ano passado."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "viral marketing",
         "partOfSpeech": "noun phrase",
@@ -201,11 +193,7 @@
             "ptExample": "O vídeo foi um exemplo bem-sucedido de marketing viral."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "value proposition",
         "partOfSpeech": "noun phrase",
@@ -217,11 +205,7 @@
             "ptExample": "Nossa proposta de valor é rapidez e confiabilidade."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "vacation",
         "phonetics": "/veɪˈkeɪ.ʃən/",
@@ -872,11 +856,7 @@
         ],
         "synonyms": ["elect", "choose"],
         "seeAlso": ["election", "candidate"]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "vacuum",
         "phonetics": "/ˈvæk.juːm/",
@@ -1526,11 +1506,7 @@
             "ptNote": "Use “vulnerable to” antes do perigo: “vulnerable to disease”, não “vulnerable for disease”."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "vacuum cleaner",
         "partOfSpeech": "noun phrase",
@@ -1872,11 +1848,7 @@
             "ptExample": "Muitos vlogueiros trabalham com empresas de viagens."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "vicarial",
         "phonetics": "/vɪˈkeə.ri.əl/ (UK), /vaɪˈker.i.əl/ (US)",
@@ -1914,7 +1886,46 @@
             "ptNote": "Vicarial é raro fora da linguagem eclesiástica e jurídica. Não confunda com vicarious, que significa vivido por meio de outra pessoa, e não feito em nome dela."
           }
         ]
-      }
+      },
+      {
+          "word": "vasopressin",
+          "phonetics": "/ˌvæz.oʊˈpres.ɪn/",
+          "partOfSpeech": "noun",
+          "enDefinition": "A hormone that reduces the volume of urine made by the kidneys and helps the body keep water.",
+          "ptDefinition": "Vasopressina; hormônio que reduz o volume de urina produzido pelos rins e ajuda o corpo a reter água.",
+          "examples": [
+            {
+              "enExample": "Vasopressin normally decreases the volume of urine made by the kidneys.",
+              "ptExample": "A vasopressina normalmente diminui o volume de urina produzido pelos rins."
+            },
+            {
+              "enExample": "Alcohol lowers vasopressin levels, so people pee more and become dehydrated.",
+              "ptExample": "O álcool reduz os níveis de vasopressina, então as pessoas urinam mais e ficam desidratadas."
+            }
+          ],
+          "synonyms": [
+            "antidiuretic hormone",
+            "ADH"
+          ],
+          "seeAlso": [
+            "hormone",
+            "kidney",
+            "dehydration",
+            "cortisol"
+          ],
+          "notes": [
+            {
+              "enNote": "Vasopressin is also called antidiuretic hormone (ADH). Alcohol lowers its levels, which is one reason drinking causes dehydration.",
+              "ptNote": "A vasopressina também é chamada de hormônio antidiurético (ADH). O álcool reduz seus níveis, o que é uma das razões pelas quais beber causa desidratação."
+            }
+          ],
+          "imgs": [
+            {
+              "src": "vasopressin.avif",
+              "alt": "A kidney beside a water-drop symbol to show how vasopressin reduces urine output."
+            }
+          ]
+        }
     ]
   },
   {

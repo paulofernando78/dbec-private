@@ -509,11 +509,7 @@
             "ptExample": "Trabalhamos bem juntos porque pensamos da mesma forma."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "on the line",
         "partOfSpeech": "idiom",
@@ -537,11 +533,7 @@
             "ptExample": "Ela está procurando emprego desde março."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "once and for all",
         "partOfSpeech": "idiom",
@@ -565,11 +557,7 @@
             "ptExample": "A reação dele foi completamente exagerada."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "open-door policy",
         "partOfSpeech": "noun phrase",
@@ -581,11 +569,7 @@
             "ptExample": "O gerente tem uma política de porta aberta para a equipe."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "out of pocket",
         "partOfSpeech": "idiom",
@@ -597,11 +581,7 @@
             "ptExample": "Estarei indisponível esta tarde."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "old-boy network",
         "partOfSpeech": "noun phrase",
@@ -613,11 +593,7 @@
             "ptExample": "Ele conseguiu o emprego por meio de uma rede informal de contatos."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "on the fence",
         "partOfSpeech": "idiom",
@@ -629,11 +605,7 @@
             "ptExample": "Ainda estou em dúvida sobre a oferta."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "on top of things",
         "partOfSpeech": "idiom",
@@ -645,11 +617,7 @@
             "ptExample": "Ela está sempre no controle das coisas no trabalho."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "on a shoestring",
         "partOfSpeech": "idiom",
@@ -770,11 +738,7 @@
             "ptExample": "Ele tem uma mente fixada em futebol."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "October",
         "phonetics": "/ɑːkˈtoʊ.bɚ/",
@@ -826,11 +790,7 @@
             "ptNote": "OK também pode ser escrito okay, e as duas grafias são comuns no inglês americano."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "obey",
         "phonetics": "/əˈbeɪ/",
@@ -2223,11 +2183,7 @@
             "ptNote": "Use “own up to + -ing”: “own up to stealing the money”."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "on",
         "phonetics": "/ɑːn/",
@@ -2399,11 +2355,7 @@
             "ptNote": "“Okay” é a grafia completa; “OK” também é comum e significa o mesmo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "obesity",
         "phonetics": "/oʊˈbiː.sə.t̬i/",
@@ -3277,11 +3229,7 @@
             "ptNote": "“Oxygen” é incontável: diga “oxygen”, não “an oxygen” nem “oxygens”."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "oasis",
         "partOfSpeech": "noun",
@@ -3509,11 +3457,7 @@
             "ptNote": "Muito comum na fala britânica e do norte da Inglaterra."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "os",
         "phonetics": "/oʊz/",
@@ -3545,11 +3489,7 @@
             "ptNote": "O plural também aparece como “o’s”. Com maiúsculas, OS geralmente significa sistema operacional, que é outra palavra."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "ose",
         "phonetics": "/oʊs/",
@@ -3580,6 +3520,35 @@
           {
             "enNote": "A rare geology term borrowed from Norwegian. It appears in word-game dictionaries, while “esker” is the usual English word.",
             "ptNote": "Termo raro de geologia emprestado do norueguês. Aparece em dicionários de jogos de palavras, enquanto “esker” é a palavra usual em inglês."
+          }
+        ]
+      },
+      {
+        "word": "oven glove",
+        "phonetics": "/ˈʌv.ən ɡlʌv/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick padded glove used for handling hot dishes and pans from the oven",
+        "ptDefinition": "luva térmica; luva de forno",
+        "imgs": {
+          "src": "oven-glove.avif?v=1",
+          "alt": "A cream-colored quilted oven mitt with a small hanging loop."
+        },
+        "examples": [
+          {
+            "enExample": "Put on an oven glove before you take the hot tray out.",
+            "ptExample": "Coloque uma luva térmica antes de tirar a assadeira quente."
+          },
+          {
+            "enExample": "She bought a new pair of oven gloves.",
+            "ptExample": "Ela comprou um par novo de luvas de forno."
+          }
+        ],
+        "synonyms": ["oven mitt", "mitt"],
+        "seeAlso": ["oven", "hot", "kitchen", "tray"],
+        "notes": [
+          {
+            "enNote": "In American English a single one is usually called an oven mitt.",
+            "ptNote": "No inglês americano, uma luva individual costuma ser chamada de oven mitt."
           }
         ]
       }
@@ -9265,39 +9234,6 @@
       { "word": "ozonosphere" },
       { "word": "ozonospheres" },
       { "word": "ozonous" }
-    ]
-  },
-  {
-    "definitions": [
-      {
-        "word": "oven glove",
-        "phonetics": "/ˈʌv.ən ɡlʌv/",
-        "partOfSpeech": "noun",
-        "enDefinition": "a thick padded glove used for handling hot dishes and pans from the oven",
-        "ptDefinition": "luva térmica; luva de forno",
-        "imgs": {
-          "src": "oven-glove.avif?v=1",
-          "alt": "A cream-colored quilted oven mitt with a small hanging loop."
-        },
-        "examples": [
-          {
-            "enExample": "Put on an oven glove before you take the hot tray out.",
-            "ptExample": "Coloque uma luva térmica antes de tirar a assadeira quente."
-          },
-          {
-            "enExample": "She bought a new pair of oven gloves.",
-            "ptExample": "Ela comprou um par novo de luvas de forno."
-          }
-        ],
-        "synonyms": ["oven mitt", "mitt"],
-        "seeAlso": ["oven", "hot", "kitchen", "tray"],
-        "notes": [
-          {
-            "enNote": "In American English a single one is usually called an oven mitt.",
-            "ptNote": "No inglês americano, uma luva individual costuma ser chamada de oven mitt."
-          }
-        ]
-      }
     ]
   }
 ]

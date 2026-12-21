@@ -19,6 +19,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, hard seed of a cereal plant such as wheat, rice, corn, or oats; also, a very small particle or the natural texture of wood, stone, or other materials",
         "ptDefinition": "grão; semente pequena e dura de cereais como trigo, arroz, milho ou aveia; também, um pequeno fragmento ou a textura natural da madeira, pedra e outros materiais",
+        "imgs": [
+          {
+            "src": "grain.avif?v=1",
+            "alt": "A handful of mixed cereal grains held in an open hand."
+          }
+        ],
         "examples": [
           {
             "enExample": "Farmers harvested the grain before the rainy season began.",
@@ -40,24 +46,26 @@
           "chunk",
           "clump"
         ],
-        "seeAlso": [
-          "wheat",
-          "rice",
-          "corn",
-          "barley",
-          "oats",
-          "whole grain"
-        ],
+        "seeAlso": {
+          "words": [
+            "wheat",
+            "rice",
+            "corn",
+            "barley",
+            "oats",
+            "whole grain"
+          ],
+          "imgs": [
+            {
+              "src": "grain-variety.avif?v=1",
+              "alt": "Bowls of different cereal grains: brown rice, oats, corn, millet, quinoa, wheat, buckwheat and barley."
+            }
+          ]
+        },
         "notes": [
           {
             "enNote": "The word 'grain' has several meanings. It most commonly refers to cereal seeds used as food, but it can also describe a tiny particle (e.g. a grain of sand) or the natural pattern of wood (e.g. wood grain).",
             "ptNote": "A palavra 'grain' tem vários significados. O mais comum é o de grãos de cereais usados como alimento, mas também pode significar um pequeno fragmento (como um grão de areia) ou a textura natural da madeira (veios da madeira)."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "grain.avif",
-            "alt": "A variety of cereal grains including wheat, rice, oats, barley, and corn"
           }
         ]
       },
@@ -2006,11 +2014,7 @@
             "ptExample": "Ela se atrasou, mas vamos presumir que teve um bom motivo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "golden opportunity",
         "partOfSpeech": "noun phrase",
@@ -2034,11 +2038,7 @@
             "ptExample": "Meu chefe ficou furioso quando viu o relatório."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "get something off your chest",
         "partOfSpeech": "idiom",
@@ -2075,11 +2075,7 @@
             "ptExample": "Ela se formou com um GPA de 3,8."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "get the go-ahead",
         "partOfSpeech": "idiom",
@@ -2094,11 +2090,7 @@
         "seeAlso": [
           "go ahead"
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "going forward",
         "partOfSpeech": "adverbial phrase",
@@ -2110,11 +2102,7 @@
             "ptExample": "Daqui em diante, vamos nos reunir toda segunda-feira."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "good fit",
         "partOfSpeech": "noun phrase",
@@ -2138,11 +2126,7 @@
             "ptExample": "O novo cargo oferece muitas oportunidades de crescimento."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "give notice",
         "partOfSpeech": "verb phrase",
@@ -2166,11 +2150,7 @@
             "ptExample": "Ela entrou na startup na fase inicial."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "gaining traction",
         "partOfSpeech": "idiom",
@@ -2194,11 +2174,7 @@
             "ptExample": "A campanha ajudou a divulgar a marca."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "get in on the act",
         "partOfSpeech": "idiom",
@@ -2210,11 +2186,7 @@
             "ptExample": "Todo mundo quer participar agora que as vendas estão subindo."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "great lengths",
         "partOfSpeech": "noun phrase",
@@ -2238,11 +2210,7 @@
             "ptExample": "O processo foi movido com a alegação de que o produto era inseguro."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "go up against",
         "partOfSpeech": "phrasal verb",
@@ -2266,11 +2234,7 @@
             "ptExample": "O aplicativo os ajudou a conquistar uma parte do mercado."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "get a handle on",
         "enDefinition": "To gain an understanding of.",
@@ -2625,11 +2589,7 @@
             "ptExample": "Os novos estagiários estão muito empolgados com o projeto."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "garnish",
         "phonetics": "/ˈɡɑːr.nɪʃ/",
@@ -2668,11 +2628,7 @@
             "ptNote": "Imagem: \"Gyro sandwich\", de jeffreyw, Wikimedia Commons, CC BY 2.0."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "gain",
         "phonetics": "/ɡeɪn/",
@@ -3531,13 +3487,15 @@
             "ptExample": "Eu poderia tomar um copo de água, por favor?"
           }
         ],
-        "seeAlso": ["cup", "bottle", "shard", "sliver"],
-        "imgs": [
-          {
-            "src": "glass-shard-sliver.avif?v=1",
-            "alt": "Two labelled panels of broken glass: a flat shard on the left and a long, thin sliver on the right."
-          }
-        ],
+        "seeAlso": {
+          "words": ["cup", "bottle", "shard", "sliver"],
+          "imgs": [
+            {
+              "src": "glass-shard-sliver.avif?v=1",
+              "alt": "Two labelled panels of broken glass: a flat shard on the left and a long, thin sliver on the right."
+            }
+          ]
+        },
         "notes": [
           {
             "enNote": "As a material “glass” is uncountable, but a cup is “a glass”.",
@@ -4632,11 +4590,7 @@
             "ptNote": "“Guy” é informal; use “man” em textos formais."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "gallery",
         "phonetics": "/ˈɡæl.ɚ.i/",
@@ -5504,11 +5458,7 @@
             "ptNote": "“Gym” é abreviação de “gymnasium” e pede “the”: “go to the gym”."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "gardener",
         "partOfSpeech": "noun",
@@ -5760,11 +5710,7 @@
             "ptNote": "Escocesa; o inglês padrão usa go."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "gul",
         "phonetics": "/ɡʊl/",
@@ -5796,11 +5742,7 @@
             "ptNote": "É um empréstimo raro encontrado principalmente em dicionários de jogos de palavras; não é usado no inglês cotidiano."
           }
         ]
-      }
-    ]
-  },
-{
-    "definitions": [
+      },
       {
         "word": "grama",
         "phonetics": "/ˈɡrɑː.mə/",
@@ -5849,11 +5791,7 @@
             "ptExample": "O glamping é uma forma popular de aproveitar a natureza sem tantas dificuldades."
           }
         ]
-      }
-    ]
-  },
-  {
-    "definitions": [
+      },
       {
         "word": "gamey",
         "phonetics": "/ˈɡeɪ.mi/",
@@ -9594,7 +9532,6 @@
       { "word": "grahams" },
       { "word": "grail" },
       { "word": "grails" },
-      { "word": "grain" },
       { "word": "grained" },
       { "word": "grainer" },
       { "word": "grainers" },
