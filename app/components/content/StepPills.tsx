@@ -72,7 +72,6 @@ export function StepPills({
       startX: event.clientX,
       startScrollLeft: el.scrollLeft,
     };
-    el.setPointerCapture(event.pointerId);
   };
 
   const handlePointerMove = (event: ReactPointerEvent<HTMLDivElement>) => {
@@ -81,7 +80,12 @@ export function StepPills({
     if (!drag || !el) return;
 
     const delta = event.clientX - drag.startX;
-    if (Math.abs(delta) > DRAG_THRESHOLD) suppressClickRef.current = true;
+    if (Math.abs(delta) > DRAG_THRESHOLD) {
+      suppressClickRef.current = true;
+      if (!el.hasPointerCapture(event.pointerId)) {
+        el.setPointerCapture(event.pointerId);
+      }
+    }
     el.scrollLeft = drag.startScrollLeft - delta;
   };
 
@@ -140,6 +144,9 @@ export function StepPills({
                   : "text-slate-500 hover:bg-gray-300 hover:text-slate-700"
               }`}
             >
+              <span className="mr-1.5 font-semibold opacity-60">
+                {index + 1}/{items.length}
+              </span>
               {item.label}
             </button>
           );
