@@ -549,6 +549,40 @@ export const howDoesAlcoholCauseHangovers = {
     },
     practice: {
       guess: { words: shuffle(words) },
+      dragAndOrder: {
+        instruction:
+          "Put the events in the order they happen according to the video.",
+        steps: [
+          {
+            id: "drink-ethanol",
+            sentence: "A person drinks an alcoholic beverage that contains ethanol.",
+          },
+          {
+            id: "slow-communication",
+            sentence: "Ethanol slows down communication between nerve cells in the brain.",
+          },
+          {
+            id: "brain-rebounds",
+            sentence: "As blood alcohol drops back to zero, the brain rebounds from sedation into a hyperactive state.",
+          },
+          {
+            id: "vasopressin-dehydration",
+            sentence: "Alcohol also lowers vasopressin, so the kidneys produce more urine and the body becomes dehydrated.",
+          },
+          {
+            id: "methanol-processed",
+            sentence: "After ethanol has been processed, the liver metabolizes methanol, and its toxic metabolites may worsen the hangover.",
+          },
+          {
+            id: "hangover-symptoms",
+            sentence: "Dehydration, inflammation, and other disrupted processes together produce the symptoms of a hangover.",
+          },
+          {
+            id: "prevention",
+            sentence: "The only sure way to prevent a hangover is to drink alcohol in moderation or not at all.",
+          },
+        ],
+      },
       guessFillInTheBlanks: {
         instruction:
           "Complete the sentences with the words from the Guess activity.",

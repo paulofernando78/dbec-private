@@ -1,14 +1,18 @@
 import type { ReactNode } from "react";
 import { useNavigate } from "react-router";
 
-import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { StepPills } from "@/components/content/StepPills";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { PageContainer } from "@/components/layout/PageContainer";
+import {
+  levelActiveStepClasses,
+  type LevelTheme,
+} from "@/utils/level-theme";
 
 export type LessonStepItem = {
   /** Segmento da URL do passo: `${basePath}/${slug}`. */
   slug: string;
-  /** Nome usado no sumário, na navegação e na pílula "— Step X of Y". */
+  /** Nome usado no sumário, na navegação e na lista de passos. */
   label: string;
 };
 
@@ -22,19 +26,14 @@ type LessonStepsProps<T extends LessonStepItem> = {
   header: ReactNode;
   /** Conteúdo do passo atual. Recebe o passo, então só é executado com um passo válido. */
   renderStep: (step: T, index: number) => ReactNode;
-  /** Avisos entre o conteúdo e a navegação. */
+  /** Avisos depois do conteúdo. */
   afterContent?: ReactNode;
-  /** Rótulo do botão "next" no último passo. */
-  finishLabel: string;
-  /** Último passo bloqueado até concluir os exercícios. */
-  nextDisabled?: boolean;
-  dockScrollToTop?: boolean;
-  /** Chamado no último passo, no lugar de avançar. */
-  onFinish: () => void;
+  /** Cor do nível para o passo ativo (cursos). */
+  levelTheme?: LevelTheme;
 };
 
 /**
- * Página de uma lesson com passos: sumário, pílula "— Step X of Y", conteúdo e
+ * Página de uma lesson com passos: sumário, lista de passos, conteúdo e
  * navegação no mesmo layout para todos os sistemas (Course, Everyday
  * Activities, TED-Ed). Cada sistema declara os seus passos.
  */
@@ -45,10 +44,7 @@ export function LessonSteps<T extends LessonStepItem>({
   header,
   renderStep,
   afterContent,
-  finishLabel,
-  nextDisabled = false,
-  dockScrollToTop = false,
-  onFinish,
+  levelTheme,
 }: LessonStepsProps<T>) {
   const navigate = useNavigate();
   const stepIndex = currentStep
@@ -72,35 +68,25 @@ export function LessonSteps<T extends LessonStepItem>({
     );
   }
 
-  const previous = steps[stepIndex - 1];
-  const next = steps[stepIndex + 1];
   const go = (slug: string) => navigate(`${basePath}/${slug}`);
 
   return (
     <PageContainer>
       {header}
 
-      <p className="mb-12 mt-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
-        {current.label} — Step {stepIndex + 1} of {steps.length}
-      </p>
+      <StepPills
+        items={steps.map((step) => ({ id: step.slug, label: step.label }))}
+        currentIndex={stepIndex}
+        onSelect={go}
+        activeClassName={
+          levelTheme ? levelActiveStepClasses[levelTheme] : undefined
+        }
+        className="mb-12 mt-4"
+      />
 
       {renderStep(current, stepIndex)}
 
       {afterContent}
-
-      <SequenceNavigation
-        previousLabel={previous?.label ?? "Table of Contents"}
-        nextLabel={next?.label ?? finishLabel}
-        onPrevious={() => (previous ? go(previous.slug) : navigate(basePath))}
-        nextDisabled={nextDisabled}
-        onNext={() => {
-          if (nextDisabled) return;
-          if (next) go(next.slug);
-          else onFinish();
-        }}
-        ariaLabel="Lesson steps"
-        dockScrollToTop={dockScrollToTop}
-      />
     </PageContainer>
   );
 }

@@ -2,7 +2,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, Eye, RotateCcw } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import type { TryItData } from "@/data/learn/course/lesson-step-types";
+import {
+  PracticeActivities,
+  practicePageHeading,
+  type PracticeActivity,
+  type PracticeLevel,
+} from "@/components/content/PracticeActivities";
+import type { TryItData, TryItTask } from "@/data/learn/course/lesson-step-types";
 import { ErrorCorrection } from "@/features/exercises/ErrorCorrection";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import { SentenceTransformation } from "@/features/exercises/SentenceTransformation";
@@ -246,9 +252,11 @@ export function SentenceBuilder({
 
 export function TryItStep({
   data,
+  practiceBlock = "lower",
   onCompletionChange,
 }: {
   data: TryItData;
+  practiceBlock?: PracticeLevel;
   onCompletionChange?: (complete: boolean) => void;
 }) {
   const [completed, setCompleted] = useState<Record<string, boolean>>({});
@@ -256,17 +264,24 @@ export function TryItStep({
 
   // Uma chave por exercício: `${taskIndex}-${itemIndex}` ou `${taskIndex}`.
   const expectedKeys = useMemo(() => {
-    if (!("tasks" in data)) return data.items.map((_, index) => `${index}`);
+    if (!("tasks" in data)) {
+      return practiceBlock === "higher"
+        ? data.items.map((_, index) => `${index}`)
+        : [];
+    }
 
-    return data.tasks.flatMap((task, taskIndex) =>
-      task.exercise === "unscramble"
+    return data.tasks.flatMap((task, taskIndex) => {
+      const taskBlock = task.exercise === "gap-fill" ? "lower" : "higher";
+      if (taskBlock !== practiceBlock) return [];
+
+      return task.exercise === "unscramble"
         ? task.items.map((_, itemIndex) => `${taskIndex}-${itemIndex}`)
-        : [`${taskIndex}`],
-    );
-  }, [data]);
+        : [`${taskIndex}`];
+    });
+  }, [data, practiceBlock]);
 
-  const allComplete =
-    expectedKeys.length > 0 && expectedKeys.every((key) => completed[key]);
+  // Uma página sem exercícios (ex.: Practice One no Try It antigo) conta como feita.
+  const allComplete = expectedKeys.every((key) => completed[key]);
 
   useEffect(() => {
     if (!allComplete || reportedRef.current) return;
@@ -279,80 +294,128 @@ export function TryItStep({
       current[key] === complete ? current : { ...current, [key]: complete },
     );
 
+  const renderTask = (
+    task: TryItTask,
+    taskIndex: number,
+  ): PracticeActivity => {
+    if (task.exercise === "gap-fill") {
+      return {
+        id: `try-it-gap-fill-${taskIndex}`,
+        title: "Fill in the Blanks",
+        content: (
+          <FillInTheBlanks
+            showWordBank={task.showWordBank ?? false}
+            showTitle={false}
+            onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
+            exercise={{
+              blocks: task.blocks,
+              ...(task.description
+                ? { description: task.description }
+                : {}),
+            }}
+          />
+        ),
+      };
+    }
+
+    if (task.exercise === "transform") {
+      return {
+        id: `try-it-transform-${taskIndex}`,
+        title: "Rewrite the Sentences",
+        content: (
+          <SentenceTransformation
+            instruction="Rewrite each sentence using the cue."
+            items={task.items}
+            onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
+          />
+        ),
+      };
+    }
+
+    if (task.exercise === "correct") {
+      return {
+        id: `try-it-correct-${taskIndex}`,
+        title: "Correct the Errors",
+        content: (
+          <ErrorCorrection
+            instruction="Find and correct the error."
+            items={task.items}
+            onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
+          />
+        ),
+      };
+    }
+
+    return {
+      id: `try-it-unscramble-${taskIndex}`,
+      title: "Build the Sentences",
+      content: (
+        <>
+          <p className="font-bold">
+            Now rebuild each sentence without support.
+          </p>
+          <div className="grid gap-6">
+            {task.items.map((item, index) => (
+              <SentenceBuilder
+                key={index}
+                number={index + 1}
+                words={item.words}
+                correctAnswer={item.answer}
+                onCompletionChange={(complete) =>
+                  mark(`${taskIndex}-${index}`, complete)
+                }
+              />
+            ))}
+          </div>
+        </>
+      ),
+    };
+  };
+
+  const lower: PracticeActivity[] = [];
+  const higher: PracticeActivity[] = [];
+
   if ("tasks" in data) {
-    return (
-      <Surface className="rounded-2xl!">
-        <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
-        <div className="grid gap-8">
-          {data.tasks.map((task, taskIndex) => (
-            <section
-              key={`${task.exercise}-${taskIndex}`}
-              className="grid gap-4"
-            >
-              {task.exercise === "gap-fill" ? (
-                <FillInTheBlanks
-                  showWordBank={task.showWordBank ?? false}
-                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
-                  exercise={{
-                    blocks: task.blocks,
-                    ...(task.description
-                      ? { description: task.description }
-                      : {}),
-                  }}
-                />
-              ) : task.exercise === "transform" ? (
-                <SentenceTransformation
-                  instruction="Rewrite each sentence using the cue."
-                  items={task.items}
-                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
-                />
-              ) : task.exercise === "correct" ? (
-                <ErrorCorrection
-                  instruction="Find and correct the error."
-                  items={task.items}
-                  onCompletionChange={(complete) => mark(`${taskIndex}`, complete)}
-                />
-              ) : (
-                <>
-                  <p className="font-bold">
-                    Now rebuild each sentence without support.
-                  </p>
-                  <div className="grid gap-6">
-                    {task.items.map((item, index) => (
-                      <SentenceBuilder
-                        key={index}
-                        number={index + 1}
-                        words={item.words}
-                        correctAnswer={item.answer}
-                        onCompletionChange={(complete) =>
-                          mark(`${taskIndex}-${index}`, complete)
-                        }
-                      />
-                    ))}
-                  </div>
-                </>
-              )}
-            </section>
+    data.tasks.forEach((task, taskIndex) => {
+      const activity = renderTask(task, taskIndex);
+      if (task.exercise === "gap-fill") {
+        lower.push(activity);
+      } else {
+        higher.push(activity);
+      }
+    });
+  } else {
+    higher.push({
+      id: "try-it-unscramble",
+      title: "Build the Sentences",
+      content: (
+        <div className="grid gap-6">
+          {data.items.map((item, index) => (
+            <SentenceBuilder
+              key={index}
+              number={index + 1}
+              words={item.words}
+              correctAnswer={item.answer}
+              onCompletionChange={(complete) =>
+                mark(`${index}`, complete)
+              }
+            />
           ))}
         </div>
-      </Surface>
-    );
+      ),
+    });
   }
 
   return (
-    <Surface className="rounded-2xl!">
-      <h3 className="mb-4 text-lg font-bold">{data.instruction}</h3>
-      <div className="grid gap-6">
-        {data.items.map((item, index) => (
-          <SentenceBuilder
-            key={index}
-            number={index + 1}
-            words={item.words}
-            correctAnswer={item.answer}
-            onCompletionChange={(complete) => mark(`${index}`, complete)}
-          />
-        ))}
-      </div>
-    </Surface>
+    <div className="grid gap-4">
+      <Surface className="rounded-2xl!">
+        <h3 className="text-lg font-bold">{data.instruction}</h3>
+      </Surface>
+      <PracticeActivities
+        id={`try-it-${practiceBlock}`}
+        heading={practicePageHeading(practiceBlock)}
+        activities={practiceBlock === "lower" ? lower : higher}
+      />
+    </div>
   );
 }

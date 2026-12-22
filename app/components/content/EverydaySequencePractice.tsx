@@ -25,10 +25,10 @@ import {
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 
-type SequenceStep = {
+export type SequenceStep = {
   id: string;
-  image: string;
-  alt: string;
+  image?: string;
+  alt?: string;
   sentence: EverydaySentence;
 };
 
@@ -67,7 +67,9 @@ function SortableStep({ step }: { step: SequenceStep }) {
       >
         <GripVertical aria-hidden="true" className="size-5" />
       </button>
-      <img src={step.image} alt="" className="size-16 shrink-0 rounded-lg object-cover" />
+      {step.image && (
+        <img src={step.image} alt="" className="size-16 shrink-0 rounded-lg object-cover" />
+      )}
       <span className="text-sm font-semibold">{sentence}</span>
     </li>
   );
@@ -75,9 +77,11 @@ function SortableStep({ step }: { step: SequenceStep }) {
 
 export function EverydaySequencePractice({
   steps,
+  instruction = "Put in the right sequence.",
   onCompletionChange,
 }: {
   steps: readonly SequenceStep[];
+  instruction?: string;
   onCompletionChange?: (complete: boolean) => void;
 }) {
   const [order, setOrder] = useState(() =>
@@ -90,6 +94,7 @@ export function EverydaySequencePractice({
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
   );
   const isCorrect = order.every((id, index) => id === steps[index].id);
+  const hasImages = steps.some((step) => Boolean(step.image));
   const stepsById = new Map(steps.map((step) => [step.id, step]));
 
   const handleDragEnd = ({ active, over }: DragEndEvent) => {
@@ -106,7 +111,7 @@ export function EverydaySequencePractice({
   return (
     <div>
       <header className="mb-4">
-        <p>Put in the right sequence.</p>
+        <p>{instruction}</p>
       </header>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
         <SortableContext items={order} strategy={verticalListSortingStrategy}>
@@ -135,7 +140,11 @@ export function EverydaySequencePractice({
         />
         {checked && (
           <p role="status" className={isCorrect ? "font-semibold text-green-700" : "font-semibold text-red-700"}>
-            {isCorrect ? "That’s the correct order!" : "Not yet. Try moving the pictures again."}
+            {isCorrect
+              ? "That’s the correct order!"
+              : hasImages
+                ? "Not yet. Try moving the pictures again."
+                : "Not yet. Try moving the sentences again."}
           </p>
         )}
       </div>
@@ -146,22 +155,32 @@ export function EverydaySequencePractice({
           onClose={() => setShowAnswers(false)}
           className="max-w-2xl"
         >
-          <ol className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <ol className={hasImages ? "grid grid-cols-2 gap-3 sm:grid-cols-4" : "space-y-2"}>
             {steps.map((step, index) => (
               <li
                 key={step.id}
-                className="flex flex-col gap-2 rounded-xl bg-(--white) p-2"
+                className={
+                  hasImages
+                    ? "flex flex-col gap-2 rounded-xl bg-(--white) p-2"
+                    : "flex items-center gap-3 rounded-xl bg-(--white) p-3"
+                }
               >
-                <div className="relative">
-                  <img
-                    src={step.image}
-                    alt={step.alt}
-                    className="aspect-4/3 w-full rounded-lg object-cover"
-                  />
-                  <span className="absolute top-1.5 left-1.5 grid size-7 place-items-center rounded-full bg-white/90 text-xs font-bold text-slate-700">
+                {hasImages ? (
+                  <div className="relative">
+                    <img
+                      src={step.image}
+                      alt={step.alt ?? ""}
+                      className="aspect-4/3 w-full rounded-lg object-cover"
+                    />
+                    <span className="absolute top-1.5 left-1.5 grid size-7 place-items-center rounded-full bg-white/90 text-xs font-bold text-slate-700">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+                ) : (
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-slate-100 text-xs font-bold text-slate-700">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                </div>
+                )}
                 <span className="text-sm font-semibold">
                   {everydaySentence(step.sentence)}
                 </span>

@@ -1,6 +1,7 @@
 import { Navigate, useParams } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
+import type { PracticeActivity } from "@/components/content/PracticeActivities";
 import { Surface } from "@/components/ui/Surface";
 import { Dialogue } from "@/features/Dialogue";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
@@ -17,7 +18,7 @@ export default function EverydayOneEntry() {
   const current = everydayOneEntries.find((item) => item.id === entry);
 
   if (!current) return <Navigate to={everydayOnePath} replace />;
-  const listen = current.dialogue && (
+  const listen = current.dialogue ? (
     <Surface>
       <Dialogue
         audioSrc={`/media/audio/language/expressions/everyday-1/${current.id}.mp3`}
@@ -26,12 +27,24 @@ export default function EverydayOneEntry() {
         segmented
       />
     </Surface>
+  ) : undefined;
+  const practiceTitle = current.dialogue ? "Practice the Idioms" : "Review";
+  const lower: PracticeActivity[] = current.exercises.map(
+    ({ instruction, questions }, index) => ({
+      id: `practice-exercise-${index + 1}`,
+      title:
+        current.exercises.length > 1
+          ? `${practiceTitle} ${index + 1}`
+          : practiceTitle,
+      content: (
+        <Radio
+          instruction={instruction}
+          exercise={{ questions }}
+          questionClassName="rounded-xl bg-(--white) p-4"
+        />
+      ),
+    }),
   );
-  const practice = current.exercises.map(({ instruction, questions }, index) => (
-    <Surface key={index} title={current.dialogue ? "Practice the Idioms" : "Review"}>
-      <Radio instruction={instruction} exercise={{ questions }} questionClassName="rounded-xl bg-(--white) p-4" />
-    </Surface>
-  ));
   const fillInTheBlanks = current.dialogue
     ? fillInTheBlanksFromDialogue(current.dialogue.lines)
     : fillInTheBlanksFromQuestions(
@@ -39,16 +52,15 @@ export default function EverydayOneEntry() {
       );
 
   if (hasFillInTheBlanks(fillInTheBlanks)) {
-    practice.push(
-      <Surface
-        key="fill-in-the-blanks"
-        title={current.dialogue ? "Complete the Expressions" : "Complete the Sentences"}
-      >
-        <FillInTheBlanks
-          exercise={fillInTheBlanks}
-        />
-      </Surface>,
-    );
+    lower.push({
+      id: "practice-blanks",
+      title: current.dialogue
+        ? "Complete the Expressions"
+        : "Complete the Sentences",
+      content: (
+        <FillInTheBlanks showTitle={false} exercise={fillInTheBlanks} />
+      ),
+    });
   }
 
   return (
@@ -57,9 +69,15 @@ export default function EverydayOneEntry() {
         eyebrow={`Language • Expressions • Everyday English 1 • ${current.label}`}
         title={current.title}
       />
-      {listen && practice.length > 0
-        ? <ExpressionLessonSteps key={current.id} backTo={everydayOnePath} listen={listen} practice={practice} />
-        : <>{listen}{practice}</>}
+      {listen || lower.length > 0 ? (
+        <ExpressionLessonSteps
+          key={current.id}
+          backTo={everydayOnePath}
+          listen={listen}
+          lower={lower}
+          higher={[]}
+        />
+      ) : null}
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import type { LessonStepData } from "@/data/learn/course/lesson-step-types";
+import type { PracticeLevel } from "@/components/content/PracticeActivities";
 import { CanYouStep } from "./CanYouStep";
 import { ConceptCheckStep } from "./ConceptCheckStep";
 import { GetReadyStep } from "./GetReadyStep";
@@ -10,10 +11,12 @@ import { UseItStep } from "./UseItStep";
 
 export function StepRenderer({
   data,
+  practiceBlock,
   onStepCompletionChange,
   onReviewComplete,
 }: {
   data: LessonStepData;
+  practiceBlock?: PracticeLevel;
   onStepCompletionChange: (complete: boolean) => void;
   onReviewComplete: () => void;
 }) {
@@ -34,7 +37,14 @@ export function StepRenderer({
       step = <ConceptCheckStep data={data} onCompletionChange={onStepCompletionChange} />;
       break;
     case "try-it":
-      step = <TryItStep data={data} onCompletionChange={onStepCompletionChange} />;
+      step = (
+        <TryItStep
+          key={practiceBlock ?? "practice"}
+          data={data}
+          practiceBlock={practiceBlock}
+          onCompletionChange={onStepCompletionChange}
+        />
+      );
       break;
     case "use-it":
       step = <UseItStep data={data} />;

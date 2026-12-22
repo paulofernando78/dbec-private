@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
+import type { PracticeActivity } from "@/components/content/PracticeActivities";
 import { Surface } from "@/components/ui/Surface";
 import { businessTwoGroups, businessTwoPath, businessTwoReviewElevenToFifteen, businessTwoReviewOneToFive, businessTwoReviewSixteenToTwenty, businessTwoReviewSixToTen, businessTwoReviewTwentyOneToTwentyFive, businessTwoReviewTwentySixToThirty } from "@/data/language/expressions/business-2/business-two";
 import { Dialogue } from "@/features/Dialogue";
@@ -39,6 +40,69 @@ export default function BusinessTwoLesson() {
     ? fillInTheBlanksFromDialogue(content.lines)
     : undefined;
 
+  const lower: PracticeActivity[] = [];
+
+  if (reviewExercise) {
+    lower.push({
+      id: "practice-idioms",
+      title: "Practice the Idioms",
+      content: (
+        <Radio
+          instruction={reviewExercise.instruction}
+          exercise={reviewExercise}
+          questionClassName="rounded-xl bg-(--white) p-4"
+        />
+      ),
+    });
+    if (
+      reviewFillInTheBlanks &&
+      hasFillInTheBlanks(reviewFillInTheBlanks)
+    ) {
+      lower.push({
+        id: "practice-blanks",
+        title: "Complete the Sentences",
+        content: (
+          <FillInTheBlanks
+            showTitle={false}
+            exercise={reviewFillInTheBlanks}
+          />
+        ),
+      });
+    }
+  } else if (content) {
+    if (content.exercise) {
+      lower.push({
+        id: "practice-idioms",
+        title: "Practice the Idioms",
+        content: (
+          <Radio
+            instruction={
+              content.exercise.instruction ??
+              "Choose the most appropriate response to each question."
+            }
+            exercise={content.exercise}
+            questionClassName="rounded-xl bg-(--white) p-4"
+          />
+        ),
+      });
+    }
+    if (
+      dialogueFillInTheBlanks &&
+      hasFillInTheBlanks(dialogueFillInTheBlanks)
+    ) {
+      lower.push({
+        id: "practice-blanks",
+        title: "Complete the Expressions",
+        content: (
+          <FillInTheBlanks
+            showTitle={false}
+            exercise={dialogueFillInTheBlanks}
+          />
+        ),
+      });
+    }
+  }
+
   return (
     <div>
       <PageHeader
@@ -51,44 +115,29 @@ export default function BusinessTwoLesson() {
           <Link to={businessTwoPath} className="font-bold underline">Back to Business 2</Link>
         </Surface>
       ) : reviewExercise ? (
-        <>
-          <Surface title="Practice the Idioms">
-            <Radio instruction={reviewExercise.instruction} exercise={reviewExercise} questionClassName="rounded-xl bg-(--white) p-4" />
-          </Surface>
-          {reviewFillInTheBlanks && hasFillInTheBlanks(reviewFillInTheBlanks) && (
-            <Surface title="Complete the Sentences" className="mt-4">
-              <FillInTheBlanks
-                exercise={reviewFillInTheBlanks}
+        <ExpressionLessonSteps
+          key={entry.slug}
+          backTo={businessTwoPath}
+          lower={lower}
+          higher={[]}
+        />
+      ) : (
+        <ExpressionLessonSteps
+          key={entry.slug}
+          backTo={businessTwoPath}
+          listen={
+            <Surface>
+              <Dialogue
+                audioSrc={`/media/audio/language/expressions/business-2/${entry.slug}.mp3`}
+                context={content!.context}
+                lines={content!.lines}
+                segmented
               />
             </Surface>
-          )}
-        </>
-      ) : (
-        <ExpressionLessonSteps key={entry.slug} backTo={businessTwoPath} listen={<Surface>
-            <Dialogue
-              audioSrc={`/media/audio/language/expressions/business-2/${entry.slug}.mp3`}
-              context={content!.context}
-              lines={content!.lines}
-              segmented
-            />
-          </Surface>} practice={<>
-            {content!.exercise && (
-              <Surface title="Practice the Idioms">
-                <Radio
-                  instruction={content!.exercise.instruction ?? "Choose the most appropriate response to each question."}
-                  exercise={content!.exercise}
-                  questionClassName="rounded-xl bg-(--white) p-4"
-                />
-              </Surface>
-            )}
-            {dialogueFillInTheBlanks && hasFillInTheBlanks(dialogueFillInTheBlanks) && (
-              <Surface title="Complete the Expressions" className="mt-4">
-                <FillInTheBlanks
-                  exercise={dialogueFillInTheBlanks}
-                />
-              </Surface>
-            )}
-          </>} />
+          }
+          lower={lower}
+          higher={[]}
+        />
       )}
     </div>
   );

@@ -1,32 +1,61 @@
-import { useEffect, useState, type ReactNode } from "react";
-import { useNavigate, useSearchParams } from "react-router";
+import type { ReactNode } from "react";
+import { useLocation, useNavigate, useSearchParams } from "react-router";
 
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { StepPills } from "@/components/content/StepPills";
+import { TableOfContents } from "@/components/content/TableOfContents";
+import {
+  PracticeActivities,
+  practicePageHeading,
+  practiceStepLabel,
+  type PracticeActivity,
+  type PracticeLevel,
+} from "@/components/content/PracticeActivities";
+
+type ExpressionStepSlug = "listen" | "practice-one" | "practice-two";
 
 type Props = {
-  listen: ReactNode;
-  practice: ReactNode;
+  listen?: ReactNode;
+  lower: readonly PracticeActivity[];
+  higher: readonly PracticeActivity[];
   backTo: string;
 };
 
-export function ExpressionLessonSteps({ listen, practice, backTo }: Props) {
+const practiceLevelForSlug = (
+  slug: ExpressionStepSlug,
+): PracticeLevel | undefined =>
+  slug === "practice-one" ? "lower" : slug === "practice-two" ? "higher" : undefined;
+
+export function ExpressionLessonSteps({
+  listen,
+  lower,
+  higher,
+  backTo,
+}: Props) {
   const navigate = useNavigate();
+  const location = useLocation();
   const [searchParams, setSearchParams] = useSearchParams();
-  const step = searchParams.get("step") === "practice" ? "practice" : "listen";
-  const [practiceOpened, setPracticeOpened] = useState(false);
 
-  useEffect(() => {
-    if (step === "practice") setPracticeOpened(true);
-  }, [step]);
+  const steps: { slug: ExpressionStepSlug; label: string }[] = [
+    ...(listen ? [{ slug: "listen" as const, label: "Listen" }] : []),
+    { slug: "practice-one", label: practiceStepLabel("lower") },
+    { slug: "practice-two", label: practiceStepLabel("higher") },
+  ];
 
-  const showPractice = () => {
+  const rawStep = searchParams.get("step");
+  const normalizedStep = rawStep === "practice" ? "practice-one" : rawStep;
+  const stepIndex = steps.findIndex((item) => item.slug === normalizedStep);
+  const current = stepIndex >= 0 ? steps[stepIndex] : undefined;
+
+  const goToStep = (slug: ExpressionStepSlug) => {
     setSearchParams((previous) => {
       const next = new URLSearchParams(previous);
-      next.set("step", "practice");
+      next.set("step", slug);
       return next;
     });
   };
-  const showListen = () => {
+
+  const goToBase = () => {
     setSearchParams((previous) => {
       const next = new URLSearchParams(previous);
       next.delete("step");
@@ -34,22 +63,43 @@ export function ExpressionLessonSteps({ listen, practice, backTo }: Props) {
     });
   };
 
+  if (!current) {
+    return (
+      <>
+        <TableOfContents
+          items={steps.map((step) => ({
+            to: `${location.pathname}?step=${step.slug}`,
+            label: step.label,
+          }))}
+        />
+        <SequenceNavigation
+          previousLabel="Expressions"
+          onPrevious={() => navigate(backTo)}
+          ariaLabel="Expression lesson steps"
+        />
+      </>
+    );
+  }
+
+  const practiceLevel = practiceLevelForSlug(current.slug);
+
   return (
     <>
-      <p className="mb-4 inline-block rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
-        {step === "listen" ? "Listen — Step 1 of 2" : "Practice — Step 2 of 2"}
-      </p>
-      {step === "listen" && listen}
-      <div className={step === "practice" ? "" : "hidden"} aria-hidden={step !== "practice"}>
-        {(practiceOpened || step === "practice") && practice}
-      </div>
-      <SequenceNavigation
-        previousLabel={step === "listen" ? "Expressions" : "Listen"}
-        nextLabel={step === "listen" ? "Practice" : "Expressions"}
-        onPrevious={() => step === "listen" ? navigate(backTo) : showListen()}
-        onNext={() => step === "listen" ? showPractice() : navigate(backTo)}
-        ariaLabel="Expression lesson steps"
+      <StepPills
+        items={steps.map((step) => ({ id: step.slug, label: step.label }))}
+        currentIndex={stepIndex}
+        onSelect={(slug) => goToStep(slug as ExpressionStepSlug)}
+        className="mb-4 mt-4"
       />
+      {current.slug === "listen" ? (
+        listen
+      ) : practiceLevel ? (
+        <PracticeActivities
+          id={`practice-${practiceLevel}`}
+          heading={practicePageHeading(practiceLevel)}
+          activities={practiceLevel === "lower" ? lower : higher}
+        />
+      ) : null}
     </>
   );
 }

@@ -6,7 +6,12 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { LessonSteps } from "@/components/content/LessonSteps";
 import { StepRenderer } from "@/components/course/steps/StepRenderer";
 import { levels } from "@/data/learn/course";
+import type { LessonStepData } from "@/data/learn/course/lesson-step-types";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
+import {
+  practiceStepLabel,
+  type PracticeLevel,
+} from "@/components/content/PracticeActivities";
 import { travel } from "@/data/learn/specific-purposes/travel";
 import {
   completeLesson,
@@ -21,6 +26,32 @@ const EXERCISE_STEP_TYPES = new Set([
   "try-it",
   "can-you",
 ]);
+
+type LessonDisplayStep = LessonStepData & {
+  practiceBlock?: PracticeLevel;
+};
+
+/** Cada Try It aparece no sumário como Practice One e Practice Two. */
+const expandLessonSteps = (
+  steps: readonly LessonStepData[],
+): LessonDisplayStep[] =>
+  steps.flatMap((item): LessonDisplayStep[] => {
+    if (item.type !== "try-it") return [item];
+
+    return [
+      {
+        ...item,
+        label: practiceStepLabel("lower"),
+        practiceBlock: "lower",
+      },
+      {
+        ...item,
+        slug: `${item.slug}-two`,
+        label: practiceStepLabel("higher"),
+        practiceBlock: "higher",
+      },
+    ];
+  });
 
 export function meta() {
   return [
@@ -38,6 +69,9 @@ export default function LessonPage() {
   const sectionPath = isTravel ? "/travel" : `/course/${level}`;
   const lessonData =
     lessonRegistry[`${level}/${unit}/${lesson}` as keyof typeof lessonRegistry];
+  const displayedSteps = lessonData
+    ? expandLessonSteps(lessonData.steps)
+    : [];
   const levelData = isTravel ? travel : levels[level as keyof typeof levels];
   const isFreeLesson = level === "a1" && Number(unit) <= 3;
   const [stepCompletion, setStepCompletion] = useState<Record<string, boolean>>(
@@ -57,7 +91,7 @@ export default function LessonPage() {
     if (!lessonData) return;
 
     const stored: Record<string, boolean> = {};
-    lessonData.steps.forEach((item) => {
+    expandLessonSteps(lessonData.steps).forEach((item) => {
       stored[item.slug] = isLessonStepCompleted(level, unit, lesson, item.slug);
     });
     setStepCompletion(stored);
@@ -66,7 +100,7 @@ export default function LessonPage() {
   // Uma lição só conta como concluída com todos os exercícios e o Can You feitos.
   const requiredStepSlugs =
     lessonData && !lessonData.isCheckpoint
-      ? lessonData.steps
+      ? displayedSteps
           .filter((item) => EXERCISE_STEP_TYPES.has(item.type))
           .map((item) => item.slug)
       : [];
@@ -86,9 +120,9 @@ export default function LessonPage() {
 
   const stepIndex = Math.max(
     0,
-    lessonData.steps.findIndex((item) => item.slug === step),
+    displayedSteps.findIndex((item) => item.slug === step),
   );
-  const current = lessonData.steps[stepIndex];
+  const current = displayedSteps[stepIndex];
 
   const reportStepCompletion = (complete: boolean) => {
     const slug = current.slug;
@@ -105,15 +139,6 @@ export default function LessonPage() {
   };
 
   const basePath = `${sectionPath}/unit/${unit}/lesson/${lesson}`;
-  const finish = () => {
-    if (lessonData.isCheckpoint) {
-      navigate(sectionPath);
-      return;
-    }
-
-    if (requiredStepSlugs.length === 0) completeLesson(level, unit, lesson);
-    navigate(sectionPath);
-  };
 
   const pageHeader = (
     <PageHeader
@@ -153,7 +178,7 @@ export default function LessonPage() {
   return (
     <LessonSteps
       basePath={basePath}
-      steps={lessonData.steps}
+      steps={displayedSteps}
       currentStep={step}
       header={
         <>
@@ -165,14 +190,14 @@ export default function LessonPage() {
         <StepRenderer
           key={location.key}
           data={current}
+          practiceBlock={current.practiceBlock}
           onReviewComplete={() => {
             if (lessonData.isCheckpoint) completeLesson(level, unit, lesson);
           }}
           onStepCompletionChange={reportStepCompletion}
         />
       )}
-      finishLabel={isTravel ? "Travel" : "Course"}
-      onFinish={finish}
+      levelTheme={levelData.theme}
     />
   );
 }

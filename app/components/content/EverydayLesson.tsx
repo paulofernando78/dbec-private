@@ -4,7 +4,6 @@ import {
   type ComponentProps,
   type ComponentType,
 } from "react";
-import { useNavigate } from "react-router";
 
 import {
   EverydayFullAudio,
@@ -15,6 +14,10 @@ import {
   EverydayPractice,
   EverydayRetell,
 } from "@/components/content/EverydayPractice";
+import {
+  practicePageHeading,
+  type PracticeLevel,
+} from "@/components/content/PracticeActivities";
 import { PageHeader } from "@/components/content/PageHeader";
 import {
   KeyVocabulary,
@@ -66,6 +69,10 @@ export type EverydayLessonSlotProps = {
   language: EverydayLanguage;
   showPortuguese: boolean;
   sectionTitle: (key: EverydayLessonSectionKey) => string;
+  /** Bloco de Practice quando a secção foi dividida em Practice One/Two. */
+  practiceBlock?: PracticeLevel;
+  /** Título completo do bloco de Practice atual. */
+  practiceHeading?: string;
 };
 
 type EverydayLessonSectionMeta = {
@@ -155,22 +162,45 @@ export type EverydayLessonPage = {
   /** Título mostrado no cabeçalho da secção. */
   title: string;
   section: EverydayLessonSection;
+  /** Presente quando a secção de Practice foi dividida em duas páginas. */
+  practiceBlock?: PracticeLevel;
+  /** Nome base da secção de Practice (ex.: "Practice", "Laura’s Practice"). */
+  practiceLabel?: string;
 };
 
-/** Uma página por secção da lesson, na ordem em que aparecem. */
+const isPracticeSection = (section: EverydayLessonSection) => {
+  if (section.type === "practice") return true;
+  if (section.type === "skeleton") return section.id === "practice";
+  return section.type === "custom" && section.slug === "practice";
+};
+
+/** Uma página por secção da lesson; Practice é dividido em Practice One/Two. */
 export function everydayLessonPages(
   lesson: EverydayLessonConfig,
 ): EverydayLessonPage[] {
-  return lesson.sections.map((section) => {
+  return lesson.sections.flatMap((section) => {
     const slug = section.slug ?? defaultSectionSlug(section);
     const label = section.label ?? defaultSectionLabel(section);
 
-    return {
-      slug,
-      label,
-      title: label,
-      section,
-    };
+    if (isPracticeSection(section)) {
+      return (["lower", "higher"] as const).map((practiceBlock) => ({
+        slug: `${slug}-${practiceBlock === "lower" ? "one" : "two"}`,
+        label: `${label} ${practiceBlock === "lower" ? "One" : "Two"}`,
+        title: `${label} ${practiceBlock === "lower" ? "One" : "Two"}`,
+        section,
+        practiceBlock,
+        practiceLabel: label,
+      }));
+    }
+
+    return [
+      {
+        slug,
+        label,
+        title: label,
+        section,
+      },
+    ];
   });
 }
 
@@ -306,12 +336,15 @@ export function EverydayLesson({
   /** Slug da etapa vindo da URL; ausente mostra o sumário. */
   step?: string;
 }) {
-  const navigate = useNavigate();
   const meta = everydayLessonMeta(lesson.href);
   const languageForStep = useEverydayLanguageBySlug();
   const pages = everydayLessonPages(lesson);
-  const currentPage = step
-    ? pages.find((page) => page.slug === step)
+  const normalizedStep =
+    step === "practice" && pages.some((page) => page.slug === "practice-one")
+      ? "practice-one"
+      : step;
+  const currentPage = normalizedStep
+    ? pages.find((page) => page.slug === normalizedStep)
     : undefined;
   const sectionTitle = (key: EverydayLessonSectionKey) =>
     pages.find((page) => page.slug === key)?.title ?? "";
@@ -365,6 +398,13 @@ export function EverydayLesson({
       language,
       showPortuguese,
       sectionTitle,
+      practiceBlock: page.practiceBlock,
+      practiceHeading: page.practiceBlock
+        ? practicePageHeading(
+            page.practiceBlock,
+            page.practiceLabel ?? "Practice",
+          )
+        : undefined,
     };
 
     switch (section.type) {
@@ -437,6 +477,8 @@ export function EverydayLesson({
             verbs={section.verbs}
             trueFalse={section.trueFalse}
             practiceId={section.practiceId}
+            practiceBlock={page.practiceBlock ?? "lower"}
+            practiceHeading={slotProps.practiceHeading}
             audioFolder={section.audioFolder}
             onCompletionChange={reportStepCompletion(slug)}
           />
@@ -473,12 +515,9 @@ export function EverydayLesson({
     <LessonSteps
       basePath={lesson.href}
       steps={pages}
-      currentStep={step}
+      currentStep={normalizedStep}
       header={pageHeader}
       renderStep={(page) => renderSection(page)}
-      finishLabel="Everyday Activities"
-      dockScrollToTop
-      onFinish={() => navigate("/everyday-activities")}
     />
   );
 }

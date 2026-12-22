@@ -5,6 +5,10 @@ import {
   EverydayStepGrid,
   type EverydayLessonSlotProps,
 } from "@/components/content/EverydayLesson";
+import {
+  PracticeActivities,
+  practicePageHeading,
+} from "@/components/content/PracticeActivities";
 import { EverydayLanguageControls, everydaySentence } from "@/components/content/EverydayLanguageControls";
 import {
   everydayLocations,
@@ -322,93 +326,110 @@ function MapSketch() {
 }
 
 /** Prática interactiva de Locations (mapa ainda em esboço). */
-export function LocationsPractice({ sectionTitle }: EverydayLessonSlotProps) {
+export function LocationsPractice({
+  practiceBlock = "lower",
+  practiceHeading,
+}: EverydayLessonSlotProps) {
   const [selected, setSelected] = useState(everydayLocations[0]?.id ?? "");
   const current = everydayLocations.find((item) => item.id === selected);
 
+  if (practiceBlock === "higher") {
+    return (
+      <PracticeActivities
+        id="practice-higher"
+        heading={practiceHeading ?? practicePageHeading("higher")}
+        activities={[]}
+      />
+    );
+  }
+
   return (
-    <Surface
-      as="section"
-      id="practice"
-      aria-labelledby="practice-heading"
-      className="scroll-mt-4"
-    >
-      <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
-        <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
-          Esboço — mapa ilustrado a seguir
-        </p>
-      </div>
-      <h2 id="practice-heading" className="mb-4 text-2xl font-black">
-        {sectionTitle("practice")}
-      </h2>
+    <PracticeActivities
+      id="practice-lower"
+      heading={practiceHeading ?? practicePageHeading("lower")}
+      activities={[
+        {
+          id: "practice-locations",
+          title: "Locations",
+          content: (
+            <>
+              <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
+                <p className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">
+                  Esboço — mapa ilustrado a seguir
+                </p>
+              </div>
 
-      <div className="relative aspect-4/3 w-full overflow-hidden rounded-xl border border-gray-300">
-        <MapSketch />
+              <div className="relative aspect-4/3 w-full overflow-hidden rounded-xl border border-gray-300">
+                <MapSketch />
 
-        {everydayLocations.map((location) => {
-          const isSelected = location.id === selected;
-          return (
-            <button
-              key={location.id}
-              type="button"
-              aria-pressed={isSelected}
-              aria-label={`${location.name}: ${location.translation}`}
-              onClick={() => setSelected(location.id)}
-              className="absolute z-10 -translate-x-1/2 -translate-y-1/2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-700"
-              style={{ left: `${location.x}%`, top: `${location.y}%` }}
-            >
-              <span
-                className={`flex size-9 items-center justify-center rounded-full text-sm font-black text-white shadow-md transition-transform ${pinClasses[location.kind]} ${isSelected ? "scale-125 ring-4 ring-white" : "hover:scale-110"}`}
-              >
-                {location.number}
-              </span>
-            </button>
-          );
-        })}
-      </div>
+                {everydayLocations.map((location) => {
+                  const isSelected = location.id === selected;
+                  return (
+                    <button
+                      key={location.id}
+                      type="button"
+                      aria-pressed={isSelected}
+                      aria-label={`${location.name}: ${location.translation}`}
+                      onClick={() => setSelected(location.id)}
+                      className="absolute z-10 -translate-x-1/2 -translate-y-1/2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-700"
+                      style={{ left: `${location.x}%`, top: `${location.y}%` }}
+                    >
+                      <span
+                        className={`flex size-9 items-center justify-center rounded-full text-sm font-black text-white shadow-md transition-transform ${pinClasses[location.kind]} ${isSelected ? "scale-125 ring-4 ring-white" : "hover:scale-110"}`}
+                      >
+                        {location.number}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
 
-      <div className="mt-4 rounded-xl bg-(--white) p-4">
-        {current && (
-          <>
-            <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
-              {locationKindLabels[current.kind]}
-            </p>
-            <h2 className="text-2xl font-black">{current.name}</h2>
-            <p className="text-sm text-slate-600 dark:text-slate-300">
-              {current.translation}
-            </p>
-            <p className="mt-2 font-semibold">{current.sentence}</p>
-          </>
-        )}
-      </div>
+              <div className="mt-4 rounded-xl bg-(--white) p-4">
+                {current && (
+                  <>
+                    <p className="text-xs font-bold uppercase tracking-wide text-slate-500">
+                      {locationKindLabels[current.kind]}
+                    </p>
+                    <h3 className="text-2xl font-black">{current.name}</h3>
+                    <p className="text-sm text-slate-600 dark:text-slate-300">
+                      {current.translation}
+                    </p>
+                    <p className="mt-2 font-semibold">{current.sentence}</p>
+                  </>
+                )}
+              </div>
 
-      <ol className="mt-4 grid gap-2 sm:grid-cols-2">
-        {everydayLocations.map((location) => {
-          const isSelected = location.id === selected;
-          return (
-            <li key={location.id}>
-              <button
-                type="button"
-                aria-pressed={isSelected}
-                onClick={() => setSelected(location.id)}
-                className={`flex w-full items-center gap-3 rounded-xl p-3 text-left transition-colors ${isSelected ? "bg-(--white) ring-2 ring-sky-600" : "bg-(--white) hover:bg-(--surface)"}`}
-              >
-                <span
-                  className={`flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-black text-white ${pinClasses[location.kind]}`}
-                >
-                  {location.number}
-                </span>
-                <span className="min-w-0">
-                  <span className="block font-bold">{location.name}</span>
-                  <span className="block text-sm text-slate-600 dark:text-slate-300">
-                    {location.translation}
-                  </span>
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ol>
-    </Surface>
+              <ol className="mt-4 grid gap-2 sm:grid-cols-2">
+                {everydayLocations.map((location) => {
+                  const isSelected = location.id === selected;
+                  return (
+                    <li key={location.id}>
+                      <button
+                        type="button"
+                        aria-pressed={isSelected}
+                        onClick={() => setSelected(location.id)}
+                        className={`flex w-full items-center gap-3 rounded-xl p-3 text-left transition-colors ${isSelected ? "bg-(--white) ring-2 ring-sky-600" : "bg-(--white) hover:bg-(--surface)"}`}
+                      >
+                        <span
+                          className={`flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-black text-white ${pinClasses[location.kind]}`}
+                        >
+                          {location.number}
+                        </span>
+                        <span className="min-w-0">
+                          <span className="block font-bold">{location.name}</span>
+                          <span className="block text-sm text-slate-600 dark:text-slate-300">
+                            {location.translation}
+                          </span>
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          ),
+        },
+      ]}
+    />
   );
 }

@@ -3,7 +3,12 @@ import { useEffect, useRef, useState, type ComponentProps } from "react";
 import { EverydaySequencePractice } from "@/components/content/EverydaySequencePractice";
 import { everydayStepAudioUrl } from "@/components/content/EverydayAudio";
 import { FlipCards } from "@/components/content/FlipCards";
-import { TableOfContents } from "@/components/content/TableOfContents";
+import {
+  PracticeActivities,
+  practicePageHeading,
+  type PracticeActivity,
+  type PracticeLevel,
+} from "@/components/content/PracticeActivities";
 import { Surface } from "@/components/ui/Surface";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
 import type { EverydaySentence } from "@/components/content/EverydayLanguageControls";
@@ -30,8 +35,9 @@ type EverydayPracticeProps = {
   steps: readonly PracticeStep[];
   verbs: VerbBlanks;
   trueFalse?: TrueFalsePractice;
-  practiceTitle?: string;
   practiceId?: string;
+  practiceBlock: PracticeLevel;
+  practiceHeading?: string;
   /** Pasta com os MP3s curados da lição para o Fill in the Blanks. */
   audioFolder?: string;
   /** Avisa quando a ordem e as lacunas estão 100% completas. */
@@ -46,6 +52,8 @@ export function EverydayPractice({
   verbs,
   trueFalse,
   practiceId,
+  practiceBlock,
+  practiceHeading,
   audioFolder,
   onCompletionChange,
 }: EverydayPracticeProps) {
@@ -56,52 +64,38 @@ export function EverydayPractice({
   completionRef.current = onCompletionChange;
   const baseId = practiceId ?? "practice";
   const trueFalseId = `${baseId}-true-false`;
-  const sequenceId = `${baseId}-sequence`;
   const blanksId = `${baseId}-blanks`;
+  const sequenceId = `${baseId}-drag-order`;
+
+  const blockDone =
+    practiceBlock === "lower"
+      ? blanksDone && trueFalseDone
+      : sequenceDone;
 
   useEffect(() => {
-    completionRef.current?.(sequenceDone && blanksDone && trueFalseDone);
-  }, [sequenceDone, blanksDone, trueFalseDone]);
+    completionRef.current?.(blockDone);
+  }, [blockDone]);
 
-  return (
-    <section
-      id={practiceId}
-      className="scroll-mt-4 flex flex-col gap-4"
-    >
-      <TableOfContents
-        title="Activities"
-        items={[
-          ...(trueFalse
-            ? [
-                {
-                  href: trueFalseId,
-                  label: "True or False",
-                },
-              ]
-            : []),
-          { href: sequenceId, label: "Drag & Order" },
-          { href: blanksId, label: "Fill in the Blanks" },
-        ]}
-      />
-
-      {trueFalse && (
-        <Surface id={trueFalseId} title="True or False" className="scroll-mt-4">
-          <TrueFalse
-            showTitle={false}
-            exercise={trueFalse.exercise}
-            onCompletionChange={setTrueFalseDone}
-          />
-        </Surface>
-      )}
-
-      <Surface id={sequenceId} title="Drag & Order" className="scroll-mt-4">
-        <EverydaySequencePractice
-          steps={steps}
-          onCompletionChange={setSequenceDone}
-        />
-      </Surface>
-
-      <Surface id={blanksId} title="Fill in the Blanks" className="scroll-mt-4">
+  const lower: PracticeActivity[] = [
+    ...(trueFalse
+      ? [
+          {
+            id: trueFalseId,
+            title: "True or False",
+            content: (
+              <TrueFalse
+                showTitle={false}
+                exercise={trueFalse.exercise}
+                onCompletionChange={setTrueFalseDone}
+              />
+            ),
+          },
+        ]
+      : []),
+    {
+      id: blanksId,
+      title: "Fill in the Blanks",
+      content: (
         <FillInTheBlanks
           showTitle={false}
           audioSources={
@@ -114,8 +108,31 @@ export function EverydayPractice({
           exercise={{ blocks: verbs.blocks }}
           onCompletionChange={setBlanksDone}
         />
-      </Surface>
-    </section>
+      ),
+    },
+  ];
+
+  const higher: PracticeActivity[] = [
+    {
+      id: sequenceId,
+      title: "Drag & Order",
+      content: (
+        <EverydaySequencePractice
+          steps={steps}
+          onCompletionChange={setSequenceDone}
+        />
+      ),
+    },
+  ];
+
+  return (
+    <PracticeActivities
+      id={baseId}
+      heading={
+        practiceHeading ?? practicePageHeading(practiceBlock)
+      }
+      activities={practiceBlock === "lower" ? lower : higher}
+    />
   );
 }
 

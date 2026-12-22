@@ -11,6 +11,15 @@ export const levelGradientClasses: Record<LevelTheme, string> = {
   indigo: "bg-linear-to-br from-indigo-500 to-violet-800 text-white",
 };
 
+export const levelActiveStepClasses: Record<LevelTheme, string> = {
+  amber: "text-amber-700 [text-shadow:0_0_8px_rgba(245,158,11,0.6)]",
+  red: "text-red-700 [text-shadow:0_0_8px_rgba(220,38,38,0.55)]",
+  blue: "text-sky-700 [text-shadow:0_0_8px_rgba(2,132,199,0.55)]",
+  green: "text-emerald-700 [text-shadow:0_0_8px_rgba(5,150,105,0.55)]",
+  purple: "text-fuchsia-700 [text-shadow:0_0_8px_rgba(192,38,211,0.55)]",
+  indigo: "text-indigo-700 [text-shadow:0_0_8px_rgba(79,70,229,0.55)]",
+};
+
 export const levelButtonClasses: Record<LevelTheme, string> = {
   amber:
     "border-amber-500! from-amber-50! to-amber-300! text-amber-700! [&>span]:from-amber-200! [&>span]:to-orange-50! [&_svg]:stroke-amber-700!",

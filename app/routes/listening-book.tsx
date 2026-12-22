@@ -10,7 +10,7 @@ import { AudiobookQuestions } from "@/components/content/AudiobookQuestions";
 import { AudioSequencePlayer } from "@/components/content/AudioSequencePlayer";
 import { FlipCards } from "@/components/content/FlipCards";
 import { PageHeader } from "@/components/content/PageHeader";
-import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import { StepPills } from "@/components/content/StepPills";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
 import {
@@ -339,9 +339,6 @@ export default function ListeningBookPage() {
 
   if (!current) return <Navigate to={basePath} replace />;
 
-  const previous = audiobookSections[sectionIndex - 1];
-  const next = audiobookSections[sectionIndex + 1];
-
   return (
     <div>
       <PageHeader
@@ -364,31 +361,28 @@ export default function ListeningBookPage() {
         <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
           <p className="text-xs font-bold uppercase text-orange-700">
             Page {sectionIndex + 1}
+            {current.timestamp && (
+              <span className="ml-2 font-normal text-slate-500">
+                {current.timestamp}
+              </span>
+            )}
           </p>
           <h2 className="text-xl font-black">{current.title}</h2>
         </div>
       </header>
 
-      <p className="mt-4 mb-4 inline-flex items-center gap-2 rounded-full border border-gray-300 px-3 py-1 text-sm font-bold">
-        Page {sectionIndex + 1} of {audiobookSections.length}
-        {current.timestamp && (
-          <span className="font-normal text-slate-500">
-            {current.timestamp}
-          </span>
-        )}
-      </p>
+      <StepPills
+        items={audiobookSections.map((section) => ({
+          id: section.id,
+          label: section.title,
+        }))}
+        currentIndex={sectionIndex}
+        onSelect={goToSection}
+        activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
+        className="mt-4 mb-4"
+      />
 
       {renderSection(current)}
-
-      <SequenceNavigation
-        previousLabel={previous?.title ?? "Table of contents"}
-        nextLabel={next?.title ?? "Table of contents"}
-        onPrevious={() =>
-          previous ? goToSection(previous.id) : navigate(basePath)
-        }
-        onNext={() => (next ? goToSection(next.id) : navigate(basePath))}
-        ariaLabel="Book pages"
-      />
     </div>
   );
 }

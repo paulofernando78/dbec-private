@@ -1,7 +1,9 @@
+import type { ComponentProps } from "react";
 import { Navigate, useParams } from "react-router";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ExpressionLessonSteps } from "@/components/content/ExpressionLessonSteps";
+import type { PracticeActivity } from "@/components/content/PracticeActivities";
 import { Surface } from "@/components/ui/Surface";
 import { Dialogue } from "@/features/Dialogue";
 import { FillInTheBlanks } from "@/features/exercises/FillInTheBlanks";
@@ -230,6 +232,85 @@ export default function BusinessExpression() {
 
   const fillInTheBlanks = fillInTheBlanksFromDialogue(lines);
 
+  const bestSubstitute =
+    "Choose the best substitute for the phrase or sentence highlighted.";
+  const practiceEntries: {
+    exercise: ComponentProps<typeof Radio>["exercise"];
+    instruction: string;
+  }[] = [
+    { exercise: businessLessons.lessonOneExercise, instruction: bestSubstitute },
+    {
+      exercise: businessLessons.lessonTwoExercise,
+      instruction: "Choose the most appropriate response to each sentence.",
+    },
+    { exercise: businessLessons.lessonThreeExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonFourExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonFiveExercise, instruction: bestSubstitute },
+    {
+      exercise: businessLessons.lessonSixExercise,
+      instruction: "Choose the most appropriate response to each sentence.",
+    },
+    { exercise: businessLessons.lessonSevenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonEightExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonNineExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonElevenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwelveExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonThirteenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonFourteenExercise, instruction: bestSubstitute },
+    {
+      exercise: businessLessons.lessonFifteenExercise,
+      instruction: "Choose the most appropriate response to the following.",
+    },
+    { exercise: businessLessons.lessonSixteenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonSeventeenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonEighteenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonNineteenExercise, instruction: bestSubstitute },
+    {
+      exercise: businessLessons.lessonTwentyExercise,
+      instruction: "Choose the most appropriate response to the following.",
+    },
+    { exercise: businessLessons.lessonTwentyOneExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentyTwoExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentyThreeExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentyFourExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentyFiveExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentySixExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentySevenExercise, instruction: bestSubstitute },
+    { exercise: businessLessons.lessonTwentyEightExercise, instruction: bestSubstitute },
+    {
+      exercise: businessLessons.lessonTwentyNineExercise,
+      instruction: "Choose the most appropriate response to each sentence.",
+    },
+    { exercise: businessLessons.lessonThirtyExercise, instruction: bestSubstitute },
+  ];
+  const practiceEntry = practiceEntries[lessonNumber - 1];
+  const lower: PracticeActivity[] = [];
+
+  if (practiceEntry) {
+    lower.push({
+      id: "practice-idioms",
+      title: "Practice the Idioms",
+      content: (
+        <Radio
+          instruction={practiceEntry.instruction}
+          exercise={practiceEntry.exercise}
+          questionClassName="rounded-xl bg-(--white) p-4"
+        />
+      ),
+    });
+  }
+
+  if (hasFillInTheBlanks(fillInTheBlanks)) {
+    lower.push({
+      id: "practice-blanks",
+      title: "Complete the Expressions",
+      content: (
+        <FillInTheBlanks showTitle={false} exercise={fillInTheBlanks} />
+      ),
+    });
+  }
+
   return (
     <div>
       <PageHeader
@@ -308,216 +389,7 @@ export default function BusinessExpression() {
             <p>* base salary — the salary not including bonuses or any other benefits</p>
           </section>
         )}
-      </Surface>} practice={<>
-
-      {isLessonOne && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonOneExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonTwo && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the most appropriate response to each sentence."
-            exercise={businessLessons.lessonTwoExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonThree && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonThreeExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonFour && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonFourExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonFive && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonFiveExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonSix && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the most appropriate response to each sentence."
-            exercise={businessLessons.lessonSixExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonSeven && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonSevenExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonEight && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonEightExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonNine && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonNineExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonTen && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonTenExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonEleven && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonElevenExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonTwelve && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio
-            instruction="Choose the best substitute for the phrase or sentence highlighted."
-            exercise={businessLessons.lessonTwelveExercise}
-            questionClassName="rounded-xl bg-(--white) p-4"
-          />
-        </Surface>
-      )}
-
-      {isLessonThirteen && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
-        </Surface>
-      )}
-
-      {isLessonFourteen && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonFourteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
-        </Surface>
-      )}
-
-      {isLessonFifteen && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Practice the Idioms</h2>
-          <Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonFifteenExercise} questionClassName="rounded-xl bg-(--white) p-4" />
-        </Surface>
-      )}
-
-      {isLessonSixteen && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSixteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonSeventeen && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonSeventeenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonEighteen && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonEighteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonNineteen && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonNineteenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwenty && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to the following." exercise={businessLessons.lessonTwentyExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyOne && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyOneExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyTwo && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyTwoExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyThree && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyThreeExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyFour && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFourExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyFive && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyFiveExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentySix && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySixExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentySeven && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentySevenExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyEight && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonTwentyEightExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonTwentyNine && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the most appropriate response to each sentence." exercise={businessLessons.lessonTwentyNineExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-      {isLessonThirty && (
-        <Surface className="mt-4"><h2 className="mb-2 text-xl font-black">Practice the Idioms</h2><Radio instruction="Choose the best substitute for the phrase or sentence highlighted." exercise={businessLessons.lessonThirtyExercise} questionClassName="rounded-xl bg-(--white) p-4" /></Surface>
-      )}
-
-      {hasFillInTheBlanks(fillInTheBlanks) && (
-        <Surface className="mt-4">
-          <h2 className="mb-2 text-xl font-black">Complete the Expressions</h2>
-          <FillInTheBlanks
-            exercise={fillInTheBlanks}
-          />
-        </Surface>
-      )}
-      </>} />
+      </Surface>} lower={lower} higher={[]} />
     </div>
   );
 }

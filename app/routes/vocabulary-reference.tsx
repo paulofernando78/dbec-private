@@ -1,4 +1,8 @@
 import { PageHeader } from "@/components/content/PageHeader";
+import {
+  PracticeActivities,
+  practicePageHeading,
+} from "@/components/content/PracticeActivities";
 import { TableOfContents } from "@/components/content/TableOfContents";
 import { PhoneticText, VocabularyExample } from "@/components/content/VocabularyExample";
 import { PageContainer } from "@/components/layout/PageContainer";
@@ -28,7 +32,8 @@ export default function VocabularyReference() {
               href: `vocabulary-section-${index + 1}`,
               label: section.title,
             })),
-            { href: "vocabulary-practice", label: "Practice" },
+            { href: "vocabulary-practice-one", label: "Practice One" },
+            { href: "vocabulary-practice-two", label: "Practice Two" },
           ]}
         />
         {data.sections.map((section, index) => (
@@ -47,16 +52,31 @@ export default function VocabularyReference() {
             </ul>
           </Surface>
         ))}
-        <Surface id="vocabulary-practice" className="scroll-mt-4" title="Practice">
-          <div className="grid gap-3">
-            {data.practice.map(({ question, answer }) => (
-              <details key={question} className="rounded-lg bg-(--white) p-3">
-                <summary className="cursor-pointer font-semibold">{question}</summary>
-                <p className="mt-2"><PhoneticText text={answer} /></p>
-              </details>
-            ))}
-          </div>
-        </Surface>
+        <PracticeActivities
+          id="vocabulary-practice-one"
+          heading={practicePageHeading("lower")}
+          activities={[
+            {
+              id: "vocabulary-practice-questions",
+              title: "Questions and Answers",
+              content: (
+                <div className="grid gap-3">
+                  {data.practice.map(({ question, answer }) => (
+                    <details key={question} className="rounded-lg bg-(--white) p-3">
+                      <summary className="cursor-pointer font-semibold">{question}</summary>
+                      <p className="mt-2"><PhoneticText text={answer} /></p>
+                    </details>
+                  ))}
+                </div>
+              ),
+            },
+          ]}
+        />
+        <PracticeActivities
+          id="vocabulary-practice-two"
+          heading={practicePageHeading("higher")}
+          activities={[]}
+        />
       </div>
     </PageContainer>
   );
