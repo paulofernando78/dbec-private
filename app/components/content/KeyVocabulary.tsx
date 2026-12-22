@@ -21,6 +21,9 @@ export type KeyVocabularyWord = {
   word: string;
   /** Índice da imagem do verbete no dicionário (padrão `0`). */
   img?: number;
+  /** Imagem própria da lesson; tem prioridade sobre a imagem do dicionário. */
+  src?: string;
+  alt?: string;
 };
 
 export type KeyVocabularyGroup = {
@@ -94,10 +97,12 @@ export function KeyVocabulary({
   const session = useSession();
   const words = groups.flatMap((group) =>
     group.words.map((entry) => {
-      const { word, img } =
-        typeof entry === "string" ? { word: entry, img: 0 } : entry;
+      const { word, img, src, alt } =
+        typeof entry === "string"
+          ? { word: entry, img: 0, src: undefined, alt: undefined }
+          : entry;
 
-      return { word, img: img ?? 0 };
+      return { word, img: img ?? 0, src, alt };
     }),
   );
   const wordsSignature = JSON.stringify(words);
@@ -188,9 +193,10 @@ export function KeyVocabulary({
       const nextQuestions = words.flatMap((item, index) => {
         const dictionaryEntry = entries[index];
         const imageIndex = item.img ?? 0;
-        const image =
-          dictionaryImages(dictionaryEntry)[imageIndex] ??
-          dictionaryEntry?.examples?.[imageIndex]?.img;
+        const image = item.src
+          ? { src: item.src, alt: item.alt }
+          : (dictionaryImages(dictionaryEntry)[imageIndex] ??
+            dictionaryEntry?.examples?.[imageIndex]?.img);
 
         const optionCount = Math.min(8, words.length);
         const distractorIndexes = shuffle(
@@ -203,7 +209,11 @@ export function KeyVocabulary({
         return [
           {
             word: item.word,
-            imgSrc: image?.src ? dictionary(image.src) : "",
+            imgSrc: image?.src
+              ? item.src
+                ? image.src
+                : dictionary(image.src)
+              : "",
             imgAlt: image?.alt ?? item.word,
             options: optionIndexes.map((wordIndex) => ({
               option: words[wordIndex].word,

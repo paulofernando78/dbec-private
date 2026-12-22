@@ -17952,8 +17952,12 @@
           ],
           "imgs": [
             {
-              "src": "cortisol.avif",
-              "alt": "A clock beside a brain to show how cortisol follows a daily rhythm."
+              "src": "cortisol-1.avif?v=1",
+              "alt": "The chemical structure of cortisol, a steroid hormone that helps regulate metabolism and the stress response."
+            },
+            {
+              "src": "cortisol-2.avif?v=1",
+              "alt": "A diagram of cortisol's daily rhythm, with a brain, a clock, a morning peak around 8 AM, and an evening low around midnight."
             }
           ]
         },

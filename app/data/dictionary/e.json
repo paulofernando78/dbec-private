@@ -6644,8 +6644,8 @@
           "word": "ethanol",
           "phonetics": "/ˈiː.θə.nɑːl/",
           "partOfSpeech": "noun",
-          "enDefinition": "A colourless alcohol produced by fermentation; the main psychoactive ingredient in alcoholic drinks.",
-          "ptDefinition": "Etanol; álcool incolor produzido por fermentação; o principal ingrediente psicoativo das bebidas alcoólicas.",
+          "enDefinition": "A colorless, flammable alcohol usually produced by fermentation of sugars; the main psychoactive ingredient in alcoholic drinks.",
+          "ptDefinition": "Etanol; álcool incolor e inflamável geralmente produzido pela fermentação de açúcares; o principal ingrediente psicoativo das bebidas alcoólicas.",
           "examples": [
             {
               "enExample": "Ethanol is present in all alcoholic beverages.",
@@ -6674,8 +6674,12 @@
           ],
           "imgs": [
             {
-              "src": "ethanol.avif",
-              "alt": "A bottle of spirits beside the chemical structure of ethanol."
+              "src": "ethanol-1.avif?v=1",
+              "alt": "The chemical structure of ethanol, with labels for its ethyl group and hydroxyl group."
+            },
+            {
+              "src": "ethanol-2.avif?v=1",
+              "alt": "A man filling a car with fuel at a gas station beside a cornfield."
             }
           ]
         }

@@ -15,6 +15,9 @@ type ReviewWord = {
   word: string;
   phonetic?: string;
   img?: number;
+  /** Imagem própria da lesson; tem prioridade sobre a imagem do dicionário. */
+  src?: string;
+  alt?: string;
 };
 
 type VocabularyReviewProps = {
@@ -52,14 +55,20 @@ export function VocabularyReview({ words }: VocabularyReviewProps) {
     Promise.all(
       words.map(async (item): Promise<FlipCardItem> => {
         const entry = await loadDictionaryWord(item.word);
-        const image = dictionaryImages(entry)[item.img ?? 0];
+        const image = item.src
+          ? { src: item.src, alt: item.alt }
+          : dictionaryImages(entry)[item.img ?? 0];
         const phonetic = item.phonetic ?? entry?.phonetics ?? "";
         const meaning =
           entry?.enDefinition ?? `Review the meaning of “${item.word}”.`;
 
         return {
           id: item.word,
-          frontImg: image?.src ? dictionary(image.src) : undefined,
+          frontImg: image?.src
+            ? item.src
+              ? image.src
+              : dictionary(image.src)
+            : undefined,
           frontAlt: image?.alt ?? item.word,
           frontContent: image?.src ? undefined : meaning,
           backContent: (

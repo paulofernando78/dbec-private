@@ -3594,8 +3594,8 @@
           ],
           "imgs": [
             {
-              "src": "neurotransmitter.avif",
-              "alt": "A chemical messenger crosses the gap between two nerve cells."
+              "src": "neurotransmitter.avif?v=1",
+              "alt": "A diagram of a synapse showing vesicles releasing neurotransmitters across the synaptic cleft to receptors on a nerve cell."
             }
           ]
         }

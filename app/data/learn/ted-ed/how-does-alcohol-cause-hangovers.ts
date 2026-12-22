@@ -1,18 +1,45 @@
 import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
+import { noLabelImageBase } from "../image-bases";
 
 const words = [
-  { word: "ethanol", phonetic: "/ˈiː.θə.nɑːl/", img: 0 },
-  { word: "hangover", phonetic: "/ˈhæŋ.oʊ.vɚ/", img: 0 },
-  { word: "cortisol", phonetic: "/ˈkɔːr.t̬ə.sɑːl/", img: 0 },
-  { word: "vasopressin", phonetic: "/ˌvæz.oʊˈpres.ɪn/", img: 0 },
+  { word: "ethanol", phonetic: "/ˈiː.θə.nɑːl/", img: 1 },
+  {
+    word: "hangover",
+    phonetic: "/ˈhæŋ.oʊ.vɚ/",
+    img: 0,
+    src: `${noLabelImageBase}/hangover.avif?v=1`,
+    alt: "A tired man holding his head at a table beside a glass of water, with labels for dizziness, fatigue, and hydration recovery.",
+  },
+  {
+    word: "cortisol",
+    phonetic: "/ˈkɔːr.t̬ə.sɑːl/",
+    img: 0,
+    src: `${noLabelImageBase}/cortisol.avif?v=1`,
+    alt: "A diagram of the daily rhythm of cortisol, with a brain, a 24-hour clock, a morning peak around 8 AM, and an evening low around midnight.",
+  },
+  {
+    word: "vasopressin",
+    phonetic: "/ˌvæz.oʊˈpres.ɪn/",
+    img: 0,
+    src: `${noLabelImageBase}/vasopressin.avif?v=1`,
+    alt: "A diagram showing vasopressin narrowing a blood vessel and raising blood pressure.",
+  },
   {
     word: "neurotransmitter",
     phonetic: "/ˌnʊr.oʊˈtrænz.mɪt̬.ɚ/",
     img: 0,
+    src: `${noLabelImageBase}/neurotransmitter.avif?v=1`,
+    alt: "A diagram of a synapse with question marks labelling the vesicles, neurotransmitters, synaptic cleft, and receptors.",
   },
-  { word: "methanol", phonetic: "/ˈmeθ.ə.nɑːl/", img: 0 },
-  { word: "metabolize", phonetic: "/məˈtæb.əl.aɪz/", img: 0 },
+  { word: "methanol", phonetic: "/ˈmeθ.ə.nɑːl/", img: 1 },
+  {
+    word: "metabolize",
+    phonetic: "/məˈtæb.əl.aɪz/",
+    img: 0,
+    src: `${noLabelImageBase}/metabolizam.avif?v=1`,
+    alt: "A diagram of cellular metabolism showing catabolism, anabolism, and the citric acid cycle around a mitochondrion.",
+  },
   { word: "fermentation", phonetic: "/ˌfɝː.mənˈteɪ.ʃən/", img: 0 },
 ];
 

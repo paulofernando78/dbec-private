@@ -6854,16 +6854,20 @@
           "word": "methanol",
           "phonetics": "/ˈmeθ.ə.nɑːl/",
           "partOfSpeech": "noun",
-          "enDefinition": "A simple, toxic alcohol produced during fermentation; it is found in small amounts in alcoholic drinks and is linked to worse hangover symptoms.",
-          "ptDefinition": "Metanol; álcool simples e tóxico produzido durante a fermentação; aparece em pequenas quantidades nas bebidas alcoólicas e está associado a sintomas de ressaca mais fortes.",
+          "enDefinition": "The simplest alcohol: a toxic, colorless liquid used mainly as a solvent, fuel, and antifreeze; small amounts can form naturally in alcoholic drinks when pectin from fruit or grains breaks down, and some evidence suggests it may worsen hangover symptoms.",
+          "ptDefinition": "Metanol; o álcool mais simples: líquido incolor e tóxico usado principalmente como solvente, combustível e anticongelante; pequenas quantidades podem se formar naturalmente em bebidas alcoólicas quando a pectina de frutas ou grãos se decompõe, e algumas evidências sugerem que pode piorar os sintomas da ressaca.",
           "examples": [
             {
-              "enExample": "Some evidence suggests that methanol is particularly bad for hangovers.",
-              "ptExample": "Algumas evidências sugerem que o metanol é especialmente ruim para as ressacas."
+              "enExample": "Methanol is widely used as a solvent in laboratories and industry.",
+              "ptExample": "O metanol é amplamente usado como solvente em laboratórios e na indústria."
             },
             {
-              "enExample": "The body does not metabolize methanol until it has processed ethanol.",
-              "ptExample": "O corpo não metaboliza o metanol até ter processado o etanol."
+              "enExample": "Small amounts of methanol can occur naturally in some fruit spirits.",
+              "ptExample": "Pequenas quantidades de metanol podem ocorrer naturalmente em alguns destilados de fruta."
+            },
+            {
+              "enExample": "Drinking methanol can cause blindness or even death.",
+              "ptExample": "Beber metanol pode causar cegueira ou até a morte."
             }
           ],
           "synonyms": [
@@ -6877,14 +6881,18 @@
           ],
           "notes": [
             {
-              "enNote": "Methanol is much more toxic than ethanol. In alcoholic drinks it occurs in small amounts, but the body converts it into toxic metabolites after ethanol has been processed.",
-              "ptNote": "O metanol é muito mais tóxico que o etanol. Nas bebidas alcoólicas, aparece em pequenas quantidades, mas o corpo o converte em metabólitos tóxicos depois de processar o etanol."
+              "enNote": "Methanol is much more toxic than ethanol. In alcoholic drinks it occurs in small amounts, mostly from pectin in fruit and grains, and its toxicity comes from its breakdown products, formaldehyde and formic acid, formed after ethanol has been processed.",
+              "ptNote": "O metanol é muito mais tóxico que o etanol. Nas bebidas alcoólicas, aparece em pequenas quantidades, principalmente provenientes da pectina de frutas e grãos, e sua toxicidade vem de seus produtos de decomposição, o formaldeído e o ácido fórmico, formados depois que o etanol é processado."
             }
           ],
           "imgs": [
             {
-              "src": "methanol.avif",
-              "alt": "A bottle of spirits beside the chemical structure of methanol."
+              "src": "methanol-1.avif?v=1",
+              "alt": "The chemical structure of methanol, with labels for its methyl group and hydroxyl group."
+            },
+            {
+              "src": "methanol-2.avif?v=1",
+              "alt": "A scientist in safety glasses and a hard hat holding a flask in a laboratory with an industrial plant outside."
             }
           ]
         },
@@ -6922,8 +6930,8 @@
           ],
           "imgs": [
             {
-              "src": "metabolize.avif",
-              "alt": "A liver breaking down an ethanol molecule into smaller products."
+              "src": "metabolize.avif?v=1",
+              "alt": "A diagram of cellular metabolism showing catabolism, anabolism, and the citric acid cycle around a mitochondrion."
             }
           ]
         }
