@@ -14978,6 +14978,29 @@
           }
         ],
         "seeAlso": ["shower", "bathroom", "curtain"]
+      },
+      {
+        "word": "scrap",
+        "phonetics": "/skræp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of something, or material that is no longer needed and is discarded or reused",
+        "ptDefinition": "retalho; fragmento; sobra; sucata",
+        "imgs": {
+          "src": "scrap-paper.avif?v=1",
+          "alt": "A crumpled, torn piece of off-white scrap paper."
+        },
+        "examples": [
+          {
+            "enExample": "She wrote the address on a scrap of paper.",
+            "ptExample": "Ela anotou o endereço num pedaço de papel."
+          },
+          {
+            "enExample": "The factory sells scrap metal to be recycled.",
+            "ptExample": "A fábrica vende sucata de metal para reciclagem."
+          }
+        ],
+        "synonyms": ["piece", "fragment", "waste"],
+        "seeAlso": ["paper", "waste", "metal"]
       }
     ]
   },

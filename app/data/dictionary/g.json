@@ -3488,10 +3488,10 @@
           }
         ],
         "seeAlso": {
-          "words": ["cup", "bottle", "shard", "sliver"],
+          "words": ["cup", "bottle", "shard", "sliver", "pane"],
           "imgs": [
             {
-              "src": "glass-shard-sliver.avif?v=1",
+              "src": "glass-shard-sliver-pane.avif?v=1",
               "alt": "Two labelled panels of broken glass: a flat shard on the left and a long, thin sliver on the right."
             }
           ]

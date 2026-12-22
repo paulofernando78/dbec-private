@@ -74,7 +74,7 @@ for (const entry of entries) {
     if (!image.alt?.trim()) errors.push(`${label}: imagem sem alt`);
     const src = image.src.split("?")[0];
     if (!src.endsWith(".avif")) errors.push(`${label}: imagem fora do padrão AVIF: ${src}`);
-    const letter = normalize(entry.word)[0] || "a";
+    const letter = normalize(src)[0] || "a";
     if (!fs.existsSync(path.join(imagesDir, letter, src))) {
       errors.push(`${label}: imagem não encontrada em local-media: ${src}`);
     }
