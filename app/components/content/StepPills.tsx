@@ -6,6 +6,8 @@ import {
   type PointerEvent as ReactPointerEvent,
 } from "react";
 
+import { Button } from "@/components/ui/Button";
+
 export type StepPillItem = {
   id: string;
   label: string;
@@ -20,7 +22,7 @@ type StepPillsProps = {
   /** Cor do item ativo; por defeito azul. */
   activeClassName?: string;
   className?: string;
-  /** Mostra a posição "X/Y" antes do nome; por defeito ligado. */
+  /** Mostra a posição "X of Y" depois do nome; por defeito ligado. */
   showCount?: boolean;
 };
 
@@ -132,35 +134,33 @@ export function StepPills({
           }
         }}
         style={{ maskImage, WebkitMaskImage: maskImage }}
-        className="flex cursor-grab touch-pan-x flex-nowrap gap-2 overflow-x-auto p-1 select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex cursor-grab touch-pan-x flex-nowrap overflow-x-auto p-1 select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {items.map((item, index) => {
           const isCurrent = index === currentIndex;
 
           return (
-            <button
+            <Button
               key={item.id}
               type="button"
-              aria-current={isCurrent ? "page" : undefined}
+              ariaCurrent={isCurrent ? "page" : undefined}
               onClick={() => onSelect(item.id)}
-              className={`m-1 shrink-0 cursor-pointer whitespace-nowrap rounded-full bg-gray-200 px-3 py-1 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
-                isCurrent
-                  ? activeClassName
-                  : "text-slate-500 hover:bg-gray-300 hover:text-slate-700"
-              }`}
+              className="m-1 h-9! w-auto! min-w-0! rounded-full! [&>span]:rounded-full! [&>span]:px-3! [&>span]:py-0.5!"
             >
-              {showCount && (
-                <span className="mr-1.5 font-semibold opacity-60">
-                  {index + 1}/{items.length}
-                </span>
-              )}
-              {item.label}
-              {item.meta && (
-                <span className="ml-1.5 font-semibold opacity-60">
-                  {item.meta}
-                </span>
-              )}
-            </button>
+              <span
+                className={`flex items-center gap-2 ${isCurrent ? activeClassName : ""}`}
+              >
+                {item.label}
+                {showCount && (
+                  <span className="font-semibold opacity-60">
+                    {index + 1} of {items.length}
+                  </span>
+                )}
+                {item.meta && (
+                  <span className="font-semibold opacity-60">{item.meta}</span>
+                )}
+              </span>
+            </Button>
           );
         })}
       </div>

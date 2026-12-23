@@ -1,7 +1,9 @@
 import type { CSSProperties, DragEventHandler, MouseEventHandler, ReactNode } from "react";
+import type { AriaAttributes } from "react";
 
 type ButtonProps = {
   ariaLabel?: string;
+  ariaCurrent?: AriaAttributes["aria-current"];
   title?: string;
   icon?: ReactNode | string;
   children?: ReactNode;
@@ -37,6 +39,7 @@ type ButtonProps = {
 export const Button = ({
   type = "button",
   ariaLabel,
+  ariaCurrent,
   title,
   icon,
   children,
@@ -93,6 +96,7 @@ export const Button = ({
         target={target}
         rel={rel}
         aria-label={ariaLabel}
+        aria-current={ariaCurrent}
         title={title}
         style={style}
         className={classes}
@@ -107,6 +111,7 @@ export const Button = ({
     <button
       type={type}
       aria-label={ariaLabel}
+      aria-current={ariaCurrent}
       title={title}
       aria-disabled={ariaDisabled}
       aria-pressed={pressed}
