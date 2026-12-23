@@ -26,41 +26,6 @@ export const newspaperChase = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Where is Harry Black?",
-          options: [
-            { option: "He is at the Ritesville bus station." },
-            {
-              option: "He is at the Ritesville town art gallery.",
-              isCorrect: true,
-            },
-            { option: "He is at the Ritesville police station." },
-          ],
-        },
-        {
-          question: "What does he see?",
-          options: [
-            { option: "He sees a vase." },
-            { option: "He sees a window." },
-            { option: "He sees a painting.", isCorrect: true },
-          ],
-        },
-        {
-          question: "Why is he there?",
-          options: [
-            { option: "He is there to steal the painting.", isCorrect: true },
-            { option: "He is there to visit a friend." },
-            { option: "He is there to clean the gallery." },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `The time is one o'clock in the morning. The place is the Ritesville town art gallery. A window opens and a man comes in. His name is Harry Black, and he is a thief. It is dark in the art gallery, but Harry has a light. He looks across the room at a painting. “There it is!” he says.`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Harry Black entering the art gallery at night.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "The time is", start: 0 },
@@ -99,27 +64,44 @@ export const newspaperChase = {
           { text: "he says.", start: 1.59 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question:
-            "What does Harry use to remove the painting from its frame?",
+          question: "Where is Harry Black?",
           options: [
-            { option: "He uses a pair of scissors." },
-            { option: "He uses a knife.", isCorrect: true },
-            { option: "He uses a screwdriver." },
+            { option: "He is at the Ritesville bus station." },
+            {
+              option: "He is at the Ritesville town art gallery.",
+              isCorrect: true,
+            },
+            { option: "He is at the Ritesville police station." },
+          ],
+        },
+        {
+          question: "What does he see?",
+          options: [
+            { option: "He sees a vase." },
+            { option: "He sees a window." },
+            { option: "He sees a painting.", isCorrect: true },
+          ],
+        },
+        {
+          question: "Why is he there?",
+          options: [
+            { option: "He is there to steal the painting.", isCorrect: true },
+            { option: "He is there to visit a friend." },
+            { option: "He is there to clean the gallery." },
           ],
         },
       ],
-      title: "Page 2",
-      timestamp: "0:35",
-      text: `Harry moves quickly across the room. He stands and looks at the painting. “A million dollars for this?” he thinks. “I don't understand it.” But he takes a knife from his coat. Then he takes the painting very, very slowly from its frame.`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Harry cutting the painting from its frame.",
+      title: "Page 1",
+      text: `The time is one o'clock in the morning. The place is the Ritesville town art gallery. A window opens and a man comes in. His name is Harry Black, and he is a thief. It is dark in the art gallery, but Harry has a light. He looks across the room at a painting. “There it is!” he says.`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Harry Black entering the art gallery at night.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "Harry moves quickly", start: 0 },
@@ -151,36 +133,27 @@ export const newspaperChase = {
           { text: "its frame.", start: 5.95 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "What falls on the floor and breaks?",
+          question:
+            "What does Harry use to remove the painting from its frame?",
           options: [
-            { option: "A window falls and breaks." },
-            { option: "A chair falls and breaks." },
-            {
-              option: "The blue glass vase falls and breaks.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Does he stop after breaking it?",
-          options: [
-            { option: "Yes, he stops and cleans the glass." },
-            { option: "No, he runs to the window.", isCorrect: true },
+            { option: "He uses a pair of scissors." },
+            { option: "He uses a knife.", isCorrect: true },
+            { option: "He uses a screwdriver." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:01",
-      text: `Harry goes back across the room to the window, but he walks into a table. There is a beautiful blue glass vase on the table. It falls on the floor and breaks into a hundred pieces. Harry smiles. “Is that a million-dollar vase?” he thinks. “It isn't now!” He runs across the pieces of glass to the window.`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Harry standing beside the broken glass vase.",
+      title: "Page 2",
+      timestamp: "0:35",
+      text: `Harry moves quickly across the room. He stands and looks at the painting. “A million dollars for this?” he thinks. “I don't understand it.” But he takes a knife from his coat. Then he takes the painting very, very slowly from its frame.`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Harry cutting the painting from its frame.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "Harry goes back", start: 0 },
@@ -219,40 +192,36 @@ export const newspaperChase = {
           { text: "window.", start: 5.13 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Where does Harry live?",
+          question: "What falls on the floor and breaks?",
           options: [
-            { option: "He lives in an art gallery." },
-            { option: "He lives in a hotel." },
+            { option: "A window falls and breaks." },
+            { option: "A chair falls and breaks." },
             {
-              option: "He lives in Mrs. Allen’s rooming house.",
+              option: "The blue glass vase falls and breaks.",
               isCorrect: true,
             },
           ],
         },
         {
-          question: "Where does he hide the painting?",
+          question: "Does he stop after breaking it?",
           options: [
-            { option: "He hides it in a box." },
-            {
-              option: "He hides it in a newspaper under his bed.",
-              isCorrect: true,
-            },
-            { option: "He hides it in his bag." },
+            { option: "Yes, he stops and cleans the glass." },
+            { option: "No, he runs to the window.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "1:33",
-      text: `Harry has a room in Mrs. Allen's rooming house. He goes quietly up to his room and closes the door. Mrs. Allen and her daughter, Janey, are sleeping. They don't hear him. In his room, Harry takes the painting from his bag. He puts it in a newspaper, then he puts the newspaper under his bed.`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Harry carrying the wrapped painting up the stairs.",
+      title: "Page 3",
+      timestamp: "1:01",
+      text: `Harry goes back across the room to the window, but he walks into a table. There is a beautiful blue glass vase on the table. It falls on the floor and breaks into a hundred pieces. Harry smiles. “Is that a million-dollar vase?” he thinks. “It isn't now!” He runs across the pieces of glass to the window.`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Harry standing beside the broken glass vase.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "Harry has a", start: 0 },
@@ -288,37 +257,40 @@ export const newspaperChase = {
           { text: "his bed.", start: 7.42 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "What is Janey recycling?",
+          question: "Where does Harry live?",
           options: [
-            { option: "She is recycling old newspapers." },
-            { option: "She is recycling old clothes." },
-            { option: "She is recycling old bottles.", isCorrect: true },
+            { option: "He lives in an art gallery." },
+            { option: "He lives in a hotel." },
+            {
+              option: "He lives in Mrs. Allen’s rooming house.",
+              isCorrect: true,
+            },
           ],
         },
         {
-          question: "What is the TV reporter talking about?",
+          question: "Where does he hide the painting?",
           options: [
+            { option: "He hides it in a box." },
             {
-              option: "He is talking about the stolen million-dollar painting.",
+              option: "He hides it in a newspaper under his bed.",
               isCorrect: true,
             },
-            { option: "He is talking about the weather." },
-            { option: "He is talking about the recycling truck." },
+            { option: "He hides it in his bag." },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "2:04",
-      text: `In the morning, Janey Allen is in the kitchen. She is putting old bottles into a box. “Recycling is important,” Janey thinks. On the TV, a reporter is at the Ritesville Art Gallery. He is talking about the painting. “It's a million-dollar painting,” he is saying. “Here's a photo of it.”`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Janey recycling bottles while watching the news.",
+      title: "Page 4",
+      timestamp: "1:33",
+      text: `Harry has a room in Mrs. Allen's rooming house. He goes quietly up to his room and closes the door. Mrs. Allen and her daughter, Janey, are sleeping. They don't hear him. In his room, Harry takes the painting from his bag. He puts it in a newspaper, then he puts the newspaper under his bed.`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Harry carrying the wrapped painting up the stairs.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "In the morning,", start: 0 },
@@ -354,37 +326,37 @@ export const newspaperChase = {
           { text: "of it.”", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "What happened to the blue vase?",
+          question: "What is Janey recycling?",
           options: [
-            { option: "It is on the table in the art gallery." },
-            { option: "It is in a hundred pieces now.", isCorrect: true },
-            { option: "It is in Mrs. Allen’s kitchen." },
+            { option: "She is recycling old newspapers." },
+            { option: "She is recycling old clothes." },
+            { option: "She is recycling old bottles.", isCorrect: true },
           ],
         },
         {
-          question: "Why does Janey remember that it is Friday?",
+          question: "What is the TV reporter talking about?",
           options: [
-            { option: "Because she has a music lesson today." },
             {
-              option: "Because the newspaper recycling truck is coming today.",
+              option: "He is talking about the stolen million-dollar painting.",
               isCorrect: true,
             },
-            { option: "Because her mother asks her about the blue vase." },
+            { option: "He is talking about the weather." },
+            { option: "He is talking about the recycling truck." },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "2:33",
-      text: `Now the reporter is talking about the blue glass vase. “It's in a hundred pieces now,” he says. Janey looks at the photo of the vase, then she asks her mother, “Do you have any old bottles?” “No,” Mrs. Allen says. “That's all, Janey. But the newspaper recycling truck is coming today.” “Of course!” Janey says. “It's Friday!”`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Janey remembering that the recycling truck is coming.",
+      title: "Page 5",
+      timestamp: "2:04",
+      text: `In the morning, Janey Allen is in the kitchen. She is putting old bottles into a box. “Recycling is important,” Janey thinks. On the TV, a reporter is at the Ritesville Art Gallery. He is talking about the painting. “It's a million-dollar painting,” he is saying. “Here's a photo of it.”`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Janey recycling bottles while watching the news.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "Now the reporter", start: 0 },
@@ -424,37 +396,37 @@ export const newspaperChase = {
           { text: "“It’s Friday!”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "Who is Harry talking to?",
+          question: "What happened to the blue vase?",
           options: [
-            { option: "He is talking to Mrs. Allen." },
-            { option: "He is talking to a policeman." },
-            { option: "He is talking to a man in Seattle.", isCorrect: true },
+            { option: "It is on the table in the art gallery." },
+            { option: "It is in a hundred pieces now.", isCorrect: true },
+            { option: "It is in Mrs. Allen’s kitchen." },
           ],
         },
         {
-          question: "Why isn't he happy with the man's offer?",
+          question: "Why does Janey remember that it is Friday?",
           options: [
-            { option: "The man offers $50,000, but Harry wants $5,000." },
+            { option: "Because she has a music lesson today." },
             {
-              option: "The man offers $5,000, but Harry wants $50,000.",
+              option: "Because the newspaper recycling truck is coming today.",
               isCorrect: true,
             },
-            { option: "The man does not want to buy the painting." },
+            { option: "Because her mother asks her about the blue vase." },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "3:10",
-      text: `Harry isn't in his room. He is talking on his telephone to a man in Seattle. The man wants the painting, but Harry isn't happy. “Five thousand dollars?” Harry says. “No! It's a million-dollar painting! ... What? ... No, I want fifty thousand, not five! ... What? ... The painting? Yes, I have it, and it's OK.”`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Harry arguing on the telephone.",
+      title: "Page 6",
+      timestamp: "2:33",
+      text: `Now the reporter is talking about the blue glass vase. “It's in a hundred pieces now,” he says. Janey looks at the photo of the vase, then she asks her mother, “Do you have any old bottles?” “No,” Mrs. Allen says. “That's all, Janey. But the newspaper recycling truck is coming today.” “Of course!” Janey says. “It's Friday!”`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Janey remembering that the recycling truck is coming.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "Harry isn’t in", start: 0 },
@@ -487,37 +459,37 @@ export const newspaperChase = {
           { text: "and it’s OK.”", start: 15.63 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "What is Janey looking for?",
+          question: "Who is Harry talking to?",
           options: [
-            { option: "She is looking for old newspapers.", isCorrect: true },
-            { option: "She is looking for old bottles." },
-            { option: "She is looking for Harry’s painting." },
+            { option: "He is talking to Mrs. Allen." },
+            { option: "He is talking to a policeman." },
+            { option: "He is talking to a man in Seattle.", isCorrect: true },
           ],
         },
         {
-          question: "What does she find under Harry's bed?",
+          question: "Why isn't he happy with the man's offer?",
           options: [
-            { option: "She finds a box of old bottles." },
-            { option: "She finds a knife." },
+            { option: "The man offers $50,000, but Harry wants $5,000." },
             {
-              option: "She finds a newspaper under Harry’s bed.",
+              option: "The man offers $5,000, but Harry wants $50,000.",
               isCorrect: true,
             },
+            { option: "The man does not want to buy the painting." },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "3:54",
-      text: `Janey is looking for old newspapers. Early on Friday morning, she takes them from every room in the house. Then later, the newspaper recycling truck arrives. Janey opens Harry's door and looks into his room. She always takes his old newspapers or bottles for recycling. “Ah!” she thinks. “There's a newspaper under Harry's bed.”`,
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Janey finding the newspaper under Harry's bed.",
+      title: "Page 7",
+      timestamp: "3:10",
+      text: `Harry isn't in his room. He is talking on his telephone to a man in Seattle. The man wants the painting, but Harry isn't happy. “Five thousand dollars?” Harry says. “No! It's a million-dollar painting! ... What? ... No, I want fifty thousand, not five! ... What? ... The painting? Yes, I have it, and it's OK.”`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Harry arguing on the telephone.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "Janey is looking", start: 0 },
@@ -554,41 +526,37 @@ export const newspaperChase = {
           { text: "under Harry’s bed.”", start: 2.01 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "Who does Janey give the recycling box to?",
+          question: "What is Janey looking for?",
           options: [
-            { option: "She gives it to her mother." },
-            {
-              option: "She gives it to a worker on the recycling truck.",
-              isCorrect: true,
-            },
-            { option: "She gives it to Harry." },
+            { option: "She is looking for old newspapers.", isCorrect: true },
+            { option: "She is looking for old bottles." },
+            { option: "She is looking for Harry’s painting." },
           ],
         },
         {
-          question: "Why does Harry say, 'Oh, no'?",
+          question: "What does she find under Harry's bed?",
           options: [
-            { option: "Because the recycling truck is late." },
-            { option: "Because Janey is in the house." },
+            { option: "She finds a box of old bottles." },
+            { option: "She finds a knife." },
             {
-              option:
-                "Because the newspaper with his painting has gone into the truck.",
+              option: "She finds a newspaper under Harry’s bed.",
               isCorrect: true,
             },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "4:28",
-      text: `Janey puts the old newspapers into a black recycling box. She runs from the house and sees the truck. “Wait!” she says. And she quickly gives the box to one of the men. Harry is coming back to the house. He sees the recycling truck, and he sees Janey. “It's Friday!” he says. “The newspaper—! Oh, no!”`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Janey handing the recycling box to a worker.",
+      title: "Page 8",
+      timestamp: "3:54",
+      text: `Janey is looking for old newspapers. Early on Friday morning, she takes them from every room in the house. Then later, the newspaper recycling truck arrives. Janey opens Harry's door and looks into his room. She always takes his old newspapers or bottles for recycling. “Ah!” she thinks. “There's a newspaper under Harry's bed.”`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Janey finding the newspaper under Harry's bed.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "Janey puts the", start: 0 },
@@ -629,39 +597,41 @@ export const newspaperChase = {
           { text: "no!”", start: 2.29 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "Why does Harry jump into the recycling truck?",
+          question: "Who does Janey give the recycling box to?",
           options: [
+            { option: "She gives it to her mother." },
             {
-              option: "He jumps in to find the newspaper with his painting.",
+              option: "She gives it to a worker on the recycling truck.",
               isCorrect: true,
             },
-            { option: "He jumps in to help the workers." },
-            { option: "He jumps in to hide from the police." },
+            { option: "She gives it to Harry." },
           ],
         },
         {
-          question: "Is it easy to find his newspaper there?",
+          question: "Why does Harry say, 'Oh, no'?",
           options: [
-            { option: "Yes, it is easy to find it." },
+            { option: "Because the recycling truck is late." },
+            { option: "Because Janey is in the house." },
             {
-              option: "No, there are thousands of newspapers in the truck.",
+              option:
+                "Because the newspaper with his painting has gone into the truck.",
               isCorrect: true,
             },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "5:03",
-      text: `Harry chases after the truck. “Wait! Wait!” he says. Janey watches him. “What is he doing?” she thinks. Harry jumps into the back of the truck. “I want my newspaper!” he says. “Where's my newspaper?” But there are thousands of newspapers in the truck.`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "Harry chasing and jumping onto the recycling truck.",
+      title: "Page 9",
+      timestamp: "4:28",
+      text: `Janey puts the old newspapers into a black recycling box. She runs from the house and sees the truck. “Wait!” she says. And she quickly gives the box to one of the men. Harry is coming back to the house. He sees the recycling truck, and he sees Janey. “It's Friday!” he says. “The newspaper—! Oh, no!”`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Janey handing the recycling box to a worker.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "Harry chases after", start: 0 },
@@ -696,9 +666,75 @@ export const newspaperChase = {
           { text: "in the truck.", start: 4.02 },
         ],
       ]),
+      questions: [
+        {
+          question: "Why does Harry jump into the recycling truck?",
+          options: [
+            {
+              option: "He jumps in to find the newspaper with his painting.",
+              isCorrect: true,
+            },
+            { option: "He jumps in to help the workers." },
+            { option: "He jumps in to hide from the police." },
+          ],
+        },
+        {
+          question: "Is it easy to find his newspaper there?",
+          options: [
+            { option: "Yes, it is easy to find it." },
+            {
+              option: "No, there are thousands of newspapers in the truck.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
+      title: "Page 10",
+      timestamp: "5:03",
+      text: `Harry chases after the truck. “Wait! Wait!” he says. Janey watches him. “What is he doing?” she thinks. Harry jumps into the back of the truck. “I want my newspaper!” he says. “Where's my newspaper?” But there are thousands of newspapers in the truck.`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "Harry chasing and jumping onto the recycling truck.",
+      mediaPosition: "left",
     },
     {
       id: "page-11",
+      sentences: sentenceTracks("page-11", [
+        [
+          { text: "Janey walks quickly", start: 0 },
+          { text: "from the house", start: 2.07 },
+          { text: "to the truck.", start: 3.84 },
+        ],
+        [
+          { text: "“Why is your", start: 0 },
+          { text: "newspaper important, Harry?”", start: 1.59 },
+          { text: "she asks.", start: 4.02 },
+        ],
+        [
+          { text: "“It’s two days", start: 0 },
+          { text: "old.”", start: 1.65 },
+        ],
+        [
+          { text: "But Harry doesn’t", start: 0 },
+          { text: "hear her.", start: 1.89 },
+        ],
+        [
+          { text: "He is thinking,", start: 0 },
+          { text: "“My million-dollar painting!", start: 2.17 },
+          { text: "Where is it?”", start: 4.95 },
+        ],
+        [
+          { text: "The men from", start: 0 },
+          { text: "the recycling truck", start: 1.65 },
+          { text: "are watching Harry,", start: 3.72 },
+          { text: "too.", start: 6.13 },
+        ],
+        [
+          { text: "But now Janey", start: 0 },
+          { text: "is looking at", start: 1.71 },
+          { text: "Harry’s shoe.", start: 3.42 },
+        ],
+      ]),
       questions: [
         {
           question: "What does Janey ask Harry?",
@@ -738,45 +774,39 @@ export const newspaperChase = {
       r2: `${imageBase}/page-11.avif`,
       imageAlt: "Janey noticing something in Harry's shoe.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-11", [
-        [
-          { text: "Janey walks quickly", start: 0 },
-          { text: "from the house", start: 2.07 },
-          { text: "to the truck.", start: 3.84 },
-        ],
-        [
-          { text: "“Why is your", start: 0 },
-          { text: "newspaper important, Harry?”", start: 1.59 },
-          { text: "she asks.", start: 4.02 },
-        ],
-        [
-          { text: "“It’s two days", start: 0 },
-          { text: "old.”", start: 1.65 },
-        ],
-        [
-          { text: "But Harry doesn’t", start: 0 },
-          { text: "hear her.", start: 1.89 },
-        ],
-        [
-          { text: "He is thinking,", start: 0 },
-          { text: "“My million-dollar painting!", start: 2.17 },
-          { text: "Where is it?”", start: 4.95 },
-        ],
-        [
-          { text: "The men from", start: 0 },
-          { text: "the recycling truck", start: 1.65 },
-          { text: "are watching Harry,", start: 3.72 },
-          { text: "too.", start: 6.13 },
-        ],
-        [
-          { text: "But now Janey", start: 0 },
-          { text: "is looking at", start: 1.71 },
-          { text: "Harry’s shoe.", start: 3.42 },
-        ],
-      ]),
     },
     {
       id: "page-12",
+      sentences: sentenceTracks("page-12", [
+        [
+          { text: "“There’s some blue", start: 0 },
+          { text: "glass in Harry’s", start: 1.89 },
+          { text: "shoe,” Janey thinks.", start: 3.72 },
+        ],
+        [
+          { text: "“Where—? Oh!”", start: 0 },
+        ],
+        [
+          { text: "Suddenly, she remembers", start: 0 },
+          { text: "the photo of", start: 2.25 },
+          { text: "the blue glass", start: 3.9 },
+          { text: "vase on the", start: 5.67 },
+          { text: "TV. She looks", start: 7.26 },
+          { text: "again at the", start: 8.91 },
+          { text: "piece of glass", start: 10.56 },
+          { text: "in Harry’s shoe.", start: 12.33 },
+        ],
+        [
+          { text: "“Is it from", start: 0 },
+          { text: "the vase in", start: 1.53 },
+          { text: "the art gallery?”", start: 3.12 },
+          { text: "she thinks.", start: 4.95 },
+        ],
+        [
+          { text: "“Is Harry Black", start: 0 },
+          { text: "the thief?”", start: 1.77 },
+        ],
+      ]),
       questions: [
         {
           question: "What does Janey see in Harry's shoe?",
@@ -809,67 +839,9 @@ export const newspaperChase = {
       r2: `${imageBase}/page-12.avif`,
       imageAlt: "Janey seeing a piece of blue glass in Harry's shoe.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-12", [
-        [
-          { text: "“There’s some blue", start: 0 },
-          { text: "glass in Harry’s", start: 1.89 },
-          { text: "shoe,” Janey thinks.", start: 3.72 },
-        ],
-        [
-          { text: "“Where—? Oh!”", start: 0 },
-        ],
-        [
-          { text: "Suddenly, she remembers", start: 0 },
-          { text: "the photo of", start: 2.25 },
-          { text: "the blue glass", start: 3.9 },
-          { text: "vase on the", start: 5.67 },
-          { text: "TV. She looks", start: 7.26 },
-          { text: "again at the", start: 8.91 },
-          { text: "piece of glass", start: 10.56 },
-          { text: "in Harry’s shoe.", start: 12.33 },
-        ],
-        [
-          { text: "“Is it from", start: 0 },
-          { text: "the vase in", start: 1.53 },
-          { text: "the art gallery?”", start: 3.12 },
-          { text: "she thinks.", start: 4.95 },
-        ],
-        [
-          { text: "“Is Harry Black", start: 0 },
-          { text: "the thief?”", start: 1.77 },
-        ],
-      ]),
     },
     {
       id: "page-13",
-      questions: [
-        {
-          question: "Who does Janey call?",
-          options: [
-            { option: "She calls the police.", isCorrect: true },
-            { option: "She calls her mother." },
-            { option: "She calls the men from the recycling truck." },
-          ],
-        },
-        {
-          question: "What is Harry still looking for?",
-          options: [
-            { option: "He is still looking for his bag." },
-            {
-              option: "He is still looking for his newspaper.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
-      title: "Page 13",
-      timestamp: "6:37",
-      text: `The men from the recycling truck are angry. “We're going now,” they are saying. “We're late.” “But I want my newspaper!” Harry says. In the house, Janey is talking to the police on the telephone. “Maybe I'm wrong,” she is saying. “But there's blue glass in his shoe ... What? ... Yes, he's looking for the newspaper now.”`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt:
-        "Harry arguing with the recycling workers while Janey calls the police.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-13", [
         [
           { text: "The men from", start: 0 },
@@ -907,37 +879,37 @@ export const newspaperChase = {
           { text: "newspaper now.”", start: 8.6 },
         ],
       ]),
-    },
-    {
-      id: "page-14",
       questions: [
         {
-          question: "What do the policemen take from Harry's shoe?",
+          question: "Who does Janey call?",
           options: [
-            { option: "They take out a newspaper." },
-            { option: "They take out some money." },
-            { option: "They take out a piece of blue glass.", isCorrect: true },
+            { option: "She calls the police.", isCorrect: true },
+            { option: "She calls her mother." },
+            { option: "She calls the men from the recycling truck." },
           ],
         },
         {
-          question: "Where did it come from?",
+          question: "What is Harry still looking for?",
           options: [
+            { option: "He is still looking for his bag." },
             {
-              option: "It came from the expensive vase in the art gallery.",
+              option: "He is still looking for his newspaper.",
               isCorrect: true,
             },
-            { option: "It came from the recycling truck." },
-            { option: "It came from Mrs. Allen’s house." },
           ],
         },
       ],
-      title: "Page 14",
-      timestamp: "7:10",
-      text: `Two policemen arrive quickly. “Let's look at your shoe,” they say to Harry. Harry doesn't understand. “What's wrong?” he asks. One of the policemen takes the glass from Harry's shoe. “This is a very expensive piece of glass,” he says. “From a very expensive vase. Remember?” Suddenly, Harry understands. “Oh, no!” he says.`,
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "A policeman examining the blue glass from Harry's shoe.",
+      title: "Page 13",
+      timestamp: "6:37",
+      text: `The men from the recycling truck are angry. “We're going now,” they are saying. “We're late.” “But I want my newspaper!” Harry says. In the house, Janey is talking to the police on the telephone. “Maybe I'm wrong,” she is saying. “But there's blue glass in his shoe ... What? ... Yes, he's looking for the newspaper now.”`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt:
+        "Harry arguing with the recycling workers while Janey calls the police.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-14",
       sentences: sentenceTracks("page-14", [
         [
           { text: "Two policemen arrive", start: 0 },
@@ -979,42 +951,37 @@ export const newspaperChase = {
           { text: "says.", start: 1.41 },
         ],
       ]),
-    },
-    {
-      id: "page-15",
       questions: [
         {
-          question: "What do the police find in the truck?",
+          question: "What do the policemen take from Harry's shoe?",
           options: [
-            { option: "They find a knife." },
-            { option: "They find the stolen painting.", isCorrect: true },
-            { option: "They find a blue vase." },
+            { option: "They take out a newspaper." },
+            { option: "They take out some money." },
+            { option: "They take out a piece of blue glass.", isCorrect: true },
           ],
         },
         {
-          question: "Who gets a reward?",
+          question: "Where did it come from?",
           options: [
-            { option: "Harry gets a reward." },
-            { option: "The men from the recycling truck get a reward." },
-            { option: "Janey gets a reward.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What does Janey want to buy?",
-          options: [
-            { option: "She wants to buy a painting.", isCorrect: true },
-            { option: "She wants to buy a vase." },
-            { option: "She wants to buy a newspaper." },
+            {
+              option: "It came from the expensive vase in the art gallery.",
+              isCorrect: true,
+            },
+            { option: "It came from the recycling truck." },
+            { option: "It came from Mrs. Allen’s house." },
           ],
         },
       ],
-      title: "Page 15",
-      timestamp: "7:46",
-      text: `Police cars and policemen arrive. The men look in the truck for the million-dollar painting. Later, they find the right newspaper — and they find the painting. “Good work, Janey,” one of the policemen says. “And there's a reward.” “Maybe I can buy a painting with the reward!” Janey says. “I like pictures!”`,
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Janey speaking with a policeman after Harry is arrested.",
+      title: "Page 14",
+      timestamp: "7:10",
+      text: `Two policemen arrive quickly. “Let's look at your shoe,” they say to Harry. Harry doesn't understand. “What's wrong?” he asks. One of the policemen takes the glass from Harry's shoe. “This is a very expensive piece of glass,” he says. “From a very expensive vase. Remember?” Suddenly, Harry understands. “Oh, no!” he says.`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "A policeman examining the blue glass from Harry's shoe.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-15",
       sentences: sentenceTracks("page-15", [
         [
           { text: "Police cars and", start: 0 },
@@ -1051,6 +1018,39 @@ export const newspaperChase = {
           { text: "“I like pictures!”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "What do the police find in the truck?",
+          options: [
+            { option: "They find a knife." },
+            { option: "They find the stolen painting.", isCorrect: true },
+            { option: "They find a blue vase." },
+          ],
+        },
+        {
+          question: "Who gets a reward?",
+          options: [
+            { option: "Harry gets a reward." },
+            { option: "The men from the recycling truck get a reward." },
+            { option: "Janey gets a reward.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What does Janey want to buy?",
+          options: [
+            { option: "She wants to buy a painting.", isCorrect: true },
+            { option: "She wants to buy a vase." },
+            { option: "She wants to buy a newspaper." },
+          ],
+        },
+      ],
+      title: "Page 15",
+      timestamp: "7:46",
+      text: `Police cars and policemen arrive. The men look in the truck for the million-dollar painting. Later, they find the right newspaper — and they find the painting. “Good work, Janey,” one of the policemen says. “And there's a reward.” “Maybe I can buy a painting with the reward!” Janey says. “I like pictures!”`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Janey speaking with a policeman after Harry is arrested.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",

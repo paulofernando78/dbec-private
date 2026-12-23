@@ -26,33 +26,6 @@ export const simonAndTheSpy = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Why are the police at the station?",
-          options: [
-            { option: "They are waiting for a train." },
-            { option: "They are looking for a spy.", isCorrect: true },
-            { option: "They are going on holiday." },
-          ],
-        },
-        {
-          question: "Who are they looking for?",
-          options: [
-            { option: "They are looking for Simon Simple." },
-            { option: "They are looking for the train driver." },
-            {
-              option: "They are looking for the man in the newspaper.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `Simon Simple is at the station. He is going on a train. There are policemen at the station. There are policemen on the trains. They are all working very hard. “Why are the police here?” Simon asks a man. “Look,” the man says. Simon looks at the man's newspaper. “Do you know this man?” he reads. “He's a spy! Find him! Stop him! Catch him!”`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Simon reading about the spy at the station.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "Simon Simple is", start: 0 },
@@ -98,40 +71,36 @@ export const simonAndTheSpy = {
           { text: "him! Catch him!”", start: 3.53 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question: "Why does Simon run to the train?",
+          question: "Why are the police at the station?",
           options: [
-            {
-              option: "He runs because his train leaves in three minutes.",
-              isCorrect: true,
-            },
-            { option: "He runs because the police are chasing him." },
-            { option: "He runs because he is late for work." },
+            { option: "They are waiting for a train." },
+            { option: "They are looking for a spy.", isCorrect: true },
+            { option: "They are going on holiday." },
           ],
         },
         {
-          question: "Who is near him?",
+          question: "Who are they looking for?",
           options: [
-            { option: "A young girl with a bag is near him." },
+            { option: "They are looking for Simon Simple." },
+            { option: "They are looking for the train driver." },
             {
-              option: "An old woman with an umbrella is near him.",
+              option: "They are looking for the man in the newspaper.",
               isCorrect: true,
             },
-            { option: "A student in jeans is near him." },
           ],
         },
       ],
-      title: "Page 2",
-      timestamp: "0:48",
-      text: `Simon looks at the people in the station. He can see students in jeans, and men in suits. He can see families and children. He can't see any spies. Simon's train goes at 11.00, and it is 10.57 now. Simon runs to the train. There is an old woman with an umbrella near Simon. She is walking very fast. Simon doesn't see her. He doesn't see her bag.`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Simon hurrying through the busy station.",
+      title: "Page 1",
+      text: `Simon Simple is at the station. He is going on a train. There are policemen at the station. There are policemen on the trains. They are all working very hard. “Why are the police here?” Simon asks a man. “Look,” the man says. Simon looks at the man's newspaper. “Do you know this man?” he reads. “He's a spy! Find him! Stop him! Catch him!”`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Simon reading about the spy at the station.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "Simon looks at", start: 0 },
@@ -181,41 +150,40 @@ export const simonAndTheSpy = {
           { text: "her bag.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "Why does Simon fall?",
+          question: "Why does Simon run to the train?",
           options: [
-            { option: "He falls because the train moves suddenly." },
-            { option: "He falls because he is running too fast." },
             {
-              option: "He falls because the old woman's bag hits his foot.",
+              option: "He runs because his train leaves in three minutes.",
               isCorrect: true,
             },
+            { option: "He runs because the police are chasing him." },
+            { option: "He runs because he is late for work." },
           ],
         },
         {
-          question: "How does the old woman's letter get into his bag?",
+          question: "Who is near him?",
           options: [
-            { option: "The old woman gives it to him at the station." },
+            { option: "A young girl with a bag is near him." },
             {
-              option:
-                "It falls among his things, and he puts it in his bag without noticing.",
+              option: "An old woman with an umbrella is near him.",
               isCorrect: true,
             },
-            { option: "He finds it on the ground and reads it." },
+            { option: "A student in jeans is near him." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:32",
-      text: `The old woman's bag hits Simon's foot. Simon falls. His bag opens. His things fall to the ground. The old woman's bag is open, too. A letter falls out. Simon puts his things into his bag. The old woman's letter is with Simon's things. Simon does not see it. He puts the old woman's letter in his bag. He closes his bag and runs to the train.`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Simon and the old woman dropping their things at the station.",
+      title: "Page 2",
+      timestamp: "0:48",
+      text: `Simon looks at the people in the station. He can see students in jeans, and men in suits. He can see families and children. He can't see any spies. Simon's train goes at 11.00, and it is 10.57 now. Simon runs to the train. There is an old woman with an umbrella near Simon. She is walking very fast. Simon doesn't see her. He doesn't see her bag.`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Simon hurrying through the busy station.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "The old woman’s", start: 0 },
@@ -266,37 +234,41 @@ export const simonAndTheSpy = {
           { text: "to the train.", start: 3.36 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Who sits beside Simon?",
+          question: "Why does Simon fall?",
           options: [
-            { option: "A beautiful girl sits beside him.", isCorrect: true },
-            { option: "The old woman sits beside him." },
-            { option: "A policeman sits beside him." },
-          ],
-        },
-        {
-          question: "Why does the old woman walk away?",
-          options: [
-            { option: "She walks away because she wants her letter." },
-            { option: "She walks away because the train is stopping." },
+            { option: "He falls because the train moves suddenly." },
+            { option: "He falls because he is running too fast." },
             {
-              option: "She walks away because she sees the policemen.",
+              option: "He falls because the old woman's bag hits his foot.",
               isCorrect: true,
             },
           ],
         },
+        {
+          question: "How does the old woman's letter get into his bag?",
+          options: [
+            { option: "The old woman gives it to him at the station." },
+            {
+              option:
+                "It falls among his things, and he puts it in his bag without noticing.",
+              isCorrect: true,
+            },
+            { option: "He finds it on the ground and reads it." },
+          ],
+        },
       ],
-      title: "Page 4",
-      timestamp: "2:20",
-      text: `Simon sits down in the train. There is a beautiful girl beside him. “Hello,” Simon says. “Hello,” the girl says. The old woman is on the train, too. She is looking at Simon's bag. She wants her letter. There are policemen on the train. They can't find the spy. The old woman sees the policemen. She turns and walks quickly down the train.`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Simon meeting a girl while the old woman watches his bag.",
+      title: "Page 3",
+      timestamp: "1:32",
+      text: `The old woman's bag hits Simon's foot. Simon falls. His bag opens. His things fall to the ground. The old woman's bag is open, too. A letter falls out. Simon puts his things into his bag. The old woman's letter is with Simon's things. Simon does not see it. He puts the old woman's letter in his bag. He closes his bag and runs to the train.`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Simon and the old woman dropping their things at the station.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "Simon sits down", start: 0 },
@@ -345,34 +317,37 @@ export const simonAndTheSpy = {
           { text: "the train.", start: 3.72 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "What does Simon go to buy?",
+          question: "Who sits beside Simon?",
           options: [
-            { option: "He goes to buy a sandwich." },
-            { option: "He goes to buy a cup of coffee.", isCorrect: true },
-            { option: "He goes to buy a newspaper." },
+            { option: "A beautiful girl sits beside him.", isCorrect: true },
+            { option: "The old woman sits beside him." },
+            { option: "A policeman sits beside him." },
           ],
         },
         {
-          question: "Who is waiting for him?",
+          question: "Why does the old woman walk away?",
           options: [
-            { option: "The old woman is waiting for him.", isCorrect: true },
-            { option: "The train driver is waiting for him." },
-            { option: "A policeman is waiting for him." },
+            { option: "She walks away because she wants her letter." },
+            { option: "She walks away because the train is stopping." },
+            {
+              option: "She walks away because she sees the policemen.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "3:02",
-      text: `Simon likes the girl. She likes him. “There's a restaurant on the train,” Simon says. “Do you want a cup of coffee?” “Yes, please,” the girl says. “OK, wait here,” Simon says. Simon takes his bag and goes to the restaurant. The old woman is waiting for him. Simon doesn't see her. He doesn't see her foot.`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "The disguised spy waiting to trip Simon on the train.",
+      title: "Page 4",
+      timestamp: "2:20",
+      text: `Simon sits down in the train. There is a beautiful girl beside him. “Hello,” Simon says. “Hello,” the girl says. The old woman is on the train, too. She is looking at Simon's bag. She wants her letter. There are policemen on the train. They can't find the spy. The old woman sees the policemen. She turns and walks quickly down the train.`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Simon meeting a girl while the old woman watches his bag.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "Simon likes the", start: 0 },
@@ -418,29 +393,34 @@ export const simonAndTheSpy = {
           { text: "her foot.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "What does Simon notice about the old woman's shoes?",
+          question: "What does Simon go to buy?",
           options: [
-            { option: "He notices that they are very clean." },
-            { option: "He notices that they are old and dirty." },
-            {
-              option: "He notices that they are not women's shoes.",
-              isCorrect: true,
-            },
+            { option: "He goes to buy a sandwich." },
+            { option: "He goes to buy a cup of coffee.", isCorrect: true },
+            { option: "He goes to buy a newspaper." },
+          ],
+        },
+        {
+          question: "Who is waiting for him?",
+          options: [
+            { option: "The old woman is waiting for him.", isCorrect: true },
+            { option: "The train driver is waiting for him." },
+            { option: "A policeman is waiting for him." },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "3:47",
-      text: `The train is going fast. Simon falls. The old woman falls, too. She sits down on the floor. “Oh, I'm sorry,” Simon says. He helps the old woman. Simon sees the old woman's shoes. He looks at her shoes, and he looks at her face. “They're not women's shoes,” Simon thinks. Simon buys the coffee and goes back to the girl.`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Simon noticing the old woman's unusual shoes.",
+      title: "Page 5",
+      timestamp: "3:02",
+      text: `Simon likes the girl. She likes him. “There's a restaurant on the train,” Simon says. “Do you want a cup of coffee?” “Yes, please,” the girl says. “OK, wait here,” Simon says. Simon takes his bag and goes to the restaurant. The old woman is waiting for him. Simon doesn't see her. He doesn't see her foot.`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "The disguised spy waiting to trip Simon on the train.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "The train is", start: 0 },
@@ -486,34 +466,29 @@ export const simonAndTheSpy = {
           { text: "girl.", start: 5.19 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "Where are Simon and the girl going next?",
+          question: "What does Simon notice about the old woman's shoes?",
           options: [
-            { option: "They are going on a boat.", isCorrect: true },
-            { option: "They are going to a restaurant." },
-            { option: "They are going back to the station." },
-          ],
-        },
-        {
-          question: "Can Simon see the spy?",
-          options: [
-            { option: "Yes, he sees the spy near the boat." },
-            { option: "No, he cannot see the spy.", isCorrect: true },
-            { option: "Yes, the policemen show him the spy." },
+            { option: "He notices that they are very clean." },
+            { option: "He notices that they are old and dirty." },
+            {
+              option: "He notices that they are not women's shoes.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "4:29",
-      text: `The train stops. Simon and the girl are going on a boat now. They walk from the train to the boat. There are policemen here, too. “What do they want?” the girl asks. “There's a spy,” Simon says. “A spy?” the girl says. “I can't see any spies.” Simon looks, too. He sees families and students. He sees the old woman. “No,” Simon says. “I can't see any spies.”`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Simon and the girl walking toward the boat.",
+      title: "Page 6",
+      timestamp: "3:47",
+      text: `The train is going fast. Simon falls. The old woman falls, too. She sits down on the floor. “Oh, I'm sorry,” Simon says. He helps the old woman. Simon sees the old woman's shoes. He looks at her shoes, and he looks at her face. “They're not women's shoes,” Simon thinks. Simon buys the coffee and goes back to the girl.`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Simon noticing the old woman's unusual shoes.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "The train stops.", start: 0 },
@@ -569,34 +544,34 @@ export const simonAndTheSpy = {
           { text: "any spies.”", start: 1.53 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "What is the girl's name?",
+          question: "Where are Simon and the girl going next?",
           options: [
-            { option: "Her name is Sarah." },
-            { option: "Her name is Susan." },
-            { option: "Her name is Samantha.", isCorrect: true },
+            { option: "They are going on a boat.", isCorrect: true },
+            { option: "They are going to a restaurant." },
+            { option: "They are going back to the station." },
           ],
         },
         {
-          question: "What are Simon and Samantha doing while they wait?",
+          question: "Can Simon see the spy?",
           options: [
-            { option: "They are talking while they wait.", isCorrect: true },
-            { option: "They are eating their lunch while they wait." },
-            { option: "They are looking for the old woman while they wait." },
+            { option: "Yes, he sees the spy near the boat." },
+            { option: "No, he cannot see the spy.", isCorrect: true },
+            { option: "Yes, the policemen show him the spy." },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "5:21",
-      text: `It is a beautiful day. The sun is shining and the water is blue. Simon and the girl sit near the water and wait. The boat is coming. “What's your name?” Simon asks. “Samantha,” the girl says. “Oh,” Simon says. “My name's Simon. Simon and Samantha. That's nice.” Simon and Samantha are talking. They don't see the old woman. They don't see her umbrella.`,
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Simon and Samantha talking while they wait for the boat.",
+      title: "Page 7",
+      timestamp: "4:29",
+      text: `The train stops. Simon and the girl are going on a boat now. They walk from the train to the boat. There are policemen here, too. “What do they want?” the girl asks. “There's a spy,” Simon says. “A spy?” the girl says. “I can't see any spies.” Simon looks, too. He sees families and students. He sees the old woman. “No,” Simon says. “I can't see any spies.”`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Simon and the girl walking toward the boat.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "It is a", start: 0 },
@@ -646,37 +621,34 @@ export const simonAndTheSpy = {
           { text: "her umbrella.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "What is coming down the road?",
+          question: "What is the girl's name?",
           options: [
-            { option: "A bus is coming down the road." },
-            { option: "A lorry is coming down the road.", isCorrect: true },
-            { option: "A taxi is coming down the road." },
+            { option: "Her name is Sarah." },
+            { option: "Her name is Susan." },
+            { option: "Her name is Samantha.", isCorrect: true },
           ],
         },
         {
-          question: "What does Simon notice about the old woman's clothes?",
+          question: "What are Simon and Samantha doing while they wait?",
           options: [
-            { option: "He notices that her coat is not a woman's coat." },
-            {
-              option: "He notices that her trousers are not women's trousers.",
-              isCorrect: true,
-            },
-            { option: "He notices that her hat is in the water." },
+            { option: "They are talking while they wait.", isCorrect: true },
+            { option: "They are eating their lunch while they wait." },
+            { option: "They are looking for the old woman while they wait." },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "6:09",
-      text: `“Look out!” a man shouts. “There's a lorry!” Simon and Samantha look. A lorry is coming down the road very fast. They jump back. The old woman jumps back, too. Simon sees her trousers. “They're not women's trousers,” Simon thinks. “Come on, Simon, the boat's here,” Samantha says. Simon and Samantha get on the boat.`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Simon noticing the old woman's trousers near the boat.",
+      title: "Page 8",
+      timestamp: "5:21",
+      text: `It is a beautiful day. The sun is shining and the water is blue. Simon and the girl sit near the water and wait. The boat is coming. “What's your name?” Simon asks. “Samantha,” the girl says. “Oh,” Simon says. “My name's Simon. Simon and Samantha. That's nice.” Simon and Samantha are talking. They don't see the old woman. They don't see her umbrella.`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Simon and Samantha talking while they wait for the boat.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "“Look out!” a", start: 0 },
@@ -720,43 +692,37 @@ export const simonAndTheSpy = {
           { text: "boat.", start: 3.54 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "What food do Simon and Samantha offer each other?",
+          question: "What is coming down the road?",
           options: [
-            {
-              option: "Simon offers an apple and Samantha offers a sandwich.",
-            },
-            {
-              option:
-                "Simon offers a sandwich and Samantha offers a cup of coffee.",
-            },
-            {
-              option: "Simon offers a sandwich and Samantha offers an apple.",
-              isCorrect: true,
-            },
+            { option: "A bus is coming down the road." },
+            { option: "A lorry is coming down the road.", isCorrect: true },
+            { option: "A taxi is coming down the road." },
           ],
         },
         {
-          question: "Who is behind them?",
+          question: "What does Simon notice about the old woman's clothes?",
           options: [
-            { option: "A policeman is behind them." },
-            { option: "The old woman is behind them.", isCorrect: true },
-            { option: "The dog is behind them." },
+            { option: "He notices that her coat is not a woman's coat." },
+            {
+              option: "He notices that her trousers are not women's trousers.",
+              isCorrect: true,
+            },
+            { option: "He notices that her hat is in the water." },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "6:58",
-      text: `Simon opens his bag and takes his lunch out. He takes the old woman's letter out, too, but he doesn't see it. “Do you want a sandwich?” Simon asks Samantha. “Yes, please,” Samantha says. She takes her lunch out of her bag. “Do you want an apple?” she says. The old woman is behind them. Simon and Samantha don't see her. They don't see her hand.`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt:
-        "The old woman reaching for the letter behind Simon and Samantha.",
+      title: "Page 9",
+      timestamp: "6:09",
+      text: `“Look out!” a man shouts. “There's a lorry!” Simon and Samantha look. A lorry is coming down the road very fast. They jump back. The old woman jumps back, too. Simon sees her trousers. “They're not women's trousers,” Simon thinks. “Come on, Simon, the boat's here,” Samantha says. Simon and Samantha get on the boat.`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Simon noticing the old woman's trousers near the boat.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "Simon opens his", start: 0 },
@@ -802,38 +768,43 @@ export const simonAndTheSpy = {
           { text: "her hand.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-11",
       questions: [
         {
-          question: "What takes the letter?",
+          question: "What food do Simon and Samantha offer each other?",
           options: [
-            { option: "The wind takes the letter.", isCorrect: true },
-            { option: "The dog takes the letter." },
-            { option: "Samantha takes the letter." },
-          ],
-        },
-        {
-          question: "Why do Simon and the old woman both run after it?",
-          options: [
-            { option: "They both want to give the paper to the policeman." },
-            { option: "They both want to read the newspaper." },
+            {
+              option: "Simon offers an apple and Samantha offers a sandwich.",
+            },
             {
               option:
-                "Simon wants his ticket, and the old woman wants her letter.",
+                "Simon offers a sandwich and Samantha offers a cup of coffee.",
+            },
+            {
+              option: "Simon offers a sandwich and Samantha offers an apple.",
               isCorrect: true,
             },
           ],
         },
+        {
+          question: "Who is behind them?",
+          options: [
+            { option: "A policeman is behind them." },
+            { option: "The old woman is behind them.", isCorrect: true },
+            { option: "The dog is behind them." },
+          ],
+        },
       ],
-      title: "Page 11",
-      timestamp: "7:41",
-      text: `The boat is going fast now. The wind is strong. Samantha's hair goes in her eyes. The wind takes the old woman's letter. The letter flies along the boat. “What's that paper?” Samantha says. “Is it your boat ticket?” “I don't know,” Simon says. Simon runs. He wants his ticket. The old woman runs, too. She wants her letter.`,
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "Simon and the old woman chasing the letter on the boat.",
+      title: "Page 10",
+      timestamp: "6:58",
+      text: `Simon opens his bag and takes his lunch out. He takes the old woman's letter out, too, but he doesn't see it. “Do you want a sandwich?” Simon asks Samantha. “Yes, please,” Samantha says. She takes her lunch out of her bag. “Do you want an apple?” she says. The old woman is behind them. Simon and Samantha don't see her. They don't see her hand.`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt:
+        "The old woman reaching for the letter behind Simon and Samantha.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-11",
       sentences: sentenceTracks("page-11", [
         [
           { text: "The boat is", start: 0 },
@@ -884,44 +855,38 @@ export const simonAndTheSpy = {
           { text: "letter.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
       questions: [
         {
-          question: "Who catches the paper?",
+          question: "What takes the letter?",
           options: [
-            { option: "Samantha catches the paper." },
-            {
-              option: "A dog catches the paper in its mouth.",
-              isCorrect: true,
-            },
-            { option: "The old woman catches the paper." },
+            { option: "The wind takes the letter.", isCorrect: true },
+            { option: "The dog takes the letter." },
+            { option: "Samantha takes the letter." },
           ],
         },
         {
-          question: "What do Simon and the old woman shout?",
+          question: "Why do Simon and the old woman both run after it?",
           options: [
+            { option: "They both want to give the paper to the policeman." },
+            { option: "They both want to read the newspaper." },
             {
               option:
-                "Simon shouts about his ticket, and the old woman shouts about her letter.",
+                "Simon wants his ticket, and the old woman wants her letter.",
               isCorrect: true,
             },
-            {
-              option:
-                "Simon shouts about his letter, and the old woman shouts about her ticket.",
-            },
-            { option: "They both shout at Samantha." },
           ],
         },
       ],
-      title: "Page 12",
-      timestamp: "8:24",
-      text: `Simon and the old woman run fast. They are near the paper now. “Woof!” “What is that? It's a dog!” He's running very fast. He runs to the paper and catches it in his mouth. “My ticket!” Simon says. “My letter!” the old woman says. The dog runs along the boat. “Catch the dog!” Simon says. “Stop him!” says the old woman.`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "A dog catching the letter in its mouth.",
+      title: "Page 11",
+      timestamp: "7:41",
+      text: `The boat is going fast now. The wind is strong. Samantha's hair goes in her eyes. The wind takes the old woman's letter. The letter flies along the boat. “What's that paper?” Samantha says. “Is it your boat ticket?” “I don't know,” Simon says. Simon runs. He wants his ticket. The old woman runs, too. She wants her letter.`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "Simon and the old woman chasing the letter on the boat.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "Simon and the", start: 0 },
@@ -970,37 +935,44 @@ export const simonAndTheSpy = {
           { text: "the old woman.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-13",
       questions: [
         {
-          question: "Who catches the dog?",
+          question: "Who catches the paper?",
           options: [
-            { option: "Simon catches the dog." },
-            { option: "The old woman catches the dog." },
-            { option: "Samantha catches the dog.", isCorrect: true },
+            { option: "Samantha catches the paper." },
+            {
+              option: "A dog catches the paper in its mouth.",
+              isCorrect: true,
+            },
+            { option: "The old woman catches the paper." },
           ],
         },
         {
-          question: "Whose letter is in its mouth?",
+          question: "What do Simon and the old woman shout?",
           options: [
-            { option: "Simon's boat ticket is in its mouth." },
             {
-              option: "The old woman's letter is in its mouth.",
+              option:
+                "Simon shouts about his ticket, and the old woman shouts about her letter.",
               isCorrect: true,
             },
-            { option: "Samantha's letter is in its mouth." },
+            {
+              option:
+                "Simon shouts about his letter, and the old woman shouts about her ticket.",
+            },
+            { option: "They both shout at Samantha." },
           ],
         },
       ],
-      title: "Page 13",
-      timestamp: "9:07",
-      text: `The dog is happy. He can run fast. He's playing a game with Simon and the old woman. He doesn't see Samantha. Samantha jumps up and catches him. “I've got him, Simon,” Samantha says. Simon and the old woman run to Samantha. The paper's in the dog's mouth. Simon looks at it. “That's not my ticket,” he says. “No,” the old woman says. “It's my letter.”`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "Samantha catching the dog with the letter.",
+      title: "Page 12",
+      timestamp: "8:24",
+      text: `Simon and the old woman run fast. They are near the paper now. “Woof!” “What is that? It's a dog!” He's running very fast. He runs to the paper and catches it in his mouth. “My ticket!” Simon says. “My letter!” the old woman says. The dog runs along the boat. “Catch the dog!” Simon says. “Stop him!” says the old woman.`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "A dog catching the letter in its mouth.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-13",
       sentences: sentenceTracks("page-13", [
         [
           { text: "The dog is", start: 0 },
@@ -1053,38 +1025,37 @@ export const simonAndTheSpy = {
           { text: "“It’s my letter.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-14",
       questions: [
         {
-          question: "How does the dog reveal the old woman's disguise?",
+          question: "Who catches the dog?",
           options: [
-            {
-              option:
-                "It pulls off her coat, and the wind takes her hat and hair.",
-              isCorrect: true,
-            },
-            { option: "It takes her bag, and her letter falls out." },
-            { option: "It barks at her, and she runs away." },
+            { option: "Simon catches the dog." },
+            { option: "The old woman catches the dog." },
+            { option: "Samantha catches the dog.", isCorrect: true },
           ],
         },
         {
-          question: "Who is the old woman really?",
+          question: "Whose letter is in its mouth?",
           options: [
-            { option: "She is really Samantha's mother." },
-            { option: "She is really a police officer." },
-            { option: "She is really a man: the spy.", isCorrect: true },
+            { option: "Simon's boat ticket is in its mouth." },
+            {
+              option: "The old woman's letter is in its mouth.",
+              isCorrect: true,
+            },
+            { option: "Samantha's letter is in its mouth." },
           ],
         },
       ],
-      title: "Page 14",
-      timestamp: "9:48",
-      text: `The dog likes Simon and Samantha, but he doesn't like the old woman. He takes her coat in his mouth and pulls it. The coat falls to the ground. The wind takes the old woman's hat. It falls into the water. Her hair falls with the hat. Simon and Samantha look at the old woman. It's not an old woman! It's a man! “The spy!” Simon says. “Police! Come here!”`,
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "The dog's actions revealing the disguised spy.",
+      title: "Page 13",
+      timestamp: "9:07",
+      text: `The dog is happy. He can run fast. He's playing a game with Simon and the old woman. He doesn't see Samantha. Samantha jumps up and catches him. “I've got him, Simon,” Samantha says. Simon and the old woman run to Samantha. The paper's in the dog's mouth. Simon looks at it. “That's not my ticket,” he says. “No,” the old woman says. “It's my letter.”`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "Samantha catching the dog with the letter.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-14",
       sentences: sentenceTracks("page-14", [
         [
           { text: "The dog likes", start: 0 },
@@ -1136,37 +1107,38 @@ export const simonAndTheSpy = {
           { text: "“Police! Come here!”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-15",
       questions: [
         {
-          question: "What information is in the letter?",
+          question: "How does the dog reveal the old woman's disguise?",
           options: [
-            { option: "The letter has Simon's boat ticket in it." },
             {
-              option: "The letter has names and addresses on it.",
+              option:
+                "It pulls off her coat, and the wind takes her hat and hair.",
               isCorrect: true,
             },
-            { option: "The letter has a photograph of the spy." },
+            { option: "It takes her bag, and her letter falls out." },
+            { option: "It barks at her, and she runs away." },
           ],
         },
         {
-          question: "Where is the letter?",
+          question: "Who is the old woman really?",
           options: [
-            { option: "The letter is inside the dog.", isCorrect: true },
-            { option: "The letter is in the water." },
-            { option: "The letter is in Simon's bag." },
+            { option: "She is really Samantha's mother." },
+            { option: "She is really a police officer." },
+            { option: "She is really a man: the spy.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 15",
-      timestamp: "10:32",
-      text: `The police are very happy. “Thank you, Simon,” they say. “Now we have the spy. But the spy has a letter. The letter has names and addresses on it. We want the letter but we can't find it. Where is it? Do you know?” Simon looks at the dog. The dog looks at Simon. “There's the letter,” Simon says. “Where?” says the policeman. “It's in the dog,” Simon says.`,
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Simon explaining to the police where the letter is.",
+      title: "Page 14",
+      timestamp: "9:48",
+      text: `The dog likes Simon and Samantha, but he doesn't like the old woman. He takes her coat in his mouth and pulls it. The coat falls to the ground. The wind takes the old woman's hat. It falls into the water. Her hair falls with the hat. Simon and Samantha look at the old woman. It's not an old woman! It's a man! “The spy!” Simon says. “Police! Come here!”`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "The dog's actions revealing the disguised spy.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-15",
       sentences: sentenceTracks("page-15", [
         [
           { text: "The police are", start: 0 },
@@ -1211,6 +1183,34 @@ export const simonAndTheSpy = {
           { text: "dog,” Simon says.", start: 1.53 },
         ],
       ]),
+      questions: [
+        {
+          question: "What information is in the letter?",
+          options: [
+            { option: "The letter has Simon's boat ticket in it." },
+            {
+              option: "The letter has names and addresses on it.",
+              isCorrect: true,
+            },
+            { option: "The letter has a photograph of the spy." },
+          ],
+        },
+        {
+          question: "Where is the letter?",
+          options: [
+            { option: "The letter is inside the dog.", isCorrect: true },
+            { option: "The letter is in the water." },
+            { option: "The letter is in Simon's bag." },
+          ],
+        },
+      ],
+      title: "Page 15",
+      timestamp: "10:32",
+      text: `The police are very happy. “Thank you, Simon,” they say. “Now we have the spy. But the spy has a letter. The letter has names and addresses on it. We want the letter but we can't find it. Where is it? Do you know?” Simon looks at the dog. The dog looks at Simon. “There's the letter,” Simon says. “Where?” says the policeman. “It's in the dog,” Simon says.`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Simon explaining to the police where the letter is.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",

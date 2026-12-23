@@ -26,41 +26,6 @@ export const thePearlGirl = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Where is Kate visiting?",
-          options: [
-            { option: "She is visiting a museum in Amsterdam." },
-            {
-              option: "She is visiting a museum in The Hague.",
-              isCorrect: true,
-            },
-            { option: "She is visiting a museum in Paris." },
-          ],
-        },
-        {
-          question: "Who is with her?",
-          options: [
-            { option: "Her mother and father are with her.", isCorrect: true },
-            { option: "Her friends from Canada are with her." },
-            { option: "Her brother is with her." },
-          ],
-        },
-        {
-          question: "What time is it?",
-          options: [
-            { option: "It is 4:15." },
-            { option: "It is 5:40." },
-            { option: "It is 4:45.", isCorrect: true },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `Kate Grant is fifteen and comes from Canada. She is visiting the Netherlands with her mother and father. On June 8th, the Grants are at a museum in The Hague. “This is very good,” Mr. Grant says. He is looking at a picture of an old man. “Yes,” Mrs. Grant says. “What do you think, Kate?” “It's OK,” Kate says. She looks at her watch. It is 4:45.`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Kate and her parents visiting a museum in The Hague.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "Kate Grant is", start: 0 },
@@ -110,40 +75,44 @@ export const thePearlGirl = {
           { text: "It is 4:45.", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question: "Which painting does Kate see?",
+          question: "Where is Kate visiting?",
           options: [
-            { option: "She sees a picture of an old man." },
+            { option: "She is visiting a museum in Amsterdam." },
             {
-              option: "She sees Girl with a Pearl Earring.",
+              option: "She is visiting a museum in The Hague.",
               isCorrect: true,
             },
-            { option: "She sees a picture of a boat." },
+            { option: "She is visiting a museum in Paris." },
           ],
         },
         {
-          question: "Why does she like it?",
+          question: "Who is with her?",
           options: [
-            {
-              option: "She loves earrings and thinks the picture is beautiful.",
-              isCorrect: true,
-            },
-            { option: "She loves the old man in the picture." },
-            { option: "She thinks the picture is very old." },
+            { option: "Her mother and father are with her.", isCorrect: true },
+            { option: "Her friends from Canada are with her." },
+            { option: "Her brother is with her." },
+          ],
+        },
+        {
+          question: "What time is it?",
+          options: [
+            { option: "It is 4:15." },
+            { option: "It is 5:40." },
+            { option: "It is 4:45.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 2",
-      timestamp: "0:50",
-      text: `Two minutes later she sees a picture of a young girl with an earring. Kate smiles. She loves earrings. She looks at the girl's face. “Who are you?” she thinks. “What are you looking at?” “That's a very famous picture,” Mrs. Grant says. A sign next to it says, “Girl with a Pearl Earring.” “It's beautiful,” Kate says.`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Kate looking at Girl with a Pearl Earring.",
+      title: "Page 1",
+      text: `Kate Grant is fifteen and comes from Canada. She is visiting the Netherlands with her mother and father. On June 8th, the Grants are at a museum in The Hague. “This is very good,” Mr. Grant says. He is looking at a picture of an old man. “Yes,” Mrs. Grant says. “What do you think, Kate?” “It's OK,” Kate says. She looks at her watch. It is 4:45.`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Kate and her parents visiting a museum in The Hague.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "Two minutes later", start: 0 },
@@ -186,37 +155,40 @@ export const thePearlGirl = {
           { text: "says.", start: 2.01 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "Where is Mr. Grant's passport?",
+          question: "Which painting does Kate see?",
           options: [
+            { option: "She sees a picture of an old man." },
             {
-              option: "It is in his guidebook on a chair near the painting.",
+              option: "She sees Girl with a Pearl Earring.",
               isCorrect: true,
             },
-            { option: "It is in his coat pocket near the door." },
-            { option: "It is in his bag at the café." },
+            { option: "She sees a picture of a boat." },
           ],
         },
         {
-          question: "Who goes back to find it?",
+          question: "Why does she like it?",
           options: [
-            { option: "Mrs. Grant goes back to find it." },
-            { option: "Mr. Grant goes back to find it." },
-            { option: "Kate goes back to find it.", isCorrect: true },
+            {
+              option: "She loves earrings and thinks the picture is beautiful.",
+              isCorrect: true,
+            },
+            { option: "She loves the old man in the picture." },
+            { option: "She thinks the picture is very old." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:33",
-      text: `At 4:58 the Grants are drinking coffee near the museum. “Julia, do you have the guidebook?” Mr. Grant asks. “No, Carl. You have it,” Mrs. Grant says. They look for the guidebook in their bags, then Mr. Grant says, “Oh no, I remember now. It's on a chair near Girl with a Pearl Earring. My passport is in that book!” Kate gets up quickly. “Stay here,” she says. “I can find it.”`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "The Grants realizing the guidebook is inside the museum.",
+      title: "Page 2",
+      timestamp: "0:50",
+      text: `Two minutes later she sees a picture of a young girl with an earring. Kate smiles. She loves earrings. She looks at the girl's face. “Who are you?” she thinks. “What are you looking at?” “That's a very famous picture,” Mrs. Grant says. A sign next to it says, “Girl with a Pearl Earring.” “It's beautiful,” Kate says.`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Kate looking at Girl with a Pearl Earring.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "At 4:58 the", start: 0 },
@@ -260,40 +232,37 @@ export const thePearlGirl = {
           { text: "it.”", start: 1.53 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Why does Kate ask to enter the museum?",
+          question: "Where is Mr. Grant's passport?",
           options: [
-            { option: "She wants to look at the paintings again." },
-            { option: "She wants to find her mother's bag." },
             {
-              option: "She wants to find her father's passport.",
+              option: "It is in his guidebook on a chair near the painting.",
               isCorrect: true,
             },
+            { option: "It is in his coat pocket near the door." },
+            { option: "It is in his bag at the café." },
           ],
         },
         {
-          question: "Who lets her inside?",
+          question: "Who goes back to find it?",
           options: [
-            {
-              option: "The guard, Paul Van Dyck, lets her inside.",
-              isCorrect: true,
-            },
-            { option: "A policeman lets her inside." },
-            { option: "A woman at the door lets her inside." },
+            { option: "Mrs. Grant goes back to find it." },
+            { option: "Mr. Grant goes back to find it." },
+            { option: "Kate goes back to find it.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "2:26",
-      text: `Kate runs to the museum. A guard is closing the door. “Stop!” Kate says. “My father's passport is in the museum.” “I'm sorry, but we close at five o'clock,” the guard says. A sign on his shirt says, “Paul Van Dyck.” “Please,” Kate says. “It's very important.” The guard looks at his watch, then at Kate. “OK,” he says and smiles. “Come with me.”`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Kate asking Paul Van Dyck to let her into the museum.",
+      title: "Page 3",
+      timestamp: "1:33",
+      text: `At 4:58 the Grants are drinking coffee near the museum. “Julia, do you have the guidebook?” Mr. Grant asks. “No, Carl. You have it,” Mrs. Grant says. They look for the guidebook in their bags, then Mr. Grant says, “Oh no, I remember now. It's on a chair near Girl with a Pearl Earring. My passport is in that book!” Kate gets up quickly. “Stay here,” she says. “I can find it.”`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "The Grants realizing the guidebook is inside the museum.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "Kate runs to", start: 0 },
@@ -341,38 +310,40 @@ export const thePearlGirl = {
           { text: "“Come with me.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "Where does Kate say the passport is?",
+          question: "Why does Kate ask to enter the museum?",
           options: [
-            { option: "She says it is in the museum shop." },
+            { option: "She wants to look at the paintings again." },
+            { option: "She wants to find her mother's bag." },
             {
-              option:
-                "She says it is on a chair near the picture of the girl with an earring.",
+              option: "She wants to find her father's passport.",
               isCorrect: true,
             },
-            { option: "She says it is in the dark room at the back." },
           ],
         },
         {
-          question: "What does Paul hear?",
+          question: "Who lets her inside?",
           options: [
-            { option: "He hears voices.", isCorrect: true },
-            { option: "He hears a gunshot." },
-            { option: "He hears a car in the street." },
+            {
+              option: "The guard, Paul Van Dyck, lets her inside.",
+              isCorrect: true,
+            },
+            { option: "A policeman lets her inside." },
+            { option: "A woman at the door lets her inside." },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "3:14",
-      text: `Kate goes into the museum with Paul Van Dyck. It is dark and there aren't any people in the rooms. “Where is the passport?” Paul asks. “Do you know?” “Yes. It's on a chair near that picture of a girl with an earring,” Kate says. They walk for a minute, then Paul Van Dyck stops. “Shh!” he says. “I can hear voices.”`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Kate and Paul hearing voices inside the dark museum.",
+      title: "Page 4",
+      timestamp: "2:26",
+      text: `Kate runs to the museum. A guard is closing the door. “Stop!” Kate says. “My father's passport is in the museum.” “I'm sorry, but we close at five o'clock,” the guard says. A sign on his shirt says, “Paul Van Dyck.” “Please,” Kate says. “It's very important.” The guard looks at his watch, then at Kate. “OK,” he says and smiles. “Come with me.”`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Kate asking Paul Van Dyck to let her into the museum.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "Kate goes into", start: 0 },
@@ -414,34 +385,38 @@ export const thePearlGirl = {
           { text: "voices.”", start: 1.53 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "What is the tall man carrying?",
+          question: "Where does Kate say the passport is?",
           options: [
-            { option: "He is carrying a big black bag.", isCorrect: true },
-            { option: "He is carrying a gun." },
-            { option: "He is carrying a phone." },
+            { option: "She says it is in the museum shop." },
+            {
+              option:
+                "She says it is on a chair near the picture of the girl with an earring.",
+              isCorrect: true,
+            },
+            { option: "She says it is in the dark room at the back." },
           ],
         },
         {
-          question: "Who has a gun?",
+          question: "What does Paul hear?",
           options: [
-            { option: "The tall man has a gun." },
-            { option: "Paul has a gun." },
-            { option: "The short man has a gun.", isCorrect: true },
+            { option: "He hears voices.", isCorrect: true },
+            { option: "He hears a gunshot." },
+            { option: "He hears a car in the street." },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "3:56",
-      text: `Kate looks at Paul. He isn't smiling now. Then she hears voices, too. “Be very, very quiet,” Paul says. He takes a phone from his coat pocket, but suddenly there are two men in the room. One is tall and has a big, black bag in his hands. The short man has a gun. They look at Kate and Paul. Kate and Paul look at the men. Time stops.`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Kate and Paul confronting two thieves in the museum.",
+      title: "Page 5",
+      timestamp: "3:14",
+      text: `Kate goes into the museum with Paul Van Dyck. It is dark and there aren't any people in the rooms. “Where is the passport?” Paul asks. “Do you know?” “Yes. It's on a chair near that picture of a girl with an earring,” Kate says. They walk for a minute, then Paul Van Dyck stops. “Shh!” he says. “I can hear voices.”`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Kate and Paul hearing voices inside the dark museum.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "Kate looks at", start: 0 },
@@ -490,34 +465,34 @@ export const thePearlGirl = {
           { text: "Time stops.", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "What happens to Paul?",
+          question: "What is the tall man carrying?",
           options: [
-            { option: "He falls and hurts his arm." },
-            { option: "He runs away from the thieves." },
-            { option: "He is shot in the leg.", isCorrect: true },
+            { option: "He is carrying a big black bag.", isCorrect: true },
+            { option: "He is carrying a gun." },
+            { option: "He is carrying a phone." },
           ],
         },
         {
-          question: "How does Kate feel?",
+          question: "Who has a gun?",
           options: [
-            { option: "She feels very angry." },
-            { option: "She feels very scared.", isCorrect: true },
-            { option: "She feels calm and happy." },
+            { option: "The tall man has a gun." },
+            { option: "Paul has a gun." },
+            { option: "The short man has a gun.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "4:45",
-      text: `“Put your phone on the floor,” the short man says. “Now!” His voice is cold. “No,” Paul says. Suddenly there is a bang! Paul falls down and says, “My leg!” Kate looks at him. “Get the girl,” says the tall man. The short man puts his cold hand across Kate's mouth. She is very scared. “Come with us,” he says.`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "The thieves taking Kate after Paul is injured.",
+      title: "Page 6",
+      timestamp: "3:56",
+      text: `Kate looks at Paul. He isn't smiling now. Then she hears voices, too. “Be very, very quiet,” Paul says. He takes a phone from his coat pocket, but suddenly there are two men in the room. One is tall and has a big, black bag in his hands. The short man has a gun. They look at Kate and Paul. Kate and Paul look at the men. Time stops.`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Kate and Paul confronting two thieves in the museum.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "“Put your phone", start: 0 },
@@ -568,37 +543,34 @@ export const thePearlGirl = {
           { text: "he says.", start: 1.65 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "What is inside the black bag?",
+          question: "What happens to Paul?",
           options: [
-            {
-              option: "Girl with a Pearl Earring is inside the bag.",
-              isCorrect: true,
-            },
-            { option: "A gun is inside the bag." },
-            { option: "Some money is inside the bag." },
+            { option: "He falls and hurts his arm." },
+            { option: "He runs away from the thieves." },
+            { option: "He is shot in the leg.", isCorrect: true },
           ],
         },
         {
-          question: "Which city are the thieves driving toward?",
+          question: "How does Kate feel?",
           options: [
-            { option: "They are driving toward The Hague." },
-            { option: "They are driving toward Rotterdam." },
-            { option: "They are driving toward Amsterdam.", isCorrect: true },
+            { option: "She feels very angry." },
+            { option: "She feels very scared.", isCorrect: true },
+            { option: "She feels calm and happy." },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "5:32",
-      text: `A minute later Kate and the thieves are in a small street behind the museum. They get into a car, and the tall thief drives very quickly for thirty minutes. The men don't talk. Kate is on the floor. She can see a picture in the black bag. It is Girl with a Pearl Earring. “Where are we going?” she thinks. Then she looks up and sees a sign. It says, “Amsterdam 10.”`,
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Kate inside the thieves' car with the stolen painting.",
+      title: "Page 7",
+      timestamp: "4:45",
+      text: `“Put your phone on the floor,” the short man says. “Now!” His voice is cold. “No,” Paul says. Suddenly there is a bang! Paul falls down and says, “My leg!” Kate looks at him. “Get the girl,” says the tall man. The short man puts his cold hand across Kate's mouth. She is very scared. “Come with us,” he says.`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "The thieves taking Kate after Paul is injured.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "A minute later", start: 0 },
@@ -646,38 +618,37 @@ export const thePearlGirl = {
           { text: "10.”", start: 1.95 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "What is the boat called?",
+          question: "What is inside the black bag?",
           options: [
-            { option: "The boat is called the Sea Girl." },
-            { option: "The boat is called the Black Dog.", isCorrect: true },
-            { option: "The boat is called the Pearl." },
+            {
+              option: "Girl with a Pearl Earring is inside the bag.",
+              isCorrect: true,
+            },
+            { option: "A gun is inside the bag." },
+            { option: "Some money is inside the bag." },
           ],
         },
         {
-          question: "Why does Kate smile even though she is scared?",
+          question: "Which city are the thieves driving toward?",
           options: [
-            {
-              option:
-                "She smiles because the thief orders her to, and the gun is at her back.",
-              isCorrect: true,
-            },
-            { option: "She smiles because she sees her mother." },
-            { option: "She smiles because she is happy to leave the museum." },
+            { option: "They are driving toward The Hague." },
+            { option: "They are driving toward Rotterdam." },
+            { option: "They are driving toward Amsterdam.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "6:27",
-      text: `At 5:40 the car stops. “Get up,” the short thief says. His voice is very quiet. He opens the car door. The gun is under his coat. “Smile,” he says. Kate is scared but she smiles. There are people in the street. She can see a boat. Its name is the Black Dog. The cold gun is next to her back. The tall thief is behind them with his black bag.`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "The thieves forcing Kate toward the Black Dog.",
+      title: "Page 8",
+      timestamp: "5:32",
+      text: `A minute later Kate and the thieves are in a small street behind the museum. They get into a car, and the tall thief drives very quickly for thirty minutes. The men don't talk. Kate is on the floor. She can see a picture in the black bag. It is Girl with a Pearl Earring. “Where are we going?” she thinks. Then she looks up and sees a sign. It says, “Amsterdam 10.”`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Kate inside the thieves' car with the stolen painting.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "At 5:40 the", start: 0 },
@@ -730,37 +701,38 @@ export const thePearlGirl = {
           { text: "bag.", start: 5.31 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "Where do the thieves lock Kate?",
+          question: "What is the boat called?",
           options: [
-            { option: "They lock her in the boat's bedroom." },
-            { option: "They lock her in the museum." },
-            { option: "They lock her in the boat's kitchen.", isCorrect: true },
+            { option: "The boat is called the Sea Girl." },
+            { option: "The boat is called the Black Dog.", isCorrect: true },
+            { option: "The boat is called the Pearl." },
           ],
         },
         {
-          question: "Why do they want to contact her family?",
+          question: "Why does Kate smile even though she is scared?",
           options: [
-            { option: "They want to say sorry to her family." },
             {
-              option: "They want money in return for Kate.",
+              option:
+                "She smiles because the thief orders her to, and the gun is at her back.",
               isCorrect: true,
             },
-            { option: "They want her family to bring the guidebook." },
+            { option: "She smiles because she sees her mother." },
+            { option: "She smiles because she is happy to leave the museum." },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "7:18",
-      text: `“Sit down and be quiet!” says the short thief. They are in the Black Dog's kitchen. It has one small window. Kate sits on a chair, and the men close the door and go. Later, Kate hears their voices. “What do we do now?” the short man says. “We send a note to her family,” the tall thief answers. “They want the girl back. We want money. It isn't difficult.”`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "Kate being held in the kitchen of the Black Dog.",
+      title: "Page 9",
+      timestamp: "6:27",
+      text: `At 5:40 the car stops. “Get up,” the short thief says. His voice is very quiet. He opens the car door. The gun is under his coat. “Smile,” he says. Kate is scared but she smiles. There are people in the street. She can see a boat. Its name is the Black Dog. The cold gun is next to her back. The tall thief is behind them with his black bag.`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "The thieves forcing Kate toward the Black Dog.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "“Sit down and", start: 0 },
@@ -805,40 +777,37 @@ export const thePearlGirl = {
           { text: "isn’t difficult.”", start: 5.07 },
         ],
       ]),
-    },
-    {
-      id: "page-11",
       questions: [
         {
-          question: "What does Kate write?",
+          question: "Where do the thieves lock Kate?",
           options: [
-            {
-              option: "She writes a note asking someone to call the police.",
-              isCorrect: true,
-            },
-            { option: "She writes a letter to her mother." },
-            { option: "She writes a list of the thieves' names." },
+            { option: "They lock her in the boat's bedroom." },
+            { option: "They lock her in the museum." },
+            { option: "They lock her in the boat's kitchen.", isCorrect: true },
           ],
         },
         {
-          question: "How does she send her message?",
+          question: "Why do they want to contact her family?",
           options: [
-            { option: "She gives the note to a woman in the street." },
-            { option: "She calls the police with Paul's phone." },
+            { option: "They want to say sorry to her family." },
             {
-              option: "She puts it in a bottle and throws it into the canal.",
+              option: "They want money in return for Kate.",
               isCorrect: true,
             },
+            { option: "They want her family to bring the guidebook." },
           ],
         },
       ],
-      title: "Page 11",
-      timestamp: "8:11",
-      text: `Kate is very scared. She looks around the kitchen. Suddenly, she sees a ship in a bottle. There is a pen next to it. Quickly she writes a note. It says: “I'm on the Black Dog with two thieves. They have Girl with a Pearl Earring. Call the police! My name is Kate Grant.” Then she puts her note in the bottle. She opens the small window and throws the bottle into the canal.`,
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "Kate putting her message inside a bottle.",
+      title: "Page 10",
+      timestamp: "7:18",
+      text: `“Sit down and be quiet!” says the short thief. They are in the Black Dog's kitchen. It has one small window. Kate sits on a chair, and the men close the door and go. Later, Kate hears their voices. “What do we do now?” the short man says. “We send a note to her family,” the tall thief answers. “They want the girl back. We want money. It isn't difficult.”`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "Kate being held in the kitchen of the Black Dog.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-11",
       sentences: sentenceTracks("page-11", [
         [
           { text: "Kate is very", start: 0 },
@@ -885,34 +854,40 @@ export const thePearlGirl = {
           { text: "into the canal.", start: 5.55 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
       questions: [
         {
-          question: "Who finds the bottle?",
+          question: "What does Kate write?",
           options: [
-            { option: "A policeman finds the bottle." },
-            { option: "An old man finds the bottle.", isCorrect: true },
-            { option: "A woman in a boat finds the bottle." },
+            {
+              option: "She writes a note asking someone to call the police.",
+              isCorrect: true,
+            },
+            { option: "She writes a letter to her mother." },
+            { option: "She writes a list of the thieves' names." },
           ],
         },
         {
-          question: "Who does he call?",
+          question: "How does she send her message?",
           options: [
-            { option: "He calls the police.", isCorrect: true },
-            { option: "He calls the museum." },
-            { option: "He calls Kate's family." },
+            { option: "She gives the note to a woman in the street." },
+            { option: "She calls the police with Paul's phone." },
+            {
+              option: "She puts it in a bottle and throws it into the canal.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 12",
-      timestamp: "9:04",
-      text: `At 9:15 that evening the bottle is a kilometre from the Black Dog. An old man is walking next to the canal. He stops. “A ship in a bottle!” he thinks. “That's interesting.” He picks the bottle out of the water. Then he sees Kate's note and reads it. “Thieves!” he thinks. “This is important.” He makes a call. “Hello? Police?” he says. He is talking very quickly. “Listen to this.”`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "An old man finding Kate's bottle in the canal.",
+      title: "Page 11",
+      timestamp: "8:11",
+      text: `Kate is very scared. She looks around the kitchen. Suddenly, she sees a ship in a bottle. There is a pen next to it. Quickly she writes a note. It says: “I'm on the Black Dog with two thieves. They have Girl with a Pearl Earring. Call the police! My name is Kate Grant.” Then she puts her note in the bottle. She opens the small window and throws the bottle into the canal.`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "Kate putting her message inside a bottle.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "At 9:15 that", start: 0 },
@@ -969,37 +944,34 @@ export const thePearlGirl = {
           { text: "“Listen to this.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-13",
       questions: [
         {
-          question: "Who arrives on the Black Dog?",
+          question: "Who finds the bottle?",
           options: [
-            { option: "Two policemen arrive on the boat." },
-            { option: "The museum's director arrives on the boat." },
-            {
-              option: "Three policemen and two policewomen arrive on the boat.",
-              isCorrect: true,
-            },
+            { option: "A policeman finds the bottle." },
+            { option: "An old man finds the bottle.", isCorrect: true },
+            { option: "A woman in a boat finds the bottle." },
           ],
         },
         {
-          question: "What happens to Kate?",
+          question: "Who does he call?",
           options: [
-            { option: "The thieves take her to Amsterdam." },
-            { option: "The police rescue her.", isCorrect: true },
-            { option: "She escapes from the boat alone." },
+            { option: "He calls the police.", isCorrect: true },
+            { option: "He calls the museum." },
+            { option: "He calls Kate's family." },
           ],
         },
       ],
-      title: "Page 13",
-      timestamp: "10:04",
-      text: `At 11:25 Kate is trying to sleep in the Black Dog's kitchen. Suddenly her eyes open. She can hear a woman's voice. “Police!” the woman says. “Put the gun on the floor. That's right. Now put your hands on your head. Quickly!” Then the kitchen door opens. Kate sees three policemen and two policewomen. “It's OK,” one of the policemen says. “We're here now.”`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "Police rescuing Kate from the Black Dog.",
+      title: "Page 12",
+      timestamp: "9:04",
+      text: `At 9:15 that evening the bottle is a kilometre from the Black Dog. An old man is walking next to the canal. He stops. “A ship in a bottle!” he thinks. “That's interesting.” He picks the bottle out of the water. Then he sees Kate's note and reads it. “Thieves!” he thinks. “This is important.” He makes a call. “Hello? Police?” he says. He is talking very quickly. “Listen to this.”`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "An old man finding Kate's bottle in the canal.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-13",
       sentences: sentenceTracks("page-13", [
         [
           { text: "At 11:25 Kate", start: 0 },
@@ -1045,37 +1017,37 @@ export const thePearlGirl = {
           { text: "“We’re here now.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-14",
       questions: [
         {
-          question: "Who thanks Kate?",
+          question: "Who arrives on the Black Dog?",
           options: [
+            { option: "Two policemen arrive on the boat." },
+            { option: "The museum's director arrives on the boat." },
             {
-              option: "The museum's director thanks her.",
+              option: "Three policemen and two policewomen arrive on the boat.",
               isCorrect: true,
             },
-            { option: "Paul Van Dyck thanks her." },
-            { option: "A TV reporter thanks her." },
           ],
         },
         {
-          question: "What gift does she receive?",
+          question: "What happens to Kate?",
           options: [
-            { option: "She receives a guidebook." },
-            { option: "She receives a picture of the girl." },
-            { option: "She receives two pearl earrings.", isCorrect: true },
+            { option: "The thieves take her to Amsterdam." },
+            { option: "The police rescue her.", isCorrect: true },
+            { option: "She escapes from the boat alone." },
           ],
         },
       ],
-      title: "Page 14",
-      timestamp: "10:58",
-      text: `Two days later Kate is in The Hague again with her mother and father. Some TV people are there, too. The museum's director and Paul Van Dyck are standing next to her. The director smiles. “Thank you very much, Kate,” he says. Then he gives her a small bag. Kate opens it and smiles. In the bag, there are two beautiful pearl earrings.`,
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "Kate receiving pearl earrings from the museum director.",
+      title: "Page 13",
+      timestamp: "10:04",
+      text: `At 11:25 Kate is trying to sleep in the Black Dog's kitchen. Suddenly her eyes open. She can hear a woman's voice. “Police!” the woman says. “Put the gun on the floor. That's right. Now put your hands on your head. Quickly!” Then the kitchen door opens. Kate sees three policemen and two policewomen. “It's OK,” one of the policemen says. “We're here now.”`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "Police rescuing Kate from the Black Dog.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-14",
       sentences: sentenceTracks("page-14", [
         [
           { text: "Two days later", start: 0 },
@@ -1117,6 +1089,34 @@ export const thePearlGirl = {
           { text: "beautiful pearl earrings.", start: 3.64 },
         ],
       ]),
+      questions: [
+        {
+          question: "Who thanks Kate?",
+          options: [
+            {
+              option: "The museum's director thanks her.",
+              isCorrect: true,
+            },
+            { option: "Paul Van Dyck thanks her." },
+            { option: "A TV reporter thanks her." },
+          ],
+        },
+        {
+          question: "What gift does she receive?",
+          options: [
+            { option: "She receives a guidebook." },
+            { option: "She receives a picture of the girl." },
+            { option: "She receives two pearl earrings.", isCorrect: true },
+          ],
+        },
+      ],
+      title: "Page 14",
+      timestamp: "10:58",
+      text: `Two days later Kate is in The Hague again with her mother and father. Some TV people are there, too. The museum's director and Paul Van Dyck are standing next to her. The director smiles. “Thank you very much, Kate,” he says. Then he gives her a small bag. Kate opens it and smiles. In the bag, there are two beautiful pearl earrings.`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "Kate receiving pearl earrings from the museum director.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",

@@ -26,41 +26,6 @@ export const flyingHome = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Where does Felix come from?",
-          options: [
-            { option: "He comes from New York." },
-            { option: "He comes from Brazil.", isCorrect: true },
-            { option: "He comes from Peru." },
-          ],
-        },
-        {
-          question: "Who does he live with?",
-          options: [
-            { option: "He lives with a family in the jungle." },
-            {
-              option: "He lives with the Baxter family in New York.",
-              isCorrect: true,
-            },
-            { option: "He lives alone in a tall building." },
-          ],
-        },
-        {
-          question: "Why isn't he happy?",
-          options: [
-            { option: "He does not like the Baxters." },
-            { option: "He has no food in his cage." },
-            { option: "He wants to go home to Brazil.", isCorrect: true },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `Felix is a blue and yellow bird from Brazil. He lives with the Baxter family in New York. His home is a big cage. It is on the fortieth floor of a tall building. Felix likes the Baxters, and the Baxters like him. They give him food. They talk to him and show him to all their friends. But Felix isn't happy. He wants to go home to Brazil.`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Felix in his cage high above New York City.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "Felix is a", start: 0.36 },
@@ -114,38 +79,44 @@ export const flyingHome = {
           { text: "Brazil.", start: 1.78 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question: "What does Felix remember about Brazil?",
+          question: "Where does Felix come from?",
           options: [
-            {
-              option:
-                "He remembers the big, yellow moon and his last day in the jungle.",
-              isCorrect: true,
-            },
-            { option: "He remembers the snow in New York." },
-            { option: "He remembers all the friends of the Baxters." },
+            { option: "He comes from New York." },
+            { option: "He comes from Brazil.", isCorrect: true },
+            { option: "He comes from Peru." },
           ],
         },
         {
-          question: "How did he travel to New York?",
+          question: "Who does he live with?",
           options: [
-            { option: "He travelled to New York by ship." },
-            { option: "He travelled to New York by plane.", isCorrect: true },
-            { option: "He travelled to New York by car." },
+            { option: "He lives with a family in the jungle." },
+            {
+              option: "He lives with the Baxter family in New York.",
+              isCorrect: true,
+            },
+            { option: "He lives alone in a tall building." },
+          ],
+        },
+        {
+          question: "Why isn't he happy?",
+          options: [
+            { option: "He does not like the Baxters." },
+            { option: "He has no food in his cage." },
+            { option: "He wants to go home to Brazil.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 2",
-      timestamp: "0:36",
-      text: `Every night Felix looks up at the sky. He can see the whole city. It is big and exciting. It is home for the Baxters, but not for Felix. He remembers the big, yellow moon in Brazil. Then he remembers his last day in the jungle. The two men with white hats. The big box. The long plane journey. The shop — “Beautiful Birds” — in New York.`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Felix looking at the moon from his cage at night.",
+      title: "Page 1",
+      text: `Felix is a blue and yellow bird from Brazil. He lives with the Baxter family in New York. His home is a big cage. It is on the fortieth floor of a tall building. Felix likes the Baxters, and the Baxters like him. They give him food. They talk to him and show him to all their friends. But Felix isn't happy. He wants to go home to Brazil.`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Felix in his cage high above New York City.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "Every night Felix", start: 0 },
@@ -193,40 +164,38 @@ export const flyingHome = {
           { text: "in New York.", start: 3.36 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "Who does Felix want to be with?",
+          question: "What does Felix remember about Brazil?",
           options: [
-            { option: "He wants to be with the Baxters again." },
             {
-              option: "He wants to be with his family again.",
+              option:
+                "He remembers the big, yellow moon and his last day in the jungle.",
               isCorrect: true,
             },
-            { option: "He wants to be with the men in white hats." },
+            { option: "He remembers the snow in New York." },
+            { option: "He remembers all the friends of the Baxters." },
           ],
         },
         {
-          question: "Where does he want to fly?",
+          question: "How did he travel to New York?",
           options: [
-            {
-              option: "He wants to fly home to the jungle in Brazil.",
-              isCorrect: true,
-            },
-            { option: "He wants to fly back to the shop in New York." },
-            { option: "He wants to fly across the Atlantic Ocean." },
+            { option: "He travelled to New York by ship." },
+            { option: "He travelled to New York by plane.", isCorrect: true },
+            { option: "He travelled to New York by car." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:10",
-      text: `Felix closes his eyes. Now he can't see the city and the snow. He can see other things. He can see the life he loves. “I want to be with my family again,” he thinks. “I want to fly home to the jungle. It's warm there and the trees are always green.” He puts his head under one wing. “One day,” he says. “One day.”`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Felix remembering his family in the Brazilian jungle.",
+      title: "Page 2",
+      timestamp: "0:36",
+      text: `Every night Felix looks up at the sky. He can see the whole city. It is big and exciting. It is home for the Baxters, but not for Felix. He remembers the big, yellow moon in Brazil. Then he remembers his last day in the jungle. The two men with white hats. The big box. The long plane journey. The shop — “Beautiful Birds” — in New York.`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Felix looking at the moon from his cage at night.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "Felix closes his", start: 0 },
@@ -273,37 +242,40 @@ export const flyingHome = {
           { text: "“One day.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Why does Mr Baxter leave the cage open?",
+          question: "Who does Felix want to be with?",
           options: [
-            { option: "He wants Felix to fly away." },
-            { option: "He is in the bath and cannot shut it." },
+            { option: "He wants to be with the Baxters again." },
             {
-              option: "He goes to answer the telephone and forgets to shut it.",
+              option: "He wants to be with his family again.",
               isCorrect: true,
             },
+            { option: "He wants to be with the men in white hats." },
           ],
         },
         {
-          question: "What does Felix see?",
+          question: "Where does he want to fly?",
           options: [
-            { option: "He sees a big box." },
-            { option: "He sees an open window.", isCorrect: true },
-            { option: "He sees the two men with white hats." },
+            {
+              option: "He wants to fly home to the jungle in Brazil.",
+              isCorrect: true,
+            },
+            { option: "He wants to fly back to the shop in New York." },
+            { option: "He wants to fly across the Atlantic Ocean." },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "1:54",
-      text: `“One day” comes two weeks later. Mr Baxter opens Felix's cage to give him some food. Then he hears the telephone. “Can you answer that, George?” asks Mrs Baxter, “I'm in the bath.” “OK,” says Mr Baxter. He goes to the phone, but forgets to shut Felix's cage. Felix can see an open window. “This is it!” he thinks.`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Mr Baxter leaving Felix's cage open.",
+      title: "Page 3",
+      timestamp: "1:10",
+      text: `Felix closes his eyes. Now he can't see the city and the snow. He can see other things. He can see the life he loves. “I want to be with my family again,” he thinks. “I want to fly home to the jungle. It's warm there and the trees are always green.” He puts his head under one wing. “One day,” he says. “One day.”`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Felix remembering his family in the Brazilian jungle.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "“One day” comes", start: 0 },
@@ -344,40 +316,37 @@ export const flyingHome = {
           { text: "he thinks.", start: 1.53 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "Where does Felix fly?",
+          question: "Why does Mr Baxter leave the cage open?",
           options: [
+            { option: "He wants Felix to fly away." },
+            { option: "He is in the bath and cannot shut it." },
             {
-              option: "He flies out of the cage and window, through the city.",
+              option: "He goes to answer the telephone and forgets to shut it.",
               isCorrect: true,
             },
-            {
-              option:
-                "He flies down to the streets and walks through the city.",
-            },
-            { option: "He flies to the shop called “Beautiful Birds”." },
           ],
         },
         {
-          question: "Who sees him from a café?",
+          question: "What does Felix see?",
           options: [
-            { option: "A man reading his newspaper sees him." },
-            { option: "The Baxter family sees him." },
-            { option: "A girl with her mother sees him.", isCorrect: true },
+            { option: "He sees a big box." },
+            { option: "He sees an open window.", isCorrect: true },
+            { option: "He sees the two men with white hats." },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "2:30",
-      text: `He flies out of his cage and out of the window. The air under his wings is very cold. Behind him, he hears, “Hey! Felix!” But he doesn't go back. He looks down at the streets and buildings and flies through the city. A girl in a café with her mother sees him. “Look!” she says. Her mother does not hear. She is reading her newspaper.`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Felix flying through New York above a café.",
+      title: "Page 4",
+      timestamp: "1:54",
+      text: `“One day” comes two weeks later. Mr Baxter opens Felix's cage to give him some food. Then he hears the telephone. “Can you answer that, George?” asks Mrs Baxter, “I'm in the bath.” “OK,” says Mr Baxter. He goes to the phone, but forgets to shut Felix's cage. Felix can see an open window. “This is it!” he thinks.`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Mr Baxter leaving Felix's cage open.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "He flies out", start: 0 },
@@ -423,37 +392,40 @@ export const flyingHome = {
           { text: "her newspaper.", start: 1.77 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "Where does Felix stop?",
+          question: "Where does Felix fly?",
           options: [
-            { option: "He stops in a café in the city." },
             {
-              option: "He stops on the head of the Statue of Liberty.",
+              option: "He flies out of the cage and window, through the city.",
               isCorrect: true,
             },
-            { option: "He stops in a tree in Brazil." },
+            {
+              option:
+                "He flies down to the streets and walks through the city.",
+            },
+            { option: "He flies to the shop called “Beautiful Birds”." },
           ],
         },
         {
-          question: "Where does he say he is going?",
+          question: "Who sees him from a café?",
           options: [
-            { option: "He says he is going home to Brazil.", isCorrect: true },
-            { option: "He says he is going to Peru." },
-            { option: "He says he is going back to the Baxters." },
+            { option: "A man reading his newspaper sees him." },
+            { option: "The Baxter family sees him." },
+            { option: "A girl with her mother sees him.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "3:08",
-      text: `After an hour Felix stops. He stands on the head of the Statue of Liberty. “Where are you from?” asks a small, grey and white bird beside him. “I'm from Brazil,” answers Felix. “And where are you going?” asks the bird. Felix flies up into the cold, blue sky again. “I'm going home,” he says. “Goodbye.”`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Felix resting on the Statue of Liberty.",
+      title: "Page 5",
+      timestamp: "2:30",
+      text: `He flies out of his cage and out of the window. The air under his wings is very cold. Behind him, he hears, “Hey! Felix!” But he doesn't go back. He looks down at the streets and buildings and flies through the city. A girl in a café with her mother sees him. “Look!” she says. Her mother does not hear. She is reading her newspaper.`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Felix flying through New York above a café.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "After an hour", start: 0 },
@@ -494,37 +466,37 @@ export const flyingHome = {
           { text: "“Goodbye.”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "Which direction does Felix fly?",
+          question: "Where does Felix stop?",
           options: [
-            { option: "He flies north." },
-            { option: "He flies east." },
-            { option: "He flies south.", isCorrect: true },
+            { option: "He stops in a café in the city." },
+            {
+              option: "He stops on the head of the Statue of Liberty.",
+              isCorrect: true,
+            },
+            { option: "He stops in a tree in Brazil." },
           ],
         },
         {
-          question: "Why is he happy?",
+          question: "Where does he say he is going?",
           options: [
-            { option: "He is happy because he has a lot of food." },
-            {
-              option: "He is free for the first time in two years.",
-              isCorrect: true,
-            },
-            { option: "He is happy because he is back in his cage." },
+            { option: "He says he is going home to Brazil.", isCorrect: true },
+            { option: "He says he is going to Peru." },
+            { option: "He says he is going back to the Baxters." },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "3:50",
-      text: `Felix flies south. Soon he can't see New York. All he can see is the Atlantic Ocean. In the evening the sun starts to go down. Then the sky is red, yellow and blue. It is very beautiful. Felix is hungry, but he is happy, too. For the first time in two years, he is free. He wants to fly all night.`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Felix flying south over the Atlantic at sunset.",
+      title: "Page 6",
+      timestamp: "3:08",
+      text: `After an hour Felix stops. He stands on the head of the Statue of Liberty. “Where are you from?” asks a small, grey and white bird beside him. “I'm from Brazil,” answers Felix. “And where are you going?” asks the bird. Felix flies up into the cold, blue sky again. “I'm going home,” he says. “Goodbye.”`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Felix resting on the Statue of Liberty.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "Felix flies south.", start: 0 },
@@ -568,48 +540,37 @@ export const flyingHome = {
           { text: "fly all night.", start: 1.59 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "How does the weather change?",
+          question: "Which direction does Felix fly?",
           options: [
-            {
-              option: "It starts to rain and the sky becomes black.",
-              isCorrect: true,
-            },
-            { option: "The sun comes out and the sky becomes red." },
-            { option: "It starts to snow and the sky becomes white." },
+            { option: "He flies north." },
+            { option: "He flies east." },
+            { option: "He flies south.", isCorrect: true },
           ],
         },
         {
-          question: "What does Felix see in the water?",
+          question: "Why is he happy?",
           options: [
-            { option: "He sees a star in the black water." },
-            { option: "He sees a ship.", isCorrect: true },
-            { option: "He sees the moon in the black water." },
-          ],
-        },
-        {
-          question: "Is he sure about continuing his journey?",
-          options: [
-            { option: "Yes, he is sure about his journey." },
-            { option: "Yes, he is sure he can find Brazil." },
+            { option: "He is happy because he has a lot of food." },
             {
-              option: "No, he wonders if he is doing the right thing.",
+              option: "He is free for the first time in two years.",
               isCorrect: true,
             },
+            { option: "He is happy because he is back in his cage." },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "4:26",
-      text: `Two hours later it starts to rain. Now the sky is black. Soon, Felix can't see the moon or the stars. “Where am I?” he thinks. He remembers his warm cage. “Am I doing the right thing?” He looks down at the cold sea. Then he sees something. Is it a star in the black water? No, it can't be a star. He looks again. It is a ship!`,
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Felix spotting a ship during a storm.",
+      title: "Page 7",
+      timestamp: "3:50",
+      text: `Felix flies south. Soon he can't see New York. All he can see is the Atlantic Ocean. In the evening the sun starts to go down. Then the sky is red, yellow and blue. It is very beautiful. Felix is hungry, but he is happy, too. For the first time in two years, he is free. He wants to fly all night.`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Felix flying south over the Atlantic at sunset.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "Two hours later", start: 0 },
@@ -663,45 +624,48 @@ export const flyingHome = {
           { text: "ship!", start: 1.35 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "Where does Felix land?",
+          question: "How does the weather change?",
           options: [
-            { option: "He lands on the Statue of Liberty." },
-            { option: "He lands on a ship.", isCorrect: true },
-            { option: "He lands in a tree in Peru." },
-          ],
-        },
-        {
-          question: "What does he eat?",
-          options: [
-            { option: "He eats fish.", isCorrect: true },
-            { option: "He eats bread from the man on the ship." },
-            { option: "He eats fruit from the jungle." },
-          ],
-        },
-        {
-          question: "Why doesn't he need to be afraid of the man?",
-          options: [
-            { option: "The man wants to catch him and sell him." },
-            { option: "The man wants to give him to a boy." },
             {
-              option: "The man only wants to take a photograph of him.",
+              option: "It starts to rain and the sky becomes black.",
+              isCorrect: true,
+            },
+            { option: "The sun comes out and the sky becomes red." },
+            { option: "It starts to snow and the sky becomes white." },
+          ],
+        },
+        {
+          question: "What does Felix see in the water?",
+          options: [
+            { option: "He sees a star in the black water." },
+            { option: "He sees a ship.", isCorrect: true },
+            { option: "He sees the moon in the black water." },
+          ],
+        },
+        {
+          question: "Is he sure about continuing his journey?",
+          options: [
+            { option: "Yes, he is sure about his journey." },
+            { option: "Yes, he is sure he can find Brazil." },
+            {
+              option: "No, he wonders if he is doing the right thing.",
               isCorrect: true,
             },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "5:16",
-      text: `Felix flies down to the ship. There are hundreds of fish on it. He eats twenty in five minutes, then he sleeps. In the morning a man on the ship sees him. “Oh no!” thinks Felix, but it is all right. The man only wants to take a photograph of him. Felix flies into the sky again. “Good,” he thinks. “It's not raining now, and I'm not hungry.”`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Felix leaving a fishing boat after resting.",
+      title: "Page 8",
+      timestamp: "4:26",
+      text: `Two hours later it starts to rain. Now the sky is black. Soon, Felix can't see the moon or the stars. “Where am I?” he thinks. He remembers his warm cage. “Am I doing the right thing?” He looks down at the cold sea. Then he sees something. Is it a star in the black water? No, it can't be a star. He looks again. It is a ship!`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Felix spotting a ship during a storm.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "Felix flies down", start: 0 },
@@ -747,9 +711,83 @@ export const flyingHome = {
           { text: "not hungry.”", start: 3.36 },
         ],
       ]),
+      questions: [
+        {
+          question: "Where does Felix land?",
+          options: [
+            { option: "He lands on the Statue of Liberty." },
+            { option: "He lands on a ship.", isCorrect: true },
+            { option: "He lands in a tree in Peru." },
+          ],
+        },
+        {
+          question: "What does he eat?",
+          options: [
+            { option: "He eats fish.", isCorrect: true },
+            { option: "He eats bread from the man on the ship." },
+            { option: "He eats fruit from the jungle." },
+          ],
+        },
+        {
+          question: "Why doesn't he need to be afraid of the man?",
+          options: [
+            { option: "The man wants to catch him and sell him." },
+            { option: "The man wants to give him to a boy." },
+            {
+              option: "The man only wants to take a photograph of him.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
+      title: "Page 9",
+      timestamp: "5:16",
+      text: `Felix flies down to the ship. There are hundreds of fish on it. He eats twenty in five minutes, then he sleeps. In the morning a man on the ship sees him. “Oh no!” thinks Felix, but it is all right. The man only wants to take a photograph of him. Felix flies into the sky again. “Good,” he thinks. “It's not raining now, and I'm not hungry.”`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Felix leaving a fishing boat after resting.",
+      mediaPosition: "left",
     },
     {
       id: "page-10",
+      sentences: sentenceTracks("page-10", [
+        [
+          { text: "Two days later", start: 0 },
+          { text: "Felix flies across", start: 1.77 },
+          { text: "Peru.", start: 3.78 },
+        ],
+        [
+          { text: "He looks down", start: 0 },
+          { text: "and sees the", start: 1.71 },
+          { text: "Inca city of", start: 3.36 },
+          { text: "Machu Picchu.", start: 5.01 },
+        ],
+        [
+          { text: "“Those old stone", start: 0 },
+          { text: "buildings look interesting,”", start: 1.83 },
+          { text: "he thinks.", start: 4.32 },
+        ],
+        [
+          { text: "“I know —", start: 0 },
+          { text: "I can stop", start: 1.35 },
+          { text: "there tonight.”", start: 2.88 },
+        ],
+        [
+          { text: "Felix starts to", start: 0 },
+          { text: "fly down to", start: 1.83 },
+          { text: "the buildings.", start: 3.42 },
+        ],
+        [
+          { text: "Then he sees", start: 0 },
+          { text: "a big bird", start: 1.65 },
+          { text: "with beautiful black", start: 3.18 },
+          { text: "and white feathers.", start: 5.31 },
+        ],
+        [
+          { text: "It is sitting", start: 0 },
+          { text: "on a stone.", start: 1.71 },
+        ],
+      ]),
       questions: [
         {
           question: "Which country is Felix flying across?",
@@ -789,76 +827,9 @@ export const flyingHome = {
       r2: `${imageBase}/page-10.avif`,
       imageAlt: "Felix meeting a large bird above Machu Picchu.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-10", [
-        [
-          { text: "Two days later", start: 0 },
-          { text: "Felix flies across", start: 1.77 },
-          { text: "Peru.", start: 3.78 },
-        ],
-        [
-          { text: "He looks down", start: 0 },
-          { text: "and sees the", start: 1.71 },
-          { text: "Inca city of", start: 3.36 },
-          { text: "Machu Picchu.", start: 5.01 },
-        ],
-        [
-          { text: "“Those old stone", start: 0 },
-          { text: "buildings look interesting,”", start: 1.83 },
-          { text: "he thinks.", start: 4.32 },
-        ],
-        [
-          { text: "“I know —", start: 0 },
-          { text: "I can stop", start: 1.35 },
-          { text: "there tonight.”", start: 2.88 },
-        ],
-        [
-          { text: "Felix starts to", start: 0 },
-          { text: "fly down to", start: 1.83 },
-          { text: "the buildings.", start: 3.42 },
-        ],
-        [
-          { text: "Then he sees", start: 0 },
-          { text: "a big bird", start: 1.65 },
-          { text: "with beautiful black", start: 3.18 },
-          { text: "and white feathers.", start: 5.31 },
-        ],
-        [
-          { text: "It is sitting", start: 0 },
-          { text: "on a stone.", start: 1.71 },
-        ],
-      ]),
     },
     {
       id: "page-11",
-      questions: [
-        {
-          question: "What does Felix tell the bird?",
-          options: [
-            {
-              option:
-                "He tells his story about living in a cage and going home.",
-              isCorrect: true,
-            },
-            { option: "He tells the bird about the ship and the fish." },
-            { option: "He tells the bird where to find food in Peru." },
-          ],
-        },
-        {
-          question: "Who can help him in Rio?",
-          options: [
-            { option: "The small grey and white bird can help him." },
-            { option: "The boy’s father can help him." },
-            { option: "Aca can help him in Rio.", isCorrect: true },
-          ],
-        },
-      ],
-      title: "Page 11",
-      timestamp: "6:30",
-      text: `“Hello, you're not from Peru, are you?” says the bird. Felix tells his story. “Two years in a cage in New York?!” says the bird. “Yes,” answers Felix, “but now I'm going home. Can you tell me how to get there?” “I have a friend — Aca — in Rio,” says the bird. “He knows the jungle. Go there and ask him.”`,
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "Felix talking to a large Andean bird.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-11", [
         [
           { text: "“Hello, you’re not", start: 0 },
@@ -896,36 +867,38 @@ export const flyingHome = {
           { text: "and ask him.”", start: 3.48 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
       questions: [
         {
-          question: "Who is Felix looking for in Rio?",
+          question: "What does Felix tell the bird?",
           options: [
-            { option: "He is looking for his family." },
-            { option: "He is looking for Aca.", isCorrect: true },
             {
-              option: "He is looking for the bird from the Statue of Liberty.",
+              option:
+                "He tells his story about living in a cage and going home.",
+              isCorrect: true,
             },
+            { option: "He tells the bird about the ship and the fish." },
+            { option: "He tells the bird where to find food in Peru." },
           ],
         },
         {
-          question: "Why does the boy want Felix?",
+          question: "Who can help him in Rio?",
           options: [
-            { option: "He wants to have Felix as a pet.", isCorrect: true },
-            { option: "He wants to take a photograph of Felix." },
-            { option: "He wants to give Felix some food." },
+            { option: "The small grey and white bird can help him." },
+            { option: "The boy’s father can help him." },
+            { option: "Aca can help him in Rio.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 12",
-      timestamp: "7:08",
-      text: `Felix flies from Peru to Rio. There he sees a lot of people in the street. He can hear music and see some birds in a tree. Is one of them Aca? “Aca! Aca!” he says. “Yes, that's me,” answers one of the birds. Felix can't see him. Then a boy sees Felix. “Look at the bird,” he says to his father. “Can I have him? Can I? Please?”`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "Felix flying over a colorful celebration in Rio.",
+      title: "Page 11",
+      timestamp: "6:30",
+      text: `“Hello, you're not from Peru, are you?” says the bird. Felix tells his story. “Two years in a cage in New York?!” says the bird. “Yes,” answers Felix, “but now I'm going home. Can you tell me how to get there?” “I have a friend — Aca — in Rio,” says the bird. “He knows the jungle. Go there and ask him.”`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "Felix talking to a large Andean bird.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "Felix flies from", start: 0 },
@@ -975,44 +948,36 @@ export const flyingHome = {
           { text: "Please?”", start: 3.35 },
         ],
       ]),
-    },
-    {
-      id: "page-13",
       questions: [
         {
-          question: "Who catches Felix?",
+          question: "Who is Felix looking for in Rio?",
           options: [
-            { option: "Aca catches him." },
-            { option: "A boy in the street catches him." },
-            { option: "The boy’s father catches him.", isCorrect: true },
-          ],
-        },
-        {
-          question: "Who helps him escape?",
-          options: [
-            { option: "The boy helps him escape." },
-            { option: "Aca helps him escape.", isCorrect: true },
+            { option: "He is looking for his family." },
+            { option: "He is looking for Aca.", isCorrect: true },
             {
-              option: "The man with the warm hand helps him escape.",
+              option: "He is looking for the bird from the Statue of Liberty.",
             },
           ],
         },
         {
-          question: "What does Felix do after he escapes?",
+          question: "Why does the boy want Felix?",
           options: [
-            { option: "He tells Aca his story.", isCorrect: true },
-            { option: "He flies back to New York." },
-            { option: "He eats twenty fish on a ship." },
+            { option: "He wants to have Felix as a pet.", isCorrect: true },
+            { option: "He wants to take a photograph of Felix." },
+            { option: "He wants to give Felix some food." },
           ],
         },
       ],
-      title: "Page 13",
-      timestamp: "7:50",
-      text: `At first, Felix doesn't see the boy or his father. He is looking at all the birds in the trees. “Aca! Aca!” says Felix. Then there is a warm hand on his neck. He fights with his wings and his feet. “Help! Help!” Aca helps him. “Aiiieee!!!” says the man. The two birds fly into the sky. “Thank you,” says Felix. Then he tells Aca his story.`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "Aca rescuing Felix from a man in Rio.",
+      title: "Page 12",
+      timestamp: "7:08",
+      text: `Felix flies from Peru to Rio. There he sees a lot of people in the street. He can hear music and see some birds in a tree. Is one of them Aca? “Aca! Aca!” he says. “Yes, that's me,” answers one of the birds. Felix can't see him. Then a boy sees Felix. “Look at the bird,” he says to his father. “Can I have him? Can I? Please?”`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "Felix flying over a colorful celebration in Rio.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-13",
       sentences: sentenceTracks("page-13", [
         [
           { text: "At first, Felix", start: 0 },
@@ -1064,37 +1029,44 @@ export const flyingHome = {
           { text: "Aca his story.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-14",
       questions: [
         {
-          question: "What are the men building?",
+          question: "Who catches Felix?",
           options: [
-            { option: "They are building a new village." },
-            { option: "They are building a new road.", isCorrect: true },
-            { option: "They are building a new cage for Felix." },
+            { option: "Aca catches him." },
+            { option: "A boy in the street catches him." },
+            { option: "The boy’s father catches him.", isCorrect: true },
           ],
         },
         {
-          question: "Why is Felix worried?",
+          question: "Who helps him escape?",
           options: [
-            { option: "He is tired after the long journey." },
-            { option: "He does not like the village." },
+            { option: "The boy helps him escape." },
+            { option: "Aca helps him escape.", isCorrect: true },
             {
-              option: "He cannot see his home or his family.",
-              isCorrect: true,
+              option: "The man with the warm hand helps him escape.",
             },
           ],
         },
+        {
+          question: "What does Felix do after he escapes?",
+          options: [
+            { option: "He tells Aca his story.", isCorrect: true },
+            { option: "He flies back to New York." },
+            { option: "He eats twenty fish on a ship." },
+          ],
+        },
       ],
-      title: "Page 14",
-      timestamp: "8:34",
-      text: `Felix and Aca fly from Rio to the jungle. In the evening Felix says, “Yes, I remember that village. My home's very near here. It's only...” Then he stops. In front of them, there are a lot of men and machines. “Oh no, they're making a new road!” says Aca. “But... where's my home?” asks Felix. “And where's my family?”`,
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "Felix and Aca discovering road construction in the jungle.",
+      title: "Page 13",
+      timestamp: "7:50",
+      text: `At first, Felix doesn't see the boy or his father. He is looking at all the birds in the trees. “Aca! Aca!” says Felix. Then there is a warm hand on his neck. He fights with his wings and his feet. “Help! Help!” Aca helps him. “Aiiieee!!!” says the man. The two birds fly into the sky. “Thank you,” says Felix. Then he tells Aca his story.`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "Aca rescuing Felix from a man in Rio.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-14",
       sentences: sentenceTracks("page-14", [
         [
           { text: "Felix and Aca", start: 0 },
@@ -1132,41 +1104,37 @@ export const flyingHome = {
           { text: "family?”", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-15",
       questions: [
         {
-          question: "What does Felix see above the trees?",
+          question: "What are the men building?",
           options: [
-            { option: "He sees four birds: his family.", isCorrect: true },
-            { option: "He sees a lot of men and machines." },
-            { option: "He sees a new road above the trees." },
+            { option: "They are building a new village." },
+            { option: "They are building a new road.", isCorrect: true },
+            { option: "They are building a new cage for Felix." },
           ],
         },
         {
-          question: "Does he find his family?",
+          question: "Why is Felix worried?",
           options: [
-            { option: "No, he does not." },
-            { option: "Yes, he does.", isCorrect: true },
-          ],
-        },
-        {
-          question: "How does he feel at the end?",
-          options: [
-            { option: "He is sad because his home is gone." },
-            { option: "He is angry with Aca." },
-            { option: "He is happy to be home.", isCorrect: true },
+            { option: "He is tired after the long journey." },
+            { option: "He does not like the village." },
+            {
+              option: "He cannot see his home or his family.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 15",
-      timestamp: "9:10",
-      text: `The two birds fly over the new road, then they stop in a tree near the village. Felix is tired and sad. “I'm sorry,” says Aca. Then Felix sees a small blue and yellow feather in the air. He looks up. There, above the trees, are four birds. “It's them, Aca!” he says. “It's my family!” Then he flies into the sky. The birds see him. “Felix, is it you?” they ask. “Yes,” answers Felix. “I'm home!!!”`,
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Felix reuniting with his family in the jungle.",
+      title: "Page 14",
+      timestamp: "8:34",
+      text: `Felix and Aca fly from Rio to the jungle. In the evening Felix says, “Yes, I remember that village. My home's very near here. It's only...” Then he stops. In front of them, there are a lot of men and machines. “Oh no, they're making a new road!” says Aca. “But... where's my home?” asks Felix. “And where's my family?”`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "Felix and Aca discovering road construction in the jungle.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-15",
       sentences: sentenceTracks("page-15", [
         [
           { text: "The two birds", start: 0 },
@@ -1224,6 +1192,38 @@ export const flyingHome = {
           { text: "“I’m home!!!”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "What does Felix see above the trees?",
+          options: [
+            { option: "He sees four birds: his family.", isCorrect: true },
+            { option: "He sees a lot of men and machines." },
+            { option: "He sees a new road above the trees." },
+          ],
+        },
+        {
+          question: "Does he find his family?",
+          options: [
+            { option: "No, he does not." },
+            { option: "Yes, he does.", isCorrect: true },
+          ],
+        },
+        {
+          question: "How does he feel at the end?",
+          options: [
+            { option: "He is sad because his home is gone." },
+            { option: "He is angry with Aca." },
+            { option: "He is happy to be home.", isCorrect: true },
+          ],
+        },
+      ],
+      title: "Page 15",
+      timestamp: "9:10",
+      text: `The two birds fly over the new road, then they stop in a tree near the village. Felix is tired and sad. “I'm sorry,” says Aca. Then Felix sees a small blue and yellow feather in the air. He looks up. There, above the trees, are four birds. “It's them, Aca!” he says. “It's my family!” Then he flies into the sky. The birds see him. “Felix, is it you?” they ask. “Yes,” answers Felix. “I'm home!!!”`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Felix reuniting with his family in the jungle.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",

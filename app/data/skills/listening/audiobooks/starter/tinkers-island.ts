@@ -27,50 +27,6 @@ export const tinkersIsland = {
     {
       id: "page-1",
       title: "Page 1",
-      questions: [
-        {
-          question: "How old is Jenny?",
-          options: [
-            { option: "She is twelve years old." },
-            { option: "She is fourteen years old.", isCorrect: true },
-            { option: "She is sixteen years old." },
-          ],
-        },
-        {
-          question: "Where do Jenny and Sam work?",
-          options: [
-            {
-              option:
-                "They work in Covent Garden market, selling fruit and vegetables.",
-              isCorrect: true,
-            },
-            { option: "They work on the River Thames, near the ships." },
-            { option: "They work in a small shop near their house." },
-          ],
-        },
-        {
-          question: "What has the running man got in his hand?",
-          options: [
-            { option: "He has got a bag in his hand." },
-            { option: "He has got some money in his hand." },
-            { option: "He has got a watch in his hand.", isCorrect: true },
-          ],
-        },
-      ],
-      text: [
-        { text: italic("London, November 1798") },
-        {
-          text: "Jenny Tinker is fourteen. She and her father, Sam, work in Covent Garden market. They sell fruit and vegetables. The Tinkers get up early every morning and work very hard.",
-        },
-        {
-          text: "One day after work Jenny sees a man. He is running and he has got a watch in his hand.",
-        },
-      ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt:
-        "Jenny and her father Sam selling fruit and vegetables in Covent Garden market.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "London,", start: 0 },
@@ -117,45 +73,54 @@ export const tinkersIsland = {
           { text: "his hand.", start: 2.46 },
         ],
       ]),
+      questions: [
+        {
+          question: "How old is Jenny?",
+          options: [
+            { option: "She is twelve years old." },
+            { option: "She is fourteen years old.", isCorrect: true },
+            { option: "She is sixteen years old." },
+          ],
+        },
+        {
+          question: "Where do Jenny and Sam work?",
+          options: [
+            {
+              option:
+                "They work in Covent Garden market, selling fruit and vegetables.",
+              isCorrect: true,
+            },
+            { option: "They work on the River Thames, near the ships." },
+            { option: "They work in a small shop near their house." },
+          ],
+        },
+        {
+          question: "What has the running man got in his hand?",
+          options: [
+            { option: "He has got a bag in his hand." },
+            { option: "He has got some money in his hand." },
+            { option: "He has got a watch in his hand.", isCorrect: true },
+          ],
+        },
+      ],
+      text: [
+        { text: italic("London, November 1798") },
+        {
+          text: "Jenny Tinker is fourteen. She and her father, Sam, work in Covent Garden market. They sell fruit and vegetables. The Tinkers get up early every morning and work very hard.",
+        },
+        {
+          text: "One day after work Jenny sees a man. He is running and he has got a watch in his hand.",
+        },
+      ],
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt:
+        "Jenny and her father Sam selling fruit and vegetables in Covent Garden market.",
+      mediaPosition: "left",
     },
     {
       id: "page-2",
       title: "Page 2",
-      questions: [
-        {
-          question: "What does the man give Sam?",
-          options: [
-            { option: "He gives Sam a watch.", isCorrect: true },
-            { option: "He gives Sam a bag." },
-            { option: "He gives Sam a coat." },
-          ],
-        },
-        {
-          question: "Why do the people run after Sam?",
-          options: [
-            { option: "They run after him because he has got their money." },
-            { option: "They run after him because he is a policeman." },
-            {
-              option: "They run after him because they think he is a thief.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Do the policemen listen to Jenny?",
-          options: [
-            { option: "Yes, they listen to her carefully." },
-            { option: "No, they do not listen to her story.", isCorrect: true },
-            { option: "Yes, they listen to her and let Sam go." },
-          ],
-        },
-      ],
-      text: "“Here – take this,” he says, and gives Sam the watch. Five seconds later a lot of angry people run down the street after Sam. “There’s the thief! He’s got my watch – stop him!” says an old man. “You’re coming with us,” two policemen say to Sam. They do not listen to Jenny’s story.",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt:
-        "Angry people running down the street after Sam while two policemen hold his arms.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-2", [
         [
           { text: "“Here", start: 0 },
@@ -194,63 +159,45 @@ export const tinkersIsland = {
           { text: "Jenny’s story.", start: 2.44 },
         ],
       ]),
+      questions: [
+        {
+          question: "What does the man give Sam?",
+          options: [
+            { option: "He gives Sam a watch.", isCorrect: true },
+            { option: "He gives Sam a bag." },
+            { option: "He gives Sam a coat." },
+          ],
+        },
+        {
+          question: "Why do the people run after Sam?",
+          options: [
+            { option: "They run after him because he has got their money." },
+            { option: "They run after him because he is a policeman." },
+            {
+              option: "They run after him because they think he is a thief.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Do the policemen listen to Jenny?",
+          options: [
+            { option: "Yes, they listen to her carefully." },
+            { option: "No, they do not listen to her story.", isCorrect: true },
+            { option: "Yes, they listen to her and let Sam go." },
+          ],
+        },
+      ],
+      text: "“Here – take this,” he says, and gives Sam the watch. Five seconds later a lot of angry people run down the street after Sam. “There’s the thief! He’s got my watch – stop him!” says an old man. “You’re coming with us,” two policemen say to Sam. They do not listen to Jenny’s story.",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt:
+        "Angry people running down the street after Sam while two policemen hold his arms.",
+      mediaPosition: "left",
     },
     {
       id: "page-3",
       title: "Page 3",
-      questions: [
-        {
-          question: "Who does Jenny go to for help?",
-          options: [
-            { option: "She goes to her mother for help." },
-            { option: "She goes to the ship’s captain for help." },
-            {
-              option: "She goes to Peter Stone, a man who works in the market.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Where do they send thieves?",
-          options: [
-            { option: "They send thieves to Australia.", isCorrect: true },
-            { option: "They send thieves to America." },
-            { option: "They send thieves to the River Thames." },
-          ],
-        },
-        {
-          question: "Where is Sam a week later?",
-          options: [
-            { option: "He is at home in Covent Garden." },
-            {
-              option:
-                "He is on a big ship, the Black Star, on the River Thames.",
-              isCorrect: true,
-            },
-            { option: "He is in a small boat with Peter Stone." },
-          ],
-        },
-      ],
-      text: [
-        {
-          text: "Jenny does not have a mother or any brothers and sisters. Who can she talk to? She goes to Peter Stone’s house. Peter works in the market.",
-        },
-        {
-          text: "“What’s going to happen?” asks Jenny. Peter looks sad. “They send thieves to Australia,” he says. Peter is right.",
-        },
-        {
-          text: [
-            "A week later Jenny watches a big ship – the ",
-            italic("Black Star"),
-            " – on the River Thames. One of the men on it is her father.",
-          ],
-        },
-      ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt:
-        "Jenny talking to Peter Stone, with the Black Star waiting on the River Thames.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-3", [
         [
           { text: "Jenny does not", start: 0 },
@@ -306,48 +253,63 @@ export const tinkersIsland = {
           { text: "her father.", start: 2.56 },
         ],
       ]),
+      questions: [
+        {
+          question: "Who does Jenny go to for help?",
+          options: [
+            { option: "She goes to her mother for help." },
+            { option: "She goes to the ship’s captain for help." },
+            {
+              option: "She goes to Peter Stone, a man who works in the market.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Where do they send thieves?",
+          options: [
+            { option: "They send thieves to Australia.", isCorrect: true },
+            { option: "They send thieves to America." },
+            { option: "They send thieves to the River Thames." },
+          ],
+        },
+        {
+          question: "Where is Sam a week later?",
+          options: [
+            { option: "He is at home in Covent Garden." },
+            {
+              option:
+                "He is on a big ship, the Black Star, on the River Thames.",
+              isCorrect: true,
+            },
+            { option: "He is in a small boat with Peter Stone." },
+          ],
+        },
+      ],
+      text: [
+        {
+          text: "Jenny does not have a mother or any brothers and sisters. Who can she talk to? She goes to Peter Stone’s house. Peter works in the market.",
+        },
+        {
+          text: "“What’s going to happen?” asks Jenny. Peter looks sad. “They send thieves to Australia,” he says. Peter is right.",
+        },
+        {
+          text: [
+            "A week later Jenny watches a big ship – the ",
+            italic("Black Star"),
+            " – on the River Thames. One of the men on it is her father.",
+          ],
+        },
+      ],
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt:
+        "Jenny talking to Peter Stone, with the Black Star waiting on the River Thames.",
+      mediaPosition: "left",
     },
     {
       id: "page-4",
       title: "Page 4",
-      questions: [
-        {
-          question: "What does Jenny see on a line above the street?",
-          options: [
-            { option: "She sees a bag and a hat on the line." },
-            {
-              option: "She sees a pair of trousers and a shirt on the line.",
-              isCorrect: true,
-            },
-            { option: "She sees a flag and a coat on the line." },
-          ],
-        },
-        {
-          question: "What name does she give the captain?",
-          options: [
-            { option: "She gives the captain the name Jenny Tinker." },
-            { option: "She gives the captain the name Sam Bell." },
-            {
-              option: "She gives the captain the name Ned Bell.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What job does she get on the Black Star?",
-          options: [
-            { option: "She gets a job helping the cook.", isCorrect: true },
-            { option: "She gets a job cleaning the captain’s room." },
-            { option: "She gets a job working with the prisoners." },
-          ],
-        },
-      ],
-      text: "“How can I help him?” thinks Jenny. Then she sees a pair of trousers and a shirt on a line above the street. “Yes,” she says. “That’s it!” Five minutes later she talks to the ship’s captain. “I want a job,” she says. “My name’s Ned Bell.” “Well ... why not,” says the captain. “OK, Ned – you can help the cook.”",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt:
-        "Jenny, dressed as a boy, talking to the captain of the Black Star.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-4", [
         [
           { text: "“How can", start: 0 },
@@ -394,56 +356,48 @@ export const tinkersIsland = {
           { text: "the cook.”", start: 1.79 },
         ],
       ]),
+      questions: [
+        {
+          question: "What does Jenny see on a line above the street?",
+          options: [
+            { option: "She sees a bag and a hat on the line." },
+            {
+              option: "She sees a pair of trousers and a shirt on the line.",
+              isCorrect: true,
+            },
+            { option: "She sees a flag and a coat on the line." },
+          ],
+        },
+        {
+          question: "What name does she give the captain?",
+          options: [
+            { option: "She gives the captain the name Jenny Tinker." },
+            { option: "She gives the captain the name Sam Bell." },
+            {
+              option: "She gives the captain the name Ned Bell.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What job does she get on the Black Star?",
+          options: [
+            { option: "She gets a job helping the cook.", isCorrect: true },
+            { option: "She gets a job cleaning the captain’s room." },
+            { option: "She gets a job working with the prisoners." },
+          ],
+        },
+      ],
+      text: "“How can I help him?” thinks Jenny. Then she sees a pair of trousers and a shirt on a line above the street. “Yes,” she says. “That’s it!” Five minutes later she talks to the ship’s captain. “I want a job,” she says. “My name’s Ned Bell.” “Well ... why not,” says the captain. “OK, Ned – you can help the cook.”",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt:
+        "Jenny, dressed as a boy, talking to the captain of the Black Star.",
+      mediaPosition: "left",
     },
     {
       id: "page-5",
       title: "Page 5",
-      questions: [
-        {
-          question: "How long does Jenny work on the ship?",
-          options: [
-            { option: "She works on the ship for six weeks.", isCorrect: true },
-            { option: "She works on the ship for six days." },
-            { option: "She works on the ship for six months." },
-          ],
-        },
-        {
-          question: "What does she take from the captain’s room?",
-          options: [
-            { option: "She takes his shirt from the captain’s room." },
-            {
-              option: "She takes the keys from the captain’s room.",
-              isCorrect: true,
-            },
-            { option: "She takes a gun from the captain’s room." },
-          ],
-        },
-        {
-          question: "Where does she find her father?",
-          options: [
-            { option: "She finds him in the captain’s room." },
-            { option: "She finds him on the beach near the ship." },
-            {
-              option: "She finds him at the bottom of the ship.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
-      text: [
-        {
-          text: [
-            "For six weeks Jenny works very hard on the ",
-            italic("Black Star"),
-            ". Then one night she goes to the captain’s room. Usually his keys are next to the bed. Tonight they are on the table. Jenny takes them and goes down to the bottom of the ship. There she finds her father. “Jenny!” he says. “But how ...?” “Ssshh – don’t ask questions,” says Jenny. “Come with me.”",
-          ],
-        },
-      ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt:
-        "Jenny unlocking the prisoners’ room deep in the bottom of the Black Star.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-5", [
         [
           { text: "For six weeks", start: 0 },
@@ -500,10 +454,108 @@ export const tinkersIsland = {
           { text: "“Come with me.”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "How long does Jenny work on the ship?",
+          options: [
+            { option: "She works on the ship for six weeks.", isCorrect: true },
+            { option: "She works on the ship for six days." },
+            { option: "She works on the ship for six months." },
+          ],
+        },
+        {
+          question: "What does she take from the captain’s room?",
+          options: [
+            { option: "She takes his shirt from the captain’s room." },
+            {
+              option: "She takes the keys from the captain’s room.",
+              isCorrect: true,
+            },
+            { option: "She takes a gun from the captain’s room." },
+          ],
+        },
+        {
+          question: "Where does she find her father?",
+          options: [
+            { option: "She finds him in the captain’s room." },
+            { option: "She finds him on the beach near the ship." },
+            {
+              option: "She finds him at the bottom of the ship.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
+      text: [
+        {
+          text: [
+            "For six weeks Jenny works very hard on the ",
+            italic("Black Star"),
+            ". Then one night she goes to the captain’s room. Usually his keys are next to the bed. Tonight they are on the table. Jenny takes them and goes down to the bottom of the ship. There she finds her father. “Jenny!” he says. “But how ...?” “Ssshh – don’t ask questions,” says Jenny. “Come with me.”",
+          ],
+        },
+      ],
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt:
+        "Jenny unlocking the prisoners’ room deep in the bottom of the Black Star.",
+      mediaPosition: "left",
     },
     {
       id: "page-6",
       title: "Page 6",
+      sentences: sentenceTracks("page-6", [
+        [
+          { text: "Fifteen minutes", start: 0 },
+          { text: "later the", start: 0.75 },
+          { text: "Tinkers are", start: 1.64 },
+          { text: "in a", start: 2.6 },
+          { text: "small boat.", start: 2.87 },
+        ],
+        [
+          { text: "The Black Star", start: 0 },
+          { text: "is behind them.", start: 1.47 },
+        ],
+        [
+          { text: "They can hear", start: 0 },
+          { text: "nothing but the", start: 0.86 },
+          { text: "sea and", start: 1.89 },
+          { text: "the wind.", start: 2.98 },
+        ],
+        [
+          { text: "It is", start: 0 },
+          { text: "a beautiful", start: 0.69 },
+          { text: "night and", start: 1.23 },
+          { text: "there is a", start: 2.57 },
+          { text: "big", start: 3.65 },
+          { text: "moon.", start: 4.05 },
+        ],
+        [
+          { text: "It shines", start: 0 },
+          { text: "on Sam", start: 1.24 },
+          { text: "Tinker’s", start: 2.28 },
+          { text: "thin,", start: 3.26 },
+          { text: "tired", start: 3.97 },
+          { text: "face.", start: 4.25 },
+        ],
+        [
+          { text: "Jenny looks at", start: 0 },
+          { text: "her father.", start: 0.85 },
+        ],
+        [
+          { text: "“Oh,", start: 0 },
+          { text: "Dad,” she", start: 0.57 },
+          { text: "says.", start: 1.69 },
+        ],
+        [
+          { text: "“You’re", start: 0 },
+          { text: "free!”", start: 0.66 },
+        ],
+        [
+          { text: "Then she tells", start: 0 },
+          { text: "him her story.", start: 0.99 },
+        ],
+      ]),
       questions: [
         {
           question: "Where are the Tinkers fifteen minutes later?",
@@ -558,62 +610,58 @@ export const tinkersIsland = {
       imageAlt:
         "Jenny and Sam escaping in a small boat under a big moon, the Black Star behind them.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-6", [
-        [
-          { text: "Fifteen minutes", start: 0 },
-          { text: "later the", start: 0.75 },
-          { text: "Tinkers are", start: 1.64 },
-          { text: "in a", start: 2.6 },
-          { text: "small boat.", start: 2.87 },
-        ],
-        [
-          { text: "The Black Star", start: 0 },
-          { text: "is behind them.", start: 1.47 },
-        ],
-        [
-          { text: "They can hear", start: 0 },
-          { text: "nothing but the", start: 0.86 },
-          { text: "sea and", start: 1.89 },
-          { text: "the wind.", start: 2.98 },
-        ],
-        [
-          { text: "It is", start: 0 },
-          { text: "a beautiful", start: 0.69 },
-          { text: "night and", start: 1.23 },
-          { text: "there is a", start: 2.57 },
-          { text: "big", start: 3.65 },
-          { text: "moon.", start: 4.05 },
-        ],
-        [
-          { text: "It shines", start: 0 },
-          { text: "on Sam", start: 1.24 },
-          { text: "Tinker’s", start: 2.28 },
-          { text: "thin,", start: 3.26 },
-          { text: "tired", start: 3.97 },
-          { text: "face.", start: 4.25 },
-        ],
-        [
-          { text: "Jenny looks at", start: 0 },
-          { text: "her father.", start: 0.85 },
-        ],
-        [
-          { text: "“Oh,", start: 0 },
-          { text: "Dad,” she", start: 0.57 },
-          { text: "says.", start: 1.69 },
-        ],
-        [
-          { text: "“You’re", start: 0 },
-          { text: "free!”", start: 0.66 },
-        ],
-        [
-          { text: "Then she tells", start: 0 },
-          { text: "him her story.", start: 0.99 },
-        ],
-      ]),
     },
     {
       id: "page-7",
       title: "Page 7",
+      sentences: sentenceTracks("page-7", [
+        [
+          { text: "After three", start: 0 },
+          { text: "days Sam", start: 1.06 },
+          { text: "and Jenny are", start: 2.31 },
+          { text: "very hungry", start: 3.89 },
+          { text: "and", start: 5.68 },
+          { text: "thirsty.", start: 6.21 },
+        ],
+        [
+          { text: "Then,", start: 0 },
+          { text: "after", start: 0.76 },
+          { text: "five days", start: 1.22 },
+          { text: "Jenny sees", start: 2.34 },
+          { text: "a big white", start: 3.38 },
+          { text: "bird.", start: 4.36 },
+        ],
+        [
+          { text: "It is carrying", start: 0 },
+          { text: "some grass.", start: 1.02 },
+        ],
+        [
+          { text: "“Look Dad,”", start: 0 },
+          { text: "she says.", start: 1.38 },
+        ],
+        [
+          { text: "“Do you think", start: 0 },
+          { text: "there’s an island", start: 0.65 },
+          { text: "near here?”", start: 1.56 },
+        ],
+        [
+          { text: "Sam Tinker stands", start: 0 },
+          { text: "up in the", start: 1.23 },
+          { text: "small boat.", start: 1.8 },
+        ],
+        [
+          { text: "He puts one", start: 0 },
+          { text: "hand across his", start: 0.84 },
+          { text: "eyes.", start: 2.19 },
+        ],
+        [
+          { text: "“Yes, Jenny, you’re", start: 0 },
+          { text: "right! I", start: 1.17 },
+          { text: "can see it.", start: 2.31 },
+          { text: "There is", start: 3.61 },
+          { text: "an island!”", start: 4.28 },
+        ],
+      ]),
       questions: [
         {
           question:
@@ -668,93 +716,10 @@ export const tinkersIsland = {
       imageAlt:
         "Sam standing up in the small boat and pointing to an island on the horizon.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-7", [
-        [
-          { text: "After three", start: 0 },
-          { text: "days Sam", start: 1.06 },
-          { text: "and Jenny are", start: 2.31 },
-          { text: "very hungry", start: 3.89 },
-          { text: "and", start: 5.68 },
-          { text: "thirsty.", start: 6.21 },
-        ],
-        [
-          { text: "Then,", start: 0 },
-          { text: "after", start: 0.76 },
-          { text: "five days", start: 1.22 },
-          { text: "Jenny sees", start: 2.34 },
-          { text: "a big white", start: 3.38 },
-          { text: "bird.", start: 4.36 },
-        ],
-        [
-          { text: "It is carrying", start: 0 },
-          { text: "some grass.", start: 1.02 },
-        ],
-        [
-          { text: "“Look Dad,”", start: 0 },
-          { text: "she says.", start: 1.38 },
-        ],
-        [
-          { text: "“Do you think", start: 0 },
-          { text: "there’s an island", start: 0.65 },
-          { text: "near here?”", start: 1.56 },
-        ],
-        [
-          { text: "Sam Tinker stands", start: 0 },
-          { text: "up in the", start: 1.23 },
-          { text: "small boat.", start: 1.8 },
-        ],
-        [
-          { text: "He puts one", start: 0 },
-          { text: "hand across his", start: 0.84 },
-          { text: "eyes.", start: 2.19 },
-        ],
-        [
-          { text: "“Yes, Jenny, you’re", start: 0 },
-          { text: "right! I", start: 1.17 },
-          { text: "can see it.", start: 2.31 },
-          { text: "There is", start: 3.61 },
-          { text: "an island!”", start: 4.28 },
-        ],
-      ]),
     },
     {
       id: "page-8",
       title: "Page 8",
-      questions: [
-        {
-          question: "What do Sam and Jenny look for first?",
-          options: [
-            { option: "They look for the captain first." },
-            { option: "They look for food and water first.", isCorrect: true },
-            { option: "They look for their boat first." },
-          ],
-        },
-        {
-          question: "What do they find?",
-          options: [
-            { option: "They find a big house near the beach." },
-            { option: "They find a village between the trees." },
-            {
-              option: "They find a small river with cold, clean water.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Who gets the first coconut?",
-          options: [
-            { option: "Jenny gets the first coconut.", isCorrect: true },
-            { option: "Sam gets the first coconut." },
-            { option: "They save the first coconut for the next day." },
-          ],
-        },
-      ],
-      text: "The island is big and has lots of tall, thick trees. First Sam and Jenny look for food and water. They find a small river. The water is cold and clean. They drink and drink and drink. There are coconuts on the island, too. The Tinkers know coconuts from Covent Garden market. Sam opens two of them and gives the first one to Jenny.",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt:
-        "Sam and Jenny drinking from a small river on the wooded island.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-8", [
         [
           { text: "The island", start: 0 },
@@ -804,50 +769,45 @@ export const tinkersIsland = {
           { text: "one to Jenny.", start: 2.67 },
         ],
       ]),
+      questions: [
+        {
+          question: "What do Sam and Jenny look for first?",
+          options: [
+            { option: "They look for the captain first." },
+            { option: "They look for food and water first.", isCorrect: true },
+            { option: "They look for their boat first." },
+          ],
+        },
+        {
+          question: "What do they find?",
+          options: [
+            { option: "They find a big house near the beach." },
+            { option: "They find a village between the trees." },
+            {
+              option: "They find a small river with cold, clean water.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Who gets the first coconut?",
+          options: [
+            { option: "Jenny gets the first coconut.", isCorrect: true },
+            { option: "Sam gets the first coconut." },
+            { option: "They save the first coconut for the next day." },
+          ],
+        },
+      ],
+      text: "The island is big and has lots of tall, thick trees. First Sam and Jenny look for food and water. They find a small river. The water is cold and clean. They drink and drink and drink. There are coconuts on the island, too. The Tinkers know coconuts from Covent Garden market. Sam opens two of them and gives the first one to Jenny.",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt:
+        "Sam and Jenny drinking from a small river on the wooded island.",
+      mediaPosition: "left",
     },
     {
       id: "page-9",
       title: "Page 9",
-      questions: [
-        {
-          question: "Where do they sleep on the first night?",
-          options: [
-            { option: "They sleep in the small house." },
-            { option: "They sleep in a big tree." },
-            { option: "They sleep on the beach.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What do they make their new house with?",
-          options: [
-            { option: "They make it with stones and grass." },
-            { option: "They make it with grass and wood.", isCorrect: true },
-            { option: "They make it with wood from the ship." },
-          ],
-        },
-        {
-          question: "How does Sam make the flag, and where does he put it?",
-          options: [
-            {
-              option: "He makes it with his shirt and puts it on the roof.",
-              isCorrect: true,
-            },
-            {
-              option: "He makes it with grass and puts it on the beach.",
-            },
-            {
-              option:
-                "He makes it with a coconut leaf and puts it next to the door.",
-            },
-          ],
-        },
-      ],
-      text: "That night Sam and Jenny sleep on the beach. They are very tired. In the morning they start to make a small house with grass and wood. They work very hard. After four days they finish. Then Sam makes a flag with his shirt and puts it on the roof. He and Jenny look up at the flag. “This is ‘Tinkers Island’ now,” Sam says. “It’s our new home and we’re going to be happy here.”",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt:
-        "Sam and Jenny looking up at their new grass-and-wood house with Sam’s shirt as a flag on the roof.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-9", [
         [
           { text: "That night", start: 0 },
@@ -907,56 +867,50 @@ export const tinkersIsland = {
           { text: "here.”", start: 3.21 },
         ],
       ]),
+      questions: [
+        {
+          question: "Where do they sleep on the first night?",
+          options: [
+            { option: "They sleep in the small house." },
+            { option: "They sleep in a big tree." },
+            { option: "They sleep on the beach.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What do they make their new house with?",
+          options: [
+            { option: "They make it with stones and grass." },
+            { option: "They make it with grass and wood.", isCorrect: true },
+            { option: "They make it with wood from the ship." },
+          ],
+        },
+        {
+          question: "How does Sam make the flag, and where does he put it?",
+          options: [
+            {
+              option: "He makes it with his shirt and puts it on the roof.",
+              isCorrect: true,
+            },
+            {
+              option: "He makes it with grass and puts it on the beach.",
+            },
+            {
+              option:
+                "He makes it with a coconut leaf and puts it next to the door.",
+            },
+          ],
+        },
+      ],
+      text: "That night Sam and Jenny sleep on the beach. They are very tired. In the morning they start to make a small house with grass and wood. They work very hard. After four days they finish. Then Sam makes a flag with his shirt and puts it on the roof. He and Jenny look up at the flag. “This is ‘Tinkers Island’ now,” Sam says. “It’s our new home and we’re going to be happy here.”",
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt:
+        "Sam and Jenny looking up at their new grass-and-wood house with Sam’s shirt as a flag on the roof.",
+      mediaPosition: "left",
     },
     {
       id: "page-10",
       title: "Page 10",
-      questions: [
-        {
-          question: "How long are Sam and Jenny happy on the island?",
-          options: [
-            { option: "They are happy for the first year.", isCorrect: true },
-            { option: "They are happy for the first month." },
-            { option: "They are happy for ten days." },
-          ],
-        },
-        {
-          question: "What is Sam looking for when the snake bites him?",
-          options: [
-            { option: "He is looking for fish." },
-            { option: "He is looking for water." },
-            { option: "He is looking for coconuts.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What happens to Sam?",
-          options: [
-            { option: "He falls into the river and cannot swim." },
-            {
-              option: "He puts his foot on a snake and it bites him.",
-              isCorrect: true,
-            },
-            { option: "He cuts his foot on a big stone." },
-          ],
-        },
-      ],
-      text: [
-        {
-          text: [
-            "Sam and Jenny are ",
-            italic("very"),
-            " happy for the first year. Every day they work, talk, eat and swim. They like their new home. It is quiet and beautiful.",
-          ],
-        },
-        {
-          text: "Then one day something happens. It is early in the morning. Jenny is fishing. Sam is looking for coconuts. He does not see a long, thick snake on the ground. He puts his foot on the snake and it bites him.",
-        },
-      ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt:
-        "Sam stepping on a long snake on the ground while Jenny fishes nearby.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-10", [
         [
           { text: "Sam and Jenny", start: 0 },
@@ -1013,55 +967,56 @@ export const tinkersIsland = {
           { text: "it bites him.", start: 2.61 },
         ],
       ]),
-    },
-    {
-      id: "page-11",
-      title: "Page 11",
       questions: [
         {
-          question: "How does Jenny get her father back to the house?",
+          question: "How long are Sam and Jenny happy on the island?",
           options: [
-            { option: "She carries him on her back to the house." },
-            { option: "She asks the captain to help her." },
-            {
-              option: "She pulls him along the beach to the house.",
-              isCorrect: true,
-            },
+            { option: "They are happy for the first year.", isCorrect: true },
+            { option: "They are happy for the first month." },
+            { option: "They are happy for ten days." },
           ],
         },
         {
-          question: "How long does Jenny sit next to his bed?",
+          question: "What is Sam looking for when the snake bites him?",
           options: [
-            {
-              option: "She sits next to his bed for three days and nights.",
-              isCorrect: true,
-            },
-            { option: "She sits next to his bed for three hours." },
-            { option: "She sits next to his bed for ten days and nights." },
+            { option: "He is looking for fish." },
+            { option: "He is looking for water." },
+            { option: "He is looking for coconuts.", isCorrect: true },
           ],
         },
         {
-          question: "What does Sam ask when he opens his eyes?",
+          question: "What happens to Sam?",
           options: [
-            { option: "He asks, “Where is the ship?”" },
-            { option: "He asks, “Jenny – is that you?”", isCorrect: true },
-            { option: "He asks, “Are we on the Black Star?”" },
+            { option: "He falls into the river and cannot swim." },
+            {
+              option: "He puts his foot on a snake and it bites him.",
+              isCorrect: true,
+            },
+            { option: "He cuts his foot on a big stone." },
           ],
         },
       ],
       text: [
         {
-          text: "Two hours later Jenny finds her father on the ground. He cannot walk. She pulls him along the beach to the house. After that there is nothing she can do. Sam is very, very weak. He cannot eat or drink.",
+          text: [
+            "Sam and Jenny are ",
+            italic("very"),
+            " happy for the first year. Every day they work, talk, eat and swim. They like their new home. It is quiet and beautiful.",
+          ],
         },
         {
-          text: "Jenny sits next to his bed for three days and nights. Then Sam opens his eyes. “Jenny?” he asks. “Jenny – is that you?”",
+          text: "Then one day something happens. It is early in the morning. Jenny is fishing. Sam is looking for coconuts. He does not see a long, thick snake on the ground. He puts his foot on the snake and it bites him.",
         },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
       imageAlt:
-        "Jenny sitting beside her father’s bed in the island house, watching over him.",
+        "Sam stepping on a long snake on the ground while Jenny fishes nearby.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-11",
+      title: "Page 11",
       sentences: sentenceTracks("page-11", [
         [
           { text: "Two hours later", start: 0 },
@@ -1114,60 +1069,55 @@ export const tinkersIsland = {
           { text: "is that you?”", start: 1.15 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
-      title: "Page 12",
       questions: [
         {
-          question: "How does Sam feel after ten days?",
+          question: "How does Jenny get her father back to the house?",
           options: [
-            { option: "He is very strong again." },
+            { option: "She carries him on her back to the house." },
+            { option: "She asks the captain to help her." },
             {
-              option: "He is well again, but not very strong.",
-              isCorrect: true,
-            },
-            { option: "He is worse than before." },
-          ],
-        },
-        {
-          question: "What work does Jenny do?",
-          options: [
-            { option: "She works on the ship with the men." },
-            { option: "She builds a new house on the beach." },
-            {
-              option:
-                "She catches fish, finds coconuts, makes fires and cooks.",
+              option: "She pulls him along the beach to the house.",
               isCorrect: true,
             },
           ],
         },
         {
-          question: "What does Jenny see one morning?",
+          question: "How long does Jenny sit next to his bed?",
           options: [
             {
-              option: "She sees a ship coming to the island.",
+              option: "She sits next to his bed for three days and nights.",
               isCorrect: true,
             },
-            { option: "She sees a big white bird above the trees." },
-            { option: "She sees a boat from the Black Star on the beach." },
+            { option: "She sits next to his bed for three hours." },
+            { option: "She sits next to his bed for ten days and nights." },
+          ],
+        },
+        {
+          question: "What does Sam ask when he opens his eyes?",
+          options: [
+            { option: "He asks, “Where is the ship?”" },
+            { option: "He asks, “Jenny – is that you?”", isCorrect: true },
+            { option: "He asks, “Are we on the Black Star?”" },
           ],
         },
       ],
       text: [
         {
-          text: "After ten days Sam is well again, but not very strong. He sleeps a lot and Jenny does all the work. She catches fish, finds coconuts, makes fires and cooks.",
+          text: "Two hours later Jenny finds her father on the ground. He cannot walk. She pulls him along the beach to the house. After that there is nothing she can do. Sam is very, very weak. He cannot eat or drink.",
         },
         {
-          text: "Then, one morning, she sees something. It is a ship and it is coming to the island. She runs to the house to find her father.",
+          text: "Jenny sits next to his bed for three days and nights. Then Sam opens his eyes. “Jenny?” he asks. “Jenny – is that you?”",
         },
-        { text: "“Dad, Dad!” she says. “Come and look!”" },
       ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
       imageAlt:
-        "Jenny running to the house to tell her father about the ship coming to the island.",
+        "Jenny sitting beside her father’s bed in the island house, watching over him.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
+      title: "Page 12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "After ten", start: 0 },
@@ -1219,10 +1169,108 @@ export const tinkersIsland = {
           { text: "“Come and look!”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "How does Sam feel after ten days?",
+          options: [
+            { option: "He is very strong again." },
+            {
+              option: "He is well again, but not very strong.",
+              isCorrect: true,
+            },
+            { option: "He is worse than before." },
+          ],
+        },
+        {
+          question: "What work does Jenny do?",
+          options: [
+            { option: "She works on the ship with the men." },
+            { option: "She builds a new house on the beach." },
+            {
+              option:
+                "She catches fish, finds coconuts, makes fires and cooks.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What does Jenny see one morning?",
+          options: [
+            {
+              option: "She sees a ship coming to the island.",
+              isCorrect: true,
+            },
+            { option: "She sees a big white bird above the trees." },
+            { option: "She sees a boat from the Black Star on the beach." },
+          ],
+        },
+      ],
+      text: [
+        {
+          text: "After ten days Sam is well again, but not very strong. He sleeps a lot and Jenny does all the work. She catches fish, finds coconuts, makes fires and cooks.",
+        },
+        {
+          text: "Then, one morning, she sees something. It is a ship and it is coming to the island. She runs to the house to find her father.",
+        },
+        { text: "“Dad, Dad!” she says. “Come and look!”" },
+      ],
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt:
+        "Jenny running to the house to tell her father about the ship coming to the island.",
+      mediaPosition: "left",
     },
     {
       id: "page-13",
       title: "Page 13",
+      sentences: sentenceTracks("page-13", [
+        [
+          { text: "Sam walks to", start: 0 },
+          { text: "the door of", start: 0.74 },
+          { text: "the small house.", start: 1.56 },
+        ],
+        [
+          { text: "“Do you think", start: 0 },
+          { text: "it’s the", start: 1.14 },
+          { text: "Black Star?”", start: 1.51 },
+          { text: "he asks.", start: 2.46 },
+        ],
+        [
+          { text: "“I don’t know,”", start: 0 },
+          { text: "Jenny answers.", start: 1.31 },
+        ],
+        [
+          { text: "Sam looks at", start: 0 },
+          { text: "the ship.", start: 0.78 },
+        ],
+        [
+          { text: "He can see", start: 0 },
+          { text: "three men.", start: 1.39 },
+        ],
+        [
+          { text: "They are", start: 0 },
+          { text: "putting a", start: 0.41 },
+          { text: "boat", start: 1.05 },
+          { text: "in the water.", start: 1.48 },
+        ],
+        [
+          { text: "“I don’t", start: 0 },
+          { text: "like this,”", start: 0.61 },
+          { text: "he says.", start: 1.98 },
+        ],
+        [
+          { text: "“I", start: 0 },
+          { text: "don’t like this", start: 0.36 },
+          { text: "at all.", start: 1.3 },
+          { text: "Come on.”", start: 2.2 },
+        ],
+        [
+          { text: "He starts", start: 0 },
+          { text: "to run", start: 0.68 },
+          { text: "and Jenny", start: 1.25 },
+          { text: "helps him.", start: 1.86 },
+        ],
+      ]),
       questions: [
         {
           question: "What ship does Sam think it is?",
@@ -1272,100 +1320,10 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny watching from the house as three men lower a boat from the ship.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-13", [
-        [
-          { text: "Sam walks to", start: 0 },
-          { text: "the door of", start: 0.74 },
-          { text: "the small house.", start: 1.56 },
-        ],
-        [
-          { text: "“Do you think", start: 0 },
-          { text: "it’s the", start: 1.14 },
-          { text: "Black Star?”", start: 1.51 },
-          { text: "he asks.", start: 2.46 },
-        ],
-        [
-          { text: "“I don’t know,”", start: 0 },
-          { text: "Jenny answers.", start: 1.31 },
-        ],
-        [
-          { text: "Sam looks at", start: 0 },
-          { text: "the ship.", start: 0.78 },
-        ],
-        [
-          { text: "He can see", start: 0 },
-          { text: "three men.", start: 1.39 },
-        ],
-        [
-          { text: "They are", start: 0 },
-          { text: "putting a", start: 0.41 },
-          { text: "boat", start: 1.05 },
-          { text: "in the water.", start: 1.48 },
-        ],
-        [
-          { text: "“I don’t", start: 0 },
-          { text: "like this,”", start: 0.61 },
-          { text: "he says.", start: 1.98 },
-        ],
-        [
-          { text: "“I", start: 0 },
-          { text: "don’t like this", start: 0.36 },
-          { text: "at all.", start: 1.3 },
-          { text: "Come on.”", start: 2.2 },
-        ],
-        [
-          { text: "He starts", start: 0 },
-          { text: "to run", start: 0.68 },
-          { text: "and Jenny", start: 1.25 },
-          { text: "helps him.", start: 1.86 },
-        ],
-      ]),
     },
     {
       id: "page-14",
       title: "Page 14",
-      questions: [
-        {
-          question: "Where do Sam and Jenny hide?",
-          options: [
-            { option: "They hide in the small house." },
-            { option: "They hide behind a boat on the beach." },
-            { option: "They hide behind a big tree.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What is the man carrying?",
-          options: [
-            { option: "He is carrying a gun.", isCorrect: true },
-            { option: "He is carrying a bag." },
-            { option: "He is carrying a watch." },
-          ],
-        },
-        {
-          question: "What does the man say when he sees Jenny?",
-          options: [
-            { option: "He says, “Don’t be afraid.”" },
-            { option: "He says, “You’re English!!”", isCorrect: true },
-            { option: "He says, “Where are your parents?”" },
-          ],
-        },
-      ],
-      text: [
-        {
-          text: [
-            "Twenty minutes later the three men are on Tinkers Island. Sam and Jenny stand behind a big tree and look at them. “It’s OK, Dad,” says Jenny. “They’re not from the ",
-            italic("Black Star"),
-            ".” At that moment one of the men turns and says, “Who’s there?” He has got a gun. “P-please don’t k-kill us,” says Jenny. The man looks at her and his mouth opens. “You’re ",
-            italic("English"),
-            "!!” he says.",
-          ],
-        },
-      ],
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt:
-        "Sam and Jenny hiding behind a big tree as a man with a gun turns toward them.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-14", [
         [
           { text: "Twenty minutes", start: 0 },
@@ -1421,10 +1379,99 @@ export const tinkersIsland = {
           { text: "says.", start: 1.78 },
         ],
       ]),
+      questions: [
+        {
+          question: "Where do Sam and Jenny hide?",
+          options: [
+            { option: "They hide in the small house." },
+            { option: "They hide behind a boat on the beach." },
+            { option: "They hide behind a big tree.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What is the man carrying?",
+          options: [
+            { option: "He is carrying a gun.", isCorrect: true },
+            { option: "He is carrying a bag." },
+            { option: "He is carrying a watch." },
+          ],
+        },
+        {
+          question: "What does the man say when he sees Jenny?",
+          options: [
+            { option: "He says, “Don’t be afraid.”" },
+            { option: "He says, “You’re English!!”", isCorrect: true },
+            { option: "He says, “Where are your parents?”" },
+          ],
+        },
+      ],
+      text: [
+        {
+          text: [
+            "Twenty minutes later the three men are on Tinkers Island. Sam and Jenny stand behind a big tree and look at them. “It’s OK, Dad,” says Jenny. “They’re not from the ",
+            italic("Black Star"),
+            ".” At that moment one of the men turns and says, “Who’s there?” He has got a gun. “P-please don’t k-kill us,” says Jenny. The man looks at her and his mouth opens. “You’re ",
+            italic("English"),
+            "!!” he says.",
+          ],
+        },
+      ],
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt:
+        "Sam and Jenny hiding behind a big tree as a man with a gun turns toward them.",
+      mediaPosition: "left",
     },
     {
       id: "page-15",
       title: "Page 15",
+      sentences: sentenceTracks("page-15", [
+        [
+          { text: "That evening", start: 0 },
+          { text: "one of the", start: 1.05 },
+          { text: "men says", start: 2.04 },
+          { text: "to the", start: 3.61 },
+          { text: "Tinkers, “Our", start: 4.64 },
+          { text: "ship, the", start: 5.33 },
+          { text: "Red", start: 6.1 },
+          { text: "Rose, is going", start: 6.47 },
+          { text: "to America.", start: 7.51 },
+        ],
+        [
+          { text: "Come with", start: 0 },
+          { text: "us.", start: 0.7 },
+        ],
+        [
+          { text: "You can start", start: 0 },
+          { text: "a new life", start: 1.01 },
+          { text: "there.”", start: 1.75 },
+        ],
+        [
+          { text: "The next", start: 0 },
+          { text: "day is January", start: 1.01 },
+          { text: "1st, 1800.", start: 2.97 },
+        ],
+        [
+          { text: "Sam and Jenny", start: 0 },
+          { text: "are on the", start: 0.95 },
+          { text: "Red Rose.", start: 1.64 },
+        ],
+        [
+          { text: "They are happy,", start: 0 },
+          { text: "but sad,", start: 1.85 },
+          { text: "too.", start: 2.65 },
+        ],
+        [
+          { text: "The island is", start: 0 },
+          { text: "very small now.", start: 0.83 },
+        ],
+        [
+          { text: "“Goodbye, Tinkers Island,”", start: 0 },
+          { text: "they", start: 1.94 },
+          { text: "say.", start: 3.1 },
+          { text: "“Goodbye. Goodbye.”", start: 5.42 },
+        ],
+      ]),
       questions: [
         {
           question: "Where is the men’s ship, the Red Rose, going?",
@@ -1485,53 +1532,6 @@ export const tinkersIsland = {
       imageAlt:
         "Sam and Jenny on the deck of the Red Rose, looking back at Tinkers Island for the last time.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-15", [
-        [
-          { text: "That evening", start: 0 },
-          { text: "one of the", start: 1.05 },
-          { text: "men says", start: 2.04 },
-          { text: "to the", start: 3.61 },
-          { text: "Tinkers, “Our", start: 4.64 },
-          { text: "ship, the", start: 5.33 },
-          { text: "Red", start: 6.1 },
-          { text: "Rose, is going", start: 6.47 },
-          { text: "to America.", start: 7.51 },
-        ],
-        [
-          { text: "Come with", start: 0 },
-          { text: "us.", start: 0.7 },
-        ],
-        [
-          { text: "You can start", start: 0 },
-          { text: "a new life", start: 1.01 },
-          { text: "there.”", start: 1.75 },
-        ],
-        [
-          { text: "The next", start: 0 },
-          { text: "day is January", start: 1.01 },
-          { text: "1st, 1800.", start: 2.97 },
-        ],
-        [
-          { text: "Sam and Jenny", start: 0 },
-          { text: "are on the", start: 0.95 },
-          { text: "Red Rose.", start: 1.64 },
-        ],
-        [
-          { text: "They are happy,", start: 0 },
-          { text: "but sad,", start: 1.85 },
-          { text: "too.", start: 2.65 },
-        ],
-        [
-          { text: "The island is", start: 0 },
-          { text: "very small now.", start: 0.83 },
-        ],
-        [
-          { text: "“Goodbye, Tinkers Island,”", start: 0 },
-          { text: "they", start: 1.94 },
-          { text: "say.", start: 3.1 },
-          { text: "“Goodbye. Goodbye.”", start: 5.42 },
-        ],
-      ]),
     },
     {
       id: "retell-the-story",

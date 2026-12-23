@@ -26,34 +26,6 @@ export const whoWantsToBeAStar = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Why do people call Tina “Curls”?",
-          options: [
-            { option: "They call her Curls because she can sing and dance." },
-            {
-              option:
-                "They call her Curls because she has beautiful curly hair.",
-              isCorrect: true,
-            },
-            { option: "They call her Curls because she is in a film." },
-          ],
-        },
-        {
-          question: "What does everyone want from Tina?",
-          options: [
-            { option: "They all want her photo.", isCorrect: true },
-            { option: "They all want her money." },
-            { option: "They all want her to leave the city." },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `Tina Daniels is thirteen years old and she is a star. She can sing and dance. Everyone knows her. Everyone loves her. They call her “Curls” because she has beautiful curly hair. They all want her photo. She can have anything she wants. But is she happy? Does she want to be a star?`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Tina posing for photographers as the star Curls.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "Tina Daniels is", start: 0 },
@@ -95,9 +67,73 @@ export const whoWantsToBeAStar = {
           { text: "star?", start: 3.06 },
         ],
       ]),
+      questions: [
+        {
+          question: "Why do people call Tina “Curls”?",
+          options: [
+            { option: "They call her Curls because she can sing and dance." },
+            {
+              option:
+                "They call her Curls because she has beautiful curly hair.",
+              isCorrect: true,
+            },
+            { option: "They call her Curls because she is in a film." },
+          ],
+        },
+        {
+          question: "What does everyone want from Tina?",
+          options: [
+            { option: "They all want her photo.", isCorrect: true },
+            { option: "They all want her money." },
+            { option: "They all want her to leave the city." },
+          ],
+        },
+      ],
+      title: "Page 1",
+      text: `Tina Daniels is thirteen years old and she is a star. She can sing and dance. Everyone knows her. Everyone loves her. They call her “Curls” because she has beautiful curly hair. They all want her photo. She can have anything she wants. But is she happy? Does she want to be a star?`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Tina posing for photographers as the star Curls.",
+      mediaPosition: "left",
     },
     {
       id: "page-2",
+      sentences: sentenceTracks("page-2", [
+        [
+          { text: "“Tina, why are", start: 0 },
+          { text: "you eating chocolates?”", start: 1.65 },
+          { text: "her mother asks.", start: 3.84 },
+        ],
+        [
+          { text: "“I like them.", start: 0 },
+          { text: "They’re nice!” Tina", start: 1.94 },
+          { text: "says.", start: 3.83 },
+        ],
+        [
+          { text: "“You’re getting fat,", start: 0 },
+          { text: "and a fat", start: 2.35 },
+          { text: "girl doesn’t get", start: 3.82 },
+          { text: "lots of money", start: 5.65 },
+          { text: "in Hollywood,” Mrs.", start: 7.36 },
+          { text: "Daniels says.", start: 9.6 },
+        ],
+        [
+          { text: "“You want the", start: 0 },
+          { text: "money—I don’t!” Tina", start: 1.65 },
+          { text: "says.", start: 3.54 },
+        ],
+        [
+          { text: "Tina is angry", start: 0 },
+          { text: "with her mother", start: 1.71 },
+          { text: "and Mrs. Daniels", start: 3.54 },
+          { text: "is angry with", start: 5.37 },
+          { text: "Tina.", start: 7.08 },
+        ],
+        [
+          { text: "Tina leaves the", start: 0 },
+          { text: "room and cries.", start: 1.83 },
+        ],
+      ]),
       questions: [
         {
           question: "Why does Mrs. Daniels tell Tina not to eat chocolates?",
@@ -136,75 +172,9 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/page-2.avif`,
       imageAlt: "Tina arguing with her mother about eating chocolates.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-2", [
-        [
-          { text: "“Tina, why are", start: 0 },
-          { text: "you eating chocolates?”", start: 1.65 },
-          { text: "her mother asks.", start: 3.84 },
-        ],
-        [
-          { text: "“I like them.", start: 0 },
-          { text: "They’re nice!” Tina", start: 1.94 },
-          { text: "says.", start: 3.83 },
-        ],
-        [
-          { text: "“You’re getting fat,", start: 0 },
-          { text: "and a fat", start: 2.35 },
-          { text: "girl doesn’t get", start: 3.82 },
-          { text: "lots of money", start: 5.65 },
-          { text: "in Hollywood,” Mrs.", start: 7.36 },
-          { text: "Daniels says.", start: 9.6 },
-        ],
-        [
-          { text: "“You want the", start: 0 },
-          { text: "money—I don’t!” Tina", start: 1.65 },
-          { text: "says.", start: 3.54 },
-        ],
-        [
-          { text: "Tina is angry", start: 0 },
-          { text: "with her mother", start: 1.71 },
-          { text: "and Mrs. Daniels", start: 3.54 },
-          { text: "is angry with", start: 5.37 },
-          { text: "Tina.", start: 7.08 },
-        ],
-        [
-          { text: "Tina leaves the", start: 0 },
-          { text: "room and cries.", start: 1.83 },
-        ],
-      ]),
     },
     {
       id: "page-3",
-      questions: [
-        {
-          question: "What kind of life does Tina want?",
-          options: [
-            { option: "She wants a busy life in Hollywood." },
-            { option: "She wants a quiet life.", isCorrect: true },
-            {
-              option: "She wants a life with lots of photographers.",
-            },
-          ],
-        },
-        {
-          question: "Where does she decide to go?",
-          options: [
-            {
-              option: "She decides to go to Mrs. White’s house in Stonechurch.",
-              isCorrect: true,
-            },
-            { option: "She decides to go to her school in the city." },
-            { option: "She decides to go to a hotel in Hollywood." },
-          ],
-        },
-      ],
-      title: "Page 3",
-      timestamp: "1:23",
-      text: `Tina is very sad. She doesn't want to be a star. She wants a quiet life. One day she has an idea. Her school friend Mary has a grandmother, Mrs. White. Old Mrs. White lives in the country, in Stonechurch. Tina has a photo of Mary in front of Mrs. White's house. It looks very pretty—not like the city! Tina decides to go there.`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Tina looking at a photograph of Mrs. White's country house.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-3", [
         [
           { text: "Tina is very", start: 0 },
@@ -249,43 +219,39 @@ export const whoWantsToBeAStar = {
           { text: "go there.", start: 1.83 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Why don’t people recognize Tina?",
+          question: "What kind of life does Tina want?",
           options: [
+            { option: "She wants a busy life in Hollywood." },
+            { option: "She wants a quiet life.", isCorrect: true },
             {
-              option:
-                "They don’t recognize her because she is wearing a long coat.",
-            },
-            {
-              option:
-                "They don’t recognize her because she is wearing jeans and an old jumper.",
-              isCorrect: true,
-            },
-            {
-              option: "They don’t recognize her because she is with Mary.",
+              option: "She wants a life with lots of photographers.",
             },
           ],
         },
         {
-          question: "When does her train leave?",
+          question: "Where does she decide to go?",
           options: [
-            { option: "Her train leaves at one o’clock." },
-            { option: "Her train leaves at three o’clock." },
-            { option: "Her train leaves at two o’clock.", isCorrect: true },
+            {
+              option: "She decides to go to Mrs. White’s house in Stonechurch.",
+              isCorrect: true,
+            },
+            { option: "She decides to go to her school in the city." },
+            { option: "She decides to go to a hotel in Hollywood." },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "2:06",
-      text: `Tina is at the city station. She is wearing jeans and an old jumper. People do not know who she is. “Where do you want to go, young girl?” the man at the ticket office asks her. “Stonechurch, please. When's the next train?” Tina asks. “The train leaves at two o'clock from platform three,” the man says. Tina buys her ticket.`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Tina buying a train ticket to Stonechurch.",
+      title: "Page 3",
+      timestamp: "1:23",
+      text: `Tina is very sad. She doesn't want to be a star. She wants a quiet life. One day she has an idea. Her school friend Mary has a grandmother, Mrs. White. Old Mrs. White lives in the country, in Stonechurch. Tina has a photo of Mary in front of Mrs. White's house. It looks very pretty—not like the city! Tina decides to go there.`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Tina looking at a photograph of Mrs. White's country house.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "Tina is at", start: 0 },
@@ -325,43 +291,43 @@ export const whoWantsToBeAStar = {
           { text: "ticket.", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "How does Tina recognize Mrs. White’s house?",
+          question: "Why don’t people recognize Tina?",
           options: [
             {
               option:
-                "She recognizes it because she has seen it in a photo of Mary.",
+                "They don’t recognize her because she is wearing a long coat.",
+            },
+            {
+              option:
+                "They don’t recognize her because she is wearing jeans and an old jumper.",
               isCorrect: true,
             },
             {
-              option: "She recognizes it because Mary has described it to her.",
-            },
-            {
-              option:
-                "She recognizes it because Mrs. White is waiting in the garden.",
+              option: "They don’t recognize her because she is with Mary.",
             },
           ],
         },
         {
-          question: "Who opens the door?",
+          question: "When does her train leave?",
           options: [
-            { option: "Mary opens the door." },
-            { option: "Mrs. White opens the door.", isCorrect: true },
-            { option: "The postman opens the door." },
+            { option: "Her train leaves at one o’clock." },
+            { option: "Her train leaves at three o’clock." },
+            { option: "Her train leaves at two o’clock.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "2:46",
-      text: `Tina arrives at Stonechurch. She sees an old house near the river. It is the house in the photo! There are flowers and trees in the garden. “Mrs. White must live here,” Tina thinks. She goes to the front door and rings the bell. An old lady with white hair and a kind face opens the door. A black cat comes out, too.`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Tina arriving at Mrs. White's house in Stonechurch.",
+      title: "Page 4",
+      timestamp: "2:06",
+      text: `Tina is at the city station. She is wearing jeans and an old jumper. People do not know who she is. “Where do you want to go, young girl?” the man at the ticket office asks her. “Stonechurch, please. When's the next train?” Tina asks. “The train leaves at two o'clock from platform three,” the man says. Tina buys her ticket.`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Tina buying a train ticket to Stonechurch.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "Tina arrives at", start: 0 },
@@ -405,9 +371,77 @@ export const whoWantsToBeAStar = {
           { text: "comes out, too.", start: 1.59 },
         ],
       ]),
+      questions: [
+        {
+          question: "How does Tina recognize Mrs. White’s house?",
+          options: [
+            {
+              option:
+                "She recognizes it because she has seen it in a photo of Mary.",
+              isCorrect: true,
+            },
+            {
+              option: "She recognizes it because Mary has described it to her.",
+            },
+            {
+              option:
+                "She recognizes it because Mrs. White is waiting in the garden.",
+            },
+          ],
+        },
+        {
+          question: "Who opens the door?",
+          options: [
+            { option: "Mary opens the door." },
+            { option: "Mrs. White opens the door.", isCorrect: true },
+            { option: "The postman opens the door." },
+          ],
+        },
+      ],
+      title: "Page 5",
+      timestamp: "2:46",
+      text: `Tina arrives at Stonechurch. She sees an old house near the river. It is the house in the photo! There are flowers and trees in the garden. “Mrs. White must live here,” Tina thinks. She goes to the front door and rings the bell. An old lady with white hair and a kind face opens the door. A black cat comes out, too.`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Tina arriving at Mrs. White's house in Stonechurch.",
+      mediaPosition: "left",
     },
     {
       id: "page-6",
+      sentences: sentenceTracks("page-6", [
+        [
+          { text: "“Good afternoon. Who", start: 0 },
+          { text: "are you?” the", start: 2.01 },
+          { text: "old lady asks.", start: 3.6 },
+        ],
+        [
+          { text: "“Oh, hello, Mrs.", start: 0 },
+          { text: "White. My name", start: 2 },
+          { text: "is Tina. I", start: 3.71 },
+          { text: "am a school", start: 5.18 },
+          { text: "friend of your", start: 6.77 },
+          { text: "granddaughter, Mary.”", start: 8.54 },
+        ],
+        [
+          { text: "“Mary’s school friend—how", start: 0 },
+          { text: "nice to meet", start: 2.25 },
+          { text: "you! What are", start: 3.9 },
+          { text: "you doing in", start: 5.55 },
+          { text: "Stonechurch, Tina?” Mrs.", start: 7.2 },
+          { text: "White asks.", start: 9.68 },
+        ],
+        [
+          { text: "Tina says she", start: 0 },
+          { text: "hates city life.", start: 1.71 },
+        ],
+        [
+          { text: "“Well,” says Mrs.", start: 0 },
+          { text: "White, “come in", start: 2.06 },
+          { text: "and have a", start: 3.77 },
+          { text: "cup of tea,", start: 5.3 },
+          { text: "my dear.”", start: 7.23 },
+        ],
+      ]),
       questions: [
         {
           question: "How does Tina know Mrs. White?",
@@ -449,85 +483,9 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/page-6.avif`,
       imageAlt: "Mrs. White welcoming Tina into her house.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-6", [
-        [
-          { text: "“Good afternoon. Who", start: 0 },
-          { text: "are you?” the", start: 2.01 },
-          { text: "old lady asks.", start: 3.6 },
-        ],
-        [
-          { text: "“Oh, hello, Mrs.", start: 0 },
-          { text: "White. My name", start: 2 },
-          { text: "is Tina. I", start: 3.71 },
-          { text: "am a school", start: 5.18 },
-          { text: "friend of your", start: 6.77 },
-          { text: "granddaughter, Mary.”", start: 8.54 },
-        ],
-        [
-          { text: "“Mary’s school friend—how", start: 0 },
-          { text: "nice to meet", start: 2.25 },
-          { text: "you! What are", start: 3.9 },
-          { text: "you doing in", start: 5.55 },
-          { text: "Stonechurch, Tina?” Mrs.", start: 7.2 },
-          { text: "White asks.", start: 9.68 },
-        ],
-        [
-          { text: "Tina says she", start: 0 },
-          { text: "hates city life.", start: 1.71 },
-        ],
-        [
-          { text: "“Well,” says Mrs.", start: 0 },
-          { text: "White, “come in", start: 2.06 },
-          { text: "and have a", start: 3.77 },
-          { text: "cup of tea,", start: 5.3 },
-          { text: "my dear.”", start: 7.23 },
-        ],
-      ]),
     },
     {
       id: "page-7",
-      questions: [
-        {
-          question: "Why doesn’t Mrs. White recognize Tina?",
-          options: [
-            {
-              option:
-                "She doesn’t recognize her because she never reads newspapers.",
-            },
-            {
-              option:
-                "She doesn’t recognize her because she has no television or radio.",
-              isCorrect: true,
-            },
-            {
-              option:
-                "She doesn’t recognize her because Tina is wearing a disguise.",
-            },
-          ],
-        },
-        {
-          question: "What lie does Tina tell her?",
-          options: [
-            {
-              option: "She says that her mother has agreed to let her stay.",
-              isCorrect: true,
-            },
-            {
-              option: "She says that her mother is waiting in Stonechurch.",
-            },
-            {
-              option: "She says that her mother wants her to stay for a month.",
-            },
-          ],
-        },
-      ],
-      title: "Page 7",
-      timestamp: "4:05",
-      text: `Tina and Mrs. White drink tea and talk. Mrs. White doesn't know Tina is a star. She does not have a television or a radio. Tina is very happy! Mrs. White says, “Tina, you can stay with me for a week, but first you have to telephone your mother.” Tina is angry with her mother and doesn't telephone her. “Mother says yes!” she says to Mrs. White later. Her face is a little red.`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Tina and Mrs. White drinking tea together.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-7", [
         [
           { text: "Tina and Mrs.", start: 0 },
@@ -573,9 +531,83 @@ export const whoWantsToBeAStar = {
           { text: "a little red.", start: 1.59 },
         ],
       ]),
+      questions: [
+        {
+          question: "Why doesn’t Mrs. White recognize Tina?",
+          options: [
+            {
+              option:
+                "She doesn’t recognize her because she never reads newspapers.",
+            },
+            {
+              option:
+                "She doesn’t recognize her because she has no television or radio.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "She doesn’t recognize her because Tina is wearing a disguise.",
+            },
+          ],
+        },
+        {
+          question: "What lie does Tina tell her?",
+          options: [
+            {
+              option: "She says that her mother has agreed to let her stay.",
+              isCorrect: true,
+            },
+            {
+              option: "She says that her mother is waiting in Stonechurch.",
+            },
+            {
+              option: "She says that her mother wants her to stay for a month.",
+            },
+          ],
+        },
+      ],
+      title: "Page 7",
+      timestamp: "4:05",
+      text: `Tina and Mrs. White drink tea and talk. Mrs. White doesn't know Tina is a star. She does not have a television or a radio. Tina is very happy! Mrs. White says, “Tina, you can stay with me for a week, but first you have to telephone your mother.” Tina is angry with her mother and doesn't telephone her. “Mother says yes!” she says to Mrs. White later. Her face is a little red.`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Tina and Mrs. White drinking tea together.",
+      mediaPosition: "left",
     },
     {
       id: "page-8",
+      sentences: sentenceTracks("page-8", [
+        [
+          { text: "Two days later,", start: 0 },
+          { text: "Mrs. White is", start: 2.17 },
+          { text: "taking Tina for", start: 3.82 },
+          { text: "a walk.", start: 5.65 },
+        ],
+        [
+          { text: "“Look at the", start: 0 },
+          { text: "lambs!” Mrs. White", start: 1.59 },
+          { text: "says.", start: 3.42 },
+        ],
+        [
+          { text: "“Yes, I love", start: 0 },
+          { text: "them. I want", start: 1.53 },
+          { text: "to be a", start: 3.12 },
+          { text: "lamb. They can", start: 4.47 },
+          { text: "jump and run", start: 6.18 },
+          { text: "and be happy.”", start: 7.83 },
+        ],
+        [
+          { text: "“You can run", start: 0 },
+          { text: "and jump and", start: 1.59 },
+          { text: "be happy too,", start: 3.24 },
+          { text: "Tina.”", start: 5.29 },
+        ],
+        [
+          { text: "“No, I can’t.", start: 0 },
+          { text: "I—” “Tina, you’re", start: 1.82 },
+          { text: "young. Run!”", start: 3.47 },
+        ],
+      ]),
       questions: [
         {
           question: "Why does Tina want to be like a lamb?",
@@ -611,78 +643,9 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/page-8.avif`,
       imageAlt: "Tina and Mrs. White watching lambs in the country.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-8", [
-        [
-          { text: "Two days later,", start: 0 },
-          { text: "Mrs. White is", start: 2.17 },
-          { text: "taking Tina for", start: 3.82 },
-          { text: "a walk.", start: 5.65 },
-        ],
-        [
-          { text: "“Look at the", start: 0 },
-          { text: "lambs!” Mrs. White", start: 1.59 },
-          { text: "says.", start: 3.42 },
-        ],
-        [
-          { text: "“Yes, I love", start: 0 },
-          { text: "them. I want", start: 1.53 },
-          { text: "to be a", start: 3.12 },
-          { text: "lamb. They can", start: 4.47 },
-          { text: "jump and run", start: 6.18 },
-          { text: "and be happy.”", start: 7.83 },
-        ],
-        [
-          { text: "“You can run", start: 0 },
-          { text: "and jump and", start: 1.59 },
-          { text: "be happy too,", start: 3.24 },
-          { text: "Tina.”", start: 5.29 },
-        ],
-        [
-          { text: "“No, I can’t.", start: 0 },
-          { text: "I—” “Tina, you’re", start: 1.82 },
-          { text: "young. Run!”", start: 3.47 },
-        ],
-      ]),
     },
     {
       id: "page-9",
-      questions: [
-        {
-          question: "Which animals visit the garden at night?",
-          options: [
-            {
-              option: "Some hedgehogs come to the garden at night.",
-              isCorrect: true,
-            },
-            {
-              option: "Some rabbits come to the garden at night.",
-            },
-            {
-              option: "Some lambs come to the garden at night.",
-            },
-          ],
-        },
-        {
-          question: "Why does Mrs. White put out food?",
-          options: [
-            {
-              option: "She puts out food to feed the chickens.",
-            },
-            {
-              option: "She puts out food to feed the hedgehogs.",
-              isCorrect: true,
-            },
-            { option: "She puts out food to feed the fox." },
-          ],
-        },
-      ],
-      title: "Page 9",
-      timestamp: "5:25",
-      text: `Tina is living a very different life in the country. She sees new things all the time. Now it is night, and Tina and Mrs. White are waiting. It is very quiet. Every night some hedgehogs come to the garden. Mrs. White puts out food for them. “I love their long brown noses,” Mrs. White says. “So do I,” says Tina.`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Tina and Mrs. White watching hedgehogs in the garden.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-9", [
         [
           { text: "Tina is living", start: 0 },
@@ -725,43 +688,46 @@ export const whoWantsToBeAStar = {
           { text: "says Tina.", start: 1.35 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "Why is Tina first happy to see the fox?",
+          question: "Which animals visit the garden at night?",
           options: [
-            { option: "She is happy because the fox is very small." },
             {
-              option:
-                "She is happy because there are no foxes in the gardens in the city.",
+              option: "Some hedgehogs come to the garden at night.",
               isCorrect: true,
             },
-            { option: "She is happy because Mrs. White likes foxes." },
+            {
+              option: "Some rabbits come to the garden at night.",
+            },
+            {
+              option: "Some lambs come to the garden at night.",
+            },
           ],
         },
         {
-          question: "What is the fox carrying?",
+          question: "Why does Mrs. White put out food?",
           options: [
-            { option: "The fox is carrying a hedgehog in its mouth." },
             {
-              option: "The fox is carrying Mrs. White’s cat in its mouth.",
+              option: "She puts out food to feed the chickens.",
             },
             {
-              option: "The fox is carrying Mrs. White’s chicken in its mouth.",
+              option: "She puts out food to feed the hedgehogs.",
               isCorrect: true,
             },
+            { option: "She puts out food to feed the fox." },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "6:10",
-      text: `“Oh, look!” says Tina. A big brown fox is running across the garden. At first, Tina is very happy to see the fox. There aren't any foxes in the gardens in the city! Then she sees the fox has something in its mouth. The “something” is Mrs. White's chicken! Mrs. White is very angry and wants to kill the fox!`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "A fox running away with one of Mrs. White's chickens.",
+      title: "Page 9",
+      timestamp: "5:25",
+      text: `Tina is living a very different life in the country. She sees new things all the time. Now it is night, and Tina and Mrs. White are waiting. It is very quiet. Every night some hedgehogs come to the garden. Mrs. White puts out food for them. “I love their long brown noses,” Mrs. White says. “So do I,” says Tina.`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Tina and Mrs. White watching hedgehogs in the garden.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "“Oh, look!” says", start: 0 },
@@ -801,35 +767,43 @@ export const whoWantsToBeAStar = {
           { text: "the fox!", start: 5.13 },
         ],
       ]),
-    },
-    {
-      id: "page-11",
       questions: [
         {
-          question: "Why can’t they have eggs for breakfast?",
+          question: "Why is Tina first happy to see the fox?",
           options: [
+            { option: "She is happy because the fox is very small." },
             {
               option:
-                "They can’t have eggs because there are no eggs in the shop.",
+                "She is happy because there are no foxes in the gardens in the city.",
+              isCorrect: true,
+            },
+            { option: "She is happy because Mrs. White likes foxes." },
+          ],
+        },
+        {
+          question: "What is the fox carrying?",
+          options: [
+            { option: "The fox is carrying a hedgehog in its mouth." },
+            {
+              option: "The fox is carrying Mrs. White’s cat in its mouth.",
             },
             {
-              option: "They can’t have eggs because the fox took all the eggs.",
-            },
-            {
-              option:
-                "They can’t have eggs because the chickens are unhappy and cannot give them eggs.",
+              option: "The fox is carrying Mrs. White’s chicken in its mouth.",
               isCorrect: true,
             },
           ],
         },
       ],
-      title: "Page 11",
-      timestamp: "6:45",
-      text: `Mrs. White and Tina look at the fox's work. The chickens are making a terrible noise. “We can't have eggs for breakfast this morning, Tina,” says Mrs. White. “Why not?” asks Tina. “The chickens aren't very happy. When they aren't happy, they can't give us eggs,” Mrs. White explains. For breakfast, Tina has toast and fresh orange juice.`,
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "Mrs. White and Tina checking the frightened chickens.",
+      title: "Page 10",
+      timestamp: "6:10",
+      text: `“Oh, look!” says Tina. A big brown fox is running across the garden. At first, Tina is very happy to see the fox. There aren't any foxes in the gardens in the city! Then she sees the fox has something in its mouth. The “something” is Mrs. White's chicken! Mrs. White is very angry and wants to kill the fox!`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "A fox running away with one of Mrs. White's chickens.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-11",
       sentences: sentenceTracks("page-11", [
         [
           { text: "Mrs. White and", start: 0 },
@@ -865,44 +839,35 @@ export const whoWantsToBeAStar = {
           { text: "fresh orange juice.", start: 3.72 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
       questions: [
         {
-          question: "Who recognizes Tina?",
+          question: "Why can’t they have eggs for breakfast?",
           options: [
-            { option: "The postman recognizes Tina.", isCorrect: true },
             {
-              option: "The man at the ticket office recognizes Tina.",
+              option:
+                "They can’t have eggs because there are no eggs in the shop.",
             },
-            { option: "Bella the horse recognizes Tina." },
-          ],
-        },
-        {
-          question: "How does he know everyone is looking for her?",
-          options: [
             {
-              option: "He knows because Mrs. White told him.",
+              option: "They can’t have eggs because the fox took all the eggs.",
             },
             {
               option:
-                "He knows because he has read about her in the newspapers.",
+                "They can’t have eggs because the chickens are unhappy and cannot give them eggs.",
               isCorrect: true,
-            },
-            {
-              option: "He knows because he saw her on television.",
             },
           ],
         },
       ],
-      title: "Page 12",
-      timestamp: "7:24",
-      text: `Three days later Tina is with Bella, the horse. She loves Bella and gives her some sugar. Today the postman has a letter for Mrs. White. When he sees Tina, he says, “I don't believe it—it's Curls!” Then he says to her, “Everyone's looking for you. You're in all the newspapers!” He runs to his red van to find his newspaper.`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "The postman recognizing Tina beside Bella the horse.",
+      title: "Page 11",
+      timestamp: "6:45",
+      text: `Mrs. White and Tina look at the fox's work. The chickens are making a terrible noise. “We can't have eggs for breakfast this morning, Tina,” says Mrs. White. “Why not?” asks Tina. “The chickens aren't very happy. When they aren't happy, they can't give us eggs,” Mrs. White explains. For breakfast, Tina has toast and fresh orange juice.`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "Mrs. White and Tina checking the frightened chickens.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "Three days later", start: 0 },
@@ -939,9 +904,73 @@ export const whoWantsToBeAStar = {
           { text: "newspaper.", start: 4.71 },
         ],
       ]),
+      questions: [
+        {
+          question: "Who recognizes Tina?",
+          options: [
+            { option: "The postman recognizes Tina.", isCorrect: true },
+            {
+              option: "The man at the ticket office recognizes Tina.",
+            },
+            { option: "Bella the horse recognizes Tina." },
+          ],
+        },
+        {
+          question: "How does he know everyone is looking for her?",
+          options: [
+            {
+              option: "He knows because Mrs. White told him.",
+            },
+            {
+              option:
+                "He knows because he has read about her in the newspapers.",
+              isCorrect: true,
+            },
+            {
+              option: "He knows because he saw her on television.",
+            },
+          ],
+        },
+      ],
+      title: "Page 12",
+      timestamp: "7:24",
+      text: `Three days later Tina is with Bella, the horse. She loves Bella and gives her some sugar. Today the postman has a letter for Mrs. White. When he sees Tina, he says, “I don't believe it—it's Curls!” Then he says to her, “Everyone's looking for you. You're in all the newspapers!” He runs to his red van to find his newspaper.`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "The postman recognizing Tina beside Bella the horse.",
+      mediaPosition: "left",
     },
     {
       id: "page-13",
+      sentences: sentenceTracks("page-13", [
+        [
+          { text: "Mrs. White reads", start: 0 },
+          { text: "the postman’s newspaper.", start: 1.83 },
+        ],
+        [
+          { text: "“Tina,” says Mrs.", start: 0 },
+          { text: "White, “you’re the", start: 2.06 },
+          { text: "‘Lost TV Star’,", start: 3.89 },
+          { text: "aren’t you? I", start: 5.94 },
+          { text: "don’t understand... Your", start: 7.53 },
+          { text: "mother...”", start: 9.66 },
+        ],
+        [
+          { text: "“Yes, I’m Curls,", start: 0 },
+          { text: "but please don’t", start: 2.05 },
+          { text: "send me home.", start: 3.88 },
+          { text: "I’m happy here", start: 5.88 },
+          { text: "with you.”", start: 7.59 },
+        ],
+        [
+          { text: "“I’m coming with", start: 0 },
+          { text: "you to see", start: 1.77 },
+          { text: "your mother. I’ve", start: 3.3 },
+          { text: "got a good", start: 5.13 },
+          { text: "idea,” Mrs. White", start: 6.66 },
+          { text: "says.", start: 8.43 },
+        ],
+      ]),
       questions: [
         {
           question: "What does Mrs. White learn from the newspaper?",
@@ -978,38 +1007,42 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/page-13.avif`,
       imageAlt: "Mrs. White discovering Tina's identity in the newspaper.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-13", [
-        [
-          { text: "Mrs. White reads", start: 0 },
-          { text: "the postman’s newspaper.", start: 1.83 },
-        ],
-        [
-          { text: "“Tina,” says Mrs.", start: 0 },
-          { text: "White, “you’re the", start: 2.06 },
-          { text: "‘Lost TV Star’,", start: 3.89 },
-          { text: "aren’t you? I", start: 5.94 },
-          { text: "don’t understand... Your", start: 7.53 },
-          { text: "mother...”", start: 9.66 },
-        ],
-        [
-          { text: "“Yes, I’m Curls,", start: 0 },
-          { text: "but please don’t", start: 2.05 },
-          { text: "send me home.", start: 3.88 },
-          { text: "I’m happy here", start: 5.88 },
-          { text: "with you.”", start: 7.59 },
-        ],
-        [
-          { text: "“I’m coming with", start: 0 },
-          { text: "you to see", start: 1.77 },
-          { text: "your mother. I’ve", start: 3.3 },
-          { text: "got a good", start: 5.13 },
-          { text: "idea,” Mrs. White", start: 6.66 },
-          { text: "says.", start: 8.43 },
-        ],
-      ]),
     },
     {
       id: "page-14",
+      sentences: sentenceTracks("page-14", [
+        [
+          { text: "Tina’s mother is", start: 0 },
+          { text: "very happy to", start: 1.83 },
+          { text: "see Tina again.", start: 3.54 },
+        ],
+        [
+          { text: "Mrs. White explains", start: 0 },
+          { text: "her idea: Tina", start: 2.01 },
+          { text: "can go to", start: 3.72 },
+          { text: "her friend’s school", start: 5.19 },
+          { text: "on the island", start: 7.2 },
+          { text: "of Guernsey, between", start: 8.91 },
+          { text: "England and France.", start: 10.98 },
+        ],
+        [
+          { text: "Tina can have", start: 0 },
+          { text: "friends there who", start: 1.71 },
+          { text: "do not know", start: 3.66 },
+          { text: "she is Curls.", start: 5.25 },
+        ],
+        [
+          { text: "“What? I want", start: 0 },
+          { text: "Tina to be", start: 1.59 },
+          { text: "a star!” Mrs.", start: 3.12 },
+          { text: "Daniels says.", start: 5 },
+        ],
+        [
+          { text: "“She wants to", start: 0 },
+          { text: "be happy,” Mrs.", start: 1.65 },
+          { text: "White says quietly.", start: 3.65 },
+        ],
+      ]),
       questions: [
         {
           question: "Where does Mrs. White suggest Tina should study?",
@@ -1052,76 +1085,9 @@ export const whoWantsToBeAStar = {
       r2: `${imageBase}/page-14.avif`,
       imageAlt: "Mrs. White explaining her plan to Tina's mother.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-14", [
-        [
-          { text: "Tina’s mother is", start: 0 },
-          { text: "very happy to", start: 1.83 },
-          { text: "see Tina again.", start: 3.54 },
-        ],
-        [
-          { text: "Mrs. White explains", start: 0 },
-          { text: "her idea: Tina", start: 2.01 },
-          { text: "can go to", start: 3.72 },
-          { text: "her friend’s school", start: 5.19 },
-          { text: "on the island", start: 7.2 },
-          { text: "of Guernsey, between", start: 8.91 },
-          { text: "England and France.", start: 10.98 },
-        ],
-        [
-          { text: "Tina can have", start: 0 },
-          { text: "friends there who", start: 1.71 },
-          { text: "do not know", start: 3.66 },
-          { text: "she is Curls.", start: 5.25 },
-        ],
-        [
-          { text: "“What? I want", start: 0 },
-          { text: "Tina to be", start: 1.59 },
-          { text: "a star!” Mrs.", start: 3.12 },
-          { text: "Daniels says.", start: 5 },
-        ],
-        [
-          { text: "“She wants to", start: 0 },
-          { text: "be happy,” Mrs.", start: 1.65 },
-          { text: "White says quietly.", start: 3.65 },
-        ],
-      ]),
     },
     {
       id: "page-15",
-      questions: [
-        {
-          question: "What is Tina’s new life like?",
-          options: [
-            {
-              option:
-                "She has new friends and new interests at school in Guernsey.",
-              isCorrect: true,
-            },
-            {
-              option: "She has no friends at school in Guernsey.",
-            },
-            { option: "She has a new job in Hollywood." },
-          ],
-        },
-        {
-          question: "Does she still want to be a star?",
-          options: [
-            { option: "Yes, she still wants to be a star." },
-            {
-              option: "No, she does not want to be a star.",
-              isCorrect: true,
-            },
-            { option: "Yes, but only when she sings." },
-          ],
-        },
-      ],
-      title: "Page 15",
-      timestamp: "9:26",
-      text: `Tina is at school in Guernsey. She has new friends and new interests. One day, Tina's friend is reading a magazine. It's about film and television stars. There are lots of beautiful photos of beautiful people. Everyone looks very happy. “What a wonderful life!” the friend says. Tina smiles to herself. “Who wants to be a star?” she says. “I don't.”`,
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Tina enjoying school life with her new friends in Guernsey.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-15", [
         [
           { text: "Tina is at", start: 0 },
@@ -1168,6 +1134,40 @@ export const whoWantsToBeAStar = {
           { text: "“I don’t.”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "What is Tina’s new life like?",
+          options: [
+            {
+              option:
+                "She has new friends and new interests at school in Guernsey.",
+              isCorrect: true,
+            },
+            {
+              option: "She has no friends at school in Guernsey.",
+            },
+            { option: "She has a new job in Hollywood." },
+          ],
+        },
+        {
+          question: "Does she still want to be a star?",
+          options: [
+            { option: "Yes, she still wants to be a star." },
+            {
+              option: "No, she does not want to be a star.",
+              isCorrect: true,
+            },
+            { option: "Yes, but only when she sings." },
+          ],
+        },
+      ],
+      title: "Page 15",
+      timestamp: "9:26",
+      text: `Tina is at school in Guernsey. She has new friends and new interests. One day, Tina's friend is reading a magazine. It's about film and television stars. There are lots of beautiful photos of beautiful people. Everyone looks very happy. “What a wonderful life!” the friend says. Tina smiles to herself. “Who wants to be a star?” she says. “I don't.”`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Tina enjoying school life with her new friends in Guernsey.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",

@@ -27,33 +27,6 @@ export const theLastPhoto = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Why are Pam and Martin in Cambridge?",
-          options: [
-            {
-              option: "They are visiting the city for the day.",
-              isCorrect: true,
-            },
-            { option: "They are working in a bank in Cambridge." },
-            { option: "They are visiting their family there." },
-          ],
-        },
-        {
-          question: "What does Pam like doing?",
-          options: [
-            { option: "She likes drawing pictures." },
-            { option: "She likes buying newspapers." },
-            { option: "She likes taking photos.", isCorrect: true },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `It is Saturday afternoon. Martin and his sister Pam are in Cambridge for the day. They are looking at the beautiful old buildings of this university city. Pam has a camera with her. She likes taking photos and sometimes they are very good. But sometimes they are not very good and Martin laughs at them.`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Pam and Martin visiting Cambridge.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "It is Saturday", start: 0 },
@@ -88,29 +61,36 @@ export const theLastPhoto = {
           { text: "laughs at them.", start: 5.49 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question: "Why does Pam want to take one last photo?",
+          question: "Why are Pam and Martin in Cambridge?",
           options: [
-            { option: "She wants a photo of the bus station." },
             {
-              option: "She wants to finish the film in her camera.",
+              option: "They are visiting the city for the day.",
               isCorrect: true,
             },
-            { option: "She wants to show the photo to the police." },
+            { option: "They are working in a bank in Cambridge." },
+            { option: "They are visiting their family there." },
+          ],
+        },
+        {
+          question: "What does Pam like doing?",
+          options: [
+            { option: "She likes drawing pictures." },
+            { option: "She likes buying newspapers." },
+            { option: "She likes taking photos.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 2",
-      timestamp: "0:37",
-      text: `It is five o'clock. Pam and Martin are going home now. They are tired after their long day. They are in the garden near the bus station. “Let's have a last photo of you,” says Pam. “Oh no, not again,” says Martin. “Come on,” says Pam. “It's the last one. I want to finish the film in my camera.”`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Pam preparing to take one last photo of Martin.",
+      title: "Page 1",
+      text: `It is Saturday afternoon. Martin and his sister Pam are in Cambridge for the day. They are looking at the beautiful old buildings of this university city. Pam has a camera with her. She likes taking photos and sometimes they are very good. But sometimes they are not very good and Martin laughs at them.`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Pam and Martin visiting Cambridge.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "It is five", start: 0 },
@@ -152,39 +132,29 @@ export const theLastPhoto = {
           { text: "camera.”", start: 6.42 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "Who walks between Pam and Martin?",
+          question: "Why does Pam want to take one last photo?",
           options: [
-            { option: "A policeman walks between them." },
+            { option: "She wants a photo of the bus station." },
             {
-              option: "A man with a big rucksack walks between them.",
+              option: "She wants to finish the film in her camera.",
               isCorrect: true,
             },
-            { option: "A woman with a camera walks between them." },
-          ],
-        },
-        {
-          question: "Who appears in Pam's photo?",
-          options: [
-            { option: "Martin appears in the photo." },
-            {
-              option: "The man appears in the photo, not Martin.",
-              isCorrect: true,
-            },
+            { option: "She wants to show the photo to the police." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:15",
-      text: `“Oh, all right,” says Martin. He stands in front of the flowers. “Look at me,” says Pam and takes a photo. A man with a big rucksack on his back walks between Pam and Martin. “Oh no,” says Pam. “Now I've got a picture of that man, not of you, Martin.”`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "A man with a rucksack walking in front of Pam's camera.",
+      title: "Page 2",
+      timestamp: "0:37",
+      text: `It is five o'clock. Pam and Martin are going home now. They are tired after their long day. They are in the garden near the bus station. “Let's have a last photo of you,” says Pam. “Oh no, not again,” says Martin. “Come on,” says Pam. “It's the last one. I want to finish the film in my camera.”`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Pam preparing to take one last photo of Martin.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "“Oh, all right,”", start: 0 },
@@ -218,37 +188,39 @@ export const theLastPhoto = {
           { text: "of you, Martin.”", start: 4.89 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "How does the man react to Pam?",
+          question: "Who walks between Pam and Martin?",
           options: [
-            { option: "He smiles and says hello to her." },
-            { option: "He looks angry and says nothing.", isCorrect: true },
-            { option: "He laughs at her and walks away." },
+            { option: "A policeman walks between them." },
+            {
+              option: "A man with a big rucksack walks between them.",
+              isCorrect: true,
+            },
+            { option: "A woman with a camera walks between them." },
           ],
         },
         {
-          question: "What is he wearing?",
+          question: "Who appears in Pam's photo?",
           options: [
-            { option: "He is wearing a black coat and a red hat." },
-            { option: "He is wearing glasses and a green hat." },
+            { option: "Martin appears in the photo." },
             {
-              option: "He is wearing sunglasses and a blue hat.",
+              option: "The man appears in the photo, not Martin.",
               isCorrect: true,
             },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "1:53",
-      text: `The man looks at Pam. He is angry. He goes across the road without a word. “That man isn't very nice, is he?” says Martin. “No,” says Pam. “And that was the last picture on the film, too.” The man with the rucksack on his back goes into the bus station. He's got sunglasses and a blue hat.`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "The angry man walking toward the bus station.",
+      title: "Page 3",
+      timestamp: "1:15",
+      text: `“Oh, all right,” says Martin. He stands in front of the flowers. “Look at me,” says Pam and takes a photo. A man with a big rucksack on his back walks between Pam and Martin. “Oh no,” says Pam. “Now I've got a picture of that man, not of you, Martin.”`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "A man with a rucksack walking in front of Pam's camera.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "The man looks", start: 0 },
@@ -289,33 +261,37 @@ export const theLastPhoto = {
           { text: "hat.", start: 3.54 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "Where is the man going?",
+          question: "How does the man react to Pam?",
           options: [
-            { option: "He is going to Cambridge." },
-            { option: "He is going to Aberdeen in Scotland.", isCorrect: true },
+            { option: "He smiles and says hello to her." },
+            { option: "He looks angry and says nothing.", isCorrect: true },
+            { option: "He laughs at her and walks away." },
           ],
         },
         {
-          question: "How does Pam feel about him?",
+          question: "What is he wearing?",
           options: [
-            { option: "She feels sorry for him." },
-            { option: "She is angry with him.", isCorrect: true },
-            { option: "She is afraid of him." },
+            { option: "He is wearing a black coat and a red hat." },
+            { option: "He is wearing glasses and a green hat." },
+            {
+              option: "He is wearing sunglasses and a blue hat.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "2:30",
-      text: `“Come on,” says Martin. “Let's find our bus.” They go into the bus station. “Look,” says Martin. “There's that man again. He's getting into that bus. He's going to Aberdeen. That's in Scotland.” “Good,” says Pam. “Far from here and far from me!” She is angry with the man.`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "The man getting onto a bus to Aberdeen.",
+      title: "Page 4",
+      timestamp: "1:53",
+      text: `The man looks at Pam. He is angry. He goes across the road without a word. “That man isn't very nice, is he?” says Martin. “No,” says Pam. “And that was the last picture on the film, too.” The man with the rucksack on his back goes into the bus station. He's got sunglasses and a blue hat.`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "The angry man walking toward the bus station.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "“Come on,” says", start: 0 },
@@ -353,39 +329,33 @@ export const theLastPhoto = {
           { text: "with the man.", start: 1.65 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "When does Pam get the photos?",
+          question: "Where is the man going?",
           options: [
-            { option: "She gets them on Saturday." },
-            { option: "She gets them on Monday." },
-            {
-              option: "She gets them on Tuesday, three days later.",
-              isCorrect: true,
-            },
+            { option: "He is going to Cambridge." },
+            { option: "He is going to Aberdeen in Scotland.", isCorrect: true },
           ],
         },
         {
-          question: "Why doesn't she like the last one?",
+          question: "How does Pam feel about him?",
           options: [
-            { option: "It is too dark to see." },
-            {
-              option: "It shows the man with the rucksack instead of Martin.",
-              isCorrect: true,
-            },
+            { option: "She feels sorry for him." },
+            { option: "She is angry with him.", isCorrect: true },
+            { option: "She is afraid of him." },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "3:12",
-      text: `Three days later, on Tuesday, Pam has got her photos from the shop. “Look at these,” she says to Martin. “They're the photos of us in Cambridge.” “Oh, these are all very good,” says Martin. “But not this last one,” says Pam. “Look, it's that man with the rucksack.”`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Pam and Martin looking at the developed photos.",
+      title: "Page 5",
+      timestamp: "2:30",
+      text: `“Come on,” says Martin. “Let's find our bus.” They go into the bus station. “Look,” says Martin. “There's that man again. He's getting into that bus. He's going to Aberdeen. That's in Scotland.” “Good,” says Pam. “Far from here and far from me!” She is angry with the man.`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "The man getting onto a bus to Aberdeen.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "Three days later,", start: 0 },
@@ -420,37 +390,39 @@ export const theLastPhoto = {
           { text: "rucksack.”", start: 3.36 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "Where has Martin seen the man's face before?",
+          question: "When does Pam get the photos?",
           options: [
-            { option: "He has seen it in a book." },
-            { option: "He has seen it in the newspaper.", isCorrect: true },
-            { option: "He has seen it on the television." },
+            { option: "She gets them on Saturday." },
+            { option: "She gets them on Monday." },
+            {
+              option: "She gets them on Tuesday, three days later.",
+              isCorrect: true,
+            },
           ],
         },
         {
-          question: "What does he ask Pam to find?",
+          question: "Why doesn't she like the last one?",
           options: [
+            { option: "It is too dark to see." },
             {
-              option: "He asks her to find today’s newspaper.",
+              option: "It shows the man with the rucksack instead of Martin.",
               isCorrect: true,
             },
-            { option: "He asks her to find her camera." },
-            { option: "He asks her to find the photos from the shop." },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "3:43",
-      text: `In the photo, the man is in front of Martin. You can't see Martin behind the man's rucksack. “Wait a minute,” says Martin. “I know that face. It's in the newspaper. Have you got it?” “Today's newspaper?” says Pam. “Yes, it's here. Why?” “Yes, here he is. Look at this picture,” says Martin. Pam looks at the photo in the newspaper.`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Martin recognizing the man in a newspaper photograph.",
+      title: "Page 6",
+      timestamp: "3:12",
+      text: `Three days later, on Tuesday, Pam has got her photos from the shop. “Look at these,” she says to Martin. “They're the photos of us in Cambridge.” “Oh, these are all very good,” says Martin. “But not this last one,” says Pam. “Look, it's that man with the rucksack.”`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Pam and Martin looking at the developed photos.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "In the photo,", start: 0 },
@@ -493,37 +465,37 @@ export const theLastPhoto = {
           { text: "the newspaper.", start: 3.3 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "What is the man's name?",
+          question: "Where has Martin seen the man's face before?",
           options: [
-            { option: "His name is Michael." },
-            { option: "His name is Martin." },
-            { option: "His name is Alan Rook.", isCorrect: true },
+            { option: "He has seen it in a book." },
+            { option: "He has seen it in the newspaper.", isCorrect: true },
+            { option: "He has seen it on the television." },
           ],
         },
         {
-          question: "Why are the police looking for him?",
+          question: "What does he ask Pam to find?",
           options: [
-            { option: "He has lost his rucksack in Cambridge." },
             {
-              option: "He has disappeared with £100,000 from the bank.",
+              option: "He asks her to find today’s newspaper.",
               isCorrect: true,
             },
-            { option: "He has forgotten his newspaper on the bus." },
+            { option: "He asks her to find her camera." },
+            { option: "He asks her to find the photos from the shop." },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "4:27",
-      text: `“Who's that?” she asks. “It says in the paper his name's Alan Rook,” says Martin. “And he works in a bank in London. But on Monday morning—yesterday morning—no Alan Rook! The people at the bank don't know where he is. And they say he's got a hundred thousand pounds with him. The police are looking for him, too.”`,
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Pam and Martin reading about Alan Rook in the newspaper.",
+      title: "Page 7",
+      timestamp: "3:43",
+      text: `In the photo, the man is in front of Martin. You can't see Martin behind the man's rucksack. “Wait a minute,” says Martin. “I know that face. It's in the newspaper. Have you got it?” “Today's newspaper?” says Pam. “Yes, it's here. Why?” “Yes, here he is. Look at this picture,” says Martin. Pam looks at the photo in the newspaper.`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Martin recognizing the man in a newspaper photograph.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "“Who’s that?” she", start: 0 },
@@ -553,37 +525,37 @@ export const theLastPhoto = {
           { text: "too.”", start: 26.24 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "Why isn't Pam sure it is the same man?",
+          question: "What is the man's name?",
           options: [
-            { option: "The newspaper photo is too small to see." },
-            {
-              option: "He has no beard or hair in the newspaper photo.",
-              isCorrect: true,
-            },
-            { option: "The man in the newspaper is wearing a hat." },
+            { option: "His name is Michael." },
+            { option: "His name is Martin." },
+            { option: "His name is Alan Rook.", isCorrect: true },
           ],
         },
         {
-          question: "Which parts of his face does Martin compare?",
+          question: "Why are the police looking for him?",
           options: [
-            { option: "He compares his eyes and his mouth." },
-            { option: "He compares his ears and his nose.", isCorrect: true },
-            { option: "He compares his ears and his hair." },
+            { option: "He has lost his rucksack in Cambridge." },
+            {
+              option: "He has disappeared with £100,000 from the bank.",
+              isCorrect: true,
+            },
+            { option: "He has forgotten his newspaper on the bus." },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "5:05",
-      text: `“But is that the man in my photo?” asks Pam. “He hasn't got a beard and he hasn't any hair.” “Look at his ears. Look at his nose,” says Martin. “It's him. I know it is.” Martin has an idea. He takes a pencil and starts to draw on the newspaper. “What are you doing?” asks Pam.`,
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Martin comparing the man's face in the two pictures.",
+      title: "Page 8",
+      timestamp: "4:27",
+      text: `“Who's that?” she asks. “It says in the paper his name's Alan Rook,” says Martin. “And he works in a bank in London. But on Monday morning—yesterday morning—no Alan Rook! The people at the bank don't know where he is. And they say he's got a hundred thousand pounds with him. The police are looking for him, too.”`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Pam and Martin reading about Alan Rook in the newspaper.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "“But is that", start: 0 },
@@ -622,40 +594,37 @@ export const theLastPhoto = {
           { text: "doing?” asks Pam.", start: 1.65 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "What disguise does Martin draw on the newspaper photo?",
+          question: "Why isn't Pam sure it is the same man?",
           options: [
+            { option: "The newspaper photo is too small to see." },
             {
-              option: "He draws dark glasses, a short beard and a hat.",
+              option: "He has no beard or hair in the newspaper photo.",
               isCorrect: true,
             },
-            { option: "He draws a long beard and a blue cap." },
-            { option: "He draws sunglasses and a moustache." },
+            { option: "The man in the newspaper is wearing a hat." },
           ],
         },
         {
-          question: "What do Pam and Martin decide to do?",
+          question: "Which parts of his face does Martin compare?",
           options: [
-            {
-              option: "They decide to take the pictures to the police.",
-              isCorrect: true,
-            },
-            { option: "They decide to go home and forget the photo." },
-            { option: "They decide to write a letter to the newspaper." },
+            { option: "He compares his eyes and his mouth." },
+            { option: "He compares his ears and his nose.", isCorrect: true },
+            { option: "He compares his ears and his hair." },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "5:43",
-      text: `“Look,” says Martin. “I'm putting dark glasses and a two-day beard on the man in this photo. Now I'm drawing a hat on his head. See? Now, look at the two pictures.” “You're right,” says Pam. “It's him. It's Alan Rook.” “Come on,” says Martin. “Let's take these pictures to the police.”`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "Martin drawing Alan Rook's disguise on the newspaper photo.",
+      title: "Page 9",
+      timestamp: "5:05",
+      text: `“But is that the man in my photo?” asks Pam. “He hasn't got a beard and he hasn't any hair.” “Look at his ears. Look at his nose,” says Martin. “It's him. I know it is.” Martin has an idea. He takes a pencil and starts to draw on the newspaper. “What are you doing?” asks Pam.`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Martin comparing the man's face in the two pictures.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "“Look,” says Martin.", start: 0 },
@@ -690,9 +659,66 @@ export const theLastPhoto = {
           { text: "police.”", start: 3.66 },
         ],
       ]),
+      questions: [
+        {
+          question: "What disguise does Martin draw on the newspaper photo?",
+          options: [
+            {
+              option: "He draws dark glasses, a short beard and a hat.",
+              isCorrect: true,
+            },
+            { option: "He draws a long beard and a blue cap." },
+            { option: "He draws sunglasses and a moustache." },
+          ],
+        },
+        {
+          question: "What do Pam and Martin decide to do?",
+          options: [
+            {
+              option: "They decide to take the pictures to the police.",
+              isCorrect: true,
+            },
+            { option: "They decide to go home and forget the photo." },
+            { option: "They decide to write a letter to the newspaper." },
+          ],
+        },
+      ],
+      title: "Page 10",
+      timestamp: "5:43",
+      text: `“Look,” says Martin. “I'm putting dark glasses and a two-day beard on the man in this photo. Now I'm drawing a hat on his head. See? Now, look at the two pictures.” “You're right,” says Pam. “It's him. It's Alan Rook.” “Come on,” says Martin. “Let's take these pictures to the police.”`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "Martin drawing Alan Rook's disguise on the newspaper photo.",
+      mediaPosition: "left",
     },
     {
       id: "page-11",
+      sentences: sentenceTracks("page-11", [
+        [
+          { text: "At the police", start: 0 },
+          { text: "station, Pam and", start: 1.71 },
+          { text: "Martin speak to", start: 3.54 },
+          { text: "a policeman.", start: 5.37 },
+        ],
+        [
+          { text: "They put Pam’s", start: 0 },
+          { text: "photo and the", start: 1.71 },
+          { text: "newspaper on the", start: 3.42 },
+          { text: "table and they", start: 5.31 },
+          { text: "tell their story.", start: 7.08 },
+        ],
+        [
+          { text: "“That’s Alan Rook,”", start: 0 },
+          { text: "says the policeman.", start: 1.83 },
+        ],
+        [
+          { text: "“In Cambridge at", start: 0 },
+          { text: "5 o’clock on", start: 1.83 },
+          { text: "Saturday. The big", start: 3.72 },
+          { text: "question is—where is", start: 5.61 },
+          { text: "he now?”", start: 7.68 },
+        ],
+      ]),
       questions: [
         {
           question: "What evidence do Pam and Martin show the policeman?",
@@ -721,67 +747,9 @@ export const theLastPhoto = {
       r2: `${imageBase}/page-11.avif`,
       imageAlt: "Pam and Martin showing the photographs to a policeman.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-11", [
-        [
-          { text: "At the police", start: 0 },
-          { text: "station, Pam and", start: 1.71 },
-          { text: "Martin speak to", start: 3.54 },
-          { text: "a policeman.", start: 5.37 },
-        ],
-        [
-          { text: "They put Pam’s", start: 0 },
-          { text: "photo and the", start: 1.71 },
-          { text: "newspaper on the", start: 3.42 },
-          { text: "table and they", start: 5.31 },
-          { text: "tell their story.", start: 7.08 },
-        ],
-        [
-          { text: "“That’s Alan Rook,”", start: 0 },
-          { text: "says the policeman.", start: 1.83 },
-        ],
-        [
-          { text: "“In Cambridge at", start: 0 },
-          { text: "5 o’clock on", start: 1.83 },
-          { text: "Saturday. The big", start: 3.72 },
-          { text: "question is—where is", start: 5.61 },
-          { text: "he now?”", start: 7.68 },
-        ],
-      ]),
     },
     {
       id: "page-12",
-      questions: [
-        {
-          question: "Why do they think Alan is near Aberdeen?",
-          options: [
-            {
-              option: "They saw him getting on a bus to Aberdeen.",
-              isCorrect: true,
-            },
-            { option: "They found his rucksack in Cambridge." },
-            { option: "They read about a tent in the newspaper." },
-          ],
-        },
-        {
-          question: "Why does the policeman think Alan is camping?",
-          options: [
-            { option: "Because he has no money for a hotel." },
-            { option: "Because the bus to Aberdeen is full." },
-            {
-              option:
-                "Because he has a rucksack and a tent on his back in the photo.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
-      title: "Page 12",
-      timestamp: "6:47",
-      text: `“We think we know. He's in Scotland, in Aberdeen,” says Pam. “Or he's near there.” They tell the policeman about the man and the bus to Aberdeen. “He's got a rucksack and a tent on his back in the photo,” says the policeman. “He isn't living in a hotel. He's camping. If we're lucky, he's still in Scotland. I must make a telephone call.”`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "The policeman learning that Alan Rook travelled to Aberdeen.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-12", [
         [
           { text: "“We think we", start: 0 },
@@ -817,37 +785,41 @@ export const theLastPhoto = {
           { text: "a telephone call.”", start: 11.08 },
         ],
       ]),
-    },
-    {
-      id: "page-13",
       questions: [
         {
-          question: "Where do the police find Alan?",
+          question: "Why do they think Alan is near Aberdeen?",
           options: [
-            { option: "They find him in a hotel in Aberdeen." },
-            { option: "They find him at the bus station in Cambridge." },
             {
-              option: "They find him in a tent in the mountains near Aberdeen.",
+              option: "They saw him getting on a bus to Aberdeen.",
+              isCorrect: true,
+            },
+            { option: "They found his rucksack in Cambridge." },
+            { option: "They read about a tent in the newspaper." },
+          ],
+        },
+        {
+          question: "Why does the policeman think Alan is camping?",
+          options: [
+            { option: "Because he has no money for a hotel." },
+            { option: "Because the bus to Aberdeen is full." },
+            {
+              option:
+                "Because he has a rucksack and a tent on his back in the photo.",
               isCorrect: true,
             },
           ],
         },
-        {
-          question: "Where is the bank's money?",
-          options: [
-            { option: "It is in his rucksack.", isCorrect: true },
-            { option: "It is in his tent." },
-            { option: "It is in the bank in London." },
-          ],
-        },
       ],
-      title: "Page 13",
-      timestamp: "7:27",
-      text: `The policeman telephones the police station in Aberdeen. “Alan Rook's in Scotland,” he says. “We think he's camping near Aberdeen. He's got a short beard now.” The next day the police in Aberdeen find Alan Rook in a tent in the mountains near Aberdeen. The money from the bank is in his rucksack.`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "Police finding Alan Rook in his tent near Aberdeen.",
+      title: "Page 12",
+      timestamp: "6:47",
+      text: `“We think we know. He's in Scotland, in Aberdeen,” says Pam. “Or he's near there.” They tell the policeman about the man and the bus to Aberdeen. “He's got a rucksack and a tent on his back in the photo,” says the policeman. “He isn't living in a hotel. He's camping. If we're lucky, he's still in Scotland. I must make a telephone call.”`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "The policeman learning that Alan Rook travelled to Aberdeen.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-13",
       sentences: sentenceTracks("page-13", [
         [
           { text: "The policeman telephones", start: 0 },
@@ -878,9 +850,64 @@ export const theLastPhoto = {
           { text: "in his rucksack.", start: 3.36 },
         ],
       ]),
+      questions: [
+        {
+          question: "Where do the police find Alan?",
+          options: [
+            { option: "They find him in a hotel in Aberdeen." },
+            { option: "They find him at the bus station in Cambridge." },
+            {
+              option: "They find him in a tent in the mountains near Aberdeen.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Where is the bank's money?",
+          options: [
+            { option: "It is in his rucksack.", isCorrect: true },
+            { option: "It is in his tent." },
+            { option: "It is in the bank in London." },
+          ],
+        },
+      ],
+      title: "Page 13",
+      timestamp: "7:27",
+      text: `The policeman telephones the police station in Aberdeen. “Alan Rook's in Scotland,” he says. “We think he's camping near Aberdeen. He's got a short beard now.” The next day the police in Aberdeen find Alan Rook in a tent in the mountains near Aberdeen. The money from the bank is in his rucksack.`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "Police finding Alan Rook in his tent near Aberdeen.",
+      mediaPosition: "left",
     },
     {
       id: "page-14",
+      sentences: sentenceTracks("page-14", [
+        [
+          { text: "The next morning", start: 0 },
+          { text: "Pam and Martin’s", start: 1.89 },
+          { text: "story is in", start: 3.72 },
+          { text: "all the newspapers.", start: 5.31 },
+        ],
+        [
+          { text: "There is Pam’s", start: 0 },
+          { text: "photo of Alan", start: 1.71 },
+          { text: "Rook at the", start: 3.42 },
+          { text: "bus station.", start: 5.01 },
+        ],
+        [
+          { text: "There is a", start: 0 },
+          { text: "picture of Martin", start: 1.53 },
+          { text: "and Pam, too.", start: 3.48 },
+        ],
+        [
+          { text: "In the newspaper,", start: 0 },
+          { text: "it says: “Camera", start: 2.29 },
+          { text: "girl gets photo", start: 4.06 },
+          { text: "of Rook. Police", start: 5.89 },
+          { text: "in Aberdeen find", start: 7.66 },
+          { text: "bank money.”", start: 9.55 },
+        ],
+      ]),
       questions: [
         {
           question: "Where does Pam and Martin's story appear?",
@@ -909,36 +936,32 @@ export const theLastPhoto = {
       r2: `${imageBase}/page-14.avif`,
       imageAlt: "Pam and Martin reading their story in the newspaper.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-14", [
-        [
-          { text: "The next morning", start: 0 },
-          { text: "Pam and Martin’s", start: 1.89 },
-          { text: "story is in", start: 3.72 },
-          { text: "all the newspapers.", start: 5.31 },
-        ],
-        [
-          { text: "There is Pam’s", start: 0 },
-          { text: "photo of Alan", start: 1.71 },
-          { text: "Rook at the", start: 3.42 },
-          { text: "bus station.", start: 5.01 },
-        ],
-        [
-          { text: "There is a", start: 0 },
-          { text: "picture of Martin", start: 1.53 },
-          { text: "and Pam, too.", start: 3.48 },
-        ],
-        [
-          { text: "In the newspaper,", start: 0 },
-          { text: "it says: “Camera", start: 2.29 },
-          { text: "girl gets photo", start: 4.06 },
-          { text: "of Rook. Police", start: 5.89 },
-          { text: "in Aberdeen find", start: 7.66 },
-          { text: "bank money.”", start: 9.55 },
-        ],
-      ]),
     },
     {
       id: "page-15",
+      sentences: sentenceTracks("page-15", [
+        [
+          { text: "The people at", start: 0 },
+          { text: "the bank are", start: 1.71 },
+          { text: "very happy.", start: 3.36 },
+        ],
+        [
+          { text: "They give Pam", start: 0 },
+          { text: "and Martin a", start: 1.71 },
+          { text: "thousand pounds.", start: 3.36 },
+        ],
+        [
+          { text: "“My last photo’s", start: 0 },
+          { text: "a good one", start: 1.77 },
+          { text: "after all,” laughs", start: 3.3 },
+          { text: "Pam.", start: 5.19 },
+        ],
+        [
+          { text: "“Now I can", start: 0 },
+          { text: "buy a very", start: 1.47 },
+          { text: "good new camera.”", start: 3 },
+        ],
+      ]),
       questions: [
         {
           question: "How much reward do Pam and Martin receive?",
@@ -964,29 +987,6 @@ export const theLastPhoto = {
       r2: `${imageBase}/page-15.avif`,
       imageAlt: "Pam and Martin receiving a reward from the bank.",
       mediaPosition: "left",
-      sentences: sentenceTracks("page-15", [
-        [
-          { text: "The people at", start: 0 },
-          { text: "the bank are", start: 1.71 },
-          { text: "very happy.", start: 3.36 },
-        ],
-        [
-          { text: "They give Pam", start: 0 },
-          { text: "and Martin a", start: 1.71 },
-          { text: "thousand pounds.", start: 3.36 },
-        ],
-        [
-          { text: "“My last photo’s", start: 0 },
-          { text: "a good one", start: 1.77 },
-          { text: "after all,” laughs", start: 3.3 },
-          { text: "Pam.", start: 5.19 },
-        ],
-        [
-          { text: "“Now I can", start: 0 },
-          { text: "buy a very", start: 1.47 },
-          { text: "good new camera.”", start: 3 },
-        ],
-      ]),
     },
     {
       id: "retell-the-story",

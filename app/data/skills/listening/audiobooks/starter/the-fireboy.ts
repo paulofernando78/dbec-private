@@ -26,40 +26,6 @@ export const theFireboy = {
     },
     {
       id: "page-1",
-      questions: [
-        {
-          question: "Where does Hapu live?",
-          options: [
-            { option: "He lives in Ancient Rome." },
-            { option: "He lives in Ancient Egypt.", isCorrect: true },
-            { option: "He lives in Ancient Greece." },
-          ],
-        },
-        {
-          question: "What work does he do?",
-          options: [
-            { option: "He is a teacher at the palace." },
-            {
-              option: "He is a fireboy in his father’s factory.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Why must he and his father work hard?",
-          options: [
-            { option: "They want to build a bigger factory." },
-            { option: "They owe money to Queen Cleopatra." },
-            { option: "They are poor and need money.", isCorrect: true },
-          ],
-        },
-      ],
-      title: "Page 1",
-      text: `This is the story of Hapu. He lives in Ancient Egypt at the time of Queen Cleopatra. His father, Bak, has a small factory. He makes gold tables and chairs. Hapu helps him. He is a “fireboy”. Every day he pushes a long handle up and down. The work is hot and very hard. But what can he and his father do? They are poor people. They need to make money.`,
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Hapu working as a fireboy in his father's factory.",
-      mediaPosition: "left",
       sentences: sentenceTracks("page-1", [
         [
           { text: "This is the", start: 0 },
@@ -112,36 +78,43 @@ export const theFireboy = {
           { text: "make money.", start: 1.65 },
         ],
       ]),
-    },
-    {
-      id: "page-2",
       questions: [
         {
-          question: "Where do Hapu and Bak sit every evening?",
+          question: "Where does Hapu live?",
           options: [
-            { option: "They sit beside the Nile.", isCorrect: true },
-            { option: "They sit in the palace." },
-            { option: "They sit in the market." },
+            { option: "He lives in Ancient Rome." },
+            { option: "He lives in Ancient Egypt.", isCorrect: true },
+            { option: "He lives in Ancient Greece." },
           ],
         },
         {
-          question: "What does Bak say about their future?",
+          question: "What work does he do?",
           options: [
-            { option: "He says they will never have money." },
+            { option: "He is a teacher at the palace." },
             {
-              option: "He says they are going to be very rich.",
+              option: "He is a fireboy in his father’s factory.",
               isCorrect: true,
             },
           ],
         },
+        {
+          question: "Why must he and his father work hard?",
+          options: [
+            { option: "They want to build a bigger factory." },
+            { option: "They owe money to Queen Cleopatra." },
+            { option: "They are poor and need money.", isCorrect: true },
+          ],
+        },
       ],
-      title: "Page 2",
-      timestamp: "0:52",
-      text: `Every evening they sit beside the Nile. Bak talks to his son about the factory, tomorrow's work—everything. “One day we're going to be very rich,” he tells Hapu. “Are we?” The fireboy looks into his father's tired eyes. “Yes,” Bak smiles. “I don't know how and I don't know when, but we are.” Then he stands up. “Come on,” he says. “It's late. Let's go home.”`,
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Hapu and Bak talking beside the Nile.",
+      title: "Page 1",
+      text: `This is the story of Hapu. He lives in Ancient Egypt at the time of Queen Cleopatra. His father, Bak, has a small factory. He makes gold tables and chairs. Hapu helps him. He is a “fireboy”. Every day he pushes a long handle up and down. The work is hot and very hard. But what can he and his father do? They are poor people. They need to make money.`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Hapu working as a fireboy in his father's factory.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-2",
       sentences: sentenceTracks("page-2", [
         [
           { text: "Every evening they", start: 0 },
@@ -190,39 +163,36 @@ export const theFireboy = {
           { text: "go home.”", start: 1.71 },
         ],
       ]),
-    },
-    {
-      id: "page-3",
       questions: [
         {
-          question: "What happens to Bak while he is working?",
+          question: "Where do Hapu and Bak sit every evening?",
           options: [
-            { option: "He falls asleep at the table." },
-            {
-              option: "He feels ill and falls to the ground.",
-              isCorrect: true,
-            },
-            { option: "He leaves the factory to find a doctor." },
+            { option: "They sit beside the Nile.", isCorrect: true },
+            { option: "They sit in the palace." },
+            { option: "They sit in the market." },
           ],
         },
         {
-          question: "How does Hapu help him?",
+          question: "What does Bak say about their future?",
           options: [
+            { option: "He says they will never have money." },
             {
-              option: "He runs to him and puts a hand under his head.",
+              option: "He says they are going to be very rich.",
               isCorrect: true,
             },
-            { option: "He carries him home on his back." },
           ],
         },
       ],
-      title: "Page 3",
-      timestamp: "1:44",
-      text: `Three days later Hapu and Bak are making a table. It is very hot in the room. Suddenly, Bak stops work. “What is it, Father?” Hapu asks. “Is something wrong?” “I don't know,” Bak answers. He closes his eyes. “It's my head. I can't...” And then he falls on the ground. “Father!” Hapu runs to Bak and puts one hand under his head. “Father—are you all right?”`,
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Hapu helping Bak after he falls in the factory.",
+      title: "Page 2",
+      timestamp: "0:52",
+      text: `Every evening they sit beside the Nile. Bak talks to his son about the factory, tomorrow's work—everything. “One day we're going to be very rich,” he tells Hapu. “Are we?” The fireboy looks into his father's tired eyes. “Yes,” Bak smiles. “I don't know how and I don't know when, but we are.” Then he stands up. “Come on,” he says. “It's late. Let's go home.”`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Hapu and Bak talking beside the Nile.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-3",
       sentences: sentenceTracks("page-3", [
         [
           { text: "Three days later", start: 0 },
@@ -277,37 +247,39 @@ export const theFireboy = {
           { text: "right?”", start: 1.95 },
         ],
       ]),
-    },
-    {
-      id: "page-4",
       questions: [
         {
-          question: "Why is Bak in bed?",
+          question: "What happens to Bak while he is working?",
           options: [
-            { option: "He is ill.", isCorrect: true },
-            { option: "He is angry with Hapu." },
-            { option: "He is making a necklace." },
+            { option: "He falls asleep at the table." },
+            {
+              option: "He feels ill and falls to the ground.",
+              isCorrect: true,
+            },
+            { option: "He leaves the factory to find a doctor." },
           ],
         },
         {
-          question: "What idea does Hapu have?",
+          question: "How does Hapu help him?",
           options: [
-            { option: "He decides to leave his father and go away." },
             {
-              option:
-                "He decides to make something for somebody very rich, like the Queen.",
+              option: "He runs to him and puts a hand under his head.",
               isCorrect: true,
             },
+            { option: "He carries him home on his back." },
           ],
         },
       ],
-      title: "Page 4",
-      timestamp: "2:40",
-      text: `The next day Bak stays in bed. “I'm sorry, Hapu,” he says. “I want to work but I can't. I'm ill.” Hapu is very sad. “Father works too hard,” he thinks. “That's why he's ill. We need more money—but what can I do?” Then he has an idea. “Of course!” he thinks. “I must make something for somebody very rich. Somebody like... the Queen!”`,
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Hapu speaking to his ill father in bed.",
+      title: "Page 3",
+      timestamp: "1:44",
+      text: `Three days later Hapu and Bak are making a table. It is very hot in the room. Suddenly, Bak stops work. “What is it, Father?” Hapu asks. “Is something wrong?” “I don't know,” Bak answers. He closes his eyes. “It's my head. I can't...” And then he falls on the ground. “Father!” Hapu runs to Bak and puts one hand under his head. “Father—are you all right?”`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Hapu helping Bak after he falls in the factory.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-4",
       sentences: sentenceTracks("page-4", [
         [
           { text: "The next day", start: 0 },
@@ -352,41 +324,37 @@ export const theFireboy = {
           { text: "like... the Queen!”", start: 5.85 },
         ],
       ]),
-    },
-    {
-      id: "page-5",
       questions: [
         {
-          question: "What does Hapu make?",
+          question: "Why is Bak in bed?",
           options: [
-            { option: "He makes a gold table." },
-            { option: "He makes a gold necklace.", isCorrect: true },
-            { option: "He makes a sword for the guards." },
+            { option: "He is ill.", isCorrect: true },
+            { option: "He is angry with Hapu." },
+            { option: "He is making a necklace." },
           ],
         },
         {
-          question: "Who is it for?",
+          question: "What idea does Hapu have?",
           options: [
-            { option: "It is for his father, Bak." },
-            { option: "It is for one of the palace guards." },
-            { option: "It is for Queen Cleopatra.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What does he hope to receive for it?",
-          options: [
-            { option: "He hopes to receive a lot of money.", isCorrect: true },
-            { option: "He hopes to receive a job in the market." },
+            { option: "He decides to leave his father and go away." },
+            {
+              option:
+                "He decides to make something for somebody very rich, like the Queen.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 5",
-      timestamp: "3:30",
-      text: `Bak is ill for two weeks. In that time, Hapu makes a lot of tables and chairs. But not only tables and chairs. He makes a gold necklace, too. “There!” he thinks late one night. “It's ready.” He smiles. The necklace is very beautiful. “Queen Cleopatra is going to like this,” Hapu thinks. “She's going to pay a lot of money for it, too. I know she is.”`,
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Hapu holding the gold necklace he made.",
+      title: "Page 4",
+      timestamp: "2:40",
+      text: `The next day Bak stays in bed. “I'm sorry, Hapu,” he says. “I want to work but I can't. I'm ill.” Hapu is very sad. “Father works too hard,” he thinks. “That's why he's ill. We need more money—but what can I do?” Then he has an idea. “Of course!” he thinks. “I must make something for somebody very rich. Somebody like... the Queen!”`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Hapu speaking to his ill father in bed.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-5",
       sentences: sentenceTracks("page-5", [
         [
           { text: "Bak is ill", start: 0 },
@@ -433,36 +401,41 @@ export const theFireboy = {
           { text: "know she is.”", start: 6.24 },
         ],
       ]),
-    },
-    {
-      id: "page-6",
       questions: [
         {
-          question: "Why does Hapu go to the palace?",
+          question: "What does Hapu make?",
           options: [
-            {
-              option: "He goes to see Queen Cleopatra with the necklace.",
-              isCorrect: true,
-            },
-            { option: "He goes to buy a sword from the guards." },
-            { option: "He goes to look for his father." },
+            { option: "He makes a gold table." },
+            { option: "He makes a gold necklace.", isCorrect: true },
+            { option: "He makes a sword for the guards." },
           ],
         },
         {
-          question: "Do the guards let him see the Queen?",
+          question: "Who is it for?",
           options: [
-            { option: "No, they do not.", isCorrect: true },
-            { option: "Yes, they do." },
+            { option: "It is for his father, Bak." },
+            { option: "It is for one of the palace guards." },
+            { option: "It is for Queen Cleopatra.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What does he hope to receive for it?",
+          options: [
+            { option: "He hopes to receive a lot of money.", isCorrect: true },
+            { option: "He hopes to receive a job in the market." },
           ],
         },
       ],
-      title: "Page 6",
-      timestamp: "4:15",
-      text: `The next morning he goes to Cleopatra's palace. The necklace is in a bag under his shirt. “What do you want?” asks a palace guard. There are two guards. Each one has a sword. “I want to see the Queen,” Hapu answers. Both guards laugh. “Go home, boy,” says one of them. “Queen Cleopatra doesn't see people like you.”`,
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "The palace guards refusing to let Hapu see Cleopatra.",
+      title: "Page 5",
+      timestamp: "3:30",
+      text: `Bak is ill for two weeks. In that time, Hapu makes a lot of tables and chairs. But not only tables and chairs. He makes a gold necklace, too. “There!” he thinks late one night. “It's ready.” He smiles. The necklace is very beautiful. “Queen Cleopatra is going to like this,” Hapu thinks. “She's going to pay a lot of money for it, too. I know she is.”`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Hapu holding the gold necklace he made.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-6",
       sentences: sentenceTracks("page-6", [
         [
           { text: "The next morning", start: 0 },
@@ -506,40 +479,36 @@ export const theFireboy = {
           { text: "you.”", start: 4.08 },
         ],
       ]),
-    },
-    {
-      id: "page-7",
       questions: [
         {
-          question: "What does Hapu hear in the market?",
+          question: "Why does Hapu go to the palace?",
           options: [
-            { option: "He hears that the guards are looking for him." },
             {
-              option:
-                "He hears that Cleopatra’s women are coming to the market the next morning.",
+              option: "He goes to see Queen Cleopatra with the necklace.",
               isCorrect: true,
             },
-            { option: "He hears that Queen Cleopatra is ill." },
+            { option: "He goes to buy a sword from the guards." },
+            { option: "He goes to look for his father." },
           ],
         },
         {
-          question: "Why is it good news for him?",
+          question: "Do the guards let him see the Queen?",
           options: [
-            { option: "He can sell the necklace to the guards." },
-            {
-              option: "He can give them the necklace for the Queen.",
-              isCorrect: true,
-            },
+            { option: "No, they do not.", isCorrect: true },
+            { option: "Yes, they do." },
           ],
         },
       ],
-      title: "Page 7",
-      timestamp: "4:56",
-      text: `Hapu is very unhappy. “What do I do now?” he thinks. He leaves the palace and begins to walk home. But ten minutes later he passes two men in the market. “Cleopatra's women are coming here tomorrow morning,” says one. “They're arriving very early. They want to buy lots of new clothes for her.” “That's very good news,” Hapu thinks.`,
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Hapu hearing two men talk in the market.",
+      title: "Page 6",
+      timestamp: "4:15",
+      text: `The next morning he goes to Cleopatra's palace. The necklace is in a bag under his shirt. “What do you want?” asks a palace guard. There are two guards. Each one has a sword. “I want to see the Queen,” Hapu answers. Both guards laugh. “Go home, boy,” says one of them. “Queen Cleopatra doesn't see people like you.”`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "The palace guards refusing to let Hapu see Cleopatra.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-7",
       sentences: sentenceTracks("page-7", [
         [
           { text: "Hapu is very", start: 0 },
@@ -578,30 +547,40 @@ export const theFireboy = {
           { text: "news,” Hapu thinks.", start: 1.83 },
         ],
       ]),
-    },
-    {
-      id: "page-8",
       questions: [
         {
-          question: "What does Hapu make for Bak?",
+          question: "What does Hapu hear in the market?",
           options: [
-            { option: "He makes a cup of sweet tea.", isCorrect: true },
-            { option: "He makes a new table for the factory." },
-            { option: "He makes a second gold necklace." },
+            { option: "He hears that the guards are looking for him." },
+            {
+              option:
+                "He hears that Cleopatra’s women are coming to the market the next morning.",
+              isCorrect: true,
+            },
+            { option: "He hears that Queen Cleopatra is ill." },
           ],
         },
         {
-          question: "What is Hapu waiting for in the market?",
+          question: "Why is it good news for him?",
           options: [
-            { option: "He is waiting for his father." },
-            { option: "He is waiting for the palace guards." },
-            { option: "He is waiting for Cleopatra’s women.", isCorrect: true },
+            { option: "He can sell the necklace to the guards." },
+            {
+              option: "He can give them the necklace for the Queen.",
+              isCorrect: true,
+            },
           ],
         },
       ],
-      title: "Page 8",
-      timestamp: "5:39",
-      text: `The next day the fireboy gets up very early. He makes a cup of sweet tea for Bak. Then he goes to the market. “I can give the necklace to Cleopatra's women,” he thinks. “They can give it to the Queen for me.” He waits and waits. For a long time, nothing happens. Then the music starts to play. A moment later Hapu sees a long line of people. They are coming from the palace.`,
+      title: "Page 7",
+      timestamp: "4:56",
+      text: `Hapu is very unhappy. “What do I do now?” he thinks. He leaves the palace and begins to walk home. But ten minutes later he passes two men in the market. “Cleopatra's women are coming here tomorrow morning,” says one. “They're arriving very early. They want to buy lots of new clothes for her.” “That's very good news,” Hapu thinks.`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Hapu hearing two men talk in the market.",
+      mediaPosition: "left",
+    },
+    {
+      id: "page-8",
       sentences: sentenceTracks("page-8", [
         [
           { text: "The next day", start: 0 },
@@ -651,40 +630,30 @@ export const theFireboy = {
           { text: "from the palace.", start: 1.83 },
         ],
       ]),
-    },
-    {
-      id: "page-9",
       questions: [
         {
-          question: "Who arrives at the market?",
+          question: "What does Hapu make for Bak?",
           options: [
-            {
-              option: "Queen Cleopatra arrives at the market.",
-              isCorrect: true,
-            },
-            { option: "Bak arrives at the market." },
-            { option: "The palace guards arrive without the Queen." },
+            { option: "He makes a cup of sweet tea.", isCorrect: true },
+            { option: "He makes a new table for the factory." },
+            { option: "He makes a second gold necklace." },
           ],
         },
         {
-          question: "How does Hapu stop her?",
+          question: "What is Hapu waiting for in the market?",
           options: [
-            { option: "He calls to the guards to stop the chair." },
-            {
-              option: "He runs in front of her chair and asks her to stop.",
-              isCorrect: true,
-            },
+            { option: "He is waiting for his father." },
+            { option: "He is waiting for the palace guards." },
+            { option: "He is waiting for Cleopatra’s women.", isCorrect: true },
           ],
         },
       ],
-      title: "Page 9",
-      timestamp: "6:36",
-      text: `Four men are carrying a very beautiful chair. A woman is sitting in it. Hapu puts one hand across his eyes. “It's the Queen!” he thinks. “She's coming, too!” A minute later Cleopatra arrives. Suddenly, everyone is very quiet. Then Hapu thinks, “This is the moment.” He runs in front of Cleopatra's chair. “Stop!” he says. “Please, stop!”`,
-      localMedia: `${localBase}/page-8-9.avif`,
-      r2: `${imageBase}/page-8-9.avif`,
-      imageAlt:
-        "Hapu stepping in front of Queen Cleopatra's procession in the market.",
-      mediaPosition: "bottom",
+      title: "Page 8",
+      timestamp: "5:39",
+      text: `The next day the fireboy gets up very early. He makes a cup of sweet tea for Bak. Then he goes to the market. “I can give the necklace to Cleopatra's women,” he thinks. “They can give it to the Queen for me.” He waits and waits. For a long time, nothing happens. Then the music starts to play. A moment later Hapu sees a long line of people. They are coming from the palace.`,
+    },
+    {
+      id: "page-9",
       sentences: sentenceTracks("page-9", [
         [
           { text: "Four men are", start: 0 },
@@ -732,37 +701,40 @@ export const theFireboy = {
           { text: "“Please, stop!”", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-10",
       questions: [
         {
-          question: "What does Hapu give Cleopatra?",
+          question: "Who arrives at the market?",
           options: [
-            { option: "He gives her a cup of sweet tea." },
-            { option: "He gives her his gold necklace.", isCorrect: true },
-            { option: "He gives her a gold table and chairs." },
+            {
+              option: "Queen Cleopatra arrives at the market.",
+              isCorrect: true,
+            },
+            { option: "Bak arrives at the market." },
+            { option: "The palace guards arrive without the Queen." },
           ],
         },
         {
-          question: "How does she reward him?",
+          question: "How does Hapu stop her?",
           options: [
+            { option: "He calls to the guards to stop the chair." },
             {
-              option: "She tells the guards to give him some money.",
+              option: "He runs in front of her chair and asks her to stop.",
               isCorrect: true,
             },
-            { option: "She gives him a job in the market." },
-            { option: "She gives him one of her own necklaces." },
           ],
         },
       ],
-      title: "Page 10",
-      timestamp: "7:30",
-      text: `The Queen looks at him. “What do you want?” she asks. Hapu gives her the necklace. “Is this really your work?” asks Cleopatra. “Yes, it is,” Hapu answers. “Guards!” says Cleopatra. “Give this boy some money.” She holds the necklace in her hands. “This is beautiful,” she says. Then she leaves.`,
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "Hapu giving his necklace to Queen Cleopatra.",
-      mediaPosition: "left",
+      title: "Page 9",
+      timestamp: "6:36",
+      text: `Four men are carrying a very beautiful chair. A woman is sitting in it. Hapu puts one hand across his eyes. “It's the Queen!” he thinks. “She's coming, too!” A minute later Cleopatra arrives. Suddenly, everyone is very quiet. Then Hapu thinks, “This is the moment.” He runs in front of Cleopatra's chair. “Stop!” he says. “Please, stop!”`,
+      localMedia: `${localBase}/page-8-9.avif`,
+      r2: `${imageBase}/page-8-9.avif`,
+      imageAlt:
+        "Hapu stepping in front of Queen Cleopatra's procession in the market.",
+      mediaPosition: "bottom",
+    },
+    {
+      id: "page-10",
       sentences: sentenceTracks("page-10", [
         [
           { text: "The Queen looks", start: 0 },
@@ -805,39 +777,37 @@ export const theFireboy = {
           { text: "Then she leaves.", start: 0 },
         ],
       ]),
-    },
-    {
-      id: "page-11",
       questions: [
         {
-          question: "What does Hapu show Bak?",
+          question: "What does Hapu give Cleopatra?",
           options: [
-            { option: "He shows him a new table from the factory." },
-            { option: "He shows him the palace guard’s sword." },
-            {
-              option: "He shows him the money from Cleopatra’s necklace.",
-              isCorrect: true,
-            },
+            { option: "He gives her a cup of sweet tea." },
+            { option: "He gives her his gold necklace.", isCorrect: true },
+            { option: "He gives her a gold table and chairs." },
           ],
         },
         {
-          question: "What does Bak say to his son?",
+          question: "How does she reward him?",
           options: [
             {
-              option: "He says Hapu is a good son and thanks him.",
+              option: "She tells the guards to give him some money.",
               isCorrect: true,
             },
-            { option: "He says Hapu must go back to the market." },
+            { option: "She gives him a job in the market." },
+            { option: "She gives him one of her own necklaces." },
           ],
         },
       ],
-      title: "Page 11",
-      timestamp: "8:18",
-      text: `Hapu runs home. He is very, very happy. Bak is in bed. “Look!” Hapu says. He shows the money from Cleopatra's necklace to his father. “But how...?” Bak closes his eyes, then opens them again. “I don't understand,” he says. Hapu smiles. He sits down and tells his father everything. At the end of the story, Bak says, “You're a good son, Hapu. Thank you.”`,
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "Hapu showing Cleopatra's money to his father.",
+      title: "Page 10",
+      timestamp: "7:30",
+      text: `The Queen looks at him. “What do you want?” she asks. Hapu gives her the necklace. “Is this really your work?” asks Cleopatra. “Yes, it is,” Hapu answers. “Guards!” says Cleopatra. “Give this boy some money.” She holds the necklace in her hands. “This is beautiful,” she says. Then she leaves.`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "Hapu giving his necklace to Queen Cleopatra.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-11",
       sentences: sentenceTracks("page-11", [
         [
           { text: "Hapu runs home.", start: 0 },
@@ -887,40 +857,39 @@ export const theFireboy = {
           { text: "Hapu. Thank you.”", start: 7.28 },
         ],
       ]),
-    },
-    {
-      id: "page-12",
       questions: [
         {
-          question: "What does Hapu want to use the money for?",
+          question: "What does Hapu show Bak?",
           options: [
-            { option: "He wants to buy a bigger factory." },
+            { option: "He shows him a new table from the factory." },
+            { option: "He shows him the palace guard’s sword." },
             {
-              option: "He wants to pay for a doctor for his father.",
+              option: "He shows him the money from Cleopatra’s necklace.",
               isCorrect: true,
             },
-            { option: "He wants to buy a necklace for the Queen." },
           ],
         },
         {
-          question: "Who comes to find him?",
+          question: "What does Bak say to his son?",
           options: [
             {
-              option: "One of Cleopatra’s guards comes to find him.",
+              option: "He says Hapu is a good son and thanks him.",
               isCorrect: true,
             },
-            { option: "His father comes to find him." },
-            { option: "Two men from the market come to find him." },
+            { option: "He says Hapu must go back to the market." },
           ],
         },
       ],
-      title: "Page 12",
-      timestamp: "9:15",
-      text: `That night Hapu looks up at the stars. “Now I can pay for a doctor to visit Father,” he thinks. “Then, after Father is strong again...” But at that moment he stops. One of Cleopatra's guards is standing in front of him. He has a big sword. “Are you Hapu, son of Bak?” he asks. Hapu looks at him. “Yes. Yes, I am,” he answers.`,
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "A palace guard finding Hapu beneath the night sky.",
+      title: "Page 11",
+      timestamp: "8:18",
+      text: `Hapu runs home. He is very, very happy. Bak is in bed. “Look!” Hapu says. He shows the money from Cleopatra's necklace to his father. “But how...?” Bak closes his eyes, then opens them again. “I don't understand,” he says. Hapu smiles. He sits down and tells his father everything. At the end of the story, Bak says, “You're a good son, Hapu. Thank you.”`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "Hapu showing Cleopatra's money to his father.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-12",
       sentences: sentenceTracks("page-12", [
         [
           { text: "That night Hapu", start: 0 },
@@ -965,46 +934,40 @@ export const theFireboy = {
           { text: "am,” he answers.", start: 1.47 },
         ],
       ]),
-    },
-    {
-      id: "page-13",
       questions: [
         {
-          question: "What does the guard tell Hapu about the Queen?",
+          question: "What does Hapu want to use the money for?",
           options: [
+            { option: "He wants to buy a bigger factory." },
             {
-              option:
-                "He tells him that the Queen wants to give him a job at the palace.",
+              option: "He wants to pay for a doctor for his father.",
               isCorrect: true,
             },
-            {
-              option:
-                "He tells him that the Queen wants to buy a gold necklace.",
-            },
-            {
-              option:
-                "He tells him that the Queen wants him to work in the market.",
-            },
+            { option: "He wants to buy a necklace for the Queen." },
           ],
         },
         {
-          question: "Why doesn’t he want to leave his current job?",
+          question: "Who comes to find him?",
           options: [
             {
-              option: "He does not want to leave his father.",
+              option: "One of Cleopatra’s guards comes to find him.",
               isCorrect: true,
             },
-            { option: "He does not like the Queen’s necklace." },
+            { option: "His father comes to find him." },
+            { option: "Two men from the market come to find him." },
           ],
         },
       ],
-      title: "Page 13",
-      timestamp: "10:06",
-      text: `“Come with me,” says the guard. “Queen Cleopatra likes your work. She wants to give you a job at the palace.” “But I have a job,” Hapu says. “I work with my father. I can't leave him. You don't underst...” “No, you don't understand,” the guard says. “When the Queen gives you a job, you take it.” He puts one hand on his sword. “Now go and say goodbye to your father.”`,
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "The guard ordering Hapu to come to the palace.",
+      title: "Page 12",
+      timestamp: "9:15",
+      text: `That night Hapu looks up at the stars. “Now I can pay for a doctor to visit Father,” he thinks. “Then, after Father is strong again...” But at that moment he stops. One of Cleopatra's guards is standing in front of him. He has a big sword. “Are you Hapu, son of Bak?” he asks. Hapu looks at him. “Yes. Yes, I am,” he answers.`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "A palace guard finding Hapu beneath the night sky.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-13",
       sentences: sentenceTracks("page-13", [
         [
           { text: "“Come with me,”", start: 0 },
@@ -1050,38 +1013,46 @@ export const theFireboy = {
           { text: "your father.”", start: 3.3 },
         ],
       ]),
-    },
-    {
-      id: "page-14",
       questions: [
         {
-          question: "Where does Cleopatra want Hapu to live?",
+          question: "What does the guard tell Hapu about the Queen?",
           options: [
-            { option: "She wants him to live in the market." },
-            { option: "She wants him to live in his father’s factory." },
             {
               option:
-                "She wants him to live at the palace, making beautiful things for her.",
+                "He tells him that the Queen wants to give him a job at the palace.",
               isCorrect: true,
+            },
+            {
+              option:
+                "He tells him that the Queen wants to buy a gold necklace.",
+            },
+            {
+              option:
+                "He tells him that the Queen wants him to work in the market.",
             },
           ],
         },
         {
-          question: "Why does he say he cannot live there?",
+          question: "Why doesn’t he want to leave his current job?",
           options: [
-            { option: "His father is very ill.", isCorrect: true },
-            { option: "He has no money for the palace." },
-            { option: "He wants to work only in the market." },
+            {
+              option: "He does not want to leave his father.",
+              isCorrect: true,
+            },
+            { option: "He does not like the Queen’s necklace." },
           ],
         },
       ],
-      title: "Page 14",
-      timestamp: "10:58",
-      text: `At the palace, Cleopatra talks to Hapu. She is wearing his necklace. “I want you to live here and make lots of beautiful things for me,” she says. “Thank you, Queen of the Nile,” Hapu says. “But...” “But?” The Queen looks at Hapu. “But... I can't live here. You see, my father is very ill and...” Hapu tells the Queen everything.`,
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "Hapu explaining his father's illness to Cleopatra.",
+      title: "Page 13",
+      timestamp: "10:06",
+      text: `“Come with me,” says the guard. “Queen Cleopatra likes your work. She wants to give you a job at the palace.” “But I have a job,” Hapu says. “I work with my father. I can't leave him. You don't underst...” “No, you don't understand,” the guard says. “When the Queen gives you a job, you take it.” He puts one hand on his sword. “Now go and say goodbye to your father.”`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "The guard ordering Hapu to come to the palace.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-14",
       sentences: sentenceTracks("page-14", [
         [
           { text: "At the palace,", start: 0 },
@@ -1127,41 +1098,38 @@ export const theFireboy = {
           { text: "Queen everything.", start: 1.77 },
         ],
       ]),
-    },
-    {
-      id: "page-15",
       questions: [
         {
-          question: "What solution does Cleopatra offer?",
+          question: "Where does Cleopatra want Hapu to live?",
           options: [
+            { option: "She wants him to live in the market." },
+            { option: "She wants him to live in his father’s factory." },
             {
               option:
-                "Hapu can go home, and both he and his father will work only for her.",
+                "She wants him to live at the palace, making beautiful things for her.",
               isCorrect: true,
             },
-            {
-              option:
-                "Hapu can go home, but he must never make necklaces again.",
-            },
-            { option: "Hapu must stay at the palace and forget his father." },
           ],
         },
         {
-          question: "How does Hapu feel?",
+          question: "Why does he say he cannot live there?",
           options: [
-            { option: "He feels very angry." },
-            { option: "He feels very happy.", isCorrect: true },
-            { option: "He feels very tired." },
+            { option: "His father is very ill.", isCorrect: true },
+            { option: "He has no money for the palace." },
+            { option: "He wants to work only in the market." },
           ],
         },
       ],
-      title: "Page 15",
-      timestamp: "11:42",
-      text: `At the end of Hapu's story, Cleopatra looks at him. “All right,” she says. “You can go home to your father. But...” “But?” asks Hapu. “But from today, the two of you work only for me. Do you understand?” “Oh, yes!” Hapu smiles. He is very happy. Now he and his father can make lots of beautiful things and be rich. “Yes, I understand.”`,
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Hapu smiling after Cleopatra gives him and his father work.",
+      title: "Page 14",
+      timestamp: "10:58",
+      text: `At the palace, Cleopatra talks to Hapu. She is wearing his necklace. “I want you to live here and make lots of beautiful things for me,” she says. “Thank you, Queen of the Nile,” Hapu says. “But...” “But?” The Queen looks at Hapu. “But... I can't live here. You see, my father is very ill and...” Hapu tells the Queen everything.`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "Hapu explaining his father's illness to Cleopatra.",
       mediaPosition: "left",
+    },
+    {
+      id: "page-15",
       sentences: sentenceTracks("page-15", [
         [
           { text: "At the end", start: 0 },
@@ -1209,6 +1177,38 @@ export const theFireboy = {
           { text: "“Yes, I understand.”", start: 0 },
         ],
       ]),
+      questions: [
+        {
+          question: "What solution does Cleopatra offer?",
+          options: [
+            {
+              option:
+                "Hapu can go home, and both he and his father will work only for her.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Hapu can go home, but he must never make necklaces again.",
+            },
+            { option: "Hapu must stay at the palace and forget his father." },
+          ],
+        },
+        {
+          question: "How does Hapu feel?",
+          options: [
+            { option: "He feels very angry." },
+            { option: "He feels very happy.", isCorrect: true },
+            { option: "He feels very tired." },
+          ],
+        },
+      ],
+      title: "Page 15",
+      timestamp: "11:42",
+      text: `At the end of Hapu's story, Cleopatra looks at him. “All right,” she says. “You can go home to your father. But...” “But?” asks Hapu. “But from today, the two of you work only for me. Do you understand?” “Oh, yes!” Hapu smiles. He is very happy. Now he and his father can make lots of beautiful things and be rich. “Yes, I understand.”`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Hapu smiling after Cleopatra gives him and his father work.",
+      mediaPosition: "left",
     },
     {
       id: "retell-the-story",
