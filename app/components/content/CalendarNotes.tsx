@@ -1,5 +1,5 @@
+import { White } from "@/components/ui/Surface";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Surface } from "@/components/ui/Surface";
 
 export function CalendarNotes({ studentId, readOnly }: { studentId: string; readOnly: boolean }) {
   const [content, setContent] = useState("");
@@ -65,7 +65,7 @@ export function CalendarNotes({ studentId, readOnly }: { studentId: string; read
   return (
     <>
       <span className="mb-2 block font-bold">Important Notes</span>
-      <Surface className="mb-4 bg-(--white)">
+      <White className="mb-4">
         <textarea
           aria-label="Important Notes"
           value={content}
@@ -94,7 +94,7 @@ export function CalendarNotes({ studentId, readOnly }: { studentId: string; read
             </button>
           </p>
         )}
-      </Surface>
+      </White>
     </>
   );
 }

@@ -90,7 +90,12 @@ const readBookSentences = async (filePath) => {
     sections.push({
       id: match[1],
       sentences: sentences.map((sentence) =>
-        String(sentence).replace(/\s+/g, " ").trim(),
+        (Array.isArray(sentence)
+          ? sentence.map((segment) => segment.text).join(" ")
+          : String(sentence)
+        )
+          .replace(/\s+/g, " ")
+          .trim(),
       ),
     });
   }

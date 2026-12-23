@@ -119,7 +119,7 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
         )}
 
         {room && connection === "reconnecting" && (
-          <Surface className="mb-3 shrink-0 bg-amber-50 text-center shadow-sm">
+          <Surface className="mb-3 shrink-0 bg-amber-50! text-center shadow-sm">
             <p role="status" className="text-sm font-bold text-amber-900">
               Connection lost. Reconnecting…
             </p>

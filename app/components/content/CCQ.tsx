@@ -20,7 +20,7 @@ export type CCQProps = {
 };
 
 export const CCQ = ({ value = [] }: CCQProps) => (
-  <Surface className="mb-4 bg-amber-100 border">
+  <Surface className="mb-4 bg-amber-100! border">
     <div className="flex gap-2">
       <CircleQuestionMark className="text-gray-400" />
       <span className="block mb-4 relative top-0.5">

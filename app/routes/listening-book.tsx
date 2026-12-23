@@ -118,6 +118,7 @@ const chapterImageSize = "mx-auto sm:max-w-[calc(35%+16rem)]";
 const retellIntro =
   "Look at each picture and retell that part of the story, then flip the card to check.";
 
+
 export default function ListeningBookPage() {
   const { book, section: sectionId } = useParams();
   const navigate = useNavigate();
@@ -153,7 +154,15 @@ export default function ListeningBookPage() {
   }
 
   const audiobookSections: readonly AudiobookSection[] = audiobook.sections;
-  const [summary, ...paragraphs] = audiobookSections;
+  const [, ...pages] = audiobookSections;
+  // Starter e Beginner começam a numerar em Page 1 depois do Summary.
+  const isStarterOrBeginner =
+    audiobook.mediaFolder.includes("/starter/") ||
+    audiobook.mediaFolder.includes("/beginner/");
+  const pageNumberFor = (index: number) =>
+    index + (isStarterOrBeginner ? 0 : 1);
+  const pageLabelFor = (index: number, title: string) =>
+    index === 0 ? title : `Page ${pageNumberFor(index)}`;
   const basePath = `/audiobooks/${audiobook.slug}`;
   const goToSection = (id: string) => navigate(`${basePath}/${id}`);
   const doneCount = audiobookSections.filter(
@@ -179,9 +188,23 @@ export default function ListeningBookPage() {
     // No livro de preview, o áudio fica aberto em todas as seções para o aluno
     // poder testar sem login.
     const audioLocked = !isAuthenticated && !isPreview;
+    const pageIndex = audiobookSections.findIndex(
+      (item) => item.id === section.id,
+    );
+    const pageLabel = pageLabelFor(pageIndex, "Summary");
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
     const sentences = section.sentences ?? [];
+    // A narração da página é tocada juntando os clipes das frases na ordem em
+    // que aparecem. Seções sem frases (ex.: Summary) usam o MP3 da seção.
+    const audioSources = sentences.length
+      ? sentences.map((sentence) => ({
+          src: sentence.audio,
+          fallbackText: sentence.text,
+        }))
+      : section.r2Audio
+        ? [section.r2Audio]
+        : [];
 
     return (
       <article
@@ -210,10 +233,10 @@ export default function ListeningBookPage() {
             )}
             <MediaWrapper.Content className="min-w-0 flex-1">
               <div>
-                {!section.retell && (section.r2Audio || narration.trim()) && (
+                {!section.retell && audioSources.length > 0 && (
                   <div className="sticky top-0 z-10">
                     <AudioPlayer
-                      src={section.r2Audio ?? ""}
+                      src={audioSources}
                       fallbackText={narration}
                       locked={audioLocked}
                       ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: ${section.title}`}
@@ -285,26 +308,24 @@ export default function ListeningBookPage() {
               />
             </div>
           )}
-          {section.id !== summary?.id && (
-            <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
-              <Checkbox
-                ariaLabel={`${section.title} done`}
-                checked={Boolean(completedSections[section.id])}
-                onCheckedChange={(completed) => {
-                  setCompletedSections((current) => ({
-                    ...current,
-                    [section.id]: completed,
-                  }));
-                  setAudiobookSectionCompleted(
-                    audiobook.slug,
-                    section.id,
-                    completed,
-                  );
-                }}
-              />
-              <span>{section.title} done</span>
-            </div>
-          )}
+          <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
+            <Checkbox
+              ariaLabel={`${pageLabel} done`}
+              checked={Boolean(completedSections[section.id])}
+              onCheckedChange={(completed) => {
+                setCompletedSections((current) => ({
+                  ...current,
+                  [section.id]: completed,
+                }));
+                setAudiobookSectionCompleted(
+                  audiobook.slug,
+                  section.id,
+                  completed,
+                );
+              }}
+            />
+            <span>{pageLabel} done</span>
+          </div>
         </div>
       </article>
     );
@@ -322,10 +343,10 @@ export default function ListeningBookPage() {
         />
 
         <TableOfContents
-          subtitle={`${doneCount} of ${paragraphs.length} pages done`}
-          items={audiobookSections.map((section) => ({
+          subtitle={`${doneCount} of ${pages.length} pages done`}
+          items={audiobookSections.map((section, index) => ({
             to: `${basePath}/${section.id}`,
-            label: section.title,
+            label: pageLabelFor(index, section.title),
           }))}
         />
       </div>
@@ -360,7 +381,9 @@ export default function ListeningBookPage() {
         </div>
         <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
           <p className="text-xs font-bold uppercase text-orange-700">
-            Page {sectionIndex + 1}
+            {sectionIndex === 0
+              ? "Summary"
+              : `Page ${pageNumberFor(sectionIndex)}`}
             {current.timestamp && (
               <span className="ml-2 font-normal text-slate-500">
                 {current.timestamp}
@@ -372,12 +395,13 @@ export default function ListeningBookPage() {
       </header>
 
       <StepPills
-        items={audiobookSections.map((section) => ({
+        items={audiobookSections.map((section, index) => ({
           id: section.id,
-          label: section.title,
+          label: pageLabelFor(index, section.title),
         }))}
         currentIndex={sectionIndex}
         onSelect={goToSection}
+        showCount={false}
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
         className="mt-4 mb-4"
       />

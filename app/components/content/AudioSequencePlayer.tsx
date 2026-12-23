@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
-import { Surface } from "@/components/ui/Surface";
+import { Surface, White } from "@/components/ui/Surface";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Phonetics } from "@/components/content/Phonetics";
 import { mark } from "@/helpers/content";
@@ -111,7 +111,7 @@ export function AudioSequencePlayer({
   );
 
   return (
-    <Surface className={`mt-3 bg-(--white) ${className}`}>
+    <White className={`mt-3 ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
       {sentenceNav}
       {segments.length > 0 && (
@@ -197,6 +197,6 @@ export function AudioSequencePlayer({
           </div>
         )}
       />
-    </Surface>
+    </White>
   );
 }

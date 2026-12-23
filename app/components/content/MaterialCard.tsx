@@ -20,7 +20,7 @@ export const MaterialCard = ({
 }: MaterialCardProps) => {
   return (
     <>
-      <Surface className="bg-gray-300 mb-4">
+      <Surface className="bg-gray-300! mb-4">
         {task && (
           <div className="mb-2">
             <b>

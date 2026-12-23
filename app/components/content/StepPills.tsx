@@ -9,6 +9,8 @@ import {
 export type StepPillItem = {
   id: string;
   label: string;
+  /** Texto secundário à direita do nome (ex.: "Page 2"). */
+  meta?: string;
 };
 
 type StepPillsProps = {
@@ -18,6 +20,8 @@ type StepPillsProps = {
   /** Cor do item ativo; por defeito azul. */
   activeClassName?: string;
   className?: string;
+  /** Mostra a posição "X/Y" antes do nome; por defeito ligado. */
+  showCount?: boolean;
 };
 
 const defaultActiveClassName =
@@ -32,6 +36,7 @@ export function StepPills({
   onSelect,
   activeClassName = defaultActiveClassName,
   className = "mt-4 mb-4",
+  showCount = true,
 }: StepPillsProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{
@@ -144,10 +149,17 @@ export function StepPills({
                   : "text-slate-500 hover:bg-gray-300 hover:text-slate-700"
               }`}
             >
-              <span className="mr-1.5 font-semibold opacity-60">
-                {index + 1}/{items.length}
-              </span>
+              {showCount && (
+                <span className="mr-1.5 font-semibold opacity-60">
+                  {index + 1}/{items.length}
+                </span>
+              )}
               {item.label}
+              {item.meta && (
+                <span className="ml-1.5 font-semibold opacity-60">
+                  {item.meta}
+                </span>
+              )}
             </button>
           );
         })}

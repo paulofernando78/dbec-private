@@ -130,6 +130,7 @@ const withSectionAudioPaths = <
       title: string;
       localAudio?: string;
       r2Audio?: string;
+      sentences?: readonly unknown[];
     }[];
   },
 >(
@@ -147,15 +148,24 @@ const withSectionAudioPaths = <
 ) => ({
   ...audiobook,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
-  sections: audiobook.sections.map((section) => ({
-    ...section,
-    localAudio:
-      section.localAudio ??
-      `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`,
-    r2Audio:
-      section.r2Audio ??
-      `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`,
-  })),
+  sections: audiobook.sections.map((section) => {
+    // Seções com frases tocam os clipes em sequência no player principal, então
+    // não precisam de um MP3 próprio da página.
+    const usesSentenceClips =
+      Array.isArray(section.sentences) && section.sentences.length > 0;
+
+    return {
+      ...section,
+      localAudio: usesSentenceClips
+        ? section.localAudio
+        : (section.localAudio ??
+          `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`),
+      r2Audio: usesSentenceClips
+        ? section.r2Audio
+        : (section.r2Audio ??
+          `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`),
+    };
+  }),
 });
 
 export const audiobooks = {

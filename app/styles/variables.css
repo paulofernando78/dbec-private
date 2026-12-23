@@ -12,8 +12,8 @@
 }
 
 :root {
-  --white: white;
   --surface: var(--gray-1);
+  --white: white;
   --text-color: var(--slate-8);
   --text-color-fixed: var(--slate-7);
   --border: 1px solid var(--slate-5);

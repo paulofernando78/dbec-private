@@ -25,13 +25,13 @@ export const listeningLevels: readonly ListeningLevel[] = [
         title: "A New Zealand Adventure",
         description:
           "Two friends search New Zealand for the owner of a lost phone.",
-        duration: "01:41",
+        duration: "00:19",
       },
       {
         slug: "flying-home",
         title: "Flying Home",
         description: "A bird escapes from New York and flies home to Brazil.",
-        duration: "01:01",
+        duration: "00:27",
       },
       {
         slug: "marcel-and-the-mona-lisa",

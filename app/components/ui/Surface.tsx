@@ -9,7 +9,22 @@ import {
 
 type SurfaceElement = "div" | "section" | "article" | "details" | "nav";
 
-type SurfaceProps = Omit<
+type WhiteProps = Omit<ComponentPropsWithoutRef<"div">, "className"> & {
+  className?: string;
+  children: ReactNode;
+};
+
+/** Bloco branco simples: sempre `rounded-xl bg-(--white) p-4`. */
+export const White = ({ className = "", children, ...rest }: WhiteProps) => (
+  <div
+    className={`min-w-0 max-w-full rounded-xl bg-(--white) p-4 text-(--text-color) ${className}`}
+    {...rest}
+  >
+    {children}
+  </div>
+);
+
+export type SurfaceProps = Omit<
   ComponentPropsWithoutRef<"div">,
   "children" | "className" | "id" | "title"
 > & {
@@ -38,7 +53,8 @@ const getLastChild = (children: ReactNode): ReactNode => {
   return lastChild;
 };
 
-export const Surface = ({
+const SurfaceCard = ({
+  baseClassName,
   as = "div",
   id,
   title,
@@ -50,9 +66,8 @@ export const Surface = ({
   contentClassName = "",
   titleClassName = "",
   ...rest
-}: SurfaceProps) => {
+}: SurfaceProps & { baseClassName: string }) => {
   const Component = as as ElementType;
-  const hasCustomBackground = /(?:^|\s)bg-/.test(className ?? "");
   const lastChild = getLastChild(children);
   const lastChildType = isValidElement(lastChild) ? lastChild.type : undefined;
   const hasTrailingRadio =
@@ -69,20 +84,20 @@ export const Surface = ({
       max-w-full
       text-(--text-color)
       rounded-xl
-      ${hasCustomBackground ? "" : "bg-(--surface) p-4"}
+      ${baseClassName}
       ${maxContent ? "w-fit" : "w-full"} ${className}`}
       {...rest}
     >
       {title && <Title className={`text-lg font-bold mb-4 ${titleClassName}`}>{title}</Title>}
       {inset ? (
-        <div
-          className={`rounded-xl bg-(--white) p-4 ${contentClassName}`}
-        >
-          {children}
-        </div>
+        <White className={contentClassName}>{children}</White>
       ) : (
         children
       )}
     </Component>
   );
 };
+
+export const Surface = (props: SurfaceProps) => (
+  <SurfaceCard {...props} baseClassName="bg-(--surface) p-4" />
+);

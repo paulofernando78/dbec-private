@@ -1,5 +1,5 @@
 import { Banknote, GraduationCap } from "lucide-react";
-import { Surface } from "@/components/ui/Surface";
+import { Surface, White } from "@/components/ui/Surface";
 import { useDraggableScroll } from "@/utils/useDraggableScroll";
 import { useState } from "react";
 import { Checkbox } from "@/components/ui/Checkbox";
@@ -131,7 +131,7 @@ export const Calendar = ({
         />
       )}
       <Surface title="Legend" className="max-[420px]:[contain:inline-size] p-0!">
-        <Surface className="bg-(--white) max-[420px]:overflow-x-auto">
+        <White className="max-[420px]:overflow-x-auto">
           <ul
             className="
             grid
@@ -173,7 +173,7 @@ export const Calendar = ({
               </li>
             ))}
           </ul>
-        </Surface>
+        </White>
       </Surface>
 
       <Surface
@@ -234,11 +234,8 @@ export const Calendar = ({
               }).length;
 
               return (
-                <Surface
-                  key={month}
-                  title={month}
-                  className="w-max! shrink-0 bg-(--white)"
-                >
+                <White key={month} className="w-max! shrink-0">
+                  <h2 className="text-lg font-bold mb-4">{month}</h2>
                   <div className="flex flex-col gap-2 mb-4">
                     <span
                       className="flex items-center gap-2"
@@ -317,7 +314,7 @@ export const Calendar = ({
                       );
                     })}
                   </ol>
-                </Surface>
+                </White>
               );
             })}
           </div>

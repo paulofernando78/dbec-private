@@ -125,7 +125,7 @@ export default function GameBuilder() {
                 <GlobalSearch closeNavBar={() => {}} />
               </Surface>
               <div className="flex min-w-0 justify-end">
-                <Surface className="ml-auto max-w-xl! bg-transparent p-0! lg:max-w-4xl!">
+                <Surface className="ml-auto max-w-xl! bg-transparent! p-0! lg:max-w-4xl!">
                   {game.bundleUrl ? (
                     <JsDosPlayer
                       bundleUrl={game.bundleUrl}

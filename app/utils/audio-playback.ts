@@ -1,7 +1,7 @@
 /**
  * One audible source at a time.
  *
- * Every player (paragraph narration, sentence clips, browser speech) claims
+ * Every player (page narration, sentence clips, browser speech) claims
  * playback before it starts, which stops whatever was playing before it. That
  * keeps two players from ever running together, even when they live in
  * different sections of the page.

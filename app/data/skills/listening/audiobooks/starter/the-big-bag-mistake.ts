@@ -1,5 +1,4 @@
-import { createSentenceTracks, withSentenceSegments } from "../sentence-tracks";
-import { theBigBagMistakeSegments } from "./the-big-bag-mistake-segments";
+import { createSentenceTracks } from "../sentence-tracks";
 import type { AudiobookSection } from "./a-new-zealand-adventure";
 
 const imageBase =
@@ -9,11 +8,7 @@ const localBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/the-big-bag-mistake";
-const createTracks = createSentenceTracks(audioBase);
-const sentenceTracks = (sectionId: string, texts: readonly string[]) =>
-  withSentenceSegments(theBigBagMistakeSegments[sectionId])(
-    createTracks(sectionId, texts),
-  );
+const sentenceTracks = createSentenceTracks(audioBase);
 
 export const theBigBagMistake = {
   slug: "the-big-bag-mistake",
@@ -30,7 +25,7 @@ export const theBigBagMistake = {
       mediaPosition: "left",
     },
     {
-      id: "paragraph-1",
+      id: "page-1",
       questions: [
         {
           question: "Where is Gisela going?",
@@ -66,13 +61,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 1",
+      title: "Page 1",
       text: "Gisela is going home to Rio de Janeiro after a month’s vacation in London. She lives in an apartment in Rio with two friends.\n\nHer airplane leaves at five o’clock. It is one o’clock now. Gisela puts her clothes and a manuscript into a travel bag. This manuscript is very important to her. She is writing her first book.",
-      localMedia: `${localBase}/paragraph-1.avif`,
-      r2: `${imageBase}/paragraph-1.avif`,
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
       imageAlt: "Gisela packing her clothes and manuscript into a travel bag.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-1", [
+      sentences: sentenceTracks("page-1", [
         "Gisela is going home to Rio de Janeiro after a month’s vacation in London.",
         "She lives in an apartment in Rio with two friends.",
         "Her airplane leaves at five o’clock.",
@@ -83,7 +78,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-2",
+      id: "page-2",
       questions: [
         {
           question: "Who is Ricardo?",
@@ -119,13 +114,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 2",
+      title: "Page 2",
       text: "Ricardo is a student. He lives in Rio de Janeiro. After two months in England, he is going home.\n\nHe finds his seat on the airplane. A pretty girl is sitting in the seat near him.\n\n“Hi!” Ricardo says to the girl. He smiles at her.\n\nGisela looks up, but she doesn’t smile.\n\n“Hello,” she says, and she looks down at her book again.",
-      localMedia: `${localBase}/paragraph-2.avif`,
-      r2: `${imageBase}/paragraph-2.avif`,
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
       imageAlt: "Ricardo greeting Gisela on the airplane.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-2", [
+      sentences: sentenceTracks("page-2", [
         "Ricardo is a student.",
         "He lives in Rio de Janeiro.",
         "After two months in England, he is going home.",
@@ -138,7 +133,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-3",
+      id: "page-3",
       questions: [
         {
           question: "What falls on Gisela?",
@@ -174,13 +169,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 3",
+      title: "Page 3",
       text: "Suddenly, Ricardo’s bag falls on the girl. It knocks the book from her hands.\n\n“Oh!” Gisela says.\n\n“Sorry!” Ricardo says. “I’m sorry!” He quickly gets her book from the floor and looks at it. “Interesting,” he says. “Here you are.”\n\n“Thank you,” she says. She is annoyed.",
-      localMedia: `${localBase}/paragraph-3.avif`,
-      r2: `${imageBase}/paragraph-3.avif`,
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
       imageAlt: "Ricardo’s bag falling on Gisela on the airplane.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-3", [
+      sentences: sentenceTracks("page-3", [
         "Suddenly, Ricardo’s bag falls on the girl.",
         "It knocks the book from her hands.",
         "“Oh!” Gisela says.",
@@ -194,7 +189,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-4",
+      id: "page-4",
       questions: [
         {
           question: "What is the girl’s name?",
@@ -230,13 +225,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 4",
+      title: "Page 4",
       text: "“My name’s Ricardo,” Ricardo says.\n\nGisela looks up at him.\n\n“Is it?” she says. Then she looks at her book again.\n\n“What’s your name?” he asks.\n\nGisela doesn’t look up from her book this time.\n\n“Gisela,” she says.\n\n“That’s a pretty name,” Ricardo says.",
-      localMedia: `${localBase}/paragraph-4.avif`,
-      r2: `${imageBase}/paragraph-4.avif`,
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
       imageAlt: "Ricardo asking Gisela for her name on the airplane.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-4", [
+      sentences: sentenceTracks("page-4", [
         "“My name’s Ricardo,” Ricardo says.",
         "Gisela looks up at him.",
         "“Is it?” she says.",
@@ -248,7 +243,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-5",
+      id: "page-5",
       questions: [
         {
           question: "What does Ricardo like about London?",
@@ -273,13 +268,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 5",
+      title: "Page 5",
       text: "Ricardo is talking about his time in England.\n\n“I like London,” he says. “I like the noise, the lights, the people, the red buses. Do you like London, Gisela? Do you like England?”\n\nGisela puts down her book and sighs.\n\n“Yes,” she says. “I like London. I like England. And I like quiet people!”",
-      localMedia: `${localBase}/paragraph-5.avif`,
-      r2: `${imageBase}/paragraph-5.avif`,
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
       imageAlt: "Ricardo talking about London while Gisela sighs.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-5", [
+      sentences: sentenceTracks("page-5", [
         "Ricardo is talking about his time in England.",
         "“I like London,” he says.",
         "“I like the noise, the lights, the people, the red buses.”",
@@ -293,7 +288,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-6",
+      id: "page-6",
       questions: [
         {
           question: "What does Ricardo do during the movie?",
@@ -329,13 +324,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 6",
+      title: "Page 6",
       text: "Later, there is a movie. Ricardo is watching the movie, but after a time he sleeps. Very slowly, his head falls onto Gisela’s shoulder.\n\nGisela looks at Ricardo and sighs.\n\n“I don’t want his head on my shoulder,” she thinks. “But he is quiet now.” She thinks about her manuscript. “I can finish the story in Rio,” she thinks.",
-      localMedia: `${localBase}/paragraph-6.avif`,
-      r2: `${imageBase}/paragraph-6.avif`,
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
       imageAlt: "Ricardo sleeping with his head on Gisela’s shoulder.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-6", [
+      sentences: sentenceTracks("page-6", [
         "Later, there is a movie.",
         "Ricardo is watching the movie, but after a time he sleeps.",
         "Very slowly, his head falls onto Gisela’s shoulder.",
@@ -347,7 +342,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-7",
+      id: "page-7",
       questions: [
         {
           question: "What color is Gisela’s bag?",
@@ -372,13 +367,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 7",
+      title: "Page 7",
       text: "Many hours later, the airplane arrives at Rio de Janeiro airport. Gisela and Ricardo go into the building and wait for their bags.\n\nGisela’s bag is blue. Suddenly, she sees a blue travel bag.\n\n“Here it is!” she thinks. “Good. Now I can go—and Ricardo can’t follow me.”\n\nShe quickly takes the bag and leaves the airport.",
-      localMedia: `${localBase}/paragraph-7.avif`,
-      r2: `${imageBase}/paragraph-7.avif`,
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
       imageAlt: "Gisela picking up a blue bag from the airport carousel.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-7", [
+      sentences: sentenceTracks("page-7", [
         "Many hours later, the airplane arrives at Rio de Janeiro airport.",
         "Gisela and Ricardo go into the building and wait for their bags.",
         "Gisela’s bag is blue.",
@@ -390,7 +385,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-8",
+      id: "page-8",
       questions: [
         {
           question: "Why can Ricardo not leave the airport immediately?",
@@ -415,13 +410,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 8",
+      title: "Page 8",
       text: "Ricardo watches Gisela.\n\n“Wait for me, Gisela!” he thinks. But he doesn’t have his bag. He can’t leave the airport.\n\nThen, suddenly, he sees a blue travel bag.\n\n“That’s my bag!” he thinks. “Maybe I can catch Gisela!”\n\nHe quickly takes the blue bag and runs from the airport into the street.",
-      localMedia: `${localBase}/paragraph-8.avif`,
-      r2: `${imageBase}/paragraph-8.avif`,
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
       imageAlt: "Gisela leaving with her bag while Ricardo grabs a blue bag.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-8", [
+      sentences: sentenceTracks("page-8", [
         "Ricardo watches Gisela.",
         "“Wait for me, Gisela!” he thinks.",
         "But he doesn’t have his bag.",
@@ -433,7 +428,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-9",
+      id: "page-9",
       questions: [
         {
           question: "Where is Gisela when Ricardo runs outside?",
@@ -458,13 +453,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 9",
+      title: "Page 9",
       text: "And there is Gisela, on a bus!\n\n“Wait!” Ricardo calls.\n\nHe runs after the bus, but the bus doesn’t stop for him.\n\nGisela sees Ricardo from the window of the bus, and she smiles.\n\nBut now Ricardo is looking down at the blue bag.\n\n“Something’s wrong,” he thinks.",
-      localMedia: `${localBase}/paragraph-9.avif`,
-      r2: `${imageBase}/paragraph-9.avif`,
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
       imageAlt: "Ricardo looking down at the blue bag as Gisela rides away on a bus.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-9", [
+      sentences: sentenceTracks("page-9", [
         "And there is Gisela, on a bus!",
         "“Wait!” Ricardo calls.",
         "He runs after the bus, but the bus doesn’t stop for him.",
@@ -474,7 +469,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-10",
+      id: "page-10",
       questions: [
         {
           question: "What does Gisela do on the bus?",
@@ -510,13 +505,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 10",
+      title: "Page 10",
       text: "The bus is very hot and Gisela’s eyes close. She sleeps after the long journey from London.\n\nA man on the bus is looking at the blue travel bag.\n\n“Maybe there’s money in that bag, or some expensive clothes,” he thinks.\n\nThe bus is stopping now. Quickly, the man takes the bag and runs.",
-      localMedia: `${localBase}/paragraph-10.avif`,
-      r2: `${imageBase}/paragraph-10.avif`,
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
       imageAlt: "A man stealing the blue bag while Gisela is asleep on the bus.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-10", [
+      sentences: sentenceTracks("page-10", [
         "The bus is very hot and Gisela’s eyes close.",
         "She sleeps after the long journey from London.",
         "A man on the bus is looking at the blue travel bag.",
@@ -526,7 +521,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-11",
+      id: "page-11",
       questions: [
         {
           question: "What does Gisela see when the bus moves again?",
@@ -551,13 +546,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 11",
+      title: "Page 11",
       text: "The bus stops and Gisela opens her eyes. Then the bus moves again and she sees the man. He is running down the street with the blue bag.\n\n“Stop! Stop the bus!” Gisela says. “That man has my bag!”\n\nThe bus stops again and Gisela runs after the man. But where is he?",
-      localMedia: `${localBase}/paragraph-11.avif`,
-      r2: `${imageBase}/paragraph-11.avif`,
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
       imageAlt: "The thief running down the street with the blue bag.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-11", [
+      sentences: sentenceTracks("page-11", [
         "The bus stops and Gisela opens her eyes.",
         "Then the bus moves again and she sees the man.",
         "He is running down the street with the blue bag.",
@@ -568,7 +563,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-12",
+      id: "page-12",
       questions: [
         {
           question: "Can Gisela find the thief in the streets of Rio?",
@@ -593,13 +588,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 12",
+      title: "Page 12",
       text: "Gisela runs up and down the streets of Rio, but she can’t see the thief. She is angry and unhappy.\n\n“My manuscript!” she thinks. “It’s in that bag! Months and months of work! What can I do now? I can’t start again.”\n\nThen, slowly, Gisela walks home to her apartment building.",
-      localMedia: `${localBase}/paragraph-12.avif`,
-      r2: `${imageBase}/paragraph-12.avif`,
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
       imageAlt: "Gisela walking home unhappy through the streets of Rio.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-12", [
+      sentences: sentenceTracks("page-12", [
         "Gisela runs up and down the streets of Rio, but she can’t see the thief.",
         "She is angry and unhappy.",
         "“My manuscript!” she thinks.",
@@ -611,7 +606,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-13",
+      id: "page-13",
       questions: [
         {
           question: "Who is waiting for Gisela at the door of her building?",
@@ -636,13 +631,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 13",
+      title: "Page 13",
       text: "Ricardo is waiting for her at the door!\n\n“What do you want, Ricardo?” Gisela says. “Oh! Is that my bag?”\n\nRicardo smiles. “I have your bag and you have—” He stops. “Where is it? Where’s my bag?”\n\n“Your bag?” Gisela says. “Oh! I’m sorry. A thief has your bag!”",
-      localMedia: `${localBase}/paragraph-13.avif`,
-      r2: `${imageBase}/paragraph-13.avif`,
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
       imageAlt: "Ricardo waiting at the apartment door with Gisela’s bag.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-13", [
+      sentences: sentenceTracks("page-13", [
         "Ricardo is waiting for her at the door!",
         "“What do you want, Ricardo?” Gisela says.",
         "“Oh! Is that my bag?”",
@@ -656,7 +651,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-14",
+      id: "page-14",
       questions: [
         {
           question: "What does the thief find inside Ricardo’s bag?",
@@ -681,13 +676,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 14",
+      title: "Page 14",
       text: "The thief is looking at the things in Ricardo’s bag. He doesn’t understand. They aren’t the clothes of a pretty young woman.\n\n“What’s this?” he thinks. “Dirty shirts! Dirty old jeans!”\n\nHe looks for some money or an expensive dress, but he doesn’t find them.\n\nHe leaves the clothes in the street and walks away.",
-      localMedia: `${localBase}/paragraph-14.avif`,
-      r2: `${imageBase}/paragraph-14.avif`,
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
       imageAlt: "The thief finding dirty clothes inside Ricardo’s travel bag.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-14", [
+      sentences: sentenceTracks("page-14", [
         "The thief is looking at the things in Ricardo’s bag.",
         "He doesn’t understand.",
         "They aren’t the clothes of a pretty young woman.",
@@ -699,7 +694,7 @@ export const theBigBagMistake = {
       ]),
     },
     {
-      id: "paragraph-15",
+      id: "page-15",
       questions: [
         {
           question: "Why is Gisela happy in the end?",
@@ -724,13 +719,13 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Paragraph 15",
+      title: "Page 15",
       text: "“I have my manuscript!” Gisela says. “Thank you.”\n\nRicardo laughs. “And the thief can have my old shirts and jeans!” he says. “A big mistake!”\n\nShe smiles at him. “A lucky mistake for me,” she says.\n\n“But how—?”\n\n“How do I know your address?” Ricardo says. “It’s on the label. You read books, Gisela. I read labels!”",
-      localMedia: `${localBase}/paragraph-15.avif`,
-      r2: `${imageBase}/paragraph-15.avif`,
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
       imageAlt: "Ricardo and Gisela laughing on the staircase with her manuscript.",
       mediaPosition: "left",
-      sentences: sentenceTracks("paragraph-15", [
+      sentences: sentenceTracks("page-15", [
         "“I have my manuscript!” Gisela says.",
         "“Thank you.”",
         "Ricardo laughs.",
@@ -751,91 +746,91 @@ export const theBigBagMistake = {
       retell: {
         cards: [
           {
-            img: `${imageBase}/paragraph-1.avif`,
+            img: `${imageBase}/page-1.avif`,
             alt: "Gisela packing her clothes and manuscript into a travel bag.",
             summary:
               "Gisela packs her clothes and her manuscript for her flight to Rio.",
           },
           {
-            img: `${imageBase}/paragraph-2.avif`,
+            img: `${imageBase}/page-2.avif`,
             alt: "Ricardo greeting Gisela on the airplane.",
             summary:
               "Ricardo sits near Gisela on the airplane and tries to talk to her.",
           },
           {
-            img: `${imageBase}/paragraph-3.avif`,
+            img: `${imageBase}/page-3.avif`,
             alt: "Ricardo’s bag falling on Gisela on the airplane.",
             summary:
               "Ricardo’s bag falls on Gisela and knocks her book to the floor.",
           },
           {
-            img: `${imageBase}/paragraph-4.avif`,
+            img: `${imageBase}/page-4.avif`,
             alt: "Ricardo asking Gisela for her name on the airplane.",
             summary:
               "Ricardo asks Gisela for her name while she reads her book.",
           },
           {
-            img: `${imageBase}/paragraph-5.avif`,
+            img: `${imageBase}/page-5.avif`,
             alt: "Ricardo talking about London while Gisela sighs.",
             summary:
               "Ricardo talks about London, but Gisela says she likes quiet people.",
           },
           {
-            img: `${imageBase}/paragraph-6.avif`,
+            img: `${imageBase}/page-6.avif`,
             alt: "Ricardo sleeping with his head on Gisela’s shoulder.",
             summary:
               "Ricardo falls asleep during the movie and rests his head on Gisela.",
           },
           {
-            img: `${imageBase}/paragraph-7.avif`,
+            img: `${imageBase}/page-7.avif`,
             alt: "Gisela picking up a blue bag from the airport carousel.",
             summary:
               "Gisela grabs a blue bag at the airport and leaves quickly.",
           },
           {
-            img: `${imageBase}/paragraph-8.avif`,
+            img: `${imageBase}/page-8.avif`,
             alt: "Gisela leaving with her bag while Ricardo grabs a blue bag.",
             summary:
               "Ricardo takes another blue bag and runs after Gisela.",
           },
           {
-            img: `${imageBase}/paragraph-9.avif`,
+            img: `${imageBase}/page-9.avif`,
             alt: "Ricardo looking down at the blue bag as Gisela rides away on a bus.",
             summary:
               "Ricardo sees Gisela on a bus and looks at the bag.",
           },
           {
-            img: `${imageBase}/paragraph-10.avif`,
+            img: `${imageBase}/page-10.avif`,
             alt: "A man stealing the blue bag while Gisela is asleep on the bus.",
             summary:
               "A thief steals the blue bag while Gisela sleeps on the bus.",
           },
           {
-            img: `${imageBase}/paragraph-11.avif`,
+            img: `${imageBase}/page-11.avif`,
             alt: "The thief running down the street with the blue bag.",
             summary:
               "Gisela wakes up and sees a man running with the bag.",
           },
           {
-            img: `${imageBase}/paragraph-12.avif`,
+            img: `${imageBase}/page-12.avif`,
             alt: "Gisela walking home unhappy through the streets of Rio.",
             summary:
               "Gisela cannot find the thief and worries about her lost manuscript.",
           },
           {
-            img: `${imageBase}/paragraph-13.avif`,
+            img: `${imageBase}/page-13.avif`,
             alt: "Ricardo waiting at the apartment door with Gisela’s bag.",
             summary:
               "Ricardo waits at Gisela’s apartment door with her bag.",
           },
           {
-            img: `${imageBase}/paragraph-14.avif`,
+            img: `${imageBase}/page-14.avif`,
             alt: "The thief finding dirty clothes inside Ricardo’s travel bag.",
             summary:
               "The thief finds only dirty old clothes and leaves them behind.",
           },
           {
-            img: `${imageBase}/paragraph-15.avif`,
+            img: `${imageBase}/page-15.avif`,
             alt: "Ricardo and Gisela laughing on the staircase with her manuscript.",
             summary:
               "Gisela gets her manuscript back because Ricardo read the label.",

@@ -1,3 +1,4 @@
+import { White } from "@/components/ui/Surface";
 import { useSession } from "@/hooks/useSession";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
@@ -5,7 +6,6 @@ import { GraduationCap, LoaderCircle, LogIn, X } from "lucide-react";
 import { useLocation } from "react-router";
 
 import { Button } from "@/components/ui/Button";
-import { Surface } from "@/components/ui/Surface";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 import { AiTutor } from "@/components/content/AiTutor";
 import { NoteAuthorLegend } from "@/components/content/NoteAuthorLegend";
@@ -284,7 +284,7 @@ export function StudentNotesPanel({
         </div>
       ) : isNotesOpen ? (
         studentId ? (
-          <Surface className="flex min-h-0 flex-1 flex-col overflow-hidden bg-(--white)">
+          <White className="flex min-h-0 flex-1 flex-col overflow-hidden">
             <NoteAuthorLegend
               value={notes.student}
               currentAuthor={currentAuthor}
@@ -301,7 +301,7 @@ export function StudentNotesPanel({
               onBlur={() => void saveNote()}
               className="min-h-0 max-h-none flex-1"
             />
-          </Surface>
+          </White>
         ) : session.role === "teacher" ? (
           <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto">
             <p className="text-sm text-slate-500">

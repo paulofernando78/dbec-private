@@ -1064,8 +1064,8 @@ function ClipsStopsPlayer({
   const activeIndexRef = useRef(activeIndex);
   activeIndexRef.current = activeIndex;
 
-  // Sentence clips share the page with paragraph narration: claiming the
-  // playback stops whatever else is sounding.
+  // Sentence clips share the page with page narration: claiming the playback
+  // stops whatever else is sounding.
   const claimPlayback = () => {
     const audio = audioRef.current;
     if (audio) startAudio(audioElementOwner(audio));

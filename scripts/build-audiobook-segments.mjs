@@ -1,5 +1,5 @@
-// Preenche os arquivos `<book>-segments.ts` com os grupos de palavras e os
-// tempos de cada frase, medidos a partir do MP3 da frase.
+// Preenche os tempos dos segmentos de cada frase direto no arquivo do livro,
+// medidos a partir do MP3 da frase.
 //
 // A divisão segue as pausas reais da narração: cada pausa encerra um grupo e o
 // grupo seguinte começa no fim da pausa. Trechos longos sem pausa são
@@ -36,12 +36,6 @@ const levelLabels = {
   advanced: "advanced",
 };
 
-const camel = (slug) =>
-  slug
-    .split("-")
-    .map((part, index) => (index === 0 ? part : part[0].toUpperCase() + part.slice(1)))
-    .join("");
-
 const readBookSentences = async (filePath) => {
   const source = await readFile(filePath, "utf8");
   const sections = [];
@@ -69,10 +63,19 @@ const readBookSentences = async (filePath) => {
     }
 
     const body = source.slice(bodyStart, index - 1);
+    const rawSentences = new Function(`return [${body}]`)();
     sections.push({
       id: match[1],
-      sentences: new Function(`return [${body}]`)().map((sentence) =>
-        String(sentence).replace(/\s+/g, " ").trim(),
+      sentences: rawSentences.map((sentence) =>
+        (Array.isArray(sentence)
+          ? sentence.map((segment) => segment.text).join(" ")
+          : String(sentence)
+        )
+          .replace(/\s+/g, " ")
+          .trim(),
+      ),
+      segments: rawSentences.map((sentence) =>
+        Array.isArray(sentence) ? sentence : undefined,
       ),
     });
   }
@@ -244,42 +247,54 @@ const buildSection = async (levelDir, slug, section) => {
   return segments;
 };
 
-const formatSegments = (sections) => {
-  const blocks = [];
-  for (const { id, segments } of sections) {
-    const lines = [`  "${id}": [`];
-    for (const segment of segments) {
-      if (!segment) {
-        lines.push("    undefined,");
-        continue;
-      }
-      lines.push("    [");
-      for (const item of segment) {
-        const fields = [
-          `text: ${JSON.stringify(item.text)}`,
-          item.phonetics
-            ? `phonetics: ${JSON.stringify(item.phonetics)}`
-            : null,
-          `start: ${item.start}`,
-        ].filter(Boolean);
-        lines.push(`      { ${fields.join(", ")} },`);
-      }
-      lines.push("    ],");
+const findClosingBracket = (source, openIndex) => {
+  let depth = 0;
+  let quote = null;
+
+  for (let index = openIndex; index < source.length; index += 1) {
+    const char = source[index];
+
+    if (quote) {
+      if (char === "\\") index += 1;
+      else if (char === quote) quote = null;
+      continue;
     }
-    lines.push("  ],");
-    blocks.push(lines.join("\n"));
+
+    if (char === '"' || char === "'" || char === "`") {
+      quote = char;
+    } else if (char === "[") {
+      depth += 1;
+    } else if (char === "]") {
+      depth -= 1;
+      if (depth === 0) return index;
+    }
   }
-  return blocks.join("\n\n");
+
+  throw new Error(`Unclosed bracket at ${openIndex}`);
 };
 
-const readExisting = async (path) => {
-  try {
-    const source = await readFile(path, "utf8");
-    const body = source.match(/=\s*\{([\s\S]*)\};?\s*$/);
-    return body ? new Function(`return {${body[1]}}`)() : null;
-  } catch {
-    return null;
+const formatSectionSegments = (sentences, baseIndent) => {
+  const sentenceIndent = `${baseIndent}  `;
+  const segmentIndent = `${baseIndent}    `;
+  const lines = ["["];
+
+  for (const sentence of sentences) {
+    if (!sentence) continue;
+
+    lines.push(`${sentenceIndent}[`);
+    for (const item of sentence) {
+      const fields = [
+        `text: ${JSON.stringify(item.text)}`,
+        item.phonetics ? `phonetics: ${JSON.stringify(item.phonetics)}` : null,
+        `start: ${item.start}`,
+      ].filter(Boolean);
+      lines.push(`${segmentIndent}{ ${fields.join(", ")} },`);
+    }
+    lines.push(`${sentenceIndent}],`);
   }
+
+  lines.push(`${baseIndent}]`);
+  return lines.join("\n");
 };
 
 /** Mantém o que já foi ajustado à mão e preenche só o que falta. */
@@ -293,7 +308,7 @@ const mergeManual = (built, manual) => {
     return {
       id,
       segments: segments.map((segment, index) =>
-        previous[index] ? previous[index] : segment,
+        previous[index]?.length ? previous[index] : segment,
       ),
     };
   });
@@ -308,31 +323,51 @@ const files = (await readdir(resolve(dataDir, level)))
 
 for (const file of files) {
   const slug = file.replace(/\.ts$/, "");
-  const sections = await readBookSentences(resolve(dataDir, level, file));
+  const filePath = resolve(dataDir, level, file);
+  let source = await readFile(filePath, "utf8");
+  const sections = await readBookSentences(filePath);
   const built = [];
 
   for (const section of sections) {
     built.push({ id: section.id, segments: await buildSection(levelDir, slug, section) });
   }
 
-  const target = resolve(dataDir, level, `${slug}-segments.ts`);
   const manual = args.includes("--force")
     ? null
-    : await readExisting(target);
+    : Object.fromEntries(sections.map((section) => [section.id, section.segments]));
   const merged = mergeManual(built, manual);
-  const identifier = `${camel(slug)}Segments`;
-  const source = `import type { AudiobookSentenceSegment } from "../index";
 
-export const ${identifier}: Partial<
-  Record<string, readonly (readonly AudiobookSentenceSegment[] | undefined)[]>
-> = {
-${formatSegments(merged)}
-};
-`;
+  const replacements = [];
+  for (const { id, segments } of merged) {
+    const marker = `sentences: sentenceTracks("${id}", [`;
+    const markerIndex = source.indexOf(marker);
+    if (markerIndex === -1) continue;
+
+    const openIndex = markerIndex + marker.length - 1;
+    const closeIndex = findClosingBracket(source, openIndex);
+    const lineStart = source.lastIndexOf("\n", markerIndex) + 1;
+    const baseIndent =
+      source.slice(lineStart, markerIndex).match(/[ \t]*$/)?.[0] ?? "";
+
+    replacements.push({
+      start: openIndex,
+      end: closeIndex + 1,
+      text: formatSectionSegments(segments, baseIndent),
+    });
+  }
+
+  replacements.sort((left, right) => right.start - left.start);
+  for (const replacement of replacements) {
+    source =
+      source.slice(0, replacement.start) +
+      replacement.text +
+      source.slice(replacement.end);
+  }
+
   console.log(`\n# ${slug}`);
   if (write) {
-    await writeFile(target, source);
-    console.log(`  gravado: ${slug}-segments.ts`);
+    await writeFile(filePath, source);
+    console.log(`  gravado: ${file}`);
   } else {
     console.log("  dry-run (use --write para gravar)");
   }

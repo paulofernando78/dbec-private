@@ -12,7 +12,10 @@ import {
   type AudioOwner,
 } from "@/utils/audio-playback";
 
-type AudioSource = string | { src: string; fallbackText?: string };
+export type AudioSource = string | { src: string; fallbackText?: string };
+
+/** Durações já carregadas, por URL, para somar playlists sem recarregar tudo. */
+const audioDurationCache = new Map<string, number>();
 
 type AudioProps = {
   src: string | readonly AudioSource[];
@@ -143,6 +146,12 @@ export const Audio = ({
     initialPlaybackRate,
   );
   const [usingSpeechFallback, setUsingSpeechFallback] = useState(false);
+  const [playlistIndex, setPlaylistIndex] = useState(0);
+  const [playlistDurations, setPlaylistDurations] = useState<readonly number[]>(
+    [],
+  );
+  const pendingSeekRef = useRef<number | null>(null);
+  const resumeAfterSeekRef = useRef(false);
 
   const sources = (typeof src === "string" ? [src] : [...src]).map((source) =>
     typeof source === "string" ? { src: source } : source,
@@ -154,6 +163,20 @@ export const Audio = ({
     sources.length > 0 &&
     sources.every(({ src: source }) => isAudioFileSource(source));
   const isSpeechPlayback = !isAudioFile || usingSpeechFallback;
+  const sourcePaths = sources.map(({ src: source }) => source).join("|");
+  const isPlaylist = sources.length > 1;
+  const playlistOffsets: number[] = [];
+  let playlistElapsed = 0;
+  for (const clipDuration of playlistDurations) {
+    playlistOffsets.push(playlistElapsed);
+    playlistElapsed += clipDuration;
+  }
+  const playlistReady =
+    isPlaylist &&
+    !isSpeechPlayback &&
+    playlistDurations.length === sources.length &&
+    playlistDurations.every((clipDuration) => clipDuration > 0);
+  const useJoinedTimeline = playlistReady;
 
   useEffect(() => {
     if (isAudioFile) {
@@ -191,13 +214,91 @@ export const Audio = ({
     };
   }, [isAudioFile, primarySource]);
 
+  // Carrega só os metadados de cada clipe para somar a duração total da
+  // playlist antes mesmo de tocar. O resultado fica em cache por URL.
+  useEffect(() => {
+    if (!isAudioFile || !isPlaylist) {
+      setPlaylistDurations([]);
+      return;
+    }
+
+    const paths = sourcePaths ? sourcePaths.split("|") : [];
+    const probes: HTMLAudioElement[] = [];
+    const results = paths.map(() => 0);
+    let active = true;
+
+    const loadDuration = (source: string) =>
+      new Promise<number>((resolve) => {
+        const cached = audioDurationCache.get(source);
+        if (cached !== undefined) {
+          resolve(cached);
+          return;
+        }
+        if (typeof window === "undefined") {
+          resolve(0);
+          return;
+        }
+
+        const probe = document.createElement("audio");
+        probes.push(probe);
+        probe.preload = "metadata";
+        let settled = false;
+        const finish = (value: number) => {
+          if (settled) return;
+          settled = true;
+          probe.removeAttribute("src");
+          probe.load();
+          resolve(value);
+        };
+
+        probe.addEventListener(
+          "loadedmetadata",
+          () => {
+            const clipDuration = Number.isFinite(probe.duration)
+              ? probe.duration
+              : 0;
+            if (clipDuration > 0) {
+              audioDurationCache.set(source, clipDuration);
+            }
+            finish(clipDuration);
+          },
+          { once: true },
+        );
+        probe.addEventListener("error", () => finish(0), { once: true });
+        probe.src = source;
+        probe.load();
+      });
+
+    void Promise.all(
+      paths.map((path, index) =>
+        loadDuration(path).then((clipDuration) => {
+          results[index] = clipDuration;
+          if (active) setPlaylistDurations([...results]);
+          return clipDuration;
+        }),
+      ),
+    );
+
+    return () => {
+      active = false;
+      for (const probe of probes) {
+        probe.removeAttribute("src");
+        probe.load();
+      }
+    };
+  }, [isAudioFile, isPlaylist, sourcePaths]);
+
   const finishPlaylist = () => {
     const el = audioRef.current;
 
     playlistIndexRef.current = 0;
+    setPlaylistIndex(0);
     advancingPlaylistRef.current = false;
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
+    pendingSeekRef.current = null;
+    resumeAfterSeekRef.current = false;
+    if (sources.length > 1) setProgress(0);
 
     if (el && el.getAttribute("src") !== primarySource) {
       el.src = primarySource;
@@ -238,6 +339,8 @@ export const Audio = ({
     }
 
     playlistIndexRef.current = nextIndex;
+    setPlaylistIndex(nextIndex);
+    setProgress(0);
     advancingPlaylistRef.current = true;
     fallbackStartedRef.current = false;
     setLoading(true);
@@ -404,16 +507,29 @@ export const Audio = ({
     playbackRequestRef.current += 1;
     playbackActiveRef.current = true;
     fallbackStartedRef.current = false;
-    playlistIndexRef.current = 0;
     advancingPlaylistRef.current = false;
+    pendingSeekRef.current = null;
+    resumeAfterSeekRef.current = false;
 
-    if (el.getAttribute("src") !== primarySource) {
-      el.src = primarySource;
-      el.load();
+    // Em playlists, continuar de onde parou (inclusive após um seek) em vez de
+    // voltar sempre para o primeiro clipe. Só reinicia quando está no começo.
+    const resumeFromCurrentPosition =
+      sources.length > 1 &&
+      (playlistIndexRef.current > 0 || progress > 0);
+
+    if (!resumeFromCurrentPosition) {
+      playlistIndexRef.current = 0;
+      setPlaylistIndex(0);
+
+      if (el.getAttribute("src") !== primarySource) {
+        el.src = primarySource;
+        el.load();
+        if (sources.length > 1) setProgress(0);
+      }
     }
 
-    // Starting a paragraph stops any other player (a sentence clip, another
-    // paragraph or the browser voice) before this one makes a sound.
+    // Starting a page stops any other player (a sentence clip, another page or
+    // the browser voice) before this one makes a sound.
     startAudio(audioElementOwner(el));
 
     try {
@@ -433,6 +549,10 @@ export const Audio = ({
     playbackRequestRef.current += 1;
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
+    playlistIndexRef.current = 0;
+    setPlaylistIndex(0);
+    pendingSeekRef.current = null;
+    resumeAfterSeekRef.current = false;
 
     if (utteranceRef.current || isSpeechPlayback) {
       if (isAudioFile) {
@@ -449,7 +569,6 @@ export const Audio = ({
 
     el.pause();
     el.currentTime = 0;
-    playlistIndexRef.current = 0;
     advancingPlaylistRef.current = false;
 
     releaseAudio(audioElementOwner(el));
@@ -525,6 +644,38 @@ export const Audio = ({
       return;
     }
 
+    if (useJoinedTimeline) {
+      if (!el) return;
+
+      let targetIndex = 0;
+      for (let index = 0; index < playlistDurations.length; index += 1) {
+        const start = playlistOffsets[index];
+        const end = start + playlistDurations[index];
+        if (value < end || index === playlistDurations.length - 1) {
+          targetIndex = index;
+          break;
+        }
+      }
+
+      const localTime = Math.max(0, value - playlistOffsets[targetIndex]);
+      const wasPlaying = playing;
+
+      if (targetIndex !== playlistIndexRef.current) {
+        playlistIndexRef.current = targetIndex;
+        setPlaylistIndex(targetIndex);
+        pendingSeekRef.current = localTime;
+        resumeAfterSeekRef.current = wasPlaying;
+        advancingPlaylistRef.current = wasPlaying;
+        setProgress(0);
+        el.src = sources[targetIndex].src;
+        el.load();
+      } else {
+        el.currentTime = localTime;
+        setProgress(localTime);
+      }
+      return;
+    }
+
     if (!el || !Number.isFinite(el.duration)) return;
 
     el.currentTime = value;
@@ -588,12 +739,34 @@ export const Audio = ({
       }}
       onCanPlay={() => setLoading(false)}
       onLoadedMetadata={(event) => {
-        event.currentTarget.playbackRate = playbackRateRef.current;
-        setDuration(
-          Number.isFinite(event.currentTarget.duration)
-            ? event.currentTarget.duration
-            : 0,
-        );
+        const audio = event.currentTarget;
+        audio.playbackRate = playbackRateRef.current;
+        const clipDuration = Number.isFinite(audio.duration)
+          ? audio.duration
+          : 0;
+        setDuration(clipDuration);
+
+        const pendingSeek = pendingSeekRef.current;
+        if (pendingSeek !== null) {
+          pendingSeekRef.current = null;
+          const targetTime =
+            clipDuration > 0
+              ? Math.min(pendingSeek, clipDuration)
+              : pendingSeek;
+          audio.currentTime = targetTime;
+          setProgress(audio.currentTime);
+
+          if (resumeAfterSeekRef.current) {
+            resumeAfterSeekRef.current = false;
+            startAudio(audioElementOwner(audio));
+            setLoading(true);
+            void audio.play().catch(() => playCurrentSourceFallback());
+          }
+        } else {
+          resumeAfterSeekRef.current = false;
+          setProgress(audio.currentTime);
+        }
+
         setReady(true);
       }}
       onTimeUpdate={(event) => setProgress(event.currentTarget.currentTime)}
@@ -619,14 +792,18 @@ export const Audio = ({
         60,
     ),
   );
-  const displayedDuration = isSpeechPlayback
-    ? estimatedSpeechDuration
-    : duration;
-  const displayedProgress = isSpeechPlayback
-    ? duration > 0
-      ? (progress / duration) * estimatedSpeechDuration
-      : 0
-    : progress;
+  const displayedDuration = useJoinedTimeline
+    ? playlistElapsed
+    : isSpeechPlayback
+      ? estimatedSpeechDuration
+      : duration;
+  const displayedProgress = useJoinedTimeline
+    ? (playlistOffsets[playlistIndex] ?? 0) + progress
+    : isSpeechPlayback
+      ? duration > 0
+        ? (progress / duration) * estimatedSpeechDuration
+        : 0
+      : progress;
   const formatTime = (seconds: number) => {
     const safeSeconds = Number.isFinite(seconds) ? Math.max(0, seconds) : 0;
     const minutes = Math.floor(safeSeconds / 60);
@@ -650,9 +827,9 @@ export const Audio = ({
         type="range"
         disabled={locked}
         min={0}
-        max={Math.max(duration, 1)}
+        max={Math.max(displayedDuration, 1)}
         step={isSpeechPlayback ? 1 : "any"}
-        value={Math.min(progress, Math.max(duration, 1))}
+        value={Math.min(displayedProgress, Math.max(displayedDuration, 1))}
         onChange={(event) => handleSeek(Number(event.currentTarget.value))}
         aria-label="Audio progress"
         className="h-2 min-w-0 flex-1 cursor-pointer appearance-none rounded-full bg-slate-300 [&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-slate-400 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-slate-400"

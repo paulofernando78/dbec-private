@@ -36,12 +36,17 @@
 - Options are shuffled on every page load by the component, so author them in any order as long as exactly one option per question is marked `isCorrect`.
 - Do not keep an `answers` array on a section that has multiple-choice questions; the Radio shows correctness itself. The plain-string questions plus `answers` fallback in `AudiobookQuestions` exists only for blank templates and drafts not yet migrated.
 
+# Audiobook sentence timing
+
+- Sentence segment timing lives inline in the book file itself, inside `sentenceTracks("page-N", [[...], ...])`; never create a separate `*-segments.ts`.
+- Each sentence is an array of timed segments (`{ text, start }`), and its full text is the segment texts joined with spaces.
+
 # Audiobook retell
 
-- Close every audiobook with per-paragraph images with a “Retell the Story” section built with the shared `FlipCards` component. Each card shows one paragraph image on the front and, on the back, one short summary sentence (maximum 14 words, 18 for a card that covers two paragraphs) of what the student should say.
+- Close every audiobook with per-page images with a “Retell the Story” section built with the shared `FlipCards` component. Each card shows one page image on the front and, on the back, one short summary sentence (maximum 14 words, 18 for a card that covers two pages) of what the student should say.
 - The summary is a reminder, not a retelling: one main event per card, present tense, simple A1–A2 English, no dialogue quotes and no secondary details.
 - The retell intro lives once in `app/routes/listening-book.tsx` (`retellIntro`): “Look at each picture and retell that part of the story, then flip the card to check.” Never repeat that text in the audiobook data files; each retell section only declares `id`, `title` and `retell.cards`.
-- When two paragraphs share a single image (for example `paragraph-8-9.avif`), create one card for that image with a summary covering both paragraphs; never repeat the same image on two cards.
+- When two pages share a single image (for example `page-8-9.avif`), create one card for that image with a summary covering both pages; never repeat the same image on two cards.
 - The retell section is a speaking exercise: it has no narration audio, so do not expect a player above the cards.
 
 - Use Tailwind's spacing scale for dimensions and spacing instead of arbitrary pixel values. For example, use `min-h-17` for `68px` and `w-15` for `60px` at the default root font size. When the scale cannot express the intended value, use an equivalent relative unit such as `rem`.
