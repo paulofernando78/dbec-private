@@ -8935,6 +8935,61 @@
           }
         ],
         "seeAlso": ["toothbrush", "tooth", "brush"]
+      },
+      {
+        "word": "thermometer",
+        "phonetics": "/θəˈmɒm.ɪ.tər/ (UK), /θɚˈmɑː.mə.t̬ɚ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "an instrument used for measuring temperature, especially body temperature",
+        "ptDefinition": "termômetro; instrumento usado para medir a temperatura, especialmente a do corpo",
+        "examples": [
+          {
+            "enExample": "She used a thermometer to check if she had a fever.",
+            "ptExample": "Ela usou um termômetro para verificar se estava com febre."
+          },
+          {
+            "enExample": "The nurse put a thermometer under his tongue.",
+            "ptExample": "A enfermeira colocou um termômetro embaixo da língua dele."
+          }
+        ],
+        "seeAlso": ["fever", "temperature", "doctor", "nurse"]
+      },
+      {
+        "word": "toothache",
+        "phonetics": "/ˈtuːθ.eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pain in a tooth or the area around it",
+        "ptDefinition": "dor de dente; dor em um dente ou na região ao redor dele",
+        "examples": [
+          {
+            "enExample": "He has a toothache and needs to see a dentist.",
+            "ptExample": "Ele está com dor de dente e precisa ir ao dentista."
+          },
+          {
+            "enExample": "Cold water makes my toothache worse.",
+            "ptExample": "Água gelada piora minha dor de dente."
+          }
+        ],
+        "synonyms": ["dental pain"],
+        "seeAlso": ["ache", "tooth", "dentist", "pain"]
+      },
+      {
+        "word": "tonsillitis",
+        "phonetics": "/ˌtɒn.sɪˈlaɪ.tɪs/ (UK), /ˌtɑːn.səˈlaɪ.t̬ɪs/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "an infection of the tonsils, the two small organs at the back of the throat, that causes a sore throat and fever",
+        "ptDefinition": "amigdalite; infecção das amígdalas, dois pequenos órgãos no fundo da garganta, que causa dor de garganta e febre",
+        "examples": [
+          {
+            "enExample": "Tonsillitis makes it painful to swallow.",
+            "ptExample": "A amigdalite faz doer ao engolir."
+          },
+          {
+            "enExample": "The doctor checked her throat and said she had tonsillitis.",
+            "ptExample": "O médico examinou a garganta dela e disse que era amigdalite."
+          }
+        ],
+        "seeAlso": ["sore throat", "throat", "infection", "fever", "antibiotic"]
       }
     ]
   },

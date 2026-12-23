@@ -5289,6 +5289,119 @@
             "ptNote": "Informal e comum em conversas do dia a dia. Normalmente descreve um problema embaraçoso ou inconveniente, e não necessariamente um desastre."
           }
         ]
+      },
+      {
+        "word": "immunity",
+        "phonetics": "/ɪˈmjuː.nə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ability of the body to protect itself against a particular disease",
+        "ptDefinition": "imunidade; capacidade do corpo de se proteger contra uma determinada doença",
+        "examples": [
+          {
+            "enExample": "Vaccination gives the body immunity against the virus.",
+            "ptExample": "A vacinação dá ao corpo imunidade contra o vírus."
+          },
+          {
+            "enExample": "She has immunity to chickenpox because she had it as a child.",
+            "ptExample": "Ela tem imunidade à catapora porque teve a doença quando era criança."
+          }
+        ],
+        "synonyms": ["protection", "resistance"],
+        "seeAlso": ["immune", "vaccine", "vaccination", "infection"]
+      },
+      {
+        "word": "indigestion",
+        "phonetics": "/ˌɪn.daɪˈdʒes.tʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "pain or discomfort in the stomach after eating, often with a heavy or full feeling",
+        "ptDefinition": "indigestão; dor ou desconforto no estômago depois de comer, geralmente com sensação de peso ou empachamento",
+        "examples": [
+          {
+            "enExample": "Eating too quickly can cause indigestion.",
+            "ptExample": "Comer rápido demais pode causar indigestão."
+          },
+          {
+            "enExample": "He had indigestion after the heavy meal.",
+            "ptExample": "Ele teve indigestão depois da refeição pesada."
+          }
+        ],
+        "synonyms": ["dyspepsia", "upset stomach"],
+        "seeAlso": ["heartburn", "stomachache", "nausea"]
+      },
+      {
+        "word": "inhaler",
+        "phonetics": "/ɪnˈheɪ.lər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small device that delivers medicine into the lungs when you breathe in",
+        "ptDefinition": "inalador; pequeno aparelho que leva remédio aos pulmões quando você inspira",
+        "examples": [
+          {
+            "enExample": "She always carries her inhaler in her bag.",
+            "ptExample": "Ela sempre leva o inalador na bolsa."
+          },
+          {
+            "enExample": "Use the inhaler when you start to cough.",
+            "ptExample": "Use o inalador quando começar a tossir."
+          }
+        ],
+        "seeAlso": ["asthma", "medicine", "prescription"]
+      },
+      {
+        "word": "insomnia",
+        "phonetics": "/ɪnˈsɒm.ni.ə/ (UK), /ɪnˈsɑːm.ni.ə/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "the condition of being unable to sleep, usually for a long time",
+        "ptDefinition": "insônia; condição de não conseguir dormir, geralmente por um longo período",
+        "examples": [
+          {
+            "enExample": "Stress can cause insomnia.",
+            "ptExample": "O estresse pode causar insônia."
+          },
+          {
+            "enExample": "He has suffered from insomnia for months.",
+            "ptExample": "Ele sofre de insônia há meses."
+          }
+        ],
+        "synonyms": ["sleeplessness"],
+        "seeAlso": ["fatigue", "sleepy", "symptom"]
+      },
+      {
+        "word": "itch",
+        "phonetics": "/ɪtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an uncomfortable feeling on the skin that makes you want to scratch it",
+        "ptDefinition": "coceira; sensação incômoda na pele que dá vontade de coçar",
+        "examples": [
+          {
+            "enExample": "I have an itch on my arm.",
+            "ptExample": "Estou com uma coceira no braço."
+          },
+          {
+            "enExample": "This cream stops the itch from insect bites.",
+            "ptExample": "Este creme alivia a coceira de picadas de inseto."
+          }
+        ],
+        "synonyms": ["itchiness", "tingle"],
+        "seeAlso": ["rash", "allergy", "scratch"]
+      },
+      {
+        "word": "itch",
+        "phonetics": "/ɪtʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have an uncomfortable feeling on the skin that makes you want to scratch",
+        "ptDefinition": "coçar; sentir uma sensação incômoda na pele que dá vontade de coçar",
+        "examples": [
+          {
+            "enExample": "My mosquito bite itches a lot.",
+            "ptExample": "Minha picada de mosquito coça muito."
+          },
+          {
+            "enExample": "The wool sweater makes my neck itch.",
+            "ptExample": "O suéter de lã faz meu pescoço coçar."
+          }
+        ],
+        "synonyms": ["tingle", "prickle"],
+        "seeAlso": ["scratch", "rash", "sneeze"]
       }
     ]
   },

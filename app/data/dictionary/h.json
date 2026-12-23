@@ -5569,7 +5569,63 @@
               "alt": "A tired person resting in bed with a headache and a glass of water after drinking alcohol."
             }
           ]
-        }
+        },
+      {
+        "word": "heart attack",
+        "phonetics": "/ˈhɑːrt əˌtæk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden serious condition in which the blood supply to the heart stops and causes chest pain",
+        "ptDefinition": "ataque cardíaco; condição súbita e grave em que o fluxo sanguíneo para o coração para e causa dor no peito",
+        "examples": [
+          {
+            "enExample": "He called an ambulance because he thought he was having a heart attack.",
+            "ptExample": "Ele chamou uma ambulância porque achou que estava tendo um ataque cardíaco."
+          },
+          {
+            "enExample": "Chest pain can be a sign of a heart attack.",
+            "ptExample": "Dor no peito pode ser sinal de ataque cardíaco."
+          }
+        ],
+        "synonyms": ["myocardial infarction"],
+        "seeAlso": ["ambulance", "emergency", "pain", "hospital"]
+      },
+      {
+        "word": "heartburn",
+        "phonetics": "/ˈhɑːrt.bɜːrn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a burning feeling in the chest caused by stomach acid coming up",
+        "ptDefinition": "azia; sensação de queimação no peito causada pela subida do ácido do estômago",
+        "examples": [
+          {
+            "enExample": "Spicy food gives me heartburn.",
+            "ptExample": "Comida apimentada me dá azia."
+          },
+          {
+            "enExample": "He took an antacid for his heartburn.",
+            "ptExample": "Ele tomou um antiácido para a azia."
+          }
+        ],
+        "synonyms": ["acid reflux"],
+        "seeAlso": ["indigestion", "stomachache", "medicine"]
+      },
+      {
+        "word": "hepatitis",
+        "phonetics": "/ˌhep.əˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a disease that causes inflammation of the liver",
+        "ptDefinition": "hepatite; doença que causa inflamação no fígado",
+        "examples": [
+          {
+            "enExample": "Hepatitis can be caused by viruses, alcohol, or certain drugs.",
+            "ptExample": "A hepatite pode ser causada por vírus, álcool ou certos medicamentos."
+          },
+          {
+            "enExample": "There are vaccines for some types of hepatitis.",
+            "ptExample": "Existem vacinas para alguns tipos de hepatite."
+          }
+        ],
+        "seeAlso": ["disease", "infection", "vaccine"]
+      }
     ]
   },
   {

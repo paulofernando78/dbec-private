@@ -9655,6 +9655,92 @@
             "ptNote": "Dash também é um substantivo: uma pitada, uma corrida rápida ou o travessão (—)."
           }
         ]
+      },
+      {
+        "word": "dengue",
+        "phonetics": "/ˈdeŋ.ɡi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tropical illness spread by mosquitoes that causes a high fever, headache, and severe body pain",
+        "ptDefinition": "dengue; doença tropical transmitida por mosquitos que causa febre alta, dor de cabeça e fortes dores no corpo",
+        "examples": [
+          {
+            "enExample": "Dengue is common during the rainy season in Brazil.",
+            "ptExample": "A dengue é comum no período de chuvas no Brasil."
+          },
+          {
+            "enExample": "He had dengue and needed to rest for a week.",
+            "ptExample": "Ele teve dengue e precisou descansar por uma semana."
+          }
+        ],
+        "seeAlso": ["malaria", "fever", "mosquito"]
+      },
+      {
+        "word": "diabetes",
+        "phonetics": "/ˌdaɪ.əˈbiː.tiːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious condition in which the body cannot control the level of sugar in the blood",
+        "ptDefinition": "diabetes; condição grave em que o corpo não consegue controlar o nível de açúcar no sangue",
+        "examples": [
+          {
+            "enExample": "People with diabetes need to watch what they eat.",
+            "ptExample": "Pessoas com diabetes precisam ficar atentas ao que comem."
+          },
+          {
+            "enExample": "He takes medicine every day for his diabetes.",
+            "ptExample": "Ele toma remédio todos os dias para controlar o diabetes."
+          }
+        ],
+        "seeAlso": ["disease", "illness", "medicine"],
+        "notes": [
+          {
+            "enNote": "Diabetes is usually uncountable: “He has diabetes”, not “a diabetes”.",
+            "ptNote": "Diabetes geralmente é incontável: “He has diabetes”, e não “a diabetes”."
+          }
+        ]
+      },
+      {
+        "word": "diarrhea",
+        "phonetics": "/ˌdaɪ.əˈriː.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a condition in which you pass liquid waste from your body very often",
+        "ptDefinition": "diarreia; condição em que se evacuam fezes líquidas com muita frequência",
+        "examples": [
+          {
+            "enExample": "He had diarrhea after eating bad seafood.",
+            "ptExample": "Ele teve diarreia depois de comer frutos do mar estragados."
+          },
+          {
+            "enExample": "Drink plenty of water if you have diarrhea.",
+            "ptExample": "Beba bastante água se estiver com diarreia."
+          }
+        ],
+        "synonyms": ["loose stools"],
+        "seeAlso": ["stomachache", "nausea", "vomit", "food poisoning"],
+        "notes": [
+          {
+            "enNote": "UK spelling is “diarrhoea” and US spelling is “diarrhea”.",
+            "ptNote": "A grafia britânica é “diarrhoea” e a americana é “diarrhea”."
+          }
+        ]
+      },
+      {
+        "word": "dizziness",
+        "phonetics": "/ˈdɪz.i.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the feeling that everything around you is spinning or that you are about to fall",
+        "ptDefinition": "tontura; sensação de que tudo ao redor está girando ou de que você vai cair",
+        "examples": [
+          {
+            "enExample": "Dizziness can be a side effect of some medicines.",
+            "ptExample": "Tontura pode ser um efeito colateral de alguns remédios."
+          },
+          {
+            "enExample": "She felt dizziness after standing up too quickly.",
+            "ptExample": "Ela sentiu tontura depois de se levantar rápido demais."
+          }
+        ],
+        "synonyms": ["light-headedness", "vertigo"],
+        "seeAlso": ["faint", "nausea", "symptom"]
       }
     ]
   },

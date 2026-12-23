@@ -38,7 +38,7 @@ export function EverydayStepAudio({
 }: EverydayStepAudioProps) {
   return (
     <div className="flex w-full flex-col gap-2">
-      {(["fast", "slow"] as const).map((speed) => {
+      {(["slow", "fast"] as const).map((speed) => {
         const isSlow = speed === "slow";
         const Icon = isSlow ? Turtle : Rabbit;
         return (
@@ -51,8 +51,7 @@ export function EverydayStepAudio({
             </span>
             <Audio
               asButton
-              // O botão lento toca o MP3 gravado em `slow/`; só quando ele não
-              // existe o player cai na voz do navegador, e aí fala a 0,75×.
+              // O botão lento toca o MP3 gravado em `slow/`; só quando ele não existe o player cai na voz do navegador, e aí fala a 0,75×.
               src={everydayStepAudioUrl(folder, index, speed)}
               fallbackText={sentence}
               speechLang="en-US"

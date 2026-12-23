@@ -6934,7 +6934,80 @@
               "alt": "A diagram of cellular metabolism showing catabolism, anabolism, and the citric acid cycle around a mitochondrion."
             }
           ]
-        }
+        },
+      {
+        "word": "malaria",
+        "phonetics": "/məˈleə.ri.ə/ (UK), /məˈler.i.ə/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious tropical disease spread by mosquitoes that causes fever and chills",
+        "ptDefinition": "malária; doença tropical grave transmitida por mosquitos que causa febre e calafrios",
+        "examples": [
+          {
+            "enExample": "Malaria is common in some tropical regions.",
+            "ptExample": "A malária é comum em algumas regiões tropicais."
+          },
+          {
+            "enExample": "Travelers should take medicine to prevent malaria.",
+            "ptExample": "Viajantes devem tomar remédio para prevenir a malária."
+          }
+        ],
+        "seeAlso": ["dengue", "fever", "mosquito"]
+      },
+      {
+        "word": "measles",
+        "phonetics": "/ˈmiː.zəlz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infectious disease caused by a virus that gives you a fever and red spots on the skin",
+        "ptDefinition": "sarampo; doença infecciosa grave causada por vírus que causa febre e manchas vermelhas na pele",
+        "examples": [
+          {
+            "enExample": "Measles spreads very quickly among children who are not vaccinated.",
+            "ptExample": "O sarampo se espalha muito rápido entre crianças não vacinadas."
+          },
+          {
+            "enExample": "The doctor recognized the red rash as measles.",
+            "ptExample": "O médico reconheceu a erupção vermelha como sarampo."
+          }
+        ],
+        "seeAlso": ["chickenpox", "vaccine", "rash", "fever"]
+      },
+      {
+        "word": "migraine",
+        "phonetics": "/ˈmaɪ.ɡreɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very bad headache that often comes with nausea and sensitivity to light",
+        "ptDefinition": "enxaqueca; dor de cabeça muito forte que costuma vir com náusea e sensibilidade à luz",
+        "examples": [
+          {
+            "enExample": "She stayed in a dark room because of her migraine.",
+            "ptExample": "Ela ficou em um quarto escuro por causa da enxaqueca."
+          },
+          {
+            "enExample": "Bright lights make his migraines worse.",
+            "ptExample": "Luzes fortes pioram as enxaquecas dele."
+          }
+        ],
+        "synonyms": ["severe headache"],
+        "seeAlso": ["headache", "nausea", "pain"]
+      },
+      {
+        "word": "mumps",
+        "phonetics": "/mʌmps/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an infectious disease, especially in children, that causes painful swelling in the neck and face",
+        "ptDefinition": "caxumba; doença infecciosa, especialmente em crianças, que causa inchaço doloroso no pescoço e no rosto",
+        "examples": [
+          {
+            "enExample": "Mumps can make the sides of the face swell up.",
+            "ptExample": "A caxumba pode fazer as laterais do rosto inchar."
+          },
+          {
+            "enExample": "There is a vaccine that protects against mumps.",
+            "ptExample": "Existe uma vacina que protege contra a caxumba."
+          }
+        ],
+        "seeAlso": ["measles", "chickenpox", "vaccine", "swelling"]
+      }
     ]
   },
   {

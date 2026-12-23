@@ -5089,6 +5089,25 @@
           "broadcast live",
           "stream live"
         ]
+      },
+      {
+        "word": "lozenge",
+        "phonetics": "/ˈlɒz.ɪndʒ/ (UK), /ˈlɑː.zɪndʒ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small sweet piece of medicine that you suck slowly to soothe a sore throat or cough",
+        "ptDefinition": "pastilha; pequeno remédio adocicado que se chupa para aliviar dor de garganta ou tosse",
+        "examples": [
+          {
+            "enExample": "She sucked a lozenge to help her sore throat.",
+            "ptExample": "Ela chupou uma pastilha para ajudar na dor de garganta."
+          },
+          {
+            "enExample": "You can buy cough lozenges at the pharmacy.",
+            "ptExample": "Você pode comprar pastilhas para tosse na farmácia."
+          }
+        ],
+        "synonyms": ["cough drop", "pastille"],
+        "seeAlso": ["sore throat", "cough", "throat", "medicine"]
       }
     ]
   },

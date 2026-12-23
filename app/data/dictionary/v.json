@@ -1925,7 +1925,70 @@
               "alt": "A kidney beside a water-drop symbol to show how vasopressin reduces urine output."
             }
           ]
-        }
+        },
+      {
+        "word": "vaccination",
+        "phonetics": "/ˌvæk.səˈneɪ.ʃən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the act of giving someone a vaccine to protect them against a disease",
+        "ptDefinition": "vacinação; ato de aplicar uma vacina em alguém para protegê-lo contra uma doença",
+        "examples": [
+          {
+            "enExample": "Vaccination protects children from serious diseases.",
+            "ptExample": "A vacinação protege crianças de doenças graves."
+          },
+          {
+            "enExample": "The vaccination only takes a few minutes.",
+            "ptExample": "A vacinação leva apenas alguns minutos."
+          }
+        ],
+        "synonyms": ["immunization", "vaccine"],
+        "seeAlso": ["vaccine", "immunity", "measles", "disease"]
+      },
+      {
+        "word": "vaccine",
+        "phonetics": "/ˈvæk.siːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a substance put into the body to make it produce protection against a particular disease",
+        "ptDefinition": "vacina; substância introduzida no corpo para fazer com que ele produza proteção contra uma determinada doença",
+        "examples": [
+          {
+            "enExample": "Scientists developed a new vaccine against the virus.",
+            "ptExample": "Cientistas desenvolveram uma nova vacina contra o vírus."
+          },
+          {
+            "enExample": "The flu vaccine is recommended every year.",
+            "ptExample": "A vacina contra a gripe é recomendada todos os anos."
+          }
+        ],
+        "synonyms": ["immunization", "inoculation"],
+        "seeAlso": ["vaccination", "immunity", "virus", "flu"]
+      },
+      {
+        "word": "vomit",
+        "phonetics": "/ˈvɒm.ɪt/ (UK), /ˈvɑː.mɪt/ (US)",
+        "partOfSpeech": "verb",
+        "enDefinition": "to bring food and liquid up from your stomach and out through your mouth",
+        "ptDefinition": "vomitar; expelir pela boca o alimento e o líquido do estômago",
+        "examples": [
+          {
+            "enExample": "He felt sick and vomited twice during the night.",
+            "ptExample": "Ele passou mal e vomitou duas vezes durante a noite."
+          },
+          {
+            "enExample": "If you vomit, drink small amounts of water.",
+            "ptExample": "Se você vomitar, beba pequenas quantidades de água."
+          }
+        ],
+        "synonyms": ["throw up", "be sick"],
+        "seeAlso": ["nausea", "stomachache", "diarrhea", "food poisoning"],
+        "notes": [
+          {
+            "enNote": "“Vomit” is more formal than “throw up” or British “be sick”.",
+            "ptNote": "“Vomit” é mais formal que “throw up” ou o britânico “be sick”."
+          }
+        ]
+      }
     ]
   },
   {

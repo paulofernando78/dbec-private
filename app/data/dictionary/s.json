@@ -15001,6 +15001,176 @@
         ],
         "synonyms": ["piece", "fragment", "waste"],
         "seeAlso": ["paper", "waste", "metal"]
+      },
+      {
+        "word": "sinusitis",
+        "phonetics": "/ˌsaɪ.nəˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the sinuses that causes a blocked nose, headache, and pain around the eyes",
+        "ptDefinition": "sinusite; inflamação dos seios nasais que causa nariz entupido, dor de cabeça e dor ao redor dos olhos",
+        "examples": [
+          {
+            "enExample": "She gets sinusitis every winter.",
+            "ptExample": "Ela tem sinusite todo inverno."
+          },
+          {
+            "enExample": "Sinusitis often follows a cold.",
+            "ptExample": "A sinusite costuma aparecer depois de um resfriado."
+          }
+        ],
+        "seeAlso": ["headache", "cold", "infection", "allergy"]
+      },
+      {
+        "word": "sneeze",
+        "phonetics": "/sniːz/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to suddenly blow air out of your nose and mouth because of an irritation in your nose",
+        "ptDefinition": "espirrar; expelir ar súbita e involuntariamente pelo nariz e pela boca por causa de uma irritação no nariz",
+        "examples": [
+          {
+            "enExample": "She sneezes a lot when the pollen is high.",
+            "ptExample": "Ela espirra muito quando há muito pólen no ar."
+          },
+          {
+            "enExample": "Cover your mouth when you sneeze.",
+            "ptExample": "Cubra a boca quando espirrar."
+          }
+        ],
+        "synonyms": ["sniffle"],
+        "seeAlso": ["cough", "cold", "allergy", "flu"]
+      },
+      {
+        "word": "sore throat",
+        "phonetics": "/ˌsɔːr ˈθroʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a painful or scratchy feeling in the throat, often caused by a cold or infection",
+        "ptDefinition": "dor de garganta; sensação dolorosa ou de arranhão na garganta, geralmente causada por um resfriado ou infecção",
+        "examples": [
+          {
+            "enExample": "I have a sore throat and a slight fever.",
+            "ptExample": "Estou com dor de garganta e uma febre leve."
+          },
+          {
+            "enExample": "Warm tea with honey is good for a sore throat.",
+            "ptExample": "Chá quente com mel é bom para dor de garganta."
+          }
+        ],
+        "synonyms": ["throat pain", "pharyngitis"],
+        "seeAlso": ["throat", "cold", "flu", "lozenge", "cough"],
+        "notes": [
+          {
+            "enNote": "Say “I have a sore throat”, not “I have a pain throat”.",
+            "ptNote": "Diga “I have a sore throat”, e não “I have a pain throat”."
+          }
+        ]
+      },
+      {
+        "word": "sprain",
+        "phonetics": "/spreɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an injury to a joint caused by twisting it suddenly, making it painful and swollen",
+        "ptDefinition": "torção; lesão em uma articulação causada por um movimento brusco, que a deixa dolorida e inchada",
+        "examples": [
+          {
+            "enExample": "She missed the game because of an ankle sprain.",
+            "ptExample": "Ela perdeu o jogo por causa de uma torção no tornozelo."
+          },
+          {
+            "enExample": "Put ice on a sprain to reduce the swelling.",
+            "ptExample": "Coloque gelo em uma torção para reduzir o inchaço."
+          }
+        ],
+        "synonyms": ["twist", "strain"],
+        "seeAlso": ["fracture", "injury", "swelling", "cramp"]
+      },
+      {
+        "word": "stomachache",
+        "phonetics": "/ˈstʌm.ək.eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pain in the stomach or the area around it",
+        "ptDefinition": "dor de barriga; dor de estômago; dor no estômago ou na região abdominal",
+        "examples": [
+          {
+            "enExample": "I got a stomachache after eating too much cake.",
+            "ptExample": "Fiquei com dor de barriga depois de comer bolo demais."
+          },
+          {
+            "enExample": "She stayed home with a stomachache.",
+            "ptExample": "Ela ficou em casa com dor de barriga."
+          }
+        ],
+        "synonyms": ["stomach pain", "tummy ache"],
+        "seeAlso": ["ache", "indigestion", "nausea", "diarrhea"],
+        "notes": [
+          {
+            "enNote": "“Stomachache” is one word in American English; British English also uses “stomach ache”.",
+            "ptNote": "“Stomachache” é uma palavra só no inglês americano; o inglês britânico também usa “stomach ache”."
+          }
+        ]
+      },
+      {
+        "word": "sunburn",
+        "phonetics": "/ˈsʌn.bɜːrn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "red, painful skin caused by spending too long in strong sunlight",
+        "ptDefinition": "queimadura de sol; pele vermelha e dolorida causada por ficar tempo demais no sol forte",
+        "examples": [
+          {
+            "enExample": "He got a bad sunburn at the beach.",
+            "ptExample": "Ele ficou com uma queimadura de sol forte na praia."
+          },
+          {
+            "enExample": "Aloe vera helps soothe sunburn.",
+            "ptExample": "A babosa ajuda a acalmar queimaduras de sol."
+          }
+        ],
+        "synonyms": ["burn", "redness"],
+        "seeAlso": ["burn", "blister", "heat"]
+      },
+      {
+        "word": "syrup",
+        "phonetics": "/ˈsɪr.əp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick sweet liquid, often taken as medicine for a cough or cold; also a thick sweet liquid eaten with food",
+        "ptDefinition": "xarope; líquido espesso e doce, geralmente usado como remédio para tosse ou resfriado; também líquido espesso e doce usado como alimento",
+        "examples": [
+          {
+            "enExample": "The pharmacist gave him cough syrup for his cold.",
+            "ptExample": "O farmacêutico deu a ele xarope para tosse por causa do resfriado."
+          },
+          {
+            "enExample": "Take one spoon of syrup every four hours.",
+            "ptExample": "Tome uma colher de xarope a cada quatro horas."
+          }
+        ],
+        "synonyms": ["medicine", "sweet liquid"],
+        "seeAlso": ["cough", "medicine", "pharmacy", "lozenge"]
+      },
+      {
+        "word": "swindler",
+        "phonetics": "/ˈswɪn.dlər/ (UK), /ˈswɪn.dlɚ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who uses dishonest methods to take money or property from other people",
+        "ptDefinition": "golpista; estelionatário; pessoa que usa métodos desonestos para tomar dinheiro ou bens de outras pessoas",
+        "examples": [
+          {
+            "enExample": "The swindler convinced elderly people to invest their savings in a fake company.",
+            "ptExample": "O golpista convenceu pessoas idosas a investir suas economias em uma empresa falsa."
+          },
+          {
+            "enExample": "Police arrested a well-known swindler at the airport.",
+            "ptExample": "A polícia prendeu um golpista conhecido no aeroporto."
+          }
+        ],
+        "synonyms": ["fraudster", "con artist", "cheat", "scammer"],
+        "antonyms": ["honest person"],
+        "seeAlso": ["swindle", "scam", "fraud", "deceive", "cheat"],
+        "notes": [
+          {
+            "enNote": "A swindler uses lies or tricks to get money; the action is called a swindle.",
+            "ptNote": "Um swindler usa mentiras ou truques para obter dinheiro; a ação é chamada de swindle (golpe)."
+          }
+        ]
       }
     ]
   },

@@ -17982,6 +17982,146 @@
           }
         ],
         "seeAlso": ["hair", "brush"]
+      },
+      {
+        "word": "capsule",
+        "phonetics": "/ˈkæp.sjuːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small tube of soft material filled with medicine that you swallow whole",
+        "ptDefinition": "cápsula; pequeno invólucro de material macio com remédio que se engole inteiro",
+        "examples": [
+          {
+            "enExample": "Take two capsules with water after dinner.",
+            "ptExample": "Tome duas cápsulas com água depois do jantar."
+          },
+          {
+            "enExample": "The medicine comes in a blue capsule.",
+            "ptExample": "O remédio vem em uma cápsula azul."
+          }
+        ],
+        "synonyms": ["pill", "tablet"],
+        "seeAlso": ["pill", "medicine", "tablet", "dose"]
+      },
+      {
+        "word": "checkup",
+        "phonetics": "/ˈtʃek.ʌp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a general medical examination to check that you are healthy",
+        "ptDefinition": "exame de rotina; consulta médica geral para verificar se você está saudável",
+        "examples": [
+          {
+            "enExample": "I go to the dentist for a checkup every six months.",
+            "ptExample": "Vou ao dentista para um exame de rotina a cada seis meses."
+          },
+          {
+            "enExample": "Her annual checkup showed that everything was normal.",
+            "ptExample": "O exame de rotina anual dela mostrou que estava tudo normal."
+          }
+        ],
+        "synonyms": ["medical examination", "health check"],
+        "seeAlso": ["doctor", "appointment", "hospital"]
+      },
+      {
+        "word": "chickenpox",
+        "phonetics": "/ˈtʃɪk.ɪn.pɒks/ (UK), /ˈtʃɪk.ɪn.pɑːks/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a common illness, especially in children, that causes a fever and many small red spots on the skin",
+        "ptDefinition": "catapora; doença comum, especialmente em crianças, que causa febre e muitas manchinhas vermelhas na pele",
+        "examples": [
+          {
+            "enExample": "My little brother got chickenpox at school.",
+            "ptExample": "Meu irmãozinho pegou catapora na escola."
+          },
+          {
+            "enExample": "Chickenpox is very contagious.",
+            "ptExample": "A catapora é muito contagiosa."
+          }
+        ],
+        "synonyms": ["varicella"],
+        "seeAlso": ["measles", "rash", "fever", "contagious"]
+      },
+      {
+        "word": "contagious",
+        "phonetics": "/kənˈteɪ.dʒəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "spread from one person to another by contact or in the air",
+        "ptDefinition": "contagioso; que se transmite de uma pessoa para outra por contato ou pelo ar",
+        "examples": [
+          {
+            "enExample": "The flu is contagious, so stay home if you feel sick.",
+            "ptExample": "A gripe é contagiosa, então fique em casa se estiver se sentindo doente."
+          },
+          {
+            "enExample": "Is this infection contagious?",
+            "ptExample": "Essa infecção é contagiosa?"
+          }
+        ],
+        "synonyms": ["infectious", "catching"],
+        "antonyms": ["non-contagious"],
+        "seeAlso": ["infection", "infectious", "illness"]
+      },
+      {
+        "word": "cramp",
+        "phonetics": "/kræmp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sudden, strong pain in a muscle that makes it difficult to move",
+        "ptDefinition": "cãibra; dor súbita e forte em um músculo que dificulta o movimento",
+        "examples": [
+          {
+            "enExample": "She got a cramp in her leg while swimming.",
+            "ptExample": "Ela teve uma cãibra na perna enquanto nadava."
+          },
+          {
+            "enExample": "Stretching helps prevent muscle cramps.",
+            "ptExample": "Alongar ajuda a prevenir cãibras musculares."
+          }
+        ],
+        "synonyms": ["muscle spasm", "stitch"],
+        "seeAlso": ["pain", "sprain", "stomachache"]
+      },
+      {
+        "word": "cringe",
+        "phonetics": "/krɪndʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to feel very embarrassed or uncomfortable about something awkward; to move back slightly because you are afraid or in pain",
+        "ptDefinition": "sentir vergonha alheia ou constrangimento por algo desajeitado; encolher-se ou recuar um pouco por medo ou dor",
+        "examples": [
+          {
+            "enExample": "I cringe every time I watch that old video of myself singing.",
+            "ptExample": "Eu sinto vergonha alheia toda vez que assisto àquele vídeo antigo de mim cantando."
+          },
+          {
+            "enExample": "He cringed when the doctor touched the sore spot.",
+            "ptExample": "Ele se encolheu quando o médico tocou o local dolorido."
+          }
+        ],
+        "synonyms": ["flinch", "shrink", "wince"],
+        "seeAlso": ["awkward", "embarrassed", "embarrassing", "flinch"],
+        "notes": [
+          {
+            "enNote": "In modern informal English, “cringe” is very often used about feeling embarrassed for someone else, for example “I cringed at his joke.”",
+            "ptNote": "No inglês informal atual, “cringe” é muito usado para falar de vergonha alheia, por exemplo “I cringed at his joke.”"
+          }
+        ]
+      },
+      {
+        "word": "cringe",
+        "phonetics": "/krɪndʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling of embarrassment or discomfort caused by something awkward",
+        "ptDefinition": "vergonha alheia; sensação forte de constrangimento ou desconforto causada por algo desajeitado",
+        "examples": [
+          {
+            "enExample": "The whole video is pure cringe.",
+            "ptExample": "O vídeo inteiro é pura vergonha alheia."
+          },
+          {
+            "enExample": "His speech made me feel embarrassed and gave me a serious case of the cringe.",
+            "ptExample": "O discurso dele me deixou sem graça e me deu uma forte vergonha alheia."
+          }
+        ],
+        "synonyms": ["embarrassment", "awkwardness"],
+        "seeAlso": ["cringe", "awkward", "embarrassment"]
       }
     ]
   },

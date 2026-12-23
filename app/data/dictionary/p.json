@@ -11090,6 +11090,125 @@
           }
         ],
         "seeAlso": ["glass", "window"]
+      },
+      {
+        "word": "painkiller",
+        "phonetics": "/ˈpeɪnˌkɪl.ər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medicine that reduces or stops pain",
+        "ptDefinition": "analgésico; remédio que reduz ou elimina a dor",
+        "examples": [
+          {
+            "enExample": "She took a painkiller for her headache.",
+            "ptExample": "Ela tomou um analgésico para a dor de cabeça."
+          },
+          {
+            "enExample": "You should not take painkillers on an empty stomach.",
+            "ptExample": "Você não deve tomar analgésicos de estômago vazio."
+          }
+        ],
+        "synonyms": ["pain reliever", "analgesic"],
+        "seeAlso": ["pill", "medicine", "headache", "pain"]
+      },
+      {
+        "word": "pandemic",
+        "phonetics": "/pænˈdem.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a disease that spreads across many countries or the whole world",
+        "ptDefinition": "pandemia; doença que se espalha por muitos países ou pelo mundo inteiro",
+        "examples": [
+          {
+            "enExample": "The pandemic changed the way people worked and traveled.",
+            "ptExample": "A pandemia mudou a forma como as pessoas trabalhavam e viajavam."
+          },
+          {
+            "enExample": "Scientists worked together to control the pandemic.",
+            "ptExample": "Cientistas trabalharam juntos para controlar a pandemia."
+          }
+        ],
+        "synonyms": ["global outbreak"],
+        "seeAlso": ["epidemic", "outbreak", "disease", "vaccine"]
+      },
+      {
+        "word": "pharmacy",
+        "phonetics": "/ˈfɑːr.mə.si/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a shop or place where medicines are prepared and sold",
+        "ptDefinition": "farmácia; loja ou lugar onde remédios são preparados e vendidos",
+        "examples": [
+          {
+            "enExample": "The pharmacy is open until ten tonight.",
+            "ptExample": "A farmácia fica aberta até as dez hoje à noite."
+          },
+          {
+            "enExample": "You can collect your prescription at the pharmacy.",
+            "ptExample": "Você pode retirar sua receita na farmácia."
+          }
+        ],
+        "synonyms": ["chemist", "drugstore"],
+        "seeAlso": ["medicine", "prescription", "pill", "chemist"]
+      },
+      {
+        "word": "plague",
+        "phonetics": "/pleɪɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infectious disease that spreads quickly and kills many people",
+        "ptDefinition": "peste; doença infecciosa grave que se espalha rapidamente e mata muitas pessoas",
+        "examples": [
+          {
+            "enExample": "The plague killed millions of people in the Middle Ages.",
+            "ptExample": "A peste matou milhões de pessoas na Idade Média."
+          },
+          {
+            "enExample": "Doctors in the past did not know how the plague spread.",
+            "ptExample": "Os médicos do passado não sabiam como a peste se espalhava."
+          }
+        ],
+        "synonyms": ["pestilence", "epidemic"],
+        "seeAlso": ["epidemic", "pandemic", "disease", "infection"]
+      },
+      {
+        "word": "plaster",
+        "phonetics": "/ˈplɑː.stər/ (UK), /ˈplæs.t̬ɚ/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small piece of sticky material used to cover and protect a cut on the skin",
+        "ptDefinition": "band-aid; curativo adesivo; pequeno pedaço de material adesivo usado para cobrir e proteger um corte na pele",
+        "examples": [
+          {
+            "enExample": "He put a plaster on the cut on his finger.",
+            "ptExample": "Ele colocou um curativo adesivo no corte do dedo."
+          },
+          {
+            "enExample": "I need a plaster because my knee is bleeding.",
+            "ptExample": "Preciso de um band-aid porque meu joelho está sangrando."
+          }
+        ],
+        "synonyms": ["band-aid", "adhesive bandage"],
+        "seeAlso": ["bandage", "wound", "cut", "bleed"],
+        "notes": [
+          {
+            "enNote": "In British English “plaster” means a band-aid; in American English “plaster” usually means a wall material.",
+            "ptNote": "No inglês britânico, “plaster” significa band-aid; no inglês americano, “plaster” geralmente significa massa de parede."
+          }
+        ]
+      },
+      {
+        "word": "pneumonia",
+        "phonetics": "/njuːˈməʊ.ni.ə/ (UK), /nuːˈmoʊ.ni.ə/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infection of the lungs that makes breathing difficult and causes fever and coughing",
+        "ptDefinition": "pneumonia; infecção grave nos pulmões que dificulta a respiração e causa febre e tosse",
+        "examples": [
+          {
+            "enExample": "The doctor listened to her chest to check for pneumonia.",
+            "ptExample": "O médico auscultou o peito dela para verificar se havia pneumonia."
+          },
+          {
+            "enExample": "Pneumonia can be very dangerous for older people.",
+            "ptExample": "A pneumonia pode ser muito perigosa para pessoas idosas."
+          }
+        ],
+        "seeAlso": ["bronchitis", "lung", "infection", "cough", "fever"]
       }
     ]
   },

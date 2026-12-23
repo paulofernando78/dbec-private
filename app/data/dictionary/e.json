@@ -6682,7 +6682,26 @@
               "alt": "A man filling a car with fuel at a gas station beside a cornfield."
             }
           ]
-        }
+        },
+      {
+        "word": "earache",
+        "phonetics": "/ˈɪər.eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pain inside the ear, often caused by an infection",
+        "ptDefinition": "dor de ouvido; dor dentro do ouvido, geralmente causada por uma infecção",
+        "examples": [
+          {
+            "enExample": "The child cried all night because of an earache.",
+            "ptExample": "A criança chorou a noite toda por causa de uma dor de ouvido."
+          },
+          {
+            "enExample": "An earache can be a sign of an ear infection.",
+            "ptExample": "Dor de ouvido pode ser sinal de infecção no ouvido."
+          }
+        ],
+        "synonyms": ["ear pain", "otalgia"],
+        "seeAlso": ["ache", "infection", "fever"]
+      }
     ]
   },
   {

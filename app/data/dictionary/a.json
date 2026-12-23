@@ -11054,6 +11054,200 @@
         ],
         "synonyms": ["alarm"],
         "seeAlso": ["clock", "wake", "morning", "sleep"]
+      },
+      {
+        "word": "allergy",
+        "phonetics": "/ˈæl.ər.dʒi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medical condition that makes your body react badly to certain foods, animals, or plants",
+        "ptDefinition": "alergia; condição médica que faz o corpo reagir mal a certos alimentos, animais ou plantas",
+        "examples": [
+          {
+            "enExample": "She has a serious allergy to peanuts.",
+            "ptExample": "Ela tem uma alergia grave a amendoim."
+          },
+          {
+            "enExample": "My allergy to pollen gets worse in spring.",
+            "ptExample": "Minha alergia ao pólen piora na primavera."
+          }
+        ],
+        "synonyms": ["sensitivity", "hypersensitivity"],
+        "seeAlso": ["asthma", "rash", "sneeze"],
+        "notes": [
+          {
+            "enNote": "You say “an allergy to something”, not “an allergy of something”.",
+            "ptNote": "Diz-se “an allergy to something” (alergia a algo), e não “an allergy of something”."
+          }
+        ]
+      },
+      {
+        "word": "asthma",
+        "phonetics": "/ˈæz.mə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a condition that makes it difficult to breathe, often causing coughing and wheezing",
+        "ptDefinition": "asma; condição que dificulta a respiração, frequentemente causando tosse e chiado",
+        "examples": [
+          {
+            "enExample": "He uses an inhaler because he has asthma.",
+            "ptExample": "Ele usa um inalador porque tem asma."
+          },
+          {
+            "enExample": "Cold air can make asthma worse.",
+            "ptExample": "O ar frio pode piorar a asma."
+          }
+        ],
+        "synonyms": ["breathing condition"],
+        "seeAlso": ["allergy", "inhaler", "cough"]
+      },
+      {
+        "word": "appendicitis",
+        "phonetics": "/əˌpen.dɪˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a painful medical condition in which the appendix becomes swollen and infected",
+        "ptDefinition": "apendicite; condição médica dolorosa em que o apêndice fica inchado e infeccionado",
+        "examples": [
+          {
+            "enExample": "He was taken to hospital with appendicitis.",
+            "ptExample": "Ele foi levado ao hospital com apendicite."
+          },
+          {
+            "enExample": "Appendicitis usually requires surgery.",
+            "ptExample": "A apendicite geralmente exige cirurgia."
+          }
+        ],
+        "seeAlso": ["stomachache", "surgery", "infection"]
+      },
+      {
+        "word": "antibiotic",
+        "phonetics": "/ˌæn.ti.baɪˈɒt.ɪk/ (UK), /ˌæn.ti.baɪˈɑː.t̬ɪk/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medicine that kills bacteria or stops them from growing, used to treat infections",
+        "ptDefinition": "antibiótico; remédio que mata bactérias ou impede seu crescimento, usado para tratar infecções",
+        "examples": [
+          {
+            "enExample": "The doctor gave her an antibiotic for the ear infection.",
+            "ptExample": "O médico receitou um antibiótico para a infecção de ouvido."
+          },
+          {
+            "enExample": "You should finish the course of antibiotics.",
+            "ptExample": "Você deve terminar o tratamento com antibióticos."
+          }
+        ],
+        "synonyms": ["antibacterial"],
+        "seeAlso": ["infection", "medicine", "prescription", "pill"],
+        "notes": [
+          {
+            "enNote": "Antibiotics do not treat viruses such as colds or flu.",
+            "ptNote": "Antibióticos não tratam vírus, como os de resfriados ou gripes."
+          }
+        ]
+      },
+      {
+        "word": "ache",
+        "phonetics": "/eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a continuous pain in a part of the body that is not sharp or sudden",
+        "ptDefinition": "dor; dor contínua em uma parte do corpo que não é aguda nem repentina",
+        "examples": [
+          {
+            "enExample": "I have an ache in my lower back.",
+            "ptExample": "Tenho uma dor na parte inferior das costas."
+          },
+          {
+            "enExample": "Warm tea helped the ache in my throat.",
+            "ptExample": "O chá quente ajudou a dor na minha garganta."
+          }
+        ],
+        "synonyms": ["pain", "soreness"],
+        "seeAlso": ["headache", "toothache", "stomachache", "backache"]
+      },
+      {
+        "word": "ache",
+        "phonetics": "/eɪk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to have a continuous pain in a part of the body",
+        "ptDefinition": "doer; sentir uma dor contínua em uma parte do corpo",
+        "examples": [
+          {
+            "enExample": "My legs ache after the long walk.",
+            "ptExample": "Minhas pernas doem depois da longa caminhada."
+          },
+          {
+            "enExample": "His ears ached during the flight.",
+            "ptExample": "Os ouvidos dele doeram durante o voo."
+          }
+        ],
+        "synonyms": ["hurt", "throb"],
+        "seeAlso": ["pain", "sore"]
+      },
+      {
+        "word": "analgesia",
+        "phonetics": "/ˌæn.əlˈdʒiː.zi.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the absence of pain while you are still conscious, often produced by medicine or a medical procedure",
+        "ptDefinition": "analgesia; ausência de dor com a pessoa ainda consciente, geralmente produzida por remédio ou procedimento médico",
+        "examples": [
+          {
+            "enExample": "The doctor used local analgesia before stitching the cut.",
+            "ptExample": "O médico usou analgesia local antes de dar pontos no corte."
+          },
+          {
+            "enExample": "Analgesia focuses on relieving pain without making the patient unconscious.",
+            "ptExample": "A analgesia se concentra em aliviar a dor sem deixar o paciente inconsciente."
+          }
+        ],
+        "synonyms": ["pain relief", "pain control"],
+        "seeAlso": ["analgesic", "anesthesia", "pain", "painkiller"],
+        "notes": [
+          {
+            "enNote": "Analgesia means pain relief; anesthesia means loss of feeling, often with loss of consciousness.",
+            "ptNote": "Analgesia significa alívio da dor; anestesia significa perda de sensibilidade, muitas vezes com perda de consciência."
+          }
+        ]
+      },
+      {
+        "word": "analgesic",
+        "phonetics": "/ˌæn.əlˈdʒiː.zɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a medicine that relieves pain",
+        "ptDefinition": "analgésico; remédio que alivia a dor",
+        "examples": [
+          {
+            "enExample": "The nurse gave him an analgesic for his back pain.",
+            "ptExample": "A enfermeira deu a ele um analgésico para a dor nas costas."
+          },
+          {
+            "enExample": "Some analgesics can be bought without a prescription.",
+            "ptExample": "Alguns analgésicos podem ser comprados sem receita."
+          }
+        ],
+        "synonyms": ["painkiller", "pain reliever"],
+        "seeAlso": ["analgesia", "painkiller", "pain", "medicine"],
+        "notes": [
+          {
+            "enNote": "Analgesic is a more formal or medical word for painkiller.",
+            "ptNote": "Analgesic é uma palavra mais formal ou médica para painkiller."
+          }
+        ]
+      },
+      {
+        "word": "analgesic",
+        "phonetics": "/ˌæn.əlˈdʒiː.zɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "relieving or reducing pain",
+        "ptDefinition": "analgésico; que alivia ou reduz a dor",
+        "examples": [
+          {
+            "enExample": "Ice has an analgesic effect on the swollen ankle.",
+            "ptExample": "O gelo tem efeito analgésico no tornozelo inchado."
+          },
+          {
+            "enExample": "The doctor recommended an analgesic cream for the sore muscles.",
+            "ptExample": "O médico recomendou um creme analgésico para os músculos doloridos."
+          }
+        ],
+        "synonyms": ["pain-relieving", "pain-killing"],
+        "seeAlso": ["analgesia", "pain", "medicine"]
       }
     ]
   },

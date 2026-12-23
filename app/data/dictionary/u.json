@@ -2412,6 +2412,26 @@
             "ptExample": "Foi estranho desfazer a amizade com um colega de trabalho on-line."
           }
         ]
+      },
+      {
+        "word": "unwell",
+        "phonetics": "/ʌnˈwel/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "slightly ill or not feeling healthy",
+        "ptDefinition": "indisposto; ligeiramente doente ou sem se sentir bem de saúde",
+        "examples": [
+          {
+            "enExample": "She stayed home because she felt unwell.",
+            "ptExample": "Ela ficou em casa porque estava se sentindo indisposta."
+          },
+          {
+            "enExample": "He looked unwell after the long journey.",
+            "ptExample": "Ele parecia indisposto depois da longa viagem."
+          }
+        ],
+        "synonyms": ["ill", "sick", "poorly"],
+        "antonyms": ["well", "healthy"],
+        "seeAlso": ["sick", "ill", "health"]
       }
     ]
   },

@@ -43,6 +43,7 @@ export const showerGetReady = [
     },
   },
 ] as const;
+
 /** Taking a Shower / Shaving: a rotina do Eric, um gesto por passo. */
 export const showerSteps = [
   // 01

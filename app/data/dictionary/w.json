@@ -5136,6 +5136,25 @@
             "ptNote": "Um wisp é muito fino e leve, não uma nuvem grossa nem uma grande quantidade."
           }
         ]
+      },
+      {
+        "word": "whooping cough",
+        "phonetics": "/ˈhuː.pɪŋ ˌkɒf/ (UK), /ˈhuː.pɪŋ ˌkɔːf/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infection of the breathing passages that causes violent coughing, especially in children",
+        "ptDefinition": "coqueluche; infecção grave das vias respiratórias que causa tosse violenta, especialmente em crianças",
+        "examples": [
+          {
+            "enExample": "Whooping cough can be prevented by vaccination.",
+            "ptExample": "A coqueluche pode ser prevenida com vacinação."
+          },
+          {
+            "enExample": "The baby had a bad cough and was diagnosed with whooping cough.",
+            "ptExample": "O bebê teve uma tosse forte e foi diagnosticado com coqueluche."
+          }
+        ],
+        "synonyms": ["pertussis"],
+        "seeAlso": ["cough", "vaccine", "vaccination", "chickenpox"]
       }
     ]
   },

@@ -3598,7 +3598,32 @@
               "alt": "A diagram of a synapse showing vesicles releasing neurotransmitters across the synaptic cleft to receptors on a nerve cell."
             }
           ]
-        }
+        },
+      {
+        "word": "nausea",
+        "phonetics": "/ˈnɔː.zi.ə/ (UK), /ˈnɑː.zi.ə/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "the uncomfortable feeling that you are going to vomit",
+        "ptDefinition": "náusea; sensação desagradável de que você vai vomitar",
+        "examples": [
+          {
+            "enExample": "He felt nausea after the long car ride.",
+            "ptExample": "Ele sentiu náusea depois da longa viagem de carro."
+          },
+          {
+            "enExample": "Nausea is a common side effect of the medicine.",
+            "ptExample": "Náusea é um efeito colateral comum do remédio."
+          }
+        ],
+        "synonyms": ["sickness", "queasiness"],
+        "seeAlso": ["vomit", "stomachache", "diarrhea", "symptom"],
+        "notes": [
+          {
+            "enNote": "The adjective is “nauseous” or “nauseated”: “I feel nauseous.”",
+            "ptNote": "O adjetivo é “nauseous” ou “nauseated”: “I feel nauseous.”"
+          }
+        ]
+      }
     ]
   },
   {

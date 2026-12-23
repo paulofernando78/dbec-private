@@ -6212,6 +6212,64 @@
             "ptNote": "Informal e especialmente comum no inglês britânico. Normalmente descreve alguém animado e cheio de energia, sobretudo uma criança."
           }
         ]
+      },
+      {
+        "word": "fatigue",
+        "phonetics": "/fəˈtiːɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a strong feeling of being extremely tired",
+        "ptDefinition": "fadiga; sensação forte de cansaço extremo",
+        "examples": [
+          {
+            "enExample": "Fatigue is a common symptom of dehydration.",
+            "ptExample": "A fadiga é um sintoma comum de desidratação."
+          },
+          {
+            "enExample": "After the long trip, she felt extreme fatigue.",
+            "ptExample": "Depois da longa viagem, ela sentiu fadiga extrema."
+          }
+        ],
+        "synonyms": ["tiredness", "exhaustion"],
+        "antonyms": ["energy"],
+        "seeAlso": ["symptom", "insomnia"]
+      },
+      {
+        "word": "food poisoning",
+        "phonetics": "/ˈfuːd ˌpɔɪ.zən.ɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an illness caused by eating food that contains harmful bacteria",
+        "ptDefinition": "intoxicação alimentar; doença causada por comer comida contaminada por bactérias prejudiciais",
+        "examples": [
+          {
+            "enExample": "He got food poisoning from the fish at the restaurant.",
+            "ptExample": "Ele teve intoxicação alimentar por causa do peixe do restaurante."
+          },
+          {
+            "enExample": "Food poisoning can cause nausea and diarrhea.",
+            "ptExample": "A intoxicação alimentar pode causar náusea e diarreia."
+          }
+        ],
+        "synonyms": ["foodborne illness"],
+        "seeAlso": ["diarrhea", "nausea", "vomit", "stomachache"]
+      },
+      {
+        "word": "fracture",
+        "phonetics": "/ˈfræk.tʃər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a crack or break in a bone",
+        "ptDefinition": "fratura; rachadura ou quebra em um osso",
+        "examples": [
+          {
+            "enExample": "The X-ray showed a small fracture in his wrist.",
+            "ptExample": "O raio X mostrou uma pequena fratura no pulso dele."
+          },
+          {
+            "enExample": "She had a fracture after falling off her bike.",
+            "ptExample": "Ela teve uma fratura depois de cair da bicicleta."
+          }
+        ],
+        "synonyms": ["break", "crack"],
+        "seeAlso": ["sprain", "injury", "wound", "hospital"]
       }
     ]
   },

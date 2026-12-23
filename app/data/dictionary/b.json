@@ -7929,6 +7929,138 @@
             "ptNote": "Um burner também pode ser a parte de um aquecedor ou caldeira onde o combustível é queimado."
           }
         ]
+      },
+      {
+        "word": "backache",
+        "phonetics": "/ˈbæk.eɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pain in the back, especially in the lower part",
+        "ptDefinition": "dor nas costas; dor na região das costas, especialmente na parte inferior",
+        "examples": [
+          {
+            "enExample": "She had a backache after sitting at her desk all day.",
+            "ptExample": "Ela ficou com dor nas costas depois de passar o dia inteiro sentada na mesa."
+          },
+          {
+            "enExample": "Lifting heavy boxes can give you a backache.",
+            "ptExample": "Levantar caixas pesadas pode causar dor nas costas."
+          }
+        ],
+        "synonyms": ["back pain", "lumbago"],
+        "seeAlso": ["ache", "pain", "cramp"]
+      },
+      {
+        "word": "blister",
+        "phonetics": "/ˈblɪs.tər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small painful bubble of skin filled with liquid, caused by heat, friction, or illness",
+        "ptDefinition": "bolha; pequena bolha dolorosa na pele cheia de líquido, causada por calor, atrito ou doença",
+        "examples": [
+          {
+            "enExample": "I got a blister on my heel from my new shoes.",
+            "ptExample": "Ganhei uma bolha no calcanhar por causa do meu sapato novo."
+          },
+          {
+            "enExample": "The sunburn caused blisters on his shoulders.",
+            "ptExample": "A queimadura de sol causou bolhas nos ombros dele."
+          }
+        ],
+        "synonyms": ["bubble", "welt"],
+        "seeAlso": ["burn", "sunburn", "rash"]
+      },
+      {
+        "word": "bronchitis",
+        "phonetics": "/brɒŋˈkaɪ.tɪs/ (UK), /brɑːŋˈkaɪ.t̬ɪs/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "an infection or irritation of the tubes in the lungs that causes coughing and difficulty breathing",
+        "ptDefinition": "bronquite; infecção ou irritação dos brônquios, nos pulmões, que causa tosse e dificuldade para respirar",
+        "examples": [
+          {
+            "enExample": "He had a bad cough for weeks because of bronchitis.",
+            "ptExample": "Ele teve uma tosse forte por semanas por causa de bronquite."
+          },
+          {
+            "enExample": "Bronchitis can start after a common cold.",
+            "ptExample": "A bronquite pode começar depois de um resfriado comum."
+          }
+        ],
+        "seeAlso": ["cough", "asthma", "pneumonia"]
+      },
+      {
+        "word": "beforehand",
+        "phonetics": "/bɪˈfɔːr.hænd/",
+        "partOfSpeech": "adverb",
+        "enDefinition": "earlier than a particular event or time; in advance",
+        "ptDefinition": "antecipadamente; de antemão; antes de um determinado evento ou momento",
+        "examples": [
+          {
+            "enExample": "Let me know beforehand if you can’t come.",
+            "ptExample": "Me avise antecipadamente se você não puder vir."
+          },
+          {
+            "enExample": "You should book the tickets beforehand.",
+            "ptExample": "Você deveria reservar os ingressos com antecedência."
+          }
+        ],
+        "synonyms": ["in advance", "earlier", "ahead of time"],
+        "antonyms": ["afterward", "later"],
+        "seeAlso": ["advance", "early", "already"],
+        "notes": [
+          {
+            "enNote": "“Beforehand” is an adverb and stands alone: “Call me beforehand.” Do not use it directly before a noun; use “before” or “in advance of” instead.",
+            "ptNote": "“Beforehand” é um advérbio e aparece sozinho: “Call me beforehand.” Não o use diretamente antes de um substantivo; use “before” ou “in advance of”."
+          }
+        ]
+      },
+      {
+        "word": "buffet",
+        "phonetics": "/ˈbʊf.eɪ/ (meal), /ˈbʌf.ɪt/ (furniture)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a meal served from a large table where guests serve themselves; a piece of furniture for storing dishes or serving food",
+        "ptDefinition": "buffet; refeição servida em uma mesa grande onde os convidados se servem; aparador, móvel para guardar louças ou servir comida",
+        "examples": [
+          {
+            "enExample": "The hotel offers a breakfast buffet every morning.",
+            "ptExample": "O hotel oferece um buffet de café da manhã todas as manhãs."
+          },
+          {
+            "enExample": "There was a long buffet against the wall in the dining room.",
+            "ptExample": "Havia um longo aparador contra a parede na sala de jantar."
+          }
+        ],
+        "synonyms": ["self-service meal", "sideboard"],
+        "seeAlso": ["restaurant", "meal", "menu", "serve"],
+        "notes": [
+          {
+            "enNote": "A buffet meal is usually pronounced /ˈbʊf.eɪ/; a piece of furniture is usually /ˈbʌf.ɪt/.",
+            "ptNote": "O buffet no sentido de refeição geralmente é pronunciado /ˈbʊf.eɪ/; o móvel geralmente é /ˈbʌf.ɪt/."
+          }
+        ]
+      },
+      {
+        "word": "buffet",
+        "phonetics": "/ˈbʌf.ɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit someone or something repeatedly with a lot of force",
+        "ptDefinition": "golpear repetidamente; atingir com força várias vezes",
+        "examples": [
+          {
+            "enExample": "Strong winds buffeted the little boat all night.",
+            "ptExample": "Ventos fortes atingiram o barquinho a noite toda."
+          },
+          {
+            "enExample": "The team was buffeted by one problem after another.",
+            "ptExample": "A equipe foi atingida por um problema atrás do outro."
+          }
+        ],
+        "synonyms": ["batter", "pound", "strike"],
+        "seeAlso": ["hit", "blow", "storm"],
+        "notes": [
+          {
+            "enNote": "The verb is often used in the passive form “be buffeted by”.",
+            "ptNote": "O verbo é frequentemente usado na forma passiva “be buffeted by”."
+          }
+        ]
       }
     ]
   },
