@@ -21,8 +21,9 @@ export const createSentenceTracks =
     sentences: readonly SentenceInput[],
   ): AudiobookSentenceTrack[] =>
     sentences.map((sentence, index) => {
+
       const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`;
-      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/sentence-by-sentence/sentence-${index + 1}.mp3`;
+      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/slow/sentence-${index + 1}.mp3`;
 
       if (typeof sentence !== "string") {
         return {

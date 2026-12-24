@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { StepSentence } from "@/components/content/StepSentence";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import { Surface, White } from "@/components/ui/Surface";
 import { Phonetics } from "@/components/content/Phonetics";
@@ -86,33 +86,18 @@ export function AudioSequencePlayer({
     setSentenceIndex(index);
   };
 
-  const sentenceNav = (
-    <nav
-      aria-label="Sentence navigation"
-      className="mb-2 grid grid-cols-[auto_1fr_auto] items-center gap-3"
-    >
-      <Button
-        ariaLabel="Previous sentence"
-        icon={<ChevronLeft />}
-        onClick={() => goToSentence(sentenceIndex - 1)}
-        disabled={sentenceIndex === 0}
-      />
-      <p aria-live="polite" className="text-center text-sm font-bold">
-        Sentence {sentenceIndex + 1} of {sentences.length}
-      </p>
-      <Button
-        ariaLabel="Next sentence"
-        icon={<ChevronRight />}
-        onClick={() => goToSentence(sentenceIndex + 1)}
-        disabled={sentenceIndex === sentences.length - 1}
-      />
-    </nav>
-  );
-
   return (
     <White className={`mt-3 ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
-      {sentenceNav}
+      <StepSentence
+        items={sentences.map((_, index) => ({
+          id: String(index),
+          label: `Sentence ${index + 1}`,
+        }))}
+        currentIndex={sentenceIndex}
+        onSelect={(id) => goToSentence(Number(id))}
+        className="mb-2"
+      />
       <StopsPlayer
         key={sentenceAudio}
         media={{ kind: "audio", src: sentenceAudio }}
@@ -193,11 +178,12 @@ export function AudioSequencePlayer({
             </Surface>
           </div>
         )}
+        className="border border-gray-300 rounded-xl my-5 p-4"
       />
       <div className="mt-2">
         <StopsPlayer
-          key={`whole-${sentenceAudio}`}
-          media={{ kind: "audio", src: sentenceAudio }}
+          key={`whole-${sentence.audio}`}
+          media={{ kind: "audio", src: sentence.audio }}
           stopLabel="sentence"
           showStopControls={false}
           showStopNumber={false}

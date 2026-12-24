@@ -24,6 +24,8 @@ type StepPillsProps = {
   className?: string;
   /** Mostra a posição "X of Y" depois do nome; por defeito ligado. */
   showCount?: boolean;
+  /** Mantém a barra fixa no topo ao rolar a página; por defeito ligado. */
+  sticky?: boolean;
 };
 
 const defaultActiveClassName =
@@ -39,6 +41,7 @@ export function StepPills({
   activeClassName = defaultActiveClassName,
   className = "mt-4 mb-4",
   showCount = true,
+  sticky = true,
 }: StepPillsProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{
@@ -117,7 +120,7 @@ export function StepPills({
 
   return (
     <div
-      className={`sticky top-0 z-20 bg-(--white) ${className} border border-gray-300 rounded-full`}
+      className={`${sticky ? "sticky top-0 z-20" : ""} bg-(--white) ${className} border border-gray-300 rounded-full`}
     >
       <div
         ref={scrollRef}

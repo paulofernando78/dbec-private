@@ -57,7 +57,7 @@ export type AudiobookSentence = {
   text: string;
   /** Caminho do MP3 da frase usado na narração e no áudio contínuo. */
   audio: string;
-  /** MP3 customizado do player Sentence by sentence (`sentence-by-sentence/`). */
+  /** MP3 em ritmo lento do player Sentence by sentence (`slow/`). */
   sentenceBySentenceAudio?: string;
   /** Segmentos manuais para destacar palavras e linking sounds. */
   segments?: readonly AudiobookSentenceSegment[];
