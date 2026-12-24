@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
+import { AudioWaveform } from "@/components/ui/AudioWaveform";
 import {
   audioElementOwner,
   releaseAudio,
@@ -90,6 +91,8 @@ type SharedProps = {
    * thumb comum, que desliza sem número (usado nas frases do audiobook).
    */
   showStopNumber?: boolean;
+  /** Mostra o waveform do áudio abaixo da barra (somente áudio, não vídeo). */
+  showWaveform?: boolean;
   /** Nome do stop nos rótulos: "line", "sentence", "question"... */
   stopLabel?: string;
   /**
@@ -160,6 +163,8 @@ type PlayerControlsProps = {
   onNext: () => void;
   onJump: (index: number) => void;
   onSeek: (seconds: number) => void;
+  /** Áudio cujo waveform aparece abaixo da barra; ausente em vídeo/YouTube. */
+  waveformSrc?: string;
 };
 
 function PlayerControls({
@@ -189,17 +194,19 @@ function PlayerControls({
   onNext,
   onJump,
   onSeek,
+  waveformSrc,
 }: PlayerControlsProps) {
   const progressRatio = Math.max(
     0,
     Math.min(1, currentTime / progressDuration),
   );
+  const hasWaveform = Boolean(waveformSrc);
   const visibleStopIndex = Math.max(0, activeIndex);
   const hasStops = stops.length > 0;
   const showNumber = showStopNumber && hasStops;
   const thumbClassName = showStopNumber
     ? "[&::-moz-range-thumb]:size-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-transparent"
-    : "[&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-blue-500 [&::-webkit-slider-thumb]:-mt-1.5 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-500";
+    : "[&::-moz-range-thumb]:size-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-slate-400 [&::-webkit-slider-thumb]:-mt-1.5 [&::-webkit-slider-thumb]:size-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-slate-400";
 
   // Marcadores próximos (comum no mobile) se sobrepõem. Medimos a barra e,
   // quando não cabem lado a lado, distribuímos em duas alturas.
@@ -318,7 +325,17 @@ function PlayerControls({
               <span>{formatTime(currentTime)}</span>
               <span>{formatTime(progressDuration)}</span>
             </div>
-            <div className={`relative ${staggered ? "h-16" : "h-12"}`}>
+            <div
+              className={`relative ${
+                hasWaveform
+                  ? staggered
+                    ? "h-22"
+                    : "h-18"
+                  : staggered
+                    ? "h-16"
+                    : "h-12"
+              }`}
+            >
               <input
                 type="range"
                 min="0"
@@ -336,7 +353,7 @@ function PlayerControls({
               {showNumber && (
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-blue-500 text-xs font-bold text-white shadow-sm"
+                  className="pointer-events-none absolute top-0 z-20 flex size-7 -translate-x-1/2 items-center justify-center rounded-full bg-slate-500 text-xs font-bold text-white shadow-sm"
                   style={{
                     left: `calc(${progressRatio * 100}% + ${0.875 - progressRatio * 1.75}rem)`,
                   }}
@@ -344,9 +361,16 @@ function PlayerControls({
                   {visibleStopIndex + 1}
                 </span>
               )}
+              {waveformSrc && (
+                <AudioWaveform
+                  src={waveformSrc}
+                  progress={progressRatio}
+                  className="pointer-events-none absolute inset-x-3.5 top-7 h-6"
+                />
+              )}
               <div
                 ref={markersRef}
-                className={`absolute inset-x-3.5 top-7 ${staggered ? "h-9" : "h-5"}`}
+                className={`absolute inset-x-3.5 ${hasWaveform ? "top-13" : "top-7"} ${staggered ? "h-9" : "h-5"}`}
               >
                 {stops.map((stop, index) => {
                   const isActive = index === activeIndex;
@@ -368,8 +392,8 @@ function PlayerControls({
                         <span
                           className={`grid size-4 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
                             isActive
-                              ? "bg-blue-500 text-white ring-blue-500"
-                              : "bg-(--surface) text-slate-700 ring-slate-300 group-hover:bg-blue-500 group-hover:text-white group-hover:ring-blue-400 group-focus-visible:bg-blue-500 group-focus-visible:text-white"
+                              ? "bg-slate-500 text-white ring-slate-500"
+                              : "bg-(--surface) text-slate-700 ring-slate-300 group-hover:bg-slate-500 group-hover:text-white group-hover:ring-slate-400 group-focus-visible:bg-slate-500 group-focus-visible:text-white"
                           }`}
                         >
                           {index + 1}
@@ -380,8 +404,8 @@ function PlayerControls({
                           viewBox="0 0 12 14"
                           className={`size-3 fill-current transition-colors ${
                             isActive
-                              ? "text-blue-500"
-                              : "group-hover:text-blue-500 group-focus-visible:text-blue-500"
+                              ? "text-slate-500"
+                              : "group-hover:text-slate-500 group-focus-visible:text-slate-500"
                           }`}
                         >
                           <path d={stopMarkerPath} />
@@ -510,6 +534,7 @@ function SingleMediaStopsPlayer({
   showStopControls = true,
   showReplay = true,
   showStopNumber = false,
+  showWaveform = false,
   markerStyle = "number",
   showPlaybackRate = media.kind === "audio",
   stopLabel = "stop",
@@ -1007,6 +1032,9 @@ function SingleMediaStopsPlayer({
               replayStartRef.current = null;
               seekAndPlay(seconds);
             }}
+            waveformSrc={
+              showWaveform && media.kind === "audio" ? media.src : undefined
+            }
           />
         ) : null
       }

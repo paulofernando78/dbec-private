@@ -55,8 +55,10 @@ export type AudiobookSentenceSegment = {
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
 export type AudiobookSentence = {
   text: string;
-  /** Caminho do MP3 da frase; um arquivo por frase. */
+  /** Caminho do MP3 da frase usado na narração e no áudio contínuo. */
   audio: string;
+  /** MP3 customizado do player Sentence by sentence (`sentence-by-sentence/`). */
+  sentenceBySentenceAudio?: string;
   /** Segmentos manuais para destacar palavras e linking sounds. */
   segments?: readonly AudiobookSentenceSegment[];
 };

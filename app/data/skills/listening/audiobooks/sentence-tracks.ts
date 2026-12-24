@@ -21,16 +21,21 @@ export const createSentenceTracks =
     sentences: readonly SentenceInput[],
   ): AudiobookSentenceTrack[] =>
     sentences.map((sentence, index) => {
+      const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`;
+      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/sentence-by-sentence/sentence-${index + 1}.mp3`;
+
       if (typeof sentence !== "string") {
         return {
           text: sentence.map((segment) => segment.text).join(" "),
           segments: sentence,
-          audio: `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`,
+          audio,
+          sentenceBySentenceAudio,
         };
       }
 
       return {
         text: sentence,
-        audio: `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`,
+        audio,
+        sentenceBySentenceAudio,
       };
     });

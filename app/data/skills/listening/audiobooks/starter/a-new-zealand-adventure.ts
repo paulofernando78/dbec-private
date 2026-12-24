@@ -55,13 +55,13 @@ export const newZealandAdventure = {
       sentences: sentenceTracks("page-1", [
         [
           { text: "Sarah and Jessica", start: 0 },
-          { text: "are going", start: 1.4 },
-          { text: "to New Zealand for", start: 1.95 },
-          { text: "a holiday.", start: 2.69 },
+          { text: "are going to", start: 1.6 },
+          { text: "New Zealand", start: 2.90 },
+          { text: "for a holiday.", start: 4 },
         ],
         [
-          { text: "They are", start: 0.12 },
-          { text: "very excited.", start: 0.98 },
+          { text: "They are", start: 0 },
+          { text: "very excited.", start: 0.6 },
         ],
         [
           { text: "Jessica is near", start: 0 },

@@ -64,6 +64,7 @@ export function AudioSequencePlayer({
 
   if (!sentence) return null;
 
+  const sentenceAudio = sentence.sentenceBySentenceAudio ?? sentence.audio;
   const segments = sentence.segments ?? [];
   // Cada segmento começa no seu `start` e termina no `start` do próximo (ou no
   // fim do MP3). Declaramos o trecho de repetição explicitamente: sem isso o
@@ -112,32 +113,23 @@ export function AudioSequencePlayer({
     <White className={`mt-3 ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
       {sentenceNav}
-      {segments.length > 0 && (
-        <div className="mb-2">
-          <StopsPlayer
-            key={`whole-${sentence.audio}`}
-            media={{ kind: "audio", src: sentence.audio }}
-            stopLabel="sentence"
-            showStopControls={false}
-            showStopNumber={false}
-            showPlaybackRate={false}
-            placement="none"
-          />
-        </div>
-      )}
       <StopsPlayer
-        key={sentence.audio}
-        media={{ kind: "audio", src: sentence.audio }}
+        key={sentenceAudio}
+        media={{ kind: "audio", src: sentenceAudio }}
         stops={stops}
         stopLabel={stopLabel}
+        showPlayPause={false}
+        showReplay={false}
+        showStopControls={false}
         showStopNumber={false}
+        showWaveform
         showPlaybackRate={false}
         pauseOnStop={segments.length > 0}
         placement="below"
         renderCompanion={({ activeIndex, goToStop }) => (
           <div>
             <Surface
-              key={sentence.audio}
+              key={sentenceAudio}
               className={`min-h-24 rounded-lg! text-lg leading-8 ${
                 direction === "next"
                   ? "sentence-slide-next"
@@ -153,46 +145,45 @@ export function AudioSequencePlayer({
                       : undefined;
 
                     return (
-                      <button
+                      <Button
                         key={`${segment.text}-${index}`}
-                        type="button"
-                        onClick={() => goToStop(index)}
-                        aria-label={
+                        ariaLabel={
                           segment.kind === "linking"
                             ? `Play linking sound: ${segment.text}`
                             : `Play ${segment.text}`
                         }
-                        className={`inline-flex items-center gap-1.5 rounded-lg border border-dashed px-2 py-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
-                          isActive
-                            ? "border-yellow-500 bg-yellow-50 font-bold dark:bg-yellow-950/30"
-                            : "border-yellow-400 hover:border-yellow-500 hover:bg-yellow-50 dark:hover:bg-yellow-950/20"
+                        onClick={() => goToStop(index)}
+                        icon={
+                          <span
+                            className={`grid size-4 shrink-0 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
+                              isActive
+                                ? "bg-slate-500 text-white ring-slate-500"
+                                : "bg-white text-slate-700 ring-slate-300"
+                            }`}
+                          >
+                            {index + 1}
+                          </span>
+                        }
+                        className={`h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0! ${
+                          isActive ? "text-slate-900!" : ""
                         } ${
                           segment.kind === "linking"
                             ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
                             : ""
                         }`}
                       >
-                        <span
-                          className={`grid size-4 shrink-0 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
-                            isActive
-                              ? "bg-yellow-500 text-white ring-yellow-500"
-                              : "bg-(--surface) text-yellow-800 ring-yellow-400"
-                          }`}
-                        >
-                          {index + 1}
-                        </span>
                         <span>
                           {segment.text}
                           {phonetics ? (
                             <>
                               {" "}
-                              <span className="text-sm">
+                              <span className="text-sm font-normal">
                                 <Phonetics>{phonetics}</Phonetics>
                               </span>
                             </>
                           ) : null}
                         </span>
-                      </button>
+                      </Button>
                     );
                   })}
                 </div>
@@ -203,6 +194,17 @@ export function AudioSequencePlayer({
           </div>
         )}
       />
+      <div className="mt-2">
+        <StopsPlayer
+          key={`whole-${sentenceAudio}`}
+          media={{ kind: "audio", src: sentenceAudio }}
+          stopLabel="sentence"
+          showStopControls={false}
+          showStopNumber={false}
+          showPlaybackRate={false}
+          placement="none"
+        />
+      </div>
     </White>
   );
 }
