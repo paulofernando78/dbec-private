@@ -47,6 +47,7 @@ export const newZealandAdventure = {
       imageAlt: "Cover of A New Zealand Adventure.",
       mediaPosition: "left",
     },
+    // Page 1
     {
       id: "page-1",
       title: "Page 1",
@@ -54,8 +55,8 @@ export const newZealandAdventure = {
       sentences: sentenceTracks("page-1", [
         [
           { text: "Sarah and Jessica", start: 0 },
-          { text: "are going to", start: 1.4 },
-          { text: "New Zealand for", start: 1.95 },
+          { text: "are going", start: 1.4 },
+          { text: "to New Zealand for", start: 1.95 },
           { text: "a holiday.", start: 2.69 },
         ],
         [
@@ -122,6 +123,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica arriving in New Zealand by plane.",
       mediaPosition: "left",
     },
+    // Page 2
     {
       id: "page-2",
       title: "Page 2",
@@ -199,6 +201,7 @@ export const newZealandAdventure = {
       imageAlt: "The girls finding a taxi outside the airport.",
       mediaPosition: "left",
     },
+    // Page 3
     {
       id: "page-3",
       title: "Page 3",
@@ -294,6 +297,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica discovering a mobile phone in the taxi.",
       mediaPosition: "left",
     },
+    // Page 4
     {
       id: "page-4",
       title: "Page 4",
@@ -379,6 +383,7 @@ export const newZealandAdventure = {
       imageAlt: "The girls watching buses drive along Ninety Mile Beach.",
       mediaPosition: "left",
     },
+    // Page 5
     {
       id: "page-5",
       title: "Page 5",
@@ -463,6 +468,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah reading Michael's message on a bus.",
       mediaPosition: "left",
     },
+    // Page 6
     {
       id: "page-6",
       title: "Page 6",
@@ -537,6 +543,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica at Auckland's Sky Tower.",
       mediaPosition: "left",
     },
+    // Page 7
     {
       id: "page-7",
       title: "Page 7",
@@ -615,6 +622,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah bungy jumping from the Sky Tower.",
       mediaPosition: "left",
     },
+    // Page 8
     {
       id: "page-8",
       title: "Page 8",
@@ -685,6 +693,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica in their room planning the next day.",
       mediaPosition: "left",
     },
+    // Page 9
     {
       id: "page-9",
       title: "Page 9",
@@ -777,6 +786,7 @@ export const newZealandAdventure = {
       imageAlt: "Visitors riding a boat through the glow-worm caves.",
       mediaPosition: "left",
     },
+    // Page
     {
       id: "page-10",
       title: "Page 10",
@@ -857,6 +867,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica visiting Rotorua.",
       mediaPosition: "left",
     },
+    // Page 11
     {
       id: "page-11",
       title: "Page 11",
@@ -934,6 +945,7 @@ export const newZealandAdventure = {
       imageAlt: "Sarah and Jessica travelling by boat to the South Island.",
       mediaPosition: "left",
     },
+    // Page 12
     {
       id: "page-12",
       title: "Page 12",
@@ -1016,6 +1028,7 @@ export const newZealandAdventure = {
       imageAlt: "The girls near a whale-watching ticket office.",
       mediaPosition: "left",
     },
+    // Page 13
     {
       id: "page-13",
       title: "Page 13",
@@ -1087,6 +1100,7 @@ export const newZealandAdventure = {
       imageAlt: "Michael meeting Sarah and Jessica outside the police station.",
       mediaPosition: "left",
     },
+    // Page 14
     {
       id: "page-14",
       title: "Page 14",
@@ -1165,6 +1179,7 @@ export const newZealandAdventure = {
       imageAlt: "The friends enjoying a whale-watching trip.",
       mediaPosition: "left",
     },
+    // Page 15
     {
       id: "retell-the-story",
       title: "Retell the Story",

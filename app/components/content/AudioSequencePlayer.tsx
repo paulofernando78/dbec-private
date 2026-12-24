@@ -1,12 +1,10 @@
-import { Fragment, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import { Surface, White } from "@/components/ui/Surface";
-import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Phonetics } from "@/components/content/Phonetics";
-import { mark } from "@/helpers/content";
 import { loadDictionaryPhonetics } from "@/utils/loadDictionaryWord";
 import type { AudiobookSentence } from "@/data/skills/listening/audiobooks/index";
 
@@ -146,40 +144,45 @@ export function AudioSequencePlayer({
                   : "sentence-slide-previous"
               }`}
             >
-              {segments.length > 0
-                ? segments.map((segment, index) => {
-                    const phonetics =
-                      index === activeIndex
-                        ? dictionaryPhonetics[segment.text] ||
-                          segment.phonetics
-                        : undefined;
+              {segments.length > 0 ? (
+                <div className="flex flex-wrap items-center gap-2">
+                  {segments.map((segment, index) => {
+                    const isActive = index === activeIndex;
+                    const phonetics = isActive
+                      ? dictionaryPhonetics[segment.text] || segment.phonetics
+                      : undefined;
 
                     return (
-                      <Fragment key={`${segment.text}-${index}`}>
-                        {index > 0 && " "}
-                        <button
-                          type="button"
-                          onClick={() => goToStop(index)}
-                          aria-label={
-                            segment.kind === "linking"
-                              ? `Play linking sound: ${segment.text}`
-                              : `Play ${segment.text}`
-                          }
-                          className={`rounded px-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
-                            index === activeIndex
-                              ? "font-bold"
-                              : "hover:bg-blue-50 dark:hover:bg-blue-950/40"
-                          } ${
-                            segment.kind === "linking"
-                              ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
-                              : ""
+                      <button
+                        key={`${segment.text}-${index}`}
+                        type="button"
+                        onClick={() => goToStop(index)}
+                        aria-label={
+                          segment.kind === "linking"
+                            ? `Play linking sound: ${segment.text}`
+                            : `Play ${segment.text}`
+                        }
+                        className={`inline-flex items-center gap-1.5 rounded-lg border border-dashed px-2 py-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
+                          isActive
+                            ? "border-yellow-500 bg-yellow-50 font-bold dark:bg-yellow-950/30"
+                            : "border-yellow-400 hover:border-yellow-500 hover:bg-yellow-50 dark:hover:bg-yellow-950/20"
+                        } ${
+                          segment.kind === "linking"
+                            ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
+                            : ""
+                        }`}
+                      >
+                        <span
+                          className={`grid size-4 shrink-0 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
+                            isActive
+                              ? "bg-yellow-500 text-white ring-yellow-500"
+                              : "bg-(--surface) text-yellow-800 ring-yellow-400"
                           }`}
                         >
-                          {index === activeIndex ? (
-                            <InlineRichContent value={[mark(segment.text)]} />
-                          ) : (
-                            segment.text
-                          )}
+                          {index + 1}
+                        </span>
+                        <span>
+                          {segment.text}
                           {phonetics ? (
                             <>
                               {" "}
@@ -188,11 +191,14 @@ export function AudioSequencePlayer({
                               </span>
                             </>
                           ) : null}
-                        </button>
-                      </Fragment>
+                        </span>
+                      </button>
                     );
-                  })
-                : sentence.text}
+                  })}
+                </div>
+              ) : (
+                sentence.text
+              )}
             </Surface>
           </div>
         )}
