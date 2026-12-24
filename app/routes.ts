@@ -95,6 +95,26 @@ export default [
       "/culture/history/wars-of-the-roses",
       "routes/history/wars-of-the-roses.tsx",
     ),
+    route(
+      "/culture/history/norman-conquest",
+      "routes/history/norman-conquest.tsx",
+    ),
+    route(
+      "/culture/history/magna-carta",
+      "routes/history/magna-carta.tsx",
+    ),
+    route(
+      "/culture/history/hundred-years-war",
+      "routes/history/hundred-years-war.tsx",
+    ),
+    route(
+      "/culture/history/gunpowder-plot",
+      "routes/history/gunpowder-plot.tsx",
+    ),
+    route(
+      "/culture/history/english-civil-war",
+      "routes/history/english-civil-war.tsx",
+    ),
     route("/songs", "routes/songs.tsx"),
     route("/songs/:band", "routes/songs/band.tsx"),
     route("/songs/:band/albums/:album", "routes/songs/album.tsx"),

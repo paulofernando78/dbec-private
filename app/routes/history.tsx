@@ -4,6 +4,11 @@ import { Link } from "react-router";
 import { ukGreatBritainAndIreland } from "@/data/content/culture/history/uk-great-britain-and-ireland";
 import { bluetoothHistory } from "@/data/content/culture/history/bluetooth";
 import { warsOfTheRoses } from "@/data/content/culture/history/wars-of-the-roses";
+import { normanConquest } from "@/data/content/culture/history/norman-conquest";
+import { magnaCarta } from "@/data/content/culture/history/magna-carta";
+import { hundredYearsWar } from "@/data/content/culture/history/hundred-years-war";
+import { gunpowderPlot } from "@/data/content/culture/history/gunpowder-plot";
+import { englishCivilWar } from "@/data/content/culture/history/english-civil-war";
 import { Surface } from "@/components/ui/Surface";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 
@@ -13,7 +18,16 @@ export default function History() {
       <PageHeader eyebrow="Content • Culture" title="History" />
       <Surface>
         <ul role="list" className="grid gap-2">
-          {[ukGreatBritainAndIreland, bluetoothHistory, warsOfTheRoses].map((entry) => (
+          {[
+            ukGreatBritainAndIreland,
+            bluetoothHistory,
+            warsOfTheRoses,
+            normanConquest,
+            magnaCarta,
+            hundredYearsWar,
+            gunpowderPlot,
+            englishCivilWar,
+          ].map((entry) => (
             <li key={entry.href}>
               <Link
                 to={entry.href}
