@@ -91,6 +91,10 @@ export default [
       "/culture/history/uk-great-britain-and-ireland",
       "routes/history/uk-great-britain-and-ireland.tsx",
     ),
+    route(
+      "/culture/history/wars-of-the-roses",
+      "routes/history/wars-of-the-roses.tsx",
+    ),
     route("/songs", "routes/songs.tsx"),
     route("/songs/:band", "routes/songs/band.tsx"),
     route("/songs/:band/albums/:album", "routes/songs/album.tsx"),

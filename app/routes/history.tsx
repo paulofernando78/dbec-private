@@ -3,6 +3,7 @@ import { BookOpenText } from "lucide-react";
 import { Link } from "react-router";
 import { ukGreatBritainAndIreland } from "@/data/content/culture/history/uk-great-britain-and-ireland";
 import { bluetoothHistory } from "@/data/content/culture/history/bluetooth";
+import { warsOfTheRoses } from "@/data/content/culture/history/wars-of-the-roses";
 import { Surface } from "@/components/ui/Surface";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
 
@@ -12,7 +13,7 @@ export default function History() {
       <PageHeader eyebrow="Content • Culture" title="History" />
       <Surface>
         <ul role="list" className="grid gap-2">
-          {[ukGreatBritainAndIreland, bluetoothHistory].map((entry) => (
+          {[ukGreatBritainAndIreland, bluetoothHistory, warsOfTheRoses].map((entry) => (
             <li key={entry.href}>
               <Link
                 to={entry.href}
