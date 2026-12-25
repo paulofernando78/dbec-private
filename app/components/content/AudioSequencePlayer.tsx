@@ -103,6 +103,7 @@ export function AudioSequencePlayer({
         media={{ kind: "audio", src: sentenceAudio }}
         stops={stops}
         stopLabel={stopLabel}
+        preload="auto"
         showPlayPause={false}
         showReplay={false}
         showStopControls={false}

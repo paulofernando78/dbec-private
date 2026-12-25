@@ -109,6 +109,12 @@ type SharedProps = {
    * botões. Ligado só onde há espaço curto (vídeo Edpuzzle/TED-Ed).
    */
   stackControlsOnMobile?: boolean;
+  /**
+   * Pré-carregamento do áudio. Use "auto" onde o player busca a posição o
+   * tempo todo (frases do audiobook): no celular o `metadata` costuma ser
+   * ignorado e o seek até um trecho ainda não baixado cai em outro ponto.
+   */
+  preload?: "none" | "metadata" | "auto";
 };
 
 export type StopsPlayerProps = SharedProps & {
@@ -542,12 +548,16 @@ function SingleMediaStopsPlayer({
   extraControls,
   afterControls,
   stackControlsOnMobile = false,
+  preload = "metadata",
 }: StopsPlayerProps & { media: StopsMedia }) {
   const youtubeMountRef = useRef<HTMLDivElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const youtubeRef = useRef<YouTubePlayer | null>(null);
   const previousTimeRef = useRef(0);
+  /** Marca que o último salto de tempo veio de um seek nosso, não do áudio. */
+  const seekRequestedRef = useRef(false);
+  const lastUiSyncRef = useRef(0);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -629,10 +639,10 @@ function SingleMediaStopsPlayer({
     if (media.kind === "audio") {
       claimAudioPlayback();
 
-      // O pauseOnStop pausa um pouco antes do próximo stop para o trecho anterior continuar ativo. Ao retomar, pula para o stop de verdade para não repetir 50 ms do trecho anterior.
+      // O pauseOnStop pausa um pouco antes do próximo stop para o trecho anterior continuar ativo. Ao retomar, pula para o stop de verdade para não repetir o trecho anterior — a margem cobre o seek impreciso do MP3 no celular.
       const time = readTime();
       const upcoming = sortedStops.find(
-        (stop) => stop.time > time && stop.time - time <= 0.1,
+        (stop) => stop.time > time && stop.time - time <= 0.3,
       );
       if (upcoming) seek(upcoming.time);
     }
@@ -664,6 +674,7 @@ function SingleMediaStopsPlayer({
     }
 
     previousTimeRef.current = target;
+    seekRequestedRef.current = true;
     setCurrentTime(target);
   };
 
@@ -805,26 +816,37 @@ function SingleMediaStopsPlayer({
   useEffect(() => {
     if (!isReady) return;
 
-    const intervalId = window.setInterval(() => {
+    const tick = () => {
       const time = readTime();
       const total = readDuration();
 
-      if (total > 0) setDuration(total);
-      setCurrentTime(time);
+      // O rAF roda a 60 fps para o cruzamento de um stop ser exato; a UI
+      // (barra, tempo, destaque) continua atualizando a cada ~80 ms como antes.
+      const now = performance.now();
+      if (now - lastUiSyncRef.current >= 80) {
+        lastUiSyncRef.current = now;
 
-      if (media.kind === "youtube" && youtubeRef.current) {
-        setIsPlaying(youtubeRef.current.getPlayerState() === 1);
+        if (total > 0) setDuration(total);
+        setCurrentTime(time);
+
+        if (media.kind === "youtube" && youtubeRef.current) {
+          setIsPlaying(youtubeRef.current.getPlayerState() === 1);
+        }
+
+        onTimeUpdateRef.current?.(time, total);
       }
 
-      onTimeUpdateRef.current?.(time, total);
-
       const previous = previousTimeRef.current;
-      // Só considera que "passou" por um stop quando o tempo avançou sozinho; um salto (arrastar a barra) não deve disparar pausas perdidas.
-      const isAdvancing = time > previous && time - previous < 0.75;
+      // Só considera que "passou" por um stop quando o tempo avançou sozinho;
+      // um salto nosso (arrastar a barra, pular para um stop) não dispara
+      // pausas perdidas. A marca vem do `seek()`, e não do tamanho do salto:
+      // no celular o polling atrasa e um avanço real pode passar de 1 s.
+      const seeked = seekRequestedRef.current;
+      seekRequestedRef.current = false;
       const replayEnd = replayEndRef.current;
 
       if (replayEnd !== null) {
-        if (replayEnd > previous && replayEnd <= time + 0.02) {
+        if (!seeked && replayEnd > previous && replayEnd <= time + 0.02) {
           pause();
           replayEndRef.current = null;
           setIsReplaying(false);
@@ -848,18 +870,18 @@ function SingleMediaStopsPlayer({
         return;
       }
 
-      const crossed = isAdvancing
-        ? stopsRef.current.findIndex(
+      const crossed = seeked
+        ? -1
+        : stopsRef.current.findIndex(
             (stop) =>
               stop.time > previous &&
               stop.time <= time + 0.02 &&
               stop.pause !== false,
-          )
-        : -1;
+          );
 
       if (crossed !== -1 && pauseOnStopRef.current) {
         const stop = stopsRef.current[crossed];
-        // No áudio, pausa logo antes do próximo stop. Assim o destaque e o botão de repetir continuam no trecho que acabou de tocar, em vez de avançar para o próximo.
+        // No áudio, pausa logo antes do próximo stop. Assim o destaque e o botão de repetir continuam no trecho que acabou de tocar, em vez de avançar para o próximo. Se o polling chegou tarde, o seek corrige a posição.
         const pauseTime =
           media.kind === "audio" ? Math.max(0, stop.time - 0.05) : stop.time;
         pause();
@@ -874,11 +896,27 @@ function SingleMediaStopsPlayer({
       }
 
       previousTimeRef.current = time;
-    }, 100);
+    };
 
-    return () => window.clearInterval(intervalId);
+    // O intervalo cobre o player pausado e o rAF, que o navegador suspende com
+    // a aba escondida (o áudio continua tocando no celular).
+    const intervalId = window.setInterval(tick, 100);
+    let frameId: number | null = null;
+
+    if (isPlaying) {
+      const loop = () => {
+        tick();
+        frameId = window.requestAnimationFrame(loop);
+      };
+      frameId = window.requestAnimationFrame(loop);
+    }
+
+    return () => {
+      window.clearInterval(intervalId);
+      if (frameId !== null) window.cancelAnimationFrame(frameId);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isReady, media.kind]);
+  }, [isReady, isPlaying, media.kind]);
 
   const activeIndex = useMemo(() => {
     if (isReplaying && replayingStopIndex !== null) {
@@ -974,7 +1012,7 @@ function SingleMediaStopsPlayer({
         <audio
           ref={audioRef}
           src={media.src}
-          preload="metadata"
+          preload={preload}
           className="hidden"
         />
         {media.title && (
