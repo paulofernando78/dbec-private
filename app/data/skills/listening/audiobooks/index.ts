@@ -177,7 +177,7 @@ export const audiobooks = {
   [newZealandAdventure.slug]: withSectionAudioPaths(
     newZealandAdventure,
     "starter",
-    1,
+    2,
   ),
   [flyingHome.slug]: withSectionAudioPaths(flyingHome, "starter", 1),
   [marcelAndTheMonaLisa.slug]: withSectionAudioPaths(

@@ -11,7 +11,7 @@ type SentenceInput =
  * forem regravados: a URL muda e o navegador e o CDN baixam o novo em vez de
  * continuar servindo o antigo.
  */
-const sentenceAudioVersion = 2;
+const sentenceAudioVersion = 3;
 
 /**
  * Cria o helper de frases de um audiobook a partir da pasta de áudio do livro.
