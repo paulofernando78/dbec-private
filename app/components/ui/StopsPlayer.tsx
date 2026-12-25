@@ -245,7 +245,12 @@ function PlayerControls({
 
     const lastX = [-Infinity, -Infinity];
     const rows = stops.map((stop) => {
-      const x = (stop.time / progressDuration) * trackWidth;
+      // Um MP3 defasado pode reportar duração menor que o último stop; limitar
+      // o x mantém o marcador dentro da barra e o escalonamento coerente.
+      const x = Math.min(
+        trackWidth,
+        Math.max(0, (stop.time / progressDuration) * trackWidth),
+      );
       let row = 0;
 
       if (x - lastX[0] < MARKER_MIN_GAP_PX) {
@@ -380,6 +385,10 @@ function PlayerControls({
               >
                 {stops.map((stop, index) => {
                   const isActive = index === activeIndex;
+                  const stopPercent = Math.min(
+                    100,
+                    Math.max(0, (stop.time / progressDuration) * 100),
+                  );
 
                   return (
                     <button
@@ -391,7 +400,7 @@ function PlayerControls({
                       onClick={() => onJump(index)}
                       className={`group absolute ${markerRows[index] === 1 ? "top-4" : "top-0"} flex size-5 -translate-x-1/2 cursor-pointer items-center justify-center text-slate-700 focus-visible:rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500`}
                       style={{
-                        left: `${(stop.time / progressDuration) * 100}%`,
+                        left: `${stopPercent}%`,
                       }}
                     >
                       {markerStyle === "number" ? (
@@ -933,7 +942,10 @@ function SingleMediaStopsPlayer({
     return index;
   }, [currentTime, isReplaying, replayingStopIndex, sortedStops]);
 
-  const progressDuration = duration || sortedStops.at(-1)?.time || 1;
+  // Um arquivo publicado desatualizado pode reportar duração menor que o último
+  // stop: a barra sempre cobre os marcadores para nenhum deles sair da tela.
+  const progressDuration =
+    Math.max(duration, sortedStops.at(-1)?.time ?? 0) || 1;
   const previousDisabled = !isReady || error || activeIndex <= 0;
   const nextDisabled =
     !isReady || error || activeIndex + 1 >= sortedStops.length;

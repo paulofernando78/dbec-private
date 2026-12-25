@@ -59,7 +59,7 @@ export const newZealandAdventure = {
           { text: "are going to", start: 1.6 },
           { text: "New Zealand", start: 2.75 },
           { text: "for a", start: 3.90 },
-          { text: "holiday.", start: 4.20 },
+          { text: "holiday.", start: 4.25 },
         ],
         // Sentence 2
         [

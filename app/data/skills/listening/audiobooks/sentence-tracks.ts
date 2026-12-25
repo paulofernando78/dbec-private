@@ -7,6 +7,13 @@ type SentenceInput =
   | readonly AudiobookSentenceSegment[];
 
 /**
+ * Versão dos MP3 de frase (narração e `cut/`). Suba o número quando os arquivos
+ * forem regravados: a URL muda e o navegador e o CDN baixam o novo em vez de
+ * continuar servindo o antigo.
+ */
+const sentenceAudioVersion = 2;
+
+/**
  * Cria o helper de frases de um audiobook a partir da pasta de áudio do livro.
  * Cada frase vira um clipe próprio, numerado na ordem em que aparece na seção.
  *
@@ -22,8 +29,8 @@ export const createSentenceTracks =
   ): AudiobookSentenceTrack[] =>
     sentences.map((sentence, index) => {
 
-      const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`;
-      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/cut/sentence-${index + 1}.mp3`;
+      const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
+      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/cut/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
 
       if (typeof sentence !== "string") {
         return {
