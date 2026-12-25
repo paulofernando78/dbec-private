@@ -38,12 +38,17 @@ export function isServerTtsFolder(folder?: string | null): boolean;
 export const defaultAudiobookVoiceId: string;
 export const defaultAudiobookModel: string;
 export const defaultAudiobookSpeed: number;
+export const defaultDictionarySpeed: number;
 
 export function resolveAudiobookModel(
   env: Record<string, string | undefined>,
 ): string;
 
 export function resolveAudiobookSpeed(
+  env: Record<string, string | undefined>,
+): number;
+
+export function resolveDictionarySpeed(
   env: Record<string, string | undefined>,
 ): number;
 

@@ -16,9 +16,17 @@ export const defaultAudiobookVoiceId = "JBFqnCBsd6RMkjVDRZzb";
 // enquanto o dicionário continua no modelo configurado em ELEVENLABS_MODEL_ID.
 export const defaultAudiobookModel = defaultElevenLabsModel;
 export const defaultAudiobookSpeed = 0.85;
+// O dicionário também fala mais devagar por padrão, para quem está aprendendo.
+export const defaultDictionarySpeed = 0.85;
 
-const minAudiobookSpeed = 0.7;
-const maxAudiobookSpeed = 1.2;
+const minSpeed = 0.7;
+const maxSpeed = 1.2;
+
+const clampSpeed = (value, fallback) => {
+  const speed = Number(value);
+  if (!Number.isFinite(speed) || speed <= 0) return fallback;
+  return Math.min(maxSpeed, Math.max(minSpeed, speed));
+};
 
 // One provider per folder. A fallback provider would switch the voice mid-site;
 // when the provider is unavailable the caller falls back to the browser voice.
@@ -52,11 +60,16 @@ export const resolveAudiobookModel = (env) =>
  *
  * @param {Record<string, string | undefined>} env
  */
-export const resolveAudiobookSpeed = (env) => {
-  const value = Number(env?.ELEVENLABS_AUDIOBOOK_SPEED);
-  if (!Number.isFinite(value) || value <= 0) return defaultAudiobookSpeed;
-  return Math.min(maxAudiobookSpeed, Math.max(minAudiobookSpeed, value));
-};
+export const resolveAudiobookSpeed = (env) =>
+  clampSpeed(env?.ELEVENLABS_AUDIOBOOK_SPEED, defaultAudiobookSpeed);
+
+/**
+ * Velocidade do dicionário; 0.85 deixa palavras, exemplos e chunks mais claros.
+ *
+ * @param {Record<string, string | undefined>} env
+ */
+export const resolveDictionarySpeed = (env) =>
+  clampSpeed(env?.ELEVENLABS_DICTIONARY_SPEED, defaultDictionarySpeed);
 
 /**
  * Modelo fixo do dicionário no ElevenLabs. Trocar de modelo no meio também
@@ -82,6 +95,7 @@ export const resolveTtsVoice = (env, options = {}) => {
       voice: env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim() || undefined,
       style: undefined,
       language: undefined,
+      speed: resolveDictionarySpeed(env),
     };
   }
 
@@ -118,12 +132,13 @@ export const ttsVoiceTag = (env, options = {}) => {
   }
 
   const model = resolveDictionaryModel(env);
+  const speed = resolveDictionarySpeed(env);
   // O tipo de texto entra na identidade porque muda a estabilidade usada: a
   // mesma string como palavra e como exemplo não soa igual.
   const kind = options.kind ?? "word";
 
   return shortHash(
-    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}`,
+    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}|${speed}`,
   );
 };
 
@@ -161,7 +176,7 @@ export async function synthesizeDictionaryTts(
     env.ELEVENLABS_OUTPUT_FORMAT,
     audiobook ? "example" : (options.kind ?? "word"),
     options.nextText ?? null,
-    audiobook ? resolveAudiobookSpeed(env) : null,
+    audiobook ? resolveAudiobookSpeed(env) : resolveDictionarySpeed(env),
   );
 
   if (result && "audio" in result) return result;

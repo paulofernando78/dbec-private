@@ -992,6 +992,9 @@ const localAuth = (): Plugin => ({
             ELEVENLABS_AUDIOBOOK_SPEED: readVariable(
               "ELEVENLABS_AUDIOBOOK_SPEED",
             ),
+            ELEVENLABS_DICTIONARY_SPEED: readVariable(
+              "ELEVENLABS_DICTIONARY_SPEED",
+            ),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
