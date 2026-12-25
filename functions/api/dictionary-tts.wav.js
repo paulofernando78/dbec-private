@@ -229,8 +229,11 @@ export async function onRequestGet(context) {
   const chunkLetter = reuseDictionary
     ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
     : null;
+  // Palavra isolada de chunk: procura e grava como entrada normal do dicionário
+  // (`dictionary/{letra}`). Frases continuam na pasta de chunks.
   const dictionaryPath =
     chunkLetter && name ? `audio/dictionary/${chunkLetter}/${name}` : null;
+  const storePath = dictionaryPath ?? namedPath;
 
   // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
   // chave do cache e o textHash gravado no R2, então o áudio antigo é
@@ -266,15 +269,12 @@ export async function onRequestGet(context) {
   const withContext = (value) => (nextHash ? `${value}-${nextHash}` : value);
   const identityHash = textHash ? withContext(textHash) : null;
   const legacyKey = `${legacyCachePrefix}/${hash.slice(0, 2)}/${hash}`;
-  const keys = namedPath
-    ? [`${namedPath}.mp3`, `${namedPath}.wav`]
+  const keys = storePath
+    ? [`${storePath}.mp3`, `${storePath}.wav`]
     : [legacyKey];
-  const lookupKeys = dictionaryPath
-    ? [`${dictionaryPath}.mp3`, `${dictionaryPath}.wav`, ...keys]
-    : keys;
 
   if (context.env.MEDIA) {
-    for (const key of lookupKeys) {
+    for (const key of keys) {
       const stored = await readStored(
         context.env.MEDIA,
         [key],
@@ -300,7 +300,7 @@ export async function onRequestGet(context) {
       // Sem textHash o arquivo foi colocado ali à mão (ou é do cache antigo) e
       // passa a ser a versão oficial. Com hash diferente, o texto ou a voz
       // mudou e o áudio precisa ser regerado; nesse caso segue para a próxima
-      // chave (por exemplo, o MP3 próprio do chunk depois do dicionário).
+      // extensão.
       // O rclone grava a metadata em minúsculas; aceita as duas formas.
       const custom = stored.object.customMetadata ?? {};
       const storedHash = custom.textHash ?? custom.texthash ?? null;
@@ -382,7 +382,7 @@ export async function onRequestGet(context) {
 
   if (context.env.MEDIA) {
     const extension = extensionFor(contentType);
-    const key = namedPath ? `${namedPath}.${extension}` : legacyKey;
+    const key = storePath ? `${storePath}.${extension}` : legacyKey;
 
     context.waitUntil(
       context.env.MEDIA.put(key, audio, {
@@ -399,9 +399,9 @@ export async function onRequestGet(context) {
 
     // Se a extensão mudou (WAV → MP3 ou o contrário), remove a sobra para a
     // leitura não achar o arquivo antigo primeiro.
-    if (namedPath) {
+    if (storePath) {
       const stale = ["wav", "mp3", "ogg", "m4a"]
-        .map((value) => `${namedPath}.${value}`)
+        .map((value) => `${storePath}.${value}`)
         .filter((value) => value !== key);
 
       context.waitUntil(

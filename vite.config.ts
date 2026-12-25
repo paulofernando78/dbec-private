@@ -959,11 +959,19 @@ const localAuth = (): Plugin => ({
           const kind =
             url.searchParams.get("kind") === "example" ? "example" : "word";
           const reuseDictionary =
-            url.searchParams.get("reuse") === "dictionary";
+            url.searchParams.get("reuse") === "dictionary" && Boolean(name);
           const named = folder && name ? { folder, name } : null;
+          const chunkLetter = reuseDictionary
+            ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
+            : null;
+          // Palavra isolada de chunk procura e grava como entrada normal do
+          // dicionário (`dictionary/{letra}`); frases ficam em `chunks`.
+          const dictionaryNamed =
+            chunkLetter && name ? { folder: `dictionary/${chunkLetter}`, name } : null;
+          const storeNamed = dictionaryNamed ?? named;
 
-          // Audiobooks usam uma voz de narrador. A voz entra na identidade do
-          // áudio, então trocar de voz descarta o arquivo gerado antes.
+          // A voz entra na identidade do áudio, então trocar de voz descarta o
+          // arquivo gerado antes.
           let variables = "";
           try {
             variables = await readFile(
@@ -983,15 +991,6 @@ const localAuth = (): Plugin => ({
             ),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
-            ELEVENLABS_AUDIOBOOK_VOICE_ID: readVariable(
-              "ELEVENLABS_AUDIOBOOK_VOICE_ID",
-            ),
-            ELEVENLABS_AUDIOBOOK_MODEL_ID: readVariable(
-              "ELEVENLABS_AUDIOBOOK_MODEL_ID",
-            ),
-            ELEVENLABS_AUDIOBOOK_SPEED: readVariable(
-              "ELEVENLABS_AUDIOBOOK_SPEED",
-            ),
             ELEVENLABS_DICTIONARY_SPEED: readVariable(
               "ELEVENLABS_DICTIONARY_SPEED",
             ),
@@ -999,15 +998,6 @@ const localAuth = (): Plugin => ({
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
             GEMINI_TTS_VOICE: readVariable("GEMINI_TTS_VOICE"),
-            GEMINI_TTS_AUDIOBOOK_VOICE: readVariable(
-              "GEMINI_TTS_AUDIOBOOK_VOICE",
-            ),
-            GEMINI_TTS_AUDIOBOOK_MODEL: readVariable(
-              "GEMINI_TTS_AUDIOBOOK_MODEL",
-            ),
-            GEMINI_TTS_AUDIOBOOK_MODELS: readVariable(
-              "GEMINI_TTS_AUDIOBOOK_MODELS",
-            ),
           };
 
           const voiceTag = ttsVoiceTag(env, { folder, kind });
@@ -1035,29 +1025,23 @@ const localAuth = (): Plugin => ({
           if (entry && !matchesText(entry)) entry = null;
           let cacheStatus = entry ? "hit" : "miss";
 
-          if (!entry) {
-            // Palavra isolada de audiobook reaproveita o MP3 do dicionário
-            // quando ele já existe; frases e palavras ausentes caem no chunk.
-            const chunkLetter = reuseDictionary
-              ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
-              : null;
-            if (named && chunkLetter) {
-              entry = await readNamedLocalTts(
-                `dictionary/${chunkLetter}`,
-                named.name,
-              );
-              if (entry && !matchesText(entry)) entry = null;
-              if (entry) {
-                cacheStatus = "hit";
-                localDictionaryTtsCache.set(cacheKey, entry);
-              }
+          if (!entry && storeNamed) {
+            // Palavra isolada de chunk já nasce na pasta normal do dicionário;
+            // frases continuam em `chunks`.
+            entry = await readNamedLocalTts(
+              storeNamed.folder,
+              storeNamed.name,
+            );
+            if (entry && !matchesText(entry)) entry = null;
+
+            if (entry) {
+              cacheStatus = "hit";
+              localDictionaryTtsCache.set(cacheKey, entry);
             }
           }
 
-          if (!entry) {
-            entry = named
-              ? await readNamedLocalTts(named.folder, named.name)
-              : await readLegacyLocalTts(hash);
+          if (!entry && !named) {
+            entry = await readLegacyLocalTts(hash);
             if (entry && !matchesText(entry)) entry = null;
 
             if (entry) {
@@ -1135,10 +1119,10 @@ const localAuth = (): Plugin => ({
 
             localDictionaryTtsCache.set(cacheKey, entry);
 
-            if (named) {
+            if (storeNamed) {
               void writeNamedLocalTts(
-                named.folder,
-                named.name,
+                storeNamed.folder,
+                storeNamed.name,
                 audio,
                 provider,
                 entry.contentType,

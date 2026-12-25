@@ -1,6 +1,7 @@
-// Gera o MP3 de narração de cada seção dos audiobooks, um arquivo por seção, com
-// a voz de narrador configurada (a mesma do livro inteiro). O texto vem do
-// próprio bloco (`text:`), sem as aspas que marcam os trechos clicáveis.
+// Gera o MP3 de narração de cada seção dos audiobooks, um arquivo por seção
+// (ou um por frase nas seções com `sentences`), com a mesma voz ElevenLabs do
+// dicionário (River). O texto vem do próprio bloco (`text:` em prosa) ou das
+// frases (`sentences: sentenceTracks(...)`).
 //
 // Uso:
 //   node ./scripts/generate-audiobook-audio.mjs --level starter
@@ -14,12 +15,11 @@ import { join, dirname, resolve } from "node:path";
 import { promisify } from "node:util";
 
 import {
-  resolveAudiobookModel,
-  resolveAudiobookSpeed,
+  resolveDictionaryModel,
+  resolveDictionarySpeed,
   resolveTtsVoice,
   synthesizeDictionaryTts,
 } from "../functions/_dictionary-tts.mjs";
-import { chunkText } from "../shared/text-chunks.mjs";
 
 const runFile = promisify(execFile);
 const projectRoot = resolve(import.meta.dirname, "..");
@@ -67,7 +67,74 @@ const readVariables = async () => {
   }
 };
 
-/** Extrai o texto de cada seção a partir dos arquivos de dados. */
+const readQuotedValue = (source, from) => {
+  const textMatch = /text:\s*([`"'])/.exec(source.slice(from));
+  if (!textMatch) return null;
+  const quote = textMatch[1];
+  let cursor = from + textMatch.index + textMatch[0].length;
+  let value = "";
+
+  while (cursor < source.length) {
+    const char = source[cursor];
+    if (char === "\\") {
+      value += source[cursor + 1] ?? "";
+      cursor += 2;
+      continue;
+    }
+    if (char === quote) break;
+    value += char;
+    cursor += 1;
+  }
+
+  return value;
+};
+
+const readSentences = (source) => {
+  const pattern = /sentences:\s*sentenceTracks\(\s*"([^"]+)"\s*,\s*\[/g;
+  const result = new Map();
+  let match;
+
+  while ((match = pattern.exec(source))) {
+    const bodyStart = pattern.lastIndex;
+    let depth = 1;
+    let index = bodyStart;
+    let quote = null;
+
+    while (index < source.length && depth > 0) {
+      const char = source[index];
+
+      if (quote) {
+        if (char === "\\") index += 1;
+        else if (char === quote) quote = null;
+      } else if (char === '"' || char === "'" || char === "`") {
+        quote = char;
+      } else if (char === "[") depth += 1;
+      else if (char === "]") depth -= 1;
+
+      index += 1;
+    }
+
+    const body = source.slice(bodyStart, index - 1);
+    const sentences = new Function(`return [${body}]`)();
+    result.set(
+      match[1],
+      sentences
+        .map((sentence) =>
+          (Array.isArray(sentence)
+            ? sentence.map((segment) => segment.text).join(" ")
+            : String(sentence)
+          )
+            .replace(/\s+/g, " ")
+            .trim(),
+        )
+        .filter(Boolean),
+    );
+  }
+
+  return result;
+};
+
+/** Extrai o texto e as frases de cada seção a partir dos arquivos de dados. */
 const readBookSections = async (filePath) => {
   const source = await readFile(filePath, "utf8");
   const sections = [];
@@ -79,29 +146,19 @@ const readBookSections = async (filePath) => {
     marks.push({ id: match[1], from: pattern.lastIndex });
   }
 
+  const sentencesBySection = readSentences(source);
+
   marks.forEach((mark, index) => {
     const body = source.slice(mark.from, index + 1 < marks.length ? marks[index + 1].from : source.length);
-    const textMatch = /text:\s*([`"'])/.exec(body);
-    if (!textMatch) return;
+    const text = readQuotedValue(body, 0);
+    const sentences = sentencesBySection.get(mark.id) ?? [];
+    if (text === null && sentences.length === 0) return;
 
-    const quote = textMatch[1];
-    let cursor = mark.from + textMatch.index + textMatch[0].length;
-    let value = "";
-
-    while (cursor < source.length) {
-      const char = source[cursor];
-      if (char === "\\") {
-        value += source[cursor + 1] ?? "";
-        cursor += 2;
-        continue;
-      }
-      if (char === quote) break;
-      value += char;
-      cursor += 1;
-    }
-
-    const text = chunkText(value).replace(/\s+/g, " ").trim();
-    if (text) sections.push({ id: mark.id, text });
+    sections.push({
+      id: mark.id,
+      text: text === null ? "" : text.replace(/\s+/g, " ").trim(),
+      sentences,
+    });
   });
 
   return sections;
@@ -158,12 +215,11 @@ if (!env.ELEVENLABS_API_KEY) {
   process.exit(1);
 }
 
-// A voz de narrador depende dessas variáveis, então o script precisa ser
+// A voz vem das mesmas variáveis do dicionário, então o script precisa ser
 // explícito sobre o ambiente que está usando.
-const previewFolder = "skills/listening/audiobooks/preview";
-const narrator = resolveTtsVoice(env, { folder: previewFolder });
+const narrator = resolveTtsVoice(env);
 console.log(
-  `Voz: ${narrator.voice} • Modelo: ${resolveAudiobookModel(env)} • Velocidade: ${resolveAudiobookSpeed(env)}`,
+  `Voz: ${narrator.voice} • Modelo: ${resolveDictionaryModel(env)} • Velocidade: ${resolveDictionarySpeed(env)}`,
 );
 
 const levelDir = resolve(dataDir, level);
@@ -179,12 +235,32 @@ for (const file of files) {
   const slug = file.replace(/\.ts$/, "");
   const sections = await readBookSections(resolve(levelDir, file));
   for (const section of sections) {
-    jobs.push({
-      slug,
-      sectionId: section.id,
-      text: section.text,
-      target: resolve(mediaDir, audioLevel, slug, `${section.id}.mp3`),
-    });
+    if (section.sentences.length > 0) {
+      section.sentences.forEach((text, index) => {
+        const target = resolve(
+          mediaDir,
+          audioLevel,
+          slug,
+          section.id,
+          `sentence-${index + 1}.mp3`,
+        );
+        jobs.push({
+          slug,
+          sectionId: section.id,
+          label: `${section.id}/sentence-${index + 1}`,
+          text,
+          target,
+        });
+      });
+    } else if (section.text) {
+      jobs.push({
+        slug,
+        sectionId: section.id,
+        label: section.id,
+        text: section.text,
+        target: resolve(mediaDir, audioLevel, slug, `${section.id}.mp3`),
+      });
+    }
   }
 }
 
@@ -199,12 +275,12 @@ for (const job of jobs) {
 }
 
 console.log(
-  `${files.length} livros • ${jobs.length} seções • ${withAudio} já têm áudio • ${pending.length} para gerar`,
+  `${files.length} livros • ${jobs.length} áudios • ${withAudio} já têm áudio • ${pending.length} para gerar`,
 );
 
 if (dryRun) {
   for (const job of pending.slice(0, limit || pending.length)) {
-    console.log(`${job.slug}/${job.sectionId}.mp3 — ${job.text.slice(0, 90)}`);
+    console.log(`${job.slug}/${job.label}.mp3 — ${job.text.slice(0, 90)}`);
   }
   process.exit(0);
 }
@@ -262,7 +338,7 @@ const worker = async () => {
     } catch (error) {
       failed += 1;
       console.warn(
-        `  falhou ${job.slug}/${job.sectionId}: ${error.message}`,
+        `  falhou ${job.slug}/${job.label}: ${error.message}`,
       );
     }
   }

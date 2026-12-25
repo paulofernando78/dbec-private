@@ -13,7 +13,7 @@ export type DictionaryTtsHooks = {
 };
 
 export type DictionaryTtsOptions = {
-  /** Pasta do áudio; audiobooks usam voz de narrador. */
+  /** Pasta do áudio (dicionário, chunks ou narração offline de audiobook). */
   folder?: string | null;
   /** Tipo de texto falado: palavra isolada ou frase de exemplo. */
   kind?: "word" | "example";
@@ -35,18 +35,7 @@ export function isDictionaryFolder(folder?: string | null): boolean;
 
 export function isServerTtsFolder(folder?: string | null): boolean;
 
-export const defaultAudiobookVoiceId: string;
-export const defaultAudiobookModel: string;
-export const defaultAudiobookSpeed: number;
 export const defaultDictionarySpeed: number;
-
-export function resolveAudiobookModel(
-  env: Record<string, string | undefined>,
-): string;
-
-export function resolveAudiobookSpeed(
-  env: Record<string, string | undefined>,
-): number;
 
 export function resolveDictionarySpeed(
   env: Record<string, string | undefined>,
@@ -58,7 +47,6 @@ export function resolveDictionaryModel(
 
 export function resolveTtsVoice(
   env: Record<string, string | undefined>,
-  options?: DictionaryTtsOptions,
 ): {
   voice: string | undefined;
   style: string | undefined;

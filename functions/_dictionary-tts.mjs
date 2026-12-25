@@ -5,18 +5,11 @@ import {
 
 export const defaultCooldownSeconds = 300;
 
-// Audiobook narration lives under this prefix, so it can use its own voice
-// without touching the neutral dictionary voice.
+// Narração dos audiobooks (gerada offline pelo script) vive sob este prefixo,
+// mas usa a mesma voz do dicionário: não existe voz separada de audiobook.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
-// Voz de narrador dos audiobooks, separada da voz do dicionário (River). George
-// é uma voz premade disponível no plano gratuito e feita para narração.
-export const defaultAudiobookVoiceId = "JBFqnCBsd6RMkjVDRZzb";
-// Audiobooks usam o modelo padrão do ElevenLabs, mais estável em textos longos,
-// enquanto o dicionário continua no modelo configurado em ELEVENLABS_MODEL_ID.
-export const defaultAudiobookModel = defaultElevenLabsModel;
-export const defaultAudiobookSpeed = 0.85;
-// O dicionário também fala mais devagar por padrão, para quem está aprendendo.
+// O dicionário fala mais devagar por padrão, para quem está aprendendo.
 export const defaultDictionarySpeed = 0.85;
 
 const minSpeed = 0.7;
@@ -46,25 +39,8 @@ export const isDictionaryFolder = (folder) =>
 export const isServerTtsFolder = (folder) => isDictionaryFolder(folder);
 
 /**
- * Modelo fixo do audiobook. A narração não troca de modelo nem de provider:
- * outra voz/modelo quebraria a continuidade do livro, então é melhor falhar do
- * que gerar um trecho com voz diferente.
- *
- * @param {Record<string, string | undefined>} env
- */
-export const resolveAudiobookModel = (env) =>
-  env?.ELEVENLABS_AUDIOBOOK_MODEL_ID?.trim() || defaultAudiobookModel;
-
-/**
- * Velocidade da narração; 0.85 deixa o ritmo mais pausado para quem aprende.
- *
- * @param {Record<string, string | undefined>} env
- */
-export const resolveAudiobookSpeed = (env) =>
-  clampSpeed(env?.ELEVENLABS_AUDIOBOOK_SPEED, defaultAudiobookSpeed);
-
-/**
- * Velocidade do dicionário; 0.85 deixa palavras, exemplos e chunks mais claros.
+ * Velocidade única do ElevenLabs; 0.85 deixa palavras, exemplos, chunks e
+ * narração mais claros para quem está aprendendo.
  *
  * @param {Record<string, string | undefined>} env
  */
@@ -72,8 +48,8 @@ export const resolveDictionarySpeed = (env) =>
   clampSpeed(env?.ELEVENLABS_DICTIONARY_SPEED, defaultDictionarySpeed);
 
 /**
- * Modelo fixo do dicionário no ElevenLabs. Trocar de modelo no meio também
- * muda o timbre, então só um modelo é usado.
+ * Modelo fixo do ElevenLabs. Trocar de modelo no meio também muda o timbre,
+ * então só um modelo é usado.
  *
  * @param {Record<string, string | undefined>} env
  */
@@ -81,29 +57,19 @@ export const resolveDictionaryModel = (env) =>
   env?.ELEVENLABS_MODEL_ID?.trim() || defaultElevenLabsModel;
 
 /**
- * Voz e estilo usados na síntese. O dicionário usa `ELEVENLABS_DICTIONARY_VOICE_ID`;
- * os audiobooks usam `ELEVENLABS_AUDIOBOOK_VOICE_ID`.
+ * Voz e estilo usados em toda a síntese ElevenLabs (dicionário, chunks e
+ * narração dos audiobooks): sempre `ELEVENLABS_DICTIONARY_VOICE_ID` (River).
  *
  * @param {Record<string, string | undefined>} env
- * @param {{ folder?: string | null }} [options]
  */
-export const resolveTtsVoice = (env, options = {}) => {
-  if (!isAudiobookFolder(options.folder)) {
-    return {
-      // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
-      // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
-      voice: env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim() || undefined,
-      style: undefined,
-      language: undefined,
-      speed: resolveDictionarySpeed(env),
-    };
-  }
-
+export const resolveTtsVoice = (env) => {
   return {
-    voice: env?.ELEVENLABS_AUDIOBOOK_VOICE_ID?.trim() || defaultAudiobookVoiceId,
+    // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
+    // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
+    voice: env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim() || undefined,
     style: undefined,
     language: undefined,
-    speed: resolveAudiobookSpeed(env),
+    speed: resolveDictionarySpeed(env),
   };
 };
 
@@ -123,13 +89,7 @@ const shortHash = (value) => {
  * @param {{ folder?: string | null, kind?: "word" | "example" }} [options]
  */
 export const ttsVoiceTag = (env, options = {}) => {
-  const { voice, style, language } = resolveTtsVoice(env, options);
-
-  if (isAudiobookFolder(options.folder)) {
-    return shortHash(
-      `${voice}|${resolveAudiobookModel(env)}|${resolveAudiobookSpeed(env)}`,
-    );
-  }
+  const { voice, style, language } = resolveTtsVoice(env);
 
   const model = resolveDictionaryModel(env);
   const speed = resolveDictionarySpeed(env);
@@ -157,11 +117,11 @@ export async function synthesizeDictionaryTts(
   hooks = {},
   options = {},
 ) {
-  const { voice } = resolveTtsVoice(env, options);
+  const { voice } = resolveTtsVoice(env);
   const audiobook = isAudiobookFolder(options.folder);
 
-  // Só dicionário e audiobook são sintetizados. As lições usam MP3s curados,
-  // servidos em /media; sem o arquivo, o navegador fala.
+  // Só dicionário e narração offline de audiobook são sintetizados. As lições
+  // usam MP3s curados, servidos em /media; sem o arquivo, o navegador fala.
   if (!audiobook && !isDictionaryFolder(options.folder)) return null;
 
   if (hooks.isCoolingDown && (await hooks.isCoolingDown("elevenlabs"))) {
@@ -172,11 +132,11 @@ export async function synthesizeDictionaryTts(
     text,
     env.ELEVENLABS_API_KEY,
     voice,
-    audiobook ? resolveAudiobookModel(env) : resolveDictionaryModel(env),
+    resolveDictionaryModel(env),
     env.ELEVENLABS_OUTPUT_FORMAT,
     audiobook ? "example" : (options.kind ?? "word"),
     options.nextText ?? null,
-    audiobook ? resolveAudiobookSpeed(env) : resolveDictionarySpeed(env),
+    resolveDictionarySpeed(env),
   );
 
   if (result && "audio" in result) return result;

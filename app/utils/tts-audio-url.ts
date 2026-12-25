@@ -16,9 +16,10 @@ export type TtsAudioOptions = {
    */
   kind?: "word" | "example";
   /**
-   * Reaproveita o MP3 do dicionário (`dictionary/{letra}/{nome}`) quando o
-   * texto é uma palavra isolada e o arquivo já existe; se não existir, o áudio
-   * é sintetizado e gravado na pasta de chunks normalmente.
+   * Palavra isolada: procura primeiro o MP3 do dicionário
+   * (`dictionary/{letra}/{nome}`); se não existir, o áudio é sintetizado e
+   * gravado nessa mesma pasta do dicionário. Frases ficam em
+   * `dictionary/chunks/{letra}`.
    */
   reuseDictionary?: boolean;
   /**

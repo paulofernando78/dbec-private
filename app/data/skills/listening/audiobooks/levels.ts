@@ -25,7 +25,7 @@ export const listeningLevels: readonly ListeningLevel[] = [
         title: "A New Zealand Adventure",
         description:
           "Two friends search New Zealand for the owner of a lost phone.",
-        duration: "00:48",
+        duration: "00:18",
       },
       {
         slug: "flying-home",
