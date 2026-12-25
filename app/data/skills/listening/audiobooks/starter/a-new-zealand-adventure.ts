@@ -102,7 +102,7 @@ export const newZealandAdventure = {
         // Sentence 8
         [
           { text: "“At one", start: 0 },
-          { text: "“o’clock,”", start: 0.8 },
+          { text: "“o’clock,”", start: 0.78 },
           { text: "Jessica says.", start: 1.75 },
         ],
         // Sentence 9
