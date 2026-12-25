@@ -70,6 +70,18 @@ export const ttsAudioName = (text: string) => {
 export const dictionaryTtsFolder = (word: string) =>
   `dictionary/${slug(word).charAt(0) || "a"}`;
 
+/**
+ * Audio compartilhado de um trecho de texto dos audiobooks. Fica na coleção do
+ * dicionário porque é a mesma voz e a mesma síntese: dois livros com o mesmo
+ * trecho (“are going to”) reaproveitam o mesmo MP3.
+ */
+export const chunkTtsFolder = (text: string) =>
+  `dictionary/chunks/${slug(text).charAt(0) || "a"}`;
+
+/** Palavra isolada e frase usam estabilidades diferentes no ElevenLabs. */
+export const chunkTtsKind = (text: string): "word" | "example" =>
+  slug(text).includes("-") ? "example" : "word";
+
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
 

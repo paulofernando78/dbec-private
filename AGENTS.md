@@ -36,16 +36,20 @@
 - Options are shuffled on every page load by the component, so author them in any order as long as exactly one option per question is marked `isCorrect`.
 - Do not keep an `answers` array on a section that has multiple-choice questions; the Radio shows correctness itself. The plain-string questions plus `answers` fallback in `AudiobookQuestions` exists only for blank templates and drafts not yet migrated.
 
-# Audiobook sentence timing
+# Audiobook chunked text
 
-- Sentence segment timing lives inline in the book file itself, inside `sentenceTracks("page-N", [[...], ...])`; never create a separate `*-segments.ts`.
-- Each sentence is an array of timed segments (`{ text, start }`), and its full text is the segment texts joined with spaces.
+- Each section has one `text:` and it is written once. The pieces the student repeats go between straight double quotes — `'"Sarah and Jessica", "are going to", "New Zealand"'` — and every piece becomes a button that speaks only that piece. There is no second copy of the text and no `sentences` field: the paragraph is replaced by the buttons.
+- Dialogue keeps its typographic quotes (`“ ”`) and they follow the text, never each chunk: `'"“But", "we’re", "late,”", "Sarah", "answers."'`. A quotation that closes inside a chunk stays there (`"late,”"`), and one that spans chunks opens in the first and closes in the last.
+- Text outside the quotes is only allowed as the `,` separator: when anything else is left outside, the section is rendered as a normal paragraph and gets no chunk buttons, so a typo never drops words from the narration.
+- The rule lives once in `shared/text-chunks.mjs` (`textChunks` / `chunkText`) and is used by the app and by `scripts/generate-audiobook-audio.mjs`, so the narration MP3 is never generated with the markup quotes spoken.
+- `app/components/content/TextChunks.tsx` is the builder: give it the section text and it renders each marked piece as a button. The buttons run in one inline flow, like a paragraph: no title, no numbered badge, no play icon. Clicking a chunk synthesizes it with the dictionary ElevenLabs voice (`ttsAudioUrl` + `chunkTtsFolder`), so there is no timing data and no per-piece MP3.
+- Narration is one MP3 per section, at `audio/skills/listening/audiobooks/{level}/{book}/{section}.mp3` (for example `page-1.mp3`); `npm run audiobooks:audio` generates the missing ones from the section text. There are no `sentence-*.mp3`, `sentences-*.mp3` or `cut/`/`cuts/` copies anywhere.
 
 # Audiobook retell
 
 - Close every audiobook with per-page images with a “Retell the Story” section built with the shared `FlipCards` component. Each card shows one page image on the front and, on the back, one short summary sentence (maximum 14 words, 18 for a card that covers two pages) of what the student should say.
 - The summary is a reminder, not a retelling: one main event per card, present tense, simple A1–A2 English, no dialogue quotes and no secondary details.
-- The retell intro lives once in `app/routes/listening-book.tsx` (`retellIntro`): “Look at each picture and retell that part of the story, then flip the card to check.” Never repeat that text in the audiobook data files; each retell section only declares `id`, `title` and `retell.cards`.
+- The retell intro lives once in `app/routes/audiobook-builder.tsx` (`retellIntro`): “Look at each picture and retell that part of the story, then flip the card to check.” Never repeat that text in the audiobook data files; each retell section only declares `id`, `title` and `retell.cards`.
 - When two pages share a single image (for example `page-8-9.avif`), create one card for that image with a summary covering both pages; never repeat the same image on two cards.
 - The retell section is a speaking exercise: it has no narration audio, so do not expect a player above the cards.
 
@@ -99,7 +103,7 @@
 
 ## Generated TTS audio
 
-- Only the dictionary (the headword and its examples) is synthesized on the server, using ElevenLabs. Everyday Activities use curated MP3s stored under `audio/learn/specific-purposes/everyday-activities/...`; the endpoint serves those files as-is and never synthesizes lesson audio, so a missing file falls back to the browser voice. Every other page also speaks with the browser voice, and the server rejects any other folder.
+- Only the dictionary (the headword and its examples) and the audiobook text chunks under `dictionary/chunks/{letter}` are synthesized on the server, using ElevenLabs. Everyday Activities use curated MP3s stored under `audio/learn/specific-purposes/everyday-activities/...`; the endpoint serves those files as-is and never synthesizes lesson audio, so a missing file falls back to the browser voice. Every other page also speaks with the browser voice, and the server rejects any other folder.
 - The slow button plays the same natural-pace audio at `playbackRate 0.75` (pitch preserved) instead of generating a second slow file. If a truly separate slow recording is ever needed, generate it offline with ffmpeg `atempo=0.75` and store it under `slow/`.
 - Dictionary TTS keeps one fixed ElevenLabs voice and model (`ELEVENLABS_DICTIONARY_VOICE_ID` and `ELEVENLABS_MODEL_ID`, default `eleven_multilingual_v2`), with no provider or model fallback, so the whole dictionary always sounds the same. Without `ELEVENLABS_DICTIONARY_VOICE_ID` the synthesis fails and the browser voice speaks instead.
 - TTS audio is stored as MP3 and mirrors the navigation under `audio/`: `audio/dictionary/{letter}/{word}.mp3`, `audio/skills/listening/audiobooks/{level}/{book}/{section}.mp3` and `audio/learn/course/{level}/unit-{n}/lesson-{n}/{step}/{name}.mp3`.

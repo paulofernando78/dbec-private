@@ -7,7 +7,7 @@ import { Navigate, useNavigate, useParams } from "react-router";
 
 import { MediaWrapper } from "@/components/content/MediaWrapper";
 import { AudiobookQuestions } from "@/components/content/AudiobookQuestions";
-import { AudioSequencePlayer } from "@/components/content/AudioSequencePlayer";
+import { TextChunks } from "@/components/content/TextChunks";
 import { FlipCards } from "@/components/content/FlipCards";
 import { PageHeader } from "@/components/content/PageHeader";
 import { StepPills } from "@/components/content/StepPills";
@@ -27,6 +27,7 @@ import { Checkbox } from "@/components/ui/Checkbox";
 
 import { type ContentToken } from "@/helpers/content";
 import { Surface } from "@/components/ui/Surface";
+import { chunkText, textChunks } from "../../shared/text-chunks.mjs";
 
 const TOKEN_TAG: Partial<
   Record<NonNullable<ContentToken["type"]>, "em" | "strong" | "mark">
@@ -180,7 +181,8 @@ export default function ListeningBookPage() {
     const narration = blocks
       .flatMap((block) => {
         if (!("text" in block) || block.text === undefined) return [];
-        return [extractPlainText(block.text)];
+        // A narração fala o texto sem as aspas de marcação dos trechos.
+        return [chunkText(extractPlainText(block.text))];
       })
       .join("\n");
 
@@ -194,17 +196,7 @@ export default function ListeningBookPage() {
     const pageLabel = pageLabelFor(pageIndex, "Summary");
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
-    const sentences = section.sentences ?? [];
-    // A narração da página é tocada juntando os clipes das frases na ordem em
-    // que aparecem. Seções sem frases (ex.: Summary) usam o MP3 da seção.
-    const audioSources = sentences.length
-      ? sentences.map((sentence) => ({
-          src: sentence.audio,
-          fallbackText: sentence.text,
-        }))
-      : section.r2Audio
-        ? [section.r2Audio]
-        : [];
+    const audioSources = section.r2Audio ? [section.r2Audio] : [];
 
     return (
       <article
@@ -260,6 +252,19 @@ export default function ListeningBookPage() {
 
                         const blockText =
                           "text" in block ? block.text : undefined;
+                        const plainBlock = extractPlainText(blockText);
+
+                        // Texto com trechos marcados é o próprio exercício: o
+                        // aluno toca cada pedaço, sem parágrafo separado.
+                        if (textChunks(plainBlock)) {
+                          return (
+                            <TextChunks
+                              key={index}
+                              text={plainBlock}
+                              className="whitespace-pre-line"
+                            />
+                          );
+                        }
 
                         return (
                           <p key={index} className="whitespace-pre-line">
@@ -273,9 +278,6 @@ export default function ListeningBookPage() {
               </div>
             </MediaWrapper.Content>
           </MediaWrapper>
-          {sentences.length > 0 && (
-            <AudioSequencePlayer sentences={sentences} stopLabel="segment" />
-          )}
           {section.footnotes && section.footnotes.length > 0 && (
             <aside
               className="mt-3 rounded-lg bg-(--white) p-3"

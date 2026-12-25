@@ -1,11 +1,11 @@
-// Gera os MP3 de cada frase dos audiobooks, um arquivo por frase, com a voz de
-// narrador configurada (a mesma do livro inteiro). As listas de frases já
-// vivem nos arquivos de dados; este script só cria o áudio que falta.
+// Gera o MP3 de narração de cada seção dos audiobooks, um arquivo por seção, com
+// a voz de narrador configurada (a mesma do livro inteiro). O texto vem do
+// próprio bloco (`text:`), sem as aspas que marcam os trechos clicáveis.
 //
 // Uso:
-//   node ./scripts/generate-audiobook-sentences.mjs --level starter
-//   node ./scripts/generate-audiobook-sentences.mjs --book flying-home --limit 3
-//   node ./scripts/generate-audiobook-sentences.mjs --level starter --dry-run
+//   node ./scripts/generate-audiobook-audio.mjs --level starter
+//   node ./scripts/generate-audiobook-audio.mjs --book flying-home --limit 3
+//   node ./scripts/generate-audiobook-audio.mjs --level starter --dry-run
 import { execFile } from "node:child_process";
 import { mkdtemp, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -13,6 +13,7 @@ import { join, dirname, resolve } from "node:path";
 import { promisify } from "node:util";
 
 import { synthesizeDictionaryTts } from "../functions/_dictionary-tts.mjs";
+import { chunkText } from "../shared/text-chunks.mjs";
 
 const runFile = promisify(execFile);
 const projectRoot = resolve(import.meta.dirname, "..");
@@ -58,53 +59,48 @@ const readVariables = async () => {
   }
 };
 
-/** Extrai as frases de cada seção a partir dos arquivos de dados. */
-const readBookSentences = async (filePath) => {
+/** Extrai o texto de cada seção a partir dos arquivos de dados. */
+const readBookSections = async (filePath) => {
   const source = await readFile(filePath, "utf8");
   const sections = [];
-  const pattern = /sentences:\s*sentenceTracks\(\s*"([^"]+)"\s*,\s*\[/g;
+  const pattern = /id:\s*"([^"]+)"/g;
+  const marks = [];
   let match;
 
   while ((match = pattern.exec(source))) {
-    const bodyStart = pattern.lastIndex;
-    let depth = 1;
-    let index = bodyStart;
-    let quote = null;
+    marks.push({ id: match[1], from: pattern.lastIndex });
+  }
 
-    while (index < source.length && depth > 0) {
-      const char = source[index];
+  marks.forEach((mark, index) => {
+    const body = source.slice(mark.from, index + 1 < marks.length ? marks[index + 1].from : source.length);
+    const textMatch = /text:\s*([`"'])/.exec(body);
+    if (!textMatch) return;
 
-      if (quote) {
-        if (char === "\\") index += 1;
-        else if (char === quote) quote = null;
-      } else if (char === '"' || char === "'" || char === "`") {
-        quote = char;
-      } else if (char === "[") depth += 1;
-      else if (char === "]") depth -= 1;
+    const quote = textMatch[1];
+    let cursor = mark.from + textMatch.index + textMatch[0].length;
+    let value = "";
 
-      index += 1;
+    while (cursor < source.length) {
+      const char = source[cursor];
+      if (char === "\\") {
+        value += source[cursor + 1] ?? "";
+        cursor += 2;
+        continue;
+      }
+      if (char === quote) break;
+      value += char;
+      cursor += 1;
     }
 
-    const body = source.slice(bodyStart, index - 1);
-    const sentences = new Function(`return [${body}]`)();
-    sections.push({
-      id: match[1],
-      sentences: sentences.map((sentence) =>
-        (Array.isArray(sentence)
-          ? sentence.map((segment) => segment.text).join(" ")
-          : String(sentence)
-        )
-          .replace(/\s+/g, " ")
-          .trim(),
-      ),
-    });
-  }
+    const text = chunkText(value).replace(/\s+/g, " ").trim();
+    if (text) sections.push({ id: mark.id, text });
+  });
 
   return sections;
 };
 
 const wavToMp3 = async (audio) => {
-  const directory = await mkdtemp(resolve(tmpdir(), "dbec-sentences-"));
+  const directory = await mkdtemp(resolve(tmpdir(), "dbec-audiobook-"));
 
   try {
     const input = resolve(directory, "input.wav");
@@ -171,22 +167,13 @@ const files = (await readdir(levelDir))
 const jobs = [];
 for (const file of files) {
   const slug = file.replace(/\.ts$/, "");
-  const sections = await readBookSentences(resolve(levelDir, file));
+  const sections = await readBookSections(resolve(levelDir, file));
   for (const section of sections) {
-    section.sentences.forEach((text, index) => {
-      jobs.push({
-        slug,
-        sectionId: section.id,
-        index,
-        text,
-        target: resolve(
-          mediaDir,
-          audioLevel,
-          slug,
-          section.id,
-          `sentence-${index + 1}.mp3`,
-        ),
-      });
+    jobs.push({
+      slug,
+      sectionId: section.id,
+      text: section.text,
+      target: resolve(mediaDir, audioLevel, slug, `${section.id}.mp3`),
     });
   }
 }
@@ -198,12 +185,12 @@ for (const job of jobs) {
 }
 
 console.log(
-  `${files.length} livros • ${jobs.length} frases • ${jobs.length - pending.length} já têm áudio • ${pending.length} para gerar`,
+  `${files.length} livros • ${jobs.length} seções • ${jobs.length - pending.length} já têm áudio • ${pending.length} para gerar`,
 );
 
 if (dryRun) {
   for (const job of pending.slice(0, limit || pending.length)) {
-    console.log(`${job.slug}/${job.sectionId}/sentence-${job.index + 1}.mp3 — ${job.text}`);
+    console.log(`${job.slug}/${job.sectionId}.mp3 — ${job.text.slice(0, 90)}`);
   }
   process.exit(0);
 }
@@ -249,7 +236,7 @@ const worker = async () => {
     } catch (error) {
       failed += 1;
       console.warn(
-        `  falhou ${job.slug}/${job.sectionId}/sentence-${job.index + 1}: ${error.message}`,
+        `  falhou ${job.slug}/${job.sectionId}: ${error.message}`,
       );
     }
   }

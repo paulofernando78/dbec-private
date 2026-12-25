@@ -33,43 +33,16 @@ export type AudiobookRetell = {
   cards: readonly AudiobookRetellCard[];
 };
 
-/** Palavra ou grupo de linking sounds dentro da frase. */
-export type AudiobookSentenceSegment = {
-  /** Texto falado: uma palavra ou um grupo, como "take a look". */
-  text: string;
-  /**
-   * Transcrição fonética (IPA) opcional, exibida junto do texto no player de
-   * repetição — por exemplo, "/ˈfiːlɪks/" para o nome "Felix".
-   */
-  phonetics?: string;
-  /**
-   * Início do segmento no MP3 da frase, em segundos. O início do próximo
-   * segmento (ou o fim do áudio) encerra este.
-   */
-  start: number;
-  /** Palavras que formam o grupo quando o segmento é um linking sound. */
-  words?: readonly string[];
-  kind?: "word" | "linking";
-};
-
-/** Uma frase do parágrafo com o MP3 que o aluno repete. */
-export type AudiobookSentence = {
-  text: string;
-  /** Caminho do MP3 da frase usado na narração e no áudio contínuo. */
-  audio: string;
-  /** MP3 recortado do player Sentence by sentence (`cut/`). */
-  sentenceBySentenceAudio?: string;
-  /** Segmentos manuais para destacar palavras e linking sounds. */
-  segments?: readonly AudiobookSentenceSegment[];
-};
-
 export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
+  /**
+   * Texto da seção. Os trechos que o aluno repete ficam entre aspas retas, como
+   * `"Sarah and Jessica", "are going to", "New Zealand"`, e cada trecho vira um
+   * botão que fala só aquele pedaço com a voz do dicionário.
+   */
   text?: string | readonly AudiobookBlock[];
-  /** Frases do parágrafo para o player de repetição abaixo do texto. */
-  sentences?: readonly AudiobookSentence[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
   retell?: AudiobookRetell;
@@ -132,7 +105,6 @@ const withSectionAudioPaths = <
       title: string;
       localAudio?: string;
       r2Audio?: string;
-      sentences?: readonly unknown[];
     }[];
   },
 >(
@@ -150,24 +122,15 @@ const withSectionAudioPaths = <
 ) => ({
   ...audiobook,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
-  sections: audiobook.sections.map((section) => {
-    // Seções com frases tocam os clipes em sequência no player principal, então
-    // não precisam de um MP3 próprio da página.
-    const usesSentenceClips =
-      Array.isArray(section.sentences) && section.sentences.length > 0;
-
-    return {
-      ...section,
-      localAudio: usesSentenceClips
-        ? section.localAudio
-        : (section.localAudio ??
-          `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`),
-      r2Audio: usesSentenceClips
-        ? section.r2Audio
-        : (section.r2Audio ??
-          `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`),
-    };
-  }),
+  sections: audiobook.sections.map((section) => ({
+    ...section,
+    localAudio:
+      section.localAudio ??
+      `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`,
+    r2Audio:
+      section.r2Audio ??
+      `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`,
+  })),
 });
 
 export const audiobooks = {

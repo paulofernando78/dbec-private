@@ -12,7 +12,6 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { AudioWaveform } from "@/components/ui/AudioWaveform";
 import {
   audioElementOwner,
   releaseAudio,
@@ -91,8 +90,6 @@ type SharedProps = {
    * thumb comum, que desliza sem número (usado nas frases do audiobook).
    */
   showStopNumber?: boolean;
-  /** Mostra o waveform do áudio abaixo da barra (somente áudio, não vídeo). */
-  showWaveform?: boolean;
   /** Nome do stop nos rótulos: "line", "sentence", "question"... */
   stopLabel?: string;
   /**
@@ -169,8 +166,6 @@ type PlayerControlsProps = {
   onNext: () => void;
   onJump: (index: number) => void;
   onSeek: (seconds: number) => void;
-  /** Áudio cujo waveform aparece abaixo da barra; ausente em vídeo/YouTube. */
-  waveformSrc?: string;
 };
 
 function PlayerControls({
@@ -200,13 +195,11 @@ function PlayerControls({
   onNext,
   onJump,
   onSeek,
-  waveformSrc,
 }: PlayerControlsProps) {
   const progressRatio = Math.max(
     0,
     Math.min(1, currentTime / progressDuration),
   );
-  const hasWaveform = Boolean(waveformSrc);
   const visibleStopIndex = Math.max(0, activeIndex);
   const hasStops = stops.length > 0;
   const showNumber = showStopNumber && hasStops;
@@ -336,17 +329,7 @@ function PlayerControls({
               <span>{formatTime(currentTime)}</span>
               <span>{formatTime(progressDuration)}</span>
             </div>
-            <div
-              className={`relative ${
-                hasWaveform
-                  ? staggered
-                    ? "h-22"
-                    : "h-18"
-                  : staggered
-                    ? "h-16"
-                    : "h-12"
-              }`}
-            >
+            <div className={`relative ${staggered ? "h-16" : "h-12"}`}>
               <input
                 type="range"
                 min="0"
@@ -372,16 +355,9 @@ function PlayerControls({
                   {visibleStopIndex + 1}
                 </span>
               )}
-              {waveformSrc && (
-                <AudioWaveform
-                  src={waveformSrc}
-                  progress={progressRatio}
-                  className="pointer-events-none absolute inset-x-3.5 top-7 h-6"
-                />
-              )}
               <div
                 ref={markersRef}
-                className={`absolute inset-x-3.5 ${hasWaveform ? "top-13" : "top-7"} ${staggered ? "h-9" : "h-5"}`}
+                className={`absolute inset-x-3.5 top-7 ${staggered ? "h-9" : "h-5"}`}
               >
                 {stops.map((stop, index) => {
                   const isActive = index === activeIndex;
@@ -549,7 +525,6 @@ function SingleMediaStopsPlayer({
   showStopControls = true,
   showReplay = true,
   showStopNumber = false,
-  showWaveform = false,
   markerStyle = "number",
   showPlaybackRate = media.kind === "audio",
   stopLabel = "stop",
@@ -1082,9 +1057,6 @@ function SingleMediaStopsPlayer({
               replayStartRef.current = null;
               seekAndPlay(seconds);
             }}
-            waveformSrc={
-              showWaveform && media.kind === "audio" ? media.src : undefined
-            }
           />
         ) : null
       }

@@ -1,4 +1,3 @@
-import { createSentenceTracks } from "../sentence-tracks";
 
 type AudiobookImage = {
   localMedia?: string;
@@ -18,7 +17,6 @@ export type AudiobookSection = AudiobookImage & {
   title: string;
   timestamp?: string;
   text?: string | readonly AudiobookBlock[];
-  sentences?: readonly { text: string; audio: string }[];
   questions?: readonly string[];
   answers?: readonly string[];
 };
@@ -28,8 +26,6 @@ const imageBase =
 
 const audioBase =
   "/media/audio/skills/listening/audiobooks/starter/...";
-const sentenceTracks = createSentenceTracks(audioBase);
-
 export const aaa = {
   slug: "...",
   title: "title",
@@ -52,11 +48,6 @@ export const aaa = {
       r2: `${imageBase}/page-1.avif`,
       title: "Page 1",
       text: ``,
-      sentences: sentenceTracks("page-1", [
-        [
-          { text: "", start: 0 },
-        ],
-      ]),
       questions: ["",],
       answers: ["",],
     },

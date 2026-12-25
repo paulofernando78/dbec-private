@@ -84,7 +84,7 @@ export default [
     route("/pronunciation", "routes/pronunciation-index.tsx"),
     route("/pronunciation/:topic?", "routes/pronunciation.tsx"),
     route("/audiobooks", "routes/audiobooks.tsx"),
-    route("/audiobooks/:book/:section?", "routes/listening-book.tsx"),
+    route("/audiobooks/:book/:section?", "routes/audiobook-builder.tsx"),
     route("/culture/history", "routes/history.tsx"),
     route("/culture/history/bluetooth", "routes/history/bluetooth.tsx"),
     route(
