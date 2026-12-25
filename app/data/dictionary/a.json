@@ -11248,6 +11248,31 @@
         ],
         "synonyms": ["pain-relieving", "pain-killing"],
         "seeAlso": ["analgesia", "pain", "medicine"]
+      },
+      {
+        "word": "ampersand",
+        "phonetics": "/ˈæm.pə.sænd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the symbol “&”, used to mean “and”",
+        "ptDefinition": "e comercial; e-cifrão; o símbolo “&”, usado para representar a palavra “and”",
+        "examples": [
+          {
+            "enExample": "Please write the company name with an ampersand: “Smith & Jones”.",
+            "ptExample": "Escreva o nome da empresa com um e comercial: “Smith & Jones”."
+          },
+          {
+            "enExample": "The password must include an ampersand and at least one number.",
+            "ptExample": "A senha deve incluir um e comercial e pelo menos um número."
+          }
+        ],
+        "synonyms": ["and sign", "and symbol"],
+        "seeAlso": ["symbol", "sign", "character", "commercial"],
+        "notes": [
+          {
+            "enNote": "In formal writing, spell out “and” instead of using an ampersand; keep the ampersand for company names, logos, and informal text.",
+            "ptNote": "Na escrita formal, escreva “and” por extenso em vez de usar o e comercial; reserve o e comercial para nomes de empresas, logotipos e textos informais."
+          }
+        ]
       }
     ]
   },

@@ -53,35 +53,59 @@ export const newZealandAdventure = {
       title: "Page 1",
       text: `Sarah and Jessica are going to New Zealand for a holiday. They are very excited. Jessica is near the window. “Look!” she says, “There's Auckland! We're here!” “But we're late,” Sarah answers. “When's our bus?” “At one o'clock,” Jessica says. “We can get a taxi from the airport to the bus station.”`,
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         [
           { text: "Sarah and Jessica", start: 0 },
           { text: "are going to", start: 1.6 },
-          { text: "New Zealand", start: 2.90 },
-          { text: "for a holiday.", start: 4 },
+          { text: "New Zealand", start: 2.75 },
+          { text: "for a", start: 3.90 },
+          { text: "holiday.", start: 4.20 },
         ],
+        // Sentence 2
         [
           { text: "They are", start: 0 },
-          { text: "very excited.", start: 0.6 },
+          { text: "very", start: 1.2 },
+          { text: "excited.", start: 2.15 },
         ],
+        // Sentence 3
         [
-          { text: "Jessica is near", start: 0 },
-          { text: "the window.", start: 1.13 },
+          { text: "Jessica is", start: 0 },
+          { text: "near", start: 2 },
+          { text: "the", start: 3.2 },
+          { text: "window.", start: 4 },
         ],
+        // Sentence 4
         [
           { text: "“Look!”", start: 0 },
-          { text: "she", start: 0.77 },
-          { text: "says, “There’s Auckland!", start: 1.78 },
-          { text: "We’re here!”", start: 3.1 },
+          { text: "she says", start: 1 },
         ],
+        // Sentence 5
         [
-          { text: "“But we’re late,”", start: 0.13 },
-          { text: "Sarah answers.", start: 1.73 },
+          { text: "“There’s Auckland!", start: 0 },
+          { text: "We’re", start: 1.4 },
+          { text: "here!”", start: 2.2 },
         ],
-        [{ text: "“When’s our bus?”", start: 0.12 }],
+        // Sentence 6
         [
-          { text: "“At one o’clock,”", start: 0 },
-          { text: "Jessica says.", start: 1.52 },
+          { text: "“But”", start: 0 },
+          { text: "“we’re”", start: 0.63 },
+          { text: "“late,”", start: 1.69 },
+          { text: "Sarah", start: 2.90 },
+          { text: "answers.", start: 3.9 },
         ],
+        // Sentence 7
+        [
+          { text: "“When’s", start: 0 },
+          { text: "“our", start: 0.62 },
+          { text: "“bus?”", start: 1.3 }
+        ],
+        // Sentence 8
+        [
+          { text: "“At one", start: 0 },
+          { text: "“o’clock,”", start: 0.8 },
+          { text: "Jessica says.", start: 1.75 },
+        ],
+        // Sentence 9
         [
           { text: "“We can get", start: 0 },
           { text: "a taxi from", start: 0.55 },

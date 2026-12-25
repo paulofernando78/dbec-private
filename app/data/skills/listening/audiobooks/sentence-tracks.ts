@@ -23,7 +23,7 @@ export const createSentenceTracks =
     sentences.map((sentence, index) => {
 
       const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3`;
-      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/slow/sentence-${index + 1}.mp3`;
+      const sentenceBySentenceAudio = `${audioBase}/${sectionId}/cut/sentence-${index + 1}.mp3`;
 
       if (typeof sentence !== "string") {
         return {
