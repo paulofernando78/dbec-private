@@ -217,8 +217,20 @@ export async function onRequestGet(context) {
 
   const name = normalizeName(url.searchParams.get("name"));
   const namedPath = folder && name ? `audio/${folder}/${name}` : null;
+  const nextText =
+    (url.searchParams.get("next") ?? "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 240) || null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));
   const kind = normalizeKind(url.searchParams.get("kind"));
+  const reuseDictionary =
+    url.searchParams.get("reuse") === "dictionary" && Boolean(name);
+  const chunkLetter = reuseDictionary
+    ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
+    : null;
+  const dictionaryPath =
+    chunkLetter && name ? `audio/dictionary/${chunkLetter}/${name}` : null;
 
   // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
   // chave do cache e o textHash gravado no R2, então o áudio antigo é
@@ -248,49 +260,61 @@ export async function onRequestGet(context) {
   }
 
   const hash = await hashText(text);
+  const nextHash = nextText
+    ? (await hashText(nextText)).slice(0, 8)
+    : null;
+  const withContext = (value) => (nextHash ? `${value}-${nextHash}` : value);
+  const identityHash = textHash ? withContext(textHash) : null;
   const legacyKey = `${legacyCachePrefix}/${hash.slice(0, 2)}/${hash}`;
   const keys = namedPath
     ? [`${namedPath}.mp3`, `${namedPath}.wav`]
     : [legacyKey];
+  const lookupKeys = dictionaryPath
+    ? [`${dictionaryPath}.mp3`, `${dictionaryPath}.wav`, ...keys]
+    : keys;
 
   if (context.env.MEDIA) {
-    const stored = await readStored(
-      context.env.MEDIA,
-      keys,
-      rangeRequested,
-      context.request,
-    );
+    for (const key of lookupKeys) {
+      const stored = await readStored(
+        context.env.MEDIA,
+        [key],
+        rangeRequested,
+        context.request,
+      );
 
-    if (stored.invalidRange) {
-      const metadata = await context.env.MEDIA.head(stored.key);
-      const headers = new Headers({
-        "Accept-Ranges": "bytes",
-        "Cache-Control": "no-store",
-      });
-      if (metadata) headers.set("Content-Range", `bytes */${metadata.size}`);
-      return new Response("Requested range is not satisfiable.", {
-        status: 416,
-        headers,
-      });
-    }
+      if (stored.invalidRange) {
+        const metadata = await context.env.MEDIA.head(stored.key);
+        const headers = new Headers({
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "no-store",
+        });
+        if (metadata) headers.set("Content-Range", `bytes */${metadata.size}`);
+        return new Response("Requested range is not satisfiable.", {
+          status: 416,
+          headers,
+        });
+      }
 
-    if (stored.object) {
+      if (!stored.object) continue;
+
       // Sem textHash o arquivo foi colocado ali à mão (ou é do cache antigo) e
       // passa a ser a versão oficial. Com hash diferente, o texto ou a voz
-      // mudou e o áudio precisa ser regerado.
+      // mudou e o áudio precisa ser regerado; nesse caso segue para a próxima
+      // chave (por exemplo, o MP3 próprio do chunk depois do dicionário).
       // O rclone grava a metadata em minúsculas; aceita as duas formas.
       const custom = stored.object.customMetadata ?? {};
       const storedHash = custom.textHash ?? custom.texthash ?? null;
       const upToDate =
-        !storedHash || !textHash || storedHash === withVoice(textHash);
+        !storedHash ||
+        !identityHash ||
+        storedHash === withVoice(identityHash);
+      if (!upToDate) continue;
 
-      if (upToDate) {
-        const response = storedResponse(context.request, stored.object, "hit");
-        if (response.status === 200) {
-          context.waitUntil(cache.put(cacheKey, response.clone()));
-        }
-        return response;
+      const response = storedResponse(context.request, stored.object, "hit");
+      if (response.status === 200) {
+        context.waitUntil(cache.put(cacheKey, response.clone()));
       }
+      return response;
     }
   }
 
@@ -325,7 +349,7 @@ export async function onRequestGet(context) {
       isCoolingDown,
       markCooldown,
     },
-    { folder, kind },
+    { folder, kind, nextText },
   );
 
   if (!result) {
@@ -368,7 +392,7 @@ export async function onRequestGet(context) {
         },
         customMetadata: {
           provider,
-          textHash: withVoice(textHash ?? hash.slice(0, 8)),
+          textHash: withVoice(withContext(textHash ?? hash.slice(0, 8))),
         },
       }),
     );

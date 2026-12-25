@@ -2,8 +2,7 @@
 // faria a mesma palavra soar diferente em páginas diferentes.
 export const defaultModel = "eleven_multilingual_v2";
 
-// 64 kbps em 44,1 kHz é suficiente para fala curta e mantém o arquivo pequeno
-// (a narração dos audiobooks continua com o Gemini, em MP3 de 48 kbps).
+// 64 kbps em 44,1 kHz é suficiente para fala curta e mantém o arquivo pequeno.
 export const defaultOutputFormat = "mp3_44100_64";
 
 const endpoint = "https://api.elevenlabs.io/v1/text-to-speech";
@@ -21,7 +20,7 @@ export const stabilityFor = (kind) =>
   kind === "example" ? exampleStability : wordStability;
 
 /**
- * Síntese do dicionário no ElevenLabs.
+ * Síntese do dicionário e dos audiobooks no ElevenLabs.
  *
  * Diferente do Gemini, o ElevenLabs devolve MP3 pronto: nenhuma conversão de
  * WAV é necessária, e o Worker grava o arquivo como veio.
@@ -32,6 +31,8 @@ export const stabilityFor = (kind) =>
  * @param {string | undefined} model
  * @param {string | undefined} outputFormat
  * @param {"word" | "example"} kind
+ * @param {string | null | undefined} [nextText]
+ * @param {number | null | undefined} [speed]
  */
 export async function dictionaryElevenLabs(
   input,
@@ -40,6 +41,8 @@ export async function dictionaryElevenLabs(
   model = defaultModel,
   outputFormat = defaultOutputFormat,
   kind = "word",
+  nextText = null,
+  speed = null,
 ) {
   if (!apiKey) return null;
 
@@ -47,13 +50,17 @@ export async function dictionaryElevenLabs(
   if (!id) {
     // Sem voice id configurado não existe voz oficial: falhar aqui é melhor do
     // que deixar o ElevenLabs escolher uma voz padrão e misturar timbres.
-    console.warn("ElevenLabs Dictionary TTS requires ELEVENLABS_DICTIONARY_VOICE_ID");
+    console.warn("ElevenLabs TTS requires a configured voice id");
     return null;
   }
 
   const url = `${endpoint}/${encodeURIComponent(id)}?output_format=${
     outputFormat?.trim() || defaultOutputFormat
   }`;
+  const normalizedSpeed =
+    typeof speed === "number" && Number.isFinite(speed)
+      ? Math.min(1.2, Math.max(0.7, speed))
+      : null;
 
   let response;
   try {
@@ -72,17 +79,21 @@ export async function dictionaryElevenLabs(
         ...(String(model ?? "").startsWith("eleven_flash")
           ? { apply_text_normalization: "on" }
           : {}),
+        ...(nextText ? { next_text: nextText } : {}),
         voice_settings: {
           stability: stabilityFor(kind),
           similarity_boost: 0.75,
           style: 0,
           use_speaker_boost: true,
+          ...(normalizedSpeed && normalizedSpeed !== 1
+            ? { speed: normalizedSpeed }
+            : {}),
         },
       }),
       signal: AbortSignal.timeout(30_000),
     });
   } catch (error) {
-    console.warn("ElevenLabs Dictionary TTS request failed", error);
+    console.warn("ElevenLabs TTS request failed", error);
     return { cooldown: true, seconds: 300 };
   }
 
@@ -96,11 +107,7 @@ export async function dictionaryElevenLabs(
         ? detail
         : detail?.message || detail?.code || response.statusText;
 
-    console.warn(
-      "ElevenLabs Dictionary TTS error",
-      response.status,
-      message,
-    );
+    console.warn("ElevenLabs TTS error", response.status, message);
 
     // Cota estourada e limite de requisições voltam como 401/429: sem cooldown
     // todo clique no play tentaria de novo e gastaria o restante da cota.

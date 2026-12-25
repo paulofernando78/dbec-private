@@ -1,10 +1,4 @@
 import {
-  audiobookLanguage,
-  audiobookStyle,
-  defaultAudiobookVoice,
-  dictionaryGemini,
-} from "./_dictionary-gemini.mjs";
-import {
   defaultModel as defaultElevenLabsModel,
   dictionaryElevenLabs,
 } from "./_dictionary-elevenlabs.mjs";
@@ -15,11 +9,20 @@ export const defaultCooldownSeconds = 300;
 // without touching the neutral dictionary voice.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
+// Voz de narrador dos audiobooks, separada da voz do dicionário (River). George
+// é uma voz premade disponível no plano gratuito e feita para narração.
+export const defaultAudiobookVoiceId = "JBFqnCBsd6RMkjVDRZzb";
+// Audiobooks usam o modelo padrão do ElevenLabs, mais estável em textos longos,
+// enquanto o dicionário continua no modelo configurado em ELEVENLABS_MODEL_ID.
+export const defaultAudiobookModel = defaultElevenLabsModel;
+export const defaultAudiobookSpeed = 0.85;
+
+const minAudiobookSpeed = 0.7;
+const maxAudiobookSpeed = 1.2;
+
 // One provider per folder. A fallback provider would switch the voice mid-site;
 // when the provider is unavailable the caller falls back to the browser voice.
-// Dicionário usa ElevenLabs; a narração legada dos audiobooks continua no Gemini.
-export const providerOrder = (options = {}) =>
-  isAudiobookFolder(options.folder) ? ["gemini"] : ["elevenlabs"];
+export const providerOrder = () => ["elevenlabs"];
 
 export const isAudiobookFolder = (folder) =>
   Boolean(folder?.startsWith(audiobookFolderPrefix));
@@ -34,12 +37,6 @@ export const isDictionaryFolder = (folder) =>
 // synthesized on the server.
 export const isServerTtsFolder = (folder) => isDictionaryFolder(folder);
 
-const firstModel = (models) =>
-  (models || "")
-    .split(",")
-    .map((value) => value.trim())
-    .filter(Boolean)[0];
-
 /**
  * Modelo fixo do audiobook. A narração não troca de modelo nem de provider:
  * outra voz/modelo quebraria a continuidade do livro, então é melhor falhar do
@@ -48,9 +45,18 @@ const firstModel = (models) =>
  * @param {Record<string, string | undefined>} env
  */
 export const resolveAudiobookModel = (env) =>
-  env?.GEMINI_TTS_AUDIOBOOK_MODEL?.trim() ||
-  firstModel(env?.GEMINI_TTS_AUDIOBOOK_MODELS) ||
-  firstModel(env?.GEMINI_TTS_MODELS);
+  env?.ELEVENLABS_AUDIOBOOK_MODEL_ID?.trim() || defaultAudiobookModel;
+
+/**
+ * Velocidade da narração; 0.85 deixa o ritmo mais pausado para quem aprende.
+ *
+ * @param {Record<string, string | undefined>} env
+ */
+export const resolveAudiobookSpeed = (env) => {
+  const value = Number(env?.ELEVENLABS_AUDIOBOOK_SPEED);
+  if (!Number.isFinite(value) || value <= 0) return defaultAudiobookSpeed;
+  return Math.min(maxAudiobookSpeed, Math.max(minAudiobookSpeed, value));
+};
 
 /**
  * Modelo fixo do dicionário no ElevenLabs. Trocar de modelo no meio também
@@ -63,7 +69,7 @@ export const resolveDictionaryModel = (env) =>
 
 /**
  * Voz e estilo usados na síntese. O dicionário usa `ELEVENLABS_DICTIONARY_VOICE_ID`;
- * os audiobooks legados usam a voz de narrador do Gemini.
+ * os audiobooks usam `ELEVENLABS_AUDIOBOOK_VOICE_ID`.
  *
  * @param {Record<string, string | undefined>} env
  * @param {{ folder?: string | null }} [options]
@@ -80,10 +86,10 @@ export const resolveTtsVoice = (env, options = {}) => {
   }
 
   return {
-    voice: env?.GEMINI_TTS_AUDIOBOOK_VOICE?.trim() || defaultAudiobookVoice,
-    style: audiobookStyle,
-    // Sempre inglês americano, mesmo com texto ambíguo.
-    language: audiobookLanguage,
+    voice: env?.ELEVENLABS_AUDIOBOOK_VOICE_ID?.trim() || defaultAudiobookVoiceId,
+    style: undefined,
+    language: undefined,
+    speed: resolveAudiobookSpeed(env),
   };
 };
 
@@ -100,19 +106,21 @@ const shortHash = (value) => {
 
 /**
  * @param {Record<string, string | undefined>} env
- * @param {{ folder?: string | null }} [options]
+ * @param {{ folder?: string | null, kind?: "word" | "example" }} [options]
  */
 export const ttsVoiceTag = (env, options = {}) => {
   const { voice, style, language } = resolveTtsVoice(env, options);
-  const model = isAudiobookFolder(options.folder)
-    ? resolveAudiobookModel(env)
-    : resolveDictionaryModel(env);
 
+  if (isAudiobookFolder(options.folder)) {
+    return shortHash(
+      `${voice}|${resolveAudiobookModel(env)}|${resolveAudiobookSpeed(env)}`,
+    );
+  }
+
+  const model = resolveDictionaryModel(env);
   // O tipo de texto entra na identidade porque muda a estabilidade usada: a
   // mesma string como palavra e como exemplo não soa igual.
-  const kind = isAudiobookFolder(options.folder)
-    ? ""
-    : (options.kind ?? "word");
+  const kind = options.kind ?? "word";
 
   return shortHash(
     `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}`,
@@ -126,7 +134,7 @@ export const ttsVoiceTag = (env, options = {}) => {
  *   isCoolingDown?: (provider: string) => boolean | Promise<boolean>;
  *   markCooldown?: (provider: string, seconds: number) => void | Promise<void>;
  * }} [hooks]
- * @param {{ folder?: string | null }} [options]
+ * @param {{ folder?: string | null, kind?: "word" | "example", nextText?: string | null }} [options]
  */
 export async function synthesizeDictionaryTts(
   text,
@@ -134,28 +142,12 @@ export async function synthesizeDictionaryTts(
   hooks = {},
   options = {},
 ) {
-  const { voice, style, language } = resolveTtsVoice(env, options);
+  const { voice } = resolveTtsVoice(env, options);
+  const audiobook = isAudiobookFolder(options.folder);
 
-  // Audiobook: narração sempre pelo Gemini, com voz de narrador e idioma fixo.
-  // O cooldown nasce do tráfego do dicionário e não deve bloquear o livro, que
-  // só tem essa voz como opção.
-  if (isAudiobookFolder(options.folder)) {
-    const result = await dictionaryGemini(
-      text,
-      env.GEMINI_API_KEY,
-      resolveAudiobookModel(env),
-      voice,
-      style,
-      language,
-    );
-
-    if (result && "audio" in result) return result;
-    return null;
-  }
-
-  // Só o dicionário é sintetizado no servidor. As lições usam MP3s curados,
+  // Só dicionário e audiobook são sintetizados. As lições usam MP3s curados,
   // servidos em /media; sem o arquivo, o navegador fala.
-  if (!isDictionaryFolder(options.folder)) return null;
+  if (!audiobook && !isDictionaryFolder(options.folder)) return null;
 
   if (hooks.isCoolingDown && (await hooks.isCoolingDown("elevenlabs"))) {
     return null;
@@ -165,9 +157,11 @@ export async function synthesizeDictionaryTts(
     text,
     env.ELEVENLABS_API_KEY,
     voice,
-    resolveDictionaryModel(env),
+    audiobook ? resolveAudiobookModel(env) : resolveDictionaryModel(env),
     env.ELEVENLABS_OUTPUT_FORMAT,
-    options.kind ?? "word",
+    audiobook ? "example" : (options.kind ?? "word"),
+    options.nextText ?? null,
+    audiobook ? resolveAudiobookSpeed(env) : null,
   );
 
   if (result && "audio" in result) return result;

@@ -118,7 +118,7 @@ const withSectionAudioPaths = <
     | "intermediate"
     | "upper-intermediate"
     | "advanced" = "starter",
-  audioVersion?: number,
+  audioVersion = 2,
 ) => ({
   ...audiobook,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
@@ -135,18 +135,16 @@ const withSectionAudioPaths = <
 
 export const audiobooks = {
   // Starter
-  // v=1: o áudio destes livros foi apagado para ser regerado com a voz de
-  // audiobook, então a URL precisa mudar para o cache antigo ser descartado.
+  // v=2: narração regerada com a voz de audiobook do ElevenLabs (George),
+  // então a URL muda para o cache antigo ser descartado.
   [newZealandAdventure.slug]: withSectionAudioPaths(
     newZealandAdventure,
     "starter",
-    1,
   ),
-  [flyingHome.slug]: withSectionAudioPaths(flyingHome, "starter", 1),
+  [flyingHome.slug]: withSectionAudioPaths(flyingHome, "starter"),
   [marcelAndTheMonaLisa.slug]: withSectionAudioPaths(
     marcelAndTheMonaLisa,
     "starter",
-    1,
   ),
   [marcelAndTheWhiteStar.slug]: withSectionAudioPaths(marcelAndTheWhiteStar),
   [newspaperChase.slug]: withSectionAudioPaths(newspaperChase),
@@ -180,7 +178,7 @@ export const audiobooks = {
     aliceInWonderland,
     "elementary",
   ),
-  [donQuixote.slug]: withSectionAudioPaths(donQuixote, "elementary", 2),
+  [donQuixote.slug]: withSectionAudioPaths(donQuixote, "elementary", 3),
   [mobyDick.slug]: withSectionAudioPaths(mobyDick, "elementary"),
   [projectOmega.slug]: withSectionAudioPaths(projectOmega, "elementary"),
   [robinHood.slug]: withSectionAudioPaths(robinHood, "elementary"),

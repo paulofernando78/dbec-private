@@ -7,7 +7,7 @@ import {
   ttsAudioUrl,
 } from "@/utils/tts-audio-url";
 
-import { textChunks } from "../../../shared/text-chunks.mjs";
+import { chunkWord, textChunks } from "../../../shared/text-chunks.mjs";
 
 type TextChunksProps = {
   text: string;
@@ -31,27 +31,43 @@ export function TextChunks({ text, className = "" }: TextChunksProps) {
 
   return (
     <div className={`flex flex-wrap items-center gap-2 ${className}`}>
-      {chunks.map((chunk, index) => (
-        <Audio
-          key={`${chunk}-${index}`}
-          src={
-            session
-              ? ttsAudioUrl(chunk, {
-                  folder: chunkTtsFolder(chunk),
-                  name: ttsAudioName(chunk),
-                  kind: chunkTtsKind(chunk),
-                })
-              : ""
-          }
-          fallbackText={chunk}
-          speechLang="en-US"
-          ariaLabel={`Play ${chunk}`}
-          showIcon={false}
-          wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"
-        >
-          <span className="font-normal">{chunk}</span>
-        </Audio>
-      ))}
+      {chunks.map((chunk, index) => {
+        const word = chunkWord(chunk);
+        const spoken = word ?? chunk;
+        const nextChunk = chunks[index + 1];
+        // Terminações ambíguas sem a palavra seguinte à vista: “get a” (artigo
+        // /ə/, não letra A) e “the” (/ðə/ antes de consoante, /ði/ antes de
+        // vogal). Sem contexto o ElevenLabs lê a forma isolada; o próximo
+        // chunk entra como next_text só para guiar a pronúncia.
+        const nextText =
+          nextChunk && /\b(?:a|the)[^\p{L}\p{N}]*$/iu.test(chunk)
+            ? nextChunk
+            : undefined;
+
+        return (
+          <Audio
+            key={`${chunk}-${index}`}
+            src={
+              session
+                ? ttsAudioUrl(spoken, {
+                    folder: chunkTtsFolder(spoken),
+                    name: ttsAudioName(spoken),
+                    kind: chunkTtsKind(spoken),
+                    reuseDictionary: Boolean(word),
+                    nextText,
+                  })
+                : ""
+            }
+            fallbackText={chunk}
+            speechLang="en-US"
+            ariaLabel={`Play ${chunk}`}
+            showIcon={false}
+            wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"
+          >
+            <span className="font-normal">{chunk}</span>
+          </Audio>
+        );
+      })}
     </div>
   );
 }

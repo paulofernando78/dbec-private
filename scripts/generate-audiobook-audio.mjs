@@ -6,13 +6,19 @@
 //   node ./scripts/generate-audiobook-audio.mjs --level starter
 //   node ./scripts/generate-audiobook-audio.mjs --book flying-home --limit 3
 //   node ./scripts/generate-audiobook-audio.mjs --level starter --dry-run
+//   node ./scripts/generate-audiobook-audio.mjs --existing --force
 import { execFile } from "node:child_process";
 import { mkdtemp, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, dirname, resolve } from "node:path";
 import { promisify } from "node:util";
 
-import { synthesizeDictionaryTts } from "../functions/_dictionary-tts.mjs";
+import {
+  resolveAudiobookModel,
+  resolveAudiobookSpeed,
+  resolveTtsVoice,
+  synthesizeDictionaryTts,
+} from "../functions/_dictionary-tts.mjs";
 import { chunkText } from "../shared/text-chunks.mjs";
 
 const runFile = promisify(execFile);
@@ -33,6 +39,8 @@ const onlyBook = readArg("book", null);
 const limit = Number(readArg("limit", "0")) || 0;
 const concurrency = Math.max(1, Number(readArg("concurrency", "4")) || 4);
 const dryRun = hasFlag("dry-run");
+const force = hasFlag("force");
+const onlyExisting = hasFlag("existing");
 
 const levelLabels = {
   starter: "starter",
@@ -145,15 +153,17 @@ const exists = async (path) => {
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 const env = await readVariables();
-if (!env.GEMINI_API_KEY) {
-  console.error("GEMINI_API_KEY não encontrada em .dev.vars");
+if (!env.ELEVENLABS_API_KEY) {
+  console.error("ELEVENLABS_API_KEY não encontrada em .dev.vars");
   process.exit(1);
 }
 
 // A voz de narrador depende dessas variáveis, então o script precisa ser
 // explícito sobre o ambiente que está usando.
+const previewFolder = "skills/listening/audiobooks/preview";
+const narrator = resolveTtsVoice(env, { folder: previewFolder });
 console.log(
-  `Voz: ${env.GEMINI_TTS_AUDIOBOOK_VOICE || "Algieba (padrão)"} • Modelo: ${env.GEMINI_TTS_AUDIOBOOK_MODEL || env.GEMINI_TTS_MODELS?.split(",")[0] || "padrão"}`,
+  `Voz: ${narrator.voice} • Modelo: ${resolveAudiobookModel(env)} • Velocidade: ${resolveAudiobookSpeed(env)}`,
 );
 
 const levelDir = resolve(dataDir, level);
@@ -179,13 +189,17 @@ for (const file of files) {
 }
 
 const pending = [];
+let withAudio = 0;
 for (const job of jobs) {
-  if (await exists(job.target)) continue;
+  const hasAudio = await exists(job.target);
+  if (hasAudio) withAudio += 1;
+  if (onlyExisting && !hasAudio) continue;
+  if (!force && hasAudio) continue;
   pending.push(job);
 }
 
 console.log(
-  `${files.length} livros • ${jobs.length} seções • ${jobs.length - pending.length} já têm áudio • ${pending.length} para gerar`,
+  `${files.length} livros • ${jobs.length} seções • ${withAudio} já têm áudio • ${pending.length} para gerar`,
 );
 
 if (dryRun) {
@@ -207,8 +221,20 @@ const generate = async (job) => {
     const result = await synthesizeDictionaryTts(job.text, env, {}, { folder });
 
     if (result && "audio" in result) {
-      const mp3 = await wavToMp3(result.audio);
-      if (!mp3) throw new Error("MP3 conversion failed");
+      // O ElevenLabs devolve MP3 pronto; só converte se o provider mandar WAV.
+      const contentType = (result.contentType || "")
+        .split(";")[0]
+        .trim()
+        .toLowerCase();
+      const mp3 =
+        contentType === "audio/mpeg" || contentType === "audio/mp3"
+          ? Buffer.from(
+              result.audio instanceof Uint8Array
+                ? result.audio
+                : new Uint8Array(result.audio),
+            )
+          : await wavToMp3(result.audio);
+      if (!mp3?.length) throw new Error("MP3 conversion failed");
 
       await mkdir(dirname(job.target), { recursive: true });
       await writeFile(job.target, mp3);

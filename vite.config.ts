@@ -949,10 +949,17 @@ const localAuth = (): Plugin => ({
           }
 
           const name = normalizeTtsName(url.searchParams.get("name"));
+          const nextText =
+            (url.searchParams.get("next") ?? "")
+              .replace(/\s+/g, " ")
+              .trim()
+              .slice(0, 240) || null;
           const textHash = normalizeTtsTextHash(url.searchParams.get("h"));
           // A palavra isolada e o exemplo usam estabilidades diferentes.
           const kind =
             url.searchParams.get("kind") === "example" ? "example" : "word";
+          const reuseDictionary =
+            url.searchParams.get("reuse") === "dictionary";
           const named = folder && name ? { folder, name } : null;
 
           // Audiobooks usam uma voz de narrador. A voz entra na identidade do
@@ -976,6 +983,15 @@ const localAuth = (): Plugin => ({
             ),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
+            ELEVENLABS_AUDIOBOOK_VOICE_ID: readVariable(
+              "ELEVENLABS_AUDIOBOOK_VOICE_ID",
+            ),
+            ELEVENLABS_AUDIOBOOK_MODEL_ID: readVariable(
+              "ELEVENLABS_AUDIOBOOK_MODEL_ID",
+            ),
+            ELEVENLABS_AUDIOBOOK_SPEED: readVariable(
+              "ELEVENLABS_AUDIOBOOK_SPEED",
+            ),
             GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
             GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
             GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
@@ -993,22 +1009,47 @@ const localAuth = (): Plugin => ({
 
           const voiceTag = ttsVoiceTag(env, { folder, kind });
           const withVoice = (value: string) => `${value}:${voiceTag}`;
+          const nextHash = nextText
+            ? createHash("sha256").update(nextText).digest("hex").slice(0, 8)
+            : null;
+          const withContext = (value: string) =>
+            nextHash ? `${value}-${nextHash}` : value;
+          const identityHash = textHash ? withContext(textHash) : null;
 
           const hash = createHash("sha256").update(text).digest("hex");
           const cacheKey = named
-            ? `${named.folder}/${named.name}:${voiceTag}`
+            ? `${named.folder}/${named.name}:${voiceTag}:${nextHash ?? ""}`
             : hash;
 
           // Sem hash gravado o arquivo é tratado como a versão oficial (foi
           // colocado ali à mão); com hash diferente, o texto ou a voz mudou.
           const matchesText = (entry: { textHash?: string }) =>
             !entry.textHash ||
-            !textHash ||
-            entry.textHash === withVoice(textHash);
+            !identityHash ||
+            entry.textHash === withVoice(identityHash);
 
           let entry = localDictionaryTtsCache.get(cacheKey) ?? null;
           if (entry && !matchesText(entry)) entry = null;
           let cacheStatus = entry ? "hit" : "miss";
+
+          if (!entry) {
+            // Palavra isolada de audiobook reaproveita o MP3 do dicionário
+            // quando ele já existe; frases e palavras ausentes caem no chunk.
+            const chunkLetter = reuseDictionary
+              ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
+              : null;
+            if (named && chunkLetter) {
+              entry = await readNamedLocalTts(
+                `dictionary/${chunkLetter}`,
+                named.name,
+              );
+              if (entry && !matchesText(entry)) entry = null;
+              if (entry) {
+                cacheStatus = "hit";
+                localDictionaryTtsCache.set(cacheKey, entry);
+              }
+            }
+          }
 
           if (!entry) {
             entry = named
@@ -1047,7 +1088,7 @@ const localAuth = (): Plugin => ({
               text,
               env,
               {},
-              { folder, kind },
+              { folder, kind, nextText },
             );
             if (!result) {
               response.statusCode = 503;
@@ -1078,7 +1119,9 @@ const localAuth = (): Plugin => ({
               }
             }
 
-            const storedTextHash = withVoice(textHash ?? hash.slice(0, 8));
+            const storedTextHash = withVoice(
+              withContext(textHash ?? hash.slice(0, 8)),
+            );
 
             entry = {
               audio,

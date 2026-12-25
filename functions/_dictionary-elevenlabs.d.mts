@@ -15,6 +15,8 @@ export function dictionaryElevenLabs(
   model?: string,
   outputFormat?: string,
   kind?: "word" | "example",
+  nextText?: string | null,
+  speed?: number | null,
 ): Promise<
   | { audio: Uint8Array; contentType: string; provider: string; model: string }
   | { cooldown: true; seconds: number }

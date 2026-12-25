@@ -33,6 +33,23 @@ export const textChunks = (value) => {
 };
 
 /**
+ * Palavra isolada de um trecho, em minúsculas e sem pontuação nas pontas
+ * (`“Look!”` → `look`, `holiday.` → `holiday`), ou `null` quando o trecho tem
+ * mais de uma palavra. Serve para reaproveitar o MP3 do dicionário quando ele
+ * existe; frases como `are going to` continuam no áudio próprio do chunk.
+ *
+ * @param {string} value
+ * @returns {string | null}
+ */
+export const chunkWord = (value) => {
+  const word = String(value ?? "")
+    .trim()
+    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+  if (!word || /\s/.test(word)) return null;
+  return word.toLowerCase();
+};
+
+/**
  * Texto falado, sem as aspas de marcação: os trechos juntos quando existem.
  *
  * @param {string} value

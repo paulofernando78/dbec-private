@@ -15,6 +15,17 @@ export type TtsAudioOptions = {
    * estabilidades diferentes, então a distinção vai na URL.
    */
   kind?: "word" | "example";
+  /**
+   * Reaproveita o MP3 do dicionário (`dictionary/{letra}/{nome}`) quando o
+   * texto é uma palavra isolada e o arquivo já existe; se não existir, o áudio
+   * é sintetizado e gravado na pasta de chunks normalmente.
+   */
+  reuseDictionary?: boolean;
+  /**
+   * Texto que vem depois do trecho, usado como contexto para o ElevenLabs
+   * (ex.: em “get a” seguido de “taxi”, o “a” vira artigo /ə/ em vez de letra).
+   */
+  nextText?: string;
 };
 
 // Hash curto e estável (FNV-1a). Serve só para invalidar cache quando o texto muda, não para segurança.
@@ -80,7 +91,7 @@ export const chunkTtsFolder = (text: string) =>
 
 /** Palavra isolada e frase usam estabilidades diferentes no ElevenLabs. */
 export const chunkTtsKind = (text: string): "word" | "example" =>
-  slug(text).includes("-") ? "example" : "word";
+  /\s/.test(text.trim()) ? "example" : "word";
 
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
@@ -103,6 +114,8 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
 
   if (options.folder) params.set("folder", options.folder);
   if (options.name) params.set("name", options.name);
+  if (options.reuseDictionary) params.set("reuse", "dictionary");
+  if (options.nextText) params.set("next", options.nextText);
   params.set("kind", options.kind ?? "word");
 
   return `/api/dictionary-tts.wav?${params.toString()}`;

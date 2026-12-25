@@ -17,6 +17,8 @@ export type DictionaryTtsOptions = {
   folder?: string | null;
   /** Tipo de texto falado: palavra isolada ou frase de exemplo. */
   kind?: "word" | "example";
+  /** Texto seguinte usado como contexto pelo provider (ex.: artigo “a”). */
+  nextText?: string | null;
 };
 
 export const defaultCooldownSeconds: number;
@@ -33,9 +35,17 @@ export function isDictionaryFolder(folder?: string | null): boolean;
 
 export function isServerTtsFolder(folder?: string | null): boolean;
 
+export const defaultAudiobookVoiceId: string;
+export const defaultAudiobookModel: string;
+export const defaultAudiobookSpeed: number;
+
 export function resolveAudiobookModel(
   env: Record<string, string | undefined>,
-): string | undefined;
+): string;
+
+export function resolveAudiobookSpeed(
+  env: Record<string, string | undefined>,
+): number;
 
 export function resolveDictionaryModel(
   env: Record<string, string | undefined>,
@@ -48,6 +58,7 @@ export function resolveTtsVoice(
   voice: string | undefined;
   style: string | undefined;
   language: string | undefined;
+  speed?: number;
 };
 
 export function ttsVoiceTag(
