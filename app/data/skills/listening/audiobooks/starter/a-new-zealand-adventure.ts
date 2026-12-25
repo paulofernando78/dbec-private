@@ -108,13 +108,13 @@ export const newZealandAdventure = {
         // Sentence 9
         [
           { text: "“We can", start: 0 },
-          { text: "“get a", start: 1 },
-          { text: "taxi", start: 1.4 },
-          { text: "from", start: 2.2 },
-          { text: "the", start: 3 },
-          { text: "airport to", start: 3.3 },
-          { text: "the", start: 4.12 },
-          { text: "bus station.”", start: 4.29 },
+          { text: "“get a", start: 1.3 },
+          { text: "taxi", start: 2.1 },
+          { text: "from", start: 3 },
+          { text: "the", start: 4.1 },
+          { text: "airport to", start: 5 },
+          { text: "the", start: 7 },
+          { text: "bus station.”", start: 7.8 },
         ],
       ]),
       questions: [
