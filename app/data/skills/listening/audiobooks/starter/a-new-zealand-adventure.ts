@@ -107,10 +107,14 @@ export const newZealandAdventure = {
         ],
         // Sentence 9
         [
-          { text: "“We can get", start: 0 },
-          { text: "a taxi from", start: 0.55 },
-          { text: "the airport to", start: 1.16 },
-          { text: "the bus station.”", start: 1.98 },
+          { text: "“We can", start: 0 },
+          { text: "“get a", start: 1 },
+          { text: "taxi", start: 1.4 },
+          { text: "from", start: 2.2 },
+          { text: "the", start: 3 },
+          { text: "airport to", start: 3.3 },
+          { text: "the", start: 4.12 },
+          { text: "bus station.”", start: 4.29 },
         ],
       ]),
       questions: [
