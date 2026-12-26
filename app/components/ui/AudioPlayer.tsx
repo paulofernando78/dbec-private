@@ -8,6 +8,8 @@ type AudioPlayerProps = {
   withBottomPadding?: boolean;
   background?: "surface" | "background";
   locked?: boolean;
+  /** Mostra o botão de velocidade (coelho/tartaruga); por defeito ligado. */
+  showSpeedControl?: boolean;
 };
 
 const sourceKey = (src: string | readonly AudioSource[]) =>
@@ -29,6 +31,7 @@ export const AudioPlayer = ({
   withBottomPadding = true,
   background = "surface",
   locked = false,
+  showSpeedControl = true,
 }: AudioPlayerProps) => {
   return (
     <div
@@ -43,6 +46,7 @@ export const AudioPlayer = ({
         speechLang="en-US"
         ariaLabel={ariaLabel}
         showPlayerControls
+        showSpeedControl={showSpeedControl}
         wrapperClassName="flex w-full items-center gap-3"
       />
     </div>

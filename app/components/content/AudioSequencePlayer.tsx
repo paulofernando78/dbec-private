@@ -48,7 +48,7 @@ export function AudioSequencePlayer({
   };
 
   return (
-    <White className={`mt-3 ${className}`}>
+    <div className={`mt-3 ${className}`}>
       <span className="block mb-4 font-bold">Sentence by sentence</span>
       <StepSentence
         items={sentences.map((_, index) => ({
@@ -57,9 +57,9 @@ export function AudioSequencePlayer({
         }))}
         currentIndex={sentenceIndex}
         onSelect={(id) => goToSentence(Number(id))}
-        className="mb-2"
+        className="mb-4"
       />
-          <div className="mt-4">
+      <White className="mb-4 pb-2!">
         <StopsPlayer
           key={`whole-${sentence.audio}`}
           media={{ kind: "audio", src: sentence.audio }}
@@ -68,72 +68,72 @@ export function AudioSequencePlayer({
           showStopNumber={false}
           showPlaybackRate={false}
           placement="none"
-          className="border border-gray-300 rounded-xl p-4 pb-2 mb-4"
         />
-      </div>
-      <StopsPlayer
-        key={sentenceAudio}
-        media={{ kind: "audio", src: sentenceAudio }}
-        stops={stops}
-        stopLabel={stopLabel}
-        preload="auto"
-        showPlayPause={false}
-        showReplay={false}
-        showStopControls={false}
-        showStopNumber={false}
-        showWaveform
-        showPlaybackRate={false}
-        pauseOnStop={segments.length > 0}
-        placement="below"
-        renderCompanion={({ activeIndex, goToStop }) => (
-          <div>
-            <Surface className="rounded-lg! text-lg leading-8">
-              {segments.length > 0 ? (
-                <div className="flex flex-wrap items-center gap-2">
-                  {segments.map((segment, index) => {
-                    const isActive = index === activeIndex;
+      </White>
+      <White>
+        <StopsPlayer
+          key={sentenceAudio}
+          media={{ kind: "audio", src: sentenceAudio }}
+          stops={stops}
+          stopLabel={stopLabel}
+          preload="auto"
+          showPlayPause={false}
+          showReplay={false}
+          showStopControls={false}
+          showStopNumber={false}
+          showWaveform
+          showPlaybackRate={false}
+          pauseOnStop={segments.length > 0}
+          placement="below"
+          renderCompanion={({ activeIndex, goToStop }) => (
+            <div>
+              <Surface className="rounded-lg! text-lg leading-8">
+                {segments.length > 0 ? (
+                  <div className="flex flex-wrap items-center gap-2">
+                    {segments.map((segment, index) => {
+                      const isActive = index === activeIndex;
 
-                    return (
-                      <Button
-                        key={`${segment.text}-${index}`}
-                        ariaLabel={
-                          segment.kind === "linking"
-                            ? `Play linking sound: ${segment.text}`
-                            : `Play ${segment.text}`
-                        }
-                        onClick={() => goToStop(index)}
-                        icon={
-                          <span
-                            className={`grid size-4 shrink-0 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
-                              isActive
-                                ? "bg-slate-500 text-white ring-slate-500"
-                                : "bg-white text-slate-700 ring-slate-300"
-                            }`}
-                          >
-                            {index + 1}
-                          </span>
-                        }
-                        className={`h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0! ${
-                          isActive ? "text-slate-900!" : ""
-                        } ${
-                          segment.kind === "linking"
-                            ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
-                            : ""
-                        }`}
-                      >
-                        <span className="font-normal">{segment.text}</span>
-                      </Button>
-                    );
-                  })}
-                </div>
-              ) : (
-                sentence.text
-              )}
-            </Surface>
-          </div>
-        )}
-        className="border border-gray-300 rounded-xl p-4"
-      />
-    </White>
+                      return (
+                        <Button
+                          key={`${segment.text}-${index}`}
+                          ariaLabel={
+                            segment.kind === "linking"
+                              ? `Play linking sound: ${segment.text}`
+                              : `Play ${segment.text}`
+                          }
+                          onClick={() => goToStop(index)}
+                          icon={
+                            <span
+                              className={`grid size-4 shrink-0 place-items-center rounded-full text-[10px] font-bold leading-none shadow-sm ring-1 transition-colors ${
+                                isActive
+                                  ? "bg-slate-500 text-white ring-slate-500"
+                                  : "bg-white text-slate-700 ring-slate-300"
+                              }`}
+                            >
+                              {index + 1}
+                            </span>
+                          }
+                          className={`h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0! ${
+                            isActive ? "text-slate-900!" : ""
+                          } ${
+                            segment.kind === "linking"
+                              ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
+                              : ""
+                          }`}
+                        >
+                          <span className="font-normal">{segment.text}</span>
+                        </Button>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  sentence.text
+                )}
+              </Surface>
+            </div>
+          )}
+        />
+      </White>
+    </div>
   );
 }

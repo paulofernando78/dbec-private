@@ -814,13 +814,15 @@ export const Audio = ({
 
   const playerControls = (
     <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
-      <Button
-        onClick={locked ? undefined : togglePlaybackRate}
-        ariaDisabled={locked || undefined}
-        pressed={playbackRate === 0.75}
-        ariaLabel={`Playback speed: ${playbackRate === 1 ? "normal" : "slow"}. Click to switch to ${playbackRate === 1 ? "slow" : "normal"}.`}
-        icon={playbackRate === 1 ? <Rabbit /> : <Turtle />}
-      />
+      {showSpeedControl && (
+        <Button
+          onClick={locked ? undefined : togglePlaybackRate}
+          ariaDisabled={locked || undefined}
+          pressed={playbackRate === 0.75}
+          ariaLabel={`Playback speed: ${playbackRate === 1 ? "normal" : "slow"}. Click to switch to ${playbackRate === 1 ? "slow" : "normal"}.`}
+          icon={playbackRate === 1 ? <Rabbit /> : <Turtle />}
+        />
+      )}
       <span className="shrink-0 whitespace-nowrap text-xs font-semibold tabular-nums text-slate-500 sm:text-sm">
         {formatTime(displayedProgress)} / {formatTime(displayedDuration)}
       </span>

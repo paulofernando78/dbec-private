@@ -174,8 +174,7 @@ export default function ListeningBookPage() {
   }
 
   const audiobookSections: readonly AudiobookSection[] = audiobook.sections;
-  // No livro de preview, o áudio fica aberto em todas as seções para o aluno
-  // poder testar sem login.
+  // No livro de preview, o áudio fica aberto em todas as seções para o aluno poder testar sem login.
   const audioLocked = !isAuthenticated && !isPreview;
   // Player único acima das pílulas: toca a fala corrida de cada seção em sequência (prose.mp3 nas páginas com frases, o MP3 da seção nas demais), sem parar entre uma página e a seguinte. Seções sem narração, como o Retell, ficam de fora.
   const wholeBookPlaylist = audiobookSections.flatMap((section) => {
@@ -198,6 +197,17 @@ export default function ListeningBookPage() {
     index === 0 ? title : `Page ${pageNumberFor(index)}`;
   const basePath = `/audiobooks/${audiobook.slug}`;
   const goToSection = (id: string) => navigate(`${basePath}/${id}`);
+  // A página "Full Audio" entra entre Summary e Page 1, como as demais páginas.
+  const fullAudioSectionId = "full-audio";
+  const stepItems = audiobookSections.flatMap((section, index) => {
+    const item = {
+      id: section.id,
+      label: pageLabelFor(index, section.title),
+    };
+    return index === 0
+      ? [item, { id: fullAudioSectionId, label: "Full Audio" }]
+      : [item];
+  });
   const doneCount = audiobookSections.filter(
     (section) => completedSections[section.id],
   ).length;
@@ -252,6 +262,7 @@ export default function ListeningBookPage() {
                       locked={audioLocked}
                       ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: ${section.title}`}
                       background="background"
+                      showSpeedControl={false}
                     />
                   </div>
                 )}
@@ -355,21 +366,24 @@ export default function ListeningBookPage() {
 
         <TableOfContents
           subtitle={`${doneCount} of ${pages.length} pages done`}
-          items={audiobookSections.map((section, index) => ({
-            to: `${basePath}/${section.id}`,
-            label: pageLabelFor(index, section.title),
+          items={stepItems.map((item) => ({
+            to: `${basePath}/${item.id}`,
+            label: item.label,
           }))}
         />
       </div>
     );
   }
 
-  const sectionIndex = audiobookSections.findIndex(
-    (section) => section.id === sectionId,
-  );
-  const current = audiobookSections[sectionIndex];
+  const isFullAudioPage = sectionId === fullAudioSectionId;
+  const sectionIndex = isFullAudioPage
+    ? -1
+    : audiobookSections.findIndex((section) => section.id === sectionId);
+  const current = isFullAudioPage ? undefined : audiobookSections[sectionIndex];
 
-  if (!current) return <Navigate to={basePath} replace />;
+  if (!current && !isFullAudioPage) return <Navigate to={basePath} replace />;
+
+  const pageTitle = isFullAudioPage ? "Full Audio" : current!.title;
 
   return (
     <div>
@@ -380,7 +394,7 @@ export default function ListeningBookPage() {
           { label: "Audiobooks", to: "/audiobooks" },
           { label: audiobook.title, to: basePath },
         ]}
-        trailTitle={current.title}
+        trailTitle={pageTitle}
       />
 
       <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
@@ -392,44 +406,51 @@ export default function ListeningBookPage() {
         </div>
         <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
           <p className="text-xs font-bold uppercase text-orange-700">
-            {sectionIndex === 0
-              ? "Summary"
-              : `Page ${pageNumberFor(sectionIndex)}`}
-            {current.timestamp && (
+            {isFullAudioPage
+              ? "Full Audio"
+              : sectionIndex === 0
+                ? "Summary"
+                : `Page ${pageNumberFor(sectionIndex)}`}
+            {current?.timestamp && (
               <span className="ml-2 font-normal text-slate-500">
                 {current.timestamp}
               </span>
             )}
           </p>
-          <h2 className="text-xl font-black">{current.title}</h2>
+          <h2 className="text-xl font-black">{pageTitle}</h2>
         </div>
       </header>
 
-      {wholeBookPlaylist.length > 0 && (
-        <div className="mt-4">
-          <AudioPlayer
-            src={wholeBookPlaylist}
-            locked={audioLocked}
-            ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: all pages`}
-            background="background"
-            withBottomMargin={false}
-          />
-        </div>
-      )}
-
       <StepPills
-        items={audiobookSections.map((section, index) => ({
-          id: section.id,
-          label: pageLabelFor(index, section.title),
-        }))}
-        currentIndex={sectionIndex}
+        items={stepItems}
+        currentIndex={
+          isFullAudioPage ? 1 : sectionIndex === 0 ? 0 : sectionIndex + 1
+        }
         onSelect={goToSection}
         showCount={false}
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
         className="mt-4 mb-4"
       />
 
-      {renderSection(current)}
+      {isFullAudioPage ? (
+        <article
+          id={fullAudioSectionId}
+          className="rounded-xl bg-(--surface) p-3 sm:p-4"
+        >
+          {wholeBookPlaylist.length > 0 && (
+            <AudioPlayer
+              src={wholeBookPlaylist}
+              locked={audioLocked}
+              ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: full audio`}
+              background="background"
+              withBottomMargin={false}
+              showSpeedControl={false}
+            />
+          )}
+        </article>
+      ) : (
+        renderSection(current!)
+      )}
     </div>
   );
 }
