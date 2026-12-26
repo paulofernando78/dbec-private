@@ -76,10 +76,10 @@ const bonusNames: Record<string, string> = {
 };
 
 const bonusClasses: Record<string, string> = {
-  [BONUS.DOUBLE_LETTER]: "bg-sky-300 text-slate-900",
-  [BONUS.TRIPLE_LETTER]: "bg-blue-600 text-white",
-  [BONUS.DOUBLE_WORD]: "bg-rose-400 text-white",
-  [BONUS.TRIPLE_WORD]: "bg-red-700 text-white",
+  [BONUS.DOUBLE_LETTER]: "bg-[#9ed7f0] text-[#17617f]",
+  [BONUS.TRIPLE_LETTER]: "bg-[#149bd7] text-white",
+  [BONUS.DOUBLE_WORD]: "bg-[#f47b6b] text-white",
+  [BONUS.TRIPLE_WORD]: "bg-[#e91e63] text-white",
 };
 
 /**
@@ -111,7 +111,7 @@ export function ScrabbleBoard({
 
   return (
     <div
-      className="@container size-full rounded-2xl bg-amber-900 p-1.5 shadow-[inset_0_0_18px_rgba(0,0,0,0.35)] sm:p-2"
+      className="@container size-full rounded-2xl bg-[#e2e7f0] p-1.5 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] sm:p-2"
       aria-label="Scrabble board"
     >
       <div
@@ -155,14 +155,14 @@ export function ScrabbleBoard({
                   bonus === BONUS.TRIPLE_WORD && rowIndex === board.length - 1 && colIndex === 0 ? "rounded-bl-lg" : "",
                   bonus === BONUS.TRIPLE_WORD && rowIndex === board.length - 1 && colIndex === row.length - 1 ? "rounded-br-lg" : "",
                   tile
-                    ? "bg-amber-200 text-slate-900 shadow-sm"
+                    ? "bg-[#f5eedb] text-[#145c3a] shadow-sm"
                     : bonus
                       ? bonusClasses[bonus]
-                      : "bg-amber-50 text-amber-700/70",
+                      : "bg-[#f0f3f8] text-slate-400",
                   tile
                     ? isDraft
-                      ? "z-10 scale-[1.04] bg-amber-100 ring-2 ring-emerald-500"
-                      : "border border-amber-500/70"
+                      ? "z-10 scale-[1.04] bg-[#faf4e4] ring-2 ring-emerald-500"
+                      : "border border-[#c9c0a5]"
                     : "",
                   isLastMove ? "ring-2 ring-yellow-400 ring-offset-0" : "",
                   invalid && isDraft ? "ring-red-500" : "",
@@ -177,13 +177,13 @@ export function ScrabbleBoard({
                       {tile.letter}
                     </span>
                     {tile.value > 0 && (
-                      <span className="absolute bottom-0 right-0.5 text-[clamp(0.3rem,1.5cqw,0.55rem)] font-bold text-slate-700/80">
+                      <span className="absolute bottom-0 right-0.5 text-[clamp(0.3rem,1.5cqw,0.55rem)] font-bold text-[#3c5a48]">
                         {tile.value}
                       </span>
                     )}
                   </>
                 ) : center ? (
-                  <span className="text-[clamp(0.5rem,3cqw,1rem)] text-white">
+                  <span className="text-[clamp(0.5rem,3cqw,1rem)] text-[#e91e63]">
                     ★
                   </span>
                 ) : (

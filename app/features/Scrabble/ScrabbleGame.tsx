@@ -89,6 +89,7 @@ export function ScrabbleGame({
     useState<PlayersPanelPlayer | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [boardZoom, setBoardZoom] = useState(100);
+  const [boardWidth, setBoardWidth] = useState<number | null>(null);
   const boardViewportRef = useRef<HTMLDivElement>(null);
   const boardContentRef = useRef<HTMLDivElement>(null);
   const boardZoomRef = useRef(100);
@@ -103,6 +104,17 @@ export function ScrabbleGame({
     Boolean(game) &&
     game?.status === "playing" &&
     game?.currentPlayerId === myId;
+
+  useEffect(() => {
+    const content = boardContentRef.current;
+    if (!content) return;
+    const observer = new ResizeObserver(([entry]) => {
+      setBoardWidth(entry.contentRect.width);
+    });
+    observer.observe(content);
+    setBoardWidth(content.getBoundingClientRect().width);
+    return () => observer.disconnect();
+  }, []);
 
   useLayoutEffect(() => {
     const viewport = boardViewportRef.current;
@@ -451,7 +463,11 @@ export function ScrabbleGame({
             </div>
           </div>
 
-          <div className="shrink-0">
+          <div className="flex shrink-0 justify-center">
+            <div
+              className="w-full max-w-full"
+              style={boardWidth ? { width: boardWidth } : undefined}
+            >
             <ScrabbleRack
               rack={rackView}
               placements={placements}
@@ -476,6 +492,7 @@ export function ScrabbleGame({
               onPass={handlePass}
               onPlay={handlePlay}
             />
+            </div>
           </div>
 
           {error && (
@@ -492,7 +509,7 @@ export function ScrabbleGame({
       </GameRoomLayout>
       <DragOverlay dropAnimation={null}>
         {draggedTile && (
-          <div className="grid size-11 place-items-center rounded-md border border-amber-500 bg-amber-200 text-xl font-black text-slate-900 shadow-lg">
+          <div className="grid size-11 place-items-center rounded-md border border-[#c9c0a5] bg-[#f5eedb] text-xl font-black text-[#145c3a] shadow-lg">
             {draggedTile.letter ?? "?"}
           </div>
         )}
@@ -542,7 +559,7 @@ export function ScrabbleGame({
                   );
                   setBlankTarget(null);
                 }}
-                className="grid aspect-square place-items-center rounded-lg border border-amber-500 bg-amber-200 text-lg font-black text-slate-900 shadow-sm hover:bg-amber-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
+                className="grid aspect-square place-items-center rounded-lg border border-[#c9c0a5] bg-[#f5eedb] text-lg font-black text-[#145c3a] shadow-sm hover:bg-[#faf4e4] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
               >
                 {letter}
               </button>
