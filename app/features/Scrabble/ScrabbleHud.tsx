@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
-import { PaperBag } from "@/components/icons/PaperBag";
 
 import type { ScrabbleRoomView } from "./types";
 
@@ -75,19 +74,9 @@ export function ScrabbleHud({
               ? "Your turn"
               : `${currentPlayer?.name ?? "Player"}'s turn`}
         </p>
-        <div
-          className="relative inline-grid size-8 place-items-center text-slate-500"
-          role="img"
-          aria-label={`Bag: ${room.game?.bagCount ?? 0} tiles`}
-        >
-          <PaperBag className="size-8" />
-          <span
-            aria-hidden="true"
-            className="absolute translate-y-0.5 text-[0.65rem] font-black leading-none"
-          >
-            {room.game?.bagCount ?? 0}
-          </span>
-        </div>
+        <p className="text-xs text-slate-500">
+          Bag: {room.game?.bagCount ?? 0} tiles
+        </p>
         {isTimedTurn && (
           <div className="mt-2 flex items-center gap-3">
             <div

@@ -286,9 +286,30 @@ export function ScrabbleGame({
 
   const handleDragEnd = ({ active, over }: DragEndEvent) => {
     setDragTileId(null);
-    if (!isMyTurn || exchangeMode || !over) return;
+    if (!over) return;
 
     const tileId = active.data.current?.tileId as string | undefined;
+    const overRackTileId = over.data.current?.rackTileId as string | undefined;
+    if (
+      tileId &&
+      overRackTileId &&
+      active.data.current?.fromRack &&
+      tileId !== overRackTileId
+    ) {
+      setRackView((current) => {
+        const from = current.findIndex((tile) => tile.id === tileId);
+        const to = current.findIndex((tile) => tile.id === overRackTileId);
+        if (from === -1 || to === -1) return current;
+        const next = [...current];
+        const [moved] = next.splice(from, 1);
+        next.splice(to, 0, moved);
+        return next;
+      });
+      return;
+    }
+
+    if (!isMyTurn || exchangeMode) return;
+
     const row = over.data.current?.row as number | undefined;
     const col = over.data.current?.col as number | undefined;
     if (!tileId || row === undefined || col === undefined || game.board[row]?.[col]) return;
@@ -471,6 +492,7 @@ export function ScrabbleGame({
             <div ref={rackRef} className="w-full shrink-0">
               <ScrabbleRack
                 rack={rackView}
+                bagCount={room.game?.bagCount ?? 0}
                 placements={placements}
                 selectedTileId={selectedTileId}
                 isMyTurn={isMyTurn}
