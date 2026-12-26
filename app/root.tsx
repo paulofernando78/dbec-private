@@ -24,7 +24,16 @@ import { Header } from "@/components/layout/Header";
 import { AccountBar } from "@/components/layout/AccountBar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button/Button";
-import { House, Info, LoaderCircle, LogIn, LogOut, Menu, MoonStar, Sun } from "lucide-react";
+import {
+  House,
+  Info,
+  LoaderCircle,
+  LogIn,
+  LogOut,
+  Menu,
+  MoonStar,
+  Sun,
+} from "lucide-react";
 import { Surface } from "./components/ui/Surface";
 import { StudentActivityTracker } from "./components/layout/StudentActivityTracker";
 import { clearPersistedSessionState } from "@/utils/session-storage";
@@ -197,8 +206,6 @@ function AppContent() {
             <div className="flex items-center gap-2">
               <Button ariaLabel="Home" icon={<House />} href="/" pressed />
               <Button ariaLabel="Info" icon={<Info />} href="/about" />
-              <div aria-hidden="true" className="h-10 w-[0.15rem] shrink-0 bg-gray-400/50" />
-              <Button ariaLabel="Entrar" title="Entrar" icon={<LogIn />} href="/welcome" />
             </div>
             <Button
               ariaLabel={isDarkMode ? "Light mode" : "Dark mode"}
@@ -252,27 +259,27 @@ function AppContent() {
         {location.pathname !== "/" && <Footer />}
       </div>
 
-        {location.pathname === "/" && (
-          <div className="fixed bottom-4 right-4 z-20">
-            <a
-              href="https://wa.me/55944776901"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Fale comigo pelo WhatsApp"
-              className="group relative grid h-15 w-15 shrink-0 cursor-pointer place-items-center rounded-full border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 hover:-translate-y-0.5 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)]"
-            >
-              <span className="grid size-full place-items-center rounded-full bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
-                {/* Whataspp */}
-                <img
-                  src="/media/images/icons/contacts/whatsapp.png"
-                  alt="WhatsApp"
-                  width={35}
-                  height={35}
-                />
-              </span>
-            </a>
-          </div>
-        )}
+      {location.pathname === "/" && (
+        <div className="fixed bottom-4 right-4 z-20">
+          <a
+            href="https://wa.me/55944776901"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Fale comigo pelo WhatsApp"
+            className="group relative grid h-15 w-15 shrink-0 cursor-pointer place-items-center rounded-full border border-(--button-border) bg-linear-to-b from-(--button-outer-start) to-(--button-outer-end) p-[3px] text-(--button-text) shadow-[0_1px_1px_rgba(0,0,0,0.3)] transition-[transform,box-shadow] duration-80 hover:-translate-y-0.5 active:scale-[0.995] active:shadow-[0_0px_1px_rgba(0,0,0,0.5)]"
+          >
+            <span className="grid size-full place-items-center rounded-full bg-linear-to-b from-(--button-inner-start) to-(--button-inner-end)">
+              {/* Whataspp */}
+              <img
+                src="/media/images/icons/contacts/whatsapp.png"
+                alt="WhatsApp"
+                width={35}
+                height={35}
+              />
+            </span>
+          </a>
+        </div>
+      )}
       {isPageLoading && (
         <div
           className="pointer-events-none fixed inset-0 z-50 grid place-items-center"

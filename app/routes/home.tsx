@@ -103,6 +103,13 @@ export default function Home() {
                 <CheckText plan="free" text="Conteúdos gratuitos" />
               </li>
             </ul>
+            <Button
+                ariaLabel="Entrar"
+                title="Entrar"
+                href="/welcome"
+              >
+                Entrar
+              </Button>
           </article>
 
           {/* Acompanhaento Personalizado */}
