@@ -271,16 +271,6 @@ export default function DrawAndGuess() {
     history.replaceState(null, "", "/games/draw");
   }
 
-  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita
-  // que um clique errado destrua a partida (ou a sala inteira, quando é o host).
-  function requestClose() {
-    if (!room) {
-      closePage();
-      return;
-    }
-    setIsExitConfirmOpen(true);
-  }
-
   function closePage() {
     leave();
     leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
@@ -476,13 +466,6 @@ export default function DrawAndGuess() {
           eyebrow="Online classroom game"
           title="Draw & Guess"
           showNavigationTrail={false}
-          action={
-            <Button
-              ariaLabel="Close game"
-              icon={<X />}
-              onClick={requestClose}
-            />
-          }
         />
         {session && (
           <Surface className="flex justify-end mb-4 shadow-sm">
@@ -598,6 +581,7 @@ export default function DrawAndGuess() {
               onRemove={
                 isHost ? (player) => setPlayerToRemove(player) : undefined
               }
+              onLeave={leave}
               players={room.players.map((player) => ({
                 id: player.id,
                 name: player.name,

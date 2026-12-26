@@ -1,10 +1,13 @@
 import type { ReactNode } from "react";
 
+import { Button } from "@/components/ui/Button";
 import { PlayersPanel, type PlayersPanelPlayer } from "./PlayersPanel";
 
 type GameRoomLayoutProps = {
   players: PlayersPanelPlayer[];
   onRemove?: (player: PlayersPanelPlayer) => void;
+  /** Ação compartilhada para sair da sala, no topo da coluna lateral. */
+  onLeave: () => void;
   /** Blocos acima do painel de jogadores (HUD, relógio…). */
   sidebarBefore?: ReactNode;
   /** Blocos abaixo do painel de jogadores (resumo da jogada, resultado…). */
@@ -31,6 +34,7 @@ type GameRoomLayoutProps = {
 export const GameRoomLayout = ({
   players,
   onRemove,
+  onLeave,
   sidebarBefore,
   sidebarAfter,
   sidebarFooter,
@@ -61,6 +65,14 @@ export const GameRoomLayout = ({
     >
       {sidebarMobileGrid ? (
         <>
+          <Button
+            className="w-full! max-[804px]:col-span-full"
+            fullWidth
+            variant="reset"
+            onClick={onLeave}
+          >
+            Leave room
+          </Button>
           <div className="max-[804px]:col-span-full">{sidebarBefore}</div>
           <PlayersPanel
             onRemove={onRemove}
@@ -71,6 +83,14 @@ export const GameRoomLayout = ({
         </>
       ) : (
         <>
+          <Button
+            className="w-full!"
+            fullWidth
+            variant="reset"
+            onClick={onLeave}
+          >
+            Leave room
+          </Button>
           {sidebarBefore}
           <PlayersPanel
             onRemove={onRemove}

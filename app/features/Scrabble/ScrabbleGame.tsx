@@ -40,6 +40,7 @@ type ScrabbleGameProps = {
   error: string;
   isHost: boolean;
   send: (message: object) => void;
+  onLeave: () => void;
 };
 
 const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
@@ -64,6 +65,7 @@ export function ScrabbleGame({
   error,
   isHost,
   send,
+  onLeave,
 }: ScrabbleGameProps) {
   const game = room.game;
   const myRack = game?.myRack ?? [];
@@ -402,6 +404,7 @@ export function ScrabbleGame({
         fill
         sidebarMobileGrid
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+        onLeave={onLeave}
         players={room.players.map((player) => ({
           id: player.id,
           name: player.name,

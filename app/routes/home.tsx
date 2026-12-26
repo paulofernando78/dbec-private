@@ -107,8 +107,9 @@ export default function Home() {
                 ariaLabel="Entrar"
                 title="Entrar"
                 href="/welcome"
+                className="mt-auto"
               >
-                Entrar
+                entrar
               </Button>
           </article>
 
@@ -153,7 +154,7 @@ export default function Home() {
               Faça o placement test gratuito e descubra, em poucos minutos, por
               onde começar no curso.
             </p>
-            <Button href="/placement-test" className=" uppercase">
+            <Button href="/placement-test" className=" mt-auto">
               fazer o teste
             </Button>
           </article>

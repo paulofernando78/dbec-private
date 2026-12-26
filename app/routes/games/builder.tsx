@@ -9,6 +9,7 @@ import { Surface } from "@/components/ui/Surface";
 import { Section } from "@/components/ui/Section";
 import { List } from "@/components/content/List";
 import { JsDosPlayer } from "@/components/games/JsDosPlayer";
+import { GameViewportGate } from "@/components/games/GameViewportGate";
 import { GameManualDetails } from "@/components/games/GameManualDetails";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
 
@@ -120,25 +121,27 @@ export default function GameBuilder() {
 
         {game && (
           <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-            <div className="sticky top-4 z-10 flex min-w-0 flex-col gap-4 self-start lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <Surface className="ml-auto w-full max-w-xl! lg:max-w-4xl!">
+            <div className="z-10 flex min-w-0 flex-col gap-4 self-start lg:sticky lg:top-4 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+              <Surface className="mx-auto w-full max-w-xl! lg:ml-auto lg:max-w-4xl!">
                 <GlobalSearch closeNavBar={() => {}} />
               </Surface>
-              <div className="flex min-w-0 justify-end">
-                <Surface className="ml-auto max-w-xl! bg-transparent! p-0! lg:max-w-4xl!">
-                  {game.bundleUrl ? (
-                    <JsDosPlayer
-                      bundleUrl={game.bundleUrl}
-                      gameId={game.saveId ?? gameHref}
-                      title={gameCard?.label ?? game.whiteboard.title}
-                      mouseCapture={game.mouseCapture}
-                      captions={game.captions ?? developer === "lucas-arts"}
-                    />
-                  ) : (
-                    <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
-                      Coming soon
-                    </div>
-                  )}
+              <div className="flex min-w-0 justify-center lg:justify-end">
+                <Surface className="mx-auto max-w-xl! bg-transparent! p-0! lg:ml-auto lg:max-w-4xl!">
+                  <GameViewportGate>
+                    {game.bundleUrl ? (
+                      <JsDosPlayer
+                        bundleUrl={game.bundleUrl}
+                        gameId={game.saveId ?? gameHref}
+                        title={gameCard?.label ?? game.whiteboard.title}
+                        mouseCapture={game.mouseCapture}
+                        captions={game.captions ?? developer === "lucas-arts"}
+                      />
+                    ) : (
+                      <div className="grid aspect-4/3 place-items-center rounded-lg bg-slate-950 px-4 text-center text-sm text-slate-200">
+                        Coming soon
+                      </div>
+                    )}
+                  </GameViewportGate>
                 </Surface>
               </div>
             </div>

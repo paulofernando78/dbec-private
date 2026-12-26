@@ -118,6 +118,7 @@ export function ScrabbleLobby({
     <>
       <GameRoomLayout
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+        onLeave={leave}
         players={room.players.map((player) => ({
           id: player.id,
           name: player.name,
@@ -132,16 +133,6 @@ export function ScrabbleLobby({
                 ? "Online"
                 : "Offline",
         }))}
-        sidebarFooter={
-          <Button
-            className="mt-4 w-full!"
-            fullWidth
-            variant="reset"
-            onClick={leave}
-          >
-            Leave room
-          </Button>
-        }
       >
         <GameLobbyCard
           roomCode={roomCode}

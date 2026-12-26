@@ -77,11 +77,6 @@ function AppContent() {
     location.pathname === "/" ||
     location.pathname === "/about" ||
     location.pathname === "/placement-test";
-  // Os jogos online não mostram o cartão de conta no topo, então a faixa
-  // global também não aparece nessas telas.
-  const isGamePage = /^\/games\/(uno|draw|scrabble)\/?$/.test(
-    location.pathname,
-  );
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
   const [openPanel, setOpenPanel] = useState<SidePanel | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -215,7 +210,7 @@ function AppContent() {
             />
           </Surface>
         )}
-        {(!isPresentationPage || isAuthenticated) && !isGamePage && (
+        {(!isPresentationPage || isAuthenticated) && (
           <Surface className="flex items-center justify-between gap-3 p-4">
             <div className="flex min-w-0 items-center gap-3">
               {!isPresentationPage && (

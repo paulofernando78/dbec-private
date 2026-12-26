@@ -1,13 +1,7 @@
-import { useRef, useState } from "react";
-import { X } from "lucide-react";
-import { useNavigate } from "react-router";
-
 import { PageHeader } from "@/components/content/PageHeader";
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
-import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { notifySessionActivity } from "@/hooks/useSession";
-import { leaveGame } from "@/utils/game-navigation";
 
 import { ScrabbleGame } from "./ScrabbleGame";
 import { ScrabbleLobby } from "./ScrabbleLobby";
@@ -20,13 +14,6 @@ type ScrabblePageProps = {
 };
 
 export function ScrabblePage({ session }: ScrabblePageProps) {
-  const navigate = useNavigate();
-  // Lido antes de qualquer replaceState do jogo apagar o state do histórico.
-  const hasPreviousPage = useRef(
-    typeof window !== "undefined" &&
-      Number((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0,
-  ).current;
-  const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
   const {
     myId,
     room,
@@ -47,21 +34,6 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
   );
 
   const isHost = room?.hostId === myId;
-  const closesRoomOnLeave = isHost && room?.status === "lobby";
-
-  const closePage = () => {
-    leave();
-    leaveGame(navigate, hasPreviousPage, session?.dashboardPath);
-  };
-
-  // Sem sala não há o que perder: o X fecha direto. Com sala, confirmar evita que um clique errado destrua a partida (ou a sala inteira, quando é o host).
-  const requestClose = () => {
-    if (!room) {
-      closePage();
-      return;
-    }
-    setIsExitConfirmOpen(true);
-  };
 
   const isFullscreen = Boolean(room);
 
@@ -84,39 +56,11 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
             : "mx-auto w-full max-w-7xl"
         }
       >
-        {/* Dentro da partida o cabeçalho é uma faixa curta: cada pixel que ele devolve vai para o tabuleiro, que precisa caber junto com o rack. */}
-        {isFullscreen ? (
-          <div className="mb-3 flex shrink-0 items-center justify-between gap-3 rounded-xl border border-gray-300 bg-white py-1.5 pl-4 pr-1.5 shadow-sm">
-            <div className="min-w-0">
-              <p className="truncate text-[0.65rem] font-black uppercase tracking-wider text-slate-500">
-                Online classroom game
-              </p>
-              <h1 className="truncate text-xl font-black leading-tight">
-                Scrabble
-              </h1>
-            </div>
-            <Button
-              ariaLabel="Close Scrabble"
-              icon={<X />}
-              onClick={requestClose}
-              className="size-10! shrink-0 p-1!"
-            />
-          </div>
-        ) : (
-          <PageHeader
-            eyebrow="Online classroom game"
-            title="Scrabble"
-            showNavigationTrail={false}
-            action={
-              <Button
-                ariaLabel="Close Scrabble"
-                icon={<X />}
-                onClick={requestClose}
-                className="size-11! p-1!"
-              />
-            }
-          />
-        )}
+        <PageHeader
+          eyebrow="Online classroom game"
+          title="Scrabble"
+          showNavigationTrail={false}
+        />
 
         {room && connection === "reconnecting" && (
           <Surface className="mb-3 shrink-0 bg-amber-50! text-center shadow-sm">
@@ -166,26 +110,11 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
               error={error}
               isHost={isHost}
               send={send}
+              onLeave={leave}
             />
           </div>
         )}
 
-        {isExitConfirmOpen && (
-          <ConfirmDialog
-            title="Leave the room?"
-            description={
-              closesRoomOnLeave
-                ? "Leaving now closes the room for every player."
-                : isHost
-                  ? "You will leave the game. The room stays open for the other players."
-                  : "You will leave the game. Your tiles stay in the room, so you can rejoin with the code."
-            }
-            cancelLabel="Stay"
-            confirmLabel={closesRoomOnLeave ? "Close room" : "Leave game"}
-            onCancel={() => setIsExitConfirmOpen(false)}
-            onConfirm={closePage}
-          />
-        )}
       </div>
     </div>
   );

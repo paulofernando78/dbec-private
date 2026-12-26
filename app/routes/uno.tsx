@@ -353,14 +353,6 @@ export default function Uno() {
           eyebrow="Online classroom game"
           title="UNO"
           showNavigationTrail={false}
-          action={
-            <Button
-              ariaLabel="Close UNO"
-              icon={<X />}
-              onClick={() => setIsExitConfirmOpen(true)}
-              className="size-11! p-1!"
-            />
-          }
         />
       {!room ? (
         <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 lg:items-start">
@@ -416,6 +408,7 @@ export default function Uno() {
 
           <GameRoomLayout
             onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
+            onLeave={returnToUnoLobby}
             players={room.players.map((player) => ({
               id: player.id,
               name: player.name,
