@@ -399,12 +399,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to remember or bring information back into your mind",
         "ptDefinition": "lembrar; recordar; trazer uma informação de volta à mente",
-        "imgs": [
-          {
-            "src": "recall.avif",
-            "alt": "a person recalling information from memory"
-          }
-        ],
         "examples": [
           {
             "enExample": "I can clearly recall my first day at school.",
@@ -422,6 +416,12 @@
           {
             "enNote": "Recall is often used in psychology and education to describe the ability to retrieve information from memory. As a noun, it refers to the act or power of remembering.",
             "ptNote": "Recall é frequentemente usado em psicologia e educação para descrever a capacidade de recuperar informações da memória. Como substantivo, refere-se ao ato ou à capacidade de recordar."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "recall.avif",
+            "alt": "a person recalling information from memory"
           }
         ]
       },
@@ -1578,16 +1578,16 @@
         "synonyms": ["payment", "redemption"],
         "antonyms": [],
         "seeAlso": ["capture", "demand", "tribute"],
-        "imgs": [
-          {
-            "src": "ransom.avif",
-            "alt": "A painting of a child being handed over as part of a ransom."
-          }
-        ],
         "notes": [
           {
             "enNote": "Image: \"The Ransom\" by John Everett Millais (1860-62), public domain.",
             "ptNote": "Imagem: \"The Ransom\", de John Everett Millais (1860-62), domínio público."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "ransom.avif",
+            "alt": "A painting of a child being handed over as part of a ransom."
           }
         ]
       },
@@ -2509,10 +2509,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large stone, or a type of loud popular music",
         "ptDefinition": "rocha; pedra; rock",
-        "imgs": {
-          "src": "rock.avif?v=1",
-          "alt": "A single large gray rock with a rough, cracked surface."
-        },
         "examples": [
           {
             "enExample": "We sat on a flat rock and watched the sunset.",
@@ -2520,7 +2516,11 @@
           }
         ],
         "synonyms": ["stone", "boulder"],
-        "seeAlso": ["stone", "mountain"]
+        "seeAlso": ["stone", "mountain"],
+        "imgs": {
+          "src": "rock.avif?v=1",
+          "alt": "A single large gray rock with a rough, cracked surface."
+        }
       },
       {
         "word": "role",
@@ -6751,10 +6751,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sharp tool with a blade used for shaving hair from the skin",
         "ptDefinition": "navalha; aparelho de barbear",
-        "imgs": {
-          "src": "razor.avif?v=1",
-          "alt": "A silver-gray safety razor with a long ridged handle and a shiny blade."
-        },
         "examples": [
           {
             "enExample": "He bought a new razor before his trip.",
@@ -6766,7 +6762,11 @@
           }
         ],
         "synonyms": ["shaver"],
-        "seeAlso": ["shave", "blade"]
+        "seeAlso": ["shave", "blade"],
+        "imgs": {
+          "src": "razor.avif?v=1",
+          "alt": "A silver-gray safety razor with a long ridged handle and a shiny blade."
+        }
       },
       {
         "word": "rasher",
@@ -6774,16 +6774,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thin slice of bacon, used especially in the UK and Ireland; a portion consisting of several such slices",
         "ptDefinition": "fatia fina de bacon, termo usado especialmente no Reino Unido e na Irlanda; porção formada por várias dessas fatias",
-        "imgs": [
-          {
-            "src": "bacon.avif?v=1",
-            "alt": "A crispy cooked strip of bacon with wavy reddish-brown edges."
-          },
-          {
-            "src": "rasher.avif?v=1",
-            "alt": "Four cooked rashers of bacon on a round white plate."
-          }
-        ],
         "examples": [
           {
             "enExample": "He fried two rashers of bacon for breakfast.",
@@ -6801,7 +6791,241 @@
             "enNote": "“Rasher” is the usual word in British and Irish English. In American English, people normally say “a slice of bacon” or “a strip of bacon”.",
             "ptNote": "“Rasher” é a palavra usual no inglês britânico e irlandês. No inglês americano, normalmente se diz “a slice of bacon” ou “a strip of bacon”."
           }
+        ],
+        "imgs": [
+          {
+            "src": "bacon.avif?v=1",
+            "alt": "A crispy cooked strip of bacon with wavy reddish-brown edges."
+          },
+          {
+            "src": "rasher.avif?v=1",
+            "alt": "Four cooked rashers of bacon on a round white plate."
+          }
         ]
+      },
+      {
+        "word": "raspberry",
+        "phonetics": "/ˈræz.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red or purple berry made of many small round parts",
+        "ptDefinition": "framboesa",
+        "examples": [
+          {
+            "enExample": "Raspberries are soft and sweet.",
+            "ptExample": "As framboesas são macias e doces."
+          },
+          {
+            "enExample": "He put a few raspberries on the cake.",
+            "ptExample": "Ele colocou algumas framboesas no bolo."
+          }
+        ],
+        "seeAlso": ["blackberry", "strawberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Raspberries grow on bushes with thorny stems.",
+            "ptNote": "As framboesas crescem em arbustos com espinhos."
+          }
+        ],
+        "imgs": {
+          "src": "raspberry.avif?v=1",
+          "alt": "Several red raspberries hanging from a leafy branch."
+        }
+      },
+      {
+        "word": "radish",
+        "phonetics": "/ˈræd.ɪʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round or long root vegetable with red or pink skin, white flesh, and a sharp peppery taste",
+        "ptDefinition": "rabanete",
+        "examples": [
+          {
+            "enExample": "Wash the radishes and slice them into the salad.",
+            "ptExample": "Lave os rabanetes e corte-os em rodelas na salada."
+          },
+          {
+            "enExample": "Radishes have a crisp, peppery taste.",
+            "ptExample": "Os rabanetes têm um sabor crocante e picante."
+          }
+        ],
+        "seeAlso": ["white radish", "turnip", "beet", "carrot"],
+        "imgs": {
+          "src": "radish.avif?v=1",
+          "alt": "A small round red radish with a white root tip and green leaves."
+        }
+      },
+      {
+        "word": "red pepper",
+        "phonetics": "/ˌred ˈpep.ɚ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a red bell pepper with thick sweet flesh, eaten raw or cooked",
+        "ptDefinition": "pimentão vermelho",
+        "examples": [
+          {
+            "enExample": "Roast the red peppers until the skin turns black.",
+            "ptExample": "Asse os pimentões vermelhos até a pele ficar preta."
+          },
+          {
+            "enExample": "Add chopped red pepper to the salad for color and sweetness.",
+            "ptExample": "Acrescente pimentão vermelho picado à salada para dar cor e doçura."
+          }
+        ],
+        "synonyms": ["red bell pepper", "sweet red pepper"],
+        "seeAlso": ["green pepper", "chili", "pepper"],
+        "notes": [
+          {
+            "enNote": "Red peppers are ripe green peppers and taste sweeter.",
+            "ptNote": "Os pimentões vermelhos são pimentões verdes maduros e têm sabor mais doce."
+          }
+        ],
+        "imgs": {
+          "src": "red-pepper.avif?v=1",
+          "alt": "A glossy red bell pepper with a curved green stem."
+        }
+      },
+      {
+        "word": "runner bean",
+        "phonetics": "/ˈrʌn.ɚ ˌbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long flat green bean with red or white flowers that grows on a climbing plant",
+        "ptDefinition": "feijão-da-flor; vagem longa e achatada",
+        "examples": [
+          {
+            "enExample": "Top and tail the runner beans before cooking them.",
+            "ptExample": "Corte as pontas das vagens longas antes de cozinhar."
+          },
+          {
+            "enExample": "Runner beans are popular in British gardens.",
+            "ptExample": "O feijão-da-flor é popular nas hortas britânicas."
+          }
+        ],
+        "synonyms": ["scarlet runner bean", "runner beans"],
+        "seeAlso": ["green bean", "broad bean", "bean"],
+        "notes": [
+          {
+            "enNote": "Runner beans are common in British English; in American English, “scarlet runner bean” is more usual for the plant.",
+            "ptNote": "“Runner bean” é comum no inglês britânico; no inglês americano, “scarlet runner bean” é mais usado para a planta."
+          }
+        ],
+        "imgs": {
+          "src": "runner-bean.avif?v=1",
+          "alt": "A small pile of long flat green runner bean pods with a few purple-speckled beans showing."
+        }
+      },
+      {
+        "word": "rutabaga",
+        "phonetics": "/ˌruː.t̬əˈbɑː.ɡə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round root vegetable with a purple top, pale yellow flesh, and a sweet slightly bitter taste",
+        "ptDefinition": "rutabaga; nabo-da-suécia",
+        "examples": [
+          {
+            "enExample": "Peel the rutabaga and cut it into chunks for the stew.",
+            "ptExample": "Descasque a rutabaga e corte em pedaços para o ensopado."
+          },
+          {
+            "enExample": "Mash the rutabaga with butter and pepper.",
+            "ptExample": "Amasse a rutabaga com manteiga e pimenta."
+          }
+        ],
+        "synonyms": ["swede", "yellow turnip"],
+        "seeAlso": ["turnip", "parsnip", "carrot"],
+        "notes": [
+          {
+            "enNote": "In British English it is usually called “swede”.",
+            "ptNote": "No inglês britânico, costuma-se chamar de “swede”."
+          }
+        ],
+        "imgs": {
+          "src": "rutabaga.avif?v=1",
+          "alt": "A round rutabaga with a purple top fading into pale yellow and a small root tip."
+        }
+      },
+      {
+        "word": "roast",
+        "phonetics": "/roʊst/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cook food in an oven or over a fire, usually meat or vegetables, until it is browned and cooked through",
+        "ptDefinition": "assar no forno ou na brasa; assar carne ou legumes",
+        "examples": [
+          {
+            "enExample": "Roast the chicken in a hot oven for about an hour.",
+            "ptExample": "Asse o frango em forno quente por cerca de uma hora."
+          },
+          {
+            "enExample": "Roast the vegetables with olive oil and salt.",
+            "ptExample": "Asse os legumes com azeite e sal."
+          }
+        ],
+        "synonyms": ["bake", "grill"],
+        "seeAlso": ["bake", "fry", "grill", "oven"],
+        "notes": [
+          {
+            "enNote": "“Roast” often means cooking meat or vegetables at high heat; “bake” is more general and is used for bread and cakes.",
+            "ptNote": "“Roast” geralmente significa assar carne ou legumes em temperatura alta; “bake” é mais geral e usado para pães e bolos."
+          }
+        ],
+        "imgs": {
+          "src": "roast.avif?v=1",
+          "alt": "A whole roasted chicken on a white oval plate with lemon slices and herbs."
+        }
+      },
+      {
+        "word": "roll out",
+        "phonetics": "/ˌroʊl ˈaʊt/",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to press and spread dough or another soft material flat with a rolling pin or a similar tool",
+        "ptDefinition": "abrir massa com rolo; estender a massa",
+        "examples": [
+          {
+            "enExample": "Roll out the dough thinly before you cut out the cookies.",
+            "ptExample": "Abra a massa bem fina com o rolo antes de cortar os biscoitos."
+          },
+          {
+            "enExample": "She rolled out the pastry on a floured board.",
+            "ptExample": "Ela abriu a massa folhada em uma tábua enfarinhada."
+          }
+        ],
+        "synonyms": ["roll", "flatten"],
+        "seeAlso": ["dough", "rolling pin", "bake", "knead"],
+        "notes": [
+          {
+            "enNote": "For dough, “roll out” is a phrasal verb and keeps “out”: “roll out the dough”.",
+            "ptNote": "Para massa, “roll out” é um phrasal verb e mantém “out”: “roll out the dough”."
+          }
+        ],
+        "imgs": {
+          "src": "roll-out.avif?v=1",
+          "alt": "Hands using a wooden rolling pin to roll out a piece of dough into a flat circle on a wooden board."
+        }
+      },
+      {
+        "word": "run on the treadmill",
+        "phonetics": "/rʌn ɑːn ðə ˈtred.mɪl/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to run in place on a machine with a moving belt that you use for exercise indoors",
+        "ptDefinition": "correr na esteira; correr sem sair do lugar sobre uma máquina com esteira rolante, usada para exercício em ambiente fechado",
+        "examples": [
+          {
+            "enExample": "He runs on the treadmill for thirty minutes after work.",
+            "ptExample": "Ele corre na esteira por trinta minutos depois do trabalho."
+          },
+          {
+            "enExample": "I usually run on the treadmill when it is raining.",
+            "ptExample": "Eu costumo correr na esteira quando está chovendo."
+          }
+        ],
+        "synonyms": ["use the treadmill", "run on a treadmill"],
+        "seeAlso": ["treadmill", "run", "gym", "exercise"],
+        "notes": [
+          {
+            "enNote": "You can also say “walk on the treadmill” when you walk instead of running.",
+            "ptNote": "Você também pode dizer “walk on the treadmill” quando caminha em vez de correr."
+          }
+        ],
+        "imgs": {
+          "src": "run-on-the-treadmill.avif?v=1",
+          "alt": "A man running on a gray treadmill with side handles and a display screen."
+        }
       }
     ]
   },

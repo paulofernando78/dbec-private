@@ -26112,6 +26112,8 @@ clematises
 clemencies
 clemency
 clement
+clementine
+clementines
 clemently
 clench
 clenched
@@ -169445,4 +169447,4 @@ zymurgy
 zyzzyva
 zyzzyvas
 `;
-export const SCRABBLE_WORD_COUNT = 169442;
+export const SCRABBLE_WORD_COUNT = 169444;

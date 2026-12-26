@@ -745,6 +745,34 @@
             "ptNote": "Principalmente informal e comum no inglês britânico. A palavra formal usual é “quintuplet”."
           }
         ]
+      },
+      {
+        "word": "quince",
+        "phonetics": "/kwɪns/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a hard yellow fruit shaped like a pear or apple, usually cooked before eating",
+        "ptDefinition": "marmelo",
+        "examples": [
+          {
+            "enExample": "Quinces are too hard to eat raw.",
+            "ptExample": "Os marmelos são duros demais para comer crus."
+          },
+          {
+            "enExample": "She made quince jam with sugar and lemon.",
+            "ptExample": "Ela fez geleia de marmelo com açúcar e limão."
+          }
+        ],
+        "seeAlso": ["pear", "apple", "jam", "fruit"],
+        "notes": [
+          {
+            "enNote": "Quince is usually cooked or made into jam because it is hard and sour when raw.",
+            "ptNote": "O marmelo costuma ser cozido ou transformado em geleia porque é duro e ácido quando cru."
+          }
+        ],
+        "imgs": {
+          "src": "quince.avif?v=1",
+          "alt": "A single yellow quince with a bumpy surface and a brown stem."
+        }
       }
     ]
   },

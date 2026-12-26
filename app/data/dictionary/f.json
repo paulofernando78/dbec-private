@@ -2336,7 +2336,21 @@
             "ptExample": "O cachorro pulou a cerca e correu para a rua."
           }
         ],
-        "seeAlso": ["wall", "gate", "garden"]
+        "seeAlso": ["wall", "gate", "garden"],
+        "imgs": [
+          {
+            "src": "fence-1.avif?v=1",
+            "alt": "A tall wooden garden fence with vertical boards beside grass and trees."
+          },
+          {
+            "src": "fence-2.avif?v=1",
+            "alt": "A horizontal wooden fence with gray posts along a grassy garden border with plants."
+          },
+          {
+            "src": "fence-3.avif?v=1",
+            "alt": "A white wooden picket fence with climbing pink and red roses in a garden."
+          }
+        ]
       },
       {
         "word": "festival",
@@ -3945,7 +3959,11 @@
             "enNote": "“Fridge” is the short, informal form of “refrigerator”; keep the “d” when you write it.",
             "ptNote": "“Fridge” é a forma curta e informal de “refrigerator”; mantenha o “d” na escrita."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "fridge.avif?v=1",
+          "alt": "A stainless steel French-door refrigerator with a water dispenser and a bottom freezer drawer."
+        }
       },
       {
         "word": "friend",
@@ -4177,7 +4195,11 @@
           }
         ],
         "synonyms": ["sauté", "cook"],
-        "seeAlso": ["fried", "oil", "pan"]
+        "seeAlso": ["fried", "oil", "pan"],
+        "imgs": {
+          "src": "fry.avif?v=1",
+          "alt": "A hand using a spatula to fry food in a black frying pan on a stove."
+        }
       },
       {
         "word": "full",
@@ -5748,7 +5770,11 @@
             "enExample": "Chop the onions in the food processor.",
             "ptExample": "Pique as cebolas no processador de alimentos."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "food-processor.avif?v=1",
+          "alt": "A silver food processor with a clear plastic bowl, a feed tube, and a handle."
+        }
       },
       {
         "word": "forehead",
@@ -6040,10 +6066,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, thin, flat piece that has come off something, such as paint, skin, wood or snow",
         "ptDefinition": "floco; lasca fina e pequena que se solta de algo, como tinta, pele, madeira ou neve",
-        "imgs": {
-          "src": "flake-paint.avif?v=1",
-          "alt": "A curled flake of old white paint resting on a cracked, peeling surface."
-        },
         "examples": [
           {
             "enExample": "A flake of paint fell from the old door.",
@@ -6073,7 +6095,11 @@
             "enNote": "Flake is also a verb: paint flakes when it comes off in small, thin pieces. A single piece of snow is a snowflake.",
             "ptNote": "Flake também é um verbo: a tinta descama quando se solta em pedaços pequenos e finos. Um único pedaço de neve é um snowflake."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "flake-paint.avif?v=1",
+          "alt": "A curled flake of old white paint resting on a cracked, peeling surface."
+        }
       },
       {
         "word": "flake",
@@ -6139,10 +6165,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tool with a wide top and a narrow tube, used for pouring liquids or powders into a small opening",
         "ptDefinition": "funil",
-        "imgs": {
-          "src": "funnel.avif?v=1",
-          "alt": "A silver metal funnel with a wide cone, a narrow tube, and a small handle."
-        },
         "examples": [
           {
             "enExample": "Use a funnel to pour the oil into the bottle.",
@@ -6168,7 +6190,11 @@
             "enNote": "Funnel is also a verb: “They funneled water into the tank.”",
             "ptNote": "Funnel também é um verbo: “Eles canalizaram a água para o tanque.”"
           }
-        ]
+        ],
+        "imgs": {
+          "src": "funnel.avif?v=1",
+          "alt": "A silver metal funnel with a wide cone, a narrow tube, and a small handle."
+        }
       },
       {
         "word": "funnel",
@@ -6270,6 +6296,92 @@
         ],
         "synonyms": ["break", "crack"],
         "seeAlso": ["sprain", "injury", "wound", "hospital"]
+      },
+      {
+        "word": "frying pan",
+        "phonetics": "/ˈfraɪ.ɪŋ ˌpæn/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a flat metal pan with a long handle, used for frying food",
+        "ptDefinition": "frigideira",
+        "examples": [
+          {
+            "enExample": "Heat some oil in the frying pan.",
+            "ptExample": "Aqueça um pouco de óleo na frigideira."
+          },
+          {
+            "enExample": "She fried two eggs in the frying pan.",
+            "ptExample": "Ela fritou dois ovos na frigideira."
+          }
+        ],
+        "synonyms": ["skillet", "pan"],
+        "seeAlso": ["fry", "pan", "stove", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In American English people often say “skillet”.",
+            "ptNote": "No inglês americano, costuma-se dizer “skillet”."
+          }
+        ],
+        "imgs": {
+          "src": "frying-pan.avif?v=1",
+          "alt": "A dark gray non-stick frying pan with a black handle."
+        }
+      },
+      {
+        "word": "fig",
+        "phonetics": "/fɪɡ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft fruit with purple or green skin and many small seeds inside",
+        "ptDefinition": "figo",
+        "examples": [
+          {
+            "enExample": "We bought fresh figs at the market.",
+            "ptExample": "Compramos figos frescos no mercado."
+          },
+          {
+            "enExample": "Cut the fig in half to see the seeds inside.",
+            "ptExample": "Corte o figo ao meio para ver as sementes por dentro."
+          }
+        ],
+        "seeAlso": ["fruit", "seed", "jam", "tree"],
+        "notes": [
+          {
+            "enNote": "Figs can be eaten fresh or dried, and they are often used in jams and desserts.",
+            "ptNote": "Os figos podem ser comidos frescos ou secos e são muito usados em geleias e sobremesas."
+          }
+        ],
+        "imgs": {
+          "src": "fig.avif?v=1",
+          "alt": "A whole purple fig beside a cut half showing red seeded flesh."
+        }
+      },
+      {
+        "word": "front yard",
+        "phonetics": "/ˌfrʌnt ˈjɑːrd/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "the area of land in front of a house, often with grass, plants, or a path",
+        "ptDefinition": "jardim da frente; quintal da frente",
+        "examples": [
+          {
+            "enExample": "She planted flowers in the front yard.",
+            "ptExample": "Ela plantou flores no jardim da frente."
+          },
+          {
+            "enExample": "The front yard is separated from the street by a low fence.",
+            "ptExample": "O jardim da frente é separado da rua por uma cerca baixa."
+          }
+        ],
+        "synonyms": ["frontyard"],
+        "seeAlso": ["backyard", "garden", "yard", "fence"],
+        "notes": [
+          {
+            "enNote": "It is usually written as two words: “front yard”.",
+            "ptNote": "Costuma ser escrito com duas palavras: “front yard”."
+          }
+        ],
+        "imgs": {
+          "src": "front-yard.avif?v=1",
+          "alt": "A modern house with a landscaped front yard, stone path, green lawn, and small trees."
+        }
       }
     ]
   },

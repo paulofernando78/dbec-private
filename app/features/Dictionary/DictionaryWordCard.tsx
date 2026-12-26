@@ -144,14 +144,17 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   );
 
   // O verbete pode declarar `imgs` depois de `ptDefinition` (exibido antes dos
-  // exemplos) ou depois de `seeAlso` (exibido no bloco final, antes das notas).
+  // exemplos) ou no fim do verbete, depois de exemplos/seeAlso/notes (exibido
+  // no bloco final, antes das notas).
   const entryKeyOrder = Object.keys(entry);
   const imgsKeyIndex = entryKeyOrder.indexOf("imgs");
-  const seeAlsoKeyIndex = entryKeyOrder.indexOf("seeAlso");
-  const imgsAfterSeeAlso =
+  const contentKeyIndexes = ["examples", "synonyms", "antonyms", "seeAlso", "notes"]
+    .map((key) => entryKeyOrder.indexOf(key))
+    .filter((index) => index !== -1);
+  const imgsAtEnd =
     imgsKeyIndex !== -1 &&
-    seeAlsoKeyIndex !== -1 &&
-    imgsKeyIndex > seeAlsoKeyIndex;
+    contentKeyIndexes.length > 0 &&
+    imgsKeyIndex > Math.max(...contentKeyIndexes);
 
   const inflections = dictionaryInflections(entry);
   const partsOfSpeech = (entry.partOfSpeech ?? "")
@@ -305,7 +308,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
         )}
 
         {/* imgs */}
-        {!imgsAfterSeeAlso && galleryImages.length > 0 && (
+        {!imgsAtEnd && galleryImages.length > 0 && (
           <div className="mb-4">{gallery}</div>
         )}
 
@@ -405,8 +408,8 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
               )}
             </div>
           )}
-          {/* imgs declared after see also */}
-          {imgsAfterSeeAlso && galleryImages.length > 0 && (
+          {/* imgs declared at end of entry */}
+          {imgsAtEnd && galleryImages.length > 0 && (
             <div className="my-2">{gallery}</div>
           )}
           {/* notes */}

@@ -152,12 +152,6 @@
         "partOfSpeech": "adjective",
         "enDefinition": "protected by a patent, or clearly evident; used in the historical term “patent medicine”",
         "ptDefinition": "patenteado; protegido por patente; evidente; usado na expressão histórica “patent medicine”",
-        "imgs": [
-          {
-            "src": "patent-1.avif",
-            "alt": "A Victorian-style advertisement showing a traveling medicine seller, tonic bottles, exaggerated health claims, customer testimonials, an exclusive-formula seal, and a registration certificate."
-          }
-        ],
         "examples": [
           {
             "enExample": "Many patent medicines were promoted with exaggerated claims.",
@@ -183,6 +177,12 @@
           {
             "enNote": "Historically, the expression “patent medicine” referred to commercially promoted remedies with secret or proprietary formulas. Many were not protected by actual patents.",
             "ptNote": "Historicamente, a expressão “patent medicine” designava medicamentos comerciais promovidos como fórmulas secretas ou exclusivas. Muitos não eram protegidos por patentes verdadeiras."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "patent-1.avif",
+            "alt": "A Victorian-style advertisement showing a traveling medicine seller, tonic bottles, exaggerated health claims, customer testimonials, an exclusive-formula seal, and a registration certificate."
           }
         ]
       },
@@ -743,7 +743,11 @@
             "enNote": "Commonly used for fruits and vegetables, but also metaphorically (e.g., “peel away layers of an onion”).",
             "ptNote": "Usado comumente para frutas e vegetais, mas também de forma metafórica (ex.: “retirar camadas como de uma cebola”)."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "peel.avif?v=1",
+          "alt": "Hands using a peeler to remove the skin from a potato over a wooden board, with curls of peel falling."
+        }
       },
       {
         "word": "pebble",
@@ -1906,7 +1910,11 @@
             "enNote": "Unlike dessert bananas, plantains are starchier and not usually eaten raw.",
             "ptNote": "Diferente da banana comum, a banana-da-terra é mais rica em amido e raramente é consumida crua."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "plantain.avif?v=1",
+          "alt": "A single ripe yellow plantain with brown spots and a dark stem."
+        }
       },
       {
         "word": "portmanteau",
@@ -2253,16 +2261,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "The loss of the ability to move part or all of the body.",
         "ptDefinition": "Paralisia; perda da capacidade de movimentar parte ou todo o corpo.",
-        "imgs": [
-          {
-            "src": "paralysis.avif",
-            "alt": "A person using a wheelchair in a rehabilitation clinic"
-          }
-        ],
         "examples": [
           {
             "enExample": "The accident caused paralysis in his legs.",
             "ptExample": "O acidente causou paralisia nas pernas dele."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "paralysis.avif",
+            "alt": "A person using a wheelchair in a rehabilitation clinic"
           }
         ]
       },
@@ -2272,16 +2280,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "Medical treatment or action taken to prevent a disease.",
         "ptDefinition": "Profilaxia; tratamento ou medida médica adotada para prevenir uma doença.",
-        "imgs": [
-          {
-            "src": "prophylaxis.avif",
-            "alt": "A healthcare professional administering a preventive vaccine"
-          }
-        ],
         "examples": [
           {
             "enExample": "The doctor prescribed prophylaxis for the infection.",
             "ptExample": "O médico prescreveu profilaxia para a infecção."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "prophylaxis.avif",
+            "alt": "A healthcare professional administering a preventive vaccine"
           }
         ]
       },
@@ -2667,16 +2675,16 @@
           "capsaicin",
           "compound"
         ],
-        "imgs": [
-          {
-            "src": "piperine.avif",
-            "alt": "Two-dimensional chemical structure of piperine."
-          }
-        ],
         "notes": [
           {
             "enNote": "Structure image from PubChem (public domain).",
             "ptNote": "Imagem da estrutura: PubChem (domínio público)."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "piperine.avif",
+            "alt": "Two-dimensional chemical structure of piperine."
           }
         ]
       },
@@ -2987,10 +2995,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "thin material used for writing, printing or wrapping",
         "ptDefinition": "papel",
-        "imgs": {
-          "src": "paper.avif?v=1",
-          "alt": "A blank white sheet of paper with curled corners and a soft shadow."
-        },
         "examples": [
           {
             "enExample": "Could you give me some paper to write this down?",
@@ -3003,7 +3007,11 @@
             "enNote": "“Paper” is uncountable as a material: say “a piece of paper”, not “a paper”.",
             "ptNote": "“Paper” é incontável como material: diga “a piece of paper”, não “a paper”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "paper.avif?v=1",
+          "alt": "A blank white sheet of paper with curled corners and a soft shadow."
+        }
       },
       {
         "word": "parallel",
@@ -4552,7 +4560,11 @@
             "ptExample": "Ele colocou o arroz e o feijão num prato grande."
           }
         ],
-        "seeAlso": ["dish", "bowl"]
+        "seeAlso": ["dish", "bowl"],
+        "imgs": {
+          "src": "plate.avif?v=1",
+          "alt": "A plain white round dinner plate with a slightly raised rim."
+        }
       },
       {
         "word": "platform",
@@ -5498,7 +5510,11 @@
             "enNote": "The plural is “potatoes” with -es: one potato, two potatoes.",
             "ptNote": "O plural é “potatoes” com -es: one potato, two potatoes."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "potato.avif?v=1",
+          "alt": "A single oval brown potato with a few small dark spots."
+        }
       },
       {
         "word": "potential",
@@ -10440,7 +10456,11 @@
             "ptExample": "Ela cortou o abacaxi em fatias."
           }
         ],
-        "phonetics": "/ˈpaɪnæpəl/"
+        "phonetics": "/ˈpaɪnæpəl/",
+        "imgs": {
+          "src": "pineapple.avif?v=1",
+          "alt": "A whole pineapple with a spiky green crown and golden-brown diamond-patterned skin."
+        }
       },
       {
         "word": "piranha",
@@ -10945,10 +10965,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small amount of something, especially salt or a spice, that you can hold between your thumb and finger; a tight squeeze of skin",
         "ptDefinition": "pitada; pequena quantidade de sal ou tempero que cabe entre o polegar e o dedo; beliscão",
-        "imgs": {
-          "src": "pinch-salt.avif?v=1",
-          "alt": "A hand pinching a small pinch of white salt between thumb and finger, with a few grains falling below."
-        },
         "examples": [
           {
             "enExample": "Add a pinch of salt to the boiling water.",
@@ -10977,7 +10993,11 @@
             "enNote": "A pinch is the amount you can hold between your thumb and first finger, much smaller than a dash or a handful.",
             "ptNote": "Uma pitada é a quantidade que cabe entre o polegar e o indicador, muito menor que um dash ou um punhado."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "pinch-salt.avif?v=1",
+          "alt": "A hand pinching a small pinch of white salt between thumb and finger, with a few grains falling below."
+        }
       },
       {
         "word": "pinch",
@@ -11019,10 +11039,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a short, sudden burst of air, smoke, or steam",
         "ptDefinition": "baforada; sopro curto de ar, fumaça ou vapor",
-        "imgs": {
-          "src": "puff-perfume.avif?v=1",
-          "alt": "A glass perfume bottle with a squeeze bulb spraying a soft white puff of mist."
-        },
         "examples": [
           {
             "enExample": "A puff of smoke came from the old car.",
@@ -11049,7 +11065,11 @@
             "enNote": "Puff is also a verb: “The train puffed smoke as it left.”",
             "ptNote": "Puff também é um verbo: “O trem soltou fumaça ao partir.”"
           }
-        ]
+        ],
+        "imgs": {
+          "src": "puff-perfume.avif?v=1",
+          "alt": "A glass perfume bottle with a squeeze bulb spraying a soft white puff of mist."
+        }
       },
       {
         "word": "puff",
@@ -11075,10 +11095,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a single flat sheet of glass, especially one in a window or door",
         "ptDefinition": "placa de vidro, geralmente a que compõe uma janela ou porta; vidraça",
-        "imgs": {
-          "src": "pane-glass.avif?v=1",
-          "alt": "A rectangular sheet of clear glass lying flat, with pale diagonal reflections."
-        },
         "examples": [
           {
             "enExample": "The ball broke a pane of glass in the kitchen window.",
@@ -11089,7 +11105,11 @@
             "ptExample": "Ele limpou cada vidraça com um pano macio."
           }
         ],
-        "seeAlso": ["glass", "window"]
+        "seeAlso": ["glass", "window"],
+        "imgs": {
+          "src": "pane-glass.avif?v=1",
+          "alt": "A rectangular sheet of clear glass lying flat, with pale diagonal reflections."
+        }
       },
       {
         "word": "painkiller",
@@ -11209,6 +11229,283 @@
           }
         ],
         "seeAlso": ["bronchitis", "lung", "infection", "cough", "fever"]
+      },
+      {
+        "word": "parchment paper",
+        "phonetics": "/ˈpɑːrtʃ.mənt ˌpeɪ.pɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "paper treated to resist grease and stick to food, used for baking and lining trays",
+        "ptDefinition": "papel-manteiga; papel resistente à gordura e antiaderente, usado para assar e forrar formas",
+        "examples": [
+          {
+            "enExample": "Line the baking tray with parchment paper before adding the dough.",
+            "ptExample": "Forre a assadeira com papel-manteiga antes de colocar a massa."
+          },
+          {
+            "enExample": "The cookies came off the parchment paper easily.",
+            "ptExample": "Os biscoitos saíram facilmente do papel-manteiga."
+          }
+        ],
+        "synonyms": ["baking paper", "bakery paper"],
+        "seeAlso": ["baking sheet", "wax paper", "parchment", "paper"],
+        "notes": [
+          {
+            "enNote": "“Parchment paper” is uncountable as a material: say “a sheet of parchment paper”, not “a parchment paper”. In recipes, it is often shortened to “parchment”.",
+            "ptNote": "“Parchment paper” é incontável como material: diga “a sheet of parchment paper”, não “a parchment paper”. Em receitas, costuma ser abreviado para “parchment”."
+          }
+        ]
+      },
+      {
+        "word": "papaya",
+        "phonetics": "/pəˈpaɪ.ə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large tropical fruit with green or yellow skin, soft orange flesh, and many black seeds",
+        "ptDefinition": "mamão; papaia",
+        "examples": [
+          {
+            "enExample": "Papaya is often eaten for breakfast in Brazil.",
+            "ptExample": "O mamão é muito consumido no café da manhã no Brasil."
+          },
+          {
+            "enExample": "Remove the black seeds before you eat the papaya.",
+            "ptExample": "Retire as sementes pretas antes de comer o mamão."
+          }
+        ],
+        "seeAlso": ["mango", "pineapple", "fruit", "tropical"],
+        "notes": [
+          {
+            "enNote": "In Brazil it is usually called “mamão”; in Portugal, “papaia” is common.",
+            "ptNote": "No Brasil, costuma-se dizer “mamão”; em Portugal, “papaia” é comum."
+          }
+        ],
+        "imgs": {
+          "src": "papaya.avif?v=1",
+          "alt": "A whole green papaya beside a cut half showing orange flesh and black seeds."
+        }
+      },
+      {
+        "word": "passion fruit",
+        "phonetics": "/ˈpæʃ.ən ˌfruːt/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a round tropical fruit with purple or yellow skin and sweet, seed-filled pulp",
+        "ptDefinition": "maracujá",
+        "examples": [
+          {
+            "enExample": "Passion fruit has a strong, sweet smell.",
+            "ptExample": "O maracujá tem um cheiro forte e adocicado."
+          },
+          {
+            "enExample": "Scoop the pulp out of the passion fruit with a spoon.",
+            "ptExample": "Retire a polpa do maracujá com uma colher."
+          }
+        ],
+        "synonyms": ["granadilla"],
+        "seeAlso": ["fruit", "seed", "juice", "tropical"],
+        "notes": [
+          {
+            "enNote": "Purple passion fruit is common in Brazil, while the yellow variety is often used for juice.",
+            "ptNote": "O maracujá roxo é comum no Brasil, enquanto a variedade amarela é muito usada para suco."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "passion-fruit-1.avif?v=1",
+            "alt": "A whole purple passion fruit beside a cut half showing yellow pulp and seeds."
+          },
+          {
+            "src": "passion-fruit-2.avif?v=1",
+            "alt": "A whole yellow passion fruit beside a cut half showing orange pulp and seeds."
+          }
+        ]
+      },
+      {
+        "word": "peach",
+        "phonetics": "/piːtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round fruit with soft red and yellow skin, sweet yellow flesh, and a large pit",
+        "ptDefinition": "pêssego",
+        "examples": [
+          {
+            "enExample": "The peach is soft and sweet.",
+            "ptExample": "O pêssego está macio e doce."
+          },
+          {
+            "enExample": "She made a peach pie for dessert.",
+            "ptExample": "Ela fez uma torta de pêssego de sobremesa."
+          }
+        ],
+        "seeAlso": ["nectarine", "apricot", "plum", "fruit"],
+        "notes": [
+          {
+            "enNote": "Unlike a nectarine, a peach has fuzzy skin.",
+            "ptNote": "Diferente da nectarina, o pêssego tem a casca com penugem."
+          }
+        ],
+        "imgs": {
+          "src": "peach.avif?v=1",
+          "alt": "A whole pink-and-yellow peach beside a cut half showing yellow flesh and a pit."
+        }
+      },
+      {
+        "word": "pear",
+        "phonetics": "/per/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fruit with a narrow top, a wide bottom, and sweet white or yellow flesh",
+        "ptDefinition": "pera",
+        "examples": [
+          {
+            "enExample": "He ate a pear after dinner.",
+            "ptExample": "Ele comeu uma pera depois do jantar."
+          },
+          {
+            "enExample": "Poached pears are a simple dessert.",
+            "ptExample": "Peras cozidas são uma sobremesa simples."
+          }
+        ],
+        "seeAlso": ["apple", "quince", "fruit", "tree"],
+        "notes": [
+          {
+            "enNote": "Pears can be green, yellow, or brown on the outside and are sweet and juicy inside.",
+            "ptNote": "As peras podem ser verdes, amarelas ou marrons por fora e são doces e suculentas por dentro."
+          }
+        ],
+        "imgs": {
+          "src": "pear.avif?v=1",
+          "alt": "A single green-yellow pear with a brown stem."
+        }
+      },
+      {
+        "word": "persimmon",
+        "phonetics": "/pɚˈsɪm.ən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round orange fruit with smooth skin and sweet orange flesh",
+        "ptDefinition": "caqui",
+        "examples": [
+          {
+            "enExample": "Persimmons are sweet when they are fully ripe.",
+            "ptExample": "Os caquis são doces quando estão bem maduros."
+          },
+          {
+            "enExample": "She bought three persimmons at the market.",
+            "ptExample": "Ela comprou três caquis no mercado."
+          }
+        ],
+        "seeAlso": ["fruit", "tree", "jam", "orange"],
+        "notes": [
+          {
+            "enNote": "Unripe persimmons can be very astringent, so they are best eaten when soft and ripe.",
+            "ptNote": "Caquis verdes podem ser muito adstringentes, então é melhor comê-los quando estão macios e maduros."
+          }
+        ],
+        "imgs": {
+          "src": "persimmon.avif?v=1",
+          "alt": "Three round orange persimmons with green leafy tops."
+        }
+      },
+      {
+        "word": "plum",
+        "phonetics": "/plʌm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round fruit with smooth purple, red, or yellow skin and a large pit; a highly desirable job or opportunity",
+        "ptDefinition": "ameixa; cargo ou oportunidade muito desejável",
+        "examples": [
+          {
+            "enExample": "She added sliced plums to her yogurt.",
+            "ptExample": "Ela adicionou ameixas fatiadas ao iogurte."
+          },
+          {
+            "enExample": "The plums are still a little hard.",
+            "ptExample": "As ameixas ainda estão um pouco duras."
+          },
+          {
+            "enExample": "Getting that position was a real plum for her.",
+            "ptExample": "Conseguir aquele cargo foi uma verdadeira oportunidade dos sonhos para ela."
+          }
+        ],
+        "synonyms": ["prize", "catch"],
+        "seeAlso": ["peach", "apricot", "cherry", "fruit"],
+        "notes": [
+          {
+            "enNote": "As a fruit, “plum” is countable; the figurative meaning refers to a very desirable job or opportunity.",
+            "ptNote": "Como fruta, “plum” é contável; o sentido figurado se refere a um cargo ou oportunidade muito desejável."
+          }
+        ],
+        "imgs": {
+          "src": "plum.avif?v=1",
+          "alt": "A whole purple plum beside a cut half showing yellow flesh and a pit."
+        }
+      },
+      {
+        "word": "parsnip",
+        "phonetics": "/ˈpɑːrs.nɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long pale cream root vegetable with a sweet taste, similar to a carrot, eaten cooked",
+        "ptDefinition": "pastinaca; chirívia",
+        "examples": [
+          {
+            "enExample": "Peel the parsnips and roast them with carrots and honey.",
+            "ptExample": "Descasque as pastinacas e asse-as com cenouras e mel."
+          },
+          {
+            "enExample": "Parsnip soup is thick, sweet, and warming.",
+            "ptExample": "A sopa de pastinaca é espessa, doce e reconfortante."
+          }
+        ],
+        "seeAlso": ["carrot", "turnip", "radish", "root vegetable"],
+        "notes": [
+          {
+            "enNote": "Parsnips look like pale carrots and are related to parsley.",
+            "ptNote": "As pastinacas parecem cenouras claras e são parentes da salsa."
+          }
+        ],
+        "imgs": {
+          "src": "parsnip.avif?v=1",
+          "alt": "A long cream-colored parsnip with a tapered root and a short green stem."
+        }
+      },
+      {
+        "word": "pea",
+        "phonetics": "/piː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round green seed that grows in a long green pod, eaten as a vegetable",
+        "ptDefinition": "ervilha",
+        "examples": [
+          {
+            "enExample": "Shell the peas and cook them for three minutes.",
+            "ptExample": "Debulhe as ervilhas e cozinhe por três minutos."
+          },
+          {
+            "enExample": "She added frozen peas to the rice.",
+            "ptExample": "Ela acrescentou ervilhas congeladas ao arroz."
+          }
+        ],
+        "seeAlso": ["green bean", "bean", "pod"],
+        "imgs": {
+          "src": "pea.avif?v=1",
+          "alt": "An open green pea pod with several round peas inside and a few loose peas beside it."
+        }
+      },
+      {
+        "word": "pumpkin",
+        "phonetics": "/ˈpʌŋ.kɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round orange vegetable with a thick skin and many seeds inside, often cooked or used for decorations",
+        "ptDefinition": "abóbora",
+        "examples": [
+          {
+            "enExample": "Cut the pumpkin into pieces and roast it in the oven.",
+            "ptExample": "Corte a abóbora em pedaços e asse no forno."
+          },
+          {
+            "enExample": "They made pumpkin soup for dinner.",
+            "ptExample": "Eles fizeram sopa de abóbora para o jantar."
+          }
+        ],
+        "seeAlso": ["butternut squash", "delicata squash", "zucchini"],
+        "imgs": {
+          "src": "pumpkin.avif?v=1",
+          "alt": "A round orange pumpkin with a short brown-green stem."
+        }
       }
     ]
   },

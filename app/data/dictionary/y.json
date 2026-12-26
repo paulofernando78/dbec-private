@@ -630,6 +630,34 @@
             "ptNote": "Grafia informal de you. Não é usada na escrita formal."
           }
         ]
+      },
+      {
+        "word": "yam",
+        "phonetics": "/jæm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long brown tropical root vegetable with starchy white or yellow flesh, eaten cooked",
+        "ptDefinition": "inhame",
+        "examples": [
+          {
+            "enExample": "Peel the yam and boil it until tender.",
+            "ptExample": "Descasque o inhame e cozinhe até ficar macio."
+          },
+          {
+            "enExample": "In some countries, yam is pounded into a thick paste.",
+            "ptExample": "Em alguns países, o inhame é amassado até formar uma pasta espessa."
+          }
+        ],
+        "seeAlso": ["sweet potato", "potato", "root vegetable"],
+        "notes": [
+          {
+            "enNote": "In parts of the United States, some people call sweet potatoes “yams”, but true yams are a different tropical root.",
+            "ptNote": "Em partes dos Estados Unidos, algumas pessoas chamam batatas-doces de “yams”, mas os inhames verdadeiros são outra raiz tropical."
+          }
+        ],
+        "imgs": {
+          "src": "yam.avif?v=1",
+          "alt": "A long brown yam with rough skin and tapered ends."
+        }
       }
     ]
   },

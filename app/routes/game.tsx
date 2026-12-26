@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 
+import { useSession } from "@/hooks/useSession";
 import { GameStudioCard } from "@/components/games/GameStudioCard";
 import { PageHeader } from "@/components/content/PageHeader";
 import { PageSections } from "@/components/content/PageSections";
@@ -13,6 +14,8 @@ const studioSlug = (studio: string) =>
     .replace(/^-|-$/g, "");
 
 export default function Game() {
+  const session = useSession();
+  const isAuthenticated = session === undefined ? null : Boolean(session);
   const [gameCompletion, setGameCompletion] = useState<Record<string, boolean>>(
     {},
   );
@@ -67,6 +70,7 @@ export default function Game() {
               games={group.games}
               gameCompletion={gameCompletion}
               onGameCompletionChange={saveGameCompletion}
+              isAuthenticated={isAuthenticated}
             />
           </div>
         ))}

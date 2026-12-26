@@ -1272,6 +1272,89 @@
           "dance",
           "swing"
         ]
+      },
+      {
+        "word": "Jerusalem artichoke",
+        "phonetics": "/dʒəˌruː.səl.əm ˈɑːr.tɪ.tʃoʊk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a knobby brown root with pale flesh and a sweet nutty taste, eaten cooked or raw",
+        "ptDefinition": "alcachofra-de-jerusalém; tupinambo",
+        "examples": [
+          {
+            "enExample": "Peel and roast the Jerusalem artichokes with a little olive oil.",
+            "ptExample": "Descasque e asse as alcachofras-de-jerusalém com um pouco de azeite."
+          },
+          {
+            "enExample": "Jerusalem artichokes are crisp and sweet when eaten raw.",
+            "ptExample": "As alcachofras-de-jerusalém são crocantes e doces quando consumidas cruas."
+          }
+        ],
+        "synonyms": ["sunroot", "sunchoke"],
+        "seeAlso": ["artichoke", "potato", "ginger"],
+        "notes": [
+          {
+            "enNote": "Despite its name, the Jerusalem artichoke is a root tuber related to the sunflower, not to the artichoke.",
+            "ptNote": "Apesar do nome, a alcachofra-de-jerusalém é um tubérculo relacionado ao girassol, não à alcachofra."
+          }
+        ],
+        "imgs": {
+          "src": "jerusalem-artichoke.avif?v=1",
+          "alt": "A knobby brown Jerusalem artichoke root with an uneven surface."
+        }
+      },
+      {
+        "word": "jump rope",
+        "phonetics": "/ˈdʒʌmp ˌroʊp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rope with a handle at each end that you jump over for exercise or play",
+        "ptDefinition": "corda de pular; corda com um cabo em cada ponta usada para pular como exercício ou brincadeira",
+        "examples": [
+          {
+            "enExample": "The teacher gave each student a jump rope.",
+            "ptExample": "A professora deu uma corda de pular para cada aluno."
+          },
+          {
+            "enExample": "My jump rope is in my gym bag.",
+            "ptExample": "Minha corda de pular está na bolsa da academia."
+          }
+        ],
+        "synonyms": ["skipping rope (UK)"],
+        "seeAlso": ["rope", "jump", "gym", "exercise"],
+        "notes": [
+          {
+            "enNote": "In British English it is usually called a “skipping rope”.",
+            "ptNote": "No inglês britânico, costuma ser chamada de “skipping rope”."
+          }
+        ]
+      },
+      {
+        "word": "jump rope",
+        "phonetics": "/ˈdʒʌmp ˌroʊp/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to jump over a rope that you swing over your head and under your feet, usually for exercise or play",
+        "ptDefinition": "pular corda; saltar por cima de uma corda que passa por cima da cabeça e por baixo dos pés, geralmente como exercício ou brincadeira",
+        "examples": [
+          {
+            "enExample": "The children jumped rope in the playground.",
+            "ptExample": "As crianças pularam corda no pátio da escola."
+          },
+          {
+            "enExample": "She jumps rope for ten minutes to warm up.",
+            "ptExample": "Ela pula corda por dez minutos para aquecer."
+          }
+        ],
+        "synonyms": ["skip rope (UK)"],
+        "seeAlso": ["jump rope", "jump", "exercise", "gym"],
+        "notes": [
+          {
+            "enNote": "In British English, people usually say “skip rope”.",
+            "ptNote": "No inglês britânico, costuma-se dizer “skip rope”."
+          }
+        ],
+        "imgs": {
+          "src": "jump-rope.avif?v=1",
+          "alt": "A man swinging a jump rope over his head and under his feet while jumping in the air."
+        }
       }
     ]
   },

@@ -4,7 +4,7 @@ import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
-import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
+import { LeaveGameDialog } from "@/components/games/LeaveGameDialog";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
@@ -408,7 +408,7 @@ export default function Uno() {
 
           <GameRoomLayout
             onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
-            onLeave={returnToUnoLobby}
+            onLeave={() => setIsExitConfirmOpen(true)}
             players={room.players.map((player) => ({
               id: player.id,
               name: player.name,
@@ -589,15 +589,8 @@ export default function Uno() {
         </div>
       )}
       {isExitConfirmOpen && !isRoomClosed && (
-        <ConfirmDialog
-          title="Leave the room?"
-          description={
-            isHost
-              ? "Leaving will close the room for every player."
-              : "You will leave the game and your cards will be removed."
-          }
-          cancelLabel="Stay"
-          confirmLabel={isHost ? "Close room" : "Leave room"}
+        <LeaveGameDialog
+          isHost={isHost}
           onCancel={() => setIsExitConfirmOpen(false)}
           onConfirm={closeGame}
         />

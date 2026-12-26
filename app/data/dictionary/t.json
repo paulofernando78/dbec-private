@@ -57,12 +57,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "the action of buying and selling goods and services; a particular job or skill",
         "ptDefinition": "comércio; ação de comprar e vender bens e serviços; um trabalho ou habilidade particular",
-        "imgs": [
-          {
-            "src": "trade-1.avif",
-            "alt": "An illustrated scene of goods being exchanged at a frontier trading post"
-          }
-        ],
         "examples": [
           {
             "enExample": "The silk road facilitated trade between Asia and Europe.",
@@ -88,6 +82,12 @@
           {
             "enNote": "Can be used as an adjective, e.g., “trade agreement” or “trade route”.",
             "ptNote": "Pode ser usado como adjetivo, por exemplo, “acordo comercial” ou “rota comercial”."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "trade-1.avif",
+            "alt": "An illustrated scene of goods being exchanged at a frontier trading post"
           }
         ]
       },
@@ -225,12 +225,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "in sports, especially football (soccer), an attempt to take the ball away from an opponent by using the feet or body",
         "ptDefinition": "no futebol, uma entrada ou desarme feito para tirar a bola do adversário",
-        "imgs": [
-          {
-            "src": "tackle.avif",
-            "alt": "A soccer player making a tackle on an opponent during a football match"
-          }
-        ],
         "examples": [
           {
             "enExample": "The defender made a perfect tackle and won the ball back.",
@@ -247,6 +241,12 @@
           "foul",
           "defender",
           "challenge"
+        ],
+        "imgs": [
+          {
+            "src": "tackle.avif",
+            "alt": "A soccer player making a tackle on an opponent during a football match"
+          }
         ]
       },
       {
@@ -5142,7 +5142,11 @@
             "enNote": "The plural is “tomatoes”, with “es” after the o.",
             "ptNote": "O plural é “tomatoes”, com “es” depois do o."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "tomato.avif?v=1",
+          "alt": "A single red tomato with a green leafy stem on top."
+        }
       },
       {
         "word": "tomorrow",
@@ -8376,24 +8380,28 @@
             "ptExample": "A torradeira saltou duas fatias."
           }
         ],
-        "phonetics": "/ˈtoʊstər/"
+        "phonetics": "/ˈtoʊstər/",
+        "imgs": {
+          "src": "toaster.avif?v=1",
+          "alt": "A dark gray two-slice toaster with a silver top, a lever, and a browning dial."
+        }
       },
       {
         "word": "toothbrush",
         "partOfSpeech": "noun",
         "enDefinition": "a small brush used for cleaning your teeth",
         "ptDefinition": "escova de dentes",
-        "imgs": {
-          "src": "toothbrush.avif?v=1",
-          "alt": "A blue and white toothbrush with a blue grip and white bristles."
-        },
         "examples": [
           {
             "enExample": "Don’t forget to pack your toothbrush.",
             "ptExample": "Não esqueça de levar sua escova de dentes."
           }
         ],
-        "phonetics": "/ˈtuːθbrʌʃ/"
+        "phonetics": "/ˈtuːθbrʌʃ/",
+        "imgs": {
+          "src": "toothbrush.avif?v=1",
+          "alt": "A blue and white toothbrush with a blue grip and white bristles."
+        }
       },
       {
         "word": "tornado",
@@ -8857,10 +8865,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to flow slowly in drops or a thin stream",
         "ptDefinition": "escorrer; pingar; fluir em fio fino",
-        "imgs": {
-          "src": "trickle.avif?v=1",
-          "alt": "Thin streams of water trickling down with scattered droplets."
-        },
         "examples": [
           {
             "enExample": "Water trickled down the window after the rain.",
@@ -8887,7 +8891,11 @@
             "enNote": "Trickle can also be a noun: “The water came out in a trickle.”",
             "ptNote": "Trickle também pode ser substantivo: “A água saiu em um fiozinho.”"
           }
-        ]
+        ],
+        "imgs": {
+          "src": "trickle.avif?v=1",
+          "alt": "Thin streams of water trickling down with scattered droplets."
+        }
       },
       {
         "word": "the big cheese",
@@ -8920,10 +8928,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a soft paste used with a toothbrush to clean your teeth",
         "ptDefinition": "creme dental; pasta de dente",
-        "imgs": {
-          "src": "toothpaste.avif?v=1",
-          "alt": "A red and white tube of whitening toothpaste."
-        },
         "examples": [
           {
             "enExample": "Squeeze a little toothpaste onto your toothbrush.",
@@ -8934,7 +8938,11 @@
             "ptExample": "Precisamos comprar pasta de dente no caminho de casa."
           }
         ],
-        "seeAlso": ["toothbrush", "tooth", "brush"]
+        "seeAlso": ["toothbrush", "tooth", "brush"],
+        "imgs": {
+          "src": "toothpaste.avif?v=1",
+          "alt": "A red and white tube of whitening toothpaste."
+        }
       },
       {
         "word": "thermometer",
@@ -8990,6 +8998,86 @@
           }
         ],
         "seeAlso": ["sore throat", "throat", "infection", "fever", "antibiotic"]
+      },
+      {
+        "word": "trash can",
+        "phonetics": "/ˈtræʃ ˌkæn/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a container with a lid, used for keeping rubbish until it is thrown away",
+        "ptDefinition": "lixeira",
+        "examples": [
+          {
+            "enExample": "Throw the banana peel in the trash can.",
+            "ptExample": "Jogue a casca de banana na lixeira."
+          },
+          {
+            "enExample": "The trash can is full, so please take it out.",
+            "ptExample": "A lixeira está cheia, então por favor leve-a para fora."
+          }
+        ],
+        "synonyms": ["garbage can", "rubbish bin", "bin", "waste bin"],
+        "seeAlso": ["trash", "rubbish", "bin", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In American English people usually say “trash can” or “garbage can”; in British English “bin” or “rubbish bin” are common.",
+            "ptNote": "No inglês americano, costuma-se dizer “trash can” ou “garbage can”; no inglês britânico, “bin” ou “rubbish bin” são comuns."
+          }
+        ],
+        "imgs": {
+          "src": "trash-can.avif?v=1",
+          "alt": "A stainless steel trash can with a lid and a foot pedal."
+        }
+      },
+      {
+        "word": "turnip",
+        "phonetics": "/ˈtɝː.nɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round root vegetable with a purple and white skin and a mild peppery taste, eaten cooked",
+        "ptDefinition": "nabo",
+        "examples": [
+          {
+            "enExample": "Peel the turnip and cut it into cubes.",
+            "ptExample": "Descasque o nabo e corte em cubos."
+          },
+          {
+            "enExample": "Turnips are often added to soups and stews.",
+            "ptExample": "Os nabos costumam ser adicionados a sopas e ensopados."
+          }
+        ],
+        "seeAlso": ["rutabaga", "radish", "parsnip", "beet"],
+        "imgs": {
+          "src": "turnip.avif?v=1",
+          "alt": "A round turnip with a purple top and white lower half, with green leaves."
+        }
+      },
+      {
+        "word": "tangerine",
+        "phonetics": "/ˈtæn.dʒə.riːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small orange citrus fruit with a thin, loose skin and sweet flesh that is easy to peel",
+        "ptDefinition": "tangerina; fruta cítrica pequena e alaranjada, de casca fina e fácil de descascar e polpa doce",
+        "examples": [
+          {
+            "enExample": "Tangerines are sweet and easy to peel.",
+            "ptExample": "As tangerinas são doces e fáceis de descascar."
+          },
+          {
+            "enExample": "She bought a bag of tangerines at the market.",
+            "ptExample": "Ela comprou um saco de tangerinas no mercado."
+          }
+        ],
+        "synonyms": ["mandarin", "mandarin orange"],
+        "seeAlso": ["clementine", "orange", "lemon", "lime", "citrus"],
+        "notes": [
+          {
+            "enNote": "Tangerines are a type of mandarin. They are similar to clementines but usually a little larger and less sweet.",
+            "ptNote": "As tangerinas são um tipo de mandarina. São parecidas com clementinas, mas geralmente um pouco maiores e menos doces."
+          }
+        ],
+        "imgs": {
+          "src": "tangerine-clementine-pokan.avif?v=1",
+          "alt": "A labeled comparison of a large ponkan, a small clementine, and a common tangerine."
+        }
       }
     ]
   },

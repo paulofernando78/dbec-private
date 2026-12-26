@@ -1834,16 +1834,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "A warm-blooded animal whose females produce milk to feed their young.",
         "ptDefinition": "Mamífero; animal de sangue quente cujas fêmeas produzem leite para alimentar os filhotes.",
-        "imgs": [
-          {
-            "src": "mammal.avif",
-            "alt": "A dog, bat, fox, and raccoon representing mammals"
-          }
-        ],
         "examples": [
           {
             "enExample": "A whale is a mammal, not a fish.",
             "ptExample": "A baleia é um mamífero, não um peixe."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "mammal.avif",
+            "alt": "A dog, bat, fox, and raccoon representing mammals"
           }
         ]
       },
@@ -3979,17 +3979,17 @@
         "partOfSpeech": "noun",
         "enDefinition": "a piece of special glass in which you can see yourself",
         "ptDefinition": "espelho",
-        "imgs": {
-          "src": "mirror.avif?v=1",
-          "alt": "A wooden-framed mirror reflecting a tiled bathroom wall, a hook, and a towel."
-        },
         "examples": [
           {
             "enExample": "She checked her hair in the mirror by the door.",
             "ptExample": "Ela conferiu o cabelo no espelho perto da porta."
           }
         ],
-        "seeAlso": ["glass", "reflection"]
+        "seeAlso": ["glass", "reflection"],
+        "imgs": {
+          "src": "mirror.avif?v=1",
+          "alt": "A wooden-framed mirror reflecting a tiled bathroom wall, a hook, and a towel."
+        }
       },
       {
         "word": "missing",
@@ -6525,7 +6525,17 @@
           }
         ],
         "phonetics": "/ˈmaɪkrəweɪv/",
-        "synonyms": ["microwave oven"]
+        "synonyms": ["microwave oven"],
+        "notes": [
+          {
+            "enNote": "“Heat up” is also correct and very common: “Heat up the soup in the microwave.” It emphasizes making something warm, while “heat” is more neutral and concise.",
+            "ptNote": "“Heat up” também está correto e é muito comum: “Heat up the soup in the microwave.” A forma com “up” enfatiza esquentar algo; “heat” é mais neutra e concisa."
+          }
+        ],
+        "imgs": {
+          "src": "microwave.avif?v=1",
+          "alt": "A black microwave oven with a glass door, a turntable plate, and a digital display showing 1:30."
+        }
       },
       {
         "word": "milkshake",
@@ -6647,7 +6657,11 @@
             "ptExample": "Ela adicionou cogumelos à pizza."
           }
         ],
-        "phonetics": "/ˈmʌʃruːm/"
+        "phonetics": "/ˈmʌʃruːm/",
+        "imgs": {
+          "src": "mushroom.avif?v=1",
+          "alt": "Two brown button mushrooms with short pale stems."
+        }
       },
       {
         "word": "mog",
@@ -6798,10 +6812,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a glass or plastic container with marks on the side, used for measuring liquids when cooking",
         "ptDefinition": "jarra medidora",
-        "imgs": {
-          "src": "measuring-jug.avif?v=1",
-          "alt": "A clear glass measuring jug with measurement marks and a handle."
-        },
         "examples": [
           {
             "enExample": "Pour the milk into a measuring jug before you add it.",
@@ -6819,7 +6829,11 @@
             "enNote": "In British English people say measuring jug; in American English they usually say measuring cup.",
             "ptNote": "No inglês britânico diz-se measuring jug; no inglês americano, normalmente measuring cup."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "measuring-jug.avif?v=1",
+          "alt": "A clear glass measuring jug with measurement marks and a handle."
+        }
       },
       {
         "word": "muffin tin",
@@ -6827,10 +6841,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a metal tray with small round cups, used for baking muffins or cupcakes",
         "ptDefinition": "forma de muffin; forma para bolinhos",
-        "imgs": {
-          "src": "muffin-tin.avif?v=1",
-          "alt": "A silver metal muffin tin with six round cups."
-        },
         "examples": [
           {
             "enExample": "Spoon the batter into the muffin tin.",
@@ -6848,7 +6858,11 @@
             "enNote": "In American English people usually say muffin tin or muffin pan; in British English muffin tray is also common.",
             "ptNote": "No inglês americano costuma-se dizer muffin tin ou muffin pan; no inglês britânico muffin tray também é comum."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "muffin-tin.avif?v=1",
+          "alt": "A silver metal muffin tin with six round cups."
+        }
       },
       {
           "word": "methanol",
@@ -7007,6 +7021,115 @@
           }
         ],
         "seeAlso": ["measles", "chickenpox", "vaccine", "swelling"]
+      },
+      {
+        "word": "measuring spoon",
+        "phonetics": "/ˈmeʒ.ɚ.ɪŋ ˌspuːn/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a small spoon with marks or a fixed size, used for measuring small amounts of ingredients",
+        "ptDefinition": "colher medidora; colher de medida",
+        "examples": [
+          {
+            "enExample": "Use a measuring spoon to add one teaspoon of sugar.",
+            "ptExample": "Use uma colher medidora para colocar uma colher de chá de açúcar."
+          },
+          {
+            "enExample": "The recipe needs two measuring spoons of oil.",
+            "ptExample": "A receita precisa de duas colheres medidoras de óleo."
+          }
+        ],
+        "synonyms": ["measuring scoop"],
+        "seeAlso": ["measuring jug", "spoon", "measure", "kitchen"],
+        "notes": [
+          {
+            "enNote": "Measuring spoons usually come in a set with sizes such as 1 tablespoon, 1 teaspoon, and 1/2 teaspoon.",
+            "ptNote": "As colheres medidoras geralmente vêm em um conjunto com medidas como 1 colher de sopa, 1 colher de chá e 1/2 colher de chá."
+          }
+        ],
+        "imgs": {
+          "src": "measuring-spoon.avif?v=1",
+          "alt": "A set of five silver measuring spoons in different sizes, joined by a ring."
+        }
+      },
+      {
+        "word": "mango",
+        "phonetics": "/ˈmæŋ.ɡoʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large oval tropical fruit with smooth skin and sweet orange-yellow flesh",
+        "ptDefinition": "manga",
+        "examples": [
+          {
+            "enExample": "Cut the mango into cubes for the fruit salad.",
+            "ptExample": "Corte a manga em cubos para a salada de frutas."
+          },
+          {
+            "enExample": "Mangoes are sweet when they are ripe.",
+            "ptExample": "As mangas ficam doces quando estão maduras."
+          }
+        ],
+        "seeAlso": ["papaya", "pineapple", "fruit", "tropical"],
+        "notes": [
+          {
+            "enNote": "The plural can be written “mangoes” or “mangos”.",
+            "ptNote": "O plural pode ser escrito “mangoes” ou “mangos”."
+          }
+        ],
+        "imgs": {
+          "src": "mango.avif?v=1",
+          "alt": "A whole ripe mango with smooth skin blending green, yellow, and red."
+        }
+      },
+      {
+        "word": "marrow",
+        "phonetics": "/ˈmær.oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long pale green vegetable with soft white flesh, similar to a courgette but much larger",
+        "ptDefinition": "abobrinha grande; variedade grande de abobrinha",
+        "examples": [
+          {
+            "enExample": "Cut the marrow in half and remove the seeds before baking it.",
+            "ptExample": "Corte a abobrinha grande ao meio e retire as sementes antes de assar."
+          },
+          {
+            "enExample": "In Britain, stuffed marrow is a traditional home-cooked dish.",
+            "ptExample": "Na Grã-Bretanha, a abobrinha grande recheada é um prato caseiro tradicional."
+          }
+        ],
+        "synonyms": ["vegetable marrow"],
+        "seeAlso": ["zucchini", "pumpkin", "butternut squash"],
+        "notes": [
+          {
+            "enNote": "In British English “marrow” is a large, mature courgette; in American English it is usually called “squash”.",
+            "ptNote": "No inglês britânico, “marrow” é uma abobrinha grande e madura; no inglês americano, costuma ser chamada de “squash”."
+          }
+        ],
+        "imgs": {
+          "src": "marrow.avif?v=1",
+          "alt": "A long pale green marrow squash with soft ridges."
+        }
+      },
+      {
+        "word": "mash",
+        "phonetics": "/mæʃ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to crush food, especially cooked potatoes, until it is soft and smooth",
+        "ptDefinition": "amassar; fazer purê de",
+        "examples": [
+          {
+            "enExample": "Mash the potatoes with butter and warm milk.",
+            "ptExample": "Amasse as batatas com manteiga e leite morno."
+          },
+          {
+            "enExample": "She mashed the banana with a fork for the baby.",
+            "ptExample": "Ela amassou a banana com um garfo para o bebê."
+          }
+        ],
+        "synonyms": ["crush", "purée"],
+        "seeAlso": ["potato", "masher", "crush", "purée"],
+        "imgs": {
+          "src": "mash.avif?v=1",
+          "alt": "A hand using a potato masher to mash potatoes in a white bowl."
+        }
       }
     ]
   },

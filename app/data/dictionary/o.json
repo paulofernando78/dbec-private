@@ -1425,7 +1425,11 @@
             "ptExample": "Corte a cebola em pedacinhos antes de fritar."
           }
         ],
-        "seeAlso": ["garlic", "vegetable"]
+        "seeAlso": ["garlic", "vegetable"],
+        "imgs": {
+          "src": "onion.avif?v=1",
+          "alt": "A whole yellow-brown onion with dry papery skin and a small stem."
+        }
       },
       {
         "word": "online",
@@ -1700,7 +1704,11 @@
             "ptExample": "Ela descascou uma laranja e dividiu com a gente."
           }
         ],
-        "seeAlso": ["fruit", "juice"]
+        "seeAlso": ["fruit", "juice"],
+        "imgs": {
+          "src": "orange.avif?v=1",
+          "alt": "A whole orange with a green leaf beside an orange wedge."
+        }
       },
       {
         "word": "order",
@@ -2065,7 +2073,11 @@
             "ptExample": "Coloque o bolo no forno por trinta minutos."
           }
         ],
-        "seeAlso": ["bake", "stove"]
+        "seeAlso": ["bake", "stove"],
+        "imgs": {
+          "src": "oven.avif?v=1",
+          "alt": "A stainless steel built-in oven with a glass door, a wire rack, and a display showing 200°C."
+        }
       },
       {
         "word": "over",
@@ -3529,10 +3541,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick padded glove used for handling hot dishes and pans from the oven",
         "ptDefinition": "luva térmica; luva de forno",
-        "imgs": {
-          "src": "oven-glove.avif?v=1",
-          "alt": "A cream-colored quilted oven mitt with a small hanging loop."
-        },
         "examples": [
           {
             "enExample": "Put on an oven glove before you take the hot tray out.",
@@ -3550,7 +3558,11 @@
             "enNote": "In American English a single one is usually called an oven mitt.",
             "ptNote": "No inglês americano, uma luva individual costuma ser chamada de oven mitt."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "oven-glove.avif?v=1",
+          "alt": "A cream-colored quilted oven mitt with a small hanging loop."
+        }
       },
       {
         "word": "omniscient",
@@ -3626,6 +3638,35 @@
             "ptNote": "Não confunda omnipotent, que significa todo-poderoso, com omniscient, que significa que sabe tudo."
           }
         ]
+      },
+      {
+        "word": "okra",
+        "phonetics": "/ˈoʊ.krə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long green pod with small round seeds inside, often used in soups, stews, and fried dishes",
+        "ptDefinition": "quiabo",
+        "examples": [
+          {
+            "enExample": "Cut the okra into rounds and fry them until crisp.",
+            "ptExample": "Corte o quiabo em rodelas e frite até ficar crocante."
+          },
+          {
+            "enExample": "Okra becomes slightly sticky when it is cooked in stews.",
+            "ptExample": "O quiabo fica um pouco viscoso quando é cozido em ensopados."
+          }
+        ],
+        "synonyms": ["lady’s fingers", "gumbo"],
+        "seeAlso": ["green bean", "runner bean", "vegetable"],
+        "notes": [
+          {
+            "enNote": "In some countries it is also called “lady’s fingers” or “gumbo”.",
+            "ptNote": "Em alguns países, também é chamado de “lady’s fingers” ou “gumbo”."
+          }
+        ],
+        "imgs": {
+          "src": "okra.avif?v=1",
+          "alt": "A small pile of green okra pods with pointed ends."
+        }
       }
     ]
   },

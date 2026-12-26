@@ -80,12 +80,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a feeling of expectation and desire that something good will happen",
         "ptDefinition": "esperança",
-        "imgs": [
-          {
-            "src": "hope.avif",
-            "alt": "A person sitting on a hill at sunrise, looking toward the horizon with a sense of hope."
-          }
-        ],
         "examples": [
           {
             "enExample": "Even during difficult times, she never lost hope.",
@@ -112,6 +106,12 @@
           {
             "enNote": "Hope is the belief or expectation that something positive can happen in the future. It is often associated with resilience and emotional well-being.",
             "ptNote": "Hope é a crença ou expectativa de que algo positivo pode acontecer no futuro. Ela está frequentemente associada à resiliência e ao bem-estar emocional."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "hope.avif",
+            "alt": "A person sitting on a hill at sunrise, looking toward the horizon with a sense of hope."
           }
         ]
       },
@@ -1208,16 +1208,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "An intense difficulty or fear associated with swallowing water, especially as a symptom of rabies.",
         "ptDefinition": "Hidrofobia; dificuldade intensa ou medo associado a engolir água, especialmente como sintoma da raiva.",
-        "imgs": [
-          {
-            "src": "hydrophobia.avif",
-            "alt": "A person experiencing difficulty when reaching for a glass of water"
-          }
-        ],
         "examples": [
           {
             "enExample": "The patient’s hydrophobia made drinking water difficult.",
             "ptExample": "A hidrofobia do paciente tornava difícil beber água."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "hydrophobia.avif",
+            "alt": "A person experiencing difficulty when reaching for a glass of water"
           }
         ]
       },
@@ -1670,17 +1670,17 @@
         "partOfSpeech": "noun",
         "enDefinition": "the part at the end of your arm with fingers and a thumb",
         "ptDefinition": "mão",
-        "imgs": {
-          "src": "hand.avif?v=1",
-          "alt": "Open palm of a hand with four fingers and a thumb."
-        },
         "examples": [
           {
             "enExample": "He raised his hand to ask a question.",
             "ptExample": "Ele levantou a mão para fazer uma pergunta."
           }
         ],
-        "seeAlso": ["finger", "arm", "palm"]
+        "seeAlso": ["finger", "arm", "palm"],
+        "imgs": {
+          "src": "hand.avif?v=1",
+          "alt": "Open palm of a hand with four fingers and a thumb."
+        }
       },
       {
         "word": "hand back",
@@ -5484,10 +5484,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large, thick piece of something solid, especially food such as meat, bread, or cheese",
         "ptDefinition": "pedaço grande e grosso de algo sólido, especialmente comida como carne, pão ou queijo",
-        "imgs": {
-          "src": "hunk.avif?v=1",
-          "alt": "Four hunks of food in a two-by-two grid labeled bread, cheese, meat, and chocolate."
-        },
         "examples": [
           {
             "enExample": "He cut a thick hunk of bread to go with the soup.",
@@ -5505,7 +5501,11 @@
             "enNote": "In informal English, hunk can also mean an attractive, muscular man.",
             "ptNote": "No inglês informal, hunk também pode significar um homem atraente e musculoso."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "hunk.avif?v=1",
+          "alt": "Four hunks of food in a two-by-two grid labeled bread, cheese, meat, and chocolate."
+        }
       },
       {
         "word": "hit up",
@@ -5625,6 +5625,35 @@
           }
         ],
         "seeAlso": ["disease", "infection", "vaccine"]
+      },
+      {
+        "word": "honeydew melon",
+        "phonetics": "/ˈhʌn.i.duː ˌmel.ən/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a large melon with smooth pale green skin and sweet light green flesh",
+        "ptDefinition": "melão-honeydew; melão-de-mel",
+        "examples": [
+          {
+            "enExample": "Honeydew melon is sweet and very juicy.",
+            "ptExample": "O melão-honeydew é doce e muito suculento."
+          },
+          {
+            "enExample": "She served slices of honeydew melon for dessert.",
+            "ptExample": "Ela serviu fatias de melão-honeydew de sobremesa."
+          }
+        ],
+        "synonyms": ["honeydew"],
+        "seeAlso": ["cantaloupe", "watermelon", "melon", "fruit"],
+        "notes": [
+          {
+            "enNote": "People often shorten the name to “honeydew”.",
+            "ptNote": "As pessoas costumam abreviar o nome para “honeydew”."
+          }
+        ],
+        "imgs": {
+          "src": "honeydew-melon.avif?v=1",
+          "alt": "A whole pale green honeydew melon beside a slice showing light green flesh and seeds."
+        }
       }
     ]
   },

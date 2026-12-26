@@ -232,6 +232,35 @@
           "zipper",
           "fasten"
         ]
+      },
+      {
+        "word": "zucchini",
+        "phonetics": "/zuˈkiː.ni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long green summer squash with soft pale flesh, eaten cooked or raw",
+        "ptDefinition": "abobrinha",
+        "examples": [
+          {
+            "enExample": "Slice the zucchini and grill it with olive oil.",
+            "ptExample": "Corte a abobrinha em fatias e grelhe com azeite."
+          },
+          {
+            "enExample": "She added grated zucchini to the muffins.",
+            "ptExample": "Ela acrescentou abobrinha ralada aos muffins."
+          }
+        ],
+        "synonyms": ["courgette"],
+        "seeAlso": ["marrow", "cucumber", "pumpkin"],
+        "notes": [
+          {
+            "enNote": "In British English it is usually called “courgette”.",
+            "ptNote": "No inglês britânico, costuma-se chamar de “courgette”."
+          }
+        ],
+        "imgs": {
+          "src": "zucchini.avif?v=1",
+          "alt": "A long green zucchini with smooth skin and a short stem."
+        }
       }
     ]
   },

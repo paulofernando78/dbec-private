@@ -3538,10 +3538,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small piece of cloth or paper used at a meal for wiping your mouth or hands",
         "ptDefinition": "guardanapo",
-        "imgs": {
-          "src": "napkin.avif?v=1",
-          "alt": "A stack of folded white paper napkins in a cream-colored tabletop dispenser."
-        },
         "examples": [
           {
             "enExample": "She put a paper napkin on her lap.",
@@ -3559,7 +3555,11 @@
             "enNote": "In British English a napkin is also called a serviette.",
             "ptNote": "No inglês britânico, napkin também é chamado de serviette."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "napkin.avif?v=1",
+          "alt": "A stack of folded white paper napkins in a cream-colored tabletop dispenser."
+        }
       },
       {
           "word": "neurotransmitter",
@@ -3623,6 +3623,63 @@
             "ptNote": "O adjetivo é “nauseous” ou “nauseated”: “I feel nauseous.”"
           }
         ]
+      },
+      {
+        "word": "nectarine",
+        "phonetics": "/ˈnek.tə.riːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round fruit with smooth red and yellow skin, sweet yellow flesh, and a large pit",
+        "ptDefinition": "nectarina",
+        "examples": [
+          {
+            "enExample": "A nectarine looks like a peach but has smooth skin.",
+            "ptExample": "Uma nectarina parece um pêssego, mas tem a casca lisa."
+          },
+          {
+            "enExample": "She packed a nectarine for lunch.",
+            "ptExample": "Ela colocou uma nectarina na lancheira."
+          }
+        ],
+        "seeAlso": ["peach", "apricot", "plum", "fruit"],
+        "notes": [
+          {
+            "enNote": "Nectarines are a type of peach with smooth, not fuzzy, skin.",
+            "ptNote": "As nectarinas são um tipo de pêssego com casca lisa, sem a penugem."
+          }
+        ],
+        "imgs": {
+          "src": "nectarine.avif?v=1",
+          "alt": "A whole red-and-yellow nectarine beside a cut half with a pit."
+        }
+      },
+      {
+        "word": "nip",
+        "phonetics": "/nɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut or pinch off the small end or tip of a plant, bean, or shoot",
+        "ptDefinition": "aparar; retirar a ponta",
+        "examples": [
+          {
+            "enExample": "Nip the ends off the green beans before boiling them.",
+            "ptExample": "Retire as pontas das vagens antes de cozinhá-las."
+          },
+          {
+            "enExample": "She nipped the dead leaves off the plant.",
+            "ptExample": "Ela aparou as folhas secas da planta."
+          }
+        ],
+        "synonyms": ["pinch off", "snip off", "trim"],
+        "seeAlso": ["snip", "trim", "green bean", "prune"],
+        "notes": [
+          {
+            "enNote": "“Nip off” is common in recipes for removing the small ends of vegetables by hand.",
+            "ptNote": "“Nip off” é comum em receitas para retirar à mão as pontas pequenas de legumes."
+          }
+        ],
+        "imgs": {
+          "src": "nip.avif?v=1",
+          "alt": "Two hands snapping the ends off green beans over a small pile of green beans."
+        }
       }
     ]
   },

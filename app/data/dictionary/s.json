@@ -51,12 +51,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a cooler, darker area created when light is blocked",
         "ptDefinition": "sombra; uma área mais fresca e escura criada quando a luz é bloqueada",
-        "imgs": [
-          {
-            "src": "shade.avif",
-            "alt": "A person resting comfortably in the cool shade of a large tree on a sunny day."
-          }
-        ],
         "examples": [
           {
             "enExample": "We sat in the shade of the tree to stay cool.",
@@ -70,6 +64,12 @@
           {
             "enNote": "In urban contexts, shade helps reduce heat and make outdoor spaces more comfortable.",
             "ptNote": "Em contextos urbanos, a sombra ajuda a reduzir o calor e tornar os espaços externos mais confortáveis."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "shade.avif",
+            "alt": "A person resting comfortably in the cool shade of a large tree on a sunny day."
           }
         ]
       },
@@ -199,12 +199,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "help, encouragement, or assistance given to a person, group, or idea",
         "ptDefinition": "apoio; ajuda, incentivo ou assistência dada a uma pessoa, grupo ou ideia",
-        "imgs": [
-          {
-            "src": "support.avif",
-            "alt": "Two friends comforting and supporting a sad person, illustrating emotional support."
-          }
-        ],
         "examples": [
           {
             "enExample": "Having a strong support system can improve your mental health.",
@@ -218,6 +212,12 @@
           {
             "enNote": "Support can refer to emotional, physical, financial, or practical help. It is commonly used in expressions such as “support system”, “support someone”, and “show support”.",
             "ptNote": "Support pode se referir a apoio emocional, físico, financeiro ou prático. É muito comum em expressões como “support system”, “support someone” e “show support”."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "support.avif",
+            "alt": "Two friends comforting and supporting a sad person, illustrating emotional support."
           }
         ]
       },
@@ -271,12 +271,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to move or change from one position, place, direction, or focus to another",
         "ptDefinition": "mover ou mudar de posição, lugar, direção ou foco",
-        "imgs": [
-          {
-            "src": "shift.avif",
-            "alt": "A student looking away from stressful thoughts and focusing on the bright view outside the window, illustrating shifting attention."
-          }
-        ],
         "examples": [
           {
             "enExample": "When you feel anxious, try to shift your attention to something positive.",
@@ -294,6 +288,12 @@
           {
             "enNote": "Shift is commonly used with words like “attention”, “focus”, “blame”, “responsibility”, and “gears”. It can describe both physical movement and mental or emotional changes.",
             "ptNote": "Shift é frequentemente usado com palavras como “attention”, “focus”, “blame”, “responsibility” e “gears”. Pode descrever tanto um movimento físico quanto mudanças mentais ou emocionais."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "shift.avif",
+            "alt": "A student looking away from stressful thoughts and focusing on the bright view outside the window, illustrating shifting attention."
           }
         ]
       },
@@ -424,16 +424,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to make a great physical or mental effort, or to injure by overstretching",
         "ptDefinition": "fazer grande esforço físico ou mental, ou machucar ao forçar demais",
-        "imgs": [
-          {
-            "src": "strain-back-pain.avif",
-            "alt": "person straining to lift a heavy box while holding their back"
-          },
-          {
-            "src": "strain-constipation.avif",
-            "alt": "a man sitting on a toilet with stomach pain and constipation, sweating and grimacing in discomfort"
-          }
-        ],
         "examples": [
           {
             "enExample": "Don’t strain your back when lifting that heavy box.",
@@ -447,6 +437,16 @@
           {
             "enNote": "Commonly used for muscles, relationships, finances, and situations involving pressure or overuse.",
             "ptNote": "Usado com frequência para músculos, relacionamentos, finanças e situações envolvendo pressão ou excesso de esforço."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "strain-back-pain.avif",
+            "alt": "person straining to lift a heavy box while holding their back"
+          },
+          {
+            "src": "strain-constipation.avif",
+            "alt": "a man sitting on a toilet with stomach pain and constipation, sweating and grimacing in discomfort"
           }
         ]
       },
@@ -931,10 +931,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "A substance used with water for washing and cleaning, made of natural oils or fats mixed with sodium or potassium compounds.",
         "ptDefinition": "Substância usada com água para lavar e limpar, feita de óleos ou gorduras naturais misturados com compostos de sódio ou potássio.",
-        "imgs": {
-          "src": "soap.avif?v=1",
-          "alt": "A bar of cream-colored soap with a leaf design resting in a green dish with bubbles."
-        },
         "examples": [
           {
             "enExample": "She washed her hands with soap and warm water.",
@@ -953,7 +949,11 @@
             "enNote": "The word 'soap' can also be used informally to refer to a 'soap opera', a TV drama series.",
             "ptNote": "A palavra 'soap' também pode ser usada informalmente para se referir a uma 'novela' (soap opera)."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "soap.avif?v=1",
+          "alt": "A bar of cream-colored soap with a leaf design resting in a green dish with bubbles."
+        }
       },
       {
         "word": "soap dispenser",
@@ -961,10 +961,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a container with a pump that holds liquid soap and releases it when pressed",
         "ptDefinition": "saboneteira; dispensador de sabonete líquido",
-        "imgs": {
-          "src": "soap-dispenser.avif?v=1",
-          "alt": "A pump bottle of liquid soap with bubbles coming out of the spout."
-        },
         "examples": [
           {
             "enExample": "He presses the soap dispenser to get some liquid soap.",
@@ -976,7 +972,11 @@
           }
         ],
         "synonyms": ["soap pump", "liquid soap dispenser"],
-        "seeAlso": ["soap", "sink", "bathroom"]
+        "seeAlso": ["soap", "sink", "bathroom"],
+        "imgs": {
+          "src": "soap-dispenser.avif?v=1",
+          "alt": "A pump bottle of liquid soap with bubbles coming out of the spout."
+        }
       },
       {
         "word": "sunglasses",
@@ -1411,10 +1411,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very small thin piece that has been torn or cut from something; a very small amount",
         "ptDefinition": "tira fina; fragmento; fiapo; quantidade mínima",
-        "imgs": {
-          "src": "shred-cloth.avif?v=1",
-          "alt": "A torn strip of grey cloth with frayed edges and loose threads curling around it."
-        },
         "examples": [
           {
             "enExample": "There isn’t a shred of evidence against him.",
@@ -1428,7 +1424,11 @@
             "enNote": "As a verb, often used for documents, paper, cheese, or vegetables. As a noun, it can also mean “a very small amount”.",
             "ptNote": "Como verbo, é usado frequentemente para documentos, papel, queijo ou vegetais. Como substantivo, também pode significar “uma quantidade mínima”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "shred-cloth.avif?v=1",
+          "alt": "A torn strip of grey cloth with frayed edges and loose threads curling around it."
+        }
       },
       {
         "word": "shred",
@@ -2360,16 +2360,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "The clear liquid produced in the mouth that helps with swallowing and digestion.",
         "ptDefinition": "Saliva; líquido transparente produzido na boca que ajuda a engolir e digerir alimentos.",
-        "imgs": [
-          {
-            "src": "saliva.avif",
-            "alt": "A close-up illustrating saliva at the mouth"
-          }
-        ],
         "examples": [
           {
             "enExample": "Saliva helps break down food in the mouth.",
             "ptExample": "A saliva ajuda a decompor os alimentos na boca."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "saliva.avif",
+            "alt": "A close-up illustrating saliva at the mouth"
           }
         ]
       },
@@ -3873,16 +3873,16 @@
         "synonyms": ["seasoning", "flavouring"],
         "antonyms": [],
         "seeAlso": ["pepper", "cinnamon", "peppercorn"],
-        "imgs": [
-          {
-            "src": "spice.avif",
-            "alt": "Small bowls of colourful spices arranged in a grid."
-          }
-        ],
         "notes": [
           {
             "enNote": "Image: \"Indian Spices\" by Joe mon bkk, Wikimedia Commons, CC BY-SA 4.0.",
             "ptNote": "Imagem: \"Indian Spices\", de Joe mon bkk, Wikimedia Commons, CC BY-SA 4.0."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "spice.avif",
+            "alt": "Small bowls of colourful spices arranged in a grid."
           }
         ]
       },
@@ -3905,16 +3905,16 @@
         "synonyms": ["dispenser"],
         "antonyms": [],
         "seeAlso": ["salt", "pepper", "table"],
-        "imgs": [
-          {
-            "src": "shaker.avif",
-            "alt": "Glass salt and pepper shakers on a restaurant table."
-          }
-        ],
         "notes": [
           {
             "enNote": "Image: \"Salt, sugar and pepper shakers\" by Paul Goyette, Wikimedia Commons, CC BY-SA 2.0.",
             "ptNote": "Imagem: \"Salt, sugar and pepper shakers\", de Paul Goyette, Wikimedia Commons, CC BY-SA 2.0."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "shaker.avif",
+            "alt": "Glass salt and pepper shakers on a restaurant table."
           }
         ]
       },
@@ -4405,10 +4405,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "the size or level of something, especially when it is large; a device used for weighing things",
         "ptDefinition": "escala; proporção; balança",
-        "imgs": {
-          "src": "scale.avif?v=1",
-          "alt": "A silver digital kitchen scale with a square weighing platform and display."
-        },
         "examples": [
           {
             "enExample": "The scale of the damage shocked everyone in the village.",
@@ -4430,7 +4426,11 @@
             "enNote": "In British English a device for weighing is often called scales in the plural: “the kitchen scales”.",
             "ptNote": "No inglês britânico, um aparelho de pesar costuma ser chamado de scales no plural: “the kitchen scales”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "scale.avif?v=1",
+          "alt": "A silver digital kitchen scale with a square weighing platform and display."
+        }
       },
       {
         "word": "scare off",
@@ -6769,7 +6769,11 @@
           }
         ],
         "synonyms": ["open", "scatter"],
-        "seeAlso": ["spread out"]
+        "seeAlso": ["spread out"],
+        "imgs": {
+          "src": "spread.avif?v=1",
+          "alt": "A hand spreading butter on a slice of bread with a knife, beside a small dish of butter."
+        }
       },
       {
         "word": "spread out",
@@ -6834,7 +6838,11 @@
             "ptExample": "Ela espremeu o limão no copo de água."
           }
         ],
-        "synonyms": ["press", "crush"]
+        "synonyms": ["press", "crush"],
+        "imgs": {
+          "src": "squeeze.avif?v=1",
+          "alt": "Two hands squeezing half an orange over a glass bowl of juice, with the other half beside it."
+        }
       },
       {
         "word": "stable",
@@ -7545,7 +7553,11 @@
             "ptExample": "A sopa está esquentando no fogão."
           }
         ],
-        "seeAlso": ["oven", "pan"]
+        "seeAlso": ["oven", "pan"],
+        "imgs": {
+          "src": "stove.avif?v=1",
+          "alt": "A stainless steel gas stove with four burners, control knobs, and an oven door below."
+        }
       },
       {
         "word": "straight",
@@ -8161,10 +8173,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet substance used in food and drinks",
         "ptDefinition": "açúcar",
-        "imgs": {
-          "src": "sugar.avif?v=1",
-          "alt": "A small pile of white sugar grains with a few grains scattered around it."
-        },
         "examples": [
           {
             "enExample": "I take my coffee without sugar.",
@@ -8177,7 +8185,11 @@
             "enNote": "“Sugar” is uncountable: say “two spoons of sugar”, not “two sugars” in general use.",
             "ptNote": "“Sugar” é incontável: diga “two spoons of sugar”, não “two sugars”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "sugar.avif?v=1",
+          "alt": "A small pile of white sugar grains with a few grains scattered around it."
+        }
       },
       {
         "word": "suggest",
@@ -9199,16 +9211,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large cloth for a bed, or a piece of paper for writing",
         "ptDefinition": "lençol; folha",
-        "imgs": [
-          {
-            "src": "sheet-bed.avif?v=1",
-            "alt": "A neatly folded white bed sheet with stitched hems."
-          },
-          {
-            "src": "sheet-paper.avif?v=1",
-            "alt": "A single curving sheet of blank white paper with a small fold at one corner."
-          }
-        ],
         "examples": [
           {
             "enExample": "She changed the sheets on the bed before the guests arrived.",
@@ -9217,6 +9219,16 @@
           {
             "enExample": "Please write your answers on this sheet of paper.",
             "ptExample": "Por favor, escreva suas respostas nesta folha de papel."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "sheet-bed.avif?v=1",
+            "alt": "A neatly folded white bed sheet with stitched hems."
+          },
+          {
+            "src": "sheet-paper.avif?v=1",
+            "alt": "A single curving sheet of blank white paper with a small fold at one corner."
           }
         ]
       },
@@ -9573,10 +9585,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a place where you wash under water falling from above",
         "ptDefinition": "chuveiro; banho",
-        "imgs": {
-          "src": "shower.avif?v=1",
-          "alt": "A chrome shower fixture with a round rainfall shower head, a handheld wand, and a flexible hose."
-        },
         "examples": [
           {
             "enExample": "I take a cold shower every day after running.",
@@ -9589,7 +9597,11 @@
             "enNote": "British English says “have a shower”; American English says “take a shower”.",
             "ptNote": "O inglês britânico diz “have a shower”; o americano diz “take a shower”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "shower.avif?v=1",
+          "alt": "A chrome shower fixture with a round rainfall shower head, a handheld wand, and a flexible hose."
+        }
       },
       {
         "word": "show off",
@@ -10037,6 +10049,35 @@
       {
         "word": "sink",
         "phonetics": "/sɪŋk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large open container with taps, used for washing dishes or hands in a kitchen or bathroom",
+        "ptDefinition": "pia",
+        "examples": [
+          {
+            "enExample": "Leave the dirty dishes in the sink.",
+            "ptExample": "Deixe a louça suja na pia."
+          },
+          {
+            "enExample": "The kitchen sink is full of water.",
+            "ptExample": "A pia da cozinha está cheia de água."
+          }
+        ],
+        "synonyms": ["basin", "washbasin"],
+        "seeAlso": ["faucet", "tap", "drain", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In American English “faucet” is common; in British English people usually say “tap”. As a verb, “sink” means to go down below the surface and has its own entry.",
+            "ptNote": "No inglês americano, “faucet” é comum; no inglês britânico, costuma-se dizer “tap”. Como verbo, “sink” significa afundar e tem uma entrada própria."
+          }
+        ],
+        "imgs": {
+          "src": "sink.avif?v=1",
+          "alt": "A stainless steel kitchen sink with a curved faucet and a drain in the basin."
+        }
+      },
+      {
+        "word": "sink",
+        "phonetics": "/sɪŋk/",
         "partOfSpeech": "irregular verb (past: sank / participle: sunk)",
         "enDefinition": "to go down below the surface of water or another liquid",
         "ptDefinition": "afundar",
@@ -10369,17 +10410,17 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thin flat piece cut from a larger piece of food",
         "ptDefinition": "fatia",
-        "imgs": {
-          "src": "slice.avif?v=1",
-          "alt": "A loaf of bread with a knife cutting off a slice, and one slice lying in front."
-        },
         "examples": [
           {
             "enExample": "Would you like another slice of chocolate cake?",
             "ptExample": "Você quer outra fatia de bolo de chocolate?"
           }
         ],
-        "seeAlso": ["piece", "cut"]
+        "seeAlso": ["piece", "cut"],
+        "imgs": {
+          "src": "slice.avif?v=1",
+          "alt": "A loaf of bread with a knife cutting off a slice, and one slice lying in front."
+        }
       },
       {
         "word": "slide",
@@ -14163,7 +14204,11 @@
             "ptExample": "Ele adicionou morangos ao iogurte."
           }
         ],
-        "phonetics": "/ˈstrɔberi/"
+        "phonetics": "/ˈstrɔberi/",
+        "imgs": {
+          "src": "strawberry.avif?v=1",
+          "alt": "A single red strawberry with tiny seeds and a green leafy top."
+        }
       },
       {
         "word": "submarine",
@@ -14659,10 +14704,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sharp piece of broken glass, metal, pottery or stone",
         "ptDefinition": "caco; pedaço afiado de vidro, metal, cerâmica ou pedra quebrados",
-        "imgs": {
-          "src": "shard-glass.avif?v=1",
-          "alt": "A sharp, triangular shard of broken glass lying on a plain background."
-        },
         "examples": [
           {
             "enExample": "Shards of glass covered the floor after the window broke.",
@@ -14681,7 +14722,11 @@
             "enNote": "A shard is a broken piece of something hard and brittle, such as glass, pottery or metal. A long, thin piece of the same material can also be called a sliver.",
             "ptNote": "Um shard é um pedaço quebrado de algo duro e quebradiço, como vidro, cerâmica ou metal. Um pedaço longo e fino do mesmo material também pode ser chamado de sliver."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "shard-glass.avif?v=1",
+          "alt": "A sharp, triangular shard of broken glass lying on a plain background."
+        }
       },
       {
         "word": "sliver",
@@ -14689,10 +14734,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very thin, narrow piece cut or broken off from something",
         "ptDefinition": "lasca fina; pedaço ou tira muito estreita cortada ou quebrada de algo",
-        "imgs": {
-          "src": "sliver-glass.avif?v=1",
-          "alt": "A long, thin, pointed sliver of glass lying diagonally on a plain background."
-        },
         "examples": [
           {
             "enExample": "The doctor removed a tiny sliver of glass from her foot.",
@@ -14711,7 +14752,11 @@
             "enNote": "A sliver is usually long and very thin, while a shard is a broken piece of something brittle and often has sharp edges.",
             "ptNote": "Um sliver costuma ser longo e muito fino, enquanto um shard é um pedaço quebrado de algo quebradiço e geralmente tem bordas afiadas."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "sliver-glass.avif?v=1",
+          "alt": "A long, thin, pointed sliver of glass lying diagonally on a plain background."
+        }
       },
       {
         "word": "sliver",
@@ -14768,10 +14813,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, thin, sharp piece of wood or other material that has broken off",
         "ptDefinition": "lasca de madeira; pedaço pequeno, fino e pontiagudo que se solta de algo",
-        "imgs": {
-          "src": "splinter.avif?v=1",
-          "alt": "A long, sharp splinter of wood lying diagonally on a plain background."
-        },
         "examples": [
           {
             "enExample": "She got a splinter in her finger from the old wooden fence.",
@@ -14790,7 +14831,11 @@
             "enNote": "A splinter is often a sharp piece of wood or metal that gets stuck in the skin.",
             "ptNote": "Um splinter costuma ser um pedaço afiado de madeira ou metal que fica espetado na pele."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "splinter.avif?v=1",
+          "alt": "A long, sharp splinter of wood lying diagonally on a plain background."
+        }
       },
       {
         "word": "splinter",
@@ -14817,10 +14862,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick, flat piece of stone, wood, concrete, or another solid material; a thick, flat piece of food such as meat, cake, or chocolate",
         "ptDefinition": "laje; placa grossa e plana de pedra, madeira ou concreto; pedaço grosso e plano de comida, como carne, bolo ou chocolate",
-        "imgs": {
-          "src": "slab.avif?v=1",
-          "alt": "Four slabs in a two-by-two grid labeled stone, wood, concrete, and marble."
-        },
         "examples": [
           {
             "enExample": "They laid a heavy stone slab over the old well.",
@@ -14836,7 +14877,11 @@
           }
         ],
         "synonym": ["block", "plate", "chunk"],
-        "seeAlso": ["stone", "concrete", "marble", "wood"]
+        "seeAlso": ["stone", "concrete", "marble", "wood"],
+        "imgs": {
+          "src": "slab.avif?v=1",
+          "alt": "Four slabs in a two-by-two grid labeled stone, wood, concrete, and marble."
+        }
       },
       {
         "word": "squirt",
@@ -14858,10 +14903,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to force liquid out of a container in a thin, fast stream",
         "ptDefinition": "esguichar; apertar um recipiente para sair um jato fino de líquido",
-        "imgs": {
-          "src": "squirt-liquid.avif?v=1",
-          "alt": "A plastic bottle squirting a thin stream of clear liquid."
-        },
         "examples": [
           {
             "enExample": "She squirted some ketchup onto her plate.",
@@ -14879,7 +14920,11 @@
             "enNote": "Squirt can also be a noun: “Give the bottle a quick squirt.”",
             "ptNote": "Squirt também pode ser substantivo: “Dê uma apertada rápida na garrafa.”"
           }
-        ]
+        ],
+        "imgs": {
+          "src": "squirt-liquid.avif?v=1",
+          "alt": "A plastic bottle squirting a thin stream of clear liquid."
+        }
       },
       {
         "word": "spatula",
@@ -14887,10 +14932,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a flat kitchen tool with a wide blade and a handle, used for lifting, turning, or spreading food",
         "ptDefinition": "espátula",
-        "imgs": {
-          "src": "spatula.avif?v=1",
-          "alt": "A metal slotted spatula with a long handle."
-        },
         "examples": [
           {
             "enExample": "My sister used a spatula to turn the pancakes.",
@@ -14908,7 +14949,11 @@
             "enNote": "A spatula can also be a soft rubber tool used for mixing or scraping a bowl.",
             "ptNote": "Uma spatula também pode ser uma ferramenta macia de borracha usada para misturar ou raspar uma tigela."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "spatula.avif?v=1",
+          "alt": "A metal slotted spatula with a long handle."
+        }
       },
       {
         "word": "small potatoes",
@@ -14941,10 +14986,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a liquid soap used for washing your hair",
         "ptDefinition": "xampu; shampoo",
-        "imgs": {
-          "src": "shampoo.avif?v=1",
-          "alt": "A white bottle of shampoo with a blue cap and a blue swirl on the label."
-        },
         "examples": [
           {
             "enExample": "She washes her hair with shampoo every morning.",
@@ -14955,7 +14996,11 @@
             "ptExample": "Precisamos comprar mais xampu."
           }
         ],
-        "seeAlso": ["hair", "shower", "soap"]
+        "seeAlso": ["hair", "shower", "soap"],
+        "imgs": {
+          "src": "shampoo.avif?v=1",
+          "alt": "A white bottle of shampoo with a blue cap and a blue swirl on the label."
+        }
       },
       {
         "word": "shower curtain",
@@ -14963,10 +15008,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a waterproof curtain hung around a shower to keep water from splashing out",
         "ptDefinition": "cortina de banho; cortina de chuveiro",
-        "imgs": {
-          "src": "shower-curtain.avif?v=1",
-          "alt": "A cream-colored shower curtain hanging from a metal rod with rings."
-        },
         "examples": [
           {
             "enExample": "Please pull the shower curtain closed before you turn on the water.",
@@ -14977,7 +15018,11 @@
             "ptExample": "Ela lavou a cortina de banho porque estava com mofo."
           }
         ],
-        "seeAlso": ["shower", "bathroom", "curtain"]
+        "seeAlso": ["shower", "bathroom", "curtain"],
+        "imgs": {
+          "src": "shower-curtain.avif?v=1",
+          "alt": "A cream-colored shower curtain hanging from a metal rod with rings."
+        }
       },
       {
         "word": "scrap",
@@ -14985,10 +15030,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small piece of something, or material that is no longer needed and is discarded or reused",
         "ptDefinition": "retalho; fragmento; sobra; sucata",
-        "imgs": {
-          "src": "scrap-paper.avif?v=1",
-          "alt": "A crumpled, torn piece of off-white scrap paper."
-        },
         "examples": [
           {
             "enExample": "She wrote the address on a scrap of paper.",
@@ -15000,7 +15041,11 @@
           }
         ],
         "synonyms": ["piece", "fragment", "waste"],
-        "seeAlso": ["paper", "waste", "metal"]
+        "seeAlso": ["paper", "waste", "metal"],
+        "imgs": {
+          "src": "scrap-paper.avif?v=1",
+          "alt": "A crumpled, torn piece of off-white scrap paper."
+        }
       },
       {
         "word": "sinusitis",
@@ -15171,6 +15216,334 @@
             "ptNote": "Um swindler usa mentiras ou truques para obter dinheiro; a ação é chamada de swindle (golpe)."
           }
         ]
+      },
+      {
+        "word": "scouring pad",
+        "phonetics": "/ˈskaʊr.ɪŋ ˌpæd/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a small rough pad used for scrubbing pots, pans, and dirty surfaces",
+        "ptDefinition": "esponja abrasiva; esfregão",
+        "examples": [
+          {
+            "enExample": "Use a scouring pad to remove the burnt food from the pan.",
+            "ptExample": "Use uma esponja abrasiva para remover a comida queimada da panela."
+          },
+          {
+            "enExample": "Soak the pot before you scrub it with a scouring pad.",
+            "ptExample": "Deixe a panela de molho antes de esfregá-la com uma esponja abrasiva."
+          }
+        ],
+        "synonyms": ["scrubber", "scourer"],
+        "seeAlso": ["sponge", "steel wool", "clean", "sink"],
+        "notes": [
+          {
+            "enNote": "A scouring pad is rougher than a sponge and can scratch some surfaces.",
+            "ptNote": "Uma esponja abrasiva é mais áspera que uma esponja comum e pode riscar algumas superfícies."
+          }
+        ],
+        "imgs": {
+          "src": "scouring-pad.avif?v=1",
+          "alt": "A rectangular dark green scouring pad with a rough, fibrous surface."
+        }
+      },
+      {
+        "word": "silverware",
+        "phonetics": "/ˈsɪl.vɚ.wer/",
+        "partOfSpeech": "noun",
+        "enDefinition": "knives, forks, and spoons used for eating and serving food",
+        "ptDefinition": "talheres; prataria",
+        "examples": [
+          {
+            "enExample": "Put the silverware on the right side of the plate.",
+            "ptExample": "Coloque os talheres no lado direito do prato."
+          },
+          {
+            "enExample": "We need to wash the silverware after dinner.",
+            "ptExample": "Precisamos lavar os talheres depois do jantar."
+          }
+        ],
+        "synonyms": ["cutlery", "flatware", "tableware"],
+        "seeAlso": ["fork", "knife", "spoon", "plate"],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “cutlery”; in American English “silverware” or “flatware” are common.",
+            "ptNote": "No inglês britânico, costuma-se dizer “cutlery”; no inglês americano, “silverware” ou “flatware” são comuns."
+          }
+        ],
+        "imgs": {
+          "src": "silverware.avif?v=1",
+          "alt": "A silver fork, knife, and spoon standing side by side."
+        }
+      },
+      {
+        "word": "sponge",
+        "phonetics": "/spʌndʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft, light piece of material with many small holes, used for washing or cleaning",
+        "ptDefinition": "esponja",
+        "examples": [
+          {
+            "enExample": "Wet the sponge before you wipe the table.",
+            "ptExample": "Molhe a esponja antes de limpar a mesa."
+          },
+          {
+            "enExample": "Use a sponge to wash the cups.",
+            "ptExample": "Use uma esponja para lavar as xícaras."
+          }
+        ],
+        "synonyms": ["scrubber", "cleaning pad"],
+        "seeAlso": ["soap", "detergent", "sink", "scouring pad"],
+        "notes": [
+          {
+            "enNote": "A cleaning sponge often has a soft side for wiping and a rough side for scrubbing.",
+            "ptNote": "Uma esponja de limpeza costuma ter um lado macio para passar e um lado áspero para esfregar."
+          }
+        ],
+        "imgs": {
+          "src": "sponge.avif?v=1",
+          "alt": "A rectangular cleaning sponge with a dark green scouring layer on top and a yellow porous bottom."
+        }
+      },
+      {
+        "word": "steel wool",
+        "phonetics": "/ˌstiːl ˈwʊl/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a mass of thin, rough metal threads used for scrubbing pans and surfaces",
+        "ptDefinition": "palha de aço; bombril",
+        "examples": [
+          {
+            "enExample": "Use steel wool to scrub the bottom of the pan.",
+            "ptExample": "Use palha de aço para esfregar o fundo da panela."
+          },
+          {
+            "enExample": "Steel wool can scratch a shiny surface.",
+            "ptExample": "Palha de aço pode riscar uma superfície brilhante."
+          }
+        ],
+        "synonyms": ["wire wool", "scourer"],
+        "seeAlso": ["scouring pad", "sponge", "clean", "pan"],
+        "notes": [
+          {
+            "enNote": "Steel wool is uncountable. In British English people also say “wire wool”.",
+            "ptNote": "“Steel wool” é incontável. No inglês britânico, também se diz “wire wool”."
+          }
+        ],
+        "imgs": {
+          "src": "steel-wool.avif?v=1",
+          "alt": "A roll of tangled silver steel wool threads."
+        }
+      },
+      {
+        "word": "straw",
+        "phonetics": "/strɔː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin plastic or paper tube used for drinking liquids",
+        "ptDefinition": "canudo",
+        "examples": [
+          {
+            "enExample": "Can I have a straw for my juice?",
+            "ptExample": "Posso pegar um canudo para o meu suco?"
+          },
+          {
+            "enExample": "She drank the milkshake through a straw.",
+            "ptExample": "Ela tomou o milk-shake por um canudo."
+          }
+        ],
+        "synonyms": ["drinking straw"],
+        "seeAlso": ["drink", "glass", "cup", "bottle"],
+        "notes": [
+          {
+            "enNote": "“Straw” also means the dry stems of plants such as wheat; this entry is about a drinking straw.",
+            "ptNote": "“Straw” também significa a palha seca de plantas como o trigo; esta entrada trata do canudo para beber."
+          }
+        ],
+        "imgs": {
+          "src": "straw.avif?v=1",
+          "alt": "A single silver-colored bendable drinking straw on a plain background."
+        }
+      },
+      {
+        "word": "starfruit",
+        "phonetics": "/ˈstɑːr.fruːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a yellow tropical fruit with five ridges that looks like a star when cut",
+        "ptDefinition": "carambola",
+        "examples": [
+          {
+            "enExample": "Slice the starfruit across to make star shapes.",
+            "ptExample": "Corte a carambola em fatias para fazer formas de estrela."
+          },
+          {
+            "enExample": "Starfruit is sweet and slightly sour.",
+            "ptExample": "A carambola é doce e levemente azeda."
+          }
+        ],
+        "synonyms": ["carambola"],
+        "seeAlso": ["fruit", "star", "tropical", "slice"],
+        "notes": [
+          {
+            "enNote": "It is also written as two words: “star fruit”.",
+            "ptNote": "Também pode ser escrito como duas palavras: “star fruit”."
+          }
+        ],
+        "imgs": {
+          "src": "starfruit.avif?v=1",
+          "alt": "A whole yellow starfruit beside a star-shaped slice showing small seeds."
+        }
+      },
+      {
+        "word": "spinach",
+        "phonetics": "/ˈspɪn.ɪtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant with dark green leaves that are eaten raw in salads or cooked as a vegetable",
+        "ptDefinition": "espinafre",
+        "examples": [
+          {
+            "enExample": "Wash the spinach carefully before cooking it.",
+            "ptExample": "Lave bem o espinafre antes de cozinhar."
+          },
+          {
+            "enExample": "She added a handful of spinach to the omelette.",
+            "ptExample": "Ela acrescentou um punhado de espinafre à omelete."
+          }
+        ],
+        "seeAlso": ["lettuce", "kale", "cabbage", "leafy green"],
+        "imgs": {
+          "src": "spinach.avif?v=1",
+          "alt": "A small bunch of dark green spinach leaves with thin stems."
+        }
+      },
+      {
+        "word": "sweet potato",
+        "phonetics": "/ˌswiːt pəˈteɪ.t̬oʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet-tasting orange or yellow root vegetable with a thin brown skin, eaten cooked",
+        "ptDefinition": "batata-doce",
+        "examples": [
+          {
+            "enExample": "Bake the sweet potatoes until they are soft and caramelized.",
+            "ptExample": "Asse as batatas-doces até ficarem macias e caramelizadas."
+          },
+          {
+            "enExample": "She made sweet potato fries in the oven.",
+            "ptExample": "Ela fez batatas-doces fritas no forno."
+          }
+        ],
+        "seeAlso": ["potato", "yam", "pumpkin", "carrot"],
+        "notes": [
+          {
+            "enNote": "Despite the name, the sweet potato is not related to the regular potato.",
+            "ptNote": "Apesar do nome, a batata-doce não tem parentesco com a batata comum."
+          }
+        ],
+        "imgs": {
+          "src": "sweet-potato.avif?v=1",
+          "alt": "A long reddish-brown sweet potato with tapered ends."
+        }
+      },
+      {
+        "word": "skewer",
+        "phonetics": "/ˈskjuː.ɚ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push pieces of food onto a thin pointed stick so they can be cooked",
+        "ptDefinition": "espetar; enfiar em espeto",
+        "examples": [
+          {
+            "enExample": "Skewer the meat and vegetables and cook them on the grill.",
+            "ptExample": "Espete a carne e os legumes e cozinhe-os na grelha."
+          },
+          {
+            "enExample": "She skewered pieces of chicken and red pepper for the barbecue.",
+            "ptExample": "Ela espetou pedaços de frango e pimentão vermelho para o churrasco."
+          }
+        ],
+        "synonyms": ["thread", "pierce"],
+        "seeAlso": ["kebab", "grill", "barbecue", "chop"],
+        "notes": [
+          {
+            "enNote": "The word “skewer” also names the thin stick itself: “a metal skewer”.",
+            "ptNote": "A palavra “skewer” também dá nome ao próprio espeto: “a metal skewer”."
+          }
+        ],
+        "imgs": {
+          "src": "skewer.avif?v=1",
+          "alt": "Hands threading pieces of meat, red pepper, and green pepper onto metal skewers above a wooden board."
+        }
+      },
+      {
+        "word": "slice",
+        "phonetics": "/slaɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut food or another object into thin flat pieces",
+        "ptDefinition": "fatiar; cortar em fatias",
+        "examples": [
+          {
+            "enExample": "Slice the tomatoes and arrange them on the plate.",
+            "ptExample": "Fatie os tomates e arrume-os no prato."
+          },
+          {
+            "enExample": "She sliced the bread and put it on the table.",
+            "ptExample": "Ela fatou o pão e colocou-o na mesa."
+          }
+        ],
+        "synonyms": ["cut", "carve"],
+        "seeAlso": ["slice", "dice", "chop", "knife"],
+        "imgs": {
+          "src": "slice-2.avif?v=1",
+          "alt": "Hands using a knife to slice a red tomato into rounds on a wooden cutting board."
+        }
+      },
+      {
+        "word": "snip",
+        "phonetics": "/snɪp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut something with small quick strokes using scissors or a small pair of shears",
+        "ptDefinition": "cortar com tesoura; cortar em golpes rápidos",
+        "examples": [
+          {
+            "enExample": "Snip the fresh herbs into a small bowl with scissors.",
+            "ptExample": "Corte as ervas frescas com tesoura sobre uma tigela pequena."
+          },
+          {
+            "enExample": "She snipped the ends of the beans with a pair of small scissors.",
+            "ptExample": "Ela cortou as pontas das vagens com uma tesourinha."
+          }
+        ],
+        "synonyms": ["cut", "clip", "trim"],
+        "seeAlso": ["nip", "chop", "slice", "scissors"],
+        "notes": [
+          {
+            "enNote": "“Snip” often describes quick cuts with scissors; “nip” can also mean pinching off a small end by hand.",
+            "ptNote": "“Snip” costuma descrever cortes rápidos com tesoura; “nip” também pode significar retirar à mão uma ponta pequena."
+          }
+        ],
+        "imgs": {
+          "src": "snip.avif?v=1",
+          "alt": "A hand using scissors to snip green herbs over a small white bowl."
+        }
+      },
+      {
+        "word": "sprinkle",
+        "phonetics": "/ˈsprɪŋ.kəl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to scatter small drops or pieces of something over a surface or over food",
+        "ptDefinition": "salpicar; polvilhar",
+        "examples": [
+          {
+            "enExample": "Sprinkle a little salt over the potatoes.",
+            "ptExample": "Salpique um pouco de sal sobre as batatas."
+          },
+          {
+            "enExample": "She sprinkled cheese and herbs on top of the pizza.",
+            "ptExample": "Ela salpicou queijo e ervas por cima da pizza."
+          }
+        ],
+        "synonyms": ["scatter", "dust"],
+        "seeAlso": ["spread", "grate", "cheese", "salad"],
+        "imgs": {
+          "src": "sprinkle.avif?v=1",
+          "alt": "A hand sprinkling small pieces of grated cheese over a pizza on a round wooden board."
+        }
       }
     ]
   },

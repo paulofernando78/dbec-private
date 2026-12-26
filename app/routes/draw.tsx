@@ -39,7 +39,7 @@ import {
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
-import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
+import { LeaveGameDialog } from "@/components/games/LeaveGameDialog";
 import { Modal } from "@/components/ui/Modal";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
@@ -581,7 +581,7 @@ export default function DrawAndGuess() {
               onRemove={
                 isHost ? (player) => setPlayerToRemove(player) : undefined
               }
-              onLeave={leave}
+              onLeave={() => setIsExitConfirmOpen(true)}
               players={room.players.map((player) => ({
                 id: player.id,
                 name: player.name,
@@ -897,15 +897,8 @@ export default function DrawAndGuess() {
         />
       )}
       {isExitConfirmOpen && (
-        <ConfirmDialog
-          title="Leave the room?"
-          description={
-            isHost
-              ? "Leaving will close the room for every player."
-              : "You will leave the game. Your points stay in the room, so you can rejoin with the code."
-          }
-          cancelLabel="Stay"
-          confirmLabel={isHost ? "Close room" : "Leave game"}
+        <LeaveGameDialog
+          isHost={isHost}
           onCancel={() => setIsExitConfirmOpen(false)}
           onConfirm={closePage}
         />

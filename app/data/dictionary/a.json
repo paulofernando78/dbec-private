@@ -1128,7 +1128,11 @@
             "ptExample": "uma macieira"
           }
         ],
-        "enDefinition": "a round fruit with red, green, or yellow skin and firm white flesh"
+        "enDefinition": "a round fruit with red, green, or yellow skin and firm white flesh",
+        "imgs": {
+          "src": "apple.avif?v=1",
+          "alt": "A single red apple with a brown stem and one green leaf."
+        }
       },
       {
         "word": "aerobic",
@@ -1282,16 +1286,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "A long, thread-like part of a nerve cell that carries electrical signals away from the cell body.",
         "ptDefinition": "Axônio; prolongamento de uma célula nervosa que conduz sinais elétricos.",
-        "imgs": [
-          {
-            "src": "axon.avif",
-            "alt": "A neuron with signals traveling along its axon"
-          }
-        ],
         "examples": [
           {
             "enExample": "The axon carries electrical signals away from the nerve cell body.",
             "ptExample": "O axônio conduz sinais elétricos para longe do corpo da célula nervosa."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "axon.avif",
+            "alt": "A neuron with signals traveling along its axon"
           }
         ]
       },
@@ -10671,7 +10675,11 @@
             "ptExample": "Cozinhamos a alcachofra com limão e azeite."
           }
         ],
-        "phonetics": "/ˈɑrtɪtʃoʊk/"
+        "phonetics": "/ˈɑrtɪtʃoʊk/",
+        "imgs": {
+          "src": "artichoke.avif?v=1",
+          "alt": "A whole green artichoke with tightly layered leaves and a short cut stem."
+        }
       },
       {
         "word": "asparagus",
@@ -10684,7 +10692,11 @@
             "ptExample": "Ele grelhou o aspargo por cinco minutos."
           }
         ],
-        "phonetics": "/əˈspærəɡəs/"
+        "phonetics": "/əˈspærəɡəs/",
+        "imgs": {
+          "src": "asparagus.avif?v=1",
+          "alt": "A small bunch of green asparagus spears tied together with a pale band."
+        }
       },
       {
         "word": "astronaut",
@@ -11038,10 +11050,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a clock that goes off at the time you set so that you wake up",
         "ptDefinition": "despertador; relógio que toca na hora marcada para acordar",
-        "imgs": {
-          "src": "alarm-clock.avif?v=1",
-          "alt": "A silver digital alarm clock showing 07:00 with sound lines around it."
-        },
         "examples": [
           {
             "enExample": "My alarm clock rings at six every morning.",
@@ -11053,7 +11061,11 @@
           }
         ],
         "synonyms": ["alarm"],
-        "seeAlso": ["clock", "wake", "morning", "sleep"]
+        "seeAlso": ["clock", "wake", "morning", "sleep"],
+        "imgs": {
+          "src": "alarm-clock.avif?v=1",
+          "alt": "A silver digital alarm clock showing 07:00 with sound lines around it."
+        }
       },
       {
         "word": "allergy",
@@ -11273,6 +11285,91 @@
             "ptNote": "Na escrita formal, escreva “and” por extenso em vez de usar o e comercial; reserve o e comercial para nomes de empresas, logotipos e textos informais."
           }
         ]
+      },
+      {
+        "word": "apricot",
+        "phonetics": "/ˈæp.rɪ.kɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round fruit with soft orange skin, orange flesh, and a large pit",
+        "ptDefinition": "damasco",
+        "examples": [
+          {
+            "enExample": "Apricots are sweet and juicy when they are ripe.",
+            "ptExample": "Os damascos são doces e suculentos quando estão maduros."
+          },
+          {
+            "enExample": "She added dried apricots to the cake.",
+            "ptExample": "Ela adicionou damascos secos ao bolo."
+          }
+        ],
+        "seeAlso": ["peach", "plum", "nectarine", "fruit"],
+        "notes": [
+          {
+            "enNote": "Apricots are related to peaches and plums and have a large stone inside.",
+            "ptNote": "Os damascos são parentes dos pêssegos e das ameixas e têm um caroço grande por dentro."
+          }
+        ],
+        "imgs": {
+          "src": "apricot.avif?v=1",
+          "alt": "A whole orange apricot beside a cut half showing orange flesh and a pit."
+        }
+      },
+      {
+        "word": "aduki bean",
+        "phonetics": "/əˈduː.ki ˌbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark red bean with a white spot on the side, often used in soups, stews, and Asian dishes",
+        "ptDefinition": "feijão-adzuki; pequeno grão vermelho-escuro usado em sopas, ensopados e pratos asiáticos",
+        "examples": [
+          {
+            "enExample": "Soak the aduki beans overnight before cooking them.",
+            "ptExample": "Deixe os grãos de feijão-adzuki de molho durante a noite antes de cozinhar."
+          },
+          {
+            "enExample": "She added aduki beans to the vegetable soup.",
+            "ptExample": "Ela acrescentou feijão-adzuki à sopa de legumes."
+          }
+        ],
+        "synonyms": ["adzuki bean", "azuki bean"],
+        "seeAlso": ["bean", "kidney bean", "broad bean"],
+        "notes": [
+          {
+            "enNote": "The name is also spelled “adzuki bean” or “azuki bean”.",
+            "ptNote": "O nome também é escrito “adzuki bean” ou “azuki bean”."
+          }
+        ],
+        "imgs": {
+          "src": "aduki-bean.avif?v=1",
+          "alt": "A small pile of glossy dark red aduki beans with tiny white spots."
+        }
+      },
+      {
+        "word": "attic",
+        "phonetics": "/ˈæt̬.ɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room or space at the top of a house, just below the roof",
+        "ptDefinition": "sótão; ático",
+        "examples": [
+          {
+            "enExample": "The children found some old toys in the attic.",
+            "ptExample": "As crianças encontraram alguns brinquedos antigos no sótão."
+          },
+          {
+            "enExample": "We keep our suitcases in the attic.",
+            "ptExample": "Guardamos nossas malas no sótão."
+          }
+        ],
+        "seeAlso": ["basement", "roof", "ceiling", "stairs"],
+        "notes": [
+          {
+            "enNote": "An attic is often used for storage under the roof.",
+            "ptNote": "O sótão costuma ser usado como depósito sob o telhado."
+          }
+        ],
+        "imgs": {
+          "src": "attic.avif?v=1",
+          "alt": "A bright attic room with wooden roof beams, skylights, a desk, bookshelves, a sofa, and a guitar."
+        }
       }
     ]
   },

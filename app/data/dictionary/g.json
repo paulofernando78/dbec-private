@@ -19,12 +19,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, hard seed of a cereal plant such as wheat, rice, corn, or oats; also, a very small particle or the natural texture of wood, stone, or other materials",
         "ptDefinition": "grão; semente pequena e dura de cereais como trigo, arroz, milho ou aveia; também, um pequeno fragmento ou a textura natural da madeira, pedra e outros materiais",
-        "imgs": [
-          {
-            "src": "grain.avif?v=1",
-            "alt": "A handful of mixed cereal grains held in an open hand."
-          }
-        ],
         "examples": [
           {
             "enExample": "Farmers harvested the grain before the rainy season began.",
@@ -66,6 +60,12 @@
           {
             "enNote": "The word 'grain' has several meanings. It most commonly refers to cereal seeds used as food, but it can also describe a tiny particle (e.g. a grain of sand) or the natural pattern of wood (e.g. wood grain).",
             "ptNote": "A palavra 'grain' tem vários significados. O mais comum é o de grãos de cereais usados como alimento, mas também pode significar um pequeno fragmento (como um grão de areia) ou a textura natural da madeira (veios da madeira)."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "grain.avif?v=1",
+            "alt": "A handful of mixed cereal grains held in an open hand."
           }
         ]
       },
@@ -2616,16 +2616,16 @@
           "plate",
           "cuisine"
         ],
-        "imgs": [
-          {
-            "src": "garnish.avif",
-            "alt": "A dish topped with a fresh mint garnish."
-          }
-        ],
         "notes": [
           {
             "enNote": "Image: \"Gyro sandwich\" by jeffreyw, Wikimedia Commons, CC BY 2.0.",
             "ptNote": "Imagem: \"Gyro sandwich\", de jeffreyw, Wikimedia Commons, CC BY 2.0."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "garnish.avif",
+            "alt": "A dish topped with a fresh mint garnish."
           }
         ]
       },
@@ -2762,7 +2762,11 @@
             "enNote": "The last sound is like the “s” in “measure”, not a hard “g”.",
             "ptNote": "O último som é como o “s” de “measure”, não um “g” forte."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "garage.avif?v=1",
+          "alt": "An open residential garage with wooden shelves, tools, a bicycle, and storage boxes, with a stone driveway in front."
+        }
       },
       {
         "word": "garbage",
@@ -2842,7 +2846,11 @@
           }
         ],
         "synonyms": ["door", "entrance"],
-        "seeAlso": ["fence", "airport"]
+        "seeAlso": ["fence", "airport"],
+        "imgs": {
+          "src": "gate.avif?v=1",
+          "alt": "A wooden garden gate standing open between two wooden fence panels with stone pillars and greenery."
+        }
       },
       {
         "word": "gather",
@@ -3501,7 +3509,11 @@
             "enNote": "As a material “glass” is uncountable, but a cup is “a glass”.",
             "ptNote": "Como material, “glass” é incontável, mas um copo é “a glass”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "glass.avif?v=1",
+          "alt": "A clear, empty drinking glass with straight sides and a thick base."
+        }
       },
       {
         "word": "global",
@@ -5483,7 +5495,11 @@
             "ptExample": "Adicione dois dentes de alho ao molho."
           }
         ],
-        "phonetics": "/ˈɡɑrlɪk/"
+        "phonetics": "/ˈɡɑrlɪk/",
+        "imgs": {
+          "src": "garlic.avif?v=1",
+          "alt": "A whole white garlic bulb with a few loose cloves beside it."
+        }
       },
       {
         "word": "gas station",
@@ -5835,6 +5851,228 @@
             "ptNote": "Geralmente escrito gamey no inglês britânico e gamy no inglês americano. O sentido de “aguerrido” é informal e bem mais raro que o de sabor."
           }
         ]
+      },
+      {
+        "word": "gooseberry",
+        "phonetics": "/ˈɡuːs.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round berry with pale green skin and a sour taste",
+        "ptDefinition": "groselha-verde; groselha",
+        "examples": [
+          {
+            "enExample": "Some people find gooseberries too sour to eat raw.",
+            "ptExample": "Algumas pessoas acham as groselhas-verdes ácidas demais para comer cruas."
+          },
+          {
+            "enExample": "She made a gooseberry pie.",
+            "ptExample": "Ela fez uma torta de groselha."
+          }
+        ],
+        "seeAlso": ["berry", "blackberry", "raspberry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Gooseberries are related to currants and are often cooked because they are sour.",
+            "ptNote": "As groselhas-verdes são parentes das groselhas comuns e costumam ser cozidas por serem ácidas."
+          }
+        ],
+        "imgs": {
+          "src": "gooseberry.avif?v=1",
+          "alt": "A cluster of pale green gooseberries hanging from a leafy branch."
+        }
+      },
+      {
+        "word": "grape",
+        "phonetics": "/ɡreɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round fruit that grows in bunches, with purple, red, or green skin",
+        "ptDefinition": "uva",
+        "examples": [
+          {
+            "enExample": "He ate a bunch of grapes after lunch.",
+            "ptExample": "Ele comeu um cacho de uvas depois do almoço."
+          },
+          {
+            "enExample": "These green grapes are seedless.",
+            "ptExample": "Estas uvas verdes não têm sementes."
+          }
+        ],
+        "seeAlso": ["vine", "wine", "fruit", "raisin"],
+        "notes": [
+          {
+            "enNote": "Dried grapes are called “raisins”.",
+            "ptNote": "Uvas secas são chamadas de “raisins” em inglês."
+          }
+        ],
+        "imgs": {
+          "src": "grape.avif?v=1",
+          "alt": "A bunch of purple grapes hanging from a vine with a green leaf."
+        }
+      },
+      {
+        "word": "grapefruit",
+        "phonetics": "/ˈɡreɪp.fruːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round citrus fruit with yellow or pink skin and slightly bitter, juicy flesh",
+        "ptDefinition": "toranja; grapefruit",
+        "examples": [
+          {
+            "enExample": "She eats half a grapefruit for breakfast.",
+            "ptExample": "Ela come meia toranja no café da manhã."
+          },
+          {
+            "enExample": "Grapefruit juice can taste a little bitter.",
+            "ptExample": "O suco de toranja pode ter um gosto um pouco amargo."
+          }
+        ],
+        "seeAlso": ["orange", "lemon", "lime", "citrus"],
+        "notes": [
+          {
+            "enNote": "Despite the name, grapefruit is a citrus fruit, not a grape.",
+            "ptNote": "Apesar do nome, a toranja é uma fruta cítrica, não uma uva."
+          }
+        ],
+        "imgs": {
+          "src": "grapefruit.avif?v=1",
+          "alt": "A half grapefruit with pink-red segmented flesh and yellow-orange rind."
+        }
+      },
+      {
+        "word": "ginger",
+        "phonetics": "/ˈdʒɪn.dʒɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thick pale brown root with a strong spicy taste, used in cooking and tea",
+        "ptDefinition": "gengibre",
+        "examples": [
+          {
+            "enExample": "Grate some fresh ginger into the sauce.",
+            "ptExample": "Rale um pouco de gengibre fresco no molho."
+          },
+          {
+            "enExample": "She made ginger tea with lemon and honey.",
+            "ptExample": "Ela fez chá de gengibre com limão e mel."
+          }
+        ],
+        "seeAlso": ["garlic", "root", "spice"],
+        "imgs": {
+          "src": "ginger.avif?v=1",
+          "alt": "A knobby piece of fresh ginger root with pale golden skin."
+        }
+      },
+      {
+        "word": "green bean",
+        "phonetics": "/ˌɡriːn ˈbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long thin green pod eaten as a vegetable, usually cooked whole",
+        "ptDefinition": "vagem; feijão-verde",
+        "examples": [
+          {
+            "enExample": "Wash the green beans and cut off the ends.",
+            "ptExample": "Lave as vagens e corte as pontas."
+          },
+          {
+            "enExample": "She served the chicken with rice and green beans.",
+            "ptExample": "Ela serviu o frango com arroz e vagens."
+          }
+        ],
+        "synonyms": ["French bean", "string bean", "green beans"],
+        "seeAlso": ["bean", "runner bean", "broad bean"],
+        "notes": [
+          {
+            "enNote": "In Brazil the vegetable is commonly called “vagem”; in Portugal, “feijão-verde”.",
+            "ptNote": "No Brasil, o legume costuma ser chamado de “vagem”; em Portugal, “feijão-verde”."
+          }
+        ],
+        "imgs": {
+          "src": "green-bean.avif?v=1",
+          "alt": "A small pile of long thin green beans with pointed ends."
+        }
+      },
+      {
+        "word": "green onion",
+        "phonetics": "/ˌɡriːn ˈʌn.jən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small young onion with a long green hollow stem and a white bulb, eaten raw or cooked",
+        "ptDefinition": "cebolinha; cebolete",
+        "examples": [
+          {
+            "enExample": "Finely chop a green onion and sprinkle it over the soup.",
+            "ptExample": "Pique uma cebolinha bem fina e salpique sobre a sopa."
+          },
+          {
+            "enExample": "Add the chopped green onions at the end of cooking.",
+            "ptExample": "Acrescente as cebolinhas picadas no final do cozimento."
+          }
+        ],
+        "synonyms": ["spring onion", "scallion", "green onions"],
+        "seeAlso": ["onion", "leek", "chive"],
+        "notes": [
+          {
+            "enNote": "In British English people say “spring onion”; in American English, “scallion” is common.",
+            "ptNote": "No inglês britânico, diz-se “spring onion”; no inglês americano, “scallion” é comum."
+          }
+        ],
+        "imgs": {
+          "src": "green-onion.avif?v=1",
+          "alt": "A small bunch of green onions with white bulbs and long green stalks."
+        }
+      },
+      {
+        "word": "green pepper",
+        "phonetics": "/ˌɡriːn ˈpep.ɚ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a green bell pepper with thick crisp flesh and a mild sweet taste, eaten raw or cooked",
+        "ptDefinition": "pimentão verde",
+        "examples": [
+          {
+            "enExample": "Cut the green pepper into thin strips for the salad.",
+            "ptExample": "Corte o pimentão verde em tiras finas para a salada."
+          },
+          {
+            "enExample": "She stuffed the green peppers with rice and baked them.",
+            "ptExample": "Ela recheou os pimentões verdes com arroz e os assou."
+          }
+        ],
+        "synonyms": ["green bell pepper", "sweet green pepper"],
+        "seeAlso": ["red pepper", "chili", "pepper"],
+        "notes": [
+          {
+            "enNote": "A green pepper is an unripe red, yellow, or orange bell pepper.",
+            "ptNote": "O pimentão verde é um pimentão vermelho, amarelo ou laranja que ainda não amadureceu."
+          }
+        ],
+        "imgs": {
+          "src": "green-pepper.avif?v=1",
+          "alt": "A whole green bell pepper with a curved green stem."
+        }
+      },
+      {
+        "word": "grate",
+        "phonetics": "/ɡreɪt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to rub food against a grater to cut it into very small thin pieces",
+        "ptDefinition": "ralar",
+        "examples": [
+          {
+            "enExample": "Grate the cheese and sprinkle it over the pasta.",
+            "ptExample": "Rale o queijo e salpique sobre a massa."
+          },
+          {
+            "enExample": "She grated a carrot for the salad.",
+            "ptExample": "Ela ralou uma cenoura para a salada."
+          }
+        ],
+        "synonyms": ["shred"],
+        "seeAlso": ["grater", "cheese", "shred", "peel"],
+        "notes": [
+          {
+            "enNote": "“Grate” sounds the same as “great” but has a different meaning.",
+            "ptNote": "“Grate” tem a mesma pronúncia de “great”, mas tem outro significado."
+          }
+        ],
+        "imgs": {
+          "src": "grate.avif?v=1",
+          "alt": "A hand grating a block of yellow cheese over a metal box grater on a wooden board."
+        }
       }
     ]
   },

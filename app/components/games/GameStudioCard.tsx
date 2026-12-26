@@ -18,6 +18,8 @@ type GameStudioCardProps = {
   games: StudioGame[];
   gameCompletion: Record<string, boolean>;
   onGameCompletionChange: (gameId: string, completed: boolean) => void;
+  /** `null` enquanto a sessão carrega; `false` tranca os jogos atrás do login. */
+  isAuthenticated: boolean | null;
 };
 
 export function GameStudioCard({
@@ -26,6 +28,7 @@ export function GameStudioCard({
   games,
   gameCompletion,
   onGameCompletionChange,
+  isAuthenticated,
 }: GameStudioCardProps) {
   const navigate = useNavigate();
   const completedGames = games.filter(
@@ -52,24 +55,40 @@ export function GameStudioCard({
       onReset={resetStudio}
       disableResetWhenEmpty
       itemIcon={<Monitor aria-hidden="true" />}
-      items={games.map((game, index) => ({
-        id: game.href,
-        eyebrow: game.date,
-        title: game.label,
-        description: game.description,
-        groupTitle:
-          game.series && game.series !== games[index - 1]?.series
-            ? game.series
-            : undefined,
-        meta: game.comingSoon ? "Coming soon" : undefined,
-        metaItalic: game.comingSoon,
-        isCompleted: gameCompletion[game.href] ?? false,
-        isLocked: game.comingSoon,
-        ariaLabel: game.comingSoon
-          ? `${game.label} — Coming soon`
-          : `Open ${game.label}`,
-        onClick: game.comingSoon ? undefined : () => navigate(game.href),
-      }))}
+      items={games.map((game, index) => {
+        const lockedByLogin = !game.comingSoon && isAuthenticated === false;
+        const isLocked = game.comingSoon || lockedByLogin;
+
+        return {
+          id: game.href,
+          eyebrow: game.date,
+          title: game.label,
+          description: game.description,
+          groupTitle:
+            game.series && game.series !== games[index - 1]?.series
+              ? game.series
+              : undefined,
+          meta: game.comingSoon ? "Coming soon" : undefined,
+          metaItalic: game.comingSoon,
+          isCompleted: gameCompletion[game.href] ?? false,
+          isLocked,
+          ariaLabel: game.comingSoon
+            ? `${game.label} — Coming soon`
+            : lockedByLogin
+              ? `Locked: ${game.label}`
+              : `Open ${game.label}`,
+          onClick:
+            game.comingSoon
+              ? undefined
+              : () => {
+                  if (lockedByLogin) {
+                    window.dispatchEvent(new Event("dbec:open-login"));
+                    return;
+                  }
+                  navigate(game.href);
+                },
+        };
+      })}
     />
   );
 }

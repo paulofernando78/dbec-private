@@ -7,12 +7,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a soft object used to make a seat more comfortable",
         "ptDefinition": "almofada",
-        "imgs": [
-          {
-            "src": "cushion.avif",
-            "alt": "A soft cushion providing comfort and support on a seat."
-          }
-        ],
         "examples": [
           {
             "enExample": "She placed a cushion behind her back for support.",
@@ -32,6 +26,12 @@
           {
             "enNote": "As a verb, cushion commonly means to protect someone or something from a sudden impact, loss, or difficulty.",
             "ptNote": "Como verbo, cushion geralmente significa proteger alguém ou algo de um impacto, perda ou dificuldade repentina."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "cushion.avif",
+            "alt": "A soft cushion providing comfort and support on a seat."
           }
         ]
       },
@@ -904,7 +904,11 @@
             "enNote": "In British English, 'cupboard' is commonly used for kitchen storage; in American English, 'cabinet' is more frequent.",
             "ptNote": "No inglês britânico, 'cupboard' é usado para armazenamento na cozinha; no inglês americano, 'cabinet' é mais comum."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "cupboard.avif?v=1",
+          "alt": "A wooden kitchen wall cupboard with two closed doors, an open shelf, bowls, cups, and a small plant."
+        }
       },
       {
         "word": "city",
@@ -1037,7 +1041,11 @@
             "enNote": "Can be used both literally (cutting material) and figuratively (carve a niche).",
             "ptNote": "Pode ser usado tanto literalmente (cortando material) quanto figurativamente (criar um espaço/nicho)."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "carve.avif?v=1",
+          "alt": "Two hands carving a roasted bird with a knife and fork on a wooden board, with slices beside it."
+        }
       },
       {
         "word": "cut down",
@@ -1812,16 +1820,6 @@
         "partOfSpeech": "phrasal verb",
         "enDefinition": "to record or register one's arrival time at work, typically by using a time clock or similar system",
         "ptDefinition": "registrar o horário de chegada no trabalho, geralmente usando um relógio de ponto ou sistema similar",
-        "imgs": [
-          {
-            "src": "clock-in-1.avif?v=1",
-            "alt": "A mechanical time clock on the wall with a paper time card and a lever."
-          },
-          {
-            "src": "clock-in-2.avif?v=1",
-            "alt": "A modern electronic time clock with a screen showing 09:00 and a fingerprint sensor."
-          }
-        ],
         "examples": [
           {
             "enExample": "I have to clock in by 9 AM every morning.",
@@ -1850,6 +1848,16 @@
           {
             "enNote": "This phrase is commonly used in workplace contexts to describe the formal recording of work hours.",
             "ptNote": "Esta frase é comumente usada em contextos de trabalho para descrever o registro formal das horas trabalhadas."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "clock-in-1.avif?v=1",
+            "alt": "A mechanical time clock on the wall with a paper time card and a lever."
+          },
+          {
+            "src": "clock-in-2.avif?v=1",
+            "alt": "A modern electronic time clock with a screen showing 09:00 and a fingerprint sensor."
           }
         ]
       },
@@ -3243,16 +3251,16 @@
           "piperine",
           "spice"
         ],
-        "imgs": [
-          {
-            "src": "capsaicin.avif",
-            "alt": "Two-dimensional chemical structure of capsaicin."
-          }
-        ],
         "notes": [
           {
             "enNote": "Structure image from PubChem (public domain).",
             "ptNote": "Imagem da estrutura: PubChem (domínio público)."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "capsaicin.avif",
+            "alt": "Two-dimensional chemical structure of capsaicin."
           }
         ]
       },
@@ -5608,6 +5616,16 @@
         ],
         "antonyms": [
           "protect"
+        ],
+        "imgs": [
+          {
+            "src": "crush-1.avif?v=1",
+            "alt": "A hand pressing a garlic clove through a metal garlic press, with crushed garlic falling onto the board."
+          },
+          {
+            "src": "crush-2.avif?v=1",
+            "alt": "A hand pressing the flat side of a knife down on a garlic clove on a wooden board to crush it."
+          }
         ]
       },
       {
@@ -6711,16 +6729,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a device that shows the time",
         "ptDefinition": "relógio de parede ou de mesa",
-        "imgs": [
-          {
-            "src": "clock-digital.avif?v=1",
-            "alt": "A silver digital clock with buttons on top, showing 07:00."
-          },
-          {
-            "src": "clock-wall.avif?v=1",
-            "alt": "A round silver wall clock with black hands and hour marks."
-          }
-        ],
         "examples": [
           {
             "enExample": "The clock in the hall is ten minutes fast.",
@@ -6738,6 +6746,16 @@
           {
             "enNote": "A clock is not worn on your wrist; a watch is.",
             "ptNote": "Um clock não é usado no pulso; o relógio de pulso é watch."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "clock-digital.avif?v=1",
+            "alt": "A silver digital clock with buttons on top, showing 07:00."
+          },
+          {
+            "src": "clock-wall.avif?v=1",
+            "alt": "A round silver wall clock with black hands and hour marks."
           }
         ]
       },
@@ -7132,10 +7150,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a hard black substance dug from the ground and burned for heat or power",
         "ptDefinition": "carvão mineral",
-        "imgs": {
-          "src": "coal.avif?v=1",
-          "alt": "A rough, dark gray lump of coal with angular broken faces."
-        },
         "examples": [
           {
             "enExample": "The old factory burned coal for many years.",
@@ -7149,7 +7163,11 @@
         "seeAlso": [
           "mining",
           "energy"
-        ]
+        ],
+        "imgs": {
+          "src": "coal.avif?v=1",
+          "alt": "A rough, dark gray lump of coal with angular broken faces."
+        }
       },
       {
         "word": "coast",
@@ -11085,7 +11103,11 @@
         "seeAlso": [
           "vegetable",
           "soup"
-        ]
+        ],
+        "imgs": {
+          "src": "carrot.avif?v=1",
+          "alt": "A single orange carrot with a green leafy top and a long tapered tip."
+        }
       },
       {
         "word": "carry on",
@@ -12437,10 +12459,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a food made from milk",
         "ptDefinition": "queijo",
-        "imgs": {
-          "src": "cheese.avif?v=1",
-          "alt": "A pale yellow wedge of cheese with round holes and a rough rind."
-        },
         "examples": [
           {
             "enExample": "I’d like a sandwich with cheese.",
@@ -12460,7 +12478,11 @@
             "enNote": "“Cheese” is uncountable: say “some cheese”, not “a cheese” (except kinds).",
             "ptNote": "“Cheese” é incontável: diga “some cheese”, não “a cheese” (exceto tipos)."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "cheese.avif?v=1",
+          "alt": "A pale yellow wedge of cheese with round holes and a rough rind."
+        }
       },
       {
         "word": "chemical",
@@ -12695,10 +12717,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small piece of potato fried until crisp; a tiny piece or flake of something; a microchip; a token used in games such as poker",
         "ptDefinition": "batata frita de pacote; lasca ou pedacinho pequeno de algo; chip de computador; ficha usada em jogos como o pôquer",
-        "imgs": {
-          "src": "chip.avif?v=1",
-          "alt": "A four-panel illustration of chipped objects labelled ceramic, glass, tooth and wood: a blue-and-white bowl, a green glass bowl, a cracked tooth and split wood."
-        },
         "examples": [
           {
             "enExample": "We shared a bag of chips.",
@@ -12736,7 +12754,11 @@
             "enNote": "American “chips” are British “crisps”; American “fries” are British “chips”.",
             "ptNote": "“Chips” no inglês americano são “crisps” no britânico; “fries” no americano são “chips” no britânico."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "chip.avif?v=1",
+          "alt": "A four-panel illustration of chipped objects labelled ceramic, glass, tooth and wood: a blue-and-white bowl, a green glass bowl, a cracked tooth and split wood."
+        }
       },
       {
         "word": "chip",
@@ -12778,10 +12800,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet brown food made from cocoa",
         "ptDefinition": "chocolate",
-        "imgs": {
-          "src": "chocolate.avif?v=1",
-          "alt": "A brown chocolate bar divided into a grid of raised squares."
-        },
         "examples": [
           {
             "enExample": "She gave me a box of chocolate.",
@@ -12802,7 +12820,11 @@
             "enNote": "“Chocolate” is uncountable: say “some chocolate”.",
             "ptNote": "“Chocolate” é incontável: diga “some chocolate”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "chocolate.avif?v=1",
+          "alt": "A brown chocolate bar divided into a grid of raised squares."
+        }
       },
       {
         "word": "choice",
@@ -12884,7 +12906,11 @@
             "enNote": "The past form is “chopped”, with a double p.",
             "ptNote": "O passado é “chopped”, com p duplo."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "chop.avif?v=1",
+          "alt": "A knife chopping an onion, green pepper, and tomatoes on a wooden cutting board."
+        }
       },
       {
         "word": "chop down",
@@ -17179,7 +17205,11 @@
             "ptExample": "Ele bebeu a água de coco na praia."
           }
         ],
-        "phonetics": "/ˈkoʊkənʌt/"
+        "phonetics": "/ˈkoʊkənʌt/",
+        "imgs": {
+          "src": "coconut.avif?v=1",
+          "alt": "A whole brown coconut beside a cracked half showing white flesh."
+        }
       },
       {
         "word": "coffee maker",
@@ -17192,7 +17222,11 @@
             "ptExample": "A cafeteira liga às seis todas as manhãs."
           }
         ],
-        "synonyms": ["coffee machine"]
+        "synonyms": ["coffee machine"],
+        "imgs": {
+          "src": "coffee-maker.avif?v=1",
+          "alt": "A black and silver drip coffee maker with a glass carafe half full of coffee."
+        }
       },
       {
         "word": "collarbone",
@@ -17670,16 +17704,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very small piece of bread, cake or biscuit; a small amount of something; the soft inner part of bread, as opposed to the crust",
         "ptDefinition": "migalha; pedaço muito pequeno de pão, bolo ou biscoito; também, uma pequena quantidade de algo; miolo, a parte macia interna do pão em oposição à casca",
-        "imgs": [
-          {
-            "src": "crumb-bread.avif?v=1",
-            "alt": "A close-up illustration of the soft, porous interior (crumb) of bread with a few tiny crumbs scattered around it."
-          },
-          {
-            "src": "crumbs.avif?v=1",
-            "alt": "Four labelled panels showing crumbs of bread, biscuits, potato chips and a cookie."
-          }
-        ],
         "examples": [
           {
             "enExample": "She brushed the crumbs off the table.",
@@ -17716,6 +17740,16 @@
             "enNote": "The plural crumbs usually means the small pieces left on the plate after eating, while breadcrumbs are the dried crumbs used to coat food before frying. In baking, the crumb is the soft inside of bread, contrasted with the crust.",
             "ptNote": "O plural crumbs costuma indicar os pedacinhos que sobram no prato depois da refeição, enquanto breadcrumbs são as migalhas secas usadas para empanar alimentos antes de fritar. Na panificação, o crumb é o miolo macio do pão, em oposição à casca."
           }
+        ],
+        "imgs": [
+          {
+            "src": "crumb-bread.avif?v=1",
+            "alt": "A close-up illustration of the soft, porous interior (crumb) of bread with a few tiny crumbs scattered around it."
+          },
+          {
+            "src": "crumbs.avif?v=1",
+            "alt": "Four labelled panels showing crumbs of bread, biscuits, potato chips and a cookie."
+          }
         ]
       },
       {
@@ -17750,10 +17784,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a solid shape with six equal square faces; a small block of something in this shape, such as sugar or ice",
         "ptDefinition": "cubo; pequeno bloco com essa forma, como um cubo de açúcar ou de gelo",
-        "imgs": {
-          "src": "cube-sugar.avif?v=1",
-          "alt": "A single white sugar cube on a plain, off-white background."
-        },
         "examples": [
           {
             "enExample": "She dropped a sugar cube into her coffee.",
@@ -17780,7 +17810,11 @@
             "enNote": "In geometry, a cube is a three-dimensional shape with six equal square faces; in the kitchen, the word usually means a small block of sugar, ice or food.",
             "ptNote": "Na geometria, um cubo é uma forma tridimensional com seis faces quadradas iguais; na cozinha, a palavra costuma significar um pequeno bloco de açúcar, gelo ou alimento."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "cube-sugar.avif?v=1",
+          "alt": "A single white sugar cube on a plain, off-white background."
+        }
       },
       {
         "word": "cube",
@@ -17814,10 +17848,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a lump of earth or clay, especially a hard or compact one",
         "ptDefinition": "um torrão de terra ou barro, especialmente duro ou compacto",
-        "imgs": {
-          "src": "clod-earth.avif?v=1",
-          "alt": "A large lump of brown earth with grass growing on top and small roots around it."
-        },
         "examples": [
           {
             "enExample": "The farmer broke up every clod of earth before planting.",
@@ -17835,7 +17865,11 @@
             "enNote": "“Clod” can also insultingly mean a stupid or clumsy person, but that use is old-fashioned.",
             "ptNote": "“Clod” também pode significar de forma insultuosa uma pessoa estúpida ou desastrada, mas esse uso é antiquado."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "clod-earth.avif?v=1",
+          "alt": "A large lump of brown earth with grass growing on top and small roots around it."
+        }
       },
       {
         "word": "clay",
@@ -17843,10 +17877,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a heavy, sticky earth that becomes hard when it is baked or dried, used for making pots and bricks",
         "ptDefinition": "argila; barro",
-        "imgs": {
-          "src": "clay.avif?v=1",
-          "alt": "A soft gray-beige lump of clay with rounded hollows pressed into it."
-        },
         "examples": [
           {
             "enExample": "The children made a small bowl out of clay.",
@@ -17864,7 +17894,11 @@
             "enNote": "“Clay” is usually uncountable: say “some clay”, not “a clay”.",
             "ptNote": "“Clay” normalmente é incontável: diga “some clay”, não “a clay”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "clay.avif?v=1",
+          "alt": "A soft gray-beige lump of clay with rounded hollows pressed into it."
+        }
       },
       {
         "word": "colander",
@@ -17872,10 +17906,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a bowl with many small holes in it and handles, used for draining water off food such as pasta or vegetables",
         "ptDefinition": "escorredor; coador de macarrão",
-        "imgs": {
-          "src": "colander.avif?v=1",
-          "alt": "A silver metal colander with small holes, two handles, and a round base."
-        },
         "examples": [
           {
             "enExample": "Drain the pasta in a colander.",
@@ -17893,7 +17923,11 @@
             "enNote": "A colander has larger holes than a sieve and is usually used in the kitchen.",
             "ptNote": "Um colander tem furos maiores que uma peneira e costuma ser usado na cozinha."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "colander.avif?v=1",
+          "alt": "A silver metal colander with small holes, two handles, and a round base."
+        }
       },
       {
         "word": "cool as a cucumber",
@@ -17967,10 +18001,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a flat tool with a row of teeth used for arranging and untangling hair",
         "ptDefinition": "pente",
-        "imgs": {
-          "src": "comb.avif?v=1",
-          "alt": "A silver metal comb with two rows of fine teeth."
-        },
         "examples": [
           {
             "enExample": "She ran a comb through her wet hair.",
@@ -17981,7 +18011,11 @@
             "ptExample": "Eu guardo um pente pequeno na bolsa."
           }
         ],
-        "seeAlso": ["hair", "brush"]
+        "seeAlso": ["hair", "brush"],
+        "imgs": {
+          "src": "comb.avif?v=1",
+          "alt": "A silver metal comb with two rows of fine teeth."
+        }
       },
       {
         "word": "capsule",
@@ -18122,6 +18156,365 @@
         ],
         "synonyms": ["embarrassment", "awkwardness"],
         "seeAlso": ["cringe", "awkward", "embarrassment"]
+      },
+      {
+        "word": "can opener",
+        "phonetics": "/ˈkæn ˌoʊ.pən.ɚ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a kitchen tool used for cutting open metal cans",
+        "ptDefinition": "abridor de latas",
+        "examples": [
+          {
+            "enExample": "I need a can opener to open this tin of soup.",
+            "ptExample": "Preciso de um abridor de latas para abrir esta lata de sopa."
+          },
+          {
+            "enExample": "The can opener is in the top drawer.",
+            "ptExample": "O abridor de latas está na gaveta de cima."
+          }
+        ],
+        "synonyms": ["tin opener"],
+        "seeAlso": ["can", "open", "tin", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “tin opener”.",
+            "ptNote": "No inglês britânico, costuma-se dizer “tin opener”."
+          }
+        ],
+        "imgs": {
+          "src": "can-opener.avif?v=1",
+          "alt": "A silver manual can opener with two black handles and a cutting wheel."
+        }
+      },
+      {
+        "word": "cookie sheet",
+        "phonetics": "/ˈkʊk.i ˌʃiːt/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a flat metal tray with low sides, used for baking cookies and other food in the oven",
+        "ptDefinition": "assadeira; tabuleiro de forno",
+        "examples": [
+          {
+            "enExample": "Line the cookie sheet with baking paper before you add the dough.",
+            "ptExample": "Forre a assadeira com papel manteiga antes de colocar a massa."
+          },
+          {
+            "enExample": "Bake the cookies on a cookie sheet for ten minutes.",
+            "ptExample": "Asse os biscoitos em uma assadeira por dez minutos."
+          }
+        ],
+        "synonyms": ["baking sheet", "baking tray"],
+        "seeAlso": ["cookie", "bake", "oven", "tray"],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “baking tray”.",
+            "ptNote": "No inglês britânico, costuma-se dizer “baking tray”."
+          }
+        ],
+        "imgs": {
+          "src": "cookie-sheet.avif?v=1",
+          "alt": "A dark gray rectangular metal cookie sheet with a raised rim and two small handles."
+        }
+      },
+      {
+        "word": "corkscrew",
+        "phonetics": "/ˈkɔːrk.skruː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tool with a pointed spiral used for pulling corks out of bottles",
+        "ptDefinition": "saca-rolhas",
+        "examples": [
+          {
+            "enExample": "Use a corkscrew to open the bottle of wine.",
+            "ptExample": "Use um saca-rolhas para abrir a garrafa de vinho."
+          },
+          {
+            "enExample": "He couldn’t find the corkscrew in the kitchen drawer.",
+            "ptExample": "Ele não conseguiu encontrar o saca-rolhas na gaveta da cozinha."
+          }
+        ],
+        "synonyms": ["bottle opener"],
+        "seeAlso": ["cork", "bottle", "wine", "kitchen"],
+        "notes": [
+          {
+            "enNote": "A corkscrew is used for bottles closed with a cork; a bottle opener is for crown caps.",
+            "ptNote": "O corkscrew é usado em garrafas fechadas com rolha; o bottle opener é para tampas metálicas."
+          }
+        ],
+        "imgs": {
+          "src": "corkscrew.avif?v=1",
+          "alt": "A silver winged corkscrew with a spiral screw, a T-shaped handle, and two dark levers."
+        }
+      },
+      {
+        "word": "cutting board",
+        "phonetics": "/ˈkʌt.ɪŋ ˌbɔːrd/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a flat wooden or plastic board used for cutting food",
+        "ptDefinition": "tábua de corte",
+        "examples": [
+          {
+            "enExample": "Chop the onions on a cutting board.",
+            "ptExample": "Pique as cebolas em uma tábua de corte."
+          },
+          {
+            "enExample": "Wash the cutting board after you cut raw chicken.",
+            "ptExample": "Lave a tábua de corte depois de cortar frango cru."
+          }
+        ],
+        "synonyms": ["chopping board"],
+        "seeAlso": ["cut", "knife", "kitchen", "board"],
+        "notes": [
+          {
+            "enNote": "In British English people usually say “chopping board”.",
+            "ptNote": "No inglês britânico, costuma-se dizer “chopping board”."
+          }
+        ],
+        "imgs": {
+          "src": "cutting-board.avif?v=1",
+          "alt": "A rectangular wooden cutting board with a recessed groove around the edge and a handle on one side."
+        }
+      },
+      {
+        "word": "cantaloupe",
+        "phonetics": "/ˈkæn.tə.luːp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round melon with netted beige skin and sweet orange flesh",
+        "ptDefinition": "melão-cantalupo; cantaloupe",
+        "examples": [
+          {
+            "enExample": "Cut the cantaloupe into small pieces for the fruit salad.",
+            "ptExample": "Corte o melão-cantalupo em pedacinhos para a salada de frutas."
+          },
+          {
+            "enExample": "A ripe cantaloupe smells sweet.",
+            "ptExample": "Um melão-cantalupo maduro tem cheiro adocicado."
+          }
+        ],
+        "synonyms": ["rockmelon"],
+        "seeAlso": ["honeydew melon", "watermelon", "melon", "fruit"],
+        "notes": [
+          {
+            "enNote": "In Australian English this melon is usually called a “rockmelon”.",
+            "ptNote": "No inglês australiano, esse melão costuma ser chamado de “rockmelon”."
+          }
+        ],
+        "imgs": {
+          "src": "cantaloupe.avif?v=1",
+          "alt": "A whole cantaloupe with netted beige skin beside a slice of orange flesh."
+        }
+      },
+      {
+        "word": "cherry",
+        "phonetics": "/ˈtʃer.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round red fruit with a hard pit and a long stem",
+        "ptDefinition": "cereja",
+        "examples": [
+          {
+            "enExample": "She put a cherry on top of the cake.",
+            "ptExample": "Ela colocou uma cereja em cima do bolo."
+          },
+          {
+            "enExample": "Cherries are in season in summer.",
+            "ptExample": "As cerejas estão na estação no verão."
+          }
+        ],
+        "seeAlso": ["berry", "plum", "fruit", "pit"],
+        "notes": [
+          {
+            "enNote": "Sweet cherries are usually eaten fresh, while sour cherries are often used in pies and jams.",
+            "ptNote": "As cerejas doces costumam ser consumidas frescas, enquanto as cerejas ácidas são muito usadas em tortas e geleias."
+          }
+        ],
+        "imgs": {
+          "src": "cherry.avif?v=1",
+          "alt": "Two red cherries joined by long green stems."
+        }
+      },
+      {
+        "word": "clementine",
+        "phonetics": "/ˈklem.ən.tiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small orange citrus fruit with thin skin that is easy to peel and sweet flesh",
+        "ptDefinition": "tangerina; clementina",
+        "examples": [
+          {
+            "enExample": "She peeled a clementine for her son.",
+            "ptExample": "Ela descascou uma tangerina para o filho."
+          },
+          {
+            "enExample": "Clementines are easy to carry in a lunch box.",
+            "ptExample": "Tangerinas são fáceis de levar na lancheira."
+          }
+        ],
+        "synonyms": ["mandarin", "tangerine"],
+        "seeAlso": ["orange", "lemon", "lime", "citrus"],
+        "notes": [
+          {
+            "enNote": "Clementines are a type of mandarin and are usually seedless and easy to peel.",
+            "ptNote": "As clementinas são um tipo de tangerina e costumam não ter sementes e ser fáceis de descascar."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "clementine.avif?v=1",
+            "alt": "A single round orange clementine with a small green stem mark."
+          },
+          {
+            "src": "clementine-tangerine-pokan.avif?v=1",
+            "alt": "A labeled comparison of a small clementine, a common tangerine, and a large ponkan."
+          }
+        ]
+      },
+      {
+        "word": "cranberry",
+        "phonetics": "/ˈkræn.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small, round, sour red berry often used in sauces and drinks",
+        "ptDefinition": "cranberry; oxicoco",
+        "examples": [
+          {
+            "enExample": "Cranberry sauce is traditional with turkey.",
+            "ptExample": "O molho de cranberry é tradicional com peru."
+          },
+          {
+            "enExample": "She drank a glass of cranberry juice.",
+            "ptExample": "Ela bebeu um copo de suco de cranberry."
+          }
+        ],
+        "seeAlso": ["blueberry", "raspberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "In Portuguese, the word “cranberry” is often used for both the fruit and the juice.",
+            "ptNote": "Em português, costuma-se usar a palavra “cranberry” para a fruta e para o suco."
+          }
+        ],
+        "imgs": {
+          "src": "cranberry.avif?v=1",
+          "alt": "A small cluster of red cranberries on a leafy branch."
+        }
+      },
+      {
+        "word": "cabbage",
+        "phonetics": "/ˈkæb.ɪdʒ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large round vegetable with thick pale green or white leaves packed tightly together",
+        "ptDefinition": "repolho",
+        "examples": [
+          {
+            "enExample": "Shred the cabbage finely for the salad.",
+            "ptExample": "Pique o repolho bem fino para a salada."
+          },
+          {
+            "enExample": "She cooked the cabbage with garlic and olive oil.",
+            "ptExample": "Ela cozinhou o repolho com alho e azeite."
+          }
+        ],
+        "seeAlso": ["lettuce", "broccoli", "cauliflower", "Brussels sprout"],
+        "imgs": {
+          "src": "cabbage.avif?v=1",
+          "alt": "A round head of pale green cabbage with tightly packed leaves."
+        }
+      },
+      {
+        "word": "cauliflower",
+        "phonetics": "/ˈkɑː.lə.flaʊ.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large white vegetable with a round head of tightly packed flower clusters and green leaves around it",
+        "ptDefinition": "couve-flor",
+        "examples": [
+          {
+            "enExample": "Cut the cauliflower into small florets before steaming.",
+            "ptExample": "Separe a couve-flor em pequenos buquês antes de cozinhar no vapor."
+          },
+          {
+            "enExample": "We made a creamy cauliflower soup.",
+            "ptExample": "Fizemos uma sopa cremosa de couve-flor."
+          }
+        ],
+        "seeAlso": ["broccoli", "cabbage", "Brussels sprout"],
+        "imgs": {
+          "src": "cauliflower.avif?v=1",
+          "alt": "A head of white cauliflower surrounded by pale green leaves."
+        }
+      },
+      {
+        "word": "celery",
+        "phonetics": "/ˈsel.ɚ.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long pale green vegetable with a bunch of crisp stalks and leaves at the top, often eaten raw or in soups",
+        "ptDefinition": "aipo; salsão",
+        "examples": [
+          {
+            "enExample": "Chop two sticks of celery and add them to the soup.",
+            "ptExample": "Pique dois talos de salsão e acrescente à sopa."
+          },
+          {
+            "enExample": "She spread cream cheese on a piece of celery.",
+            "ptExample": "Ela passou cream cheese em um pedaço de salsão."
+          }
+        ],
+        "seeAlso": ["leek", "onion", "carrot"],
+        "notes": [
+          {
+            "enNote": "In Brazil it is commonly called “salsão”; in Portugal, “aipo”.",
+            "ptNote": "No Brasil, costuma-se dizer “salsão”; em Portugal, “aipo”."
+          }
+        ],
+        "imgs": {
+          "src": "celery.avif?v=1",
+          "alt": "A bunch of pale green celery stalks with leafy tops."
+        }
+      },
+      {
+        "word": "corn",
+        "phonetics": "/kɔːrn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall plant with large yellow seeds that grow together on a cob, eaten as a vegetable or used to make flour",
+        "ptDefinition": "milho",
+        "examples": [
+          {
+            "enExample": "Boil the corn on the cob for ten minutes.",
+            "ptExample": "Cozinhe a espiga de milho por dez minutos."
+          },
+          {
+            "enExample": "She added sweet corn to the salad.",
+            "ptExample": "Ela acrescentou milho verde à salada."
+          }
+        ],
+        "synonyms": ["maize", "sweet corn"],
+        "seeAlso": ["cob", "popcorn", "cornstarch"],
+        "notes": [
+          {
+            "enNote": "In American English the plant and food are usually called “corn”; in British English the plant is also called “maize”.",
+            "ptNote": "No inglês americano, a planta e o alimento costumam ser chamados de “corn”; no inglês britânico, a planta também é chamada de “maize”."
+          }
+        ],
+        "imgs": {
+          "src": "corn.avif?v=1",
+          "alt": "A yellow ear of corn partly wrapped in green husks."
+        }
+      },
+      {
+        "word": "cucumber",
+        "phonetics": "/ˈkjuː.kʌm.bɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long green vegetable with dark green skin and cool watery flesh, often eaten raw in salads",
+        "ptDefinition": "pepino",
+        "examples": [
+          {
+            "enExample": "Slice the cucumber thinly and add it to the salad.",
+            "ptExample": "Corte o pepino em fatias finas e acrescente à salada."
+          },
+          {
+            "enExample": "The cucumber is cool and crunchy.",
+            "ptExample": "O pepino é fresco e crocante."
+          }
+        ],
+        "seeAlso": ["zucchini", "pickle", "gherkin"],
+        "imgs": {
+          "src": "cucumber.avif?v=1",
+          "alt": "A long dark green cucumber with a slightly bumpy skin."
+        }
       }
     ]
   },

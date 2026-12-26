@@ -6701,6 +6701,35 @@
         ],
         "synonyms": ["ear pain", "otalgia"],
         "seeAlso": ["ache", "infection", "fever"]
+      },
+      {
+        "word": "eggplant",
+        "phonetics": "/ˈeɡ.plænt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long purple vegetable with smooth glossy skin and soft pale flesh, usually cooked",
+        "ptDefinition": "berinjela",
+        "examples": [
+          {
+            "enExample": "Slice the eggplant and grill it with olive oil.",
+            "ptExample": "Corte a berinjela em fatias e grelhe com azeite."
+          },
+          {
+            "enExample": "She made an eggplant pasta sauce.",
+            "ptExample": "Ela fez um molho de massa com berinjela."
+          }
+        ],
+        "synonyms": ["aubergine"],
+        "seeAlso": ["zucchini", "green pepper", "tomato"],
+        "notes": [
+          {
+            "enNote": "In British English it is usually called “aubergine”.",
+            "ptNote": "No inglês britânico, costuma-se chamar de “aubergine”."
+          }
+        ],
+        "imgs": {
+          "src": "eggplant.avif?v=1",
+          "alt": "A glossy purple eggplant with a green cap and stem."
+        }
       }
     ]
   },

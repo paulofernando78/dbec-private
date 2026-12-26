@@ -8193,7 +8193,11 @@
           }
         ],
         "synonyms": ["dunk", "lower"],
-        "seeAlso": ["sauce"]
+        "seeAlso": ["sauce"],
+        "imgs": {
+          "src": "dip.avif?v=1",
+          "alt": "A hand dipping a tortilla chip into a bowl of green guacamole."
+        }
       },
       {
         "word": "diplomat",
@@ -9004,6 +9008,35 @@
       {
         "word": "drain",
         "phonetics": "/dreɪn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pipe or opening that carries dirty water away from a sink or street",
+        "ptDefinition": "ralo; escoadouro",
+        "examples": [
+          {
+            "enExample": "The drain in the sink is blocked with food.",
+            "ptExample": "O ralo da pia está entupido com comida."
+          },
+          {
+            "enExample": "Clean the drain after washing the dishes.",
+            "ptExample": "Limpe o ralo depois de lavar a louça."
+          }
+        ],
+        "synonyms": ["waste pipe", "outlet", "drainpipe"],
+        "seeAlso": ["sink", "pipe", "water", "plumbing"],
+        "notes": [
+          {
+            "enNote": "As a verb, “drain” means to make liquid flow away; that sense has its own entry.",
+            "ptNote": "Como verbo, “drain” significa escoar ou drenar; esse sentido tem uma entrada própria."
+          }
+        ],
+        "imgs": {
+          "src": "drain.avif?v=1",
+          "alt": "A round stainless steel sink drain with a slotted strainer and a small central stopper."
+        }
+      },
+      {
+        "word": "drain",
+        "phonetics": "/dreɪn/",
         "partOfSpeech": "verb",
         "enDefinition": "to make liquid flow away, or to use up energy or money",
         "ptDefinition": "drenar; escoar; consumir",
@@ -9019,7 +9052,11 @@
         ],
         "synonyms": ["empty", "use up"],
         "antonyms": ["fill"],
-        "seeAlso": ["pipe"]
+        "seeAlso": ["pipe"],
+        "imgs": {
+          "src": "drain-2.avif?v=1",
+          "alt": "Hands pouring cooked pasta from a pot into a colander to drain the water."
+        }
       },
       {
         "word": "drift",
@@ -9252,7 +9289,11 @@
           }
         ],
         "phonetics": "/ˈdɪʃwɑʃər/",
-        "synonyms": ["dishwashing machine"]
+        "synonyms": ["dishwashing machine"],
+        "imgs": {
+          "src": "dishwasher.avif?v=1",
+          "alt": "A stainless steel dishwasher with a black control panel and a long horizontal handle."
+        }
       },
       {
         "word": "diving",
@@ -9490,10 +9531,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, soft, shapeless amount of something, especially food such as cream, sauce, or butter",
         "ptDefinition": "uma pequena porção irregular e macia de algo, especialmente comida como creme, molho ou manteiga",
-        "imgs": {
-          "src": "dollop.avif?v=1",
-          "alt": "Four spoons holding a dollop each of jam, cream, butter, and ice cream."
-        },
         "examples": [
           {
             "enExample": "She added a dollop of jam to her toast.",
@@ -9511,7 +9548,11 @@
             "enNote": "Dollop is informal and usually describes soft food served with a spoon, like cream, yogurt, or sauce.",
             "ptNote": "Dollop é informal e normalmente descreve comida macia servida com colher, como creme, iogurte ou molho."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "dollop.avif?v=1",
+          "alt": "Four spoons holding a dollop each of jam, cream, butter, and ice cream."
+        }
       },
       {
         "word": "dollop",
@@ -9538,10 +9579,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick, soft mixture of flour and water used to make bread, cakes, or pastry",
         "ptDefinition": "massa (de pão, bolo, etc.)",
-        "imgs": {
-          "src": "dough.avif?v=1",
-          "alt": "A soft, pale mound of bread dough with folds and a dusting of flour."
-        },
         "examples": [
           {
             "enExample": "She kneaded the dough until it was smooth.",
@@ -9559,7 +9596,11 @@
             "enNote": "“Dough” is uncountable: say “some dough”, not “a dough”. In informal English, dough also means money.",
             "ptNote": "“Dough” é incontável: diga “some dough”, não “a dough”. No inglês informal, dough também significa dinheiro."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "dough.avif?v=1",
+          "alt": "A soft, pale mound of bread dough with folds and a dusting of flour."
+        }
       },
       {
         "word": "dash",
@@ -9567,10 +9608,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small amount of something added quickly, especially a liquid; a short, quick run; the punctuation mark (—) used to separate parts of a sentence",
         "ptDefinition": "pitada; um pouco de algo adicionado rapidamente, especialmente líquido; corrida rápida; travessão (—) usado para separar partes de uma frase",
-        "imgs": {
-          "src": "dash-sauce.avif?v=1",
-          "alt": "A bottle pouring a quick dash of dark sauce into a frying pan."
-        },
         "examples": [
           {
             "enExample": "Add a dash of soy sauce to the vegetables.",
@@ -9596,7 +9633,11 @@
             "enNote": "A dash (—) is longer than a hyphen (-).",
             "ptNote": "Um travessão (—) é mais longo que um hífen (-)."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "dash-sauce.avif?v=1",
+          "alt": "A bottle pouring a quick dash of dark sauce into a frying pan."
+        }
       },
       {
         "word": "drop",
@@ -9604,10 +9645,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small round amount of liquid",
         "ptDefinition": "gota; pequena quantidade redonda de líquido",
-        "imgs": {
-          "src": "drop-sauce.avif?v=1",
-          "alt": "A bottle pouring dark sauce, with a single drop falling toward a small pool below."
-        },
         "examples": [
           {
             "enExample": "A drop of rain landed on the window.",
@@ -9625,7 +9662,11 @@
             "enNote": "Drop is also a verb meaning to let something fall.",
             "ptNote": "Drop também é um verbo que significa deixar algo cair."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "drop-sauce.avif?v=1",
+          "alt": "A bottle pouring dark sauce, with a single drop falling toward a small pool below."
+        }
       },
       {
         "word": "dash",
@@ -9741,6 +9782,353 @@
         ],
         "synonyms": ["light-headedness", "vertigo"],
         "seeAlso": ["faint", "nausea", "symptom"]
+      },
+      {
+        "word": "detergent",
+        "phonetics": "/dɪˈtɜːr.dʒənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a liquid or powder used for washing dishes, clothes, or surfaces",
+        "ptDefinition": "detergente; sabão líquido",
+        "examples": [
+          {
+            "enExample": "Add a little detergent to the hot water.",
+            "ptExample": "Adicione um pouco de detergente à água quente."
+          },
+          {
+            "enExample": "This detergent is gentle on your hands.",
+            "ptExample": "Este detergente é suave nas mãos."
+          }
+        ],
+        "synonyms": ["dish soap", "washing-up liquid", "cleaning liquid"],
+        "seeAlso": ["soap", "dishcloth", "sponge", "wash"],
+        "notes": [
+          {
+            "enNote": "“Detergent” is the general word for cleaning products; for dishes, American English says “dish soap” and British English says “washing-up liquid”.",
+            "ptNote": "“Detergent” é a palavra geral para produtos de limpeza; para louças, o inglês americano diz “dish soap” e o britânico diz “washing-up liquid”."
+          }
+        ],
+        "imgs": {
+          "src": "detergent.avif?v=1",
+          "alt": "A clear bottle of yellow-green lemon dish detergent with a beige cap and a lemon label."
+        }
+      },
+      {
+        "word": "dishcloth",
+        "phonetics": "/ˈdɪʃ.klɑːθ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small cloth used for washing or drying dishes",
+        "ptDefinition": "pano de prato; pano para lavar louça",
+        "examples": [
+          {
+            "enExample": "Wipe the table with a damp dishcloth.",
+            "ptExample": "Limpe a mesa com um pano de prato úmido."
+          },
+          {
+            "enExample": "She hung the dishcloth on the hook by the sink.",
+            "ptExample": "Ela pendurou o pano de prato no gancho ao lado da pia."
+          }
+        ],
+        "synonyms": ["dish towel", "tea towel", "cleaning cloth"],
+        "seeAlso": ["dish", "cloth", "towel", "sink"],
+        "notes": [
+          {
+            "enNote": "In British English people often say “tea towel”; in American English “dish towel” is common.",
+            "ptNote": "No inglês britânico, costuma-se dizer “tea towel”; no inglês americano, “dish towel” é comum."
+          }
+        ],
+        "imgs": {
+          "src": "dishcloth.avif?v=1",
+          "alt": "A cream-colored dishcloth with gray stripes, hanging from a small wooden hook."
+        }
+      },
+      {
+        "word": "drainer",
+        "phonetics": "/ˈdreɪ.nɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rack used for holding wet dishes so that the water runs off them",
+        "ptDefinition": "escorredor de louças; escorredor de pratos",
+        "examples": [
+          {
+            "enExample": "Put the clean plates in the drainer to dry.",
+            "ptExample": "Coloque os pratos limpos no escorredor para secar."
+          },
+          {
+            "enExample": "The drainer is full of wet cups.",
+            "ptExample": "O escorredor está cheio de xícaras molhadas."
+          }
+        ],
+        "synonyms": ["dish rack", "drying rack"],
+        "seeAlso": ["drain", "sink", "dish", "kitchen"],
+        "notes": [
+          {
+            "enNote": "In American English people usually say “dish rack”.",
+            "ptNote": "No inglês americano, costuma-se dizer “dish rack”."
+          }
+        ],
+        "imgs": {
+          "src": "drainer.avif?v=1",
+          "alt": "A silver wire dish drainer with a beige plastic tray and a small cutlery holder."
+        }
+      },
+      {
+        "word": "delicata squash",
+        "phonetics": "/ˌdel.ɪˈkɑː.t̬ə ˈskwɑːʃ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a long yellow squash with green stripes and pale sweet flesh, eaten roasted",
+        "ptDefinition": "abóbora-delicata; abóbora doce de casca comestível",
+        "examples": [
+          {
+            "enExample": "Cut the delicata squash in half and remove the seeds.",
+            "ptExample": "Corte a abóbora-delicata ao meio e retire as sementes."
+          },
+          {
+            "enExample": "Roast the delicata squash until the skin is tender.",
+            "ptExample": "Asse a abóbora-delicata até a casca ficar macia."
+          }
+        ],
+        "synonyms": ["delicata", "sweet potato squash"],
+        "seeAlso": ["butternut squash", "pumpkin", "zucchini"],
+        "notes": [
+          {
+            "enNote": "The thin skin of delicata squash is edible.",
+            "ptNote": "A casca fina da abóbora-delicata é comestível."
+          }
+        ],
+        "imgs": {
+          "src": "delicata-squash.avif?v=1",
+          "alt": "A long yellow delicata squash with green stripes and a short stem."
+        }
+      },
+      {
+        "word": "dice",
+        "phonetics": "/daɪs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to cut food into small cubes of about the same size",
+        "ptDefinition": "cortar em cubos; picar em cubinhos",
+        "examples": [
+          {
+            "enExample": "Dice the onion and the carrots before you start cooking.",
+            "ptExample": "Corte a cebola e as cenouras em cubinhos antes de começar a cozinhar."
+          },
+          {
+            "enExample": "The recipe says to dice the tomatoes finely.",
+            "ptExample": "A receita pede para cortar os tomates bem miudinhos."
+          }
+        ],
+        "synonyms": ["cube", "chop"],
+        "seeAlso": ["chop", "slice", "mince", "cutting board"],
+        "notes": [
+          {
+            "enNote": "“Dice” means cutting into small cubes; “chop” is more general and the pieces do not need to be regular.",
+            "ptNote": "“Dice” significa cortar em cubos pequenos; “chop” é mais geral e os pedaços não precisam ser regulares."
+          }
+        ],
+        "imgs": {
+          "src": "dice.avif?v=1",
+          "alt": "Hands using a knife to dice a carrot, a red pepper, and an onion on a wooden cutting board."
+        }
+      },
+      {
+        "word": "drainpipe",
+        "phonetics": "/ˈdreɪn.paɪp/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pipe that carries rainwater away from the roof of a building",
+        "ptDefinition": "cano de chuva; tubo de drenagem",
+        "examples": [
+          {
+            "enExample": "Water flows down the drainpipe into the garden.",
+            "ptExample": "A água desce pelo cano de chuva até o jardim."
+          },
+          {
+            "enExample": "The drainpipe is blocked with leaves.",
+            "ptExample": "O cano de chuva está entupido com folhas."
+          }
+        ],
+        "synonyms": ["downspout", "downpipe"],
+        "seeAlso": ["roof", "pipe", "drain", "rain"],
+        "notes": [
+          {
+            "enNote": "In American English, a drainpipe on the outside of a house is usually called a “downspout”; in British English, “downpipe” is common.",
+            "ptNote": "No inglês americano, um cano de chuva na parte externa da casa costuma ser chamado de “downspout”; no inglês britânico, “downpipe” é comum."
+          }
+        ],
+        "imgs": {
+          "src": "drainpipe.avif?v=1",
+          "alt": "A dark metal drainpipe running down the outside wall of a house beside plants and stones."
+        }
+      },
+      {
+        "word": "driveway",
+        "phonetics": "/ˈdraɪv.weɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a private road or path that leads from a street to a house or garage",
+        "ptDefinition": "entrada para carros; caminho de acesso à garagem",
+        "examples": [
+          {
+            "enExample": "Please park in the driveway, not on the street.",
+            "ptExample": "Por favor, estacione na entrada para carros, não na rua."
+          },
+          {
+            "enExample": "The driveway is made of stone and curves up to the house.",
+            "ptExample": "A entrada para carros é feita de pedra e faz uma curva até a casa."
+          }
+        ],
+        "seeAlso": ["garage", "gate", "path", "road"],
+        "notes": [
+          {
+            "enNote": "A driveway is usually private and belongs to the house.",
+            "ptNote": "Uma driveway geralmente é privada e pertence à casa."
+          }
+        ],
+        "imgs": {
+          "src": "driveway.avif?v=1",
+          "alt": "A curved stone driveway leading to a modern house with a garage and landscaped garden."
+        }
+      },
+      {
+        "word": "do curls",
+        "phonetics": "/duː ˈkɝːlz/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to lift dumbbells or a bar by bending your elbows, as an exercise for your arms",
+        "ptDefinition": "fazer rosca; levantar halteres ou uma barra dobrando os cotovelos, como exercício para os braços",
+        "examples": [
+          {
+            "enExample": "He does curls with ten-kilo dumbbells after his warm-up.",
+            "ptExample": "Ele faz rosca com halteres de dez quilos depois do aquecimento."
+          },
+          {
+            "enExample": "She did curls at the gym this morning.",
+            "ptExample": "Ela fez rosca na academia esta manhã."
+          }
+        ],
+        "synonyms": ["do bicep curls", "do dumbbell curls"],
+        "seeAlso": ["dumbbell", "curl", "gym", "arm"],
+        "notes": [
+          {
+            "enNote": "The exercise is also called “bicep curls” or “dumbbell curls”.",
+            "ptNote": "O exercício também é chamado de “bicep curls” ou “dumbbell curls”."
+          }
+        ],
+        "imgs": {
+          "src": "do-curls.avif?v=1",
+          "alt": "A man standing with a dumbbell in each hand, curling one weight up toward his shoulder while the other arm hangs down."
+        }
+      },
+      {
+        "word": "do push-ups",
+        "phonetics": "/duː ˈpʊʃ.ʌps/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to lower your body toward the floor and push it back up with your arms while lying face down, as an exercise",
+        "ptDefinition": "fazer flexão de braço; abaixar o corpo em direção ao chão e empurrá-lo de volta para cima com os braços, deitado de bruços, como exercício",
+        "examples": [
+          {
+            "enExample": "I do push-ups every morning before breakfast.",
+            "ptExample": "Eu faço flexões de braço todas as manhãs antes do café."
+          },
+          {
+            "enExample": "The coach told us to do twenty push-ups.",
+            "ptExample": "O treinador mandou a gente fazer vinte flexões de braço."
+          }
+        ],
+        "synonyms": ["do press-ups"],
+        "seeAlso": ["exercise", "gym", "arm", "shoulder"],
+        "notes": [
+          {
+            "enNote": "One repetition is a push-up: “I did thirty push-ups.” In British English, people usually say “press-ups”.",
+            "ptNote": "Uma repetição é um push-up: “I did thirty push-ups.” No inglês britânico, costuma-se dizer “press-ups”."
+          }
+        ],
+        "imgs": {
+          "src": "do-push-ups.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts holding his body in a straight line with his hands on the floor during a push-up."
+        }
+      },
+      {
+        "word": "do shoulder raises",
+        "phonetics": "/duː ˈʃoʊl.dɚ ˌreɪ.zɪz/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to lift dumbbells out to the sides with straight arms until they are level with your shoulders, as an exercise for your shoulders",
+        "ptDefinition": "fazer elevação lateral; levantar halteres para os lados com os braços estendidos até a altura dos ombros, como exercício para os ombros",
+        "examples": [
+          {
+            "enExample": "She does shoulder raises with light dumbbells to strengthen her shoulders.",
+            "ptExample": "Ela faz elevação lateral com halteres leves para fortalecer os ombros."
+          },
+          {
+            "enExample": "Hold your arms straight when you do shoulder raises.",
+            "ptExample": "Mantenha os braços estendidos quando fizer elevação lateral."
+          }
+        ],
+        "synonyms": ["do lateral raises", "do side raises"],
+        "seeAlso": ["shoulder", "dumbbell", "gym", "arm"],
+        "notes": [
+          {
+            "enNote": "These are also called “lateral raises” or “side raises”.",
+            "ptNote": "Esse exercício também é chamado de “lateral raises” ou “side raises”."
+          }
+        ],
+        "imgs": {
+          "src": "do-shoulder-raises.avif?v=1",
+          "alt": "A man standing with a dumbbell in each hand, holding both arms straight out to the sides at shoulder height."
+        }
+      },
+      {
+        "word": "do triceps extensions",
+        "phonetics": "/duː ˈtraɪ.seps ɪkˌsten.ʃənz/",
+        "partOfSpeech": "verb phrase",
+        "enDefinition": "to hold a dumbbell above your head with both hands and bend your elbows to lower it behind your head, as an exercise for the back of your arms",
+        "ptDefinition": "fazer tríceps (extensão de tríceps); segurar um halter acima da cabeça com as duas mãos e dobrar os cotovelos para abaixá-lo atrás da cabeça, como exercício para a parte de trás dos braços",
+        "examples": [
+          {
+            "enExample": "He does triceps extensions with a ten-kilo dumbbell.",
+            "ptExample": "Ele faz tríceps com um halter de dez quilos."
+          },
+          {
+            "enExample": "Bend your elbows slowly when you do triceps extensions.",
+            "ptExample": "Dobre os cotovelos devagar quando fizer tríceps."
+          }
+        ],
+        "synonyms": ["do overhead triceps extensions", "do triceps"],
+        "seeAlso": ["dumbbell", "gym", "arm", "shoulder"],
+        "notes": [
+          {
+            "enNote": "In gyms, people often shorten the name to “triceps” or “tricep extensions”.",
+            "ptNote": "Na academia, as pessoas costumam encurtar o nome para “triceps” ou “tricep extensions”."
+          }
+        ],
+        "imgs": {
+          "src": "do-triceps-extensions.avif?v=1",
+          "alt": "A man holding a dumbbell with both hands behind his head and his elbows bent during an overhead triceps extension."
+        }
+      },
+      {
+        "word": "dumbbell",
+        "phonetics": "/ˈdʌm.bel/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short bar with a heavy weight at each end that you lift with one hand to exercise your muscles",
+        "ptDefinition": "haltere; barra curta com um peso em cada extremidade, levantada com uma mão para exercitar os músculos",
+        "examples": [
+          {
+            "enExample": "She picked up a dumbbell from the rack.",
+            "ptExample": "Ela pegou um halter do suporte."
+          },
+          {
+            "enExample": "The trainer showed him how to hold the dumbbell correctly.",
+            "ptExample": "O treinador mostrou a ele como segurar o halter corretamente."
+          }
+        ],
+        "synonyms": ["weight", "free weight"],
+        "seeAlso": ["gym", "exercise", "bench press", "weightlifting"],
+        "notes": [
+          {
+            "enNote": "The spelling is “dumbbell”, with two b’s: “dumb” + “bell”.",
+            "ptNote": "A grafia é “dumbbell”, com dois b: “dumb” + “bell”."
+          }
+        ],
+        "imgs": {
+          "src": "dumbbell.avif?v=1",
+          "alt": "A black hexagonal dumbbell with the number 10 marked on each end and a silver handle."
+        }
       }
     ]
   },

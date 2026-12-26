@@ -1817,16 +1817,16 @@
         "partOfSpeech": "noun phrase",
         "enDefinition": "A protective boundary that controls which substances can pass from the blood into the brain.",
         "ptDefinition": "Barreira hematoencefálica; limite protetor que controla a passagem de substâncias do sangue para o cérebro.",
-        "imgs": [
-          {
-            "src": "blood-brain-barrier.avif",
-            "alt": "A cross-section of the protective barrier between blood and brain tissue"
-          }
-        ],
         "examples": [
           {
             "enExample": "The drug cannot cross the blood-brain barrier easily.",
             "ptExample": "O medicamento não consegue atravessar a barreira hematoencefálica facilmente."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "blood-brain-barrier.avif",
+            "alt": "A cross-section of the protective barrier between blood and brain tissue"
           }
         ]
       },
@@ -2433,7 +2433,11 @@
           }
         ],
         "synonyms": ["cook", "roast"],
-        "seeAlso": ["oven", "baker", "bakery"]
+        "seeAlso": ["oven", "baker", "bakery"],
+        "imgs": {
+          "src": "bake.avif?v=1",
+          "alt": "A rectangular white baking dish filled with baked pasta topped with melted cheese and herbs."
+        }
       },
       {
         "word": "balance",
@@ -3706,10 +3710,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a paper showing how much you must pay for something; a banknote; a piece of paper money",
         "ptDefinition": "conta; fatura; papel com o valor a pagar; nota de dinheiro; cédula",
-        "imgs": {
-          "src": "bill.avif?v=1",
-          "alt": "A thick stack of dollar bills held together by a paper band."
-        },
         "examples": [
           {
             "enExample": "Could we have the bill, please?",
@@ -3731,7 +3731,11 @@
             "enNote": "“Bill” for paper money is common in American English; in British English people usually say “note” or “banknote”.",
             "ptNote": "“Bill” para papel-moeda é comum no inglês americano; no inglês britânico as pessoas costumam dizer “note” ou “banknote”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "bill.avif?v=1",
+          "alt": "A thick stack of dollar bills held together by a paper band."
+        }
       },
       {
         "word": "billion",
@@ -5495,7 +5499,11 @@
             "enNote": "The past “burned” is usual in American English. “Burnt” is more common in British English.",
             "ptNote": "O passado “burned” é o usual no inglês americano. “Burnt” é mais comum no inglês britânico."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "burn.avif?v=1",
+          "alt": "A slice of toast burned black in the middle with wisps of smoke rising."
+        }
       },
       {
         "word": "burn down",
@@ -5962,7 +5970,11 @@
             "ptExample": "Ele come uma banana no café da manhã todas as manhãs."
           }
         ],
-        "seeAlso": ["fruit"]
+        "seeAlso": ["fruit"],
+        "imgs": {
+          "src": "banana.avif?v=1",
+          "alt": "A single ripe yellow banana with a curved shape and a brown tip."
+        }
       },
       {
         "word": "banner",
@@ -6059,7 +6071,11 @@
           }
         ],
         "synonyms": ["cellar", "lower floor"],
-        "antonyms": ["attic"]
+        "antonyms": ["attic"],
+        "imgs": {
+          "src": "basement.avif?v=1",
+          "alt": "A spacious unfinished basement with concrete walls, wooden stairs, shelves, a workbench, and storage boxes."
+        }
       },
       {
         "word": "basket",
@@ -6470,17 +6486,17 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick cover made of wool or cotton that keeps you warm",
         "ptDefinition": "cobertor; manta",
-        "imgs": {
-          "src": "blanket.avif?v=1",
-          "alt": "A neatly folded thick cream-yellow blanket with stitched edges."
-        },
         "examples": [
           {
             "enExample": "She pulled the blanket up to her chin and slept.",
             "ptExample": "Ela puxou o cobertor até o queixo e dormiu."
           }
         ],
-        "seeAlso": ["bed", "pillow"]
+        "seeAlso": ["bed", "pillow"],
+        "imgs": {
+          "src": "blanket.avif?v=1",
+          "alt": "A neatly folded thick cream-yellow blanket with stitched edges."
+        }
       },
       {
         "word": "blast",
@@ -7035,10 +7051,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a soft yellow food made from cream, spread on bread",
         "ptDefinition": "manteiga",
-        "imgs": {
-          "src": "butter.avif?v=1",
-          "alt": "A pale yellow block of butter with a knife spreading a little of it."
-        },
         "examples": [
           {
             "enExample": "He spread butter on his toast.",
@@ -7051,7 +7063,11 @@
             "enNote": "“Butter” is uncountable: say “some butter”, not “a butter”.",
             "ptNote": "“Butter” é incontável: diga “some butter”, não “a butter”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "butter.avif?v=1",
+          "alt": "A pale yellow block of butter with a knife spreading a little of it."
+        }
       },
       {
         "word": "backpack",
@@ -7707,12 +7723,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "salted and smoked meat from a pig, usually cut into thin slices and cooked for breakfast",
         "ptDefinition": "bacon; carne de porco salgada e defumada, geralmente cortada em fatias finas e frita no café da manhã",
-        "imgs": [
-          {
-            "src": "bacon.avif?v=1",
-            "alt": "A crispy cooked strip of bacon with wavy reddish-brown edges."
-          }
-        ],
         "examples": [
           {
             "enExample": "We had eggs, toast, and bacon for breakfast.",
@@ -7724,7 +7734,13 @@
           }
         ],
         "synonyms": ["pork"],
-        "seeAlso": ["pork", "breakfast"]
+        "seeAlso": ["pork", "breakfast"],
+        "imgs": [
+          {
+            "src": "bacon.avif?v=1",
+            "alt": "A crispy cooked strip of bacon with wavy reddish-brown edges."
+          }
+        ]
       },
       {
         "word": "bo",
@@ -7824,10 +7840,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a piece of furniture with a mattress and covers where you sleep",
         "ptDefinition": "cama; móvel com colchão e cobertas onde se dorme",
-        "imgs": {
-          "src": "bed.avif?v=1",
-          "alt": "A wooden bed made with white pillows and a blue plaid blanket."
-        },
         "examples": [
           {
             "enExample": "Eric wakes up in bed when the alarm clock rings.",
@@ -7839,12 +7851,10 @@
           }
         ],
         "synonyms": ["cot", "bunk"],
-        "imgs": [
-          {
-            "src": "bed.avif",
-            "alt": "a wooden bed with two pillows and a blanket"
-          }
-        ]
+        "imgs": {
+          "src": "bed.avif?v=1",
+          "alt": "A wooden bed made with white pillows and a blue plaid blanket."
+        }
       },
       {
         "word": "bask",
@@ -7878,10 +7888,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small round mass of a thick liquid or soft substance",
         "ptDefinition": "pingo grosso; gota; massa pequena e arredondada de líquido grosso ou substância mole",
-        "imgs": {
-          "src": "blob-paint.avif?v=1",
-          "alt": "A glossy pink blob of paint with rounded, uneven edges."
-        },
         "examples": [
           {
             "enExample": "A blob of paint fell onto the floor.",
@@ -7899,7 +7905,11 @@
             "enNote": "A blob is usually thicker and less regular than a drop.",
             "ptNote": "Um blob geralmente é mais grosso e menos regular que uma gota."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "blob-paint.avif?v=1",
+          "alt": "A glossy pink blob of paint with rounded, uneven edges."
+        }
       },
       {
         "word": "burner",
@@ -7907,10 +7917,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "the part of a stove or cooker that produces the flame or heat used for cooking",
         "ptDefinition": "boca do fogão; queimador",
-        "imgs": {
-          "src": "burner.avif?v=1",
-          "alt": "A metal gas stove burner with four prongs around a circular ring."
-        },
         "examples": [
           {
             "enExample": "Put the pot on the front burner and turn the heat to low.",
@@ -7928,7 +7934,11 @@
             "enNote": "A burner can also be the part of a furnace or water heater where fuel is burned.",
             "ptNote": "Um burner também pode ser a parte de um aquecedor ou caldeira onde o combustível é queimado."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "burner.avif?v=1",
+          "alt": "A metal gas stove burner with four prongs around a circular ring."
+        }
       },
       {
         "word": "backache",
@@ -8061,6 +8071,399 @@
             "ptNote": "O verbo é frequentemente usado na forma passiva “be buffeted by”."
           }
         ]
+      },
+      {
+        "word": "breadbox",
+        "phonetics": "/ˈbred.bɑːks/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a container with a lid used for keeping bread fresh",
+        "ptDefinition": "pote de pão; caixa para guardar pão",
+        "examples": [
+          {
+            "enExample": "Put the loaf back in the breadbox after breakfast.",
+            "ptExample": "Guarde o pão novamente no pote de pão depois do café da manhã."
+          },
+          {
+            "enExample": "The bread stays fresh longer in a breadbox.",
+            "ptExample": "O pão fica fresco por mais tempo em um pote de pão."
+          }
+        ],
+        "synonyms": ["bread bin", "bread box"],
+        "seeAlso": ["bread", "cupboard", "kitchen"],
+        "notes": [
+          {
+            "enNote": "“Breadbox” is usually written as one word in American English; British English commonly says “bread bin”.",
+            "ptNote": "“Breadbox” costuma ser escrito como uma só palavra no inglês americano; no inglês britânico, diz-se comumente “bread bin”."
+          }
+        ],
+        "imgs": {
+          "src": "breadbox.avif?v=1",
+          "alt": "A green metal breadbox with a roll-up lid, holding a loaf of bread and two slices."
+        }
+      },
+      {
+        "word": "blackberry",
+        "phonetics": "/ˈblæk.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark purple-black berry made of many small round parts",
+        "ptDefinition": "amora-preta",
+        "examples": [
+          {
+            "enExample": "We picked blackberries along the path.",
+            "ptExample": "Colhemos amoras-pretas ao longo do caminho."
+          },
+          {
+            "enExample": "The blackberry pie is still warm.",
+            "ptExample": "A torta de amora-preta ainda está quente."
+          }
+        ],
+        "seeAlso": ["raspberry", "loganberry", "blueberry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Blackberries grow on thorny bushes and turn from red to black as they ripen.",
+            "ptNote": "As amoras-pretas crescem em arbustos com espinhos e passam do vermelho ao preto conforme amadurecem."
+          }
+        ],
+        "imgs": {
+          "src": "blackberry.avif?v=1",
+          "alt": "Three dark purple-black blackberries hanging from a thorny branch with green leaves."
+        }
+      },
+      {
+        "word": "blueberry",
+        "phonetics": "/ˈbluː.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round blue berry with a sweet taste",
+        "ptDefinition": "mirtilo",
+        "examples": [
+          {
+            "enExample": "She put blueberries on top of her pancakes.",
+            "ptExample": "Ela colocou mirtilos em cima das panquecas."
+          },
+          {
+            "enExample": "Blueberries are rich in antioxidants.",
+            "ptExample": "Os mirtilos são ricos em antioxidantes."
+          }
+        ],
+        "seeAlso": ["blackberry", "cranberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "In Brazil people often call this fruit “blueberry” as well.",
+            "ptNote": "No Brasil, muitas pessoas também chamam essa fruta de “blueberry”."
+          }
+        ],
+        "imgs": {
+          "src": "blueberry.avif?v=1",
+          "alt": "A cluster of dusty blue blueberries with a small leafy branch."
+        }
+      },
+      {
+        "word": "bean sprout",
+        "phonetics": "/ˈbiːn ˌspraʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young pale shoot that grows from a bean or other seed, eaten raw or cooked",
+        "ptDefinition": "broto de feijão; broto de soja",
+        "examples": [
+          {
+            "enExample": "Add a handful of bean sprouts to the stir-fry at the end.",
+            "ptExample": "Adicione um punhado de broto de feijão à fritada no final."
+          },
+          {
+            "enExample": "The salad is topped with fresh bean sprouts.",
+            "ptExample": "A salada é coberta com broto de feijão fresco."
+          }
+        ],
+        "synonyms": ["beansprout", "bean sprouts"],
+        "seeAlso": ["bean", "sprout", "bok choy", "stir-fry"],
+        "notes": [
+          {
+            "enNote": "The plural “bean sprouts” is very common, especially on menus and in recipes.",
+            "ptNote": "O plural “bean sprouts” é muito comum, especialmente em cardápios e receitas."
+          }
+        ],
+        "imgs": {
+          "src": "bean-sprout.avif?v=1",
+          "alt": "A small pile of pale white bean sprouts with thin curving stems and tiny yellow tips."
+        }
+      },
+      {
+        "word": "beet",
+        "phonetics": "/biːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round dark red root vegetable with sweet flesh, eaten cooked or pickled",
+        "ptDefinition": "beterraba",
+        "examples": [
+          {
+            "enExample": "Boil the beet until it is soft, then cut it into slices.",
+            "ptExample": "Cozinhe a beterraba até ficar macia e depois corte em fatias."
+          },
+          {
+            "enExample": "She added roasted beets to the salad.",
+            "ptExample": "Ela acrescentou beterrabas assadas à salada."
+          }
+        ],
+        "synonyms": ["beetroot"],
+        "seeAlso": ["radish", "turnip", "carrot", "root vegetable"],
+        "notes": [
+          {
+            "enNote": "In British English it is usually called “beetroot”.",
+            "ptNote": "No inglês britânico, costuma-se chamar de “beetroot”."
+          }
+        ],
+        "imgs": {
+          "src": "beet.avif?v=1",
+          "alt": "A round deep red beet with a thin root tip and a short green stem."
+        }
+      },
+      {
+        "word": "bok choy",
+        "phonetics": "/ˌbɑːk ˈtʃɔɪ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a Chinese cabbage with thick white stems and broad dark green leaves",
+        "ptDefinition": "acelga chinesa; bok choy",
+        "examples": [
+          {
+            "enExample": "Wash the bok choy well and separate the leaves before cooking.",
+            "ptExample": "Lave bem o bok choy e separe as folhas antes de cozinhar."
+          },
+          {
+            "enExample": "Bok choy cooks quickly in a hot pan.",
+            "ptExample": "O bok choy cozinha rápido em uma panela quente."
+          }
+        ],
+        "synonyms": ["pak choi", "Chinese cabbage"],
+        "seeAlso": ["cabbage", "spinach", "lettuce"],
+        "notes": [
+          {
+            "enNote": "Bok choy is a type of Chinese cabbage with thick, juicy stems.",
+            "ptNote": "O bok choy é um tipo de acelga chinesa com talos grossos e suculentos."
+          }
+        ],
+        "imgs": {
+          "src": "bok-choy.avif?v=1",
+          "alt": "A head of bok choy with pale green stalks and broad dark green leaves."
+        }
+      },
+      {
+        "word": "broad bean",
+        "phonetics": "/ˈbrɔːd ˌbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large flat pale green bean that grows inside a thick pod, eaten fresh or dried",
+        "ptDefinition": "fava",
+        "examples": [
+          {
+            "enExample": "Shell the broad beans and boil them for a few minutes.",
+            "ptExample": "Descasque as favas e cozinhe por alguns minutos."
+          },
+          {
+            "enExample": "Broad beans are often served with olive oil and garlic.",
+            "ptExample": "As favas costumam ser servidas com azeite e alho."
+          }
+        ],
+        "synonyms": ["fava bean", "broad beans"],
+        "seeAlso": ["bean", "green bean", "runner bean"],
+        "notes": [
+          {
+            "enNote": "In American English they are usually called “fava beans”.",
+            "ptNote": "No inglês americano, costumam ser chamadas de “fava beans”."
+          }
+        ],
+        "imgs": {
+          "src": "broad-bean.avif?v=1",
+          "alt": "An open green pod of broad beans with several large pale green beans beside it."
+        }
+      },
+      {
+        "word": "broccoli",
+        "phonetics": "/ˈbrɑː.kəl.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a green vegetable with small flowery clusters on thick stalks, usually boiled or steamed",
+        "ptDefinition": "brócolis",
+        "examples": [
+          {
+            "enExample": "Steam the broccoli for five minutes.",
+            "ptExample": "Cozinhe o brócolis no vapor por cinco minutos."
+          },
+          {
+            "enExample": "She added broccoli to the pasta sauce.",
+            "ptExample": "Ela acrescentou brócolis ao molho da massa."
+          }
+        ],
+        "seeAlso": ["cauliflower", "cabbage", "green bean", "vegetable"],
+        "notes": [
+          {
+            "enNote": "In Portugal the vegetable is usually called “brócolo”, while “brócolis” is common in Brazil.",
+            "ptNote": "Em Portugal, o legume costuma ser chamado de “brócolo”, enquanto “brócolis” é comum no Brasil."
+          }
+        ],
+        "imgs": {
+          "src": "broccoli.avif?v=1",
+          "alt": "A head of broccoli with dark green florets and a thick pale green stalk."
+        }
+      },
+      {
+        "word": "Brussels sprout",
+        "phonetics": "/ˌbrʌs.əlz ˈspraʊt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round green vegetable that looks like a tiny cabbage and grows on a tall stalk",
+        "ptDefinition": "couve-de-bruxelas",
+        "examples": [
+          {
+            "enExample": "Roast the Brussels sprouts with olive oil and salt.",
+            "ptExample": "Asse as couves-de-bruxelas com azeite e sal."
+          },
+          {
+            "enExample": "Some people find Brussels sprouts bitter.",
+            "ptExample": "Algumas pessoas acham as couves-de-bruxelas amargas."
+          }
+        ],
+        "synonyms": ["Brussels sprouts"],
+        "seeAlso": ["cabbage", "broccoli", "cauliflower"],
+        "notes": [
+          {
+            "enNote": "The name is usually written with a capital B and used in the plural: “Brussels sprouts”.",
+            "ptNote": "O nome costuma ser escrito com B maiúsculo e usado no plural: “Brussels sprouts”."
+          }
+        ],
+        "imgs": {
+          "src": "brussels-sprout.avif?v=1",
+          "alt": "A small pile of green Brussels sprouts with tightly packed leaves."
+        }
+      },
+      {
+        "word": "butter bean",
+        "phonetics": "/ˈbʌt.ɚ ˌbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large soft pale bean with a creamy texture, usually sold dried or canned",
+        "ptDefinition": "feijão-manteiga",
+        "examples": [
+          {
+            "enExample": "Soak the butter beans overnight before cooking them.",
+            "ptExample": "Deixe o feijão-manteiga de molho durante a noite antes de cozinhar."
+          },
+          {
+            "enExample": "She made a warm salad with butter beans and herbs.",
+            "ptExample": "Ela fez uma salada morna com feijão-manteiga e ervas."
+          }
+        ],
+        "synonyms": ["lima bean", "butter beans"],
+        "seeAlso": ["bean", "kidney bean", "broad bean"],
+        "notes": [
+          {
+            "enNote": "In American English these beans are often called “lima beans”.",
+            "ptNote": "No inglês americano, esse feijão costuma ser chamado de “lima bean”."
+          }
+        ],
+        "imgs": {
+          "src": "butter-bean.avif?v=1",
+          "alt": "An open pod with large pale green butter beans inside and a few loose beans beside it."
+        }
+      },
+      {
+        "word": "butternut squash",
+        "phonetics": "/ˌbʌt.ɚ.nʌt ˈskwɑːʃ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a long orange squash with a sweet nutty taste and pale orange flesh",
+        "ptDefinition": "abóbora-butternut; abóbora-manteiga",
+        "examples": [
+          {
+            "enExample": "Cut the butternut squash in half and remove the seeds.",
+            "ptExample": "Corte a abóbora-butternut ao meio e retire as sementes."
+          },
+          {
+            "enExample": "We made a creamy soup with roasted butternut squash.",
+            "ptExample": "Fizemos uma sopa cremosa com abóbora-butternut assada."
+          }
+        ],
+        "synonyms": ["butternut"],
+        "seeAlso": ["pumpkin", "delicata squash", "zucchini"],
+        "notes": [
+          {
+            "enNote": "People often shorten the name to “butternut”.",
+            "ptNote": "Muitas pessoas encurtam o nome para “butternut”."
+          }
+        ],
+        "imgs": {
+          "src": "butternut-squash.avif?v=1",
+          "alt": "A whole butternut squash with tan-orange skin and a short brown stem."
+        }
+      },
+      {
+        "word": "backyard",
+        "phonetics": "/ˈbæk.jɑːrd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of land behind a house, often with grass, a garden, or a patio",
+        "ptDefinition": "quintal; pátio dos fundos",
+        "examples": [
+          {
+            "enExample": "The children are playing football in the backyard.",
+            "ptExample": "As crianças estão jogando futebol no quintal."
+          },
+          {
+            "enExample": "We had dinner on the patio in the backyard.",
+            "ptExample": "Jantamos no pátio dos fundos."
+          }
+        ],
+        "synonyms": ["back yard"],
+        "seeAlso": ["front yard", "garden", "yard", "fence"],
+        "notes": [
+          {
+            "enNote": "In British English, a private outdoor area behind a house is more often called a “garden”.",
+            "ptNote": "No inglês britânico, uma área externa privada atrás de uma casa costuma ser chamada de “garden”."
+          }
+        ],
+        "imgs": {
+          "src": "backyard.avif?v=1",
+          "alt": "A modern two-story house with a landscaped backyard, stone patio, wooden fence, and outdoor seating."
+        }
+      },
+      {
+        "word": "bench press",
+        "phonetics": "/ˈbentʃ ˌpres/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an exercise in which you lie on a bench and lift a heavy bar with weights up and down above your chest",
+        "ptDefinition": "supino (com barra); exercício em que a pessoa se deita num banco e levanta e abaixa uma barra com pesos sobre o peito",
+        "examples": [
+          {
+            "enExample": "He does the bench press at the gym twice a week.",
+            "ptExample": "Ele faz supino na academia duas vezes por semana."
+          },
+          {
+            "enExample": "Start with a light weight when you learn the bench press.",
+            "ptExample": "Comece com um peso leve quando aprender o supino."
+          }
+        ],
+        "synonyms": ["barbell bench press"],
+        "seeAlso": ["gym", "dumbbell", "weightlifting", "press"],
+        "notes": [
+          {
+            "enNote": "Bench press is also used as a verb: “He bench pressed 80 kilos.”",
+            "ptNote": "Bench press também é usado como verbo: “He bench pressed 80 kilos.”"
+          }
+        ],
+        "imgs": {
+          "src": "bench-press.avif?v=1",
+          "alt": "A weight bench with a barbell loaded with weight plates resting on a rack."
+        }
+      },
+      {
+        "word": "bench press",
+        "phonetics": "/ˈbentʃ ˌpres/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to lie on a bench and lift a heavy bar with weights up and down above your chest",
+        "ptDefinition": "fazer supino; deitar-se num banco e levantar e abaixar uma barra com pesos sobre o peito",
+        "examples": [
+          {
+            "enExample": "He bench presses 80 kilos every week.",
+            "ptExample": "Ele faz supino com oitenta quilos toda semana."
+          },
+          {
+            "enExample": "She bench pressed three sets of ten repetitions.",
+            "ptExample": "Ela fez supino em três séries de dez repetições."
+          }
+        ],
+        "synonyms": ["do the bench press"],
+        "seeAlso": ["bench press", "press", "gym", "weightlifting"]
       }
     ]
   },

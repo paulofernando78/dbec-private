@@ -1384,7 +1384,11 @@
           }
         ],
         "phonetics": "/ˈketəl/",
-        "synonyms": ["teakettle"]
+        "synonyms": ["teakettle"],
+        "imgs": {
+          "src": "kettle.avif?v=1",
+          "alt": "A dark gray electric kettle with a silver spout, a water gauge, and a black handle."
+        }
       },
       {
         "word": "kicking",
@@ -1510,6 +1514,93 @@
             "ptNote": "A kunzita leva o nome do gemólogo americano George F. Kunz. Sua cor vem do manganês e pode desaparecer após longa exposição à luz solar."
           }
         ]
+      },
+      {
+        "word": "kiwi",
+        "phonetics": "/ˈkiː.wiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small oval fruit with fuzzy brown skin and green flesh with tiny black seeds",
+        "ptDefinition": "kiwi",
+        "examples": [
+          {
+            "enExample": "Peel the kiwi and slice it into a bowl.",
+            "ptExample": "Descasque o kiwi e corte-o em uma tigela."
+          },
+          {
+            "enExample": "Kiwi is rich in vitamin C.",
+            "ptExample": "O kiwi é rico em vitamina C."
+          }
+        ],
+        "synonyms": ["kiwifruit", "Chinese gooseberry"],
+        "seeAlso": ["fruit", "gooseberry", "lime", "smoothie"],
+        "notes": [
+          {
+            "enNote": "The fruit is also called “kiwifruit”; “kiwi” can also refer to the bird from New Zealand.",
+            "ptNote": "A fruta também é chamada de “kiwifruit”; “kiwi” também pode se referir ao pássaro da Nova Zelândia."
+          }
+        ],
+        "imgs": {
+          "src": "kiwi.avif?v=1",
+          "alt": "A whole fuzzy brown kiwi beside a cut half showing green flesh, black seeds, and a pale center."
+        }
+      },
+      {
+        "word": "kidney bean",
+        "phonetics": "/ˈkɪd.ni ˌbiːn/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dark red bean shaped like a kidney, often used in chili, salads, and stews",
+        "ptDefinition": "feijão-vermelho; feijão em forma de rim",
+        "examples": [
+          {
+            "enExample": "Rinse the kidney beans before adding them to the salad.",
+            "ptExample": "Lave o feijão-vermelho antes de acrescentá-lo à salada."
+          },
+          {
+            "enExample": "She made a chili with kidney beans and tomatoes.",
+            "ptExample": "Ela fez um chili com feijão-vermelho e tomates."
+          }
+        ],
+        "synonyms": ["kidney beans"],
+        "seeAlso": ["bean", "aduki bean", "butter bean"],
+        "notes": [
+          {
+            "enNote": "Dried kidney beans must be soaked and boiled thoroughly before eating.",
+            "ptNote": "O feijão-vermelho seco precisa ficar de molho e ser bem cozido antes de ser consumido."
+          }
+        ],
+        "imgs": {
+          "src": "kidney-bean.avif?v=1",
+          "alt": "A small pile of glossy dark red kidney beans curved like small kidneys."
+        }
+      },
+      {
+        "word": "knead",
+        "phonetics": "/niːd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to press, fold, and stretch dough with your hands to make it smooth and elastic",
+        "ptDefinition": "amassar; sovar",
+        "examples": [
+          {
+            "enExample": "Knead the dough for about ten minutes until it is smooth.",
+            "ptExample": "Sove a massa por cerca de dez minutos até ficar lisa."
+          },
+          {
+            "enExample": "She kneaded the bread dough on the kitchen table.",
+            "ptExample": "Ela sovou a massa do pão na mesa da cozinha."
+          }
+        ],
+        "synonyms": ["work", "press"],
+        "seeAlso": ["dough", "bake", "roll out", "flour"],
+        "notes": [
+          {
+            "enNote": "“Knead” sounds like “need” but is spelled differently.",
+            "ptNote": "“Knead” tem o mesmo som de “need”, mas a grafia é diferente."
+          }
+        ],
+        "imgs": {
+          "src": "knead.avif?v=1",
+          "alt": "Two hands kneading a round ball of dough on a floured wooden board."
+        }
       }
     ]
   },

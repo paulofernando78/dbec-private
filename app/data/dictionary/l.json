@@ -175,12 +175,6 @@
         "partOfSpeech": "verb",
         "enDefinition": "to move suddenly and quickly toward someone or something, usually with force or in an attempt to catch or attack it",
         "ptDefinition": "avançar ou se lançar repentinamente em direção a alguém ou algo, geralmente com força ou na tentativa de pegar ou atacar",
-        "imgs": [
-          {
-            "src": "lunge.avif",
-            "alt": "A soccer player lunging forward to tackle the ball."
-          }
-        ],
         "examples": [
           {
             "enExample": "The defender lunged at the ball and made an incredible tackle.",
@@ -213,6 +207,12 @@
           {
             "enNote": "Lunge often suggests a sudden, aggressive, or uncontrolled movement toward something.",
             "ptNote": "Lunge geralmente sugere um movimento repentino, agressivo ou descontrolado em direção a algo."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "lunge.avif",
+            "alt": "A soccer player lunging forward to tackle the ball."
           }
         ]
       },
@@ -2186,7 +2186,11 @@
             "enNote": "A “lemon” is yellow; the small green fruit is a “lime”.",
             "ptNote": "“Lemon” é o limão amarelo; o limão verde pequeno é “lime”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "lemon.avif?v=1",
+          "alt": "A whole yellow lemon beside a lemon wedge."
+        }
       },
       {
         "word": "lend",
@@ -3510,17 +3514,17 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small solid piece of something",
         "ptDefinition": "pedaço; caroço",
-        "imgs": {
-          "src": "lump.avif?v=1",
-          "alt": "Four lumps in a two-by-two grid labeled butter, clay, coal, and dough."
-        },
         "examples": [
           {
             "enExample": "He put two lumps of sugar in his coffee.",
             "ptExample": "Ele colocou dois pedaços de açúcar no café."
           }
         ],
-        "synonyms": ["piece", "chunk"]
+        "synonyms": ["piece", "chunk"],
+        "imgs": {
+          "src": "lump.avif?v=1",
+          "alt": "Four lumps in a two-by-two grid labeled butter, clay, coal, and dough."
+        }
       },
       {
         "word": "lunch",
@@ -4791,7 +4795,11 @@
             "ptExample": "Lave a alface antes de fazer a salada."
           }
         ],
-        "phonetics": "/ˈletəs/"
+        "phonetics": "/ˈletəs/",
+        "imgs": {
+          "src": "lettuce.avif?v=1",
+          "alt": "A round head of soft green lettuce leaves."
+        }
       },
       {
         "word": "lifeguard",
@@ -5108,6 +5116,113 @@
         ],
         "synonyms": ["cough drop", "pastille"],
         "seeAlso": ["sore throat", "cough", "throat", "medicine"]
+      },
+      {
+        "word": "lime",
+        "phonetics": "/laɪm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round green citrus fruit with a sour taste",
+        "ptDefinition": "limão-verde; lima",
+        "examples": [
+          {
+            "enExample": "Add fresh lime juice to the guacamole.",
+            "ptExample": "Adicione suco de limão-verde fresco ao guacamole."
+          },
+          {
+            "enExample": "This soup needs a squeeze of lime.",
+            "ptExample": "Esta sopa precisa de umas gotas de limão-verde."
+          }
+        ],
+        "seeAlso": ["lemon", "orange", "grapefruit", "citrus"],
+        "notes": [
+          {
+            "enNote": "In Brazilian Portuguese, both lemon and lime are often called “limão”; “lime” is the small green one.",
+            "ptNote": "No português do Brasil, lemon e lime costumam ser chamados de “limão”; “lime” é o pequeno e verde."
+          }
+        ],
+        "imgs": {
+          "src": "lime.avif?v=1",
+          "alt": "A whole green lime beside a lime wedge."
+        }
+      },
+      {
+        "word": "loganberry",
+        "phonetics": "/ˈloʊ.ɡən.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large dark red berry that grows on a thorny plant and has a slightly sour taste",
+        "ptDefinition": "amora-logan; loganberry",
+        "examples": [
+          {
+            "enExample": "Loganberries look like large raspberries.",
+            "ptExample": "As amoras-logan parecem framboesas grandes."
+          },
+          {
+            "enExample": "We made jam from the loganberries in the garden.",
+            "ptExample": "Fizemos geleia com as amoras-logan do jardim."
+          }
+        ],
+        "seeAlso": ["raspberry", "blackberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "A loganberry is a cross between a raspberry and a blackberry.",
+            "ptNote": "A amora-logan é um cruzamento entre framboesa e amora-preta."
+          }
+        ],
+        "imgs": {
+          "src": "loganberry.avif?v=1",
+          "alt": "A cluster of dark red loganberries hanging from a leafy branch."
+        }
+      },
+      {
+        "word": "lychee",
+        "phonetics": "/ˈlaɪ.tʃiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small fruit with rough pink-red skin, sweet white flesh, and a large brown seed",
+        "ptDefinition": "lichia; lychee",
+        "examples": [
+          {
+            "enExample": "Peel the lychee before you eat it.",
+            "ptExample": "Descasque a lichia antes de comê-la."
+          },
+          {
+            "enExample": "Lychees are sweet and juicy.",
+            "ptExample": "As lichias são doces e suculentas."
+          }
+        ],
+        "synonyms": ["lichee", "litchi"],
+        "seeAlso": ["fruit", "grape", "strawberry", "seed"],
+        "notes": [
+          {
+            "enNote": "The spelling “lychee” is common in English; “litchi” is also used.",
+            "ptNote": "A grafia “lychee” é comum em inglês; “litchi” também é usada."
+          }
+        ],
+        "imgs": {
+          "src": "lychee.avif?v=1",
+          "alt": "Two pink-red lychees with bumpy skin and one peeled fruit showing white flesh and a brown seed."
+        }
+      },
+      {
+        "word": "leek",
+        "phonetics": "/liːk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long vegetable with a thick white stalk and flat dark green leaves, related to the onion",
+        "ptDefinition": "alho-poró",
+        "examples": [
+          {
+            "enExample": "Wash the leek carefully because soil often gets between the leaves.",
+            "ptExample": "Lave o alho-poró com cuidado porque costuma haver terra entre as folhas."
+          },
+          {
+            "enExample": "Slice the leek and cook it slowly in butter.",
+            "ptExample": "Corte o alho-poró em rodelas e cozinhe lentamente na manteiga."
+          }
+        ],
+        "seeAlso": ["onion", "green onion", "garlic"],
+        "imgs": {
+          "src": "leek.avif?v=1",
+          "alt": "A whole leek with a thick white stalk and long flat dark green leaves."
+        }
       }
     ]
   },

@@ -4613,7 +4613,11 @@
             "ptExample": "A máquina de lavar está cheia de toalhas."
           }
         ],
-        "synonyms": ["washer"]
+        "synonyms": ["washer"],
+        "imgs": {
+          "src": "washing-machine.avif?v=1",
+          "alt": "A white front-loading washing machine with a round glass door and a control panel."
+        }
       },
       {
         "word": "water heater",
@@ -4665,7 +4669,11 @@
             "ptExample": "Comemos melancia gelada no calor."
           }
         ],
-        "phonetics": "/ˈwɔtərmelən/"
+        "phonetics": "/ˈwɔtərmelən/",
+        "imgs": {
+          "src": "watermelon.avif?v=1",
+          "alt": "A whole striped green watermelon beside a slice of red flesh with black seeds."
+        }
       },
       {
         "word": "weightlifting",
@@ -5114,10 +5122,6 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thin, delicate strand of smoke, cloud, or hair",
         "ptDefinition": "fio; tênue de fumaça, nuvem ou cabelo",
-        "imgs": {
-          "src": "wisp-smoke.avif?v=1",
-          "alt": "A thin wisp of smoke rising from a small incense stick."
-        },
         "examples": [
           {
             "enExample": "A wisp of smoke rose from the candle.",
@@ -5135,7 +5139,11 @@
             "enNote": "A wisp is very thin and light, not a thick cloud or a large amount.",
             "ptNote": "Um wisp é muito fino e leve, não uma nuvem grossa nem uma grande quantidade."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "wisp-smoke.avif?v=1",
+          "alt": "A thin wisp of smoke rising from a small incense stick."
+        }
       },
       {
         "word": "whooping cough",
@@ -5155,6 +5163,35 @@
         ],
         "synonyms": ["pertussis"],
         "seeAlso": ["cough", "vaccine", "vaccination", "chickenpox"]
+      },
+      {
+        "word": "white radish",
+        "phonetics": "/ˌwaɪt ˈræd.ɪʃ/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "a long white root vegetable with a crisp texture and a mild peppery taste, often eaten raw in salads or pickled",
+        "ptDefinition": "rabanete-branco; daikon",
+        "examples": [
+          {
+            "enExample": "Grate the white radish finely and serve it with the fish.",
+            "ptExample": "Rale o rabanete-branco bem fino e sirva com o peixe."
+          },
+          {
+            "enExample": "Pickled white radish is a popular side dish.",
+            "ptExample": "O rabanete-branco em conserva é um acompanhamento popular."
+          }
+        ],
+        "synonyms": ["daikon", "Japanese radish", "mooli"],
+        "seeAlso": ["radish", "turnip", "carrot"],
+        "notes": [
+          {
+            "enNote": "It is also known by its Japanese name, “daikon”, or in British English as “mooli”.",
+            "ptNote": "Também é conhecido pelo nome japonês “daikon” ou, no inglês britânico, como “mooli”."
+          }
+        ],
+        "imgs": {
+          "src": "white-radish.avif?v=1",
+          "alt": "A long white radish with a tapered tip and a small cluster of green leaves."
+        }
       }
     ]
   },

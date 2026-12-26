@@ -1,11 +1,4 @@
-import {
-  useEffect,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useState,
-  type UIEvent,
-} from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router";
 import { LockKeyhole, Search, X } from "lucide-react";
 
@@ -16,8 +9,6 @@ import { searchSite, searchWords, wordForms } from "@/search/query";
 import type { SearchItem } from "@/search/types";
 import { useDictionaryLookup } from "@/hooks/useDictionaryLookup";
 import { DICTIONARY_SEARCH_EVENT } from "@/utils/dictionary-search";
-
-const DICTIONARY_PAGE_SIZE = 6;
 
 function HighlightedSnippet({ text, query }: { text: string; query: string }) {
   const forms = new Set(
@@ -49,9 +40,6 @@ export function GlobalSearch({
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
-  const [visibleDictionaryCount, setVisibleDictionaryCount] = useState(
-    DICTIONARY_PAGE_SIZE,
-  );
   // O índice é grande e só serve quando alguém busca: carrega no primeiro uso.
   const [index, setIndex] = useState<readonly SearchItem[] | null>(null);
   const [isIndexLoading, setIsIndexLoading] = useState(false);
@@ -66,10 +54,6 @@ export function GlobalSearch({
   const scrollActiveResultIntoViewRef = useRef(false);
   const { entries: dictionaryEntries, isLoading: isDictionaryLoading } =
     useDictionaryLookup(query);
-  const visibleDictionaryEntries = useMemo(
-    () => dictionaryEntries.slice(0, visibleDictionaryCount),
-    [dictionaryEntries, visibleDictionaryCount],
-  );
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
@@ -192,28 +176,9 @@ export function GlobalSearch({
 
   useEffect(() => {
     setActiveIndex(0);
-    setVisibleDictionaryCount(DICTIONARY_PAGE_SIZE);
     scrollActiveResultIntoViewRef.current = false;
     scrollContainerRef.current?.scrollTo({ top: 0 });
   }, [query]);
-
-  const handleResultsScroll = (event: UIEvent<HTMLDivElement>) => {
-    const container = event.currentTarget;
-    const isNearBottom =
-      container.scrollHeight - container.scrollTop - container.clientHeight <
-      120;
-
-    if (
-      !isNearBottom ||
-      visibleDictionaryCount >= dictionaryEntries.length
-    ) {
-      return;
-    }
-
-    setVisibleDictionaryCount((count) =>
-      Math.min(count + DICTIONARY_PAGE_SIZE, dictionaryEntries.length),
-    );
-  };
 
   const isPanelOpen = isOpen && Boolean(query.trim());
 
@@ -358,7 +323,6 @@ export function GlobalSearch({
         >
           <div
             ref={scrollContainerRef}
-            onScroll={handleResultsScroll}
             className="min-h-0 flex-1 overflow-y-auto p-2"
           >
             {isIndexLoading && (
@@ -377,18 +341,13 @@ export function GlobalSearch({
                   Dictionary
                 </h2>
                 <div className="grid gap-2">
-                  {visibleDictionaryEntries.map((entry, index) => (
+                  {dictionaryEntries.map((entry, index) => (
                     <DictionaryWordCard
                       key={`${entry.word}-${entry.baseWord ?? ""}-${entry.partOfSpeech ?? ""}-${index}`}
                       entry={entry}
                     />
                   ))}
                 </div>
-                {visibleDictionaryCount < dictionaryEntries.length && (
-                  <p className="px-2 py-2 text-center text-xs text-slate-400">
-                    Scroll down to see more dictionary results.
-                  </p>
-                )}
               </section>
             )}
             {index &&

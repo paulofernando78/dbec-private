@@ -157,16 +157,16 @@
         "partOfSpeech": "noun",
         "enDefinition": "A complete virus particle capable of infecting a cell.",
         "ptDefinition": "Vírion; partícula viral completa capaz de infectar uma célula.",
-        "imgs": [
-          {
-            "src": "virion.avif",
-            "alt": "A detailed educational illustration of a virus particle"
-          }
-        ],
         "examples": [
           {
             "enExample": "A virion can infect a host cell.",
             "ptExample": "Um vírion pode infectar uma célula hospedeira."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "virion.avif",
+            "alt": "A detailed educational illustration of a virus particle"
           }
         ]
       },

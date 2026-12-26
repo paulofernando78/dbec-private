@@ -99,7 +99,7 @@ export const Button = ({
       ? ""
       : isStacked
         ? `!inline-flex !h-15 ${fullWidth ? "!w-full" : "!w-15"} items-center justify-center whitespace-nowrap font-bold`
-        : `!inline-flex !h-[60px] ${fullWidth ? "!w-full" : "!w-fit !min-w-[60px]"} items-center justify-center whitespace-nowrap font-bold`
+        : `!inline-flex !h-[60px] ${fullWidth ? "!w-full" : "!w-fit !min-w-[60px]"} items-center justify-center whitespace-nowrap text-lg font-bold`
     : "";
 
   const content = (

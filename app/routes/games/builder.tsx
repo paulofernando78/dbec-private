@@ -12,6 +12,7 @@ import { JsDosPlayer } from "@/components/games/JsDosPlayer";
 import { GameViewportGate } from "@/components/games/GameViewportGate";
 import { GameManualDetails } from "@/components/games/GameManualDetails";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
+import { useSession } from "@/hooks/useSession";
 
 import { getGameSlug } from "@/data/content/games/old-pc-games/games-slug";
 import { gamesLucasArtsCardData } from "@/data/content/games/old-pc-games/lucas-arts/games-lucas-arts-card-data";
@@ -21,6 +22,8 @@ const daventryMapUrl = "/media/games/sierra/kings-quest-i/daventry-map.webp";
 
 export default function GameBuilder() {
   const navigate = useNavigate();
+  const session = useSession();
+  const isAuthenticated = session === undefined ? null : Boolean(session);
   const { developer, slug } = useParams();
   const game = getGameSlug({ developer, slug });
 
@@ -45,6 +48,12 @@ export default function GameBuilder() {
     dialog?.showModal();
     return () => dialog?.close();
   }, [isMapOpen]);
+
+  useEffect(() => {
+    if (isAuthenticated === false) {
+      navigate("/games?login=required#sierra", { replace: true });
+    }
+  }, [isAuthenticated, navigate]);
 
   useEffect(() => {
     if (!itemCount) return;
@@ -108,20 +117,11 @@ export default function GameBuilder() {
           title={gameCard?.label ?? game?.whiteboard.subtitle ?? game?.whiteboard.title ?? "Game not found"}
           descriptions={gameCard ? [gameCard.description] : game?.whiteboard.descriptions}
           date={game?.whiteboard.date}
-          action={
-            <Button
-              ariaLabel="Close game"
-              disabled={saving}
-              icon={<X />}
-              onClick={() => navigate("/games")}
-              className="size-11! p-1!"
-            />
-          }
         />
 
         {game && (
           <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-            <div className="z-10 flex min-w-0 flex-col gap-4 self-start lg:sticky lg:top-4 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+            <div className="z-10 flex min-w-0 flex-col gap-4 self-start lg:sticky lg:top-4 lg:col-start-2 lg:row-start-1">
               <Surface className="mx-auto w-full max-w-xl! lg:ml-auto lg:max-w-4xl!">
                 <GlobalSearch closeNavBar={() => {}} />
               </Surface>
@@ -147,8 +147,8 @@ export default function GameBuilder() {
             </div>
 
             <div className="min-w-0 lg:col-start-1 lg:row-start-1">
-              <TableOfContents
-                subtitle={gameHref === "/games/sierra/kings-quest-i" ? (
+              <Surface className="sticky top-4 z-20 mb-4 flex flex-wrap items-center gap-2">
+                {gameHref === "/games/sierra/kings-quest-i" && (
                   <Button
                     ariaLabel="Open Daventry map"
                     icon={<Map aria-hidden="true" />}
@@ -157,7 +157,16 @@ export default function GameBuilder() {
                   >
                     Daventry map
                   </Button>
-                ) : undefined}
+                )}
+                <Button
+                  ariaLabel="Leave game"
+                  disabled={saving}
+                  onClick={() => navigate("/games")}
+                >
+                  Leave game
+                </Button>
+              </Surface>
+              <TableOfContents
                 items={game.sections.map(({ id, title }) => ({ href: id, label: title }))}
               />
               {game.manualUrl && (
@@ -169,9 +178,6 @@ export default function GameBuilder() {
                   title={gameCard?.label ?? game.whiteboard.title}
                 />
               )}
-            </div>
-
-            <div className="min-w-0 lg:col-start-1 lg:row-start-2">
               {progressError && <p role="alert" className="mb-4">{progressError}</p>}
               {game.sections.map((section) => {
                 const start = sectionOffset;
