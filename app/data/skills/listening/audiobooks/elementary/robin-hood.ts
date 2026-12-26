@@ -17,7 +17,7 @@ export const robinHood = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: `${localBase}/cover.avif`,
           r2: `${imageBase}/cover.avif?v=1`,
@@ -82,7 +82,7 @@ export const robinHood = {
       footnotes: [
         "Sir, Lord, Lady: Important men had the words Sir or Lord before their names; important women had the word Lady.",
       ],
-      text: [
+      prose: [
         {
           text: "The Robin Hood stories are very famous. Most people know that Robin lived in Saxon and Norman times. He robbed rich people and gave the money to poor people. But not everybody knows that he came from a rich family. And not many people know that Robin Hood was half-Saxon and half-Norman.",
         },
@@ -144,7 +144,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Robin’s grandfather died, then his mother and father. After twenty-five years, Robin was lord of Gamwell and Locksley, and lived in his father’s home, Locksley House.\n\nThe village people liked Robin Fitzooth.\n\n“He is a good man,” they said. “No man, woman or child is hungry on Robin of Locksley’s lands.”\n\nNot all lords were so kind. The worst person was the greedy Sheriff of Nottingham. The sheriff took everything from the villagers, and often these poor people were very hungry. Robin listened carefully to the stories about the sheriff. He sent food and clothes to the poorest families.",
         },
@@ -196,7 +196,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "At 10 o’clock the next morning, Robin Fitzooth and Lady Marian stood in front of the abbot in St Mary’s Abbey. Lady Marian was some years younger than Robin, and very lovely. She wore a white dress, and her long hair was the colour of the forest trees in autumn.\n\nThe abbot began to speak.\n\n“Robin of Locksley,” he began “do you…”\n\n“Stop!” somebody called from the back of the church. Robin turned. It was the Sheriff of Nottingham. Behind the sheriff were twenty men with bows and arrows.\n\n“My Lord Abbot,” called the sheriff loudly. “This man has to come with me. He is the robber, Robin Hood!” Then he turned to his men. “Why are you waiting?” he asked. “Take him!”\n\n“Yes, I am Robin Hood,” answered Robin, “but you will not take me. Look carefully round the church, Sheriff. Do you not see my men?”\n\nThe sheriff looked and saw thirty or more tall, strong men.",
         },
@@ -245,7 +245,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "After the fight in the abbey, the Sheriff of Nottingham asked Prince John for Robin Fitzooth’s lands. The prince sold them to him for a lot of money in gold. The greedy sheriff, of course, wanted to get the money back again as fast as possible. So his poor villagers had to pay the sheriff more money than before. The villagers on Robin’s land also had to pay. Their new lord, the sheriff, was a very hard man.\n\nOne of these villages was Farnsfield. It was very close to Sherwood, and the villagers often went into the forest. There they caught small animals and birds for their dinner. On their first visit to Farnsfield, the sheriff and his men took money and food. They also found an old man in the forest, with a dead deer on his back.\n\nThat evening, the sheriff called all the villagers. Then his men brought out the old man and the dead deer.\n\n“Listen well!” said the sheriff loudly. “You know that the deer in the forest are the king’s deer. The king and his lords can catch and kill them — you cannot. This evening, I will help you to remember that!”\n\nThe sheriff looked at the villagers and smiled. Nobody spoke. Then he turned to the old man.\n\n“What is your name, old man?” asked the sheriff, coldly.\n\n“I… I… I am Much the forester, My Lord,” answered the man, very afraid.",
         },
@@ -297,7 +297,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "“Our drink is strong, our food is good\nCome in and drink with, Robin Hood.\nWhen Robin Hood is not at home\nCome in and drink with Little John.”\n(An old drinking song)\n\nIn the first weeks and months after the fight in the abbey, Robin and his men worked very hard. They cut down young trees and built homes in the centre of the forest. They made arrows from wood and caught forest deer for their food. They bought bread and milk from the villagers.\n\nSometimes Robin liked to leave his men, and look for adventure. One fine autumn morning, he and his friend Will Scarlet woke early.\n\n“It is a beautiful day,” said Robin. “I think I will go for a walk to the river. Will you come with me?”\n\n“I want to make some new arrows for my bow,” answered Will. “But I will meet you at lunch time near the bridge.”\n\nSo Robin left Will and walked quickly through the forest to the river and the little bridge. Robin stood in the middle of the bridge, and looked up at the trees.\n\n“The autumn colours are beautiful,” he thought. Then he looked down at the water. “I will catch a fish for our lunch,” he thought. “Will and I can make a fire. I have some bread, and there is fruit on the trees. We will eat very well. Ah, this is a wonderful life!”",
         },
@@ -353,7 +353,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Autumn went and winter came. One cold but sunny day in January, a man came slowly over the Great North Road on an old horse. The snow on the forest trees shone in the winter sunshine. But the man did not look at the forest. He looked only at the road in front of him.\n\n“It is a beautiful morning,” he heard suddenly. “Why are you so sad?”\n\nWill Scarlet came out of the forest and stood in the middle of the road. The man looked up.\n\n“Who are you?” he asked.\n\n“My name is Will Scarlet,” said Will, “and I am Robin Hood’s man. Are you afraid?”\n\n“No, I am not afraid,” said the man. “I know that Robin Hood helps poor people. But he cannot help me.”",
         },
@@ -406,7 +406,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "At twelve o’clock the next day, the Abbot of St Mary’s was in his great dining room. On the table there were bags of gold. He went to the window and looked out.\n\n“Sir Richard of Lee is here at the right time, I see,” he thought. “But his clothes are poor, and his horse is old. Good! I think my friend, the sheriff, is right. Sir Richard cannot pay my one thousand, one hundred pounds. So this evening, I will be Lord of his house and his lands!”\n\nA few minutes later, Sir Richard and Little John came into the room.\n\n“Well,” said the abbot, “you are here at the right time. Do you have my money?”\n\n“My Lord Abbot,” Sir Richard began, “you are a church man. I hope you will be kind. Next year…”\n\n“Stop!” shouted the abbot. “Do not ask for more time! I want my money now. Pay me the one thousand, one hundred pounds, or your house and lands will be mine this evening!”\n\nSir Richard then put six bags of gold on the abbot’s table. “Here are six hundred pounds, My Lord,” he said quietly. “There is one hundred in each bag. It is a lot of money for me. Next year I hope…”\n\n“Not next year, or next month, or next week!” shouted the abbot again. “I want all my money today! Do you have my gold — yes or no?”",
         },
@@ -457,7 +457,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Every year in summer, Marian’s father had a great party. Lords and ladies and the people from the villages came. They ate and drank. This year, the Sheriff of Nottingham came too, with fifty of his men. He watched Marian carefully.\n\n“She is very beautiful,” he thought, “and Robin Hood loves her. I know he will come today. Then my men can catch him.”\n\nThe music started and people began to dance. A man went to Marian and spoke to her. She smiled and gave him her hand.\n\nThe sheriff stood up and called loudly to his men, “That’s him! That’s Robin Hood! Take him!”",
         },
@@ -503,7 +503,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "The next day, the sheriff arrived at Lord Fitzwalter’s house with twenty horsemen. Lord Fitzwalter watched them through a window. He was not happy.\n\n“He wants to talk about yesterday’s fight,” he said to his daughter, “and you nearly fought too! Please go to your room. I will speak to him.”\n\n“I do not want to speak to the sheriff, father,” said Marian, “but I will listen behind the door!”\n\nMarian left the room, and a minute later, the sheriff walked in.\n\n“My Lord Sheriff,” began Lord Fitzwalter, “I am sorry about the fight yesterday, but your men…”\n\n“No, no, I do not want to talk about that,” said the sheriff. He put his hand on Lord Fitzwalter’s arm and smiled. “I want to speak to you about your daughter, the Lady Marian.”\n\n“Ah, Marian,” said Lord Fitzwalter unhappily. “Marian is a good girl but she does not always listen to me. Perhaps one day a husband will…”\n\n“Ah yes!” said the sheriff and smiled. “Well, I am looking for a wife, and I would like to marry your daughter. I like a strong woman — and Marian is also very beautiful. I will be a good husband. I have lands, money — and important friends.”\n\n“My Lord, what can I say?” said Marian’s father. He was now very unhappy. Marian wanted to marry Robin and no other man — he knew that. “You are very kind. I will talk to Marian but…”\n\n“I will come back tomorrow,” said the sheriff. “Remember — Prince John is my very good friend. He can be your friend too. Think carefully!”",
         },
@@ -549,7 +549,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Very early next morning, Marian put on boy’s clothes and a boy’s hat and woke up Friar Tuck. The friar took his staff and Marian took her bow and arrows. Then they left the house and walked on the Great North Road through the forest.\n\nAfter some hours, the friar suddenly left the road and sat down under a tree.\n\n“Please let’s stop, My Lady,” he said. “We had no breakfast and I am very hungry!”\n\nMarian laughed.\n\n“I am sorry, Friar Tuck,” she said, “You are right, we will eat now. Stay here. I will take your staff and my bow and arrow, and catch some animals. We can cook them here in the forest.”\n\nMarian left the friar and moved quietly between the forest trees. She saw a deer. Very quietly, she took out an arrow and put it to her bow.\n\n“Stop there, boy!” said a man behind her. The man spoke very loudly. The deer jumped at the noise and ran away into the trees. Marian was very angry. She turned to the speaker but he wore a big hood. She couldn’t see his face.\n\n“Well, boy,” said the man. “Don’t you know that you cannot eat the king’s deer? The Sheriff of Nottingham killed two men last week because they caught a deer.”\n\n“I am not afraid of the sheriff,” said Marian, “or of you. Leave now — or fight!”\n\n“Fight with you?” the man laughed. “But you are only a boy! Well, you have a staff and I have one too. I will fight with you — with one hand!”\n\nMarian fought well. She was strong and quick. With only one hand, the man could not win. She hit him again and again on his head and across his back.\n\n“Stop, stop!” he laughed. “You are young, but you are a good fighter.” He threw back his hood. “I am Robin Hood. Will you come with me, and be one of my men?”\n\n“Robin!” said Marian, and threw back her hood too. Her lovely red hair fell down her back.",
         },
@@ -600,7 +600,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "They did not find Friar Tuck that day, so Marian stayed with her uncle. She came each day to the forest.\n\n“Another friar lives at my uncle’s home,” she told Robin, “but he is a weak man. He doesn’t want to marry us because he is afraid. And the sheriff will find me at my uncle’s house. Oh, where is Friar Tuck? Only he can help us.”\n\nThen one day, about a month after the fight between Marian and Robin, Will Scarlet told them an interesting story.\n\n“People in the village of River Dale are talking about a fat friar,” he said. “They say he came to the village last month. Now he lives near the river. For one penny, he will take people across the river in his boat. When poor people cannot pay, he carries them across on his back! People say he loves good food and a good fight. He is a very strange friar, I think.”\n\n“And I think that man is Friar Tuck,” laughed Marian. “Robin, please go to River Dale and bring him back with you.”\n\nRobin and Will Scarlet walked with Marian to her uncle’s house and then went back through the forest to the village of River Dale.\n\n“Wait here, Will,” said Robin. “Marian says the friar is a strong man and very brave. I’d like to try him!”\n\nRobin then walked to the river and looked across it. He saw the friar’s little house, and his boat.\n\n“Good friar,” he called, “where are you? Will you take me in your boat? I have some money and I can pay you well.”\n\nFriar Tuck came out of the house and got into the boat. He came quickly across the river.\n\n“Show me your money first,” said the friar. “Then you can get in.”\n\nHe jumped from the boat to dry ground and held out his hand. Robin gave him a penny and walked to the boat. But he didn’t get in. He pushed the boat and it moved slowly away, down the river.\n\n“You stupid man! What are you doing?” shouted Friar Tuck.\n\nRobin took out his sword.\n\n“Now we have no boat, friar,” he said. “Carry me across the river on your back and perhaps I will not kill you!”\n\nThe friar said nothing. He looked at Robin’s sword and then walked into the water.",
         },
@@ -649,7 +649,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Another winter came and went. There was not much snow on the ground and people could again use the Great North Road.\n\n“One day, Sir Richard of Lee will pay us the abbot’s money,” said Robin to Little John and Will Scarlet. “But perhaps we can get the money back from the church first.”\n\n“A good plan, Robin,” answered Little John. “I will find a rich churchman and invite him to a forest dinner. Then he can pay us five hundred pounds. That is not too expensive for our best forest deer, our whitest bread and our finest wine!”\n\nThe next evening, Little John went to the road and waited at the robbers’ usual place behind a tree. He didn’t have to wait long. Two churchmen on beautiful white horses were on the road. The two men wore expensive clothes. They were afraid, and they often looked into the forest.\n\nLittle John came out of the forest and moved to the middle of the road.\n\n“Good evening, brothers,” he called. “Are you going to St Mary’s Abbey?”\n\nThey stopped their horses and the younger churchman answered, “Yes, we are going to visit the abbot. Are we near the abbey? We don’t want to be on this road at night. People say robbers live in the forests near here!”\n\n“I am the abbot’s man,” said Little John. “I can show you a quick way to the abbey. Follow me!”\n\nSo the two men followed Little John into the forest. After a few minutes they saw smoke and then a fire. Robin’s men were there. “Where are we?” cried the churchmen. “Who are these men? This is not the abbey!”",
         },
@@ -699,7 +699,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "The next day, Sir Richard arrived.\n\n“Robin, my good friend,” he said, “I have your money, and I am also bringing one hundred arrows for you and your men. My wife and her friends made them.”\n\n“You are a good man,” Robin answered. “We are very happy about the arrows, but I will not take your gold. The abbot took that money last year — and yesterday the church gave it back to me!”\n\nHe told Sir Richard about the two churchmen and the bags of gold under their clothes.\n\n“Now,” said Robin, “I would like to give you and your lady something. I would like to give your wife this beautiful white horse. And for you, I have some fine clothes!”\n\nThe two churchmen arrived at the abbey later the next day and also told their story. The abbot was very angry.\n\n“Robin Hood is laughing now,” he said, “but one day, the sheriff or I will kill him for this.”",
         },
@@ -742,7 +742,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Every day, the sheriff’s men brought new stories about Robin Hood. Prince John heard the stories too.\n\n“This man Robin Hood only has fifty men,” he said to the sheriff. “You have five hundred men but you cannot catch him. People are laughing at you! What are you going to do?”\n\n“I have another plan, My Lord,” said the sheriff. “I will have a contest with bows and arrows. The winner will get a gold arrow. I know that Robin Hood will come. Everybody says that he is the best bowman in England. He will win the contest and take the gold arrow. Then I will take him.”\n\nRobin and his men heard about the contest. The sheriff was right — they wanted to go.\n\n“You will have to stay at home, Robin,” laughed Little John. “We want to win, and we are better than the sheriff’s men. But you are a better bowman than all of us!”\n\n“Be careful, Robin,” said Marian. “The sheriff is a dangerous man. He knows that you will go. He only wants to find you and kill you!”\n\n“I know that,” said Robin. “This is a fine adventure. I will win the contest, but the sheriff won’t catch me…”\n\n“Then I will come too,” said Marian. “I will wear boy’s clothes again, and my boy’s hat. The sheriff will not know me, and I will play in the contest. Perhaps I will win the gold arrow, not you!”\n\nOn the day of the contest, many people came. Some people played and other people watched. One hundred of the sheriff’s men were there too.\n\n“The winner of this contest will be Robin Hood,” the sheriff told his men. “He will come to take the gold arrow from me — then you can take him. But do not kill him. Prince John wants to meet him first!”\n\nThe contest began. One man was the best.",
         },
@@ -792,7 +792,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "People loved King Richard because he was a brave man and a good king. But his brother, Prince John, only wanted to be king and to be rich. People hated him.\n\nWhen King Richard was in England, the prince and other important Norman lords had to listen to their king. They could not take land and money from weaker men. But Richard fought in Jerusalem for many years. When the king was away, Prince John and his friends were greedy and unkind.\n\nThen, one day, the prince got a letter from the Sheriff of Nottingham.\n\n“My Lord Prince,” wrote the sheriff, “the people are saying that your brother Richard is here in the North. They say he is going from town to town and asking questions about me — and about you. We will have to be very careful…”\n\n“So,” thought the prince, “Richard is in England again. Why isn’t he dead? And why didn’t he come here to London? What stories about me is he listening to? I think I too will go to Nottingham and visit my friend the sheriff. Perhaps he can tell me more.”",
         },
@@ -846,7 +846,7 @@ export const robinHood = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "After his visit to Sherwood Forest, King Richard went back to London. Robin and his men left the forest. Will Scarlet went to London with the king, but Little John stayed with Robin and Marian at Locksley House.\n\nOne day, two years later, Robin visited his old friend, Friar Tuck. They talked for a long time about their adventures.\n\n“I eat too well now, Robin,” said the friar. “I am too fat and I cannot fight. People say that King Richard is ill. I hope that he will live for a long time. I hope that John will never be king. I wouldn’t like to sleep on a hard bed in the forest again!”\n\nOn the way home, Robin walked slowly and thought about Friar Tuck’s words. Then he heard the noise of horses’ feet on the road, and looked up. It was the sheriff and his men.\n\n“Robin Fitzooth,” called the sheriff, “I have here a letter from the king. It says that you will come with me!”\n\n“From King Richard?” asked Robin. “Why does the king send you? He knows that we are not friends!”\n\nThe sheriff came nearer, but not too near. He was very afraid of Robin.\n\n“Not King Richard,” he answered. “Richard is dead! I am talking about King John. Take him, men!”\n\nRobin pulled out his sword and began to fight. At the same time he moved slowly away from the road to the forest. There were too many men — he couldn’t win. He had cuts on his right arm, and the arm hurt very badly.\n\nWhen he got to the forest, he ran. He could find his way through forest very well, and the sheriff’s men lost him.\n\nRobin went through the forest to St Mary’s Abbey. In front of the abbey, he fell to the ground. There, the abbot’s men found him.\n\n“It is Robin Hood!” said the abbot. “I would like to kill him, but this is a church. Take him to one of the bedrooms. You, man, go to the sheriff. Tell him that Robin Hood is at the abbey.”\n\nRobin woke up. There was nobody in the room. He was very weak and couldn’t move from the bed. Then he heard a friend. “I am coming, Robin!” called Little John. “Where are you?”",
         },

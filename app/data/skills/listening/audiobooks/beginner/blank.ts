@@ -15,7 +15,7 @@ export type AudiobookSection = AudiobookImage & {
   r2Audio?: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   questions?: readonly string[];
   answers?: readonly string[];
 };
@@ -35,7 +35,7 @@ export const a = {
       imageAlt: "Cover of title.",
       r2: `${imageBase}/cover.avif`,
       title: "Introduction",
-      text: "",
+      prose: "",
     },
     {
       id: "chapter-1",
@@ -44,7 +44,7 @@ export const a = {
       imageAlt: "",
       r2: `${imageBase}/chapter-1.avif`,
       title: "Chapter 1",
-      text: ``,
+      prose: ``,
       questions: ["q1",],
       answers: ["a1",],
     },

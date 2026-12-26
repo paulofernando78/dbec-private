@@ -11,7 +11,7 @@ export const projectOmega = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: "local-media/images/skills/listening/audiobooks/elementary/project-omega/introduction/1.avif",
           r2: `${imageBase}/introduction/1.avif?v=2`,
@@ -59,7 +59,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Charles Hatfield Baker III was a very rich man. There wasn't a richer man in all of New York City. He was the head of a large number of important companies. He had land and buildings and houses in the country. He had boats and horses and an aeroplane. But he was a simple man. He liked the simple things of life: a good cup of coffee, a kiss from a pretty girl, a walk through the park on a fine autumn day." },
         { text: "He had all these things on this Wednesday morning. He drank two cups of very good Italian coffee for breakfast. His daughter, Julia, kissed him goodbye. 'Have a nice day, daddy,' she said. And he left his apartment to walk to his office. He always walked through Central Park to his office on Columbus Avenue. He took the elevator down forty floors to the street door." },
         { text: "'Good morning, Mr Baker,' said Angelo the doorman. 'Have a good day.'" },
@@ -121,7 +121,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "For days, and then weeks, Julia hoped for news. But there was no news of Charles Hatfield Baker III. After a time the newspapers were tired of the disappearance story. Their reporters wrote about other things. The police stopped asking questions." },
         { text: "The weeks passed. The months came and went. Julia saw the first snow of winter through the windows of the twelve-room apartment that she called home. In one hour Manhattan was white with snow - white and quiet like a mountain village." },
         { text: "'But it's New York,' she thought. 'It's not usually quiet like this. I know New York. It's my home. I'm eighteen, and I've lived here all my life.'" },
@@ -201,7 +201,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "For two days, Julia looked at long lists of figures and read long reports. The figures were in thousands and millions, and the reports were heavy and full of facts." },
         { text: "Julia learnt a lot. She learnt that Hatfield International owned great parts of the world: cattle ranches in Texas, sheep farms in Australia, diamond mines in Africa, oil wells in the Arctic, pine forests in Canada... She learnt that Hatfield International had very great power - almost unbelievable power." },
         { text: "'This power,' she thought, 'is enough to turn great deserts into rich farmlands. It's enough to make wonderful changes in people's lives, enough to give them machines to work the land, enough to give them hospitals, schools, teachers.'" },
@@ -278,7 +278,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Julia stood and looked at the girl." },
         { text: "Suddenly she felt very tired." },
         { text: "'It doesn't matter,' she said. She was sorry for the unhappy - and clearly frightened - girl. 'Those papers probably belong to an old file. I'm sorry if I -'" },
@@ -363,7 +363,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Julia put the telephone down. For the first time, she felt very lonely. She wasn't frightened, just lonely." },
         { text: "'I haven't been lonely before,' she thought. 'Alone sometimes, yes. But not lonely. Not without a friend to be there in a time of difficulty or danger. I haven't really known danger. What does \'danger\' mean? My life has been so safe that the word doesn't mean anything.'" },
         { text: "She thought about Miss Harper." },
@@ -436,7 +436,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Julia didn't fall. Two strong arms took hold of her, and pulled her back from dark death - back to life." },
         {
           localMedia: "local-media/images/skills/listening/audiobooks/elementary/project-omega/chapter-6/rescue.avif",
@@ -515,7 +515,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'What are we going to do?' Julia asked. She was glad - so glad - that she could say 'we'." },
         { text: "'We have to get another copy of the file,' replied Edward." },
         { text: "'Of course. But how? I don't want to go back to Hatfield and ask for one. Wait... Miss Harper!'" },
@@ -601,7 +601,7 @@ export const projectOmega = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Julia opened her eyes. The world was going round and round. And there were noises in her head." },
         { text: "No. Not in her head. The noises were engine noises. She was on a plane. Edward was beside her." },
         { text: "'Edward, I trusted you!'" },

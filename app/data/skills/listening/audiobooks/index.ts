@@ -67,7 +67,7 @@ export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   /** Frases do parágrafo para o player de repetição abaixo do texto. */
   sentences?: readonly AudiobookSentence[];
   questions?: readonly (string | AudiobookQuestion)[];
@@ -151,21 +151,21 @@ const withSectionAudioPaths = <
   ...audiobook,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
   sections: audiobook.sections.map((section) => {
-    // Seções com frases tocam os clipes em sequência no player principal, então
-    // não precisam de um MP3 próprio da página.
-    const usesSentenceClips =
+    // A fala corrida da página usa um MP3 próprio. Nas seções com frases
+    // (player “Sentence by sentence”), ele fica em `{section}/prose.mp3`,
+    // separado dos clipes `sentence-N.mp3`; nas demais, na raiz do livro.
+    const hasSentences =
       Array.isArray(section.sentences) && section.sentences.length > 0;
+    const audioKey = hasSentences
+      ? `skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}/prose.mp3`
+      : `skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`;
 
     return {
       ...section,
-      localAudio: usesSentenceClips
-        ? section.localAudio
-        : (section.localAudio ??
-          `local-media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`),
-      r2Audio: usesSentenceClips
-        ? section.r2Audio
-        : (section.r2Audio ??
-          `/media/audio/skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3${audioVersion ? `?v=${audioVersion}` : ""}`),
+      localAudio: section.localAudio ?? `local-media/audio/${audioKey}`,
+      r2Audio:
+        section.r2Audio ??
+        `/media/audio/${audioKey}${audioVersion ? `?v=${audioVersion}` : ""}`,
     };
   }),
 });

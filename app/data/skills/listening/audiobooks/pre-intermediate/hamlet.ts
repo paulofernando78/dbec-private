@@ -26,7 +26,7 @@ export const hamlet: {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: `${localBase}/cover.avif`,
           r2: `${imageBase}/cover.avif?v=1`,
@@ -313,7 +313,7 @@ export const hamlet: {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           1,
           "opening",
@@ -981,7 +981,7 @@ export const hamlet: {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           2,
           "opening",
@@ -1466,7 +1466,7 @@ export const hamlet: {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           3,
           "opening",
@@ -2760,7 +2760,7 @@ export const hamlet: {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           4,
           "opening",
@@ -3587,7 +3587,7 @@ export const hamlet: {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           5,
           "opening",

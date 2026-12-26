@@ -17,7 +17,7 @@ export type AudiobookSection = AudiobookImage & {
   r2Audio?: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
 };
@@ -37,7 +37,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "Cover of Marcel and the Shakespeare Letters.",
       mediaPosition: "left",
       title: "Summary",
-      text: "...",
+      prose: "...",
     },
     {
       id: "page-1",
@@ -46,7 +46,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 1",
-      text: [
+      prose: [
         {
           text: "Marcel is a French mouse. He’s a detective and he lives in Paris. But Marcel doesn’t live in Paris all year. Every November he visits London. His old friend - Henry - has a small flat there.",
         },
@@ -83,7 +83,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 2",
-      text: [
+      prose: [
         {
           text: "Henry’s address is 42 Old Wilton Street. Marcel looks at the numbers - 36 - 38 - 40. Yes, here it is. Number 42.",
         },
@@ -135,7 +135,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 3",
-      text: [
+      prose: [
         {
           text: "The two friends sit in big chairs. They drink tea and talk.",
         },
@@ -190,7 +190,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 4",
-      text: [
+      prose: [
         {
           text: "“And Professor Barton said yes?”",
         },
@@ -251,7 +251,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 5",
-      text: [
+      prose: [
         {
           text: "After tea the two mice visit Professor Barton’s flat. There’s a small hole near the front door. Henry stops in front of it.",
         },
@@ -306,7 +306,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 6",
-      text: [
+      prose: [
         {
           text: "“Yes,” Henry says. “Now, you stay here. I’m going to open it.”",
         },
@@ -364,7 +364,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 7",
-      text: [
+      prose: [
         {
           text: "Marcel climbs down the bookcase and looks. His friend is right. The letters aren’t in the safe. But that’s not all. There’s a big hole at the back of the safe, and a lot of smoke, too.",
         },
@@ -413,7 +413,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 8",
-      text: [
+      prose: [
         {
           text: "Henry looks at Marcel in the hot, dark safe. “What are we going to do?” he asks. “That woman’s got the letters. Let’s telephone the police.”",
         },
@@ -471,7 +471,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 9",
-      text: [
+      prose: [
         {
           text: "Marcel puts down the notepad and looks at his watch. It’s six o’clock. Then he starts to run down the leg of the table.",
         },
@@ -523,7 +523,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 10",
-      text: [
+      prose: [
         {
           text: "There are fifteen stations before Heathrow. Every time, the train stops. Henry says, “Quick, quick - what are we waiting for?” Then the doors close and the train starts again.",
         },
@@ -581,7 +581,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 11",
-      text: [
+      prose: [
         {
           text: "They come to a door. It says, “CONCORDE”, but it’s closed. Henry and Marcel stop in front of it.",
         },
@@ -639,7 +639,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 12",
-      text: [
+      prose: [
         {
           text: "He starts to walk across the room. Henry walks behind his friend. “Marcel’s a detective,” he thinks. “It’s going to be OK. He knows his job. He does this every day. Yes . . . it’s - going - to - be - O - K.”",
         },
@@ -679,7 +679,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 13",
-      text: [
+      prose: [
         {
           text: "He puts the letters on his back and starts to climb down again. Henry sees him and smiles. But then the mice hear a noise.",
         },
@@ -731,7 +731,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 14",
-      text: [
+      prose: [
         {
           text: "At nine o’clock Marcel and Henry are back at Professor Barton’s flat in Old Wilton Street. They’re very happy. Marcel is sitting on the table. The Shakespeare letters are in front of him. He’s reading them. Henry is standing at the window. He’s watching the fireworks. Suddenly he sees a man in a brown coat. It’s Professor Barton. He’s coming home.",
         },
@@ -771,7 +771,7 @@ export const marcelAndTheShakespeareLetters = {
       imageAlt: "",
       mediaPosition: "left",
       title: "Page 15",
-      text: [
+      prose: [
         {
           text: "In the morning, Henry and Marcel go to the British Museum. It’s a cold day, and it’s raining. In the museum there are a lot of journalists and TV people. They’re waiting for Professor Barton. He arrives at ten o’clock.",
         },

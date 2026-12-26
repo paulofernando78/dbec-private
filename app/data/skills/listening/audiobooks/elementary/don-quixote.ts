@@ -22,7 +22,7 @@ export const donQuixote = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         { text: "Alonso Quixada reads so many books about knights that he decides to become one himself. He rides away as Don Quixote de la Mancha and travels with Sancho Panza through six chapters of adventures." },
       ],
     },
@@ -51,7 +51,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "He wanted to be one of the men in his books. He wanted to be a knight. He wanted to leave his home and have adventures." },
         { text: "Mr Alonso Quixada lived quietly for many years in a village in La Mancha in the middle of Spain. He was a tall, thin man, nearly fifty years old. He didn't have a lot of money, but he had friends, a nice house, an old horse, a good dog and food on his table." },
         { text: "But Mr Quixada also loved to read books about knights. When he read these books, he was in another world. He forgot about his work and his everyday problems. The books gave him a picture in his head of a more exciting time in more interesting places." },
@@ -137,7 +137,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'Look over there, Sancho,' said Don Quixote. 'We'll be busy now. Thirty or more dangerous giants are waiting for us.'" },
         { text: "Don Quixote was at home, but he was weak and very ill. He stayed in bed for a long time. Pero and Nicolás visited him often. 'Those books about knights are bad for our friend,' Pero said after one visit. 'He gets dangerous ideas from them. Let's build a big fire and throw them on it. Then he'll forget about a knight's life.' 'And let's take away the door to the room too,' Nicolás said. 'We can build a wall there. Then he can't put any more books in that room.'" },
         picture(2, "2-1", "Pero and Nicolás burn Don Quixote's books about knights."),
@@ -221,7 +221,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'This is not good,' Don Quixote said to Sancho Panza. 'This is the work of the wizard, Frestón.'" },
         { text: "After another long stay at home, Don Quixote wanted more adventures. His first conversation with Sancho Panza on their new journey was about his love, the beautiful Dulcinea." },
         { text: "'Friend Sancho, our first stop will be El Toboso because I have to see my Dulcinea.'" },
@@ -313,7 +313,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'It's after the lion's dinner time. He's getting very hungry. And lions are dangerous when they're hungry.'" },
         { text: "Don Quixote and his squire happily began their journey again. The knight sat on Rocinante and thought about his life of adventures. When he remembered his many fights, they always ended well. He forgot about his problems and accidents, and about their many difficult journeys." },
         { text: "Sancho Panza felt good too. 'That was an interesting adventure, sir,' he said to Don Quixote. 'You won that fight with no problems.'" },
@@ -398,7 +398,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'I have a small country!' shouted Don Carlos excitedly. 'The old king died this year. Sancho Panza can be the king of Baratario.'" },
         { text: "Don Quixote and Sancho Panza left the inn and forgot about the monkey and the theatre company. They were happier on the road. But Sancho began to think about his home and family." },
         { text: "'Sir, I felt strange when I met that monkey. How did it know about my wife? Perhaps I'll go home and look after my family. Is it better to be your squire or a husband and father? Also, at home I have food and wine every day, and I have a bed a night. With you, I have two metres of hard ground at night and nothing in my stomach.'" },
@@ -500,7 +500,7 @@ export const donQuixote = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'My books about knights were wrong, and I was stupid. I, Alonso Quixada - not Don Quixote - am going to die, and I am ready.'" },
         { text: "Before Don Quixote and Sancho Panza left Don Carlos' castle, Don Carlos gave Sancho a bag of money for his work in Baratario. The knight and his squire liked Don Carlos and Doña Maria very much, but they were happier on the road. That same day, they met some young people and had an adventure." },
         { text: "'Hello!' shouted one of the young men. 'Come and have some food and wine with us.'" },

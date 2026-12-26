@@ -3551,6 +3551,81 @@
             "ptNote": "No inglês americano, uma luva individual costuma ser chamada de oven mitt."
           }
         ]
+      },
+      {
+        "word": "omniscient",
+        "phonetics": "/ɑːmˈnɪʃ.ənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "knowing everything; having complete or unlimited knowledge",
+        "ptDefinition": "onisciente; que sabe tudo",
+        "examples": [
+          {
+            "enExample": "The novel is told by an omniscient narrator who knows every character’s thoughts.",
+            "ptExample": "O romance é narrado por um narrador onisciente que conhece os pensamentos de todas as personagens."
+          },
+          {
+            "enExample": "Many religions describe God as omniscient and all-powerful.",
+            "ptExample": "Muitas religiões descrevem Deus como onisciente e todo-poderoso."
+          }
+        ],
+        "synonyms": [
+          "all-knowing",
+          "all-seeing",
+          "universal"
+        ],
+        "antonyms": [
+          "ignorant",
+          "uninformed"
+        ],
+        "seeAlso": [
+          "omniscience",
+          "omnipotent",
+          "omnipresent",
+          "narrator"
+        ],
+        "notes": [
+          {
+            "enNote": "Omniscient is often used to describe a narrator in literature who knows everything about the characters and events.",
+            "ptNote": "Omniscient é frequentemente usado para descrever um narrador na literatura que sabe tudo sobre as personagens e os acontecimentos."
+          }
+        ]
+      },
+      {
+        "word": "omnipotent",
+        "phonetics": "/ɑːmˈnɪp.ə.tənt/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having unlimited power; able to do anything",
+        "ptDefinition": "onipotente; que tem poder ilimitado",
+        "examples": [
+          {
+            "enExample": "In many religions, God is described as omnipotent.",
+            "ptExample": "Em muitas religiões, Deus é descrito como onipotente."
+          },
+          {
+            "enExample": "The king seemed omnipotent, but he could not control his own advisers.",
+            "ptExample": "O rei parecia onipotente, mas não conseguia controlar os próprios conselheiros."
+          }
+        ],
+        "synonyms": [
+          "all-powerful",
+          "almighty",
+          "unlimited"
+        ],
+        "antonyms": [
+          "powerless",
+          "weak"
+        ],
+        "seeAlso": [
+          "omnipotence",
+          "omniscient",
+          "omnipresent"
+        ],
+        "notes": [
+          {
+            "enNote": "Do not confuse omnipotent, which means all-powerful, with omniscient, which means all-knowing.",
+            "ptNote": "Não confunda omnipotent, que significa todo-poderoso, com omniscient, que significa que sabe tudo."
+          }
+        ]
       }
     ]
   },

@@ -17,7 +17,7 @@ export const mobyDick = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: `${localBase}/introduction/whaleboat.avif`,
           r2: `${imageBase}/introduction/whaleboat.avif?v=1`,
@@ -65,7 +65,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "He is out there—in the ocean. But he is here too—in my dreams, always in my dreams. He will never leave me. He is whiter than the first beautiful snow in winter—whiter than the stars in the sky on a warm summer’s night. But he brings only death. He is Moby Dick—the white whale." },
         { text: "My name is Ishmael and this is my story. I’m a sailor and I work on different ships. I love my life on the ocean. It’s sometimes dangerous but never, never boring. I feel sad when I’m not on a ship." },
         { text: "One November day I thought, “I want to work on a whaling ship.” Why did I want to be a whaler? I can’t tell you. The life of a whaler is very dangerous. The men are away from their homes and families for years. Many never come back. Their wives wait at home. They stand and look at the ocean with sad eyes. But I wanted to visit exciting new places and I wanted to see the whales." },
@@ -121,7 +121,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "That morning I looked around Nantucket for a good whaling ship. I stopped looking when I saw the Pequod. It was tall and strong. Its wood was dark from many years on the wild oceans." },
         { text: "I went onto the ship. A man sat at a table with a big book in front of him. He wore a long black coat and a big black hat. He didn’t smile." },
         { text: "“This is a fine ship and I want to go whaling with you! Where do I write my name, Captain?” I asked happily." },
@@ -186,7 +186,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "For three weeks Captain Ahab stayed below. Then one day, suddenly, he was there in front of us. He was a thin man, but he was strong. He had a hard face with lines on it from years of sun and wind. His hair was gray and wild. His clothes were black." },
         { text: "Then I saw it—his white whalebone leg. And an ugly white line ran down from the top of his head. Did it go down to his feet? Who—or what—did that to him? What fight did he lose so badly?" },
         picture(3, "ahab-addresses-crew", "Captain Ahab addresses the crew from the raised deck of the Pequod."),
@@ -250,7 +250,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "“Whale!” shouted Tashtego from the top of the ship. “Whale!” Captain Ahab came quickly. “Get the boats!” he shouted. The whale sent a shower of water up into the sky." },
         { text: "Suddenly five men came up from below and stood by Captain Ahab. Their faces were dark and they had long black hair. They wore strange wide pants and no shirts or shoes. One of the men was older. He was darker and only had one tooth. He wore a strange white hat, so we couldn’t see his hair. His black eyes looked only at Captain Ahab. These were Captain Ahab’s devils!" },
         { text: "“Fedallah! Go!” Captain Ahab shouted to this man." },
@@ -293,7 +293,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "We fought and killed many whales after that first night. But our work didn’t finish when we killed them. We then had to climb down onto the dead whale and cut off the fat. We had to work quickly because sharks came for the whale meat. Sharks could eat a whale in one night, and some of these whales were almost as big as our ship." },
         { text: "We cut off large squares of fat and pulled these squares onto the ship. This was a long, hard job. It was also dangerous because sharks swam around us. We then cooked the fat and made oil. When the oil was ready, we put it into barrels." },
         { text: "Oil gave us light and made us warm. We could sell it to people around the world. Oil was our money. But did this make Captain Ahab happy? No. The money wasn’t important to him. He only thought about Moby Dick. He could only hate. He stood for hours on the ship—in the rain, in the snow—and looked at the ocean. When other ships went past, he didn’t ask them, “How are you? Do you want help?” He only asked, “Did you see the white whale?”" },
@@ -341,7 +341,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Captain Ahab didn’t sleep very often now. We saw the light from his room on many nights. He sat at his table. He looked at his maps and planned. Where was Moby Dick? How could we find him? He only talked to Fedallah. We could hear the two men in Captain Ahab’s room. Captain Ahab often shouted angrily, but Fedallah always spoke quietly. Fedallah was different from other" },
         picture(6, "ahabs-map", "Captain Ahab studies maps and charts in his cabin."),
         { text: "men. He stayed away from the other whalers. He sat high up in the sails at night and watched for whales. He slept in the day." },
@@ -393,7 +393,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "You met our cook’s boy, Pip, earlier in my story. Pip was a young black American boy. He was only fourteen. A whaling ship wasn’t a nice place for a boy, but Pip liked his work. He sang in the kitchen when he helped the cook. But things changed for him." },
         { text: "After many weeks we lost Moby Dick and we started to look for other whales again. One of Stubb’s men broke his arm, so he couldn’t row. Stubb put Pip in our boat on the next whaling trip because there was no other man. Pip didn’t want to go. We could see that in his face. But he always wanted to help, so he went quietly. Our first trip was fine and Pip felt happier at the end of it." },
         { text: "On our second trip Tashtego’s harpoon hit a whale behind its eye. The angry whale turned around and hit the boat. Pip jumped up—and then out of the boat!" },
@@ -442,7 +442,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Some days later we heard shouts from below: “Captain! Captain Ahab!”" },
         { text: "It was Starbuck. He ran to Captain Ahab—very fast. Starbuck was a young man. When you saw his black clothes and sad face, you could forget that." },
         { text: "“What is it?” Captain Ahab asked him." },
@@ -502,7 +502,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "We sailed into the Pacific Ocean and the whaling was good. One day we killed four whales. We couldn’t cut the fat off four whales in one day, so we had to watch them that night." },
         { text: "We put the small boats into the water near the dead whales. I was in Captain Ahab’s boat. We put harpoons into the whales’ bodies. Then we put lights on the end of the harpoons so we could see sharks in the water." },
         { text: "“Shark! Shark!” men shouted from the different boats." },
@@ -568,7 +568,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Later that day our ship met the Rachel. The Rachel looked as bad as the Pequod after the strong winds. But Captain Ahab didn’t talk to the Rachel’s captain about the weather. He asked the same question: “Did you see the white whale?”" },
         { text: "When Captain Gardiner answered, Captain Ahab jumped." },
         { text: "“Yes,” our visitor said. “I saw him yesterday.”" },
@@ -624,7 +624,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Some days later Captain Ahab and Starbuck stood and watched for whales." },
         { text: "Captain Ahab spoke sadly to Starbuck. “What kind of life do I have?” he said. “Forty years of hard work, little sleep, little money. I married my dear wife and the next day I left on a whaling ship for three years! I feel old, Starbuck, old and tired. I think of my family. My young son is sleeping now.”" },
         { text: "“My son is sleeping too,” answered Starbuck. “Why don’t we go home and see our boys, Captain?”" },
@@ -688,7 +688,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "“White whale! White whale!”" },
         { text: "Moby Dick came again. He was hundreds of meters away, but we could see the shower of water from his back, high in the sky. He came out of the ocean. Then his huge body fell again and hit the water." },
         { text: "Three boats went after him. Captain Ahab and his men took Daggoo’s boat. In an hour the boats were all in different places around Moby Dick. Our harpoons rained down on him, Some fell into the ocean. Some hit him and stayed in his body. The harpoon ropes pulled our boats nearer to him." },
@@ -750,7 +750,7 @@ export const mobyDick = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "On the morning of the third day the sun shone in the blue sky and the ocean shone in the sunlight. The Pequod sailed well. It was the most beautiful day, but the saddest day." },
         { text: "“On the third day he’ll come,” Captain Ahab said again and again." },
         { text: "He sat high up in the sails and watched. He looked better now. He looked strong again." },

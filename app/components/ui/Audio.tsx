@@ -734,6 +734,7 @@ export const Audio = ({
       onWaiting={() => setLoading(true)}
       onPlaying={() => {
         advancingPlaylistRef.current = false;
+        setUsingSpeechFallback(false);
         setLoading(false);
         setPlaying(true);
       }}

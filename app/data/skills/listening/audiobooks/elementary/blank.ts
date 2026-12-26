@@ -8,7 +8,7 @@ export type AudiobookSection = {
   r2?: string;
   title: string;
   timestamp?: string;
-  text: string;
+  prose: string;
   questions?: readonly string[];
   answers?: readonly string[];
 };
@@ -30,7 +30,7 @@ export const a = {
       imageAlt: "Cover of Project Omega.",
       r2: `${imageBase}/cover.avif`,
       title: "Summary",
-      text: "",
+      prose: "",
     },
     {
       id: "chapter-1",
@@ -39,7 +39,7 @@ export const a = {
       imageAlt: "",
       r2: `${imageBase}/chapter-1.avif`,
       title: "chapter 1 a rich man desappears",
-      text: "",
+      prose: "",
       questions: [""],
       answers: [""],
     },

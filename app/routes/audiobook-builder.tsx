@@ -1,4 +1,7 @@
-import { type AudiobookSection } from "@/data/skills/listening/audiobooks/index";
+import {
+  type AudiobookBlock,
+  type AudiobookSection,
+} from "@/data/skills/listening/audiobooks/index";
 
 import { useSession } from "@/hooks/useSession";
 import { useEffect, useState, type ReactNode } from "react";
@@ -115,6 +118,23 @@ function SectionImage({
 
 const chapterImageSize = "mx-auto sm:max-w-[calc(35%+16rem)]";
 
+const getSectionBlocks = (
+  section: AudiobookSection,
+): readonly AudiobookBlock[] =>
+  section.prose === undefined
+    ? []
+    : typeof section.prose === "string"
+      ? [{ text: section.prose }]
+      : section.prose;
+
+const getSectionNarration = (section: AudiobookSection) =>
+  getSectionBlocks(section)
+    .flatMap((block) => {
+      if (!("text" in block) || block.text === undefined) return [];
+      return [extractPlainText(block.text)];
+    })
+    .join("\n");
+
 const retellIntro =
   "Look at each picture and retell that part of the story, then flip the card to check.";
 
@@ -154,6 +174,19 @@ export default function ListeningBookPage() {
   }
 
   const audiobookSections: readonly AudiobookSection[] = audiobook.sections;
+  // No livro de preview, o áudio fica aberto em todas as seções para o aluno
+  // poder testar sem login.
+  const audioLocked = !isAuthenticated && !isPreview;
+  // Player único acima das pílulas: toca a fala corrida de cada seção em sequência (prose.mp3 nas páginas com frases, o MP3 da seção nas demais), sem parar entre uma página e a seguinte. Seções sem narração, como o Retell, ficam de fora.
+  const wholeBookPlaylist = audiobookSections.flatMap((section) => {
+    if (section.retell || !section.r2Audio) return [];
+    return [
+      {
+        src: section.r2Audio,
+        fallbackText: getSectionNarration(section),
+      },
+    ];
+  });
   const [, ...pages] = audiobookSections;
   // Starter e Beginner começam a numerar em Page 1 depois do Summary.
   const isStarterOrBeginner =
@@ -170,24 +203,10 @@ export default function ListeningBookPage() {
   ).length;
 
   const renderSection = (section: AudiobookSection) => {
-    const blocks =
-      section.text === undefined
-        ? []
-        : typeof section.text === "string"
-          ? [{ text: section.text }]
-          : section.text;
-
-    const narration = blocks
-      .flatMap((block) => {
-        if (!("text" in block) || block.text === undefined) return [];
-        return [extractPlainText(block.text)];
-      })
-      .join("\n");
+    const blocks = getSectionBlocks(section);
+    const narration = getSectionNarration(section);
 
     const openingImage = blocks[0]?.r2 ? blocks[0] : undefined;
-    // No livro de preview, o áudio fica aberto em todas as seções para o aluno
-    // poder testar sem login.
-    const audioLocked = !isAuthenticated && !isPreview;
     const pageIndex = audiobookSections.findIndex(
       (item) => item.id === section.id,
     );
@@ -195,16 +214,8 @@ export default function ListeningBookPage() {
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
     const sentences = section.sentences ?? [];
-    // A narração da página é tocada juntando os clipes das frases na ordem em
-    // que aparecem. Seções sem frases (ex.: Summary) usam o MP3 da seção.
-    const audioSources = sentences.length
-      ? sentences.map((sentence) => ({
-          src: sentence.audio,
-          fallbackText: sentence.text,
-        }))
-      : section.r2Audio
-        ? [section.r2Audio]
-        : [];
+    // A fala corrida usa o MP3 da seção (`prose.mp3` nas páginas com frases), não os clipes `sentence-N.mp3` do player “Sentence by sentence”.
+    const audioSources = section.r2Audio ? [section.r2Audio] : [];
 
     return (
       <article
@@ -393,6 +404,18 @@ export default function ListeningBookPage() {
           <h2 className="text-xl font-black">{current.title}</h2>
         </div>
       </header>
+
+      {wholeBookPlaylist.length > 0 && (
+        <div className="mt-4">
+          <AudioPlayer
+            src={wholeBookPlaylist}
+            locked={audioLocked}
+            ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: all pages`}
+            background="background"
+            withBottomMargin={false}
+          />
+        </div>
+      )}
 
       <StepPills
         items={audiobookSections.map((section, index) => ({

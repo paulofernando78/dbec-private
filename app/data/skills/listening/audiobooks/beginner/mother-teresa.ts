@@ -14,7 +14,7 @@ export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
   footnotes?: readonly string[];
@@ -70,7 +70,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "There are a lot of good people in the world, but not many of them are world-famous. Mother Teresa was a small, quiet nun. She died in 1997 in India, but people in many countries remember her. They talk about her and they love her. Why? Read her story. The answer is here.",
         },
@@ -130,7 +130,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "For her first eighteen years, her name was not Teresa. It was Agnes. Her family name was Bojaxhiu. There were two children in the family before her: a boy and a girl. Then little Agnes Gonxha came into the world on 26 August 1910.",
         },
@@ -214,7 +214,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "She went by train and boat to Ireland. There she went to the home of the Loreto nuns. She wanted to be a Loreto nun because many of them worked in India.",
         },
@@ -298,7 +298,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Calcutta (or Kolkata) today has 15,000,000 people. In the 1940s it was a very big place too, and many new people arrived every year. The people were Hindus, Muslims, Christians, Sikhs and Buddhists. Calcutta had beautiful buildings: big hotels, offices, banks and houses. Many writers and famous people lived there.",
         },
@@ -376,7 +376,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Indian women usually dress in saris. There are beautiful, expensive saris, and there are poor saris for poor women. Mother Teresa dressed in a poor blue and white sari because she wanted to work with very poor people.",
         },
@@ -463,7 +463,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "There are poor people in every country. In 1965, the Missionaries of Charity started working in Venezuela, South America. After that, they opened a home in Rome. Then they went to Tanzania and many countries in Africa, Europe and Asia.",
         },
@@ -529,7 +529,7 @@ export const motherTeresa = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Mother Teresa died in September 1997 at the home of the Missionaries of Charity in Calcutta. At that time, there were 4,000 Missionaries of Charity in 123 countries, and 3,000,000 people worked with them.",
         },

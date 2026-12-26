@@ -18,7 +18,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "summary",
       title: "Summary",
-      text: "Marcel is a French mouse, and a detective. One evening, at the Louvre museum, he sees a man steal a famous painting — the Mona Lisa. Marcel follows the thief to Venice and risks his life to get the painting back again.",
+      prose: "Marcel is a French mouse, and a detective. One evening, at the Louvre museum, he sees a man steal a famous painting — the Mona Lisa. Marcel follows the thief to Venice and risks his life to get the painting back again.",
       localMedia: `${localBase}/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of Marcel and the Mona Lisa.",
@@ -27,7 +27,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-1",
       title: "Page 1",
-      text: `Marcel is a French mouse, and a detective. He has lots of friends in Paris. One of them is Céline. She paints pictures and is very beautiful. Céline’s home is at the Louvre. Marcel often goes there for dinner. One evening in May he arrives with some pink flowers. There is a guard at the door. “I don’t know him,” Marcel thinks. “He must be new.” Then he walks inside.`,
+      prose: `Marcel is a French mouse, and a detective. He has lots of friends in Paris. One of them is Céline. She paints pictures and is very beautiful. Céline’s home is at the Louvre. Marcel often goes there for dinner. One evening in May he arrives with some pink flowers. There is a guard at the door. “I don’t know him,” Marcel thinks. “He must be new.” Then he walks inside.`,
       sentences: sentenceTracks("page-1", [
         [
           { text: "Marcel is a", start: 0 },
@@ -112,7 +112,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-2",
       title: "Page 2",
-      text: `The two friends eat, drink and talk all evening. Céline shows Marcel her new paintings. They talk about their summer holiday in New York. They laugh, play jazz records and tell lots of stories. Then at 11 o’clock Marcel puts on his coat. “It’s late,” he says. “I must go home.” Two minutes later he leaves. “Good night,” says Céline. Then she closes her front door.`,
+      prose: `The two friends eat, drink and talk all evening. Céline shows Marcel her new paintings. They talk about their summer holiday in New York. They laugh, play jazz records and tell lots of stories. Then at 11 o’clock Marcel puts on his coat. “It’s late,” he says. “I must go home.” Two minutes later he leaves. “Good night,” says Céline. Then she closes her front door.`,
       sentences: sentenceTracks("page-2", [
         [
           { text: "The two friends", start: 0 },
@@ -189,7 +189,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-3",
       title: "Page 3",
-      text: `Marcel walks across the floor. He is very happy. Then he stops. The room is dark, but he can see something. What is it? A man? A man with a long knife? Yes! Suddenly Marcel’s mouth is very dry. He runs to the wall. Then, after five seconds he looks again. This time he can see the man’s face. “It’s that new guard,” he thinks. “And he’s... he’s stealing the Mona Lisa!”`,
+      prose: `Marcel walks across the floor. He is very happy. Then he stops. The room is dark, but he can see something. What is it? A man? A man with a long knife? Yes! Suddenly Marcel’s mouth is very dry. He runs to the wall. Then, after five seconds he looks again. This time he can see the man’s face. “It’s that new guard,” he thinks. “And he’s... he’s stealing the Mona Lisa!”`,
       sentences: sentenceTracks("page-3", [
         [
           { text: "Marcel walks across", start: 0 },
@@ -274,7 +274,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-4",
       title: "Page 4",
-      text: `Next to the thief there is a black bag. Two minutes later the Mona Lisa is inside it. The thief smiles and picks up the bag. But a second later he puts it down again. “Car keys,” he says, and begins to look in all his pockets. “All right — this is it,” Marcel thinks. “It’s now or never.” He runs along the wall very fast, climbs up the tall, black bag, and jumps inside it.`,
+      prose: `Next to the thief there is a black bag. Two minutes later the Mona Lisa is inside it. The thief smiles and picks up the bag. But a second later he puts it down again. “Car keys,” he says, and begins to look in all his pockets. “All right — this is it,” Marcel thinks. “It’s now or never.” He runs along the wall very fast, climbs up the tall, black bag, and jumps inside it.`,
       sentences: sentenceTracks("page-4", [
         [
           { text: "Next to the", start: 0 },
@@ -354,7 +354,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-5",
       title: "Page 5",
-      text: `At the bottom of the bag Marcel can see a face. The Mona Lisa’s face. She is smiling at him. “Now what?” he asks her. There is no answer, but at that moment the bag starts to move. Marcel can hear lots of noises: a motor starts — traffic goes by — a radio plays. Then the bag suddenly stops. Marcel climbs the painting and looks out. “A railway station!”`,
+      prose: `At the bottom of the bag Marcel can see a face. The Mona Lisa’s face. She is smiling at him. “Now what?” he asks her. There is no answer, but at that moment the bag starts to move. Marcel can hear lots of noises: a motor starts — traffic goes by — a radio plays. Then the bag suddenly stops. Marcel climbs the painting and looks out. “A railway station!”`,
       sentences: sentenceTracks("page-5", [
         [
           { text: "At the bottom", start: 0 },
@@ -428,7 +428,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-6",
       title: "Page 6",
-      text: `Five minutes later the Louvre “guard” gets on a train. He sits next to a thin man in sunglasses and a white jacket. “Have you got it, Antoine?” the thin man asks. “Yes,” the guard answers. After that the train starts and there is a lot of noise. “Oh no! Now I can’t hear them,” Marcel thinks. But he can hear one or two words. “Italy”, for example, and “all those cats”. Then he goes to sleep and has a very bad dream.`,
+      prose: `Five minutes later the Louvre “guard” gets on a train. He sits next to a thin man in sunglasses and a white jacket. “Have you got it, Antoine?” the thin man asks. “Yes,” the guard answers. After that the train starts and there is a lot of noise. “Oh no! Now I can’t hear them,” Marcel thinks. But he can hear one or two words. “Italy”, for example, and “all those cats”. Then he goes to sleep and has a very bad dream.`,
       sentences: sentenceTracks("page-6", [
         [
           { text: "Five minutes later", start: 0 },
@@ -513,7 +513,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-7",
       title: "Page 7",
-      text: `“Cats!” Marcel looks at the Mona Lisa. His eyes are two big saucers. “But cats kill mice,” he thinks. “They eat them. And where are we going in Italy? Rome? Milan? Naples? ...” But at that moment Antoine puts the bag under the seat. “Now I really can’t hear,” Marcel thinks.`,
+      prose: `“Cats!” Marcel looks at the Mona Lisa. His eyes are two big saucers. “But cats kill mice,” he thinks. “They eat them. And where are we going in Italy? Rome? Milan? Naples? ...” But at that moment Antoine puts the bag under the seat. “Now I really can’t hear,” Marcel thinks.`,
       sentences: sentenceTracks("page-7", [
         [
           { text: "“Cats!”", start: 0 },
@@ -587,7 +587,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-8",
       title: "Page 8",
-      text: `Early next morning the sun is shining. Marcel opens his eyes and sees the Mona Lisa. Then he remembers where he is. He runs up the painting and looks at Antoine and Henri. “Good,” he thinks. “They’re asleep.” Ten seconds later, Marcel is standing at the window. He can see a small village and some mountains. Then a sign goes by: a hundred and eighty kilometres to Venice!`,
+      prose: `Early next morning the sun is shining. Marcel opens his eyes and sees the Mona Lisa. Then he remembers where he is. He runs up the painting and looks at Antoine and Henri. “Good,” he thinks. “They’re asleep.” Ten seconds later, Marcel is standing at the window. He can see a small village and some mountains. Then a sign goes by: a hundred and eighty kilometres to Venice!`,
       sentences: sentenceTracks("page-8", [
         [
           { text: "Early next morning", start: 0 },
@@ -661,7 +661,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-9",
       title: "Page 9",
-      text: `Two hours later Antoine and Henri are on a gondola. “Look,” says Antoine and laughs. He shows Henri a newspaper story. It says, “THIEVES TAKE DA VINCI PAINTING.” Henri says, “Be quiet!” and turns to the boatman. “Do you see that big palace on the left?” “Signor Spandini’s house?” “Yes. Stop there.” Inside the bag Marcel hears every word.`,
+      prose: `Two hours later Antoine and Henri are on a gondola. “Look,” says Antoine and laughs. He shows Henri a newspaper story. It says, “THIEVES TAKE DA VINCI PAINTING.” Henri says, “Be quiet!” and turns to the boatman. “Do you see that big palace on the left?” “Signor Spandini’s house?” “Yes. Stop there.” Inside the bag Marcel hears every word.`,
       sentences: sentenceTracks("page-9", [
         [
           { text: "Two hours later", start: 0 },
@@ -738,7 +738,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-10",
       title: "Page 10",
-      text: `An old woman answers the front door. “Come in,” she says to the two thieves. “Signor Spandini is waiting for you.” She takes them to a big, dark room. A fat man is sitting behind a desk. “Have you got it?” he asks. “Yes, Boss,” Henri answers. The bag is beside him. “I can’t stay in here,” Marcel thinks. He jumps out of the bag and hides behind a chair.`,
+      prose: `An old woman answers the front door. “Come in,” she says to the two thieves. “Signor Spandini is waiting for you.” She takes them to a big, dark room. A fat man is sitting behind a desk. “Have you got it?” he asks. “Yes, Boss,” Henri answers. The bag is beside him. “I can’t stay in here,” Marcel thinks. He jumps out of the bag and hides behind a chair.`,
       sentences: sentenceTracks("page-10", [
         [
           { text: "An old woman", start: 0 },
@@ -814,7 +814,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-11",
       title: "Page 11",
-      text: `“Good,” he thinks. “Now I can...” But then he goes cold. “Cats!” There are seven, eight — no nine of them in the room. Suddenly Marcel remembers Henri’s words — “all those cats.” Then he remembers his dream on the train. What can he do? Where can he go? But it is too late. One of the cats sees him. “Help!” Marcel thinks and climbs up a red curtain.`,
+      prose: `“Good,” he thinks. “Now I can...” But then he goes cold. “Cats!” There are seven, eight — no nine of them in the room. Suddenly Marcel remembers Henri’s words — “all those cats.” Then he remembers his dream on the train. What can he do? Where can he go? But it is too late. One of the cats sees him. “Help!” Marcel thinks and climbs up a red curtain.`,
       sentences: sentenceTracks("page-11", [
         [
           { text: "“Good,” he thinks.", start: 0 },
@@ -893,7 +893,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-12",
       title: "Page 12",
-      text: `A moment later the cat starts climbing, too. Marcel can hear it below him. He has to do something — and fast! But what? Then he sees two candles above his head. “That’s the answer,” he thinks. He jumps onto the bookcase and starts to push the candles over. They are very heavy, but in the end he does it. Below him he hears, “Yeeooowwwww!”`,
+      prose: `A moment later the cat starts climbing, too. Marcel can hear it below him. He has to do something — and fast! But what? Then he sees two candles above his head. “That’s the answer,” he thinks. He jumps onto the bookcase and starts to push the candles over. They are very heavy, but in the end he does it. Below him he hears, “Yeeooowwwww!”`,
       sentences: sentenceTracks("page-12", [
         [
           { text: "A moment later", start: 0 },
@@ -964,7 +964,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-13",
       title: "Page 13",
-      text: `“What’s all that noise?” asks Antoine. “Look! The carpet’s on fire!” says Henri. Spandini stands up. “Angelina! Quick, bring some water.” Marcel looks over the bookcase. He can see the Mona Lisa on Spandini’s desk. “OK,” he thinks. “This is it.” After that he runs down the curtain, across Spandini’s desk, picks up the Mona Lisa, and runs out of the room.`,
+      prose: `“What’s all that noise?” asks Antoine. “Look! The carpet’s on fire!” says Henri. Spandini stands up. “Angelina! Quick, bring some water.” Marcel looks over the bookcase. He can see the Mona Lisa on Spandini’s desk. “OK,” he thinks. “This is it.” After that he runs down the curtain, across Spandini’s desk, picks up the Mona Lisa, and runs out of the room.`,
       sentences: sentenceTracks("page-13", [
         [
           { text: "“What’s all that", start: 0 },
@@ -1039,7 +1039,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-14",
       title: "Page 14",
-      text: `Marcel runs for a long time. He thinks, “I want to leave the Mona Lisa somewhere safe. But where?” Then, after twenty minutes, he stops in a quiet street. In front of him there is a police station. The front door has a letter-box. “Of course!” Marcel thinks. “That’s it.” He stands up tall. Then he pushes the Mona Lisa through the letter-box.`,
+      prose: `Marcel runs for a long time. He thinks, “I want to leave the Mona Lisa somewhere safe. But where?” Then, after twenty minutes, he stops in a quiet street. In front of him there is a police station. The front door has a letter-box. “Of course!” Marcel thinks. “That’s it.” He stands up tall. Then he pushes the Mona Lisa through the letter-box.`,
       sentences: sentenceTracks("page-14", [
         [
           { text: "Marcel runs for", start: 0 },
@@ -1119,7 +1119,7 @@ export const marcelAndTheMonaLisa = {
     {
       id: "page-15",
       title: "Page 15",
-      text: `Two days later Marcel is in Paris again. At the station he sees a newspaper. It says, “ITALIAN POLICE FIND THE MONA LISA”. Then he goes to the Louvre and tells Céline everything. “Nine cats!” she says. “Oh Marcel, are you all right?” “Yes, I’m fine,” Marcel answers. He goes to Céline’s window. “And the Mona Lisa’s fine, too. Look, Céline. She’s smiling.”`,
+      prose: `Two days later Marcel is in Paris again. At the station he sees a newspaper. It says, “ITALIAN POLICE FIND THE MONA LISA”. Then he goes to the Louvre and tells Céline everything. “Nine cats!” she says. “Oh Marcel, are you all right?” “Yes, I’m fine,” Marcel answers. He goes to Céline’s window. “And the Mona Lisa’s fine, too. Look, Céline. She’s smiling.”`,
       sentences: sentenceTracks("page-15", [
         [
           { text: "Two days later", start: 0 },

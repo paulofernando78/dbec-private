@@ -1,11 +1,9 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { Button } from "@/components/ui/Button";
 import { StepSentence } from "@/components/content/StepSentence";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import { Surface, White } from "@/components/ui/Surface";
-import { Phonetics } from "@/components/content/Phonetics";
-import { loadDictionaryPhonetics } from "@/utils/loadDictionaryWord";
 import type { AudiobookSentence } from "@/data/skills/listening/audiobooks/index";
 
 type AudioSequencePlayerProps = {
@@ -27,49 +25,13 @@ export function AudioSequencePlayer({
   className = "",
 }: AudioSequencePlayerProps) {
   const [sentenceIndex, setSentenceIndex] = useState(0);
-  const [direction, setDirection] = useState<"next" | "previous">("next");
-  const [dictionaryPhonetics, setDictionaryPhonetics] = useState<
-    Record<string, string>
-  >({});
   const sentence = sentences[sentenceIndex];
-
-  useEffect(() => {
-    if (!sentence) return;
-
-    let active = true;
-    const words = [
-      ...new Set((sentence.segments ?? []).map((segment) => segment.text)),
-    ];
-    setDictionaryPhonetics({});
-    if (words.length === 0) return;
-
-    void Promise.all(
-      words.map(
-        async (word) =>
-          [word, await loadDictionaryPhonetics(word)] as const,
-      ),
-    ).then((entries) => {
-      if (!active) return;
-      const next: Record<string, string> = {};
-      for (const [word, phonetics] of entries) {
-        if (phonetics) next[word] = phonetics;
-      }
-      setDictionaryPhonetics(next);
-    });
-
-    return () => {
-      active = false;
-    };
-  }, [sentence]);
 
   if (!sentence) return null;
 
   const sentenceAudio = sentence.audio;
   const segments = sentence.segments ?? [];
-  // Cada segmento começa no seu `start` e termina no `start` do próximo (ou no
-  // fim do MP3). Declaramos o trecho de repetição explicitamente: sem isso o
-  // botão de repetir tocaria o segmento anterior ao que está ativo.
-  // O primeiro começa em 0 para já ficar destacado assim que o áudio inicia.
+  // Cada segmento começa no seu `start` e termina no `start` do próximo (ou no fim do MP3). Declaramos o trecho de repetição explicitamente: sem isso o botão de repetir tocaria o segmento anterior ao que está ativo. O primeiro começa em 0 para já ficar destacado assim que o áudio inicia.
   const stops = segments.map((segment, index) => {
     const start = index === 0 ? 0 : segment.start;
 
@@ -82,7 +44,6 @@ export function AudioSequencePlayer({
   });
   const goToSentence = (index: number) => {
     if (index < 0 || index >= sentences.length) return;
-    setDirection(index >= sentenceIndex ? "next" : "previous");
     setSentenceIndex(index);
   };
 
@@ -98,6 +59,18 @@ export function AudioSequencePlayer({
         onSelect={(id) => goToSentence(Number(id))}
         className="mb-2"
       />
+          <div className="mt-4">
+        <StopsPlayer
+          key={`whole-${sentence.audio}`}
+          media={{ kind: "audio", src: sentence.audio }}
+          stopLabel="sentence"
+          showStopControls={false}
+          showStopNumber={false}
+          showPlaybackRate={false}
+          placement="none"
+          className="border border-gray-300 rounded-xl p-4 pb-2 mb-4"
+        />
+      </div>
       <StopsPlayer
         key={sentenceAudio}
         media={{ kind: "audio", src: sentenceAudio }}
@@ -114,21 +87,11 @@ export function AudioSequencePlayer({
         placement="below"
         renderCompanion={({ activeIndex, goToStop }) => (
           <div>
-            <Surface
-              key={sentenceAudio}
-              className={`min-h-24 rounded-lg! text-lg leading-8 ${
-                direction === "next"
-                  ? "sentence-slide-next"
-                  : "sentence-slide-previous"
-              }`}
-            >
+            <Surface className="rounded-lg! text-lg leading-8">
               {segments.length > 0 ? (
                 <div className="flex flex-wrap items-center gap-2">
                   {segments.map((segment, index) => {
                     const isActive = index === activeIndex;
-                    const phonetics = isActive
-                      ? dictionaryPhonetics[segment.text] || segment.phonetics
-                      : undefined;
 
                     return (
                       <Button
@@ -158,17 +121,7 @@ export function AudioSequencePlayer({
                             : ""
                         }`}
                       >
-                        <span>
-                          {segment.text}
-                          {phonetics ? (
-                            <>
-                              {" "}
-                              <span className="text-sm font-normal">
-                                <Phonetics>{phonetics}</Phonetics>
-                              </span>
-                            </>
-                          ) : null}
-                        </span>
+                        <span className="font-normal">{segment.text}</span>
                       </Button>
                     );
                   })}
@@ -179,19 +132,8 @@ export function AudioSequencePlayer({
             </Surface>
           </div>
         )}
-        className="border border-gray-300 rounded-xl my-5 p-4"
+        className="border border-gray-300 rounded-xl p-4"
       />
-      <div className="mt-2">
-        <StopsPlayer
-          key={`whole-${sentence.audio}`}
-          media={{ kind: "audio", src: sentence.audio }}
-          stopLabel="sentence"
-          showStopControls={false}
-          showStopNumber={false}
-          showPlaybackRate={false}
-          placement="none"
-        />
-      </div>
     </White>
   );
 }

@@ -18,7 +18,7 @@ export const tinkersIsland = {
     {
       id: "summary",
       title: "Summary",
-      text: "The year is 1798, and Jenny and her father, Sam Tinker, are working in the market. Sam gets mistaken for a thief and finds himself on a ship full of criminals. They are on their way to Australia. Jenny has her own plans to rescue him.",
+      prose: "The year is 1798, and Jenny and her father, Sam Tinker, are working in the market. Sam gets mistaken for a thief and finds himself on a ship full of criminals. They are on their way to Australia. Jenny has her own plans to rescue him.",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of Tinkers Island.",
@@ -103,7 +103,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: italic("London, November 1798") },
         {
           text: "Jenny Tinker is fourteen. She and her father, Sam, work in Covent Garden market. They sell fruit and vegetables. The Tinkers get up early every morning and work very hard.",
@@ -188,7 +188,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: "“Here – take this,” he says, and gives Sam the watch. Five seconds later a lot of angry people run down the street after Sam. “There’s the thief! He’s got my watch – stop him!” says an old man. “You’re coming with us,” two policemen say to Sam. They do not listen to Jenny’s story.",
+      prose: "“Here – take this,” he says, and gives Sam the watch. Five seconds later a lot of angry people run down the street after Sam. “There’s the thief! He’s got my watch – stop him!” says an old man. “You’re coming with us,” two policemen say to Sam. They do not listen to Jenny’s story.",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-2.avif`,
       r2: `${imageBase}/page-2.avif`,
       imageAlt:
@@ -286,7 +286,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Jenny does not have a mother or any brothers and sisters. Who can she talk to? She goes to Peter Stone’s house. Peter works in the market.",
         },
@@ -388,7 +388,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: "“How can I help him?” thinks Jenny. Then she sees a pair of trousers and a shirt on a line above the street. “Yes,” she says. “That’s it!” Five minutes later she talks to the ship’s captain. “I want a job,” she says. “My name’s Ned Bell.” “Well ... why not,” says the captain. “OK, Ned – you can help the cook.”",
+      prose: "“How can I help him?” thinks Jenny. Then she sees a pair of trousers and a shirt on a line above the street. “Yes,” she says. “That’s it!” Five minutes later she talks to the ship’s captain. “I want a job,” she says. “My name’s Ned Bell.” “Well ... why not,” says the captain. “OK, Ned – you can help the cook.”",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-4.avif`,
       r2: `${imageBase}/page-4.avif`,
       imageAlt:
@@ -486,7 +486,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "For six weeks Jenny works very hard on the ",
@@ -589,7 +589,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "Fifteen minutes later the Tinkers are in a small boat. The ",
@@ -699,7 +699,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "After three days Sam and Jenny are very hungry and thirsty. Then, after five days Jenny sees a big white bird. It is carrying some grass. “Look Dad,” she says. “Do you think there’s an island near here?”",
         },
@@ -798,7 +798,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: "The island is big and has lots of tall, thick trees. First Sam and Jenny look for food and water. They find a small river. The water is cold and clean. They drink and drink and drink. There are coconuts on the island, too. The Tinkers know coconuts from Covent Garden market. Sam opens two of them and gives the first one to Jenny.",
+      prose: "The island is big and has lots of tall, thick trees. First Sam and Jenny look for food and water. They find a small river. The water is cold and clean. They drink and drink and drink. There are coconuts on the island, too. The Tinkers know coconuts from Covent Garden market. Sam opens two of them and gives the first one to Jenny.",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-8.avif`,
       r2: `${imageBase}/page-8.avif`,
       imageAlt:
@@ -901,7 +901,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: "That night Sam and Jenny sleep on the beach. They are very tired. In the morning they start to make a small house with grass and wood. They work very hard. After four days they finish. Then Sam makes a flag with his shirt and puts it on the roof. He and Jenny look up at the flag. “This is ‘Tinkers Island’ now,” Sam says. “It’s our new home and we’re going to be happy here.”",
+      prose: "That night Sam and Jenny sleep on the beach. They are very tired. In the morning they start to make a small house with grass and wood. They work very hard. After four days they finish. Then Sam makes a flag with his shirt and puts it on the roof. He and Jenny look up at the flag. “This is ‘Tinkers Island’ now,” Sam says. “It’s our new home and we’re going to be happy here.”",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/tinkers-island/page-9.avif`,
       r2: `${imageBase}/page-9.avif`,
       imageAlt:
@@ -996,7 +996,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "Sam and Jenny are ",
@@ -1101,7 +1101,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Two hours later Jenny finds her father on the ground. He cannot walk. She pulls him along the beach to the house. After that there is nothing she can do. Sam is very, very weak. He cannot eat or drink.",
         },
@@ -1205,7 +1205,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "After ten days Sam is well again, but not very strong. He sleeps a lot and Jenny does all the work. She catches fish, finds coconuts, makes fires and cooks.",
         },
@@ -1300,7 +1300,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "Sam walks to the door of the small house. “Do you think it’s the ",
@@ -1405,7 +1405,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "Twenty minutes later the three men are on Tinkers Island. Sam and Jenny stand behind a big tree and look at them. “It’s OK, Dad,” says Jenny. “They’re not from the ",
@@ -1508,7 +1508,7 @@ export const tinkersIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: [
             "That evening one of the men says to the Tinkers, “Our ship, the ",

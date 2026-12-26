@@ -15,7 +15,7 @@ export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
   mediaPosition?: "left" | "right" | "top" | "bottom";
@@ -52,7 +52,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: italic(
             "One Saturday afternoon Tom wanted to have an adventure because he didn’t want to think about Injun Joe. He went to Huck and said, “I’m going to look for treasure. Do you want to come with me?” ",
@@ -116,7 +116,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Tom Sawyer lived with his aunt because his mother and father were dead. Tom didn’t like going to school, and he didn’t like working. He liked playing and having adventures. One Friday, he didn’t go to school—he went to the river.",
         },
@@ -211,7 +211,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "One morning before school, Tom’s friend Huck Finn waited for him in the street. Huck didn’t have a home, and he never went to school. People in the town didn’t like him. But Tom liked Huck.",
         },
@@ -319,7 +319,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Becky was sick and didn’t go to school for many days. Tom was very sad. One morning, he said to Aunt Polly, “I’m very sick, and I want to stay home from school.”",
         },
@@ -402,7 +402,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Tom, Joe, and Huck went to the river. There was a small boat there. The boys went across the river in the small boat. They said, “This is a good place because we can play all day. There’s no school here.”",
         },
@@ -489,7 +489,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Monday morning, Tom went to school. The children wanted to hear about his adventure, and Tom liked talking about it. Becky wanted to talk to Tom, but he didn’t look at her.",
         },
@@ -574,7 +574,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Summer vacation started, and Becky went away with her family. Tom was unhappy.",
         },
@@ -673,7 +673,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "One Saturday afternoon, Tom wanted to have an adventure because he didn’t want to think about Injun Joe. He went to Huck and said, “I’m going to look for treasure. Do you want to come with me?”",
         },
@@ -760,7 +760,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "In August Becky’s family came back from their vacation. Tom was very happy and he didn’t think about Injun Joe’s treasure.",
         },
@@ -838,7 +838,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Huck didn’t go on Becky’s adventure. He stayed home and watched Injun Joe’s house that night. At eleven o’clock Injun Joe and his friend came out and walked down the street. There was a box in his friend’s hands.",
         },
@@ -937,7 +937,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Saturday, Tom and Becky walked and played in the cave. Then they stopped near some water.",
         },
@@ -1019,7 +1019,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Tom and Becky stayed home for many days. Then, two weeks after their adventure, Tom visited Becky and talked to her father.",
         },
@@ -1109,7 +1109,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Tom said, “Let’s take the money to the old house near Mrs. Douglas’s house. That’s a good place for it.”",
         },
@@ -1193,7 +1193,7 @@ export const theAdventuresOfTomSawyer = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Huck lived in the big house with Mrs. Douglas. He was a new person. He washed every day, and he went to school and church. But he wasn’t happy. He stayed there for three weeks, and then he ran away.",
         },

@@ -19,7 +19,7 @@ export const gladiator = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: `${localBase}/cover.avif`,
           r2: `${imageBase}/cover.avif?v=1`,
@@ -106,7 +106,7 @@ export const gladiator = {
         "Caesar: The title given to the Roman Emperor.",
         "A.D.: After the birth of Christ.",
       ],
-      text: [
+      prose: [
         {
           text: "At the height of its power, the great Roman Empire stretched from the deserts of Africa to the borders of northern England. Over one quarter of the world’s population lived and died under the rule of the Caesars.\n\nIn the winter of A.D. 180, Emperor Marcus Aurelius’s twelve-year war against the people of Germania was coming to an end. There was one last battle to win. Then there would be peace across the Roman Empire.",
         },
@@ -213,7 +213,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Emperor Marcus Aurelius sat on his horse, on the top of the command hill, with guards on each side to protect him. He watched as the battle slowly progressed and it became clear that the Roman army had won. Marcus hoped it would be many years before they had to go to war again, certainly not before he died. He had no wish to see another battle. He turned to his guards. “I will leave now,” he said. “I have seen enough.”\n\nMaximus looked at his sword in the tree. His face was covered with blood and mud. The beat of his heart was beginning to slow down as the noise of the battle became quieter. There were other sounds now—screams from the dying and cries for help.",
         },
@@ -315,7 +315,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "The only light in the Emperor’s tent came from oil lamps. Marcus sat with his back to Maximus. He was writing his diary and at first he did not realize Maximus had arrived.\n\n“Caesar. You sent for me,” said Maximus. Marcus, lost in his thoughts, did not reply. “Caesar?” Maximus repeated.\n\n“Tell me again, Maximus,” Marcus said. “Why are we here?”\n\n“For the glory of the Empire, sir.”\n\nAt first he thought Marcus had not heard him. Then Marcus slowly got up from his desk and softly said, “Yes, I remember . . .”\n\nHe walked over to a large map of the Roman Empire and waved a hand across it. “Do you see it, Maximus? This is the world I have made. For twenty years I have tried to be a student of life and of men—but what have I really done?” He touched the map. “For twenty years I have fought and won battles. I have defended the Empire and increased it. Since I became Caesar I have only had four years of peace. And for what?”\n\n“To make our borders safe,” said Maximus. “To bring teaching and law.”\n\n“I brought the sword! Nothing more! And while I have fought, Rome has grown fat and diseased. I did this. And nothing can change the fact that Rome is far away and we shouldn’t be here.”\n\n“But Caesar . . .” Maximus started, but Marcus interrupted him.\n\n“Don’t call me that,” he said. “We have to talk together now. Very simply. Just as men. Can we do that?”",
         },
@@ -427,7 +427,7 @@ export const gladiator = {
       footnotes: [
         "SPQR: Senatus Populusque Romanus (The Senate and the Roman People).",
       ],
-      text: [
+      prose: [
         {
           text: "Maximus rode fast through the German forests on Cornelius’s horse. He was leading one of the other horses behind him. He had put a cloth around the cut in his shoulder, but it was bad and gave him a lot of pain. Blood ran down his arm as he rode, but he did not have time to stop.\n\nBy the middle of the day he had crossed into the east of France. He rode his horse as hard as he could—he had to get home before it was too late.\n\nInto the night he continued riding, not stopping for water, food, or rest. He saw nothing as he passed through the country and he remembered nothing. He could only think that time was passing so quickly. He became hot and tired and decided to throw off his armor. His horse was also tired, and he knew it could not go much further. He changed horses and continued his urgent flight toward Spain and the faraway hills above Trujillo.",
         },
@@ -529,7 +529,7 @@ export const gladiator = {
       footnotes: [
         "Colosseum: The famous arena in Rome, used for gladiator contests.",
       ],
-      text: [
+      prose: [
         {
           text: "Proximo never missed training for the new boys. He could learn so much about them.\n\nThe more experienced gladiators trained against each other, working with swords and spears and with shields and armor.\n\nThe new ones were put together into a small arena in the center. One by one they were given heavy wooden swords and sent in to face the teacher. He had a similar sword.\n\nProximo watched from a short distance. Very quickly his trained eye could sort the new class into two groups. The fighters were marked with red paint, and the others with yellow.\n\nHaken enjoyed his job as gladiator teacher. He took great pleasure in knocking away the swords of his new students and then hitting them hard so they fell onto the dirt. It was soon Maximus’s turn to face Haken.\n\n“Spaniard,” Haken called to him.\n\nMaximus went forward slowly. Proximo watched more closely, to see what would happen.\n\nMaximus picked up the sword and stood facing Haken. Suddenly everyone, especially Haken, saw that this man was a fighter. There was something about the way he held the sword, the way he stood—but most of all there were his eyes. There was no doubt—he knew how to fight.\n\nMaximus lifted the sword and then dropped it to the ground. He seemed to be saying, “I could kill, but I choose not to.”",
         },
@@ -624,7 +624,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "It was a special day in Rome, a holiday. Fifty black-armored royal guards marched down the main street of Rome, followed by hundreds of men on horses. Behind them came the royal carriage. Commodus, the new Emperor of Rome, was coming home.\n\nHis sister Lucilla was sitting next to him. Another fifty guards marched behind them. Close to the royal carriage, on a beautiful black horse, rode Quintus, the new Commander of the Royal Guards.\n\nCommodus had told the Senate that he was now the Commander of the Roman Army, and that the army was loyal to him. Many senators doubted it, but there was no one in Rome with enough power to take control. And so nothing could stop Commodus.\n\nThe people had been told that their new Emperor would arrive in Rome on this date, at this time. The city was cleaned up and purple flags were hung outside the most important buildings. The citizens of Rome lined the streets at the time he was expected.\n\nThe crowd was not very big and it was not very enthusiastic. They cheered, but not loudly. Commodus was young and had no experience, but the people could forgive that. They were more worried about the stories they had heard—that Commodus was selfish and cruel. He was not his father, and they had loved Marcus Aurelius. Commodus had much work to do to make himself popular and win the support of the people.",
         },
@@ -714,7 +714,7 @@ export const gladiator = {
       footnotes: [
         "Battle of Carthage: The last of a number of wars between Rome and the city of Carthage in North Africa in 146 B.C.",
       ],
-      text: [
+      prose: [
         {
           text: "Crowds of people came down the hillside from their small houses above the Moroccan town. They were all going toward the arena, hoping to put a little excitement into their difficult lives.\n\nMaximus’s arm, now without the letters SPQR, was covered with an arm guard. He had earned the extra protection of armor because of his brave fighting. He bent and picked up some dirt from the ground, watched it disappear through his fingers, and walked quickly toward the entrance to the arena. Proximo walked with him.\n\n“You just kill, kill, kill!” Proximo shouted at Maximus. “You make it look too easy. The crowd wants a hero, not just someone cutting up meat. We want them to keep coming back. Don’t kill so quickly—take more time!” The cheers of the crowd grew louder as they got closer to the arena. “Give them an adventure to remember!” Proximo shouted above the noise. “Fall to one knee—they’ll think you’re finished. Then force yourself to your feet—our hero!” He was rushing along to keep up with Maximus. “Remember, you’re an entertainer!”\n\nWithout a word to Proximo, Maximus walked out into the arena. There was a cheer immediately. He was a known fighter now, and the Moroccans knew they were going to see some real action.\n\nOut in the bright sunlight, six fighters waited. Maximus looked at them and decided immediately on his method of attack. He chose the strongest and most confident man first. When that man went down, the others would know they had no chance. He cut them down, one by one, his sword striking through their bodies with great speed. It was all finished in a few minutes.\n\nThe crowd stood and cheered. They shouted, “Spaniard! Spaniard!”\n\nProximo got up from his seat and walked out.",
         },
@@ -806,7 +806,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "The gladiators waited for their contest in an area that was at the same level as the sand of the arena. In there they were given helmets, body armor, and swords.\n\nProximo’s guards led his gladiators into the area and Maximus walked over to a window He looked out at the sand that seemed to continue for ever.\n\nMaximus spoke in a low voice to one of the guards. “Is the Emperor here?” he asked.\n\n“He’ll be here,” the guard replied. “He comes every day.”\n\nOne of the guards held out a helmet to Maximus. He shook his head and looked instead at the other helmets. He chose one with a better face guard and tried it on. He turned his head back toward the arena, knowing that now his face could not be recognized.\n\nProximo’s gladiators were armored and ready. They were dressed to look like soldiers from Carthage. They carried spears and long, curved, heavy shields.\n\nAs they waited to go out into the arena, an official spoke to them. “You have the honor of fighting in front of the Emperor himself,” he said. “When the Emperor enters, raise your spears in salute. When you salute him, speak together,” he said. “Face the Emperor. Don’t turn your backs.”\n\n“Go,” Proximo said. “Die with honor.” His five best gladiators walked past him and onto the sand of the arena.",
         },
@@ -898,7 +898,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Senator Gracchus climbed the many stairs inside the Colosseum. He listened to the shouting crowd and he was not enthusiastic about being there.\n\nHe joined a group of other senators near the top of the arena.\n\n“Senator Gracchus,” Falco said with surprise. “We don’t often see you enjoying the pleasures of the crowd.”\n\n“I don’t pretend to be a man of the people,” said Gracchus. “But I do try to be a man for the people.”\n\nThe Colosseum was full. The crowd was already beginning to shout the name of their hero and favorite gladiator. “Maximus . . . Maximus . . . Maximus.”\n\nCassius started to introduce the next event of the day.\n\n“Now, as we celebrate the sixty-fourth day of the games, you will see how kind the Emperor is and how he loves his people!”\n\nServants came into the arena pulling great boxes. They removed the covers and took out loaves of bread. Then they started to throw them into the crowd. Other servants appeared at the top of the steps and threw the bread down. There were thousands of loaves. The crowd cheered and caught as many loaves as they could.\n\nCommodus chose this as the best time for him to enter.\n\nBelow, in the prison area, Proximo stood with Maximus. They heard a great cheer go up from the crowd.\n\n“He certainly knows how to please them,” said Proximo.\n\n“Marcus Aurelius had a dream for Rome, Proximo,” said Maximus. “This is not it.”\n\n“Marcus Aurelius is dead, Maximus,” Proximo reminded him.",
         },
@@ -985,7 +985,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "Commodus walked up and down in his room. He was a worried man. There was one other person with him: Senator Falco.\n\n“An emperor cannot rule if he is not loved!” Commodus said to Falco. “And now they love Maximus because he let Tigris live. I can’t kill him now or they will hate me. But I can’t just let him continue like this—every day he adds another insult. It’s like a bad dream.”\n\n“Every day his power is greater,” said Falco. “And the people are getting braver. The Senate sees it, too. This is not something that will go away in a few days or weeks. Rome is beginning to move against you. He must die.”\n\n“Then they will love him even more!” shouted Commodus. He began walking again and soon he was calmer. “When I went to the Senate today,” he said, “I purposely told them about selling the wheat to pay for the games. And what happened?”\n\n“Nothing,” said Falco.\n\n“Exactly! Nothing!” said Commodus. “Even Gracchus was as silent as a mouse. Why?” He stopped and looked out his window over Rome.\n\n“We must be quiet and patient, Caesar. We must let the enemy come to us,” said Falco.\n\nCommodus began to relax a little. “Have every senator followed,” he ordered. “I want daily reports.”",
         },
@@ -1073,7 +1073,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "The sound of marching feet broke the silence of night in the area around the Colosseum.\n\nIn his room Proximo was packing his bags, planning to leave Rome fast. He heard the marching feet coming toward the school and he knew then how he was going to die. He picked up his bunch of keys and hurried across to the prison rooms. He was almost there when the royal guards arrived and stopped in front of his gates.\n\n“Open up in the name of the Emperor!” the captain called out loudly. For a few seconds Proximo paused, without turning to look at them. Then he continued toward the prisons.\n\nMaximus had also heard the marching feet and knew their meaning exactly. He watched as Proximo appeared through the prison entrance, keys in hand.\n\n“Everything is ready,” said Proximo. He handed the keys to Maximus. “It seems you’ve won your freedom.”\n\n“Proximo,” said Maximus, as he took the keys, “are you in danger of becoming a good man?”\n\nProximo walked back to his rooms. The guards could see him through the gates, but he did not look across at them once.\n\n“The Emperor commands you to open these gates, Proximo!” shouted the captain. “Do you want to die, old man? Tonight all enemies of the Emperor must die!” Proximo walked on, and up the stairs to his room. “Break the locks!” shouted the captain.",
         },
@@ -1189,7 +1189,7 @@ export const gladiator = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           12,
           "juba-buries-the-figures",

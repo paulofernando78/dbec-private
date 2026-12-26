@@ -12,7 +12,7 @@ export const treasureIsland = {
         "local-media/audio/skills/listening/audiobooks/elementary/treasure-island/introduction.mp3",
       r2Audio:
         "/media/audio/skills/listening/audiobooks/elementary/treasure-island/introduction.mp3",
-      text: [
+      prose: [
         {
           text: "'Tomorrow I'm going to Bristol,' said Mr Trelawney. 'I'm going to buy a ship and find sailors. Jim, you and Dr Livesey are going to come with me to look for the treasure!'",
         },
@@ -73,7 +73,7 @@ export const treasureIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "My father had an inn near the sea. It was a quiet place. One day, an old man came to our door. He was tall and strong, and his face was brown. His old blue coat was dirty and he had a big old box with him. He looked at the inn, then he looked at the sea.",
         },
@@ -576,7 +576,7 @@ export const treasureIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         {
           text: "At half-past one in the afternoon two small boats went from the ship to the island. We looked for Jim Hawkins on the Hispaniola, but he was not there.",
         },
@@ -687,7 +687,7 @@ export const treasureIsland = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "'Your friends are in the house now,' said Ben Gunn." },
         { text: "'I must go to them,' I said. 'Are you coming with me?'" },
         {

@@ -8,7 +8,7 @@ export const aliceInWonderland = {
     {
       "id": "summary",
       "title": "Introduction",
-      "text": [
+      "prose": [
         { text: "This time the Cheshire Cat vanished quite slowly. First its body went, then its legs. Then all of it vanished, and there was only its smile." },
         { text: "‘There are a lot of cats without a smile, but a smile without a cat! Now that’s very strange!’ Alice said." },
         { text: "One hot summer day, Alice and her sister are sitting under a tree. Alice sees a white rabbit and runs after it. The rabbit goes down a rabbit-hole and Alice follows it." },
@@ -53,7 +53,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 1 · Down the Rabbit-hole",
-      "text": [
+      "prose": [
         {
           localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-1/playing-cards.avif",
           r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-1/playing-cards.avif?v=1",
@@ -132,7 +132,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 2 · Alice's Tears",
-      "text": [
+      "prose": [
         { text: "‘Oh! What’s happening?’ cried Alice. ‘I’m getting taller and taller!’ She looked down. ‘Goodbye, feet! Who will put your shoes on for you now? I can’t do it! I’ll give you some new shoes for Christmas. I’ll have to send them to you!’" },
         { text: "In a short time, Alice was more than three metres high." },
         { text: "‘I want to go into that garden!’ she thought. She took the little key from the table. Then she went to the door and opened it. But she was too big and couldn’t go through it." },
@@ -210,7 +210,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 3 · A Race",
-      "text": [
+      "prose": [
         { text: "Alice and the birds and animals felt cold and wet. The largest bird spoke to Alice." },
         { text: "‘Good afternoon,’ it said loudly. ‘I am the Dodo.’" },
         { text: "‘What is a Dodo?’ thought Alice, but she smiled politely. ‘Hello, Dodo. I’m Alice,’ she said." },
@@ -287,7 +287,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 4 · The White Rabbit's House",
-      "text": [
+      "prose": [
         { text: "It was not the Mouse. It was the White Rabbit. He came slowly into the room." },
         { text: "‘Oh, my ears and nose!’ he said quietly. ‘The Duchess! The Duchess! She’ll be angry! They’ll cut off my head, I know! Oh, where is it? Where did it fall?’" },
         { text: "‘He’s looking for his hat,’ thought Alice." },
@@ -375,7 +375,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 5 · The Caterpillar",
-      "text": [
+      "prose": [
         { text: "The Caterpillar looked at Alice for some time before it spoke. Then it said slowly, ‘Who are you?’" },
         { text: "It was a difficult question. ‘I ... I don’t really know, Sir,’ Alice said. ‘I was Alice when I got up this morning. But then I changed – and then I changed again – and again.’" },
         { text: "‘What do you mean?’ the Caterpillar asked." },
@@ -457,7 +457,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 6 · The Duchess and the Cheshire Cat",
-      "text": [
+      "prose": [
         { text: "Inside, a large, ugly woman sat with a baby in her arms. There was a cook by the fire and there was food on the table. Near the fire, there was a large cat with a big smile. This smile went from ear to ear on its face." },
         { text: "‘I think that woman is the Duchess,’ thought Alice. ‘Can girls speak to Duchesses?’ she wondered." },
         { text: "But the Duchess did not say anything to her, so Alice asked, ‘Please, why is your cat smiling?’" },
@@ -558,7 +558,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 7 · A Tea Party",
-      "text": [
+      "prose": [
         { text: "There was a tree in front of the house. Under the tree was a big table with a lot of chairs round it. But there were only three at the table: the Mad Hatter, the March Hare and a large brown mouse. The Mouse sat between the Mad Hatter and the March Hare. It was asleep, so they talked over its head." },
         { text: "When they saw Alice, they cried, ‘No, no, you can’t sit here! There isn’t a place for you!’" },
         { text: "‘There are a lot of places,’ Alice said. She sat down in a chair at one end of the table." },
@@ -652,7 +652,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 8 · Inside the Garden",
-      "text": [
+      "prose": [
         { text: "Near Alice was a small tree with flowers on it. There were three gardeners by the tree." },
         { text: "‘Be careful, Five!’ one of them said." },
         { text: "‘I’m always careful, Seven,’ answered Five." },
@@ -783,7 +783,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 9 · Who Took the Tarts?",
-      "text": [
+      "prose": [
         { text: "Alice and the Duchess followed everybody into a house with one very large room. The King and Queen were there. They sat on big chairs above all the animals and birds. All the cards were there too. Near the King was the White Rabbit. He had a paper in his hand and looked very important. The Knave of Hearts stood in front of the King and Queen. He stood between two men and his head was down. It was his trial. In the middle of the room was a table with a large plate of tarts on it." },
         { text: "Alice found a place and sat down. She looked round." },
         { text: "‘I know a lot of the animals and birds here,’ she thought. She looked hungrily at the tarts." },
@@ -886,7 +886,7 @@ export const aliceInWonderland = {
         },
       ],
       "title": "Chapter 10 · The End of the Trial",
-      "text": [
+      "prose": [
         { text: "‘Here!’ cried Alice and stood up quickly. But she was tall now, and chairs, tables and people fell here, there and everywhere." },
         { text: "‘Put everything and everybody back!’ said the King loudly. Alice put them all back in their places. Then the King asked, ‘What do you know about these tarts?’" },
         { text: "‘Nothing,’ answered Alice." },

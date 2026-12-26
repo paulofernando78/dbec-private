@@ -8,7 +8,7 @@ export const braveNewWorld = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           localMedia: "local-media/images/skills/listening/audiobooks/advanced/brave-new-world/introduction/engineered-eye.avif",
           r2: "/media/images/skills/listening/audiobooks/advanced/brave-new-world/introduction/engineered-eye.avif?v=1",
@@ -54,7 +54,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "A low grey building, of only 34 floors. Over the main entrance the words CENTRAL LONDON HATCHING AND CONDITIONING CENTRE, and below that the motto of the World State, COMMUNITY, IDENTITY, STABILITY." },
         { text: "The enormous room on the ground floor faced towards the north. Cold in spite of the summer outside, in spite of the high temperature of the room itself, a thin, unfriendly light came in through the windows, falling on the glass and bright metal and coldly shining white surfaces of a laboratory. The feeling of winter was strong there. The clothes which the workers wore were white, and their hands were covered with pale rubber, the colour of a dead man’s face. The light was frozen and dead. Only from the shining equipment on the long work tables did it borrow a certain rich life, lying along the polished surfaces like butter." },
         { text: "“And this; said the Director, opening the door, “is the Fertilizing Room?" },
@@ -137,7 +137,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Mr Foster left them at the door of the Unbottling Room, where the embryos were taken from their bottles to go through the all-important process of passing into the condition of babies, the first real stage on their way through life as human beings. The DHC and his students took the nearest lift and were carried up to the fifth floor." },
         { text: "INFANT NURSERIES. CONDITIONING ROOMS, said the sign." },
         { text: "The Director opened a door. They were in a large empty room, very bright and sunny. The whole of the southern wall was a single window. Half a dozen nurses, wearing the official uniform of white coat and trousers, with their hair hidden under white caps, were putting out big bowls of roses in a long row across the floor." },
@@ -234,7 +234,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "In the four thousand rooms of the Centre, the four thousand electric clocks struck four. From the loudspeakers came the order:" },
         { text: "“Main Day-shift off duty. Second Day-shift on duty. Main Day-shift off...”" },
         { text: "From her dark underground room Lenina Crowne shot up 17 floors, turned to the right as she stepped out of the lift, walked down a long passage and, opening the door marked GIRLS” DRESSING ROOM, went to a cupboard with her name on it in which her outdoor clothes were hanging. There she took off her working uniform and went along to the bathroom. Streams of hot water were running into or out of a hundred baths. The other girls who had come off duty were talking at the tops of their voices. A loudspeaker was playing a loud and cheerful military march." },
@@ -307,7 +307,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The lift was crowded with men from the Alpha Changing Rooms, and Lenina was greeted with many nods and smiles as she stepped into it. She was a popular girl and, at one time or another, had spent a night with almost all of them." },
         { text: "In a corner she saw the small, thin body, and the sad face of Bernard Marx." },
         { text: "“Bernard!” She moved to his side. “I was looking for you. Her voice could be clearly heard above the sound of the rising lift. The others looked round. “I’d simply love to come with you in July? she went on. (There! She was making known publicly that she was going to stop being faithful to Henry. Fanny ought to be pleased, even though it was with Bernard.) “That is, said Lenina with her warmest smile, “if you still want to have me." },
@@ -398,7 +398,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "By eight o’clock the light was failing. The loudspeakers in the tower of the Obstacle Golf Club House began, in a more than human voice, to announce the closing of the courses. Lenina and Henry gave up their game and walked back towards the Club. An endless humming of helicopters filled the darkening air. Every two and a half minutes a bell and the scream of whistles announced the departure of one of the light trains which carried the lower-class golfers back from their separate course to the city. Lenina and Henry climbed into their machine and started off. At 240 metres feet Henry slowed down the lifting blades, and they hung for a moment or two above the landscape. The forest of Burnham Beeches stretched like a great pool of darkness" },
         { text: "towards the bright shore of the western sky. Deep red at the horizon, the last of the sunset was turning through orange into yellow and a pale watery green. To the north, beyond and above the trees, a factory for the manufacture of artificial baby food shone with a fierce electric brightness from every window of its 20 floors. Beneath them lay the buildings of the Golf Club — the huge lower-class building and, on the other side of a dividing wall, the smaller houses reserved for Alpha and Beta members. The paths leading to the railway station were black with the insect-like crowds of lower-class golfers. From under the glass roof a lighted train shot out into the open. Following it with their eyes across the dark plain, their attention was drawn to the buildings of the Slough Crematorium. For the safety of night-flying planes, its four tall chimneys were lit up and topped with bright red danger signals." },
         { text: "“Why do the chimneys have those platforms round them?” inquired Lenina." },
@@ -488,7 +488,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Odd, odd, odd, was Lenina’s opinion of Bernard Marx. So odd, indeed, that during the next few weeks she wondered more than once whether she shouldn’t change her mind about the New Mexico holiday and go instead to the North Pole with another man. The trouble was that she knew the North Pole. She had been there last summer and, what was more, had found it pretty uncomfortable. Nothing to do and the hotel was terribly old-fashioned with no television in any of the bedrooms. No, certainly she couldn’t face the North Pole again. And she had only been to America once before, and even then, only for a cheap weekend in New York with a man whose name she had forgotten. The idea of flying west again, and for a whole week, was very inviting. Moreover, for three days of that week they would be in the Savage Reservation. Not more than half a dozen people in the whole Centre had ever been inside a Savage Reservation. As an Alpha-Plus psychologist, Bernard was one of the few men she knew who had official permission to go there. It was the chance of a lifetime for Lenina. And yet Bernard was so odd that she had worried about taking it." },
         { text: "She had discussed this anxiously one night with Henry when they were in bed together. “Oh, said Henry, “poor Bernard’s harmless. Some people never really learn through their conditioning what correct behaviour is. Bernard’s one of them. Luckily for him, he’s pretty good at his job. Otherwise the Director would never have kept him. But he’s harmless, you can be sure." },
         { text: "Harmless perhaps, but also pretty upsetting. That unhealthy determination, to start with, to do things in private. Which meant, in practice, not doing anything at all. For what was there that one could do in private? (Apart, of course, from going to bed: but one couldn’t do that all the time.) Yes, what was there? The" },
@@ -618,7 +618,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The flat-topped rock rose up from the yellow, dusty plain of a valley through which ran a river between high, steep banks. On the top of this rock was the Indian village of Malpais. Block above block, each storey smaller than the one below, the tall houses rose in great stone steps into the blue sky. At their feet lay an untidy group of low buildings, and on three sides the tall rocks fell straight down into the plain. A few columns of smoke rose into the still air and were lost." },
         { text: "“Strange, said Lenina. “Very strange” That was what she called anything that did not please her. “I don’t like it. And I don’t like that man. She pointed to the Indian guide who had been appointed to take them up to the village. He clearly did not like them either; even the back of the man, as he walked along, seemed to express his hatred of them." },
         { text: "“Besides, she lowered her voice, “he smells." },
@@ -714,7 +714,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Outside, in the dust and among the rubbish (there were four dogs now) Bernard and John were walking slowly up and down." },
         { text: "“So hard for me to realize; Bernard was saying, “to put it all together. As though we were living in different worlds, in different centuries. A mother, and all this dirt, and gods, and old age, and disease...” He shook his head. “It’s almost unbelievable. I shall never understand unless you explain”" },
         { text: "“Explain what?”" },
@@ -813,7 +813,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The hands of all the four thousand electric clocks in the Bloomsbury Centre’s four thousand rooms marked twenty-seven minutes past two. The Centre was full of activity. Everyone was busy, everything went on in an orderly manner. The moving rows of bottles, each with its developing embryo, followed one another slowly but surely through all the stages of treatment and out into the Unbottling Room, where the newly-unbottled babies gave their first cry of horror and shock." },
         { text: "The sound of well-oiled machinery rose softly from below, the lifts rushed up and down. On all the 11 floors of the Nurseries it was feeding time. From 1,800 bottles 1,800 carefully labelled infants were sucking down their bottles of artificial milk." },
         { text: "Above them, in ten floors of Sleeping Rooms, the little boys and girls who were still young enough to need an afternoon sleep were as busy as anyone else, although they did not know it, listening to the lessons in their sleep-teaching programme. Above these again were the Play Rooms where, the weather having turned to rain, 900 older children were amusing themselves with bricks, sand and clay." },
@@ -870,7 +870,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "After the scene in the Fertilizing Room, all upper-class London was anxious to see this funny creature who had fallen on his knees before the Director of Hatching and Conditioning — or rather the ex-Director, for the poor man had resigned immediately afterwards and never set foot inside the Centre again — had fallen on his knees and called him (the joke was almost too good to be true!) “my father”. Linda, on the other hand, was of no interest at all to them. Nobody had the smallest desire to see Linda. To say one was a mother — that was no joke, it was disgusting. Moreover, she wasn’t a real savage. She had come out of a bottle and been conditioned like anyone else, so she couldn’t have any unusual ideas. Lastly — and this was by far the strongest reason for people’s not wanting to see poor Linda — there was her appearance. Fat, having lost her youth, with a discoloured skin, bad teeth and that figure (Ford!) — you simply couldn’t look at her without feeling sick, yes, really sick. So the best people were quite determined not to see Linda. And Linda, for her part, had no desire to see them. The return to civilization was for her the return to soma, the possibility of lying in bed and taking holiday after holiday, without ever having to come back to a headache or sickness, without ever being made to feel as you always felt after mescal, as though you’d done something so shameful that you could never hold up your head again. Soma played none of these unpleasant tricks. The holiday it gave was perfect, and if waking up from it was unpleasant, it was so not in itself but only by comparison with the joys of the holiday. The answer was to make the holiday continuous. She demanded" },
         { text: "larger and more frequent amounts of soma. Dr Shaw was at first unwilling, then he let her have what she wanted. She took as much as 20 grams a day, many times more than the usual quantity." },
         { text: "“Which will finish her off in a month or two, the doctor told Bernard in confidence. “One day she will just stop breathing. Finished. And a good thing too. We can’t make her young again”" },
@@ -960,7 +960,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Bernard had to shout through the locked door. The Savage would not open." },
         { text: "“But everybody’s there, waiting for you." },
         { text: "“Let them wait, came back the voice faintly through the door." },
@@ -1025,7 +1025,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "Henry Foster appeared at Lenina’s side in the faint red light of the Embryo Store. “Like to come to the cinema this evening?”" },
         { text: "Lenina shook her head without speaking." },
         { text: "“Going out with someone else?” It interested him to know which of his friends was being had by which other. “Is it Bernard?” he asked." },
@@ -1126,7 +1126,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The Park Lane Hospital for the Dying was a sixty-floor tower of bright yellow. As the Savage stepped out of his taxicopter, a line of brightly coloured funeral helicopters rose from the roof and went off across the Park, westwards, on their way to the Slough Crematorium. At the lift gates an official gave him the information he required, and he dropped down to the seventeenth floor. The ward where Linda was lying was a large room bright with sunshine and yellow paint, and contained 20 beds, all occupied. Linda was dying in company — in company and with all modern conveniences. The air was continuously alive with happy tunes coming from loudspeakers. At the foot of every bed, facing the dying person who occupied it, was a television set. Television was left on like a running water tap from morning till night." },
         { text: "“We try, said the nurse who met the Savage at the door, “to" },
         { text: "create a thoroughly pleasant atmosphere here — something between a first-class hotel and a cinema palace, if you take my meaning.”" },
@@ -1198,7 +1198,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The domestic staff of the Park Lane Hospital for the Dying consisted of one hundred and sixty-two Deltas divided into two Bokanovsky Groups of eighty-four red-headed female and seventy-eight dark-haired male twins. At six, when their working day was over, the two Groups gathered in the front hall of the Hospital and were served by a higher official with their soma tablets." },
         { text: "From the lift the Savage stepped out into the middle of them. But his mind was elsewhere with death, with grief, with his sadness. Without noticing what he was doing, he began to push his way through the crowd." },
         { text: "“Who are you pushing? Where do you think you’re going?”" },
@@ -1293,7 +1293,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The room into which the three were shown was the Controller’s study." },
         { text: "“His fordship will be down in a moment. The Gamma manservant left them to themselves." },
         { text: "Helmholtz laughed out loud." },
@@ -1400,7 +1400,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "“Art, science — you seem to have paid a fairly high price for your happiness, said the Savage when they were alone. “Anything else?”" },
         { text: "“Well, religion, of course, replied the Controller. “At one time there used to be something called God. But I was forgetting: you know all about God, I suppose." },
         { text: "“Well...” The Savage paused. He would have liked to say something about being alone, about night, about the plain lying pale under the moon, about the fall into shadowy darkness, about death. He would have liked to speak, but there were no words." },
@@ -1458,7 +1458,7 @@ export const braveNewWorld = {
           ],
         },
       ],
-      text: [
+      prose: [
         { text: "The door was half open. They entered. “John!” From the bathroom came the unpleasant sound of somebody being violently sick." },
         { text: "“Is there anything the matter?” Helmholtz called." },
         { text: "There was no answer. The unpleasant sound was repeated, twice. There was silence. Then the bathroom door opened and, very pale, the Savage came out." },

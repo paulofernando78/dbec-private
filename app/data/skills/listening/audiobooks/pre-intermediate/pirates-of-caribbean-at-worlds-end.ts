@@ -21,7 +21,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
     {
       id: "summary",
       title: "Introduction",
-      text: [
+      prose: [
         {
           text: italic(
             "“The Brethren Court is meeting at Shipwreck Cove,” Barbossa said. “Jack, you and I are going there.”",
@@ -126,7 +126,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           1,
           "opening",
@@ -394,7 +394,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           2,
           "opening",
@@ -553,7 +553,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
       footnotes: [
         "Piece of Eight: a Spanish silver coin, made in the Americas and taken across the ocean to Spain. Pirates often attacked ships for these coins.",
       ],
-      text: [
+      prose: [
         picture(
           3,
           "opening",
@@ -715,7 +715,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           4,
           "opening",
@@ -950,7 +950,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           5,
           "opening",
@@ -1187,7 +1187,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           6,
           "opening",
@@ -1429,7 +1429,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           7,
           "opening",
@@ -1678,7 +1678,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           8,
           "opening",
@@ -1936,7 +1936,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           9,
           "opening",
@@ -2261,7 +2261,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           10,
           "opening",
@@ -2540,7 +2540,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
         },
       ],
       footnotes: ["Barbary Coast: the coastal area of north Africa."],
-      text: [
+      prose: [
         picture(
           11,
           "opening",
@@ -3050,7 +3050,7 @@ export const piratesOfCaribbeanAtWorldsEnd = {
           ],
         },
       ],
-      text: [
+      prose: [
         picture(
           12,
           "opening",

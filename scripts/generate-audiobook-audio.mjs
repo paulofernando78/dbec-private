@@ -1,7 +1,7 @@
-// Gera o MP3 de narração de cada seção dos audiobooks, um arquivo por seção
-// (ou um por frase nas seções com `sentences`), com a mesma voz ElevenLabs do
-// dicionário (River). O texto vem do próprio bloco (`text:` em prosa) ou das
-// frases (`sentences: sentenceTracks(...)`).
+// Gera o MP3 de narração de cada seção dos audiobooks com a mesma voz
+// ElevenLabs do dicionário (River). Seções com `sentences` recebem a fala
+// corrida em `{section}/prose.mp3` e os clipes `{section}/sentence-N.mp3` do
+// player “Sentence by sentence”; as demais recebem `{section}.mp3`.
 //
 // Uso:
 //   node ./scripts/generate-audiobook-audio.mjs --level starter
@@ -67,8 +67,10 @@ const readVariables = async () => {
   }
 };
 
-const readQuotedValue = (source, from) => {
-  const textMatch = /text:\s*([`"'])/.exec(source.slice(from));
+const readQuotedValue = (source, from, field = "prose") => {
+  const textMatch = new RegExp(
+    `(?:^|[^A-Za-z0-9_$])["']?${field}["']?:\\s*([\`"'])`,
+  ).exec(source.slice(from));
   if (!textMatch) return null;
   const quote = textMatch[1];
   let cursor = from + textMatch.index + textMatch[0].length;
@@ -138,7 +140,7 @@ const readSentences = (source) => {
 const readBookSections = async (filePath) => {
   const source = await readFile(filePath, "utf8");
   const sections = [];
-  const pattern = /id:\s*"([^"]+)"/g;
+  const pattern = /["']?id["']?\s*:\s*"([^"]+)"/g;
   const marks = [];
   let match;
 
@@ -150,13 +152,17 @@ const readBookSections = async (filePath) => {
 
   marks.forEach((mark, index) => {
     const body = source.slice(mark.from, index + 1 < marks.length ? marks[index + 1].from : source.length);
-    const text = readQuotedValue(body, 0);
+    // Seções em prosa usam `prose: "..."`. Seções com blocos usam
+    // `prose: [{ text: "..." }, ...]`; nesse caso lemos o primeiro bloco de
+    // texto, como antes, para manter a narração da seção.
+    const prose =
+      readQuotedValue(body, 0, "prose") ?? readQuotedValue(body, 0, "text");
     const sentences = sentencesBySection.get(mark.id) ?? [];
-    if (text === null && sentences.length === 0) return;
+    if (prose === null && sentences.length === 0) return;
 
     sections.push({
       id: mark.id,
-      text: text === null ? "" : text.replace(/\s+/g, " ").trim(),
+      prose: prose === null ? "" : prose.replace(/\s+/g, " ").trim(),
       sentences,
     });
   });
@@ -236,6 +242,21 @@ for (const file of files) {
   const sections = await readBookSections(resolve(levelDir, file));
   for (const section of sections) {
     if (section.sentences.length > 0) {
+      if (section.prose) {
+        jobs.push({
+          slug,
+          sectionId: section.id,
+          label: `${section.id}/prose`,
+          text: section.prose,
+          target: resolve(
+            mediaDir,
+            audioLevel,
+            slug,
+            section.id,
+            "prose.mp3",
+          ),
+        });
+      }
       section.sentences.forEach((text, index) => {
         const target = resolve(
           mediaDir,
@@ -252,12 +273,12 @@ for (const file of files) {
           target,
         });
       });
-    } else if (section.text) {
+    } else if (section.prose) {
       jobs.push({
         slug,
         sectionId: section.id,
         label: section.id,
-        text: section.text,
+        text: section.prose,
         target: resolve(mediaDir, audioLevel, slug, `${section.id}.mp3`),
       });
     }

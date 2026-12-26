@@ -16,7 +16,7 @@ export type AudiobookSection = AudiobookImage & {
   id: string;
   title: string;
   timestamp?: string;
-  text?: string | readonly AudiobookBlock[];
+  prose?: string | readonly AudiobookBlock[];
   sentences?: readonly { text: string; audio: string }[];
   questions?: readonly (string | AudiobookQuestion)[];
   answers?: readonly string[];
@@ -41,7 +41,7 @@ export const newZealandAdventure = {
     {
       id: "summary",
       title: "Summary",
-      text: "Sarah and Jessica arrive in New Zealand for a holiday. They find a mobile phone in the taxi from the airport. It is Michael's mobile, but can they find him? He has messages from home — are they important? Go with the girls on a New Zealand adventure.",
+      prose: "Sarah and Jessica arrive in New Zealand for a holiday. They find a mobile phone in the taxi from the airport. It is Michael's mobile, but can they find him? He has messages from home — are they important? Go with the girls on a New Zealand adventure.",
       localMedia: `local-media/images/skills/listening/audiobooks/starter/a-new-zealand-adventure/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of A New Zealand Adventure.",
@@ -51,7 +51,7 @@ export const newZealandAdventure = {
     {
       id: "page-1",
       title: "Page 1",
-      text: `Sarah and Jessica are going to New Zealand for a holiday. They are very excited. Jessica is near the window. “Look!” she says, “There's Auckland! We're here!” “But we're late,” Sarah answers. “When's our bus?” “At one o'clock,” Jessica says. “We can get a taxi from the airport to the bus station.”`,
+      prose: `Sarah and Jessica are going to New Zealand for a holiday. They are very excited. Jessica is near the window. “Look!” she says, “There's Auckland! We're here!” “But we're late,” Sarah answers. “When's our bus?” “At one o'clock,” Jessica says. “We can get a taxi from the airport to the bus station.”`,
       sentences: sentenceTracks("page-1", [
         // Sentence 1
         [
@@ -64,26 +64,26 @@ export const newZealandAdventure = {
         // Sentence 2
         [
           { text: "They are", start: 0 },
-          { text: "very", start: 1.2 },
+          { text: "very", start: 1.1 },
           { text: "excited.", start: 2 },
         ],
         // Sentence 3
         [
           { text: "Jessica is", start: 0 },
-          { text: "near", start: 2 },
-          { text: "the", start: 3.2 },
+          { text: "near", start: 1.5 },
+          { text: "the", start: 2.7 },
           { text: "window.", start: 4 },
         ],
         // Sentence 4
         [
           { text: "“Look!”", start: 0 },
-          { text: "she says", start: 1 },
+          { text: "she says", start: 1.1 },
         ],
         // Sentence 5
         [
           { text: "“There’s Auckland!", start: 0 },
-          { text: "We’re", start: 1.4 },
-          { text: "here!”", start: 2.2 },
+          { text: "We’re", start: 1.7 },
+          { text: "here!”", start: 2.95 },
         ],
         // Sentence 6
         [
@@ -156,7 +156,7 @@ export const newZealandAdventure = {
       id: "page-2",
       title: "Page 2",
       timestamp: "0:31",
-      text: `At the airport, the girls look for a taxi. “Look!” Jessica says. “That boy's waving to us!” “Excuse me! Are you late?” the boy calls to them. “Do you want this taxi? I can wait.” “Thank you very much!” the girls answer. “To the bus station, please,” Sarah says to the driver. She smiles at the boy and they drive away.`,
+      prose: `At the airport, the girls look for a taxi. “Look!” Jessica says. “That boy's waving to us!” “Excuse me! Are you late?” the boy calls to them. “Do you want this taxi? I can wait.” “Thank you very much!” the girls answer. “To the bus station, please,” Sarah says to the driver. She smiles at the boy and they drive away.`,
       sentences: sentenceTracks("page-2", [
         [
           { text: "At the airport,", start: 0 },
@@ -234,7 +234,7 @@ export const newZealandAdventure = {
       id: "page-3",
       title: "Page 3",
       timestamp: "1:08",
-      text: `The taxi stops at the bus station. Suddenly, Jessica sees a mobile phone on the taxi floor. “Is that your mobile phone?” she asks the driver. He looks at it. “No,” he answers. “It's the boy's mobile.” Sarah takes it. “Perhaps I can find his address,” she says. “Yes! His name's Michael. Tomorrow he's at Ninety Mile Beach. We can give it to him there.”`,
+      prose: `The taxi stops at the bus station. Suddenly, Jessica sees a mobile phone on the taxi floor. “Is that your mobile phone?” she asks the driver. He looks at it. “No,” he answers. “It's the boy's mobile.” Sarah takes it. “Perhaps I can find his address,” she says. “Yes! His name's Michael. Tomorrow he's at Ninety Mile Beach. We can give it to him there.”`,
       sentences: sentenceTracks("page-3", [
         [
           { text: "The taxi", start: 0 },
@@ -330,7 +330,7 @@ export const newZealandAdventure = {
       id: "page-4",
       title: "Page 4",
       timestamp: "1:47",
-      text: `The girls wait at Ninety Mile Beach. They eat and watch the buses. The buses aren't driving on a road — they are driving on the long beach. “Look for Michael!” Jessica says. But Sarah is looking at the sea. Suddenly, Jessica sees him. “He's on that bus!” she says. She waves. Michael waves to her, but the bus doesn't stop.`,
+      prose: `The girls wait at Ninety Mile Beach. They eat and watch the buses. The buses aren't driving on a road — they are driving on the long beach. “Look for Michael!” Jessica says. But Sarah is looking at the sea. Suddenly, Jessica sees him. “He's on that bus!” she says. She waves. Michael waves to her, but the bus doesn't stop.`,
       sentences: sentenceTracks("page-4", [
         [
           { text: "The girls wait", start: 0 },
@@ -416,7 +416,7 @@ export const newZealandAdventure = {
       id: "page-5",
       title: "Page 5",
       timestamp: "2:22",
-      text: `The girls get on a bus. “Can we catch him?” Jessica asks. “I don't know,” Sarah answers. “I can't see his bus now.” Suddenly, they hear a beep. Sarah looks at the mobile. “There's a message for Michael,” she says. She reads the message. “It's important,” she says. “Perhaps we can find him tomorrow at the Sky Tower in Auckland.”`,
+      prose: `The girls get on a bus. “Can we catch him?” Jessica asks. “I don't know,” Sarah answers. “I can't see his bus now.” Suddenly, they hear a beep. Sarah looks at the mobile. “There's a message for Michael,” she says. She reads the message. “It's important,” she says. “Perhaps we can find him tomorrow at the Sky Tower in Auckland.”`,
       sentences: sentenceTracks("page-5", [
         [
           { text: "The girls get", start: 0 },
@@ -501,7 +501,7 @@ export const newZealandAdventure = {
       id: "page-6",
       title: "Page 6",
       timestamp: "2:59",
-      text: `At the Sky Tower, the girls can't see Michael. “He isn't here,” Sarah says. A woman bungy jumps from the tower. “I can do that,” she says. “Are you coming, Jessica?” “No,” Jessica answers. “But I can watch you from here.” “Please watch my bag, too,” Sarah says. She gives her bag to Jessica and she goes up the tower.`,
+      prose: `At the Sky Tower, the girls can't see Michael. “He isn't here,” Sarah says. A woman bungy jumps from the tower. “I can do that,” she says. “Are you coming, Jessica?” “No,” Jessica answers. “But I can watch you from here.” “Please watch my bag, too,” Sarah says. She gives her bag to Jessica and she goes up the tower.`,
       sentences: sentenceTracks("page-6", [
         [
           { text: "At the", start: 0 },
@@ -576,7 +576,7 @@ export const newZealandAdventure = {
       id: "page-7",
       title: "Page 7",
       timestamp: "3:34",
-      text: `Sarah jumps. It is a very long jump. She comes down near the street and she sees Michael. Jessica sees him, too. “Michael! Come back! We've got your mobile!” she calls to him. But Michael is walking away. She runs after him. She doesn't take Sarah's bag. “Jessica! My bag!” Sarah calls.`,
+      prose: `Sarah jumps. It is a very long jump. She comes down near the street and she sees Michael. Jessica sees him, too. “Michael! Come back! We've got your mobile!” she calls to him. But Michael is walking away. She runs after him. She doesn't take Sarah's bag. “Jessica! My bag!” Sarah calls.`,
       sentences: sentenceTracks("page-7", [
         [{ text: "Sarah jumps.", start: 0 }],
         [
@@ -655,7 +655,7 @@ export const newZealandAdventure = {
       id: "page-8",
       title: "Page 8",
       timestamp: "4:10",
-      text: `Jessica and Sarah are very unhappy. They can't find Michael and they can't find Sarah's bag. Sarah has no money now. “Sorry,” Jessica says. “But I've got some money — and we've got tickets for the glow-worm caves.” “OK. Let's go there tomorrow,” Sarah says. “Michael is going, too. We can look for him there.”`,
+      prose: `Jessica and Sarah are very unhappy. They can't find Michael and they can't find Sarah's bag. Sarah has no money now. “Sorry,” Jessica says. “But I've got some money — and we've got tickets for the glow-worm caves.” “OK. Let's go there tomorrow,” Sarah says. “Michael is going, too. We can look for him there.”`,
       sentences: sentenceTracks("page-8", [
         [
           { text: "Jessica and Sarah", start: 0 },
@@ -726,7 +726,7 @@ export const newZealandAdventure = {
       id: "page-9",
       title: "Page 9",
       timestamp: "4:42",
-      text: `The girls go on a boat into the dark cave. The lights from the glow-worms are very beautiful and it is very quiet. Suddenly, there is a beep from Michael's mobile. The lights go dark. The people in the boat are angry. “No mobiles!” they say. “We're very sorry,” Sarah says. She sees a new message for Michael. “Perhaps we can find him in Rotorua.”`,
+      prose: `The girls go on a boat into the dark cave. The lights from the glow-worms are very beautiful and it is very quiet. Suddenly, there is a beep from Michael's mobile. The lights go dark. The people in the boat are angry. “No mobiles!” they say. “We're very sorry,” Sarah says. She sees a new message for Michael. “Perhaps we can find him in Rotorua.”`,
       sentences: sentenceTracks("page-9", [
         [
           { text: "The girls go", start: 0 },
@@ -819,7 +819,7 @@ export const newZealandAdventure = {
       id: "page-10",
       title: "Page 10",
       timestamp: "5:19",
-      text: `“Rotorua is very interesting,” Jessica says. “I like the hot water.” “Yes,” Sarah answers, “but I can't see Michael.” “Where is he tomorrow?” Jessica asks. Sarah looks at the mobile. “He's in the South Island,” she says. “The boat's very expensive. Can we go?” “Yes,” Jessica says. “I've got money for the tickets.”`,
+      prose: `“Rotorua is very interesting,” Jessica says. “I like the hot water.” “Yes,” Sarah answers, “but I can't see Michael.” “Where is he tomorrow?” Jessica asks. Sarah looks at the mobile. “He's in the South Island,” she says. “The boat's very expensive. Can we go?” “Yes,” Jessica says. “I've got money for the tickets.”`,
       sentences: sentenceTracks("page-10", [
         [
           { text: "“Rotorua is very", start: 0 },
@@ -900,7 +900,7 @@ export const newZealandAdventure = {
       id: "page-11",
       title: "Page 11",
       timestamp: "5:55",
-      text: `Sarah and Jessica take a boat to the South Island. It is very cold, but the café is expensive. Suddenly, there is a beep from Michael's mobile phone. “Oh, no! Not again!” Sarah says. She reads the message. “Michael's mother and father are worrying about him, and we can't find him. Let's take his mobile phone to the police station in Kaikoura.”`,
+      prose: `Sarah and Jessica take a boat to the South Island. It is very cold, but the café is expensive. Suddenly, there is a beep from Michael's mobile phone. “Oh, no! Not again!” Sarah says. She reads the message. “Michael's mother and father are worrying about him, and we can't find him. Let's take his mobile phone to the police station in Kaikoura.”`,
       sentences: sentenceTracks("page-11", [
         [
           { text: "Sarah and Jessica", start: 0 },
@@ -978,7 +978,7 @@ export const newZealandAdventure = {
       id: "page-12",
       title: "Page 12",
       timestamp: "6:29",
-      text: `The girls take the phone to the police station. Then they go down to the sea. “Let's go and see the whales,” Jessica says. “We can't,” Sarah answers. “The tickets are expensive.” Suddenly, Jessica sees Michael. She runs to him. “Your mobile's at the police station,” she says, “and you've got messages from home.”`,
+      prose: `The girls take the phone to the police station. Then they go down to the sea. “Let's go and see the whales,” Jessica says. “We can't,” Sarah answers. “The tickets are expensive.” Suddenly, Jessica sees Michael. She runs to him. “Your mobile's at the police station,” she says, “and you've got messages from home.”`,
       sentences: sentenceTracks("page-12", [
         [
           { text: "The girls take", start: 0 },
@@ -1061,7 +1061,7 @@ export const newZealandAdventure = {
       id: "page-13",
       title: "Page 13",
       timestamp: "7:03",
-      text: `Michael quickly calls home. He smiles. “My mother and father are well,” he says, “and they've got £100,000 from the lottery! They're sending some money to me for my holiday. Now I can give you a surprise.” “What surprise?” Jessica asks. “Wait and see,” Michael says. He walks to the Whale Watch ticket office.`,
+      prose: `Michael quickly calls home. He smiles. “My mother and father are well,” he says, “and they've got £100,000 from the lottery! They're sending some money to me for my holiday. Now I can give you a surprise.” “What surprise?” Jessica asks. “Wait and see,” Michael says. He walks to the Whale Watch ticket office.`,
       sentences: sentenceTracks("page-13", [
         [
           { text: "Michael quickly calls", start: 0 },
@@ -1133,7 +1133,7 @@ export const newZealandAdventure = {
       id: "page-14",
       title: "Page 14",
       timestamp: "7:35",
-      text: `“Thank you for my mobile,” Michael says to the girls. “Thank you for the surprise,” Jessica says. She is very excited. “Do you like the whales?” Michael asks. “I love them,” Jessica answers. “They're beautiful.” “Yes, and New Zealand is beautiful, too,” Sarah says. “This is an adventure!”`,
+      prose: `“Thank you for my mobile,” Michael says to the girls. “Thank you for the surprise,” Jessica says. She is very excited. “Do you like the whales?” Michael asks. “I love them,” Jessica answers. “They're beautiful.” “Yes, and New Zealand is beautiful, too,” Sarah says. “This is an adventure!”`,
       sentences: sentenceTracks("page-14", [
         [
           { text: "“Thank you for", start: 0 },
