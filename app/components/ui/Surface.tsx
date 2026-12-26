@@ -88,7 +88,7 @@ const SurfaceCard = ({
       ${maxContent ? "w-fit" : "w-full"} ${className}`}
       {...rest}
     >
-      {title && <Title className={`text-lg font-bold mb-4 ${titleClassName}`}>{title}</Title>}
+      {title && <Title className={`text-lg font-black mb-4 uppercase ${titleClassName}`}>{title}</Title>}
       {inset ? (
         <White className={contentClassName}>{children}</White>
       ) : (

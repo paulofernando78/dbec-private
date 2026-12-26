@@ -41,26 +41,22 @@ export function AudiobookQuestions({ questions, answers }: {
 
   if (questions.every(hasOptions)) {
     return (
-      <div className="mt-3 rounded-lg bg-(--white) p-3">
-        <h3 className="mb-2 text-lg font-black">Answer</h3>
-        <Radio
-          exercise={{
-            questions: choiceQuestions.map((question) => ({
-              question: question.question,
-              options: question.options.map((option) => ({
-                option: option.option,
-                isCorrect: option.isCorrect,
-              })),
+      <Radio
+        exercise={{
+          questions: choiceQuestions.map((question) => ({
+            question: question.question,
+            options: question.options.map((option) => ({
+              option: option.option,
+              isCorrect: option.isCorrect,
             })),
-          }}
-        />
-      </div>
+          })),
+        }}
+      />
     );
   }
 
   return (
-    <div className="mt-3 rounded-lg bg-(--white) p-3">
-      <h3 className="mb-2 text-lg font-black">Answer</h3>
+    <div>
       <ul className="space-y-1">
         {questions.map((question, index) => (
           <li key={index}>

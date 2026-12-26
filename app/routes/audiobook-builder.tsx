@@ -127,6 +127,10 @@ const getSectionBlocks = (
       ? [{ text: section.prose }]
       : section.prose;
 
+const sectionHasListenContent = (section: AudiobookSection) =>
+  getSectionBlocks(section).length > 0 ||
+  Boolean(section.r2 || section.r2Audio);
+
 const getSectionNarration = (section: AudiobookSection) =>
   getSectionBlocks(section)
     .flatMap((block) => {
@@ -227,127 +231,146 @@ export default function ListeningBookPage() {
     // A fala corrida usa o MP3 da seção (`prose.mp3` nas páginas com frases), não os clipes `sentence-N.mp3` do player “Sentence by sentence”.
     const audioSources = section.r2Audio ? [section.r2Audio] : [];
 
+    const hasListen = sectionHasListenContent(section);
+
     return (
-      <article
-        key={section.id}
-        id={section.id}
-        className="rounded-xl bg-(--surface) p-3 sm:p-4"
-      >
-        {openingImage && (
-          <div className="rounded-lg bg-(--white)">
-            <SectionImage
-              section={{ ...openingImage, mediaPosition: "top" }}
-              className={chapterImageSize}
+      <article key={section.id} id={section.id} className="space-y-3">
+        {hasListen && (
+          <Surface id="listen" title="Listen" className="scroll-mt-20">
+            {openingImage && (
+              <div className="rounded-lg bg-(--white)">
+                <SectionImage
+                  section={{ ...openingImage, mediaPosition: "top" }}
+                  className={chapterImageSize}
+                />
+              </div>
+            )}
+
+            <div className={`@container ${openingImage ? "mt-3" : ""}`}>
+              <MediaWrapper
+                mediaPosition={section.mediaPosition ?? "right"}
+                className="@max-[34rem]:flex-col!"
+              >
+                {section.r2 && (
+                  <MediaWrapper.Item>
+                    <SectionImage section={section} />
+                  </MediaWrapper.Item>
+                )}
+                <MediaWrapper.Content className="min-w-0 flex-1">
+                  <div>
+                    {!section.retell && audioSources.length > 0 && (
+                      <div className="sticky top-0 z-10">
+                        <AudioPlayer
+                          src={audioSources}
+                          fallbackText={narration}
+                          locked={audioLocked}
+                          ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: ${section.title}`}
+                          background="background"
+                          showSpeedControl={false}
+                        />
+                      </div>
+                    )}
+                    {(openingImage ? blocks.slice(1) : blocks).length > 0 && (
+                      <div className="space-y-2 rounded-lg bg-(--white) p-3 text-lg leading-8">
+                        {(openingImage ? blocks.slice(1) : blocks).map(
+                          (block, index) => {
+                            if (block.r2) {
+                              return (
+                                <SectionImage
+                                  key={index}
+                                  section={{ ...block, mediaPosition: "top" }}
+                                  className={chapterImageSize}
+                                />
+                              );
+                            }
+
+                            const blockText =
+                              "text" in block ? block.text : undefined;
+
+                            return (
+                              <p key={index} className="whitespace-pre-line">
+                                {renderContentPart(blockText, index)}
+                              </p>
+                            );
+                          },
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </MediaWrapper.Content>
+              </MediaWrapper>
+              {section.footnotes && section.footnotes.length > 0 && (
+                <aside
+                  className="mt-3 rounded-lg bg-(--white) p-3"
+                  aria-label="Footnotes"
+                >
+                  <h3 className="mb-2 text-lg font-black">Footnotes</h3>
+                  <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
+                    {section.footnotes.map((note, index) => (
+                      <li key={index}>{note}</li>
+                    ))}
+                  </ol>
+                </aside>
+              )}
+            </div>
+          </Surface>
+        )}
+
+        {sentences.length > 0 && (
+          <Surface
+            id="sentence-by-sentence"
+            title="Sentence by Sentence"
+            className="scroll-mt-20"
+          >
+            <AudioSequencePlayer sentences={sentences} stopLabel="segment" />
+          </Surface>
+        )}
+
+        {questions.length > 0 && (
+          <Surface
+            id="answer"
+            title="Answer"
+            className="scroll-mt-20"
+            inset
+          >
+            <AudiobookQuestions
+              key={`${audiobook.slug}/${section.id}`}
+              questions={questions}
+              answers={answers}
+            />
+          </Surface>
+        )}
+
+        {section.retell && (
+          <div className="rounded-lg bg-(--white) p-3">
+            <p className="mb-4">{retellIntro}</p>
+            <FlipCards
+              cards={section.retell.cards.map((card) => ({
+                frontImg: card.img,
+                frontAlt: card.alt,
+                backContent: card.summary,
+                className: "aspect-3/4!",
+              }))}
             />
           </div>
         )}
-
-        <div className={`@container ${openingImage ? "mt-3" : ""}`}>
-          <MediaWrapper
-            mediaPosition={section.mediaPosition ?? "right"}
-            className="@max-[34rem]:flex-col!"
-          >
-            {section.r2 && (
-              <MediaWrapper.Item>
-                <SectionImage section={section} />
-              </MediaWrapper.Item>
-            )}
-            <MediaWrapper.Content className="min-w-0 flex-1">
-              <div>
-                {!section.retell && audioSources.length > 0 && (
-                  <div className="sticky top-0 z-10">
-                    <AudioPlayer
-                      src={audioSources}
-                      fallbackText={narration}
-                      locked={audioLocked}
-                      ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: ${section.title}`}
-                      background="background"
-                      showSpeedControl={false}
-                    />
-                  </div>
-                )}
-                {(openingImage ? blocks.slice(1) : blocks).length > 0 && (
-                  <div className="space-y-2 rounded-lg bg-(--white) p-3 text-lg leading-8">
-                    {(openingImage ? blocks.slice(1) : blocks).map(
-                      (block, index) => {
-                        if (block.r2) {
-                          return (
-                            <SectionImage
-                              key={index}
-                              section={{ ...block, mediaPosition: "top" }}
-                              className={chapterImageSize}
-                            />
-                          );
-                        }
-
-                        const blockText =
-                          "text" in block ? block.text : undefined;
-
-                        return (
-                          <p key={index} className="whitespace-pre-line">
-                            {renderContentPart(blockText, index)}
-                          </p>
-                        );
-                      },
-                    )}
-                  </div>
-                )}
-              </div>
-            </MediaWrapper.Content>
-          </MediaWrapper>
-          {sentences.length > 0 && (
-            <AudioSequencePlayer sentences={sentences} stopLabel="segment" />
-          )}
-          {section.footnotes && section.footnotes.length > 0 && (
-            <aside
-              className="mt-3 rounded-lg bg-(--white) p-3"
-              aria-label="Footnotes"
-            >
-              <h3 className="mb-2 text-lg font-black">Footnotes</h3>
-              <ol className="list-inside list-decimal space-y-2 text-sm leading-6">
-                {section.footnotes.map((note, index) => (
-                  <li key={index}>{note}</li>
-                ))}
-              </ol>
-            </aside>
-          )}
-          <AudiobookQuestions
-            key={`${audiobook.slug}/${section.id}`}
-            questions={questions}
-            answers={answers}
+        <div className="flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
+          <Checkbox
+            ariaLabel={`${pageLabel} done`}
+            checked={Boolean(completedSections[section.id])}
+            onCheckedChange={(completed) => {
+              setCompletedSections((current) => ({
+                ...current,
+                [section.id]: completed,
+              }));
+              setAudiobookSectionCompleted(
+                audiobook.slug,
+                section.id,
+                completed,
+              );
+            }}
           />
-
-          {section.retell && (
-            <div className="mt-3 rounded-lg bg-(--white) p-3">
-              <p className="mb-4">{retellIntro}</p>
-              <FlipCards
-                cards={section.retell.cards.map((card) => ({
-                  frontImg: card.img,
-                  frontAlt: card.alt,
-                  backContent: card.summary,
-                  className: "aspect-3/4!",
-                }))}
-              />
-            </div>
-          )}
-          <div className="mt-3 flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
-            <Checkbox
-              ariaLabel={`${pageLabel} done`}
-              checked={Boolean(completedSections[section.id])}
-              onCheckedChange={(completed) => {
-                setCompletedSections((current) => ({
-                  ...current,
-                  [section.id]: completed,
-                }));
-                setAudiobookSectionCompleted(
-                  audiobook.slug,
-                  section.id,
-                  completed,
-                );
-              }}
-            />
-            <span>{pageLabel} done</span>
-          </div>
+          <span>{pageLabel} done</span>
         </div>
       </article>
     );
@@ -384,6 +407,19 @@ export default function ListeningBookPage() {
   if (!current && !isFullAudioPage) return <Navigate to={basePath} replace />;
 
   const pageTitle = isFullAudioPage ? "Full Audio" : current!.title;
+  const tableOfContentsItems = current
+    ? [
+        ...(sectionHasListenContent(current)
+          ? [{ href: "listen", label: "Listen" }]
+          : []),
+        ...((current.sentences?.length ?? 0) > 0
+          ? [{ href: "sentence-by-sentence", label: "Sentence by Sentence" }]
+          : []),
+        ...((current.questions?.length ?? 0) > 0
+          ? [{ href: "answer", label: "Answer" }]
+          : []),
+      ]
+    : [];
 
   return (
     <div>
@@ -431,6 +467,10 @@ export default function ListeningBookPage() {
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
         className="mt-4 mb-4"
       />
+
+      {tableOfContentsItems.length > 0 && (
+        <TableOfContents items={tableOfContentsItems} />
+      )}
 
       {isFullAudioPage ? (
         <article

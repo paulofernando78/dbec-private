@@ -48,8 +48,7 @@ export function AudioSequencePlayer({
   };
 
   return (
-    <div className={`mt-3 ${className}`}>
-      <span className="block mb-4 font-bold">Sentence by sentence</span>
+    <div className={className}>
       <StepSentence
         items={sentences.map((_, index) => ({
           id: String(index),
