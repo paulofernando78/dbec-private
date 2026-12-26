@@ -17,6 +17,8 @@ type GameRoomLayoutProps = {
    * altura definida, o que permite encaixar tabuleiros quadrados na janela.
    */
   fill?: boolean;
+  /** Abaixo do breakpoint de coluna única, deixa os blocos da lateral em grade (ex.: jogadores à esquerda, resumos à direita). */
+  sidebarMobileGrid?: boolean;
   sidebarClassName?: string;
   contentClassName?: string;
 };
@@ -35,26 +37,49 @@ export const GameRoomLayout = ({
   children,
   className = "",
   fill = false,
+  sidebarMobileGrid = false,
   sidebarClassName = "",
   contentClassName = "",
 }: GameRoomLayoutProps) => (
   <div
-    className={`mx-auto grid w-full gap-4 min-[805px]:grid-cols-[15rem_1fr] ${
-      fill ? "h-full min-h-0 items-stretch" : "items-start"
+    className={`mx-auto grid w-full gap-4 grid-cols-[15rem_1fr] max-[804px]:grid-cols-1 ${
+      fill
+        ? "h-full min-h-0 items-stretch"
+        : "items-start"
     } ${className}`}
   >
     <div
       className={`grid min-w-0 content-start gap-4 ${
-        fill ? "min-h-0 overflow-y-auto overscroll-contain pr-1" : ""
+        fill
+          ? "min-h-0 overflow-y-auto overscroll-contain pr-1 max-[804px]:min-h-56"
+          : ""
+      } ${
+        sidebarMobileGrid
+          ? "max-[804px]:grid-cols-2 max-[804px]:items-start max-[529px]:grid-cols-1"
+          : ""
       } ${sidebarClassName}`}
     >
-      {sidebarBefore}
-      <PlayersPanel
-        onRemove={onRemove}
-        players={players}
-        footer={sidebarFooter}
-      />
-      {sidebarAfter}
+      {sidebarMobileGrid ? (
+        <>
+          <div className="max-[804px]:col-span-full">{sidebarBefore}</div>
+          <PlayersPanel
+            onRemove={onRemove}
+            players={players}
+            footer={sidebarFooter}
+          />
+          <div className="grid content-start gap-4">{sidebarAfter}</div>
+        </>
+      ) : (
+        <>
+          {sidebarBefore}
+          <PlayersPanel
+            onRemove={onRemove}
+            players={players}
+            footer={sidebarFooter}
+          />
+          {sidebarAfter}
+        </>
+      )}
     </div>
     <div
       className={`min-w-0 ${fill ? "flex min-h-0 flex-col" : ""} ${contentClassName}`}

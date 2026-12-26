@@ -40,7 +40,6 @@ type ScrabbleGameProps = {
   error: string;
   isHost: boolean;
   send: (message: object) => void;
-  onLeave: () => void;
 };
 
 const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
@@ -65,7 +64,6 @@ export function ScrabbleGame({
   error,
   isHost,
   send,
-  onLeave,
 }: ScrabbleGameProps) {
   const game = room.game;
   const myRack = game?.myRack ?? [];
@@ -89,9 +87,10 @@ export function ScrabbleGame({
     useState<PlayersPanelPlayer | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [boardZoom, setBoardZoom] = useState(100);
-  const [boardWidth, setBoardWidth] = useState<number | null>(null);
+  const [rackHeight, setRackHeight] = useState(0);
   const boardViewportRef = useRef<HTMLDivElement>(null);
   const boardContentRef = useRef<HTMLDivElement>(null);
+  const rackRef = useRef<HTMLDivElement>(null);
   const boardZoomRef = useRef(100);
   const zoomAnchorRef = useRef<{ x: number; y: number; offsetX: number; offsetY: number } | null>(null);
   const [dragTileId, setDragTileId] = useState<string | null>(null);
@@ -106,13 +105,13 @@ export function ScrabbleGame({
     game?.currentPlayerId === myId;
 
   useEffect(() => {
-    const content = boardContentRef.current;
-    if (!content) return;
+    const rack = rackRef.current;
+    if (!rack) return;
     const observer = new ResizeObserver(([entry]) => {
-      setBoardWidth(entry.contentRect.width);
+      setRackHeight(entry.contentRect.height);
     });
-    observer.observe(content);
-    setBoardWidth(content.getBoundingClientRect().width);
+    observer.observe(rack);
+    setRackHeight(rack.getBoundingClientRect().height);
     return () => observer.disconnect();
   }, []);
 
@@ -380,6 +379,7 @@ export function ScrabbleGame({
       >
       <GameRoomLayout
         fill
+        sidebarMobileGrid
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         players={room.players.map((player) => ({
           id: player.id,
@@ -402,7 +402,6 @@ export function ScrabbleGame({
             myId={myId}
             roomCode={roomCode}
             onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
-            onLeave={onLeave}
           />
         }
         sidebarAfter={
@@ -438,60 +437,62 @@ export function ScrabbleGame({
             <GlobalSearch closeNavBar={() => {}} />
           </Surface>
 
-          {/* A stage é um container de tamanho: o tabuleiro é quadrado e usa o
-              menor lado entre a largura da coluna e a altura que sobra na
-              janela, então o rack nunca fica abaixo da dobra. Em uma coluna só
-              (telas estreitas) ela passa a crescer com o tabuleiro e a página
-              rola normalmente. */}
+          {/* A stage é um container de tamanho que inclui o rack: o tabuleiro
+              usa o menor lado entre a largura e a altura disponível (descontando
+              a altura real do rack), e o rack fica sempre logo abaixo dele. */}
           <div
-            ref={boardViewportRef}
-            className="grid min-h-80 flex-1 place-items-center [container-type:size] max-[805px]:block max-[805px]:min-h-0 max-[805px]:max-h-[min(65dvh,42rem)] max-[805px]:overflow-auto max-[805px]:[touch-action:pan-x_pan-y] max-[805px]:[container-type:inline-size]"
+            className="flex min-h-0 flex-1 flex-col items-center gap-2 [container-type:size] max-[805px]:flex-none max-[805px]:h-auto max-[805px]:w-full max-[805px]:[container-type:normal]"
+            style={{ "--rack-height": `${rackHeight}px` } as CSSProperties}
           >
             <div
-              ref={boardContentRef}
-              className="aspect-square w-[min(100cqw,100cqh)] max-w-full max-[805px]:w-(--board-zoom) max-[805px]:max-w-none"
-              style={{ "--board-zoom": `${boardZoom}%` } as CSSProperties}
-            >
-              <ScrabbleBoard
-                board={game.board}
-                placements={placements}
-                lastMove={lastMove}
-                disabled={!isMyTurn || exchangeMode}
-                invalid={Boolean(preview && !preview.ok)}
-                onCellClick={handleCellClick}
-              />
-            </div>
-          </div>
-
-          <div className="flex shrink-0 justify-center">
-            <div
-              className="w-full max-w-full"
-              style={boardWidth ? { width: boardWidth } : undefined}
-            >
-            <ScrabbleRack
-              rack={rackView}
-              placements={placements}
-              selectedTileId={selectedTileId}
-              isMyTurn={isMyTurn}
-              isSubmitting={isSubmitting}
-              exchangeMode={exchangeMode}
-              exchangeSelection={exchangeSelection}
-              previewScore={previewScore}
-              canPlay={canPlay}
-              canExchange={canExchange}
-              onSelectTile={handleSelectTile}
-              onToggleExchangeTile={handleToggleExchangeTile}
-              onShuffle={handleShuffle}
-              onRecall={handleRecall}
-              onToggleExchange={() => {
-                setExchangeMode((current) => !current);
-                setExchangeSelection(new Set());
-                setSelectedTileId(null);
+              ref={boardViewportRef}
+              className="aspect-square overflow-hidden max-[805px]:w-full! max-[805px]:overflow-auto max-[805px]:[touch-action:pan-x_pan-y]"
+              style={{
+                width:
+                  "min(100cqw, calc(100cqh - var(--rack-height, 0px) - 0.5rem))",
               }}
-              onConfirmExchange={handleExchange}
-              onPass={handlePass}
-              onPlay={handlePlay}
-            />
+            >
+              <div
+                ref={boardContentRef}
+                className="aspect-square w-full max-[805px]:w-(--board-zoom) max-[805px]:max-w-none"
+                style={{ "--board-zoom": `${boardZoom}%` } as CSSProperties}
+              >
+                <ScrabbleBoard
+                  board={game.board}
+                  placements={placements}
+                  lastMove={lastMove}
+                  disabled={!isMyTurn || exchangeMode}
+                  invalid={Boolean(preview && !preview.ok)}
+                  onCellClick={handleCellClick}
+                />
+              </div>
+            </div>
+
+            <div ref={rackRef} className="w-full shrink-0">
+              <ScrabbleRack
+                rack={rackView}
+                placements={placements}
+                selectedTileId={selectedTileId}
+                isMyTurn={isMyTurn}
+                isSubmitting={isSubmitting}
+                exchangeMode={exchangeMode}
+                exchangeSelection={exchangeSelection}
+                previewScore={previewScore}
+                canPlay={canPlay}
+                canExchange={canExchange}
+                onSelectTile={handleSelectTile}
+                onToggleExchangeTile={handleToggleExchangeTile}
+                onShuffle={handleShuffle}
+                onRecall={handleRecall}
+                onToggleExchange={() => {
+                  setExchangeMode((current) => !current);
+                  setExchangeSelection(new Set());
+                  setSelectedTileId(null);
+                }}
+                onConfirmExchange={handleExchange}
+                onPass={handlePass}
+                onPlay={handlePlay}
+              />
             </div>
           </div>
 

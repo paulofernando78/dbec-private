@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { LogOut } from "lucide-react";
 
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
-import { Button } from "@/components/ui/Button";
+import { PaperBag } from "@/components/icons/PaperBag";
 
 import type { ScrabbleRoomView } from "./types";
 
@@ -11,7 +10,6 @@ type ScrabbleHudProps = {
   myId: string;
   roomCode: string;
   onCopyCode: () => void;
-  onLeave: () => void;
 };
 
 export function ScrabbleHud({
@@ -19,7 +17,6 @@ export function ScrabbleHud({
   myId,
   roomCode,
   onCopyCode,
-  onLeave,
 }: ScrabbleHudProps) {
   const currentPlayer = room.players.find((player) => player.isCurrent);
 
@@ -66,14 +63,6 @@ export function ScrabbleHud({
     <GameRoomHeader
       roomCode={roomCode}
       onCopyCode={onCopyCode}
-      actions={
-        <Button
-          ariaLabel="Leave game"
-          icon={<LogOut />}
-          variant="reset"
-          onClick={onLeave}
-        />
-      }
     >
       <div className="mt-4">
         <p className="text-xs font-black uppercase tracking-widest text-slate-400">
@@ -86,9 +75,19 @@ export function ScrabbleHud({
               ? "Your turn"
               : `${currentPlayer?.name ?? "Player"}'s turn`}
         </p>
-        <p className="text-xs text-slate-500">
-          Bag: {room.game?.bagCount ?? 0} tiles
-        </p>
+        <div
+          className="relative inline-grid size-8 place-items-center text-slate-500"
+          role="img"
+          aria-label={`Bag: ${room.game?.bagCount ?? 0} tiles`}
+        >
+          <PaperBag className="size-8" />
+          <span
+            aria-hidden="true"
+            className="absolute translate-y-0.5 text-[0.65rem] font-black leading-none"
+          >
+            {room.game?.bagCount ?? 0}
+          </span>
+        </div>
         {isTimedTurn && (
           <div className="mt-2 flex items-center gap-3">
             <div

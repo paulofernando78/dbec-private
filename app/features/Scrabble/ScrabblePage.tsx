@@ -166,7 +166,6 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
               error={error}
               isHost={isHost}
               send={send}
-              onLeave={requestClose}
             />
           </div>
         )}
