@@ -74,8 +74,6 @@ type ScrabbleRackProps = {
   exchangeMode: boolean;
   exchangeSelection: Set<string>;
   previewScore: number | null;
-  moveScore: number | null;
-  moveScoreValid: boolean;
   isDraggingBoardTile: boolean;
   canPlay: boolean;
   canExchange: boolean;
@@ -104,8 +102,6 @@ export function ScrabbleRack({
   exchangeMode,
   exchangeSelection,
   previewScore,
-  moveScore,
-  moveScoreValid,
   isDraggingBoardTile,
   canPlay,
   canExchange,
@@ -260,24 +256,6 @@ export function ScrabbleRack({
             />
           ) : (
             <>
-              {moveScore !== null && (
-                <div
-                  className="flex flex-col items-end leading-none"
-                  aria-live="polite"
-                  aria-label={`Move score ${moveScore}`}
-                >
-                  <span className="text-[0.55rem] font-black uppercase tracking-widest text-slate-400">
-                    Score
-                  </span>
-                  <span
-                    className={`text-lg font-black tabular-nums ${
-                      moveScoreValid ? "text-emerald-700" : "text-amber-700"
-                    }`}
-                  >
-                    {moveScore}
-                  </span>
-                </div>
-              )}
               <Button
                 size="lg"
                 className={actionClassName}

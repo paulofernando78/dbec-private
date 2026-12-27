@@ -260,7 +260,6 @@ export function ScrabbleGame({
     isMyTurn && Boolean(preview?.ok) && placements.length > 0;
   const previewScore = preview?.ok ? preview.score.total : null;
   const moveScore = preview?.ok ? preview.score : draftScore;
-  const moveScoreTotal = moveScore?.total ?? null;
   const isDraggingBoardTile = Boolean(
     dragTileId && placements.some((placement) => placement.tile.id === dragTileId),
   );
@@ -543,8 +542,6 @@ export function ScrabbleGame({
                 exchangeMode={exchangeMode}
                 exchangeSelection={exchangeSelection}
                 previewScore={previewScore}
-                moveScore={moveScoreTotal}
-                moveScoreValid={Boolean(preview?.ok)}
                 isDraggingBoardTile={isDraggingBoardTile}
                 canPlay={canPlay}
                 canExchange={canExchange}
