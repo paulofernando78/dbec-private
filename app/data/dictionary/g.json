@@ -3972,7 +3972,7 @@
         "word": "grab",
         "phonetics": "/ɡræb/",
         "partOfSpeech": "verb",
-        "enDefinition": "to take something quickly with your hand",
+        "enDefinition": "to take hold of something or someone quickly with your hand",
         "ptDefinition": "agarrar; pegar rapidamente",
         "examples": [
           {
@@ -3985,7 +3985,11 @@
           }
         ],
         "synonyms": ["seize", "take", "catch"],
-        "antonyms": ["release"]
+        "antonyms": ["release"],
+        "imgs": {
+          "src": "grab.avif?v=1",
+          "alt": "A man grabbing another man by the wrist and arm."
+        }
       },
       {
         "word": "grade",

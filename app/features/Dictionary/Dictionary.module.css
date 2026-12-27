@@ -61,6 +61,7 @@
   border: 2px solid var(--slate-3);
   border-radius: var(--border-radius);
   overflow-y: scroll;
+  overscroll-behavior: contain;
 }
 
 .word,

@@ -7564,7 +7564,11 @@
             "ptExample": "Ele deu um soco na parede quando soube da notícia."
           }
         ],
-        "synonyms": ["hit", "strike", "knock"]
+        "synonyms": ["hit", "strike", "knock"],
+        "imgs": {
+          "src": "punch.avif?v=1",
+          "alt": "A clenched fist punching an open hand."
+        }
       },
       {
         "word": "punish",
@@ -7723,7 +7727,11 @@
         ],
         "synonyms": ["shove", "press"],
         "antonyms": ["pull"],
-        "seeAlso": ["pull"]
+        "seeAlso": ["pull"],
+        "imgs": {
+          "src": "push.avif?v=1",
+          "alt": "A man pushing another man on the chest with both hands."
+        }
       },
       {
         "word": "push about",
@@ -11039,7 +11047,11 @@
             "enNote": "The expression pinch pennies means to spend as little money as possible.",
             "ptNote": "A expressão pinch pennies significa gastar o mínimo de dinheiro possível."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "pinch.avif?v=1",
+          "alt": "A hand pinching another person’s arm between thumb and finger."
+        }
       },
       {
         "word": "puff",
@@ -11777,6 +11789,75 @@
           }
         ],
         "seeAlso": ["kidney", "infection", "fever", "nephritis"]
+      },
+      {
+        "word": "pat",
+        "phonetics": "/pæt/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to touch someone or something gently with your flat hand",
+        "ptDefinition": "dar um tapinha carinhoso em; afagar",
+        "examples": [
+          {
+            "enExample": "The grandfather patted the boy on the head.",
+            "ptExample": "O avô deu um tapinha carinhoso na cabeça do menino."
+          }
+        ],
+        "synonyms": ["tap", "touch", "stroke"],
+        "seeAlso": ["tap", "stroke"],
+        "notes": [
+          {
+            "enNote": "The past form is “patted”, with a double t.",
+            "ptNote": "O passado é “patted”, com t duplo."
+          }
+        ],
+        "imgs": {
+          "src": "pat.avif?v=1",
+          "alt": "An older man gently patting a smiling boy on the head."
+        }
+      },
+      {
+        "word": "pet",
+        "phonetics": "/pet/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to touch an animal gently with your hand",
+        "ptDefinition": "fazer carinho em; acariciar (um animal)",
+        "examples": [
+          {
+            "enExample": "She petted the dog on the head.",
+            "ptExample": "Ela fez carinho na cabeça do cachorro."
+          }
+        ],
+        "synonyms": ["stroke", "caress", "touch"],
+        "seeAlso": ["dog", "animal", "stroke"],
+        "notes": [
+          {
+            "enNote": "The past form is “petted”, with a double t.",
+            "ptNote": "O passado é “petted”, com t duplo."
+          }
+        ],
+        "imgs": {
+          "src": "pet.avif?v=1",
+          "alt": "A woman gently petting a golden retriever dog."
+        }
+      },
+      {
+        "word": "poke",
+        "phonetics": "/poʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to push someone or something quickly with your finger or a pointed object",
+        "ptDefinition": "cutucar; espetar; dar uma cutucada em",
+        "examples": [
+          {
+            "enExample": "She poked him in the chest to get his attention.",
+            "ptExample": "Ela cutucou o peito dele para chamar sua atenção."
+          }
+        ],
+        "synonyms": ["jab", "prod", "nudge"],
+        "seeAlso": ["push", "tap"],
+        "imgs": {
+          "src": "poke.avif?v=1",
+          "alt": "A woman poking a man in the chest with her index finger."
+        }
       }
     ]
   },

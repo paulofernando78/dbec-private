@@ -7335,6 +7335,25 @@
           }
         ],
         "seeAlso": ["muscle", "inflammation", "weakness", "pain"]
+      },
+      {
+        "word": "massage",
+        "phonetics": "/məˈsɑːʒ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to rub and press someone’s body with your hands to relax their muscles",
+        "ptDefinition": "massagear",
+        "examples": [
+          {
+            "enExample": "She massaged his neck to relieve the pain.",
+            "ptExample": "Ela massageou o pescoço dele para aliviar a dor."
+          }
+        ],
+        "synonyms": ["rub", "knead"],
+        "seeAlso": ["neck", "relax"],
+        "imgs": {
+          "src": "massage.avif?v=1",
+          "alt": "Two hands massaging a woman’s neck and shoulder."
+        }
       }
     ]
   },

@@ -6426,6 +6426,25 @@
           }
         ],
         "seeAlso": ["hair", "skin", "inflammation", "infection"]
+      },
+      {
+        "word": "frisk",
+        "phonetics": "/frɪsk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to search someone by moving your hands over their clothes and body",
+        "ptDefinition": "revistar (alguém); fazer revista corporal",
+        "examples": [
+          {
+            "enExample": "The police officer frisked the man at the airport.",
+            "ptExample": "O policial revistou o homem no aeroporto."
+          }
+        ],
+        "synonyms": ["search", "check"],
+        "seeAlso": ["police", "search"],
+        "imgs": {
+          "src": "frisk.avif?v=1",
+          "alt": "A police officer searching a young man by patting his arms and sides."
+        }
       }
     ]
   },

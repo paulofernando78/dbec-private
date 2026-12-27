@@ -12912,12 +12912,16 @@
         "word": "chop",
         "phonetics": "/tʃɑp/",
         "partOfSpeech": "verb",
-        "enDefinition": "to cut something into pieces with a knife or ax",
-        "ptDefinition": "picar; cortar em pedaços",
+        "enDefinition": "to cut something into pieces with a knife or ax; to hit someone with the side of your hand",
+        "ptDefinition": "picar; cortar em pedaços; dar um golpe com a lateral da mão",
         "examples": [
           {
             "enExample": "Chop the onions into small pieces.",
             "ptExample": "Pique as cebolas em pedaços pequenos."
+          },
+          {
+            "enExample": "He chopped his friend on the shoulder as a joke.",
+            "ptExample": "Ele deu um golpe com a lateral da mão no ombro do amigo de brincadeira."
           }
         ],
         "synonyms": [
@@ -12935,10 +12939,16 @@
             "ptNote": "O passado é “chopped”, com p duplo."
           }
         ],
-        "imgs": {
-          "src": "chop.avif?v=1",
-          "alt": "A knife chopping an onion, green pepper, and tomatoes on a wooden cutting board."
-        }
+        "imgs": [
+          {
+            "src": "chop.avif?v=1",
+            "alt": "A knife chopping an onion, green pepper, and tomatoes on a wooden cutting board."
+          },
+          {
+            "src": "chop-hand.avif?v=1",
+            "alt": "A man chopping another man on the shoulder with the side of his hand."
+          }
+        ]
       },
       {
         "word": "chop down",
@@ -13207,7 +13217,11 @@
             "enNote": "The past form is “clapped”, with a double p.",
             "ptNote": "O passado é “clapped”, com p duplo."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "clap.avif?v=1",
+          "alt": "Two hands coming together in a clap."
+        }
       },
       {
         "word": "class",
@@ -18715,6 +18729,25 @@
           }
         ],
         "seeAlso": ["bladder", "urine", "infection", "inflammation"]
+      },
+      {
+        "word": "cuddle",
+        "phonetics": "/ˈkʌd.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hold someone close in your arms in a loving way",
+        "ptDefinition": "abraçar com carinho; aninhar nos braços",
+        "examples": [
+          {
+            "enExample": "She cuddled the baby until he fell asleep.",
+            "ptExample": "Ela abraçou o bebê com carinho até ele adormecer."
+          }
+        ],
+        "synonyms": ["hug", "embrace", "snuggle"],
+        "seeAlso": ["hug", "kiss"],
+        "imgs": {
+          "src": "cuddle.avif?v=1",
+          "alt": "A woman gently holding and cuddling a sleeping baby in her arms."
+        }
       }
     ]
   },

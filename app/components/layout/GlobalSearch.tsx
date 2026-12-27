@@ -323,7 +323,7 @@ export function GlobalSearch({
         >
           <div
             ref={scrollContainerRef}
-            className="min-h-0 flex-1 overflow-y-auto p-2"
+            className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-2"
           >
             {isIndexLoading && (
               <p className="px-4 py-2 text-sm text-slate-500">

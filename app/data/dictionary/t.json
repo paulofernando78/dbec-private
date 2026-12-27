@@ -9206,6 +9206,59 @@
           }
         ],
         "seeAlso": ["throat", "cough", "inflammation", "breathing"]
+      },
+      {
+        "word": "tap",
+        "phonetics": "/tæp/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit or touch someone or something quickly and lightly; to press a screen lightly with your finger",
+        "ptDefinition": "bater de leve em; tocar de leve; dar um toque em",
+        "examples": [
+          {
+            "enExample": "He tapped her on the shoulder to ask a question.",
+            "ptExample": "Ele tocou de leve no ombro dela para fazer uma pergunta."
+          },
+          {
+            "enExample": "Tap the screen to open the app.",
+            "ptExample": "Toque na tela para abrir o aplicativo."
+          }
+        ],
+        "synonyms": ["knock", "touch", "poke"],
+        "seeAlso": ["touch", "pat", "screen"],
+        "notes": [
+          {
+            "enNote": "The past form is “tapped”, with a double p.",
+            "ptNote": "O passado é “tapped”, com p duplo."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "tap-1.avif?v=1",
+            "alt": "A man tapping a woman on the shoulder."
+          },
+          {
+            "src": "tap-2.avif?v=1",
+            "alt": "A finger tapping the screen of a smartphone."
+          }
+        ]
+      },
+      {
+        "word": "tickle",
+        "phonetics": "/ˈtɪk.əl/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to touch someone lightly with your fingers so that they laugh or move",
+        "ptDefinition": "fazer cócegas em",
+        "examples": [
+          {
+            "enExample": "He tickled the little girl until she laughed.",
+            "ptExample": "Ele fez cócegas na menina até ela rir."
+          }
+        ],
+        "seeAlso": ["laugh", "touch"],
+        "imgs": {
+          "src": "tickle.avif?v=1",
+          "alt": "A man tickling a laughing woman on her side."
+        }
       }
     ]
   },

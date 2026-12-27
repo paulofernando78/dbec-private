@@ -6846,6 +6846,25 @@
           }
         ],
         "seeAlso": ["testicle", "inflammation", "infection", "pain"]
+      },
+      {
+        "word": "elbow",
+        "phonetics": "/ˈel.boʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit or push someone with your elbow",
+        "ptDefinition": "dar uma cotovelada em",
+        "examples": [
+          {
+            "enExample": "She elbowed him in the ribs when he told the joke.",
+            "ptExample": "Ela deu uma cotovelada nas costelas dele quando ele contou a piada."
+          }
+        ],
+        "synonyms": ["jab", "nudge"],
+        "seeAlso": ["elbow", "push"],
+        "imgs": {
+          "src": "elbow.avif?v=1",
+          "alt": "A woman elbowing a smiling man in the side."
+        }
       }
     ]
   },

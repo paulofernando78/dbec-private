@@ -5654,6 +5654,25 @@
           "src": "honeydew-melon.avif?v=1",
           "alt": "A whole pale green honeydew melon beside a slice showing light green flesh and seeds."
         }
+      },
+      {
+        "word": "hug",
+        "phonetics": "/hʌɡ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to put your arms around someone and hold them close",
+        "ptDefinition": "abraçar",
+        "examples": [
+          {
+            "enExample": "The mother hugged her daughter at the school gate.",
+            "ptExample": "A mãe abraçou a filha no portão da escola."
+          }
+        ],
+        "synonyms": ["embrace", "cuddle", "hold"],
+        "seeAlso": ["kiss", "cuddle"],
+        "imgs": {
+          "src": "hug.avif?v=1",
+          "alt": "A mother hugging her smiling daughter warmly."
+        }
       }
     ]
   },

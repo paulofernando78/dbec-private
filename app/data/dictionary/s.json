@@ -6847,10 +6847,16 @@
           }
         ],
         "synonyms": ["press", "crush"],
-        "imgs": {
-          "src": "squeeze.avif?v=1",
-          "alt": "Two hands squeezing half an orange over a glass bowl of juice, with the other half beside it."
-        }
+        "imgs": [
+          {
+            "src": "squeeze.avif?v=1",
+            "alt": "Two hands squeezing half an orange over a glass bowl of juice, with the other half beside it."
+          },
+          {
+            "src": "squeeze-shoulder.avif?v=1",
+            "alt": "A hand squeezing a man’s shoulder."
+          }
+        ]
       },
       {
         "word": "stable",
@@ -7824,15 +7830,42 @@
         "word": "stroke",
         "phonetics": "/stroʊk/",
         "partOfSpeech": "noun",
-        "enDefinition": "a sudden serious illness caused by a problem in the brain",
-        "ptDefinition": "derrame",
+        "enDefinition": "a sudden serious illness caused by a problem in the brain; a line or mark made by a movement of a pen, pencil or brush; a particular movement that is usually repeated in a method of swimming; something that happens or succeeds suddenly because of luck, intelligence, etc.",
+        "ptDefinition": "derrame; traço; braçada; golpe de sorte",
         "examples": [
           {
             "enExample": "My uncle had a stroke last winter.",
             "ptExample": "Meu tio teve um derrame no inverno passado."
+          },
+          {
+            "enExample": "The painter made a few bold strokes with the brush.",
+            "ptExample": "O pintor fez algumas pinceladas ousadas com o pincel."
+          },
+          {
+            "enExample": "She counted her strokes while swimming across the pool.",
+            "ptExample": "Ela contou as braçadas enquanto atravessava a piscina."
+          },
+          {
+            "enExample": "Winning the prize was a real stroke of luck.",
+            "ptExample": "Ganhar o prêmio foi um verdadeiro golpe de sorte."
           }
         ],
         "seeAlso": ["brain", "hospital"]
+      },
+      {
+        "word": "stroke",
+        "phonetics": "/stroʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move your hand gently over someone or something",
+        "ptDefinition": "acariciar",
+        "examples": [
+          {
+            "enExample": "She stroked the cat softly while it slept.",
+            "ptExample": "Ela acariciou o gato suavemente enquanto ele dormia."
+          }
+        ],
+        "synonyms": ["pet", "caress", "rub"],
+        "seeAlso": ["touch", "cat"]
       },
       {
         "word": "strong",
@@ -13045,7 +13078,11 @@
           }
         ],
         "synonyms": ["smack", "hit", "strike"],
-        "seeAlso": ["hit", "hand"]
+        "seeAlso": ["hit", "hand"],
+        "imgs": {
+          "src": "slap.avif?v=1",
+          "alt": "A man slapping another man across the face with a flat hand."
+        }
       },
       {
         "word": "slash",
@@ -15640,6 +15677,25 @@
           }
         ],
         "seeAlso": ["joint", "inflammation", "swelling", "arthritis"]
+      },
+      {
+        "word": "smack",
+        "phonetics": "/smæk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hit someone with the flat of your hand so that it makes a noise",
+        "ptDefinition": "dar um tabefe em; bater com a mão aberta",
+        "examples": [
+          {
+            "enExample": "She smacked his hand away from the cake.",
+            "ptExample": "Ela deu um tapa na mão dele para afastá-lo do bolo."
+          }
+        ],
+        "synonyms": ["slap", "hit", "strike"],
+        "seeAlso": ["slap", "hit"],
+        "imgs": {
+          "src": "smack.avif?v=1",
+          "alt": "One hand smacking another hand with water splashing around them."
+        }
       }
     ]
   },
