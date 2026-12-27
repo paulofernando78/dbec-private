@@ -36,7 +36,7 @@ export const howDidAncientCivilizationsMakeIceCream = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/how-did-ancient-civilization-make-ice-cream/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/how-did-ancient-civilization-make-ice-cream/get-ready/scene.avif?v=1",
       imageAlt: "Augusto shows Maya and Ravi how to chill a dessert bowl with ice and salt.",
       instruction: "Discuss the questions below before watching the video.",
       items: [

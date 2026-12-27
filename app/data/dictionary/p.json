@@ -11444,6 +11444,34 @@
         }
       },
       {
+        "word": "pomegranate",
+        "phonetics": "/ˈpɑːr.məˌɡræn.ɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a round fruit with a thick red skin and many juicy red seeds inside",
+        "ptDefinition": "romã",
+        "examples": [
+          {
+            "enExample": "She sprinkled pomegranate seeds over the salad.",
+            "ptExample": "Ela espalhou sementes de romã sobre a salada."
+          },
+          {
+            "enExample": "Cut the pomegranate in half and remove the red seeds.",
+            "ptExample": "Corte a romã ao meio e retire as sementes vermelhas."
+          }
+        ],
+        "seeAlso": ["fruit", "seed", "juice", "cranberry"],
+        "notes": [
+          {
+            "enNote": "The juicy red seeds inside a pomegranate are called arils. The fruit is native to the Middle East and South Asia.",
+            "ptNote": "As sementes vermelhas e suculentas da romã são chamadas de arilos. A fruta é originária do Oriente Médio e do Sul da Ásia."
+          }
+        ],
+        "imgs": {
+          "src": "pomegranate.avif?v=1",
+          "alt": "A whole red pomegranate beside a cut half showing clusters of glossy red seeds."
+        }
+      },
+      {
         "word": "parsnip",
         "phonetics": "/ˈpɑːrs.nɪp/",
         "partOfSpeech": "noun",

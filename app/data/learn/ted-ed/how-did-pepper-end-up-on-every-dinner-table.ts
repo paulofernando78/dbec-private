@@ -26,7 +26,7 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/how-did-pepper-end-up-on-every-dinner-table/before-watching/lead-in.avif?v=1",
+        "/media/images/authentic-content/ted-ed/how-did-pepper-end-up-on-every-dinner-table/get-ready/scene.avif?v=1",
       imageAlt:
         "Bowls of black peppercorns, salt and spices on a table beside fresh chilies.",
       instruction: "Discuss the questions below before watching the video.",

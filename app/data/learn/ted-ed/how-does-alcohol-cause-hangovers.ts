@@ -57,7 +57,7 @@ export const howDoesAlcoholCauseHangovers = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/how-does-alcohol-cause-hangovers/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/how-does-alcohol-cause-hangovers/get-ready/scene.avif?v=1",
       imageAlt:
         "Augusto points to a diagram of the body while Maya and Ravi discuss how alcohol causes hangovers.",
       instruction: "Discuss the questions below before watching the video.",

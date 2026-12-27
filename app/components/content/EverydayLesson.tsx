@@ -518,6 +518,7 @@ export function EverydayLesson({
       currentStep={normalizedStep}
       header={pageHeader}
       renderStep={(page) => renderSection(page)}
+      skipOverview
     />
   );
 }

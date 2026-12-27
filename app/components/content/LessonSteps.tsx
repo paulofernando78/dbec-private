@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useNavigate } from "react-router";
+import { Navigate, useNavigate } from "react-router";
 
 import { StepPills } from "@/components/content/StepPills";
 import { TableOfContents } from "@/components/content/TableOfContents";
@@ -30,6 +30,8 @@ type LessonStepsProps<T extends LessonStepItem> = {
   afterContent?: ReactNode;
   /** Cor do nível para o passo ativo (cursos). */
   levelTheme?: LevelTheme;
+  /** Sem passo na URL, abre direto o primeiro passo em vez do sumário. */
+  skipOverview?: boolean;
 };
 
 /**
@@ -45,6 +47,7 @@ export function LessonSteps<T extends LessonStepItem>({
   renderStep,
   afterContent,
   levelTheme,
+  skipOverview = false,
 }: LessonStepsProps<T>) {
   const navigate = useNavigate();
   const stepIndex = currentStep
@@ -53,6 +56,10 @@ export function LessonSteps<T extends LessonStepItem>({
   const current = stepIndex >= 0 ? steps[stepIndex] : undefined;
 
   if (!current) {
+    if (skipOverview && steps[0]) {
+      return <Navigate to={`${basePath}/${steps[0].slug}`} replace />;
+    }
+
     return (
       <PageContainer>
         {header}

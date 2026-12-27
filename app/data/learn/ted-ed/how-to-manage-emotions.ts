@@ -31,7 +31,7 @@ export const howToManageEmotions = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/how-to-manage-emotions/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/how-to-manage-emotions/get-ready/scene.avif?v=1",
       imageAlt: "Augusto guides Maya and Ravi through a calming exercise at an airport.",
       instruction: "Discuss the questions below before watching the video.",
       items: [

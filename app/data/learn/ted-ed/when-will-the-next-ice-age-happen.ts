@@ -35,7 +35,7 @@ export const whenWillTheNextIceAgeHappen = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/when-will-the-next-ice-age-happen/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/when-will-the-next-ice-age-happen/get-ready/scene.avif?v=1",
       imageAlt: "Augusto shows Maya and Ravi an ice core and a model of Earth’s orbit.",
       instruction: "Discuss the questions below.",
       items: [

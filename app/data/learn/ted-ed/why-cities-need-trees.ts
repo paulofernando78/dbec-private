@@ -27,7 +27,7 @@ export const whyCitiesNeedTrees = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/why-cities-need-trees/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/why-cities-need-trees/get-ready/scene.avif?v=1",
       imageAlt: "Augusto shows Maya and Ravi how tree shade cools a city sidewalk.",
       instruction: "Discuss the questions below before watching the video.",
       items: [

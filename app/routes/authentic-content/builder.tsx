@@ -433,6 +433,7 @@ export default function AuthenticContents() {
       currentStep={normalizedStep}
       header={stepHeader}
       renderStep={({ slug: stepSlug }) => stepBlocks[stepSlug]}
+      skipOverview
     />
   );
 }

@@ -198,6 +198,7 @@ export default function LessonPage() {
         />
       )}
       levelTheme={levelData.theme}
+      skipOverview
     />
   );
 }

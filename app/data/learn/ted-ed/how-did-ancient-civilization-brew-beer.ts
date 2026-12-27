@@ -30,7 +30,7 @@ export const howDidAncientCivilizationsBrewBeer = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/how-did-ancient-civilization-brew-beer/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/how-did-ancient-civilization-brew-beer/get-ready/scene.avif?v=1",
       imageAlt: "Augusto shows Maya and Ravi a clay brewing vessel and barley.",
       instruction: "Discuss the questions below before watching the video.",
       items: [

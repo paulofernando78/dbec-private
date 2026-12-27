@@ -26,7 +26,7 @@ export const theAccidentalMainstay = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/the-accidental-mainstay/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/the-accidental-mainstay/get-ready/scene.avif?v=1",
       imageAlt: "Augusto shows Maya and Ravi how a vintage popcorn machine works.",
       instruction: "Discuss the questions below before watching the video.",
       items: [

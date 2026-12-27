@@ -39,7 +39,7 @@ export const whatCausesConstipation = {
     beforeWatching: {
       type: "ol" as const,
       image:
-        "/media/images/learn/ted-ed/what-causes-constipation/before-watching/lead-in-ted-trio.avif?v=1",
+        "/media/images/authentic-content/ted-ed/what-causes-constipation/get-ready/scene.avif?v=1",
       imageAlt: "Augusto explains a digestive model to Maya and Ravi.",
       instruction: "Discuss the questions below.",
       items: [
