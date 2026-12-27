@@ -46,6 +46,10 @@ const normalizeTextHash = (value) => {
 // O tipo muda a estabilidade do áudio; ausente ou inválido cai em palavra.
 const normalizeKind = (value) => (value === "example" ? "example" : "word");
 
+// Sotaque britânico usa outra voz e outro arquivo; qualquer outro valor cai
+// na voz padrão do dicionário.
+const normalizeAccent = (value) => (value === "uk" ? "uk" : undefined);
+
 const extensionFor = (contentType) => {
   const type = (contentType || "").split(";")[0].trim().toLowerCase();
   if (type === "audio/mpeg" || type === "audio/mp3") return "mp3";
@@ -224,6 +228,7 @@ export async function onRequestGet(context) {
       .slice(0, 240) || null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));
   const kind = normalizeKind(url.searchParams.get("kind"));
+  const accent = normalizeAccent(url.searchParams.get("accent"));
   const reuseDictionary =
     url.searchParams.get("reuse") === "dictionary" && Boolean(name);
   const chunkLetter = reuseDictionary
@@ -233,12 +238,14 @@ export async function onRequestGet(context) {
   // (`dictionary/{letra}`). Frases continuam na pasta de chunks.
   const dictionaryPath =
     chunkLetter && name ? `audio/dictionary/${chunkLetter}/${name}` : null;
-  const storePath = dictionaryPath ?? namedPath;
+  const baseStorePath = dictionaryPath ?? namedPath;
+  const storePath =
+    baseStorePath && accent === "uk" ? `${baseStorePath}-uk` : baseStorePath;
 
   // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
   // chave do cache e o textHash gravado no R2, então o áudio antigo é
   // descartado em vez de continuar sendo servido com outra voz.
-  const voiceTag = ttsVoiceTag(context.env, { folder, kind });
+  const voiceTag = ttsVoiceTag(context.env, { folder, kind, accent });
   const withVoice = (value) => `${value}:${voiceTag}`;
   const cacheKeyUrl = new URL(context.request.url);
   cacheKeyUrl.searchParams.set("ttsVoice", voiceTag);
@@ -349,7 +356,7 @@ export async function onRequestGet(context) {
       isCoolingDown,
       markCooldown,
     },
-    { folder, kind, nextText },
+    { folder, kind, nextText, accent },
   );
 
   if (!result) {

@@ -235,6 +235,15 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
     };
   }, [expandedImage]);
 
+  const ukSpelling = entry.ukSpelling;
+  const ukWord = ukSpelling?.word || entry.word;
+  const ukTtsFolder = dictionaryTtsFolder(ukWord);
+  const ukTtsName = ttsAudioName(ukWord);
+  const hasUkNote = Boolean(ukSpelling?.word || ukSpelling?.phonetics);
+  const hasDifferentUkPronunciation = Boolean(
+    ukSpelling?.phonetics && ukSpelling.phonetics !== entry.phonetics,
+  );
+
   const gallery = galleryImages.length > 0 && (
     <DictionaryImageGallery
       images={galleryImages}
@@ -295,16 +304,35 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
               </div>
             ))}
 
-            {/* UK spelling */}
-            {entry.ukSpelling?.word && (
-              <div className="flex flex-wrap gap-2">
-                <span className="font-serif italic text-slate-500">
-                  UK spelling
-                </span>{" "}
-                <span className="font-black">{entry.ukSpelling.word}</span>
-                {entry.ukSpelling.phonetics && (
+            {/* UK spelling / pronunciation */}
+            {hasUkNote && (
+              <div className="flex flex-wrap items-center gap-2 mt-2">
+                {hasDifferentUkPronunciation && (
+                  <Audio
+                    asButton
+                    src={
+                      session
+                        ? ttsAudioUrl(ukWord, {
+                            folder: ukTtsFolder,
+                            name: ukTtsName,
+                            kind: "word",
+                            accent: "uk",
+                          })
+                        : ""
+                    }
+                    fallbackText={ukWord}
+                    speechLang="en-GB"
+                    ariaLabel={`Play UK pronunciation: ${ukWord}`}
+                    wrapperClassName="shrink-0"
+                  />
+                )}
+                <span className="font-serif italic text-slate-500">UK</span>
+                {ukSpelling?.word && (
+                  <span className="font-black">{ukSpelling.word}</span>
+                )}
+                {ukSpelling?.phonetics && (
                   <span className="font-serif text-blue-600 dark:text-blue-400">
-                    {entry.ukSpelling.phonetics}
+                    {ukSpelling.phonetics}
                   </span>
                 )}
               </div>

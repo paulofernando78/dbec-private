@@ -19,6 +19,8 @@ export type DictionaryTtsOptions = {
   kind?: "word" | "example";
   /** Texto seguinte usado como contexto pelo provider (ex.: artigo “a”). */
   nextText?: string | null;
+  /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
+  accent?: "uk";
 };
 
 export const defaultCooldownSeconds: number;
@@ -47,6 +49,7 @@ export function resolveDictionaryModel(
 
 export function resolveTtsVoice(
   env: Record<string, string | undefined>,
+  options?: { accent?: "uk" },
 ): {
   voice: string | undefined;
   style: string | undefined;

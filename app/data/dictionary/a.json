@@ -11323,6 +11323,34 @@
         }
       },
       {
+        "word": "aril",
+        "phonetics": "/ˈer.əl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a fleshy covering around a seed, such as the juicy red part of a pomegranate seed",
+        "ptDefinition": "arilo; cobertura carnosa ao redor de uma semente, como a parte vermelha e suculenta da semente da romã",
+        "examples": [
+          {
+            "enExample": "Each pomegranate seed is surrounded by a juicy red aril.",
+            "ptExample": "Cada semente de romã é envolvida por um arilo vermelho e suculento."
+          },
+          {
+            "enExample": "Birds eat the bright arils and help spread the seeds.",
+            "ptExample": "Os pássaros comem os arilos coloridos e ajudam a espalhar as sementes."
+          }
+        ],
+        "seeAlso": ["pomegranate", "seed", "fruit", "pit"],
+        "notes": [
+          {
+            "enNote": "When we eat a pomegranate, we eat the juicy arils and the small seeds inside them. The spice mace is also an aril, which surrounds nutmeg.",
+            "ptNote": "Quando comemos romã, comemos os arilos suculentos e as pequenas sementes dentro deles. A especiaria macis também é um arilo, que envolve a noz-moscada."
+          }
+        ],
+        "imgs": {
+          "src": "aril.avif?v=1",
+          "alt": "A small pile of glossy red pomegranate arils."
+        }
+      },
+      {
         "word": "aduki bean",
         "phonetics": "/əˈduː.ki ˌbiːn/",
         "partOfSpeech": "noun",

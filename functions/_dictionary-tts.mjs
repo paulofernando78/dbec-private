@@ -58,15 +58,22 @@ export const resolveDictionaryModel = (env) =>
 
 /**
  * Voz e estilo usados em toda a síntese ElevenLabs (dicionário, chunks e
- * narração dos audiobooks): sempre `ELEVENLABS_DICTIONARY_VOICE_ID` (River).
+ * narração dos audiobooks): sempre `ELEVENLABS_DICTIONARY_VOICE_ID` (River),
+ * exceto a pronúncia britânica do dicionário, que usa a voz própria configurada
+ * em `ELEVENLABS_DICTIONARY_UK_VOICE_ID`.
  *
  * @param {Record<string, string | undefined>} env
+ * @param {{ accent?: "uk" }} [options]
  */
-export const resolveTtsVoice = (env) => {
+export const resolveTtsVoice = (env, options = {}) => {
+  const voiceVariable =
+    options.accent === "uk"
+      ? env?.ELEVENLABS_DICTIONARY_UK_VOICE_ID
+      : env?.ELEVENLABS_DICTIONARY_VOICE_ID;
   return {
     // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
     // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
-    voice: env?.ELEVENLABS_DICTIONARY_VOICE_ID?.trim() || undefined,
+    voice: voiceVariable?.trim() || undefined,
     style: undefined,
     language: undefined,
     speed: resolveDictionarySpeed(env),
@@ -86,19 +93,20 @@ const shortHash = (value) => {
 
 /**
  * @param {Record<string, string | undefined>} env
- * @param {{ folder?: string | null, kind?: "word" | "example" }} [options]
+ * @param {{ folder?: string | null, kind?: "word" | "example", accent?: "uk" }} [options]
  */
 export const ttsVoiceTag = (env, options = {}) => {
-  const { voice, style, language } = resolveTtsVoice(env);
+  const { voice, style, language } = resolveTtsVoice(env, options);
 
   const model = resolveDictionaryModel(env);
   const speed = resolveDictionarySpeed(env);
   // O tipo de texto entra na identidade porque muda a estabilidade usada: a
   // mesma string como palavra e como exemplo não soa igual.
   const kind = options.kind ?? "word";
+  const accent = options.accent ? `|${options.accent}` : "";
 
   return shortHash(
-    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}|${speed}`,
+    `${voice}|${style ?? ""}|${language ?? ""}|${model ?? ""}|${kind}|${speed}${accent}`,
   );
 };
 
@@ -109,7 +117,7 @@ export const ttsVoiceTag = (env, options = {}) => {
  *   isCoolingDown?: (provider: string) => boolean | Promise<boolean>;
  *   markCooldown?: (provider: string, seconds: number) => void | Promise<void>;
  * }} [hooks]
- * @param {{ folder?: string | null, kind?: "word" | "example", nextText?: string | null }} [options]
+ * @param {{ folder?: string | null, kind?: "word" | "example", nextText?: string | null, accent?: "uk" }} [options]
  */
 export async function synthesizeDictionaryTts(
   text,
@@ -117,7 +125,7 @@ export async function synthesizeDictionaryTts(
   hooks = {},
   options = {},
 ) {
-  const { voice } = resolveTtsVoice(env);
+  const { voice } = resolveTtsVoice(env, options);
   const audiobook = isAudiobookFolder(options.folder);
 
   // Só dicionário e narração offline de audiobook são sintetizados. As lições

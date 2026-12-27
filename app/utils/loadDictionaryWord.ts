@@ -99,7 +99,7 @@ export const dictionaryInflections = (
 };
 
 export type DictionaryUkSpelling = {
-  word: string;
+  word?: string;
   phonetics?: string;
 };
 
@@ -110,8 +110,8 @@ export type DictionaryDefinition = {
   baseWord?: string;
   phonetics?: string;
   partOfSpeech?: string;
-  // Grafia britânica quando difere da palavra principal, exibida junto com
-  // a pronúncia britânica no card (“UK spelling colour /ˈkʌl.ə/”).
+  // Grafia ou pronúncia britânica quando difere da palavra principal,
+  // exibida no card (“UK colour /ˈkʌl.ə/” ou “UK /ˈɡær.ɑːʒ/”).
   ukSpelling?: DictionaryUkSpelling;
   enDefinition?: string;
   ptDefinition?: string;

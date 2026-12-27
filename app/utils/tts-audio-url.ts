@@ -27,6 +27,8 @@ export type TtsAudioOptions = {
    * (ex.: em “get a” seguido de “taxi”, o “a” vira artigo /ə/ em vez de letra).
    */
   nextText?: string;
+  /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
+  accent?: "uk";
 };
 
 // Hash curto e estável (FNV-1a). Serve só para invalidar cache quando o texto muda, não para segurança.
@@ -117,6 +119,7 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   if (options.name) params.set("name", options.name);
   if (options.reuseDictionary) params.set("reuse", "dictionary");
   if (options.nextText) params.set("next", options.nextText);
+  if (options.accent) params.set("accent", options.accent);
   params.set("kind", options.kind ?? "word");
 
   return `/api/dictionary-tts.wav?${params.toString()}`;

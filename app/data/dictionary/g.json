@@ -2744,6 +2744,9 @@
         "word": "garage",
         "phonetics": "/ɡəˈrɑːʒ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "phonetics": "/ˈɡær.ɑːʒ/"
+        },
         "enDefinition": "a building where you keep your car, or a place where cars are repaired",
         "ptDefinition": "garagem; oficina mecânica",
         "examples": [

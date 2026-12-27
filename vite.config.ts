@@ -958,6 +958,8 @@ const localAuth = (): Plugin => ({
           // A palavra isolada e o exemplo usam estabilidades diferentes.
           const kind =
             url.searchParams.get("kind") === "example" ? "example" : "word";
+          const accent =
+            url.searchParams.get("accent") === "uk" ? "uk" : undefined;
           const reuseDictionary =
             url.searchParams.get("reuse") === "dictionary" && Boolean(name);
           const named = folder && name ? { folder, name } : null;
@@ -968,7 +970,11 @@ const localAuth = (): Plugin => ({
           // dicionário (`dictionary/{letra}`); frases ficam em `chunks`.
           const dictionaryNamed =
             chunkLetter && name ? { folder: `dictionary/${chunkLetter}`, name } : null;
-          const storeNamed = dictionaryNamed ?? named;
+          const baseStoreNamed = dictionaryNamed ?? named;
+          const storeNamed =
+            accent === "uk" && baseStoreNamed
+              ? { ...baseStoreNamed, name: `${baseStoreNamed.name}-uk` }
+              : baseStoreNamed;
 
           // A voz entra na identidade do áudio, então trocar de voz descarta o
           // arquivo gerado antes.
@@ -989,6 +995,9 @@ const localAuth = (): Plugin => ({
             ELEVENLABS_DICTIONARY_VOICE_ID: readVariable(
               "ELEVENLABS_DICTIONARY_VOICE_ID",
             ),
+            ELEVENLABS_DICTIONARY_UK_VOICE_ID: readVariable(
+              "ELEVENLABS_DICTIONARY_UK_VOICE_ID",
+            ),
             ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
             ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
             ELEVENLABS_DICTIONARY_SPEED: readVariable(
@@ -1000,7 +1009,7 @@ const localAuth = (): Plugin => ({
             GEMINI_TTS_VOICE: readVariable("GEMINI_TTS_VOICE"),
           };
 
-          const voiceTag = ttsVoiceTag(env, { folder, kind });
+          const voiceTag = ttsVoiceTag(env, { folder, kind, accent });
           const withVoice = (value: string) => `${value}:${voiceTag}`;
           const nextHash = nextText
             ? createHash("sha256").update(nextText).digest("hex").slice(0, 8)
@@ -1010,8 +1019,8 @@ const localAuth = (): Plugin => ({
           const identityHash = textHash ? withContext(textHash) : null;
 
           const hash = createHash("sha256").update(text).digest("hex");
-          const cacheKey = named
-            ? `${named.folder}/${named.name}:${voiceTag}:${nextHash ?? ""}`
+          const cacheKey = storeNamed
+            ? `${storeNamed.folder}/${storeNamed.name}:${voiceTag}:${nextHash ?? ""}`
             : hash;
 
           // Sem hash gravado o arquivo é tratado como a versão oficial (foi
@@ -1075,7 +1084,7 @@ const localAuth = (): Plugin => ({
               text,
               env,
               {},
-              { folder, kind, nextText },
+              { folder, kind, nextText, accent },
             );
             if (!result) {
               response.statusCode = 503;
