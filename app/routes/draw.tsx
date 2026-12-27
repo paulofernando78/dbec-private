@@ -39,7 +39,6 @@ import {
 } from "@/components/games/drawing-operations";
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
-import { LeaveGameDialog } from "@/components/games/LeaveGameDialog";
 import { Modal } from "@/components/ui/Modal";
 import { DictionaryWordCard } from "@/features/Dictionary/DictionaryWordCard";
 import themes from "@/data/content/games/draw-and-guess/themes.json";
@@ -158,7 +157,6 @@ export default function DrawAndGuess() {
   const [filled, setFilled] = useState(false);
   const [draft, setDraft] = useState<Stroke | null>(null);
   const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
-  const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
   const [wasRemoved, setWasRemoved] = useState(false);
   // Dicionário aberto pelo desenhista: a palavra em foco, o estado da busca e a
   // entrada encontrada (ou null quando a palavra não está no banco).
@@ -266,7 +264,6 @@ export default function DrawAndGuess() {
     setRoomCode("");
     setConnection("idle");
     setPlayerToRemove(null);
-    setIsExitConfirmOpen(false);
     setWasRemoved(false);
     history.replaceState(null, "", "/games/draw");
   }
@@ -581,7 +578,8 @@ export default function DrawAndGuess() {
               onRemove={
                 isHost ? (player) => setPlayerToRemove(player) : undefined
               }
-              onLeave={() => setIsExitConfirmOpen(true)}
+              onLeave={closePage}
+              isHost={Boolean(isHost)}
               players={room.players.map((player) => ({
                 id: player.id,
                 name: player.name,
@@ -894,13 +892,6 @@ export default function DrawAndGuess() {
             send({ type: "player:remove", playerId: playerToRemove.id });
             setPlayerToRemove(null);
           }}
-        />
-      )}
-      {isExitConfirmOpen && (
-        <LeaveGameDialog
-          isHost={isHost}
-          onCancel={() => setIsExitConfirmOpen(false)}
-          onConfirm={closePage}
         />
       )}
       {dictionaryLookup && (

@@ -119,6 +119,7 @@ export function ScrabbleLobby({
       <GameRoomLayout
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         onLeave={leave}
+        isHost={isHost}
         players={room.players.map((player) => ({
           id: player.id,
           name: player.name,

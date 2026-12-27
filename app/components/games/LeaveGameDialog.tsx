@@ -22,8 +22,8 @@ export const LeaveGameDialog = ({
         ? "Leaving will close the room for every player."
         : "You will leave the game room. You can come back later with the room code."
     }
-    cancelLabel="Stay"
-    confirmLabel={isHost ? "Close room" : "Leave game"}
+    cancelLabel="No"
+    confirmLabel="Yes"
     onCancel={onCancel}
     onConfirm={onConfirm}
   />

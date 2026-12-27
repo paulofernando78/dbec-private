@@ -1,6 +1,7 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/Button";
+import { LeaveGameDialog } from "./LeaveGameDialog";
 import { PlayersPanel, type PlayersPanelPlayer } from "./PlayersPanel";
 
 type GameRoomLayoutProps = {
@@ -8,6 +9,10 @@ type GameRoomLayoutProps = {
   onRemove?: (player: PlayersPanelPlayer) => void;
   /** Ação compartilhada para sair da sala, no topo da coluna lateral. */
   onLeave: () => void;
+  /** Quem criou a sala recebe o aviso de que ela será fechada para todos. */
+  isHost: boolean;
+  /** Esconde a confirmação quando a sala já foi fechada (ex.: pelo host). */
+  hideLeaveDialog?: boolean;
   /** Blocos acima do painel de jogadores (HUD, relógio…). */
   sidebarBefore?: ReactNode;
   /** Blocos abaixo do painel de jogadores (resumo da jogada, resultado…). */
@@ -35,6 +40,8 @@ export const GameRoomLayout = ({
   players,
   onRemove,
   onLeave,
+  isHost,
+  hideLeaveDialog = false,
   sidebarBefore,
   sidebarAfter,
   sidebarFooter,
@@ -44,67 +51,83 @@ export const GameRoomLayout = ({
   sidebarMobileGrid = false,
   sidebarClassName = "",
   contentClassName = "",
-}: GameRoomLayoutProps) => (
-  <div
-    className={`mx-auto grid w-full gap-4 grid-cols-[15rem_1fr] max-[804px]:grid-cols-1 ${
-      fill
-        ? "h-full min-h-0 items-stretch"
-        : "items-start"
-    } ${className}`}
-  >
-    <div
-      className={`grid min-w-0 content-start gap-4 ${
-        fill
-          ? "min-h-0 overflow-y-auto overscroll-contain pr-1 max-[804px]:min-h-56"
-          : ""
-      } ${
-        sidebarMobileGrid
-          ? "max-[804px]:grid-cols-2 max-[804px]:items-start max-[529px]:grid-cols-1"
-          : ""
-      } ${sidebarClassName}`}
-    >
-      {sidebarMobileGrid ? (
-        <>
-          <Button
-            className="w-full! max-[804px]:col-span-full"
-            fullWidth
-            variant="reset"
-            onClick={onLeave}
-          >
-            Leave room
-          </Button>
-          <div className="max-[804px]:col-span-full">{sidebarBefore}</div>
-          <PlayersPanel
-            onRemove={onRemove}
-            players={players}
-            footer={sidebarFooter}
-          />
-          <div className="grid content-start gap-4">{sidebarAfter}</div>
-        </>
-      ) : (
-        <>
-          <Button
-            className="w-full!"
-            fullWidth
-            variant="reset"
-            onClick={onLeave}
-          >
-            Leave room
-          </Button>
-          {sidebarBefore}
-          <PlayersPanel
-            onRemove={onRemove}
-            players={players}
-            footer={sidebarFooter}
-          />
-          {sidebarAfter}
-        </>
+}: GameRoomLayoutProps) => {
+  const [isLeaveConfirmOpen, setIsLeaveConfirmOpen] = useState(false);
+
+  return (
+    <>
+      <div
+        className={`mx-auto grid w-full gap-4 grid-cols-[15rem_1fr] max-[804px]:grid-cols-1 ${
+          fill
+            ? "h-full min-h-0 items-stretch"
+            : "items-start"
+        } ${className}`}
+      >
+        <div
+          className={`grid min-w-0 content-start gap-4 ${
+            fill
+              ? "min-h-0 overflow-y-auto overscroll-contain pr-1 max-[804px]:min-h-56"
+              : ""
+          } ${
+            sidebarMobileGrid
+              ? "max-[804px]:grid-cols-2 max-[804px]:items-start max-[529px]:grid-cols-1"
+              : ""
+          } ${sidebarClassName}`}
+        >
+          {sidebarMobileGrid ? (
+            <>
+              <Button
+                className="w-full! max-[804px]:col-span-full"
+                fullWidth
+                variant="reset"
+                onClick={() => setIsLeaveConfirmOpen(true)}
+              >
+                Leave room
+              </Button>
+              <div className="max-[804px]:col-span-full">{sidebarBefore}</div>
+              <PlayersPanel
+                onRemove={onRemove}
+                players={players}
+                footer={sidebarFooter}
+              />
+              <div className="grid content-start gap-4">{sidebarAfter}</div>
+            </>
+          ) : (
+            <>
+              <Button
+                className="w-full!"
+                fullWidth
+                variant="reset"
+                onClick={() => setIsLeaveConfirmOpen(true)}
+              >
+                Leave room
+              </Button>
+              {sidebarBefore}
+              <PlayersPanel
+                onRemove={onRemove}
+                players={players}
+                footer={sidebarFooter}
+              />
+              {sidebarAfter}
+            </>
+          )}
+        </div>
+        <div
+          className={`min-w-0 ${fill ? "flex min-h-0 flex-col" : ""} ${contentClassName}`}
+        >
+          {children}
+        </div>
+      </div>
+      {isLeaveConfirmOpen && !hideLeaveDialog && (
+        <LeaveGameDialog
+          isHost={isHost}
+          onCancel={() => setIsLeaveConfirmOpen(false)}
+          onConfirm={() => {
+            setIsLeaveConfirmOpen(false);
+            onLeave();
+          }}
+        />
       )}
-    </div>
-    <div
-      className={`min-w-0 ${fill ? "flex min-h-0 flex-col" : ""} ${contentClassName}`}
-    >
-      {children}
-    </div>
-  </div>
-);
+    </>
+  );
+};

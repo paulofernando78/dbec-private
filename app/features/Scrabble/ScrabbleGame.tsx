@@ -441,6 +441,7 @@ export function ScrabbleGame({
         sidebarMobileGrid
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         onLeave={onLeave}
+        isHost={isHost}
         players={room.players.map((player) => ({
           id: player.id,
           name: player.name,

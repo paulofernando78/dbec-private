@@ -4,7 +4,6 @@ import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/Button";
 import { Surface } from "@/components/ui/Surface";
-import { LeaveGameDialog } from "@/components/games/LeaveGameDialog";
 import { PageHeader } from "@/components/content/PageHeader";
 import { GameJoinRoomRow } from "@/components/games/GameJoinRoomRow";
 import { GameHowToPlay } from "@/components/games/GameHowToPlay";
@@ -174,7 +173,6 @@ export default function Uno() {
   const [isRoomClosed, setIsRoomClosed] = useState(false);
   const [roomClosedBy, setRoomClosedBy] = useState("");
   const [disconnectedPlayerName, setDisconnectedPlayerName] = useState("");
-  const [isExitConfirmOpen, setIsExitConfirmOpen] = useState(false);
   const [playerToRemove, setPlayerToRemove] = useState<PlayersPanelPlayer | null>(null);
   const [wasRemoved, setWasRemoved] = useState(false);
 
@@ -315,7 +313,6 @@ export default function Uno() {
     setIsRoomClosed(false);
     setRoomClosedBy("");
     setDisconnectedPlayerName("");
-    setIsExitConfirmOpen(false);
     setPlayerToRemove(null);
     setWasRemoved(false);
     leaveGame(navigate, hasPreviousPage, appSession?.dashboardPath);
@@ -332,7 +329,6 @@ export default function Uno() {
     setIsRoomClosed(false);
     setRoomClosedBy("");
     setDisconnectedPlayerName("");
-    setIsExitConfirmOpen(false);
     setPlayerToRemove(null);
     setWasRemoved(false);
     history.replaceState(null, "", "/games/uno");
@@ -408,7 +404,9 @@ export default function Uno() {
 
           <GameRoomLayout
             onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
-            onLeave={() => setIsExitConfirmOpen(true)}
+            onLeave={closeGame}
+            isHost={isHost}
+            hideLeaveDialog={isRoomClosed}
             players={room.players.map((player) => ({
               id: player.id,
               name: player.name,
@@ -587,13 +585,6 @@ export default function Uno() {
             </Button>
           </div>
         </div>
-      )}
-      {isExitConfirmOpen && !isRoomClosed && (
-        <LeaveGameDialog
-          isHost={isHost}
-          onCancel={() => setIsExitConfirmOpen(false)}
-          onConfirm={closeGame}
-        />
       )}
       </div>
     </div>

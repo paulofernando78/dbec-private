@@ -27,7 +27,7 @@
 
 - Every "are you sure?" step in the app uses the shared `ConfirmDialog` (`app/components/ui/ConfirmDialog.tsx`): centered title, gray sentence, and two side-by-side buttons — the cancel action on the left and the action on the right. Never hand-roll a confirmation overlay or reuse `Modal` for one.
 - The right button uses `tone="danger"` (red) for anything that deletes or abandons work, `tone="warning"` (amber) for actions that only unlink or detach, and `tone="primary"` (blue) for harmless actions. The left button stays the default `Button` appearance.
-- Label both buttons with the action itself ("Stay", "Close room", "Remove"), not "Yes"/"No", and pass `isPending` so the confirm button shows a spinner while the action runs.
+- Label both buttons with the action itself ("Remove"), not "Yes"/"No", and pass `isPending` so the confirm button shows a spinner while the action runs. The shared leave-room confirmation (`LeaveGameDialog`) is the exception: its buttons read "No" (stay) and "Yes" (leave).
 
 # Audiobook questions
 
