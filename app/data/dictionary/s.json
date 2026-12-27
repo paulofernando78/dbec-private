@@ -2617,6 +2617,10 @@
         "word": "scrutinize",
         "phonetics": "/ˈskruːtəˌnaɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "scrutinise",
+          "phonetics": "/ˈskruː.tɪ.naɪz/"
+        },
         "enDefinition": "to examine something very carefully and in detail",
         "ptDefinition": "examinar algo muito cuidadosamente e em detalhe; escrutinar",
         "examples": [
@@ -3922,6 +3926,10 @@
         "word": "subsidize",
         "phonetics": "/ˈsʌb.sə.daɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "subsidise",
+          "phonetics": "/ˈsʌb.sɪ.daɪz/"
+        },
         "enDefinition": "To give money to a person, business, or activity, often by a government, to help it continue or to keep its costs or prices lower.",
         "ptDefinition": "Subsidiar; dar dinheiro a uma pessoa, empresa ou atividade, muitas vezes por meio do governo, para ajudá-la a continuar ou reduzir seus custos ou preços.",
         "examples": [
@@ -10884,6 +10892,10 @@
         "word": "stabilize",
         "phonetics": "/ˈsteɪ.bə.laɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "stabilise",
+          "phonetics": "/ˈsteɪ.bəl.aɪz/"
+        },
         "enDefinition": "to become or make something steady and unlikely to change",
         "ptDefinition": "estabilizar",
         "examples": [
@@ -11533,6 +11545,10 @@
         "word": "summarize",
         "phonetics": "/ˈsʌm.ə.raɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "summarise",
+          "phonetics": "/ˈsʌm.ər.aɪz/"
+        },
         "enDefinition": "to give the main points of something briefly",
         "ptDefinition": "resumir",
         "examples": [
@@ -13419,6 +13435,10 @@
         "word": "specialize",
         "phonetics": "/ˈspeʃ.əl.aɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "specialise",
+          "phonetics": "/ˈspeʃ.əl.aɪz/"
+        },
         "enDefinition": "to spend most of your time studying or working on one subject",
         "ptDefinition": "especializar-se",
         "examples": [
@@ -13440,6 +13460,10 @@
         "word": "specialized",
         "phonetics": "/ˈspeʃ.əl.aɪzd/",
         "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "specialised",
+          "phonetics": "/ˈspeʃ.əl.aɪzd/"
+        },
         "enDefinition": "designed or studied for one particular purpose or subject",
         "ptDefinition": "especializado",
         "examples": [
@@ -15544,6 +15568,78 @@
           "src": "sprinkle.avif?v=1",
           "alt": "A hand sprinkling small pieces of grated cheese over a pizza on a round wooden board."
         }
+      },
+      {
+        "word": "salpingitis",
+        "phonetics": "/ˌsæl.pɪnˈdʒaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a fallopian tube, often caused by an infection",
+        "ptDefinition": "salpingite; inflamação de uma trompa de Falópio, muitas vezes causada por uma infecção",
+        "examples": [
+          {
+            "enExample": "Salpingitis can cause lower abdominal pain and fever.",
+            "ptExample": "A salpingite pode causar dor na parte inferior do abdômen e febre."
+          },
+          {
+            "enExample": "The doctor treated the salpingitis with antibiotics.",
+            "ptExample": "O médico tratou a salpingite com antibióticos."
+          }
+        ],
+        "seeAlso": ["fallopian tube", "inflammation", "infection", "fever"]
+      },
+      {
+        "word": "spondylitis",
+        "phonetics": "/ˌspɒn.dɪˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of one or more vertebrae in the spine",
+        "ptDefinition": "espondilite; inflamação de uma ou mais vértebras da coluna",
+        "examples": [
+          {
+            "enExample": "Spondylitis can cause stiffness and pain in the back.",
+            "ptExample": "A espondilite pode causar rigidez e dor nas costas."
+          },
+          {
+            "enExample": "He does stretching exercises to manage his spondylitis.",
+            "ptExample": "Ele faz exercícios de alongamento para controlar a espondilite."
+          }
+        ],
+        "seeAlso": ["spine", "inflammation", "back", "arthritis"]
+      },
+      {
+        "word": "stomatitis",
+        "phonetics": "/ˌstoʊ.məˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the lining of the mouth, causing pain, redness, or sores",
+        "ptDefinition": "estomatite; inflamação do revestimento da boca, que causa dor, vermelhidão ou feridas",
+        "examples": [
+          {
+            "enExample": "Stomatitis can make it painful to eat or drink.",
+            "ptExample": "A estomatite pode deixar comer ou beber doloroso."
+          },
+          {
+            "enExample": "The dentist found stomatitis inside his lower lip.",
+            "ptExample": "O dentista encontrou estomatite no interior do lábio inferior dele."
+          }
+        ],
+        "seeAlso": ["mouth", "inflammation", "ulcer", "pain"]
+      },
+      {
+        "word": "synovitis",
+        "phonetics": "/ˌsɪn.əˈvaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the synovium, the membrane that lines joints, causing swelling and pain",
+        "ptDefinition": "sinovite; inflamação da sinóvia, a membrana que reveste as articulações, causando inchaço e dor",
+        "examples": [
+          {
+            "enExample": "Synovitis in her wrist made it swollen and tender.",
+            "ptExample": "A sinovite no pulso dela o deixou inchado e sensível."
+          },
+          {
+            "enExample": "The doctor used an ultrasound to check for synovitis.",
+            "ptExample": "O médico usou ultrassom para verificar se havia sinovite."
+          }
+        ],
+        "seeAlso": ["joint", "inflammation", "swelling", "arthritis"]
       }
     ]
   },

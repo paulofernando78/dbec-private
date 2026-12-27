@@ -5402,6 +5402,42 @@
         ],
         "synonyms": ["tingle", "prickle"],
         "seeAlso": ["scratch", "rash", "sneeze"]
+      },
+      {
+        "word": "ileitis",
+        "phonetics": "/ˌɪl.iˈaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the ileum, the last part of the small intestine",
+        "ptDefinition": "ileíte; inflamação do íleo, a última parte do intestino delgado",
+        "examples": [
+          {
+            "enExample": "Ileitis can cause cramping and diarrhea after meals.",
+            "ptExample": "A ileíte pode causar cólicas e diarreia depois das refeições."
+          },
+          {
+            "enExample": "The doctor ordered tests to confirm the ileitis.",
+            "ptExample": "O médico pediu exames para confirmar a ileíte."
+          }
+        ],
+        "seeAlso": ["intestine", "inflammation", "diarrhea", "enteritis"]
+      },
+      {
+        "word": "iritis",
+        "phonetics": "/aɪˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the iris, the colored part of the eye, causing pain and sensitivity to light",
+        "ptDefinition": "irite; inflamação da íris, a parte colorida do olho, que causa dor e sensibilidade à luz",
+        "examples": [
+          {
+            "enExample": "Iritis made her eye red and very sensitive to bright light.",
+            "ptExample": "A irite deixou o olho dela vermelho e muito sensível à luz forte."
+          },
+          {
+            "enExample": "She saw an eye doctor because of the iritis.",
+            "ptExample": "Ela consultou um oftalmologista por causa da irite."
+          }
+        ],
+        "seeAlso": ["eye", "inflammation", "uveitis", "pain"]
       }
     ]
   },

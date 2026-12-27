@@ -136,6 +136,10 @@
         "word": "fiber",
         "phonetics": "/ˈfaɪ.bɚ/ (US), /ˈfaɪ.bə/ (UK)",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "fibre",
+          "phonetics": "/ˈfaɪ.bə/"
+        },
         "enDefinition": "1. a thread or thin strand that forms part of a material, fabric, plant, or body tissue. 2. dietary material found in foods such as fruits, vegetables, and grains that helps digestion. 3. strength of character or moral quality. 4. a very thin structure such as a nerve or muscle strand in the body. 5. material used in technology or industry, such as optical fiber for transmitting data.",
         "ptDefinition": "1. fibra; fio ou filamento fino que forma parte de um material, tecido, planta ou tecido corporal. 2. fibra alimentar encontrada em alimentos como frutas, vegetais e grãos que ajuda na digestão. 3. fibra moral; força de caráter ou qualidade moral. 4. fibra; estrutura fina do corpo como nervo ou músculo. 5. fibra usada em tecnologia ou indústria, como fibra óptica para transmissão de dados.",
         "examples": [
@@ -1184,6 +1188,10 @@
         "word": "fetus",
         "phonetics": "/ˈfiː.t̬əs/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "foetus",
+          "phonetics": "/ˈfiː.təs/"
+        },
         "enDefinition": "a young human being or animal before birth, after the organs have started to develop",
         "ptDefinition": "feto",
         "examples": [
@@ -6382,6 +6390,42 @@
           "src": "front-yard.avif?v=1",
           "alt": "A modern house with a landscaped front yard, stone path, green lawn, and small trees."
         }
+      },
+      {
+        "word": "fibrositis",
+        "phonetics": "/ˌfaɪ.brəˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an older term for pain and stiffness in muscles and fibrous tissue, now usually called fibromyalgia",
+        "ptDefinition": "fibrosite; termo antigo para dor e rigidez nos músculos e no tecido fibroso, hoje geralmente chamado de fibromialgia",
+        "examples": [
+          {
+            "enExample": "Doctors once used the term fibrositis for widespread muscle pain.",
+            "ptExample": "Os médicos usavam antigamente o termo fibrosite para dor muscular generalizada."
+          },
+          {
+            "enExample": "Fibrositis is an old name for what is now called fibromyalgia.",
+            "ptExample": "Fibrosite é um nome antigo para o que hoje se chama fibromialgia."
+          }
+        ],
+        "seeAlso": ["muscle", "pain", "stiffness", "inflammation"]
+      },
+      {
+        "word": "folliculitis",
+        "phonetics": "/fəˌlɪk.jəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation or infection of hair follicles, causing small red bumps on the skin",
+        "ptDefinition": "foliculite; inflamação ou infecção dos folículos capilares, que causa pequenas saliências vermelhas na pele",
+        "examples": [
+          {
+            "enExample": "Folliculitis often appears after shaving.",
+            "ptExample": "A foliculite costuma aparecer depois de se barbear."
+          },
+          {
+            "enExample": "Warm compresses can help calm mild folliculitis.",
+            "ptExample": "Compressas quentes podem ajudar a acalmar uma foliculite leve."
+          }
+        ],
+        "seeAlso": ["hair", "skin", "inflammation", "infection"]
       }
     ]
   },

@@ -3680,6 +3680,42 @@
           "src": "nip.avif?v=1",
           "alt": "Two hands snapping the ends off green beans over a small pile of green beans."
         }
+      },
+      {
+        "word": "nephritis",
+        "phonetics": "/nəˈfraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the kidneys",
+        "ptDefinition": "nefrite; inflamação dos rins",
+        "examples": [
+          {
+            "enExample": "Nephritis can cause back pain, fever, and changes in the urine.",
+            "ptExample": "A nefrite pode causar dor nas costas, febre e alterações na urina."
+          },
+          {
+            "enExample": "The doctor checked her kidney function after treating the nephritis.",
+            "ptExample": "O médico verificou a função dos rins dela depois de tratar a nefrite."
+          }
+        ],
+        "seeAlso": ["kidney", "inflammation", "urine", "pyelonephritis"]
+      },
+      {
+        "word": "neuritis",
+        "phonetics": "/nʊˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a nerve or nerves, causing pain, numbness, or weakness",
+        "ptDefinition": "neurite; inflamação de um nervo ou dos nervos, que causa dor, dormência ou fraqueza",
+        "examples": [
+          {
+            "enExample": "Neuritis in his arm caused tingling and weakness in his fingers.",
+            "ptExample": "A neurite no braço dele causou formigamento e fraqueza nos dedos."
+          },
+          {
+            "enExample": "The doctor asked whether the neuritis had started after an injury.",
+            "ptExample": "O médico perguntou se a neurite tinha começado depois de uma lesão."
+          }
+        ],
+        "seeAlso": ["nerve", "inflammation", "pain", "numbness"]
       }
     ]
   },

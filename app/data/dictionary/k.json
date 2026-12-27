@@ -1601,6 +1601,24 @@
           "src": "knead.avif?v=1",
           "alt": "Two hands kneading a round ball of dough on a floured wooden board."
         }
+      },
+      {
+        "word": "keratitis",
+        "phonetics": "/ˌker.əˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the cornea, the clear front part of the eye",
+        "ptDefinition": "ceratite; inflamação da córnea, a parte frontal transparente do olho",
+        "examples": [
+          {
+            "enExample": "Keratitis can make the eye painful and blur vision.",
+            "ptExample": "A ceratite pode deixar o olho dolorido e embaçar a visão."
+          },
+          {
+            "enExample": "Wearing contact lenses for too long can cause keratitis.",
+            "ptExample": "Usar lentes de contato por tempo demais pode causar ceratite."
+          }
+        ],
+        "seeAlso": ["eye", "cornea", "inflammation", "infection"]
       }
     ]
   },

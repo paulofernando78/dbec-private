@@ -5384,6 +5384,10 @@
         "word": "criticize",
         "phonetics": "/ˈkrɪt̬.ə.saɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "criticise",
+          "phonetics": "/ˈkrɪt.ɪ.saɪz/"
+        },
         "enDefinition": "to say what you think is wrong with someone or something",
         "ptDefinition": "criticar",
         "examples": [
@@ -5716,6 +5720,10 @@
         "word": "curb",
         "phonetics": "/kɝːb/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "kerb",
+          "phonetics": "/kɜːb/"
+        },
         "enDefinition": "the raised edge of a street next to the sidewalk (American English)",
         "ptDefinition": "meio-fio; guia",
         "examples": [
@@ -7631,6 +7639,10 @@
         "word": "color",
         "phonetics": "/ˈkʌl.ɚ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "colour",
+          "phonetics": "/ˈkʌl.ə/"
+        },
         "enDefinition": "the quality of red, blue, green and so on, or a particular shade of it",
         "ptDefinition": "cor",
         "examples": [
@@ -7662,6 +7674,10 @@
         "word": "color",
         "phonetics": "/ˈkʌl.ɚ/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "colour",
+          "phonetics": "/ˈkʌl.ə/"
+        },
         "enDefinition": "to add color to something",
         "ptDefinition": "colorir; pintar",
         "examples": [
@@ -7690,6 +7706,10 @@
         "word": "colored",
         "phonetics": "/ˈkʌl.ɚd/",
         "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "coloured",
+          "phonetics": "/ˈkʌl.əd/"
+        },
         "enDefinition": "having a particular color or more than one color",
         "ptDefinition": "colorido; de determinada cor",
         "examples": [
@@ -11490,6 +11510,10 @@
         "word": "centimeter",
         "phonetics": "/ˈsen.tə.mi.tɚ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "centimetre",
+          "phonetics": "/ˈsen.tə.miː.tə/"
+        },
         "enDefinition": "a unit of length equal to one hundredth of a meter",
         "ptDefinition": "centímetro",
         "examples": [
@@ -11543,6 +11567,10 @@
         "word": "center",
         "phonetics": "/ˈsen.tɚ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "centre",
+          "phonetics": "/ˈsen.tə/"
+        },
         "enDefinition": "the middle part of something; also a place for an activity",
         "ptDefinition": "centro; parte do meio; também local para uma atividade",
         "examples": [
@@ -15752,6 +15780,10 @@
         "word": "characterize",
         "phonetics": "/ˈker.ək.tɚ.aɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "characterise",
+          "phonetics": "/ˈkær.ək.tə.raɪz/"
+        },
         "enDefinition": "to describe the typical qualities of someone or something",
         "ptDefinition": "caracterizar; descrever",
         "examples": [
@@ -16048,6 +16080,10 @@
         "word": "civilization",
         "phonetics": "/ˌsɪv.ə.ləˈzeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "civilisation",
+          "phonetics": "/ˌsɪv.ə.laɪˈzeɪ.ʃən/"
+        },
         "enDefinition": "a developed society with cities, writing and government",
         "ptDefinition": "civilização",
         "examples": [
@@ -18515,6 +18551,170 @@
           "src": "cucumber.avif?v=1",
           "alt": "A long dark green cucumber with a slightly bumpy skin."
         }
+      },
+      {
+        "word": "carditis",
+        "phonetics": "/kɑːrˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the heart",
+        "ptDefinition": "cardite; inflamação do coração",
+        "examples": [
+          {
+            "enExample": "Carditis may develop after some bacterial infections.",
+            "ptExample": "A cardite pode se desenvolver depois de algumas infecções bacterianas."
+          },
+          {
+            "enExample": "The doctor listened to her heart to check for carditis.",
+            "ptExample": "O médico auscultou o coração dela para verificar se havia cardite."
+          }
+        ],
+        "seeAlso": ["heart", "inflammation", "endocarditis", "myocarditis"]
+      },
+      {
+        "word": "cellulitis",
+        "phonetics": "/ˌsel.jəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bacterial infection of the deep layers of the skin that causes redness, swelling, and pain",
+        "ptDefinition": "celulite infecciosa; infecção bacteriana das camadas profundas da pele que causa vermelhidão, inchaço e dor",
+        "examples": [
+          {
+            "enExample": "The redness spread quickly, so the doctor treated the cellulitis with antibiotics.",
+            "ptExample": "A vermelhidão se espalhou rapidamente, então o médico tratou a celulite infecciosa com antibióticos."
+          },
+          {
+            "enExample": "Cellulitis often starts around a small cut or bite.",
+            "ptExample": "A celulite infecciosa costuma começar em volta de um pequeno corte ou picada."
+          }
+        ],
+        "seeAlso": ["skin", "infection", "antibiotic", "inflammation"]
+      },
+      {
+        "word": "cervicitis",
+        "phonetics": "/ˌsɝː.vɪˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the cervix, the lower part of the uterus",
+        "ptDefinition": "cervicite; inflamação do colo do útero",
+        "examples": [
+          {
+            "enExample": "Cervicitis can be caused by an infection or by irritation.",
+            "ptExample": "A cervicite pode ser causada por uma infecção ou por irritação."
+          },
+          {
+            "enExample": "The clinic tested her for cervicitis during the examination.",
+            "ptExample": "A clínica fez exames para cervicite durante a consulta."
+          }
+        ],
+        "seeAlso": ["uterus", "infection", "inflammation", "doctor"]
+      },
+      {
+        "word": "cholecystitis",
+        "phonetics": "/ˌkoʊ.lə.sɪˈstaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the gallbladder, often caused by gallstones",
+        "ptDefinition": "colecistite; inflamação da vesícula biliar, muitas vezes causada por cálculos biliares",
+        "examples": [
+          {
+            "enExample": "Cholecystitis can cause severe pain in the upper right side of the abdomen.",
+            "ptExample": "A colecistite pode causar dor forte na parte superior direita do abdômen."
+          },
+          {
+            "enExample": "She was taken to the hospital with cholecystitis.",
+            "ptExample": "Ela foi levada ao hospital com colecistite."
+          }
+        ],
+        "seeAlso": ["gallbladder", "gallstone", "inflammation", "abdominal pain"]
+      },
+      {
+        "word": "colitis",
+        "phonetics": "/kəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the colon, the large intestine, causing abdominal pain and diarrhea",
+        "ptDefinition": "colite; inflamação do cólon, o intestino grosso, que causa dor abdominal e diarreia",
+        "examples": [
+          {
+            "enExample": "Colitis can make a person need the toilet very often.",
+            "ptExample": "A colite pode fazer uma pessoa precisar ir ao banheiro com muita frequência."
+          },
+          {
+            "enExample": "The doctor asked about her diet and symptoms of colitis.",
+            "ptExample": "O médico perguntou sobre a alimentação dela e os sintomas de colite."
+          }
+        ],
+        "seeAlso": ["colon", "diarrhea", "inflammation", "stomach"]
+      },
+      {
+        "word": "colpitis",
+        "phonetics": "/kɒlˈpaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the vagina",
+        "ptDefinition": "colpite; inflamação da vagina",
+        "examples": [
+          {
+            "enExample": "Colpitis may cause itching, redness, and an unusual discharge.",
+            "ptExample": "A colpite pode causar coceira, vermelhidão e corrimento incomum."
+          },
+          {
+            "enExample": "The doctor explained that colpitis is usually easy to treat.",
+            "ptExample": "O médico explicou que a colpite costuma ser fácil de tratar."
+          }
+        ],
+        "synonyms": ["vaginitis"],
+        "seeAlso": ["vagina", "inflammation", "infection", "vaginitis"]
+      },
+      {
+        "word": "conjunctivitis",
+        "phonetics": "/kənˌdʒʌŋk.tɪˈvaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the conjunctiva, the thin membrane covering the front of the eye, causing redness and itching",
+        "ptDefinition": "conjuntivite; inflamação da conjuntiva, membrana fina que cobre a parte da frente do olho, causando vermelhidão e coceira",
+        "examples": [
+          {
+            "enExample": "Conjunctivitis made his eyes red and watery.",
+            "ptExample": "A conjuntivite deixou os olhos dele vermelhos e lacrimejando."
+          },
+          {
+            "enExample": "Wash your hands often to avoid spreading conjunctivitis.",
+            "ptExample": "Lave as mãos com frequência para evitar espalhar conjuntivite."
+          }
+        ],
+        "synonyms": ["pinkeye"],
+        "seeAlso": ["eye", "infection", "inflammation", "doctor"]
+      },
+      {
+        "word": "coxitis",
+        "phonetics": "/kɒkˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the hip joint",
+        "ptDefinition": "coxite; inflamação da articulação do quadril",
+        "examples": [
+          {
+            "enExample": "Coxitis can cause pain and stiffness in the hip.",
+            "ptExample": "A coxite pode causar dor e rigidez no quadril."
+          },
+          {
+            "enExample": "The child was examined for coxitis after limping for several days.",
+            "ptExample": "A criança foi examinada para coxite depois de mancar por vários dias."
+          }
+        ],
+        "seeAlso": ["hip", "joint", "inflammation", "arthritis"]
+      },
+      {
+        "word": "cystitis",
+        "phonetics": "/sɪˈstaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the bladder, usually caused by an infection and causing pain when urinating",
+        "ptDefinition": "cistite; inflamação da bexiga, geralmente causada por uma infecção e que causa dor ao urinar",
+        "examples": [
+          {
+            "enExample": "Cystitis often makes a person feel a burning sensation when urinating.",
+            "ptExample": "A cistite costuma causar uma sensação de ardor ao urinar."
+          },
+          {
+            "enExample": "Drinking plenty of water can help with mild cystitis.",
+            "ptExample": "Beber bastante água pode ajudar nos casos leves de cistite."
+          }
+        ],
+        "seeAlso": ["bladder", "urine", "infection", "inflammation"]
       }
     ]
   },

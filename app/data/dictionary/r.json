@@ -3538,6 +3538,10 @@
         "word": "realize",
         "phonetics": "/ˈriː.ə.laɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "realise",
+          "phonetics": "/ˈrɪə.laɪz/"
+        },
         "enDefinition": "to understand or become aware of something",
         "ptDefinition": "perceber; dar-se conta",
         "examples": [
@@ -3762,6 +3766,10 @@
         "word": "recognize",
         "phonetics": "/ˈrek.əɡ.naɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "recognise",
+          "phonetics": "/ˈrek.ɪɡ.naɪz/"
+        },
         "enDefinition": "to know somebody or something because you saw it before",
         "ptDefinition": "reconhecer",
         "examples": [
@@ -4987,6 +4995,10 @@
         "word": "realization",
         "phonetics": "/ˌriː.ə.ləˈzeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "realisation",
+          "phonetics": "/ˌrɪə.laɪˈzeɪ.ʃən/"
+        },
         "enDefinition": "the moment when you suddenly understand something",
         "ptDefinition": "percepção; constatação",
         "examples": [
@@ -7026,6 +7038,61 @@
           "src": "run-on-the-treadmill.avif?v=1",
           "alt": "A man running on a gray treadmill with side handles and a display screen."
         }
+      },
+      {
+        "word": "rachitis",
+        "phonetics": "/rəˈkaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an old-fashioned word for rickets, a children’s disease caused by a lack of vitamin D that makes bones soft and bent",
+        "ptDefinition": "raquitismo; termo antigo para o raquitismo, doença infantil causada pela falta de vitamina D que deixa os ossos moles e curvos",
+        "examples": [
+          {
+            "enExample": "Rachitis was once common in children who did not get enough sunlight.",
+            "ptExample": "O raquitismo era comum antigamente em crianças que não recebiam luz solar suficiente."
+          },
+          {
+            "enExample": "Doctors now usually call rachitis rickets.",
+            "ptExample": "Hoje os médicos geralmente chamam a rachitis de raquitismo (rickets)."
+          }
+        ],
+        "synonyms": ["rickets"],
+        "seeAlso": ["bone", "vitamin", "child", "disease"]
+      },
+      {
+        "word": "retinitis",
+        "phonetics": "/ˌret.ɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the retina, the light-sensitive layer at the back of the eye",
+        "ptDefinition": "retinite; inflamação da retina, a camada sensível à luz no fundo do olho",
+        "examples": [
+          {
+            "enExample": "Retinitis can affect a person’s eyesight.",
+            "ptExample": "A retinite pode afetar a visão de uma pessoa."
+          },
+          {
+            "enExample": "The eye doctor examined the back of her eye for retinitis.",
+            "ptExample": "O oftalmologista examinou o fundo do olho dela para verificar retinite."
+          }
+        ],
+        "seeAlso": ["eye", "retina", "inflammation", "sight"]
+      },
+      {
+        "word": "rhinitis",
+        "phonetics": "/raɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the lining of the nose, causing a runny or blocked nose and sneezing",
+        "ptDefinition": "rinite; inflamação do revestimento do nariz, que causa coriza ou nariz entupido e espirros",
+        "examples": [
+          {
+            "enExample": "Allergic rhinitis makes her sneeze every spring.",
+            "ptExample": "A rinite alérgica faz ela espirrar todas as primaveras."
+          },
+          {
+            "enExample": "Rhinitis can make it hard to breathe through the nose.",
+            "ptExample": "A rinite pode dificultar respirar pelo nariz."
+          }
+        ],
+        "seeAlso": ["nose", "allergy", "sinusitis", "inflammation"]
       }
     ]
   },

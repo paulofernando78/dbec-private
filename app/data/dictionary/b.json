@@ -3181,6 +3181,10 @@
         "word": "behavior",
         "phonetics": "/bɪˈheɪ.vjɚ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "behaviour",
+          "phonetics": "/bɪˈheɪ.vjə/"
+        },
         "enDefinition": "the way a person or animal acts",
         "ptDefinition": "comportamento; maneira de agir",
         "examples": [
@@ -8464,6 +8468,24 @@
         ],
         "synonyms": ["do the bench press"],
         "seeAlso": ["bench press", "press", "gym", "weightlifting"]
+      },
+      {
+        "word": "bursitis",
+        "phonetics": "/bɝːˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a bursa, a small fluid-filled sac near a joint, causing pain and swelling",
+        "ptDefinition": "bursite; inflamação de uma bolsa sinovial, pequena estrutura cheia de líquido perto de uma articulação, que causa dor e inchaço",
+        "examples": [
+          {
+            "enExample": "Bursitis in his shoulder made it painful to lift his arm.",
+            "ptExample": "A bursite no ombro dele fazia doer ao levantar o braço."
+          },
+          {
+            "enExample": "Rest and ice can help relieve mild bursitis.",
+            "ptExample": "Repouso e gelo podem ajudar a aliviar uma bursite leve."
+          }
+        ],
+        "seeAlso": ["joint", "shoulder", "inflammation", "pain"]
       }
     ]
   },

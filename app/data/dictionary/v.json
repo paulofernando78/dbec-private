@@ -1988,6 +1988,96 @@
             "ptNote": "“Vomit” é mais formal que “throw up” ou o britânico “be sick”."
           }
         ]
+      },
+      {
+        "word": "vaginitis",
+        "phonetics": "/ˌvædʒ.ɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the vagina, often caused by an infection and causing itching or discharge",
+        "ptDefinition": "vaginite; inflamação da vagina, muitas vezes causada por uma infecção e que causa coceira ou corrimento",
+        "examples": [
+          {
+            "enExample": "Vaginitis can cause itching and an unusual discharge.",
+            "ptExample": "A vaginite pode causar coceira e corrimento incomum."
+          },
+          {
+            "enExample": "The doctor explained that vaginitis is usually easy to treat.",
+            "ptExample": "O médico explicou que a vaginite geralmente é fácil de tratar."
+          }
+        ],
+        "seeAlso": ["vagina", "infection", "inflammation", "colpitis"]
+      },
+      {
+        "word": "valvulitis",
+        "phonetics": "/ˌvæl.vjəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a valve, especially a heart valve",
+        "ptDefinition": "valvulite; inflamação de uma válvula, especialmente de uma válvula cardíaca",
+        "examples": [
+          {
+            "enExample": "Valvulitis can damage a heart valve and affect blood flow.",
+            "ptExample": "A valvulite pode danificar uma válvula cardíaca e afetar o fluxo sanguíneo."
+          },
+          {
+            "enExample": "The doctor listened carefully for signs of valvulitis.",
+            "ptExample": "O médico auscultou com atenção em busca de sinais de valvulite."
+          }
+        ],
+        "seeAlso": ["heart", "valve", "inflammation", "endocarditis"]
+      },
+      {
+        "word": "vasculitis",
+        "phonetics": "/ˌvæs.kjəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of blood vessels, which can damage the tissues they supply",
+        "ptDefinition": "vasculite; inflamação dos vasos sanguíneos, que pode danificar os tecidos por eles irrigados",
+        "examples": [
+          {
+            "enExample": "Vasculitis can affect blood vessels in many parts of the body.",
+            "ptExample": "A vasculite pode afetar vasos sanguíneos em várias partes do corpo."
+          },
+          {
+            "enExample": "She saw a specialist to find out what was causing her vasculitis.",
+            "ptExample": "Ela consultou um especialista para descobrir o que estava causando a vasculite."
+          }
+        ],
+        "seeAlso": ["blood vessel", "inflammation", "arteritis", "disease"]
+      },
+      {
+        "word": "vulvitis",
+        "phonetics": "/vʌlˈvaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the vulva, the outer female genital organs, causing itching, redness, and swelling",
+        "ptDefinition": "vulvite; inflamação da vulva, os órgãos genitais externos femininos, que causa coceira, vermelhidão e inchaço",
+        "examples": [
+          {
+            "enExample": "Vulvitis can make the skin around the vulva red and itchy.",
+            "ptExample": "A vulvite pode deixar a pele ao redor da vulva vermelha e com coceira."
+          },
+          {
+            "enExample": "The doctor asked about soaps that might be causing the vulvitis.",
+            "ptExample": "O médico perguntou sobre sabonetes que pudessem estar causando a vulvite."
+          }
+        ],
+        "seeAlso": ["inflammation", "infection", "itching", "vaginitis"]
+      },
+      {
+        "word": "vulvovaginitis",
+        "phonetics": "/ˌvʌl.voʊ.vædʒ.ɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of both the vulva and the vagina, common in young girls and often caused by irritation or infection",
+        "ptDefinition": "vulvovaginite; inflamação da vulva e da vagina ao mesmo tempo, comum em meninas e muitas vezes causada por irritação ou infecção",
+        "examples": [
+          {
+            "enExample": "Vulvovaginitis can cause itching and redness in young girls.",
+            "ptExample": "A vulvovaginite pode causar coceira e vermelhidão em meninas."
+          },
+          {
+            "enExample": "The doctor said the vulvovaginitis was probably caused by irritation from soap.",
+            "ptExample": "O médico disse que a vulvovaginite provavelmente foi causada por irritação do sabonete."
+          }
+        ],
+        "seeAlso": ["vulvitis", "vaginitis", "inflammation", "infection"]
       }
     ]
   },

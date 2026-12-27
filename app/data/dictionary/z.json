@@ -261,6 +261,24 @@
           "src": "zucchini.avif?v=1",
           "alt": "A long green zucchini with smooth skin and a short stem."
         }
+      },
+      {
+        "word": "ziti",
+        "phonetics": "/ˈziː.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of Italian pasta in the form of long, smooth, hollow tubes",
+        "ptDefinition": "ziti; tipo de massa italiana em forma de tubos longos, lisos e ocos",
+        "examples": [
+          {
+            "enExample": "She baked ziti with tomato sauce and cheese.",
+            "ptExample": "Ela assou ziti com molho de tomate e queijo."
+          },
+          {
+            "enExample": "Ziti is a popular pasta in southern Italy and in the United States.",
+            "ptExample": "O ziti é uma massa popular no sul da Itália e nos Estados Unidos."
+          }
+        ],
+        "seeAlso": ["pasta", "macaroni", "cheese", "tomato sauce"]
       }
     ]
   },

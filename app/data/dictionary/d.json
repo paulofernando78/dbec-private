@@ -2708,6 +2708,10 @@
         "word": "defense",
         "phonetics": "/dɪˈfens/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "defence",
+          "phonetics": "/dɪˈfens/"
+        },
         "enDefinition": "the act of protecting someone or something from attack; also the part of a team that stops the other team scoring",
         "ptDefinition": "defesa; ato de proteger alguém ou algo de um ataque; também o setor de um time que impede o adversário de marcar",
         "examples": [
@@ -9743,6 +9747,10 @@
         "word": "diarrhea",
         "phonetics": "/ˌdaɪ.əˈriː.ə/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "diarrhoea",
+          "phonetics": "/ˌdaɪ.əˈriː.ə/"
+        },
         "enDefinition": "a condition in which you pass liquid waste from your body very often",
         "ptDefinition": "diarreia; condição em que se evacuam fezes líquidas com muita frequência",
         "examples": [
@@ -10129,6 +10137,43 @@
           "src": "dumbbell.avif?v=1",
           "alt": "A black hexagonal dumbbell with the number 10 marked on each end and a silver handle."
         }
+      },
+      {
+        "word": "dermatitis",
+        "phonetics": "/ˌdɝː.məˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the skin that causes redness, itching, and sometimes a rash",
+        "ptDefinition": "dermatite; inflamação da pele que causa vermelhidão, coceira e, às vezes, erupção cutânea",
+        "examples": [
+          {
+            "enExample": "The new soap gave her dermatitis on her hands.",
+            "ptExample": "O sabonete novo causou dermatite nas mãos dela."
+          },
+          {
+            "enExample": "Dermatitis can be triggered by chemicals, plants, or dry air.",
+            "ptExample": "A dermatite pode ser desencadeada por produtos químicos, plantas ou ar seco."
+          }
+        ],
+        "synonyms": ["skin inflammation"],
+        "seeAlso": ["skin", "rash", "itching", "inflammation"]
+      },
+      {
+        "word": "diverticulitis",
+        "phonetics": "/ˌdaɪ.vɝː.tɪk.jəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation or infection of small pouches in the wall of the intestine, especially the colon",
+        "ptDefinition": "diverticulite; inflamação ou infecção de pequenas bolsas na parede do intestino, especialmente do cólon",
+        "examples": [
+          {
+            "enExample": "Diverticulitis often causes pain on the lower left side of the abdomen.",
+            "ptExample": "A diverticulite costuma causar dor na parte inferior esquerda do abdômen."
+          },
+          {
+            "enExample": "He was treated in hospital for diverticulitis.",
+            "ptExample": "Ele foi tratado no hospital por diverticulite."
+          }
+        ],
+        "seeAlso": ["colon", "inflammation", "abdominal pain", "infection"]
       }
     ]
   },

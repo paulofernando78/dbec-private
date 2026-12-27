@@ -5192,6 +5192,25 @@
           "src": "white-radish.avif?v=1",
           "alt": "A long white radish with a tapered tip and a small cluster of green leaves."
         }
+      },
+      {
+        "word": "wapiti",
+        "phonetics": "/ˈwɒp.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large North American deer, also called an elk, with a reddish-brown coat and large antlers",
+        "ptDefinition": "uapiti; cervo grande da América do Norte, também chamado de alce-americano ou cervo-canadense, de pelagem marrom-avermelhada e chifres grandes",
+        "examples": [
+          {
+            "enExample": "A wapiti stood at the edge of the forest and called.",
+            "ptExample": "Um uapiti ficou na beira da floresta e emitiu seu chamado."
+          },
+          {
+            "enExample": "Wapitis have large antlers and live in North America.",
+            "ptExample": "Os uapitis têm chifres grandes e vivem na América do Norte."
+          }
+        ],
+        "synonyms": ["elk"],
+        "seeAlso": ["deer", "antler", "forest", "animal"]
       }
     ]
   },

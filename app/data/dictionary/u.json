@@ -2284,6 +2284,10 @@
         "word": "utilize",
         "phonetics": "/ˈjuː.t̬əl.aɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "utilise",
+          "phonetics": "/ˈjuː.tɪ.laɪz/"
+        },
         "enDefinition": "to use something in an effective way",
         "ptDefinition": "utilizar; aproveitar",
         "examples": [
@@ -2432,6 +2436,60 @@
         "synonyms": ["ill", "sick", "poorly"],
         "antonyms": ["well", "healthy"],
         "seeAlso": ["sick", "ill", "health"]
+      },
+      {
+        "word": "urethritis",
+        "phonetics": "/ˌjʊr.əˈθraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the urethra, the tube that carries urine out of the body, often causing a burning feeling when urinating",
+        "ptDefinition": "uretrite; inflamação da uretra, o canal que leva a urina para fora do corpo, que costuma causar ardor ao urinar",
+        "examples": [
+          {
+            "enExample": "Urethritis often makes urinating painful.",
+            "ptExample": "A uretrite costuma tornar a urinação dolorosa."
+          },
+          {
+            "enExample": "The doctor tested him for an infection that could cause urethritis.",
+            "ptExample": "O médico o testou para uma infecção que pudesse causar uretrite."
+          }
+        ],
+        "seeAlso": ["urethra", "urine", "inflammation", "infection"]
+      },
+      {
+        "word": "uveitis",
+        "phonetics": "/ˌjuː.viˈaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the uvea, the middle layer of the eye, causing pain, redness, and blurred vision",
+        "ptDefinition": "uveíte; inflamação da úvea, a camada média do olho, que causa dor, vermelhidão e visão turva",
+        "examples": [
+          {
+            "enExample": "Uveitis can make one eye red and very sensitive to light.",
+            "ptExample": "A uveíte pode deixar um olho vermelho e muito sensível à luz."
+          },
+          {
+            "enExample": "She was referred to an eye specialist for uveitis.",
+            "ptExample": "Ela foi encaminhada a um especialista em olhos por causa de uveíte."
+          }
+        ],
+        "seeAlso": ["eye", "inflammation", "iritis", "vision"]
+      },
+      {
+        "word": "uvulitis",
+        "phonetics": "/ˌjuː.vjəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the uvula, the small piece of flesh that hangs at the back of the throat",
+        "ptDefinition": "uvulite; inflamação da úvula, a pequena estrutura que pende no fundo da garganta",
+        "examples": [
+          {
+            "enExample": "Uvulitis can cause a sore throat and a feeling that something is stuck.",
+            "ptExample": "A uvulite pode causar dor de garganta e a sensação de que algo está preso."
+          },
+          {
+            "enExample": "The doctor looked in his throat and saw that the uvulitis was mild.",
+            "ptExample": "O médico olhou a garganta dele e viu que a uvulite era leve."
+          }
+        ],
+        "seeAlso": ["throat", "inflammation", "pain", "pharyngitis"]
       }
     ]
   },

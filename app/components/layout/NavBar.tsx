@@ -211,13 +211,6 @@ export function NavBar({
   const navbarBlockStyle = `
     p-4 rounded-xl bg-gray-200
   `;
-  // Todas as páginas de jogo (UNO, Draw & Guess, Scrabble e os jogos do
-  // builder) têm a própria busca dentro da partida, e os lobbies com "How to
-  // play" não precisam da busca global. O índice /games continua com ela.
-  const gamePageSegments = location.pathname.split("/").filter(Boolean);
-  const hidesGlobalSearch =
-    gamePageSegments[0] === "games" && gamePageSegments.length > 1;
-
   return (
     <Surface
       as="nav"
@@ -226,11 +219,9 @@ export function NavBar({
       max-[420px]:w-full
       ${isOpen ? "max-[920px]:translate-x-0" : "max-[920px]:-translate-x-full max-[920px]:invisible"}`}
     >
-      {!hidesGlobalSearch && (
-        <div className={`${navbarBlockStyle} min-w-64`}>
-          <GlobalSearch closeNavBar={closeNavBar} />
-        </div>
-      )}
+      <div className={`${navbarBlockStyle} min-w-64`}>
+        <GlobalSearch closeNavBar={closeNavBar} />
+      </div>
       <div className={navbarBlockStyle}>
         <div className="space-y-2">
           <div>

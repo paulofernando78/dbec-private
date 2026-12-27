@@ -2478,6 +2478,10 @@
         "word": "apologize",
         "phonetics": "/əˈpɑː.lə.dʒaɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "apologise",
+          "phonetics": "/əˈpɒl.ə.dʒaɪz/"
+        },
         "enDefinition": "to say you are sorry for something you did",
         "ptDefinition": "pedir desculpas",
         "examples": [
@@ -8784,6 +8788,10 @@
         "word": "authorize",
         "phonetics": "/ˈɑː.θə.raɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "authorise",
+          "phonetics": "/ˈɔː.θə.raɪz/"
+        },
         "enDefinition": "to give official permission for something",
         "ptDefinition": "autorizar",
         "examples": [
@@ -11370,6 +11378,80 @@
           "src": "attic.avif?v=1",
           "alt": "A bright attic room with wooden roof beams, skylights, a desk, bookshelves, a sofa, and a guitar."
         }
+      },
+      {
+        "word": "adenitis",
+        "phonetics": "/ˌæd.əˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a gland, especially a lymph node",
+        "ptDefinition": "adenite; inflamação de uma glândula, especialmente de um gânglio linfático",
+        "examples": [
+          {
+            "enExample": "Adenitis often makes the lymph nodes in the neck swollen and tender.",
+            "ptExample": "A adenite costuma deixar os gânglios linfáticos do pescoço inchados e doloridos."
+          },
+          {
+            "enExample": "The doctor treated the adenitis with antibiotics.",
+            "ptExample": "O médico tratou a adenite com antibióticos."
+          }
+        ],
+        "seeAlso": ["gland", "lymph node", "infection", "swelling"]
+      },
+      {
+        "word": "antiarthritis",
+        "phonetics": "/ˌæn.ti.ɑːrˈθraɪ.tɪs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "acting against or helping to prevent arthritis",
+        "ptDefinition": "antiartrítico; que combate ou ajuda a prevenir a artrite",
+        "examples": [
+          {
+            "enExample": "The doctor prescribed an antiarthritis medicine for her knee pain.",
+            "ptExample": "O médico receitou um remédio antiartrítico para a dor no joelho dela."
+          },
+          {
+            "enExample": "Antiarthritis exercises can help keep the joints flexible.",
+            "ptExample": "Exercícios antiartríticos podem ajudar a manter as articulações flexíveis."
+          }
+        ],
+        "synonyms": ["antiarthritic"],
+        "seeAlso": ["arthritis", "joint", "treatment"]
+      },
+      {
+        "word": "arteritis",
+        "phonetics": "/ˌɑːr.təˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the walls of arteries, the blood vessels that carry blood away from the heart",
+        "ptDefinition": "arterite; inflamação da parede das artérias, os vasos que levam o sangue para longe do coração",
+        "examples": [
+          {
+            "enExample": "Arteritis can narrow the arteries and reduce blood flow.",
+            "ptExample": "A arterite pode estreitar as artérias e reduzir o fluxo sanguíneo."
+          },
+          {
+            "enExample": "She was tested for arteritis after having severe headaches.",
+            "ptExample": "Ela fez exames para arterite depois de ter dores de cabeça fortes."
+          }
+        ],
+        "seeAlso": ["artery", "inflammation", "blood vessel"]
+      },
+      {
+        "word": "arthritis",
+        "phonetics": "/ɑːrˈθraɪ.tɪs/ (UK), /ɑːrˈθraɪ.t̬ɪs/ (US)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a disease that causes pain, swelling, and stiffness in the joints",
+        "ptDefinition": "artrite; doença que causa dor, inchaço e rigidez nas articulações",
+        "examples": [
+          {
+            "enExample": "Her arthritis is worse in cold weather.",
+            "ptExample": "A artrite dela piora no tempo frio."
+          },
+          {
+            "enExample": "Arthritis can make it hard to open a jar or climb stairs.",
+            "ptExample": "A artrite pode dificultar abrir um pote ou subir escadas."
+          }
+        ],
+        "synonyms": ["joint inflammation"],
+        "seeAlso": ["joint", "stiffness", "inflammation", "osteoarthritis"]
       }
     ]
   },

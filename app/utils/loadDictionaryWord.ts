@@ -98,6 +98,11 @@ export const dictionaryInflections = (
   ) as DictionaryInflections;
 };
 
+export type DictionaryUkSpelling = {
+  word: string;
+  phonetics?: string;
+};
+
 export type DictionaryDefinition = {
   word: string;
   // Quando o verbete é uma flexão (“took”, “taken”), guarda o verbo base
@@ -105,6 +110,9 @@ export type DictionaryDefinition = {
   baseWord?: string;
   phonetics?: string;
   partOfSpeech?: string;
+  // Grafia britânica quando difere da palavra principal, exibida junto com
+  // a pronúncia britânica no card (“UK spelling colour /ˈkʌl.ə/”).
+  ukSpelling?: DictionaryUkSpelling;
   enDefinition?: string;
   ptDefinition?: string;
   examples?: DictionaryExample[];

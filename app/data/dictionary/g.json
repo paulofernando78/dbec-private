@@ -4902,6 +4902,10 @@
         "word": "globalization",
         "phonetics": "/ˌɡloʊ.bəl.əˈzeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "globalisation",
+          "phonetics": "/ˌɡləʊ.bəl.aɪˈzeɪ.ʃən/"
+        },
         "enDefinition": "the process of countries trading and sharing ideas more closely",
         "ptDefinition": "globalização",
         "examples": [
@@ -6073,6 +6077,78 @@
           "src": "grate.avif?v=1",
           "alt": "A hand grating a block of yellow cheese over a metal box grater on a wooden board."
         }
+      },
+      {
+        "word": "gastritis",
+        "phonetics": "/ɡæsˈtraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the stomach lining, often causing pain or discomfort in the upper abdomen",
+        "ptDefinition": "gastrite; inflamação do revestimento do estômago, que costuma causar dor ou desconforto na parte superior do abdômen",
+        "examples": [
+          {
+            "enExample": "Gastritis can cause a burning feeling in the stomach.",
+            "ptExample": "A gastrite pode causar uma sensação de queimação no estômago."
+          },
+          {
+            "enExample": "Spicy food and alcohol can make gastritis worse.",
+            "ptExample": "Comida apimentada e álcool podem piorar a gastrite."
+          }
+        ],
+        "seeAlso": ["stomach", "inflammation", "pain", "gastroenteritis"]
+      },
+      {
+        "word": "gastroenteritis",
+        "phonetics": "/ˌɡæs.troʊ.en.təˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the stomach and intestines, usually caused by an infection and causing vomiting and diarrhea",
+        "ptDefinition": "gastroenterite; inflamação do estômago e dos intestinos, geralmente causada por uma infecção e que provoca vômitos e diarreia",
+        "examples": [
+          {
+            "enExample": "Gastroenteritis spread quickly through the school.",
+            "ptExample": "A gastroenterite se espalhou rapidamente pela escola."
+          },
+          {
+            "enExample": "Most people recover from gastroenteritis within a few days.",
+            "ptExample": "A maioria das pessoas se recupera da gastroenterite em poucos dias."
+          }
+        ],
+        "seeAlso": ["stomach", "intestine", "diarrhea", "vomit"]
+      },
+      {
+        "word": "gingivitis",
+        "phonetics": "/ˌdʒɪn.dʒɪˈvaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the gums, often causing redness, swelling, and bleeding",
+        "ptDefinition": "gengivite; inflamação das gengivas, que costuma causar vermelhidão, inchaço e sangramento",
+        "examples": [
+          {
+            "enExample": "Brushing and flossing every day can prevent gingivitis.",
+            "ptExample": "Escovar os dentes e usar fio dental todos os dias pode prevenir a gengivite."
+          },
+          {
+            "enExample": "Her gums bled because she had gingivitis.",
+            "ptExample": "As gengivas dela sangravam porque ela estava com gengivite."
+          }
+        ],
+        "seeAlso": ["gum", "tooth", "inflammation", "dentist"]
+      },
+      {
+        "word": "glossitis",
+        "phonetics": "/ɡlɒˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the tongue, causing it to become swollen, red, and painful",
+        "ptDefinition": "glossite; inflamação da língua, que fica inchada, vermelha e dolorida",
+        "examples": [
+          {
+            "enExample": "Glossitis can make eating and speaking uncomfortable.",
+            "ptExample": "A glossite pode deixar comer e falar desconfortável."
+          },
+          {
+            "enExample": "A lack of certain vitamins may lead to glossitis.",
+            "ptExample": "A falta de certas vitaminas pode levar à glossite."
+          }
+        ],
+        "seeAlso": ["tongue", "inflammation", "mouth", "pain"]
       }
     ]
   },

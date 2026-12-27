@@ -5,6 +5,10 @@
         "word": "empathize",
         "phonetics": "/ˈem.pə.θaɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "empathise",
+          "phonetics": "/ˈem.pə.θaɪz/"
+        },
         "enDefinition": "to understand and share another person's feelings or experiences by imagining what it is like to be in their situation",
         "ptDefinition": "ter empatia; compreender e compartilhar os sentimentos ou experiências de outra pessoa, colocando-se no lugar dela",
         "examples": [
@@ -2003,6 +2007,10 @@
         "word": "emphasize",
         "phonetics": "/ˈem.fə.saɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "emphasise",
+          "phonetics": "/ˈem.fə.saɪz/"
+        },
         "enDefinition": "to give special importance to something you say or do",
         "ptDefinition": "enfatizar; dar ênfase a",
         "examples": [
@@ -6730,6 +6738,114 @@
           "src": "eggplant.avif?v=1",
           "alt": "A glossy purple eggplant with a green cap and stem."
         }
+      },
+      {
+        "word": "encephalitis",
+        "phonetics": "/enˌsef.əˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the brain, often caused by a viral infection",
+        "ptDefinition": "encefalite; inflamação do cérebro, muitas vezes causada por uma infecção viral",
+        "examples": [
+          {
+            "enExample": "Encephalitis can cause fever, confusion, and severe headache.",
+            "ptExample": "A encefalite pode causar febre, confusão mental e dor de cabeça forte."
+          },
+          {
+            "enExample": "Some viruses spread by mosquitoes can cause encephalitis.",
+            "ptExample": "Alguns vírus transmitidos por mosquitos podem causar encefalite."
+          }
+        ],
+        "seeAlso": ["brain", "inflammation", "infection", "meningitis"]
+      },
+      {
+        "word": "endocarditis",
+        "phonetics": "/ˌen.doʊ.kɑːrˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation or infection of the inner lining of the heart and its valves",
+        "ptDefinition": "endocardite; inflamação ou infecção do revestimento interno do coração e de suas válvulas",
+        "examples": [
+          {
+            "enExample": "Endocarditis is a serious condition that needs prompt treatment.",
+            "ptExample": "A endocardite é uma condição grave que precisa de tratamento rápido."
+          },
+          {
+            "enExample": "Bacteria in the blood can lead to endocarditis.",
+            "ptExample": "Bactérias na corrente sanguínea podem levar à endocardite."
+          }
+        ],
+        "seeAlso": ["heart", "infection", "inflammation", "carditis"]
+      },
+      {
+        "word": "endometritis",
+        "phonetics": "/ˌen.doʊ.məˈtraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the endometrium, the lining of the uterus",
+        "ptDefinition": "endometrite; inflamação do endométrio, o revestimento interno do útero",
+        "examples": [
+          {
+            "enExample": "Endometritis can cause fever and lower abdominal pain.",
+            "ptExample": "A endometrite pode causar febre e dor na parte inferior do abdômen."
+          },
+          {
+            "enExample": "The doctor checked for endometritis after the delivery.",
+            "ptExample": "O médico verificou se havia endometrite após o parto."
+          }
+        ],
+        "seeAlso": ["uterus", "inflammation", "infection", "doctor"]
+      },
+      {
+        "word": "enteritis",
+        "phonetics": "/ˌen.təˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the small intestine, often causing diarrhea and abdominal pain",
+        "ptDefinition": "enterite; inflamação do intestino delgado, que costuma causar diarreia e dor abdominal",
+        "examples": [
+          {
+            "enExample": "Enteritis may be caused by contaminated food or water.",
+            "ptExample": "A enterite pode ser causada por comida ou água contaminada."
+          },
+          {
+            "enExample": "The patient had enteritis and needed to drink plenty of fluids.",
+            "ptExample": "O paciente estava com enterite e precisava beber bastante líquido."
+          }
+        ],
+        "seeAlso": ["intestine", "diarrhea", "inflammation", "gastroenteritis"]
+      },
+      {
+        "word": "enterocolitis",
+        "phonetics": "/ˌen.tə.roʊ.kəˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of both the small intestine and the colon",
+        "ptDefinition": "enterocolite; inflamação simultânea do intestino delgado e do cólon",
+        "examples": [
+          {
+            "enExample": "Enterocolitis can cause severe diarrhea and dehydration.",
+            "ptExample": "A enterocolite pode causar diarreia intensa e desidratação."
+          },
+          {
+            "enExample": "Premature babies are sometimes treated for enterocolitis.",
+            "ptExample": "Bebês prematuros às vezes são tratados por enterocolite."
+          }
+        ],
+        "seeAlso": ["intestine", "colon", "inflammation", "diarrhea"]
+      },
+      {
+        "word": "epididymitis",
+        "phonetics": "/ˌep.ɪ.dɪd.ɪˈmaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the epididymis, the tube at the back of the testicle",
+        "ptDefinition": "epididimite; inflamação do epidídimo, o canal atrás do testículo",
+        "examples": [
+          {
+            "enExample": "Epididymitis can cause pain and swelling in the scrotum.",
+            "ptExample": "A epididimite pode causar dor e inchaço no escroto."
+          },
+          {
+            "enExample": "The doctor said his epididymitis was probably caused by an infection.",
+            "ptExample": "O médico disse que a epididimite dele provavelmente foi causada por uma infecção."
+          }
+        ],
+        "seeAlso": ["testicle", "inflammation", "infection", "pain"]
       }
     ]
   },

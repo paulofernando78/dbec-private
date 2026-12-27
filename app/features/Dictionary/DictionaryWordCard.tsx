@@ -294,6 +294,21 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
                 <span className="font-black">{value}</span>
               </div>
             ))}
+
+            {/* UK spelling */}
+            {entry.ukSpelling?.word && (
+              <div className="flex flex-wrap gap-2">
+                <span className="font-serif italic text-slate-500">
+                  UK spelling
+                </span>{" "}
+                <span className="font-black">{entry.ukSpelling.word}</span>
+                {entry.ukSpelling.phonetics && (
+                  <span className="font-serif text-blue-600 dark:text-blue-400">
+                    {entry.ukSpelling.phonetics}
+                  </span>
+                )}
+              </div>
+            )}
           </div>
         </header>
 

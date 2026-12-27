@@ -1761,6 +1761,10 @@
         "word": "organization",
         "phonetics": "/ˌɔːr.ɡən.əˈzeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "organisation",
+          "phonetics": "/ˌɔː.ɡən.aɪˈzeɪ.ʃən/"
+        },
         "enDefinition": "a group of people who work together for a purpose",
         "ptDefinition": "organização",
         "examples": [
@@ -1775,6 +1779,10 @@
         "word": "organize",
         "phonetics": "/ˈɔːr.ɡən.aɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "organise",
+          "phonetics": "/ˈɔː.ɡən.aɪz/"
+        },
         "enDefinition": "to plan and arrange an event or activity",
         "ptDefinition": "organizar",
         "examples": [
@@ -1795,6 +1803,10 @@
         "word": "organized",
         "phonetics": "/ˈɔːr.ɡən.aɪzd/",
         "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "organised",
+          "phonetics": "/ˈɔː.ɡən.aɪzd/"
+        },
         "enDefinition": "planned well, or good at planning things",
         "ptDefinition": "organizado",
         "examples": [
@@ -2811,6 +2823,10 @@
         "word": "organizational",
         "phonetics": "/ˌɔːr.ɡə.nəˈzeɪ.ʃən.əl/",
         "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "organisational",
+          "phonetics": "/ˌɔː.ɡən.aɪˈzeɪ.ʃən.əl/"
+        },
         "enDefinition": "relating to planning and arranging activities in a group",
         "ptDefinition": "organizacional; de organização",
         "examples": [
@@ -2832,6 +2848,10 @@
         "word": "organizer",
         "phonetics": "/ˈɔːr.ɡə.naɪ.zɚ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "organiser",
+          "phonetics": "/ˈɔː.ɡə.naɪ.zə/"
+        },
         "enDefinition": "a person who plans and arranges an event or activity",
         "ptDefinition": "organizador",
         "examples": [
@@ -3667,6 +3687,133 @@
           "src": "okra.avif?v=1",
           "alt": "A small pile of green okra pods with pointed ends."
         }
+      },
+      {
+        "word": "orchitis",
+        "phonetics": "/ɔːrˈkaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of one or both testicles, often caused by an infection",
+        "ptDefinition": "orquite; inflamação de um ou dos dois testículos, muitas vezes causada por uma infecção",
+        "examples": [
+          {
+            "enExample": "Orchitis can cause pain and swelling in the testicle.",
+            "ptExample": "A orquite pode causar dor e inchaço no testículo."
+          },
+          {
+            "enExample": "The doctor prescribed rest and medicine for the orchitis.",
+            "ptExample": "O médico receitou repouso e remédio para a orquite."
+          }
+        ],
+        "seeAlso": ["testicle", "inflammation", "infection", "epididymitis"]
+      },
+      {
+        "word": "osteitis",
+        "phonetics": "/ˌɒs.tiˈaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of bone tissue",
+        "ptDefinition": "osteíte; inflamação do tecido ósseo",
+        "examples": [
+          {
+            "enExample": "Osteitis can cause deep bone pain and tenderness.",
+            "ptExample": "A osteíte pode causar dor profunda e sensibilidade nos ossos."
+          },
+          {
+            "enExample": "The scan showed osteitis in the bone near his ankle.",
+            "ptExample": "O exame mostrou osteíte no osso perto do tornozelo dele."
+          }
+        ],
+        "seeAlso": ["bone", "inflammation", "pain", "osteomyelitis"]
+      },
+      {
+        "word": "osteoarthritis",
+        "phonetics": "/ˌɒs.ti.oʊ.ɑːrˈθraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a common joint disease in which cartilage wears away, causing pain and stiffness",
+        "ptDefinition": "osteoartrite; doença articular comum em que a cartilagem se desgasta, causando dor e rigidez",
+        "examples": [
+          {
+            "enExample": "Osteoarthritis is especially common in the knees and hips of older adults.",
+            "ptExample": "A osteoartrite é especialmente comum nos joelhos e quadris de idosos."
+          },
+          {
+            "enExample": "Gentle exercise can help people manage osteoarthritis.",
+            "ptExample": "Exercícios leves podem ajudar as pessoas a controlar a osteoartrite."
+          }
+        ],
+        "seeAlso": ["arthritis", "joint", "knee", "cartilage"]
+      },
+      {
+        "word": "osteomyelitis",
+        "phonetics": "/ˌɒs.ti.oʊ.maɪ.əˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infection of bone and bone marrow",
+        "ptDefinition": "osteomielite; infecção grave do osso e da medula óssea",
+        "examples": [
+          {
+            "enExample": "Osteomyelitis needs treatment with antibiotics and sometimes surgery.",
+            "ptExample": "A osteomielite precisa de tratamento com antibióticos e, às vezes, cirurgia."
+          },
+          {
+            "enExample": "The infection spread to the bone and became osteomyelitis.",
+            "ptExample": "A infecção se espalhou para o osso e se tornou osteomielite."
+          }
+        ],
+        "seeAlso": ["bone", "infection", "antibiotic", "inflammation"]
+      },
+      {
+        "word": "otitis",
+        "phonetics": "/oʊˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the ear, often caused by an infection",
+        "ptDefinition": "otite; inflamação do ouvido, muitas vezes causada por uma infecção",
+        "examples": [
+          {
+            "enExample": "Otitis is common in young children.",
+            "ptExample": "A otite é comum em crianças pequenas."
+          },
+          {
+            "enExample": "Her ear hurt because she had otitis.",
+            "ptExample": "O ouvido dela doía porque ela estava com otite."
+          }
+        ],
+        "seeAlso": ["ear", "infection", "inflammation", "mastoiditis"]
+      },
+      {
+        "word": "ouistiti",
+        "phonetics": "/ˌwiː.stiˈtiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a marmoset, a small South American monkey with long fur and a long tail",
+        "ptDefinition": "sagui; mico; pequeno macaco sul-americano de pelos longos e cauda comprida (também chamado de wistiti)",
+        "examples": [
+          {
+            "enExample": "The ouistiti clung to a branch and watched us with wide eyes.",
+            "ptExample": "O sagui se agarrou a um galho e nos observou com olhos arregalados."
+          },
+          {
+            "enExample": "Ouistitis are small monkeys native to the forests of South America.",
+            "ptExample": "Os saguis são pequenos macacos nativos das florestas da América do Sul."
+          }
+        ],
+        "synonyms": ["marmoset", "wistiti"],
+        "seeAlso": ["monkey", "forest", "animal", "tail"]
+      },
+      {
+        "word": "ovaritis",
+        "phonetics": "/ˌoʊ.vəˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of an ovary",
+        "ptDefinition": "ovarite; inflamação de um ovário",
+        "examples": [
+          {
+            "enExample": "Ovaritis can cause pain in the lower abdomen.",
+            "ptExample": "A ovarite pode causar dor na parte inferior do abdômen."
+          },
+          {
+            "enExample": "The doctor examined her to check for ovaritis.",
+            "ptExample": "O médico examinou-a para verificar se havia ovarite."
+          }
+        ],
+        "seeAlso": ["ovary", "inflammation", "infection", "pain"]
       }
     ]
   },

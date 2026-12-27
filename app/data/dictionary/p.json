@@ -7963,6 +7963,10 @@
         "word": "privatization",
         "phonetics": "/ˌpraɪ.və.təˈzeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "privatisation",
+          "phonetics": "/ˌpraɪ.və.taɪˈzeɪ.ʃən/"
+        },
         "enDefinition": "the process of selling a state company or service to private owners",
         "ptDefinition": "privatização",
         "examples": [
@@ -10251,6 +10255,10 @@
       {
         "word": "pajamas",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "pyjamas",
+          "phonetics": "/pəˈdʒɑː.məz/"
+        },
         "enDefinition": "clothes that you wear in bed",
         "ptDefinition": "pijama",
         "examples": [
@@ -11506,6 +11514,241 @@
           "src": "pumpkin.avif?v=1",
           "alt": "A round orange pumpkin with a short brown-green stem."
         }
+      },
+      {
+        "word": "pancreatitis",
+        "phonetics": "/ˌpæŋ.kri.əˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the pancreas, causing severe abdominal pain",
+        "ptDefinition": "pancreatite; inflamação do pâncreas, que causa dor abdominal intensa",
+        "examples": [
+          {
+            "enExample": "Pancreatitis often causes severe pain in the upper abdomen.",
+            "ptExample": "A pancreatite costuma causar dor intensa na parte superior do abdômen."
+          },
+          {
+            "enExample": "He was admitted to hospital with acute pancreatitis.",
+            "ptExample": "Ele foi internado no hospital com pancreatite aguda."
+          }
+        ],
+        "seeAlso": ["pancreas", "inflammation", "abdominal pain", "digestion"]
+      },
+      {
+        "word": "parotitis",
+        "phonetics": "/ˌpær.əˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the parotid glands, the salivary glands in front of the ears; mumps is a common cause",
+        "ptDefinition": "parotidite; inflamação das glândulas parótidas, as glândulas salivares à frente das orelhas; a caxumba é uma causa comum",
+        "examples": [
+          {
+            "enExample": "Parotitis can make the cheeks swell on one or both sides.",
+            "ptExample": "A parotidite pode fazer as bochechas incharem de um ou dos dois lados."
+          },
+          {
+            "enExample": "Mumps is a well-known cause of parotitis.",
+            "ptExample": "A caxumba é uma causa conhecida de parotidite."
+          }
+        ],
+        "seeAlso": ["gland", "mumps", "inflammation", "saliva"]
+      },
+      {
+        "word": "pericarditis",
+        "phonetics": "/ˌper.ɪ.kɑːrˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the pericardium, the sac around the heart",
+        "ptDefinition": "pericardite; inflamação do pericárdio, a membrana que envolve o coração",
+        "examples": [
+          {
+            "enExample": "Pericarditis can cause sharp chest pain that gets worse when breathing deeply.",
+            "ptExample": "A pericardite pode causar dor aguda no peito que piora ao respirar fundo."
+          },
+          {
+            "enExample": "The doctor listened for a rub caused by pericarditis.",
+            "ptExample": "O médico auscultou um atrito causado pela pericardite."
+          }
+        ],
+        "seeAlso": ["heart", "chest", "inflammation", "carditis"]
+      },
+      {
+        "word": "periostitis",
+        "phonetics": "/ˌper.i.ɒsˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the periosteum, the membrane covering the surface of bones",
+        "ptDefinition": "periostite; inflamação do periósteo, a membrana que recobre a superfície dos ossos",
+        "examples": [
+          {
+            "enExample": "Periostitis can cause pain and tenderness along a bone.",
+            "ptExample": "A periostite pode causar dor e sensibilidade ao longo de um osso."
+          },
+          {
+            "enExample": "Repeated stress on the shin can lead to periostitis.",
+            "ptExample": "Estresse repetido na canela pode levar à periostite."
+          }
+        ],
+        "seeAlso": ["bone", "inflammation", "pain", "osteitis"]
+      },
+      {
+        "word": "peritonitis",
+        "phonetics": "/ˌper.ɪ.təˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the peritoneum, the membrane lining the abdominal cavity, usually caused by infection",
+        "ptDefinition": "peritonite; inflamação do peritônio, a membrana que reveste a cavidade abdominal, geralmente causada por infecção",
+        "examples": [
+          {
+            "enExample": "Peritonitis is a medical emergency that requires immediate treatment.",
+            "ptExample": "A peritonite é uma emergência médica que exige tratamento imediato."
+          },
+          {
+            "enExample": "A burst appendix can cause peritonitis.",
+            "ptExample": "Um apêndice rompido pode causar peritonite."
+          }
+        ],
+        "seeAlso": ["abdomen", "infection", "inflammation", "appendix"]
+      },
+      {
+        "word": "pharyngitis",
+        "phonetics": "/ˌfær.ɪnˈdʒaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the pharynx, the back of the throat, causing a sore throat",
+        "ptDefinition": "faringite; inflamação da faringe, a parte posterior da garganta, que causa dor de garganta",
+        "examples": [
+          {
+            "enExample": "Pharyngitis made it painful for him to swallow.",
+            "ptExample": "A faringite fazia doer ao engolir."
+          },
+          {
+            "enExample": "The doctor said her sore throat was caused by pharyngitis.",
+            "ptExample": "O médico disse que a dor de garganta dela era causada por faringite."
+          }
+        ],
+        "seeAlso": ["throat", "inflammation", "tonsillitis", "laryngitis"]
+      },
+      {
+        "word": "phlebitis",
+        "phonetics": "/fləˈbaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a vein, often in the leg, causing pain, redness, and swelling",
+        "ptDefinition": "flebite; inflamação de uma veia, muitas vezes na perna, que causa dor, vermelhidão e inchaço",
+        "examples": [
+          {
+            "enExample": "Phlebitis in his leg made the skin warm and red.",
+            "ptExample": "A flebite na perna dele deixou a pele quente e vermelha."
+          },
+          {
+            "enExample": "The nurse checked the drip site for signs of phlebitis.",
+            "ptExample": "A enfermeira verificou o local do soro em busca de sinais de flebite."
+          }
+        ],
+        "seeAlso": ["vein", "leg", "inflammation", "blood"]
+      },
+      {
+        "word": "pneumonitis",
+        "phonetics": "/ˌnuː.məˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the lungs, especially the tissue around the air sacs",
+        "ptDefinition": "pneumonite; inflamação dos pulmões, especialmente do tecido ao redor dos alvéolos",
+        "examples": [
+          {
+            "enExample": "Pneumonitis can cause coughing and shortness of breath.",
+            "ptExample": "A pneumonite pode causar tosse e falta de ar."
+          },
+          {
+            "enExample": "The doctor asked whether he had breathed in dust that could cause pneumonitis.",
+            "ptExample": "O médico perguntou se ele tinha inalado poeira que pudesse causar pneumonite."
+          }
+        ],
+        "seeAlso": ["lung", "inflammation", "cough", "breathing"]
+      },
+      {
+        "word": "poliomyelitis",
+        "phonetics": "/ˌpoʊ.li.oʊ.maɪ.əˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious viral disease that can damage the spinal cord and cause paralysis",
+        "ptDefinition": "poliomielite; doença viral grave que pode danificar a medula espinal e causar paralisia",
+        "examples": [
+          {
+            "enExample": "Vaccination has almost eliminated poliomyelitis in many countries.",
+            "ptExample": "A vacinação praticamente eliminou a poliomielite em muitos países."
+          },
+          {
+            "enExample": "Poliomyelitis can weaken the muscles and make walking difficult.",
+            "ptExample": "A poliomielite pode enfraquecer os músculos e dificultar o ato de andar."
+          }
+        ],
+        "synonyms": ["polio"],
+        "seeAlso": ["virus", "vaccine", "paralysis", "disease"]
+      },
+      {
+        "word": "polyneuritis",
+        "phonetics": "/ˌpɒl.i.njʊˈraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of several nerves at the same time",
+        "ptDefinition": "polineurite; inflamação de vários nervos ao mesmo tempo",
+        "examples": [
+          {
+            "enExample": "Polyneuritis can cause numbness and weakness in the hands and feet.",
+            "ptExample": "A polineurite pode causar dormência e fraqueza nas mãos e nos pés."
+          },
+          {
+            "enExample": "The doctor tested her reflexes after diagnosing polyneuritis.",
+            "ptExample": "O médico testou os reflexos dela depois de diagnosticar polineurite."
+          }
+        ],
+        "seeAlso": ["nerve", "inflammation", "numbness", "weakness"]
+      },
+      {
+        "word": "prostatitis",
+        "phonetics": "/ˌprɒs.təˈtaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the prostate gland, causing pain and problems urinating",
+        "ptDefinition": "prostatite; inflamação da próstata, que causa dor e problemas para urinar",
+        "examples": [
+          {
+            "enExample": "Prostatitis can make urination painful and frequent.",
+            "ptExample": "A prostatite pode tornar a urinação dolorosa e frequente."
+          },
+          {
+            "enExample": "The doctor checked him for prostatitis.",
+            "ptExample": "O médico o examinou para verificar se havia prostatite."
+          }
+        ],
+        "seeAlso": ["prostate", "inflammation", "infection", "urine"]
+      },
+      {
+        "word": "pyelitis",
+        "phonetics": "/ˌpaɪ.əˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the renal pelvis, the part of the kidney where urine collects",
+        "ptDefinition": "pielite; inflamação da pelve renal, a parte do rim onde a urina se acumula",
+        "examples": [
+          {
+            "enExample": "Pyelitis can cause fever and pain in the side of the body.",
+            "ptExample": "A pielite pode causar febre e dor no lado do corpo."
+          },
+          {
+            "enExample": "The doctor treated the pyelitis with antibiotics.",
+            "ptExample": "O médico tratou a pielite com antibióticos."
+          }
+        ],
+        "seeAlso": ["kidney", "urine", "infection", "inflammation"]
+      },
+      {
+        "word": "pyelonephritis",
+        "phonetics": "/ˌpaɪ.ə.loʊ.nəˈfraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infection of one or both kidneys that causes fever, back pain, and painful urination",
+        "ptDefinition": "pielonefrite; infecção grave de um ou dos dois rins que causa febre, dor nas costas e dor ao urinar",
+        "examples": [
+          {
+            "enExample": "Pyelonephritis often requires treatment in hospital.",
+            "ptExample": "A pielonefrite muitas vezes exige tratamento no hospital."
+          },
+          {
+            "enExample": "The doctor said the pain in her back was caused by pyelonephritis.",
+            "ptExample": "O médico disse que a dor nas costas dela era causada por pielonefrite."
+          }
+        ],
+        "seeAlso": ["kidney", "infection", "fever", "nephritis"]
       }
     ]
   },

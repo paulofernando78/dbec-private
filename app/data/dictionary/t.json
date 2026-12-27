@@ -9078,6 +9078,134 @@
           "src": "tangerine-clementine-pokan.avif?v=1",
           "alt": "A labeled comparison of a large ponkan, a small clementine, and a common tangerine."
         }
+      },
+      {
+        "word": "tendinitis",
+        "phonetics": "/ˌten.dɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a tendon, causing pain and stiffness, especially after repeated movement",
+        "ptDefinition": "tendinite; inflamação de um tendão, que causa dor e rigidez, especialmente após movimentos repetidos",
+        "examples": [
+          {
+            "enExample": "Tendinitis in her elbow made it painful to lift a cup.",
+            "ptExample": "A tendinite no cotovelo dela fazia doer ao levantar uma xícara."
+          },
+          {
+            "enExample": "Resting the arm helped his tendinitis improve.",
+            "ptExample": "Repousar o braço ajudou a melhorar a tendinite dele."
+          }
+        ],
+        "synonyms": ["tendonitis"],
+        "seeAlso": ["tendon", "inflammation", "elbow", "pain"]
+      },
+      {
+        "word": "tendonitis",
+        "phonetics": "/ˌten.dəˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "another spelling of tendinitis, inflammation of a tendon",
+        "ptDefinition": "tendinite; outra grafia de tendinitis, inflamação de um tendão",
+        "examples": [
+          {
+            "enExample": "The runner had tendonitis in his Achilles tendon.",
+            "ptExample": "O corredor estava com tendinite no tendão de Aquiles."
+          },
+          {
+            "enExample": "Ice and rest are often recommended for tendonitis.",
+            "ptExample": "Gelo e repouso costumam ser recomendados para tendinite."
+          }
+        ],
+        "synonyms": ["tendinitis"],
+        "seeAlso": ["tendon", "inflammation", "pain", "sport"]
+      },
+      {
+        "word": "tenosynovitis",
+        "phonetics": "/ˌten.oʊ.saɪ.noʊˈvaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the tendon sheath, the membrane that surrounds a tendon",
+        "ptDefinition": "tenossinovite; inflamação da bainha tendínea, a membrana que envolve um tendão",
+        "examples": [
+          {
+            "enExample": "Tenosynovitis can cause pain when moving the fingers.",
+            "ptExample": "A tenossinovite pode causar dor ao movimentar os dedos."
+          },
+          {
+            "enExample": "His doctor said the tenosynovitis was caused by repetitive work.",
+            "ptExample": "O médico dele disse que a tenossinovite foi causada por trabalho repetitivo."
+          }
+        ],
+        "seeAlso": ["tendon", "inflammation", "wrist", "pain"]
+      },
+      {
+        "word": "thelitis",
+        "phonetics": "/θiːˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of a nipple",
+        "ptDefinition": "telite; inflamação do mamilo",
+        "examples": [
+          {
+            "enExample": "Thelitis can make breastfeeding painful.",
+            "ptExample": "A telite pode tornar a amamentação dolorosa."
+          },
+          {
+            "enExample": "The doctor gave her cream to treat the thelitis.",
+            "ptExample": "O médico deu a ela um creme para tratar a telite."
+          }
+        ],
+        "seeAlso": ["inflammation", "breast", "pain", "doctor"]
+      },
+      {
+        "word": "thyroiditis",
+        "phonetics": "/ˌθaɪ.rɔɪˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the thyroid gland, which can cause hormone levels to change",
+        "ptDefinition": "tireoidite; inflamação da glândula tireoide, que pode alterar os níveis de hormônios",
+        "examples": [
+          {
+            "enExample": "Thyroiditis can first make the thyroid too active and later too slow.",
+            "ptExample": "A tireoidite pode primeiro deixar a tireoide agitada demais e depois lenta demais."
+          },
+          {
+            "enExample": "Blood tests showed that she had thyroiditis.",
+            "ptExample": "Exames de sangue mostraram que ela estava com tireoidite."
+          }
+        ],
+        "seeAlso": ["thyroid", "gland", "inflammation", "hormone"]
+      },
+      {
+        "word": "titi",
+        "phonetics": "/ˈtiː.tiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small South American monkey with long soft fur; also a New Zealand seabird",
+        "ptDefinition": "titi; pequeno macaco sul-americano de pelos longos e macios; também uma ave marinha da Nova Zelândia",
+        "examples": [
+          {
+            "enExample": "A titi sat quietly on a branch above the river.",
+            "ptExample": "Um titi ficou quieto em um galho acima do rio."
+          },
+          {
+            "enExample": "The titi is a small monkey known for its long, soft fur.",
+            "ptExample": "O titi é um pequeno macaco conhecido por seus pelos longos e macios."
+          }
+        ],
+        "seeAlso": ["monkey", "bird", "forest", "animal"]
+      },
+      {
+        "word": "tracheitis",
+        "phonetics": "/ˌtreɪ.kiˈaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the trachea, the windpipe, causing coughing and breathing discomfort",
+        "ptDefinition": "traqueíte; inflamação da traqueia, que causa tosse e desconforto ao respirar",
+        "examples": [
+          {
+            "enExample": "Tracheitis can cause a dry cough and a sore feeling in the chest.",
+            "ptExample": "A traqueíte pode causar tosse seca e uma sensação de dor no peito."
+          },
+          {
+            "enExample": "The doctor listened to his breathing and diagnosed tracheitis.",
+            "ptExample": "O médico ouviu a respiração dele e diagnosticou traqueíte."
+          }
+        ],
+        "seeAlso": ["throat", "cough", "inflammation", "breathing"]
       }
     ]
   },

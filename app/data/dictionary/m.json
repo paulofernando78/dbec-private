@@ -1720,6 +1720,10 @@
         "word": "materialize",
         "phonetics": "/məˈtɪr.i.ə.laɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "materialise",
+          "phonetics": "/məˈtɪə.ri.ə.laɪz/"
+        },
         "enDefinition": "To appear, become real, or begin to exist, often unexpectedly.",
         "ptDefinition": "Materializar-se ou surgir; aparecer ou começar a existir.",
         "examples": [
@@ -2093,6 +2097,10 @@
         "word": "magnetize",
         "phonetics": "/ˈmæɡ.nə.taɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "magnetise",
+          "phonetics": "/ˈmæɡ.nə.taɪz/"
+        },
         "enDefinition": "To make a material magnetic, either temporarily or permanently.",
         "ptDefinition": "Magnetizar; tornar um material magnético, de forma temporária ou permanente.",
         "examples": [
@@ -5398,6 +5406,10 @@
         "word": "maximize",
         "phonetics": "/ˈmæk.sə.maɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "maximise",
+          "phonetics": "/ˈmæk.sɪ.maɪz/"
+        },
         "enDefinition": "to make something as large or as good as possible",
         "ptDefinition": "maximizar; aproveitar ao máximo",
         "examples": [
@@ -5910,6 +5922,10 @@
         "word": "minimize",
         "phonetics": "/ˈmɪn.ə.maɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "minimise",
+          "phonetics": "/ˈmɪn.ɪ.maɪz/"
+        },
         "enDefinition": "to reduce something to the smallest possible amount",
         "ptDefinition": "minimizar; reduzir ao mínimo",
         "examples": [
@@ -6074,6 +6090,10 @@
         "word": "mobilize",
         "phonetics": "/ˈmoʊ.bə.laɪz/",
         "partOfSpeech": "verb",
+        "ukSpelling": {
+          "word": "mobilise",
+          "phonetics": "/ˈməʊ.bə.laɪz/"
+        },
         "enDefinition": "to organize people or things so they are ready to act",
         "ptDefinition": "mobilizar",
         "examples": [
@@ -6914,6 +6934,10 @@
           "word": "metabolize",
           "phonetics": "/məˈtæb.əl.aɪz/",
           "partOfSpeech": "verb",
+          "ukSpelling": {
+            "word": "metabolise",
+            "phonetics": "/məˈtæb.əl.aɪz/"
+          },
           "enDefinition": "To break down a substance in the body through chemical processes so that it can be used or removed.",
           "ptDefinition": "Metabolizar; decompor uma substância no corpo por meio de processos químicos para que ela possa ser usada ou eliminada.",
           "examples": [
@@ -7130,6 +7154,187 @@
           "src": "mash.avif?v=1",
           "alt": "A hand using a potato masher to mash potatoes in a white bowl."
         }
+      },
+      {
+        "word": "mammitis",
+        "phonetics": "/mæˈmaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the breast; mastitis",
+        "ptDefinition": "mamite; inflamação da mama; mastite",
+        "examples": [
+          {
+            "enExample": "Mammitis can make the breast red, swollen, and painful.",
+            "ptExample": "A mamite pode deixar a mama vermelha, inchada e dolorida."
+          },
+          {
+            "enExample": "Early treatment of mammitis usually helps it clear up quickly.",
+            "ptExample": "O tratamento precoce da mamite geralmente ajuda a resolvê-la rápido."
+          }
+        ],
+        "synonyms": ["mastitis"],
+        "seeAlso": ["breast", "inflammation", "mastitis", "infection"]
+      },
+      {
+        "word": "mastitis",
+        "phonetics": "/mæˈstaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the breast, often caused by an infection during breastfeeding",
+        "ptDefinition": "mastite; inflamação da mama, muitas vezes causada por uma infecção durante a amamentação",
+        "examples": [
+          {
+            "enExample": "Mastitis can cause fever and a hard, painful area in the breast.",
+            "ptExample": "A mastite pode causar febre e uma área dura e dolorida na mama."
+          },
+          {
+            "enExample": "She contacted her doctor when she noticed signs of mastitis.",
+            "ptExample": "Ela entrou em contato com o médico quando percebeu sinais de mastite."
+          }
+        ],
+        "seeAlso": ["breast", "breastfeeding", "infection", "inflammation"]
+      },
+      {
+        "word": "mastoiditis",
+        "phonetics": "/ˌmæs.tɔɪˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an infection of the mastoid bone behind the ear, usually as a complication of an ear infection",
+        "ptDefinition": "mastoidite; infecção do osso mastoide, atrás da orelha, geralmente como complicação de uma infecção de ouvido",
+        "examples": [
+          {
+            "enExample": "Mastoiditis can cause swelling and pain behind the ear.",
+            "ptExample": "A mastoidite pode causar inchaço e dor atrás da orelha."
+          },
+          {
+            "enExample": "Doctors treat mastoiditis quickly to prevent serious problems.",
+            "ptExample": "Os médicos tratam a mastoidite rapidamente para evitar problemas graves."
+          }
+        ],
+        "seeAlso": ["ear", "infection", "otitis", "inflammation"]
+      },
+      {
+        "word": "meningitis",
+        "phonetics": "/ˌmen.ɪnˈdʒaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a serious infection of the membranes that surround the brain and spinal cord",
+        "ptDefinition": "meningite; infecção grave das membranas que envolvem o cérebro e a medula espinal",
+        "examples": [
+          {
+            "enExample": "Meningitis can cause a stiff neck, high fever, and severe headache.",
+            "ptExample": "A meningite pode causar rigidez no pescoço, febre alta e dor de cabeça forte."
+          },
+          {
+            "enExample": "Vaccines protect against several common causes of meningitis.",
+            "ptExample": "Vacinas protegem contra várias causas comuns de meningite."
+          }
+        ],
+        "seeAlso": ["brain", "infection", "fever", "vaccine"]
+      },
+      {
+        "word": "mephitis",
+        "phonetics": "/məˈfaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a poisonous or foul-smelling gas rising from the earth; also the genus of skunks",
+        "ptDefinition": "mefite; gás venenoso ou fétido que emana da terra; também o gênero de gambás (Mephitis)",
+        "examples": [
+          {
+            "enExample": "The old miners feared the mephitis that sometimes escaped from cracks in the ground.",
+            "ptExample": "Os antigos mineiros temiam a mefite que às vezes escapava de fendas no solo."
+          },
+          {
+            "enExample": "Mephitis is also the scientific name of a genus of skunks.",
+            "ptExample": "Mephitis é também o nome científico de um gênero de gambás."
+          }
+        ],
+        "seeAlso": ["gas", "poison", "smell", "skunk"]
+      },
+      {
+        "word": "metritis",
+        "phonetics": "/məˈtraɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the uterus",
+        "ptDefinition": "metrite; inflamação do útero",
+        "examples": [
+          {
+            "enExample": "Metritis can cause fever and pain in the lower abdomen.",
+            "ptExample": "A metrite pode causar febre e dor na parte inferior do abdômen."
+          },
+          {
+            "enExample": "The doctor treated the metritis with antibiotics.",
+            "ptExample": "O médico tratou a metrite com antibióticos."
+          }
+        ],
+        "seeAlso": ["uterus", "inflammation", "infection", "endometritis"]
+      },
+      {
+        "word": "mitis",
+        "phonetics": "/ˈmiː.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a process for making malleable iron castings by adding a small amount of aluminium to molten wrought iron; also the iron produced this way",
+        "ptDefinition": "mitis; processo de fabricação de ferro maleável pela adição de uma pequena quantidade de alumínio ao ferro forjado derretido; também o ferro produzido assim",
+        "examples": [
+          {
+            "enExample": "The foundry used the mitis process to produce strong, flexible castings.",
+            "ptExample": "A fundição usou o processo mitis para produzir peças fundidas fortes e flexíveis."
+          },
+          {
+            "enExample": "Mitis is an old method of making malleable iron.",
+            "ptExample": "O mitis é um método antigo de produzir ferro maleável."
+          }
+        ],
+        "seeAlso": ["iron", "metal", "casting", "process"]
+      },
+      {
+        "word": "myelitis",
+        "phonetics": "/ˌmaɪ.əˈlaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the spinal cord or bone marrow",
+        "ptDefinition": "mielite; inflamação da medula espinal ou da medula óssea",
+        "examples": [
+          {
+            "enExample": "Myelitis can cause weakness, numbness, or trouble moving the legs.",
+            "ptExample": "A mielite pode causar fraqueza, dormência ou dificuldade para mover as pernas."
+          },
+          {
+            "enExample": "The doctor ran tests to find the cause of the myelitis.",
+            "ptExample": "O médico fez exames para descobrir a causa da mielite."
+          }
+        ],
+        "seeAlso": ["spinal cord", "inflammation", "nerves", "weakness"]
+      },
+      {
+        "word": "myocarditis",
+        "phonetics": "/ˌmaɪ.oʊ.kɑːrˈdaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the heart muscle",
+        "ptDefinition": "miocardite; inflamação do músculo cardíaco",
+        "examples": [
+          {
+            "enExample": "Myocarditis can cause chest pain, tiredness, and shortness of breath.",
+            "ptExample": "A miocardite pode causar dor no peito, cansaço e falta de ar."
+          },
+          {
+            "enExample": "Some viral infections can lead to myocarditis.",
+            "ptExample": "Algumas infecções virais podem levar à miocardite."
+          }
+        ],
+        "seeAlso": ["heart", "muscle", "inflammation", "carditis"]
+      },
+      {
+        "word": "myositis",
+        "phonetics": "/ˌmaɪ.əˈsaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the muscles, causing weakness and pain",
+        "ptDefinition": "miosite; inflamação dos músculos, que causa fraqueza e dor",
+        "examples": [
+          {
+            "enExample": "Myositis can make it difficult to climb stairs or stand up.",
+            "ptExample": "A miosite pode dificultar subir escadas ou levantar-se."
+          },
+          {
+            "enExample": "Blood tests helped the doctor diagnose the myositis.",
+            "ptExample": "Exames de sangue ajudaram o médico a diagnosticar a miosite."
+          }
+        ],
+        "seeAlso": ["muscle", "inflammation", "weakness", "pain"]
       }
     ]
   },

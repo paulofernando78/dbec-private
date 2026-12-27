@@ -5223,6 +5223,60 @@
           "src": "leek.avif?v=1",
           "alt": "A whole leek with a thick white stalk and long flat dark green leaves."
         }
+      },
+      {
+        "word": "laminitis",
+        "phonetics": "/ˌlæm.ɪˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a painful inflammation of the tissues inside a horse’s hoof",
+        "ptDefinition": "laminite; inflamação dolorosa dos tecidos dentro do casco do cavalo",
+        "examples": [
+          {
+            "enExample": "Laminitis can make a horse unwilling to stand or walk.",
+            "ptExample": "A laminite pode fazer um cavalo relutar em ficar de pé ou andar."
+          },
+          {
+            "enExample": "The vet treated the horse for laminitis.",
+            "ptExample": "O veterinário tratou o cavalo por laminite."
+          }
+        ],
+        "seeAlso": ["horse", "hoof", "inflammation", "pain"]
+      },
+      {
+        "word": "laryngitis",
+        "phonetics": "/ˌler.ɪnˈdʒaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of the larynx, often causing a sore throat and a hoarse voice",
+        "ptDefinition": "laringite; inflamação da laringe, que costuma causar dor de garganta e voz rouca",
+        "examples": [
+          {
+            "enExample": "He lost his voice for two days because of laryngitis.",
+            "ptExample": "Ele ficou sem voz por dois dias por causa da laringite."
+          },
+          {
+            "enExample": "Resting your voice can help laryngitis get better.",
+            "ptExample": "Repousar a voz pode ajudar a laringite a melhorar."
+          }
+        ],
+        "seeAlso": ["throat", "voice", "inflammation", "larynx"]
+      },
+      {
+        "word": "lymphadenitis",
+        "phonetics": "/lɪmˌfæd.əˈnaɪ.tɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "inflammation of one or more lymph nodes, usually caused by an infection",
+        "ptDefinition": "linfadenite; inflamação de um ou mais gânglios linfáticos, geralmente causada por uma infecção",
+        "examples": [
+          {
+            "enExample": "Lymphadenitis often makes the lymph nodes in the neck feel sore.",
+            "ptExample": "A linfadenite costuma deixar os gânglios linfáticos do pescoço doloridos."
+          },
+          {
+            "enExample": "The swelling went down after the lymphadenitis was treated.",
+            "ptExample": "O inchaço diminuiu depois que a linfadenite foi tratada."
+          }
+        ],
+        "seeAlso": ["lymph node", "infection", "inflammation", "adenitis"]
       }
     ]
   },
