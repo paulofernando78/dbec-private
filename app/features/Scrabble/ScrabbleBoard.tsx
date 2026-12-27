@@ -90,7 +90,7 @@ function BoardCell({
       {totalScore !== undefined && (
         <span
           aria-hidden="true"
-          className={`pointer-events-none absolute -bottom-1 -right-1 z-30 grid h-5 min-w-5 place-items-center rounded-full px-1 text-[clamp(0.4rem,1.7cqw,0.65rem)] font-black leading-none text-white shadow-md ${
+          className={`pointer-events-none absolute -bottom-3 -right-3 z-30 grid h-5 min-w-5 place-items-center rounded-full px-1 text-[clamp(0.4rem,1.7cqw,0.65rem)] font-black leading-none text-white shadow-md ${
             totalScoreValid ? "bg-emerald-600" : "bg-amber-500"
           }`}
         >
