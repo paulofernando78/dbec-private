@@ -11,6 +11,20 @@
  * tela inicial de cada jogo).
  */
 
+import type {
+  ActionResult,
+  GameAction,
+  GameState,
+  Placement,
+  WordIndex,
+} from "../../shared/scrabble/index.mjs";
+import {
+  applyAction,
+  chooseBotAction,
+  createGame,
+} from "../../shared/scrabble/index.mjs";
+import { createStandardWordIndex } from "../../shared/scrabble/standard-lexicon.mjs";
+
 export type PreviewPlayer = {
   id: string;
   name: string;
@@ -401,21 +415,11 @@ type ScrabblePreviewSeat = PreviewPlayer & {
   isCurrent: boolean;
 };
 
-const scrabbleBoard = () =>
-  Array.from({ length: 15 }, () =>
-    Array.from({ length: 15 }, () => null as null),
-  );
-
-const scrabbleRack = () =>
-  [
-    { id: "preview-tile-1", letter: "A", value: 1, isBlank: false },
-    { id: "preview-tile-2", letter: "E", value: 1, isBlank: false },
-    { id: "preview-tile-3", letter: "I", value: 1, isBlank: false },
-    { id: "preview-tile-4", letter: "O", value: 1, isBlank: false },
-    { id: "preview-tile-5", letter: "R", value: 1, isBlank: false },
-    { id: "preview-tile-6", letter: "S", value: 1, isBlank: false },
-    { id: "preview-tile-7", letter: "T", value: 1, isBlank: false },
-  ];
+let scrabbleWordIndex: WordIndex | null = null;
+const getScrabbleWordIndex = () => {
+  if (!scrabbleWordIndex) scrabbleWordIndex = createStandardWordIndex();
+  return scrabbleWordIndex;
+};
 
 export const createScrabblePreviewSocket = (
   options: ScrabblePreviewOptions,
@@ -423,20 +427,7 @@ export const createScrabblePreviewSocket = (
   let status: "lobby" | "playing" | "finished" = "lobby";
   let botCount = Math.max(0, Math.min(7, Math.floor(options.botCount)));
   let botLevel = options.botLevel;
-  let game: {
-    board: ReturnType<typeof scrabbleBoard>;
-    currentPlayerId: string;
-    turnNumber: number;
-    snapshots: {
-      id: string;
-      name: string;
-      kind: "human" | "bot";
-      connected: boolean;
-      botLevel?: ScrabbleBotLevel;
-      score: number;
-      rackCount: number;
-    }[];
-  } | null = null;
+  let game: GameState | null = null;
 
   const seats = () => {
     const humans = [
@@ -457,43 +448,100 @@ export const createScrabblePreviewSocket = (
     return [...humans, ...bots];
   };
 
+  const runBotTurns = () => {
+    if (!game) return;
+    let turns = 0;
+
+    while (
+      status === "playing" &&
+      game &&
+      game.status === "playing" &&
+      turns < 8
+    ) {
+      const current: GameState = game;
+      const player = current.players[current.currentPlayerIndex];
+      if (!player || player.kind !== "bot") break;
+
+      const lexicon = getScrabbleWordIndex();
+      const choice = chooseBotAction({
+        state: current,
+        wordIndex: lexicon,
+        level: player.botLevel ?? botLevel,
+        maxCandidates: 200,
+        maxNodes: 20_000,
+      });
+      let result: ActionResult | null = choice
+        ? applyAction({ state: current, action: choice.action, lexicon })
+        : null;
+
+      if (!result?.ok) {
+        result = applyAction({
+          state: current,
+          action: {
+            type: "pass",
+            playerId: player.id,
+            turnNumber: current.turnNumber,
+          },
+          lexicon,
+        });
+      }
+
+      if (!result.ok) break;
+      game = result.state;
+      if (result.state.status === "finished") {
+        status = "finished";
+        break;
+      }
+      turns += 1;
+    }
+  };
+
   const start = () => {
-    status = "playing";
-    game = {
-      board: scrabbleBoard(),
-      currentPlayerId: options.id,
-      turnNumber: 1,
-      snapshots: seats().map((seat) => ({
+    const seeds = seats();
+    if (seeds.length < 2) return;
+    game = createGame({
+      players: seeds.map((seat) => ({
         id: seat.id,
         name: seat.name,
         kind: seat.kind,
-        connected: seat.connected,
-        ...(seat.kind === "bot" ? { botLevel } : {}),
-        score: 0,
-        rackCount: 7,
+        ...(seat.kind === "bot"
+          ? { botLevel: seat.botLevel ?? botLevel }
+          : {}),
       })),
-    };
+      seed: `${Date.now()}-${Math.random()}`,
+    });
+    status = "playing";
+    runBotTurns();
   };
 
   const view = () => {
-    const currentId = game?.currentPlayerId ?? null;
-    const players: ScrabblePreviewSeat[] = (game?.snapshots ?? seats()).map(
-      (seat) => {
-        const snapshot = game?.snapshots.find((item) => item.id === seat.id);
-        return {
+    const currentPlayer = game?.players[game.currentPlayerIndex] ?? null;
+    const players: ScrabblePreviewSeat[] = game
+      ? game.players.map((player) => ({
+          id: player.id,
+          name: player.name,
+          kind: player.kind,
+          connected: true,
+          ...(player.kind === "bot"
+            ? { botLevel: player.botLevel ?? botLevel }
+            : {}),
+          score: player.score,
+          rackCount: player.rack.length,
+          isCurrent: currentPlayer?.id === player.id,
+        }))
+      : seats().map((seat) => ({
           id: seat.id,
           name: seat.name,
           kind: seat.kind,
-          connected: seat.connected,
+          connected: true,
           ...(seat.kind === "bot"
             ? { botLevel: seat.botLevel ?? botLevel }
             : {}),
-          score: snapshot?.score ?? 0,
-          rackCount: snapshot?.rackCount ?? 0,
-          isCurrent: game?.currentPlayerId === seat.id,
-        };
-      },
-    );
+          score: 0,
+          rackCount: 0,
+          isCurrent: false,
+        }));
+    const viewer = game?.players.find((player) => player.id === options.id);
 
     return {
       type: "room:state",
@@ -507,18 +555,18 @@ export const createScrabblePreviewSocket = (
       players,
       game: game
         ? {
-            status: "playing",
+            status: game.status,
             board: game.board,
-            bagCount: 86,
-            currentPlayerId: currentId,
+            bagCount: game.bag.length,
+            currentPlayerId: currentPlayer?.id ?? null,
             turnNumber: game.turnNumber,
-            scorelessTurns: 0,
-            maxScorelessTurns: 12,
+            scorelessTurns: game.scorelessTurns,
+            maxScorelessTurns: game.maxScorelessTurns,
             turnEndsAt: null,
-            myRack: scrabbleRack(),
-            moveLog: [],
-            lastMove: null,
-            result: null,
+            myRack: viewer?.rack ?? [],
+            moveLog: game.moveLog,
+            lastMove: game.moveLog.at(-1) ?? null,
+            result: game.result,
           }
         : null,
     };
@@ -551,14 +599,85 @@ export const createScrabblePreviewSocket = (
           const target = String(message.playerId);
           if (target === options.id) break;
           if (game) {
-            game.snapshots = game.snapshots.filter((seat) => seat.id !== target);
-            game.turnNumber += 1;
-            if (game.currentPlayerId === target) {
-              game.currentPlayerId =
-                game.snapshots[0]?.id ?? options.id;
+            const index = game.players.findIndex(
+              (player) => player.id === target,
+            );
+            if (index === -1) break;
+            const players = game.players.filter(
+              (player) => player.id !== target,
+            );
+            let currentPlayerIndex = game.currentPlayerIndex;
+            if (index < currentPlayerIndex) currentPlayerIndex -= 1;
+            if (index === game.currentPlayerIndex && players.length) {
+              currentPlayerIndex = index % players.length;
+            }
+            if (target.startsWith("bot:")) {
+              botCount = Math.max(0, botCount - 1);
+            }
+            if (players.length < 2) {
+              game = {
+                ...game,
+                players,
+                currentPlayerIndex,
+                status: "finished",
+                result: {
+                  reason: "forfeit",
+                  winnerIds: players.map((player) => player.id),
+                  scores: Object.fromEntries(
+                    players.map((player) => [player.id, player.score]),
+                  ),
+                },
+              };
+              status = "finished";
+            } else {
+              game = {
+                ...game,
+                players,
+                currentPlayerIndex,
+                turnNumber: game.turnNumber + 1,
+              };
+              runBotTurns();
             }
           } else {
             botCount = Math.max(0, botCount - 1);
+          }
+          break;
+        }
+        case "play":
+        case "exchange":
+        case "pass": {
+          if (!game || status !== "playing") break;
+          const action: GameAction =
+            message.type === "play"
+              ? {
+                  type: "play",
+                  playerId: options.id,
+                  turnNumber: Number(message.turnNumber),
+                  placements: message.placements as Placement[],
+                }
+              : message.type === "exchange"
+                ? {
+                    type: "exchange",
+                    playerId: options.id,
+                    turnNumber: Number(message.turnNumber),
+                    tileIds: message.tileIds as string[],
+                  }
+                : {
+                    type: "pass",
+                    playerId: options.id,
+                    turnNumber: Number(message.turnNumber),
+                  };
+          const result = applyAction({
+            state: game,
+            action,
+            lexicon: getScrabbleWordIndex(),
+          });
+          if (!result.ok) break;
+          game = result.state;
+          if (result.state.status === "finished") {
+            status = "finished";
+          } else {
+            runBotTurns();
           }
           break;
         }

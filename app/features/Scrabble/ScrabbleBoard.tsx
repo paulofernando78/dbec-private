@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 import { useDraggable, useDroppable } from "@dnd-kit/core";
-import type { Placement } from "../../../shared/scrabble/index.mjs";
+import type {
+  Placement,
+  ScoreBreakdown,
+} from "../../../shared/scrabble/index.mjs";
 import {
   BONUS,
   BONUS_LAYOUT,
@@ -14,17 +17,33 @@ type ScrabbleBoardProps = {
   board: BoardView;
   placements: Placement[];
   lastMove: ScrabbleMove | null;
+  score?: ScoreBreakdown | null;
+  scoreValid?: boolean;
   disabled?: boolean;
   invalid?: boolean;
   onCellClick: (row: number, col: number) => void;
 };
 
 function BoardCell({
-  row, col, draftTileId, disabled, canDrop, label, className, onClick, children,
+  row,
+  col,
+  draftTileId,
+  wordScores,
+  totalScore,
+  totalScoreValid,
+  disabled,
+  canDrop,
+  label,
+  className,
+  onClick,
+  children,
 }: {
   row: number;
   col: number;
   draftTileId?: string;
+  wordScores?: number[];
+  totalScore?: number;
+  totalScoreValid?: boolean;
   disabled: boolean;
   canDrop: boolean;
   label: string;
@@ -39,7 +58,7 @@ function BoardCell({
   });
   const { setNodeRef: setDragRef, listeners, attributes } = useDraggable({
     id: `tile:${draftTileId ?? `empty-${row}-${col}`}`,
-    data: { tileId: draftTileId },
+    data: { tileId: draftTileId, fromBoard: Boolean(draftTileId) },
     disabled: disabled || !draftTileId,
   });
 
@@ -57,6 +76,27 @@ function BoardCell({
       >
         {children}
       </button>
+      {wordScores?.map((points, index) => (
+        <span
+          key={`word-score-${index}`}
+          aria-hidden="true"
+          className={`pointer-events-none absolute z-30 grid h-4 min-w-4 place-items-center rounded-full bg-blue-600 px-1 text-[clamp(0.35rem,1.5cqw,0.55rem)] font-black leading-none text-white shadow-md ${
+            index === 0 ? "-right-1 -top-1" : "-left-1 -top-1"
+          }`}
+        >
+          {points}
+        </span>
+      ))}
+      {totalScore !== undefined && (
+        <span
+          aria-hidden="true"
+          className={`pointer-events-none absolute -bottom-1 -right-1 z-30 grid h-5 min-w-5 place-items-center rounded-full px-1 text-[clamp(0.4rem,1.7cqw,0.65rem)] font-black leading-none text-white shadow-md ${
+            totalScoreValid ? "bg-emerald-600" : "bg-amber-500"
+          }`}
+        >
+          {totalScore}
+        </span>
+      )}
     </div>
   );
 }
@@ -91,6 +131,8 @@ export function ScrabbleBoard({
   board,
   placements,
   lastMove,
+  score = null,
+  scoreValid = false,
   disabled = false,
   invalid = false,
   onCellClick,
@@ -108,6 +150,32 @@ export function ScrabbleBoard({
         )
       : [],
   );
+  const wordScoresByCell = new Map<string, number[]>();
+  let totalScoreCellKey: string | null = null;
+
+  if (score && score.words.length > 0) {
+    const showWordBadges =
+      score.words.length > 1 ||
+      score.bingo > 0 ||
+      score.words.some((word) => word.points !== score.total);
+
+    if (showWordBadges) {
+      for (const word of score.words) {
+        const end = word.cells.at(-1);
+        if (!end) continue;
+        const key = cellKey(end.row, end.col);
+        const scores = wordScoresByCell.get(key) ?? [];
+        scores.push(word.points);
+        wordScoresByCell.set(key, scores);
+      }
+    }
+
+    const primaryWord = [...score.words].sort(
+      (left, right) => right.newTileIds.length - left.newTileIds.length,
+    )[0];
+    const end = primaryWord?.cells.at(-1);
+    if (end) totalScoreCellKey = cellKey(end.row, end.col);
+  }
 
   return (
     <div
@@ -144,6 +212,11 @@ export function ScrabbleBoard({
                 row={rowIndex}
                 col={colIndex}
                 draftTileId={draft?.tile.id}
+                wordScores={wordScoresByCell.get(key)}
+                totalScore={
+                  totalScoreCellKey === key ? score?.total : undefined
+                }
+                totalScoreValid={scoreValid}
                 disabled={disabled}
                 canDrop={!committedTile && !draft}
                 onClick={() => onCellClick(rowIndex, colIndex)}

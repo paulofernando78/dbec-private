@@ -12,10 +12,12 @@ import type { TileView } from "./types";
 function DraggableRackTile({
   tileId,
   disabled,
+  isDraggingBoardTile,
   children,
 }: {
   tileId: string;
   disabled: boolean;
+  isDraggingBoardTile: boolean;
   children: ReactNode;
 }) {
   const { setNodeRef: setDragRef, listeners } = useDraggable({
@@ -26,7 +28,6 @@ function DraggableRackTile({
   const { setNodeRef: setDropRef, isOver } = useDroppable({
     id: `rack:${tileId}`,
     data: { rackTileId: tileId },
-    disabled,
   });
 
   return (
@@ -37,7 +38,11 @@ function DraggableRackTile({
       }}
       {...listeners}
       className={`w-12 shrink-0 max-sm:w-10 ${
-        isOver ? "rounded-md ring-2 ring-blue-400" : ""
+        isOver
+          ? `rounded-md ring-2 ${
+              isDraggingBoardTile ? "ring-emerald-400" : "ring-blue-400"
+            }`
+          : ""
       } ${disabled ? "" : "touch-none cursor-grab active:cursor-grabbing"}`}
     >
       {children}
@@ -69,6 +74,9 @@ type ScrabbleRackProps = {
   exchangeMode: boolean;
   exchangeSelection: Set<string>;
   previewScore: number | null;
+  moveScore: number | null;
+  moveScoreValid: boolean;
+  isDraggingBoardTile: boolean;
   canPlay: boolean;
   canExchange: boolean;
   onSelectTile: (tileId: string) => void;
@@ -96,6 +104,9 @@ export function ScrabbleRack({
   exchangeMode,
   exchangeSelection,
   previewScore,
+  moveScore,
+  moveScoreValid,
+  isDraggingBoardTile,
   canPlay,
   canExchange,
   onSelectTile,
@@ -116,6 +127,11 @@ export function ScrabbleRack({
   const disabled = !isMyTurn;
   // Mesmo tamanho das peças do rack: 48px no desktop e 40px no mobile.
   const actionClassName = "max-sm:size-10";
+  const { setNodeRef: setRackDropRef, isOver: isRackOver } = useDroppable({
+    id: "rack",
+    data: { rackDrop: true },
+    disabled: !isDraggingBoardTile,
+  });
 
   return (
     <div className="@container">
@@ -166,13 +182,21 @@ export function ScrabbleRack({
           )}
         </div>
 
-        <div className="order-3 flex min-w-0 flex-1 items-end justify-center gap-2 @max-[739px]:basis-full @max-[739px]:gap-1.5">
+        <div
+          ref={setRackDropRef}
+          className={`order-3 flex min-w-0 flex-1 items-end justify-center gap-2 rounded-xl transition-shadow @max-[739px]:basis-full @max-[739px]:gap-1.5 ${
+            isDraggingBoardTile && isRackOver
+              ? "ring-2 ring-emerald-400 ring-offset-2 ring-offset-[#e2e7f0]"
+              : ""
+          }`}
+        >
           {slots.map((tile, index) =>
             tile ? (
               <DraggableRackTile
                 key={tile.id}
                 tileId={tile.id}
                 disabled={disabled || exchangeMode}
+                isDraggingBoardTile={isDraggingBoardTile}
               >
                 <button
                   type="button"
@@ -235,18 +259,38 @@ export function ScrabbleRack({
               onClick={onConfirmExchange}
             />
           ) : (
-            <Button
-              size="lg"
-              className={actionClassName}
-              ariaLabel={
-                previewScore === null
-                  ? "Play word"
-                  : `Play word for ${previewScore} points`
-              }
-              icon={<Play />}
-              disabled={disabled || !canPlay || isSubmitting}
-              onClick={onPlay}
-            />
+            <>
+              {moveScore !== null && (
+                <div
+                  className="flex flex-col items-end leading-none"
+                  aria-live="polite"
+                  aria-label={`Move score ${moveScore}`}
+                >
+                  <span className="text-[0.55rem] font-black uppercase tracking-widest text-slate-400">
+                    Score
+                  </span>
+                  <span
+                    className={`text-lg font-black tabular-nums ${
+                      moveScoreValid ? "text-emerald-700" : "text-amber-700"
+                    }`}
+                  >
+                    {moveScore}
+                  </span>
+                </div>
+              )}
+              <Button
+                size="lg"
+                className={actionClassName}
+                ariaLabel={
+                  previewScore === null
+                    ? "Play word"
+                    : `Play word for ${previewScore} points`
+                }
+                icon={<Play />}
+                disabled={disabled || !canPlay || isSubmitting}
+                onClick={onPlay}
+              />
+            </>
           )}
         </div>
       </div>

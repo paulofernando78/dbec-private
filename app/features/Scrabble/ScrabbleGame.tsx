@@ -10,6 +10,8 @@ import type {
 import {
   analyzePlay,
   createPreviewState,
+  extractWords,
+  scoreWords,
   toPlacedTile,
 } from "../../../shared/scrabble/index.mjs";
 import { GlobalSearch } from "@/components/layout/GlobalSearch";
@@ -238,11 +240,30 @@ export function ScrabbleGame({
     });
   }, [game, lexicon, myId, placements, previewState]);
 
+  // Pontuação provisória: soma as palavras formadas mesmo antes de a jogada
+  // passar na validação (palavra ainda incompleta, fora do léxico ou geometria
+  // inválida), para o placar acompanhar cada peça colocada no tabuleiro.
+  const draftScore = useMemo(() => {
+    if (!game || placements.length === 0) return null;
+    try {
+      const words = extractWords({ board: game.board, placements });
+      if (words.length === 0) return null;
+      return scoreWords({ words, placements });
+    } catch {
+      return null;
+    }
+  }, [game, placements]);
+
   if (!game) return null;
 
   const canPlay =
     isMyTurn && Boolean(preview?.ok) && placements.length > 0;
   const previewScore = preview?.ok ? preview.score.total : null;
+  const moveScore = preview?.ok ? preview.score : draftScore;
+  const moveScoreTotal = moveScore?.total ?? null;
+  const isDraggingBoardTile = Boolean(
+    dragTileId && placements.some((placement) => placement.tile.id === dragTileId),
+  );
   const canExchange =
     isMyTurn && placements.length === 0 && game.bagCount >= 7;
 
@@ -291,11 +312,27 @@ export function ScrabbleGame({
     if (!over) return;
 
     const tileId = active.data.current?.tileId as string | undefined;
+    const fromRack = active.data.current?.fromRack === true;
     const overRackTileId = over.data.current?.rackTileId as string | undefined;
+    const overRack =
+      over.data.current?.rackDrop === true || overRackTileId !== undefined;
+    const draft = tileId
+      ? placements.find((placement) => placement.tile.id === tileId)
+      : undefined;
+
+    // Peça que já está no tabuleiro e é solta no rack volta para o rack.
+    if (tileId && draft && overRack) {
+      setPlacements((current) =>
+        current.filter((placement) => placement.tile.id !== tileId),
+      );
+      setSelectedTileId(null);
+      return;
+    }
+
     if (
       tileId &&
       overRackTileId &&
-      active.data.current?.fromRack &&
+      fromRack &&
       tileId !== overRackTileId
     ) {
       setRackView((current) => {
@@ -317,7 +354,6 @@ export function ScrabbleGame({
     if (!tileId || row === undefined || col === undefined || game.board[row]?.[col]) return;
     if (placements.some((placement) => placement.row === row && placement.col === col)) return;
 
-    const draft = placements.find((placement) => placement.tile.id === tileId);
     const tile = game.myRack.find((candidate) => candidate.id === tileId);
     if (!tile) return;
     if (tile.isBlank && !draft) {
@@ -434,6 +470,7 @@ export function ScrabbleGame({
               isLexiconReady={Boolean(lexicon)}
               hasPlacements={placements.length > 0}
               preview={preview}
+              draftScore={draftScore}
             />
             <ScrabbleLastMove lastMove={lastMove} players={room.players} />
             {result && (
@@ -485,6 +522,8 @@ export function ScrabbleGame({
                   board={game.board}
                   placements={placements}
                   lastMove={lastMove}
+                  score={moveScore}
+                  scoreValid={Boolean(preview?.ok)}
                   disabled={!isMyTurn || exchangeMode}
                   invalid={Boolean(preview && !preview.ok)}
                   onCellClick={handleCellClick}
@@ -503,6 +542,9 @@ export function ScrabbleGame({
                 exchangeMode={exchangeMode}
                 exchangeSelection={exchangeSelection}
                 previewScore={previewScore}
+                moveScore={moveScoreTotal}
+                moveScoreValid={Boolean(preview?.ok)}
+                isDraggingBoardTile={isDraggingBoardTile}
                 canPlay={canPlay}
                 canExchange={canExchange}
                 onSelectTile={handleSelectTile}
