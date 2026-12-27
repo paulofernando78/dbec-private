@@ -109,7 +109,7 @@ export default function Home() {
                 href="/welcome"
                 className="mt-auto"
               >
-                entrar
+                Entrar
               </Button>
           </article>
 
@@ -155,7 +155,7 @@ export default function Home() {
               onde começar no curso.
             </p>
             <Button href="/placement-test" className=" mt-auto">
-              fazer o teste
+              Fazer o teste
             </Button>
           </article>
         </section>

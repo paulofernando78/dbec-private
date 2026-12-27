@@ -223,7 +223,6 @@ export function ScrabbleRack({
             ),
           )}
         </div>
-
         <div className="order-2 flex items-center justify-center gap-2">
           {exchangeMode ? (
             <Button
