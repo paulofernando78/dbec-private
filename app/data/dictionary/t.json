@@ -9368,20 +9368,6 @@
         "partOfSpeech": "noun",
         "senses": [
           {
-            "enDefinition": "a cat with brown or grey fur marked with dark stripes",
-            "ptDefinition": "gato malhado; gato tigrado; gato com pelo marrom ou cinza marcado por listras escuras",
-            "examples": [
-              {
-                "enExample": "The tabby slept in a patch of sunlight on the windowsill.",
-                "ptExample": "O gato malhado dormiu em um pedaço de sol no parapeito da janela."
-              },
-              {
-                "enExample": "She adopted a playful tabby from the local shelter.",
-                "ptExample": "Ela adotou um gato malhado brincalhão do abrigo local."
-              }
-            ]
-          },
-          {
             "enDefinition": "an older textile term for a plain weave fabric, such as taffeta, in which the threads interlace one by one",
             "ptDefinition": "termo têxtil mais antigo para um tecido de trama simples (como o tafetá), em que os fios se entrelaçam um a um",
             "examples": [
@@ -9410,17 +9396,9 @@
             ]
           }
         ],
-        "synonyms": ["tabby cat", "striped cat", "house cat"],
-        "seeAlso": ["cat", "kitten", "feline", "whiskers"],
-        "imgs": {
-          "src": "tabby-cat.avif?v=1",
-          "alt": "A brown tabby cat with dark stripes and green eyes sitting and looking forward."
-        },
+        "synonyms": ["plain weave", "taffeta", "shell concrete"],
+        "seeAlso": ["fabric", "weave", "taffeta", "mortar", "concrete", "tabby cat"],
         "notes": [
-          {
-            "enNote": "Tabby is also used as an adjective to describe a cat with this striped coat pattern.",
-            "ptNote": "Tabby também é usado como adjetivo para descrever um gato com esse padrão de pelo listrado."
-          },
           {
             "enNote": "Word origin: The word started in textiles—coming from French tabis (watered silk), traced back through Medieval Latin to Arabic ’attābī, named after the Al-’Attābīya quarter of Baghdad known for striped silk. “Tabby cat” appeared in English in the 1690s, shortened to tabby in the 1770s.",
             "ptNote": "Origem da palavra: A palavra começou na indústria têxtil — vindo do francês tabis (seda ondulada), com origem no latim medieval e no árabe ’attābī, nome dado em referência ao bairro Al-’Attābīya, em Bagdá, conhecido pela seda listrada. “Tabby cat” apareceu em inglês na década de 1690 e foi abreviado para tabby na década de 1770."
@@ -9451,6 +9429,29 @@
             "ptNote": "Origem da palavra: A palavra começou na indústria têxtil — vindo do francês tabis (seda ondulada), com origem no latim medieval e no árabe ’attābī, nome dado em referência ao bairro Al-’Attābīya, em Bagdá, conhecido pela seda listrada. “Tabby cat” apareceu em inglês na década de 1690 e foi abreviado para tabby na década de 1770."
           }
         ]
+      },
+      {
+        "word": "tabby cat",
+        "phonetics": "/ˈtæb.i kæt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cat with brown or grey fur marked with dark stripes",
+        "ptDefinition": "gato malhado; gato tigrado; gato com pelo marrom ou cinza marcado por listras escuras",
+        "examples": [
+          {
+            "enExample": "The tabby cat slept in a patch of sunlight on the windowsill.",
+            "ptExample": "O gato malhado dormiu em um pedaço de sol no parapeito da janela."
+          },
+          {
+            "enExample": "She adopted a playful tabby cat from the local shelter.",
+            "ptExample": "Ela adotou um gato malhado brincalhão do abrigo local."
+          }
+        ],
+        "synonyms": ["tabby", "striped cat", "house cat"],
+        "seeAlso": ["cat", "kitten", "feline", "whiskers", "tabby"],
+        "imgs": {
+          "src": "tabby-cat.avif?v=1",
+          "alt": "A brown tabby cat with dark stripes and green eyes sitting and looking forward."
+        }
       }
     ]
   },

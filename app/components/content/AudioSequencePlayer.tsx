@@ -59,18 +59,7 @@ export function AudioSequencePlayer({
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
         className="mb-4"
       />
-      <White className="mb-4 pb-2!">
-        <StopsPlayer
-          key={`whole-${sentence.audio}`}
-          media={{ kind: "audio", src: sentence.audio }}
-          stopLabel="sentence"
-          showStopControls={false}
-          showStopNumber={false}
-          showPlaybackRate={false}
-          placement="none"
-        />
-      </White>
-      <White>
+      <White className="mb-4">
         <StopsPlayer
           key={sentenceAudio}
           media={{ kind: "audio", src: sentenceAudio }}
@@ -132,6 +121,17 @@ export function AudioSequencePlayer({
               </Surface>
             </div>
           )}
+        />
+      </White>
+      <White className="pb-2!">
+        <StopsPlayer
+          key={`whole-${sentence.audio}`}
+          media={{ kind: "audio", src: sentence.audio }}
+          stopLabel="sentence"
+          showStopControls={false}
+          showStopNumber={false}
+          showPlaybackRate={false}
+          placement="none"
         />
       </White>
     </div>
