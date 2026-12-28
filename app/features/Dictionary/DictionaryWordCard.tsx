@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { createPortal } from "react-dom";
-import { Search, X } from "lucide-react";
+import { Search, X, Dot } from "lucide-react";
 
 import { Portuguese } from "@/components/content/Portuguese";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
@@ -405,11 +405,11 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
 
         {/* definitions / senses */}
         {senseRows.length > 0 ? (
-          <ul className="mb-3.25 grid list-disc gap-3 pl-5">
+          <ul className="mb-3.25 grid list-disc gap-3">
             {senseRows.map(({ sense, senseIndex, examples, startIndex }) => (
               <li key={senseIndex} className="grid gap-2">
                 <div>
-                  {sense.enDefinition && <p>{sense.enDefinition}</p>}
+                  {sense.enDefinition && <p><Dot className="inline stroke-4"/>{sense.enDefinition}</p>}
                   {sense.ptDefinition && (
                     <Portuguese>{sense.ptDefinition}</Portuguese>
                   )}

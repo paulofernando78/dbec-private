@@ -773,6 +773,33 @@
           "src": "quince.avif?v=1",
           "alt": "A single yellow quince with a bumpy surface and a brown stem."
         }
+      },
+      {
+        "word": "quilt",
+        "phonetics": "/kwɪlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a warm bed cover made of two layers of fabric with soft material between them, often sewn in a pattern",
+        "ptDefinition": "colcha; edredom; acolchoado",
+        "examples": [
+          {
+            "enExample": "My grandmother made a colorful quilt for our bed.",
+            "ptExample": "Minha avó fez uma colcha colorida para a nossa cama."
+          },
+          {
+            "enExample": "She pulled the quilt up to her chin to stay warm.",
+            "ptExample": "Ela puxou a colcha até o queixo para se aquecer."
+          }
+        ],
+        "synonyms": [
+          "blanket",
+          "bedspread",
+          "comforter"
+        ],
+        "seeAlso": [
+          "blanket",
+          "bed",
+          "pillow"
+        ]
       }
     ]
   },

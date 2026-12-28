@@ -9366,16 +9366,48 @@
         "word": "tabby",
         "phonetics": "/ˈtæb.i/",
         "partOfSpeech": "noun",
-        "enDefinition": "a cat with brown or grey fur marked with dark stripes",
-        "ptDefinition": "gato malhado; gato tigrado; gato com pelo marrom ou cinza marcado por listras escuras",
-        "examples": [
+        "senses": [
           {
-            "enExample": "The tabby slept in a patch of sunlight on the windowsill.",
-            "ptExample": "O gato malhado dormiu em um pedaço de sol no parapeito da janela."
+            "enDefinition": "a cat with brown or grey fur marked with dark stripes",
+            "ptDefinition": "gato malhado; gato tigrado; gato com pelo marrom ou cinza marcado por listras escuras",
+            "examples": [
+              {
+                "enExample": "The tabby slept in a patch of sunlight on the windowsill.",
+                "ptExample": "O gato malhado dormiu em um pedaço de sol no parapeito da janela."
+              },
+              {
+                "enExample": "She adopted a playful tabby from the local shelter.",
+                "ptExample": "Ela adotou um gato malhado brincalhão do abrigo local."
+              }
+            ]
           },
           {
-            "enExample": "She adopted a playful tabby from the local shelter.",
-            "ptExample": "Ela adotou um gato malhado brincalhão do abrigo local."
+            "enDefinition": "an older textile term for a plain weave fabric, such as taffeta, in which the threads interlace one by one",
+            "ptDefinition": "termo têxtil mais antigo para um tecido de trama simples (como o tafetá), em que os fios se entrelaçam um a um",
+            "examples": [
+              {
+                "enExample": "The historic silk was woven in a tabby weave.",
+                "ptExample": "A seda histórica foi tecida em trama simples."
+              },
+              {
+                "enExample": "Tabby fabrics have a smooth, balanced surface.",
+                "ptExample": "Tecidos de trama simples têm uma superfície lisa e equilibrada."
+              }
+            ]
+          },
+          {
+            "enDefinition": "a type of mortar or concrete made with crushed shells, common in historic buildings in the southern United States",
+            "ptDefinition": "tipo de argamassa feita com conchas moídas, comum em construções históricas do sul dos Estados Unidos",
+            "examples": [
+              {
+                "enExample": "The old house was built with tabby walls.",
+                "ptExample": "A casa antiga foi construída com paredes de argamassa de conchas."
+              },
+              {
+                "enExample": "Tabby was made by mixing crushed oyster shells with sand, water, and lime.",
+                "ptExample": "O tabby era feito misturando conchas de ostra moídas com areia, água e cal."
+              }
+            ]
           }
         ],
         "synonyms": ["tabby cat", "striped cat", "house cat"],

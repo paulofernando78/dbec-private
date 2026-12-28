@@ -8704,20 +8704,34 @@
         "word": "pad",
         "phonetics": "/pæd/",
         "partOfSpeech": "noun",
-        "enDefinition": "a thick soft piece of material for protection, or a block of paper for writing",
-        "ptDefinition": "almofada; bloco de notas",
-        "examples": [
+        "senses": [
           {
-            "enExample": "Put a pad on the chair to make it more comfortable.",
-            "ptExample": "Coloque uma almofada na cadeira para ficar mais confortável."
+            "enDefinition": "a thick piece of soft material used for protection, comfort, or absorbing liquid",
+            "ptDefinition": "almofada; protetor; absorvente",
+            "examples": [
+              {
+                "enExample": "Put a pad on the chair to make it more comfortable.",
+                "ptExample": "Coloque uma almofada na cadeira para ficar mais confortável."
+              },
+              {
+                "enExample": "Use a heating pad on your back to ease the pain.",
+                "ptExample": "Use uma bolsa térmica nas costas para aliviar a dor."
+              }
+            ]
           },
           {
-            "enExample": "He wrote her number on a pad beside the telephone.",
-            "ptExample": "Ele escreveu o número dela num bloco ao lado do telefone."
+            "enDefinition": "a block of sheets of paper glued together for writing",
+            "ptDefinition": "bloco de notas",
+            "examples": [
+              {
+                "enExample": "He wrote her number on a pad beside the telephone.",
+                "ptExample": "Ele escreveu o número dela num bloco ao lado do telefone."
+              }
+            ]
           }
         ],
-        "synonyms": ["cushion", "notepad"],
-        "seeAlso": ["notebook"]
+        "synonyms": ["cushion", "padding", "notepad"],
+        "seeAlso": ["cushion", "notebook", "blanket"]
       },
       {
         "word": "palm",
@@ -11883,6 +11897,63 @@
             "enNote": "Passive income can come from rent, investments, royalties, or products that keep selling online.",
             "ptNote": "A renda passiva pode vir de aluguel, investimentos, royalties ou produtos que continuam vendendo on-line."
           }
+        ]
+      },
+      {
+        "word": "plush",
+        "phonetics": "/plʌʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a soft fabric with a thick, raised surface, often used for toys and upholstery",
+        "ptDefinition": "pelúcia; felpa",
+        "examples": [
+          {
+            "enExample": "This teddy bear is made of soft plush.",
+            "ptExample": "Este ursinho de pelúcia é feito de pelúcia macia."
+          },
+          {
+            "enExample": "The sofa is covered in deep green plush.",
+            "ptExample": "O sofá é revestido de pelúcia verde-escura."
+          }
+        ],
+        "synonyms": [
+          "fleece",
+          "pile"
+        ],
+        "seeAlso": [
+          "fabric",
+          "velvet",
+          "soft toy"
+        ]
+      },
+      {
+        "word": "plush",
+        "phonetics": "/plʌʃ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "soft, thick, and comfortable, like plush fabric; luxurious",
+        "ptDefinition": "macio e felpudo; luxuoso e confortável",
+        "examples": [
+          {
+            "enExample": "The hotel lobby has plush armchairs and warm lighting.",
+            "ptExample": "O saguão do hotel tem poltronas macias e luxuosas com iluminação aconchegante."
+          },
+          {
+            "enExample": "She wrapped herself in a plush robe after the bath.",
+            "ptExample": "Ela se enrolou num roupão felpudo depois do banho."
+          }
+        ],
+        "synonyms": [
+          "luxurious",
+          "soft",
+          "cushy"
+        ],
+        "antonyms": [
+          "rough",
+          "plain"
+        ],
+        "seeAlso": [
+          "soft",
+          "comfortable",
+          "cozy"
         ]
       }
     ]
