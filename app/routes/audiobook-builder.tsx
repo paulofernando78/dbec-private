@@ -260,7 +260,7 @@ export default function ListeningBookPage() {
       section.id === "summary" || section.id === "introduction";
 
     return (
-      <article key={section.id} id={section.id} className="space-y-3">
+      <article key={section.id} id={section.id} className="flex flex-col gap-4">
         {hasListen && (
           <Surface
             id="listen"
@@ -446,62 +446,63 @@ export default function ListeningBookPage() {
         trailTitle={pageTitle}
       />
 
-      <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
-        <div className="bg-gray-200 p-4">
-          <p className="text-xs font-bold uppercase text-orange-700">
-            Audiobook
-          </p>
-          <h1 className="text-xl font-black">{audiobook.title}</h1>
-        </div>
-        <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
-          <p className="text-xs font-bold uppercase text-orange-700">
-            {isFullAudioPage ? "Full Audio" : sectionShortLabel(current!)}
-            {current?.timestamp && (
-              <span className="ml-2 font-normal text-slate-500">
-                {current.timestamp}
-              </span>
-            )}
-          </p>
-          <h2 className="text-xl font-black">{pageTitle}</h2>
-        </div>
-      </header>
+      <div className="flex flex-col gap-4">
+        <header className="grid grid-cols-2 overflow-hidden rounded-xl border border-slate-300 max-[560px]:grid-cols-1">
+          <div className="bg-gray-200 p-4">
+            <p className="text-xs font-bold uppercase text-orange-700">
+              Audiobook
+            </p>
+            <h1 className="text-xl font-black">{audiobook.title}</h1>
+          </div>
+          <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
+            <p className="text-xs font-bold uppercase text-orange-700">
+              {isFullAudioPage ? "Full Audio" : sectionShortLabel(current!)}
+              {current?.timestamp && (
+                <span className="ml-2 font-normal text-slate-500">
+                  {current.timestamp}
+                </span>
+              )}
+            </p>
+            <h2 className="text-xl font-black">{pageTitle}</h2>
+          </div>
+        </header>
 
-      <StepPills
-        items={stepItems}
-        currentIndex={
-          isFullAudioPage ? 1 : sectionIndex === 0 ? 0 : sectionIndex + 1
-        }
-        onSelect={goToSection}
-        showCount={false}
-        activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
-        className="mt-4 mb-4"
-      />
+        <StepPills
+          items={stepItems}
+          currentIndex={
+            isFullAudioPage ? 1 : sectionIndex === 0 ? 0 : sectionIndex + 1
+          }
+          onSelect={goToSection}
+          showCount={false}
+          activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
+        />
 
-      {tableOfContentsItems.length > 0 &&
-        current?.id !== "summary" &&
-        current?.id !== "introduction" && (
-          <TableOfContents items={tableOfContentsItems} />
-        )}
-
-      {isFullAudioPage ? (
-        <article
-          id={fullAudioSectionId}
-          className="rounded-xl bg-(--surface) p-3 sm:p-4"
-        >
-          {wholeBookPlaylist.length > 0 && (
-            <AudioPlayer
-              src={wholeBookPlaylist}
-              locked={audioLocked}
-              ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: full audio`}
-              background="background"
-              withBottomMargin={false}
-              showSpeedControl={false}
-            />
+        {tableOfContentsItems.length > 0 &&
+          current?.id !== "summary" &&
+          current?.id !== "introduction" && (
+            <TableOfContents items={tableOfContentsItems} className="" />
           )}
-        </article>
-      ) : (
-        renderSection(current!)
-      )}
+
+        {isFullAudioPage ? (
+          <article
+            id={fullAudioSectionId}
+            className="rounded-xl bg-(--surface) p-3 sm:p-4"
+          >
+            {wholeBookPlaylist.length > 0 && (
+              <AudioPlayer
+                src={wholeBookPlaylist}
+                locked={audioLocked}
+                ariaLabel={`${audioLocked ? "Log in to play" : "Play"} ${audiobook.title}: full audio`}
+                background="background"
+                withBottomMargin={false}
+                showSpeedControl={false}
+              />
+            )}
+          </article>
+        ) : (
+          renderSection(current!)
+        )}
+      </div>
     </div>
   );
 }

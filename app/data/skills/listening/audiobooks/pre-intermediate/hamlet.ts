@@ -26,6 +26,7 @@ export const hamlet: {
     {
       id: "summary",
       title: "Introduction",
+      // LISTEN
       prose: [
         {
           localMedia: `${localBase}/cover.avif`,
@@ -235,84 +236,7 @@ export const hamlet: {
     {
       id: "act-1",
       title: "Act 1 · The Ghost on the Castle Wall",
-      questions: [
-        {
-          question:
-            "What does the King of Norway think about young Fortinbras’s plans?",
-          options: [
-            {
-              option:
-                "The King of Norway disagrees with his nephew’s unlawful plans for war against Denmark.",
-              isCorrect: true,
-            },
-            {
-              option:
-                "The King of Norway wants his army to attack Denmark immediately.",
-            },
-            {
-              option:
-                "The King of Norway wants to lead his soldiers personally in the war.",
-            },
-          ],
-        },
-        {
-          question:
-            "What does Hamlet think about his mother’s hasty marriage to Claudius?",
-          options: [
-            {
-              option:
-                "Hamlet thinks his mother married his uncle because she did not truly love his father.",
-              isCorrect: true,
-            },
-            {
-              option:
-                "Hamlet thinks his mother married his uncle because the laws of Denmark demanded it.",
-            },
-            {
-              option:
-                "Hamlet thinks his mother was forced into the marriage against her will.",
-            },
-          ],
-        },
-        {
-          question:
-            "What does Polonius order his daughter Ophelia to do regarding Hamlet?",
-          options: [
-            {
-              option:
-                "Polonius orders Ophelia to stay away from Hamlet and receive no more letters or gifts.",
-              isCorrect: true,
-            },
-            {
-              option:
-                "Polonius orders Ophelia to accept Hamlet’s marriage proposal without delay.",
-            },
-            {
-              option:
-                "Polonius orders Ophelia to follow Hamlet when he returns to Wittenberg.",
-            },
-          ],
-        },
-        {
-          question:
-            "What does the Ghost reveal to Hamlet in the snowy forest?",
-          options: [
-            {
-              option:
-                "The Ghost reveals that Claudius murdered him by pouring poison into his ear while he slept.",
-              isCorrect: true,
-            },
-            {
-              option:
-                "The Ghost reveals that a wild animal killed him while he walked in the garden.",
-            },
-            {
-              option:
-                "The Ghost reveals that young Fortinbras secretly entered the castle and attacked him.",
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         picture(
           1,
@@ -918,69 +842,90 @@ export const hamlet: {
           text: italic("[They leave.]"),
         },
       ],
-    },
-    {
-      id: "act-2",
-      title: "Act 2 · The Mad Prince",
+      // ANSWER
       questions: [
         {
           question:
-            "Why do Claudius and Gertrude invite Rosencrantz and Guildenstern to Elsinore?",
+            "What does the King of Norway think about young Fortinbras’s plans?",
           options: [
             {
               option:
-                "They invite them to discover the true reason for Hamlet’s strange and mad behavior.",
+                "The King of Norway disagrees with his nephew’s unlawful plans for war against Denmark.",
               isCorrect: true,
             },
             {
               option:
-                "They invite them to guard the castle gates against Fortinbras’s soldiers.",
+                "The King of Norway wants his army to attack Denmark immediately.",
             },
             {
               option:
-                "They invite them to prepare the royal wedding banquet for Ophelia.",
+                "The King of Norway wants to lead his soldiers personally in the war.",
             },
           ],
         },
         {
           question:
-            "What reason does Polonius give the King and Queen for Hamlet’s madness?",
+            "What does Hamlet think about his mother’s hasty marriage to Claudius?",
           options: [
             {
               option:
-                "Polonius claims Hamlet is mad with love because Ophelia rejected him.",
+                "Hamlet thinks his mother married his uncle because she did not truly love his father.",
               isCorrect: true,
             },
             {
               option:
-                "Polonius claims Hamlet is angry because he wants to return to Wittenberg.",
+                "Hamlet thinks his mother married his uncle because the laws of Denmark demanded it.",
             },
             {
               option:
-                "Polonius claims Hamlet discovered the truth about his father’s murder.",
+                "Hamlet thinks his mother was forced into the marriage against her will.",
             },
           ],
         },
         {
           question:
-            "What plan does Hamlet think of when the traveling actors arrive?",
+            "What does Polonius order his daughter Ophelia to do regarding Hamlet?",
           options: [
             {
               option:
-                "Hamlet plans to have the actors perform a play showing a murder like his father’s to test Claudius’s guilt.",
+                "Polonius orders Ophelia to stay away from Hamlet and receive no more letters or gifts.",
               isCorrect: true,
             },
             {
               option:
-                "Hamlet plans to escape Denmark disguised as one of the traveling actors.",
+                "Polonius orders Ophelia to accept Hamlet’s marriage proposal without delay.",
             },
             {
               option:
-                "Hamlet plans to poisoning the wine served to the King during the performance.",
+                "Polonius orders Ophelia to follow Hamlet when he returns to Wittenberg.",
+            },
+          ],
+        },
+        {
+          question:
+            "What does the Ghost reveal to Hamlet in the snowy forest?",
+          options: [
+            {
+              option:
+                "The Ghost reveals that Claudius murdered him by pouring poison into his ear while he slept.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "The Ghost reveals that a wild animal killed him while he walked in the garden.",
+            },
+            {
+              option:
+                "The Ghost reveals that young Fortinbras secretly entered the castle and attacked him.",
             },
           ],
         },
       ],
+    },
+    {
+      id: "act-2",
+      title: "Act 2 · The Mad Prince",
+      // LISTEN
       prose: [
         picture(
           2,
@@ -1403,69 +1348,71 @@ export const hamlet: {
           ],
         },
       ],
-    },
-    {
-      id: "act-3",
-      title: "Act 3 · Dark Secrets",
+      // ANSWER
       questions: [
         {
           question:
-            "How does Claudius react when the actor pours poison into the sleeping king’s ear?",
+            "Why do Claudius and Gertrude invite Rosencrantz and Guildenstern to Elsinore?",
           options: [
             {
               option:
-                "Claudius stands up in anger, shaking and pale, and orders everyone to give him light as he leaves.",
+                "They invite them to discover the true reason for Hamlet’s strange and mad behavior.",
               isCorrect: true,
             },
             {
               option:
-                "Claudius laughs at the play and applauds the actors’ performance.",
+                "They invite them to guard the castle gates against Fortinbras’s soldiers.",
             },
             {
               option:
-                "Claudius falls asleep and does not notice the murder scene.",
+                "They invite them to prepare the royal wedding banquet for Ophelia.",
             },
           ],
         },
         {
           question:
-            "Why does Hamlet stop himself from killing Claudius while the King is praying?",
+            "What reason does Polonius give the King and Queen for Hamlet’s madness?",
           options: [
             {
               option:
-                "Hamlet does not want Claudius’s soul to go straight to Heaven after praying.",
+                "Polonius claims Hamlet is mad with love because Ophelia rejected him.",
               isCorrect: true,
             },
             {
               option:
-                "Hamlet realizes that he left his sword behind in the great hall.",
+                "Polonius claims Hamlet is angry because he wants to return to Wittenberg.",
             },
             {
               option:
-                "Hamlet decides that he wants to forgive his uncle completely.",
+                "Polonius claims Hamlet discovered the truth about his father’s murder.",
             },
           ],
         },
         {
           question:
-            "Who does Hamlet accidentally kill behind the curtain in Gertrude’s bedroom?",
+            "What plan does Hamlet think of when the traveling actors arrive?",
           options: [
             {
               option:
-                "Hamlet kills Polonius, believing the man hiding behind the curtain was the King.",
+                "Hamlet plans to have the actors perform a play showing a murder like his father’s to test Claudius’s guilt.",
               isCorrect: true,
             },
             {
               option:
-                "Hamlet kills a soldier who was sent to guard Queen Gertrude.",
+                "Hamlet plans to escape Denmark disguised as one of the traveling actors.",
             },
             {
               option:
-                "Hamlet kills Guildenstern, who was carrying secret orders.",
+                "Hamlet plans to poisoning the wine served to the King during the performance.",
             },
           ],
         },
       ],
+    },
+    {
+      id: "act-3",
+      title: "Act 3 · Dark Secrets",
+      // LISTEN
       prose: [
         picture(
           3,
@@ -2697,69 +2644,71 @@ export const hamlet: {
           ),
         },
       ],
-    },
-    {
-      id: "act-4",
-      title: "Act 4 · Wicked Plans",
+      // ANSWER
       questions: [
         {
           question:
-            "Why doesn’t Claudius punish Hamlet openly for Polonius’s murder?",
+            "How does Claudius react when the actor pours poison into the sleeping king’s ear?",
           options: [
             {
               option:
-                "Because Queen Gertrude loves Hamlet dearly, and the ordinary people of Denmark adore him.",
+                "Claudius stands up in anger, shaking and pale, and orders everyone to give him light as he leaves.",
               isCorrect: true,
             },
             {
               option:
-                "Because Claudius is afraid of starting an immediate war with France.",
+                "Claudius laughs at the play and applauds the actors’ performance.",
             },
             {
               option:
-                "Because Polonius left a written letter asking the King to forgive Hamlet.",
+                "Claudius falls asleep and does not notice the murder scene.",
             },
           ],
         },
         {
           question:
-            "What tragic fate befalls Ophelia after her father’s secret burial?",
+            "Why does Hamlet stop himself from killing Claudius while the King is praying?",
           options: [
             {
               option:
-                "She loses her mind with grief and drowns in an icy stream while gathering flowers.",
+                "Hamlet does not want Claudius’s soul to go straight to Heaven after praying.",
               isCorrect: true,
             },
             {
               option:
-                "She escapes to England on the ship with Rosencrantz and Guildenstern.",
+                "Hamlet realizes that he left his sword behind in the great hall.",
             },
             {
               option:
-                "She takes poison inside the castle church before Laertes returns.",
+                "Hamlet decides that he wants to forgive his uncle completely.",
             },
           ],
         },
         {
           question:
-            "What secret scheme do Claudius and Laertes devise against Hamlet?",
+            "Who does Hamlet accidentally kill behind the curtain in Gertrude’s bedroom?",
           options: [
             {
               option:
-                "They arrange a friendly swordfight where Laertes uses an unprotected, poisoned blade, backed by a poisoned cup of wine.",
+                "Hamlet kills Polonius, believing the man hiding behind the curtain was the King.",
               isCorrect: true,
             },
             {
               option:
-                "They arrange for English soldiers to ambush Hamlet on his return voyage.",
+                "Hamlet kills a soldier who was sent to guard Queen Gertrude.",
             },
             {
               option:
-                "They hire pirate robbers to capture Hamlet and lock him in the castle dungeon.",
+                "Hamlet kills Guildenstern, who was carrying secret orders.",
             },
           ],
         },
       ],
+    },
+    {
+      id: "act-4",
+      title: "Act 4 · Wicked Plans",
+      // LISTEN
       prose: [
         picture(
           4,
@@ -3524,69 +3473,71 @@ export const hamlet: {
           text: italic("[They leave.]"),
         },
       ],
-    },
-    {
-      id: "act-5",
-      title: "Act 5 · Final Acts of Revenge",
+      // ANSWER
       questions: [
         {
           question:
-            "Whose skull does Hamlet hold and remember with fondness in the graveyard?",
+            "Why doesn’t Claudius punish Hamlet openly for Polonius’s murder?",
           options: [
             {
               option:
-                "Hamlet holds the skull of Yorick, the King’s former joker who carried him as a boy.",
+                "Because Queen Gertrude loves Hamlet dearly, and the ordinary people of Denmark adore him.",
               isCorrect: true,
             },
             {
               option:
-                "Hamlet holds the skull of his dead father, the former King of Denmark.",
+                "Because Claudius is afraid of starting an immediate war with France.",
             },
             {
               option:
-                "Hamlet holds the skull of an ancient Danish warrior from the castle walls.",
+                "Because Polonius left a written letter asking the King to forgive Hamlet.",
             },
           ],
         },
         {
           question:
-            "How does Queen Gertrude meet her death during the swordfight?",
+            "What tragic fate befalls Ophelia after her father’s secret burial?",
           options: [
             {
               option:
-                "Gertrude drinks from the poisoned cup of wine that Claudius prepared for Hamlet.",
+                "She loses her mind with grief and drowns in an icy stream while gathering flowers.",
               isCorrect: true,
             },
             {
               option:
-                "Gertrude is struck by the poisoned tip of Laertes’s sword.",
+                "She escapes to England on the ship with Rosencrantz and Guildenstern.",
             },
             {
               option:
-                "Gertrude collapses from terror when soldiers enter the castle.",
+                "She takes poison inside the castle church before Laertes returns.",
             },
           ],
         },
         {
           question:
-            "What happens after Hamlet kills Claudius and collapses from the poison?",
+            "What secret scheme do Claudius and Laertes devise against Hamlet?",
           options: [
             {
               option:
-                "Hamlet asks Horatio to stay alive and tell his story, and names Prince Fortinbras of Norway as the next king.",
+                "They arrange a friendly swordfight where Laertes uses an unprotected, poisoned blade, backed by a poisoned cup of wine.",
               isCorrect: true,
             },
             {
               option:
-                "Hamlet orders Horatio to drink the remaining poison so they die together.",
+                "They arrange for English soldiers to ambush Hamlet on his return voyage.",
             },
             {
               option:
-                "Hamlet chooses Osric to lead the government of Denmark.",
+                "They hire pirate robbers to capture Hamlet and lock him in the castle dungeon.",
             },
           ],
         },
       ],
+    },
+    {
+      id: "act-5",
+      title: "Act 5 · Final Acts of Revenge",
+      // LISTEN
       prose: [
         picture(
           5,
@@ -4373,6 +4324,66 @@ export const hamlet: {
           text: italic(
             "[Everybody leaves. Officers carry the bodies away. There is a short silence, and then the sound of big guns comes from the castle walls.]",
           ),
+        },
+      ],
+      // ANSWER
+      questions: [
+        {
+          question:
+            "Whose skull does Hamlet hold and remember with fondness in the graveyard?",
+          options: [
+            {
+              option:
+                "Hamlet holds the skull of Yorick, the King’s former joker who carried him as a boy.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Hamlet holds the skull of his dead father, the former King of Denmark.",
+            },
+            {
+              option:
+                "Hamlet holds the skull of an ancient Danish warrior from the castle walls.",
+            },
+          ],
+        },
+        {
+          question:
+            "How does Queen Gertrude meet her death during the swordfight?",
+          options: [
+            {
+              option:
+                "Gertrude drinks from the poisoned cup of wine that Claudius prepared for Hamlet.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Gertrude is struck by the poisoned tip of Laertes’s sword.",
+            },
+            {
+              option:
+                "Gertrude collapses from terror when soldiers enter the castle.",
+            },
+          ],
+        },
+        {
+          question:
+            "What happens after Hamlet kills Claudius and collapses from the poison?",
+          options: [
+            {
+              option:
+                "Hamlet asks Horatio to stay alive and tell his story, and names Prince Fortinbras of Norway as the next king.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "Hamlet orders Horatio to drink the remaining poison so they die together.",
+            },
+            {
+              option:
+                "Hamlet chooses Osric to lead the government of Denmark.",
+            },
+          ],
         },
       ],
     },

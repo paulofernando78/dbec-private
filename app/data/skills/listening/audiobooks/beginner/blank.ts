@@ -30,21 +30,24 @@ export const a = {
   sections: [
     {
       id: "introduction",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/beginner/.../cover.avif`,
-      imageAlt: "Cover of title.",
-      r2: `${imageBase}/cover.avif`,
       title: "Introduction",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/beginner/.../cover.avif`,
+      r2: `${imageBase}/cover.avif`,
+      imageAlt: "Cover of title.",
+      mediaPosition: "left",
       prose: "",
     },
     {
       id: "chapter-1",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/beginner/.../chapter-1.avif`,
-      imageAlt: "",
-      r2: `${imageBase}/chapter-1.avif`,
       title: "Chapter 1",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/beginner/.../chapter-1.avif`,
+      r2: `${imageBase}/chapter-1.avif`,
+      imageAlt: "",
+      mediaPosition: "left",
       prose: ``,
+      // ANSWER
       questions: ["q1",],
       answers: ["a1",],
     },

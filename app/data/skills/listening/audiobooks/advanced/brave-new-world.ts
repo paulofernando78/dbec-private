@@ -8,6 +8,7 @@ export const braveNewWorld = {
     {
       id: "summary",
       title: "Introduction",
+      // LISTEN
       prose: [
         {
           localMedia: "local-media/images/skills/listening/audiobooks/advanced/brave-new-world/introduction/engineered-eye.avif",
@@ -33,27 +34,7 @@ export const braveNewWorld = {
     {
       id: "chapter-1",
       title: "Chapter 1 The Centre",
-      questions: [
-        {
-          question: "What is the World State’s motto?",
-          options: [
-            { option: "The motto is Peace, Work, Happiness." },
-            { option: "The motto is Community, Identity, Stability.", isCorrect: true },
-            { option: "The motto is Science, Progress, Order." },
-          ],
-        },
-        {
-          question: "What process does the Director explain to the students?",
-          options: [
-            {
-              option: "He explains the scientific production and conditioning of human beings at the Centre.",
-              isCorrect: true,
-            },
-            { option: "He explains how babies are born to their mothers in hospital." },
-            { option: "He explains how the Centre grows food for the whole population." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "A low grey building, of only 34 floors. Over the main entrance the words CENTRAL LONDON HATCHING AND CONDITIONING CENTRE, and below that the motto of the World State, COMMUNITY, IDENTITY, STABILITY." },
         { text: "The enormous room on the ground floor faced towards the north. Cold in spite of the summer outside, in spite of the high temperature of the room itself, a thin, unfriendly light came in through the windows, falling on the glass and bright metal and coldly shining white surfaces of a laboratory. The feeling of winter was strong there. The clothes which the workers wore were white, and their hands were covered with pale rubber, the colour of a dead man’s face. The light was frozen and dead. Only from the shining equipment on the long work tables did it borrow a certain rich life, lying along the polished surfaces like butter." },
@@ -102,6 +83,28 @@ export const braveNewWorld = {
         { text: "“And now, Mr Foster went on, “I’d like to show you some very interesting conditioning for Alpha-Plus Intellectuals. We have a big group of them on Shelf 5, Middle Level”" },
         { text: "But the Director had looked at his watch. “Ten to three, he said.“No time for the intellectual embryos, I’m afraid. We must go up to the Nurseries before the children have finished their afternoon sleep”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What is the World State’s motto?",
+          options: [
+            { option: "The motto is Peace, Work, Happiness." },
+            { option: "The motto is Community, Identity, Stability.", isCorrect: true },
+            { option: "The motto is Science, Progress, Order." },
+          ],
+        },
+        {
+          question: "What process does the Director explain to the students?",
+          options: [
+            {
+              option: "He explains the scientific production and conditioning of human beings at the Centre.",
+              isCorrect: true,
+            },
+            { option: "He explains how babies are born to their mothers in hospital." },
+            { option: "He explains how the Centre grows food for the whole population." },
+          ],
+        },
+      ],
       footnotes: [
         "AF: a variation on the more usual AD which, in a Christian dating system, means “in the year of our Lord”. The F (here and in phrases like “Our Ford”, “his fordship” and “fordliness”) is a reference to Henry Ford (1863-1947) who founded the first factory for the mass-production of cars. Ford has now become the god of the New World and is used instead of “lord”.",
         "Alpha, Beta, Gamma, Delta and Epsilon: the names of the first five Greek letters. When these letters are used as examination grades, Alpha is the highest.",
@@ -111,32 +114,7 @@ export const braveNewWorld = {
     {
       id: "chapter-2",
       title: "Chapter 2 State Conditioning",
-      questions: [
-        {
-          question: "Why are the babies taught to fear books and flowers?",
-          options: [
-            {
-              option: "So that they will become more intelligent than the other children.",
-            },
-            { option: "So that they will enjoy their lessons in natural science." },
-            {
-              option: "So that they will grow up to consume manufactured goods instead.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What is sleep-teaching used for?",
-          options: [
-            { option: "It teaches the children new languages while they sleep." },
-            {
-              option: "It repeats the State’s ideas until children accept them as their own.",
-              isCorrect: true,
-            },
-            { option: "It helps the children recover from illness more quickly." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Mr Foster left them at the door of the Unbottling Room, where the embryos were taken from their bottles to go through the all-important process of passing into the condition of babies, the first real stage on their way through life as human beings. The DHC and his students took the nearest lift and were carried up to the fifth floor." },
         { text: "INFANT NURSERIES. CONDITIONING ROOMS, said the sign." },
@@ -205,35 +183,39 @@ export const braveNewWorld = {
         { text: "A noise made him turn round." },
         { text: "“Oh, Ford!” he said in another tone, “I’ve woken the children”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why are the babies taught to fear books and flowers?",
+          options: [
+            {
+              option: "So that they will become more intelligent than the other children.",
+            },
+            { option: "So that they will enjoy their lessons in natural science." },
+            {
+              option: "So that they will grow up to consume manufactured goods instead.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What is sleep-teaching used for?",
+          options: [
+            { option: "It teaches the children new languages while they sleep." },
+            {
+              option: "It repeats the State’s ideas until children accept them as their own.",
+              isCorrect: true,
+            },
+            { option: "It helps the children recover from illness more quickly." },
+          ],
+        },
+      ],
     },
     // Chapter 3
     {
       id: "chapter-3",
       title: "Chapter 3 Off Duty",
-      questions: [
-        {
-          question: "How does Lenina’s opinion of Bernard differ from Fanny’s?",
-          options: [
-            {
-              option: "Lenina finds Bernard appealing, while Fanny thinks he is a poor choice.",
-              isCorrect: true,
-            },
-            { option: "Both women agree that Bernard is an ideal Alpha-Plus." },
-            { option: "Lenina is frightened of Bernard, while Fanny wants a holiday with him." },
-          ],
-        },
-        {
-          question: "What do the bottles moving through the Centre represent?",
-          options: [
-            { option: "They represent the food that is given to the workers each day." },
-            { option: "They represent the medicines that are made for the Deltas." },
-            {
-              option: "They represent embryos being produced and prepared for life in the World State.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "In the four thousand rooms of the Centre, the four thousand electric clocks struck four. From the loudspeakers came the order:" },
         { text: "“Main Day-shift off duty. Second Day-shift on duty. Main Day-shift off...”" },
@@ -275,6 +257,31 @@ export const braveNewWorld = {
         { text: "Lenina’s friendliness for long. “And what a perfectly sweet Malthusian belt.* I simply must get one like it”" },
         { text: "And all this time, the shelves of bottles were moving forward with the faint humming of machinery, slowly, steadily, 33 centimetres an hour, in the faint light of countless red lamps." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "How does Lenina’s opinion of Bernard differ from Fanny’s?",
+          options: [
+            {
+              option: "Lenina finds Bernard appealing, while Fanny thinks he is a poor choice.",
+              isCorrect: true,
+            },
+            { option: "Both women agree that Bernard is an ideal Alpha-Plus." },
+            { option: "Lenina is frightened of Bernard, while Fanny wants a holiday with him." },
+          ],
+        },
+        {
+          question: "What do the bottles moving through the Centre represent?",
+          options: [
+            { option: "They represent the food that is given to the workers each day." },
+            { option: "They represent the medicines that are made for the Deltas." },
+            {
+              option: "They represent embryos being produced and prepared for life in the World State.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
       footnotes: [
         "Thomas Malthus (1766-1834) wrote an essay in which he warned that if population is not controlled, it increases more quickly than the food and other resources needed to support it.",
       ],
@@ -283,30 +290,7 @@ export const braveNewWorld = {
     {
       id: "chapter-4",
       title: "Chapter 4 Bernard Marx",
-      questions: [
-        {
-          question: "Why does Bernard feel different from other Alphas?",
-          options: [
-            { option: "He is taller and stronger than every other Alpha at the Centre." },
-            {
-              option: "He feels physically and socially out of place and prefers independent thought.",
-              isCorrect: true,
-            },
-            { option: "He was born outside the Centre and brought there as a child." },
-          ],
-        },
-        {
-          question: "Who is Helmholtz Watson?",
-          options: [
-            { option: "He is the Director of Hatching and Conditioning." },
-            { option: "He is Lenina’s partner, who works in the Bottling Room." },
-            {
-              option: "He is Bernard’s friend, a gifted writer who also feels dissatisfied.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The lift was crowded with men from the Alpha Changing Rooms, and Lenina was greeted with many nods and smiles as she stepped into it. She was a popular girl and, at one time or another, had spent a night with almost all of them." },
         { text: "In a corner she saw the small, thin body, and the sad face of Bernard Marx." },
@@ -366,6 +350,31 @@ export const braveNewWorld = {
         { text: "He passed his hand across his eyes and breathed deeply. “You don’t know the trouble I’ve had recently, he said, almost tearfully. He was filled with a sudden wave of self-pity. “You just don’t know." },
         { text: "Helmholtz Watson listened with a certain sense of discomfort. “Poor little Bernard, he said to himself. But at the same time he felt rather ashamed for his friend. He wished Bernard would show a little more pride." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does Bernard feel different from other Alphas?",
+          options: [
+            { option: "He is taller and stronger than every other Alpha at the Centre." },
+            {
+              option: "He feels physically and socially out of place and prefers independent thought.",
+              isCorrect: true,
+            },
+            { option: "He was born outside the Centre and brought there as a child." },
+          ],
+        },
+        {
+          question: "Who is Helmholtz Watson?",
+          options: [
+            { option: "He is the Director of Hatching and Conditioning." },
+            { option: "He is Lenina’s partner, who works in the Bottling Room." },
+            {
+              option: "He is Bernard’s friend, a gifted writer who also feels dissatisfied.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
       footnotes: [
         "Charing-T Tower: T is a reference to a Model T Ford car. In the New World, T has become the religious sign instead of the Cross. Charing Cross stands outside Charing Cross railway station in London.",
       ],
@@ -374,30 +383,7 @@ export const braveNewWorld = {
     {
       id: "chapter-5",
       title: "Chapter 5 The Social Sea",
-      questions: [
-        {
-          question: "What does Lenina do with Henry Foster?",
-          options: [
-            { option: "She flies with him to the North Pole for the summer holiday." },
-            {
-              option: "She spends an evening with him, including a game of Obstacle Golf.",
-              isCorrect: true,
-            },
-            { option: "She visits the Savage Reservation with him for a week." },
-          ],
-        },
-        {
-          question: "Why does Bernard feel unhappy during the Solidarity Service?",
-          options: [
-            { option: "He is angry because Lenina has refused to go out with him." },
-            { option: "He is worried that he will be sent to the Falkland Islands." },
-            {
-              option: "He cannot share the group feeling that the others seem to experience.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "By eight o’clock the light was failing. The loudspeakers in the tower of the Obstacle Golf Club House began, in a more than human voice, to announce the closing of the courses. Lenina and Henry gave up their game and walked back towards the Club. An endless humming of helicopters filled the darkening air. Every two and a half minutes a bell and the scream of whistles announced the departure of one of the light trains which carried the lower-class golfers back from their separate course to the city. Lenina and Henry climbed into their machine and started off. At 240 metres feet Henry slowed down the lifting blades, and they hung for a moment or two above the landscape. The forest of Burnham Beeches stretched like a great pool of darkness" },
         { text: "towards the bright shore of the western sky. Deep red at the horizon, the last of the sunset was turning through orange into yellow and a pale watery green. To the north, beyond and above the trees, a factory for the manufacture of artificial baby food shone with a fierce electric brightness from every window of its 20 floors. Beneath them lay the buildings of the Golf Club — the huge lower-class building and, on the other side of a dividing wall, the smaller houses reserved for Alpha and Beta members. The paths leading to the railway station were black with the insect-like crowds of lower-class golfers. From under the glass roof a lighted train shot out into the open. Following it with their eyes across the dark plain, their attention was drawn to the buildings of the Slough Crematorium. For the safety of night-flying planes, its four tall chimneys were lit up and topped with bright red danger signals." },
@@ -455,6 +441,31 @@ export const braveNewWorld = {
         { text: "“Wasn’t it wonderful?” said Fifi Bradlaugh. “Wasn’t it simply wonderful?” She looked at Bernard with shining eyes, happy, completely satisfied, at peace with the whole world." },
         { text: "“Yes, I thought it was wonderful, he lied and looked away. The sight of Fifi’s happy face only made him feel his own separateness more keenly. He was as unhappily alone now as he had been when the service began; more alone because of his unsatisfied desire for something that he could not even describe to himself. Separate and unhappy, while the others were being united with the Greater Being; alone even in Morgana’s arms — much more alone, more hopelessly himself than he had ever been in his life before. He had come out from that blood-red light into the common, cold light of the electric lamps with a feeling of hopelessness. He was terribly unhappy, and perhaps (her shining eyes accused him), perhaps it was his own fault. “Quite wonderful, he repeated; but the only thing he could think of was Morgana’s eyebrow." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What does Lenina do with Henry Foster?",
+          options: [
+            { option: "She flies with him to the North Pole for the summer holiday." },
+            {
+              option: "She spends an evening with him, including a game of Obstacle Golf.",
+              isCorrect: true,
+            },
+            { option: "She visits the Savage Reservation with him for a week." },
+          ],
+        },
+        {
+          question: "Why does Bernard feel unhappy during the Solidarity Service?",
+          options: [
+            { option: "He is angry because Lenina has refused to go out with him." },
+            { option: "He is worried that he will be sent to the Falkland Islands." },
+            {
+              option: "He cannot share the group feeling that the others seem to experience.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
       footnotes: [
         "Big Henry: an imitation of the name Big Ben, the famous clock outside the Houses of Parliament, London.",
         "Orgy-porgy: an imitation of the first words of a children’s nonsense song, which in full is: Georgie-porgie pudding and pie Kissed the girls and made them cry, When the boys came out to play Georgie-porgie ran away. An orgy is a wild party with a lot of eating, drinking and sexual activity.",
@@ -464,30 +475,7 @@ export const braveNewWorld = {
     {
       id: "chapter-6",
       title: "Chapter 6 Passion",
-      questions: [
-        {
-          question: "Why does Lenina find Bernard strange?",
-          options: [
-            { option: "He refuses to do any work at the Centre and stays at home." },
-            {
-              option: "He wants privacy and genuine feelings instead of the usual entertainments and soma.",
-              isCorrect: true,
-            },
-            { option: "He spends all his money on holidays and new clothes." },
-          ],
-        },
-        {
-          question: "Where do Bernard and Lenina travel on holiday?",
-          options: [
-            { option: "They travel to the North Pole for a week." },
-            { option: "They travel to a popular bathing beach on the south coast." },
-            {
-              option: "They travel to the Savage Reservation in New Mexico.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Odd, odd, odd, was Lenina’s opinion of Bernard Marx. So odd, indeed, that during the next few weeks she wondered more than once whether she shouldn’t change her mind about the New Mexico holiday and go instead to the North Pole with another man. The trouble was that she knew the North Pole. She had been there last summer and, what was more, had found it pretty uncomfortable. Nothing to do and the hotel was terribly old-fashioned with no television in any of the bedrooms. No, certainly she couldn’t face the North Pole again. And she had only been to America once before, and even then, only for a cheap weekend in New York with a man whose name she had forgotten. The idea of flying west again, and for a whole week, was very inviting. Moreover, for three days of that week they would be in the Savage Reservation. Not more than half a dozen people in the whole Centre had ever been inside a Savage Reservation. As an Alpha-Plus psychologist, Bernard was one of the few men she knew who had official permission to go there. It was the chance of a lifetime for Lenina. And yet Bernard was so odd that she had worried about taking it." },
         { text: "She had discussed this anxiously one night with Henry when they were in bed together. “Oh, said Henry, “poor Bernard’s harmless. Some people never really learn through their conditioning what correct behaviour is. Bernard’s one of them. Luckily for him, he’s pretty good at his job. Otherwise the Director would never have kept him. But he’s harmless, you can be sure." },
@@ -587,37 +575,37 @@ export const braveNewWorld = {
         { text: "“Malpais, explained the pilot, as Bernard stepped out. “This is the rest house. And there’s a dance this afternoon at the village." },
         { text: "He’ll take you there” He pointed to the young savage, who appeared unwilling. “It’ll be funny, I expect. Everything they do is funny. And with that he climbed into the plane and started up the engines. “Back tomorrow. And remember, he added for Lenina’s benefit, “they’re perfectly all right. Savages won’t do you any harm. They’ve got enough experience of gas bombs to know that they mustn’t play tricks. Still laughing, he moved the controls, rose into the air and was gone." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does Lenina find Bernard strange?",
+          options: [
+            { option: "He refuses to do any work at the Centre and stays at home." },
+            {
+              option: "He wants privacy and genuine feelings instead of the usual entertainments and soma.",
+              isCorrect: true,
+            },
+            { option: "He spends all his money on holidays and new clothes." },
+          ],
+        },
+        {
+          question: "Where do Bernard and Lenina travel on holiday?",
+          options: [
+            { option: "They travel to the North Pole for a week." },
+            { option: "They travel to a popular bathing beach on the south coast." },
+            {
+              option: "They travel to the Savage Reservation in New Mexico.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
     },
     // Chapter 7
     {
       id: "chapter-7",
       title: "Chapter 7 Among the Savages",
-      questions: [
-        {
-          question: "What shocks Lenina about the people on the Reservation?",
-          options: [
-            { option: "She sees machines and factories that she does not recognise." },
-            {
-              option: "She sees old age, illness, dirt and customs that horrify her.",
-              isCorrect: true,
-            },
-            { option: "She sees clean houses and modern hospitals like those in London." },
-          ],
-        },
-        {
-          question: "Who are Linda and John?",
-          options: [
-            {
-              option: "Linda is a woman from the World State who stayed on the Reservation, and John is her son.",
-              isCorrect: true,
-            },
-            { option: "Linda is a Reservation guide, and John is her husband." },
-            {
-              option: "Linda is Bernard’s mother, and John is Bernard’s younger brother.",
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The flat-topped rock rose up from the yellow, dusty plain of a valley through which ran a river between high, steep banks. On the top of this rock was the Indian village of Malpais. Block above block, each storey smaller than the one below, the tall houses rose in great stone steps into the blue sky. At their feet lay an untidy group of low buildings, and on three sides the tall rocks fell straight down into the plain. A few columns of smoke rose into the still air and were lost." },
         { text: "“Strange, said Lenina. “Very strange” That was what she called anything that did not please her. “I don’t like it. And I don’t like that man. She pointed to the Indian guide who had been appointed to take them up to the village. He clearly did not like them either; even the back of the man, as he walked along, seemed to express his hatred of them." },
@@ -682,6 +670,33 @@ export const braveNewWorld = {
         { text: "whenever a man... Quite as a tiny boy, even. Once (but that was when he was bigger) he tried to kill poor Waihusiwa — or was it Popé? — just because I used to have them sometimes. Because I never could make him understand that that’s what civilized people ought to do. Being mad’s catching, I believe. Anyhow, John seems to have caught it from the Indians. Because, of course, he was with them a lot. Even though they were so unkind to him and wouldn’t let him do all the things the other boys did. Which was a good thing in a way, because it made it easier for me to condition him a little. Though you’ve no idea how difficult that is. There’s so much one doesn’t know. It wasn’t my business to know. I mean, when a child asks you how a helicopter works or who made the world — well, what are you to answer if you’re a Beta and have always worked in the Fertilizing Room? What are" },
         { text: "you to answer?”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What shocks Lenina about the people on the Reservation?",
+          options: [
+            { option: "She sees machines and factories that she does not recognise." },
+            {
+              option: "She sees old age, illness, dirt and customs that horrify her.",
+              isCorrect: true,
+            },
+            { option: "She sees clean houses and modern hospitals like those in London." },
+          ],
+        },
+        {
+          question: "Who are Linda and John?",
+          options: [
+            {
+              option: "Linda is a woman from the World State who stayed on the Reservation, and John is her son.",
+              isCorrect: true,
+            },
+            { option: "Linda is a Reservation guide, and John is her husband." },
+            {
+              option: "Linda is Bernard’s mother, and John is Bernard’s younger brother.",
+            },
+          ],
+        },
+      ],
       footnotes: [
         "A most unhappy gentleman: the Savage speaks in the style of Shakespeare. Here “unhappy” means unlucky.",
       ],
@@ -690,30 +705,7 @@ export const braveNewWorld = {
     {
       id: "chapter-8",
       title: "Chapter 8 John",
-      questions: [
-        {
-          question: "How did John learn about the world beyond the Reservation?",
-          options: [
-            { option: "From television programmes that the Reservation received." },
-            { option: "From Bernard, who explained everything on his first visit." },
-            {
-              option: "From Linda’s stories and the books he read while growing up.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What does Bernard offer John and Linda?",
-          options: [
-            { option: "He offers them soma and a comfortable holiday in London." },
-            {
-              option: "He offers them a chance to travel with him to the World State.",
-              isCorrect: true,
-            },
-            { option: "He offers them work in the Fertilizing Room at the Centre." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Outside, in the dust and among the rubbish (there were four dogs now) Bernard and John were walking slowly up and down." },
         { text: "“So hard for me to realize; Bernard was saying, “to put it all together. As though we were living in different worlds, in different centuries. A mother, and all this dirt, and gods, and old age, and disease...” He shook his head. “It’s almost unbelievable. I shall never understand unless you explain”" },
@@ -780,6 +772,31 @@ export const braveNewWorld = {
         { text: "“O brave new world, he repeated.“O brave new world that has such people in it. Let’s start at once." },
         { text: "“You have the strangest way of talking sometimes, said Bernard, staring at the young man in surprise. “And, anyhow, hadn’t you better wait till you actually see the new world?”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "How did John learn about the world beyond the Reservation?",
+          options: [
+            { option: "From television programmes that the Reservation received." },
+            { option: "From Bernard, who explained everything on his first visit." },
+            {
+              option: "From Linda’s stories and the books he read while growing up.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What does Bernard offer John and Linda?",
+          options: [
+            { option: "He offers them soma and a comfortable holiday in London." },
+            {
+              option: "He offers them a chance to travel with him to the World State.",
+              isCorrect: true,
+            },
+            { option: "He offers them work in the Fertilizing Room at the Centre." },
+          ],
+        },
+      ],
       footnotes: [
         "Tomorrow and tomorrow and tomorrow: from Shakespeare” play Macbeth.",
         "O brave new world: words spoken by Miranda in Shakespeare’s play The Tempest.",
@@ -789,30 +806,7 @@ export const braveNewWorld = {
     {
       id: "chapter-9",
       title: "Chapter 9 My Father!",
-      questions: [
-        {
-          question: "Why is the Director embarrassed before the Centre’s workers?",
-          options: [
-            {
-              option: "Linda and John reveal his past and their relationship to him.",
-              isCorrect: true,
-            },
-            { option: "He has been accused of stealing soma from the hospital." },
-            { option: "He has forgotten the motto of the World State." },
-          ],
-        },
-        {
-          question: "Who publicly calls the Director his father?",
-          options: [
-            { option: "Linda calls him her husband in front of everyone." },
-            { option: "Bernard calls him his father in front of everyone." },
-            {
-              option: "John calls him his father in front of everyone.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The hands of all the four thousand electric clocks in the Bloomsbury Centre’s four thousand rooms marked twenty-seven minutes past two. The Centre was full of activity. Everyone was busy, everything went on in an orderly manner. The moving rows of bottles, each with its developing embryo, followed one another slowly but surely through all the stages of treatment and out into the Unbottling Room, where the newly-unbottled babies gave their first cry of horror and shock." },
         { text: "The sound of well-oiled machinery rose softly from below, the lifts rushed up and down. On all the 11 floors of the Nurseries it was feeding time. From 1,800 bottles 1,800 carefully labelled infants were sucking down their bottles of artificial milk." },
@@ -844,32 +838,37 @@ export const braveNewWorld = {
         { text: "“My father!” The laughter, which had shown signs of dying" },
         { text: "away, broke out again more loudly than ever. He put his hands over his ears and rushed out of the room." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why is the Director embarrassed before the Centre’s workers?",
+          options: [
+            {
+              option: "Linda and John reveal his past and their relationship to him.",
+              isCorrect: true,
+            },
+            { option: "He has been accused of stealing soma from the hospital." },
+            { option: "He has forgotten the motto of the World State." },
+          ],
+        },
+        {
+          question: "Who publicly calls the Director his father?",
+          options: [
+            { option: "Linda calls him her husband in front of everyone." },
+            { option: "Bernard calls him his father in front of everyone." },
+            {
+              option: "John calls him his father in front of everyone.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
     },
     // Chapter 10
     {
       id: "chapter-10",
       title: "Chapter 10 New Lives",
-      questions: [
-        {
-          question: "Why does Bernard become popular?",
-          options: [
-            { option: "He becomes a better worker and is promoted by the Director." },
-            {
-              option: "People are curious about John, and Bernard controls access to him.",
-              isCorrect: true,
-            },
-            { option: "He starts giving soma parties at his flat every night." },
-          ],
-        },
-        {
-          question: "How does John react to the film that Lenina takes him to see?",
-          options: [
-            { option: "He finds it shameful and disgusting.", isCorrect: true },
-            { option: "He enjoys it and asks Lenina to see it again." },
-            { option: "He is bored by it and falls asleep in the cinema." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "After the scene in the Fertilizing Room, all upper-class London was anxious to see this funny creature who had fallen on his knees before the Director of Hatching and Conditioning — or rather the ex-Director, for the poor man had resigned immediately afterwards and never set foot inside the Centre again — had fallen on his knees and called him (the joke was almost too good to be true!) “my father”. Linda, on the other hand, was of no interest at all to them. Nobody had the smallest desire to see Linda. To say one was a mother — that was no joke, it was disgusting. Moreover, she wasn’t a real savage. She had come out of a bottle and been conditioned like anyone else, so she couldn’t have any unusual ideas. Lastly — and this was by far the strongest reason for people’s not wanting to see poor Linda — there was her appearance. Fat, having lost her youth, with a discoloured skin, bad teeth and that figure (Ford!) — you simply couldn’t look at her without feeling sick, yes, really sick. So the best people were quite determined not to see Linda. And Linda, for her part, had no desire to see them. The return to civilization was for her the return to soma, the possibility of lying in bed and taking holiday after holiday, without ever having to come back to a headache or sickness, without ever being made to feel as you always felt after mescal, as though you’d done something so shameful that you could never hold up your head again. Soma played none of these unpleasant tricks. The holiday it gave was perfect, and if waking up from it was unpleasant, it was so not in itself but only by comparison with the joys of the holiday. The answer was to make the holiday continuous. She demanded" },
         { text: "larger and more frequent amounts of soma. Dr Shaw was at first unwilling, then he let her have what she wanted. She took as much as 20 grams a day, many times more than the usual quantity." },
@@ -926,6 +925,28 @@ export const braveNewWorld = {
         { text: "Five minutes later he was back in his room. From its hiding place he took out his old, worn book and, carefully turning its torn and discoloured pages, he began to read Othello. Othello, he remembered, was like the main character of Three Weeks in a Helicopter — a black man." },
         { text: "Drying her eyes, Lenina walked across the roof to the lift. On her way down to the twenty-seventh floor she pulled out her soma bottle. One gram, she decided, would not be enough. Her unpleasant experience had been more than one-gram suffering. But if she took two grams she ran the risk of not waking up in time tomorrow morning. She decided to avoid both extremes, and into the hollow of her left hand she shook three half-gram tablets of soma." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does Bernard become popular?",
+          options: [
+            { option: "He becomes a better worker and is promoted by the Director." },
+            {
+              option: "People are curious about John, and Bernard controls access to him.",
+              isCorrect: true,
+            },
+            { option: "He starts giving soma parties at his flat every night." },
+          ],
+        },
+        {
+          question: "How does John react to the film that Lenina takes him to see?",
+          options: [
+            { option: "He finds it shameful and disgusting.", isCorrect: true },
+            { option: "He enjoys it and asks Lenina to see it again." },
+            { option: "He is bored by it and falls asleep in the cinema." },
+          ],
+        },
+      ],
       footnotes: [
         "Ariel: a character from Shakespeare’s play The Tempest. In fact it is Puck from A Midsummer Night’s Dream who offers to fly round the earth in 40 minutes.",
       ],
@@ -934,32 +955,7 @@ export const braveNewWorld = {
     {
       id: "chapter-11",
       title: "Chapter 11 Emotional Problems",
-      questions: [
-        {
-          question: "Why is Lenina troubled by John?",
-          options: [
-            {
-              option: "She is attracted to John but does not understand his feelings or behaviour.",
-              isCorrect: true,
-            },
-            { option: "She is afraid that John will report her to the Director." },
-            { option: "She finds John boring because he refuses to talk about soma." },
-          ],
-        },
-        {
-          question: "What does Helmholtz seek in his writing?",
-          options: [
-            { option: "He seeks praise from the World Controller for his new plays." },
-            {
-              option: "He seeks a stronger, more meaningful subject that can create real emotion.",
-              isCorrect: true,
-            },
-            {
-              option: "He seeks a way to write faster so that he can sell more stories.",
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Bernard had to shout through the locked door. The Savage would not open." },
         { text: "“But everybody’s there, waiting for you." },
@@ -996,35 +992,39 @@ export const braveNewWorld = {
         { text: "“And yet, said Helmholtz when, having got back breath enough to apologize, he managed to persuade the Savage to listen to his explanations, “I know quite well that one needs mad, impossible situations like that. One can’t write really well about anything else. Why was the old fellow such a wonderful propaganda writer? Because he had so many really strong feelings, so many strange ideas to get excited about. You’ve got to be hurt and upset. Otherwise you can’t think of the really good" },
         { text: "phrases, those that strike at the mind and the heart and live in the memory. But fathers and mothers! You can’t expect me to be serious about fathers and mothers. And who’s going to get excited about a boy having a girl or not having her?” (The Savage looked offended, but Helmholtz, who was looking thoughtfully at the door, saw nothing.) “No, he decided, “it won’t do. We need some other kind of madness, some other kind of emotion to take possession of our minds and become the master of our imagination. But what? Where can I find it?” He was silent. Then, shaking his head, “I don’t know, he said at last, “I don’t know." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why is Lenina troubled by John?",
+          options: [
+            {
+              option: "She is attracted to John but does not understand his feelings or behaviour.",
+              isCorrect: true,
+            },
+            { option: "She is afraid that John will report her to the Director." },
+            { option: "She finds John boring because he refuses to talk about soma." },
+          ],
+        },
+        {
+          question: "What does Helmholtz seek in his writing?",
+          options: [
+            { option: "He seeks praise from the World Controller for his new plays." },
+            {
+              option: "He seeks a stronger, more meaningful subject that can create real emotion.",
+              isCorrect: true,
+            },
+            {
+              option: "He seeks a way to write faster so that he can sell more stories.",
+            },
+          ],
+        },
+      ],
     },
     // Chapter 12
     {
       id: "chapter-12",
       title: "Chapter 12 Love and Hate",
-      questions: [
-        {
-          question: "What does Lenina hope will happen when she visits John?",
-          options: [
-            { option: "She hopes that John will agree to marry her." },
-            { option: "She hopes that John will take her to the Savage Reservation." },
-            {
-              option: "She hopes that they will become physically close.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "How does John respond to her advances?",
-          options: [
-            { option: "He is delighted and asks her to stay the night." },
-            {
-              option: "He is torn between love and disgust, and she runs away frightened.",
-              isCorrect: true,
-            },
-            { option: "He is amused and calls Bernard to come and meet her." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Henry Foster appeared at Lenina’s side in the faint red light of the Embryo Store. “Like to come to the cinema this evening?”" },
         { text: "Lenina shook her head without speaking." },
@@ -1100,32 +1100,37 @@ export const braveNewWorld = {
         { text: "Lenina heard the sound of the telephone being put back, then hurrying steps. A door shut loudly. There was silence. Had he really gone?" },
         { text: "With great care she opened the door a quarter of an inch; looked through the crack, and, encouraged by the silence, put her head out; finally moved as quietly as she could into the room; stood for a few seconds with strongly beating heart, listening, listening; then rushed to the front door, opened, slipped through, banged it shut, ran. It was not till she was in the lift and actually going down that she began to feel safe." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What does Lenina hope will happen when she visits John?",
+          options: [
+            { option: "She hopes that John will agree to marry her." },
+            { option: "She hopes that John will take her to the Savage Reservation." },
+            {
+              option: "She hopes that they will become physically close.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "How does John respond to her advances?",
+          options: [
+            { option: "He is delighted and asks her to stay the night." },
+            {
+              option: "He is torn between love and disgust, and she runs away frightened.",
+              isCorrect: true,
+            },
+            { option: "He is amused and calls Bernard to come and meet her." },
+          ],
+        },
+      ],
     },
     // Chapter 13
     {
       id: "chapter-13",
       title: "Chapter 13 Death",
-      questions: [
-        {
-          question: "Why does John visit the hospital?",
-          options: [
-            { option: "He visits the hospital to collect soma for Bernard." },
-            { option: "He visits the hospital because he feels ill himself." },
-            { option: "His mother Linda is dying there.", isCorrect: true },
-          ],
-        },
-        {
-          question: "How does he react to the children’s attitude towards death?",
-          options: [
-            {
-              option: "He is distressed by their curiosity and lack of grief.",
-              isCorrect: true,
-            },
-            { option: "He is pleased that they are so well trained." },
-            { option: "He is amused by the games they play in the ward." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The Park Lane Hospital for the Dying was a sixty-floor tower of bright yellow. As the Savage stepped out of his taxicopter, a line of brightly coloured funeral helicopters rose from the roof and went off across the Park, westwards, on their way to the Slough Crematorium. At the lift gates an official gave him the information he required, and he dropped down to the seventeenth floor. The ward where Linda was lying was a large room bright with sunshine and yellow paint, and contained 20 beds, all occupied. Linda was dying in company — in company and with all modern conveniences. The air was continuously alive with happy tunes coming from loudspeakers. At the foot of every bed, facing the dying person who occupied it, was a television set. Television was left on like a running water tap from morning till night." },
         { text: "“We try, said the nurse who met the Savage at the door, “to" },
@@ -1167,37 +1172,34 @@ export const braveNewWorld = {
         { text: "“Is she dead?” repeated the twin, running at his side, wanting to know." },
         { text: "The Savage looked down at him and still without speaking pushed him away. The twin fell on the floor and at once began to cry. The Savage did not even look round." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does John visit the hospital?",
+          options: [
+            { option: "He visits the hospital to collect soma for Bernard." },
+            { option: "He visits the hospital because he feels ill himself." },
+            { option: "His mother Linda is dying there.", isCorrect: true },
+          ],
+        },
+        {
+          question: "How does he react to the children’s attitude towards death?",
+          options: [
+            {
+              option: "He is distressed by their curiosity and lack of grief.",
+              isCorrect: true,
+            },
+            { option: "He is pleased that they are so well trained." },
+            { option: "He is amused by the games they play in the ward." },
+          ],
+        },
+      ],
     },
     // Chapter 14
     {
       id: "chapter-14",
       title: "Chapter 14 Realities",
-      questions: [
-        {
-          question: "What does John try to stop at the hospital?",
-          options: [
-            {
-              option: "He tries to prevent the nurses from moving Linda to another ward.",
-            },
-            {
-              option: "He tries to prevent the workers from taking soma.",
-              isCorrect: true,
-            },
-            { option: "He tries to prevent the Deltas from leaving the hospital." },
-          ],
-        },
-        {
-          question: "Who comes to the hospital when the Savage is in trouble?",
-          options: [
-            {
-              option: "Helmholtz and Bernard arrive during the disturbance.",
-              isCorrect: true,
-            },
-            { option: "The World Controller arrives with a group of guards." },
-            { option: "Lenina arrives with a doctor from the Centre." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The domestic staff of the Park Lane Hospital for the Dying consisted of one hundred and sixty-two Deltas divided into two Bokanovsky Groups of eighty-four red-headed female and seventy-eight dark-haired male twins. At six, when their working day was over, the two Groups gathered in the front hall of the Hospital and were served by a higher official with their soma tablets." },
         { text: "From the lift the Savage stepped out into the middle of them. But his mind was elsewhere with death, with grief, with his sadness. Without noticing what he was doing, he began to push his way through the crowd." },
@@ -1264,6 +1266,33 @@ export const braveNewWorld = {
         { text: "“Well, said Bernard, and thought. No, he really couldn’t deny it.“Why shouldn’t I be?” he asked." },
         { text: "“Come on, then, said the Sergeant, and led the way towards the door and the waiting police car." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What does John try to stop at the hospital?",
+          options: [
+            {
+              option: "He tries to prevent the nurses from moving Linda to another ward.",
+            },
+            {
+              option: "He tries to prevent the workers from taking soma.",
+              isCorrect: true,
+            },
+            { option: "He tries to prevent the Deltas from leaving the hospital." },
+          ],
+        },
+        {
+          question: "Who comes to the hospital when the Savage is in trouble?",
+          options: [
+            {
+              option: "Helmholtz and Bernard arrive during the disturbance.",
+              isCorrect: true,
+            },
+            { option: "The World Controller arrives with a group of guards." },
+            { option: "Lenina arrives with a doctor from the Centre." },
+          ],
+        },
+      ],
       footnotes: [
         "Lend me your ears: from Shakespeare’s play Julius Caesar,",
       ],
@@ -1272,27 +1301,7 @@ export const braveNewWorld = {
     {
       id: "chapter-15",
       title: "Chapter 15 In the Service of Happiness",
-      questions: [
-        {
-          question: "Who explains the World State’s choices to John and his friends?",
-          options: [
-            { option: "The Director of Hatching and Conditioning explains them." },
-            { option: "Dr Shaw, the hospital doctor, explains them." },
-            {
-              option: "Mustapha Mond, the World Controller, explains them.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Where does Helmholtz choose to go?",
-          options: [
-            { option: "He chooses to go to the Savage Reservation." },
-            { option: "He chooses to go to the Falkland Islands.", isCorrect: true },
-            { option: "He chooses to stay in London and work for the Controller." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The room into which the three were shown was the Controller’s study." },
         { text: "“His fordship will be down in a moment. The Gamma manservant left them to themselves." },
@@ -1367,6 +1376,28 @@ export const braveNewWorld = {
         { text: "The Controller nodded his approval. “I like your spirit, Mr Watson. I like it very much indeed. As much as I officially disapprove of it” He smiled.“What about the Falkland Islands?”" },
         { text: "“Yes, I think that will do? Helmholtz answered. “And now, if you don’t mind, I’ll go and see how poor Bernard’s getting on”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Who explains the World State’s choices to John and his friends?",
+          options: [
+            { option: "The Director of Hatching and Conditioning explains them." },
+            { option: "Dr Shaw, the hospital doctor, explains them." },
+            {
+              option: "Mustapha Mond, the World Controller, explains them.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Where does Helmholtz choose to go?",
+          options: [
+            { option: "He chooses to go to the Savage Reservation." },
+            { option: "He chooses to go to the Falkland Islands.", isCorrect: true },
+            { option: "He chooses to stay in London and work for the Controller." },
+          ],
+        },
+      ],
       footnotes: [
         "My Life and Work: a book by Henry Ford, written in 1922. In the New World this book becomes a holy book, taking the place of the Christian Bible.",
         "Sometimes a thousand . . .: from Shakespeare’s play The Tempest; “twangling” means making sounds produced by stringed instruments.",
@@ -1376,30 +1407,7 @@ export const braveNewWorld = {
     {
       id: "chapter-16",
       title: "Chapter 16 The New God",
-      questions: [
-        {
-          question: "Which human experiences does John say the World State has sacrificed?",
-          options: [
-            {
-              option: "He says it has sacrificed art, science, religion, freedom and the right to suffer.",
-              isCorrect: true,
-            },
-            { option: "He says it has sacrificed comfort, safety and a stable society." },
-            { option: "He says it has sacrificed soma, sports and long holidays." },
-          ],
-        },
-        {
-          question: "What does John claim at the end of the discussion?",
-          options: [
-            { option: "He claims the right to become the next World Controller." },
-            {
-              option: "He claims the right to experience hardship, danger and unhappiness.",
-              isCorrect: true,
-            },
-            { option: "He claims the right to return to the Reservation with Linda." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "“Art, science — you seem to have paid a fairly high price for your happiness, said the Savage when they were alone. “Anything else?”" },
         { text: "“Well, religion, of course, replied the Controller. “At one time there used to be something called God. But I was forgetting: you know all about God, I suppose." },
@@ -1432,32 +1440,37 @@ export const braveNewWorld = {
         { text: "“I claim them all, said the Savage at last." },
         { text: "Mustapha Mond spoke slowly. “You’re welcome, he said." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Which human experiences does John say the World State has sacrificed?",
+          options: [
+            {
+              option: "He says it has sacrificed art, science, religion, freedom and the right to suffer.",
+              isCorrect: true,
+            },
+            { option: "He says it has sacrificed comfort, safety and a stable society." },
+            { option: "He says it has sacrificed soma, sports and long holidays." },
+          ],
+        },
+        {
+          question: "What does John claim at the end of the discussion?",
+          options: [
+            { option: "He claims the right to become the next World Controller." },
+            {
+              option: "He claims the right to experience hardship, danger and unhappiness.",
+              isCorrect: true,
+            },
+            { option: "He claims the right to return to the Reservation with Linda." },
+          ],
+        },
+      ],
     },
     // Chapter 17
     {
       id: "chapter-17",
       title: "Chapter 17 John Alone",
-      questions: [
-        {
-          question: "Where does John go to live alone?",
-          options: [
-            { option: "He goes to live in a cottage on the Reservation." },
-            { option: "He goes to live in Bernard’s flat in London." },
-            { option: "He goes to live in an abandoned lighthouse.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What happens at the end of the story?",
-          options: [
-            {
-              option: "After the crowds and the events there, John is found dead.",
-              isCorrect: true,
-            },
-            { option: "John returns to the World State and becomes a Controller." },
-            { option: "John and Lenina leave London together for a new life." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "The door was half open. They entered. “John!” From the bathroom came the unpleasant sound of somebody being violently sick." },
         { text: "“Is there anything the matter?” Helmholtz called." },
@@ -1561,6 +1574,28 @@ export const braveNewWorld = {
         { text: "There was no answer." },
         { text: "The door of the lighthouse stood half open. They pushed it wide open and walked into the low light inside. Through a doorway on the other side of the room they could see the bottom of the stairs that led up to the higher floors. Just under the top of the doorway hung a pair of feet.“Mr Savage!”" },
         { text: "Slowly, very slowly, like two unhurried compass needles, the feet turned towards the right; north, north-east, east, south-east, south, south-south-west; then paused, and, after a few seconds, turned as unhurriedly back towards the left. South-south-west, south, south-east, east..." },
+      ],
+      // ANSWER
+      questions: [
+        {
+          question: "Where does John go to live alone?",
+          options: [
+            { option: "He goes to live in a cottage on the Reservation." },
+            { option: "He goes to live in Bernard’s flat in London." },
+            { option: "He goes to live in an abandoned lighthouse.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What happens at the end of the story?",
+          options: [
+            {
+              option: "After the crowds and the events there, John is found dead.",
+              isCorrect: true,
+            },
+            { option: "John returns to the World State and becomes a Controller." },
+            { option: "John and Lenina leave London together for a new life." },
+          ],
+        },
       ],
       footnotes: [
         "And all our yesterdays .. . from Shakespeare’s play Macbeth.",

@@ -32,20 +32,22 @@ export const marcelAndTheShakespeareLetters = {
   sections: [
     {
       id: "summary",
+      title: "Summary",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of Marcel and the Shakespeare Letters.",
       mediaPosition: "left",
-      title: "Summary",
       prose: "...",
     },
     {
       id: "page-1",
+      title: "Page 1",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-1.avif`,
       r2: `${imageBase}/page-1.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 1",
       prose: [
         {
           text: "Marcel is a French mouse. He’s a detective and he lives in Paris. But Marcel doesn’t live in Paris all year. Every November he visits London. His old friend - Henry - has a small flat there.",
@@ -57,6 +59,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "This story is about one of Marcel’s November holidays. It starts at three o’clock on a Tuesday afternoon. Marcel is walking from Knightsbridge station to Henry’s flat. He has two heavy bags with him.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What is Marcel’s job, where does he live, and when does he visit London?",
@@ -78,11 +81,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-2",
+      title: "Page 2",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-2.avif`,
       r2: `${imageBase}/page-2.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 2",
       prose: [
         {
           text: "Henry’s address is 42 Old Wilton Street. Marcel looks at the numbers - 36 - 38 - 40. Yes, here it is. Number 42.",
@@ -109,6 +113,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“Good, good.” Henry takes Marcel’s coat. “Now,” he says, “let’s have some tea.”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What is Henry’s address, and what name is on the new sign?",
@@ -130,11 +135,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-3",
+      title: "Page 3",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-3.avif`,
       r2: `${imageBase}/page-3.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 3",
       prose: [
         {
           text: "The two friends sit in big chairs. They drink tea and talk.",
@@ -164,6 +170,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“Yes.” Henry smiles. “Shakespeare. The old lady telephoned Professor Barton, and the Professor visited her. They talked about the letters and she said, “I want to give them to the British Museum in London. Can you do that for me?””",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "Where were the letters found, and who were they from?",
@@ -185,11 +192,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-4",
+      title: "Page 4",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-4.avif`,
       r2: `${imageBase}/page-4.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 4",
       prose: [
         {
           text: "“And Professor Barton said yes?”",
@@ -225,6 +233,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“Why do you say “Aha!”?” Henry looks at his French friend. Then suddenly he understands. “Oh, you want to look at the Shakespeare letters.” He smiles. “OK. Why not?”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "When is Professor Barton going to give the letters to the British Museum, and what day is it?",
@@ -246,11 +255,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-5",
+      title: "Page 5",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-5.avif`,
       r2: `${imageBase}/page-5.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 5",
       prose: [
         {
           text: "After tea the two mice visit Professor Barton’s flat. There’s a small hole near the front door. Henry stops in front of it.",
@@ -280,6 +290,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“Why are they moving?” Marcel says. Then he understands. “Ah, I understand. There’s a safe.”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "Which book does Marcel sit on, and what does Henry press in the bookcase?",
@@ -301,11 +312,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-6",
+      title: "Page 6",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-6.avif`,
       r2: `${imageBase}/page-6.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 6",
       prose: [
         {
           text: "“Yes,” Henry says. “Now, you stay here. I’m going to open it.”",
@@ -338,6 +350,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“They’re not here,” Henry says. “The Shakespeare letters. They’re not here!”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What are the five numbers on the blue paper, and where does Henry get them from?",
@@ -359,11 +372,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-7",
+      title: "Page 7",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-7.avif`,
       r2: `${imageBase}/page-7.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 7",
       prose: [
         {
           text: "Marcel climbs down the bookcase and looks. His friend is right. The letters aren’t in the safe. But that’s not all. There’s a big hole at the back of the safe, and a lot of smoke, too.",
@@ -387,6 +401,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "There’s a bag on the bed in front of her. In it Marcel can see some letters. The woman closes the bag. After that, she walks to the door. She opens it, and then closes it behind her.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What is at the back of the safe, and who does Marcel see in number 40 Old Wilton Street?",
@@ -408,11 +423,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-8",
+      title: "Page 8",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-8.avif`,
       r2: `${imageBase}/page-8.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 8",
       prose: [
         {
           text: "Henry looks at Marcel in the hot, dark safe. “What are we going to do?” he asks. “That woman’s got the letters. Let’s telephone the police.”",
@@ -445,6 +461,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "Henry smiles. “Yes, I can. Not very well, but . . . it says, “Concorde - 7.20”.”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "Where are the two old women who usually live in that flat, and what is on the table?",
@@ -466,11 +483,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-9",
+      title: "Page 9",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-9.avif`,
       r2: `${imageBase}/page-9.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 9",
       prose: [
         {
           text: "Marcel puts down the notepad and looks at his watch. It’s six o’clock. Then he starts to run down the leg of the table.",
@@ -497,6 +515,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "He’s right. A train is coming into the station. A sign on the front of it says, “Heathrow”. The doors open and the mice get on.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "Where does Marcel say they are going, and what time are they in Old Wilton Street?",
@@ -518,11 +537,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-10",
+      title: "Page 10",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-10.avif`,
       r2: `${imageBase}/page-10.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 10",
       prose: [
         {
           text: "There are fifteen stations before Heathrow. Every time, the train stops. Henry says, “Quick, quick - what are we waiting for?” Then the doors close and the train starts again.",
@@ -555,6 +575,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "Marcel smiles. “Wait and see,” he says.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "How many stations are there before Heathrow, and what does the blue sign say?",
@@ -576,11 +597,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-11",
+      title: "Page 11",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-11.avif`,
       r2: `${imageBase}/page-11.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 11",
       prose: [
         {
           text: "They come to a door. It says, “CONCORDE”, but it’s closed. Henry and Marcel stop in front of it.",
@@ -613,6 +635,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“OK - let’s go,” Marcel says. He takes a small knife from his coat. “Walk behind me, Henry - but be very, very quiet.”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What is the American woman doing, and where is her bag?",
@@ -634,11 +657,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-12",
+      title: "Page 12",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-12.avif`,
       r2: `${imageBase}/page-12.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 12",
       prose: [
         {
           text: "He starts to walk across the room. Henry walks behind his friend. “Marcel’s a detective,” he thinks. “It’s going to be OK. He knows his job. He does this every day. Yes . . . it’s - going - to - be - O - K.”",
@@ -653,6 +677,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "Marcel climbs into the bag. It’s dark. He closes his eyes and opens them again. Now he can see some jeans - a radio - some books. Then suddenly he sees the Shakespeare letters. “Good,” he thinks.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What does Marcel use to make a hole in the American woman’s bag, and does she look down?",
@@ -674,11 +699,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-13",
+      title: "Page 13",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-13.avif`,
       r2: `${imageBase}/page-13.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 13",
       prose: [
         {
           text: "He puts the letters on his back and starts to climb down again. Henry sees him and smiles. But then the mice hear a noise.",
@@ -705,6 +731,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "The woman stands up. “No!” she says. Then she looks for the mice, but she can’t see them.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What does the American woman do after hearing “Bing bong!”, and what does she see?",
@@ -726,11 +753,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-14",
+      title: "Page 14",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-14.avif`,
       r2: `${imageBase}/page-14.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 14",
       prose: [
         {
           text: "At nine o’clock Marcel and Henry are back at Professor Barton’s flat in Old Wilton Street. They’re very happy. Marcel is sitting on the table. The Shakespeare letters are in front of him. He’s reading them. Henry is standing at the window. He’s watching the fireworks. Suddenly he sees a man in a brown coat. It’s Professor Barton. He’s coming home.",
@@ -745,6 +773,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "Then he sees the Shakespeare letters on the table. “But . . . ” He puts one hand on his head. “I don’t understand.” He looks at the safe. Then he looks at the letters - and then he looks at the safe again. “Why are the letters here?” he says. “When . . . ? How . . . ? I don’t understand.”",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What are Marcel and Henry doing at nine o’clock, and who does Henry see coming home?",
@@ -766,11 +795,12 @@ export const marcelAndTheShakespeareLetters = {
     },
     {
       id: "page-15",
+      title: "Page 15",
+      // LISTEN
       localMedia: `local-media/images/skills/listening/audiobooks/beginner/marcel-and-the-shakespeare-letters/page-15.avif`,
       r2: `${imageBase}/page-15.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      title: "Page 15",
       prose: [
         {
           text: "In the morning, Henry and Marcel go to the British Museum. It’s a cold day, and it’s raining. In the museum there are a lot of journalists and TV people. They’re waiting for Professor Barton. He arrives at ten o’clock.",
@@ -791,6 +821,7 @@ export const marcelAndTheShakespeareLetters = {
           text: "“And thank you, Marcel,” he says.",
         },
       ],
+      // ANSWER
       questions: [
         {
           question: "What is the weather like in the morning, and what time does Professor Barton arrive at the British Museum?",

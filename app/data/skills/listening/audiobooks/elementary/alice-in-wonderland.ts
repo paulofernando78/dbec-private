@@ -8,6 +8,7 @@ export const aliceInWonderland = {
     {
       "id": "summary",
       "title": "Introduction",
+      // LISTEN
       "prose": [
         { text: "This time the Cheshire Cat vanished quite slowly. First its body went, then its legs. Then all of it vanished, and there was only its smile." },
         { text: "‘There are a lot of cats without a smile, but a smile without a cat! Now that’s very strange!’ Alice said." },
@@ -16,43 +17,12 @@ export const aliceInWonderland = {
         { text: "Charles Dodgson was born in 1838. He went to Oxford University and then he was a teacher there. He was a quiet man and did not talk to people easily." },
         { text: "He wrote Alice in Wonderland in 1865. For him, Alice in Wonderland was not an important book, so he did not use his name for the book. He used the name Lewis Carroll. But the book sold very well and it was quickly very famous. At that time, children’s books always tried to teach something. Lewis Carroll did not try to teach anything. He only wanted to tell a wonderful story." },
         { text: "Carroll wrote a second story about Alice in 1871. He died in 1898. Today, Alice in Wonderland is one of the most famous children’s stories in the world." },
-      ]
+      ],
     },
     {
       "id": "chapter-1",
-      "questions": [
-        {
-          question: "Why does Alice follow the White Rabbit?",
-          options: [
-            {
-              option: "She follows it because she wants to see where it is going.",
-              isCorrect: true,
-            },
-            { option: "She follows it because it takes her book." },
-            { option: "She follows it because her sister asks her to." },
-          ],
-        },
-        {
-          question: "What does the little key open?",
-          options: [
-            { option: "It opens one of the four big doors in the room." },
-            {
-              option: "It opens the little door to the beautiful garden.",
-              isCorrect: true,
-            },
-            { option: "It opens the box with the cake under the table." },
-          ],
-        },
-        {
-          question: "What happens to Alice after she drinks from the bottle?",
-          options: [
-            { option: "She becomes taller and taller." },
-            { option: "She stays the same size." },
-            { option: "She becomes smaller and smaller.", isCorrect: true },
-          ],
-        },
-      ],
       "title": "Chapter 1 · Down the Rabbit-hole",
+      // LISTEN
       "prose": [
         {
           localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-1/playing-cards.avif",
@@ -94,44 +64,45 @@ export const aliceInWonderland = {
         { text: "‘Yes, I will eat it,’ Alice said. ‘Perhaps I’ll get bigger and then I can get the key. Or perhaps I’ll get smaller. Then I can get under the door into the garden.’" },
         { text: "She ate some cake." },
         { text: "‘Will I go up or down?’ she wondered. She felt the top of her head with her hand. But nothing happened – she stayed the same size. So she finished the cake." },
-      ]
-    },
-    {
-      "id": "chapter-2",
+      ],
+      // ANSWER
       "questions": [
         {
-          question: "Why can't Alice go through the little door when she takes the key again?",
+          question: "Why does Alice follow the White Rabbit?",
           options: [
             {
-              option: "She can't go through it because she is too big.",
+              option: "She follows it because she wants to see where it is going.",
               isCorrect: true,
             },
-            { option: "She can't go through it because the door is locked." },
-            { option: "She can't go through it because the key is too small." },
+            { option: "She follows it because it takes her book." },
+            { option: "She follows it because her sister asks her to." },
           ],
         },
         {
-          question: "Where does the water come from?",
+          question: "What does the little key open?",
           options: [
-            { option: "The water comes from the sea outside the room." },
-            { option: "The water comes from a bottle on the table." },
-            { option: "The water comes from Alice’s tears.", isCorrect: true },
+            { option: "It opens one of the four big doors in the room." },
+            {
+              option: "It opens the little door to the beautiful garden.",
+              isCorrect: true,
+            },
+            { option: "It opens the box with the cake under the table." },
           ],
         },
         {
-          question: "Why does the Mouse get angry with Alice?",
+          question: "What happens to Alice after she drinks from the bottle?",
           options: [
-            { option: "The Mouse gets angry because Alice speaks to it in French." },
-            {
-              option:
-                "The Mouse gets angry because Alice talks about cats and dogs.",
-              isCorrect: true,
-            },
-            { option: "The Mouse gets angry because Alice laughs at it." },
+            { option: "She becomes taller and taller." },
+            { option: "She stays the same size." },
+            { option: "She becomes smaller and smaller.", isCorrect: true },
           ],
         },
       ],
+    },
+    {
+      "id": "chapter-2",
       "title": "Chapter 2 · Alice's Tears",
+      // LISTEN
       "prose": [
         { text: "‘Oh! What’s happening?’ cried Alice. ‘I’m getting taller and taller!’ She looked down. ‘Goodbye, feet! Who will put your shoes on for you now? I can’t do it! I’ll give you some new shoes for Christmas. I’ll have to send them to you!’" },
         { text: "In a short time, Alice was more than three metres high." },
@@ -166,10 +137,85 @@ export const aliceInWonderland = {
         { text: "‘Dear Mouse!’ said Alice softly. ‘Come back again and we won’t talk about cats or dogs.’" },
         { text: "When the Mouse heard this, it turned round. It swam slowly back. ‘All right,’ it said. ‘I’ll talk to you, but let’s get out of the water.’" },
         { text: "They climbed out and Alice looked round. There were a lot of animals and birds in the water. When they saw her, they got out of the water too." },
-      ]
+      ],
+      // ANSWER
+      "questions": [
+        {
+          question: "Why can't Alice go through the little door when she takes the key again?",
+          options: [
+            {
+              option: "She can't go through it because she is too big.",
+              isCorrect: true,
+            },
+            { option: "She can't go through it because the door is locked." },
+            { option: "She can't go through it because the key is too small." },
+          ],
+        },
+        {
+          question: "Where does the water come from?",
+          options: [
+            { option: "The water comes from the sea outside the room." },
+            { option: "The water comes from a bottle on the table." },
+            { option: "The water comes from Alice’s tears.", isCorrect: true },
+          ],
+        },
+        {
+          question: "Why does the Mouse get angry with Alice?",
+          options: [
+            { option: "The Mouse gets angry because Alice speaks to it in French." },
+            {
+              option:
+                "The Mouse gets angry because Alice talks about cats and dogs.",
+              isCorrect: true,
+            },
+            { option: "The Mouse gets angry because Alice laughs at it." },
+          ],
+        },
+      ],
     },
     {
       "id": "chapter-3",
+      "title": "Chapter 3 · A Race",
+      // LISTEN
+      "prose": [
+        { text: "Alice and the birds and animals felt cold and wet. The largest bird spoke to Alice." },
+        { text: "‘Good afternoon,’ it said loudly. ‘I am the Dodo.’" },
+        { text: "‘What is a Dodo?’ thought Alice, but she smiled politely. ‘Hello, Dodo. I’m Alice,’ she said." },
+        { text: "‘I have an idea,’ said the Dodo. ‘We all want to get warm. So let’s have a race – a Caucus race.’" },
+        { text: "‘What is a Caucus race?’ Alice asked." },
+        { text: "‘I can tell you,’ said the Dodo, ‘but I won’t. I’ll show you! That will be easier.’" },
+        { text: "He put the animals and birds in different places in the room. In a race, somebody usually says, ‘One, two, three, go!’ But the Dodo didn’t do that. Everybody started to run at different times and stopped at different times too. After half an hour, the Dodo cried, ‘Everybody stop!’ All the birds and animals stopped. Then they all came to the Dodo and stood round it. ‘Who was first? Who was first?’ they shouted." },
+        { text: "The Dodo had to think about it. He sat for a long time with his finger in his mouth. Then he said, ‘Everybody was first. So everybody can have a chocolate.’" },
+        {
+          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-3/alice-and-the-dodo.avif",
+          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-3/alice-and-the-dodo.avif?v=1",
+          imageAlt: "Alice stands beside the Dodo as the other birds and animals look on.",
+        },
+        { text: "‘But who will give us the chocolates?’ the Mouse asked." },
+        { text: "‘She will,’ the Dodo said and looked at Alice. The birds and animals came and stood round Alice." },
+        { text: "‘Chocolates, chocolates!’ they cried." },
+        { text: "‘What am I going to do?’ thought Alice. ‘I haven’t got any chocolates.’ But then she saw a box of chocolates near her feet." },
+        { text: "‘Here we are,’ she said, and opened the box. There was one chocolate for each bird and animal." },
+        { text: "‘But Alice has to have something, you know,’ said the Mouse." },
+        { text: "‘Of course,’ the Dodo answered. He turned to Alice. ‘What can you have?’ he asked." },
+        { text: "‘I can have the box,’ said Alice sadly." },
+        { text: "‘Give it to me,’ said the Dodo and Alice gave it to him." },
+        { text: "They all stood round Alice again, and the Dodo gave her the box." },
+        { text: "‘Please take this beautiful box,’ he said." },
+        { text: "‘This is very stupid,’ thought Alice and she wanted to laugh. But she didn’t. She took the box and smiled politely." },
+        { text: "The animals and birds ate their chocolates noisily. Some of them cried. The big animals and birds wanted more. But the chocolates were too big for the small birds, and they had to eat them very slowly. When they finished their chocolates, they sat and looked at Alice." },
+        { text: "‘Oh, where is Dinah?’ said Alice. ‘I want her with me.’" },
+        { text: "‘And who is Dinah?’ the Dodo asked." },
+        { text: "Alice loved to talk about her cat. ‘Dinah’s our cat. She’s very nice. And very clever and fast. She can catch a mouse in the morning for her breakfast and a little bird in the evening for her dinner – Oh! I’m sorry!’" },
+        { text: "It was too late. The birds and animals started leaving." },
+        { text: "One old bird said, ‘I really have to go home. It gets so cold at night!’" },
+        { text: "Another bird called to her children, ‘Come away, my dears! It’s time for bed!’" },
+        { text: "They all spoke politely to Alice and left the room." },
+        { text: "‘Oh, why did I talk about Dinah?’ cried Alice. ‘Nobody likes Dinah down here, but she’s the best cat in the world. Perhaps I’ll never see her again!’" },
+        { text: "She sat down and started to cry again. After a time, she heard the sound of small feet and looked up." },
+        { text: "‘Perhaps it’s the Mouse,’ she thought." },
+      ],
+      // ANSWER
       "questions": [
         {
           question: "How does the Dodo start the race?",
@@ -209,84 +255,11 @@ export const aliceInWonderland = {
           ],
         },
       ],
-      "title": "Chapter 3 · A Race",
-      "prose": [
-        { text: "Alice and the birds and animals felt cold and wet. The largest bird spoke to Alice." },
-        { text: "‘Good afternoon,’ it said loudly. ‘I am the Dodo.’" },
-        { text: "‘What is a Dodo?’ thought Alice, but she smiled politely. ‘Hello, Dodo. I’m Alice,’ she said." },
-        { text: "‘I have an idea,’ said the Dodo. ‘We all want to get warm. So let’s have a race – a Caucus race.’" },
-        { text: "‘What is a Caucus race?’ Alice asked." },
-        { text: "‘I can tell you,’ said the Dodo, ‘but I won’t. I’ll show you! That will be easier.’" },
-        { text: "He put the animals and birds in different places in the room. In a race, somebody usually says, ‘One, two, three, go!’ But the Dodo didn’t do that. Everybody started to run at different times and stopped at different times too. After half an hour, the Dodo cried, ‘Everybody stop!’ All the birds and animals stopped. Then they all came to the Dodo and stood round it. ‘Who was first? Who was first?’ they shouted." },
-        { text: "The Dodo had to think about it. He sat for a long time with his finger in his mouth. Then he said, ‘Everybody was first. So everybody can have a chocolate.’" },
-        {
-          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-3/alice-and-the-dodo.avif",
-          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-3/alice-and-the-dodo.avif?v=1",
-          imageAlt: "Alice stands beside the Dodo as the other birds and animals look on.",
-        },
-        { text: "‘But who will give us the chocolates?’ the Mouse asked." },
-        { text: "‘She will,’ the Dodo said and looked at Alice. The birds and animals came and stood round Alice." },
-        { text: "‘Chocolates, chocolates!’ they cried." },
-        { text: "‘What am I going to do?’ thought Alice. ‘I haven’t got any chocolates.’ But then she saw a box of chocolates near her feet." },
-        { text: "‘Here we are,’ she said, and opened the box. There was one chocolate for each bird and animal." },
-        { text: "‘But Alice has to have something, you know,’ said the Mouse." },
-        { text: "‘Of course,’ the Dodo answered. He turned to Alice. ‘What can you have?’ he asked." },
-        { text: "‘I can have the box,’ said Alice sadly." },
-        { text: "‘Give it to me,’ said the Dodo and Alice gave it to him." },
-        { text: "They all stood round Alice again, and the Dodo gave her the box." },
-        { text: "‘Please take this beautiful box,’ he said." },
-        { text: "‘This is very stupid,’ thought Alice and she wanted to laugh. But she didn’t. She took the box and smiled politely." },
-        { text: "The animals and birds ate their chocolates noisily. Some of them cried. The big animals and birds wanted more. But the chocolates were too big for the small birds, and they had to eat them very slowly. When they finished their chocolates, they sat and looked at Alice." },
-        { text: "‘Oh, where is Dinah?’ said Alice. ‘I want her with me.’" },
-        { text: "‘And who is Dinah?’ the Dodo asked." },
-        { text: "Alice loved to talk about her cat. ‘Dinah’s our cat. She’s very nice. And very clever and fast. She can catch a mouse in the morning for her breakfast and a little bird in the evening for her dinner – Oh! I’m sorry!’" },
-        { text: "It was too late. The birds and animals started leaving." },
-        { text: "One old bird said, ‘I really have to go home. It gets so cold at night!’" },
-        { text: "Another bird called to her children, ‘Come away, my dears! It’s time for bed!’" },
-        { text: "They all spoke politely to Alice and left the room." },
-        { text: "‘Oh, why did I talk about Dinah?’ cried Alice. ‘Nobody likes Dinah down here, but she’s the best cat in the world. Perhaps I’ll never see her again!’" },
-        { text: "She sat down and started to cry again. After a time, she heard the sound of small feet and looked up." },
-        { text: "‘Perhaps it’s the Mouse,’ she thought." },
-      ]
     },
     {
       "id": "chapter-4",
-      "questions": [
-        {
-          question: "Who does the White Rabbit think Alice is?",
-          options: [
-            {
-              option: "He thinks she is Mary Ann, his housemaid.",
-              isCorrect: true,
-            },
-            { option: "He thinks she is the Duchess." },
-            { option: "He thinks she is Alice’s sister." },
-          ],
-        },
-        {
-          question: "Why can't the Rabbit open the door?",
-          options: [
-            { option: "He can't open it because the door is locked." },
-            {
-              option: "He can't open it because Alice’s back is next to the door.",
-              isCorrect: true,
-            },
-            { option: "He can't open it because his hands are full." },
-          ],
-        },
-        {
-          question: "What happens after Alice eats the little cake?",
-          options: [
-            { option: "She gets bigger and cannot move." },
-            {
-              option: "She gets smaller and runs out of the house.",
-              isCorrect: true,
-            },
-            { option: "She falls asleep in the little room." },
-          ],
-        },
-      ],
       "title": "Chapter 4 · The White Rabbit's House",
+      // LISTEN
       "prose": [
         { text: "It was not the Mouse. It was the White Rabbit. He came slowly into the room." },
         { text: "‘Oh, my ears and nose!’ he said quietly. ‘The Duchess! The Duchess! She’ll be angry! They’ll cut off my head, I know! Oh, where is it? Where did it fall?’" },
@@ -325,10 +298,94 @@ export const aliceInWonderland = {
         { text: "That was the question. She looked all round her, but she couldn’t see anything with ‘EAT ME’ or ‘DRINK ME’ on it. There were some mushrooms near her. Some were white and some were brown." },
         { text: "‘I eat mushrooms for dinner,’ she thought. ‘I’ll eat some mushrooms and perhaps I’ll get bigger again.’" },
         { text: "One white mushroom was as big as Alice. She stood up tall and looked over the top. There, on top of the mushroom, was a large green caterpillar." },
-      ]
+      ],
+      // ANSWER
+      "questions": [
+        {
+          question: "Who does the White Rabbit think Alice is?",
+          options: [
+            {
+              option: "He thinks she is Mary Ann, his housemaid.",
+              isCorrect: true,
+            },
+            { option: "He thinks she is the Duchess." },
+            { option: "He thinks she is Alice’s sister." },
+          ],
+        },
+        {
+          question: "Why can't the Rabbit open the door?",
+          options: [
+            { option: "He can't open it because the door is locked." },
+            {
+              option: "He can't open it because Alice’s back is next to the door.",
+              isCorrect: true,
+            },
+            { option: "He can't open it because his hands are full." },
+          ],
+        },
+        {
+          question: "What happens after Alice eats the little cake?",
+          options: [
+            { option: "She gets bigger and cannot move." },
+            {
+              option: "She gets smaller and runs out of the house.",
+              isCorrect: true,
+            },
+            { option: "She falls asleep in the little room." },
+          ],
+        },
+      ],
     },
     {
       "id": "chapter-5",
+      "title": "Chapter 5 · The Caterpillar",
+      // LISTEN
+      "prose": [
+        { text: "The Caterpillar looked at Alice for some time before it spoke. Then it said slowly, ‘Who are you?’" },
+        { text: "It was a difficult question. ‘I ... I don’t really know, Sir,’ Alice said. ‘I was Alice when I got up this morning. But then I changed – and then I changed again – and again.’" },
+        { text: "‘What do you mean?’ the Caterpillar asked." },
+        { text: "‘I don’t know,’ Alice answered. ‘You see, I’m not me now.’" },
+        { text: "‘I don’t understand,’ said the Caterpillar." },
+        { text: "‘I’ll try and tell you,’ said Alice. ‘You see, I change all the time. It’s very difficult for me.’" },
+        { text: "‘Why? I can change very easily.’" },
+        { text: "‘Well, perhaps it’s not difficult for you, but it is for me,’ said Alice." },
+        { text: "‘For you? Who are you?’ said the Caterpillar and laughed." },
+        { text: "Alice felt angry. ‘It asked me that question before,’ she thought. She stood very tall and said, ‘I will tell you, but first, you tell me. Who are you?’" },
+        { text: "‘Why do I have to tell you?’ asked the Caterpillar." },
+        { text: "This was another difficult question and Alice could not answer it." },
+        { text: "‘This caterpillar isn’t very friendly,’ she thought. So she walked away." },
+        {
+          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-5/alice-and-the-caterpillar.avif",
+          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-5/alice-and-the-caterpillar.avif?v=1",
+          imageAlt: "Alice peers over a mushroom where a green caterpillar sits smoking a hookah.",
+        },
+        { text: "‘Come back!’ the Caterpillar called. ‘I want to tell you something important.’ Alice turned and came back again." },
+        { text: "‘Don’t get angry,’ said the Caterpillar." },
+        { text: "‘Is that all?’ Alice asked. She felt very angry with the Caterpillar." },
+        { text: "‘No,’ said the Caterpillar." },
+        { text: "It did not speak for some minutes, then it said, ‘So you’re different, are you?’" },
+        { text: "‘Yes, I am, Sir,’ said Alice. ‘I can’t remember things, and my size changes all the time. Sometimes I get bigger and then I get smaller again.’" },
+        { text: "‘So you can’t remember things,’ said the Caterpillar. ‘Try this. Repeat, “You are old, Father William.”’" },
+        { text: "Alice put her hands behind her back and repeated:" },
+        { text: "‘You are old, Father William,’ the young man said,\n‘And your hair is now very white;\nSo why do you often stand on your head –\nDo you think at your age it is right?’" },
+        { text: "‘You are old, Father William,’ the young man said,\n‘You are old and really quite fat;\nBut you jump up and down and turn round and round,\nNow what is the answer to that?’" },
+        { text: "‘That is not right,’ said the Caterpillar." },
+        { text: "‘I know. Some of the words are different,’ said Alice." },
+        { text: "‘It’s wrong from beginning to end,’ said the Caterpillar. It was quiet for a time. Then it asked, ‘What size would you like to be?’" },
+        { text: "‘I’d like to be taller,’ said Alice. ‘Seven centimetres is too small.’" },
+        { text: "‘Seven centimetres is a very good size,’ said the Caterpillar angrily. It stood up very tall." },
+        { text: "‘It’s a good size for you, but not for me,’ said Alice. And she thought, ‘Why does it get angry all the time?’" },
+        { text: "The Caterpillar was quiet for some minutes. Then it climbed down the mushroom. ‘Eat from my mushroom and you’ll get bigger. Eat from that brown mushroom there and you’ll get smaller,’ it said. It started to move away. A minute later, it vanished behind a flower and Alice never saw it again." },
+        { text: "Alice looked at the two mushrooms and thought for a minute. Then she went to the Caterpillar’s mushroom and broke off some of it with her right hand. She went to the brown mushroom and did the same with her left hand." },
+        { text: "She ate some of the brown mushroom. Suddenly, her head hit her foot." },
+        { text: "‘Oh!’ she cried. ‘I’m really small!’" },
+        { text: "She quickly ate a little from the white mushroom in her left hand. She started to get bigger. She ate some more, and got very tall. Then she ate some from one hand and some from the other. In a short time, she was her right size again." },
+        { text: "She felt quite strange. ‘What shall I do now?’ she wondered. ‘I know! I’ll look for that beautiful garden.’" },
+        { text: "She began to walk through the wood. After some time, she came to a little house. It was about one metre high." },
+        { text: "‘I can’t go inside, I’m too big,’ Alice thought. ‘The people in the house will be afraid of me. I know! I’ll eat some of the brown mushroom.’" },
+        { text: "When she was 18 centimetres high, she walked to the house. She opened the door and went in." },
+      ],
+      // ANSWER
       "questions": [
         {
           question: "Why does Alice find it difficult to answer 'Who are you?'",
@@ -374,89 +431,11 @@ export const aliceInWonderland = {
           ],
         },
       ],
-      "title": "Chapter 5 · The Caterpillar",
-      "prose": [
-        { text: "The Caterpillar looked at Alice for some time before it spoke. Then it said slowly, ‘Who are you?’" },
-        { text: "It was a difficult question. ‘I ... I don’t really know, Sir,’ Alice said. ‘I was Alice when I got up this morning. But then I changed – and then I changed again – and again.’" },
-        { text: "‘What do you mean?’ the Caterpillar asked." },
-        { text: "‘I don’t know,’ Alice answered. ‘You see, I’m not me now.’" },
-        { text: "‘I don’t understand,’ said the Caterpillar." },
-        { text: "‘I’ll try and tell you,’ said Alice. ‘You see, I change all the time. It’s very difficult for me.’" },
-        { text: "‘Why? I can change very easily.’" },
-        { text: "‘Well, perhaps it’s not difficult for you, but it is for me,’ said Alice." },
-        { text: "‘For you? Who are you?’ said the Caterpillar and laughed." },
-        { text: "Alice felt angry. ‘It asked me that question before,’ she thought. She stood very tall and said, ‘I will tell you, but first, you tell me. Who are you?’" },
-        { text: "‘Why do I have to tell you?’ asked the Caterpillar." },
-        { text: "This was another difficult question and Alice could not answer it." },
-        { text: "‘This caterpillar isn’t very friendly,’ she thought. So she walked away." },
-        {
-          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-5/alice-and-the-caterpillar.avif",
-          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-5/alice-and-the-caterpillar.avif?v=1",
-          imageAlt: "Alice peers over a mushroom where a green caterpillar sits smoking a hookah.",
-        },
-        { text: "‘Come back!’ the Caterpillar called. ‘I want to tell you something important.’ Alice turned and came back again." },
-        { text: "‘Don’t get angry,’ said the Caterpillar." },
-        { text: "‘Is that all?’ Alice asked. She felt very angry with the Caterpillar." },
-        { text: "‘No,’ said the Caterpillar." },
-        { text: "It did not speak for some minutes, then it said, ‘So you’re different, are you?’" },
-        { text: "‘Yes, I am, Sir,’ said Alice. ‘I can’t remember things, and my size changes all the time. Sometimes I get bigger and then I get smaller again.’" },
-        { text: "‘So you can’t remember things,’ said the Caterpillar. ‘Try this. Repeat, “You are old, Father William.”’" },
-        { text: "Alice put her hands behind her back and repeated:" },
-        { text: "‘You are old, Father William,’ the young man said,\n‘And your hair is now very white;\nSo why do you often stand on your head –\nDo you think at your age it is right?’" },
-        { text: "‘You are old, Father William,’ the young man said,\n‘You are old and really quite fat;\nBut you jump up and down and turn round and round,\nNow what is the answer to that?’" },
-        { text: "‘That is not right,’ said the Caterpillar." },
-        { text: "‘I know. Some of the words are different,’ said Alice." },
-        { text: "‘It’s wrong from beginning to end,’ said the Caterpillar. It was quiet for a time. Then it asked, ‘What size would you like to be?’" },
-        { text: "‘I’d like to be taller,’ said Alice. ‘Seven centimetres is too small.’" },
-        { text: "‘Seven centimetres is a very good size,’ said the Caterpillar angrily. It stood up very tall." },
-        { text: "‘It’s a good size for you, but not for me,’ said Alice. And she thought, ‘Why does it get angry all the time?’" },
-        { text: "The Caterpillar was quiet for some minutes. Then it climbed down the mushroom. ‘Eat from my mushroom and you’ll get bigger. Eat from that brown mushroom there and you’ll get smaller,’ it said. It started to move away. A minute later, it vanished behind a flower and Alice never saw it again." },
-        { text: "Alice looked at the two mushrooms and thought for a minute. Then she went to the Caterpillar’s mushroom and broke off some of it with her right hand. She went to the brown mushroom and did the same with her left hand." },
-        { text: "She ate some of the brown mushroom. Suddenly, her head hit her foot." },
-        { text: "‘Oh!’ she cried. ‘I’m really small!’" },
-        { text: "She quickly ate a little from the white mushroom in her left hand. She started to get bigger. She ate some more, and got very tall. Then she ate some from one hand and some from the other. In a short time, she was her right size again." },
-        { text: "She felt quite strange. ‘What shall I do now?’ she wondered. ‘I know! I’ll look for that beautiful garden.’" },
-        { text: "She began to walk through the wood. After some time, she came to a little house. It was about one metre high." },
-        { text: "‘I can’t go inside, I’m too big,’ Alice thought. ‘The people in the house will be afraid of me. I know! I’ll eat some of the brown mushroom.’" },
-        { text: "When she was 18 centimetres high, she walked to the house. She opened the door and went in." },
-      ]
     },
     {
       "id": "chapter-6",
-      "questions": [
-        {
-          question: "What happens to the baby after Alice takes it outside?",
-          options: [
-            { option: "It stays a baby and cries." },
-            { option: "It changes into a pig.", isCorrect: true },
-            { option: "It changes into a cat." },
-          ],
-        },
-        {
-          question: "Who does the Cheshire Cat tell Alice she can visit?",
-          options: [
-            {
-              option:
-                "The Cat tells her she can visit the White Rabbit and the Duchess.",
-            },
-            { option: "The Cat tells her she can visit the Queen and the King." },
-            {
-              option:
-                "The Cat tells her she can visit the Mad Hatter and the March Hare.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What is the last part of the Cat to vanish?",
-          options: [
-            { option: "Its smile is the last part to vanish.", isCorrect: true },
-            { option: "Its tail is the last part to vanish." },
-            { option: "Its ears are the last part to vanish." },
-          ],
-        },
-      ],
       "title": "Chapter 6 · The Duchess and the Cheshire Cat",
+      // LISTEN
       "prose": [
         { text: "Inside, a large, ugly woman sat with a baby in her arms. There was a cook by the fire and there was food on the table. Near the fire, there was a large cat with a big smile. This smile went from ear to ear on its face." },
         { text: "‘I think that woman is the Duchess,’ thought Alice. ‘Can girls speak to Duchesses?’ she wondered." },
@@ -510,54 +489,46 @@ export const aliceInWonderland = {
         { text: "Slowly, the Cheshire Cat’s smile vanished too, and Alice began to walk again. She saw the March Hare’s house through the trees. It was bigger than the Duchess’s house." },
         { text: "Alice ate some of the white mushrooms. She got bigger again. In a short time she was about 60 centimetres high. She felt afraid, but walked to the house." },
         { text: "‘I hope the March Hare isn’t too strange,’ she thought." },
-      ]
-    },
-    {
-      "id": "chapter-7",
+      ],
+      // ANSWER
       "questions": [
         {
-          question: "Who is sitting at the tea table when Alice arrives?",
+          question: "What happens to the baby after Alice takes it outside?",
+          options: [
+            { option: "It stays a baby and cries." },
+            { option: "It changes into a pig.", isCorrect: true },
+            { option: "It changes into a cat." },
+          ],
+        },
+        {
+          question: "Who does the Cheshire Cat tell Alice she can visit?",
           options: [
             {
               option:
-                "The White Rabbit and the Duchess are sitting at the table.",
+                "The Cat tells her she can visit the White Rabbit and the Duchess.",
             },
+            { option: "The Cat tells her she can visit the Queen and the King." },
             {
               option:
-                "The Queen, the King and the Knave of Hearts are sitting at the table.",
-            },
-            {
-              option:
-                "The March Hare, the Mad Hatter and the sleeping Mouse are at the table.",
+                "The Cat tells her she can visit the Mad Hatter and the March Hare.",
               isCorrect: true,
             },
           ],
         },
         {
-          question: "What did the March Hare put in the Mad Hatter's watch?",
+          question: "What is the last part of the Cat to vanish?",
           options: [
-            { option: "He put some tea in it." },
-            { option: "He put some butter in it.", isCorrect: true },
-            { option: "He put some sugar in it." },
-          ],
-        },
-        {
-          question: "How does Alice finally get into the garden?",
-          options: [
-            {
-              option:
-                "She eats some of the white mushroom, gets bigger and climbs over the wall.",
-            },
-            { option: "She asks the Queen to open the little door for her." },
-            {
-              option:
-                "She eats some of the brown mushroom, gets smaller and walks through the little door.",
-              isCorrect: true,
-            },
+            { option: "Its smile is the last part to vanish.", isCorrect: true },
+            { option: "Its tail is the last part to vanish." },
+            { option: "Its ears are the last part to vanish." },
           ],
         },
       ],
+    },
+    {
+      "id": "chapter-7",
       "title": "Chapter 7 · A Tea Party",
+      // LISTEN
       "prose": [
         { text: "There was a tree in front of the house. Under the tree was a big table with a lot of chairs round it. But there were only three at the table: the Mad Hatter, the March Hare and a large brown mouse. The Mouse sat between the Mad Hatter and the March Hare. It was asleep, so they talked over its head." },
         { text: "When they saw Alice, they cried, ‘No, no, you can’t sit here! There isn’t a place for you!’" },
@@ -607,51 +578,56 @@ export const aliceInWonderland = {
         { text: "She looked round and saw a door in one of the trees. ‘A door in a tree? That’s strange!’ she thought. And she opened the door and went inside." },
         { text: "‘Oh, good!’ she cried. She was back in the long room, near the little table! ‘I’m small now. I can get through the little door into the garden.’" },
         { text: "The key was on the table. She took it and opened the little door. Then she ate some of the brown mushroom. She started to get smaller. When she was about 30 centimetres high, she walked through the door into the garden." },
-      ]
-    },
-    {
-      "id": "chapter-8",
+      ],
+      // ANSWER
       "questions": [
         {
-          question: "Why are the gardeners painting the roses red?",
+          question: "Who is sitting at the tea table when Alice arrives?",
           options: [
             {
               option:
-                "They are painting them red because the tree has white flowers and the Queen wants red ones.",
-              isCorrect: true,
+                "The White Rabbit and the Duchess are sitting at the table.",
             },
             {
               option:
-                "They are painting them red because the Queen likes blue flowers.",
+                "The Queen, the King and the Knave of Hearts are sitting at the table.",
             },
-            { option: "They are painting them red because the tree is dying." },
+            {
+              option:
+                "The March Hare, the Mad Hatter and the sleeping Mouse are at the table.",
+              isCorrect: true,
+            },
           ],
         },
         {
-          question: "Where does Alice hide the gardeners?",
+          question: "What did the March Hare put in the Mad Hatter's watch?",
           options: [
-            { option: "She hides them under the tea table." },
-            { option: "She hides them behind some trees.", isCorrect: true },
-            { option: "She hides them in the Duchess’s house." },
+            { option: "He put some tea in it." },
+            { option: "He put some butter in it.", isCorrect: true },
+            { option: "He put some sugar in it." },
           ],
         },
         {
-          question: "Why does the man with the knife say he can't cut off the Cat's head?",
+          question: "How does Alice finally get into the garden?",
           options: [
             {
               option:
-                "He says he can't do it because there is no body under the Cat’s head.",
-              isCorrect: true,
+                "She eats some of the white mushroom, gets bigger and climbs over the wall.",
             },
-            { option: "He says he can't do it because the Cat is the Duchess’s." },
+            { option: "She asks the Queen to open the little door for her." },
             {
               option:
-                "He says he can't do it because the King tells him not to.",
+                "She eats some of the brown mushroom, gets smaller and walks through the little door.",
+              isCorrect: true,
             },
           ],
         },
       ],
+    },
+    {
+      "id": "chapter-8",
       "title": "Chapter 8 · Inside the Garden",
+      // LISTEN
       "prose": [
         { text: "Near Alice was a small tree with flowers on it. There were three gardeners by the tree." },
         { text: "‘Be careful, Five!’ one of them said." },
@@ -738,51 +714,53 @@ export const aliceInWonderland = {
         { text: "‘Oh no, they never cut off anybody’s head. The Queen likes saying it, but she never does it.’" },
         { text: "Alice wanted to ask more questions but they heard a cry: ‘The trial is beginning!’" },
         { text: "‘What trial is it?’ Alice asked. The Duchess didn’t answer and started to run. Her arm was in Alice’s, so Alice ran too." },
-      ]
-    },
-    {
-      "id": "chapter-9",
+      ],
+      // ANSWER
       "questions": [
         {
-          question: "Who is on trial, and what does the White Rabbit say he took?",
+          question: "Why are the gardeners painting the roses red?",
           options: [
             {
               option:
-                "The Knave of Hearts is on trial, and the paper says he took the Queen’s tarts.",
+                "They are painting them red because the tree has white flowers and the Queen wants red ones.",
               isCorrect: true,
             },
             {
               option:
-                "The Mad Hatter is on trial, and the paper says he took the Queen’s hats.",
+                "They are painting them red because the Queen likes blue flowers.",
             },
-            {
-              option:
-                "The Duchess is on trial, and the paper says she took the Queen’s tarts.",
-            },
+            { option: "They are painting them red because the tree is dying." },
           ],
         },
         {
-          question: "What is the Mad Hatter carrying when he comes into the room?",
+          question: "Where does Alice hide the gardeners?",
           options: [
-            { option: "He is carrying his watch and a new hat." },
-            { option: "He is carrying a plate of tarts for the Queen." },
+            { option: "She hides them under the tea table." },
+            { option: "She hides them behind some trees.", isCorrect: true },
+            { option: "She hides them in the Duchess’s house." },
+          ],
+        },
+        {
+          question: "Why does the man with the knife say he can't cut off the Cat's head?",
+          options: [
             {
               option:
-                "He is carrying a teacup and some bread-and-butter.",
+                "He says he can't do it because there is no body under the Cat’s head.",
               isCorrect: true,
             },
-          ],
-        },
-        {
-          question: "Who is called after the Duchess's cook?",
-          options: [
-            { option: "The King calls the March Hare." },
-            { option: "The White Rabbit calls the Cheshire Cat." },
-            { option: "The White Rabbit calls Alice.", isCorrect: true },
+            { option: "He says he can't do it because the Cat is the Duchess’s." },
+            {
+              option:
+                "He says he can't do it because the King tells him not to.",
+            },
           ],
         },
       ],
+    },
+    {
+      "id": "chapter-9",
       "title": "Chapter 9 · Who Took the Tarts?",
+      // LISTEN
       "prose": [
         { text: "Alice and the Duchess followed everybody into a house with one very large room. The King and Queen were there. They sat on big chairs above all the animals and birds. All the cards were there too. Near the King was the White Rabbit. He had a paper in his hand and looked very important. The Knave of Hearts stood in front of the King and Queen. He stood between two men and his head was down. It was his trial. In the middle of the room was a table with a large plate of tarts on it." },
         { text: "Alice found a place and sat down. She looked round." },
@@ -838,10 +816,83 @@ export const aliceInWonderland = {
         { text: "‘Don’t be stupid,’ said the King. ‘Call the next person!’" },
         { text: "Alice looked round. ‘Who can it be?’ she wondered." },
         { text: "The White Rabbit looked at his paper and read the next name: ‘Alice!’" },
-      ]
+      ],
+      // ANSWER
+      "questions": [
+        {
+          question: "Who is on trial, and what does the White Rabbit say he took?",
+          options: [
+            {
+              option:
+                "The Knave of Hearts is on trial, and the paper says he took the Queen’s tarts.",
+              isCorrect: true,
+            },
+            {
+              option:
+                "The Mad Hatter is on trial, and the paper says he took the Queen’s hats.",
+            },
+            {
+              option:
+                "The Duchess is on trial, and the paper says she took the Queen’s tarts.",
+            },
+          ],
+        },
+        {
+          question: "What is the Mad Hatter carrying when he comes into the room?",
+          options: [
+            { option: "He is carrying his watch and a new hat." },
+            { option: "He is carrying a plate of tarts for the Queen." },
+            {
+              option:
+                "He is carrying a teacup and some bread-and-butter.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Who is called after the Duchess's cook?",
+          options: [
+            { option: "The King calls the March Hare." },
+            { option: "The White Rabbit calls the Cheshire Cat." },
+            { option: "The White Rabbit calls Alice.", isCorrect: true },
+          ],
+        },
+      ],
     },
     {
       "id": "chapter-10",
+      "title": "Chapter 10 · The End of the Trial",
+      // LISTEN
+      "prose": [
+        { text: "‘Here!’ cried Alice and stood up quickly. But she was tall now, and chairs, tables and people fell here, there and everywhere." },
+        { text: "‘Put everything and everybody back!’ said the King loudly. Alice put them all back in their places. Then the King asked, ‘What do you know about these tarts?’" },
+        { text: "‘Nothing,’ answered Alice." },
+        { text: "‘That’s very important,’ said the King." },
+        { text: "‘You mean, unimportant, Sir,’ said the White Rabbit." },
+        { text: "‘Unimportant – of course,’ said the King. ‘Important – unimportant – important – unimportant,’ he repeated." },
+        { text: "He looked at Alice carefully. He took a book and read from it. ‘Alice is more than a kilometre high. So she has to leave the room!’ he said." },
+        { text: "‘I’m not more than a kilometre high –’ Alice began." },
+        { text: "‘You are,’ said the King." },
+        { text: "‘More than two kilometres high,’ said the Queen." },
+        { text: "‘Well, I’m not leaving this room,’ said Alice." },
+        { text: "The King’s face went white." },
+        { text: "‘Cut off her head!’ shouted the Queen. Nobody moved." },
+        { text: "‘You stupid woman,’ said Alice. She was very large now and she wasn’t afraid of anybody." },
+        { text: "‘Cut off her head!’ shouted the Queen." },
+        { text: "‘Don’t be stupid!’ Alice said. ‘Who’s afraid of you? I’m not. You’re only cards!’" },
+        { text: "The cards – all fifty-two of them – came down on top of Alice. She felt afraid and angry and started to fight them. Then she opened her eyes ..." },
+        { text: "She saw a tree, a big old tree. She was under it, next to her sister. Her sister’s hand was on her hair." },
+        {
+          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-10/cards-fall-on-alice.avif",
+          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-10/cards-fall-on-alice.avif?v=1",
+          imageAlt: "Playing cards fall around Alice as she raises her hands.",
+        },
+        { text: "‘Wake up, Alice dear,’ her sister said. ‘You slept for a long time!’" },
+        { text: "‘Oh!’ said Alice, and then she understood. She sat up and told her sister about the White Rabbit and the rabbit-hole. When she finished her story, her sister laughed." },
+        { text: "‘Let’s go home to tea,’ she said. ‘It’s getting late.’" },
+        { text: "‘Oh yes! I’d like some tea!’ cried Alice. And she got up and ran home." },
+      ],
+      // ANSWER
       "questions": [
         {
           question: "Why does the King say Alice has to leave the room?",
@@ -885,36 +936,6 @@ export const aliceInWonderland = {
           ],
         },
       ],
-      "title": "Chapter 10 · The End of the Trial",
-      "prose": [
-        { text: "‘Here!’ cried Alice and stood up quickly. But she was tall now, and chairs, tables and people fell here, there and everywhere." },
-        { text: "‘Put everything and everybody back!’ said the King loudly. Alice put them all back in their places. Then the King asked, ‘What do you know about these tarts?’" },
-        { text: "‘Nothing,’ answered Alice." },
-        { text: "‘That’s very important,’ said the King." },
-        { text: "‘You mean, unimportant, Sir,’ said the White Rabbit." },
-        { text: "‘Unimportant – of course,’ said the King. ‘Important – unimportant – important – unimportant,’ he repeated." },
-        { text: "He looked at Alice carefully. He took a book and read from it. ‘Alice is more than a kilometre high. So she has to leave the room!’ he said." },
-        { text: "‘I’m not more than a kilometre high –’ Alice began." },
-        { text: "‘You are,’ said the King." },
-        { text: "‘More than two kilometres high,’ said the Queen." },
-        { text: "‘Well, I’m not leaving this room,’ said Alice." },
-        { text: "The King’s face went white." },
-        { text: "‘Cut off her head!’ shouted the Queen. Nobody moved." },
-        { text: "‘You stupid woman,’ said Alice. She was very large now and she wasn’t afraid of anybody." },
-        { text: "‘Cut off her head!’ shouted the Queen." },
-        { text: "‘Don’t be stupid!’ Alice said. ‘Who’s afraid of you? I’m not. You’re only cards!’" },
-        { text: "The cards – all fifty-two of them – came down on top of Alice. She felt afraid and angry and started to fight them. Then she opened her eyes ..." },
-        { text: "She saw a tree, a big old tree. She was under it, next to her sister. Her sister’s hand was on her hair." },
-        {
-          localMedia: "local-media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-10/cards-fall-on-alice.avif",
-          r2: "/media/images/skills/listening/audiobooks/elementary/alice-in-wonderland/chapter-10/cards-fall-on-alice.avif?v=1",
-          imageAlt: "Playing cards fall around Alice as she raises her hands.",
-        },
-        { text: "‘Wake up, Alice dear,’ her sister said. ‘You slept for a long time!’" },
-        { text: "‘Oh!’ said Alice, and then she understood. She sat up and told her sister about the White Rabbit and the rabbit-hole. When she finished her story, her sister laughed." },
-        { text: "‘Let’s go home to tea,’ she said. ‘It’s getting late.’" },
-        { text: "‘Oh yes! I’d like some tea!’ cried Alice. And she got up and ran home." },
-      ]
     }
   ] satisfies AudiobookSection[],
 } as const;

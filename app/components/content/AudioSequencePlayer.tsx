@@ -1,11 +1,14 @@
 import { useState } from "react";
-import { Rabbit, Turtle } from "lucide-react";
+import { Languages, Rabbit, Turtle } from "lucide-react";
 
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { Button } from "@/components/ui/Button";
+import { IconBadge } from "@/components/ui/IconBadge";
 import { StepSentence } from "@/components/content/StepSentence";
 import { StopsPlayer } from "@/components/ui/StopsPlayer";
 import { Surface, White } from "@/components/ui/Surface";
 import type { AudiobookSentence } from "@/data/skills/listening/audiobooks/index";
+import { portuguese } from "@/helpers/content";
 
 type AudioSequencePlayerProps = {
   sentences: readonly AudiobookSentence[];
@@ -50,7 +53,7 @@ export function AudioSequencePlayer({
   };
 
   return (
-    <div className={className}>
+    <div className="grid min-w-0 grid-cols-1 gap-4">
       <StepSentence
         items={sentences.map((_, index) => ({
           id: String(index),
@@ -59,23 +62,15 @@ export function AudioSequencePlayer({
         currentIndex={sentenceIndex}
         onSelect={(id) => goToSentence(Number(id))}
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
-        className="mb-4"
       />
-      <White className="mb-4">
+      <White>
         <StopsPlayer
           key={sentenceAudio}
           media={{ kind: "audio", src: sentenceAudio }}
           stops={stops}
           stopLabel={stopLabel}
           preload="auto"
-          beforePlay={
-            <span
-              aria-hidden="true"
-              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
-            >
-              <Turtle className="size-5" />
-            </span>
-          }
+          beforePlay={<IconBadge icon={Turtle} />}
           showReplay={false}
           showStopControls={false}
           showStopNumber={false}
@@ -134,19 +129,22 @@ export function AudioSequencePlayer({
           )}
         />
       </White>
+      {sentence.translation && (
+        <White>
+          <div className="flex items-center gap-3">
+            <IconBadge icon={Languages} />
+            <p lang="pt-BR">
+              <InlineRichContent value={[portuguese(sentence.translation)]} />
+            </p>
+          </div>
+        </White>
+      )}
       <White>
         <StopsPlayer
           key={`fast-${fastAudio}`}
           media={{ kind: "audio", src: fastAudio }}
           stopLabel="sentence"
-          beforePlay={
-            <span
-              aria-hidden="true"
-              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
-            >
-              <Rabbit className="size-5" />
-            </span>
-          }
+          beforePlay={<IconBadge icon={Rabbit} />}
           showStopControls={false}
           showStopNumber={false}
           showPlaybackRate={false}

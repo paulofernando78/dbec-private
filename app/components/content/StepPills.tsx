@@ -39,15 +39,18 @@ export function StepPills({
   currentIndex,
   onSelect,
   activeClassName = defaultActiveClassName,
-  className = "mt-4 mb-4",
+  className = "",
   showCount = true,
   sticky = true,
 }: StepPillsProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{
+    pointerId: number;
     startX: number;
     startScrollLeft: number;
   } | null>(null);
+  const pendingScrollLeftRef = useRef<number | null>(null);
+  const frameRef = useRef<number | null>(null);
   const suppressClickRef = useRef(false);
   const [edges, setEdges] = useState({ left: false, right: false });
 
@@ -55,9 +58,41 @@ export function StepPills({
     const el = scrollRef.current;
     if (!el) return;
 
-    setEdges({
-      left: el.scrollLeft > 1,
-      right: el.scrollLeft + el.clientWidth < el.scrollWidth - 1,
+    const left = el.scrollLeft > 1;
+    const right = el.scrollLeft + el.clientWidth < el.scrollWidth - 1;
+    setEdges((previous) =>
+      previous.left === left && previous.right === right
+        ? previous
+        : { left, right },
+    );
+  }, []);
+
+  const applyPendingScroll = useCallback(() => {
+    if (frameRef.current !== null) {
+      cancelAnimationFrame(frameRef.current);
+      frameRef.current = null;
+    }
+
+    const el = scrollRef.current;
+    const next = pendingScrollLeftRef.current;
+    pendingScrollLeftRef.current = null;
+    if (el && next !== null) {
+      el.scrollLeft = next;
+    }
+  }, []);
+
+  const scheduleScroll = useCallback((left: number) => {
+    pendingScrollLeftRef.current = left;
+    if (frameRef.current !== null) return;
+
+    frameRef.current = requestAnimationFrame(() => {
+      frameRef.current = null;
+      const el = scrollRef.current;
+      const next = pendingScrollLeftRef.current;
+      pendingScrollLeftRef.current = null;
+      if (el && next !== null) {
+        el.scrollLeft = next;
+      }
     });
   }, []);
 
@@ -71,6 +106,15 @@ export function StepPills({
     return () => observer.disconnect();
   }, [updateEdges, items.length]);
 
+  useEffect(
+    () => () => {
+      if (frameRef.current !== null) {
+        cancelAnimationFrame(frameRef.current);
+      }
+    },
+    [],
+  );
+
   const handlePointerDown = (event: ReactPointerEvent<HTMLDivElement>) => {
     suppressClickRef.current = false;
     if (event.pointerType !== "mouse" || event.button !== 0) return;
@@ -79,6 +123,7 @@ export function StepPills({
     if (!el) return;
 
     dragRef.current = {
+      pointerId: event.pointerId,
       startX: event.clientX,
       startScrollLeft: el.scrollLeft,
     };
@@ -87,22 +132,24 @@ export function StepPills({
   const handlePointerMove = (event: ReactPointerEvent<HTMLDivElement>) => {
     const drag = dragRef.current;
     const el = scrollRef.current;
-    if (!drag || !el) return;
+    if (!drag || !el || drag.pointerId !== event.pointerId) return;
 
     const delta = event.clientX - drag.startX;
-    if (Math.abs(delta) > DRAG_THRESHOLD) {
-      suppressClickRef.current = true;
-      if (!el.hasPointerCapture(event.pointerId)) {
-        el.setPointerCapture(event.pointerId);
-      }
+    if (Math.abs(delta) <= DRAG_THRESHOLD) return;
+
+    suppressClickRef.current = true;
+    if (!el.hasPointerCapture(event.pointerId)) {
+      el.setPointerCapture(event.pointerId);
     }
-    el.scrollLeft = drag.startScrollLeft - delta;
+    scheduleScroll(drag.startScrollLeft - delta);
   };
 
   const endDrag = (event: ReactPointerEvent<HTMLDivElement>) => {
-    if (!dragRef.current) return;
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
 
     dragRef.current = null;
+    applyPendingScroll();
     if (scrollRef.current?.hasPointerCapture(event.pointerId)) {
       scrollRef.current.releasePointerCapture(event.pointerId);
     }
@@ -136,8 +183,12 @@ export function StepPills({
             suppressClickRef.current = false;
           }
         }}
-        style={{ maskImage, WebkitMaskImage: maskImage }}
-        className="flex cursor-grab touch-pan-x flex-nowrap overflow-x-auto p-1 select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        style={{
+          maskImage,
+          WebkitMaskImage: maskImage,
+          scrollBehavior: "auto",
+        }}
+        className="flex cursor-grab touch-pan-x flex-nowrap overflow-x-auto overscroll-x-contain p-1 select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {items.map((item, index) => {
           const isCurrent = index === currentIndex;

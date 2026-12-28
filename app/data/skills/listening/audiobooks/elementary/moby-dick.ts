@@ -17,6 +17,7 @@ export const mobyDick = {
     {
       id: "summary",
       title: "Introduction",
+      // LISTEN
       prose: [
         {
           localMedia: `${localBase}/introduction/whaleboat.avif`,
@@ -33,6 +34,30 @@ export const mobyDick = {
     {
       id: "chapter-1",
       title: "Chapter 1 · My Story Begins",
+      // LISTEN
+      prose: [
+        { text: "He is out there—in the ocean. But he is here too—in my dreams, always in my dreams. He will never leave me. He is whiter than the first beautiful snow in winter—whiter than the stars in the sky on a warm summer’s night. But he brings only death. He is Moby Dick—the white whale." },
+        { text: "My name is Ishmael and this is my story. I’m a sailor and I work on different ships. I love my life on the ocean. It’s sometimes dangerous but never, never boring. I feel sad when I’m not on a ship." },
+        { text: "One November day I thought, “I want to work on a whaling ship.” Why did I want to be a whaler? I can’t tell you. The life of a whaler is very dangerous. The men are away from their homes and families for years. Many never come back. Their wives wait at home. They stand and look at the ocean with sad eyes. But I wanted to visit exciting new places and I wanted to see the whales." },
+        { text: "The first American whalers sailed from the town of Nantucket, so I went there too. I arrived on a cold, dark night and looked for a room. I was tired, so I went into the first place. The men inside drank and talked loudly. A large man with a red face stood behind the bar." },
+        { text: "“Do you have a room for tonight?” I asked him." },
+        { text: "“Our rooms are full,” he said. “The men are here for the whaling ships. I’ll have to put you in a room with Queequeg.” Then he smiled and looked around at the other men." },
+        { text: "“Who’s Queequeg? Where is he?” I asked." },
+        { text: "“Oh, he’s a whaler. He’s out now, but he’ll be back later,” said the man. Then he smiled again and the other men laughed loudly." },
+        { text: "I didn’t understand, but I was very tired. So I went to the room and got into bed. I fell asleep very quickly." },
+        { text: "A noise outside the door woke me up. I opened my eyes but I didn’t speak. The door opened and a man came in. It was dark, so I couldn’t see him well. Then he lit a fire in the fireplace." },
+        { text: "When I saw him in the light of the fire, I sat up. He was a huge man and very, very ugly! He had black lines over his face and body, and almost no hair on his head. He wore a strange skirt and no other clothes." },
+        { text: "The huge man suddenly jumped onto my bed." },
+        { text: "“Help!” I shouted. “Help!”" },
+        { text: "The barman ran in. “Stop, Queequeg! This man wants a bed for tonight. He’s sleeping here.” Then he turned to me. “This is Queequeg—the finest whaler on the ocean. Don’t be afraid. He won’t hurt you!” He laughed and left us." },
+        { text: "After he left, we were very quiet. “I’m sorry,” I said." },
+        { text: "“I too,” Queequeg said. His English was slow and careful." },
+        { text: "We began to talk and then we couldn’t stop! Queequeg listened to my life story and I listened to his. He came from Kokovoko, a long way away in the Pacific Ocean. He had a good life because his father was an important man. But Queequeg wanted to see the world. So he left his home and sailed away in his small boat. A whaling ship found him and gave him work. Queequeg was strong and quick so he was a fine whaler now. He never went home." },
+        { text: "When the morning came, we were great friends. Queequeg stood up and shouted, “You will find us a whaling ship today! You and I will sail around the world!”" },
+        { text: "And do you know something? He was right! Queequeg knew because he could see the future. I learned this later. He was a strange and wonderful new friend." },
+        picture(1, "ishmael-and-queequeg", "Ishmael and Queequeg become friends beside the fire at the Nantucket inn."),
+      ],
+      // ANSWER
       questions: [
         {
           question: "Who tells the story?",
@@ -65,62 +90,11 @@ export const mobyDick = {
           ],
         },
       ],
-      prose: [
-        { text: "He is out there—in the ocean. But he is here too—in my dreams, always in my dreams. He will never leave me. He is whiter than the first beautiful snow in winter—whiter than the stars in the sky on a warm summer’s night. But he brings only death. He is Moby Dick—the white whale." },
-        { text: "My name is Ishmael and this is my story. I’m a sailor and I work on different ships. I love my life on the ocean. It’s sometimes dangerous but never, never boring. I feel sad when I’m not on a ship." },
-        { text: "One November day I thought, “I want to work on a whaling ship.” Why did I want to be a whaler? I can’t tell you. The life of a whaler is very dangerous. The men are away from their homes and families for years. Many never come back. Their wives wait at home. They stand and look at the ocean with sad eyes. But I wanted to visit exciting new places and I wanted to see the whales." },
-        { text: "The first American whalers sailed from the town of Nantucket, so I went there too. I arrived on a cold, dark night and looked for a room. I was tired, so I went into the first place. The men inside drank and talked loudly. A large man with a red face stood behind the bar." },
-        { text: "“Do you have a room for tonight?” I asked him." },
-        { text: "“Our rooms are full,” he said. “The men are here for the whaling ships. I’ll have to put you in a room with Queequeg.” Then he smiled and looked around at the other men." },
-        { text: "“Who’s Queequeg? Where is he?” I asked." },
-        { text: "“Oh, he’s a whaler. He’s out now, but he’ll be back later,” said the man. Then he smiled again and the other men laughed loudly." },
-        { text: "I didn’t understand, but I was very tired. So I went to the room and got into bed. I fell asleep very quickly." },
-        { text: "A noise outside the door woke me up. I opened my eyes but I didn’t speak. The door opened and a man came in. It was dark, so I couldn’t see him well. Then he lit a fire in the fireplace." },
-        { text: "When I saw him in the light of the fire, I sat up. He was a huge man and very, very ugly! He had black lines over his face and body, and almost no hair on his head. He wore a strange skirt and no other clothes." },
-        { text: "The huge man suddenly jumped onto my bed." },
-        { text: "“Help!” I shouted. “Help!”" },
-        { text: "The barman ran in. “Stop, Queequeg! This man wants a bed for tonight. He’s sleeping here.” Then he turned to me. “This is Queequeg—the finest whaler on the ocean. Don’t be afraid. He won’t hurt you!” He laughed and left us." },
-        { text: "After he left, we were very quiet. “I’m sorry,” I said." },
-        { text: "“I too,” Queequeg said. His English was slow and careful." },
-        { text: "We began to talk and then we couldn’t stop! Queequeg listened to my life story and I listened to his. He came from Kokovoko, a long way away in the Pacific Ocean. He had a good life because his father was an important man. But Queequeg wanted to see the world. So he left his home and sailed away in his small boat. A whaling ship found him and gave him work. Queequeg was strong and quick so he was a fine whaler now. He never went home." },
-        { text: "When the morning came, we were great friends. Queequeg stood up and shouted, “You will find us a whaling ship today! You and I will sail around the world!”" },
-        { text: "And do you know something? He was right! Queequeg knew because he could see the future. I learned this later. He was a strange and wonderful new friend." },
-        picture(1, "ishmael-and-queequeg", "Ishmael and Queequeg become friends beside the fire at the Nantucket inn."),
-      ],
     },
     {
       id: "chapter-2",
       title: "Chapter 2 · We Find Our Ship",
-      questions: [
-        {
-          question: "What is the name of the ship Ishmael and Queequeg join?",
-          options: [
-            { option: "They join the Albatross." },
-            { option: "They join the Pequod.", isCorrect: true },
-            { option: "They join the Rachel." },
-          ],
-        },
-        {
-          question: "Who is the ship's captain?",
-          options: [
-            { option: "Starbuck is the captain." },
-            { option: "Fedallah is the captain." },
-            { option: "Captain Ahab is the captain.", isCorrect: true },
-          ],
-        },
-        {
-          question: "What warning does Elijah give Ishmael?",
-          options: [
-            { option: "He warns him that the Pequod is too old to sail." },
-            { option: "He warns him that the whalers will not pay him." },
-            {
-              option:
-                "He warns him that Ahab is like the Devil and that his men are the Devil’s helpers.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "That morning I looked around Nantucket for a good whaling ship. I stopped looking when I saw the Pequod. It was tall and strong. Its wood was dark from many years on the wild oceans." },
         { text: "I went onto the ship. A man sat at a table with a big book in front of him. He wore a long black coat and a big black hat. He didn’t smile." },
@@ -160,32 +134,42 @@ export const mobyDick = {
         { text: "“No! I can’t sleep, so my men won’t sleep. They can think of whales in their beds—dead whales. That’s their job!” shouted Captain Ahab." },
         { text: "I thought of Elijah’s words: “the Devil’s helpers.” Were the men on the Pequod devils? There was unhappy Starbuck. Then there was Stubb. He was very different. He always laughed and told funny stories. From my bed I looked around at my neighbors —Bildad, Tashtego, Daggoo, Flask, Manxman, and the other whalers. They were from many different countries and had interesting stories. They weren’t all good men, but they weren’t devils. Who were Captain Ahab’s devils?" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What is the name of the ship Ishmael and Queequeg join?",
+          options: [
+            { option: "They join the Albatross." },
+            { option: "They join the Pequod.", isCorrect: true },
+            { option: "They join the Rachel." },
+          ],
+        },
+        {
+          question: "Who is the ship's captain?",
+          options: [
+            { option: "Starbuck is the captain." },
+            { option: "Fedallah is the captain." },
+            { option: "Captain Ahab is the captain.", isCorrect: true },
+          ],
+        },
+        {
+          question: "What warning does Elijah give Ishmael?",
+          options: [
+            { option: "He warns him that the Pequod is too old to sail." },
+            { option: "He warns him that the whalers will not pay him." },
+            {
+              option:
+                "He warns him that Ahab is like the Devil and that his men are the Devil’s helpers.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-3",
       title: "Chapter 3 · Captain Ahab's Story",
-      questions: [
-        {
-          question: "What happened to Captain Ahab's leg?",
-          options: [
-            { option: "He lost it in a storm at sea." },
-            {
-              option: "Moby Dick took it in an earlier fight.",
-              isCorrect: true,
-            },
-            { option: "A shark took it while he was swimming." },
-          ],
-        },
-        {
-          question:
-            "What does he offer to the first sailor who sees Moby Dick?",
-          options: [
-            { option: "He offers him a new boat." },
-            { option: "He offers him a barrel of oil." },
-            { option: "He offers him some gold.", isCorrect: true },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "For three weeks Captain Ahab stayed below. Then one day, suddenly, he was there in front of us. He was a thin man, but he was strong. He had a hard face with lines on it from years of sun and wind. His hair was gray and wild. His clothes were black." },
         { text: "Then I saw it—his white whalebone leg. And an ugly white line ran down from the top of his head. Did it go down to his feet? Who—or what—did that to him? What fight did he lose so badly?" },
@@ -221,10 +205,53 @@ export const mobyDick = {
         { text: "“I have good ears,” said Pip. He was angry with me and walked away." },
         { text: "I watched him go. Then I sat and looked up at the stars. I dreamed of the white whale. I dreamed of gold." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What happened to Captain Ahab's leg?",
+          options: [
+            { option: "He lost it in a storm at sea." },
+            {
+              option: "Moby Dick took it in an earlier fight.",
+              isCorrect: true,
+            },
+            { option: "A shark took it while he was swimming." },
+          ],
+        },
+        {
+          question:
+            "What does he offer to the first sailor who sees Moby Dick?",
+          options: [
+            { option: "He offers him a new boat." },
+            { option: "He offers him a barrel of oil." },
+            { option: "He offers him some gold.", isCorrect: true },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-4",
       title: "Chapter 4 · Our First Whale",
+      // LISTEN
+      prose: [
+        { text: "“Whale!” shouted Tashtego from the top of the ship. “Whale!” Captain Ahab came quickly. “Get the boats!” he shouted. The whale sent a shower of water up into the sky." },
+        { text: "Suddenly five men came up from below and stood by Captain Ahab. Their faces were dark and they had long black hair. They wore strange wide pants and no shirts or shoes. One of the men was older. He was darker and only had one tooth. He wore a strange white hat, so we couldn’t see his hair. His black eyes looked only at Captain Ahab. These were Captain Ahab’s devils!" },
+        { text: "“Fedallah! Go!” Captain Ahab shouted to this man." },
+        { text: "Three small boats went down into the water. Captain Ahab’s men came too, in their boat. His men were strong and their boat quickly sailed in front of ours." },
+        { text: "I turned to Pip. “I understand now! These are the men! You heard them speaking before!”" },
+        { text: "“I told you!” Pip shouted back." },
+        { text: "“Stop talking and row!” shouted Stubb from the back. “Do you think this is a tea party?” Stubb always shouted at us—but we were never afraid of him. He always had a smile on his face." },
+        { text: "Starbuck was the captain of our small boat. He didn’t talk to us, but we heard him say quietly, “Who are those men? What’s Captain Ahab doing?”" },
+        { text: "Captain Ahab shouted to his boat from the Pequod, but his men only had ears for Fedallah. Their eyes never left Fedallah’s face and their boat went faster and faster." },
+        { text: "This was my first whale! “Maybe we’ll kill it!” I thought. I was excited. Every whaler was excited. But why weren’t we afraid?" },
+        { text: "Because our heads were full of money—oil—gold! The sky suddenly turned dark with rain, but we didn’t go back. “We have time. We can kill a whale before the heavy rain comes,” said Starbuck." },
+        picture(4, "ahab-and-harpooners", "Captain Ahab speaks to Fedallah and the other harpooners on deck."),
+        { text: "Queequeg stood ready with his harpoon in the front of our boat. Suddenly the whale was there again. It came up out of the water—under our boat! Men and harpoons went everywhere. Then the heavy rain came. In minutes our boat was full of water. Strong winds took our sails down. The whale left us and swam down into the dark water." },
+        { text: "After some time the wind stopped. We waited, and day turned to night. We couldn’t see anything. Where were we? Where were the other boats? The men weren’t angry with Starbuck. The weather can play games with the best sailors." },
+        { text: "More hours came and went. We were wet, tired, and afraid. Then we saw a large black thing in the water. Was it the whale again? No! It was the Pequod. But the men couldn’t see us!" },
+        { text: "“It’s going to hit us!” shouted Stubb. We jumped into the ocean and began to shout for help. When the men on the Pequod heard us, they put ropes down. Then they helped us onto the ship. The other men were there—Captain Ahab’s men too. They turned back when they didn’t see the white whale." },
+      ],
+      // ANSWER
       questions: [
         {
           question: "Who are the men Captain Ahab keeps hidden?",
@@ -250,49 +277,11 @@ export const mobyDick = {
           ],
         },
       ],
-      prose: [
-        { text: "“Whale!” shouted Tashtego from the top of the ship. “Whale!” Captain Ahab came quickly. “Get the boats!” he shouted. The whale sent a shower of water up into the sky." },
-        { text: "Suddenly five men came up from below and stood by Captain Ahab. Their faces were dark and they had long black hair. They wore strange wide pants and no shirts or shoes. One of the men was older. He was darker and only had one tooth. He wore a strange white hat, so we couldn’t see his hair. His black eyes looked only at Captain Ahab. These were Captain Ahab’s devils!" },
-        { text: "“Fedallah! Go!” Captain Ahab shouted to this man." },
-        { text: "Three small boats went down into the water. Captain Ahab’s men came too, in their boat. His men were strong and their boat quickly sailed in front of ours." },
-        { text: "I turned to Pip. “I understand now! These are the men! You heard them speaking before!”" },
-        { text: "“I told you!” Pip shouted back." },
-        { text: "“Stop talking and row!” shouted Stubb from the back. “Do you think this is a tea party?” Stubb always shouted at us—but we were never afraid of him. He always had a smile on his face." },
-        { text: "Starbuck was the captain of our small boat. He didn’t talk to us, but we heard him say quietly, “Who are those men? What’s Captain Ahab doing?”" },
-        { text: "Captain Ahab shouted to his boat from the Pequod, but his men only had ears for Fedallah. Their eyes never left Fedallah’s face and their boat went faster and faster." },
-        { text: "This was my first whale! “Maybe we’ll kill it!” I thought. I was excited. Every whaler was excited. But why weren’t we afraid?" },
-        { text: "Because our heads were full of money—oil—gold! The sky suddenly turned dark with rain, but we didn’t go back. “We have time. We can kill a whale before the heavy rain comes,” said Starbuck." },
-        picture(4, "ahab-and-harpooners", "Captain Ahab speaks to Fedallah and the other harpooners on deck."),
-        { text: "Queequeg stood ready with his harpoon in the front of our boat. Suddenly the whale was there again. It came up out of the water—under our boat! Men and harpoons went everywhere. Then the heavy rain came. In minutes our boat was full of water. Strong winds took our sails down. The whale left us and swam down into the dark water." },
-        { text: "After some time the wind stopped. We waited, and day turned to night. We couldn’t see anything. Where were we? Where were the other boats? The men weren’t angry with Starbuck. The weather can play games with the best sailors." },
-        { text: "More hours came and went. We were wet, tired, and afraid. Then we saw a large black thing in the water. Was it the whale again? No! It was the Pequod. But the men couldn’t see us!" },
-        { text: "“It’s going to hit us!” shouted Stubb. We jumped into the ocean and began to shout for help. When the men on the Pequod heard us, they put ropes down. Then they helped us onto the ship. The other men were there—Captain Ahab’s men too. They turned back when they didn’t see the white whale." },
-      ],
     },
     {
       id: "chapter-5",
       title: "Chapter 5 · The Albatross and the Samuel Enderby",
-      questions: [
-        {
-          question: "What do the whalers make from whale fat?",
-          options: [
-            { option: "They make soap from the whale fat." },
-            { option: "They make oil from the whale fat.", isCorrect: true },
-            { option: "They make food from the whale fat." },
-          ],
-        },
-        {
-          question: "What happened to Captain Boomer when he met Moby Dick?",
-          options: [
-            {
-              option: "He lost an arm to the white whale.",
-              isCorrect: true,
-            },
-            { option: "He lost a leg to the white whale." },
-            { option: "He lost his ship to the white whale." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "We fought and killed many whales after that first night. But our work didn’t finish when we killed them. We then had to climb down onto the dead whale and cut off the fat. We had to work quickly because sharks came for the whale meat. Sharks could eat a whale in one night, and some of these whales were almost as big as our ship." },
         { text: "We cut off large squares of fat and pulled these squares onto the ship. This was a long, hard job. It was also dangerous because sharks swam around us. We then cooked the fat and made oil. When the oil was ready, we put it into barrels." },
@@ -316,31 +305,33 @@ export const mobyDick = {
         { text: "The smile left Captain Boomer’s face. “I hope—for you and for your men—that you never find Moby Dick.”" },
         { text: "And without another word he left our ship." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What do the whalers make from whale fat?",
+          options: [
+            { option: "They make soap from the whale fat." },
+            { option: "They make oil from the whale fat.", isCorrect: true },
+            { option: "They make food from the whale fat." },
+          ],
+        },
+        {
+          question: "What happened to Captain Boomer when he met Moby Dick?",
+          options: [
+            {
+              option: "He lost an arm to the white whale.",
+              isCorrect: true,
+            },
+            { option: "He lost a leg to the white whale." },
+            { option: "He lost his ship to the white whale." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-6",
       title: "Chapter 6 · Moby Dick",
-      questions: [
-        {
-          question: "What does Captain Ahab study while searching for Moby Dick?",
-          options: [
-            { option: "He studies the stars every night." },
-            { option: "He studies the other captains’ books." },
-            {
-              option: "He studies his maps and plans the route.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "Who does Ahab talk to about his plans?",
-          options: [
-            { option: "He talks to Starbuck about his plans." },
-            { option: "He talks to Fedallah about his plans.", isCorrect: true },
-            { option: "He talks to Pip about his plans." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Captain Ahab didn’t sleep very often now. We saw the light from his room on many nights. He sat at his table. He looked at his maps and planned. Where was Moby Dick? How could we find him? He only talked to Fedallah. We could hear the two men in Captain Ahab’s room. Captain Ahab often shouted angrily, but Fedallah always spoke quietly. Fedallah was different from other" },
         picture(6, "ahabs-map", "Captain Ahab studies maps and charts in his cabin."),
@@ -364,10 +355,54 @@ export const mobyDick = {
         { text: "“He wants me to follow him,” said Captain Ahab on the third night. “He’s showing us the way.”" },
         { text: "I was suddenly very afraid. We had to stay with Captain Ahab to the end. We couldn’t leave. I couldn’t change my future now." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What does Captain Ahab study while searching for Moby Dick?",
+          options: [
+            { option: "He studies the stars every night." },
+            { option: "He studies the other captains’ books." },
+            {
+              option: "He studies his maps and plans the route.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "Who does Ahab talk to about his plans?",
+          options: [
+            { option: "He talks to Starbuck about his plans." },
+            { option: "He talks to Fedallah about his plans.", isCorrect: true },
+            { option: "He talks to Pip about his plans." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-7",
       title: "Chapter 7 · Pip's Story",
+      // LISTEN
+      prose: [
+        { text: "You met our cook’s boy, Pip, earlier in my story. Pip was a young black American boy. He was only fourteen. A whaling ship wasn’t a nice place for a boy, but Pip liked his work. He sang in the kitchen when he helped the cook. But things changed for him." },
+        { text: "After many weeks we lost Moby Dick and we started to look for other whales again. One of Stubb’s men broke his arm, so he couldn’t row. Stubb put Pip in our boat on the next whaling trip because there was no other man. Pip didn’t want to go. We could see that in his face. But he always wanted to help, so he went quietly. Our first trip was fine and Pip felt happier at the end of it." },
+        { text: "On our second trip Tashtego’s harpoon hit a whale behind its eye. The angry whale turned around and hit the boat. Pip jumped up—and then out of the boat!" },
+        { text: "When he jumped, the harpoon rope caught him. The whale started to swim away fast. It pulled Pip behind it. We could see Pip’s head go in and out of the water." },
+        { text: "“Stupid boy!” shouted Tashtego. He stood up with his knife. He could cut the rope and free the boy." },
+        { text: "He looked at Stubb. Stubb liked the boy, but he didn’t want to lose the whale." },
+        { text: "“Cut the rope!” shouted Starbuck angrily." },
+        { text: "Tashtego cut the rope and the whale swam away. They pulled Pip back into the boat. The men were very angry with him." },
+        { text: "“Never jump out of the boat again!” said Stubb. “We’ll have to leave you. Who will bring us more money—you or a whale?” On the third trip Pip jumped again when a whale hit the boat. He was a young boy—a cook—not a whaler. He was afraid. This time Stubb left him in the ocean." },
+        { text: "“Please come back!” Pip shouted. “Please don’t leave me! The sharks will eat me!”" },
+        { text: "But the boat went after the whale. Pip was in the ocean for a long time. The water was as cold as ice and Pip was afraid. The ocean was very dangerous." },
+        { text: "Stubb sent the Pequod for him after we got our whale. When Pip climbed the rope, Captain Ahab put out his hand to him. Pip was a little crazy now. When he saw Captain Ahab’s hand, he saw the hand of God." },
+        { text: "“Thank you, God!” he cried." },
+        { text: "After that day Pip was a different person. He followed Captain Ahab everywhere. He was always with him. And Captain Ahab was a different man when he was with Pip. He never shouted at him. He smiled and was kind to him." },
+        { text: "After many days of this Starbuck got angry and shouted at Pip. “Captain Ahab is not God! Stop following him, you crazy boy!”" },
+        { text: "“Why are you angry? The boy doesn’t understand,” I said to Starbuck." },
+        { text: "“I’m not angry. I’m afraid. I know the boy is crazy. But Captain Ahab? Does he think he’s God? Is he ... ?” He stopped before he said the word “crazy.” “This is not good. It’s wrong!” said Starbuck. Then he walked away." },
+        picture(7, "pip-at-sea", "Pip reaches toward a distant whaling boat after falling into the sea."),
+      ],
+      // ANSWER
       questions: [
         {
           question: "Who falls into the sea during a whale hunt?",
@@ -393,55 +428,11 @@ export const mobyDick = {
           ],
         },
       ],
-      prose: [
-        { text: "You met our cook’s boy, Pip, earlier in my story. Pip was a young black American boy. He was only fourteen. A whaling ship wasn’t a nice place for a boy, but Pip liked his work. He sang in the kitchen when he helped the cook. But things changed for him." },
-        { text: "After many weeks we lost Moby Dick and we started to look for other whales again. One of Stubb’s men broke his arm, so he couldn’t row. Stubb put Pip in our boat on the next whaling trip because there was no other man. Pip didn’t want to go. We could see that in his face. But he always wanted to help, so he went quietly. Our first trip was fine and Pip felt happier at the end of it." },
-        { text: "On our second trip Tashtego’s harpoon hit a whale behind its eye. The angry whale turned around and hit the boat. Pip jumped up—and then out of the boat!" },
-        { text: "When he jumped, the harpoon rope caught him. The whale started to swim away fast. It pulled Pip behind it. We could see Pip’s head go in and out of the water." },
-        { text: "“Stupid boy!” shouted Tashtego. He stood up with his knife. He could cut the rope and free the boy." },
-        { text: "He looked at Stubb. Stubb liked the boy, but he didn’t want to lose the whale." },
-        { text: "“Cut the rope!” shouted Starbuck angrily." },
-        { text: "Tashtego cut the rope and the whale swam away. They pulled Pip back into the boat. The men were very angry with him." },
-        { text: "“Never jump out of the boat again!” said Stubb. “We’ll have to leave you. Who will bring us more money—you or a whale?” On the third trip Pip jumped again when a whale hit the boat. He was a young boy—a cook—not a whaler. He was afraid. This time Stubb left him in the ocean." },
-        { text: "“Please come back!” Pip shouted. “Please don’t leave me! The sharks will eat me!”" },
-        { text: "But the boat went after the whale. Pip was in the ocean for a long time. The water was as cold as ice and Pip was afraid. The ocean was very dangerous." },
-        { text: "Stubb sent the Pequod for him after we got our whale. When Pip climbed the rope, Captain Ahab put out his hand to him. Pip was a little crazy now. When he saw Captain Ahab’s hand, he saw the hand of God." },
-        { text: "“Thank you, God!” he cried." },
-        { text: "After that day Pip was a different person. He followed Captain Ahab everywhere. He was always with him. And Captain Ahab was a different man when he was with Pip. He never shouted at him. He smiled and was kind to him." },
-        { text: "After many days of this Starbuck got angry and shouted at Pip. “Captain Ahab is not God! Stop following him, you crazy boy!”" },
-        { text: "“Why are you angry? The boy doesn’t understand,” I said to Starbuck." },
-        { text: "“I’m not angry. I’m afraid. I know the boy is crazy. But Captain Ahab? Does he think he’s God? Is he ... ?” He stopped before he said the word “crazy.” “This is not good. It’s wrong!” said Starbuck. Then he walked away." },
-        picture(7, "pip-at-sea", "Pip reaches toward a distant whaling boat after falling into the sea."),
-      ],
     },
     {
       id: "chapter-8",
       title: "Chapter 8 · Queequeg's Coffin",
-      questions: [
-        {
-          question: "Why does Queequeg ask for a coffin?",
-          options: [
-            { option: "He asks for a coffin because he wants to sleep outside." },
-            {
-              option:
-                "He asks for a coffin because he thinks he is going to die.",
-              isCorrect: true,
-            },
-            { option: "He asks for a coffin because the captain orders one." },
-          ],
-        },
-        {
-          question: "What happens after the coffin is made?",
-          options: [
-            {
-              option: "He recovers and goes back to work.",
-              isCorrect: true,
-            },
-            { option: "He dies and the men put him in the ocean." },
-            { option: "He leaves the ship and sails home." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Some days later we heard shouts from below: “Captain! Captain Ahab!”" },
         { text: "It was Starbuck. He ran to Captain Ahab—very fast. Starbuck was a young man. When you saw his black clothes and sad face, you could forget that." },
@@ -474,34 +465,37 @@ export const mobyDick = {
         { text: "Then one morning Queequeg sat up. “I cannot die now,” he said. “I have to do some things first. I will die later. Now I will go to work.”" },
         { text: "Nobody could understand! But we put his coffin away— down with the barrels of oil—and went back to our work." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does Queequeg ask for a coffin?",
+          options: [
+            { option: "He asks for a coffin because he wants to sleep outside." },
+            {
+              option:
+                "He asks for a coffin because he thinks he is going to die.",
+              isCorrect: true,
+            },
+            { option: "He asks for a coffin because the captain orders one." },
+          ],
+        },
+        {
+          question: "What happens after the coffin is made?",
+          options: [
+            {
+              option: "He recovers and goes back to work.",
+              isCorrect: true,
+            },
+            { option: "He dies and the men put him in the ocean." },
+            { option: "He leaves the ship and sails home." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-9",
       title: "Chapter 9 · Captain Ahab's Dream",
-      questions: [
-        {
-          question: "What does Captain Ahab dream about?",
-          options: [
-            { option: "He dreams about the gold and the whale." },
-            { option: "He dreams about his wife and son at home." },
-            {
-              option: "He dreams about his own death and his coffin.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What does Starbuck consider doing while Ahab sleeps?",
-          options: [
-            { option: "He considers taking the maps away." },
-            {
-              option: "He considers killing Ahab, but he cannot do it.",
-              isCorrect: true,
-            },
-            { option: "He considers waking the other men." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "We sailed into the Pacific Ocean and the whaling was good. One day we killed four whales. We couldn’t cut the fat off four whales in one day, so we had to watch them that night." },
         { text: "We put the small boats into the water near the dead whales. I was in Captain Ahab’s boat. We put harpoons into the whales’ bodies. Then we put lights on the end of the harpoons so we could see sharks in the water." },
@@ -538,36 +532,36 @@ export const mobyDick = {
         { text: "Captain Ahab went to the boy. “Don’t be afraid,” he said. “You’re with me. Nothing will hurt you.”" },
         { text: "“Look at that,” said Stubb. “Two crazy people on a crazy ship. What will happen next?”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What does Captain Ahab dream about?",
+          options: [
+            { option: "He dreams about the gold and the whale." },
+            { option: "He dreams about his wife and son at home." },
+            {
+              option: "He dreams about his own death and his coffin.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What does Starbuck consider doing while Ahab sleeps?",
+          options: [
+            { option: "He considers taking the maps away." },
+            {
+              option: "He considers killing Ahab, but he cannot do it.",
+              isCorrect: true,
+            },
+            { option: "He considers waking the other men." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-10",
       title: "Chapter 10 · The Rachel",
-      questions: [
-        {
-          question: "Why does the Rachel's captain ask Ahab for help?",
-          options: [
-            {
-              option:
-                "He asks for help because one of his boats is missing with his son aboard.",
-              isCorrect: true,
-            },
-            { option: "He asks for help because his ship is full of water." },
-            { option: "He asks for help because he has no food or water." },
-          ],
-        },
-        {
-          question: "Does Ahab agree to search?",
-          options: [
-            { option: "Yes, he agrees and they search all night." },
-            { option: "Yes, but he asks for money first." },
-            {
-              option:
-                "No, he refuses because he wants to keep searching for Moby Dick.",
-              isCorrect: true,
-            },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Later that day our ship met the Rachel. The Rachel looked as bad as the Pequod after the strong winds. But Captain Ahab didn’t talk to the Rachel’s captain about the weather. He asked the same question: “Did you see the white whale?”" },
         { text: "When Captain Gardiner answered, Captain Ahab jumped." },
@@ -595,35 +589,38 @@ export const mobyDick = {
         { text: "Fedallah was there too, but the two men never spoke now. They only did one thing. They watched." },
         { text: "One morning a large black bird flew down from the sky. It flew to Captain Ahab’s head! Captain Ahab put his hands up, but the bird flew around and around his head. Fedallah did nothing. Then suddenly, the bird took Captain Ahab’s hat and flew away. Some of the whalers laughed. But some of them were afraid and talked about it later. “What does this mean? Will more bad things happen now?” they asked." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why does the Rachel's captain ask Ahab for help?",
+          options: [
+            {
+              option:
+                "He asks for help because one of his boats is missing with his son aboard.",
+              isCorrect: true,
+            },
+            { option: "He asks for help because his ship is full of water." },
+            { option: "He asks for help because he has no food or water." },
+          ],
+        },
+        {
+          question: "Does Ahab agree to search?",
+          options: [
+            { option: "Yes, he agrees and they search all night." },
+            { option: "Yes, but he asks for money first." },
+            {
+              option:
+                "No, he refuses because he wants to keep searching for Moby Dick.",
+              isCorrect: true,
+            },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-11",
       title: "Chapter 11 · The Fight Begins",
-      questions: [
-        {
-          question:
-            "What does Starbuck ask Ahab to do instead of pursuing Moby Dick?",
-          options: [
-            { option: "He asks him to rest and see a doctor." },
-            {
-              option: "He asks him to go home to their families.",
-              isCorrect: true,
-            },
-            { option: "He asks him to sail back to Nantucket for oil." },
-          ],
-        },
-        {
-          question: "Who first spots the white whale?",
-          options: [
-            {
-              option: "Captain Ahab first spots the white whale.",
-              isCorrect: true,
-            },
-            { option: "Tashtego first spots the white whale." },
-            { option: "Fedallah first spots the white whale." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "Some days later Captain Ahab and Starbuck stood and watched for whales." },
         { text: "Captain Ahab spoke sadly to Starbuck. “What kind of life do I have?” he said. “Forty years of hard work, little sleep, little money. I married my dear wife and the next day I left on a whaling ship for three years! I feel old, Starbuck, old and tired. I think of my family. My young son is sleeping now.”" },
@@ -660,34 +657,37 @@ export const mobyDick = {
         picture(11, "moby-dick-breaches", "The enormous white whale rises beside a small whaling boat."),
         { text: "nothing. I’m going to finish this! I’ll stop when the white devil is dead—with my harpoon in his white devil’s body!”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question:
+            "What does Starbuck ask Ahab to do instead of pursuing Moby Dick?",
+          options: [
+            { option: "He asks him to rest and see a doctor." },
+            {
+              option: "He asks him to go home to their families.",
+              isCorrect: true,
+            },
+            { option: "He asks him to sail back to Nantucket for oil." },
+          ],
+        },
+        {
+          question: "Who first spots the white whale?",
+          options: [
+            {
+              option: "Captain Ahab first spots the white whale.",
+              isCorrect: true,
+            },
+            { option: "Tashtego first spots the white whale." },
+            { option: "Fedallah first spots the white whale." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-12",
       title: "Chapter 12 · The Second Day",
-      questions: [
-        {
-          question: "Who disappears during the second day's fight?",
-          options: [
-            { option: "Starbuck disappears during the fight." },
-            { option: "Queequeg disappears during the fight." },
-            {
-              option: "Fedallah disappears during the fight.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question: "What does Ahab expect on the third day?",
-          options: [
-            {
-              option: "He expects Moby Dick to return for another fight.",
-              isCorrect: true,
-            },
-            { option: "He expects the Rachel to bring help." },
-            { option: "He expects the wind to stop." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "“White whale! White whale!”" },
         { text: "Moby Dick came again. He was hundreds of meters away, but we could see the shower of water from his back, high in the sky. He came out of the ocean. Then his huge body fell again and hit the water." },
@@ -714,42 +714,36 @@ export const mobyDick = {
         { text: "He shouted at the ocean.“ You’ll die for this! My harpoon will end your evil life!”" },
         { text: "I remembered Fedallah’s words to Captain Ahab: “I will go first. I will show you the way. You will follow me from this world.”" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Who disappears during the second day's fight?",
+          options: [
+            { option: "Starbuck disappears during the fight." },
+            { option: "Queequeg disappears during the fight." },
+            {
+              option: "Fedallah disappears during the fight.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question: "What does Ahab expect on the third day?",
+          options: [
+            {
+              option: "He expects Moby Dick to return for another fight.",
+              isCorrect: true,
+            },
+            { option: "He expects the Rachel to bring help." },
+            { option: "He expects the wind to stop." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-13",
       title: "Chapter 13 · The End",
-      questions: [
-        {
-          question: "What happens to the Pequod?",
-          options: [
-            { option: "The wind breaks it and it sinks." },
-            {
-              option: "Moby Dick strikes it and it sinks.",
-              isCorrect: true,
-            },
-            { option: "The Rachel takes it back to Nantucket." },
-          ],
-        },
-        {
-          question: "How does Ishmael survive in the water?",
-          options: [
-            {
-              option: "He climbs onto Queequeg’s floating coffin.",
-              isCorrect: true,
-            },
-            { option: "He swims to a small island." },
-            { option: "He holds on to a whaling boat." },
-          ],
-        },
-        {
-          question: "Which ship rescues Ishmael?",
-          options: [
-            { option: "The Albatross rescues him." },
-            { option: "The Samuel Enderby rescues him." },
-            { option: "The Rachel rescues him.", isCorrect: true },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "On the morning of the third day the sun shone in the blue sky and the ocean shone in the sunlight. The Pequod sailed well. It was the most beautiful day, but the saddest day." },
         { text: "“On the third day he’ll come,” Captain Ahab said again and again." },
@@ -807,6 +801,39 @@ export const mobyDick = {
         { text: "When the ship came nearer, I understood. It was the Rachel. The men started to pull me out of the water and saw their mistake. I wasn’t their captain’s son. But they were very kind to me. They gave me food and water, and a bed." },
         { text: "I often think about my time on the Pequod. We fought with Moby Dick, and Captain Ahab’s men died. They died because one man hated a whale. At the same time the men on the Rachel looked for a boy. They looked for a boy because one man loved his son. And after their hard work and their hopes they found only me." },
         { text: "So I lived. I can tell you my story. And Moby Dick lives. He is out there now." },
+      ],
+      // ANSWER
+      questions: [
+        {
+          question: "What happens to the Pequod?",
+          options: [
+            { option: "The wind breaks it and it sinks." },
+            {
+              option: "Moby Dick strikes it and it sinks.",
+              isCorrect: true,
+            },
+            { option: "The Rachel takes it back to Nantucket." },
+          ],
+        },
+        {
+          question: "How does Ishmael survive in the water?",
+          options: [
+            {
+              option: "He climbs onto Queequeg’s floating coffin.",
+              isCorrect: true,
+            },
+            { option: "He swims to a small island." },
+            { option: "He holds on to a whaling boat." },
+          ],
+        },
+        {
+          question: "Which ship rescues Ishmael?",
+          options: [
+            { option: "The Albatross rescues him." },
+            { option: "The Samuel Enderby rescues him." },
+            { option: "The Rachel rescues him.", isCorrect: true },
+          ],
+        },
       ],
     },
   ] satisfies AudiobookSection[],

@@ -22,6 +22,7 @@ export const donQuixote = {
     {
       id: "summary",
       title: "Introduction",
+      // LISTEN
       prose: [
         { text: "Alonso Quixada reads so many books about knights that he decides to become one himself. He rides away as Don Quixote de la Mancha and travels with Sancho Panza through six chapters of adventures." },
       ],
@@ -29,28 +30,7 @@ export const donQuixote = {
     {
       id: "chapter-1",
       title: "Chapter 1 · Don Quixote Begins his Life of Adventure",
-      questions: [
-        {
-          question: "Why did Alonso Quixada decide to become a knight?",
-          options: [
-            { option: "He wanted to earn more money than his friends." },
-            {
-              option:
-                "He read many books about knights and wanted adventures of his own.",
-              isCorrect: true,
-            },
-            { option: "His friends asked him to leave the village." },
-          ],
-        },
-        {
-          question: "Who knighted Don Quixote?",
-          options: [
-            { option: "Sancho Panza knighted him." },
-            { option: "A priest at the church knighted him." },
-            { option: "The innkeeper knighted him.", isCorrect: true },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "He wanted to be one of the men in his books. He wanted to be a knight. He wanted to leave his home and have adventures." },
         { text: "Mr Alonso Quixada lived quietly for many years in a village in La Mancha in the middle of Spain. He was a tall, thin man, nearly fifty years old. He didn't have a lot of money, but he had friends, a nice house, an old horse, a good dog and food on his table." },
@@ -112,31 +92,34 @@ export const donQuixote = {
         { text: "'The men on foot heard Don Quixote's words and one of them took his lance from him. He hit the knight many times and broke the lance. They left Don Quixote on the ground. After a long time, a man from his village found the knight. He put his friend on his donkey and took him home." },
         { text: "The rich men were in the next big city that night. At dinner everybody enjoyed the story of their adventure with a strange knight." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why did Alonso Quixada decide to become a knight?",
+          options: [
+            { option: "He wanted to earn more money than his friends." },
+            {
+              option:
+                "He read many books about knights and wanted adventures of his own.",
+              isCorrect: true,
+            },
+            { option: "His friends asked him to leave the village." },
+          ],
+        },
+        {
+          question: "Who knighted Don Quixote?",
+          options: [
+            { option: "Sancho Panza knighted him." },
+            { option: "A priest at the church knighted him." },
+            { option: "The innkeeper knighted him.", isCorrect: true },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-2",
       title: "Chapter 2 · First Adventures with Sancho Panza",
-      questions: [
-        {
-          question: "Who became Don Quixote's squire?",
-          options: [
-            { option: "Sancho Panza became his squire.", isCorrect: true },
-            { option: "Pero became his squire." },
-            { option: "Nicolás became his squire." },
-          ],
-        },
-        {
-          question: "What did Don Quixote think the windmills were?",
-          options: [
-            { option: "He thought they were castles." },
-            {
-              option: "He thought they were dangerous giants.",
-              isCorrect: true,
-            },
-            { option: "He thought they were sheep." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "'Look over there, Sancho,' said Don Quixote. 'We'll be busy now. Thirty or more dangerous giants are waiting for us.'" },
         { text: "Don Quixote was at home, but he was weak and very ill. He stayed in bed for a long time. Pero and Nicolás visited him often. 'Those books about knights are bad for our friend,' Pero said after one visit. 'He gets dangerous ideas from them. Let's build a big fire and throw them on it. Then he'll forget about a knight's life.' 'And let's take away the door to the room too,' Nicolás said. 'We can build a wall there. Then he can't put any more books in that room.'" },
@@ -199,28 +182,33 @@ export const donQuixote = {
         { text: "After this difficult fight, Sancho Panza took Don Quixote into the mountains. 'Sir, please forget about adventures for a time,' he said. 'Sleep and eat. Get strong again.'" },
         { text: "Pero and Nicolas found them in the mountains and took their old friend and his squire home again." },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Who became Don Quixote's squire?",
+          options: [
+            { option: "Sancho Panza became his squire.", isCorrect: true },
+            { option: "Pero became his squire." },
+            { option: "Nicolás became his squire." },
+          ],
+        },
+        {
+          question: "What did Don Quixote think the windmills were?",
+          options: [
+            { option: "He thought they were castles." },
+            {
+              option: "He thought they were dangerous giants.",
+              isCorrect: true,
+            },
+            { option: "He thought they were sheep." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-3",
       title: "Chapter 3 · Old Friends or the Work of Frestón?",
-      questions: [
-        {
-          question: "Why did Don Quixote go to El Toboso?",
-          options: [
-            { option: "He wanted to find a castle for Sancho." },
-            { option: "He wanted to fight Sansón Carrasco." },
-            { option: "He wanted to see Dulcinea.", isCorrect: true },
-          ],
-        },
-        {
-          question: "Who challenged Don Quixote while disguised as a knight?",
-          options: [
-            { option: "Sansón Carrasco challenged him.", isCorrect: true },
-            { option: "Tomé Cecial challenged him." },
-            { option: "Don Carlos challenged him." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "'This is not good,' Don Quixote said to Sancho Panza. 'This is the work of the wizard, Frestón.'" },
         { text: "After another long stay at home, Don Quixote wanted more adventures. His first conversation with Sancho Panza on their new journey was about his love, the beautiful Dulcinea." },
@@ -291,28 +279,30 @@ export const donQuixote = {
         { text: "The two men left, but Sansón Carrasco spoke to Tomé Cecial. 'This isn't the end. Forget my old plan. I don't like to lose. I'll fight Don Quixote one day, and I'll win.'" },
         picture(3, "3-7", "Don Quixote and Sancho ride on after the duel."),
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "Why did Don Quixote go to El Toboso?",
+          options: [
+            { option: "He wanted to find a castle for Sancho." },
+            { option: "He wanted to fight Sansón Carrasco." },
+            { option: "He wanted to see Dulcinea.", isCorrect: true },
+          ],
+        },
+        {
+          question: "Who challenged Don Quixote while disguised as a knight?",
+          options: [
+            { option: "Sansón Carrasco challenged him.", isCorrect: true },
+            { option: "Tomé Cecial challenged him." },
+            { option: "Don Carlos challenged him." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-4",
       title: "Chapter 4 · Exciting Adventures with Animals",
-      questions: [
-        {
-          question: "What animal did Don Quixote want to challenge?",
-          options: [
-            { option: "He wanted to challenge a bull." },
-            { option: "He wanted to challenge a lion.", isCorrect: true },
-            { option: "He wanted to challenge a monkey." },
-          ],
-        },
-        {
-          question: "Who travelled with the performing monkey?",
-          options: [
-            { option: "An innkeeper travelled with the monkey." },
-            { option: "A doctor travelled with the monkey." },
-            { option: "Pedro travelled with the monkey.", isCorrect: true },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "'It's after the lion's dinner time. He's getting very hungry. And lions are dangerous when they're hungry.'" },
         { text: "Don Quixote and his squire happily began their journey again. The knight sat on Rocinante and thought about his life of adventures. When he remembered his many fights, they always ended well. He forgot about his problems and accidents, and about their many difficult journeys." },
@@ -372,32 +362,30 @@ export const donQuixote = {
         { text: "Don Quixote and Sancho Panza stayed away from Pedro and the monkey that night, and they left the inn early in the morning." },
         picture(4, "4-5", "Pedro shows his monkey to Don Quixote and Sancho."),
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What animal did Don Quixote want to challenge?",
+          options: [
+            { option: "He wanted to challenge a bull." },
+            { option: "He wanted to challenge a lion.", isCorrect: true },
+            { option: "He wanted to challenge a monkey." },
+          ],
+        },
+        {
+          question: "Who travelled with the performing monkey?",
+          options: [
+            { option: "An innkeeper travelled with the monkey." },
+            { option: "A doctor travelled with the monkey." },
+            { option: "Pedro travelled with the monkey.", isCorrect: true },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-5",
       title: "Chapter 5 · Good King Sancho",
-      questions: [
-        {
-          question: "What country did Sancho govern?",
-          options: [
-            { option: "He governed the country of Baratario.", isCorrect: true },
-            { option: "He governed the country of La Mancha." },
-            { option: "He governed the country of El Toboso." },
-          ],
-        },
-        {
-          question: "Why did Sancho leave his new position?",
-          options: [
-            { option: "He left because the people of Baratario asked him to go." },
-            {
-              option:
-                "He left because he did not feel born to be a king and wanted to return to Don Quixote.",
-              isCorrect: true,
-            },
-            { option: "He left because Don Carlos gave him a bag of money." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "'I have a small country!' shouted Don Carlos excitedly. 'The old king died this year. Sancho Panza can be the king of Baratario.'" },
         { text: "Don Quixote and Sancho Panza left the inn and forgot about the monkey and the theatre company. They were happier on the road. But Sancho began to think about his home and family." },
@@ -473,33 +461,34 @@ export const donQuixote = {
         picture(5, "5-6", "Sancho lies amid the staged chaos in his castle."),
         { text: "But Sancho Panza didn't want to be a king. In the morning, he spoke to the people of Baratario. 'I came here without a penny, and I'm leaving without a penny. I think that is a good thing in a king. But I wasn't born for this life. I'm going to go back on the road with my knight, Don Quixote de la Mancha. Goodbye.'" },
       ],
+      // ANSWER
+      questions: [
+        {
+          question: "What country did Sancho govern?",
+          options: [
+            { option: "He governed the country of Baratario.", isCorrect: true },
+            { option: "He governed the country of La Mancha." },
+            { option: "He governed the country of El Toboso." },
+          ],
+        },
+        {
+          question: "Why did Sancho leave his new position?",
+          options: [
+            { option: "He left because the people of Baratario asked him to go." },
+            {
+              option:
+                "He left because he did not feel born to be a king and wanted to return to Don Quixote.",
+              isCorrect: true,
+            },
+            { option: "He left because Don Carlos gave him a bag of money." },
+          ],
+        },
+      ],
     },
     {
       id: "chapter-6",
       title: "Chapter 6 · The Last Days of Don Quixote",
-      questions: [
-        {
-          question: "What did Don Carlos give Sancho before they left his castle?",
-          options: [
-            { option: "He gave Sancho a new suit of armour." },
-            { option: "He gave Sancho a horse to take home to La Mancha." },
-            {
-              option:
-                "He gave Sancho a bag of money for his work in Baratario.",
-              isCorrect: true,
-            },
-          ],
-        },
-        {
-          question:
-            "What name did Don Quixote use when he said goodbye to his friends?",
-          options: [
-            { option: "He used the name Alonso Quixada.", isCorrect: true },
-            { option: "He used the name Don Quixote de la Mancha." },
-            { option: "He used the name the Knight of the Lions." },
-          ],
-        },
-      ],
+      // LISTEN
       prose: [
         { text: "'My books about knights were wrong, and I was stupid. I, Alonso Quixada - not Don Quixote - am going to die, and I am ready.'" },
         { text: "Before Don Quixote and Sancho Panza left Don Carlos' castle, Don Carlos gave Sancho a bag of money for his work in Baratario. The knight and his squire liked Don Carlos and Doña Maria very much, but they were happier on the road. That same day, they met some young people and had an adventure." },
@@ -560,6 +549,30 @@ export const donQuixote = {
         picture(6, "6-4", "Sancho stays beside Alonso Quixada during his last days."),
         { text: "And then Don Quixote woke up. He looked at his friends and cried, 'I know that this is the end now. My books about knights were wrong, and I was stupid. I, Alonso Quixada - not Don Quixote am going to die, and I am ready.'" },
         { text: "Our knight fell back on his bed. Three days later, he died with a smile on his face. That was the end of a good man and a fine knight." },
+      ],
+      // ANSWER
+      questions: [
+        {
+          question: "What did Don Carlos give Sancho before they left his castle?",
+          options: [
+            { option: "He gave Sancho a new suit of armour." },
+            { option: "He gave Sancho a horse to take home to La Mancha." },
+            {
+              option:
+                "He gave Sancho a bag of money for his work in Baratario.",
+              isCorrect: true,
+            },
+          ],
+        },
+        {
+          question:
+            "What name did Don Quixote use when he said goodbye to his friends?",
+          options: [
+            { option: "He used the name Alonso Quixada.", isCorrect: true },
+            { option: "He used the name Don Quixote de la Mancha." },
+            { option: "He used the name the Knight of the Lions." },
+          ],
+        },
       ],
     },
   ] satisfies AudiobookSection[],

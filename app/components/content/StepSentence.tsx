@@ -18,7 +18,7 @@ export function StepSentence({
   currentIndex,
   onSelect,
   activeClassName,
-  className = "mt-4 mb-4",
+  className,
 }: StepSentenceProps) {
   return (
     <StepPills

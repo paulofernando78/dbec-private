@@ -47,7 +47,47 @@ function DictionaryImageGallery({
     startX: number;
     startScrollLeft: number;
   } | null>(null);
+  const pendingScrollLeftRef = useRef<number | null>(null);
+  const frameRef = useRef<number | null>(null);
   const [isDraggingImages, setIsDraggingImages] = useState(false);
+
+  const applyPendingScroll = () => {
+    if (frameRef.current !== null) {
+      cancelAnimationFrame(frameRef.current);
+      frameRef.current = null;
+    }
+
+    const row = imagesRef.current;
+    const next = pendingScrollLeftRef.current;
+    pendingScrollLeftRef.current = null;
+    if (row && next !== null) {
+      row.scrollLeft = next;
+    }
+  };
+
+  const scheduleScroll = (left: number) => {
+    pendingScrollLeftRef.current = left;
+    if (frameRef.current !== null) return;
+
+    frameRef.current = requestAnimationFrame(() => {
+      frameRef.current = null;
+      const row = imagesRef.current;
+      const next = pendingScrollLeftRef.current;
+      pendingScrollLeftRef.current = null;
+      if (row && next !== null) {
+        row.scrollLeft = next;
+      }
+    });
+  };
+
+  useEffect(
+    () => () => {
+      if (frameRef.current !== null) {
+        cancelAnimationFrame(frameRef.current);
+      }
+    },
+    [],
+  );
 
   const startImageDrag = (event: PointerEvent<HTMLDivElement>) => {
     if (event.pointerType === "touch" || event.button !== 0) return;
@@ -70,7 +110,7 @@ function DictionaryImageGallery({
     const row = imagesRef.current;
     if (!drag || !row || drag.pointerId !== event.pointerId) return;
 
-    row.scrollLeft = drag.startScrollLeft - (event.clientX - drag.startX);
+    scheduleScroll(drag.startScrollLeft - (event.clientX - drag.startX));
   };
 
   const endImageDrag = (event: PointerEvent<HTMLDivElement>) => {
@@ -79,6 +119,7 @@ function DictionaryImageGallery({
     if (!drag || !row || drag.pointerId !== event.pointerId) return;
 
     imageDragRef.current = null;
+    applyPendingScroll();
     setIsDraggingImages(false);
     if (row?.hasPointerCapture(event.pointerId)) {
       row.releasePointerCapture(event.pointerId);
@@ -93,6 +134,7 @@ function DictionaryImageGallery({
       onPointerUp={endImageDrag}
       onPointerCancel={endImageDrag}
       onDragStart={(event) => event.preventDefault()}
+      style={{ scrollBehavior: "auto" }}
       className={`flex w-full min-w-0 select-none gap-3 overflow-x-auto overscroll-x-contain ${
         isDraggingImages ? "cursor-grabbing" : "cursor-grab"
       }`}

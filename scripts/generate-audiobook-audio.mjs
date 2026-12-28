@@ -121,14 +121,21 @@ const readSentences = (source) => {
     result.set(
       match[1],
       sentences
-        .map((sentence) =>
-          (Array.isArray(sentence)
-            ? sentence.map((segment) => segment.text).join(" ")
-            : String(sentence)
-          )
-            .replace(/\s+/g, " ")
-            .trim(),
-        )
+        .map((sentence) => {
+          if (Array.isArray(sentence)) {
+            return sentence.map((segment) => segment.text).join(" ");
+          }
+          if (sentence && typeof sentence === "object") {
+            if (Array.isArray(sentence.segments)) {
+              return sentence.segments
+                .map((segment) => segment.text)
+                .join(" ");
+            }
+            if (typeof sentence.text === "string") return sentence.text;
+          }
+          return String(sentence);
+        })
+        .map((sentence) => sentence.replace(/\s+/g, " ").trim())
         .filter(Boolean),
     );
   }

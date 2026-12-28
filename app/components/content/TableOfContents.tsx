@@ -36,6 +36,7 @@ type TableOfContentsProps = {
   itemIcon?: ElementType;
   headerIconClassName?: string;
   itemIconClassName?: string;
+  className?: string;
 };
 
 export const TableOfContents = ({
@@ -46,13 +47,14 @@ export const TableOfContents = ({
   itemIcon: DefaultItemIcon,
   headerIconClassName = "text-gray-400",
   itemIconClassName = "text-gray-400",
+  className = "mb-4",
 }: TableOfContentsProps) => {
   const navigate = useNavigate();
   const toValue = (value: RichContent | string): RichContent =>
     Array.isArray(value) ? value : [value];
 
   return (
-    <Surface className="mb-4 bg-(--surface) font-oswald text-lg p-4">
+    <Surface className={`${className} bg-(--surface) font-oswald text-lg p-4`}>
       <div className="flex gap-2">
         {HeaderIcon && (
           <HeaderIcon

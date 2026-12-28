@@ -55,6 +55,8 @@ export type AudiobookSentenceSegment = {
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
 export type AudiobookSentence = {
   text: string;
+  /** Tradução em português exibida abaixo dos segmentos, quando houver. */
+  translation?: string;
   /** Versão rápida (coelho) em `{section}/sentence-by-sentence/fast/`. */
   audio: string;
   /** Versão lenta (tartaruga) em `{section}/sentence-by-sentence/slow/`. */

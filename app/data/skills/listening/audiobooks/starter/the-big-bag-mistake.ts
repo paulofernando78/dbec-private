@@ -18,23 +18,61 @@ export const theBigBagMistake = {
     {
       id: "summary",
       title: "Summary",
-      prose: "Ricardo and Gisela are going home to Rio. Gisela likes reading and quiet people. Ricardo likes noise ... and he likes Gisela. In Rio, a thief takes Gisela’s bag. What can Ricardo do?",
+      // LISTEN
       localMedia: `${localBase}/cover.avif`,
       r2: `${imageBase}/cover.avif`,
       imageAlt: "Cover of The Big Bag Mistake.",
       mediaPosition: "left",
+      prose: "Ricardo and Gisela are going home to Rio. Gisela likes reading and quiet people. Ricardo likes noise ... and he likes Gisela. In Rio, a thief takes Gisela’s bag. What can Ricardo do?",
     },
     {
       id: "page-1",
+      title: "Page 1",
+      // LISTEN
+      localMedia: `${localBase}/page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "Gisela packing her clothes and manuscript into a travel bag.",
+      mediaPosition: "left",
+      prose: "Gisela is going home to Rio de Janeiro after a month’s vacation in London. She lives in an apartment in Rio with two friends.\n\nHer airplane leaves at five o’clock. It is one o’clock now. Gisela puts her clothes and a manuscript into a travel bag. This manuscript is very important to her. She is writing her first book.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
-        "Gisela is going home to Rio de Janeiro after a month’s vacation in London.",
-        "She lives in an apartment in Rio with two friends.",
-        "Her airplane leaves at five o’clock.",
-        "It is one o’clock now.",
-        "Gisela puts her clothes and a manuscript into a travel bag.",
-        "This manuscript is very important to her.",
-        "She is writing her first book.",
+        {
+          text: "Gisela is going home to Rio de Janeiro after a month’s vacation in London.",
+          // Tradução
+          translation: "Gisela está voltando para casa, no Rio de Janeiro, depois de um mês de férias em Londres.",
+        },
+        {
+          text: "She lives in an apartment in Rio with two friends.",
+          // Tradução
+          translation: "Ela mora em um apartamento no Rio com duas amigas.",
+        },
+        {
+          text: "Her airplane leaves at five o’clock.",
+          // Tradução
+          translation: "O avião dela sai às cinco horas.",
+        },
+        {
+          text: "It is one o’clock now.",
+          // Tradução
+          translation: "Agora é uma hora.",
+        },
+        {
+          text: "Gisela puts her clothes and a manuscript into a travel bag.",
+          // Tradução
+          translation: "Gisela coloca as roupas e um manuscrito em uma bolsa de viagem.",
+        },
+        {
+          text: "This manuscript is very important to her.",
+          // Tradução
+          translation: "Esse manuscrito é muito importante para ela.",
+        },
+        {
+          text: "She is writing her first book.",
+          // Tradução
+          translation: "Ela está escrevendo o primeiro livro.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Where is Gisela going?",
@@ -70,26 +108,65 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 1",
-      prose: "Gisela is going home to Rio de Janeiro after a month’s vacation in London. She lives in an apartment in Rio with two friends.\n\nHer airplane leaves at five o’clock. It is one o’clock now. Gisela puts her clothes and a manuscript into a travel bag. This manuscript is very important to her. She is writing her first book.",
-      localMedia: `${localBase}/page-1.avif`,
-      r2: `${imageBase}/page-1.avif`,
-      imageAlt: "Gisela packing her clothes and manuscript into a travel bag.",
-      mediaPosition: "left",
     },
     {
       id: "page-2",
+      title: "Page 2",
+      // LISTEN
+      localMedia: `${localBase}/page-2.avif`,
+      r2: `${imageBase}/page-2.avif`,
+      imageAlt: "Ricardo greeting Gisela on the airplane.",
+      mediaPosition: "left",
+      prose: "Ricardo is a student. He lives in Rio de Janeiro. After two months in England, he is going home.\n\nHe finds his seat on the airplane. A pretty girl is sitting in the seat near him.\n\n“Hi!” Ricardo says to the girl. He smiles at her.\n\nGisela looks up, but she doesn’t smile.\n\n“Hello,” she says, and she looks down at her book again.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
-        "Ricardo is a student.",
-        "He lives in Rio de Janeiro.",
-        "After two months in England, he is going home.",
-        "He finds his seat on the airplane.",
-        "A pretty girl is sitting in the seat near him.",
-        "“Hi!” Ricardo says to the girl.",
-        "He smiles at her.",
-        "Gisela looks up, but she doesn’t smile.",
-        "“Hello,” she says, and she looks down at her book again.",
+        {
+          text: "Ricardo is a student.",
+          // Tradução
+          translation: "Ricardo é estudante.",
+        },
+        {
+          text: "He lives in Rio de Janeiro.",
+          // Tradução
+          translation: "Ele mora no Rio de Janeiro.",
+        },
+        {
+          text: "After two months in England, he is going home.",
+          // Tradução
+          translation: "Depois de dois meses na Inglaterra, ele está voltando para casa.",
+        },
+        {
+          text: "He finds his seat on the airplane.",
+          // Tradução
+          translation: "Ele encontra o lugar dele no avião.",
+        },
+        {
+          text: "A pretty girl is sitting in the seat near him.",
+          // Tradução
+          translation: "Uma garota bonita está sentada no lugar ao lado dele.",
+        },
+        {
+          text: "“Hi!” Ricardo says to the girl.",
+          // Tradução
+          translation: "“Oi!” Ricardo diz para a garota.",
+        },
+        {
+          text: "He smiles at her.",
+          // Tradução
+          translation: "Ele sorri para ela.",
+        },
+        {
+          text: "Gisela looks up, but she doesn’t smile.",
+          // Tradução
+          translation: "Gisela levanta os olhos, mas não sorri.",
+        },
+        {
+          text: "“Hello,” she says, and she looks down at her book again.",
+          // Tradução
+          translation: "“Olá”, ela diz, e volta a olhar para o livro.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Who is Ricardo?",
@@ -125,27 +202,70 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 2",
-      prose: "Ricardo is a student. He lives in Rio de Janeiro. After two months in England, he is going home.\n\nHe finds his seat on the airplane. A pretty girl is sitting in the seat near him.\n\n“Hi!” Ricardo says to the girl. He smiles at her.\n\nGisela looks up, but she doesn’t smile.\n\n“Hello,” she says, and she looks down at her book again.",
-      localMedia: `${localBase}/page-2.avif`,
-      r2: `${imageBase}/page-2.avif`,
-      imageAlt: "Ricardo greeting Gisela on the airplane.",
-      mediaPosition: "left",
     },
     {
       id: "page-3",
+      title: "Page 3",
+      // LISTEN
+      localMedia: `${localBase}/page-3.avif`,
+      r2: `${imageBase}/page-3.avif`,
+      imageAlt: "Ricardo’s bag falling on Gisela on the airplane.",
+      mediaPosition: "left",
+      prose: "Suddenly, Ricardo’s bag falls on the girl. It knocks the book from her hands.\n\n“Oh!” Gisela says.\n\n“Sorry!” Ricardo says. “I’m sorry!” He quickly gets her book from the floor and looks at it. “Interesting,” he says. “Here you are.”\n\n“Thank you,” she says. She is annoyed.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
-        "Suddenly, Ricardo’s bag falls on the girl.",
-        "It knocks the book from her hands.",
-        "“Oh!” Gisela says.",
-        "“Sorry!” Ricardo says.",
-        "“I’m sorry!”",
-        "He quickly gets her book from the floor and looks at it.",
-        "“Interesting,” he says.",
-        "“Here you are.”",
-        "“Thank you,” she says.",
-        "She is annoyed.",
+        {
+          text: "Suddenly, Ricardo’s bag falls on the girl.",
+          // Tradução
+          translation: "De repente, a bolsa de Ricardo cai em cima da garota.",
+        },
+        {
+          text: "It knocks the book from her hands.",
+          // Tradução
+          translation: "A bolsa tira o livro das mãos dela.",
+        },
+        {
+          text: "“Oh!” Gisela says.",
+          // Tradução
+          translation: "“Ah!” Gisela diz.",
+        },
+        {
+          text: "“Sorry!” Ricardo says.",
+          // Tradução
+          translation: "“Desculpa!” Ricardo diz.",
+        },
+        {
+          text: "“I’m sorry!”",
+          // Tradução
+          translation: "“Desculpe!”",
+        },
+        {
+          text: "He quickly gets her book from the floor and looks at it.",
+          // Tradução
+          translation: "Ele rapidamente pega o livro dela no chão e olha para ele.",
+        },
+        {
+          text: "“Interesting,” he says.",
+          // Tradução
+          translation: "“Interessante”, ele diz.",
+        },
+        {
+          text: "“Here you are.”",
+          // Tradução
+          translation: "“Aqui está.”",
+        },
+        {
+          text: "“Thank you,” she says.",
+          // Tradução
+          translation: "“Obrigada”, ela diz.",
+        },
+        {
+          text: "She is annoyed.",
+          // Tradução
+          translation: "Ela está irritada.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What falls on Gisela?",
@@ -181,25 +301,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 3",
-      prose: "Suddenly, Ricardo’s bag falls on the girl. It knocks the book from her hands.\n\n“Oh!” Gisela says.\n\n“Sorry!” Ricardo says. “I’m sorry!” He quickly gets her book from the floor and looks at it. “Interesting,” he says. “Here you are.”\n\n“Thank you,” she says. She is annoyed.",
-      localMedia: `${localBase}/page-3.avif`,
-      r2: `${imageBase}/page-3.avif`,
-      imageAlt: "Ricardo’s bag falling on Gisela on the airplane.",
-      mediaPosition: "left",
     },
     {
       id: "page-4",
+      title: "Page 4",
+      // LISTEN
+      localMedia: `${localBase}/page-4.avif`,
+      r2: `${imageBase}/page-4.avif`,
+      imageAlt: "Ricardo asking Gisela for her name on the airplane.",
+      mediaPosition: "left",
+      prose: "“My name’s Ricardo,” Ricardo says.\n\nGisela looks up at him.\n\n“Is it?” she says. Then she looks at her book again.\n\n“What’s your name?” he asks.\n\nGisela doesn’t look up from her book this time.\n\n“Gisela,” she says.\n\n“That’s a pretty name,” Ricardo says.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
-        "“My name’s Ricardo,” Ricardo says.",
-        "Gisela looks up at him.",
-        "“Is it?” she says.",
-        "Then she looks at her book again.",
-        "“What’s your name?” he asks.",
-        "Gisela doesn’t look up from her book this time.",
-        "“Gisela,” she says.",
-        "“That’s a pretty name,” Ricardo says.",
+        {
+          text: "“My name’s Ricardo,” Ricardo says.",
+          // Tradução
+          translation: "“Meu nome é Ricardo”, Ricardo diz.",
+        },
+        {
+          text: "Gisela looks up at him.",
+          // Tradução
+          translation: "Gisela levanta os olhos para ele.",
+        },
+        {
+          text: "“Is it?” she says.",
+          // Tradução
+          translation: "“Ah, é?” ela diz.",
+        },
+        {
+          text: "Then she looks at her book again.",
+          // Tradução
+          translation: "Depois ela volta a olhar para o livro.",
+        },
+        {
+          text: "“What’s your name?” he asks.",
+          // Tradução
+          translation: "“Qual é o seu nome?” ele pergunta.",
+        },
+        {
+          text: "Gisela doesn’t look up from her book this time.",
+          // Tradução
+          translation: "Desta vez, Gisela não levanta os olhos do livro.",
+        },
+        {
+          text: "“Gisela,” she says.",
+          // Tradução
+          translation: "“Gisela”, ela diz.",
+        },
+        {
+          text: "“That’s a pretty name,” Ricardo says.",
+          // Tradução
+          translation: "“Que nome bonito”, Ricardo diz.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What is the girl’s name?",
@@ -235,27 +390,70 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 4",
-      prose: "“My name’s Ricardo,” Ricardo says.\n\nGisela looks up at him.\n\n“Is it?” she says. Then she looks at her book again.\n\n“What’s your name?” he asks.\n\nGisela doesn’t look up from her book this time.\n\n“Gisela,” she says.\n\n“That’s a pretty name,” Ricardo says.",
-      localMedia: `${localBase}/page-4.avif`,
-      r2: `${imageBase}/page-4.avif`,
-      imageAlt: "Ricardo asking Gisela for her name on the airplane.",
-      mediaPosition: "left",
     },
     {
       id: "page-5",
+      title: "Page 5",
+      // LISTEN
+      localMedia: `${localBase}/page-5.avif`,
+      r2: `${imageBase}/page-5.avif`,
+      imageAlt: "Ricardo talking about London while Gisela sighs.",
+      mediaPosition: "left",
+      prose: "Ricardo is talking about his time in England.\n\n“I like London,” he says. “I like the noise, the lights, the people, the red buses. Do you like London, Gisela? Do you like England?”\n\nGisela puts down her book and sighs.\n\n“Yes,” she says. “I like London. I like England. And I like quiet people!”",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
-        "Ricardo is talking about his time in England.",
-        "“I like London,” he says.",
-        "“I like the noise, the lights, the people, the red buses.”",
-        "“Do you like London, Gisela?”",
-        "“Do you like England?”",
-        "Gisela puts down her book and sighs.",
-        "“Yes,” she says.",
-        "“I like London.”",
-        "“I like England.”",
-        "“And I like quiet people!”",
+        {
+          text: "Ricardo is talking about his time in England.",
+          // Tradução
+          translation: "Ricardo está falando sobre o tempo que passou na Inglaterra.",
+        },
+        {
+          text: "“I like London,” he says.",
+          // Tradução
+          translation: "“Eu gosto de Londres”, ele diz.",
+        },
+        {
+          text: "“I like the noise, the lights, the people, the red buses.”",
+          // Tradução
+          translation: "“Gosto do barulho, das luzes, das pessoas, dos ônibus vermelhos.”",
+        },
+        {
+          text: "“Do you like London, Gisela?”",
+          // Tradução
+          translation: "“Você gosta de Londres, Gisela?”",
+        },
+        {
+          text: "“Do you like England?”",
+          // Tradução
+          translation: "“Você gosta da Inglaterra?”",
+        },
+        {
+          text: "Gisela puts down her book and sighs.",
+          // Tradução
+          translation: "Gisela coloca o livro de lado e suspira.",
+        },
+        {
+          text: "“Yes,” she says.",
+          // Tradução
+          translation: "“Sim”, ela diz.",
+        },
+        {
+          text: "“I like London.”",
+          // Tradução
+          translation: "“Eu gosto de Londres.”",
+        },
+        {
+          text: "“I like England.”",
+          // Tradução
+          translation: "“Eu gosto da Inglaterra.”",
+        },
+        {
+          text: "“And I like quiet people!”",
+          // Tradução
+          translation: "“E eu gosto de gente quieta!”",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What does Ricardo like about London?",
@@ -280,25 +478,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 5",
-      prose: "Ricardo is talking about his time in England.\n\n“I like London,” he says. “I like the noise, the lights, the people, the red buses. Do you like London, Gisela? Do you like England?”\n\nGisela puts down her book and sighs.\n\n“Yes,” she says. “I like London. I like England. And I like quiet people!”",
-      localMedia: `${localBase}/page-5.avif`,
-      r2: `${imageBase}/page-5.avif`,
-      imageAlt: "Ricardo talking about London while Gisela sighs.",
-      mediaPosition: "left",
     },
     {
       id: "page-6",
+      title: "Page 6",
+      // LISTEN
+      localMedia: `${localBase}/page-6.avif`,
+      r2: `${imageBase}/page-6.avif`,
+      imageAlt: "Ricardo sleeping with his head on Gisela’s shoulder.",
+      mediaPosition: "left",
+      prose: "Later, there is a movie. Ricardo is watching the movie, but after a time he sleeps. Very slowly, his head falls onto Gisela’s shoulder.\n\nGisela looks at Ricardo and sighs.\n\n“I don’t want his head on my shoulder,” she thinks. “But he is quiet now.” She thinks about her manuscript. “I can finish the story in Rio,” she thinks.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
-        "Later, there is a movie.",
-        "Ricardo is watching the movie, but after a time he sleeps.",
-        "Very slowly, his head falls onto Gisela’s shoulder.",
-        "Gisela looks at Ricardo and sighs.",
-        "“I don’t want his head on my shoulder,” she thinks.",
-        "“But he is quiet now.”",
-        "She thinks about her manuscript.",
-        "“I can finish the story in Rio,” she thinks.",
+        {
+          text: "Later, there is a movie.",
+          // Tradução
+          translation: "Mais tarde, tem um filme.",
+        },
+        {
+          text: "Ricardo is watching the movie, but after a time he sleeps.",
+          // Tradução
+          translation: "Ricardo está assistindo ao filme, mas depois de um tempo adormece.",
+        },
+        {
+          text: "Very slowly, his head falls onto Gisela’s shoulder.",
+          // Tradução
+          translation: "Bem devagar, a cabeça dele cai no ombro de Gisela.",
+        },
+        {
+          text: "Gisela looks at Ricardo and sighs.",
+          // Tradução
+          translation: "Gisela olha para Ricardo e suspira.",
+        },
+        {
+          text: "“I don’t want his head on my shoulder,” she thinks.",
+          // Tradução
+          translation: "“Não quero a cabeça dele no meu ombro”, ela pensa.",
+        },
+        {
+          text: "“But he is quiet now.”",
+          // Tradução
+          translation: "“Mas agora ele está quieto.”",
+        },
+        {
+          text: "She thinks about her manuscript.",
+          // Tradução
+          translation: "Ela pensa no manuscrito.",
+        },
+        {
+          text: "“I can finish the story in Rio,” she thinks.",
+          // Tradução
+          translation: "“Posso terminar a história no Rio”, ela pensa.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What does Ricardo do during the movie?",
@@ -334,25 +567,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 6",
-      prose: "Later, there is a movie. Ricardo is watching the movie, but after a time he sleeps. Very slowly, his head falls onto Gisela’s shoulder.\n\nGisela looks at Ricardo and sighs.\n\n“I don’t want his head on my shoulder,” she thinks. “But he is quiet now.” She thinks about her manuscript. “I can finish the story in Rio,” she thinks.",
-      localMedia: `${localBase}/page-6.avif`,
-      r2: `${imageBase}/page-6.avif`,
-      imageAlt: "Ricardo sleeping with his head on Gisela’s shoulder.",
-      mediaPosition: "left",
     },
     {
       id: "page-7",
+      title: "Page 7",
+      // LISTEN
+      localMedia: `${localBase}/page-7.avif`,
+      r2: `${imageBase}/page-7.avif`,
+      imageAlt: "Gisela picking up a blue bag from the airport carousel.",
+      mediaPosition: "left",
+      prose: "Many hours later, the airplane arrives at Rio de Janeiro airport. Gisela and Ricardo go into the building and wait for their bags.\n\nGisela’s bag is blue. Suddenly, she sees a blue travel bag.\n\n“Here it is!” she thinks. “Good. Now I can go—and Ricardo can’t follow me.”\n\nShe quickly takes the bag and leaves the airport.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
-        "Many hours later, the airplane arrives at Rio de Janeiro airport.",
-        "Gisela and Ricardo go into the building and wait for their bags.",
-        "Gisela’s bag is blue.",
-        "Suddenly, she sees a blue travel bag.",
-        "“Here it is!” she thinks.",
-        "“Good.”",
-        "“Now I can go—and Ricardo can’t follow me.”",
-        "She quickly takes the bag and leaves the airport.",
+        {
+          text: "Many hours later, the airplane arrives at Rio de Janeiro airport.",
+          // Tradução
+          translation: "Muitas horas depois, o avião chega ao aeroporto do Rio de Janeiro.",
+        },
+        {
+          text: "Gisela and Ricardo go into the building and wait for their bags.",
+          // Tradução
+          translation: "Gisela e Ricardo entram no prédio e esperam as bolsas.",
+        },
+        {
+          text: "Gisela’s bag is blue.",
+          // Tradução
+          translation: "A bolsa de Gisela é azul.",
+        },
+        {
+          text: "Suddenly, she sees a blue travel bag.",
+          // Tradução
+          translation: "De repente, ela vê uma bolsa de viagem azul.",
+        },
+        {
+          text: "“Here it is!” she thinks.",
+          // Tradução
+          translation: "“Aqui está ela!” ela pensa.",
+        },
+        {
+          text: "“Good.”",
+          // Tradução
+          translation: "“Ótimo.”",
+        },
+        {
+          text: "“Now I can go—and Ricardo can’t follow me.”",
+          // Tradução
+          translation: "“Agora eu posso ir — e Ricardo não pode me seguir.”",
+        },
+        {
+          text: "She quickly takes the bag and leaves the airport.",
+          // Tradução
+          translation: "Ela pega a bolsa rapidamente e sai do aeroporto.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What color is Gisela’s bag?",
@@ -377,25 +645,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 7",
-      prose: "Many hours later, the airplane arrives at Rio de Janeiro airport. Gisela and Ricardo go into the building and wait for their bags.\n\nGisela’s bag is blue. Suddenly, she sees a blue travel bag.\n\n“Here it is!” she thinks. “Good. Now I can go—and Ricardo can’t follow me.”\n\nShe quickly takes the bag and leaves the airport.",
-      localMedia: `${localBase}/page-7.avif`,
-      r2: `${imageBase}/page-7.avif`,
-      imageAlt: "Gisela picking up a blue bag from the airport carousel.",
-      mediaPosition: "left",
     },
     {
       id: "page-8",
+      title: "Page 8",
+      // LISTEN
+      localMedia: `${localBase}/page-8.avif`,
+      r2: `${imageBase}/page-8.avif`,
+      imageAlt: "Gisela leaving with her bag while Ricardo grabs a blue bag.",
+      mediaPosition: "left",
+      prose: "Ricardo watches Gisela.\n\n“Wait for me, Gisela!” he thinks. But he doesn’t have his bag. He can’t leave the airport.\n\nThen, suddenly, he sees a blue travel bag.\n\n“That’s my bag!” he thinks. “Maybe I can catch Gisela!”\n\nHe quickly takes the blue bag and runs from the airport into the street.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
-        "Ricardo watches Gisela.",
-        "“Wait for me, Gisela!” he thinks.",
-        "But he doesn’t have his bag.",
-        "He can’t leave the airport.",
-        "Then, suddenly, he sees a blue travel bag.",
-        "“That’s my bag!” he thinks.",
-        "“Maybe I can catch Gisela!”",
-        "He quickly takes the blue bag and runs from the airport into the street.",
+        {
+          text: "Ricardo watches Gisela.",
+          // Tradução
+          translation: "Ricardo observa Gisela.",
+        },
+        {
+          text: "“Wait for me, Gisela!” he thinks.",
+          // Tradução
+          translation: "“Espera por mim, Gisela!” ele pensa.",
+        },
+        {
+          text: "But he doesn’t have his bag.",
+          // Tradução
+          translation: "Mas ele não está com a bolsa dele.",
+        },
+        {
+          text: "He can’t leave the airport.",
+          // Tradução
+          translation: "Ele não pode sair do aeroporto.",
+        },
+        {
+          text: "Then, suddenly, he sees a blue travel bag.",
+          // Tradução
+          translation: "Então, de repente, ele vê uma bolsa de viagem azul.",
+        },
+        {
+          text: "“That’s my bag!” he thinks.",
+          // Tradução
+          translation: "“Essa é a minha bolsa!” ele pensa.",
+        },
+        {
+          text: "“Maybe I can catch Gisela!”",
+          // Tradução
+          translation: "“Talvez eu consiga alcançar Gisela!”",
+        },
+        {
+          text: "He quickly takes the blue bag and runs from the airport into the street.",
+          // Tradução
+          translation: "Ele pega a bolsa azul rapidamente e corre do aeroporto para a rua.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Why can Ricardo not leave the airport immediately?",
@@ -420,23 +723,50 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 8",
-      prose: "Ricardo watches Gisela.\n\n“Wait for me, Gisela!” he thinks. But he doesn’t have his bag. He can’t leave the airport.\n\nThen, suddenly, he sees a blue travel bag.\n\n“That’s my bag!” he thinks. “Maybe I can catch Gisela!”\n\nHe quickly takes the blue bag and runs from the airport into the street.",
-      localMedia: `${localBase}/page-8.avif`,
-      r2: `${imageBase}/page-8.avif`,
-      imageAlt: "Gisela leaving with her bag while Ricardo grabs a blue bag.",
-      mediaPosition: "left",
     },
     {
       id: "page-9",
+      title: "Page 9",
+      // LISTEN
+      localMedia: `${localBase}/page-9.avif`,
+      r2: `${imageBase}/page-9.avif`,
+      imageAlt: "Ricardo looking down at the blue bag as Gisela rides away on a bus.",
+      mediaPosition: "left",
+      prose: "And there is Gisela, on a bus!\n\n“Wait!” Ricardo calls.\n\nHe runs after the bus, but the bus doesn’t stop for him.\n\nGisela sees Ricardo from the window of the bus, and she smiles.\n\nBut now Ricardo is looking down at the blue bag.\n\n“Something’s wrong,” he thinks.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
-        "And there is Gisela, on a bus!",
-        "“Wait!” Ricardo calls.",
-        "He runs after the bus, but the bus doesn’t stop for him.",
-        "Gisela sees Ricardo from the window of the bus, and she smiles.",
-        "But now Ricardo is looking down at the blue bag.",
-        "“Something’s wrong,” he thinks.",
+        {
+          text: "And there is Gisela, on a bus!",
+          // Tradução
+          translation: "E lá está Gisela, em um ônibus!",
+        },
+        {
+          text: "“Wait!” Ricardo calls.",
+          // Tradução
+          translation: "“Espera!” Ricardo grita.",
+        },
+        {
+          text: "He runs after the bus, but the bus doesn’t stop for him.",
+          // Tradução
+          translation: "Ele corre atrás do ônibus, mas o ônibus não para para ele.",
+        },
+        {
+          text: "Gisela sees Ricardo from the window of the bus, and she smiles.",
+          // Tradução
+          translation: "Gisela vê Ricardo pela janela do ônibus e sorri.",
+        },
+        {
+          text: "But now Ricardo is looking down at the blue bag.",
+          // Tradução
+          translation: "Mas agora Ricardo está olhando para baixo, para a bolsa azul.",
+        },
+        {
+          text: "“Something’s wrong,” he thinks.",
+          // Tradução
+          translation: "“Tem alguma coisa errada”, ele pensa.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Where is Gisela when Ricardo runs outside?",
@@ -461,23 +791,50 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 9",
-      prose: "And there is Gisela, on a bus!\n\n“Wait!” Ricardo calls.\n\nHe runs after the bus, but the bus doesn’t stop for him.\n\nGisela sees Ricardo from the window of the bus, and she smiles.\n\nBut now Ricardo is looking down at the blue bag.\n\n“Something’s wrong,” he thinks.",
-      localMedia: `${localBase}/page-9.avif`,
-      r2: `${imageBase}/page-9.avif`,
-      imageAlt: "Ricardo looking down at the blue bag as Gisela rides away on a bus.",
-      mediaPosition: "left",
     },
     {
       id: "page-10",
+      title: "Page 10",
+      // LISTEN
+      localMedia: `${localBase}/page-10.avif`,
+      r2: `${imageBase}/page-10.avif`,
+      imageAlt: "A man stealing the blue bag while Gisela is asleep on the bus.",
+      mediaPosition: "left",
+      prose: "The bus is very hot and Gisela’s eyes close. She sleeps after the long journey from London.\n\nA man on the bus is looking at the blue travel bag.\n\n“Maybe there’s money in that bag, or some expensive clothes,” he thinks.\n\nThe bus is stopping now. Quickly, the man takes the bag and runs.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
-        "The bus is very hot and Gisela’s eyes close.",
-        "She sleeps after the long journey from London.",
-        "A man on the bus is looking at the blue travel bag.",
-        "“Maybe there’s money in that bag, or some expensive clothes,” he thinks.",
-        "The bus is stopping now.",
-        "Quickly, the man takes the bag and runs.",
+        {
+          text: "The bus is very hot and Gisela’s eyes close.",
+          // Tradução
+          translation: "O ônibus está muito quente e os olhos de Gisela se fecham.",
+        },
+        {
+          text: "She sleeps after the long journey from London.",
+          // Tradução
+          translation: "Ela dorme depois da longa viagem de Londres.",
+        },
+        {
+          text: "A man on the bus is looking at the blue travel bag.",
+          // Tradução
+          translation: "Um homem no ônibus está olhando para a bolsa de viagem azul.",
+        },
+        {
+          text: "“Maybe there’s money in that bag, or some expensive clothes,” he thinks.",
+          // Tradução
+          translation: "“Talvez tenha dinheiro naquela bolsa, ou algumas roupas caras”, ele pensa.",
+        },
+        {
+          text: "The bus is stopping now.",
+          // Tradução
+          translation: "O ônibus está parando agora.",
+        },
+        {
+          text: "Quickly, the man takes the bag and runs.",
+          // Tradução
+          translation: "Rapidamente, o homem pega a bolsa e corre.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What does Gisela do on the bus?",
@@ -513,24 +870,55 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 10",
-      prose: "The bus is very hot and Gisela’s eyes close. She sleeps after the long journey from London.\n\nA man on the bus is looking at the blue travel bag.\n\n“Maybe there’s money in that bag, or some expensive clothes,” he thinks.\n\nThe bus is stopping now. Quickly, the man takes the bag and runs.",
-      localMedia: `${localBase}/page-10.avif`,
-      r2: `${imageBase}/page-10.avif`,
-      imageAlt: "A man stealing the blue bag while Gisela is asleep on the bus.",
-      mediaPosition: "left",
     },
     {
       id: "page-11",
+      title: "Page 11",
+      // LISTEN
+      localMedia: `${localBase}/page-11.avif`,
+      r2: `${imageBase}/page-11.avif`,
+      imageAlt: "The thief running down the street with the blue bag.",
+      mediaPosition: "left",
+      prose: "The bus stops and Gisela opens her eyes. Then the bus moves again and she sees the man. He is running down the street with the blue bag.\n\n“Stop! Stop the bus!” Gisela says. “That man has my bag!”\n\nThe bus stops again and Gisela runs after the man. But where is he?",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
-        "The bus stops and Gisela opens her eyes.",
-        "Then the bus moves again and she sees the man.",
-        "He is running down the street with the blue bag.",
-        "“Stop! Stop the bus!” Gisela says.",
-        "“That man has my bag!”",
-        "The bus stops again and Gisela runs after the man.",
-        "But where is he?",
+        {
+          text: "The bus stops and Gisela opens her eyes.",
+          // Tradução
+          translation: "O ônibus para e Gisela abre os olhos.",
+        },
+        {
+          text: "Then the bus moves again and she sees the man.",
+          // Tradução
+          translation: "Depois o ônibus volta a andar e ela vê o homem.",
+        },
+        {
+          text: "He is running down the street with the blue bag.",
+          // Tradução
+          translation: "Ele está correndo pela rua com a bolsa azul.",
+        },
+        {
+          text: "“Stop! Stop the bus!” Gisela says.",
+          // Tradução
+          translation: "“Pare! Pare o ônibus!” Gisela diz.",
+        },
+        {
+          text: "“That man has my bag!”",
+          // Tradução
+          translation: "“Aquele homem está com a minha bolsa!”",
+        },
+        {
+          text: "The bus stops again and Gisela runs after the man.",
+          // Tradução
+          translation: "O ônibus para de novo e Gisela corre atrás do homem.",
+        },
+        {
+          text: "But where is he?",
+          // Tradução
+          translation: "Mas onde ele está?",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What does Gisela see when the bus moves again?",
@@ -555,25 +943,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 11",
-      prose: "The bus stops and Gisela opens her eyes. Then the bus moves again and she sees the man. He is running down the street with the blue bag.\n\n“Stop! Stop the bus!” Gisela says. “That man has my bag!”\n\nThe bus stops again and Gisela runs after the man. But where is he?",
-      localMedia: `${localBase}/page-11.avif`,
-      r2: `${imageBase}/page-11.avif`,
-      imageAlt: "The thief running down the street with the blue bag.",
-      mediaPosition: "left",
     },
     {
       id: "page-12",
+      title: "Page 12",
+      // LISTEN
+      localMedia: `${localBase}/page-12.avif`,
+      r2: `${imageBase}/page-12.avif`,
+      imageAlt: "Gisela walking home unhappy through the streets of Rio.",
+      mediaPosition: "left",
+      prose: "Gisela runs up and down the streets of Rio, but she can’t see the thief. She is angry and unhappy.\n\n“My manuscript!” she thinks. “It’s in that bag! Months and months of work! What can I do now? I can’t start again.”\n\nThen, slowly, Gisela walks home to her apartment building.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
-        "Gisela runs up and down the streets of Rio, but she can’t see the thief.",
-        "She is angry and unhappy.",
-        "“My manuscript!” she thinks.",
-        "“It’s in that bag!”",
-        "“Months and months of work!”",
-        "“What can I do now?”",
-        "“I can’t start again.”",
-        "Then, slowly, Gisela walks home to her apartment building.",
+        {
+          text: "Gisela runs up and down the streets of Rio, but she can’t see the thief.",
+          // Tradução
+          translation: "Gisela corre para cima e para baixo pelas ruas do Rio, mas não consegue ver o ladrão.",
+        },
+        {
+          text: "She is angry and unhappy.",
+          // Tradução
+          translation: "Ela está com raiva e infeliz.",
+        },
+        {
+          text: "“My manuscript!” she thinks.",
+          // Tradução
+          translation: "“Meu manuscrito!” ela pensa.",
+        },
+        {
+          text: "“It’s in that bag!”",
+          // Tradução
+          translation: "“Está naquela bolsa!”",
+        },
+        {
+          text: "“Months and months of work!”",
+          // Tradução
+          translation: "“Meses e meses de trabalho!”",
+        },
+        {
+          text: "“What can I do now?”",
+          // Tradução
+          translation: "“O que eu faço agora?”",
+        },
+        {
+          text: "“I can’t start again.”",
+          // Tradução
+          translation: "“Não posso começar de novo.”",
+        },
+        {
+          text: "Then, slowly, Gisela walks home to her apartment building.",
+          // Tradução
+          translation: "Então, devagar, Gisela vai a pé até o prédio onde mora.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Can Gisela find the thief in the streets of Rio?",
@@ -598,27 +1021,70 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 12",
-      prose: "Gisela runs up and down the streets of Rio, but she can’t see the thief. She is angry and unhappy.\n\n“My manuscript!” she thinks. “It’s in that bag! Months and months of work! What can I do now? I can’t start again.”\n\nThen, slowly, Gisela walks home to her apartment building.",
-      localMedia: `${localBase}/page-12.avif`,
-      r2: `${imageBase}/page-12.avif`,
-      imageAlt: "Gisela walking home unhappy through the streets of Rio.",
-      mediaPosition: "left",
     },
     {
       id: "page-13",
+      title: "Page 13",
+      // LISTEN
+      localMedia: `${localBase}/page-13.avif`,
+      r2: `${imageBase}/page-13.avif`,
+      imageAlt: "Ricardo waiting at the apartment door with Gisela’s bag.",
+      mediaPosition: "left",
+      prose: "Ricardo is waiting for her at the door!\n\n“What do you want, Ricardo?” Gisela says. “Oh! Is that my bag?”\n\nRicardo smiles. “I have your bag and you have—” He stops. “Where is it? Where’s my bag?”\n\n“Your bag?” Gisela says. “Oh! I’m sorry. A thief has your bag!”",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
-        "Ricardo is waiting for her at the door!",
-        "“What do you want, Ricardo?” Gisela says.",
-        "“Oh! Is that my bag?”",
-        "Ricardo smiles.",
-        "“I have your bag and you have—” He stops.",
-        "“Where is it?”",
-        "“Where’s my bag?”",
-        "“Your bag?” Gisela says.",
-        "“Oh! I’m sorry.”",
-        "“A thief has your bag!”",
+        {
+          text: "Ricardo is waiting for her at the door!",
+          // Tradução
+          translation: "Ricardo está esperando por ela na porta!",
+        },
+        {
+          text: "“What do you want, Ricardo?” Gisela says.",
+          // Tradução
+          translation: "“O que você quer, Ricardo?” Gisela diz.",
+        },
+        {
+          text: "“Oh! Is that my bag?”",
+          // Tradução
+          translation: "“Ah! Essa é a minha bolsa?”",
+        },
+        {
+          text: "Ricardo smiles.",
+          // Tradução
+          translation: "Ricardo sorri.",
+        },
+        {
+          text: "“I have your bag and you have—” He stops.",
+          // Tradução
+          translation: "“Eu estou com a sua bolsa e você está com—” Ele para.",
+        },
+        {
+          text: "“Where is it?”",
+          // Tradução
+          translation: "“Onde está?”",
+        },
+        {
+          text: "“Where’s my bag?”",
+          // Tradução
+          translation: "“Onde está a minha bolsa?”",
+        },
+        {
+          text: "“Your bag?” Gisela says.",
+          // Tradução
+          translation: "“A sua bolsa?” Gisela diz.",
+        },
+        {
+          text: "“Oh! I’m sorry.”",
+          // Tradução
+          translation: "“Ah! Desculpa.”",
+        },
+        {
+          text: "“A thief has your bag!”",
+          // Tradução
+          translation: "“Um ladrão está com a sua bolsa!”",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Who is waiting for Gisela at the door of her building?",
@@ -643,25 +1109,60 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 13",
-      prose: "Ricardo is waiting for her at the door!\n\n“What do you want, Ricardo?” Gisela says. “Oh! Is that my bag?”\n\nRicardo smiles. “I have your bag and you have—” He stops. “Where is it? Where’s my bag?”\n\n“Your bag?” Gisela says. “Oh! I’m sorry. A thief has your bag!”",
-      localMedia: `${localBase}/page-13.avif`,
-      r2: `${imageBase}/page-13.avif`,
-      imageAlt: "Ricardo waiting at the apartment door with Gisela’s bag.",
-      mediaPosition: "left",
     },
     {
       id: "page-14",
+      title: "Page 14",
+      // LISTEN
+      localMedia: `${localBase}/page-14.avif`,
+      r2: `${imageBase}/page-14.avif`,
+      imageAlt: "The thief finding dirty clothes inside Ricardo’s travel bag.",
+      mediaPosition: "left",
+      prose: "The thief is looking at the things in Ricardo’s bag. He doesn’t understand. They aren’t the clothes of a pretty young woman.\n\n“What’s this?” he thinks. “Dirty shirts! Dirty old jeans!”\n\nHe looks for some money or an expensive dress, but he doesn’t find them.\n\nHe leaves the clothes in the street and walks away.",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
-        "The thief is looking at the things in Ricardo’s bag.",
-        "He doesn’t understand.",
-        "They aren’t the clothes of a pretty young woman.",
-        "“What’s this?” he thinks.",
-        "“Dirty shirts!”",
-        "“Dirty old jeans!”",
-        "He looks for some money or an expensive dress, but he doesn’t find them.",
-        "He leaves the clothes in the street and walks away.",
+        {
+          text: "The thief is looking at the things in Ricardo’s bag.",
+          // Tradução
+          translation: "O ladrão está olhando para as coisas na bolsa de Ricardo.",
+        },
+        {
+          text: "He doesn’t understand.",
+          // Tradução
+          translation: "Ele não entende.",
+        },
+        {
+          text: "They aren’t the clothes of a pretty young woman.",
+          // Tradução
+          translation: "Aquelas não são as roupas de uma jovem bonita.",
+        },
+        {
+          text: "“What’s this?” he thinks.",
+          // Tradução
+          translation: "“O que é isso?” ele pensa.",
+        },
+        {
+          text: "“Dirty shirts!”",
+          // Tradução
+          translation: "“Camisas sujas!”",
+        },
+        {
+          text: "“Dirty old jeans!”",
+          // Tradução
+          translation: "“Jeans velhos e sujos!”",
+        },
+        {
+          text: "He looks for some money or an expensive dress, but he doesn’t find them.",
+          // Tradução
+          translation: "Ele procura algum dinheiro ou um vestido caro, mas não encontra.",
+        },
+        {
+          text: "He leaves the clothes in the street and walks away.",
+          // Tradução
+          translation: "Ele deixa as roupas na rua e vai embora.",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "What does the thief find inside Ricardo’s bag?",
@@ -686,29 +1187,80 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 14",
-      prose: "The thief is looking at the things in Ricardo’s bag. He doesn’t understand. They aren’t the clothes of a pretty young woman.\n\n“What’s this?” he thinks. “Dirty shirts! Dirty old jeans!”\n\nHe looks for some money or an expensive dress, but he doesn’t find them.\n\nHe leaves the clothes in the street and walks away.",
-      localMedia: `${localBase}/page-14.avif`,
-      r2: `${imageBase}/page-14.avif`,
-      imageAlt: "The thief finding dirty clothes inside Ricardo’s travel bag.",
-      mediaPosition: "left",
     },
     {
       id: "page-15",
+      title: "Page 15",
+      // LISTEN
+      localMedia: `${localBase}/page-15.avif`,
+      r2: `${imageBase}/page-15.avif`,
+      imageAlt: "Ricardo and Gisela laughing on the staircase with her manuscript.",
+      mediaPosition: "left",
+      prose: "“I have my manuscript!” Gisela says. “Thank you.”\n\nRicardo laughs. “And the thief can have my old shirts and jeans!” he says. “A big mistake!”\n\nShe smiles at him. “A lucky mistake for me,” she says.\n\n“But how—?”\n\n“How do I know your address?” Ricardo says. “It’s on the label. You read books, Gisela. I read labels!”",
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
-        "“I have my manuscript!” Gisela says.",
-        "“Thank you.”",
-        "Ricardo laughs.",
-        "“And the thief can have my old shirts and jeans!” he says.",
-        "“A big mistake!”",
-        "She smiles at him.",
-        "“A lucky mistake for me,” she says.",
-        "“But how—?”",
-        "“How do I know your address?” Ricardo says.",
-        "“It’s on the label.”",
-        "“You read books, Gisela.”",
-        "“I read labels!”",
+        {
+          text: "“I have my manuscript!” Gisela says.",
+          // Tradução
+          translation: "“Estou com o meu manuscrito!” Gisela diz.",
+        },
+        {
+          text: "“Thank you.”",
+          // Tradução
+          translation: "“Obrigada.”",
+        },
+        {
+          text: "Ricardo laughs.",
+          // Tradução
+          translation: "Ricardo ri.",
+        },
+        {
+          text: "“And the thief can have my old shirts and jeans!” he says.",
+          // Tradução
+          translation: "“E o ladrão pode ficar com as minhas camisas velhas e os meus jeans!” ele diz.",
+        },
+        {
+          text: "“A big mistake!”",
+          // Tradução
+          translation: "“Um erro enorme!”",
+        },
+        {
+          text: "She smiles at him.",
+          // Tradução
+          translation: "Ela sorri para ele.",
+        },
+        {
+          text: "“A lucky mistake for me,” she says.",
+          // Tradução
+          translation: "“Um erro de sorte para mim”, ela diz.",
+        },
+        {
+          text: "“But how—?”",
+          // Tradução
+          translation: "“Mas como—?”",
+        },
+        {
+          text: "“How do I know your address?” Ricardo says.",
+          // Tradução
+          translation: "“Como eu sei o seu endereço?” Ricardo diz.",
+        },
+        {
+          text: "“It’s on the label.”",
+          // Tradução
+          translation: "“Está na etiqueta.”",
+        },
+        {
+          text: "“You read books, Gisela.”",
+          // Tradução
+          translation: "“Você lê livros, Gisela.”",
+        },
+        {
+          text: "“I read labels!”",
+          // Tradução
+          translation: "“Eu leio etiquetas!”",
+        },
       ]),
+      // ANSWER
       questions: [
         {
           question: "Why is Gisela happy in the end?",
@@ -733,12 +1285,6 @@ export const theBigBagMistake = {
           ],
         },
       ],
-      title: "Page 15",
-      prose: "“I have my manuscript!” Gisela says. “Thank you.”\n\nRicardo laughs. “And the thief can have my old shirts and jeans!” he says. “A big mistake!”\n\nShe smiles at him. “A lucky mistake for me,” she says.\n\n“But how—?”\n\n“How do I know your address?” Ricardo says. “It’s on the label. You read books, Gisela. I read labels!”",
-      localMedia: `${localBase}/page-15.avif`,
-      r2: `${imageBase}/page-15.avif`,
-      imageAlt: "Ricardo and Gisela laughing on the staircase with her manuscript.",
-      mediaPosition: "left",
     },
     {
       id: "retell",

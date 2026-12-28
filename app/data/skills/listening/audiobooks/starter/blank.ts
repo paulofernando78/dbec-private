@@ -37,26 +37,30 @@ export const aaa = {
   sections: [
     {
       id: "summary",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/.../cover.avif`,
-      imageAlt: "Cover of title",
-      r2: `${imageBase}/cover.avif`,
       title: "Summary",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/.../cover.avif`,
+      r2: `${imageBase}/cover.avif`,
+      imageAlt: "Cover of title",
+      mediaPosition: "left",
       prose: "",
     },
     {
       id: "page-1",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/starter/.../page-1.avif`,
-      imageAlt: "",
-      r2: `${imageBase}/page-1.avif`,
       title: "Page 1",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/starter/.../page-1.avif`,
+      r2: `${imageBase}/page-1.avif`,
+      imageAlt: "",
+      mediaPosition: "left",
       prose: ``,
+      // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
         [
           { text: "", start: 0 },
         ],
       ]),
+      // ANSWER
       questions: ["",],
       answers: ["",],
     },

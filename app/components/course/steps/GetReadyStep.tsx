@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight, Presentation, Users } from "lucide-react";
-import { Fragment, useRef, useState, type PointerEvent } from "react";
+import { Fragment, useEffect, useRef, useState, type PointerEvent } from "react";
 
 import { Audio } from "@/components/ui/Audio";
 import { Button } from "@/components/ui/Button";
@@ -135,7 +135,51 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
   const [currentImage, setCurrentImage] = useState(0);
   const [showPossibleAnswers, setShowPossibleAnswers] = useState(false);
   const carouselRef = useRef<HTMLDivElement>(null);
-  const drag = useRef({ active: false, startX: 0, scrollLeft: 0 });
+  const drag = useRef<{
+    pointerId: number;
+    startX: number;
+    scrollLeft: number;
+  } | null>(null);
+  const pendingScrollLeftRef = useRef<number | null>(null);
+  const frameRef = useRef<number | null>(null);
+
+  const applyPendingScroll = () => {
+    if (frameRef.current !== null) {
+      cancelAnimationFrame(frameRef.current);
+      frameRef.current = null;
+    }
+
+    const carousel = carouselRef.current;
+    const next = pendingScrollLeftRef.current;
+    pendingScrollLeftRef.current = null;
+    if (carousel && next !== null) {
+      carousel.scrollLeft = next;
+    }
+  };
+
+  const scheduleScroll = (left: number) => {
+    pendingScrollLeftRef.current = left;
+    if (frameRef.current !== null) return;
+
+    frameRef.current = requestAnimationFrame(() => {
+      frameRef.current = null;
+      const carousel = carouselRef.current;
+      const next = pendingScrollLeftRef.current;
+      pendingScrollLeftRef.current = null;
+      if (carousel && next !== null) {
+        carousel.scrollLeft = next;
+      }
+    });
+  };
+
+  useEffect(
+    () => () => {
+      if (frameRef.current !== null) {
+        cancelAnimationFrame(frameRef.current);
+      }
+    },
+    [],
+  );
 
   const showImage = (index: number) => {
     const carousel = carouselRef.current;
@@ -154,26 +198,43 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
   };
 
   const startDrag = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType !== "mouse") return;
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
     const carousel = carouselRef.current;
     if (!carousel) return;
 
     drag.current = {
-      active: true,
+      pointerId: event.pointerId,
       startX: event.clientX,
       scrollLeft: carousel.scrollLeft,
     };
+    carousel.style.scrollSnapType = "none";
     carousel.setPointerCapture(event.pointerId);
   };
 
   const moveDrag = (event: PointerEvent<HTMLDivElement>) => {
-    if (!drag.current.active || !carouselRef.current) return;
-    carouselRef.current.scrollLeft =
-      drag.current.scrollLeft - (event.clientX - drag.current.startX);
+    const currentDrag = drag.current;
+    const carousel = carouselRef.current;
+    if (!currentDrag || !carousel || currentDrag.pointerId !== event.pointerId) {
+      return;
+    }
+    scheduleScroll(
+      currentDrag.scrollLeft - (event.clientX - currentDrag.startX),
+    );
   };
 
-  const stopDrag = () => {
-    drag.current.active = false;
+  const stopDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const currentDrag = drag.current;
+    const carousel = carouselRef.current;
+    if (!currentDrag || !carousel || currentDrag.pointerId !== event.pointerId) {
+      return;
+    }
+
+    drag.current = null;
+    applyPendingScroll();
+    carousel.style.scrollSnapType = "";
+    if (carousel.hasPointerCapture(event.pointerId)) {
+      carousel.releasePointerCapture(event.pointerId);
+    }
   };
 
   return (
@@ -182,7 +243,8 @@ export function GetReadyStep({ data }: { data: GetReadyData }) {
       <div className="relative">
         <div
           ref={carouselRef}
-          className="flex cursor-grab snap-x snap-mandatory overflow-x-auto rounded-xl select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          style={{ scrollBehavior: "auto" }}
+          className="flex cursor-grab snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl select-none active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           onScroll={(event) => {
             const carousel = event.currentTarget;
             setCurrentImage(

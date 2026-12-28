@@ -2,6 +2,7 @@ import { Rabbit, Turtle } from "lucide-react";
 
 import { Audio } from "@/components/ui/Audio";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
+import { IconBadge } from "@/components/ui/IconBadge";
 
 // O áudio curado das lições vive em local-media/R2 e é servido em /media, sem
 // sessão nem TTS. Quando o MP3 ainda não existe, o player cai na voz do
@@ -43,12 +44,7 @@ export function EverydayStepAudio({
         const Icon = isSlow ? Turtle : Rabbit;
         return (
           <div key={speed} className="flex items-center gap-2">
-            <span
-              aria-hidden="true"
-              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
-            >
-              <Icon className="size-5" />
-            </span>
+            <IconBadge icon={Icon} />
             <Audio
               asButton
               // O botão lento toca o MP3 gravado em `slow/`; só quando ele não existe o player cai na voz do navegador, e aí fala a 0,75×.

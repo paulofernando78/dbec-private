@@ -18,6 +18,7 @@ import { seeVsWatch } from "./see-vs-watch";
 import { storyVsHistory } from "./story-vs-history";
 import { whoVsWhom } from "./who-vs-whom";
 import { kingdomVsReign } from "./kingdom-vs-reign";
+import { madeOfVsMadeOutOfVsMadeFromVsMadeWithVsMadeBy } from "./made-of-vs-made-out-of-vs-made-from-vs-made-with-vs-made-by";
 
 export const vocabularyTopics = [
   hearVsListen,
@@ -40,6 +41,7 @@ export const vocabularyTopics = [
   storyVsHistory,
   whoVsWhom,
   kingdomVsReign,
+  madeOfVsMadeOutOfVsMadeFromVsMadeWithVsMadeBy,
 ] as const;
 
 export type VocabularyTopicId = (typeof vocabularyTopics)[number]["id"];

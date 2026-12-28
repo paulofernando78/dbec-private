@@ -25,21 +25,24 @@ export const a = {
   sections: [
     {
       id: "summary",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/elementary/.../cover.avif`,
-      imageAlt: "Cover of Project Omega.",
-      r2: `${imageBase}/cover.avif`,
       title: "Summary",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/elementary/.../cover.avif`,
+      r2: `${imageBase}/cover.avif`,
+      imageAlt: "Cover of Project Omega.",
+      mediaPosition: "left",
       prose: "",
     },
     {
       id: "chapter-1",
-      mediaPosition: "left",
-      localMedia: `local-media/images/skills/listening/audiobooks/elementary/.../chapter-1.avif`,
-      imageAlt: "",
-      r2: `${imageBase}/chapter-1.avif`,
       title: "chapter 1 a rich man desappears",
+      // LISTEN
+      localMedia: `local-media/images/skills/listening/audiobooks/elementary/.../chapter-1.avif`,
+      r2: `${imageBase}/chapter-1.avif`,
+      imageAlt: "",
+      mediaPosition: "left",
       prose: "",
+      // ANSWER
       questions: [""],
       answers: [""],
     },
