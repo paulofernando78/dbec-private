@@ -60,6 +60,8 @@ type VideoSequenceProps = {
   script?: ScriptProps;
   /** Texto do botão que abre a atividade em tela cheia. */
   openLabel?: string;
+  /** Já abre o player em tela cheia ao montar (ex.: Short Videos). */
+  defaultOpen?: boolean;
 };
 
 const plainText = (question: VideoSequenceQuestion | undefined, index: number) => {
@@ -260,9 +262,10 @@ export function VideoSequence({
   shuffleOptions = true,
   script,
   openLabel = "Play",
+  defaultOpen = false,
 }: VideoSequenceProps) {
   const [showScript, setShowScript] = useState(false);
-  const [isFullScreen, setIsFullScreen] = useState(false);
+  const [isFullScreen, setIsFullScreen] = useState(defaultOpen);
 
   // Esc sai da tela cheia, como nos jogos (Uno, Draw & Guess). Com o player
   // aberto a página fica travada: só o player rola, nunca a janela principal.

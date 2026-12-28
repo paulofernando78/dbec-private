@@ -1,6 +1,7 @@
 import { levels } from "@/data/learn/course";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 import { authenticContentsTedEdRoutes } from "@/data/learn/ted-ed";
+import { shortVideoLessons, shortVideosPath } from "@/data/learn/short-videos";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
 import businessOneLessons from "@/data/language/expressions/business-1/business-1-search.generated.json";
 import {
@@ -384,6 +385,20 @@ const authenticContentItems: readonly SearchItem[] =
     ].join(" "),
   }));
 
+const shortVideoItems: readonly SearchItem[] = shortVideoLessons.map(
+  (lesson) => ({
+    title: lesson.title,
+    category: "Authentic Content · Short Videos",
+    description: lesson.description,
+    href: `${shortVideosPath}/${lesson.slug}`,
+    keywords: lesson.questions
+      .map((question) =>
+        typeof question.question === "string" ? question.question : "",
+      )
+      .join(" "),
+  }),
+);
+
 const courseItems: readonly SearchItem[] = Object.values(levels).flatMap(
   (level) =>
     level.units.flatMap((unit) => [
@@ -475,6 +490,7 @@ export const searchIndex: readonly SearchItem[] = [
   ...businessTwoItems,
   ...authenticContentItems,
   ...authenticStepItems,
+  ...shortVideoItems,
   ...courseItems,
   ...courseStepItems,
 ].map((item) =>

@@ -1,10 +1,17 @@
 import { useNavigate } from "react-router";
 
 import { ProgressCollectionCard } from "@/components/content/ProgressCollectionCard";
-import type { AuthenticContentTedEdLesson } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
+
+type AuthenticDateLesson = {
+  href: string;
+  label: string;
+  description: string;
+  publishedAt: string;
+};
+
 type AuthenticDateCardProps = {
   year: string;
-  lessons: AuthenticContentTedEdLesson[];
+  lessons: AuthenticDateLesson[];
   lessonCompletion: Record<string, boolean>;
   onLessonCompletionChange: (lessonId: string, completed: boolean) => void;
 };

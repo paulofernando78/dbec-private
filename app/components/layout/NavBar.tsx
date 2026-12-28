@@ -76,7 +76,7 @@ export function NavBar({
 
   const renderNavigationLabel = (href: string, label: string) => (
     <span
-      className={`font-bold ${href === "/authentic-content" ? "normal-case" : "uppercase"}`}
+      className={`font-bold ${href.startsWith("/authentic-content") ? "normal-case" : "uppercase"}`}
     >
       {label}
     </span>
