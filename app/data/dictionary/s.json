@@ -4051,6 +4051,7 @@
         "word": "sadness",
         "phonetics": "/ˈsæd.nəs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the feeling of being unhappy",
         "ptDefinition": "tristeza",
         "examples": [
@@ -4202,6 +4203,7 @@
         "word": "salt",
         "phonetics": "/sɔːlt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a white powder used to give food more flavour",
         "ptDefinition": "sal",
         "examples": [
@@ -5654,6 +5656,7 @@
         "word": "smegma",
         "phonetics": "/ˈsmɛɡ.mə/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a whitish, oily substance that naturally collects under the foreskin or around the genitals",
         "ptDefinition": "esmegma",
         "examples": [
@@ -5721,6 +5724,7 @@
         "word": "smoking",
         "phonetics": "/ˈsmoʊ.kɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the habit of burning cigarettes and breathing the smoke",
         "ptDefinition": "fumo; ato de fumar",
         "examples": [
@@ -5887,6 +5891,7 @@
         "word": "software",
         "phonetics": "/ˈsɔːft.wer/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the programs used to make a computer work",
         "ptDefinition": "software; programas de computador",
         "examples": [
@@ -8212,6 +8217,7 @@
         "word": "sugar",
         "phonetics": "/ˈʃʊɡ.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a sweet substance used in food and drinks",
         "ptDefinition": "açúcar",
         "examples": [
@@ -8856,6 +8862,7 @@
         "word": "swimming",
         "phonetics": "/ˈswɪm.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity or sport of moving through water",
         "ptDefinition": "natação",
         "examples": [
@@ -9494,6 +9501,7 @@
         "word": "shopping",
         "phonetics": "/ˈʃɑː.pɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of going to shops to buy things",
         "ptDefinition": "compras; o ato de fazer compras",
         "examples": [
@@ -13004,6 +13012,7 @@
         "word": "skiing",
         "phonetics": "/ˈskiː.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sport of moving over snow on skis",
         "ptDefinition": "esqui, prática de esquiar",
         "examples": [
@@ -15373,6 +15382,7 @@
         "word": "steel wool",
         "phonetics": "/ˌstiːl ˈwʊl/",
         "partOfSpeech": "noun phrase",
+        "uncountable": true,
         "enDefinition": "a mass of thin, rough metal threads used for scrubbing pans and surfaces",
         "ptDefinition": "palha de aço; bombril",
         "examples": [

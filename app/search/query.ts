@@ -150,6 +150,8 @@ export const rankDictionaryMatches = (
       inflectedFormDetails(
         candidate.word,
         candidate.partOfSpeech ?? "",
+        undefined,
+        { uncountable: candidate.uncountable },
       ).some((detail) => detail.form === word),
     );
     return matching ?? candidates[0];

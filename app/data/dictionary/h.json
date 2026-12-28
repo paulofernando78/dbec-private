@@ -1521,6 +1521,7 @@
         "word": "hair",
         "phonetics": "/her/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the thin threads that grow on your head and body",
         "ptDefinition": "cabelo; pelo",
         "examples": [
@@ -1957,6 +1958,7 @@
         "word": "happiness",
         "phonetics": "/ˈhæp.i.nəs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the feeling of being happy",
         "ptDefinition": "felicidade",
         "examples": [
@@ -2054,6 +2056,7 @@
         "word": "harm",
         "phonetics": "/hɑːrm/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "damage or injury caused to someone or something",
         "ptDefinition": "dano; prejuízo; mal",
         "examples": [
@@ -2196,6 +2199,7 @@
         "word": "hatred",
         "phonetics": "/ˈheɪ.trɪd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a very strong feeling of dislike for someone",
         "ptDefinition": "ódio",
         "examples": [
@@ -2355,6 +2359,7 @@
         "word": "health",
         "phonetics": "/helθ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the condition of your body and mind",
         "ptDefinition": "saúde",
         "examples": [
@@ -2520,6 +2525,7 @@
         "word": "heating",
         "phonetics": "/ˈhiː.t̬ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the system that warms a building",
         "ptDefinition": "aquecimento",
         "examples": [
@@ -2662,6 +2668,7 @@
         "word": "help",
         "phonetics": "/help/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the act of helping, or something that makes it easier to do something",
         "ptDefinition": "ajuda",
         "examples": [
@@ -3147,6 +3154,7 @@
         "word": "history",
         "phonetics": "/ˈhɪs.tɚ.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the study of things that happened in the past",
         "ptDefinition": "história",
         "examples": [
@@ -3419,6 +3427,7 @@
         "word": "homework",
         "phonetics": "/ˈhoʊm.wɝːk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "school work that a teacher gives you to do at home",
         "ptDefinition": "lição de casa; dever de casa",
         "examples": [
@@ -3796,6 +3805,7 @@
         "word": "housing",
         "phonetics": "/ˈhaʊ.zɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "houses and flats where people live",
         "ptDefinition": "moradia; habitação",
         "examples": [
@@ -3924,6 +3934,7 @@
         "word": "humour",
         "phonetics": "/ˈhjuː.mɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the quality of being funny, or the ability to see jokes",
         "ptDefinition": "humor",
         "examples": [
@@ -4111,6 +4122,7 @@
         "word": "hunting",
         "phonetics": "/ˈhʌn.t̬ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of chasing animals to kill them",
         "ptDefinition": "caça",
         "examples": [
@@ -4324,6 +4336,7 @@
         "word": "hail",
         "phonetics": "/heɪl/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "small balls of ice that fall from the sky like rain",
         "ptDefinition": "granizo",
         "examples": [
@@ -4489,6 +4502,7 @@
         "word": "hardware",
         "phonetics": "/ˈhɑːrd.wer/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the physical parts of a computer, or tools and equipment",
         "ptDefinition": "hardware; ferramentas e equipamentos",
         "examples": [

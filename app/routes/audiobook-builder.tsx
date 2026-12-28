@@ -182,7 +182,15 @@ export default function ListeningBookPage() {
   const audioLocked = !isAuthenticated && !isPreview;
   // Player único acima das pílulas: toca a fala corrida de cada seção em sequência (prose.mp3 nas páginas com frases, o MP3 da seção nas demais), sem parar entre uma página e a seguinte. Seções sem narração, como o Retell, ficam de fora.
   const wholeBookPlaylist = audiobookSections.flatMap((section) => {
-    if (section.retell || !section.r2Audio) return [];
+    if (section.retell) return [];
+    const sectionSentences = section.sentences ?? [];
+    if (sectionSentences.length > 0) {
+      return sectionSentences.map((sentence) => ({
+        src: sentence.audio,
+        fallbackText: sentence.text,
+      }));
+    }
+    if (!section.r2Audio) return [];
     return [
       {
         src: section.r2Audio,
@@ -236,8 +244,16 @@ export default function ListeningBookPage() {
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
     const sentences = section.sentences ?? [];
-    // A fala corrida usa o MP3 da seção (`prose.mp3` nas páginas com frases), não os clipes `sentence-N.mp3` do player “Sentence by sentence”.
-    const audioSources = section.r2Audio ? [section.r2Audio] : [];
+    // A fala corrida (prose) junta os clipes rápidos das frases em sequência;
+    // seções sem frases usam o MP3 próprio da seção.
+    const audioSources = section.r2Audio
+      ? sentences.length > 0
+        ? sentences.map((sentence) => ({
+            src: sentence.audio,
+            fallbackText: sentence.text,
+          }))
+        : [section.r2Audio]
+      : [];
 
     const hasListen = sectionHasListenContent(section);
     const isSummaryOrIntroduction =

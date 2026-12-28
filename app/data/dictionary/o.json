@@ -3246,6 +3246,7 @@
         "word": "oxygen",
         "phonetics": "/ˈɑːk.sɪ.dʒən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a gas in the air that people and animals need to live",
         "ptDefinition": "oxigênio",
         "examples": [

@@ -38,6 +38,7 @@
         "word": "moisture",
         "phonetics": "/ˈmɔɪs.tʃɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "A small amount of water or another liquid present in the air, on a surface, or in a substance.",
         "ptDefinition": "Umidade; pequena quantidade de água ou outro líquido presente no ar, em uma superfície ou em uma substância.",
         "examples": [
@@ -2290,6 +2291,7 @@
         "word": "machinery",
         "phonetics": "/məˈʃiː.nɚ.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "machines as a group, especially the machines used in a factory",
         "ptDefinition": "maquinário; conjunto de máquinas, especialmente de uma fábrica",
         "examples": [
@@ -2311,6 +2313,7 @@
         "word": "magic",
         "phonetics": "/ˈmædʒ.ɪk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a special power that makes impossible things happen, or tricks that seem impossible",
         "ptDefinition": "magia; truques que parecem impossíveis",
         "examples": [
@@ -2496,6 +2499,7 @@
         "word": "make-up",
         "phonetics": "/ˈmeɪk.ʌp/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "coloured substances that people put on their face to look better",
         "ptDefinition": "maquiagem",
         "examples": [
@@ -2731,6 +2735,7 @@
         "word": "marketing",
         "phonetics": "/ˈmɑːr.kɪ.t̬ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work of promoting and selling a product or service",
         "ptDefinition": "marketing; conjunto de ações para vender um produto",
         "examples": [
@@ -2942,6 +2947,7 @@
         "word": "mathematics",
         "phonetics": "/ˌmæθ.əˈmæt̬.ɪks/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the study of numbers, shapes and amounts",
         "ptDefinition": "matemática",
         "examples": [
@@ -3157,6 +3163,7 @@
         "word": "meat",
         "phonetics": "/miːt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the flesh of animals that people eat as food",
         "ptDefinition": "carne; carne de animais usada como alimento",
         "examples": [
@@ -3214,6 +3221,7 @@
         "word": "medicine",
         "phonetics": "/ˈmed.ɪ.sɪn/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a substance you take to treat illness, or the study of treating illness",
         "ptDefinition": "remédio; medicamento; medicina",
         "examples": [
@@ -3681,6 +3689,7 @@
         "word": "milk",
         "phonetics": "/mɪlk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the white liquid that comes from cows, or a similar drink from plants",
         "ptDefinition": "leite",
         "examples": [
@@ -4257,6 +4266,7 @@
         "word": "money",
         "phonetics": "/ˈmʌn.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "coins and paper notes used to buy things",
         "ptDefinition": "dinheiro",
         "examples": [
@@ -4711,6 +4721,7 @@
         "word": "mud",
         "phonetics": "/mʌd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "wet, soft dirt",
         "ptDefinition": "lama",
         "examples": [
@@ -4804,6 +4815,7 @@
         "word": "music",
         "phonetics": "/ˈmjuː.zɪk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "sounds arranged in a way that is pleasant to listen to",
         "ptDefinition": "música",
         "examples": [
@@ -5365,6 +5377,7 @@
         "word": "maths",
         "phonetics": "/mæθs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the study of numbers, shapes and measurements",
         "ptDefinition": "matemática",
         "examples": [
@@ -5537,6 +5550,7 @@
         "word": "medication",
         "phonetics": "/ˌmed.əˈkeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "medicine that a doctor gives you to treat an illness",
         "ptDefinition": "medicação; remédio",
         "examples": [
@@ -5947,6 +5961,7 @@
         "word": "mining",
         "phonetics": "/ˈmaɪ.nɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the industry of taking coal or metal out of the ground",
         "ptDefinition": "mineração",
         "examples": [
@@ -6180,6 +6195,7 @@
         "word": "momentum",
         "phonetics": "/moʊˈmen.t̬əm/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the force that keeps something moving or growing",
         "ptDefinition": "impulso; força",
         "examples": [

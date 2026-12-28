@@ -156,6 +156,7 @@
         "word": "information",
         "phonetics": "/ˌɪn.fəˈmeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "facts, details, knowledge, or data about someone or something",
         "ptDefinition": "informação; fatos, detalhes, conhecimento ou dados sobre alguém ou alguma coisa",
         "examples": [
@@ -3288,6 +3289,7 @@
         "word": "ignorance",
         "phonetics": "/ˈɪɡ.nɚ.əns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a lack of knowledge or information about something",
         "ptDefinition": "ignorância; desconhecimento",
         "examples": [
@@ -3349,6 +3351,7 @@
         "word": "imagery",
         "phonetics": "/ˈɪm.ɪ.dʒɚ.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the pictures and images used in art, film or writing",
         "ptDefinition": "imagens; imagética",
         "examples": [
@@ -3946,6 +3949,7 @@
         "word": "inflation",
         "phonetics": "/ɪnˈfleɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a general rise in prices over time",
         "ptDefinition": "inflação",
         "examples": [
@@ -4003,6 +4007,7 @@
         "word": "info",
         "phonetics": "/ˈɪn.foʊ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "information; a short informal word",
         "ptDefinition": "informação; info",
         "examples": [
@@ -4216,6 +4221,7 @@
         "word": "input",
         "phonetics": "/ˈɪn.pʊt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "information or ideas you give to a project or system",
         "ptDefinition": "contribuição; entrada (de dados)",
         "examples": [
@@ -4600,6 +4606,7 @@
         "word": "integrity",
         "phonetics": "/ɪnˈteɡ.rə.t̬i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "honesty and strong moral principles",
         "ptDefinition": "integridade",
         "examples": [

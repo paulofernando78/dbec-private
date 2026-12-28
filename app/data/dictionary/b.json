@@ -2403,6 +2403,7 @@
         "word": "baggage",
         "phonetics": "/ˈbæɡ.ɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the bags and suitcases you take when you travel",
         "ptDefinition": "bagagem; malas e sacolas de viagem",
         "examples": [
@@ -2959,6 +2960,7 @@
         "word": "beauty",
         "phonetics": "/ˈbjuː.t̬i/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "the quality of being beautiful, or a beautiful thing",
         "ptDefinition": "beleza; qualidade de quem ou do que é bonito",
         "examples": [
@@ -3063,6 +3065,7 @@
         "word": "beef",
         "phonetics": "/biːf/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "meat from a cow",
         "ptDefinition": "carne bovina; carne de vaca",
         "examples": [
@@ -3185,6 +3188,7 @@
         "word": "behavior",
         "phonetics": "/bɪˈheɪ.vjɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "ukSpelling": {
           "word": "behaviour",
           "phonetics": "/bɪˈheɪ.vjə/"
@@ -3873,6 +3877,7 @@
         "word": "bit",
         "phonetics": "/bɪt/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a small piece or amount of something",
         "ptDefinition": "pedaço pequeno; um pouco de algo",
         "examples": [
@@ -4078,6 +4083,7 @@
         "word": "blood",
         "phonetics": "/blʌd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the red liquid that flows through the body",
         "ptDefinition": "sangue",
         "examples": [
@@ -4634,6 +4640,7 @@
         "word": "bread",
         "phonetics": "/bred/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a food made from flour and baked in an oven",
         "ptDefinition": "pão",
         "examples": [
@@ -4905,6 +4912,7 @@
         "word": "breathing",
         "phonetics": "/ˈbriː.ðɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the action of taking air in and out of the lungs",
         "ptDefinition": "respiração",
         "examples": [
@@ -4961,6 +4969,7 @@
         "word": "brick",
         "phonetics": "/brɪk/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a hard block used for building walls",
         "ptDefinition": "tijolo",
         "examples": [
@@ -5683,6 +5692,7 @@
         "word": "business",
         "phonetics": "/ˈbɪz.nəs/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "the work of buying and selling things",
         "ptDefinition": "negócio; empresa; assunto",
         "examples": [
@@ -7057,6 +7067,7 @@
         "word": "butter",
         "phonetics": "/ˈbʌt̬.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a soft yellow food made from cream, spread on bread",
         "ptDefinition": "manteiga",
         "examples": [

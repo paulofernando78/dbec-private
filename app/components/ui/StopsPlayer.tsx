@@ -68,11 +68,21 @@ export type StopsPlayerState = {
 type SharedProps = {
   /** Pausa a mídia ao chegar em um stop (Edpuzzle/audiobook). */
   pauseOnStop?: boolean;
+  /**
+   * Com `pauseOnStop`, só pausa nos stops quando a reprodução veio de um salto
+   * para um stop (ex.: botões de trecho). O play principal toca direto até o
+   * fim.
+   */
+  pauseOnStopAfterJump?: boolean;
   onStop?: (stop: MediaStop, index: number) => void;
   onTimeUpdate?: (seconds: number, duration: number) => void;
   /** Onde o conteúdo do stop aparece: nenhum (songs), embaixo (audiobooks) ou à direita (TED-Ed). */
   placement?: "none" | "below" | "right";
   renderCompanion?: (state: StopsPlayerState) => ReactNode;
+  /** Controle visual antes do botão de play/pause (ex.: ícone da tartaruga). */
+  beforePlay?: ReactNode;
+  /** Classes do bloco de controles (ex.: card branco em volta do player). */
+  controlsClassName?: string;
   showPlayPause?: boolean;
   showStopControls?: boolean;
   /**
@@ -160,6 +170,7 @@ type PlayerControlsProps = {
   playbackRate: 1 | 0.75;
   onTogglePlaybackRate: () => void;
   extraControls?: ReactNode;
+  beforePlay?: ReactNode;
   stackControlsOnMobile: boolean;
   previousDisabled: boolean;
   nextDisabled: boolean;
@@ -191,6 +202,7 @@ function PlayerControls({
   playbackRate,
   onTogglePlaybackRate,
   extraControls,
+  beforePlay,
   stackControlsOnMobile,
   previousDisabled,
   nextDisabled,
@@ -279,6 +291,7 @@ function PlayerControls({
       role="group"
       aria-label={`${stopLabel} controls`}
     >
+      {beforePlay}
       {showPlayPause && (
         <Button
           ariaLabel={isPlaying ? "Pause" : "Play"}
@@ -457,6 +470,7 @@ function PlayerLayout({
   companion,
   placement,
   className,
+  controlsClassName,
 }: {
   mediaView: ReactNode;
   controls: ReactNode;
@@ -465,6 +479,7 @@ function PlayerLayout({
   companion: ReactNode;
   placement: "none" | "below" | "right";
   className: string;
+  controlsClassName?: string;
 }) {
   if (placement === "right") {
     return (
@@ -496,7 +511,7 @@ function PlayerLayout({
   if (placement === "below") {
     return (
       <div className={`grid gap-4 ${className}`}>
-        <div className="min-w-0">
+        <div className={`min-w-0 ${controlsClassName ?? ""}`}>
           {mediaView}
           {controls}
           {afterControls}
@@ -541,10 +556,13 @@ function SingleMediaStopsPlayer({
   media,
   stops = [],
   pauseOnStop = false,
+  pauseOnStopAfterJump = false,
   onStop,
   onTimeUpdate,
   placement = "none",
   renderCompanion,
+  beforePlay,
+  controlsClassName,
   showPlayPause = true,
   showStopControls = true,
   showReplay = true,
@@ -597,6 +615,9 @@ function SingleMediaStopsPlayer({
   stopsRef.current = sortedStops;
   const pauseOnStopRef = useRef(pauseOnStop);
   pauseOnStopRef.current = pauseOnStop;
+  const pauseOnStopAfterJumpRef = useRef(pauseOnStopAfterJump);
+  pauseOnStopAfterJumpRef.current = pauseOnStopAfterJump;
+  const stopPauseArmedRef = useRef(!pauseOnStopAfterJump);
   const onStopRef = useRef(onStop);
   onStopRef.current = onStop;
   const onTimeUpdateRef = useRef(onTimeUpdate);
@@ -640,6 +661,8 @@ function SingleMediaStopsPlayer({
     applyPlaybackRate(playbackRateRef.current === 1 ? 0.75 : 1);
 
   const play = () => {
+    if (pauseOnStopAfterJumpRef.current) stopPauseArmedRef.current = false;
+
     if (youtubeRef.current) {
       youtubeRef.current.playVideo();
       return;
@@ -706,6 +729,9 @@ function SingleMediaStopsPlayer({
     }
 
     seekAndPlay(stop.time);
+    if (pauseOnStopRef.current && pauseOnStopAfterJumpRef.current) {
+      stopPauseArmedRef.current = true;
+    }
   };
 
   const toggle = () => {
@@ -846,10 +872,7 @@ function SingleMediaStopsPlayer({
       }
 
       const previous = previousTimeRef.current;
-      // Só considera que "passou" por um stop quando o tempo avançou sozinho;
-      // um salto nosso (arrastar a barra, pular para um stop) não dispara
-      // pausas perdidas. A marca vem do `seek()`, e não do tamanho do salto:
-      // no celular o polling atrasa e um avanço real pode passar de 1 s.
+      // Só considera que "passou" por um stop quando o tempo avançou sozinho; um salto nosso (arrastar a barra, pular para um stop) não dispara pausas perdidas. A marca vem do `seek()`, e não do tamanho do salto: no celular o polling atrasa e um avanço real pode passar de 1 s.
       const seeked = seekRequestedRef.current;
       seekRequestedRef.current = false;
       const replayEnd = replayEndRef.current;
@@ -860,10 +883,7 @@ function SingleMediaStopsPlayer({
           replayEndRef.current = null;
           setIsReplaying(false);
           setReplayingStopIndex(null);
-          // Para no fim do trecho repetido, não no início do próximo: assim o
-          // destaque continua na passagem atual e o botão de repetir toca a
-          // mesma passagem outra vez. No áudio paramos um pouco antes, como na
-          // pausa de stop normal, para o trecho atual seguir ativo.
+          // Para no fim do trecho repetido, não no início do próximo: assim o destaque continua na passagem atual e o botão de repetir toca a mesma passagem outra vez. No áudio paramos um pouco antes, como na pausa de stop normal, para o trecho atual seguir ativo.
           const replayStart = replayStartRef.current ?? 0;
           replayStartRef.current = null;
           const hold =
@@ -888,7 +908,7 @@ function SingleMediaStopsPlayer({
               stop.pause !== false,
           );
 
-      if (crossed !== -1 && pauseOnStopRef.current) {
+      if (crossed !== -1 && pauseOnStopRef.current && stopPauseArmedRef.current) {
         const stop = stopsRef.current[crossed];
         // No áudio, pausa logo antes do próximo stop. Assim o destaque e o botão de repetir continuam no trecho que acabou de tocar, em vez de avançar para o próximo. Se o polling chegou tarde, o seek corrige a posição.
         const pauseTime =
@@ -907,8 +927,7 @@ function SingleMediaStopsPlayer({
       previousTimeRef.current = time;
     };
 
-    // O intervalo cobre o player pausado e o rAF, que o navegador suspende com
-    // a aba escondida (o áudio continua tocando no celular).
+    // O intervalo cobre o player pausado e o rAF, que o navegador suspende com a aba escondida (o áudio continua tocando no celular).
     const intervalId = window.setInterval(tick, 100);
     let frameId: number | null = null;
 
@@ -942,8 +961,7 @@ function SingleMediaStopsPlayer({
     return index;
   }, [currentTime, isReplaying, replayingStopIndex, sortedStops]);
 
-  // Um arquivo publicado desatualizado pode reportar duração menor que o último
-  // stop: a barra sempre cobre os marcadores para nenhum deles sair da tela.
+  // Um arquivo publicado desatualizado pode reportar duração menor que o último stop: a barra sempre cobre os marcadores para nenhum deles sair da tela.
   const progressDuration =
     Math.max(duration, sortedStops.at(-1)?.time ?? 0) || 1;
   const previousDisabled = !isReady || error || activeIndex <= 0;
@@ -956,9 +974,7 @@ function SingleMediaStopsPlayer({
   };
 
   const replay = () => {
-    // Antes do primeiro stop a mídia ainda não tem trecho ativo. Nos players
-    // cujo stop marca o início do trecho (frases do audiobook), repetir usa o
-    // primeiro stop; nos demais, toca desde o começo como antes.
+    // Antes do primeiro stop a mídia ainda não tem trecho ativo. Nos players cujo stop marca o início do trecho (frases do audiobook), repetir usa o primeiro stop; nos demais, toca desde o começo como antes.
     const index = activeIndex >= 0 ? activeIndex : 0;
     const stop = sortedStops[index];
     if (!stop) {
@@ -973,8 +989,7 @@ function SingleMediaStopsPlayer({
     const previousStopTime = sortedStops[index - 1]
       ? sortedStops[index - 1].time + 0.1
       : 0;
-    // Stops que marcam o começo de um trecho (frases do audiobook) trazem
-    // `replayStart`; sem `replayEnd`, o trecho vai até o fim da mídia.
+    // Stops que marcam o começo de um trecho (frases do audiobook) trazem `replayStart`; sem `replayEnd`, o trecho vai até o fim da mídia.
     const start = stop.replayStart ?? previousStopTime;
     const end =
       stop.replayEnd ??
@@ -1045,6 +1060,7 @@ function SingleMediaStopsPlayer({
     <PlayerLayout
       placement={placement}
       className={className}
+      controlsClassName={controlsClassName}
       mediaView={mediaView}
       afterControls={afterControls}
       controls={
@@ -1067,6 +1083,7 @@ function SingleMediaStopsPlayer({
             playbackRate={playbackRate}
             onTogglePlaybackRate={togglePlaybackRate}
             extraControls={extraControls}
+            beforePlay={beforePlay}
             stackControlsOnMobile={stackControlsOnMobile}
             previousDisabled={previousDisabled}
             nextDisabled={nextDisabled}
@@ -1107,6 +1124,8 @@ function ClipsStopsPlayer({
   onTimeUpdate,
   placement = "none",
   renderCompanion,
+  beforePlay,
+  controlsClassName,
   showPlayPause = true,
   showStopControls = true,
   showReplay = true,
@@ -1142,8 +1161,7 @@ function ClipsStopsPlayer({
   const activeIndexRef = useRef(activeIndex);
   activeIndexRef.current = activeIndex;
 
-  // Sentence clips share the page with page narration: claiming the playback
-  // stops whatever else is sounding.
+  // Sentence clips share the page with page narration: claiming the playback stops whatever else is sounding.
   const claimPlayback = () => {
     const audio = audioRef.current;
     if (audio) startAudio(audioElementOwner(audio));
@@ -1213,8 +1231,7 @@ function ClipsStopsPlayer({
       const handleError = () => {
         if (cancelled) return;
         failed += 1;
-        // Só avisa quando nenhum MP3 carregou; um arquivo faltando ainda
-        // permite navegar para as outras frases.
+        // Só avisa quando nenhum MP3 carregou; um arquivo faltando ainda permite navegar para as outras frases.
         if (failed === clips.length) setError(true);
       };
       audio.addEventListener("loadedmetadata", handleLoaded);
@@ -1472,6 +1489,7 @@ function ClipsStopsPlayer({
     <PlayerLayout
       placement={placement}
       className={className}
+      controlsClassName={controlsClassName}
       mediaView={mediaView}
       afterControls={afterControls}
       controls={
@@ -1493,6 +1511,7 @@ function ClipsStopsPlayer({
           playbackRate={playbackRate}
           onTogglePlaybackRate={togglePlaybackRate}
           extraControls={extraControls}
+          beforePlay={beforePlay}
           stackControlsOnMobile={stackControlsOnMobile}
           previousDisabled={activeIndex <= 0}
           nextDisabled={activeIndex + 1 >= clips.length}

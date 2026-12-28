@@ -2261,6 +2261,7 @@
         "word": "water",
         "phonetics": "/ˈwɑː.t̬ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the clear liquid that falls as rain and that people drink",
         "ptDefinition": "água",
         "examples": [
@@ -2465,6 +2466,7 @@
         "word": "weather",
         "phonetics": "/ˈweð.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the condition of the air outside, such as sun, rain or wind",
         "ptDefinition": "tempo; clima",
         "examples": [
@@ -3235,6 +3237,7 @@
         "word": "wine",
         "phonetics": "/waɪn/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "an alcoholic drink made from grapes",
         "ptDefinition": "vinho",
         "examples": [

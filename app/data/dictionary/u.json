@@ -753,6 +753,7 @@
         "word": "underwear",
         "phonetics": "/ˈʌn.dɚ.wer/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "clothes you wear next to your skin under other clothes",
         "ptDefinition": "roupa íntima; cueca; calcinha",
         "examples": [
@@ -806,6 +807,7 @@
         "word": "unemployment",
         "phonetics": "/ˌʌn.ɪmˈplɔɪ.mənt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the situation of having no job, or the number of jobless people",
         "ptDefinition": "desemprego",
         "examples": [
@@ -2092,6 +2094,7 @@
         "word": "unity",
         "phonetics": "/ˈjuː.nə.t̬i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the state of being joined together and acting as one",
         "ptDefinition": "unidade; união",
         "examples": [

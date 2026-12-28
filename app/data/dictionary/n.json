@@ -1991,6 +1991,7 @@
         "word": "news",
         "phonetics": "/nuːz/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "information about recent events, on television, in papers or online",
         "ptDefinition": "notícias",
         "examples": [
@@ -2316,6 +2317,7 @@
         "word": "nonsense",
         "phonetics": "/ˈnɑːn.sens/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "ideas or words that are silly or not true",
         "ptDefinition": "bobagem; absurdo",
         "examples": [
@@ -3299,6 +3301,7 @@
         "word": "nursing",
         "phonetics": "/ˈnɝː.sɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the job or practice of caring for sick or injured people",
         "ptDefinition": "enfermagem",
         "examples": [

@@ -47,6 +47,15 @@ test("não flexiona expressões, frases e abreviações", () => {
   assert.deepEqual(inflectedForms("fda", "abbreviation"), []);
   assert.deepEqual(inflectedForms("clothes", "noun"), []);
   assert.deepEqual(inflectedForms("news", "noun"), []);
+  assert.deepEqual(inflectedForms("driving", "noun"), []);
+  assert.deepEqual(
+    inflectedForms("driving", "noun", undefined, { uncountable: true }),
+    [],
+  );
+  assert.deepEqual(
+    inflectedForms("cash", "noun, verb", undefined, { uncountable: true }),
+    ["cashes", "cashing", "cashed"],
+  );
 });
 
 test("conhecer o singular evita plural em entrada já plural", () => {

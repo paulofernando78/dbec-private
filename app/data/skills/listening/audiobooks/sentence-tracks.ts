@@ -28,19 +28,22 @@ export const createSentenceTracks =
     sentences: readonly SentenceInput[],
   ): AudiobookSentenceTrack[] =>
     sentences.map((sentence, index) => {
-
-      const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
+      const base = `${audioBase}/${sectionId}/sentence-by-sentence`;
+      const audio = `${base}/fast/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
+      const slowAudio = `${base}/slow/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
 
       if (typeof sentence !== "string") {
         return {
           text: sentence.map((segment) => segment.text).join(" "),
           segments: sentence,
           audio,
+          slowAudio,
         };
       }
 
       return {
         text: sentence,
         audio,
+        slowAudio,
       };
     });

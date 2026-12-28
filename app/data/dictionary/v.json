@@ -616,6 +616,7 @@
         "word": "violence",
         "phonetics": "/ˈvaɪə.ləns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "behaviour that is meant to hurt or kill people",
         "ptDefinition": "violência",
         "examples": [
@@ -790,6 +791,7 @@
         "word": "vocabulary",
         "phonetics": "/voʊˈkæb.jə.ler.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "all the words that someone knows or that a language has",
         "ptDefinition": "vocabulário",
         "examples": [

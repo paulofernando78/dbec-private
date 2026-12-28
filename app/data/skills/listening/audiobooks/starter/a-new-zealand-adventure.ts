@@ -88,16 +88,13 @@ export const newZealandAdventure = {
         // Sentence 6
         [
           { text: "“But”", start: 0 },
-          { text: "“we’re”", start: 0.63 },
-          { text: "“late,”", start: 2.3 },
-          { text: "Sarah", start: 2.90 },
-          { text: "answers.", start: 3.9 },
+          { text: "“we’re late”", start: 0.63 },
+          { text: "Sarah", start: 2.4 },
         ],
         // Sentence 7
         [
-          { text: "“When’s", start: 0 },
-          { text: "“our", start: 0.62 },
-          { text: "“bus?”", start: 1.3 }
+          { text: "“When’s our", start: 0 },
+          { text: "“bus?”", start: 1.55 }
         ],
         // Sentence 8
         [

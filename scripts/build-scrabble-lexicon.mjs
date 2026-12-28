@@ -44,6 +44,7 @@ for (const file of files) {
       inflectableEntries.push({
         word,
         partOfSpeech: definition?.partOfSpeech,
+        uncountable: definition?.uncountable,
       });
     }
   }
@@ -52,12 +53,14 @@ for (const file of files) {
 const words = new Set([...wordListWords, ...dictionaryHeadwords]);
 let generatedCount = 0;
 
-for (const { word, partOfSpeech } of inflectableEntries) {
+for (const { word, partOfSpeech, uncountable } of inflectableEntries) {
   // A lista ENABLE 2K já traz as flexões comuns (played, studies, bigger).
   // Gerar de novo só duplicaria a lista e produziria formas como “accuseds”.
   if (wordListWords.has(word)) continue;
 
-  for (const form of inflectedForms(word, partOfSpeech, dictionaryHeadwords)) {
+  for (const form of inflectedForms(word, partOfSpeech, dictionaryHeadwords, {
+    uncountable,
+  })) {
     if (!words.has(form)) {
       words.add(form);
       generatedCount += 1;

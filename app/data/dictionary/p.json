@@ -2993,6 +2993,7 @@
         "word": "paper",
         "phonetics": "/ˈpeɪ.pɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "thin material used for writing, printing or wrapping",
         "ptDefinition": "papel",
         "examples": [
@@ -3364,6 +3365,7 @@
         "word": "patience",
         "phonetics": "/ˈpeɪ.ʃəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the ability to wait calmly without getting angry",
         "ptDefinition": "paciência",
         "examples": [
@@ -3779,6 +3781,7 @@
         "word": "permission",
         "phonetics": "/pɚˈmɪʃ.ən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "when someone allows you to do something",
         "ptDefinition": "permissão",
         "examples": [
@@ -4132,6 +4135,7 @@
         "word": "physics",
         "phonetics": "/ˈfɪz.ɪks/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the science that studies energy, forces and matter",
         "ptDefinition": "física",
         "examples": [
@@ -4464,6 +4468,7 @@
         "word": "planning",
         "phonetics": "/ˈplæn.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work of deciding what to do and how to do it",
         "ptDefinition": "planejamento",
         "examples": [
@@ -4532,6 +4537,7 @@
         "word": "plastic",
         "phonetics": "/ˈplæs.tɪk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a light artificial material used to make bottles, bags and toys",
         "ptDefinition": "plástico",
         "examples": [
@@ -4724,6 +4730,7 @@
         "word": "pleasure",
         "phonetics": "/ˈpleʒ.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a feeling of happiness or enjoyment",
         "ptDefinition": "prazer",
         "examples": [
@@ -4879,6 +4886,7 @@
         "word": "poetry",
         "phonetics": "/ˈpoʊ.ə.tri/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "poems as a form of literature",
         "ptDefinition": "poesia",
         "examples": [
@@ -5124,6 +5132,7 @@
         "word": "politics",
         "phonetics": "/ˈpɑː.lə.tɪks/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activities of government and the people who work in it",
         "ptDefinition": "política (atividade); vida política",
         "examples": [
@@ -5144,6 +5153,7 @@
         "word": "pollution",
         "phonetics": "/pəˈluː.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "damage to air, water or land caused by harmful substances",
         "ptDefinition": "poluição",
         "examples": [
@@ -5588,6 +5598,7 @@
         "word": "powder",
         "phonetics": "/ˈpaʊ.dɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a dry substance made of very small grains",
         "ptDefinition": "pó",
         "examples": [
@@ -6908,6 +6919,7 @@
         "word": "progress",
         "phonetics": "/ˈprɑː.ɡres/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "movement forward, or improvement over time",
         "ptDefinition": "progresso; avanço",
         "examples": [
@@ -7951,6 +7963,7 @@
         "word": "privacy",
         "phonetics": "/ˈpraɪ.və.si/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the state of being alone or keeping personal information secret",
         "ptDefinition": "privacidade",
         "examples": [
@@ -8415,6 +8428,7 @@
         "word": "prosperity",
         "phonetics": "/prɑːˈsper.ə.t̬i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the state of being successful, especially having a lot of money",
         "ptDefinition": "prosperidade",
         "examples": [
@@ -8610,6 +8624,7 @@
         "word": "psychology",
         "phonetics": "/saɪˈkɑː.lə.dʒi/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the study of the mind and how people behave",
         "ptDefinition": "psicologia",
         "examples": [
@@ -11268,6 +11283,7 @@
         "word": "parchment paper",
         "phonetics": "/ˈpɑːrtʃ.mənt ˌpeɪ.pɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "paper treated to resist grease and stick to food, used for baking and lining trays",
         "ptDefinition": "papel-manteiga; papel resistente à gordura e antiaderente, usado para assar e forrar formas",
         "examples": [

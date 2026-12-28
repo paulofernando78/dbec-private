@@ -1315,6 +1315,7 @@
         "word": "education",
         "phonetics": "/ˌedʒ.əˈkeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the process of teaching and learning in schools or colleges",
         "ptDefinition": "educação; ensino",
         "examples": [
@@ -2390,6 +2391,7 @@
         "word": "engineering",
         "phonetics": "/ˌen.dʒəˈnɪr.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work of designing and building machines or structures",
         "ptDefinition": "engenharia",
         "examples": [
@@ -2861,6 +2863,7 @@
         "word": "equipment",
         "phonetics": "/ɪˈkwɪp.mənt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the things you need for a particular activity or job",
         "ptDefinition": "equipamento; equipamentos",
         "examples": [
@@ -3260,6 +3263,7 @@
         "word": "evidence",
         "phonetics": "/ˈev.ə.dəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "facts or signs that show something is true",
         "ptDefinition": "evidência; prova",
         "examples": [
@@ -4375,6 +4379,7 @@
         "word": "economics",
         "phonetics": "/ˌek.əˈnɑː.mɪks/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the study of money, trade and industry",
         "ptDefinition": "economia; ciência econômica",
         "examples": [
@@ -5855,6 +5860,7 @@
         "word": "expertise",
         "phonetics": "/ˌek.spɝːˈtiːz/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "special skill or knowledge in a particular subject",
         "ptDefinition": "especialização, perícia, competência",
         "examples": [

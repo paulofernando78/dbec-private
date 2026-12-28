@@ -48,6 +48,28 @@ for (const entry of entries) {
 
   if (entry.word !== entry.word?.trim()) errors.push(`${label}: word com espaço nas pontas`);
 
+  const notesText = (entry.notes ?? [])
+    .map((note) => `${note?.enNote ?? ""} ${note?.ptNote ?? ""}`)
+    .join(" ");
+  if (
+    /noun/i.test(entry.partOfSpeech ?? "") &&
+    /uncountable|incont[áa]vel/i.test(notesText) &&
+    typeof entry.uncountable !== "boolean"
+  ) {
+    errors.push(
+      `${label}: a nota fala em incontável, então declare "uncountable": true (incontável) ou false (tem plural)`,
+    );
+  }
+  if (
+    entry.uncountable !== undefined &&
+    typeof entry.uncountable !== "boolean"
+  ) {
+    errors.push(`${label}: uncountable precisa ser true ou false`);
+  }
+  if (entry.uncountable === true && !/noun/i.test(entry.partOfSpeech ?? "")) {
+    errors.push(`${label}: uncountable só se aplica a substantivos`);
+  }
+
   for (const example of entry.examples ?? []) {
     if (!example.enExample?.trim()) errors.push(`${label}: exemplo sem enExample`);
     if (!example.ptExample?.trim()) errors.push(`${label}: exemplo sem ptExample`);

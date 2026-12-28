@@ -220,6 +220,7 @@
         "word": "learning",
         "phonetics": "/ˈlɜːrnɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the process of gaining knowledge, skills, understanding, or experience through study, practice, or teaching",
         "ptDefinition": "aprendizagem; o processo de adquirir conhecimento, habilidades, compreensão ou experiência por meio de estudo, prática ou ensino",
         "examples": [
@@ -2043,6 +2044,7 @@
         "word": "leather",
         "phonetics": "/ˈleð.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "material made from the skin of animals",
         "ptDefinition": "couro",
         "examples": [
@@ -3363,6 +3365,7 @@
         "word": "lot",
         "phonetics": "/lɑːt/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a large amount or number",
         "ptDefinition": "muito; monte",
         "examples": [
@@ -3484,6 +3487,7 @@
         "word": "luck",
         "phonetics": "/lʌk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "good or bad things that happen by chance",
         "ptDefinition": "sorte; azar",
         "examples": [
@@ -3519,6 +3523,7 @@
         "word": "luggage",
         "phonetics": "/ˈlʌɡ.ɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the bags and cases you take when you travel",
         "ptDefinition": "bagagem",
         "examples": [
@@ -3766,6 +3771,7 @@
         "word": "laughter",
         "phonetics": "/ˈlæf.tɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sound of people laughing",
         "ptDefinition": "risada, risos",
         "examples": [
@@ -3945,6 +3951,7 @@
         "word": "legislation",
         "phonetics": "/ˌledʒ.əˈsleɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a law or set of laws made by a government",
         "ptDefinition": "legislação",
         "examples": [
@@ -4017,6 +4024,7 @@
         "word": "leisure",
         "phonetics": "/ˈliː.ʒɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "time when you are free from work and can relax",
         "ptDefinition": "lazer, tempo livre",
         "examples": [
@@ -4428,6 +4436,7 @@
         "word": "literacy",
         "phonetics": "/ˈlɪt.ɚ.ə.si/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the ability to read and write",
         "ptDefinition": "alfabetização, letramento",
         "examples": [
@@ -4483,6 +4492,7 @@
         "word": "litter",
         "phonetics": "/ˈlɪt.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "waste paper and rubbish left in a public place",
         "ptDefinition": "lixo jogado na rua",
         "examples": [
@@ -4706,6 +4716,7 @@
         "word": "luxury",
         "phonetics": "/ˈlʌk.ʃɚ.i/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "great comfort and expensive things that you enjoy",
         "ptDefinition": "luxo",
         "examples": [

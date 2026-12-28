@@ -2691,6 +2691,7 @@
         "word": "gambling",
         "phonetics": "/ˈɡæm.blɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of risking money on games, cards or races",
         "ptDefinition": "jogo de azar; apostas",
         "examples": [
@@ -2779,6 +2780,7 @@
         "word": "garbage",
         "phonetics": "/ˈɡɑːr.bɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "waste food and other things you throw away from your home",
         "ptDefinition": "lixo",
         "examples": [
@@ -3490,6 +3492,7 @@
         "word": "glass",
         "phonetics": "/ɡlæs/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a hard clear material used in windows, or a cup made of it",
         "ptDefinition": "vidro; copo",
         "examples": [
@@ -3687,6 +3690,7 @@
         "word": "gold",
         "phonetics": "/ɡoʊld/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a valuable yellow metal used for jewellery and coins",
         "ptDefinition": "ouro",
         "examples": [
@@ -4210,6 +4214,7 @@
         "word": "grass",
         "phonetics": "/ɡræs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a green plant that covers the ground in gardens and fields",
         "ptDefinition": "grama",
         "examples": [
@@ -5365,6 +5370,7 @@
         "word": "guidance",
         "phonetics": "/ˈɡaɪ.dəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "help and advice about what to do, especially from someone with experience",
         "ptDefinition": "orientação; aconselhamento",
         "examples": [
@@ -5651,6 +5657,7 @@
       {
         "word": "gymnastics",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a sport that involves jumping, balancing, and moving your body with skill",
         "ptDefinition": "ginástica",
         "examples": [

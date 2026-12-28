@@ -3462,6 +3462,7 @@
         "word": "tea",
         "phonetics": "/tiː/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a hot drink made by pouring boiling water onto dried leaves",
         "ptDefinition": "chá",
         "examples": [
@@ -3512,6 +3513,7 @@
         "word": "teaching",
         "phonetics": "/ˈtiː.tʃɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work of a teacher, or the ideas that someone teaches",
         "ptDefinition": "ensino; magistério",
         "examples": [
@@ -5620,6 +5622,7 @@
         "word": "traffic",
         "phonetics": "/ˈtræf.ɪk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the cars, buses and other vehicles moving on a road",
         "ptDefinition": "trânsito; tráfego",
         "examples": [
@@ -5725,6 +5728,7 @@
         "word": "transport",
         "phonetics": "/ˈtræn.spɔːrt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the system of moving people or goods from place to place",
         "ptDefinition": "transporte",
         "examples": [

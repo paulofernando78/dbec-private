@@ -452,6 +452,7 @@
         "word": "jewellery",
         "phonetics": "/ˈdʒuː.əl.ri/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "rings, necklaces and other pretty objects that people wear",
         "ptDefinition": "joias; bijuterias",
         "examples": [
@@ -674,6 +675,7 @@
         "word": "juice",
         "phonetics": "/dʒuːs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the liquid that comes from fruit or vegetables",
         "ptDefinition": "suco; sumo",
         "examples": [
@@ -822,6 +824,7 @@
         "word": "jazz",
         "phonetics": "/dʒæz/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a style of music with a strong rhythm and free improvisation",
         "ptDefinition": "jazz; estilo musical com improvisação",
         "examples": [
@@ -880,6 +883,7 @@
         "word": "journalism",
         "phonetics": "/ˈdʒɝː.nəl.ɪ.zəm/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work of writing and reporting news for newspapers or TV",
         "ptDefinition": "jornalismo",
         "examples": [

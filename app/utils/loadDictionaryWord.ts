@@ -82,7 +82,10 @@ export type DictionaryInflections = Partial<
 // Flexões regulares/irregulares do verbete para exibir no card (plural dos
 // substantivos; 3ª pessoa, progressivo, passado e particípio dos verbos).
 export const dictionaryInflections = (
-  entry?: Pick<DictionaryDefinition, "word" | "partOfSpeech"> | null,
+  entry?: Pick<
+    DictionaryDefinition,
+    "word" | "partOfSpeech" | "uncountable"
+  > | null,
 ): DictionaryInflections => {
   if (!entry?.word) return {};
 
@@ -91,6 +94,8 @@ export const dictionaryInflections = (
   for (const detail of inflectedFormDetails(
     entry.word,
     entry.partOfSpeech ?? "",
+    undefined,
+    { uncountable: entry.uncountable },
   )) {
     for (const kind of detail.kinds) {
       const forms = byKind.get(kind);
@@ -116,6 +121,8 @@ export type DictionaryDefinition = {
   baseWord?: string;
   phonetics?: string;
   partOfSpeech?: string;
+  // Substantivo incontável no sentido do verbete: não gera plural.
+  uncountable?: boolean;
   // Grafia ou pronúncia britânica quando difere da palavra principal,
   // exibida no card (“UK colour /ˈkʌl.ə/” ou “UK /ˈɡær.ɑːʒ/”).
   ukSpelling?: DictionaryUkSpelling;
@@ -492,6 +499,7 @@ const generatedInflectionsForLetter = (
       base,
       definition.partOfSpeech,
       knownWords,
+      { uncountable: definition.uncountable },
     )) {
       // Forma que já tem verbete próprio não recebe um segundo cartão igual.
       if (knownWords.has(detail.form)) continue;

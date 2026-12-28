@@ -3560,6 +3560,7 @@
         "word": "contact",
         "phonetics": "/ˈkɑːn.tækt/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "communication with someone, or a person who can help you",
         "ptDefinition": "contato",
         "examples": [
@@ -4252,6 +4253,7 @@
         "word": "cooking",
         "phonetics": "/ˈkʊk.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of preparing food",
         "ptDefinition": "cozinha (ato de cozinhar)",
         "examples": [
@@ -4511,6 +4513,7 @@
         "word": "cotton",
         "phonetics": "/ˈkɑː.t̬ən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a soft white material used to make clothes",
         "ptDefinition": "algodão",
         "examples": [
@@ -4713,6 +4716,7 @@
         "word": "countryside",
         "phonetics": "/ˈkʌn.tri.saɪd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "land outside towns and cities, with fields and farms",
         "ptDefinition": "campo; zona rural",
         "examples": [
@@ -4786,6 +4790,7 @@
         "word": "courage",
         "phonetics": "/ˈkɝː.ɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the ability to do something difficult or scary",
         "ptDefinition": "coragem",
         "examples": [
@@ -5086,6 +5091,7 @@
         "word": "cream",
         "phonetics": "/kriːm/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the thick, fatty part of milk, or a soft substance like it",
         "ptDefinition": "creme; nata",
         "examples": [
@@ -5201,6 +5207,7 @@
         "word": "crime",
         "phonetics": "/kraɪm/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "an action that is against the law",
         "ptDefinition": "crime",
         "examples": [
@@ -6268,6 +6275,7 @@
         "word": "cycling",
         "phonetics": "/ˈsaɪ.kəl.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sport or activity of riding a bicycle",
         "ptDefinition": "ciclismo; andar de bicicleta",
         "examples": [
@@ -7008,6 +7016,7 @@
         "word": "cloth",
         "phonetics": "/klɔːθ/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "material made from cotton, wool or other fibers, used for making clothes or cleaning",
         "ptDefinition": "pano; tecido",
         "examples": [
@@ -7064,6 +7073,7 @@
         "word": "clothing",
         "phonetics": "/ˈkloʊ.ðɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "clothes in general, often used when talking about types or amounts",
         "ptDefinition": "vestuário; roupas em geral",
         "examples": [
@@ -7345,6 +7355,7 @@
         "word": "coffee",
         "phonetics": "/ˈkɑː.fi/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a hot drink made from roasted beans mixed with hot water",
         "ptDefinition": "café (bebida)",
         "examples": [
@@ -8652,6 +8663,7 @@
         "word": "communication",
         "phonetics": "/kəˌmjuː.nɪˈkeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "the act of sharing information, or a message you send",
         "ptDefinition": "comunicação; mensagem",
         "examples": [
@@ -8701,6 +8713,7 @@
         "word": "company",
         "phonetics": "/ˈkʌm.pə.ni/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a business that sells goods or services; also, the fact of being with other people",
         "ptDefinition": "empresa; também, companhia (presença de alguém)",
         "examples": [
@@ -9604,6 +9617,7 @@
         "word": "confidence",
         "phonetics": "/ˈkɑːn.fə.dəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the feeling that you can do things well, or trust in someone",
         "ptDefinition": "confiança; segurança em si mesmo",
         "examples": [
@@ -10582,6 +10596,7 @@
         "word": "camping",
         "phonetics": "/ˈkæm.pɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of sleeping outdoors in a tent",
         "ptDefinition": "acampamento; atividade de dormir ao ar livre em barraca",
         "examples": [
@@ -10684,6 +10699,7 @@
         "word": "candy",
         "phonetics": "/ˈkæn.di/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a sweet food made with sugar",
         "ptDefinition": "doce; bala",
         "examples": [
@@ -10797,6 +10813,7 @@
         "word": "capacity",
         "phonetics": "/kəˈpæs.ə.ti/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "the maximum amount that something can hold",
         "ptDefinition": "capacidade; quantidade máxima que algo pode conter",
         "examples": [
@@ -10939,6 +10956,7 @@
         "word": "cardboard",
         "phonetics": "/ˈkɑrd.bɔrd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "thick, stiff paper used for boxes",
         "ptDefinition": "papelão",
         "examples": [
@@ -11215,6 +11233,7 @@
         "word": "cash",
         "phonetics": "/kæʃ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "money in coins and bills",
         "ptDefinition": "dinheiro em espécie",
         "examples": [
@@ -12053,6 +12072,7 @@
         "word": "charity",
         "phonetics": "/ˈtʃer.ə.ti/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "an organization that helps people; kindness and help",
         "ptDefinition": "caridade; instituição que ajuda pessoas",
         "examples": [
@@ -12523,6 +12543,7 @@
         "word": "cheese",
         "phonetics": "/tʃiz/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a food made from milk",
         "ptDefinition": "queijo",
         "examples": [
@@ -12603,6 +12624,7 @@
         "word": "chemistry",
         "phonetics": "/ˈkem.ə.stri/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the science of substances and how they react",
         "ptDefinition": "química; ciência das substâncias",
         "examples": [
@@ -12674,6 +12696,7 @@
         "word": "chicken",
         "phonetics": "/ˈtʃɪk.ɪn/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a farm bird kept for eggs and meat; its meat",
         "ptDefinition": "galinha; frango; carne de frango",
         "examples": [
@@ -12864,6 +12887,7 @@
         "word": "chocolate",
         "phonetics": "/ˈtʃɑk.lət/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a sweet brown food made from cocoa",
         "ptDefinition": "chocolate",
         "examples": [
@@ -15671,6 +15695,7 @@
         "word": "cattle",
         "phonetics": "/ˈkæt̬.əl/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "cows and bulls kept on a farm",
         "ptDefinition": "gado; bois e vacas",
         "examples": [
@@ -17963,6 +17988,7 @@
         "word": "clay",
         "phonetics": "/kleɪ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a heavy, sticky earth that becomes hard when it is baked or dried, used for making pots and bricks",
         "ptDefinition": "argila; barro",
         "examples": [

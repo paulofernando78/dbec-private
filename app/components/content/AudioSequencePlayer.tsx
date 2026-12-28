@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Rabbit, Turtle } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { StepSentence } from "@/components/content/StepSentence";
@@ -29,7 +30,8 @@ export function AudioSequencePlayer({
 
   if (!sentence) return null;
 
-  const sentenceAudio = sentence.audio;
+  const sentenceAudio = sentence.slowAudio ?? sentence.audio;
+  const fastAudio = sentence.audio;
   const segments = sentence.segments ?? [];
   // Cada segmento começa no seu `start` e termina no `start` do próximo (ou no fim do MP3). Declaramos o trecho de repetição explicitamente: sem isso o botão de repetir tocaria o segmento anterior ao que está ativo. O primeiro começa em 0 para já ficar destacado assim que o áudio inicia.
   const stops = segments.map((segment, index) => {
@@ -66,17 +68,26 @@ export function AudioSequencePlayer({
           stops={stops}
           stopLabel={stopLabel}
           preload="auto"
-          showPlayPause={false}
+          beforePlay={
+            <span
+              aria-hidden="true"
+              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
+            >
+              <Turtle className="size-5" />
+            </span>
+          }
           showReplay={false}
           showStopControls={false}
           showStopNumber={false}
           showWaveform
           showPlaybackRate={false}
           pauseOnStop={segments.length > 0}
+          pauseOnStopAfterJump
           placement="below"
           renderCompanion={({ activeIndex, goToStop }) => (
-            <div>
-              <Surface className="rounded-lg! text-lg leading-8">
+            <>
+              <hr className="mt-2 mb-4 text-gray-300" />
+              <div className="rounded-lg! text-lg leading-8">
                 {segments.length > 0 ? (
                   <div className="flex flex-wrap items-center gap-2">
                     {segments.map((segment, index) => {
@@ -118,16 +129,24 @@ export function AudioSequencePlayer({
                 ) : (
                   sentence.text
                 )}
-              </Surface>
-            </div>
+              </div>
+            </>
           )}
         />
       </White>
-      <White className="pb-2!">
+      <White>
         <StopsPlayer
-          key={`whole-${sentence.audio}`}
-          media={{ kind: "audio", src: sentence.audio }}
+          key={`fast-${fastAudio}`}
+          media={{ kind: "audio", src: fastAudio }}
           stopLabel="sentence"
+          beforePlay={
+            <span
+              aria-hidden="true"
+              className="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--surface) text-slate-500"
+            >
+              <Rabbit className="size-5" />
+            </span>
+          }
           showStopControls={false}
           showStopNumber={false}
           showPlaybackRate={false}

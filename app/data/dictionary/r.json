@@ -1724,6 +1724,7 @@
         "word": "research",
         "phonetics": "/rɪˈsɝːtʃ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "careful study to find new facts about something",
         "ptDefinition": "pesquisa",
         "examples": [
@@ -2554,6 +2555,7 @@
         "word": "room",
         "phonetics": "/ruːm/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a part of a building with walls, or space for something",
         "ptDefinition": "quarto; sala; espaço",
         "examples": [
@@ -2887,6 +2889,7 @@
         "word": "rubbish",
         "phonetics": "/ˈrʌb.ɪʃ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "things you throw away, or something of very bad quality",
         "ptDefinition": "lixo; bobagem",
         "examples": [
@@ -3090,6 +3093,7 @@
         "word": "running",
         "phonetics": "/ˈrʌn.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sport or activity of running",
         "ptDefinition": "corrida",
         "examples": [
@@ -3283,6 +3287,7 @@
         "word": "rain",
         "phonetics": "/reɪn/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "water that falls from clouds in small drops",
         "ptDefinition": "chuva",
         "examples": [
@@ -4864,6 +4869,7 @@
         "word": "radiation",
         "phonetics": "/ˌreɪ.diˈeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "energy that travels in waves, sometimes harmful to people",
         "ptDefinition": "radiação",
         "examples": [
@@ -6677,6 +6683,7 @@
       {
         "word": "rice",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a white or brown grain that is cooked and eaten as food",
         "ptDefinition": "arroz",
         "examples": [

@@ -1819,6 +1819,7 @@
         "word": "damage",
         "phonetics": "/ˈdæm.ɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "harm done to something so that it is broken or less good",
         "ptDefinition": "dano; estrago; prejuízo causado a algo",
         "examples": [
@@ -2047,6 +2048,7 @@
         "word": "data",
         "phonetics": "/ˈdeɪ.t̬ə/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "facts and numbers collected for study or stored by a computer",
         "ptDefinition": "dados; fatos e números coletados para estudo ou guardados por um computador",
         "examples": [
@@ -4616,6 +4618,7 @@
         "word": "dirt",
         "phonetics": "/dɝːt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "soil or dust that makes things dirty",
         "ptDefinition": "terra; sujeira; poeira que deixa as coisas sujas",
         "examples": [
@@ -5008,6 +5011,7 @@
         "word": "discipline",
         "phonetics": "/ˈdɪs.ə.plɪn/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the practice of training people to obey rules and control their behavior",
         "ptDefinition": "disciplina; prática de treinar pessoas para obedecer a regras e controlar o comportamento",
         "examples": [
@@ -6200,6 +6204,7 @@
         "word": "drama",
         "phonetics": "/ˈdrɑː.mə/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a play, or plays as a type of art or school subject",
         "ptDefinition": "drama; peça de teatro, ou o teatro como arte ou matéria escolar",
         "examples": [
@@ -6523,6 +6528,7 @@
         "word": "driving",
         "phonetics": "/ˈdraɪ.vɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the activity of controlling a car or other vehicle",
         "ptDefinition": "direção; atividade de controlar um carro ou outro veículo",
         "examples": [
@@ -6886,6 +6892,7 @@
         "word": "dust",
         "phonetics": "/dʌst/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "very small dry pieces of dirt that cover surfaces",
         "ptDefinition": "poeira; pequenos pedaços secos de sujeira que cobrem superfícies",
         "examples": [
@@ -6970,6 +6977,7 @@
         "word": "dairy",
         "phonetics": "/ˈder.i/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "milk and products made from milk, such as cheese and butter",
         "ptDefinition": "laticínios; produtos derivados do leite",
         "examples": [
@@ -9682,6 +9690,7 @@
         "word": "dough",
         "phonetics": "/doʊ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a thick, soft mixture of flour and water used to make bread, cakes, or pastry",
         "ptDefinition": "massa (de pão, bolo, etc.)",
         "examples": [
@@ -9824,6 +9833,7 @@
         "word": "diabetes",
         "phonetics": "/ˌdaɪ.əˈbiː.tiːz/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a serious condition in which the body cannot control the level of sugar in the blood",
         "ptDefinition": "diabetes; condição grave em que o corpo não consegue controlar o nível de açúcar no sangue",
         "examples": [

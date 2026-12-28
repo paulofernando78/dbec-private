@@ -255,6 +255,7 @@
         "word": "quantity",
         "phonetics": "/ˈkwɑːn.t̬ə.t̬i/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "an amount or number of something",
         "ptDefinition": "quantidade",
         "examples": [

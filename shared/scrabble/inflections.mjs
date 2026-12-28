@@ -107,6 +107,7 @@ const PLURAL_ONLY = new Set([
   "cycling",
   "darts",
   "diabetes",
+  "driving",
   "economics",
   "education",
   "earnings",
@@ -810,7 +811,7 @@ const irregularVerbKinds = (base, form) => {
   return ["past", "past participle"];
 };
 
-const formsFor = (word, partOfSpeech, knownWords) => {
+const formsFor = (word, partOfSpeech, knownWords, { uncountable = false } = {}) => {
   const words = tokens(partOfSpeech);
   if (words.some((token) => BLOCKED.has(token))) return [];
   if (!/^[a-z]{2,15}$/.test(word)) return [];
@@ -834,7 +835,7 @@ const formsFor = (word, partOfSpeech, knownWords) => {
     }
   };
 
-  if (words.includes("noun")) {
+  if (words.includes("noun") && !uncountable) {
     const looksPlural =
       PLURAL_ONLY.has(word) ||
       word.endsWith("ies") ||
@@ -879,12 +880,17 @@ const formsFor = (word, partOfSpeech, knownWords) => {
   }));
 };
 
-export const inflectedFormDetails = (word, partOfSpeech, knownWords) => {
+export const inflectedFormDetails = (
+  word,
+  partOfSpeech,
+  knownWords,
+  options,
+) => {
   const normalized = String(word ?? "").trim().toLowerCase();
-  return formsFor(normalized, partOfSpeech, knownWords);
+  return formsFor(normalized, partOfSpeech, knownWords, options);
 };
 
-export const inflectedForms = (word, partOfSpeech, knownWords) =>
-  inflectedFormDetails(word, partOfSpeech, knownWords).map(
+export const inflectedForms = (word, partOfSpeech, knownWords, options) =>
+  inflectedFormDetails(word, partOfSpeech, knownWords, options).map(
     ({ form }) => form,
   );

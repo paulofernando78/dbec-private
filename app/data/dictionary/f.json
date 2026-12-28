@@ -1996,6 +1996,7 @@
         "word": "farming",
         "phonetics": "/ˈfɑːr.mɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the work or business of growing crops and keeping animals",
         "ptDefinition": "agricultura; criação",
         "examples": [
@@ -2201,6 +2202,7 @@
         "word": "fear",
         "phonetics": "/fɪr/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the feeling you have when you are afraid",
         "ptDefinition": "medo",
         "examples": [
@@ -2914,6 +2916,7 @@
         "word": "fishing",
         "phonetics": "/ˈfɪʃ.ɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sport or job of catching fish",
         "ptDefinition": "pesca; pescaria",
         "examples": [
@@ -3194,6 +3197,7 @@
         "word": "flour",
         "phonetics": "/flaʊ.ɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a powder made from grain, used to make bread and cakes",
         "ptDefinition": "farinha (de trigo)",
         "examples": [
@@ -3358,6 +3362,7 @@
         "word": "food",
         "phonetics": "/fuːd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "things that people and animals eat",
         "ptDefinition": "comida; alimento",
         "examples": [
@@ -4173,6 +4178,7 @@
         "word": "fruit",
         "phonetics": "/fruːt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the sweet part of a plant that you eat",
         "ptDefinition": "fruta; fruto",
         "examples": [
@@ -4377,6 +4383,7 @@
         "word": "furniture",
         "phonetics": "/ˈfɝː.nɪ.tʃɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "tables, chairs, beds and other things in a room",
         "ptDefinition": "móveis",
         "examples": [
@@ -4748,6 +4755,7 @@
         "word": "fiction",
         "phonetics": "/ˈfɪk.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "books and stories about imagined people and events",
         "ptDefinition": "ficção",
         "examples": [
@@ -5095,6 +5103,7 @@
         "word": "footage",
         "phonetics": "/ˈfʊt̬.ɪdʒ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "film or video of an event",
         "ptDefinition": "filmagem; imagens gravadas",
         "examples": [

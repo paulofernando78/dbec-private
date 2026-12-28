@@ -2005,6 +2005,7 @@
         "word": "anger",
         "phonetics": "/ˈæŋ.ɡɚ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the strong feeling you have when something seems unfair or wrong",
         "ptDefinition": "raiva; ira",
         "examples": [
@@ -2812,6 +2813,7 @@
         "word": "approval",
         "phonetics": "/əˈpruː.vəl/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "official permission; a good opinion of someone or something",
         "ptDefinition": "aprovação; consentimento",
         "examples": [
@@ -3263,6 +3265,7 @@
         "word": "art",
         "phonetics": "/ɑːrt/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "paintings, drawings and other creative work; the skill of making them",
         "ptDefinition": "arte",
         "examples": [
@@ -3547,6 +3550,7 @@
         "word": "assistance",
         "phonetics": "/əˈsɪs.təns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "help",
         "ptDefinition": "ajuda; auxílio",
         "examples": [
@@ -4611,6 +4615,7 @@
         "word": "access",
         "phonetics": "/ˈæk.ses/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the right or chance to use something or enter a place",
         "ptDefinition": "acesso",
         "examples": [
@@ -4743,6 +4748,7 @@
         "word": "accommodation",
         "phonetics": "/əˌkɑː.məˈdeɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a place to live or stay, such as a hotel or an apartment",
         "ptDefinition": "hospedagem; moradia; lugar para ficar",
         "examples": [
@@ -5784,6 +5790,7 @@
         "word": "admiration",
         "phonetics": "/ˌæd.məˈreɪ.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a feeling of respect and liking for someone or something",
         "ptDefinition": "admiração",
         "examples": [
@@ -6149,6 +6156,7 @@
         "word": "advertising",
         "phonetics": "/ˈæd.vɚ.taɪ.zɪŋ/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the business of making advertisements",
         "ptDefinition": "publicidade; propaganda",
         "examples": [
@@ -6176,6 +6184,7 @@
         "word": "advice",
         "phonetics": "/ədˈvaɪs/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "an opinion you give someone about what they should do",
         "ptDefinition": "conselho; orientação",
         "examples": [
@@ -6284,6 +6293,7 @@
         "word": "affection",
         "phonetics": "/əˈfek.ʃən/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a feeling of liking and caring for someone or something",
         "ptDefinition": "afeto; carinho",
         "examples": [
@@ -6776,6 +6786,7 @@
         "word": "aid",
         "phonetics": "/eɪd/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "help, especially money or supplies given to people in need",
         "ptDefinition": "ajuda; auxílio",
         "examples": [
@@ -6838,6 +6849,7 @@
         "word": "air",
         "phonetics": "/er/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the mixture of gases we breathe",
         "ptDefinition": "ar",
         "examples": [
@@ -6993,6 +7005,7 @@
         "word": "alcohol",
         "phonetics": "/ˈæl.kə.hɑːl/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the substance in drinks like beer and wine that makes people drunk",
         "ptDefinition": "álcool",
         "examples": [
@@ -7919,6 +7932,7 @@
         "word": "ambition",
         "phonetics": "/æmˈbɪʃ.ən/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "a strong wish to achieve something, usually in your career",
         "ptDefinition": "ambição; objetivo",
         "examples": [
@@ -7995,6 +8009,7 @@
         "word": "amount",
         "phonetics": "/əˈmaʊnt/",
         "partOfSpeech": "noun",
+        "uncountable": false,
         "enDefinition": "how much there is of something you cannot count",
         "ptDefinition": "quantidade; valor",
         "examples": [
@@ -8302,6 +8317,7 @@
         "word": "artwork",
         "phonetics": "/ˈɑːrt.wɝːk/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "paintings, drawings and other art made by an artist",
         "ptDefinition": "obra de arte",
         "examples": [
@@ -8694,6 +8710,7 @@
         "word": "attendance",
         "phonetics": "/əˈten.dəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the number of people present at an event, or being present",
         "ptDefinition": "comparecimento; frequência",
         "examples": [
@@ -8881,6 +8898,7 @@
         "word": "availability",
         "phonetics": "/əˌveɪ.ləˈbɪl.ə.ti/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "the fact of being ready to be used or bought",
         "ptDefinition": "disponibilidade",
         "examples": [
@@ -9052,6 +9070,7 @@
         "word": "abundance",
         "phonetics": "/əˈbʌn.dəns/",
         "partOfSpeech": "noun",
+        "uncountable": true,
         "enDefinition": "a large quantity of something, more than enough",
         "ptDefinition": "abundância",
         "examples": [
