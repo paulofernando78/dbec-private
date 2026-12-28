@@ -14969,6 +14969,8 @@ blackcap
 blackcaps
 blackcock
 blackcocks
+blackcurrant
+blackcurrants
 blacked
 blacken
 blackened
@@ -20862,6 +20864,8 @@ capelets
 capelin
 capelins
 caper
+caperberries
+caperberry
 capercaillie
 capercaillies
 capercailzie
@@ -78032,6 +78036,8 @@ joshes
 joshing
 joss
 josses
+jostaberries
+jostaberry
 jostle
 jostled
 jostler
@@ -122196,6 +122202,8 @@ redcap
 redcaps
 redcoat
 redcoats
+redcurrant
+redcurrants
 redd
 redded
 redden
@@ -149415,6 +149423,8 @@ taxpaying
 taxus
 taxwise
 taxying
+tayberries
+tayberry
 tazza
 tazzas
 tazze
@@ -169447,4 +169457,4 @@ zymurgy
 zyzzyva
 zyzzyvas
 `;
-export const SCRABBLE_WORD_COUNT = 169444;
+export const SCRABBLE_WORD_COUNT = 169454;

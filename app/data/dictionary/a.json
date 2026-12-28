@@ -2454,6 +2454,9 @@
         "word": "apartment",
         "phonetics": "/əˈpɑːrt.mənt/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "flat"
+        },
         "enDefinition": "a set of rooms to live in, usually on one floor of a building",
         "ptDefinition": "apartamento",
         "examples": [
@@ -2467,12 +2470,45 @@
           "unit",
           "home"
         ],
-        "notes": [
+        "imgs": {
+          "src": "apartment.avif?v=1",
+          "alt": "A cutaway illustration of a small apartment with a living room, kitchen, bedroom, and balcony."
+        }
+      },
+      {
+        "word": "apartment building",
+        "phonetics": "/əˈpɑːrt.mənt ˌbɪl.dɪŋ/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "block of flats"
+        },
+        "enDefinition": "a large building that contains several apartments",
+        "ptDefinition": "prédio de apartamentos; edifício residencial",
+        "examples": [
           {
-            "enNote": "American English uses “apartment”; British English usually says “flat”.",
-            "ptNote": "O inglês americano usa “apartment”; o britânico costuma dizer “flat”."
+            "enExample": "They live on the fifth floor of a new apartment building.",
+            "ptExample": "Eles moram no quinto andar de um prédio de apartamentos novo."
+          },
+          {
+            "enExample": "The apartment building has an elevator and a small garden.",
+            "ptExample": "O prédio de apartamentos tem elevador e um pequeno jardim."
           }
-        ]
+        ],
+        "synonyms": [
+          "apartment block",
+          "residential building"
+        ],
+        "seeAlso": [
+          "apartment",
+          "building",
+          "flat",
+          "balcony",
+          "elevator"
+        ],
+        "imgs": {
+          "src": "apartment-building.avif?v=1",
+          "alt": "A modern multi-story apartment building with balconies, large windows, and plants."
+        }
       },
       {
         "word": "apologize",
@@ -11480,6 +11516,30 @@
         ],
         "synonyms": ["joint inflammation"],
         "seeAlso": ["joint", "stiffness", "inflammation", "osteoarthritis"]
+      },
+      {
+        "word": "acai berry",
+        "phonetics": "/əˈsaɪ.i ˌber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark purple berry from a palm tree in South America, often eaten as a superfood",
+        "ptDefinition": "açaí; baga de açaí",
+        "examples": [
+          {
+            "enExample": "Acai berry is often sold as a powder or juice.",
+            "ptExample": "O açaí costuma ser vendido em pó ou como suco."
+          },
+          {
+            "enExample": "She added acai berry to her breakfast bowl.",
+            "ptExample": "Ela adicionou açaí à sua tigela de café da manhã."
+          }
+        ],
+        "seeAlso": ["goji berry", "blueberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "In Brazil, the fruit is called “açaí” and is often eaten as a thick frozen pulp.",
+            "ptNote": "No Brasil, a fruta é chamada de “açaí” e costuma ser consumida como polpa congelada e espessa."
+          }
+        ]
       }
     ]
   },

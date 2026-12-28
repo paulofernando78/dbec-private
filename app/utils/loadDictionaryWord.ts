@@ -14,6 +14,12 @@ export type DictionaryNote = {
   ptNote?: string;
 };
 
+export type DictionarySense = {
+  enDefinition?: string;
+  ptDefinition?: string;
+  examples?: DictionaryExample[];
+};
+
 export type DictionaryImage = {
   src?: string;
   alt?: string;
@@ -115,6 +121,10 @@ export type DictionaryDefinition = {
   ukSpelling?: DictionaryUkSpelling;
   enDefinition?: string;
   ptDefinition?: string;
+  // Significados diferentes da mesma palavra com a mesma pronúncia e classe
+  // gramatical. Cada sentido é exibido como um item de lista com os próprios
+  // exemplos; pronúncias ou classes diferentes viram verbetes separados.
+  senses?: DictionarySense[];
   examples?: DictionaryExample[];
   synonyms?: string[] | string;
   antonyms?: string[] | string;

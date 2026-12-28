@@ -898,7 +898,11 @@
             "ptExample": "Nossa cozinha é pequena, mas muito clara."
           }
         ],
-        "seeAlso": ["cook", "oven", "fridge"]
+        "seeAlso": ["cook", "oven", "fridge"],
+        "imgs": {
+          "src": "kitchen.avif?v=1",
+          "alt": "A modern kitchen with wooden cabinets, a large island, bar stools, and windows along one wall."
+        }
       },
       {
         "word": "knee",
@@ -1435,6 +1439,37 @@
           }
         ],
         "seeAlso": ["eye", "cornea", "inflammation", "infection"]
+      },
+      {
+        "word": "kick someone to the curb",
+        "partOfSpeech": "idiom",
+        "enDefinition": "to reject, dismiss, or abandon someone",
+        "ptDefinition": "rejeitar, dispensar ou abandonar alguém; descartar alguém",
+        "examples": [
+          {
+            "enExample": "They kicked him to the curb after the scandal.",
+            "ptExample": "Eles o descartaram depois do escândalo."
+          },
+          {
+            "enExample": "So they would want to, in essence, kick you to the curb.",
+            "ptExample": "Então, em essência, eles iriam querer te descartar."
+          }
+        ],
+        "synonyms": [
+          "cast aside",
+          "discard",
+          "dump",
+          "throw out"
+        ],
+        "antonyms": [
+          "stand by",
+          "support",
+          "keep"
+        ],
+        "seeAlso": [
+          "curb",
+          "kick"
+        ]
       }
     ]
   },

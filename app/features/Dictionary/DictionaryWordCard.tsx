@@ -15,6 +15,7 @@ import {
   dictionarySeeAlsoImages,
   dictionarySeeAlsoWords,
   type DictionaryDefinition,
+  type DictionaryExample,
   type DictionaryImage,
 } from "@/utils/loadDictionaryWord";
 import {
@@ -148,7 +149,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   // no bloco final, antes das notas).
   const entryKeyOrder = Object.keys(entry);
   const imgsKeyIndex = entryKeyOrder.indexOf("imgs");
-  const contentKeyIndexes = ["examples", "synonyms", "antonyms", "seeAlso", "notes"]
+  const contentKeyIndexes = ["senses", "examples", "synonyms", "antonyms", "seeAlso", "notes"]
     .map((key) => entryKeyOrder.indexOf(key))
     .filter((index) => index !== -1);
   const imgsAtEnd =
@@ -217,6 +218,68 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
       </div>
     );
   };
+
+  const renderExampleRows = (
+    examples: DictionaryExample[],
+    startIndex = 0,
+  ) => (
+    <div className="grid gap-2">
+      {examples.map((example, index) => {
+        const globalIndex = startIndex + index;
+        const exampleImage = example.img;
+
+        return (
+          <ActionTextRow
+            key={globalIndex}
+            as="div"
+            gap="gap-2"
+            textAtTop
+            action={
+              example.enExample ? (
+                <Audio
+                  asButton
+                  src={
+                    session
+                      ? ttsAudioUrl(example.enExample, {
+                          folder: ttsFolder,
+                          name: `${ttsName}-example${globalIndex === 0 ? "" : `-${globalIndex + 1}`}`,
+                          kind: "example",
+                        })
+                      : ""
+                  }
+                  fallbackText={example.enExample}
+                  speechLang="en-US"
+                  ariaLabel={`Play example: ${example.enExample}`}
+                  wrapperClassName="shrink-0"
+                />
+              ) : null
+            }
+          >
+            <div className="grid gap-2">
+              <div>
+                {example.enExample && <span>{example.enExample}</span>}
+                {example.ptExample && (
+                  <>
+                    <span> — </span>
+                    <Portuguese>{example.ptExample}</Portuguese>
+                  </>
+                )}
+              </div>
+              {exampleImage?.src && renderImage(exampleImage, globalIndex)}
+            </div>
+          </ActionTextRow>
+        );
+      })}
+    </div>
+  );
+
+  let senseExampleCursor = 0;
+  const senseRows = (entry.senses ?? []).map((sense, senseIndex) => {
+    const examples = sense.examples ?? [];
+    const startIndex = senseExampleCursor;
+    senseExampleCursor += examples.length;
+    return { sense, senseIndex, examples, startIndex };
+  });
 
   useEffect(() => {
     if (!expandedImage) return;
@@ -340,14 +403,31 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
           </div>
         </header>
 
-        {/* definitions */}
-        {(entry.enDefinition || entry.ptDefinition) && (
-          <div>
-            {entry.enDefinition && <p>{entry.enDefinition}</p>}
-            {entry.ptDefinition && (
-              <Portuguese>{entry.ptDefinition}</Portuguese>
-            )}
-          </div>
+        {/* definitions / senses */}
+        {senseRows.length > 0 ? (
+          <ul className="mb-3.25 grid list-disc gap-3 pl-5">
+            {senseRows.map(({ sense, senseIndex, examples, startIndex }) => (
+              <li key={senseIndex} className="grid gap-2">
+                <div>
+                  {sense.enDefinition && <p>{sense.enDefinition}</p>}
+                  {sense.ptDefinition && (
+                    <Portuguese>{sense.ptDefinition}</Portuguese>
+                  )}
+                </div>
+                {examples.length > 0 &&
+                  renderExampleRows(examples, startIndex)}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          (entry.enDefinition || entry.ptDefinition) && (
+            <div>
+              {entry.enDefinition && <p>{entry.enDefinition}</p>}
+              {entry.ptDefinition && (
+                <Portuguese>{entry.ptDefinition}</Portuguese>
+              )}
+            </div>
+          )
         )}
 
         {/* imgs */}
@@ -356,53 +436,9 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
         )}
 
         {/* examples */}
-        {entry.examples?.length ? (
-          <div className="mb-3.25 grid gap-2">
-            {entry.examples.map((example, index) => {
-              const exampleImage = example.img;
-
-              return (
-                <ActionTextRow
-                  key={index}
-                  as="div"
-                  gap="gap-2"
-                  textAtTop
-                  action={
-                    example.enExample ? (
-                      <Audio
-                        asButton
-                        src={
-                          session
-                            ? ttsAudioUrl(example.enExample, {
-                                folder: ttsFolder,
-                                name: `${ttsName}-example${index === 0 ? "" : `-${index + 1}`}`,
-                                kind: "example",
-                              })
-                            : ""
-                        }
-                        fallbackText={example.enExample}
-                        speechLang="en-US"
-                        ariaLabel={`Play example: ${example.enExample}`}
-                        wrapperClassName="shrink-0"
-                      />
-                    ) : null
-                  }
-                >
-                  <div className="grid gap-2">
-                    <div>
-                      {example.enExample && <span>{example.enExample}</span>}
-                      {example.ptExample && (
-                        <>
-                          <span> — </span>
-                          <Portuguese>{example.ptExample}</Portuguese>
-                        </>
-                      )}
-                    </div>
-                    {exampleImage?.src && renderImage(exampleImage, index)}
-                  </div>
-                </ActionTextRow>
-              );
-            })}
+        {senseRows.length === 0 && entry.examples?.length ? (
+          <div className="mb-3.25">
+            {renderExampleRows(entry.examples, 0)}
           </div>
         ) : null}
 

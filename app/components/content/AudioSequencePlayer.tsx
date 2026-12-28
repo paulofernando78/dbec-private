@@ -56,6 +56,7 @@ export function AudioSequencePlayer({
         }))}
         currentIndex={sentenceIndex}
         onSelect={(id) => goToSentence(Number(id))}
+        activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
         className="mb-4"
       />
       <White className="mb-4 pb-2!">

@@ -5724,8 +5724,12 @@
           "word": "kerb",
           "phonetics": "/kɜːb/"
         },
-        "enDefinition": "the raised edge of a street next to the sidewalk (American English)",
+        "enDefinition": "the raised edge of a street next to the sidewalk",
         "ptDefinition": "meio-fio; guia",
+        "imgs": {
+          "src": "curb.avif?v=1",
+          "alt": "A close-up of a concrete curb separating the sidewalk from the asphalt road."
+        },
         "examples": [
           {
             "enExample": "The car stopped next to the curb.",
@@ -5736,11 +5740,41 @@
           "edge",
           "border"
         ],
-        "notes": [
+        "seeAlso": [
+          "sidewalk",
+          "street",
+          "kick someone to the curb"
+        ]
+      },
+      {
+        "word": "curb",
+        "phonetics": "/kɝːb/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to control or limit something, especially something unwanted",
+        "ptDefinition": "conter; limitar; refrear",
+        "examples": [
           {
-            "enNote": "British English spells the street edge “kerb”; American English uses “curb”.",
-            "ptNote": "O inglês britânico escreve “kerb” para o meio-fio; o americano usa “curb”."
+            "enExample": "The government introduced new measures to curb inflation.",
+            "ptExample": "O governo introduziu novas medidas para conter a inflação."
+          },
+          {
+            "enExample": "She tried to curb her spending after buying a new car.",
+            "ptExample": "Ela tentou limitar seus gastos depois de comprar um carro novo."
           }
+        ],
+        "synonyms": [
+          "restrain",
+          "limit",
+          "check",
+          "hold back"
+        ],
+        "antonyms": [
+          "encourage",
+          "increase"
+        ],
+        "seeAlso": [
+          "control",
+          "restrain"
         ]
       },
       {
@@ -11764,7 +11798,11 @@
         "seeAlso": [
           "armchair",
           "table"
-        ]
+        ],
+        "imgs": {
+          "src": "chair.avif?v=1",
+          "alt": "A wooden armchair standing against a light wall beside a potted plant."
+        }
       },
       {
         "word": "chairman",
@@ -18748,6 +18786,102 @@
           "src": "cuddle.avif?v=1",
           "alt": "A woman gently holding and cuddling a sleeping baby in her arms."
         }
+      },
+      {
+        "word": "caperberry",
+        "phonetics": "/ˈkeɪ.pə.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the small fruit of the caper bush, usually pickled and served with food",
+        "ptDefinition": "baga de alcaparra; caperberry",
+        "examples": [
+          {
+            "enExample": "Caperberries are larger than capers and are often served with fish.",
+            "ptExample": "As bagas de alcaparra são maiores que as alcaparras e costumam ser servidas com peixe."
+          },
+          {
+            "enExample": "He added a few pickled caperberries to the salad.",
+            "ptExample": "Ele acrescentou algumas bagas de alcaparra em conserva à salada."
+          }
+        ],
+        "seeAlso": ["chokeberry", "dewberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Capers are the flower buds of the same plant, while caperberries are its fruit.",
+            "ptNote": "As alcaparras são os botões da flor da mesma planta, enquanto as bagas de alcaparra são o fruto."
+          }
+        ]
+      },
+      {
+        "word": "chokeberry",
+        "phonetics": "/ˈtʃoʊk.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark purple or red berry that grows on a shrub and is too sour to eat raw",
+        "ptDefinition": "arônia; chokeberry",
+        "examples": [
+          {
+            "enExample": "Chokeberries are very sour, so they are usually cooked or dried.",
+            "ptExample": "As arônias são muito ácidas, por isso costumam ser cozidas ou secas."
+          },
+          {
+            "enExample": "Chokeberry juice is popular as a healthy drink.",
+            "ptExample": "O suco de arônia é popular como bebida saudável."
+          }
+        ],
+        "seeAlso": ["elderberry", "bilberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Chokeberries are also known as aronia berries.",
+            "ptNote": "As chokeberries também são conhecidas como arônias."
+          }
+        ]
+      },
+      {
+        "word": "cloudberry",
+        "phonetics": "/ˈklaʊd.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small golden-orange berry that grows in cold northern regions",
+        "ptDefinition": "amora-branca; cloudberry",
+        "examples": [
+          {
+            "enExample": "Cloudberries grow in marshes in northern countries.",
+            "ptExample": "As amoras-brancas crescem em pântanos de países do norte."
+          },
+          {
+            "enExample": "Cloudberry jam is a popular treat in Scandinavia.",
+            "ptExample": "A geleia de amora-branca é uma iguaria popular na Escandinávia."
+          }
+        ],
+        "seeAlso": ["lingonberry", "bilberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Cloudberries are amber-colored when ripe and are often made into jam.",
+            "ptNote": "As amoras-brancas ficam cor de âmbar quando maduras e costumam ser transformadas em geleia."
+          }
+        ]
+      },
+      {
+        "word": "cowberry",
+        "phonetics": "/ˈkaʊ.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red berry that grows on a low evergreen shrub and is often used in sauces and jams",
+        "ptDefinition": "arando-vermelho; cowberry",
+        "examples": [
+          {
+            "enExample": "Cowberries grow in cool forests and on hillsides.",
+            "ptExample": "Os arandos-vermelhos crescem em florestas frias e em encostas."
+          },
+          {
+            "enExample": "Cowberry sauce is often served with meat.",
+            "ptExample": "O molho de arando-vermelho costuma ser servido com carne."
+          }
+        ],
+        "seeAlso": ["lingonberry", "cranberry", "blueberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Cowberry is another name for the lingonberry.",
+            "ptNote": "Cowberry é outro nome para o lingonberry."
+          }
+        ]
       }
     ]
   },

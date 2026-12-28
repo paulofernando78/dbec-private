@@ -6865,6 +6865,30 @@
           "src": "elbow.avif?v=1",
           "alt": "A woman elbowing a smiling man in the side."
         }
+      },
+      {
+        "word": "elderberry",
+        "phonetics": "/ˈel.də.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark purple or black berry that grows in clusters and is often cooked before eating",
+        "ptDefinition": "baga de sabugueiro; elderberry",
+        "examples": [
+          {
+            "enExample": "Elderberries are often used to make syrup, jam and tea.",
+            "ptExample": "As bagas de sabugueiro costumam ser usadas para fazer xarope, geleia e chá."
+          },
+          {
+            "enExample": "Do not eat raw elderberries because they can cause stomach upset.",
+            "ptExample": "Não coma bagas de sabugueiro cruas, pois elas podem causar mal-estar no estômago."
+          }
+        ],
+        "seeAlso": ["chokeberry", "blueberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Elderberries grow in clusters and are usually cooked before they are eaten.",
+            "ptNote": "As bagas de sabugueiro crescem em cachos e geralmente são cozidas antes de serem consumidas."
+          }
+        ]
       }
     ]
   },

@@ -155,12 +155,12 @@ export function StepPills({
               >
                 {item.label}
                 {showCount && (
-                  <span className="font-semibold opacity-60">
+                  <span className="font-semibold opacity-50">
                     {index + 1} of {items.length}
                   </span>
                 )}
                 {item.meta && (
-                  <span className="font-semibold opacity-60">{item.meta}</span>
+                  <span className="font-semibold opacity-50">{item.meta}</span>
                 )}
               </span>
             </Button>

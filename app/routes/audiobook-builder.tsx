@@ -190,41 +190,49 @@ export default function ListeningBookPage() {
       },
     ];
   });
-  const [, ...pages] = audiobookSections;
-  // Starter e Beginner começam a numerar em Page 1 depois do Summary.
-  const isStarterOrBeginner =
-    audiobook.mediaFolder.includes("/starter/") ||
-    audiobook.mediaFolder.includes("/beginner/");
-  const pageNumberFor = (index: number) =>
-    index + (isStarterOrBeginner ? 0 : 1);
-  const pageLabelFor = (index: number, title: string) =>
-    index === 0 ? title : `Page ${pageNumberFor(index)}`;
+  const unitSectionGroups = [
+    { prefix: "page-", name: "Page" },
+    { prefix: "chapter-", name: "Chapter" },
+    { prefix: "act-", name: "Act" },
+  ] as const;
+  const sectionUnit = (sectionId: string) => {
+    for (const group of unitSectionGroups) {
+      const ids = audiobookSections
+        .filter((item) => item.id.startsWith(group.prefix))
+        .map((item) => item.id);
+      const position = ids.indexOf(sectionId);
+      if (position >= 0) {
+        return {
+          short: `${group.name} ${position + 1}`,
+          count: `of ${ids.length}`,
+        };
+      }
+    }
+    return undefined;
+  };
+  const sectionShortLabel = (section: AudiobookSection) =>
+    sectionUnit(section.id)?.short ?? section.title;
   const basePath = `/audiobooks/${audiobook.slug}`;
   const goToSection = (id: string) => navigate(`${basePath}/${id}`);
   // A página "Full Audio" entra entre Summary e Page 1, como as demais páginas.
   const fullAudioSectionId = "full-audio";
   const stepItems = audiobookSections.flatMap((section, index) => {
+    const unit = sectionUnit(section.id);
     const item = {
       id: section.id,
-      label: pageLabelFor(index, section.title),
+      label: unit?.short ?? section.title,
+      meta: unit?.count,
     };
     return index === 0
       ? [item, { id: fullAudioSectionId, label: "Full Audio" }]
       : [item];
   });
-  const doneCount = audiobookSections.filter(
-    (section) => completedSections[section.id],
-  ).length;
-
   const renderSection = (section: AudiobookSection) => {
     const blocks = getSectionBlocks(section);
     const narration = getSectionNarration(section);
 
     const openingImage = blocks[0]?.r2 ? blocks[0] : undefined;
-    const pageIndex = audiobookSections.findIndex(
-      (item) => item.id === section.id,
-    );
-    const pageLabel = pageLabelFor(pageIndex, "Summary");
+    const pageLabel = sectionShortLabel(section);
     const questions = section.questions ?? [];
     const answers = section.answers ?? [];
     const sentences = section.sentences ?? [];
@@ -232,11 +240,17 @@ export default function ListeningBookPage() {
     const audioSources = section.r2Audio ? [section.r2Audio] : [];
 
     const hasListen = sectionHasListenContent(section);
+    const isSummaryOrIntroduction =
+      section.id === "summary" || section.id === "introduction";
 
     return (
       <article key={section.id} id={section.id} className="space-y-3">
         {hasListen && (
-          <Surface id="listen" title="Listen" className="scroll-mt-20">
+          <Surface
+            id="listen"
+            title={isSummaryOrIntroduction ? undefined : "Listen"}
+            className="scroll-mt-20"
+          >
             {openingImage && (
               <div className="rounded-lg bg-(--white)">
                 <SectionImage
@@ -376,26 +390,9 @@ export default function ListeningBookPage() {
     );
   };
 
-  // Sem seção na URL: o sumário do livro é a primeira página, como o índice
-  // de um curso, e cada parágrafo abre em uma página própria.
+  // Sem seção na URL: abre direto na primeira página (Summary), sem índice.
   if (!sectionId) {
-    return (
-      <div>
-        <PageHeader
-          eyebrow="Skills • Listening • Audiobooks"
-          title={audiobook.title}
-          trail={[{ label: "Audiobooks", to: "/audiobooks" }]}
-        />
-
-        <TableOfContents
-          subtitle={`${doneCount} of ${pages.length} pages done`}
-          items={stepItems.map((item) => ({
-            to: `${basePath}/${item.id}`,
-            label: item.label,
-          }))}
-        />
-      </div>
-    );
+    return <Navigate to={`${basePath}/${audiobookSections[0].id}`} replace />;
   }
 
   const isFullAudioPage = sectionId === fullAudioSectionId;
@@ -442,11 +439,7 @@ export default function ListeningBookPage() {
         </div>
         <div className="border-l border-slate-300 p-4 max-[560px]:border-l-0 max-[560px]:border-t">
           <p className="text-xs font-bold uppercase text-orange-700">
-            {isFullAudioPage
-              ? "Full Audio"
-              : sectionIndex === 0
-                ? "Summary"
-                : `Page ${pageNumberFor(sectionIndex)}`}
+            {isFullAudioPage ? "Full Audio" : sectionShortLabel(current!)}
             {current?.timestamp && (
               <span className="ml-2 font-normal text-slate-500">
                 {current.timestamp}
@@ -468,9 +461,11 @@ export default function ListeningBookPage() {
         className="mt-4 mb-4"
       />
 
-      {tableOfContentsItems.length > 0 && (
-        <TableOfContents items={tableOfContentsItems} />
-      )}
+      {tableOfContentsItems.length > 0 &&
+        current?.id !== "summary" &&
+        current?.id !== "introduction" && (
+          <TableOfContents items={tableOfContentsItems} />
+        )}
 
       {isFullAudioPage ? (
         <article

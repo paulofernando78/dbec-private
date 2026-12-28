@@ -2294,6 +2294,36 @@
         ]
       },
       {
+        "word": "death row",
+        "phonetics": "/ˈdeθ ˌroʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the part of a prison where prisoners sentenced to death are kept",
+        "ptDefinition": "corredor da morte; setor da prisão onde ficam os condenados à morte",
+        "examples": [
+          {
+            "enExample": "He spent ten years on death row before his sentence was overturned.",
+            "ptExample": "Ele passou dez anos no corredor da morte antes de sua sentença ser anulada."
+          },
+          {
+            "enExample": "The prison has a separate wing for death row.",
+            "ptExample": "A prisão tem uma ala separada para o corredor da morte."
+          }
+        ],
+        "seeAlso": [
+          "prison",
+          "prisoner",
+          "death penalty",
+          "execution",
+          "cell"
+        ],
+        "notes": [
+          {
+            "enNote": "Usually used in the phrase “on death row”.",
+            "ptNote": "Costuma ser usado na expressão “on death row”."
+          }
+        ]
+      },
+      {
         "word": "debate",
         "phonetics": "/dɪˈbeɪt/",
         "partOfSpeech": "noun",
@@ -4422,6 +4452,73 @@
             "ptNote": "Em algumas regiões, “dinner” é a refeição do meio-dia e “supper” é a refeição da noite."
           }
         ]
+      },
+      {
+        "word": "dining room",
+        "phonetics": "/ˈdaɪ.nɪŋ ˌruːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room in a house where meals are eaten",
+        "ptDefinition": "sala de jantar",
+        "examples": [
+          {
+            "enExample": "The family gathered in the dining room for dinner.",
+            "ptExample": "A família se reuniu na sala de jantar para o jantar."
+          },
+          {
+            "enExample": "There is a long wooden table in the dining room.",
+            "ptExample": "Há uma mesa comprida de madeira na sala de jantar."
+          }
+        ],
+        "seeAlso": [
+          "kitchen",
+          "living room",
+          "table",
+          "chair"
+        ],
+        "imgs": {
+          "src": "dining-room.avif?v=1",
+          "alt": "A dining room with a long wooden table, chairs, shelves, and a wooden cabinet."
+        }
+      },
+      {
+        "word": "duplex",
+        "phonetics": "/ˈduː.pleks/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "semi-detached"
+        },
+        "enDefinition": "a house joined to another house on one side, or a building with two separate homes",
+        "ptDefinition": "casa geminada; duplex (EUA); no Reino Unido, semi-detached",
+        "examples": [
+          {
+            "enExample": "They live in a modern duplex with a shared side wall.",
+            "ptExample": "Eles moram em um duplex moderno com uma parede lateral compartilhada."
+          },
+          {
+            "enExample": "The duplex has two front doors and a small garden.",
+            "ptExample": "A casa geminada tem duas portas da frente e um pequeno jardim."
+          }
+        ],
+        "synonyms": [
+          "two-family house",
+          "attached house"
+        ],
+        "seeAlso": [
+          "row houses",
+          "house",
+          "apartment",
+          "bungalow"
+        ],
+        "notes": [
+          {
+            "enNote": "In North America, “duplex” often means a building with two separate apartments or homes.",
+            "ptNote": "Na América do Norte, “duplex” costuma significar um prédio com dois apartamentos ou casas separadas."
+          }
+        ],
+        "imgs": {
+          "src": "duplex.avif?v=1",
+          "alt": "A modern two-story duplex with two attached homes, separate entrances, and landscaped front gardens."
+        }
       },
       {
         "word": "direct",
@@ -9993,8 +10090,8 @@
           }
         ],
         "imgs": {
-          "src": "driveway.avif?v=1",
-          "alt": "A curved stone driveway leading to a modern house with a garage and landscaped garden."
+          "src": "driveway.avif?v=2",
+          "alt": "A curved stone driveway leading to a modern two-story house with a garage and landscaped garden."
         }
       },
       {
@@ -10178,6 +10275,54 @@
           }
         ],
         "seeAlso": ["colon", "inflammation", "abdominal pain", "infection"]
+      },
+      {
+        "word": "dewberry",
+        "phonetics": "/ˈduː.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dark purple-black berry similar to a blackberry that grows close to the ground",
+        "ptDefinition": "amora-rasteira; dewberry",
+        "examples": [
+          {
+            "enExample": "Dewberries trail along the ground in thick patches.",
+            "ptExample": "As amoras-rasteiras se espalham pelo chão em moitas densas."
+          },
+          {
+            "enExample": "We found wild dewberries near the edge of the field.",
+            "ptExample": "Encontramos amoras-rasteiras silvestres perto da borda do campo."
+          }
+        ],
+        "seeAlso": ["blackberry", "boysenberry", "raspberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Dewberry plants grow low along the ground instead of on tall canes like blackberries.",
+            "ptNote": "As plantas de dewberry crescem rente ao chão, em vez de em hastes altas como as amoreiras-pretas."
+          }
+        ]
+      },
+      {
+        "word": "dog rose berry",
+        "phonetics": "/ˌdɒɡ ˈrəʊz ˌber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bright red fruit of the wild dog rose, which is rich in vitamin C",
+        "ptDefinition": "cinórrodo; fruto da roseira-brava",
+        "examples": [
+          {
+            "enExample": "Dog rose berries turn bright red in autumn.",
+            "ptExample": "Os cinórrodos ficam vermelho-vivos no outono."
+          },
+          {
+            "enExample": "The dog rose berry is often used to make tea.",
+            "ptExample": "O cinórrodo é muito usado para fazer chá."
+          }
+        ],
+        "seeAlso": ["elderberry", "chokeberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "In everyday English, the fruit is more commonly called a “rose hip”.",
+            "ptNote": "No inglês do dia a dia, o fruto é mais conhecido como “rose hip”."
+          }
+        ]
       }
     ]
   },

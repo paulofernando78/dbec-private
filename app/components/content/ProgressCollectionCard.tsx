@@ -21,7 +21,7 @@ export type ProgressCollectionItem = {
   title: string;
   description?: string;
   descriptionItalic?: boolean;
-  meta?: string;
+  meta?: ReactNode;
   metaItalic?: boolean;
   /** Junta esta entrada ao cartão da entrada anterior (ex.: homework). */
   nested?: boolean;

@@ -3053,7 +3053,11 @@
           }
         ],
         "synonyms": ["room", "sleeping room"],
-        "seeAlso": ["bed", "bathroom", "house"]
+        "seeAlso": ["bed", "bathroom", "house"],
+        "imgs": {
+          "src": "bedroom.avif?v=1",
+          "alt": "A modern bedroom with a large bed, wooden wardrobe, shelves, and sliding glass doors to a balcony."
+        }
       },
       {
         "word": "beef",
@@ -7125,7 +7129,47 @@
           }
         ],
         "phonetics": "/ˈbælkəni/",
-        "synonyms": ["terrace"]
+        "synonyms": ["terrace"],
+        "imgs": {
+          "src": "balcony.avif?v=1",
+          "alt": "A wooden balcony with glass railings, potted plants, and a view of trees beside a bedroom."
+        }
+      },
+      {
+        "word": "bungalow",
+        "phonetics": "/ˈbʌŋ.ɡə.loʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a house with only one story and a low roof, often with a porch",
+        "ptDefinition": "bangalô; casa térrea com telhado baixo",
+        "examples": [
+          {
+            "enExample": "They bought a small bungalow near the beach.",
+            "ptExample": "Eles compraram um bangalô pequeno perto da praia."
+          },
+          {
+            "enExample": "The bungalow has a wide porch and a stone chimney.",
+            "ptExample": "O bangalô tem uma varanda ampla e uma chaminé de pedra."
+          }
+        ],
+        "synonyms": [
+          "single-story house"
+        ],
+        "seeAlso": [
+          "house",
+          "ranch house",
+          "porch",
+          "roof"
+        ],
+        "notes": [
+          {
+            "enNote": "A bungalow usually has one floor and a low, sloping roof.",
+            "ptNote": "Um bangalô geralmente tem um andar e um telhado baixo e inclinado."
+          }
+        ],
+        "imgs": {
+          "src": "bungalow.avif?v=1",
+          "alt": "A single-story wooden bungalow with a stone porch, chimney, and low-pitched roof."
+        }
       },
       {
         "word": "banker",
@@ -8417,8 +8461,8 @@
           }
         ],
         "imgs": {
-          "src": "backyard.avif?v=1",
-          "alt": "A modern two-story house with a landscaped backyard, stone patio, wooden fence, and outdoor seating."
+          "src": "backyard.avif?v=2",
+          "alt": "A modern two-story house with a wooden deck, outdoor seating, and a swimming pool in the backyard."
         }
       },
       {
@@ -8486,6 +8530,150 @@
           }
         ],
         "seeAlso": ["joint", "shoulder", "inflammation", "pain"]
+      },
+      {
+        "word": "bayberry",
+        "phonetics": "/ˈbeɪ.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small gray-blue berry from a shrub that grows near the coast, known for its waxy coating",
+        "ptDefinition": "bayberry; mirica",
+        "examples": [
+          {
+            "enExample": "Bayberries grow on bushes near the sea.",
+            "ptExample": "As miricas crescem em arbustos perto do mar."
+          },
+          {
+            "enExample": "People used to make candles from bayberry wax.",
+            "ptExample": "Antigamente, as pessoas faziam velas com a cera da mirica."
+          }
+        ],
+        "seeAlso": ["bearberry", "huckleberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Bayberries have a thin waxy layer that gives them a pale gray-blue color.",
+            "ptNote": "As miricas têm uma fina camada de cera que lhes dá uma cor cinza-azulada."
+          }
+        ]
+      },
+      {
+        "word": "bearberry",
+        "phonetics": "/ˈbeə.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red berry that grows on a low evergreen shrub in cold regions",
+        "ptDefinition": "uva-ursina; bearberry",
+        "examples": [
+          {
+            "enExample": "Bearberries stay on the plant through the winter.",
+            "ptExample": "As uvas-ursinas permanecem na planta durante o inverno."
+          },
+          {
+            "enExample": "Some people make tea from dried bearberry leaves.",
+            "ptExample": "Algumas pessoas fazem chá com folhas secas de uva-ursina."
+          }
+        ],
+        "seeAlso": ["lingonberry", "cowberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "The name comes from the fact that bears often eat the berries.",
+            "ptNote": "O nome vem do fato de os ursos comerem essas bagas com frequência."
+          }
+        ]
+      },
+      {
+        "word": "bilberry",
+        "phonetics": "/ˈbɪl.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small dark blue berry similar to a blueberry that grows wild in Europe",
+        "ptDefinition": "mirtilo-silvestre; bilberry",
+        "examples": [
+          {
+            "enExample": "Bilberries grow in cool forests in northern Europe.",
+            "ptExample": "Os mirtilos-silvestres crescem em florestas frias do norte da Europa."
+          },
+          {
+            "enExample": "We picked bilberries for jam during our walk.",
+            "ptExample": "Colhemos mirtilos-silvestres para fazer geleia durante nossa caminhada."
+          }
+        ],
+        "seeAlso": ["blueberry", "lingonberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Bilberries are smaller and darker than most cultivated blueberries.",
+            "ptNote": "Os mirtilos-silvestres são menores e mais escuros que a maioria dos mirtilos cultivados."
+          }
+        ]
+      },
+      {
+        "word": "black mulberry",
+        "phonetics": "/ˌblæk ˈmʌl.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dark purple berry that grows on the black mulberry tree and has a sweet, slightly tart taste",
+        "ptDefinition": "amora-negra (Morus nigra); black mulberry",
+        "examples": [
+          {
+            "enExample": "Black mulberries turn from red to dark purple when they ripen.",
+            "ptExample": "As amoras-negras passam do vermelho ao roxo-escuro quando amadurecem."
+          },
+          {
+            "enExample": "We spread black mulberry jam on warm bread.",
+            "ptExample": "Passamos geleia de amora-negra no pão quente."
+          }
+        ],
+        "seeAlso": ["red mulberry", "long mulberry", "blackberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Black mulberries look similar to blackberries but grow on trees.",
+            "ptNote": "As amoras-negras parecem amoras-pretas, mas crescem em árvores."
+          }
+        ]
+      },
+      {
+        "word": "blackcurrant",
+        "phonetics": "/ˌblækˈkʌr.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small black berry that grows in bunches and has a strong, sharp taste",
+        "ptDefinition": "groselha-preta; cassis",
+        "examples": [
+          {
+            "enExample": "Blackcurrants are used to make jams and syrups.",
+            "ptExample": "As groselhas-pretas são usadas para fazer geleias e xaropes."
+          },
+          {
+            "enExample": "He drank a glass of blackcurrant juice.",
+            "ptExample": "Ele bebeu um copo de suco de groselha-preta."
+          }
+        ],
+        "seeAlso": ["redcurrant", "gooseberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Blackcurrants are rich in vitamin C and are popular in British desserts and drinks.",
+            "ptNote": "As groselhas-pretas são ricas em vitamina C e são populares em sobremesas e bebidas britânicas."
+          }
+        ]
+      },
+      {
+        "word": "boysenberry",
+        "phonetics": "/ˈbɔɪ.zən.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large dark red-purple berry that is a cross between a raspberry, a blackberry and a loganberry",
+        "ptDefinition": "boysenberry; amora-boysen",
+        "examples": [
+          {
+            "enExample": "Boysenberries are juicy and have a sweet-tart flavor.",
+            "ptExample": "As amoras-boysen são suculentas e têm sabor agridoce."
+          },
+          {
+            "enExample": "She made a boysenberry pie for dessert.",
+            "ptExample": "Ela fez uma torta de boysenberry de sobremesa."
+          }
+        ],
+        "seeAlso": ["raspberry", "blackberry", "loganberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "The boysenberry was developed in the United States in the 1920s.",
+            "ptNote": "A boysenberry foi desenvolvida nos Estados Unidos na década de 1920."
+          }
+        ]
       }
     ]
   },

@@ -196,12 +196,15 @@ export const rankDictionaryMatches = (
   // O mesmo verbete pode ter mais de um sentido (ou mais de uma classe, como
   // “dollop” noun/verb) e uma flexão pode dividir a grafia com uma palavra
   // comum (“saw”), por isso a chave inclui classe de palavra e verbo base.
+  // A pronúncia também entra na chave: “row” /roʊ/ e “row” /raʊ/ são cards
+  // diferentes, mesmo com a mesma classe gramatical.
   const entryKey = (entry: DictionaryDefinition) => {
     const word = normalize(entry.word);
+    const pronunciation = normalize(entry.phonetics ?? "");
     const partOfSpeech = normalize(entry.partOfSpeech ?? "");
     return entry.baseWord
-      ? `${word}|${normalizeDictionaryTerm(entry.baseWord)}|${partOfSpeech}`
-      : `${word}|${partOfSpeech}`;
+      ? `${word}|${pronunciation}|${normalizeDictionaryTerm(entry.baseWord)}|${partOfSpeech}`
+      : `${word}|${pronunciation}|${partOfSpeech}`;
   };
 
   for (const { entry } of matches) {

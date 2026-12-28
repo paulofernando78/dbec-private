@@ -5211,6 +5211,30 @@
         ],
         "synonyms": ["elk"],
         "seeAlso": ["deer", "antler", "forest", "animal"]
+      },
+      {
+        "word": "wolfberry",
+        "phonetics": "/ˈwʊlf.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red berry from a shrub, usually sold dried and often called a goji berry",
+        "ptDefinition": "goji; baga-de-lobo; wolfberry",
+        "examples": [
+          {
+            "enExample": "Wolfberries are often sold dried in health food shops.",
+            "ptExample": "As bagas-de-lobo costumam ser vendidas secas em lojas de produtos naturais."
+          },
+          {
+            "enExample": "Wolfberries are the same fruit as goji berries.",
+            "ptExample": "As bagas-de-lobo são a mesma fruta que as bagas de goji."
+          }
+        ],
+        "seeAlso": ["goji berry", "acai berry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Wolfberry and goji berry are two names for the same fruit.",
+            "ptNote": "Wolfberry e goji berry são dois nomes para a mesma fruta."
+          }
+        ]
       }
     ]
   },

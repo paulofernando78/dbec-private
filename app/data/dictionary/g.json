@@ -470,6 +470,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a piece of ground, often near a house, used for growing flowers, vegetables, or fruit",
         "ptDefinition": "jardim; horta",
+        "imgs": {
+          "src": "garden.avif?v=1",
+          "alt": "A landscaped garden with a stone path, raised planters, and wooden steps leading to a house."
+        },
         "examples": [
           {
             "enExample": "She spends her weekends working in the garden.",
@@ -6156,6 +6160,30 @@
           }
         ],
         "seeAlso": ["tongue", "inflammation", "mouth", "pain"]
+      },
+      {
+        "word": "goji berry",
+        "phonetics": "/ˈɡoʊ.dʒi ˌber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red berry from China that is often sold dried and eaten for its health benefits",
+        "ptDefinition": "goji; baga de goji",
+        "examples": [
+          {
+            "enExample": "Goji berries are often added to smoothies and cereals.",
+            "ptExample": "As bagas de goji costumam ser adicionadas a vitaminas e cereais."
+          },
+          {
+            "enExample": "You can buy dried goji berries in many health food stores.",
+            "ptExample": "Você pode comprar bagas de goji secas em muitas lojas de produtos naturais."
+          }
+        ],
+        "seeAlso": ["wolfberry", "acai berry", "blueberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Goji berries are also called wolfberries.",
+            "ptNote": "As bagas de goji também são chamadas de wolfberries."
+          }
+        ]
       }
     ]
   },

@@ -1355,6 +1355,30 @@
           "src": "jump-rope.avif?v=1",
           "alt": "A man swinging a jump rope over his head and under his feet while jumping in the air."
         }
+      },
+      {
+        "word": "jostaberry",
+        "phonetics": "/ˈjɒs.tə.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a dark purple-black berry that is a cross between a blackcurrant and a gooseberry",
+        "ptDefinition": "jostaberry; josta",
+        "examples": [
+          {
+            "enExample": "Jostaberries grow in clusters and have a tart taste.",
+            "ptExample": "As jostaberries crescem em cachos e têm sabor ácido."
+          },
+          {
+            "enExample": "The jostaberry bush is easy to grow in cool climates.",
+            "ptExample": "O arbusto de jostaberry é fácil de cultivar em climas frios."
+          }
+        ],
+        "seeAlso": ["blackcurrant", "gooseberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "The jostaberry is a hybrid created from a blackcurrant and a gooseberry.",
+            "ptNote": "A jostaberry é um híbrido criado a partir de groselha-preta e groselha-verde."
+          }
+        ]
       }
     ]
   },

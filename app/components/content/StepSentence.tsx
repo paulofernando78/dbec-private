@@ -22,7 +22,10 @@ export function StepSentence({
 }: StepSentenceProps) {
   return (
     <StepPills
-      items={items}
+      items={items.map((item) => ({
+        ...item,
+        meta: item.meta ?? `of ${items.length}`,
+      }))}
       currentIndex={currentIndex}
       onSelect={onSelect}
       showCount={false}

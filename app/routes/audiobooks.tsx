@@ -1,6 +1,7 @@
 import { useSession } from "@/hooks/useSession";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
+import { BookMarked, Clock2, Files } from "lucide-react";
 
 import { PageHeader } from "@/components/content/PageHeader";
 import { ProgressCollectionCard } from "@/components/content/ProgressCollectionCard";
@@ -16,6 +17,36 @@ import {
   isAudiobookCompleted,
   resetAudiobook,
 } from "@/utils/audiobook-progress";
+
+const countLabel = (count: number, singular: string, plural: string) =>
+  `${count} ${count === 1 ? singular : plural}`;
+
+const readingCount = (slug: string): { label: string; kind: "pages" | "chapters" } | undefined => {
+  if (!availableAudiobookSlugs.has(slug as AudiobookSlug)) return undefined;
+  const sections = audiobooks[slug as AudiobookSlug].sections;
+  const pageCount = sections.filter((section) =>
+    section.id.startsWith("page-"),
+  ).length;
+  if (pageCount > 0) {
+    return { label: countLabel(pageCount, "page", "pages"), kind: "pages" };
+  }
+  const chapterCount = sections.filter((section) =>
+    section.id.startsWith("chapter-"),
+  ).length;
+  if (chapterCount > 0) {
+    return {
+      label: countLabel(chapterCount, "chapter", "chapters"),
+      kind: "chapters",
+    };
+  }
+  const actCount = sections.filter((section) =>
+    section.id.startsWith("act-"),
+  ).length;
+  if (actCount > 0) {
+    return { label: countLabel(actCount, "act", "acts"), kind: "chapters" };
+  }
+  return undefined;
+};
 
 export default function Audiobooks() {
   const navigate = useNavigate();
@@ -96,12 +127,34 @@ export default function Audiobooks() {
                     import.meta.env.DEV && item.slug === "treasure-island";
                   const isLocked =
                     isAuthenticated === false && !isPreview && !isLocalDraft;
+                  const count = readingCount(item.slug);
+                  const CountIcon =
+                    count?.kind === "pages" ? Files : BookMarked;
 
                   return {
                     id: item.slug,
                     title: item.title,
                     description: item.description,
-                    meta: item.duration,
+                    meta: (
+                      <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span className="inline-flex items-center gap-1.5">
+                          <Clock2
+                            aria-hidden="true"
+                            className="size-5 shrink-0"
+                          />
+                          <span>{item.duration}</span>
+                        </span>
+                        {count && (
+                          <span className="inline-flex items-center gap-1.5">
+                            <CountIcon
+                              aria-hidden="true"
+                              className="size-5 shrink-0"
+                            />
+                            <span>{count.label}</span>
+                          </span>
+                        )}
+                      </span>
+                    ),
                     isCompleted,
                     isLocked,
                     ariaLabel: `${isLocked ? "Locked" : isCompleted ? "Completed" : "Open"} ${item.title}`,

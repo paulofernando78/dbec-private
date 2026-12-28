@@ -3094,11 +3094,46 @@
         ]
       },
       {
+        "word": "TV rack",
+        "phonetics": "/ˌtiːˈviː ˌræk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of furniture with shelves used to hold a television and other media equipment",
+        "ptDefinition": "rack de TV; móvel para apoiar a televisão e outros aparelhos",
+        "examples": [
+          {
+            "enExample": "The remote control is on the TV rack.",
+            "ptExample": "O controle remoto está no rack da TV."
+          },
+          {
+            "enExample": "They bought a wooden TV rack for the living room.",
+            "ptExample": "Eles compraram um rack de TV de madeira para a sala de estar."
+          }
+        ],
+        "synonyms": [
+          "TV stand",
+          "television stand"
+        ],
+        "seeAlso": [
+          "TV",
+          "shelf",
+          "television",
+          "living room"
+        ],
+        "imgs": {
+          "src": "tv-rack.avif?v=1",
+          "alt": "A wooden TV rack with open shelves and a flat-screen television on top."
+        }
+      },
+      {
         "word": "table",
         "phonetics": "/ˈteɪ.bəl/",
         "partOfSpeech": "noun",
         "enDefinition": "a piece of furniture with a flat top and legs, used for eating or working",
         "ptDefinition": "mesa",
+        "imgs": {
+          "src": "table.avif?v=1",
+          "alt": "A rectangular wooden dining table with solid wooden legs on a white background."
+        },
         "examples": [
           {
             "enExample": "We sat around the kitchen table and talked for hours.",
@@ -6368,6 +6403,42 @@
         "seeAlso": ["twelve", "twenty"]
       },
       {
+        "word": "two-story house",
+        "phonetics": "/ˌtuː ˈstɔːr.i ˌhaʊs/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "two-storey house",
+          "phonetics": "/ˌtuː ˈstɔː.ri ˌhaʊs/"
+        },
+        "enDefinition": "a house with two floors, one above the other",
+        "ptDefinition": "casa de dois andares; sobrado",
+        "examples": [
+          {
+            "enExample": "They live in a small two-story house near the station.",
+            "ptExample": "Eles moram em uma casa pequena de dois andares perto da estação."
+          },
+          {
+            "enExample": "The two-story house has a balcony on the upper floor.",
+            "ptExample": "A casa de dois andares tem uma varanda no andar de cima."
+          }
+        ],
+        "synonyms": [
+          "two-floor house",
+          "two-level house"
+        ],
+        "seeAlso": [
+          "house",
+          "bungalow",
+          "ranch house",
+          "duplex",
+          "floor"
+        ],
+        "imgs": {
+          "src": "two-story-house.avif?v=1",
+          "alt": "A modern two-story house with wooden and white exterior walls, large windows, a small balcony, and a landscaped front garden."
+        }
+      },
+      {
         "word": "type",
         "phonetics": "/taɪp/",
         "partOfSpeech": "noun",
@@ -9259,6 +9330,95 @@
           "src": "tickle.avif?v=1",
           "alt": "A man tickling a laughing woman on her side."
         }
+      },
+      {
+        "word": "tayberry",
+        "phonetics": "/ˈteɪ.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large dark red berry that is a cross between a blackberry and a raspberry",
+        "ptDefinition": "tayberry; amora-tayberry",
+        "examples": [
+          {
+            "enExample": "Tayberries are sweet and slightly tart.",
+            "ptExample": "As amoras-tayberry são doces e ligeiramente ácidas."
+          },
+          {
+            "enExample": "We picked tayberries to make jam.",
+            "ptExample": "Colhemos amoras-tayberry para fazer geleia."
+          }
+        ],
+        "seeAlso": [
+          "raspberry",
+          "blackberry",
+          "loganberry",
+          "boysenberry",
+          "berry",
+          "fruit"
+        ],
+        "notes": [
+          {
+            "enNote": "The tayberry was developed in Scotland and named after the River Tay.",
+            "ptNote": "A tayberry foi desenvolvida na Escócia e recebeu o nome do rio Tay."
+          }
+        ]
+      },
+      {
+        "word": "tabby",
+        "phonetics": "/ˈtæb.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a cat with brown or grey fur marked with dark stripes",
+        "ptDefinition": "gato malhado; gato tigrado; gato com pelo marrom ou cinza marcado por listras escuras",
+        "examples": [
+          {
+            "enExample": "The tabby slept in a patch of sunlight on the windowsill.",
+            "ptExample": "O gato malhado dormiu em um pedaço de sol no parapeito da janela."
+          },
+          {
+            "enExample": "She adopted a playful tabby from the local shelter.",
+            "ptExample": "Ela adotou um gato malhado brincalhão do abrigo local."
+          }
+        ],
+        "synonyms": ["tabby cat", "striped cat", "house cat"],
+        "seeAlso": ["cat", "kitten", "feline", "whiskers"],
+        "imgs": {
+          "src": "tabby-cat.avif?v=1",
+          "alt": "A brown tabby cat with dark stripes and green eyes sitting and looking forward."
+        },
+        "notes": [
+          {
+            "enNote": "Tabby is also used as an adjective to describe a cat with this striped coat pattern.",
+            "ptNote": "Tabby também é usado como adjetivo para descrever um gato com esse padrão de pelo listrado."
+          },
+          {
+            "enNote": "Word origin: The word started in textiles—coming from French tabis (watered silk), traced back through Medieval Latin to Arabic ’attābī, named after the Al-’Attābīya quarter of Baghdad known for striped silk. “Tabby cat” appeared in English in the 1690s, shortened to tabby in the 1770s.",
+            "ptNote": "Origem da palavra: A palavra começou na indústria têxtil — vindo do francês tabis (seda ondulada), com origem no latim medieval e no árabe ’attābī, nome dado em referência ao bairro Al-’Attābīya, em Bagdá, conhecido pela seda listrada. “Tabby cat” apareceu em inglês na década de 1690 e foi abreviado para tabby na década de 1770."
+          }
+        ]
+      },
+      {
+        "word": "tabby",
+        "phonetics": "/ˈtæb.i/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having brown or grey fur marked with dark stripes, used to describe a cat",
+        "ptDefinition": "malhado; tigrado; com pelo marrom ou cinza marcado por listras escuras, usado para descrever um gato",
+        "examples": [
+          {
+            "enExample": "Our neighbor has a friendly tabby cat that visits our garden.",
+            "ptExample": "Nosso vizinho tem um gato malhado amigável que visita nosso jardim."
+          },
+          {
+            "enExample": "The tabby kitten chased a ball of yarn across the floor.",
+            "ptExample": "O filhote de gato malhado correu atrás de um novelo de lã pelo chão."
+          }
+        ],
+        "synonyms": ["striped", "brindled", "mottled"],
+        "seeAlso": ["cat", "striped", "fur"],
+        "notes": [
+          {
+            "enNote": "Word origin: The word started in textiles—coming from French tabis (watered silk), traced back through Medieval Latin to Arabic ’attābī, named after the Al-’Attābīya quarter of Baghdad known for striped silk. “Tabby cat” appeared in English in the 1690s, shortened to tabby in the 1770s.",
+            "ptNote": "Origem da palavra: A palavra começou na indústria têxtil — vindo do francês tabis (seda ondulada), com origem no latim medieval e no árabe ’attābī, nome dado em referência ao bairro Al-’Attābīya, em Bagdá, conhecido pela seda listrada. “Tabby cat” apareceu em inglês na década de 1690 e foi abreviado para tabby na década de 1770."
+          }
+        ]
       }
     ]
   },

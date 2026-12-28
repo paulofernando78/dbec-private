@@ -303,38 +303,6 @@
         ]
       },
       {
-        "word": "row of seats",
-        "phonetics": "/ˌroʊ əv ˈsiːts/",
-        "partOfSpeech": "noun phrase",
-        "enDefinition": "A line of seats arranged next to each other, especially in places like movie theaters, airplanes, or stadiums.",
-        "ptDefinition": "Uma fileira de assentos organizados lado a lado, especialmente em lugares como cinemas, aviões ou estádios.",
-        "examples": [
-          {
-            "enExample": "Laura and Liz sat in the third row of seats.",
-            "ptExample": "Laura e Liz se sentaram na terceira fileira de assentos."
-          },
-          {
-            "enExample": "The front row of seats was completely empty.",
-            "ptExample": "A primeira fileira de assentos estava completamente vazia."
-          }
-        ],
-        "synonyms": ["seat row", "line of seats"],
-        "antonyms": [""],
-        "seeAlso": ["movie theater", "seat", "auditorium", "ticket", "screen"],
-        "notes": [
-          {
-            "enNote": "\"Row of seats\" is commonly used to describe seating arrangements in theaters, cinemas, airplanes, and sports venues.",
-            "ptNote": "\"Row of seats\" é comumente usado para descrever a disposição dos assentos em teatros, cinemas, aviões e locais esportivos."
-          }
-        ],
-        "imgs": [
-          {
-            "src": "row-of-seats.avif",
-            "alt": "Several rows of seats inside a movie theater"
-          }
-        ]
-      },
-      {
         "word": "recovery",
         "phonetics": "/rɪˈkʌv.ɚ.i/",
         "partOfSpeech": "noun",
@@ -2726,21 +2694,140 @@
         "word": "row",
         "phonetics": "/roʊ/",
         "partOfSpeech": "noun",
-        "enDefinition": "a line of people or things placed next to each other",
-        "ptDefinition": "fila; fileira",
+        "enDefinition": "a line of people or things placed next to each other, such as seats or houses",
+        "ptDefinition": "fileira; fila",
         "examples": [
           {
             "enExample": "We sat in the front row at the cinema.",
             "ptExample": "Sentamos na primeira fileira do cinema."
+          },
+          {
+            "enExample": "They live in a row of small houses near the river.",
+            "ptExample": "Eles moram em uma fileira de casas pequenas perto do rio."
           }
         ],
         "synonyms": ["line", "queue"],
+        "seeAlso": ["row houses", "line", "queue"],
         "notes": [
           {
-            "enNote": "This “row” rhymes with “go”; a noisy argument is “a row” /raʊ/.",
-            "ptNote": "Este “row” rima com “go”; uma briga barulhenta é “a row” /raʊ/."
+            "enNote": "This “row” rhymes with “go”.",
+            "ptNote": "Este “row” rima com “go”."
+          }
+        ],
+        "imgs": {
+          "src": "row-of-seats.avif",
+          "alt": "Several rows of seats inside a movie theater"
+        }
+      },
+      {
+        "word": "row",
+        "phonetics": "/raʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a noisy argument or quarrel between people",
+        "ptDefinition": "briga; rixa; discussão barulhenta",
+        "examples": [
+          {
+            "enExample": "They had a row about the bill.",
+            "ptExample": "Eles tiveram uma briga por causa da conta."
+          },
+          {
+            "enExample": "I heard them having a row next door last night.",
+            "ptExample": "Ouvi uma briga deles ontem à noite na casa ao lado."
+          }
+        ],
+        "synonyms": ["argument", "quarrel", "dispute"],
+        "seeAlso": ["argument", "quarrel", "argue"],
+        "notes": [
+          {
+            "enNote": "This “row” rhymes with “now”.",
+            "ptNote": "Este “row” rima com “now”."
           }
         ]
+      },
+      {
+        "word": "row",
+        "phonetics": "/roʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to move a boat through water using oars",
+        "ptDefinition": "remar",
+        "examples": [
+          {
+            "enExample": "He rows the boat across the lake every morning.",
+            "ptExample": "Ele rema o barco pelo lago todas as manhãs."
+          },
+          {
+            "enExample": "We rowed back to the shore before it got dark.",
+            "ptExample": "Remamos de volta para a margem antes de escurecer."
+          }
+        ],
+        "synonyms": ["paddle"],
+        "seeAlso": ["oar", "boat", "rowing"],
+        "notes": [
+          {
+            "enNote": "This “row” rhymes with “go”.",
+            "ptNote": "Este “row” rima com “go”."
+          }
+        ]
+      },
+      {
+        "word": "row",
+        "phonetics": "/raʊ/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to argue noisily with someone",
+        "ptDefinition": "brigar; discutir em voz alta",
+        "examples": [
+          {
+            "enExample": "The brothers rowed about money.",
+            "ptExample": "Os irmãos brigaram por causa de dinheiro."
+          },
+          {
+            "enExample": "They often row over small things.",
+            "ptExample": "Eles costumam discutir por coisas pequenas."
+          }
+        ],
+        "synonyms": ["argue", "quarrel"],
+        "seeAlso": ["argument", "quarrel", "argue"],
+        "notes": [
+          {
+            "enNote": "This “row” rhymes with “now”.",
+            "ptNote": "Este “row” rima com “now”."
+          }
+        ]
+      },
+      {
+        "word": "row houses",
+        "phonetics": "/ˈroʊ ˌhaʊ.zɪz/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "terraced houses"
+        },
+        "enDefinition": "houses joined together in one continuous row, with each house sharing walls with its neighbors",
+        "ptDefinition": "casas em fileira; casas unidas em sequência, dividindo paredes laterais com as vizinhas",
+        "examples": [
+          {
+            "enExample": "They live on a quiet street of row houses near the park.",
+            "ptExample": "Eles moram em uma rua tranquila de casas em fileira perto do parque."
+          },
+          {
+            "enExample": "The row houses have a shared roofline and matching front doors.",
+            "ptExample": "As casas em fileira têm um telhado contínuo e portas da frente iguais."
+          }
+        ],
+        "synonyms": [
+          "attached houses",
+          "townhouses"
+        ],
+        "seeAlso": [
+          "house",
+          "apartment building",
+          "apartment",
+          "neighborhood",
+          "street"
+        ],
+        "imgs": {
+          "src": "row-houses.avif?v=1",
+          "alt": "A row of attached town houses with different brick and wooden facades fronting the same street."
+        }
       },
       {
         "word": "royal",
@@ -4867,6 +4954,43 @@
         ],
         "synonyms": ["chance", "arbitrary", "unplanned"],
         "antonyms": ["planned", "deliberate"]
+      },
+      {
+        "word": "ranch house",
+        "phonetics": "/ˈræntʃ ˌhaʊs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a low house with one floor, a wide roof, and often a porch, typical of the western United States",
+        "ptDefinition": "casa térrea de estilo rancho; casa de um andar com telhado baixo e varanda ampla",
+        "examples": [
+          {
+            "enExample": "They live in a ranch house with a long front porch.",
+            "ptExample": "Eles moram em uma casa térrea de estilo rancho com uma varanda comprida na frente."
+          },
+          {
+            "enExample": "A ranch house usually has all the rooms on one floor.",
+            "ptExample": "Uma casa térrea de estilo rancho geralmente tem todos os cômodos em um só andar."
+          }
+        ],
+        "synonyms": [
+          "ranch-style house",
+          "single-story house"
+        ],
+        "seeAlso": [
+          "bungalow",
+          "house",
+          "porch",
+          "roof"
+        ],
+        "notes": [
+          {
+            "enNote": "Ranch houses are especially common in the western and southern United States.",
+            "ptNote": "As ranch houses são especialmente comuns no oeste e no sul dos Estados Unidos."
+          }
+        ],
+        "imgs": {
+          "src": "ranch-house.avif?v=1",
+          "alt": "A single-story wooden ranch house with a low roof, chimney, and wide front porch."
+        }
       },
       {
         "word": "ranking",
@@ -7093,6 +7217,54 @@
           }
         ],
         "seeAlso": ["nose", "allergy", "sinusitis", "inflammation"]
+      },
+      {
+        "word": "red mulberry",
+        "phonetics": "/ˌred ˈmʌl.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sweet dark red berry that grows on the red mulberry tree, native to North America",
+        "ptDefinition": "amora-vermelha; red mulberry",
+        "examples": [
+          {
+            "enExample": "Red mulberries are sweet and turn dark when fully ripe.",
+            "ptExample": "As amoras-vermelhas são doces e ficam escuras quando maduras."
+          },
+          {
+            "enExample": "Birds love the red mulberries on this tree.",
+            "ptExample": "Os pássaros adoram as amoras-vermelhas desta árvore."
+          }
+        ],
+        "seeAlso": ["black mulberry", "long mulberry", "blackberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Red mulberries are native to eastern North America.",
+            "ptNote": "As amoras-vermelhas são nativas do leste da América do Norte."
+          }
+        ]
+      },
+      {
+        "word": "redcurrant",
+        "phonetics": "/ˌredˈkʌr.ənt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small shiny red berry that grows in bunches and has a tart taste",
+        "ptDefinition": "groselha-vermelha",
+        "examples": [
+          {
+            "enExample": "Redcurrants are often served with cheese or used in jelly.",
+            "ptExample": "As groselhas-vermelhas costumam ser servidas com queijo ou usadas em geleia."
+          },
+          {
+            "enExample": "The redcurrants on the bush are ready to pick.",
+            "ptExample": "As groselhas-vermelhas do arbusto estão prontas para colher."
+          }
+        ],
+        "seeAlso": ["blackcurrant", "gooseberry", "cranberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Redcurrants and blackcurrants are different berries, although both grow on small bushes.",
+            "ptNote": "Groselhas-vermelhas e groselhas-pretas são frutas diferentes, embora ambas cresçam em arbustos pequenos."
+          }
+        ]
       }
     ]
   },

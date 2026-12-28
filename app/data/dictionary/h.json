@@ -1054,7 +1054,11 @@
             "enNote": "A house can be a single-family home, a townhouse, or a row house.",
             "ptNote": "Uma casa pode ser uma residência unifamiliar, uma casa geminada ou uma casa em banda."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "house.avif?v=1",
+          "alt": "A small two-story cottage with a steep slate roof, dormer window, and a wooden front door."
+        }
       },
       {
         "word": "house",
@@ -5673,6 +5677,30 @@
           "src": "hug.avif?v=1",
           "alt": "A mother hugging her smiling daughter warmly."
         }
+      },
+      {
+        "word": "huckleberry",
+        "phonetics": "/ˈhʌk.əl.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small round blue or black berry that grows on a shrub in North America",
+        "ptDefinition": "huckleberry",
+        "examples": [
+          {
+            "enExample": "Huckleberries are found in the mountains of North America.",
+            "ptExample": "Os huckleberries são encontrados nas montanhas da América do Norte."
+          },
+          {
+            "enExample": "She made huckleberry pancakes for breakfast.",
+            "ptExample": "Ela fez panquecas de huckleberry no café da manhã."
+          }
+        ],
+        "seeAlso": ["blueberry", "bilberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Huckleberries look like blueberries but grow wild and are harder to find.",
+            "ptNote": "Os huckleberries parecem mirtilos, mas crescem silvestres e são mais difíceis de encontrar."
+          }
+        ]
       }
     ]
   },

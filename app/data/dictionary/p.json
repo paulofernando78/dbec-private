@@ -11858,6 +11858,32 @@
           "src": "poke.avif?v=1",
           "alt": "A woman poking a man in the chest with her index finger."
         }
+      },
+      {
+        "word": "passive income",
+        "phonetics": "/ˌpæs.ɪv ˈɪn.kʌm/",
+        "partOfSpeech": "noun phrase",
+        "enDefinition": "money that you earn regularly without having to work actively for it, for example from investments, rent, or royalties",
+        "ptDefinition": "renda passiva; dinheiro que você ganha regularmente sem precisar trabalhar ativamente para isso, por exemplo com investimentos, aluguel ou royalties",
+        "examples": [
+          {
+            "enExample": "She earns passive income from renting out a small apartment.",
+            "ptExample": "Ela ganha renda passiva alugando um apartamento pequeno."
+          },
+          {
+            "enExample": "Investments can provide passive income after you retire.",
+            "ptExample": "Investimentos podem fornecer renda passiva depois que você se aposentar."
+          }
+        ],
+        "synonyms": ["unearned income", "investment income", "residual income"],
+        "antonyms": ["active income", "earned income"],
+        "seeAlso": ["income", "investment", "rent", "dividend", "royalty"],
+        "notes": [
+          {
+            "enNote": "Passive income can come from rent, investments, royalties, or products that keep selling online.",
+            "ptNote": "A renda passiva pode vir de aluguel, investimentos, royalties ou produtos que continuam vendendo on-line."
+          }
+        ]
       }
     ]
   },

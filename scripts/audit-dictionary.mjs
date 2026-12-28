@@ -38,14 +38,41 @@ for (const entry of entries) {
 
   if (!entry.word?.trim()) errors.push(`${label}: word vazio`);
   if (!entry.partOfSpeech?.trim()) errors.push(`${label}: partOfSpeech ausente`);
-  if (!entry.enDefinition?.trim()) errors.push(`${label}: enDefinition ausente`);
-  if (!entry.ptDefinition?.trim()) errors.push(`${label}: ptDefinition ausente`);
+  const senses = Array.isArray(entry.senses) ? entry.senses : [];
+  if (!entry.enDefinition?.trim() && senses.length === 0) {
+    errors.push(`${label}: enDefinition ausente`);
+  }
+  if (!entry.ptDefinition?.trim() && senses.length === 0) {
+    errors.push(`${label}: ptDefinition ausente`);
+  }
 
   if (entry.word !== entry.word?.trim()) errors.push(`${label}: word com espaço nas pontas`);
 
   for (const example of entry.examples ?? []) {
     if (!example.enExample?.trim()) errors.push(`${label}: exemplo sem enExample`);
     if (!example.ptExample?.trim()) errors.push(`${label}: exemplo sem ptExample`);
+  }
+
+  for (const [senseIndex, sense] of senses.entries()) {
+    const senseLabel = `${label}: sentido ${senseIndex + 1}`;
+    if (!sense.enDefinition?.trim()) {
+      errors.push(`${senseLabel} sem enDefinition`);
+    }
+    if (!sense.ptDefinition?.trim()) {
+      errors.push(`${senseLabel} sem ptDefinition`);
+    }
+    const senseExamples = sense.examples ?? [];
+    if (senseExamples.length < 1 || senseExamples.length > 2) {
+      errors.push(`${senseLabel} precisa de 1 ou 2 exemplos`);
+    }
+    for (const example of senseExamples) {
+      if (!example.enExample?.trim()) {
+        errors.push(`${senseLabel}: exemplo sem enExample`);
+      }
+      if (!example.ptExample?.trim()) {
+        errors.push(`${senseLabel}: exemplo sem ptExample`);
+      }
+    }
   }
 
   if (isSingleWord(entry.word) && !entry.phonetics?.trim()) {

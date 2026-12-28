@@ -2856,6 +2856,33 @@
         "synonyms": ["income", "livelihood"]
       },
       {
+        "word": "living room",
+        "phonetics": "/ˈlɪv.ɪŋ ˌruːm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a room in a house where people sit together and relax",
+        "ptDefinition": "sala de estar",
+        "examples": [
+          {
+            "enExample": "We watched a film in the living room.",
+            "ptExample": "Assistimos a um filme na sala de estar."
+          },
+          {
+            "enExample": "The living room has a large sofa and glass doors to the garden.",
+            "ptExample": "A sala de estar tem um sofá grande e portas de vidro para o jardim."
+          }
+        ],
+        "seeAlso": [
+          "sofa",
+          "dining room",
+          "kitchen",
+          "television"
+        ],
+        "imgs": {
+          "src": "living-room.avif?v=1",
+          "alt": "A bright living room with a large sectional sofa, wooden coffee table, plants, and glass doors overlooking a courtyard."
+        }
+      },
+      {
         "word": "load",
         "phonetics": "/loʊd/",
         "partOfSpeech": "noun",
@@ -5277,6 +5304,54 @@
           }
         ],
         "seeAlso": ["lymph node", "infection", "inflammation", "adenitis"]
+      },
+      {
+        "word": "lingonberry",
+        "phonetics": "/ˈlɪŋ.ɡən.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small red berry that grows on a low evergreen shrub and is often made into jam or sauce",
+        "ptDefinition": "arando-vermelho; lingonberry",
+        "examples": [
+          {
+            "enExample": "Lingonberries are a common ingredient in Swedish food.",
+            "ptExample": "Os arandos-vermelhos são um ingrediente comum na comida sueca."
+          },
+          {
+            "enExample": "They served meatballs with lingonberry sauce.",
+            "ptExample": "Eles serviram almôndegas com molho de arando-vermelho."
+          }
+        ],
+        "seeAlso": ["cowberry", "cranberry", "blueberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Lingonberry and cowberry are two names for the same fruit.",
+            "ptNote": "Lingonberry e cowberry são dois nomes para a mesma fruta."
+          }
+        ]
+      },
+      {
+        "word": "long mulberry",
+        "phonetics": "/ˌlɒŋ ˈmʌl.ber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long, thin dark red or purple mulberry with a sweet taste",
+        "ptDefinition": "amora-longa; amora-paquistanesa",
+        "examples": [
+          {
+            "enExample": "Long mulberries look like stretched blackberries.",
+            "ptExample": "As amoras-longas parecem amoras-pretas compridas."
+          },
+          {
+            "enExample": "This tree produces long mulberries in early summer.",
+            "ptExample": "Esta árvore produz amoras-longas no início do verão."
+          }
+        ],
+        "seeAlso": ["black mulberry", "red mulberry", "blackberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Long mulberries are also called Pakistan mulberries.",
+            "ptNote": "As amoras-longas também são chamadas de amoras-paquistanesas."
+          }
+        ]
       }
     ]
   },

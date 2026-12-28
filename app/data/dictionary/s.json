@@ -9290,7 +9290,11 @@
             "enNote": "The plural is “shelves”: one shelf, two shelves.",
             "ptNote": "O plural é “shelves”: one shelf, two shelves."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "shelf.avif?v=1",
+          "alt": "Wooden wall shelves with wooden brackets holding a few small objects on a light wall."
+        }
       },
       {
         "word": "shell",
@@ -15696,6 +15700,63 @@
           "src": "smack.avif?v=1",
           "alt": "One hand smacking another hand with water splashing around them."
         }
+      },
+      {
+        "word": "saskatoon berry",
+        "phonetics": "/ˌsæs.kəˈtuːn ˌber.i/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a small sweet purple berry that grows on a shrub in western Canada and the northern United States",
+        "ptDefinition": "saskatoon; baga-saskatoon",
+        "examples": [
+          {
+            "enExample": "Saskatoon berries look a lot like blueberries.",
+            "ptExample": "As bagas-saskatoon parecem muito com mirtilos."
+          },
+          {
+            "enExample": "People in Canada make pies and jam from saskatoon berries.",
+            "ptExample": "As pessoas no Canadá fazem tortas e geleias com bagas-saskatoon."
+          }
+        ],
+        "seeAlso": ["blueberry", "huckleberry", "berry", "fruit"],
+        "notes": [
+          {
+            "enNote": "Saskatoon berries are also known simply as saskatoons.",
+            "ptNote": "As bagas-saskatoon também são conhecidas simplesmente como saskatoons."
+          }
+        ]
+      },
+      {
+        "word": "sidewalk",
+        "phonetics": "/ˈsaɪd.wɔːk/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "pavement",
+          "phonetics": "/ˈpeɪv.mənt/"
+        },
+        "enDefinition": "a paved path for people to walk along beside a road",
+        "ptDefinition": "calçada",
+        "imgs": {
+          "src": "sidewalk.avif?v=1",
+          "alt": "A paved sidewalk with a raised curb, a small planter, and a storm drain beside the road."
+        },
+        "examples": [
+          {
+            "enExample": "The children walked along the sidewalk to school.",
+            "ptExample": "As crianças caminharam pela calçada até a escola."
+          },
+          {
+            "enExample": "Please keep your bicycle off the sidewalk.",
+            "ptExample": "Por favor, mantenha sua bicicleta fora da calçada."
+          }
+        ],
+        "synonyms": [
+          "pavement",
+          "footpath"
+        ],
+        "seeAlso": [
+          "curb",
+          "road"
+        ]
       }
     ]
   },
