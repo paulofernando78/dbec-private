@@ -15767,7 +15767,60 @@
           "curb",
           "road"
         ]
-      }
+      },
+    {
+      "word": "sit on the fence",
+      "partOfSpeech": "idiom",
+      "enDefinition": "To avoid choosing a side or making a decision; to stay neutral.",
+      "ptDefinition": "Ficar em cima do muro; evitar escolher um lado ou tomar uma decisão.",
+      "examples": [
+        {
+          "enExample": "You can’t keep sitting on the fence forever; you need to decide if you’re accepting the job offer or not.",
+          "ptExample": "Você não pode continuar em cima do muro para sempre; precisa decidir se vai aceitar a oferta de emprego ou não."
+        }
+      ],
+      "synonyms": [
+        "remain neutral",
+        "stay undecided",
+        "avoid taking sides"
+      ],
+      "antonyms": [
+        "take a stand",
+        "make up one’s mind",
+        "pick a side"
+      ],
+      "seeAlso": [
+        "on the fence"
+      ],
+      "notes": [
+        {
+          "enNote": "The shorter form “on the fence” describes the same undecided state.",
+          "ptNote": "A forma curta “on the fence” descreve o mesmo estado de indecisão."
+        }
+      ]
+    },
+    {
+      "word": "sound like a broken record",
+      "partOfSpeech": "idiom",
+      "enDefinition": "To repeat the same thing many times, often in a way that annoys other people.",
+      "ptDefinition": "Bater na mesma tecla; parecer um disco riscado; repetir a mesma coisa muitas vezes.",
+      "examples": [
+        {
+          "enExample": "I know I sound like a broken record, but please don’t forget to lock the front door when you leave.",
+          "ptExample": "Eu sei que bato na mesma tecla, mas por favor não esqueça de trancar a porta da frente quando sair."
+        }
+      ],
+      "synonyms": [
+        "repeat oneself",
+        "go on and on"
+      ],
+      "notes": [
+        {
+          "enNote": "Often used when apologizing for repeating a reminder or warning.",
+          "ptNote": "Muito usado ao pedir desculpas por repetir um lembrete ou aviso."
+        }
+      ]
+    }
     ]
   },
   {

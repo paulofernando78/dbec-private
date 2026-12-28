@@ -70,7 +70,6 @@ export const newZealandAdventure = {
             { text: "for a", start: 4.6 },
             { text: "holiday.", start: 5.6 },
           ],
-          // Tradução
           translation: "Sarah e Jessica vão passar as férias na Nova Zelândia.",
         },
         // Sentence 2
@@ -80,7 +79,6 @@ export const newZealandAdventure = {
             { text: "very", start: 1.1 },
             { text: "excited.", start: 2 },
           ],
-          // Tradução
           translation: "Elas estão muito animadas.",
         },
         // Sentence 3
@@ -91,7 +89,6 @@ export const newZealandAdventure = {
             { text: "the", start: 2.7 },
             { text: "window.", start: 4 },
           ],
-          // Tradução
           translation: "Jessica está perto da janela.",
         },
         // Sentence 4
@@ -100,7 +97,6 @@ export const newZealandAdventure = {
             { text: "“Look!”", start: 0 },
             { text: "she says", start: 1.1 },
           ],
-          // Tradução
           translation: "“Olha!”, ela diz",
         },
         // Sentence 5
@@ -110,7 +106,6 @@ export const newZealandAdventure = {
             { text: "We’re", start: 1.7 },
             { text: "here!”", start: 2.95 },
           ],
-          // Tradução
           translation: "“Ali está Auckland! Chegamos!”",
         },
         // Sentence 6
@@ -120,7 +115,6 @@ export const newZealandAdventure = {
             { text: "“we’re late”", start: 0.63 },
             { text: "Sarah", start: 2.4 },
           ],
-          // Tradução
           translation: "“Mas… estamos atrasadas”, diz Sarah.",
         },
         // Sentence 7
@@ -129,32 +123,29 @@ export const newZealandAdventure = {
             { text: "“When’s our", start: 0 },
             { text: "“bus?”", start: 1.55 },
           ],
-          // Tradução
           translation: "“Que horas é o nosso ônibus?”",
         },
         // Sentence 8
         {
           segments: [
             { text: "“At one", start: 0 },
-            { text: "“o’clock,”", start: 0.78 },
-            { text: "Jessica says.", start: 1.75 },
+            { text: "“o’clock,”", start: 0.9 },
+            { text: "Jessica says.", start: 2.1 },
           ],
-          // Tradução
           translation: "“À uma hora”, responde Jessica.",
         },
         // Sentence 9
         {
           segments: [
             { text: "“We can", start: 0 },
-            { text: "“get a", start: 1.3 },
-            { text: "taxi", start: 2.1 },
-            { text: "from", start: 3 },
-            { text: "the", start: 4.1 },
-            { text: "airport to", start: 5 },
-            { text: "the", start: 7 },
-            { text: "bus station.”", start: 7.8 },
+            { text: "“get a", start: 1.1 },
+            { text: "taxi", start: 2.2 },
+            { text: "from", start: 3.3 },
+            { text: "the airport", start: 4.7 },
+            { text: "to", start: 6.3 },
+            { text: "the", start: 7.25 },
+            { text: "bus station.”", start: 8 },
           ],
-          // Tradução
           translation: "“Podemos pegar um táxi do aeroporto até a rodoviária.”",
         },
       ]),
@@ -202,31 +193,32 @@ export const newZealandAdventure = {
       prose: `At the airport, the girls look for a taxi. “Look!” Jessica says. “That boy's waving to us!” “Excuse me! Are you late?” the boy calls to them. “Do you want this taxi? I can wait.” “Thank you very much!” the girls answer. “To the bus station, please,” Sarah says to the driver. She smiles at the boy and they drive away.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "At the airport,", start: 0 },
             { text: "the girls look", start: 1.28 },
             { text: "for a taxi.", start: 2.31 },
           ],
-          // Tradução
           translation: "No aeroporto, as meninas procuram um táxi.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Look!”", start: 0 },
             { text: "Jessica says.", start: 1.06 },
           ],
-          // Tradução
           translation: "“Olha!”, diz Jessica.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“That boy’s waving", start: 0 },
             { text: "to us!”", start: 1.45 },
           ],
-          // Tradução
           translation: "“Aquele garoto está acenando para a gente!”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Excuse me! Are", start: 0 },
@@ -234,27 +226,27 @@ export const newZealandAdventure = {
             { text: "boy calls", start: 2.42 },
             { text: "to them.", start: 2.95 },
           ],
-          // Tradução
           translation: "“Com licença! Vocês estão atrasadas?”, o garoto chama.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Do you want", start: 0 },
             { text: "this taxi?", start: 0.6 },
             { text: "I can wait.”", start: 1.7 },
           ],
-          // Tradução
           translation: "“Querem este táxi? Eu posso esperar.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Thank you very", start: 0 },
             { text: "much!” the", start: 0.92 },
             { text: "girls answer.", start: 1.95 },
           ],
-          // Tradução
           translation: "“Muito obrigada!”, respondem as meninas.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“To the bus", start: 0 },
@@ -262,9 +254,9 @@ export const newZealandAdventure = {
             { text: "Sarah says to", start: 1.77 },
             { text: "the driver.", start: 2.4 },
           ],
-          // Tradução
           translation: "“Para a rodoviária, por favor”, diz Sarah ao motorista.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She smiles at", start: 0 },
@@ -272,7 +264,6 @@ export const newZealandAdventure = {
             { text: "and they", start: 2.28 },
             { text: "drive away.", start: 2.8 },
           ],
-          // Tradução
           translation: "Ela sorri para o garoto e eles vão embora.",
         },
       ]),
@@ -315,15 +306,16 @@ export const newZealandAdventure = {
       prose: `The taxi stops at the bus station. Suddenly, Jessica sees a mobile phone on the taxi floor. “Is that your mobile phone?” she asks the driver. He looks at it. “No,” he answers. “It's the boy's mobile.” Sarah takes it. “Perhaps I can find his address,” she says. “Yes! His name's Michael. Tomorrow he's at Ninety Mile Beach. We can give it to him there.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "The taxi", start: 0 },
             { text: "stops at", start: 0.64 },
             { text: "the bus station.", start: 1.71 },
           ],
-          // Tradução
           translation: "O táxi para na rodoviária.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Suddenly, Jessica", start: 0 },
@@ -331,9 +323,9 @@ export const newZealandAdventure = {
             { text: "phone on the", start: 2.06 },
             { text: "taxi floor.", start: 3.01 },
           ],
-          // Tradução
           translation: "De repente, Jessica vê um celular no chão do táxi.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Is that", start: 0 },
@@ -342,41 +334,41 @@ export const newZealandAdventure = {
             { text: "she asks", start: 2.12 },
             { text: "the driver.", start: 2.57 },
           ],
-          // Tradução
           translation: "“Esse celular é seu?”, ela pergunta ao motorista.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He looks", start: 0.12 },
             { text: "at it.", start: 0.52 },
           ],
-          // Tradução
           translation: "Ele olha para o aparelho.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“No,”", start: 0 },
             { text: "he", start: 1.12 },
             { text: "answers.", start: 1.69 },
           ],
-          // Tradução
           translation: "“Não”, ele responde.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“It’s the", start: 0 },
             { text: "boy’s mobile.”", start: 0.48 },
           ],
-          // Tradução
           translation: "“É o celular do garoto.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Sarah takes it.", start: 0 },
           ],
-          // Tradução
           translation: "Sarah o pega.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Perhaps I can", start: 0 },
@@ -384,9 +376,9 @@ export const newZealandAdventure = {
             { text: "she", start: 2.35 },
             { text: "says.", start: 2.8 },
           ],
-          // Tradução
           translation: "“Talvez eu consiga achar o endereço dele”, ela diz.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Yes! His", start: 0 },
@@ -398,7 +390,6 @@ export const newZealandAdventure = {
             { text: "it to", start: 5.32 },
             { text: "him there.”", start: 5.66 },
           ],
-          // Tradução
           translation: "“Sim! O nome dele é Michael. Amanhã ele vai estar na Ninety Mile Beach. Podemos devolver para ele lá.”",
         },
       ]),
@@ -452,24 +443,25 @@ export const newZealandAdventure = {
       prose: `The girls wait at Ninety Mile Beach. They eat and watch the buses. The buses aren't driving on a road — they are driving on the long beach. “Look for Michael!” Jessica says. But Sarah is looking at the sea. Suddenly, Jessica sees him. “He's on that bus!” she says. She waves. Michael waves to her, but the bus doesn't stop.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "The girls wait", start: 0 },
             { text: "at Ninety", start: 1.47 },
             { text: "Mile Beach.", start: 2.32 },
           ],
-          // Tradução
           translation: "As meninas esperam na Ninety Mile Beach.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They eat", start: 0 },
             { text: "and watch", start: 0.98 },
             { text: "the buses.", start: 1.64 },
           ],
-          // Tradução
           translation: "Elas comem e ficam observando os ônibus.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The buses aren’t", start: 0 },
@@ -479,50 +471,50 @@ export const newZealandAdventure = {
             { text: "driving on the", start: 4.32 },
             { text: "long beach.", start: 5.27 },
           ],
-          // Tradução
           translation: "Os ônibus não estão andando numa estrada — estão andando na praia comprida.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Look for Michael!”", start: 0 },
             { text: "Jessica says.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Procura o Michael!”, diz Jessica.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "But Sarah", start: 0 },
             { text: "is looking at", start: 1.11 },
             { text: "the sea.", start: 2.25 },
           ],
-          // Tradução
           translation: "Mas Sarah está olhando para o mar.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Suddenly,", start: 0 },
             { text: "Jessica sees him.", start: 0.92 },
           ],
-          // Tradução
           translation: "De repente, Jessica o vê.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“He’s on", start: 0 },
             { text: "that bus!”", start: 0.57 },
             { text: "she says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Ele está naquele ônibus!”, ela diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She waves.", start: 0 },
           ],
-          // Tradução
           translation: "Ela acena.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Michael waves to", start: 0 },
@@ -531,7 +523,6 @@ export const newZealandAdventure = {
             { text: "bus", start: 2.46 },
             { text: "doesn’t stop.", start: 3.21 },
           ],
-          // Tradução
           translation: "Michael acena para ela, mas o ônibus não para.",
         },
       ]),
@@ -579,80 +570,81 @@ export const newZealandAdventure = {
       prose: `The girls get on a bus. “Can we catch him?” Jessica asks. “I don't know,” Sarah answers. “I can't see his bus now.” Suddenly, they hear a beep. Sarah looks at the mobile. “There's a message for Michael,” she says. She reads the message. “It's important,” she says. “Perhaps we can find him tomorrow at the Sky Tower in Auckland.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "The girls get", start: 0 },
             { text: "on a bus.", start: 1.71 },
           ],
-          // Tradução
           translation: "As meninas sobem num ônibus.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Can", start: 0 },
             { text: "we catch", start: 0.49 },
             { text: "him?” Jessica asks.", start: 1.52 },
           ],
-          // Tradução
           translation: "“A gente consegue alcançar ele?”, pergunta Jessica.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“I don’t know,”", start: 0 },
             { text: "Sarah answers.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Não sei”, responde Sarah.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I can’t see", start: 0 },
             { text: "his bus now.”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Não consigo mais ver o ônibus dele.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Suddenly, they hear", start: 0 },
             { text: "a beep.", start: 2.01 },
           ],
-          // Tradução
           translation: "De repente, elas ouvem um bipe.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Sarah looks at", start: 0 },
             { text: "the mobile.", start: 1.77 },
           ],
-          // Tradução
           translation: "Sarah olha para o celular.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“There’s a message", start: 0 },
             { text: "for Michael,” she", start: 1.89 },
             { text: "says.", start: 3.72 },
           ],
-          // Tradução
           translation: "“Tem uma mensagem para o Michael”, ela diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She reads the", start: 0 },
             { text: "message.", start: 1.71 },
           ],
-          // Tradução
           translation: "Ela lê a mensagem.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“It’s important,” she", start: 0 },
             { text: "says.", start: 1.95 },
           ],
-          // Tradução
           translation: "“É importante”, ela diz.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Perhaps we can", start: 0 },
@@ -661,7 +653,6 @@ export const newZealandAdventure = {
             { text: "the Sky Tower", start: 2.83 },
             { text: "in Auckland.”", start: 4.26 },
           ],
-          // Tradução
           translation: "“Talvez a gente consiga encontrá-lo amanhã na Sky Tower, em Auckland.”",
         },
       ]),
@@ -707,6 +698,7 @@ export const newZealandAdventure = {
       prose: `At the Sky Tower, the girls can't see Michael. “He isn't here,” Sarah says. A woman bungy jumps from the tower. “I can do that,” she says. “Are you coming, Jessica?” “No,” Jessica answers. “But I can watch you from here.” “Please watch my bag, too,” Sarah says. She gives her bag to Jessica and she goes up the tower.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "At the", start: 0 },
@@ -714,67 +706,67 @@ export const newZealandAdventure = {
             { text: "the girls", start: 1.64 },
             { text: "can’t see Michael.", start: 2.3 },
           ],
-          // Tradução
           translation: "Na Sky Tower, as meninas não conseguem ver Michael.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“He isn’t here,”", start: 0 },
             { text: "Sarah says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Ele não está aqui”, diz Sarah.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "A woman bungy", start: 0 },
             { text: "jumps from the", start: 1.71 },
             { text: "tower.", start: 3.48 },
           ],
-          // Tradução
           translation: "Uma mulher salta de bungee jump da torre.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I can do", start: 0 },
             { text: "that,” she says.", start: 1.41 },
           ],
-          // Tradução
           translation: "“Eu consigo fazer isso”, ela diz.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Are you coming,", start: 0 },
             { text: "Jessica?”", start: 2.17 },
           ],
-          // Tradução
           translation: "“Você vem, Jessica?”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“No,” Jessica answers.", start: 0 },
           ],
-          // Tradução
           translation: "“Não”, responde Jessica.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“But I can", start: 0 },
             { text: "watch you from", start: 1.47 },
             { text: "here.”", start: 3.24 },
           ],
-          // Tradução
           translation: "“Mas posso ficar olhando você daqui.”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Please watch my", start: 0 },
             { text: "bag, too,”", start: 1.16 },
             { text: "Sarah says.", start: 1.96 },
           ],
-          // Tradução
           translation: "“Olha a minha bolsa também, por favor”, diz Sarah.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "She gives her", start: 0 },
@@ -783,7 +775,6 @@ export const newZealandAdventure = {
             { text: "she goes up", start: 2.57 },
             { text: "the tower.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ela entrega a bolsa para Jessica e sobe a torre.",
         },
       ]),
@@ -823,21 +814,22 @@ export const newZealandAdventure = {
       prose: `Sarah jumps. It is a very long jump. She comes down near the street and she sees Michael. Jessica sees him, too. “Michael! Come back! We've got your mobile!” she calls to him. But Michael is walking away. She runs after him. She doesn't take Sarah's bag. “Jessica! My bag!” Sarah calls.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "Sarah jumps.", start: 0 },
           ],
-          // Tradução
           translation: "Sarah pula.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "It is a", start: 0 },
             { text: "very long jump.", start: 1.35 },
           ],
-          // Tradução
           translation: "É um salto muito longo.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She comes down", start: 0 },
@@ -845,17 +837,17 @@ export const newZealandAdventure = {
             { text: "and she sees", start: 3.6 },
             { text: "Michael.", start: 5.25 },
           ],
-          // Tradução
           translation: "Ela desce perto da rua e vê Michael.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Jessica sees him,", start: 0 },
             { text: "too.", start: 2.29 },
           ],
-          // Tradução
           translation: "Jessica também o vê.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Michael! Come back!", start: 0 },
@@ -863,39 +855,38 @@ export const newZealandAdventure = {
             { text: "mobile!” she calls", start: 4.01 },
             { text: "to him.", start: 5.9 },
           ],
-          // Tradução
           translation: "“Michael! Volta! Estamos com o seu celular!”, ela grita para ele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "But Michael is", start: 0 },
             { text: "walking away.", start: 1.77 },
           ],
-          // Tradução
           translation: "Mas Michael está indo embora.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "She runs", start: 0 },
             { text: "after him.", start: 0.76 },
           ],
-          // Tradução
           translation: "Ela corre atrás dele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She doesn’t", start: 0 },
             { text: "take Sarah’s bag.", start: 0.76 },
           ],
-          // Tradução
           translation: "Ela não leva a bolsa de Sarah.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Jessica! My bag!”", start: 0 },
             { text: "Sarah calls.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Jessica! Minha bolsa!”, chama Sarah.",
         },
       ]),
@@ -943,14 +934,15 @@ export const newZealandAdventure = {
       prose: `Jessica and Sarah are very unhappy. They can't find Michael and they can't find Sarah's bag. Sarah has no money now. “Sorry,” Jessica says. “But I've got some money — and we've got tickets for the glow-worm caves.” “OK. Let's go there tomorrow,” Sarah says. “Michael is going, too. We can look for him there.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "Jessica and Sarah", start: 0 },
             { text: "are very unhappy.", start: 1.95 },
           ],
-          // Tradução
           translation: "Jessica e Sarah estão muito chateadas.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They can’t find", start: 0 },
@@ -958,24 +950,24 @@ export const newZealandAdventure = {
             { text: "can’t find Sarah’s", start: 3.66 },
             { text: "bag.", start: 5.55 },
           ],
-          // Tradução
           translation: "Elas não conseguem encontrar Michael nem a bolsa de Sarah.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Sarah has no", start: 0 },
             { text: "money now.", start: 1.65 },
           ],
-          // Tradução
           translation: "Sarah está sem dinheiro agora.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Sorry,” Jessica says.", start: 0 },
           ],
-          // Tradução
           translation: "“Desculpa”, diz Jessica.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“But I’ve got", start: 0 },
@@ -984,18 +976,18 @@ export const newZealandAdventure = {
             { text: "tickets for the", start: 4.83 },
             { text: "glow-worm caves.”", start: 6.66 },
           ],
-          // Tradução
           translation: "“Mas eu tenho algum dinheiro — e temos ingressos para as cavernas dos vaga-lumes.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“OK. Let’s go", start: 0 },
             { text: "there tomorrow,” Sarah", start: 1.53 },
             { text: "says.", start: 3.66 },
           ],
-          // Tradução
           translation: "“Tudo bem. Vamos lá amanhã”, diz Sarah.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Michael is going,", start: 0 },
@@ -1003,7 +995,6 @@ export const newZealandAdventure = {
             { text: "can look for", start: 2.09 },
             { text: "him there.”", start: 2.81 },
           ],
-          // Tradução
           translation: "“Michael também vai. Podemos procurá-lo lá.”",
         },
       ]),
@@ -1047,6 +1038,7 @@ export const newZealandAdventure = {
       prose: `The girls go on a boat into the dark cave. The lights from the glow-worms are very beautiful and it is very quiet. Suddenly, there is a beep from Michael's mobile. The lights go dark. The people in the boat are angry. “No mobiles!” they say. “We're very sorry,” Sarah says. She sees a new message for Michael. “Perhaps we can find him in Rotorua.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "The girls go", start: 0 },
@@ -1054,9 +1046,9 @@ export const newZealandAdventure = {
             { text: "into the dark", start: 3.12 },
             { text: "cave.", start: 4.83 },
           ],
-          // Tradução
           translation: "As meninas entram de barco na caverna escura.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "The lights from", start: 0 },
@@ -1065,67 +1057,66 @@ export const newZealandAdventure = {
             { text: "it is very", start: 5.79 },
             { text: "quiet.", start: 7.32 },
           ],
-          // Tradução
           translation: "As luzes dos vaga-lumes são muito bonitas e o lugar é muito silencioso.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Suddenly, there is", start: 0 },
             { text: "a beep from", start: 1.95 },
             { text: "Michael’s mobile.", start: 3.54 },
           ],
-          // Tradução
           translation: "De repente, toca um bipe no celular de Michael.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The lights", start: 0 },
             { text: "go dark.", start: 1.05 },
           ],
-          // Tradução
           translation: "As luzes se apagam.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The people in", start: 0 },
             { text: "the boat are", start: 1.71 },
             { text: "angry.", start: 3.36 },
           ],
-          // Tradução
           translation: "As pessoas no barco ficam irritadas.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“No mobiles!” they", start: 0 },
             { text: "say.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Nada de celulares!”, elas dizem.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“We’re very sorry,”", start: 0 },
             { text: "Sarah says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Sentimos muito”, diz Sarah.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She sees a", start: 0 },
             { text: "new message for", start: 1.53 },
             { text: "Michael.", start: 3.36 },
           ],
-          // Tradução
           translation: "Ela vê uma nova mensagem para Michael.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Perhaps we can", start: 0 },
             { text: "find him in", start: 1.77 },
             { text: "Rotorua.”", start: 3.36 },
           ],
-          // Tradução
           translation: "“Talvez a gente consiga encontrá-lo em Rotorua.”",
         },
       ]),
@@ -1179,78 +1170,78 @@ export const newZealandAdventure = {
       prose: `“Rotorua is very interesting,” Jessica says. “I like the hot water.” “Yes,” Sarah answers, “but I can't see Michael.” “Where is he tomorrow?” Jessica asks. Sarah looks at the mobile. “He's in the South Island,” she says. “The boat's very expensive. Can we go?” “Yes,” Jessica says. “I've got money for the tickets.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "“Rotorua is very", start: 0 },
             { text: "interesting,” Jessica says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Rotorua é muito interessante”, diz Jessica.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“I like the", start: 0 },
             { text: "hot water.”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Eu gosto da água quente.”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Yes,” Sarah answers,", start: 0 },
             { text: "“but I can’t", start: 2.35 },
             { text: "see Michael.”", start: 3.88 },
           ],
-          // Tradução
           translation: "“Sim”, responde Sarah, “mas não consigo ver o Michael.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Where is he", start: 0 },
             { text: "tomorrow?” Jessica asks.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Onde ele vai estar amanhã?”, pergunta Jessica.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Sarah looks at", start: 0 },
             { text: "the mobile.", start: 1.77 },
           ],
-          // Tradução
           translation: "Sarah olha para o celular.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“He’s in the", start: 0 },
             { text: "South Island,” she", start: 1.53 },
             { text: "says.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Ele está na Ilha Sul”, ela diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“The boat’s very", start: 0 },
             { text: "expensive. Can we", start: 1.77 },
             { text: "go?”", start: 3.66 },
           ],
-          // Tradução
           translation: "“O barco é muito caro. A gente pode ir?”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Yes,” Jessica says.", start: 0 },
           ],
-          // Tradução
           translation: "“Sim”, diz Jessica.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“I’ve got money", start: 0 },
             { text: "for the tickets.”", start: 1.71 },
           ],
-          // Tradução
           translation: "“Eu tenho dinheiro para os ingressos.”",
         },
       ]),
@@ -1301,6 +1292,7 @@ export const newZealandAdventure = {
       prose: `Sarah and Jessica take a boat to the South Island. It is very cold, but the café is expensive. Suddenly, there is a beep from Michael's mobile phone. “Oh, no! Not again!” Sarah says. She reads the message. “Michael's mother and father are worrying about him, and we can't find him. Let's take his mobile phone to the police station in Kaikoura.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "Sarah and Jessica", start: 0 },
@@ -1308,43 +1300,43 @@ export const newZealandAdventure = {
             { text: "to the South", start: 3.54 },
             { text: "Island.", start: 5.19 },
           ],
-          // Tradução
           translation: "Sarah e Jessica pegam um barco para a Ilha Sul.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "It is very", start: 0 },
             { text: "cold, but the", start: 1.53 },
             { text: "café is expensive.", start: 3.18 },
           ],
-          // Tradução
           translation: "Está muito frio, mas o café é caro.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Suddenly, there is", start: 0 },
             { text: "a beep from", start: 1.95 },
             { text: "Michael’s mobile phone.", start: 3.54 },
           ],
-          // Tradução
           translation: "De repente, toca um bipe no celular de Michael.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Oh, no! Not", start: 0 },
             { text: "again!” Sarah says.", start: 1.47 },
           ],
-          // Tradução
           translation: "“Ah, não! De novo não!”, diz Sarah.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "She reads the", start: 0 },
             { text: "message.", start: 1.71 },
           ],
-          // Tradução
           translation: "Ela lê a mensagem.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Michael’s mother and", start: 0 },
@@ -1356,7 +1348,6 @@ export const newZealandAdventure = {
             { text: "to the police", start: 11.1 },
             { text: "station in Kaikoura.”", start: 12.81 },
           ],
-          // Tradução
           translation: "“A mãe e o pai do Michael estão preocupados com ele, e não conseguimos encontrá-lo. Vamos levar o celular dele para a delegacia de Kaikoura.”",
         },
       ]),
@@ -1406,65 +1397,66 @@ export const newZealandAdventure = {
       prose: `The girls take the phone to the police station. Then they go down to the sea. “Let's go and see the whales,” Jessica says. “We can't,” Sarah answers. “The tickets are expensive.” Suddenly, Jessica sees Michael. She runs to him. “Your mobile's at the police station,” she says, “and you've got messages from home.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "The girls take", start: 0 },
             { text: "the phone to", start: 1.77 },
             { text: "the police station.", start: 3.42 },
           ],
-          // Tradução
           translation: "As meninas levam o telefone para a delegacia.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Then they go", start: 0 },
             { text: "down to the", start: 1.65 },
             { text: "sea.", start: 3.24 },
           ],
-          // Tradução
           translation: "Depois descem para o mar.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Let’s go and", start: 0 },
             { text: "see the whales,”", start: 1.59 },
             { text: "Jessica says.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Vamos ver as baleias”, diz Jessica.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“We can’t,” Sarah", start: 0 },
             { text: "answers.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Não podemos”, responde Sarah.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“The tickets are", start: 0 },
             { text: "expensive.”", start: 1.83 },
           ],
-          // Tradução
           translation: "“Os ingressos são caros.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Suddenly, Jessica sees", start: 0 },
             { text: "Michael.", start: 2.19 },
           ],
-          // Tradução
           translation: "De repente, Jessica vê Michael.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "She runs to", start: 0 },
             { text: "him.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ela corre até ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Your mobile’s at", start: 0 },
@@ -1473,7 +1465,6 @@ export const newZealandAdventure = {
             { text: "you’ve got messages", start: 5.49 },
             { text: "from home.”", start: 7.5 },
           ],
-          // Tradução
           translation: "“Seu celular está na delegacia”, ela diz, “e você tem mensagens de casa.”",
         },
       ]),
@@ -1524,21 +1515,22 @@ export const newZealandAdventure = {
       prose: `Michael quickly calls home. He smiles. “My mother and father are well,” he says, “and they've got £100,000 from the lottery! They're sending some money to me for my holiday. Now I can give you a surprise.” “What surprise?” Jessica asks. “Wait and see,” Michael says. He walks to the Whale Watch ticket office.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "Michael quickly calls", start: 0 },
             { text: "home.", start: 2.19 },
           ],
-          // Tradução
           translation: "Michael liga rapidamente para casa.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He smiles.", start: 0 },
           ],
-          // Tradução
           translation: "Ele sorri.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“My mother and", start: 0 },
@@ -1553,32 +1545,31 @@ export const newZealandAdventure = {
             { text: "give you a", start: 18.37 },
             { text: "surprise.”", start: 19.9 },
           ],
-          // Tradução
           translation: "“Meu pai e minha mãe estão bem”, ele diz, “e ganharam £100.000 na loteria! Vão me mandar um dinheiro para as minhas férias. Agora eu posso dar uma surpresa para vocês.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“What surprise?” Jessica", start: 0 },
             { text: "asks.", start: 2.19 },
           ],
-          // Tradução
           translation: "“Que surpresa?”, pergunta Jessica.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Wait and see,”", start: 0 },
             { text: "Michael says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Espera e vai ver”, diz Michael.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He walks to", start: 0 },
             { text: "the Whale Watch", start: 1.59 },
             { text: "ticket office.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ele caminha até a bilheteria da Whale Watch.",
         },
       ]),
@@ -1625,6 +1616,7 @@ export const newZealandAdventure = {
       prose: `“Thank you for my mobile,” Michael says to the girls. “Thank you for the surprise,” Jessica says. She is very excited. “Do you like the whales?” Michael asks. “I love them,” Jessica answers. “They're beautiful.” “Yes, and New Zealand is beautiful, too,” Sarah says. “This is an adventure!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "“Thank you for", start: 0 },
@@ -1632,65 +1624,64 @@ export const newZealandAdventure = {
             { text: "says to the", start: 3.66 },
             { text: "girls.", start: 5.25 },
           ],
-          // Tradução
           translation: "“Obrigado pelo meu celular”, diz Michael às meninas.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Thank you for", start: 0 },
             { text: "the surprise,” Jessica", start: 1.71 },
             { text: "says.", start: 3.84 },
           ],
-          // Tradução
           translation: "“Obrigada pela surpresa”, diz Jessica.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She is very", start: 0 },
             { text: "excited.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ela está muito animada.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Do you like", start: 0 },
             { text: "the whales?” Michael", start: 1.59 },
             { text: "asks.", start: 3.6 },
           ],
-          // Tradução
           translation: "“Vocês gostam das baleias?”, pergunta Michael.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“I love them,”", start: 0 },
             { text: "Jessica answers.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Eu adoro”, responde Jessica.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“They’re beautiful.”", start: 0 },
           ],
-          // Tradução
           translation: "“Elas são lindas.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Yes, and New", start: 0 },
             { text: "Zealand is beautiful,", start: 1.59 },
             { text: "too,” Sarah says.", start: 4.12 },
           ],
-          // Tradução
           translation: "“Sim, e a Nova Zelândia também é linda”, diz Sarah.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“This is an", start: 0 },
             { text: "adventure!”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Isso é uma aventura!”",
         },
       ]),

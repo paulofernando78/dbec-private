@@ -36,39 +36,39 @@ export const theBigBagMistake = {
       prose: "Gisela is going home to Rio de Janeiro after a month’s vacation in London. She lives in an apartment in Rio with two friends.\n\nHer airplane leaves at five o’clock. It is one o’clock now. Gisela puts her clothes and a manuscript into a travel bag. This manuscript is very important to her. She is writing her first book.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           text: "Gisela is going home to Rio de Janeiro after a month’s vacation in London.",
-          // Tradução
           translation: "Gisela está voltando para casa, no Rio de Janeiro, depois de um mês de férias em Londres.",
         },
+        // Sentence 2
         {
           text: "She lives in an apartment in Rio with two friends.",
-          // Tradução
           translation: "Ela mora em um apartamento no Rio com duas amigas.",
         },
+        // Sentence 3
         {
           text: "Her airplane leaves at five o’clock.",
-          // Tradução
           translation: "O avião dela sai às cinco horas.",
         },
+        // Sentence 4
         {
           text: "It is one o’clock now.",
-          // Tradução
           translation: "Agora é uma hora.",
         },
+        // Sentence 5
         {
           text: "Gisela puts her clothes and a manuscript into a travel bag.",
-          // Tradução
           translation: "Gisela coloca as roupas e um manuscrito em uma bolsa de viagem.",
         },
+        // Sentence 6
         {
           text: "This manuscript is very important to her.",
-          // Tradução
           translation: "Esse manuscrito é muito importante para ela.",
         },
+        // Sentence 7
         {
           text: "She is writing her first book.",
-          // Tradução
           translation: "Ela está escrevendo o primeiro livro.",
         },
       ]),
@@ -120,49 +120,49 @@ export const theBigBagMistake = {
       prose: "Ricardo is a student. He lives in Rio de Janeiro. After two months in England, he is going home.\n\nHe finds his seat on the airplane. A pretty girl is sitting in the seat near him.\n\n“Hi!” Ricardo says to the girl. He smiles at her.\n\nGisela looks up, but she doesn’t smile.\n\n“Hello,” she says, and she looks down at her book again.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           text: "Ricardo is a student.",
-          // Tradução
           translation: "Ricardo é estudante.",
         },
+        // Sentence 2
         {
           text: "He lives in Rio de Janeiro.",
-          // Tradução
           translation: "Ele mora no Rio de Janeiro.",
         },
+        // Sentence 3
         {
           text: "After two months in England, he is going home.",
-          // Tradução
           translation: "Depois de dois meses na Inglaterra, ele está voltando para casa.",
         },
+        // Sentence 4
         {
           text: "He finds his seat on the airplane.",
-          // Tradução
           translation: "Ele encontra o lugar dele no avião.",
         },
+        // Sentence 5
         {
           text: "A pretty girl is sitting in the seat near him.",
-          // Tradução
           translation: "Uma garota bonita está sentada no lugar ao lado dele.",
         },
+        // Sentence 6
         {
           text: "“Hi!” Ricardo says to the girl.",
-          // Tradução
           translation: "“Oi!” Ricardo diz para a garota.",
         },
+        // Sentence 7
         {
           text: "He smiles at her.",
-          // Tradução
           translation: "Ele sorri para ela.",
         },
+        // Sentence 8
         {
           text: "Gisela looks up, but she doesn’t smile.",
-          // Tradução
           translation: "Gisela levanta os olhos, mas não sorri.",
         },
+        // Sentence 9
         {
           text: "“Hello,” she says, and she looks down at her book again.",
-          // Tradução
           translation: "“Olá”, ela diz, e volta a olhar para o livro.",
         },
       ]),
@@ -214,54 +214,54 @@ export const theBigBagMistake = {
       prose: "Suddenly, Ricardo’s bag falls on the girl. It knocks the book from her hands.\n\n“Oh!” Gisela says.\n\n“Sorry!” Ricardo says. “I’m sorry!” He quickly gets her book from the floor and looks at it. “Interesting,” he says. “Here you are.”\n\n“Thank you,” she says. She is annoyed.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           text: "Suddenly, Ricardo’s bag falls on the girl.",
-          // Tradução
           translation: "De repente, a bolsa de Ricardo cai em cima da garota.",
         },
+        // Sentence 2
         {
           text: "It knocks the book from her hands.",
-          // Tradução
           translation: "A bolsa tira o livro das mãos dela.",
         },
+        // Sentence 3
         {
           text: "“Oh!” Gisela says.",
-          // Tradução
           translation: "“Ah!” Gisela diz.",
         },
+        // Sentence 4
         {
           text: "“Sorry!” Ricardo says.",
-          // Tradução
           translation: "“Desculpa!” Ricardo diz.",
         },
+        // Sentence 5
         {
           text: "“I’m sorry!”",
-          // Tradução
           translation: "“Desculpe!”",
         },
+        // Sentence 6
         {
           text: "He quickly gets her book from the floor and looks at it.",
-          // Tradução
           translation: "Ele rapidamente pega o livro dela no chão e olha para ele.",
         },
+        // Sentence 7
         {
           text: "“Interesting,” he says.",
-          // Tradução
           translation: "“Interessante”, ele diz.",
         },
+        // Sentence 8
         {
           text: "“Here you are.”",
-          // Tradução
           translation: "“Aqui está.”",
         },
+        // Sentence 9
         {
           text: "“Thank you,” she says.",
-          // Tradução
           translation: "“Obrigada”, ela diz.",
         },
+        // Sentence 10
         {
           text: "She is annoyed.",
-          // Tradução
           translation: "Ela está irritada.",
         },
       ]),
@@ -313,44 +313,44 @@ export const theBigBagMistake = {
       prose: "“My name’s Ricardo,” Ricardo says.\n\nGisela looks up at him.\n\n“Is it?” she says. Then she looks at her book again.\n\n“What’s your name?” he asks.\n\nGisela doesn’t look up from her book this time.\n\n“Gisela,” she says.\n\n“That’s a pretty name,” Ricardo says.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           text: "“My name’s Ricardo,” Ricardo says.",
-          // Tradução
           translation: "“Meu nome é Ricardo”, Ricardo diz.",
         },
+        // Sentence 2
         {
           text: "Gisela looks up at him.",
-          // Tradução
           translation: "Gisela levanta os olhos para ele.",
         },
+        // Sentence 3
         {
           text: "“Is it?” she says.",
-          // Tradução
           translation: "“Ah, é?” ela diz.",
         },
+        // Sentence 4
         {
           text: "Then she looks at her book again.",
-          // Tradução
           translation: "Depois ela volta a olhar para o livro.",
         },
+        // Sentence 5
         {
           text: "“What’s your name?” he asks.",
-          // Tradução
           translation: "“Qual é o seu nome?” ele pergunta.",
         },
+        // Sentence 6
         {
           text: "Gisela doesn’t look up from her book this time.",
-          // Tradução
           translation: "Desta vez, Gisela não levanta os olhos do livro.",
         },
+        // Sentence 7
         {
           text: "“Gisela,” she says.",
-          // Tradução
           translation: "“Gisela”, ela diz.",
         },
+        // Sentence 8
         {
           text: "“That’s a pretty name,” Ricardo says.",
-          // Tradução
           translation: "“Que nome bonito”, Ricardo diz.",
         },
       ]),
@@ -402,54 +402,54 @@ export const theBigBagMistake = {
       prose: "Ricardo is talking about his time in England.\n\n“I like London,” he says. “I like the noise, the lights, the people, the red buses. Do you like London, Gisela? Do you like England?”\n\nGisela puts down her book and sighs.\n\n“Yes,” she says. “I like London. I like England. And I like quiet people!”",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           text: "Ricardo is talking about his time in England.",
-          // Tradução
           translation: "Ricardo está falando sobre o tempo que passou na Inglaterra.",
         },
+        // Sentence 2
         {
           text: "“I like London,” he says.",
-          // Tradução
           translation: "“Eu gosto de Londres”, ele diz.",
         },
+        // Sentence 3
         {
           text: "“I like the noise, the lights, the people, the red buses.”",
-          // Tradução
           translation: "“Gosto do barulho, das luzes, das pessoas, dos ônibus vermelhos.”",
         },
+        // Sentence 4
         {
           text: "“Do you like London, Gisela?”",
-          // Tradução
           translation: "“Você gosta de Londres, Gisela?”",
         },
+        // Sentence 5
         {
           text: "“Do you like England?”",
-          // Tradução
           translation: "“Você gosta da Inglaterra?”",
         },
+        // Sentence 6
         {
           text: "Gisela puts down her book and sighs.",
-          // Tradução
           translation: "Gisela coloca o livro de lado e suspira.",
         },
+        // Sentence 7
         {
           text: "“Yes,” she says.",
-          // Tradução
           translation: "“Sim”, ela diz.",
         },
+        // Sentence 8
         {
           text: "“I like London.”",
-          // Tradução
           translation: "“Eu gosto de Londres.”",
         },
+        // Sentence 9
         {
           text: "“I like England.”",
-          // Tradução
           translation: "“Eu gosto da Inglaterra.”",
         },
+        // Sentence 10
         {
           text: "“And I like quiet people!”",
-          // Tradução
           translation: "“E eu gosto de gente quieta!”",
         },
       ]),
@@ -490,44 +490,44 @@ export const theBigBagMistake = {
       prose: "Later, there is a movie. Ricardo is watching the movie, but after a time he sleeps. Very slowly, his head falls onto Gisela’s shoulder.\n\nGisela looks at Ricardo and sighs.\n\n“I don’t want his head on my shoulder,” she thinks. “But he is quiet now.” She thinks about her manuscript. “I can finish the story in Rio,” she thinks.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           text: "Later, there is a movie.",
-          // Tradução
           translation: "Mais tarde, tem um filme.",
         },
+        // Sentence 2
         {
           text: "Ricardo is watching the movie, but after a time he sleeps.",
-          // Tradução
           translation: "Ricardo está assistindo ao filme, mas depois de um tempo adormece.",
         },
+        // Sentence 3
         {
           text: "Very slowly, his head falls onto Gisela’s shoulder.",
-          // Tradução
           translation: "Bem devagar, a cabeça dele cai no ombro de Gisela.",
         },
+        // Sentence 4
         {
           text: "Gisela looks at Ricardo and sighs.",
-          // Tradução
           translation: "Gisela olha para Ricardo e suspira.",
         },
+        // Sentence 5
         {
           text: "“I don’t want his head on my shoulder,” she thinks.",
-          // Tradução
           translation: "“Não quero a cabeça dele no meu ombro”, ela pensa.",
         },
+        // Sentence 6
         {
           text: "“But he is quiet now.”",
-          // Tradução
           translation: "“Mas agora ele está quieto.”",
         },
+        // Sentence 7
         {
           text: "She thinks about her manuscript.",
-          // Tradução
           translation: "Ela pensa no manuscrito.",
         },
+        // Sentence 8
         {
           text: "“I can finish the story in Rio,” she thinks.",
-          // Tradução
           translation: "“Posso terminar a história no Rio”, ela pensa.",
         },
       ]),
@@ -579,44 +579,44 @@ export const theBigBagMistake = {
       prose: "Many hours later, the airplane arrives at Rio de Janeiro airport. Gisela and Ricardo go into the building and wait for their bags.\n\nGisela’s bag is blue. Suddenly, she sees a blue travel bag.\n\n“Here it is!” she thinks. “Good. Now I can go—and Ricardo can’t follow me.”\n\nShe quickly takes the bag and leaves the airport.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           text: "Many hours later, the airplane arrives at Rio de Janeiro airport.",
-          // Tradução
           translation: "Muitas horas depois, o avião chega ao aeroporto do Rio de Janeiro.",
         },
+        // Sentence 2
         {
           text: "Gisela and Ricardo go into the building and wait for their bags.",
-          // Tradução
           translation: "Gisela e Ricardo entram no prédio e esperam as bolsas.",
         },
+        // Sentence 3
         {
           text: "Gisela’s bag is blue.",
-          // Tradução
           translation: "A bolsa de Gisela é azul.",
         },
+        // Sentence 4
         {
           text: "Suddenly, she sees a blue travel bag.",
-          // Tradução
           translation: "De repente, ela vê uma bolsa de viagem azul.",
         },
+        // Sentence 5
         {
           text: "“Here it is!” she thinks.",
-          // Tradução
           translation: "“Aqui está ela!” ela pensa.",
         },
+        // Sentence 6
         {
           text: "“Good.”",
-          // Tradução
           translation: "“Ótimo.”",
         },
+        // Sentence 7
         {
           text: "“Now I can go—and Ricardo can’t follow me.”",
-          // Tradução
           translation: "“Agora eu posso ir — e Ricardo não pode me seguir.”",
         },
+        // Sentence 8
         {
           text: "She quickly takes the bag and leaves the airport.",
-          // Tradução
           translation: "Ela pega a bolsa rapidamente e sai do aeroporto.",
         },
       ]),
@@ -657,44 +657,44 @@ export const theBigBagMistake = {
       prose: "Ricardo watches Gisela.\n\n“Wait for me, Gisela!” he thinks. But he doesn’t have his bag. He can’t leave the airport.\n\nThen, suddenly, he sees a blue travel bag.\n\n“That’s my bag!” he thinks. “Maybe I can catch Gisela!”\n\nHe quickly takes the blue bag and runs from the airport into the street.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           text: "Ricardo watches Gisela.",
-          // Tradução
           translation: "Ricardo observa Gisela.",
         },
+        // Sentence 2
         {
           text: "“Wait for me, Gisela!” he thinks.",
-          // Tradução
           translation: "“Espera por mim, Gisela!” ele pensa.",
         },
+        // Sentence 3
         {
           text: "But he doesn’t have his bag.",
-          // Tradução
           translation: "Mas ele não está com a bolsa dele.",
         },
+        // Sentence 4
         {
           text: "He can’t leave the airport.",
-          // Tradução
           translation: "Ele não pode sair do aeroporto.",
         },
+        // Sentence 5
         {
           text: "Then, suddenly, he sees a blue travel bag.",
-          // Tradução
           translation: "Então, de repente, ele vê uma bolsa de viagem azul.",
         },
+        // Sentence 6
         {
           text: "“That’s my bag!” he thinks.",
-          // Tradução
           translation: "“Essa é a minha bolsa!” ele pensa.",
         },
+        // Sentence 7
         {
           text: "“Maybe I can catch Gisela!”",
-          // Tradução
           translation: "“Talvez eu consiga alcançar Gisela!”",
         },
+        // Sentence 8
         {
           text: "He quickly takes the blue bag and runs from the airport into the street.",
-          // Tradução
           translation: "Ele pega a bolsa azul rapidamente e corre do aeroporto para a rua.",
         },
       ]),
@@ -735,34 +735,34 @@ export const theBigBagMistake = {
       prose: "And there is Gisela, on a bus!\n\n“Wait!” Ricardo calls.\n\nHe runs after the bus, but the bus doesn’t stop for him.\n\nGisela sees Ricardo from the window of the bus, and she smiles.\n\nBut now Ricardo is looking down at the blue bag.\n\n“Something’s wrong,” he thinks.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           text: "And there is Gisela, on a bus!",
-          // Tradução
           translation: "E lá está Gisela, em um ônibus!",
         },
+        // Sentence 2
         {
           text: "“Wait!” Ricardo calls.",
-          // Tradução
           translation: "“Espera!” Ricardo grita.",
         },
+        // Sentence 3
         {
           text: "He runs after the bus, but the bus doesn’t stop for him.",
-          // Tradução
           translation: "Ele corre atrás do ônibus, mas o ônibus não para para ele.",
         },
+        // Sentence 4
         {
           text: "Gisela sees Ricardo from the window of the bus, and she smiles.",
-          // Tradução
           translation: "Gisela vê Ricardo pela janela do ônibus e sorri.",
         },
+        // Sentence 5
         {
           text: "But now Ricardo is looking down at the blue bag.",
-          // Tradução
           translation: "Mas agora Ricardo está olhando para baixo, para a bolsa azul.",
         },
+        // Sentence 6
         {
           text: "“Something’s wrong,” he thinks.",
-          // Tradução
           translation: "“Tem alguma coisa errada”, ele pensa.",
         },
       ]),
@@ -803,34 +803,34 @@ export const theBigBagMistake = {
       prose: "The bus is very hot and Gisela’s eyes close. She sleeps after the long journey from London.\n\nA man on the bus is looking at the blue travel bag.\n\n“Maybe there’s money in that bag, or some expensive clothes,” he thinks.\n\nThe bus is stopping now. Quickly, the man takes the bag and runs.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           text: "The bus is very hot and Gisela’s eyes close.",
-          // Tradução
           translation: "O ônibus está muito quente e os olhos de Gisela se fecham.",
         },
+        // Sentence 2
         {
           text: "She sleeps after the long journey from London.",
-          // Tradução
           translation: "Ela dorme depois da longa viagem de Londres.",
         },
+        // Sentence 3
         {
           text: "A man on the bus is looking at the blue travel bag.",
-          // Tradução
           translation: "Um homem no ônibus está olhando para a bolsa de viagem azul.",
         },
+        // Sentence 4
         {
           text: "“Maybe there’s money in that bag, or some expensive clothes,” he thinks.",
-          // Tradução
           translation: "“Talvez tenha dinheiro naquela bolsa, ou algumas roupas caras”, ele pensa.",
         },
+        // Sentence 5
         {
           text: "The bus is stopping now.",
-          // Tradução
           translation: "O ônibus está parando agora.",
         },
+        // Sentence 6
         {
           text: "Quickly, the man takes the bag and runs.",
-          // Tradução
           translation: "Rapidamente, o homem pega a bolsa e corre.",
         },
       ]),
@@ -882,39 +882,39 @@ export const theBigBagMistake = {
       prose: "The bus stops and Gisela opens her eyes. Then the bus moves again and she sees the man. He is running down the street with the blue bag.\n\n“Stop! Stop the bus!” Gisela says. “That man has my bag!”\n\nThe bus stops again and Gisela runs after the man. But where is he?",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           text: "The bus stops and Gisela opens her eyes.",
-          // Tradução
           translation: "O ônibus para e Gisela abre os olhos.",
         },
+        // Sentence 2
         {
           text: "Then the bus moves again and she sees the man.",
-          // Tradução
           translation: "Depois o ônibus volta a andar e ela vê o homem.",
         },
+        // Sentence 3
         {
           text: "He is running down the street with the blue bag.",
-          // Tradução
           translation: "Ele está correndo pela rua com a bolsa azul.",
         },
+        // Sentence 4
         {
           text: "“Stop! Stop the bus!” Gisela says.",
-          // Tradução
           translation: "“Pare! Pare o ônibus!” Gisela diz.",
         },
+        // Sentence 5
         {
           text: "“That man has my bag!”",
-          // Tradução
           translation: "“Aquele homem está com a minha bolsa!”",
         },
+        // Sentence 6
         {
           text: "The bus stops again and Gisela runs after the man.",
-          // Tradução
           translation: "O ônibus para de novo e Gisela corre atrás do homem.",
         },
+        // Sentence 7
         {
           text: "But where is he?",
-          // Tradução
           translation: "Mas onde ele está?",
         },
       ]),
@@ -955,44 +955,44 @@ export const theBigBagMistake = {
       prose: "Gisela runs up and down the streets of Rio, but she can’t see the thief. She is angry and unhappy.\n\n“My manuscript!” she thinks. “It’s in that bag! Months and months of work! What can I do now? I can’t start again.”\n\nThen, slowly, Gisela walks home to her apartment building.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           text: "Gisela runs up and down the streets of Rio, but she can’t see the thief.",
-          // Tradução
           translation: "Gisela corre para cima e para baixo pelas ruas do Rio, mas não consegue ver o ladrão.",
         },
+        // Sentence 2
         {
           text: "She is angry and unhappy.",
-          // Tradução
           translation: "Ela está com raiva e infeliz.",
         },
+        // Sentence 3
         {
           text: "“My manuscript!” she thinks.",
-          // Tradução
           translation: "“Meu manuscrito!” ela pensa.",
         },
+        // Sentence 4
         {
           text: "“It’s in that bag!”",
-          // Tradução
           translation: "“Está naquela bolsa!”",
         },
+        // Sentence 5
         {
           text: "“Months and months of work!”",
-          // Tradução
           translation: "“Meses e meses de trabalho!”",
         },
+        // Sentence 6
         {
           text: "“What can I do now?”",
-          // Tradução
           translation: "“O que eu faço agora?”",
         },
+        // Sentence 7
         {
           text: "“I can’t start again.”",
-          // Tradução
           translation: "“Não posso começar de novo.”",
         },
+        // Sentence 8
         {
           text: "Then, slowly, Gisela walks home to her apartment building.",
-          // Tradução
           translation: "Então, devagar, Gisela vai a pé até o prédio onde mora.",
         },
       ]),
@@ -1033,54 +1033,54 @@ export const theBigBagMistake = {
       prose: "Ricardo is waiting for her at the door!\n\n“What do you want, Ricardo?” Gisela says. “Oh! Is that my bag?”\n\nRicardo smiles. “I have your bag and you have—” He stops. “Where is it? Where’s my bag?”\n\n“Your bag?” Gisela says. “Oh! I’m sorry. A thief has your bag!”",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           text: "Ricardo is waiting for her at the door!",
-          // Tradução
           translation: "Ricardo está esperando por ela na porta!",
         },
+        // Sentence 2
         {
           text: "“What do you want, Ricardo?” Gisela says.",
-          // Tradução
           translation: "“O que você quer, Ricardo?” Gisela diz.",
         },
+        // Sentence 3
         {
           text: "“Oh! Is that my bag?”",
-          // Tradução
           translation: "“Ah! Essa é a minha bolsa?”",
         },
+        // Sentence 4
         {
           text: "Ricardo smiles.",
-          // Tradução
           translation: "Ricardo sorri.",
         },
+        // Sentence 5
         {
           text: "“I have your bag and you have—” He stops.",
-          // Tradução
           translation: "“Eu estou com a sua bolsa e você está com—” Ele para.",
         },
+        // Sentence 6
         {
           text: "“Where is it?”",
-          // Tradução
           translation: "“Onde está?”",
         },
+        // Sentence 7
         {
           text: "“Where’s my bag?”",
-          // Tradução
           translation: "“Onde está a minha bolsa?”",
         },
+        // Sentence 8
         {
           text: "“Your bag?” Gisela says.",
-          // Tradução
           translation: "“A sua bolsa?” Gisela diz.",
         },
+        // Sentence 9
         {
           text: "“Oh! I’m sorry.”",
-          // Tradução
           translation: "“Ah! Desculpa.”",
         },
+        // Sentence 10
         {
           text: "“A thief has your bag!”",
-          // Tradução
           translation: "“Um ladrão está com a sua bolsa!”",
         },
       ]),
@@ -1121,44 +1121,44 @@ export const theBigBagMistake = {
       prose: "The thief is looking at the things in Ricardo’s bag. He doesn’t understand. They aren’t the clothes of a pretty young woman.\n\n“What’s this?” he thinks. “Dirty shirts! Dirty old jeans!”\n\nHe looks for some money or an expensive dress, but he doesn’t find them.\n\nHe leaves the clothes in the street and walks away.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           text: "The thief is looking at the things in Ricardo’s bag.",
-          // Tradução
           translation: "O ladrão está olhando para as coisas na bolsa de Ricardo.",
         },
+        // Sentence 2
         {
           text: "He doesn’t understand.",
-          // Tradução
           translation: "Ele não entende.",
         },
+        // Sentence 3
         {
           text: "They aren’t the clothes of a pretty young woman.",
-          // Tradução
           translation: "Aquelas não são as roupas de uma jovem bonita.",
         },
+        // Sentence 4
         {
           text: "“What’s this?” he thinks.",
-          // Tradução
           translation: "“O que é isso?” ele pensa.",
         },
+        // Sentence 5
         {
           text: "“Dirty shirts!”",
-          // Tradução
           translation: "“Camisas sujas!”",
         },
+        // Sentence 6
         {
           text: "“Dirty old jeans!”",
-          // Tradução
           translation: "“Jeans velhos e sujos!”",
         },
+        // Sentence 7
         {
           text: "He looks for some money or an expensive dress, but he doesn’t find them.",
-          // Tradução
           translation: "Ele procura algum dinheiro ou um vestido caro, mas não encontra.",
         },
+        // Sentence 8
         {
           text: "He leaves the clothes in the street and walks away.",
-          // Tradução
           translation: "Ele deixa as roupas na rua e vai embora.",
         },
       ]),
@@ -1199,64 +1199,64 @@ export const theBigBagMistake = {
       prose: "“I have my manuscript!” Gisela says. “Thank you.”\n\nRicardo laughs. “And the thief can have my old shirts and jeans!” he says. “A big mistake!”\n\nShe smiles at him. “A lucky mistake for me,” she says.\n\n“But how—?”\n\n“How do I know your address?” Ricardo says. “It’s on the label. You read books, Gisela. I read labels!”",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           text: "“I have my manuscript!” Gisela says.",
-          // Tradução
           translation: "“Estou com o meu manuscrito!” Gisela diz.",
         },
+        // Sentence 2
         {
           text: "“Thank you.”",
-          // Tradução
           translation: "“Obrigada.”",
         },
+        // Sentence 3
         {
           text: "Ricardo laughs.",
-          // Tradução
           translation: "Ricardo ri.",
         },
+        // Sentence 4
         {
           text: "“And the thief can have my old shirts and jeans!” he says.",
-          // Tradução
           translation: "“E o ladrão pode ficar com as minhas camisas velhas e os meus jeans!” ele diz.",
         },
+        // Sentence 5
         {
           text: "“A big mistake!”",
-          // Tradução
           translation: "“Um erro enorme!”",
         },
+        // Sentence 6
         {
           text: "She smiles at him.",
-          // Tradução
           translation: "Ela sorri para ele.",
         },
+        // Sentence 7
         {
           text: "“A lucky mistake for me,” she says.",
-          // Tradução
           translation: "“Um erro de sorte para mim”, ela diz.",
         },
+        // Sentence 8
         {
           text: "“But how—?”",
-          // Tradução
           translation: "“Mas como—?”",
         },
+        // Sentence 9
         {
           text: "“How do I know your address?” Ricardo says.",
-          // Tradução
           translation: "“Como eu sei o seu endereço?” Ricardo diz.",
         },
+        // Sentence 10
         {
           text: "“It’s on the label.”",
-          // Tradução
           translation: "“Está na etiqueta.”",
         },
+        // Sentence 11
         {
           text: "“You read books, Gisela.”",
-          // Tradução
           translation: "“Você lê livros, Gisela.”",
         },
+        // Sentence 12
         {
           text: "“I read labels!”",
-          // Tradução
           translation: "“Eu leio etiquetas!”",
         },
       ]),

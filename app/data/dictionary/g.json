@@ -6191,7 +6191,29 @@
             "ptNote": "As bagas de goji também são chamadas de wolfberries."
           }
         ]
-      }
+      },
+    {
+      "word": "get blood from a stone",
+      "partOfSpeech": "idiom",
+      "enDefinition": "To try to get something from someone who is unwilling or unable to give it; to attempt an impossible task.",
+      "ptDefinition": "Tentar conseguir algo de alguém que não quer ou não pode dar; tentar tirar leite de pedra.",
+      "examples": [
+        {
+          "enExample": "Asking my boss for a raise right now is like trying to get blood from a stone.",
+          "ptExample": "Pedir um aumento para o meu chefe agora é como tentar tirar leite de pedra."
+        }
+      ],
+      "synonyms": [
+        "get blood out of a stone",
+        "do the impossible"
+      ],
+      "notes": [
+        {
+          "enNote": "Also used as “get blood out of a stone”.",
+          "ptNote": "Também aparece como “get blood out of a stone”."
+        }
+      ]
+    }
     ]
   },
   {

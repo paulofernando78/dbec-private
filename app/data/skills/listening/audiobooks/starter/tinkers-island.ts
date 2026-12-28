@@ -45,24 +45,25 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "London,", start: 0 },
             { text: "November", start: 1 },
             { text: "1798", start: 1.75 },
           ],
-          // Tradução
           translation: "Londres, novembro de 1798",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Jenny Tinker", start: 0 },
             { text: "is", start: 1.3 },
             { text: "fourteen.", start: 1.65 },
           ],
-          // Tradução
           translation: "Jenny Tinker tem catorze anos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She and her father,", start: 0 },
@@ -72,9 +73,9 @@ export const tinkersIsland = {
             { text: "Garden", start: 2.4 },
             { text: "market.", start: 2.73 },
           ],
-          // Tradução
           translation: "Ela e seu pai, Sam, trabalham no mercado de Covent Garden.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They sell", start: 0 },
@@ -82,9 +83,9 @@ export const tinkersIsland = {
             { text: "and", start: 1.47 },
             { text: "vegetables.", start: 2.29 },
           ],
-          // Tradução
           translation: "Eles vendem frutas e legumes.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The Tinkers get", start: 0 },
@@ -93,9 +94,9 @@ export const tinkersIsland = {
             { text: "and", start: 2.9 },
             { text: "work very hard.", start: 4.11 },
           ],
-          // Tradução
           translation: "Os Tinker acordam cedo todas as manhãs e trabalham muito.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "One day", start: 0 },
@@ -103,9 +104,9 @@ export const tinkersIsland = {
             { text: "Jenny sees", start: 1.69 },
             { text: "a man.", start: 2.44 },
           ],
-          // Tradução
           translation: "Um dia, depois do trabalho, Jenny vê um homem.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He is", start: 0 },
@@ -114,7 +115,6 @@ export const tinkersIsland = {
             { text: "a watch in", start: 1.83 },
             { text: "his hand.", start: 2.46 },
           ],
-          // Tradução
           translation: "Ele está correndo e tem um relógio na mão.",
         },
       ]),
@@ -162,6 +162,7 @@ export const tinkersIsland = {
       prose: "“Here – take this,” he says, and gives Sam the watch. Five seconds later a lot of angry people run down the street after Sam. “There’s the thief! He’s got my watch – stop him!” says an old man. “You’re coming with us,” two policemen say to Sam. They do not listen to Jenny’s story.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "“Here", start: 0 },
@@ -171,9 +172,9 @@ export const tinkersIsland = {
             { text: "Sam the", start: 3.45 },
             { text: "watch.", start: 4.11 },
           ],
-          // Tradução
           translation: "“Aqui — pega isto”, ele diz, e entrega o relógio a Sam.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Five seconds", start: 0 },
@@ -183,9 +184,9 @@ export const tinkersIsland = {
             { text: "the street after", start: 3.03 },
             { text: "Sam.", start: 4.1 },
           ],
-          // Tradução
           translation: "Cinco segundos depois, um monte de gente furiosa corre pela rua atrás de Sam.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“There’s the thief!", start: 0 },
@@ -195,9 +196,9 @@ export const tinkersIsland = {
             { text: "him!” says", start: 2.92 },
             { text: "an old man.", start: 4.05 },
           ],
-          // Tradução
           translation: "“Ali está o ladrão! Ele está com o meu relógio — peguem-no!” diz um velho.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“You’re coming", start: 0 },
@@ -205,9 +206,9 @@ export const tinkersIsland = {
             { text: "two policemen say", start: 1.95 },
             { text: "to Sam.", start: 3.11 },
           ],
-          // Tradução
           translation: "“Vocês vêm conosco”, dizem dois policiais a Sam.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "They", start: 0 },
@@ -215,7 +216,6 @@ export const tinkersIsland = {
             { text: "listen to", start: 1.65 },
             { text: "Jenny’s story.", start: 2.44 },
           ],
-          // Tradução
           translation: "Eles não dão ouvidos à história de Jenny.",
         },
       ]),
@@ -276,6 +276,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "Jenny does not", start: 0 },
@@ -283,50 +284,50 @@ export const tinkersIsland = {
             { text: "mother or any", start: 1.82 },
             { text: "brothers and sisters.", start: 2.43 },
           ],
-          // Tradução
           translation: "Jenny não tem mãe nem irmãos.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Who can", start: 0 },
             { text: "she talk", start: 0.49 },
             { text: "to?", start: 1.2 },
           ],
-          // Tradução
           translation: "Com quem ela pode falar?",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She goes to", start: 0 },
             { text: "Peter Stone’s house.", start: 0.72 },
           ],
-          // Tradução
           translation: "Ela vai até a casa de Peter Stone.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Peter works in", start: 0 },
             { text: "the market.", start: 0.73 },
           ],
-          // Tradução
           translation: "Peter trabalha no mercado.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“What’s going", start: 0 },
             { text: "to happen?”", start: 0.58 },
             { text: "asks Jenny.", start: 1.68 },
           ],
-          // Tradução
           translation: "“O que vai acontecer?”, pergunta Jenny.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Peter looks sad.", start: 0 },
           ],
-          // Tradução
           translation: "Peter parece triste.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“They send", start: 0 },
@@ -334,17 +335,17 @@ export const tinkersIsland = {
             { text: "he", start: 3.12 },
             { text: "says.", start: 3.69 },
           ],
-          // Tradução
           translation: "“Mandam os ladrões para a Austrália”, ele diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Peter", start: 0 },
             { text: "is right.", start: 0.83 },
           ],
-          // Tradução
           translation: "Peter tem razão.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "A week later", start: 0 },
@@ -356,9 +357,9 @@ export const tinkersIsland = {
             { text: "on the River", start: 5.43 },
             { text: "Thames.", start: 6.69 },
           ],
-          // Tradução
           translation: "Uma semana depois, Jenny observa um grande navio — o Black Star — no rio Tâmisa.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "One of", start: 0.12 },
@@ -366,7 +367,6 @@ export const tinkersIsland = {
             { text: "on it is", start: 1.58 },
             { text: "her father.", start: 2.56 },
           ],
-          // Tradução
           translation: "Um dos homens a bordo é seu pai.",
         },
       ]),
@@ -417,15 +417,16 @@ export const tinkersIsland = {
       prose: "“How can I help him?” thinks Jenny. Then she sees a pair of trousers and a shirt on a line above the street. “Yes,” she says. “That’s it!” Five minutes later she talks to the ship’s captain. “I want a job,” she says. “My name’s Ned Bell.” “Well ... why not,” says the captain. “OK, Ned – you can help the cook.”",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "“How can", start: 0 },
             { text: "I help", start: 0.55 },
             { text: "him?” thinks Jenny.", start: 1.94 },
           ],
-          // Tradução
           translation: "“Como posso ajudá-lo?”, pensa Jenny.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Then she sees", start: 0 },
@@ -435,66 +436,65 @@ export const tinkersIsland = {
             { text: "on a line", start: 3.32 },
             { text: "above the street.", start: 3.89 },
           ],
-          // Tradução
           translation: "Então ela vê um par de calças e uma camisa num varal sobre a rua.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Yes,” she", start: 0 },
             { text: "says.", start: 0.87 },
           ],
-          // Tradução
           translation: "“Sim”, ela diz.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“That’s it!”", start: 0 },
           ],
-          // Tradução
           translation: "“É isso!”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Five minutes later", start: 0 },
             { text: "she talks to", start: 0.92 },
             { text: "the ship’s captain.", start: 1.5 },
           ],
-          // Tradução
           translation: "Cinco minutos depois, ela fala com o capitão do navio.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“I want", start: 0 },
             { text: "a job,”", start: 0.6 },
             { text: "she says.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Eu quero um emprego”, ela diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“My name’s", start: 0 },
             { text: "Ned Bell.”", start: 0.67 },
           ],
-          // Tradução
           translation: "“Meu nome é Ned Bell.”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Well ...", start: 0 },
             { text: "why not,”", start: 1.1 },
             { text: "says the captain.", start: 2.18 },
           ],
-          // Tradução
           translation: "“Bem... por que não?”, diz o capitão.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“OK, Ned –", start: 0 },
             { text: "you can help", start: 1.17 },
             { text: "the cook.”", start: 1.79 },
           ],
-          // Tradução
           translation: "“Está bem, Ned — você pode ajudar o cozinheiro.”",
         },
       ]),
@@ -552,6 +552,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "For six weeks", start: 0 },
@@ -560,9 +561,9 @@ export const tinkersIsland = {
             { text: "the", start: 3.96 },
             { text: "Black Star.", start: 4.39 },
           ],
-          // Tradução
           translation: "Durante seis semanas, Jenny trabalha muito no Black Star.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Then one night", start: 0 },
@@ -570,9 +571,9 @@ export const tinkersIsland = {
             { text: "goes to the", start: 1.65 },
             { text: "captain’s room.", start: 2.3 },
           ],
-          // Tradução
           translation: "Então, certa noite, ela vai ao quarto do capitão.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Usually his keys", start: 0.15 },
@@ -580,18 +581,18 @@ export const tinkersIsland = {
             { text: "the", start: 2.08 },
             { text: "bed.", start: 2.49 },
           ],
-          // Tradução
           translation: "Normalmente, as chaves dele ficam ao lado da cama.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Tonight they", start: 0 },
             { text: "are on", start: 1.11 },
             { text: "the table.", start: 1.95 },
           ],
-          // Tradução
           translation: "Esta noite, estão sobre a mesa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Jenny takes them", start: 0.14 },
@@ -599,9 +600,9 @@ export const tinkersIsland = {
             { text: "to the bottom", start: 2.01 },
             { text: "of the ship.", start: 2.69 },
           ],
-          // Tradução
           translation: "Jenny as pega e desce até o fundo do navio.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "There she", start: 0 },
@@ -609,24 +610,24 @@ export const tinkersIsland = {
             { text: "her", start: 1.36 },
             { text: "father.", start: 2.02 },
           ],
-          // Tradução
           translation: "Lá ela encontra seu pai.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Jenny!” he", start: 0 },
             { text: "says.", start: 1.14 },
           ],
-          // Tradução
           translation: "“Jenny!”, ele diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“But how ...?”", start: 0 },
           ],
-          // Tradução
           translation: "“Mas como...?”",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Ssshh –", start: 0 },
@@ -636,14 +637,13 @@ export const tinkersIsland = {
             { text: "says", start: 3.18 },
             { text: "Jenny.", start: 3.78 },
           ],
-          // Tradução
           translation: "“Xii — não faça perguntas”, diz Jenny.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Come with me.”", start: 0 },
           ],
-          // Tradução
           translation: "“Vem comigo.”",
         },
       ]),
@@ -708,6 +708,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "Fifteen minutes", start: 0 },
@@ -716,17 +717,17 @@ export const tinkersIsland = {
             { text: "in a", start: 2.6 },
             { text: "small boat.", start: 2.87 },
           ],
-          // Tradução
           translation: "Quinze minutos depois, os Tinker estão num barco pequeno.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "The Black Star", start: 0 },
             { text: "is behind them.", start: 1.47 },
           ],
-          // Tradução
           translation: "O Black Star está atrás deles.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They can hear", start: 0 },
@@ -734,9 +735,9 @@ export const tinkersIsland = {
             { text: "sea and", start: 1.89 },
             { text: "the wind.", start: 2.98 },
           ],
-          // Tradução
           translation: "Eles não conseguem ouvir nada além do mar e do vento.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "It is", start: 0 },
@@ -746,9 +747,9 @@ export const tinkersIsland = {
             { text: "big", start: 3.65 },
             { text: "moon.", start: 4.05 },
           ],
-          // Tradução
           translation: "É uma noite linda e há uma lua enorme.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "It shines", start: 0 },
@@ -758,40 +759,39 @@ export const tinkersIsland = {
             { text: "tired", start: 3.97 },
             { text: "face.", start: 4.25 },
           ],
-          // Tradução
           translation: "Ela brilha no rosto magro e cansado de Sam Tinker.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Jenny looks at", start: 0 },
             { text: "her father.", start: 0.85 },
           ],
-          // Tradução
           translation: "Jenny olha para o pai.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Oh,", start: 0 },
             { text: "Dad,” she", start: 0.57 },
             { text: "says.", start: 1.69 },
           ],
-          // Tradução
           translation: "“Ah, pai”, ela diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“You’re", start: 0 },
             { text: "free!”", start: 0.66 },
           ],
-          // Tradução
           translation: "“Você está livre!”",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Then she tells", start: 0 },
             { text: "him her story.", start: 0.99 },
           ],
-          // Tradução
           translation: "Então ela lhe conta sua história.",
         },
       ]),
@@ -853,6 +853,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "After three", start: 0 },
@@ -862,9 +863,9 @@ export const tinkersIsland = {
             { text: "and", start: 5.68 },
             { text: "thirsty.", start: 6.21 },
           ],
-          // Tradução
           translation: "Depois de três dias, Sam e Jenny estão com muita fome e muita sede.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Then,", start: 0 },
@@ -874,52 +875,52 @@ export const tinkersIsland = {
             { text: "a big white", start: 3.38 },
             { text: "bird.", start: 4.36 },
           ],
-          // Tradução
           translation: "Então, depois de cinco dias, Jenny vê um grande pássaro branco.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "It is carrying", start: 0 },
             { text: "some grass.", start: 1.02 },
           ],
-          // Tradução
           translation: "Ele está carregando um pouco de capim.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Look Dad,”", start: 0 },
             { text: "she says.", start: 1.38 },
           ],
-          // Tradução
           translation: "“Olha, pai”, ela diz.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Do you think", start: 0 },
             { text: "there’s an island", start: 0.65 },
             { text: "near here?”", start: 1.56 },
           ],
-          // Tradução
           translation: "“Você acha que tem uma ilha perto daqui?”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Sam Tinker stands", start: 0 },
             { text: "up in the", start: 1.23 },
             { text: "small boat.", start: 1.8 },
           ],
-          // Tradução
           translation: "Sam Tinker se levanta no barco pequeno.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He puts one", start: 0 },
             { text: "hand across his", start: 0.84 },
             { text: "eyes.", start: 2.19 },
           ],
-          // Tradução
           translation: "Ele cobre os olhos com uma das mãos.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Yes, Jenny, you’re", start: 0 },
@@ -928,7 +929,6 @@ export const tinkersIsland = {
             { text: "There is", start: 3.61 },
             { text: "an island!”", start: 4.28 },
           ],
-          // Tradução
           translation: "“Sim, Jenny, você tem razão! Eu consigo ver. Tem uma ilha!”",
         },
       ]),
@@ -983,6 +983,7 @@ export const tinkersIsland = {
       prose: "The island is big and has lots of tall, thick trees. First Sam and Jenny look for food and water. They find a small river. The water is cold and clean. They drink and drink and drink. There are coconuts on the island, too. The Tinkers know coconuts from Covent Garden market. Sam opens two of them and gives the first one to Jenny.",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "The island", start: 0 },
@@ -993,9 +994,9 @@ export const tinkersIsland = {
             { text: "thick", start: 4.29 },
             { text: "trees.", start: 4.92 },
           ],
-          // Tradução
           translation: "A ilha é grande e tem muitas árvores altas e grossas.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "First", start: 0 },
@@ -1003,26 +1004,26 @@ export const tinkersIsland = {
             { text: "look for", start: 1.91 },
             { text: "food and water.", start: 2.74 },
           ],
-          // Tradução
           translation: "Primeiro, Sam e Jenny procuram comida e água.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They find a", start: 0 },
             { text: "small river.", start: 0.85 },
           ],
-          // Tradução
           translation: "Eles encontram um rio pequeno.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The water", start: 0 },
             { text: "is cold", start: 1.12 },
             { text: "and clean.", start: 2.13 },
           ],
-          // Tradução
           translation: "A água é fria e limpa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "They drink", start: 0 },
@@ -1031,27 +1032,27 @@ export const tinkersIsland = {
             { text: "and", start: 2.97 },
             { text: "drink.", start: 3.62 },
           ],
-          // Tradução
           translation: "Eles bebem, bebem e bebem.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "There are coconuts", start: 0 },
             { text: "on the island,", start: 0.81 },
             { text: "too.", start: 1.51 },
           ],
-          // Tradução
           translation: "Também há cocos na ilha.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The Tinkers know", start: 0 },
             { text: "coconuts from Covent", start: 0.93 },
             { text: "Garden market.", start: 2.12 },
           ],
-          // Tradução
           translation: "Os Tinker conhecem cocos do mercado de Covent Garden.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Sam opens two", start: 0 },
@@ -1059,7 +1060,6 @@ export const tinkersIsland = {
             { text: "gives the first", start: 1.76 },
             { text: "one to Jenny.", start: 2.67 },
           ],
-          // Tradução
           translation: "Sam abre dois deles e dá o primeiro a Jenny.",
         },
       ]),
@@ -1106,6 +1106,7 @@ export const tinkersIsland = {
       prose: "That night Sam and Jenny sleep on the beach. They are very tired. In the morning they start to make a small house with grass and wood. They work very hard. After four days they finish. Then Sam makes a flag with his shirt and puts it on the roof. He and Jenny look up at the flag. “This is ‘Tinkers Island’ now,” Sam says. “It’s our new home and we’re going to be happy here.”",
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "That night", start: 0 },
@@ -1114,18 +1115,18 @@ export const tinkersIsland = {
             { text: "on the", start: 2.32 },
             { text: "beach.", start: 3.36 },
           ],
-          // Tradução
           translation: "Naquela noite, Sam e Jenny dormem na praia.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They are", start: 0 },
             { text: "very", start: 0.76 },
             { text: "tired.", start: 1.39 },
           ],
-          // Tradução
           translation: "Eles estão muito cansados.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "In the morning", start: 0 },
@@ -1136,26 +1137,26 @@ export const tinkersIsland = {
             { text: "grass and", start: 3.37 },
             { text: "wood.", start: 4.15 },
           ],
-          // Tradução
           translation: "De manhã, eles começam a fazer uma casinha com capim e madeira.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They work", start: 0 },
             { text: "very hard.", start: 1.35 },
           ],
-          // Tradução
           translation: "Eles trabalham muito.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "After", start: 0 },
             { text: "four days", start: 0.51 },
             { text: "they finish.", start: 1.55 },
           ],
-          // Tradução
           translation: "Depois de quatro dias, eles terminam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then Sam makes", start: 0 },
@@ -1166,18 +1167,18 @@ export const tinkersIsland = {
             { text: "it on", start: 2.81 },
             { text: "the roof.", start: 3.1 },
           ],
-          // Tradução
           translation: "Então Sam faz uma bandeira com sua camisa e a coloca no telhado.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He and Jenny", start: 0 },
             { text: "look up at", start: 0.72 },
             { text: "the flag.", start: 1.3 },
           ],
-          // Tradução
           translation: "Ele e Jenny olham para a bandeira.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“This is ‘Tinkers", start: 0.13 },
@@ -1185,9 +1186,9 @@ export const tinkersIsland = {
             { text: "Sam", start: 2.65 },
             { text: "says.", start: 3.33 },
           ],
-          // Tradução
           translation: "“Agora esta é a ‘Tinkers Island’”, diz Sam.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“It’s our", start: 0 },
@@ -1196,7 +1197,6 @@ export const tinkersIsland = {
             { text: "to be happy", start: 2.51 },
             { text: "here.”", start: 3.21 },
           ],
-          // Tradução
           translation: "“É o nosso novo lar e vamos ser felizes aqui.”",
         },
       ]),
@@ -1259,6 +1259,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "Sam and Jenny", start: 0 },
@@ -1266,9 +1267,9 @@ export const tinkersIsland = {
             { text: "for the", start: 2.05 },
             { text: "first year.", start: 2.75 },
           ],
-          // Tradução
           translation: "Sam e Jenny são muito felizes durante o primeiro ano.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Every day", start: 0 },
@@ -1277,60 +1278,60 @@ export const tinkersIsland = {
             { text: "eat", start: 2.86 },
             { text: "and swim.", start: 3.5 },
           ],
-          // Tradução
           translation: "Todos os dias eles trabalham, conversam, comem e nadam.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They like their", start: 0 },
             { text: "new home.", start: 1.15 },
           ],
-          // Tradução
           translation: "Eles gostam do novo lar.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "It is", start: 0 },
             { text: "quiet", start: 0.63 },
             { text: "and beautiful.", start: 1.67 },
           ],
-          // Tradução
           translation: "É tranquilo e bonito.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Then one day", start: 0 },
             { text: "something", start: 1.8 },
             { text: "happens.", start: 2.87 },
           ],
-          // Tradução
           translation: "Então, um dia, algo acontece.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "It is", start: 0 },
             { text: "early in", start: 0.56 },
             { text: "the morning.", start: 1.21 },
           ],
-          // Tradução
           translation: "É de manhã cedo.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Jenny is", start: 0 },
             { text: "fishing.", start: 0.8 },
           ],
-          // Tradução
           translation: "Jenny está pescando.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Sam is looking", start: 0 },
             { text: "for coconuts.", start: 1.27 },
           ],
-          // Tradução
           translation: "Sam está procurando cocos.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "He does not", start: 0 },
@@ -1339,9 +1340,9 @@ export const tinkersIsland = {
             { text: "snake on", start: 2.19 },
             { text: "the ground.", start: 2.79 },
           ],
-          // Tradução
           translation: "Ele não vê uma cobra comprida e grossa no chão.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "He puts his", start: 0 },
@@ -1350,7 +1351,6 @@ export const tinkersIsland = {
             { text: "and", start: 2.1 },
             { text: "it bites him.", start: 2.61 },
           ],
-          // Tradução
           translation: "Ele pisa na cobra e ela o morde.",
         },
       ]),
@@ -1404,6 +1404,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "Two hours later", start: 0 },
@@ -1411,52 +1412,52 @@ export const tinkersIsland = {
             { text: "father on", start: 2.03 },
             { text: "the ground.", start: 2.56 },
           ],
-          // Tradução
           translation: "Duas horas depois, Jenny encontra o pai no chão.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He", start: 0 },
             { text: "cannot walk.", start: 0.34 },
           ],
-          // Tradução
           translation: "Ele não consegue andar.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She pulls him", start: 0 },
             { text: "along the beach", start: 0.71 },
             { text: "to the house.", start: 1.85 },
           ],
-          // Tradução
           translation: "Ela o arrasta pela praia até a casa.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "After that there", start: 0 },
             { text: "is nothing she", start: 1.55 },
             { text: "can do.", start: 2.69 },
           ],
-          // Tradução
           translation: "Depois disso, não há nada que ela possa fazer.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Sam is very,", start: 0 },
             { text: "very weak.", start: 1.54 },
           ],
-          // Tradução
           translation: "Sam está muito, muito fraco.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He cannot eat", start: 0 },
             { text: "or", start: 0.8 },
             { text: "drink.", start: 1.9 },
           ],
-          // Tradução
           translation: "Ele não consegue comer nem beber.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Jenny sits next", start: 0 },
@@ -1466,32 +1467,31 @@ export const tinkersIsland = {
             { text: "and", start: 3.94 },
             { text: "nights.", start: 4.51 },
           ],
-          // Tradução
           translation: "Jenny fica sentada ao lado da cama dele por três dias e três noites.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Then Sam", start: 0 },
             { text: "opens his", start: 1.1 },
             { text: "eyes.", start: 2.2 },
           ],
-          // Tradução
           translation: "Então Sam abre os olhos.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Jenny?”", start: 0 },
             { text: "he asks.", start: 1.07 },
           ],
-          // Tradução
           translation: "“Jenny?”, ele pergunta.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Jenny –", start: 0 },
             { text: "is that you?”", start: 1.15 },
           ],
-          // Tradução
           translation: "“Jenny — é você?”",
         },
       ]),
@@ -1549,6 +1549,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "After ten", start: 0 },
@@ -1557,9 +1558,9 @@ export const tinkersIsland = {
             { text: "again, but", start: 2.11 },
             { text: "not very strong.", start: 3.48 },
           ],
-          // Tradução
           translation: "Depois de dez dias, Sam está bem de novo, mas não está muito forte.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He sleeps", start: 0 },
@@ -1568,9 +1569,9 @@ export const tinkersIsland = {
             { text: "does all", start: 1.98 },
             { text: "the work.", start: 2.57 },
           ],
-          // Tradução
           translation: "Ele dorme muito e Jenny faz todo o trabalho.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She catches", start: 0 },
@@ -1582,18 +1583,18 @@ export const tinkersIsland = {
             { text: "and", start: 5.17 },
             { text: "cooks.", start: 5.54 },
           ],
-          // Tradução
           translation: "Ela pega peixes, encontra cocos, acende fogueiras e cozinha.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Then,", start: 0.16 },
             { text: "one morning,", start: 1.07 },
             { text: "she sees something.", start: 2.47 },
           ],
-          // Tradução
           translation: "Então, uma manhã, ela vê alguma coisa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "It is a", start: 0 },
@@ -1601,9 +1602,9 @@ export const tinkersIsland = {
             { text: "is coming to", start: 2.31 },
             { text: "the island.", start: 2.97 },
           ],
-          // Tradução
           translation: "É um navio e está vindo para a ilha.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "She runs to", start: 0 },
@@ -1611,23 +1612,22 @@ export const tinkersIsland = {
             { text: "to", start: 1.76 },
             { text: "find her father.", start: 1.98 },
           ],
-          // Tradução
           translation: "Ela corre para a casa para encontrar o pai.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Dad,", start: 0 },
             { text: "Dad!”", start: 0.69 },
             { text: "she says.", start: 1.54 },
           ],
-          // Tradução
           translation: "“Pai, pai!”, ela diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Come and look!”", start: 0 },
           ],
-          // Tradução
           translation: "“Vem ver!”",
         },
       ]),
@@ -1695,15 +1695,16 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "Sam walks to", start: 0 },
             { text: "the door of", start: 0.74 },
             { text: "the small house.", start: 1.56 },
           ],
-          // Tradução
           translation: "Sam caminha até a porta da casinha.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Do you think", start: 0 },
@@ -1711,33 +1712,33 @@ export const tinkersIsland = {
             { text: "Black Star?”", start: 1.51 },
             { text: "he asks.", start: 2.46 },
           ],
-          // Tradução
           translation: "“Você acha que é o Black Star?”, ele pergunta.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“I don’t know,”", start: 0 },
             { text: "Jenny answers.", start: 1.31 },
           ],
-          // Tradução
           translation: "“Não sei”, responde Jenny.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Sam looks at", start: 0 },
             { text: "the ship.", start: 0.78 },
           ],
-          // Tradução
           translation: "Sam olha para o navio.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He can see", start: 0 },
             { text: "three men.", start: 1.39 },
           ],
-          // Tradução
           translation: "Ele consegue ver três homens.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "They are", start: 0 },
@@ -1745,18 +1746,18 @@ export const tinkersIsland = {
             { text: "boat", start: 1.05 },
             { text: "in the water.", start: 1.48 },
           ],
-          // Tradução
           translation: "Eles estão colocando um barco na água.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I don’t", start: 0 },
             { text: "like this,”", start: 0.61 },
             { text: "he says.", start: 1.98 },
           ],
-          // Tradução
           translation: "“Não gosto disso”, ele diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“I", start: 0 },
@@ -1764,9 +1765,9 @@ export const tinkersIsland = {
             { text: "at all.", start: 1.3 },
             { text: "Come on.”", start: 2.2 },
           ],
-          // Tradução
           translation: "“Não gosto nada disso. Vamos.”",
         },
+        // Sentence 9
         {
           segments: [
             { text: "He starts", start: 0 },
@@ -1774,7 +1775,6 @@ export const tinkersIsland = {
             { text: "and Jenny", start: 1.25 },
             { text: "helps him.", start: 1.86 },
           ],
-          // Tradução
           translation: "Ele começa a correr e Jenny o ajuda.",
         },
       ]),
@@ -1831,6 +1831,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "Twenty minutes", start: 0 },
@@ -1839,9 +1840,9 @@ export const tinkersIsland = {
             { text: "men are", start: 1.7 },
             { text: "on Tinkers Island.", start: 2.57 },
           ],
-          // Tradução
           translation: "Vinte minutos depois, os três homens estão em Tinkers Island.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Sam and Jenny", start: 0 },
@@ -1850,26 +1851,26 @@ export const tinkersIsland = {
             { text: "tree and", start: 1.96 },
             { text: "look at them.", start: 3.11 },
           ],
-          // Tradução
           translation: "Sam e Jenny ficam atrás de uma árvore grande e olham para eles.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“It’s OK, Dad,”", start: 0 },
             { text: "says Jenny.", start: 1.7 },
           ],
-          // Tradução
           translation: "“Está tudo bem, pai”, diz Jenny.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“They’re not", start: 0 },
             { text: "from the", start: 0.8 },
             { text: "Black Star.”", start: 1.3 },
           ],
-          // Tradução
           translation: "“Eles não são do Black Star.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "At that moment", start: 0 },
@@ -1878,18 +1879,18 @@ export const tinkersIsland = {
             { text: "says,", start: 2.69 },
             { text: "“Who’s there?”", start: 3.69 },
           ],
-          // Tradução
           translation: "Naquele momento, um dos homens se vira e diz: “Quem está aí?”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He has", start: 0 },
             { text: "got", start: 0.77 },
             { text: "a gun.", start: 1.39 },
           ],
-          // Tradução
           translation: "Ele está com uma arma.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“P-please", start: 0 },
@@ -1897,9 +1898,9 @@ export const tinkersIsland = {
             { text: "us,” says", start: 2.01 },
             { text: "Jenny.", start: 3.34 },
           ],
-          // Tradução
           translation: "“P-por favor, n-não nos matem”, diz Jenny.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The man", start: 0 },
@@ -1908,16 +1909,15 @@ export const tinkersIsland = {
             { text: "his mouth", start: 1.99 },
             { text: "opens.", start: 2.75 },
           ],
-          // Tradução
           translation: "O homem olha para ela e abre a boca.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“You’re", start: 0 },
             { text: "English!!” he", start: 0.74 },
             { text: "says.", start: 1.78 },
           ],
-          // Tradução
           translation: "“Você é inglês!!”, ele diz.",
         },
       ]),
@@ -1979,6 +1979,7 @@ export const tinkersIsland = {
       ],
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "That evening", start: 0 },
@@ -1991,61 +1992,61 @@ export const tinkersIsland = {
             { text: "Rose, is going", start: 6.47 },
             { text: "to America.", start: 7.51 },
           ],
-          // Tradução
           translation: "Naquela noite, um dos homens diz aos Tinker: “Nosso navio, o Red Rose, está indo para a América.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Come with", start: 0 },
             { text: "us.", start: 0.7 },
           ],
-          // Tradução
           translation: "Venham conosco.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "You can start", start: 0 },
             { text: "a new life", start: 1.01 },
             { text: "there.”", start: 1.75 },
           ],
-          // Tradução
           translation: "Vocês podem começar uma nova vida lá.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The next", start: 0 },
             { text: "day is January", start: 1.01 },
             { text: "1st, 1800.", start: 2.97 },
           ],
-          // Tradução
           translation: "O dia seguinte é 1º de janeiro de 1800.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Sam and Jenny", start: 0 },
             { text: "are on the", start: 0.95 },
             { text: "Red Rose.", start: 1.64 },
           ],
-          // Tradução
           translation: "Sam e Jenny estão no Red Rose.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "They are happy,", start: 0 },
             { text: "but sad,", start: 1.85 },
             { text: "too.", start: 2.65 },
           ],
-          // Tradução
           translation: "Eles estão felizes, mas tristes também.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The island is", start: 0 },
             { text: "very small now.", start: 0.83 },
           ],
-          // Tradução
           translation: "A ilha agora é muito pequena.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Goodbye, Tinkers Island,”", start: 0 },
@@ -2053,7 +2054,6 @@ export const tinkersIsland = {
             { text: "say.", start: 3.1 },
             { text: "“Goodbye. Goodbye.”", start: 5.42 },
           ],
-          // Tradução
           translation: "“Adeus, Tinkers Island”, eles dizem. “Adeus. Adeus.”",
         },
       ]),

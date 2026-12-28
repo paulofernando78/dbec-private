@@ -36,50 +36,51 @@ export const theLeopardAndTheLighthouse = {
       prose: `Sindi is an island in East Africa. It has beautiful beaches with white sand. The sea is clear and blue. There are lovely trees and flowers in Sindi. There is also a small village with white houses. An old lighthouse stands near the village on the rocks by the sea. This lighthouse is empty now. Sometimes children from the village play in the lighthouse.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "Sindi is an", start: 0 },
             { text: "island in East", start: 1.59 },
             { text: "Africa.", start: 3.36 },
           ],
-          // Tradução
           translation: "Sindi é uma ilha na África Oriental.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "It has beautiful", start: 0 },
             { text: "beaches with white", start: 1.89 },
             { text: "sand.", start: 3.9 },
           ],
-          // Tradução
           translation: "Tem praias lindas de areia branca.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The sea is", start: 0 },
             { text: "clear and blue.", start: 1.53 },
           ],
-          // Tradução
           translation: "O mar é cristalino e azul.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "There are lovely", start: 0 },
             { text: "trees and flowers", start: 1.89 },
             { text: "in Sindi.", start: 3.84 },
           ],
-          // Tradução
           translation: "Em Sindi, há árvores e flores encantadoras.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "There is also", start: 0 },
             { text: "a small village", start: 1.71 },
             { text: "with white houses.", start: 3.54 },
           ],
-          // Tradução
           translation: "Há também uma pequena vila com casas brancas.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "An old lighthouse", start: 0 },
@@ -88,24 +89,23 @@ export const theLeopardAndTheLighthouse = {
             { text: "rocks by the", start: 5.55 },
             { text: "sea.", start: 7.2 },
           ],
-          // Tradução
           translation: "Um farol antigo fica perto da vila, sobre as rochas à beira-mar.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "This lighthouse is", start: 0 },
             { text: "empty now.", start: 2.01 },
           ],
-          // Tradução
           translation: "Esse farol está vazio agora.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Sometimes children from", start: 0 },
             { text: "the village play", start: 2.31 },
             { text: "in the lighthouse.", start: 4.2 },
           ],
-          // Tradução
           translation: "Às vezes, as crianças da vila brincam no farol.",
         },
       ]),
@@ -155,6 +155,7 @@ export const theLeopardAndTheLighthouse = {
       prose: `Sindi lies about five hundred metres from the mainland of Africa. A lot of animals live on the mainland—monkeys, elephants, and leopards. One day a leopard swims across the sea to Sindi. The leopard is very hungry and he is looking for food. He swims quickly. He comes to the beach and gets out of the water. Then he walks along the road to the village.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "Sindi lies about", start: 0 },
@@ -162,9 +163,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "from the mainland", start: 3.96 },
             { text: "of Africa.", start: 5.91 },
           ],
-          // Tradução
           translation: "Sindi fica a cerca de quinhentos metros do continente africano.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "A lot of", start: 0 },
@@ -172,9 +173,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "the mainland—monkeys, elephants,", start: 3.24 },
             { text: "and leopards.", start: 6.31 },
           ],
-          // Tradução
           translation: "Muitos animais vivem no continente: macacos, elefantes e leopardos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "One day a", start: 0 },
@@ -182,9 +183,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "the sea to", start: 3.6 },
             { text: "Sindi.", start: 5.13 },
           ],
-          // Tradução
           translation: "Um dia, um leopardo atravessa o mar a nado até Sindi.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The leopard is", start: 0 },
@@ -192,16 +193,16 @@ export const theLeopardAndTheLighthouse = {
             { text: "he is looking", start: 3.6 },
             { text: "for food.", start: 5.31 },
           ],
-          // Tradução
           translation: "O leopardo está com muita fome e procura comida.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He swims quickly.", start: 0 },
           ],
-          // Tradução
           translation: "Ele nada rápido.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He comes to", start: 0 },
@@ -209,16 +210,15 @@ export const theLeopardAndTheLighthouse = {
             { text: "gets out of", start: 3.3 },
             { text: "the water.", start: 4.89 },
           ],
-          // Tradução
           translation: "Ele chega à praia e sai da água.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then he walks", start: 0 },
             { text: "along the road", start: 1.71 },
             { text: "to the village.", start: 3.48 },
           ],
-          // Tradução
           translation: "Depois, segue pela estrada até a vila.",
         },
       ]),
@@ -258,15 +258,16 @@ export const theLeopardAndTheLighthouse = {
       prose: `There is a marketplace in the village. Many people with small children are shopping in the market. They are buying meat, vegetables, and fruit. Suddenly, the hungry leopard runs into the marketplace. The people see him. Children cry and men throw stones. Some of the stones hit the leopard. He runs out of the market.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "There is a", start: 0 },
             { text: "marketplace in the", start: 1.53 },
             { text: "village.", start: 3.54 },
           ],
-          // Tradução
           translation: "Há uma feira na vila.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Many people with", start: 0 },
@@ -274,58 +275,57 @@ export const theLeopardAndTheLighthouse = {
             { text: "shopping in the", start: 3.9 },
             { text: "market.", start: 5.73 },
           ],
-          // Tradução
           translation: "Muitas pessoas com crianças pequenas fazem compras na feira.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They are buying", start: 0 },
             { text: "meat, vegetables, and", start: 1.83 },
             { text: "fruit.", start: 3.9 },
           ],
-          // Tradução
           translation: "Estão comprando carne, legumes e frutas.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Suddenly, the hungry", start: 0 },
             { text: "leopard runs into", start: 2.07 },
             { text: "the marketplace.", start: 4.02 },
           ],
-          // Tradução
           translation: "De repente, o leopardo faminto entra correndo na feira.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The people see", start: 0 },
             { text: "him.", start: 1.77 },
           ],
-          // Tradução
           translation: "As pessoas o veem.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Children cry and", start: 0 },
             { text: "men throw stones.", start: 1.89 },
           ],
-          // Tradução
           translation: "As crianças choram e os homens atiram pedras.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Some of the", start: 0 },
             { text: "stones hit the", start: 1.59 },
             { text: "leopard.", start: 3.36 },
           ],
-          // Tradução
           translation: "Algumas pedras atingem o leopardo.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "He runs out", start: 0 },
             { text: "of the market.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ele sai correndo da feira.",
         },
       ]),
@@ -364,81 +364,81 @@ export const theLeopardAndTheLighthouse = {
       prose: `The leopard runs through the streets of the village. Behind him, the people are following and throwing stones. They are very angry. They do not want a leopard in their village. The leopard is very tired now. But where can he run? He sees a small road between two high walls. He turns and runs along this road. The people follow him.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "The leopard runs", start: 0 },
             { text: "through the streets", start: 1.89 },
             { text: "of the village.", start: 3.96 },
           ],
-          // Tradução
           translation: "O leopardo corre pelas ruas da vila.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Behind him, the", start: 0 },
             { text: "people are following", start: 1.77 },
             { text: "and throwing stones.", start: 3.9 },
           ],
-          // Tradução
           translation: "Atrás dele, as pessoas o seguem e atiram pedras.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They are very", start: 0 },
             { text: "angry.", start: 1.71 },
           ],
-          // Tradução
           translation: "Todos estão muito furiosos.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They do not", start: 0 },
             { text: "want a leopard", start: 1.59 },
             { text: "in their village.", start: 3.36 },
           ],
-          // Tradução
           translation: "Não querem um leopardo na vila deles.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The leopard is", start: 0 },
             { text: "very tired now.", start: 1.77 },
           ],
-          // Tradução
           translation: "O leopardo está exausto agora.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "But where can", start: 0 },
             { text: "he run?", start: 1.71 },
           ],
-          // Tradução
           translation: "Mas para onde ele pode correr?",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He sees a", start: 0 },
             { text: "small road between", start: 1.47 },
             { text: "two high walls.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele vê um caminho estreito entre dois muros altos.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "He turns and", start: 0 },
             { text: "runs along this", start: 1.65 },
             { text: "road.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele vira e corre por esse caminho.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The people follow", start: 0 },
             { text: "him.", start: 1.95 },
           ],
-          // Tradução
           translation: "As pessoas o seguem.",
         },
       ]),
@@ -481,23 +481,24 @@ export const theLeopardAndTheLighthouse = {
       prose: `The leopard runs quickly along the road. He cannot see over the walls. He cannot go back and there is no way out. Suddenly, he sees a tall building. The door of this building is open. He runs through the door. Then he stops. What now? The people are coming. He sees some stairs. He runs up the stairs—up into the building. The building is the old lighthouse.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "The leopard runs", start: 0 },
             { text: "quickly along the", start: 1.89 },
             { text: "road.", start: 3.84 },
           ],
-          // Tradução
           translation: "O leopardo corre rápido pelo caminho.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He cannot see", start: 0 },
             { text: "over the walls.", start: 1.71 },
           ],
-          // Tradução
           translation: "Não consegue enxergar por cima dos muros.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He cannot go", start: 0 },
@@ -505,79 +506,78 @@ export const theLeopardAndTheLighthouse = {
             { text: "is no way", start: 3.42 },
             { text: "out.", start: 4.89 },
           ],
-          // Tradução
           translation: "Não pode voltar e não há saída.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Suddenly, he sees", start: 0 },
             { text: "a tall building.", start: 1.89 },
           ],
-          // Tradução
           translation: "De repente, ele vê um prédio alto.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The door of", start: 0 },
             { text: "this building is", start: 1.59 },
             { text: "open.", start: 3.48 },
           ],
-          // Tradução
           translation: "A porta desse prédio está aberta.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He runs through", start: 0 },
             { text: "the door.", start: 1.83 },
           ],
-          // Tradução
           translation: "Ele entra correndo pela porta.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then he stops.", start: 0 },
           ],
-          // Tradução
           translation: "Então, ele para.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "What now?", start: 0 },
           ],
-          // Tradução
           translation: "E agora?",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The people are", start: 0 },
             { text: "coming.", start: 1.77 },
           ],
-          // Tradução
           translation: "As pessoas estão vindo.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "He sees some", start: 0 },
             { text: "stairs.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ele vê uma escada.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "He runs up", start: 0 },
             { text: "the stairs—up into", start: 1.53 },
             { text: "the building.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele sobe a escada correndo, para dentro do prédio.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "The building is", start: 0 },
             { text: "the old lighthouse.", start: 1.83 },
           ],
-          // Tradução
           translation: "O prédio é o velho farol.",
         },
       ]),
@@ -614,62 +614,63 @@ export const theLeopardAndTheLighthouse = {
       prose: `Then the people stop running. “What's happening?” they ask. “Where is the leopard?” Then one man looks up at the lighthouse. “Look!” he says. “The leopard is in the lighthouse!” The people look up. They can see the leopard high up on the wall at the top of the lighthouse. The leopard looks down at the people. The people look up at the leopard.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "Then the people", start: 0 },
             { text: "stop running.", start: 1.83 },
           ],
-          // Tradução
           translation: "Então, as pessoas param de correr.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“What’s happening?” they", start: 0 },
             { text: "ask.", start: 2.13 },
           ],
-          // Tradução
           translation: "“O que está acontecendo?”, perguntam.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Where is the", start: 0 },
             { text: "leopard?”", start: 1.65 },
           ],
-          // Tradução
           translation: "“Onde está o leopardo?”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Then one man", start: 0 },
             { text: "looks up at", start: 1.65 },
             { text: "the lighthouse.", start: 3.24 },
           ],
-          // Tradução
           translation: "Então, um homem olha para o alto do farol.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Look!” he says.", start: 0 },
           ],
-          // Tradução
           translation: "“Olhem!”, diz ele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“The leopard is", start: 0 },
             { text: "in the lighthouse!”", start: 1.77 },
           ],
-          // Tradução
           translation: "“O leopardo está no farol!”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The people look", start: 0 },
             { text: "up.", start: 1.83 },
           ],
-          // Tradução
           translation: "As pessoas olham para cima.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "They can see", start: 0 },
@@ -679,25 +680,24 @@ export const theLeopardAndTheLighthouse = {
             { text: "top of the", start: 6.6 },
             { text: "lighthouse.", start: 8.13 },
           ],
-          // Tradução
           translation: "Conseguem ver o leopardo lá no alto, na parede do topo do farol.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The leopard looks", start: 0 },
             { text: "down at the", start: 1.95 },
             { text: "people.", start: 3.54 },
           ],
-          // Tradução
           translation: "O leopardo olha para as pessoas lá embaixo.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "The people look", start: 0 },
             { text: "up at the", start: 1.83 },
             { text: "leopard.", start: 3.3 },
           ],
-          // Tradução
           translation: "As pessoas olham para o leopardo lá em cima.",
         },
       ]),
@@ -729,6 +729,7 @@ export const theLeopardAndTheLighthouse = {
       prose: `The leopard stays in the lighthouse for three days and nights. He has no food or water, but he does not come down the stairs. “What now?” ask the people. “How can we get the leopard out of the lighthouse?” They talk and talk. But they do not go into the lighthouse. The people watch the leopard. The leopard watches the people. The people wait and the leopard waits.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "The leopard stays", start: 0 },
@@ -736,9 +737,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "for three days", start: 3.9 },
             { text: "and nights.", start: 5.67 },
           ],
-          // Tradução
           translation: "O leopardo fica no farol por três dias e três noites.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He has no", start: 0 },
@@ -747,17 +748,17 @@ export const theLeopardAndTheLighthouse = {
             { text: "not come down", start: 5.17 },
             { text: "the stairs.", start: 6.88 },
           ],
-          // Tradução
           translation: "Ele não tem comida nem água, mas não desce a escada.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“What now?” ask", start: 0 },
             { text: "the people.", start: 1.65 },
           ],
-          // Tradução
           translation: "“E agora?”, perguntam as pessoas.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“How can we", start: 0 },
@@ -765,49 +766,48 @@ export const theLeopardAndTheLighthouse = {
             { text: "out of the", start: 3.36 },
             { text: "lighthouse?”", start: 4.89 },
           ],
-          // Tradução
           translation: "“Como vamos tirar o leopardo do farol?”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "They talk and", start: 0 },
             { text: "talk.", start: 1.71 },
           ],
-          // Tradução
           translation: "Eles conversam e conversam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "But they do", start: 0 },
             { text: "not go into", start: 1.59 },
             { text: "the lighthouse.", start: 3.18 },
           ],
-          // Tradução
           translation: "Mas não entram no farol.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The people watch", start: 0 },
             { text: "the leopard.", start: 1.89 },
           ],
-          // Tradução
           translation: "As pessoas observam o leopardo.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The leopard watches", start: 0 },
             { text: "the people.", start: 2.07 },
           ],
-          // Tradução
           translation: "O leopardo observa as pessoas.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The people wait", start: 0 },
             { text: "and the leopard", start: 1.83 },
             { text: "waits.", start: 3.66 },
           ],
-          // Tradução
           translation: "As pessoas esperam, e o leopardo espera.",
         },
       ]),
@@ -845,32 +845,33 @@ export const theLeopardAndTheLighthouse = {
       prose: `The Head Man of Sindi is called Mohammed. Mohammed has a beautiful daughter, Tanza. “What can we do?” the people ask Mohammed. “The leopard is very hungry and can kill our children. We must catch him. But how?” Mohammed thinks. Then he says, “Let the men of Sindi have a competition. The competition is to kill the leopard. The winner can marry Tanza.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "The Head Man", start: 0 },
             { text: "of Sindi is", start: 1.65 },
             { text: "called Mohammed.", start: 3.24 },
           ],
-          // Tradução
           translation: "O chefe de Sindi se chama Mohammed.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Mohammed has a", start: 0 },
             { text: "beautiful daughter, Tanza.", start: 1.77 },
           ],
-          // Tradução
           translation: "Mohammed tem uma filha linda, Tanza.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“What can we", start: 0 },
             { text: "do?” the people", start: 1.59 },
             { text: "ask Mohammed.", start: 3.3 },
           ],
-          // Tradução
           translation: "“O que podemos fazer?”, perguntam as pessoas a Mohammed.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“The leopard is", start: 0 },
@@ -880,9 +881,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "catch him. But", start: 7.14 },
             { text: "how?” Mohammed thinks.", start: 8.85 },
           ],
-          // Tradução
           translation: "“O leopardo está com muita fome e pode matar nossas crianças. Precisamos pegá-lo. Mas como?”, pensa Mohammed.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Then he says,", start: 0 },
@@ -894,7 +895,6 @@ export const theLeopardAndTheLighthouse = {
             { text: "The winner can", start: 11.49 },
             { text: "marry Tanza.”", start: 13.26 },
           ],
-          // Tradução
           translation: "Então ele diz: “Que os homens de Sindi disputem uma competição. A competição é para matar o leopardo. Quem vencer poderá se casar com Tanza.”",
         },
       ]),
@@ -941,23 +941,24 @@ export const theLeopardAndTheLighthouse = {
       prose: `Many men in Sindi are in love with Tanza. One man is called Ahmed. Ahmed has a big house and lots of animals, but he is old and Tanza does not like him. Ahmed has a gun. He brings the gun to the lighthouse. The leopard is high up on the walls of the lighthouse. Ahmed fires the gun. Bang! But the leopard does not fall off the wall. Tanza is very happy.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "Many men in", start: 0 },
             { text: "Sindi are in", start: 1.59 },
             { text: "love with Tanza.", start: 3.24 },
           ],
-          // Tradução
           translation: "Muitos homens em Sindi estão apaixonados por Tanza.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "One man is", start: 0 },
             { text: "called Ahmed.", start: 1.53 },
           ],
-          // Tradução
           translation: "Um homem se chama Ahmed.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Ahmed has a", start: 0 },
@@ -968,26 +969,26 @@ export const theLeopardAndTheLighthouse = {
             { text: "does not like", start: 8.71 },
             { text: "him.", start: 10.42 },
           ],
-          // Tradução
           translation: "Ahmed tem uma casa grande e muitos animais, mas é velho, e Tanza não gosta dele.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Ahmed has a", start: 0 },
             { text: "gun.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ahmed tem uma arma.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He brings the", start: 0 },
             { text: "gun to the", start: 1.71 },
             { text: "lighthouse.", start: 3.24 },
           ],
-          // Tradução
           translation: "Ele leva a arma até o farol.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "The leopard is", start: 0 },
@@ -995,39 +996,38 @@ export const theLeopardAndTheLighthouse = {
             { text: "the walls of", start: 3.3 },
             { text: "the lighthouse.", start: 4.95 },
           ],
-          // Tradução
           translation: "O leopardo está bem lá no alto, nas paredes do farol.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Ahmed fires the", start: 0 },
             { text: "gun.", start: 1.83 },
           ],
-          // Tradução
           translation: "Ahmed dispara a arma.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Bang!", start: 0 },
           ],
-          // Tradução
           translation: "Bang!",
         },
+        // Sentence 9
         {
           segments: [
             { text: "But the leopard", start: 0 },
             { text: "does not fall", start: 1.83 },
             { text: "off the wall.", start: 3.54 },
           ],
-          // Tradução
           translation: "Mas o leopardo não cai da parede.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "Tanza is very", start: 0 },
             { text: "happy.", start: 1.71 },
           ],
-          // Tradução
           translation: "Tanza está muito feliz.",
         },
       ]),
@@ -1069,23 +1069,24 @@ export const theLeopardAndTheLighthouse = {
       prose: `There is a young man called Jamal. Jamal is big and strong. But he talks a lot and Tanza does not like him. Now Jamal says, “I can kill the leopard. I can kill him with my knife.” He brings a goat and some rope to the lighthouse. The leopard is at the top of the lighthouse. Jamal ties the goat to the bottom of the stairs. Then he waits.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "There is a", start: 0 },
             { text: "young man called", start: 1.53 },
             { text: "Jamal.", start: 3.42 },
           ],
-          // Tradução
           translation: "Há um jovem chamado Jamal.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Jamal is big", start: 0 },
             { text: "and strong.", start: 1.65 },
           ],
-          // Tradução
           translation: "Jamal é grande e forte.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "But he talks", start: 0 },
@@ -1093,9 +1094,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "Tanza does not", start: 3.12 },
             { text: "like him.", start: 4.89 },
           ],
-          // Tradução
           translation: "Mas ele fala demais, e Tanza não gosta dele.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Now Jamal says,", start: 0 },
@@ -1104,9 +1105,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "can kill him", start: 5.41 },
             { text: "with my knife.”", start: 7.06 },
           ],
-          // Tradução
           translation: "Agora Jamal diz: “Eu posso matar o leopardo. Posso matá-lo com a minha faca.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He brings a", start: 0 },
@@ -1114,18 +1115,18 @@ export const theLeopardAndTheLighthouse = {
             { text: "rope to the", start: 3.3 },
             { text: "lighthouse.", start: 4.89 },
           ],
-          // Tradução
           translation: "Ele leva uma cabra e uma corda até o farol.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "The leopard is", start: 0 },
             { text: "at the top", start: 1.77 },
             { text: "of the lighthouse.", start: 3.3 },
           ],
-          // Tradução
           translation: "O leopardo está no topo do farol.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Jamal ties the", start: 0 },
@@ -1133,14 +1134,13 @@ export const theLeopardAndTheLighthouse = {
             { text: "bottom of the", start: 3.36 },
             { text: "stairs.", start: 5.07 },
           ],
-          // Tradução
           translation: "Jamal amarra a cabra no pé da escada.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Then he waits.", start: 0 },
           ],
-          // Tradução
           translation: "Depois, ele espera.",
         },
       ]),
@@ -1182,38 +1182,39 @@ export const theLeopardAndTheLighthouse = {
       prose: `The leopard is very hungry. He can smell the goat. It smells good. At last, the leopard comes down the stairs. He sees the goat but he does not see Jamal. Now the goat can see the leopard. He pulls and pulls at the rope. The rope breaks and the goat runs away. The leopard turns and runs back up the stairs. Jamal is very angry but Tanza is happy.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "The leopard is", start: 0 },
             { text: "very hungry.", start: 1.77 },
           ],
-          // Tradução
           translation: "O leopardo está com muita fome.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He can smell", start: 0 },
             { text: "the goat.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ele sente o cheiro da cabra.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "It smells good.", start: 0 },
           ],
-          // Tradução
           translation: "Cheira bem.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "At last, the", start: 0 },
             { text: "leopard comes down", start: 1.59 },
             { text: "the stairs.", start: 3.6 },
           ],
-          // Tradução
           translation: "Por fim, o leopardo desce a escada.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He sees the", start: 0 },
@@ -1221,52 +1222,51 @@ export const theLeopardAndTheLighthouse = {
             { text: "does not see", start: 3.18 },
             { text: "Jamal.", start: 4.83 },
           ],
-          // Tradução
           translation: "Ele vê a cabra, mas não vê Jamal.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Now the goat", start: 0 },
             { text: "can see the", start: 1.65 },
             { text: "leopard.", start: 3.24 },
           ],
-          // Tradução
           translation: "Agora, a cabra consegue ver o leopardo.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He pulls and", start: 0 },
             { text: "pulls at the", start: 1.65 },
             { text: "rope.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ela puxa e puxa a corda.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The rope breaks", start: 0 },
             { text: "and the goat", start: 1.83 },
             { text: "runs away.", start: 3.48 },
           ],
-          // Tradução
           translation: "A corda arrebenta, e a cabra foge.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The leopard turns", start: 0 },
             { text: "and runs back", start: 1.95 },
             { text: "up the stairs.", start: 3.66 },
           ],
-          // Tradução
           translation: "O leopardo vira e volta a subir a escada correndo.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "Jamal is very", start: 0 },
             { text: "angry but Tanza", start: 1.71 },
             { text: "is happy.", start: 3.54 },
           ],
-          // Tradução
           translation: "Jamal está furioso, mas Tanza está feliz.",
         },
       ]),
@@ -1309,23 +1309,24 @@ export const theLeopardAndTheLighthouse = {
       prose: `“What now?” asks Mohammed. “Perhaps I can help,” says a quiet young man. He has a gun but it is not like Ahmed's gun. He also has something in his hand. “What's that?” asks Mohammed. “It's a dart,” says the young man. “I can shoot the dart into the leopard with the gun.” “And then what happens?” asks Mohammed. “Watch,” says the young man. He puts the dart into the gun.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "“What now?” asks", start: 0 },
             { text: "Mohammed.", start: 1.71 },
           ],
-          // Tradução
           translation: "“E agora?”, pergunta Mohammed.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Perhaps I can", start: 0 },
             { text: "help,” says a", start: 1.71 },
             { text: "quiet young man.", start: 3.3 },
           ],
-          // Tradução
           translation: "“Talvez eu possa ajudar”, diz um jovem calado.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He has a", start: 0 },
@@ -1333,35 +1334,35 @@ export const theLeopardAndTheLighthouse = {
             { text: "is not like", start: 2.94 },
             { text: "Ahmed’s gun.", start: 4.53 },
           ],
-          // Tradução
           translation: "Ele tem uma arma, mas ela não é como a de Ahmed.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He also has", start: 0 },
             { text: "something in his", start: 1.59 },
             { text: "hand.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele também tem algo na mão.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“What’s that?” asks", start: 0 },
             { text: "Mohammed.", start: 1.83 },
           ],
-          // Tradução
           translation: "“O que é isso?”, pergunta Mohammed.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“It’s a dart,”", start: 0 },
             { text: "says the young", start: 1.53 },
             { text: "man.", start: 3.3 },
           ],
-          // Tradução
           translation: "“É um dardo”, diz o jovem.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I can shoot", start: 0 },
@@ -1369,32 +1370,31 @@ export const theLeopardAndTheLighthouse = {
             { text: "the leopard with", start: 3.3 },
             { text: "the gun.”", start: 5.19 },
           ],
-          // Tradução
           translation: "“Consigo disparar o dardo contra o leopardo com a arma.”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“And then what", start: 0 },
             { text: "happens?” asks Mohammed.", start: 1.71 },
           ],
-          // Tradução
           translation: "“E depois, o que acontece?”, pergunta Mohammed.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Watch,” says the", start: 0 },
             { text: "young man.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Preste atenção”, diz o jovem.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "He puts the", start: 0 },
             { text: "dart into the", start: 1.59 },
             { text: "gun.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ele coloca o dardo na arma.",
         },
       ]),
@@ -1433,121 +1433,121 @@ export const theLeopardAndTheLighthouse = {
       prose: `Tanza looks at the young man. He has nice eyes and a kind face. “What's your name?” she asks. “Saied,” says the young man. He smiles at her. Tanza smiles, too. She likes him. The leopard is on the lighthouse wall. Saied holds his gun and fires. Pop! But nothing happens. The leopard does not fall off the wall. Ahmed and Jamal are laughing. “Wait,” says Saied. Fifteen minutes pass.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "Tanza looks at", start: 0 },
             { text: "the young man.", start: 1.77 },
           ],
-          // Tradução
           translation: "Tanza olha para o jovem.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He has nice", start: 0 },
             { text: "eyes and a", start: 1.59 },
             { text: "kind face.", start: 3.12 },
           ],
-          // Tradução
           translation: "Ele tem olhos bonitos e um rosto gentil.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“What’s your name?”", start: 0 },
             { text: "she asks.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Qual é o seu nome?”, pergunta ela.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Saied,” says the", start: 0 },
             { text: "young man.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Saied”, diz o jovem.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He smiles at", start: 0 },
             { text: "her.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ele sorri para ela.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Tanza smiles, too.", start: 0 },
           ],
-          // Tradução
           translation: "Tanza também sorri.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "She likes him.", start: 0 },
           ],
-          // Tradução
           translation: "Ela gosta dele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The leopard is", start: 0 },
             { text: "on the lighthouse", start: 1.77 },
             { text: "wall.", start: 3.72 },
           ],
-          // Tradução
           translation: "O leopardo está na parede do farol.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Saied holds his", start: 0 },
             { text: "gun and fires.", start: 1.83 },
           ],
-          // Tradução
           translation: "Saied segura a arma e dispara.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "Pop!", start: 0 },
           ],
-          // Tradução
           translation: "Pop!",
         },
+        // Sentence 11
         {
           segments: [
             { text: "But nothing happens.", start: 0 },
           ],
-          // Tradução
           translation: "Mas nada acontece.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "The leopard does", start: 0 },
             { text: "not fall off", start: 1.89 },
             { text: "the wall.", start: 3.54 },
           ],
-          // Tradução
           translation: "O leopardo não cai da parede.",
         },
+        // Sentence 13
         {
           segments: [
             { text: "Ahmed and Jamal", start: 0 },
             { text: "are laughing.", start: 1.83 },
           ],
-          // Tradução
           translation: "Ahmed e Jamal estão rindo.",
         },
+        // Sentence 14
         {
           segments: [
             { text: "“Wait,” says Saied.", start: 0 },
           ],
-          // Tradução
           translation: "“Espere”, diz Saied.",
         },
+        // Sentence 15
         {
           segments: [
             { text: "Fifteen minutes pass.", start: 0 },
           ],
-          // Tradução
           translation: "Passam quinze minutos.",
         },
       ]),
@@ -1595,93 +1595,93 @@ export const theLeopardAndTheLighthouse = {
       prose: `“Look!” says Saied. “The leopard is falling. Come on!” He runs up the stairs and the people follow. “Is the leopard dead?” asks Tanza. “No,” says Saied. “My dart doesn't kill animals. He is only sleeping.” “Let's kill him now,” shout the people. “No,” says Saied. “The leopard is beautiful. Please give him to me.” “All right,” says Mohammed. “The leopard is yours, Saied.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "“Look!” says Saied.", start: 0 },
           ],
-          // Tradução
           translation: "“Olhem!”, diz Saied.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“The leopard is", start: 0 },
             { text: "falling. Come on!”", start: 1.77 },
           ],
-          // Tradução
           translation: "“O leopardo está caindo. Vamos!”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He runs up", start: 0 },
             { text: "the stairs and", start: 1.53 },
             { text: "the people follow.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ele sobe a escada correndo, e as pessoas o seguem.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Is the leopard", start: 0 },
             { text: "dead?” asks Tanza.", start: 1.77 },
           ],
-          // Tradução
           translation: "“O leopardo está morto?”, pergunta Tanza.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“No,” says Saied.", start: 0 },
           ],
-          // Tradução
           translation: "“Não”, diz Saied.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“My dart doesn’t", start: 0 },
             { text: "kill animals. He", start: 1.77 },
             { text: "is only sleeping.”", start: 3.6 },
           ],
-          // Tradução
           translation: "“Meu dardo não mata animais. Ele só está dormindo.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Let’s kill him", start: 0 },
             { text: "now,” shout the", start: 1.71 },
             { text: "people.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Vamos matá-lo agora!”, gritam as pessoas.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“No,” says Saied.", start: 0 },
           ],
-          // Tradução
           translation: "“Não”, diz Saied.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“The leopard is", start: 0 },
             { text: "beautiful. Please give", start: 1.77 },
             { text: "him to me.”", start: 3.96 },
           ],
-          // Tradução
           translation: "“O leopardo é lindo. Por favor, deixem que eu fique com ele.”",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“All right,” says", start: 0 },
             { text: "Mohammed.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Está bem”, diz Mohammed.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“The leopard is", start: 0 },
             { text: "yours, Saied.”", start: 1.77 },
           ],
-          // Tradução
           translation: "“O leopardo é seu, Saied.”",
         },
       ]),
@@ -1720,6 +1720,7 @@ export const theLeopardAndTheLighthouse = {
       prose: `Saied takes the leopard to the Animal Park in Nairobi. Then he comes back to Sindi. Later, Tanza and Saied get married. Five years pass. They have children now—two boys and a girl. They are very happy. They often visit the Animal Park and sometimes the children see the leopard. “Tell us the story of the leopard and the lighthouse,” say the children. And Saied tells them the story.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "Saied takes the", start: 0 },
@@ -1727,49 +1728,49 @@ export const theLeopardAndTheLighthouse = {
             { text: "Animal Park in", start: 3.6 },
             { text: "Nairobi.", start: 5.37 },
           ],
-          // Tradução
           translation: "Saied leva o leopardo para o Parque dos Animais, em Nairobi.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Then he comes", start: 0 },
             { text: "back to Sindi.", start: 1.71 },
           ],
-          // Tradução
           translation: "Depois, ele volta para Sindi.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Later, Tanza and", start: 0 },
             { text: "Saied get married.", start: 1.83 },
           ],
-          // Tradução
           translation: "Mais tarde, Tanza e Saied se casam.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Five years pass.", start: 0 },
           ],
-          // Tradução
           translation: "Cinco anos se passam.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "They have children", start: 0 },
             { text: "now—two boys and", start: 2.01 },
             { text: "a girl.", start: 3.84 },
           ],
-          // Tradução
           translation: "Agora eles têm filhos: dois meninos e uma menina.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "They are very", start: 0 },
             { text: "happy.", start: 1.71 },
           ],
-          // Tradução
           translation: "Eles são muito felizes.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "They often visit", start: 0 },
@@ -1778,9 +1779,9 @@ export const theLeopardAndTheLighthouse = {
             { text: "children see the", start: 5.67 },
             { text: "leopard.", start: 7.56 },
           ],
-          // Tradução
           translation: "Eles visitam o Parque dos Animais com frequência, e às vezes as crianças veem o leopardo.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Tell us the", start: 0 },
@@ -1789,15 +1790,14 @@ export const theLeopardAndTheLighthouse = {
             { text: "lighthouse,” say the", start: 5.07 },
             { text: "children.", start: 7.08 },
           ],
-          // Tradução
           translation: "“Conta pra gente a história do leopardo e do farol”, dizem as crianças.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "And Saied tells", start: 0 },
             { text: "them the story.", start: 1.83 },
           ],
-          // Tradução
           translation: "E Saied conta a história para elas.",
         },
       ]),

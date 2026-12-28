@@ -36,6 +36,7 @@ export const flyingHome = {
       prose: `Felix is a blue and yellow bird from Brazil. He lives with the Baxter family in New York. His home is a big cage. It is on the fortieth floor of a tall building. Felix likes the Baxters, and the Baxters like him. They give him food. They talk to him and show him to all their friends. But Felix isn't happy. He wants to go home to Brazil.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix is a", start: 0.36 },
@@ -43,18 +44,18 @@ export const flyingHome = {
             { text: "bird", start: 2.63 },
             { text: "from Brazil.", start: 3.18 },
           ],
-          // Tradução
           translation: "Felix é um pássaro azul e amarelo do Brasil.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He lives with", start: 0.23 },
             { text: "the Baxter family", start: 0.98 },
             { text: "in New York.", start: 2.01 },
           ],
-          // Tradução
           translation: "Ele mora com a família Baxter em Nova York.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "His home", start: 0.24 },
@@ -63,9 +64,9 @@ export const flyingHome = {
             { text: "big", start: 2.02 },
             { text: "cage.", start: 2.54 },
           ],
-          // Tradução
           translation: "A casa dele é uma gaiola grande.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "It is", start: 0.22 },
@@ -74,9 +75,9 @@ export const flyingHome = {
             { text: "of a", start: 2.43 },
             { text: "tall building.", start: 2.68 },
           ],
-          // Tradução
           translation: "Ela fica no quadragésimo andar de um prédio alto.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Felix likes the", start: 0.32 },
@@ -84,17 +85,17 @@ export const flyingHome = {
             { text: "the Baxters", start: 2.47 },
             { text: "like him.", start: 3.5 },
           ],
-          // Tradução
           translation: "Felix gosta dos Baxter, e os Baxter gostam dele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "They give", start: 0.19 },
             { text: "him food.", start: 0.87 },
           ],
-          // Tradução
           translation: "Eles dão comida para ele.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "They talk to", start: 0.23 },
@@ -103,24 +104,23 @@ export const flyingHome = {
             { text: "to all", start: 2.73 },
             { text: "their friends.", start: 3.09 },
           ],
-          // Tradução
           translation: "Eles conversam com ele e o mostram para todos os seus amigos.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "But Felix", start: 0.2 },
             { text: "isn’t happy.", start: 1.43 },
           ],
-          // Tradução
           translation: "Mas Felix não está feliz.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "He wants to", start: 0.27 },
             { text: "go home to", start: 1.07 },
             { text: "Brazil.", start: 1.78 },
           ],
-          // Tradução
           translation: "Ele quer voltar para casa, no Brasil.",
         },
       ]),
@@ -167,31 +167,32 @@ export const flyingHome = {
       prose: `Every night Felix looks up at the sky. He can see the whole city. It is big and exciting. It is home for the Baxters, but not for Felix. He remembers the big, yellow moon in Brazil. Then he remembers his last day in the jungle. The two men with white hats. The big box. The long plane journey. The shop — “Beautiful Birds” — in New York.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "Every night Felix", start: 0 },
             { text: "looks up at", start: 1.95 },
             { text: "the sky.", start: 3.54 },
           ],
-          // Tradução
           translation: "Todas as noites Felix olha para o céu.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He can see", start: 0 },
             { text: "the whole city.", start: 1.53 },
           ],
-          // Tradução
           translation: "Ele consegue ver a cidade inteira.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "It is big", start: 0 },
             { text: "and exciting.", start: 1.47 },
           ],
-          // Tradução
           translation: "Ela é grande e empolgante.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "It is home", start: 0 },
@@ -199,57 +200,56 @@ export const flyingHome = {
             { text: "but not for", start: 3.76 },
             { text: "Felix.", start: 5.35 },
           ],
-          // Tradução
           translation: "Ela é a casa dos Baxter, mas não de Felix.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He remembers the", start: 0 },
             { text: "big, yellow moon", start: 1.89 },
             { text: "in Brazil.", start: 3.72 },
           ],
-          // Tradução
           translation: "Ele se lembra da lua grande e amarela no Brasil.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then he remembers", start: 0 },
             { text: "his last day", start: 1.95 },
             { text: "in the jungle.", start: 3.6 },
           ],
-          // Tradução
           translation: "Depois ele se lembra do seu último dia na selva.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The two men", start: 0 },
             { text: "with white hats.", start: 1.59 },
           ],
-          // Tradução
           translation: "Os dois homens com chapéus brancos.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The big box.", start: 0 },
           ],
-          // Tradução
           translation: "A caixa grande.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The long plane", start: 0 },
             { text: "journey.", start: 1.77 },
           ],
-          // Tradução
           translation: "A longa viagem de avião.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "The shop —", start: 0 },
             { text: "“Beautiful Birds” —", start: 1.47 },
             { text: "in New York.", start: 3.36 },
           ],
-          // Tradução
           translation: "A loja — “Pássaros Bonitos” — em Nova York.",
         },
       ]),
@@ -289,40 +289,41 @@ export const flyingHome = {
       prose: `Felix closes his eyes. Now he can't see the city and the snow. He can see other things. He can see the life he loves. “I want to be with my family again,” he thinks. “I want to fly home to the jungle. It's warm there and the trees are always green.” He puts his head under one wing. “One day,” he says. “One day.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix closes his", start: 0 },
             { text: "eyes.", start: 1.89 },
           ],
-          // Tradução
           translation: "Felix fecha os olhos.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Now he can’t", start: 0 },
             { text: "see the city", start: 1.59 },
             { text: "and the snow.", start: 3.24 },
           ],
-          // Tradução
           translation: "Agora ele não consegue ver a cidade nem a neve.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He can see", start: 0 },
             { text: "other things.", start: 1.53 },
           ],
-          // Tradução
           translation: "Ele consegue ver outras coisas.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He can see", start: 0 },
             { text: "the life he", start: 1.53 },
             { text: "loves.", start: 3.12 },
           ],
-          // Tradução
           translation: "Ele consegue ver a vida que ama.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“I want to", start: 0 },
@@ -330,9 +331,9 @@ export const flyingHome = {
             { text: "family again,” he", start: 3 },
             { text: "thinks.", start: 4.83 },
           ],
-          // Tradução
           translation: "“Quero ficar com a minha família de novo”, pensa ele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“I want to", start: 0 },
@@ -342,31 +343,30 @@ export const flyingHome = {
             { text: "the trees are", start: 6.6 },
             { text: "always green.”", start: 8.31 },
           ],
-          // Tradução
           translation: "“Quero voar para casa, para a selva. Lá é quente e as árvores estão sempre verdes.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He puts his", start: 0 },
             { text: "head under one", start: 1.59 },
             { text: "wing.", start: 3.36 },
           ],
-          // Tradução
           translation: "Ele coloca a cabeça debaixo de uma asa.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“One day,” he", start: 0 },
             { text: "says.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Um dia”, diz ele.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“One day.”", start: 0 },
           ],
-          // Tradução
           translation: "“Um dia.”",
         },
       ]),
@@ -408,14 +408,15 @@ export const flyingHome = {
       prose: `“One day” comes two weeks later. Mr Baxter opens Felix's cage to give him some food. Then he hears the telephone. “Can you answer that, George?” asks Mrs Baxter, “I'm in the bath.” “OK,” says Mr Baxter. He goes to the phone, but forgets to shut Felix's cage. Felix can see an open window. “This is it!” he thinks.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "“One day” comes", start: 0 },
             { text: "two weeks later.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Um dia” chega duas semanas depois.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Mr Baxter opens", start: 0 },
@@ -423,17 +424,17 @@ export const flyingHome = {
             { text: "give him some", start: 3.6 },
             { text: "food.", start: 5.31 },
           ],
-          // Tradução
           translation: "O Sr. Baxter abre a gaiola de Felix para lhe dar um pouco de comida.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then he hears", start: 0 },
             { text: "the telephone.", start: 1.71 },
           ],
-          // Tradução
           translation: "Então ele ouve o telefone tocar.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Can you answer", start: 0 },
@@ -441,17 +442,17 @@ export const flyingHome = {
             { text: "Mrs Baxter, “I’m", start: 3.66 },
             { text: "in the bath.”", start: 5.37 },
           ],
-          // Tradução
           translation: "“Pode atender, George?”, pergunta a Sra. Baxter. “Estou no banho.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“OK,” says Mr", start: 0 },
             { text: "Baxter.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Está bem”, diz o Sr. Baxter.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He goes to", start: 0 },
@@ -459,23 +460,22 @@ export const flyingHome = {
             { text: "forgets to shut", start: 3.24 },
             { text: "Felix’s cage.", start: 5.07 },
           ],
-          // Tradução
           translation: "Ele vai até o telefone, mas esquece de fechar a gaiola de Felix.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Felix can see", start: 0 },
             { text: "an open window.", start: 1.71 },
           ],
-          // Tradução
           translation: "Felix vê uma janela aberta.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“This is it!”", start: 0 },
             { text: "he thinks.", start: 1.53 },
           ],
-          // Tradução
           translation: "“É agora!”, pensa ele.",
         },
       ]),
@@ -514,6 +514,7 @@ export const flyingHome = {
       prose: `He flies out of his cage and out of the window. The air under his wings is very cold. Behind him, he hears, “Hey! Felix!” But he doesn't go back. He looks down at the streets and buildings and flies through the city. A girl in a café with her mother sees him. “Look!” she says. Her mother does not hear. She is reading her newspaper.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "He flies out", start: 0 },
@@ -521,34 +522,34 @@ export const flyingHome = {
             { text: "and out of", start: 3.24 },
             { text: "the window.", start: 4.77 },
           ],
-          // Tradução
           translation: "Ele sai voando da gaiola e atravessa a janela.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "The air under", start: 0 },
             { text: "his wings is", start: 1.71 },
             { text: "very cold.", start: 3.36 },
           ],
-          // Tradução
           translation: "O ar debaixo das suas asas é muito frio.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Behind him, he", start: 0 },
             { text: "hears, “Hey! Felix!”", start: 1.71 },
           ],
-          // Tradução
           translation: "Ele ouve, atrás de si: “Ei! Felix!”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "But he doesn’t", start: 0 },
             { text: "go back.", start: 1.71 },
           ],
-          // Tradução
           translation: "Mas ele não volta.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He looks down", start: 0 },
@@ -557,9 +558,9 @@ export const flyingHome = {
             { text: "flies through the", start: 5.43 },
             { text: "city.", start: 7.38 },
           ],
-          // Tradução
           translation: "Ele olha para as ruas e os prédios lá embaixo e voa pela cidade.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "A girl in", start: 0 },
@@ -567,30 +568,29 @@ export const flyingHome = {
             { text: "her mother sees", start: 3 },
             { text: "him.", start: 4.83 },
           ],
-          // Tradução
           translation: "Uma menina num café com a mãe avista Felix.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Look!” she says.", start: 0 },
           ],
-          // Tradução
           translation: "“Olha!”, diz ela.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Her mother does", start: 0 },
             { text: "not hear.", start: 1.83 },
           ],
-          // Tradução
           translation: "A mãe dela não ouve.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "She is reading", start: 0 },
             { text: "her newspaper.", start: 1.77 },
           ],
-          // Tradução
           translation: "Ela está lendo o jornal.",
         },
       ]),
@@ -632,14 +632,15 @@ export const flyingHome = {
       prose: `After an hour Felix stops. He stands on the head of the Statue of Liberty. “Where are you from?” asks a small, grey and white bird beside him. “I'm from Brazil,” answers Felix. “And where are you going?” asks the bird. Felix flies up into the cold, blue sky again. “I'm going home,” he says. “Goodbye.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "After an hour", start: 0 },
             { text: "Felix stops.", start: 1.71 },
           ],
-          // Tradução
           translation: "Depois de uma hora, Felix para.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He stands on", start: 0 },
@@ -647,9 +648,9 @@ export const flyingHome = {
             { text: "the Statue of", start: 3.24 },
             { text: "Liberty.", start: 4.95 },
           ],
-          // Tradução
           translation: "Ele pousa na cabeça da Estátua da Liberdade.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Where are you", start: 0 },
@@ -658,48 +659,47 @@ export const flyingHome = {
             { text: "white bird beside", start: 5.07 },
             { text: "him.", start: 7.02 },
           ],
-          // Tradução
           translation: "“De onde você é?”, pergunta um pássaro pequeno, cinza e branco ao seu lado.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I’m from Brazil,”", start: 0 },
             { text: "answers Felix.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Sou do Brasil”, responde Felix.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“And where are", start: 0 },
             { text: "you going?” asks", start: 1.71 },
             { text: "the bird.", start: 3.48 },
           ],
-          // Tradução
           translation: "“E para onde você vai?”, pergunta o pássaro.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Felix flies up", start: 0 },
             { text: "into the cold,", start: 1.77 },
             { text: "blue sky again.", start: 3.88 },
           ],
-          // Tradução
           translation: "Felix volta a voar para o céu azul e frio.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I’m going home,”", start: 0 },
             { text: "he says.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Estou indo para casa”, diz ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Goodbye.”", start: 0 },
           ],
-          // Tradução
           translation: "“Tchau.”",
         },
       ]),
@@ -738,65 +738,66 @@ export const flyingHome = {
       prose: `Felix flies south. Soon he can't see New York. All he can see is the Atlantic Ocean. In the evening the sun starts to go down. Then the sky is red, yellow and blue. It is very beautiful. Felix is hungry, but he is happy, too. For the first time in two years, he is free. He wants to fly all night.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix flies south.", start: 0 },
           ],
-          // Tradução
           translation: "Felix voa para o sul.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Soon he can’t", start: 0 },
             { text: "see New York.", start: 1.65 },
           ],
-          // Tradução
           translation: "Logo ele não consegue mais ver Nova York.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "All he can", start: 0 },
             { text: "see is the", start: 1.53 },
             { text: "Atlantic Ocean.", start: 3.06 },
           ],
-          // Tradução
           translation: "Tudo o que ele consegue ver é o Atlantic Ocean.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "In the evening", start: 0 },
             { text: "the sun starts", start: 1.77 },
             { text: "to go down.", start: 3.54 },
           ],
-          // Tradução
           translation: "No fim da tarde, o sol começa a se pôr.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Then the sky", start: 0 },
             { text: "is red, yellow", start: 1.65 },
             { text: "and blue.", start: 3.36 },
           ],
-          // Tradução
           translation: "Então o céu fica vermelho, amarelo e azul.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "It is very", start: 0 },
             { text: "beautiful.", start: 1.53 },
           ],
-          // Tradução
           translation: "É muito bonito.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Felix is hungry,", start: 0 },
             { text: "but he is", start: 2.23 },
             { text: "happy, too.", start: 3.7 },
           ],
-          // Tradução
           translation: "Felix está com fome, mas também está feliz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "For the first", start: 0 },
@@ -804,15 +805,14 @@ export const flyingHome = {
             { text: "years, he is", start: 3.3 },
             { text: "free.", start: 4.89 },
           ],
-          // Tradução
           translation: "Pela primeira vez em dois anos, ele está livre.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "He wants to", start: 0 },
             { text: "fly all night.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ele quer voar a noite inteira.",
         },
       ]),
@@ -851,103 +851,103 @@ export const flyingHome = {
       prose: `Two hours later it starts to rain. Now the sky is black. Soon, Felix can't see the moon or the stars. “Where am I?” he thinks. He remembers his warm cage. “Am I doing the right thing?” He looks down at the cold sea. Then he sees something. Is it a star in the black water? No, it can't be a star. He looks again. It is a ship!`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "Two hours later", start: 0 },
             { text: "it starts to", start: 1.83 },
             { text: "rain.", start: 3.48 },
           ],
-          // Tradução
           translation: "Duas horas depois, começa a chover.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Now the sky", start: 0 },
             { text: "is black.", start: 1.59 },
           ],
-          // Tradução
           translation: "Agora o céu está preto.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Soon, Felix can’t", start: 0 },
             { text: "see the moon", start: 1.83 },
             { text: "or the stars.", start: 3.48 },
           ],
-          // Tradução
           translation: "Logo Felix não consegue mais ver a lua nem as estrelas.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Where am I?”", start: 0 },
             { text: "he thinks.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Onde estou?”, pensa ele.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He remembers his", start: 0 },
             { text: "warm cage.", start: 1.89 },
           ],
-          // Tradução
           translation: "Ele se lembra da sua gaiola quentinha.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Am I doing", start: 0 },
             { text: "the right thing?”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Será que estou fazendo a coisa certa?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He looks down", start: 0 },
             { text: "at the cold", start: 1.71 },
             { text: "sea.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ele olha para o mar frio lá embaixo.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Then he sees", start: 0 },
             { text: "something.", start: 1.65 },
           ],
-          // Tradução
           translation: "Então ele vê algo.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Is it a", start: 0 },
             { text: "star in the", start: 1.35 },
             { text: "black water?", start: 2.94 },
           ],
-          // Tradução
           translation: "Será que é uma estrela na água escura?",
         },
+        // Sentence 10
         {
           segments: [
             { text: "No, it can’t", start: 0 },
             { text: "be a star.", start: 1.53 },
           ],
-          // Tradução
           translation: "Não, não pode ser uma estrela.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "He looks again.", start: 0 },
           ],
-          // Tradução
           translation: "Ele olha de novo.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "It is a", start: 0 },
             { text: "ship!", start: 1.35 },
           ],
-          // Tradução
           translation: "É um navio!",
         },
       ]),
@@ -997,32 +997,33 @@ export const flyingHome = {
       prose: `Felix flies down to the ship. There are hundreds of fish on it. He eats twenty in five minutes, then he sleeps. In the morning a man on the ship sees him. “Oh no!” thinks Felix, but it is all right. The man only wants to take a photograph of him. Felix flies into the sky again. “Good,” he thinks. “It's not raining now, and I'm not hungry.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix flies down", start: 0 },
             { text: "to the ship.", start: 1.89 },
           ],
-          // Tradução
           translation: "Felix desce voando até o navio.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There are hundreds", start: 0 },
             { text: "of fish on", start: 2.01 },
             { text: "it.", start: 3.54 },
           ],
-          // Tradução
           translation: "Há centenas de peixes nele.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He eats twenty", start: 0 },
             { text: "in five minutes,", start: 1.77 },
             { text: "then he sleeps.", start: 4 },
           ],
-          // Tradução
           translation: "Ele come vinte em cinco minutos e depois dorme.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "In the morning", start: 0 },
@@ -1030,18 +1031,18 @@ export const flyingHome = {
             { text: "the ship sees", start: 3.18 },
             { text: "him.", start: 4.89 },
           ],
-          // Tradução
           translation: "De manhã, um homem no navio vê Felix.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Oh no!” thinks", start: 0 },
             { text: "Felix, but it", start: 1.65 },
             { text: "is all right.", start: 3.3 },
           ],
-          // Tradução
           translation: "“Ah, não!”, pensa Felix, mas está tudo bem.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "The man only", start: 0 },
@@ -1049,31 +1050,30 @@ export const flyingHome = {
             { text: "a photograph of", start: 3.36 },
             { text: "him.", start: 5.19 },
           ],
-          // Tradução
           translation: "O homem só quer tirar uma foto dele.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Felix flies into", start: 0 },
             { text: "the sky again.", start: 1.89 },
           ],
-          // Tradução
           translation: "Felix volta a voar para o céu.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Good,” he thinks.", start: 0 },
           ],
-          // Tradução
           translation: "“Ótimo”, pensa ele.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“It’s not raining", start: 0 },
             { text: "now, and I’m", start: 1.83 },
             { text: "not hungry.”", start: 3.36 },
           ],
-          // Tradução
           translation: "“Agora não está chovendo e eu não estou com fome.”",
         },
       ]),
@@ -1120,15 +1120,16 @@ export const flyingHome = {
       prose: `Two days later Felix flies across Peru. He looks down and sees the Inca city of Machu Picchu. “Those old stone buildings look interesting,” he thinks. “I know — I can stop there tonight.” Felix starts to fly down to the buildings. Then he sees a big bird with beautiful black and white feathers. It is sitting on a stone.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "Two days later", start: 0 },
             { text: "Felix flies across", start: 1.77 },
             { text: "Peru.", start: 3.78 },
           ],
-          // Tradução
           translation: "Dois dias depois, Felix voa pelo Peru.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He looks down", start: 0 },
@@ -1136,36 +1137,36 @@ export const flyingHome = {
             { text: "Inca city of", start: 3.36 },
             { text: "Machu Picchu.", start: 5.01 },
           ],
-          // Tradução
           translation: "Ele olha para baixo e vê a cidade inca de Machu Picchu.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Those old stone", start: 0 },
             { text: "buildings look interesting,”", start: 1.83 },
             { text: "he thinks.", start: 4.32 },
           ],
-          // Tradução
           translation: "“Aquelas antigas construções de pedra parecem interessantes”, pensa ele.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I know —", start: 0 },
             { text: "I can stop", start: 1.35 },
             { text: "there tonight.”", start: 2.88 },
           ],
-          // Tradução
           translation: "“Já sei — posso parar ali esta noite.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Felix starts to", start: 0 },
             { text: "fly down to", start: 1.83 },
             { text: "the buildings.", start: 3.42 },
           ],
-          // Tradução
           translation: "Felix começa a voar para baixo, em direção às construções.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then he sees", start: 0 },
@@ -1173,15 +1174,14 @@ export const flyingHome = {
             { text: "with beautiful black", start: 3.18 },
             { text: "and white feathers.", start: 5.31 },
           ],
-          // Tradução
           translation: "Então ele vê um pássaro grande com lindas penas pretas e brancas.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "It is sitting", start: 0 },
             { text: "on a stone.", start: 1.71 },
           ],
-          // Tradução
           translation: "Ele está pousado numa pedra.",
         },
       ]),
@@ -1231,6 +1231,7 @@ export const flyingHome = {
       prose: `“Hello, you're not from Peru, are you?” says the bird. Felix tells his story. “Two years in a cage in New York?!” says the bird. “Yes,” answers Felix, “but now I'm going home. Can you tell me how to get there?” “I have a friend — Aca — in Rio,” says the bird. “He knows the jungle. Go there and ask him.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "“Hello, you’re not", start: 0 },
@@ -1238,17 +1239,17 @@ export const flyingHome = {
             { text: "you?” says the", start: 3.54 },
             { text: "bird.", start: 5.19 },
           ],
-          // Tradução
           translation: "“Olá, você não é do Peru, é?”, diz o pássaro.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Felix tells his", start: 0 },
             { text: "story.", start: 1.83 },
           ],
-          // Tradução
           translation: "Felix conta a sua história.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Two years in", start: 0 },
@@ -1256,9 +1257,9 @@ export const flyingHome = {
             { text: "New York?!” says", start: 3.12 },
             { text: "the bird.", start: 4.83 },
           ],
-          // Tradução
           translation: "“Dois anos numa gaiola em Nova York?!”, diz o pássaro.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Yes,” answers Felix,", start: 0 },
@@ -1268,9 +1269,9 @@ export const flyingHome = {
             { text: "how to get", start: 7.24 },
             { text: "there?”", start: 8.77 },
           ],
-          // Tradução
           translation: "“Sim”, responde Felix, “mas agora estou indo para casa. Você pode me dizer como eu chego lá?”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“I have a", start: 0 },
@@ -1278,16 +1279,15 @@ export const flyingHome = {
             { text: "— in Rio,”", start: 3 },
             { text: "says the bird.", start: 4.35 },
           ],
-          // Tradução
           translation: "“Tenho um amigo — Aca — no Rio”, diz o pássaro.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“He knows the", start: 0 },
             { text: "jungle. Go there", start: 1.65 },
             { text: "and ask him.”", start: 3.48 },
           ],
-          // Tradução
           translation: "“Ele conhece a selva. Vá até lá e pergunte a ele.”",
         },
       ]),
@@ -1327,14 +1327,15 @@ export const flyingHome = {
       prose: `Felix flies from Peru to Rio. There he sees a lot of people in the street. He can hear music and see some birds in a tree. Is one of them Aca? “Aca! Aca!” he says. “Yes, that's me,” answers one of the birds. Felix can't see him. Then a boy sees Felix. “Look at the bird,” he says to his father. “Can I have him? Can I? Please?”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix flies from", start: 0 },
             { text: "Peru to Rio.", start: 1.89 },
           ],
-          // Tradução
           translation: "Felix voa do Peru para o Rio.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There he sees", start: 0 },
@@ -1342,9 +1343,9 @@ export const flyingHome = {
             { text: "people in the", start: 3.12 },
             { text: "street.", start: 4.83 },
           ],
-          // Tradução
           translation: "Lá ele vê muita gente na rua.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He can hear", start: 0 },
@@ -1352,66 +1353,65 @@ export const flyingHome = {
             { text: "some birds in", start: 3.3 },
             { text: "a tree.", start: 5.01 },
           ],
-          // Tradução
           translation: "Ele consegue ouvir música e ver alguns pássaros numa árvore.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Is one of", start: 0 },
             { text: "them Aca?", start: 1.47 },
           ],
-          // Tradução
           translation: "Será que um deles é Aca?",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Aca! Aca!” he", start: 0 },
             { text: "says.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Aca! Aca!”, diz ele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Yes, that’s me,”", start: 0 },
             { text: "answers one of", start: 1.65 },
             { text: "the birds.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Sim, sou eu”, responde um dos pássaros.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Felix can’t see", start: 0 },
             { text: "him.", start: 1.77 },
           ],
-          // Tradução
           translation: "Felix não consegue vê-lo.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Then a boy", start: 0 },
             { text: "sees Felix.", start: 1.53 },
           ],
-          // Tradução
           translation: "Então um menino vê Felix.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Look at the", start: 0 },
             { text: "bird,” he says", start: 1.59 },
             { text: "to his father.", start: 3.24 },
           ],
-          // Tradução
           translation: "“Olha o pássaro”, diz ele ao pai.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Can I have", start: 0 },
             { text: "him? Can I?", start: 1.53 },
             { text: "Please?”", start: 3.35 },
           ],
-          // Tradução
           translation: "“Posso ficar com ele? Posso? Por favor?”",
         },
       ]),
@@ -1449,6 +1449,7 @@ export const flyingHome = {
       prose: `At first, Felix doesn't see the boy or his father. He is looking at all the birds in the trees. “Aca! Aca!” says Felix. Then there is a warm hand on his neck. He fights with his wings and his feet. “Help! Help!” Aca helps him. “Aiiieee!!!” says the man. The two birds fly into the sky. “Thank you,” says Felix. Then he tells Aca his story.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "At first, Felix", start: 0 },
@@ -1456,9 +1457,9 @@ export const flyingHome = {
             { text: "boy or his", start: 3.54 },
             { text: "father.", start: 5.07 },
           ],
-          // Tradução
           translation: "A princípio, Felix não vê o menino nem o pai dele.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He is looking", start: 0 },
@@ -1466,80 +1467,79 @@ export const flyingHome = {
             { text: "birds in the", start: 3.24 },
             { text: "trees.", start: 4.89 },
           ],
-          // Tradução
           translation: "Ele está olhando para todos os pássaros nas árvores.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Aca! Aca!” says", start: 0 },
             { text: "Felix.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Aca! Aca!”, diz Felix.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Then there is", start: 0 },
             { text: "a warm hand", start: 1.71 },
             { text: "on his neck.", start: 3.3 },
           ],
-          // Tradução
           translation: "Então ele sente uma mão quente em seu pescoço.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He fights with", start: 0 },
             { text: "his wings and", start: 1.77 },
             { text: "his feet.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele se debate com as asas e os pés.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Help! Help!”", start: 0 },
           ],
-          // Tradução
           translation: "“Socorro! Socorro!”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Aca helps him.", start: 0 },
           ],
-          // Tradução
           translation: "Aca o ajuda.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Aiiieee!!!” says the", start: 0 },
             { text: "man.", start: 1.89 },
           ],
-          // Tradução
           translation: "“Aiiieee!!!” grita o homem.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The two birds", start: 0 },
             { text: "fly into the", start: 1.71 },
             { text: "sky.", start: 3.36 },
           ],
-          // Tradução
           translation: "Os dois pássaros voam para o céu.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Thank you,” says", start: 0 },
             { text: "Felix.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Obrigado”, diz Felix.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "Then he tells", start: 0 },
             { text: "Aca his story.", start: 1.71 },
           ],
-          // Tradução
           translation: "Depois ele conta a Aca a sua história.",
         },
       ]),
@@ -1585,15 +1585,16 @@ export const flyingHome = {
       prose: `Felix and Aca fly from Rio to the jungle. In the evening Felix says, “Yes, I remember that village. My home's very near here. It's only...” Then he stops. In front of them, there are a lot of men and machines. “Oh no, they're making a new road!” says Aca. “But... where's my home?” asks Felix. “And where's my family?”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "Felix and Aca", start: 0 },
             { text: "fly from Rio", start: 1.71 },
             { text: "to the jungle.", start: 3.36 },
           ],
-          // Tradução
           translation: "Felix e Aca voam do Rio até a selva.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "In the evening", start: 0 },
@@ -1603,16 +1604,16 @@ export const flyingHome = {
             { text: "very near here.", start: 7.66 },
             { text: "It’s only...”", start: 9.78 },
           ],
-          // Tradução
           translation: "Ao anoitecer, Felix diz: “Sim, eu me lembro daquela vila. Minha casa é bem aqui perto. Fica só...”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then he stops.", start: 0 },
           ],
-          // Tradução
           translation: "Então ele para.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "In front of", start: 0 },
@@ -1620,32 +1621,31 @@ export const flyingHome = {
             { text: "a lot of", start: 3.36 },
             { text: "men and machines.", start: 4.77 },
           ],
-          // Tradução
           translation: "À frente deles, há muitos homens e máquinas.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Oh no, they’re", start: 0 },
             { text: "making a new", start: 1.65 },
             { text: "road!” says Aca.", start: 3.3 },
           ],
-          // Tradução
           translation: "“Ah, não! Estão construindo uma estrada nova!”, diz Aca.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“But... where’s my", start: 0 },
             { text: "home?” asks Felix.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Mas... onde fica a minha casa?”, pergunta Felix.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“And where’s my", start: 0 },
             { text: "family?”", start: 1.71 },
           ],
-          // Tradução
           translation: "“E onde está a minha família?”",
         },
       ]),
@@ -1684,6 +1684,7 @@ export const flyingHome = {
       prose: `The two birds fly over the new road, then they stop in a tree near the village. Felix is tired and sad. “I'm sorry,” says Aca. Then Felix sees a small blue and yellow feather in the air. He looks up. There, above the trees, are four birds. “It's them, Aca!” he says. “It's my family!” Then he flies into the sky. The birds see him. “Felix, is it you?” they ask. “Yes,” answers Felix. “I'm home!!!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "The two birds", start: 0 },
@@ -1693,25 +1694,25 @@ export const flyingHome = {
             { text: "a tree near", start: 6.72 },
             { text: "the village.", start: 8.31 },
           ],
-          // Tradução
           translation: "Os dois pássaros voam sobre a estrada nova e depois param numa árvore perto da vila.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Felix is tired", start: 0 },
             { text: "and sad.", start: 1.77 },
           ],
-          // Tradução
           translation: "Felix está cansado e triste.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“I’m sorry,” says", start: 0 },
             { text: "Aca.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Sinto muito”, diz Aca.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Then Felix sees", start: 0 },
@@ -1719,76 +1720,75 @@ export const flyingHome = {
             { text: "and yellow feather", start: 3.48 },
             { text: "in the air.", start: 5.49 },
           ],
-          // Tradução
           translation: "Então Felix vê uma pequena pena azul e amarela no ar.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He looks up.", start: 0 },
           ],
-          // Tradução
           translation: "Ele olha para cima.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "There, above the", start: 0 },
             { text: "trees, are four", start: 1.83 },
             { text: "birds.", start: 3.6 },
           ],
-          // Tradução
           translation: "Lá, acima das árvores, estão quatro pássaros.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“It’s them, Aca!”", start: 0 },
             { text: "he says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“São eles, Aca!”, diz ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“It’s my family!”", start: 0 },
           ],
-          // Tradução
           translation: "“É a minha família!”",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Then he flies", start: 0 },
             { text: "into the sky.", start: 1.71 },
           ],
-          // Tradução
           translation: "Então ele voa para o céu.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "The birds see", start: 0 },
             { text: "him.", start: 1.71 },
           ],
-          // Tradução
           translation: "Os pássaros o veem.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Felix, is it", start: 0 },
             { text: "you?” they ask.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Felix, é você?”, perguntam eles.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "“Yes,” answers Felix.", start: 0 },
           ],
-          // Tradução
           translation: "“Sim”, responde Felix.",
         },
+        // Sentence 13
         {
           segments: [
             { text: "“I’m home!!!”", start: 0 },
           ],
-          // Tradução
           translation: "“Cheguei em casa!!!”",
         },
       ]),

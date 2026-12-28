@@ -36,24 +36,25 @@ export const theTroyStone = {
       prose: `The Jackson family are on holiday in Turkey. They are staying at a big hotel in Istanbul. Mark (13), his sister Fay (12) and their parents like Turkey. It is beautiful, the weather is hot and the food is good. There is a lot to see, too. Today they are visiting the city of Troy. It is 9 o’clock in the morning. They are getting on a bus in front of their hotel.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "The Jackson family", start: 0 },
             { text: "are on holiday", start: 2.01 },
             { text: "in Turkey.", start: 3.78 },
           ],
-          // Tradução
           translation: "A família Jackson está de férias na Turquia.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They are staying", start: 0 },
             { text: "at a big", start: 1.89 },
             { text: "hotel in Istanbul.", start: 3.3 },
           ],
-          // Tradução
           translation: "Estão hospedados em um grande hotel em Istambul.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Mark (13), his", start: 0 },
@@ -61,9 +62,9 @@ export const theTroyStone = {
             { text: "and their parents", start: 4.5 },
             { text: "like Turkey.", start: 6.45 },
           ],
-          // Tradução
           translation: "Mark (13 anos), sua irmã Fay (12 anos) e os pais deles gostam da Turquia.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "It is beautiful,", start: 0 },
@@ -71,36 +72,36 @@ export const theTroyStone = {
             { text: "hot and the", start: 4 },
             { text: "food is good.", start: 5.59 },
           ],
-          // Tradução
           translation: "O lugar é lindo, o tempo está quente e a comida é boa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "There is a", start: 0 },
             { text: "lot to see,", start: 1.53 },
             { text: "too.", start: 3.46 },
           ],
-          // Tradução
           translation: "Também há muita coisa para ver.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Today they are", start: 0 },
             { text: "visiting the city", start: 1.77 },
             { text: "of Troy.", start: 3.72 },
           ],
-          // Tradução
           translation: "Hoje eles estão visitando a cidade de Troia.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "It is 9", start: 0 },
             { text: "o’clock in the", start: 1.65 },
             { text: "morning.", start: 3.36 },
           ],
-          // Tradução
           translation: "São 9 horas da manhã.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "They are getting", start: 0 },
@@ -108,7 +109,6 @@ export const theTroyStone = {
             { text: "in front of", start: 3.3 },
             { text: "their hotel.", start: 4.89 },
           ],
-          // Tradução
           translation: "Eles estão embarcando em um ônibus em frente ao hotel.",
         },
       ]),
@@ -147,58 +147,59 @@ export const theTroyStone = {
       prose: `There are forty people on the bus. They come from Britain, America, France, Italy and Holland. At Troy they all have lunch. Then they start to look at the old city. It is a very hot day. After an hour, Mark sits under a tree. “I’m going to stop here for a moment,” he tells Fay. “OK,” she answers. Then Mark sees something on the ground. “What’s that?” he thinks.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "There are forty", start: 0 },
             { text: "people on the", start: 1.83 },
             { text: "bus.", start: 3.54 },
           ],
-          // Tradução
           translation: "Há quarenta pessoas no ônibus.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They come from", start: 0 },
             { text: "Britain, America, France,", start: 1.77 },
             { text: "Italy and Holland.", start: 4.42 },
           ],
-          // Tradução
           translation: "Eles vêm da Grã-Bretanha, dos Estados Unidos, da França, da Itália e da Holanda.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "At Troy they", start: 0 },
             { text: "all have lunch.", start: 1.65 },
           ],
-          // Tradução
           translation: "Em Troia, todos almoçam.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Then they start", start: 0 },
             { text: "to look at", start: 1.83 },
             { text: "the old city.", start: 3.36 },
           ],
-          // Tradução
           translation: "Depois, começam a conhecer a cidade antiga.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "It is a", start: 0 },
             { text: "very hot day.", start: 1.35 },
           ],
-          // Tradução
           translation: "Está um dia muito quente.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "After an hour,", start: 0 },
             { text: "Mark sits under", start: 2.11 },
             { text: "a tree.", start: 3.94 },
           ],
-          // Tradução
           translation: "Depois de uma hora, Mark se senta debaixo de uma árvore.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I’m going to", start: 0 },
@@ -206,31 +207,30 @@ export const theTroyStone = {
             { text: "a moment,” he", start: 3.3 },
             { text: "tells Fay.", start: 4.89 },
           ],
-          // Tradução
           translation: "“Vou ficar aqui um instante”, diz ele a Fay.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“OK,” she answers.", start: 0 },
           ],
-          // Tradução
           translation: "“Está bem”, responde ela.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Then Mark sees", start: 0 },
             { text: "something on the", start: 1.77 },
             { text: "ground.", start: 3.66 },
           ],
-          // Tradução
           translation: "Então, Mark vê algo no chão.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“What’s that?” he", start: 0 },
             { text: "thinks.", start: 1.71 },
           ],
-          // Tradução
           translation: "“O que é aquilo?”, pensa ele.",
         },
       ]),
@@ -265,95 +265,95 @@ export const theTroyStone = {
       prose: `It is a flat, yellow stone. Mark picks it up. Then he starts to clean it with his hands. “But I know this stone,” he thinks. “It comes from ... from ...” Suddenly there is a white light in his eyes. Mark closes them. The light is strong. Now there is a loud wind in his ears. He cannot hear or see anything. “What’s happening?” he thinks.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "It is a", start: 0 },
             { text: "flat, yellow stone.", start: 1.35 },
           ],
-          // Tradução
           translation: "É uma pedra amarela e achatada.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Mark picks it", start: 0 },
             { text: "up.", start: 1.71 },
           ],
-          // Tradução
           translation: "Mark pega a pedra.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then he starts", start: 0 },
             { text: "to clean it", start: 1.77 },
             { text: "with his hands.", start: 3.36 },
           ],
-          // Tradução
           translation: "Depois, começa a limpá-la com as mãos.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“But I know", start: 0 },
             { text: "this stone,” he", start: 1.53 },
             { text: "thinks.", start: 3.24 },
           ],
-          // Tradução
           translation: "“Mas eu conheço essa pedra”, pensa ele.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“It comes from", start: 0 },
             { text: "... from ...”", start: 1.71 },
           ],
-          // Tradução
           translation: "“Ela vem de... de...”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Suddenly there is", start: 0 },
             { text: "a white light", start: 1.95 },
             { text: "in his eyes.", start: 3.66 },
           ],
-          // Tradução
           translation: "De repente, há uma luz branca em seus olhos.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Mark closes them.", start: 0 },
           ],
-          // Tradução
           translation: "Mark fecha os olhos.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The light is", start: 0 },
             { text: "strong.", start: 1.65 },
           ],
-          // Tradução
           translation: "A luz é forte.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Now there is", start: 0 },
             { text: "a loud wind", start: 1.65 },
             { text: "in his ears.", start: 3.24 },
           ],
-          // Tradução
           translation: "Agora, um vento forte e barulhento sopra em seus ouvidos.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "He cannot hear", start: 0 },
             { text: "or see anything.", start: 1.77 },
           ],
-          // Tradução
           translation: "Ele não consegue ouvir nem ver nada.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“What’s happening?” he", start: 0 },
             { text: "thinks.", start: 2.01 },
           ],
-          // Tradução
           translation: "“O que está acontecendo?”, pensa ele.",
         },
       ]),
@@ -391,40 +391,41 @@ export const theTroyStone = {
       prose: `Ten seconds later the light and the wind stop. Mark opens his eyes. He is standing on a beach. He can see hundreds of ships and men. Behind him there is a beautiful city with high walls. “Where am I?” he thinks. “Where’s my family?” He puts the yellow stone in his pocket. Then one of the men says to him, “Boy! Come here!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "Ten seconds later", start: 0 },
             { text: "the light and", start: 1.95 },
             { text: "the wind stop.", start: 3.66 },
           ],
-          // Tradução
           translation: "Dez segundos depois, a luz e o vento param.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Mark opens his", start: 0 },
             { text: "eyes.", start: 1.77 },
           ],
-          // Tradução
           translation: "Mark abre os olhos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He is standing", start: 0 },
             { text: "on a beach.", start: 1.77 },
           ],
-          // Tradução
           translation: "Ele está em pé em uma praia.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He can see", start: 0 },
             { text: "hundreds of ships", start: 1.53 },
             { text: "and men.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele consegue ver centenas de navios e homens.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Behind him there", start: 0 },
@@ -432,33 +433,33 @@ export const theTroyStone = {
             { text: "city with high", start: 3.66 },
             { text: "walls.", start: 5.43 },
           ],
-          // Tradução
           translation: "Atrás dele, há uma cidade linda com muralhas altas.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Where am I?”", start: 0 },
             { text: "he thinks.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Onde estou?”, pensa ele.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Where’s my family?”", start: 0 },
           ],
-          // Tradução
           translation: "“Onde está a minha família?”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "He puts the", start: 0 },
             { text: "yellow stone in", start: 1.59 },
             { text: "his pocket.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ele guarda a pedra amarela no bolso.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Then one of", start: 0 },
@@ -466,7 +467,6 @@ export const theTroyStone = {
             { text: "to him, “Boy!", start: 3.24 },
             { text: "Come here!”", start: 5.12 },
           ],
-          // Tradução
           translation: "Então, um dos homens diz a ele: “Garoto! Venha aqui!”",
         },
       ]),
@@ -504,13 +504,14 @@ export const theTroyStone = {
       prose: `“Me?” Mark walks across the beach to a long, black ship. “Carry this,” the man says. He gives Mark a lot of wood. Then he gets off the ship. “Follow me,” he says. Mark follows him. The man is very tall and has a short, brown beard. “I don’t know your face,” he says. “Are you new here?” “Y-yes,” Mark answers. “That’s right. I’m new here.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "“Me?”", start: 0 },
           ],
-          // Tradução
           translation: "“Eu?”",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Mark walks across", start: 0 },
@@ -518,49 +519,49 @@ export const theTroyStone = {
             { text: "a long, black", start: 3.6 },
             { text: "ship.", start: 5.25 },
           ],
-          // Tradução
           translation: "Mark atravessa a praia até um navio comprido e preto.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Carry this,” the", start: 0 },
             { text: "man says.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Carregue isto”, diz o homem.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He gives Mark", start: 0 },
             { text: "a lot of", start: 1.71 },
             { text: "wood.", start: 3.12 },
           ],
-          // Tradução
           translation: "Ele entrega muita madeira a Mark.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Then he gets", start: 0 },
             { text: "off the ship.", start: 1.65 },
           ],
-          // Tradução
           translation: "Depois, desce do navio.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Follow me,” he", start: 0 },
             { text: "says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Siga-me”, diz ele.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Mark follows him.", start: 0 },
           ],
-          // Tradução
           translation: "Mark o segue.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "The man is", start: 0 },
@@ -568,39 +569,38 @@ export const theTroyStone = {
             { text: "has a short,", start: 3.24 },
             { text: "brown beard.", start: 5.23 },
           ],
-          // Tradução
           translation: "O homem é muito alto e tem uma barba curta e castanha.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“I don’t know", start: 0 },
             { text: "your face,” he", start: 1.59 },
             { text: "says.", start: 3.24 },
           ],
-          // Tradução
           translation: "“Não reconheço seu rosto”, diz ele.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Are you new", start: 0 },
             { text: "here?”", start: 1.59 },
           ],
-          // Tradução
           translation: "“Você é novo por aqui?”",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Y-yes,” Mark answers.", start: 0 },
           ],
-          // Tradução
           translation: "“S-sim”, responde Mark.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "“That’s right. I’m", start: 0 },
             { text: "new here.”", start: 1.77 },
           ],
-          // Tradução
           translation: "“Isso mesmo. Sou novo por aqui.”",
         },
       ]),
@@ -635,40 +635,41 @@ export const theTroyStone = {
       prose: `“My name is Andros,” says the man. He and Mark walk for another ten minutes. Then they climb a small hill. At the top Mark stops. There, in front of them, is a big wooden horse. Andros sees Mark’s face and smiles. “Well ... what do you think of it?” he asks. Mark does not answer, and Andros says, “This horse is going to win the war for us Greeks.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "“My name is", start: 0 },
             { text: "Andros,” says the", start: 1.53 },
             { text: "man.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Meu nome é Andros”, diz o homem.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He and Mark", start: 0 },
             { text: "walk for another", start: 1.59 },
             { text: "ten minutes.", start: 3.48 },
           ],
-          // Tradução
           translation: "Ele e Mark caminham por mais dez minutos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then they climb", start: 0 },
             { text: "a small hill.", start: 1.83 },
           ],
-          // Tradução
           translation: "Depois, sobem uma pequena colina.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "At the top", start: 0 },
             { text: "Mark stops.", start: 1.53 },
           ],
-          // Tradução
           translation: "No alto, Mark para.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "There, in front", start: 0 },
@@ -676,17 +677,17 @@ export const theTroyStone = {
             { text: "a big wooden", start: 3.3 },
             { text: "horse.", start: 4.95 },
           ],
-          // Tradução
           translation: "Ali, diante deles, está um grande cavalo de madeira.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Andros sees Mark’s", start: 0 },
             { text: "face and smiles.", start: 1.95 },
           ],
-          // Tradução
           translation: "Andros vê o rosto de Mark e sorri.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Well ... what", start: 0 },
@@ -694,9 +695,9 @@ export const theTroyStone = {
             { text: "of it?” he", start: 3.18 },
             { text: "asks.", start: 4.59 },
           ],
-          // Tradução
           translation: "“Então... o que você acha dele?”, pergunta ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Mark does not", start: 0 },
@@ -706,7 +707,6 @@ export const theTroyStone = {
             { text: "win the war", start: 7.08 },
             { text: "for us Greeks.”", start: 8.67 },
           ],
-          // Tradução
           translation: "Mark não responde, e Andros diz: “Este cavalo vai vencer a guerra para nós, os gregos.”",
         },
       ]),
@@ -744,14 +744,15 @@ export const theTroyStone = {
       prose: `They walk down the hill. There are a lot of men working under the horse. One of them talks to Andros. “There’s a problem,” he says. “We can’t find a stone for the second eye. We must find one before tomorrow.” Mark looks at the horse’s one bright eye. Then he remembers the stone in his pocket. “Wait!” he says. “I think I can help you.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "They walk down", start: 0 },
             { text: "the hill.", start: 1.77 },
           ],
-          // Tradução
           translation: "Eles descem a colina.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There are a", start: 0 },
@@ -759,25 +760,25 @@ export const theTroyStone = {
             { text: "working under the", start: 3.12 },
             { text: "horse.", start: 5.07 },
           ],
-          // Tradução
           translation: "Há muitos homens trabalhando debaixo do cavalo.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "One of them", start: 0 },
             { text: "talks to Andros.", start: 1.59 },
           ],
-          // Tradução
           translation: "Um deles fala com Andros.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“There’s a problem,”", start: 0 },
             { text: "he says.", start: 1.89 },
           ],
-          // Tradução
           translation: "“Há um problema”, diz ele.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“We can’t find", start: 0 },
@@ -786,40 +787,39 @@ export const theTroyStone = {
             { text: "We must find", start: 5.36 },
             { text: "one before tomorrow.”", start: 7.01 },
           ],
-          // Tradução
           translation: "“Não conseguimos encontrar uma pedra para o segundo olho. Precisamos achar uma até amanhã.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Mark looks at", start: 0 },
             { text: "the horse’s one", start: 1.71 },
             { text: "bright eye.", start: 3.48 },
           ],
-          // Tradução
           translation: "Mark olha para o único olho brilhante do cavalo.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then he remembers", start: 0 },
             { text: "the stone in", start: 1.95 },
             { text: "his pocket.", start: 3.6 },
           ],
-          // Tradução
           translation: "Então, ele se lembra da pedra no bolso.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Wait!” he says.", start: 0 },
           ],
-          // Tradução
           translation: "“Espere!”, diz ele.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“I think I", start: 0 },
             { text: "can help you.”", start: 1.47 },
           ],
-          // Tradução
           translation: "“Acho que posso ajudar.”",
         },
       ]),
@@ -860,84 +860,85 @@ export const theTroyStone = {
       prose: `He takes the stone out of his pocket. “But how ...?!” says Andros. The man smiles. “That’s it. That’s it!” He looks at Mark. “What’s your name, boy?” Mark tells him. “He’s new here,” says Andros. “Ah!” The man is very happy. “Well ... we must thank him. I know. You can come with us in the horse tomorrow night.” Mark’s mouth opens. “Me?!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "He takes the", start: 0 },
             { text: "stone out of", start: 1.65 },
             { text: "his pocket.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ele tira a pedra do bolso.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“But how ...?!”", start: 0 },
             { text: "says Andros.", start: 1.41 },
           ],
-          // Tradução
           translation: "“Mas como...?!”, diz Andros.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The man smiles.", start: 0 },
           ],
-          // Tradução
           translation: "O homem sorri.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“That’s it. That’s", start: 0 },
             { text: "it!”", start: 1.77 },
           ],
-          // Tradução
           translation: "“É essa. É essa!”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He looks at", start: 0 },
             { text: "Mark.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ele olha para Mark.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“What’s your name,", start: 0 },
             { text: "boy?”", start: 2.23 },
           ],
-          // Tradução
           translation: "“Qual é o seu nome, garoto?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Mark tells him.", start: 0 },
           ],
-          // Tradução
           translation: "Mark fala seu nome.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“He’s new here,”", start: 0 },
             { text: "says Andros.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Ele é novo por aqui”, diz Andros.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Ah!”", start: 0 },
           ],
-          // Tradução
           translation: "“Ah!”",
         },
+        // Sentence 10
         {
           segments: [
             { text: "The man is", start: 0 },
             { text: "very happy.", start: 1.53 },
           ],
-          // Tradução
           translation: "O homem está muito feliz.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Well ... we", start: 0 },
@@ -947,21 +948,20 @@ export const theTroyStone = {
             { text: "us in the", start: 6.77 },
             { text: "horse tomorrow night.”", start: 8.24 },
           ],
-          // Tradução
           translation: "“Bem... precisamos agradecer a ele. Já sei. Você pode vir com a gente dentro do cavalo amanhã à noite.”",
         },
+        // Sentence 12
         {
           segments: [
             { text: "Mark’s mouth opens.", start: 0 },
           ],
-          // Tradução
           translation: "A boca de Mark se abre.",
         },
+        // Sentence 13
         {
           segments: [
             { text: "“Me?!”", start: 0 },
           ],
-          // Tradução
           translation: "“Eu?!”",
         },
       ]),
@@ -996,6 +996,7 @@ export const theTroyStone = {
       prose: `That evening Mark sits near a big fire on the beach. There is an old woman beside him. Her name is Ana and she is a cook. She tells Mark lots of stories. Stories about Greece, the war, and the beautiful princess — Helen. In the end she goes to bed. “Goodbye, boy,” she says. “Come and see me again one day. Come and see me again.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "That evening Mark", start: 0 },
@@ -1003,35 +1004,35 @@ export const theTroyStone = {
             { text: "big fire on", start: 3.54 },
             { text: "the beach.", start: 5.13 },
           ],
-          // Tradução
           translation: "Naquela noite, Mark se senta perto de uma grande fogueira na praia.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There is an", start: 0 },
             { text: "old woman beside", start: 1.59 },
             { text: "him.", start: 3.48 },
           ],
-          // Tradução
           translation: "Há uma senhora idosa ao lado dele.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Her name is", start: 0 },
             { text: "Ana and she", start: 1.59 },
             { text: "is a cook.", start: 3.18 },
           ],
-          // Tradução
           translation: "O nome dela é Ana, e ela é cozinheira.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "She tells Mark", start: 0 },
             { text: "lots of stories.", start: 1.77 },
           ],
-          // Tradução
           translation: "Ela conta muitas histórias para Mark.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Stories about Greece,", start: 0 },
@@ -1039,26 +1040,26 @@ export const theTroyStone = {
             { text: "the beautiful princess", start: 4.12 },
             { text: "— Helen.", start: 6.37 },
           ],
-          // Tradução
           translation: "Histórias sobre a Grécia, a guerra e a bela princesa — Helen.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "In the end", start: 0 },
             { text: "she goes to", start: 1.53 },
             { text: "bed.", start: 3.12 },
           ],
-          // Tradução
           translation: "Por fim, ela vai dormir.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Goodbye, boy,” she", start: 0 },
             { text: "says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Adeus, garoto”, diz ela.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Come and see", start: 0 },
@@ -1066,7 +1067,6 @@ export const theTroyStone = {
             { text: "day. Come and", start: 3.3 },
             { text: "see me again.”", start: 4.95 },
           ],
-          // Tradução
           translation: "“Venha me ver de novo um dia. Venha me ver de novo.”",
         },
       ]),
@@ -1104,82 +1104,83 @@ export const theTroyStone = {
       prose: `Next morning the horse is ready. Greek soldiers pull it to the gates of Troy. Then they leave it there. Inside the horse there are forty Greeks. They wait all afternoon under the hot, yellow sun. Mark is sitting in the horse’s head. “What happens now?” he thinks. Suddenly the gates open. Trojan soldiers walk out. They pull the horse inside and shut the gates again.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "Next morning the", start: 0 },
             { text: "horse is ready.", start: 1.89 },
           ],
-          // Tradução
           translation: "Na manhã seguinte, o cavalo está pronto.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Greek soldiers pull", start: 0 },
             { text: "it to the", start: 2.07 },
             { text: "gates of Troy.", start: 3.54 },
           ],
-          // Tradução
           translation: "Soldados gregos o puxam até os portões de Troia.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then they leave", start: 0 },
             { text: "it there.", start: 1.83 },
           ],
-          // Tradução
           translation: "Depois, o deixam ali.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Inside the horse", start: 0 },
             { text: "there are forty", start: 1.89 },
             { text: "Greeks.", start: 3.72 },
           ],
-          // Tradução
           translation: "Dentro do cavalo há quarenta gregos.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "They wait all", start: 0 },
             { text: "afternoon under the", start: 1.71 },
             { text: "hot, yellow sun.", start: 3.78 },
           ],
-          // Tradução
           translation: "Eles esperam a tarde toda sob o sol quente e amarelo.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Mark is sitting", start: 0 },
             { text: "in the horse’s", start: 1.83 },
             { text: "head.", start: 3.54 },
           ],
-          // Tradução
           translation: "Mark está sentado na cabeça do cavalo.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“What happens now?”", start: 0 },
             { text: "he thinks.", start: 1.89 },
           ],
-          // Tradução
           translation: "“O que acontece agora?”, pensa ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Suddenly the gates", start: 0 },
             { text: "open.", start: 2.01 },
           ],
-          // Tradução
           translation: "De repente, os portões se abrem.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Trojan soldiers walk", start: 0 },
             { text: "out.", start: 2.13 },
           ],
-          // Tradução
           translation: "Soldados troianos saem.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "They pull the", start: 0 },
@@ -1187,7 +1188,6 @@ export const theTroyStone = {
             { text: "shut the gates", start: 3.6 },
             { text: "again.", start: 5.37 },
           ],
-          // Tradução
           translation: "Eles puxam o cavalo para dentro e fecham os portões de novo.",
         },
       ]),
@@ -1225,14 +1225,15 @@ export const theTroyStone = {
       prose: `Mark can hear the Trojans. “Why are the Greeks giving us this horse?” asks one. “Do you think they want to end the war?” “Yes! Look!” says a soldier on top of the city walls. “Their ships are leaving!” After that the Trojans eat, sing and dance all evening. Then they go to bed very late and Troy is quiet. At that moment the Greeks climb out of the horse.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "Mark can hear", start: 0 },
             { text: "the Trojans.", start: 1.71 },
           ],
-          // Tradução
           translation: "Mark consegue ouvir os troianos.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Why are the", start: 0 },
@@ -1240,18 +1241,18 @@ export const theTroyStone = {
             { text: "this horse?” asks", start: 3.48 },
             { text: "one.", start: 5.31 },
           ],
-          // Tradução
           translation: "“Por que os gregos estão nos dando este cavalo?”, pergunta um deles.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Do you think", start: 0 },
             { text: "they want to", start: 1.65 },
             { text: "end the war?”", start: 3.3 },
           ],
-          // Tradução
           translation: "“Vocês acham que eles querem acabar com a guerra?”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Yes! Look!” says", start: 0 },
@@ -1259,17 +1260,17 @@ export const theTroyStone = {
             { text: "top of the", start: 3.36 },
             { text: "city walls.", start: 4.89 },
           ],
-          // Tradução
           translation: "“Sim! Olhem!”, diz um soldado no alto das muralhas da cidade.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Their ships are", start: 0 },
             { text: "leaving!”", start: 1.83 },
           ],
-          // Tradução
           translation: "“Os navios deles estão indo embora!”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "After that the", start: 0 },
@@ -1277,9 +1278,9 @@ export const theTroyStone = {
             { text: "and dance all", start: 3.66 },
             { text: "evening.", start: 5.37 },
           ],
-          // Tradução
           translation: "Depois disso, os troianos comem, cantam e dançam a noite toda.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then they go", start: 0 },
@@ -1287,9 +1288,9 @@ export const theTroyStone = {
             { text: "late and Troy", start: 3.24 },
             { text: "is quiet.", start: 4.95 },
           ],
-          // Tradução
           translation: "Depois, vão dormir muito tarde, e Troia fica em silêncio.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "At that moment", start: 0 },
@@ -1297,7 +1298,6 @@ export const theTroyStone = {
             { text: "out of the", start: 3.66 },
             { text: "horse.", start: 5.19 },
           ],
-          // Tradução
           translation: "Nesse momento, os gregos saem de dentro do cavalo.",
         },
       ]),
@@ -1335,15 +1335,16 @@ export const theTroyStone = {
       prose: `Four men go to the gates and open them. A minute later there are thousands of Greek soldiers in the city. They and their ships are back! They run from one building to another. In five minutes Troy is on fire. Mark watches all this. Suddenly he sees a beautiful woman. She is running along the city walls. “It’s Helen,” he thinks, “Helen of Troy!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "Four men go", start: 0 },
             { text: "to the gates", start: 1.59 },
             { text: "and open them.", start: 3.24 },
           ],
-          // Tradução
           translation: "Quatro homens vão até os portões e os abrem.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "A minute later", start: 0 },
@@ -1351,67 +1352,66 @@ export const theTroyStone = {
             { text: "of Greek soldiers", start: 3.84 },
             { text: "in the city.", start: 5.79 },
           ],
-          // Tradução
           translation: "Um minuto depois, há milhares de soldados gregos na cidade.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They and their", start: 0 },
             { text: "ships are back!", start: 1.77 },
           ],
-          // Tradução
           translation: "Eles e seus navios estão de volta!",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They run from", start: 0 },
             { text: "one building to", start: 1.71 },
             { text: "another.", start: 3.54 },
           ],
-          // Tradução
           translation: "Eles correm de um prédio a outro.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "In five minutes", start: 0 },
             { text: "Troy is on", start: 1.83 },
             { text: "fire.", start: 3.36 },
           ],
-          // Tradução
           translation: "Em cinco minutos, Troia está em chamas.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Mark watches all", start: 0 },
             { text: "this.", start: 1.89 },
           ],
-          // Tradução
           translation: "Mark observa tudo isso.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Suddenly he sees", start: 0 },
             { text: "a beautiful woman.", start: 1.89 },
           ],
-          // Tradução
           translation: "De repente, ele vê uma mulher linda.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She is running", start: 0 },
             { text: "along the city", start: 1.77 },
             { text: "walls.", start: 3.54 },
           ],
-          // Tradução
           translation: "Ela corre pelas muralhas da cidade.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“It’s Helen,” he", start: 0 },
             { text: "thinks, “Helen of", start: 1.65 },
             { text: "Troy!”", start: 3.48 },
           ],
-          // Tradução
           translation: "“É Helen”, pensa ele, “Helen de Troia!”",
         },
       ]),
@@ -1449,56 +1449,57 @@ export const theTroyStone = {
       prose: `At that moment Andros says, “Follow me, boy.” He runs down a small street very fast. Mark follows, but the street is full of smoke. After a minute he cannot see anything. “Andros!” he says. “Where are you?” Then suddenly two Trojans with swords come out of the smoke. Mark looks at them. “Please don’t kill me,” he says. “Don’t kill me! Please!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "At that moment", start: 0 },
             { text: "Andros says, “Follow", start: 1.77 },
             { text: "me, boy.”", start: 3.78 },
           ],
-          // Tradução
           translation: "Nesse momento, Andros diz: “Siga-me, garoto.”",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He runs down", start: 0 },
             { text: "a small street", start: 1.65 },
             { text: "very fast.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ele corre por uma rua estreita, bem rápido.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Mark follows, but", start: 0 },
             { text: "the street is", start: 1.89 },
             { text: "full of smoke.", start: 3.6 },
           ],
-          // Tradução
           translation: "Mark o segue, mas a rua está cheia de fumaça.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "After a minute", start: 0 },
             { text: "he cannot see", start: 1.77 },
             { text: "anything.", start: 3.48 },
           ],
-          // Tradução
           translation: "Depois de um minuto, ele não consegue ver nada.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Andros!” he says.", start: 0 },
           ],
-          // Tradução
           translation: "“Andros!”, diz ele.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Where are you?”", start: 0 },
           ],
-          // Tradução
           translation: "“Onde você está?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then suddenly two", start: 0 },
@@ -1506,31 +1507,30 @@ export const theTroyStone = {
             { text: "come out of", start: 4.02 },
             { text: "the smoke.", start: 5.61 },
           ],
-          // Tradução
           translation: "Então, de repente, dois troianos com espadas saem da fumaça.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Mark looks at", start: 0 },
             { text: "them.", start: 1.71 },
           ],
-          // Tradução
           translation: "Mark olha para eles.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Please don’t kill", start: 0 },
             { text: "me,” he says.", start: 1.89 },
           ],
-          // Tradução
           translation: "“Por favor, não me matem”, diz ele.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Don’t kill me!", start: 0 },
             { text: "Please!”", start: 2 },
           ],
-          // Tradução
           translation: "“Não me matem! Por favor!”",
         },
       ]),
@@ -1571,6 +1571,7 @@ export const theTroyStone = {
       prose: `“Mark! Mark! It’s 4 o’clock. The bus is leaving in a minute.” Fay is looking down at Mark. After a moment he suddenly wakes up. “What?” he asks. “The bus is leaving,” Fay says again. Then she asks, “Are you OK? Your face is white. And what’s that dirty stone?” Mark looks at the yellow stone in his hand. “This? Oh ... it’s nothing,” he says.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "“Mark! Mark! It’s", start: 0 },
@@ -1578,42 +1579,42 @@ export const theTroyStone = {
             { text: "bus is leaving", start: 3.66 },
             { text: "in a minute.”", start: 5.43 },
           ],
-          // Tradução
           translation: "“Mark! Mark! São 4 horas. O ônibus sai daqui a um minuto.”",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Fay is looking", start: 0 },
             { text: "down at Mark.", start: 1.77 },
           ],
-          // Tradução
           translation: "Fay está olhando para Mark lá de cima.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "After a moment", start: 0 },
             { text: "he suddenly wakes", start: 1.77 },
             { text: "up.", start: 3.72 },
           ],
-          // Tradução
           translation: "Depois de um instante, ele acorda de sobressalto.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“What?” he asks.", start: 0 },
           ],
-          // Tradução
           translation: "“O quê?”, pergunta ele.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“The bus is", start: 0 },
             { text: "leaving,” Fay says", start: 1.53 },
             { text: "again.", start: 3.42 },
           ],
-          // Tradução
           translation: "“O ônibus vai sair”, diz Fay de novo.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then she asks,", start: 0 },
@@ -1622,25 +1623,24 @@ export const theTroyStone = {
             { text: "white. And what’s", start: 5.64 },
             { text: "that dirty stone?”", start: 7.47 },
           ],
-          // Tradução
           translation: "Depois, ela pergunta: “Você está bem? Seu rosto está branco. E que pedra suja é essa?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Mark looks at", start: 0 },
             { text: "the yellow stone", start: 1.71 },
             { text: "in his hand.", start: 3.6 },
           ],
-          // Tradução
           translation: "Mark olha para a pedra amarela em sua mão.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“This? Oh ...", start: 0 },
             { text: "it’s nothing,” he", start: 1.76 },
             { text: "says.", start: 3.53 },
           ],
-          // Tradução
           translation: "“Essa? Ah... não é nada”, diz ele.",
         },
       ]),
@@ -1675,21 +1675,22 @@ export const theTroyStone = {
       prose: `Mark stands up. He sees an old woman. She has lots of small wooden horses in a basket. “Do you want one, boy?” she asks. “Yes. Why not?” Mark buys a horse and looks at the woman. “No. It can’t be,” he thinks. He walks to the bus. Behind him the old woman smiles. “Goodbye, boy,” she says. “Come and see me again one day. Come and see me again.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "Mark stands up.", start: 0 },
           ],
-          // Tradução
           translation: "Mark se levanta.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He sees an", start: 0 },
             { text: "old woman.", start: 1.53 },
           ],
-          // Tradução
           translation: "Ele vê uma senhora idosa.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She has lots", start: 0 },
@@ -1697,66 +1698,66 @@ export const theTroyStone = {
             { text: "horses in a", start: 3.48 },
             { text: "basket.", start: 5.07 },
           ],
-          // Tradução
           translation: "Ela tem muitos cavalinhos de madeira em uma cesta.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Do you want", start: 0 },
             { text: "one, boy?” she", start: 1.59 },
             { text: "asks.", start: 3.18 },
           ],
-          // Tradução
           translation: "“Quer um, garoto?”, pergunta ela.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Yes. Why not?”", start: 0 },
           ],
-          // Tradução
           translation: "“Sim. Por que não?”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Mark buys a", start: 0 },
             { text: "horse and looks", start: 1.59 },
             { text: "at the woman.", start: 3.42 },
           ],
-          // Tradução
           translation: "Mark compra um cavalo e olha para a mulher.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“No. It can’t", start: 0 },
             { text: "be,” he thinks.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Não. Não pode ser”, pensa ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "He walks to", start: 0 },
             { text: "the bus.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ele caminha até o ônibus.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Behind him the", start: 0 },
             { text: "old woman smiles.", start: 1.77 },
           ],
-          // Tradução
           translation: "Atrás dele, a senhora idosa sorri.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“Goodbye, boy,” she", start: 0 },
             { text: "says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Adeus, garoto”, diz ela.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Come and see", start: 0 },
@@ -1764,7 +1765,6 @@ export const theTroyStone = {
             { text: "day. Come and", start: 3.3 },
             { text: "see me again.”", start: 4.95 },
           ],
-          // Tradução
           translation: "“Venha me ver de novo um dia. Venha me ver de novo.”",
         },
       ]),

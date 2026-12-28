@@ -8685,7 +8685,58 @@
             "ptNote": "A boysenberry foi desenvolvida nos Estados Unidos na década de 1920."
           }
         ]
-      }
+      },
+    {
+      "word": "bite off more than you can chew",
+      "partOfSpeech": "idiom",
+      "enDefinition": "To take on more work, responsibility, or commitments than you can manage.",
+      "ptDefinition": "Assumir mais trabalho, responsabilidades ou compromissos do que é possível cumprir; dar um passo maior que a perna.",
+      "examples": [
+        {
+          "enExample": "I took on three freelance projects at the same time, and now I think I bit off more than I can chew.",
+          "ptExample": "Peguei três projetos freelance ao mesmo tempo e agora acho que dei um passo maior que a perna."
+        }
+      ],
+      "synonyms": [
+        "overcommit",
+        "take on too much"
+      ],
+      "antonyms": [
+        "know one’s limits",
+        "stay within one’s capacity"
+      ],
+      "notes": [
+        {
+          "enNote": "Often used in the past as “bit off more than I could chew”.",
+          "ptNote": "Muito usado no passado como “bit off more than I could chew”."
+        }
+      ]
+    },
+    {
+      "word": "born with a silver spoon",
+      "partOfSpeech": "idiom",
+      "enDefinition": "To be born into a wealthy family and therefore have an easy, privileged life.",
+      "ptDefinition": "Nascer em berço de ouro; nascer em uma família rica e privilegiada.",
+      "examples": [
+        {
+          "enExample": "He never had to worry about paying bills because he was born with a silver spoon.",
+          "ptExample": "Ele nunca precisou se preocupar em pagar contas porque nasceu em berço de ouro."
+        }
+      ],
+      "synonyms": [
+        "born into wealth",
+        "born with a silver spoon in one’s mouth"
+      ],
+      "seeAlso": [
+        "silver spoon"
+      ],
+      "notes": [
+        {
+          "enNote": "The full form is “born with a silver spoon in one’s mouth”.",
+          "ptNote": "A forma completa é “born with a silver spoon in one’s mouth”."
+        }
+      ]
+    }
     ]
   },
   {

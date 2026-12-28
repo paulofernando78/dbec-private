@@ -36,15 +36,16 @@ export const thePearlGirl = {
       prose: `Kate Grant is fifteen and comes from Canada. She is visiting the Netherlands with her mother and father. On June 8th, the Grants are at a museum in The Hague. “This is very good,” Mr. Grant says. He is looking at a picture of an old man. “Yes,” Mrs. Grant says. “What do you think, Kate?” “It's OK,” Kate says. She looks at her watch. It is 4:45.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "Kate Grant is", start: 0 },
             { text: "fifteen and comes", start: 1.71 },
             { text: "from Canada.", start: 3.66 },
           ],
-          // Tradução
           translation: "Kate Grant tem quinze anos e é do Canadá.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "She is visiting", start: 0 },
@@ -52,9 +53,9 @@ export const thePearlGirl = {
             { text: "her mother and", start: 3.96 },
             { text: "father.", start: 5.73 },
           ],
-          // Tradução
           translation: "Ela está visitando a Holanda com a mãe e o pai.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "On June 8th,", start: 0 },
@@ -62,18 +63,18 @@ export const thePearlGirl = {
             { text: "at a museum", start: 4.06 },
             { text: "in The Hague.", start: 5.65 },
           ],
-          // Tradução
           translation: "No dia 8 de junho, os Grant estão num museu em Haia.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“This is very", start: 0 },
             { text: "good,” Mr. Grant", start: 1.65 },
             { text: "says.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Isto é muito bom”, diz o sr. Grant.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He is looking", start: 0 },
@@ -81,46 +82,45 @@ export const thePearlGirl = {
             { text: "of an old", start: 3.36 },
             { text: "man.", start: 4.83 },
           ],
-          // Tradução
           translation: "Ele está olhando para um quadro de um homem idoso.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Yes,” Mrs. Grant", start: 0 },
             { text: "says.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Sim”, diz a sra. Grant.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“What do you", start: 0 },
             { text: "think, Kate?”", start: 1.59 },
           ],
-          // Tradução
           translation: "“O que você acha, Kate?”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“It’s OK,” Kate", start: 0 },
             { text: "says.", start: 1.59 },
           ],
-          // Tradução
           translation: "“É legal”, diz Kate.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "She looks at", start: 0 },
             { text: "her watch.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ela olha para o relógio.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "It is 4:45.", start: 0 },
           ],
-          // Tradução
           translation: "São 4h45.",
         },
       ]),
@@ -167,6 +167,7 @@ export const thePearlGirl = {
       prose: `Two minutes later she sees a picture of a young girl with an earring. Kate smiles. She loves earrings. She looks at the girl's face. “Who are you?” she thinks. “What are you looking at?” “That's a very famous picture,” Mrs. Grant says. A sign next to it says, “Girl with a Pearl Earring.” “It's beautiful,” Kate says.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "Two minutes later", start: 0 },
@@ -175,56 +176,56 @@ export const thePearlGirl = {
             { text: "young girl with", start: 5.13 },
             { text: "an earring.", start: 6.96 },
           ],
-          // Tradução
           translation: "Dois minutos depois, ela vê um quadro de uma jovem com um brinco.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Kate smiles.", start: 0 },
           ],
-          // Tradução
           translation: "Kate sorri.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She loves earrings.", start: 0 },
           ],
-          // Tradução
           translation: "Ela adora brincos.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "She looks at", start: 0 },
             { text: "the girl’s face.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ela olha para o rosto da moça.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Who are you?”", start: 0 },
             { text: "she thinks.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Quem é você?”, ela pensa.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“What are you", start: 0 },
             { text: "looking at?”", start: 1.65 },
           ],
-          // Tradução
           translation: "“Para onde você está olhando?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“That’s a very", start: 0 },
             { text: "famous picture,” Mrs.", start: 1.65 },
             { text: "Grant says.", start: 4.01 },
           ],
-          // Tradução
           translation: "“Esse é um quadro muito famoso”, diz a sra. Grant.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "A sign next", start: 0 },
@@ -232,15 +233,14 @@ export const thePearlGirl = {
             { text: "“Girl with a", start: 3.52 },
             { text: "Pearl Earring.”", start: 5.11 },
           ],
-          // Tradução
           translation: "Uma placa ao lado diz: “Moça com Brinco de Pérola”.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“It’s beautiful,” Kate", start: 0 },
             { text: "says.", start: 2.01 },
           ],
-          // Tradução
           translation: "“É lindo”, diz Kate.",
         },
       ]),
@@ -282,6 +282,7 @@ export const thePearlGirl = {
       prose: `At 4:58 the Grants are drinking coffee near the museum. “Julia, do you have the guidebook?” Mr. Grant asks. “No, Carl. You have it,” Mrs. Grant says. They look for the guidebook in their bags, then Mr. Grant says, “Oh no, I remember now. It's on a chair near Girl with a Pearl Earring. My passport is in that book!” Kate gets up quickly. “Stay here,” she says. “I can find it.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "At 4:58 the", start: 0 },
@@ -289,27 +290,27 @@ export const thePearlGirl = {
             { text: "coffee near the", start: 4.5 },
             { text: "museum.", start: 6.33 },
           ],
-          // Tradução
           translation: "Às 4h58, os Grant estão tomando café perto do museu.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Julia, do you", start: 0 },
             { text: "have the guidebook?”", start: 1.65 },
             { text: "Mr. Grant asks.", start: 3.66 },
           ],
-          // Tradução
           translation: "“Julia, você está com o guia?”, pergunta o sr. Grant.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“No, Carl. You", start: 0 },
             { text: "have it,” Mrs.", start: 1.59 },
             { text: "Grant says.", start: 3.53 },
           ],
-          // Tradução
           translation: "“Não, Carl. Você é que está com ele”, diz a sra. Grant.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They look for", start: 0 },
@@ -324,31 +325,30 @@ export const thePearlGirl = {
             { text: "My passport is", start: 16.26 },
             { text: "in that book!”", start: 18.03 },
           ],
-          // Tradução
           translation: "Eles procuram o guia nas bolsas, e então o sr. Grant diz: “Ah, não, agora me lembrei. Ele está numa cadeira perto de Moça com Brinco de Pérola. O meu passaporte está dentro desse livro!”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Kate gets up", start: 0 },
             { text: "quickly.", start: 1.65 },
           ],
-          // Tradução
           translation: "Kate se levanta depressa.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Stay here,” she", start: 0 },
             { text: "says.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Fiquem aqui”, ela diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I can find", start: 0 },
             { text: "it.”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Eu consigo achar.”",
         },
       ]),
@@ -387,38 +387,39 @@ export const thePearlGirl = {
       prose: `Kate runs to the museum. A guard is closing the door. “Stop!” Kate says. “My father's passport is in the museum.” “I'm sorry, but we close at five o'clock,” the guard says. A sign on his shirt says, “Paul Van Dyck.” “Please,” Kate says. “It's very important.” The guard looks at his watch, then at Kate. “OK,” he says and smiles. “Come with me.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "Kate runs to", start: 0 },
             { text: "the museum.", start: 1.65 },
           ],
-          // Tradução
           translation: "Kate corre para o museu.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "A guard is", start: 0 },
             { text: "closing the door.", start: 1.53 },
           ],
-          // Tradução
           translation: "Um guarda está fechando a porta.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Stop!” Kate says.", start: 0 },
           ],
-          // Tradução
           translation: "“Pare!”, diz Kate.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“My father’s passport", start: 0 },
             { text: "is in the", start: 2.07 },
             { text: "museum.”", start: 3.54 },
           ],
-          // Tradução
           translation: "“O passaporte do meu pai está no museu.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“I’m sorry, but", start: 0 },
@@ -426,54 +427,53 @@ export const thePearlGirl = {
             { text: "five o’clock,” the", start: 3.24 },
             { text: "guard says.", start: 5.07 },
           ],
-          // Tradução
           translation: "“Sinto muito, mas fechamos às cinco horas”, diz o guarda.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "A sign on", start: 0 },
             { text: "his shirt says,", start: 1.47 },
             { text: "“Paul Van Dyck.”", start: 3.64 },
           ],
-          // Tradução
           translation: "Um crachá na camisa dele diz: “Paul Van Dyck”.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Please,” Kate says.", start: 0 },
           ],
-          // Tradução
           translation: "“Por favor”, diz Kate.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“It’s very important.”", start: 0 },
           ],
-          // Tradução
           translation: "“É muito importante.”",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The guard looks", start: 0 },
             { text: "at his watch,", start: 1.83 },
             { text: "then at Kate.", start: 3.88 },
           ],
-          // Tradução
           translation: "O guarda olha para o relógio e depois para Kate.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "“OK,” he says", start: 0 },
             { text: "and smiles.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Está bem”, ele diz e sorri.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Come with me.”", start: 0 },
           ],
-          // Tradução
           translation: "“Venha comigo.”",
         },
       ]),
@@ -515,15 +515,16 @@ export const thePearlGirl = {
       prose: `Kate goes into the museum with Paul Van Dyck. It is dark and there aren't any people in the rooms. “Where is the passport?” Paul asks. “Do you know?” “Yes. It's on a chair near that picture of a girl with an earring,” Kate says. They walk for a minute, then Paul Van Dyck stops. “Shh!” he says. “I can hear voices.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "Kate goes into", start: 0 },
             { text: "the museum with", start: 1.77 },
             { text: "Paul Van Dyck.", start: 3.6 },
           ],
-          // Tradução
           translation: "Kate entra no museu com Paul Van Dyck.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "It is dark", start: 0 },
@@ -531,24 +532,24 @@ export const thePearlGirl = {
             { text: "any people in", start: 3.36 },
             { text: "the rooms.", start: 5.07 },
           ],
-          // Tradução
           translation: "Está escuro e não há ninguém nas salas.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Where is the", start: 0 },
             { text: "passport?” Paul asks.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Onde está o passaporte?”, pergunta Paul.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Do you know?”", start: 0 },
           ],
-          // Tradução
           translation: "“Você sabe?”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Yes. It’s on", start: 0 },
@@ -558,9 +559,9 @@ export const thePearlGirl = {
             { text: "an earring,” Kate", start: 6.6 },
             { text: "says.", start: 8.43 },
           ],
-          // Tradução
           translation: "“Sei. Está numa cadeira perto daquele quadro da moça com um brinco”, diz Kate.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "They walk for", start: 0 },
@@ -568,22 +569,21 @@ export const thePearlGirl = {
             { text: "Paul Van Dyck", start: 3.42 },
             { text: "stops.", start: 5.13 },
           ],
-          // Tradução
           translation: "Eles caminham durante um minuto, e então Paul Van Dyck para.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Shh!” he says.", start: 0 },
           ],
-          // Tradução
           translation: "“Shh!”, ele diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“I can hear", start: 0 },
             { text: "voices.”", start: 1.53 },
           ],
-          // Tradução
           translation: "“Estou ouvindo vozes.”",
         },
       ]),
@@ -623,38 +623,39 @@ export const thePearlGirl = {
       prose: `Kate looks at Paul. He isn't smiling now. Then she hears voices, too. “Be very, very quiet,” Paul says. He takes a phone from his coat pocket, but suddenly there are two men in the room. One is tall and has a big, black bag in his hands. The short man has a gun. They look at Kate and Paul. Kate and Paul look at the men. Time stops.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "Kate looks at", start: 0 },
             { text: "Paul.", start: 1.71 },
           ],
-          // Tradução
           translation: "Kate olha para Paul.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He isn’t smiling", start: 0 },
             { text: "now.", start: 1.83 },
           ],
-          // Tradução
           translation: "Ele não está mais sorrindo.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then she hears", start: 0 },
             { text: "voices, too.", start: 1.77 },
           ],
-          // Tradução
           translation: "Então ela também ouve vozes.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Be very, very", start: 0 },
             { text: "quiet,” Paul says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Faça muito, muito silêncio”, diz Paul.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He takes a", start: 0 },
@@ -664,9 +665,9 @@ export const thePearlGirl = {
             { text: "two men in", start: 7.14 },
             { text: "the room.", start: 8.67 },
           ],
-          // Tradução
           translation: "Ele tira um celular do bolso do casaco, mas de repente há dois homens na sala.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "One is tall", start: 0 },
@@ -674,39 +675,38 @@ export const thePearlGirl = {
             { text: "big, black bag", start: 3.06 },
             { text: "in his hands.", start: 4.77 },
           ],
-          // Tradução
           translation: "Um deles é alto e segura uma bolsa preta e grande nas mãos.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The short man", start: 0 },
             { text: "has a gun.", start: 1.71 },
           ],
-          // Tradução
           translation: "O homem baixo tem uma arma.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "They look at", start: 0 },
             { text: "Kate and Paul.", start: 1.65 },
           ],
-          // Tradução
           translation: "Eles olham para Kate e Paul.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "Kate and Paul", start: 0 },
             { text: "look at the", start: 1.71 },
             { text: "men.", start: 3.3 },
           ],
-          // Tradução
           translation: "Kate e Paul olham para os homens.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "Time stops.", start: 0 },
           ],
-          // Tradução
           translation: "O tempo para.",
         },
       ]),
@@ -742,6 +742,7 @@ export const thePearlGirl = {
       prose: `“Put your phone on the floor,” the short man says. “Now!” His voice is cold. “No,” Paul says. Suddenly there is a bang! Paul falls down and says, “My leg!” Kate looks at him. “Get the girl,” says the tall man. The short man puts his cold hand across Kate's mouth. She is very scared. “Come with us,” he says.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "“Put your phone", start: 0 },
@@ -749,65 +750,65 @@ export const thePearlGirl = {
             { text: "the short man", start: 3.42 },
             { text: "says.", start: 5.13 },
           ],
-          // Tradução
           translation: "“Ponha o celular no chão”, diz o homem baixo.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Now!”", start: 0 },
           ],
-          // Tradução
           translation: "“Agora!”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "His voice is", start: 0 },
             { text: "cold.", start: 1.65 },
           ],
-          // Tradução
           translation: "A voz dele é fria.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“No,” Paul says.", start: 0 },
           ],
-          // Tradução
           translation: "“Não”, diz Paul.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Suddenly there is", start: 0 },
             { text: "a bang!", start: 1.95 },
           ],
-          // Tradução
           translation: "De repente, ouve-se um estrondo!",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Paul falls down", start: 0 },
             { text: "and says, “My", start: 1.83 },
             { text: "leg!”", start: 3.42 },
           ],
-          // Tradução
           translation: "Paul cai e diz: “A minha perna!”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Kate looks at", start: 0 },
             { text: "him.", start: 1.71 },
           ],
-          // Tradução
           translation: "Kate olha para ele.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Get the girl,”", start: 0 },
             { text: "says the tall", start: 1.65 },
             { text: "man.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Peguem a menina”, diz o homem alto.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "The short man", start: 0 },
@@ -815,23 +816,22 @@ export const thePearlGirl = {
             { text: "hand across Kate’s", start: 3.42 },
             { text: "mouth.", start: 5.37 },
           ],
-          // Tradução
           translation: "O homem baixo tapa a boca de Kate com a mão fria.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "She is very", start: 0 },
             { text: "scared.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ela está com muito medo.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Come with us,”", start: 0 },
             { text: "he says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Venha conosco”, ele diz.",
         },
       ]),
@@ -867,6 +867,7 @@ export const thePearlGirl = {
       prose: `A minute later Kate and the thieves are in a small street behind the museum. They get into a car, and the tall thief drives very quickly for thirty minutes. The men don't talk. Kate is on the floor. She can see a picture in the black bag. It is Girl with a Pearl Earring. “Where are we going?” she thinks. Then she looks up and sees a sign. It says, “Amsterdam 10.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "A minute later", start: 0 },
@@ -875,9 +876,9 @@ export const thePearlGirl = {
             { text: "a small street", start: 5.19 },
             { text: "behind the museum.", start: 6.96 },
           ],
-          // Tradução
           translation: "Um minuto depois, Kate e os ladrões estão numa rua pequena atrás do museu.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They get into", start: 0 },
@@ -886,66 +887,65 @@ export const thePearlGirl = {
             { text: "drives very quickly", start: 4.95 },
             { text: "for thirty minutes.", start: 7.02 },
           ],
-          // Tradução
           translation: "Eles entram num carro, e o ladrão alto dirige muito depressa por trinta minutos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The men don’t", start: 0 },
             { text: "talk.", start: 1.65 },
           ],
-          // Tradução
           translation: "Os homens não falam nada.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Kate is on", start: 0 },
             { text: "the floor.", start: 1.53 },
           ],
-          // Tradução
           translation: "Kate está no chão.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "She can see", start: 0 },
             { text: "a picture in", start: 1.59 },
             { text: "the black bag.", start: 3.24 },
           ],
-          // Tradução
           translation: "Ela consegue ver um quadro dentro da bolsa preta.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "It is Girl", start: 0 },
             { text: "with a Pearl", start: 1.53 },
             { text: "Earring.", start: 3.18 },
           ],
-          // Tradução
           translation: "É Moça com Brinco de Pérola.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Where are we", start: 0 },
             { text: "going?” she thinks.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Para onde estamos indo?”, ela pensa.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Then she looks", start: 0 },
             { text: "up and sees", start: 1.77 },
             { text: "a sign.", start: 3.36 },
           ],
-          // Tradução
           translation: "Então ela olha para cima e vê uma placa.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "It says, “Amsterdam", start: 0 },
             { text: "10.”", start: 1.95 },
           ],
-          // Tradução
           translation: "Nela está escrito “Amsterdam 10”.",
         },
       ]),
@@ -984,94 +984,95 @@ export const thePearlGirl = {
       prose: `At 5:40 the car stops. “Get up,” the short thief says. His voice is very quiet. He opens the car door. The gun is under his coat. “Smile,” he says. Kate is scared but she smiles. There are people in the street. She can see a boat. Its name is the Black Dog. The cold gun is next to her back. The tall thief is behind them with his black bag.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "At 5:40 the", start: 0 },
             { text: "car stops.", start: 2.43 },
           ],
-          // Tradução
           translation: "Às 5h40, o carro para.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Get up,” the", start: 0 },
             { text: "short thief says.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Levante-se”, diz o ladrão baixo.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "His voice is", start: 0 },
             { text: "very quiet.", start: 1.65 },
           ],
-          // Tradução
           translation: "A voz dele é muito baixa.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "He opens the", start: 0 },
             { text: "car door.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ele abre a porta do carro.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The gun is", start: 0 },
             { text: "under his coat.", start: 1.53 },
           ],
-          // Tradução
           translation: "A arma está por baixo do casaco.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Smile,” he says.", start: 0 },
           ],
-          // Tradução
           translation: "“Sorria”, ele diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Kate is scared", start: 0 },
             { text: "but she smiles.", start: 1.77 },
           ],
-          // Tradução
           translation: "Kate está com medo, mas sorri.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "There are people", start: 0 },
             { text: "in the street.", start: 1.89 },
           ],
-          // Tradução
           translation: "Há pessoas na rua.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "She can see", start: 0 },
             { text: "a boat.", start: 1.59 },
           ],
-          // Tradução
           translation: "Ela consegue ver um barco.",
         },
+        // Sentence 10
         {
           segments: [
             { text: "Its name is", start: 0 },
             { text: "the Black Dog.", start: 1.59 },
           ],
-          // Tradução
           translation: "O nome dele é Black Dog.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "The cold gun", start: 0 },
             { text: "is next to", start: 1.65 },
             { text: "her back.", start: 3.18 },
           ],
-          // Tradução
           translation: "A arma fria está junto das costas dela.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "The tall thief", start: 0 },
@@ -1079,7 +1080,6 @@ export const thePearlGirl = {
             { text: "with his black", start: 3.54 },
             { text: "bag.", start: 5.31 },
           ],
-          // Tradução
           translation: "O ladrão alto está atrás deles com a bolsa preta.",
         },
       ]),
@@ -1119,32 +1119,33 @@ export const thePearlGirl = {
       prose: `“Sit down and be quiet!” says the short thief. They are in the Black Dog's kitchen. It has one small window. Kate sits on a chair, and the men close the door and go. Later, Kate hears their voices. “What do we do now?” the short man says. “We send a note to her family,” the tall thief answers. “They want the girl back. We want money. It isn't difficult.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "“Sit down and", start: 0 },
             { text: "be quiet!” says", start: 1.65 },
             { text: "the short thief.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Sente-se e fique quieta!”, diz o ladrão baixo.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They are in", start: 0 },
             { text: "the Black Dog’s", start: 1.59 },
             { text: "kitchen.", start: 3.36 },
           ],
-          // Tradução
           translation: "Eles estão na cozinha do Black Dog.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "It has one", start: 0 },
             { text: "small window.", start: 1.53 },
           ],
-          // Tradução
           translation: "Ela tem apenas uma janela pequena.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Kate sits on", start: 0 },
@@ -1153,26 +1154,26 @@ export const thePearlGirl = {
             { text: "the door and", start: 4.95 },
             { text: "go.", start: 6.6 },
           ],
-          // Tradução
           translation: "Kate senta numa cadeira, e os homens fecham a porta e vão embora.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Later, Kate hears", start: 0 },
             { text: "their voices.", start: 1.89 },
           ],
-          // Tradução
           translation: "Mais tarde, Kate ouve as vozes deles.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“What do we", start: 0 },
             { text: "do now?” the", start: 1.53 },
             { text: "short man says.", start: 3.06 },
           ],
-          // Tradução
           translation: "“E agora, o que fazemos?”, diz o homem baixo.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“We send a", start: 0 },
@@ -1180,9 +1181,9 @@ export const thePearlGirl = {
             { text: "family,” the tall", start: 3.06 },
             { text: "thief answers.", start: 4.89 },
           ],
-          // Tradução
           translation: "“Mandamos um bilhete para a família dela”, responde o ladrão alto.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“They want the", start: 0 },
@@ -1190,7 +1191,6 @@ export const thePearlGirl = {
             { text: "want money. It", start: 3.36 },
             { text: "isn’t difficult.”", start: 5.07 },
           ],
-          // Tradução
           translation: "“Eles querem a menina de volta. Nós queremos dinheiro. Não é difícil.”",
         },
       ]),
@@ -1229,48 +1229,49 @@ export const thePearlGirl = {
       prose: `Kate is very scared. She looks around the kitchen. Suddenly, she sees a ship in a bottle. There is a pen next to it. Quickly she writes a note. It says: “I'm on the Black Dog with two thieves. They have Girl with a Pearl Earring. Call the police! My name is Kate Grant.” Then she puts her note in the bottle. She opens the small window and throws the bottle into the canal.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "Kate is very", start: 0 },
             { text: "scared.", start: 1.65 },
           ],
-          // Tradução
           translation: "Kate está com muito medo.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "She looks around", start: 0 },
             { text: "the kitchen.", start: 1.89 },
           ],
-          // Tradução
           translation: "Ela olha em volta da cozinha.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Suddenly, she sees", start: 0 },
             { text: "a ship in", start: 1.95 },
             { text: "a bottle.", start: 3.42 },
           ],
-          // Tradução
           translation: "De repente, ela vê um navio dentro de uma garrafa.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "There is a", start: 0 },
             { text: "pen next to", start: 1.53 },
             { text: "it.", start: 3.12 },
           ],
-          // Tradução
           translation: "Há uma caneta ao lado.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Quickly she writes", start: 0 },
             { text: "a note.", start: 2.01 },
           ],
-          // Tradução
           translation: "Depressa, ela escreve um bilhete.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "It says: “I’m", start: 0 },
@@ -1283,18 +1284,18 @@ export const thePearlGirl = {
             { text: "name is Kate", start: 12.09 },
             { text: "Grant.”", start: 13.74 },
           ],
-          // Tradução
           translation: "Nele está escrito: “Estou no Black Dog com dois ladrões. Eles estão com Moça com Brinco de Pérola. Chamem a polícia! Meu nome é Kate Grant.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then she puts", start: 0 },
             { text: "her note in", start: 1.71 },
             { text: "the bottle.", start: 3.3 },
           ],
-          // Tradução
           translation: "Depois, ela coloca o bilhete dentro da garrafa.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She opens the", start: 0 },
@@ -1302,7 +1303,6 @@ export const thePearlGirl = {
             { text: "throws the bottle", start: 3.6 },
             { text: "into the canal.", start: 5.55 },
           ],
-          // Tradução
           translation: "Ela abre a janela pequena e joga a garrafa no canal.",
         },
       ]),
@@ -1344,6 +1344,7 @@ export const thePearlGirl = {
       prose: `At 9:15 that evening the bottle is a kilometre from the Black Dog. An old man is walking next to the canal. He stops. “A ship in a bottle!” he thinks. “That's interesting.” He picks the bottle out of the water. Then he sees Kate's note and reads it. “Thieves!” he thinks. “This is important.” He makes a call. “Hello? Police?” he says. He is talking very quickly. “Listen to this.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "At 9:15 that", start: 0 },
@@ -1352,102 +1353,101 @@ export const thePearlGirl = {
             { text: "from the Black", start: 6.27 },
             { text: "Dog.", start: 8.04 },
           ],
-          // Tradução
           translation: "Às 9h15 daquela noite, a garrafa está a um quilômetro do Black Dog.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "An old man", start: 0 },
             { text: "is walking next", start: 1.53 },
             { text: "to the canal.", start: 3.36 },
           ],
-          // Tradução
           translation: "Um homem idoso está caminhando ao lado do canal.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He stops.", start: 0 },
           ],
-          // Tradução
           translation: "Ele para.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“A ship in", start: 0 },
             { text: "a bottle!” he", start: 1.47 },
             { text: "thinks.", start: 3.06 },
           ],
-          // Tradução
           translation: "“Um navio numa garrafa!”, ele pensa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“That’s interesting.”", start: 0 },
           ],
-          // Tradução
           translation: "“Que interessante.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He picks the", start: 0 },
             { text: "bottle out of", start: 1.65 },
             { text: "the water.", start: 3.36 },
           ],
-          // Tradução
           translation: "Ele tira a garrafa da água.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Then he sees", start: 0 },
             { text: "Kate’s note and", start: 1.65 },
             { text: "reads it.", start: 3.42 },
           ],
-          // Tradução
           translation: "Então ele vê o bilhete de Kate e o lê.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“Thieves!” he thinks.", start: 0 },
           ],
-          // Tradução
           translation: "“Ladrões!”, ele pensa.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“This is important.”", start: 0 },
           ],
-          // Tradução
           translation: "“Isto é importante.”",
         },
+        // Sentence 10
         {
           segments: [
             { text: "He makes a", start: 0 },
             { text: "call.", start: 1.53 },
           ],
-          // Tradução
           translation: "Ele faz uma ligação.",
         },
+        // Sentence 11
         {
           segments: [
             { text: "“Hello? Police?” he", start: 0 },
             { text: "says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Alô? Polícia?”, ele diz.",
         },
+        // Sentence 12
         {
           segments: [
             { text: "He is talking", start: 0 },
             { text: "very quickly.", start: 1.71 },
           ],
-          // Tradução
           translation: "Ele fala muito depressa.",
         },
+        // Sentence 13
         {
           segments: [
             { text: "“Listen to this.”", start: 0 },
           ],
-          // Tradução
           translation: "“Ouça isto.”",
         },
       ]),
@@ -1483,6 +1483,7 @@ export const thePearlGirl = {
       prose: `At 11:25 Kate is trying to sleep in the Black Dog's kitchen. Suddenly her eyes open. She can hear a woman's voice. “Police!” the woman says. “Put the gun on the floor. That's right. Now put your hands on your head. Quickly!” Then the kitchen door opens. Kate sees three policemen and two policewomen. “It's OK,” one of the policemen says. “We're here now.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "At 11:25 Kate", start: 0 },
@@ -1490,33 +1491,33 @@ export const thePearlGirl = {
             { text: "sleep in the", start: 4.5 },
             { text: "Black Dog’s kitchen.", start: 6.15 },
           ],
-          // Tradução
           translation: "Às 11h25, Kate está tentando dormir na cozinha do Black Dog.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Suddenly her eyes", start: 0 },
             { text: "open.", start: 1.95 },
           ],
-          // Tradução
           translation: "De repente, ela abre os olhos.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "She can hear", start: 0 },
             { text: "a woman’s voice.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ela consegue ouvir a voz de uma mulher.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Police!” the woman", start: 0 },
             { text: "says.", start: 1.89 },
           ],
-          // Tradução
           translation: "“Polícia!”, diz a mulher.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Put the gun", start: 0 },
@@ -1526,40 +1527,39 @@ export const thePearlGirl = {
             { text: "on your head.", start: 7.19 },
             { text: "Quickly!”", start: 9.19 },
           ],
-          // Tradução
           translation: "“Ponha a arma no chão. Isso. Agora ponha as mãos na cabeça. Depressa!”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then the kitchen", start: 0 },
             { text: "door opens.", start: 1.89 },
           ],
-          // Tradução
           translation: "Então a porta da cozinha se abre.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Kate sees three", start: 0 },
             { text: "policemen and two", start: 1.83 },
             { text: "policewomen.", start: 3.78 },
           ],
-          // Tradução
           translation: "Kate vê três policiais homens e duas policiais.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“It’s OK,” one", start: 0 },
             { text: "of the policemen", start: 1.53 },
             { text: "says.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Está tudo bem”, diz um dos policiais.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“We’re here now.”", start: 0 },
           ],
-          // Tradução
           translation: "“Agora nós estamos aqui.”",
         },
       ]),
@@ -1598,6 +1598,7 @@ export const thePearlGirl = {
       prose: `Two days later Kate is in The Hague again with her mother and father. Some TV people are there, too. The museum's director and Paul Van Dyck are standing next to her. The director smiles. “Thank you very much, Kate,” he says. Then he gives her a small bag. Kate opens it and smiles. In the bag, there are two beautiful pearl earrings.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "Two days later", start: 0 },
@@ -1606,17 +1607,17 @@ export const thePearlGirl = {
             { text: "with her mother", start: 5.13 },
             { text: "and father.", start: 6.96 },
           ],
-          // Tradução
           translation: "Dois dias depois, Kate está em Haia de novo, com a mãe e o pai.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Some TV people", start: 0 },
             { text: "are there, too.", start: 1.77 },
           ],
-          // Tradução
           translation: "Algumas pessoas da televisão também estão lá.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The museum’s director", start: 0 },
@@ -1624,49 +1625,48 @@ export const thePearlGirl = {
             { text: "Dyck are standing", start: 3.78 },
             { text: "next to her.", start: 5.73 },
           ],
-          // Tradução
           translation: "O diretor do museu e Paul Van Dyck estão ao lado dela.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The director smiles.", start: 0 },
           ],
-          // Tradução
           translation: "O diretor sorri.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Thank you very", start: 0 },
             { text: "much, Kate,” he", start: 1.77 },
             { text: "says.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Muito obrigado, Kate”, ele diz.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then he gives", start: 0 },
             { text: "her a small", start: 1.71 },
             { text: "bag.", start: 3.3 },
           ],
-          // Tradução
           translation: "Depois, ele entrega a ela uma bolsa pequena.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "Kate opens it", start: 0 },
             { text: "and smiles.", start: 1.71 },
           ],
-          // Tradução
           translation: "Kate abre a bolsa e sorri.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "In the bag,", start: 0 },
             { text: "there are two", start: 1.93 },
             { text: "beautiful pearl earrings.", start: 3.64 },
           ],
-          // Tradução
           translation: "Dentro da bolsa, há dois lindos brincos de pérola.",
         },
       ]),

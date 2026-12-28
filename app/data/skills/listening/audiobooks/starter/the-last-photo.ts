@@ -37,14 +37,15 @@ export const theLastPhoto = {
       prose: `It is Saturday afternoon. Martin and his sister Pam are in Cambridge for the day. They are looking at the beautiful old buildings of this university city. Pam has a camera with her. She likes taking photos and sometimes they are very good. But sometimes they are not very good and Martin laughs at them.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "It is Saturday", start: 0 },
             { text: "afternoon.", start: 1.77 },
           ],
-          // Tradução
           translation: "É sábado à tarde.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Martin and his", start: 0 },
@@ -52,9 +53,9 @@ export const theLastPhoto = {
             { text: "in Cambridge for", start: 3.54 },
             { text: "the day.", start: 5.43 },
           ],
-          // Tradução
           translation: "Martin e sua irmã Pam estão passando o dia em Cambridge.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They are looking", start: 0 },
@@ -62,17 +63,17 @@ export const theLastPhoto = {
             { text: "old buildings of", start: 3.78 },
             { text: "this university city.", start: 5.67 },
           ],
-          // Tradução
           translation: "Eles estão olhando para os belos prédios antigos desta cidade universitária.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Pam has a", start: 0 },
             { text: "camera with her.", start: 1.47 },
           ],
-          // Tradução
           translation: "Pam está com uma câmera.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "She likes taking", start: 0 },
@@ -80,9 +81,9 @@ export const theLastPhoto = {
             { text: "they are very", start: 4.02 },
             { text: "good.", start: 5.73 },
           ],
-          // Tradução
           translation: "Ela gosta de tirar fotos, e às vezes elas ficam muito boas.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "But sometimes they", start: 0 },
@@ -90,7 +91,6 @@ export const theLastPhoto = {
             { text: "good and Martin", start: 3.66 },
             { text: "laughs at them.", start: 5.49 },
           ],
-          // Tradução
           translation: "Mas às vezes elas não ficam muito boas, e Martin ri delas.",
         },
       ]),
@@ -129,66 +129,67 @@ export const theLastPhoto = {
       prose: `It is five o'clock. Pam and Martin are going home now. They are tired after their long day. They are in the garden near the bus station. “Let's have a last photo of you,” says Pam. “Oh no, not again,” says Martin. “Come on,” says Pam. “It's the last one. I want to finish the film in my camera.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "It is five", start: 0 },
             { text: "o’clock.", start: 1.53 },
           ],
-          // Tradução
           translation: "São cinco horas.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Pam and Martin", start: 0 },
             { text: "are going home", start: 1.77 },
             { text: "now.", start: 3.54 },
           ],
-          // Tradução
           translation: "Pam e Martin estão indo para casa agora.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They are tired", start: 0 },
             { text: "after their long", start: 1.77 },
             { text: "day.", start: 3.66 },
           ],
-          // Tradução
           translation: "Eles estão cansados depois de um longo dia.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They are in", start: 0 },
             { text: "the garden near", start: 1.59 },
             { text: "the bus station.", start: 3.42 },
           ],
-          // Tradução
           translation: "Eles estão no jardim perto da rodoviária.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Let’s have a", start: 0 },
             { text: "last photo of", start: 1.59 },
             { text: "you,” says Pam.", start: 3.3 },
           ],
-          // Tradução
           translation: "“Vamos tirar uma última foto sua”, diz Pam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Oh no, not", start: 0 },
             { text: "again,” says Martin.", start: 1.47 },
           ],
-          // Tradução
           translation: "“Ah, não, de novo não”, diz Martin.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Come on,” says", start: 0 },
             { text: "Pam.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Vamos”, diz Pam.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“It’s the last", start: 0 },
@@ -197,7 +198,6 @@ export const theLastPhoto = {
             { text: "film in my", start: 4.89 },
             { text: "camera.”", start: 6.42 },
           ],
-          // Tradução
           translation: "“É a última. Quero terminar o filme da minha câmera.”",
         },
       ]),
@@ -228,32 +228,33 @@ export const theLastPhoto = {
       prose: `“Oh, all right,” says Martin. He stands in front of the flowers. “Look at me,” says Pam and takes a photo. A man with a big rucksack on his back walks between Pam and Martin. “Oh no,” says Pam. “Now I've got a picture of that man, not of you, Martin.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "“Oh, all right,”", start: 0 },
             { text: "says Martin.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Ah, está bem”, diz Martin.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He stands in", start: 0 },
             { text: "front of the", start: 1.65 },
             { text: "flowers.", start: 3.3 },
           ],
-          // Tradução
           translation: "Ele fica na frente das flores.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Look at me,”", start: 0 },
             { text: "says Pam and", start: 1.53 },
             { text: "takes a photo.", start: 3.18 },
           ],
-          // Tradução
           translation: "“Olha para mim”, diz Pam e tira uma foto.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "A man with", start: 0 },
@@ -262,17 +263,17 @@ export const theLastPhoto = {
             { text: "walks between Pam", start: 4.89 },
             { text: "and Martin.", start: 6.84 },
           ],
-          // Tradução
           translation: "Um homem com uma mochila grande nas costas passa entre Pam e Martin.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Oh no,” says", start: 0 },
             { text: "Pam.", start: 1.53 },
           ],
-          // Tradução
           translation: "“Ah, não”, diz Pam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Now I’ve got", start: 0 },
@@ -280,7 +281,6 @@ export const theLastPhoto = {
             { text: "that man, not", start: 3.24 },
             { text: "of you, Martin.”", start: 4.89 },
           ],
-          // Tradução
           translation: "“Agora eu tenho uma foto daquele homem, e não de você, Martin.”",
         },
       ]),
@@ -321,46 +321,47 @@ export const theLastPhoto = {
       prose: `The man looks at Pam. He is angry. He goes across the road without a word. “That man isn't very nice, is he?” says Martin. “No,” says Pam. “And that was the last picture on the film, too.” The man with the rucksack on his back goes into the bus station. He's got sunglasses and a blue hat.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "The man looks", start: 0 },
             { text: "at Pam.", start: 1.71 },
           ],
-          // Tradução
           translation: "O homem olha para Pam.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He is angry.", start: 0 },
           ],
-          // Tradução
           translation: "Ele está com raiva.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "He goes across", start: 0 },
             { text: "the road without", start: 1.77 },
             { text: "a word.", start: 3.66 },
           ],
-          // Tradução
           translation: "Ele atravessa a rua sem dizer uma palavra.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“That man isn’t", start: 0 },
             { text: "very nice, is", start: 1.71 },
             { text: "he?” says Martin.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Aquele homem não é muito simpático, né?”, diz Martin.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“No,” says Pam.", start: 0 },
           ],
-          // Tradução
           translation: "“Não”, diz Pam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“And that was", start: 0 },
@@ -368,9 +369,9 @@ export const theLastPhoto = {
             { text: "on the film,", start: 3.54 },
             { text: "too.”", start: 5.53 },
           ],
-          // Tradução
           translation: "“E essa também foi a última foto do filme.”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "The man with", start: 0 },
@@ -379,16 +380,15 @@ export const theLastPhoto = {
             { text: "into the bus", start: 5.19 },
             { text: "station.", start: 6.84 },
           ],
-          // Tradução
           translation: "O homem com a mochila nas costas entra na rodoviária.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "He’s got sunglasses", start: 0 },
             { text: "and a blue", start: 2.01 },
             { text: "hat.", start: 3.54 },
           ],
-          // Tradução
           translation: "Ele está usando óculos escuros e um chapéu azul.",
         },
       ]),
@@ -427,37 +427,38 @@ export const theLastPhoto = {
       prose: `“Come on,” says Martin. “Let's find our bus.” They go into the bus station. “Look,” says Martin. “There's that man again. He's getting into that bus. He's going to Aberdeen. That's in Scotland.” “Good,” says Pam. “Far from here and far from me!” She is angry with the man.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "“Come on,” says", start: 0 },
             { text: "Martin.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Vamos”, diz Martin.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Let’s find our", start: 0 },
             { text: "bus.”", start: 1.71 },
           ],
-          // Tradução
           translation: "“Vamos procurar o nosso ônibus.”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They go into", start: 0 },
             { text: "the bus station.", start: 1.65 },
           ],
-          // Tradução
           translation: "Eles entram na rodoviária.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Look,” says Martin.", start: 0 },
           ],
-          // Tradução
           translation: "“Olha”, diz Martin.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“There’s that man", start: 0 },
@@ -467,31 +468,30 @@ export const theLastPhoto = {
             { text: "Aberdeen. That’s in", start: 7.49 },
             { text: "Scotland.”", start: 9.44 },
           ],
-          // Tradução
           translation: "“Lá está aquele homem de novo. Ele está entrando naquele ônibus. Ele vai para Aberdeen. Isso fica em Escócia.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Good,” says Pam.", start: 0 },
           ],
-          // Tradução
           translation: "“Ótimo”, diz Pam.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Far from here", start: 0 },
             { text: "and far from", start: 1.71 },
             { text: "me!”", start: 3.36 },
           ],
-          // Tradução
           translation: "“Longe daqui e longe de mim!”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "She is angry", start: 0 },
             { text: "with the man.", start: 1.65 },
           ],
-          // Tradução
           translation: "Ela está com raiva do homem.",
         },
       ]),
@@ -526,6 +526,7 @@ export const theLastPhoto = {
       prose: `Three days later, on Tuesday, Pam has got her photos from the shop. “Look at these,” she says to Martin. “They're the photos of us in Cambridge.” “Oh, these are all very good,” says Martin. “But not this last one,” says Pam. “Look, it's that man with the rucksack.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "Three days later,", start: 0 },
@@ -534,52 +535,51 @@ export const theLastPhoto = {
             { text: "photos from the", start: 5.65 },
             { text: "shop.", start: 7.48 },
           ],
-          // Tradução
           translation: "Três dias depois, na terça-feira, Pam pega as fotos na loja.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Look at these,”", start: 0 },
             { text: "she says to", start: 1.71 },
             { text: "Martin.", start: 3.3 },
           ],
-          // Tradução
           translation: "“Olha estas”, diz ela para Martin.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“They’re the photos", start: 0 },
             { text: "of us in", start: 1.95 },
             { text: "Cambridge.”", start: 3.36 },
           ],
-          // Tradução
           translation: "“São as nossas fotos em Cambridge.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Oh, these are", start: 0 },
             { text: "all very good,”", start: 1.65 },
             { text: "says Martin.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Ah, estas ficaram todas muito boas”, diz Martin.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“But not this", start: 0 },
             { text: "last one,” says", start: 1.65 },
             { text: "Pam.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Mas essa última não ficou”, diz Pam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Look, it’s that", start: 0 },
             { text: "man with the", start: 1.71 },
             { text: "rucksack.”", start: 3.36 },
           ],
-          // Tradução
           translation: "“Olha, é aquele homem da mochila.”",
         },
       ]),
@@ -620,6 +620,7 @@ export const theLastPhoto = {
       prose: `In the photo, the man is in front of Martin. You can't see Martin behind the man's rucksack. “Wait a minute,” says Martin. “I know that face. It's in the newspaper. Have you got it?” “Today's newspaper?” says Pam. “Yes, it's here. Why?” “Yes, here he is. Look at this picture,” says Martin. Pam looks at the photo in the newspaper.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "In the photo,", start: 0 },
@@ -627,26 +628,26 @@ export const theLastPhoto = {
             { text: "in front of", start: 3.58 },
             { text: "Martin.", start: 5.17 },
           ],
-          // Tradução
           translation: "Na foto, o homem está na frente de Martin.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "You can’t see", start: 0 },
             { text: "Martin behind the", start: 1.65 },
             { text: "man’s rucksack.", start: 3.6 },
           ],
-          // Tradução
           translation: "Não dá para ver Martin atrás da mochila do homem.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Wait a minute,”", start: 0 },
             { text: "says Martin.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Espera um minuto”, diz Martin.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I know that", start: 0 },
@@ -654,25 +655,25 @@ export const theLastPhoto = {
             { text: "the newspaper. Have", start: 3.18 },
             { text: "you got it?”", start: 5.19 },
           ],
-          // Tradução
           translation: "“Eu conheço esse rosto. Está no jornal. Você está com ele?”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Today’s newspaper?” says", start: 0 },
             { text: "Pam.", start: 2.19 },
           ],
-          // Tradução
           translation: "“O jornal de hoje?”, diz Pam.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Yes, it’s here.", start: 0 },
             { text: "Why?”", start: 2 },
           ],
-          // Tradução
           translation: "“Sim, está aqui. Por quê?”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Yes, here he", start: 0 },
@@ -680,16 +681,15 @@ export const theLastPhoto = {
             { text: "this picture,” says", start: 3.12 },
             { text: "Martin.", start: 5.07 },
           ],
-          // Tradução
           translation: "“Sim, aqui está ele. Olha esta foto”, diz Martin.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Pam looks at", start: 0 },
             { text: "the photo in", start: 1.65 },
             { text: "the newspaper.", start: 3.3 },
           ],
-          // Tradução
           translation: "Pam olha para a foto no jornal.",
         },
       ]),
@@ -728,14 +728,15 @@ export const theLastPhoto = {
       prose: `“Who's that?” she asks. “It says in the paper his name's Alan Rook,” says Martin. “And he works in a bank in London. But on Monday morning—yesterday morning—no Alan Rook! The people at the bank don't know where he is. And they say he's got a hundred thousand pounds with him. The police are looking for him, too.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "“Who’s that?” she", start: 0 },
             { text: "asks.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Quem é esse?”, pergunta ela.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“It says in", start: 0 },
@@ -743,9 +744,9 @@ export const theLastPhoto = {
             { text: "name’s Alan Rook,”", start: 3.24 },
             { text: "says Martin.", start: 5.07 },
           ],
-          // Tradução
           translation: "“O jornal diz que o nome dele é Alan Rook”, diz Martin.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“And he works", start: 0 },
@@ -764,7 +765,6 @@ export const theLastPhoto = {
             { text: "looking for him,", start: 24.01 },
             { text: "too.”", start: 26.24 },
           ],
-          // Tradução
           translation: "“E ele trabalha num banco em Londres. Mas na manhã de segunda-feira — a manhã de ontem —, nenhum sinal de Alan Rook! O pessoal do banco não sabe onde ele está. E dizem que ele está com cem mil libras. A polícia também está atrás dele.”",
         },
       ]),
@@ -803,6 +803,7 @@ export const theLastPhoto = {
       prose: `“But is that the man in my photo?” asks Pam. “He hasn't got a beard and he hasn't any hair.” “Look at his ears. Look at his nose,” says Martin. “It's him. I know it is.” Martin has an idea. He takes a pencil and starts to draw on the newspaper. “What are you doing?” asks Pam.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "“But is that", start: 0 },
@@ -810,9 +811,9 @@ export const theLastPhoto = {
             { text: "my photo?” asks", start: 3.12 },
             { text: "Pam.", start: 4.83 },
           ],
-          // Tradução
           translation: "“Mas é esse o homem da minha foto?”, pergunta Pam.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“He hasn’t got", start: 0 },
@@ -820,9 +821,9 @@ export const theLastPhoto = {
             { text: "he hasn’t any", start: 3.24 },
             { text: "hair.”", start: 4.89 },
           ],
-          // Tradução
           translation: "“Ele está sem barba e sem cabelo.”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Look at his", start: 0 },
@@ -830,25 +831,25 @@ export const theLastPhoto = {
             { text: "his nose,” says", start: 3.24 },
             { text: "Martin.", start: 4.95 },
           ],
-          // Tradução
           translation: "“Olha as orelhas dele. Olha o nariz dele”, diz Martin.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“It’s him. I", start: 0 },
             { text: "know it is.”", start: 1.47 },
           ],
-          // Tradução
           translation: "“É ele. Eu sei que é.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Martin has an", start: 0 },
             { text: "idea.", start: 1.71 },
           ],
-          // Tradução
           translation: "Martin tem uma ideia.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He takes a", start: 0 },
@@ -856,15 +857,14 @@ export const theLastPhoto = {
             { text: "to draw on", start: 3.48 },
             { text: "the newspaper.", start: 5.01 },
           ],
-          // Tradução
           translation: "Ele pega um lápis e começa a desenhar no jornal.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“What are you", start: 0 },
             { text: "doing?” asks Pam.", start: 1.65 },
           ],
-          // Tradução
           translation: "“O que você está fazendo?”, pergunta Pam.",
         },
       ]),
@@ -903,13 +903,14 @@ export const theLastPhoto = {
       prose: `“Look,” says Martin. “I'm putting dark glasses and a two-day beard on the man in this photo. Now I'm drawing a hat on his head. See? Now, look at the two pictures.” “You're right,” says Pam. “It's him. It's Alan Rook.” “Come on,” says Martin. “Let's take these pictures to the police.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "“Look,” says Martin.", start: 0 },
           ],
-          // Tradução
           translation: "“Olha”, diz Martin.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“I’m putting dark", start: 0 },
@@ -923,40 +924,39 @@ export const theLastPhoto = {
             { text: "look at the", start: 13.9 },
             { text: "two pictures.”", start: 15.49 },
           ],
-          // Tradução
           translation: "“Estou colocando óculos escuros e uma barba de dois dias no homem desta foto. Agora estou desenhando um chapéu na cabeça dele. Viu? Agora, olha as duas fotos.”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“You’re right,” says", start: 0 },
             { text: "Pam.", start: 1.89 },
           ],
-          // Tradução
           translation: "“Você tem razão”, diz Pam.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“It’s him. It’s", start: 0 },
             { text: "Alan Rook.”", start: 1.59 },
           ],
-          // Tradução
           translation: "“É ele. É Alan Rook.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Come on,” says", start: 0 },
             { text: "Martin.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Vamos”, diz Martin.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Let’s take these", start: 0 },
             { text: "pictures to the", start: 1.83 },
             { text: "police.”", start: 3.66 },
           ],
-          // Tradução
           translation: "“Vamos levar essas fotos para a polícia.”",
         },
       ]),
@@ -998,6 +998,7 @@ export const theLastPhoto = {
       prose: `At the police station, Pam and Martin speak to a policeman. They put Pam's photo and the newspaper on the table and they tell their story. “That's Alan Rook,” says the policeman. “In Cambridge at 5 o'clock on Saturday. The big question is—where is he now?”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "At the police", start: 0 },
@@ -1005,9 +1006,9 @@ export const theLastPhoto = {
             { text: "Martin speak to", start: 3.54 },
             { text: "a policeman.", start: 5.37 },
           ],
-          // Tradução
           translation: "Na delegacia, Pam e Martin conversam com um policial.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They put Pam’s", start: 0 },
@@ -1016,17 +1017,17 @@ export const theLastPhoto = {
             { text: "table and they", start: 5.31 },
             { text: "tell their story.", start: 7.08 },
           ],
-          // Tradução
           translation: "Eles colocam a foto de Pam e o jornal sobre a mesa e contam a história.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“That’s Alan Rook,”", start: 0 },
             { text: "says the policeman.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Esse é Alan Rook”, diz o policial.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“In Cambridge at", start: 0 },
@@ -1035,7 +1036,6 @@ export const theLastPhoto = {
             { text: "question is—where is", start: 5.61 },
             { text: "he now?”", start: 7.68 },
           ],
-          // Tradução
           translation: "“Em Cambridge, às cinco horas de sábado. A grande questão é: onde ele está agora?”",
         },
       ]),
@@ -1074,6 +1074,7 @@ export const theLastPhoto = {
       prose: `“We think we know. He's in Scotland, in Aberdeen,” says Pam. “Or he's near there.” They tell the policeman about the man and the bus to Aberdeen. “He's got a rucksack and a tent on his back in the photo,” says the policeman. “He isn't living in a hotel. He's camping. If we're lucky, he's still in Scotland. I must make a telephone call.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "“We think we", start: 0 },
@@ -1081,17 +1082,17 @@ export const theLastPhoto = {
             { text: "Scotland, in Aberdeen,”", start: 3.18 },
             { text: "says Pam.", start: 5.31 },
           ],
-          // Tradução
           translation: "“Acho que sabemos. Ele está em Escócia, em Aberdeen”, diz Pam.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Or he’s near", start: 0 },
             { text: "there.”", start: 1.59 },
           ],
-          // Tradução
           translation: "“Ou perto de lá.”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "They tell the", start: 0 },
@@ -1099,9 +1100,9 @@ export const theLastPhoto = {
             { text: "man and the", start: 3.78 },
             { text: "bus to Aberdeen.", start: 5.37 },
           ],
-          // Tradução
           translation: "Eles contam ao policial sobre o homem e o ônibus para Aberdeen.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“He’s got a", start: 0 },
@@ -1111,9 +1112,9 @@ export const theLastPhoto = {
             { text: "photo,” says the", start: 6.42 },
             { text: "policeman.", start: 8.19 },
           ],
-          // Tradução
           translation: "“Na foto, ele está com uma mochila e uma barraca nas costas”, diz o policial.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“He isn’t living", start: 0 },
@@ -1124,7 +1125,6 @@ export const theLastPhoto = {
             { text: "I must make", start: 9.49 },
             { text: "a telephone call.”", start: 11.08 },
           ],
-          // Tradução
           translation: "“Ele não está num hotel. Está acampando. Se tivermos sorte, ainda está em Escócia. Preciso fazer um telefonema.”",
         },
       ]),
@@ -1167,23 +1167,24 @@ export const theLastPhoto = {
       prose: `The policeman telephones the police station in Aberdeen. “Alan Rook's in Scotland,” he says. “We think he's camping near Aberdeen. He's got a short beard now.” The next day the police in Aberdeen find Alan Rook in a tent in the mountains near Aberdeen. The money from the bank is in his rucksack.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "The policeman telephones", start: 0 },
             { text: "the police station", start: 2.37 },
             { text: "in Aberdeen.", start: 4.38 },
           ],
-          // Tradução
           translation: "O policial liga para a delegacia de Aberdeen.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Alan Rook’s in", start: 0 },
             { text: "Scotland,” he says.", start: 1.71 },
           ],
-          // Tradução
           translation: "“Alan Rook está em Escócia”, diz ele.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“We think he’s", start: 0 },
@@ -1191,9 +1192,9 @@ export const theLastPhoto = {
             { text: "He’s got a", start: 4.19 },
             { text: "short beard now.”", start: 5.66 },
           ],
-          // Tradução
           translation: "“Achamos que ele está acampando perto de Aberdeen. Agora ele está com uma barba curta.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "The next day", start: 0 },
@@ -1203,16 +1204,15 @@ export const theLastPhoto = {
             { text: "tent in the", start: 6.84 },
             { text: "mountains near Aberdeen.", start: 8.43 },
           ],
-          // Tradução
           translation: "No dia seguinte, a polícia de Aberdeen encontra Alan Rook numa barraca nas montanhas perto de Aberdeen.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "The money from", start: 0 },
             { text: "the bank is", start: 1.77 },
             { text: "in his rucksack.", start: 3.36 },
           ],
-          // Tradução
           translation: "O dinheiro do banco está na mochila dele.",
         },
       ]),
@@ -1251,6 +1251,7 @@ export const theLastPhoto = {
       prose: `The next morning Pam and Martin's story is in all the newspapers. There is Pam's photo of Alan Rook at the bus station. There is a picture of Martin and Pam, too. In the newspaper, it says: “Camera girl gets photo of Rook. Police in Aberdeen find bank money.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "The next morning", start: 0 },
@@ -1258,9 +1259,9 @@ export const theLastPhoto = {
             { text: "story is in", start: 3.72 },
             { text: "all the newspapers.", start: 5.31 },
           ],
-          // Tradução
           translation: "Na manhã seguinte, a história de Pam e Martin está em todos os jornais.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There is Pam’s", start: 0 },
@@ -1268,18 +1269,18 @@ export const theLastPhoto = {
             { text: "Rook at the", start: 3.42 },
             { text: "bus station.", start: 5.01 },
           ],
-          // Tradução
           translation: "Há uma foto de Alan Rook, tirada por Pam na rodoviária.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "There is a", start: 0 },
             { text: "picture of Martin", start: 1.53 },
             { text: "and Pam, too.", start: 3.48 },
           ],
-          // Tradução
           translation: "Há também uma foto de Martin e Pam.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "In the newspaper,", start: 0 },
@@ -1289,7 +1290,6 @@ export const theLastPhoto = {
             { text: "in Aberdeen find", start: 7.66 },
             { text: "bank money.”", start: 9.55 },
           ],
-          // Tradução
           translation: "No jornal, está escrito: “Garota com câmera consegue foto de Rook. Polícia de Aberdeen encontra dinheiro do banco.”",
         },
       ]),
@@ -1328,24 +1328,25 @@ export const theLastPhoto = {
       prose: `The people at the bank are very happy. They give Pam and Martin a thousand pounds. “My last photo's a good one after all,” laughs Pam. “Now I can buy a very good new camera.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "The people at", start: 0 },
             { text: "the bank are", start: 1.71 },
             { text: "very happy.", start: 3.36 },
           ],
-          // Tradução
           translation: "O pessoal do banco está muito feliz.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "They give Pam", start: 0 },
             { text: "and Martin a", start: 1.71 },
             { text: "thousand pounds.", start: 3.36 },
           ],
-          // Tradução
           translation: "Eles dão mil libras para Pam e Martin.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“My last photo’s", start: 0 },
@@ -1353,16 +1354,15 @@ export const theLastPhoto = {
             { text: "after all,” laughs", start: 3.3 },
             { text: "Pam.", start: 5.19 },
           ],
-          // Tradução
           translation: "“No fim das contas, a minha última foto ficou boa”, ri Pam.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Now I can", start: 0 },
             { text: "buy a very", start: 1.47 },
             { text: "good new camera.”", start: 3 },
           ],
-          // Tradução
           translation: "“Agora posso comprar uma câmera nova muito boa.”",
         },
       ]),

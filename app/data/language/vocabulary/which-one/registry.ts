@@ -13,6 +13,7 @@ import { lendVsBorrow } from "./lend-vs-borrow";
 import { pretendVsIntend } from "./pretend-vs-intend";
 import { stationaryVsStationery } from "./stationary-vs-stationery";
 import { robVsSteal } from "./rob-steal";
+import { scaredVsAfraidOf } from "./scared-vs-afraid-of";
 import { sinkVsDrown } from "./sink-vs-drown";
 import { seeVsWatch } from "./see-vs-watch";
 import { storyVsHistory } from "./story-vs-history";
@@ -32,6 +33,7 @@ export const vocabularyTopics = [
   acceptVsExcept,
   assureVsEnsureVsInsure,
   robVsSteal,
+  scaredVsAfraidOf,
   pretendVsIntend,
   lendVsBorrow,
   sinkVsDrown,

@@ -36,33 +36,34 @@ export const newspaperChase = {
       prose: `The time is one o'clock in the morning. The place is the Ritesville town art gallery. A window opens and a man comes in. His name is Harry Black, and he is a thief. It is dark in the art gallery, but Harry has a light. He looks across the room at a painting. “There it is!” he says.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
+        // Sentence 1
         {
           segments: [
             { text: "The time is", start: 0 },
             { text: "one o’clock in", start: 1.59 },
             { text: "the morning.", start: 3.3 },
           ],
-          // Tradução
           translation: "É uma hora da manhã.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "The place is", start: 0 },
             { text: "the Ritesville town", start: 1.65 },
             { text: "art gallery.", start: 3.72 },
           ],
-          // Tradução
           translation: "O lugar é a galeria de arte da cidade de Ritesville.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "A window opens", start: 0 },
             { text: "and a man", start: 1.77 },
             { text: "comes in.", start: 3.24 },
           ],
-          // Tradução
           translation: "Uma janela se abre e um homem entra.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "His name is", start: 0 },
@@ -70,9 +71,9 @@ export const newspaperChase = {
             { text: "he is a", start: 3.42 },
             { text: "thief.", start: 4.77 },
           ],
-          // Tradução
           translation: "O nome dele é Harry Black, e ele é um ladrão.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "It is dark", start: 0 },
@@ -80,24 +81,23 @@ export const newspaperChase = {
             { text: "gallery, but Harry", start: 3.06 },
             { text: "has a light.", start: 5.01 },
           ],
-          // Tradução
           translation: "Está escuro na galeria de arte, mas Harry tem uma lanterna.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He looks across", start: 0 },
             { text: "the room at", start: 1.83 },
             { text: "a painting.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ele olha através da sala para um quadro.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“There it is!”", start: 0 },
             { text: "he says.", start: 1.59 },
           ],
-          // Tradução
           translation: "“Ali está!”, ele diz.",
         },
       ]),
@@ -144,49 +144,50 @@ export const newspaperChase = {
       prose: `Harry moves quickly across the room. He stands and looks at the painting. “A million dollars for this?” he thinks. “I don't understand it.” But he takes a knife from his coat. Then he takes the painting very, very slowly from its frame.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-2", [
+        // Sentence 1
         {
           segments: [
             { text: "Harry moves quickly", start: 0 },
             { text: "across the room.", start: 2.07 },
           ],
-          // Tradução
           translation: "Harry atravessa a sala depressa.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He stands and", start: 0 },
             { text: "looks at the", start: 1.71 },
             { text: "painting.", start: 3.36 },
           ],
-          // Tradução
           translation: "Ele para e fica olhando para o quadro.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“A million dollars", start: 0 },
             { text: "for this?” he", start: 1.95 },
             { text: "thinks.", start: 3.54 },
           ],
-          // Tradução
           translation: "“Um milhão de dólares por isso?”, ele pensa.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“I don’t understand", start: 0 },
             { text: "it.”", start: 1.95 },
           ],
-          // Tradução
           translation: "“Não entendo isso.”",
         },
+        // Sentence 5
         {
           segments: [
             { text: "But he takes", start: 0 },
             { text: "a knife from", start: 1.65 },
             { text: "his coat.", start: 3.3 },
           ],
-          // Tradução
           translation: "Mas ele tira uma faca do casaco.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "Then he takes", start: 0 },
@@ -194,7 +195,6 @@ export const newspaperChase = {
             { text: "very slowly from", start: 4.06 },
             { text: "its frame.", start: 5.95 },
           ],
-          // Tradução
           translation: "Depois ele tira o quadro da moldura bem, bem devagar.",
         },
       ]),
@@ -223,6 +223,7 @@ export const newspaperChase = {
       prose: `Harry goes back across the room to the window, but he walks into a table. There is a beautiful blue glass vase on the table. It falls on the floor and breaks into a hundred pieces. Harry smiles. “Is that a million-dollar vase?” he thinks. “It isn't now!” He runs across the pieces of glass to the window.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-3", [
+        // Sentence 1
         {
           segments: [
             { text: "Harry goes back", start: 0 },
@@ -231,9 +232,9 @@ export const newspaperChase = {
             { text: "but he walks", start: 5.77 },
             { text: "into a table.", start: 7.42 },
           ],
-          // Tradução
           translation: "Harry volta pela sala até a janela, mas esbarra numa mesa.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "There is a", start: 0 },
@@ -241,9 +242,9 @@ export const newspaperChase = {
             { text: "vase on the", start: 3.66 },
             { text: "table.", start: 5.25 },
           ],
-          // Tradução
           translation: "Há um belo vaso de vidro azul sobre a mesa.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "It falls on", start: 0 },
@@ -251,32 +252,32 @@ export const newspaperChase = {
             { text: "breaks into a", start: 3.3 },
             { text: "hundred pieces.", start: 5.01 },
           ],
-          // Tradução
           translation: "Ele cai no chão e se quebra em cem pedaços.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Harry smiles.", start: 0 },
           ],
-          // Tradução
           translation: "Harry sorri.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Is that a", start: 0 },
             { text: "million-dollar vase?” he", start: 1.47 },
             { text: "thinks.", start: 3.66 },
           ],
-          // Tradução
           translation: "“Esse é o vaso de um milhão de dólares?”, ele pensa.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“It isn’t now!”", start: 0 },
           ],
-          // Tradução
           translation: "“Agora não é mais!”",
         },
+        // Sentence 7
         {
           segments: [
             { text: "He runs across", start: 0 },
@@ -284,7 +285,6 @@ export const newspaperChase = {
             { text: "glass to the", start: 3.48 },
             { text: "window.", start: 5.13 },
           ],
-          // Tradução
           translation: "Ele corre por cima dos pedaços de vidro até a janela.",
         },
       ]),
@@ -322,15 +322,16 @@ export const newspaperChase = {
       prose: `Harry has a room in Mrs. Allen's rooming house. He goes quietly up to his room and closes the door. Mrs. Allen and her daughter, Janey, are sleeping. They don't hear him. In his room, Harry takes the painting from his bag. He puts it in a newspaper, then he puts the newspaper under his bed.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-4", [
+        // Sentence 1
         {
           segments: [
             { text: "Harry has a", start: 0 },
             { text: "room in Mrs.", start: 1.59 },
             { text: "Allen’s rooming house.", start: 3.53 },
           ],
-          // Tradução
           translation: "Harry tem um quarto na pensão da Sra. Allen.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He goes quietly", start: 0 },
@@ -338,26 +339,26 @@ export const newspaperChase = {
             { text: "room and closes", start: 3.3 },
             { text: "the door.", start: 5.13 },
           ],
-          // Tradução
           translation: "Ele sobe silenciosamente até o quarto e fecha a porta.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Mrs. Allen and", start: 0 },
             { text: "her daughter, Janey,", start: 1.71 },
             { text: "are sleeping.", start: 4.12 },
           ],
-          // Tradução
           translation: "A Sra. Allen e sua filha, Janey, estão dormindo.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "They don’t hear", start: 0 },
             { text: "him.", start: 1.77 },
           ],
-          // Tradução
           translation: "Eles não o ouvem.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "In his room,", start: 0 },
@@ -365,9 +366,9 @@ export const newspaperChase = {
             { text: "painting from his", start: 3.82 },
             { text: "bag.", start: 5.77 },
           ],
-          // Tradução
           translation: "No quarto, Harry tira o quadro da bolsa.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He puts it", start: 0 },
@@ -376,7 +377,6 @@ export const newspaperChase = {
             { text: "the newspaper under", start: 5.35 },
             { text: "his bed.", start: 7.42 },
           ],
-          // Tradução
           translation: "Ele o coloca dentro de um jornal e depois põe o jornal debaixo da cama.",
         },
       ]),
@@ -418,32 +418,33 @@ export const newspaperChase = {
       prose: `In the morning, Janey Allen is in the kitchen. She is putting old bottles into a box. “Recycling is important,” Janey thinks. On the TV, a reporter is at the Ritesville Art Gallery. He is talking about the painting. “It's a million-dollar painting,” he is saying. “Here's a photo of it.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-5", [
+        // Sentence 1
         {
           segments: [
             { text: "In the morning,", start: 0 },
             { text: "Janey Allen is", start: 2.17 },
             { text: "in the kitchen.", start: 3.94 },
           ],
-          // Tradução
           translation: "De manhã, Janey Allen está na cozinha.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "She is putting", start: 0 },
             { text: "old bottles into", start: 1.77 },
             { text: "a box.", start: 3.66 },
           ],
-          // Tradução
           translation: "Ela está colocando garrafas velhas numa caixa.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Recycling is important,”", start: 0 },
             { text: "Janey thinks.", start: 2.25 },
           ],
-          // Tradução
           translation: "“Reciclar é importante”, pensa Janey.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "On the TV,", start: 0 },
@@ -451,32 +452,31 @@ export const newspaperChase = {
             { text: "at the Ritesville", start: 3.58 },
             { text: "Art Gallery.", start: 5.53 },
           ],
-          // Tradução
           translation: "Na TV, um repórter está na Galeria de Arte de Ritesville.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He is talking", start: 0 },
             { text: "about the painting.", start: 1.71 },
           ],
-          // Tradução
           translation: "Ele está falando sobre o quadro.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“It’s a million-dollar", start: 0 },
             { text: "painting,” he is", start: 2.07 },
             { text: "saying.", start: 3.84 },
           ],
-          // Tradução
           translation: "“É um quadro de um milhão de dólares”, ele diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Here’s a photo", start: 0 },
             { text: "of it.”", start: 1.71 },
           ],
-          // Tradução
           translation: "“Aqui está uma foto dele.”",
         },
       ]),
@@ -515,6 +515,7 @@ export const newspaperChase = {
       prose: `Now the reporter is talking about the blue glass vase. “It's in a hundred pieces now,” he says. Janey looks at the photo of the vase, then she asks her mother, “Do you have any old bottles?” “No,” Mrs. Allen says. “That's all, Janey. But the newspaper recycling truck is coming today.” “Of course!” Janey says. “It's Friday!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-6", [
+        // Sentence 1
         {
           segments: [
             { text: "Now the reporter", start: 0 },
@@ -522,18 +523,18 @@ export const newspaperChase = {
             { text: "the blue glass", start: 3.78 },
             { text: "vase.", start: 5.55 },
           ],
-          // Tradução
           translation: "Agora o repórter está falando sobre o vaso de vidro azul.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“It’s in a", start: 0 },
             { text: "hundred pieces now,”", start: 1.41 },
             { text: "he says.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Agora ele está em cem pedaços”, ele diz.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Janey looks at", start: 0 },
@@ -544,17 +545,17 @@ export const newspaperChase = {
             { text: "have any old", start: 8.49 },
             { text: "bottles?”", start: 10.14 },
           ],
-          // Tradução
           translation: "Janey olha para a foto do vaso e depois pergunta à mãe: “A senhora tem alguma garrafa velha?”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“No,” Mrs. Allen", start: 0 },
             { text: "says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Não”, diz a Sra. Allen.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“That’s all, Janey.", start: 0 },
@@ -562,22 +563,21 @@ export const newspaperChase = {
             { text: "recycling truck is", start: 4.13 },
             { text: "coming today.”", start: 6.14 },
           ],
-          // Tradução
           translation: "“É só isso, Janey. Mas o caminhão de reciclagem de jornal vem hoje.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Of course!” Janey", start: 0 },
             { text: "says.", start: 1.83 },
           ],
-          // Tradução
           translation: "“Claro!”, diz Janey.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“It’s Friday!”", start: 0 },
           ],
-          // Tradução
           translation: "“É sexta-feira!”",
         },
       ]),
@@ -616,14 +616,15 @@ export const newspaperChase = {
       prose: `Harry isn't in his room. He is talking on his telephone to a man in Seattle. The man wants the painting, but Harry isn't happy. “Five thousand dollars?” Harry says. “No! It's a million-dollar painting! ... What? ... No, I want fifty thousand, not five! ... What? ... The painting? Yes, I have it, and it's OK.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-7", [
+        // Sentence 1
         {
           segments: [
             { text: "Harry isn’t in", start: 0 },
             { text: "his room.", start: 1.71 },
           ],
-          // Tradução
           translation: "Harry não está no quarto dele.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "He is talking", start: 0 },
@@ -631,26 +632,26 @@ export const newspaperChase = {
             { text: "to a man", start: 3.6 },
             { text: "in Seattle.", start: 5.01 },
           ],
-          // Tradução
           translation: "Ele está falando ao telefone com um homem em Seattle.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "The man wants", start: 0 },
             { text: "the painting, but", start: 1.71 },
             { text: "Harry isn’t happy.", start: 3.6 },
           ],
-          // Tradução
           translation: "O homem quer o quadro, mas Harry não está satisfeito.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Five thousand dollars?”", start: 0 },
             { text: "Harry says.", start: 2.19 },
           ],
-          // Tradução
           translation: "“Cinco mil dólares?”, diz Harry.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“No! It’s a", start: 0 },
@@ -663,7 +664,6 @@ export const newspaperChase = {
             { text: "I have it,", start: 13.76 },
             { text: "and it’s OK.”", start: 15.63 },
           ],
-          // Tradução
           translation: "“Não! É um quadro de um milhão de dólares! ... O quê? ... Não, eu quero cinquenta mil, não cinco! ... O quê? ... O quadro? Sim, está comigo, e está tudo bem.”",
         },
       ]),
@@ -702,14 +702,15 @@ export const newspaperChase = {
       prose: `Janey is looking for old newspapers. Early on Friday morning, she takes them from every room in the house. Then later, the newspaper recycling truck arrives. Janey opens Harry's door and looks into his room. She always takes his old newspapers or bottles for recycling. “Ah!” she thinks. “There's a newspaper under Harry's bed.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-8", [
+        // Sentence 1
         {
           segments: [
             { text: "Janey is looking", start: 0 },
             { text: "for old newspapers.", start: 1.89 },
           ],
-          // Tradução
           translation: "Janey está procurando jornais velhos.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "Early on Friday", start: 0 },
@@ -718,27 +719,27 @@ export const newspaperChase = {
             { text: "room in the", start: 5.61 },
             { text: "house.", start: 7.2 },
           ],
-          // Tradução
           translation: "Bem cedo na sexta-feira, ela os tira de todos os quartos da casa.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Then later, the", start: 0 },
             { text: "newspaper recycling truck", start: 1.77 },
             { text: "arrives.", start: 4.2 },
           ],
-          // Tradução
           translation: "Mais tarde, o caminhão de reciclagem de jornal chega.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "Janey opens Harry’s", start: 0 },
             { text: "door and looks", start: 2.01 },
             { text: "into his room.", start: 3.78 },
           ],
-          // Tradução
           translation: "Janey abre a porta de Harry e olha para dentro do quarto dele.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "She always takes", start: 0 },
@@ -746,22 +747,21 @@ export const newspaperChase = {
             { text: "or bottles for", start: 3.9 },
             { text: "recycling.", start: 5.67 },
           ],
-          // Tradução
           translation: "Ela sempre pega os jornais ou as garrafas velhas dele para reciclar.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Ah!” she thinks.", start: 0 },
           ],
-          // Tradução
           translation: "“Ah!”, ela pensa.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“There’s a newspaper", start: 0 },
             { text: "under Harry’s bed.”", start: 2.01 },
           ],
-          // Tradução
           translation: "“Tem um jornal debaixo da cama do Harry.”",
         },
       ]),
@@ -800,6 +800,7 @@ export const newspaperChase = {
       prose: `Janey puts the old newspapers into a black recycling box. She runs from the house and sees the truck. “Wait!” she says. And she quickly gives the box to one of the men. Harry is coming back to the house. He sees the recycling truck, and he sees Janey. “It's Friday!” he says. “The newspaper—! Oh, no!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-9", [
+        // Sentence 1
         {
           segments: [
             { text: "Janey puts the", start: 0 },
@@ -807,25 +808,25 @@ export const newspaperChase = {
             { text: "a black recycling", start: 3.84 },
             { text: "box.", start: 5.79 },
           ],
-          // Tradução
           translation: "Janey coloca os jornais velhos numa caixa preta de reciclagem.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "She runs from", start: 0 },
             { text: "the house and", start: 1.71 },
             { text: "sees the truck.", start: 3.42 },
           ],
-          // Tradução
           translation: "Ela corre para fora de casa e vê o caminhão.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“Wait!” she says.", start: 0 },
           ],
-          // Tradução
           translation: "“Espera!”, ela diz.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "And she quickly", start: 0 },
@@ -833,41 +834,40 @@ export const newspaperChase = {
             { text: "to one of", start: 3.54 },
             { text: "the men.", start: 5.01 },
           ],
-          // Tradução
           translation: "E ela entrega rapidamente a caixa a um dos homens.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Harry is coming", start: 0 },
             { text: "back to the", start: 1.83 },
             { text: "house.", start: 3.42 },
           ],
-          // Tradução
           translation: "Harry está voltando para casa.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "He sees the", start: 0 },
             { text: "recycling truck, and", start: 1.59 },
             { text: "he sees Janey.", start: 3.66 },
           ],
-          // Tradução
           translation: "Ele vê o caminhão de reciclagem e vê Janey.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“It’s Friday!” he", start: 0 },
             { text: "says.", start: 1.71 },
           ],
-          // Tradução
           translation: "“É sexta-feira!”, ele diz.",
         },
+        // Sentence 8
         {
           segments: [
             { text: "“The newspaper—! Oh,", start: 0 },
             { text: "no!”", start: 2.29 },
           ],
-          // Tradução
           translation: "“O jornal—! Ah, não!”",
         },
       ]),
@@ -910,68 +910,68 @@ export const newspaperChase = {
       prose: `Harry chases after the truck. “Wait! Wait!” he says. Janey watches him. “What is he doing?” she thinks. Harry jumps into the back of the truck. “I want my newspaper!” he says. “Where's my newspaper?” But there are thousands of newspapers in the truck.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-10", [
+        // Sentence 1
         {
           segments: [
             { text: "Harry chases after", start: 0 },
             { text: "the truck.", start: 2.01 },
           ],
-          // Tradução
           translation: "Harry corre atrás do caminhão.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Wait! Wait!” he", start: 0 },
             { text: "says.", start: 1.65 },
           ],
-          // Tradução
           translation: "“Espera! Espera!”, ele diz.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Janey watches him.", start: 0 },
           ],
-          // Tradução
           translation: "Janey observa ele.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“What is he", start: 0 },
             { text: "doing?” she thinks.", start: 1.53 },
           ],
-          // Tradução
           translation: "“O que ele está fazendo?”, ela pensa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "Harry jumps into", start: 0 },
             { text: "the back of", start: 1.89 },
             { text: "the truck.", start: 3.48 },
           ],
-          // Tradução
           translation: "Harry pula na parte de trás do caminhão.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“I want my", start: 0 },
             { text: "newspaper!” he says.", start: 1.47 },
           ],
-          // Tradução
           translation: "“Eu quero o meu jornal!”, ele diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“Where’s my newspaper?”", start: 0 },
           ],
-          // Tradução
           translation: "“Cadê o meu jornal?”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "But there are", start: 0 },
             { text: "thousands of newspapers", start: 1.71 },
             { text: "in the truck.", start: 4.02 },
           ],
-          // Tradução
           translation: "Mas há milhares de jornais no caminhão.",
         },
       ]),
@@ -1012,49 +1012,50 @@ export const newspaperChase = {
       prose: `Janey walks quickly from the house to the truck. “Why is your newspaper important, Harry?” she asks. “It's two days old.” But Harry doesn't hear her. He is thinking, “My million-dollar painting! Where is it?” The men from the recycling truck are watching Harry, too. But now Janey is looking at Harry's shoe.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-11", [
+        // Sentence 1
         {
           segments: [
             { text: "Janey walks quickly", start: 0 },
             { text: "from the house", start: 2.07 },
             { text: "to the truck.", start: 3.84 },
           ],
-          // Tradução
           translation: "Janey caminha depressa de casa até o caminhão.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Why is your", start: 0 },
             { text: "newspaper important, Harry?”", start: 1.59 },
             { text: "she asks.", start: 4.02 },
           ],
-          // Tradução
           translation: "“Por que o seu jornal é importante, Harry?”, ela pergunta.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“It’s two days", start: 0 },
             { text: "old.”", start: 1.65 },
           ],
-          // Tradução
           translation: "“Ele já tem dois dias.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "But Harry doesn’t", start: 0 },
             { text: "hear her.", start: 1.89 },
           ],
-          // Tradução
           translation: "Mas Harry não a ouve.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "He is thinking,", start: 0 },
             { text: "“My million-dollar painting!", start: 2.17 },
             { text: "Where is it?”", start: 4.95 },
           ],
-          // Tradução
           translation: "Ele está pensando: “Meu quadro de um milhão de dólares! Onde ele está?”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "The men from", start: 0 },
@@ -1062,16 +1063,15 @@ export const newspaperChase = {
             { text: "are watching Harry,", start: 3.72 },
             { text: "too.", start: 6.13 },
           ],
-          // Tradução
           translation: "Os homens do caminhão de reciclagem também estão olhando para Harry.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "But now Janey", start: 0 },
             { text: "is looking at", start: 1.71 },
             { text: "Harry’s shoe.", start: 3.42 },
           ],
-          // Tradução
           translation: "Mas agora Janey está olhando para o sapato de Harry.",
         },
       ]),
@@ -1121,22 +1121,23 @@ export const newspaperChase = {
       prose: `“There's some blue glass in Harry's shoe,” Janey thinks. “Where—? Oh!” Suddenly, she remembers the photo of the blue glass vase on the TV. She looks again at the piece of glass in Harry's shoe. “Is it from the vase in the art gallery?” she thinks. “Is Harry Black the thief?”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-12", [
+        // Sentence 1
         {
           segments: [
             { text: "“There’s some blue", start: 0 },
             { text: "glass in Harry’s", start: 1.89 },
             { text: "shoe,” Janey thinks.", start: 3.72 },
           ],
-          // Tradução
           translation: "“Tem um pouco de vidro azul no sapato do Harry”, pensa Janey.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Where—? Oh!”", start: 0 },
           ],
-          // Tradução
           translation: "“De onde—? Ah!”",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Suddenly, she remembers", start: 0 },
@@ -1148,9 +1149,9 @@ export const newspaperChase = {
             { text: "piece of glass", start: 10.56 },
             { text: "in Harry’s shoe.", start: 12.33 },
           ],
-          // Tradução
           translation: "De repente, ela se lembra da foto do vaso de vidro azul na TV. Ela olha de novo para o pedaço de vidro no sapato de Harry.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Is it from", start: 0 },
@@ -1158,15 +1159,14 @@ export const newspaperChase = {
             { text: "the art gallery?”", start: 3.12 },
             { text: "she thinks.", start: 4.95 },
           ],
-          // Tradução
           translation: "“Será que é do vaso da galeria de arte?”, ela pensa.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“Is Harry Black", start: 0 },
             { text: "the thief?”", start: 1.77 },
           ],
-          // Tradução
           translation: "“Será que Harry Black é o ladrão?”",
         },
       ]),
@@ -1210,39 +1210,40 @@ export const newspaperChase = {
       prose: `The men from the recycling truck are angry. “We're going now,” they are saying. “We're late.” “But I want my newspaper!” Harry says. In the house, Janey is talking to the police on the telephone. “Maybe I'm wrong,” she is saying. “But there's blue glass in his shoe ... What? ... Yes, he's looking for the newspaper now.”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-13", [
+        // Sentence 1
         {
           segments: [
             { text: "The men from", start: 0 },
             { text: "the recycling truck", start: 1.65 },
             { text: "are angry.", start: 3.72 },
           ],
-          // Tradução
           translation: "Os homens do caminhão de reciclagem estão com raiva.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“We’re going now,”", start: 0 },
             { text: "they are saying.", start: 1.77 },
           ],
-          // Tradução
           translation: "“A gente já vai indo”, eles dizem.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "“We’re late.”", start: 0 },
           ],
-          // Tradução
           translation: "“Estamos atrasados.”",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“But I want", start: 0 },
             { text: "my newspaper!” Harry", start: 1.53 },
             { text: "says.", start: 3.54 },
           ],
-          // Tradução
           translation: "“Mas eu quero o meu jornal!”, diz Harry.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "In the house,", start: 0 },
@@ -1250,17 +1251,17 @@ export const newspaperChase = {
             { text: "to the police", start: 3.94 },
             { text: "on the telephone.", start: 5.65 },
           ],
-          // Tradução
           translation: "Em casa, Janey está falando com a polícia ao telefone.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Maybe I’m wrong,”", start: 0 },
             { text: "she is saying.", start: 1.77 },
           ],
-          // Tradução
           translation: "“Talvez eu esteja enganada”, ela diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“But there’s blue", start: 0 },
@@ -1270,7 +1271,6 @@ export const newspaperChase = {
             { text: "looking for the", start: 6.77 },
             { text: "newspaper now.”", start: 8.6 },
           ],
-          // Tradução
           translation: "“Mas tem vidro azul no sapato dele... O quê? ... Sim, ele está procurando o jornal agora.”",
         },
       ]),
@@ -1308,38 +1308,39 @@ export const newspaperChase = {
       prose: `Two policemen arrive quickly. “Let's look at your shoe,” they say to Harry. Harry doesn't understand. “What's wrong?” he asks. One of the policemen takes the glass from Harry's shoe. “This is a very expensive piece of glass,” he says. “From a very expensive vase. Remember?” Suddenly, Harry understands. “Oh, no!” he says.`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-14", [
+        // Sentence 1
         {
           segments: [
             { text: "Two policemen arrive", start: 0 },
             { text: "quickly.", start: 2.13 },
           ],
-          // Tradução
           translation: "Dois policiais chegam depressa.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "“Let’s look at", start: 0 },
             { text: "your shoe,” they", start: 1.65 },
             { text: "say to Harry.", start: 3.42 },
           ],
-          // Tradução
           translation: "“Vamos dar uma olhada no seu sapato”, eles dizem a Harry.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Harry doesn’t understand.", start: 0 },
           ],
-          // Tradução
           translation: "Harry não entende.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“What’s wrong?” he", start: 0 },
             { text: "asks.", start: 1.77 },
           ],
-          // Tradução
           translation: "“O que há de errado?”, ele pergunta.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "One of the", start: 0 },
@@ -1347,9 +1348,9 @@ export const newspaperChase = {
             { text: "glass from Harry’s", start: 3.6 },
             { text: "shoe.", start: 5.55 },
           ],
-          // Tradução
           translation: "Um dos policiais tira o vidro do sapato de Harry.",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“This is a", start: 0 },
@@ -1357,30 +1358,29 @@ export const newspaperChase = {
             { text: "of glass,” he", start: 3.6 },
             { text: "says.", start: 5.19 },
           ],
-          // Tradução
           translation: "“Este é um pedaço de vidro muito caro”, ele diz.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“From a very", start: 0 },
             { text: "expensive vase. Remember?”", start: 1.59 },
           ],
-          // Tradução
           translation: "“De um vaso muito caro. Lembra?”",
         },
+        // Sentence 8
         {
           segments: [
             { text: "Suddenly, Harry understands.", start: 0 },
           ],
-          // Tradução
           translation: "De repente, Harry entende.",
         },
+        // Sentence 9
         {
           segments: [
             { text: "“Oh, no!” he", start: 0 },
             { text: "says.", start: 1.41 },
           ],
-          // Tradução
           translation: "“Ah, não!”, ele diz.",
         },
       ]),
@@ -1419,14 +1419,15 @@ export const newspaperChase = {
       prose: `Police cars and policemen arrive. The men look in the truck for the million-dollar painting. Later, they find the right newspaper — and they find the painting. “Good work, Janey,” one of the policemen says. “And there's a reward.” “Maybe I can buy a painting with the reward!” Janey says. “I like pictures!”`,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-15", [
+        // Sentence 1
         {
           segments: [
             { text: "Police cars and", start: 0 },
             { text: "policemen arrive.", start: 1.83 },
           ],
-          // Tradução
           translation: "Carros de polícia e policiais chegam.",
         },
+        // Sentence 2
         {
           segments: [
             { text: "The men look", start: 0 },
@@ -1434,9 +1435,9 @@ export const newspaperChase = {
             { text: "for the million-dollar", start: 3.3 },
             { text: "painting.", start: 5.49 },
           ],
-          // Tradução
           translation: "Os homens procuram o quadro de um milhão de dólares no caminhão.",
         },
+        // Sentence 3
         {
           segments: [
             { text: "Later, they find", start: 0 },
@@ -1444,26 +1445,26 @@ export const newspaperChase = {
             { text: "— and they", start: 3.9 },
             { text: "find the painting.", start: 5.37 },
           ],
-          // Tradução
           translation: "Mais tarde, eles encontram o jornal certo — e encontram o quadro.",
         },
+        // Sentence 4
         {
           segments: [
             { text: "“Good work, Janey,”", start: 0 },
             { text: "one of the", start: 1.83 },
             { text: "policemen says.", start: 3.36 },
           ],
-          // Tradução
           translation: "“Bom trabalho, Janey”, diz um dos policiais.",
         },
+        // Sentence 5
         {
           segments: [
             { text: "“And there’s a", start: 0 },
             { text: "reward.”", start: 1.65 },
           ],
-          // Tradução
           translation: "“E tem uma recompensa.”",
         },
+        // Sentence 6
         {
           segments: [
             { text: "“Maybe I can", start: 0 },
@@ -1471,14 +1472,13 @@ export const newspaperChase = {
             { text: "with the reward!”", start: 3.36 },
             { text: "Janey says.", start: 5.19 },
           ],
-          // Tradução
           translation: "“Talvez eu possa comprar um quadro com a recompensa!”, diz Janey.",
         },
+        // Sentence 7
         {
           segments: [
             { text: "“I like pictures!”", start: 0 },
           ],
-          // Tradução
           translation: "“Eu gosto de quadros!”",
         },
       ]),
