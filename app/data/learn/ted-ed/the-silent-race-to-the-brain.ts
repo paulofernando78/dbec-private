@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 const words = [
@@ -246,9 +246,12 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "Rabies is caused by viruses in the Lyssavirus genus. These viruses attack the nervous system of a ",
-                mark("mammal"),
-                ", and bats are especially important long-term hosts.",
+                "Rabies is caused by viruses in the Lyssavirus genus. ",
+                answerMark([
+                  "These viruses attack the nervous system of a ",
+                  mark("mammal"),
+                  ", and bats are especially important long-term hosts.",
+                ], 1),
               ],
             }),
           ],
@@ -258,9 +261,11 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "An infection begins when virus-laden ",
-                mark("saliva"),
-                " reaches vulnerable tissue. A bite is the clearest route, but a lick near the eyes, mouth, or an open wound can also create exposure.",
+                answerMark([
+                  "An infection begins when virus-laden ",
+                  mark("saliva"),
+                  " reaches vulnerable tissue. A bite is the clearest route, but a lick near the eyes, mouth, or an open wound can also create exposure.",
+                ], 2),
               ],
             }),
           ],
@@ -282,11 +287,13 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "Virions enter nerve cells and use transport systems along the ",
-                mark("axon"),
-                ". They can travel roughly ",
-                underline("100 millimeters a day"),
-                ", so distance from the brain can affect the timeline.",
+                answerMark([
+                  "Virions enter nerve cells and use transport systems along the ",
+                  mark("axon"),
+                  ". They can travel roughly ",
+                  underline("100 millimeters a day"),
+                  ", so distance from the brain can affect the timeline.",
+                ], 3),
               ],
             }),
           ],
@@ -296,9 +303,12 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "Once the virus reaches the central nervous system, the situation changes dramatically. The ",
-                mark("blood-brain barrier"),
-                " makes it difficult for immune cells and medicines to reach the infection quickly.",
+                "Once the virus reaches the central nervous system, the situation changes dramatically. ",
+                answerMark([
+                  "The ",
+                  mark("blood-brain barrier"),
+                  " makes it difficult for immune cells and medicines to reach the infection quickly.",
+                ], 4),
               ],
             }),
           ],
@@ -320,9 +330,12 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "The virus can accumulate in salivary glands and increase saliva production. It may also cause ",
-                mark("hydrophobia"),
-                ", in which throat spasms make drinking painful and difficult.",
+                "The virus can accumulate in salivary glands and increase saliva production. ",
+                answerMark([
+                  "It may also cause ",
+                  mark("hydrophobia"),
+                  ", in which throat spasms make drinking painful and difficult.",
+                ], 5),
               ],
             }),
           ],
@@ -332,7 +345,11 @@ export const theSilentRaceToTheBrain = {
           en: [
             ...content({
               parts: [
-                "After clinical symptoms begin, rabies is almost always fatal. This is why prevention must interrupt the virus before it becomes established in the nervous system.",
+                "After clinical symptoms begin, rabies is almost always fatal. ",
+                answerMark(
+                  "This is why prevention must interrupt the virus before it becomes established in the nervous system.",
+                  6,
+                ),
               ],
             }),
           ],

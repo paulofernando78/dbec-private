@@ -1,4 +1,4 @@
-import { content, mark, attentionMark } from "@/helpers/content";
+import { answerMark, content, mark, attentionMark } from "@/helpers/content";
 
 import { shuffle } from "@/utils/shuffle";
 
@@ -193,9 +193,16 @@ export const howToManageEmotions = {
                 mark("intervene"),
                 " in the process that forms our emotions. That process has ",
                 attentionMark("four steps:"),
-                " first, we enter a situation, real or imagined, and that ",
-                mark("draws"),
-                " our attention. Then we  ",
+                " ",
+                answerMark(
+                  [
+                    "first, we enter a situation, real or imagined, and that ",
+                    mark("draws"),
+                    " our attention.",
+                  ],
+                  1,
+                ),
+                " Then we  ",
                 mark("evaluate"),
                 ", or ",
                 mark("appraise"),
@@ -215,7 +222,12 @@ export const howToManageEmotions = {
               parts: [
                 "To see this in action, imagine you've been invited to the same party as your least-favorite ex and their new partner. Your first strategy could be avoiding the situation ",
                 mark("altogether"),
-                " by skipping the party. But if you do attend, you could modify the situation by choosing not to interact with your ex. If that's difficult, you might shift your attention by playing a game with your friends instead of focusing on your ex's new partner. Another option would be to re-evaluate how you think about the situation. After seriously ",
+                " by skipping the party. But if you do attend, you could modify the situation by choosing not to interact with your ex. If that's difficult, you might shift your attention by playing a game with your friends instead of focusing on your ex's new partner. ",
+                answerMark(
+                  "Another option would be to re-evaluate how you think about the situation.",
+                  4,
+                ),
+                " After seriously ",
                 mark("reappraising"),
                 " things, you might realize that you don't care who your ex dates.",
               ],
@@ -229,7 +241,11 @@ export const howToManageEmotions = {
               parts: [
                 "If none of these strategies work, you can always try ",
                 mark("tempering"),
-                " your emotional response after the fact. But this can be tricky. Many of the easiest ways to do this, like hiding your emotions or trying to change them with recreational drugs, generally lead to more negative feelings and health concerns in the long term. More sustainable strategies include going for a long walk, taking slow, deep breaths, or talking with someone in your support system.",
+                " your emotional response after the fact. But this can be tricky. Many of the easiest ways to do this, like hiding your emotions or trying to change them with recreational drugs, generally lead to more negative feelings and health concerns in the long term. ",
+                answerMark(
+                  "More sustainable strategies include going for a long walk, taking slow, deep breaths, or talking with someone in your support system.",
+                  2,
+                ),
               ],
             }),
           ],
@@ -249,7 +265,12 @@ export const howToManageEmotions = {
           en: [
             ...content({
               parts: [
-                "It's tempting to think we should always avoid sadness and frustration, but no emotion is inherently good or bad—they're either helpful or unhelpful depending on the situation. For example, if a friend is telling you about the loss of a loved one, feeling and expressing sadness isn't just appropriate, it can help you empathize and support them. Conversely, forcing a smile to get through a one-time annoyance is perfectly reasonable.",
+                "It's tempting to think we should always avoid sadness and frustration, but no emotion is inherently good or bad—they're either helpful or unhelpful depending on the situation. ",
+                answerMark(
+                  "For example, if a friend is telling you about the loss of a loved one, feeling and expressing sadness isn't just appropriate, it can help you empathize and support them.",
+                  3,
+                ),
+                " Conversely, forcing a smile to get through a one-time annoyance is perfectly reasonable.",
               ],
             }),
           ],

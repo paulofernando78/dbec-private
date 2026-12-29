@@ -48,6 +48,11 @@ if [[ -d "$meta_dir" ]]; then
     relative="${sidecar#"$meta_dir"/}"
     relative="${relative%.json}"
 
+    # Chunks são gravados manualmente; sidecars antigos não os excluem.
+    if [[ "$relative" == dictionary/chunks/* ]]; then
+      continue
+    fi
+
     for extension in mp3 wav ogg m4a; do
       candidate="$media_dir/audio/$relative.$extension"
       if [[ -f "$candidate" ]]; then

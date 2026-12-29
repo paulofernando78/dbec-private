@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { ContentToken, RichContent } from "@/helpers/content";
+import type { ContentToken, ContentValue, RichContent } from "@/helpers/content";
 
 import { Audio } from "@/components/ui/Audio";
 import { Mark } from "@/components/content/Mark";
@@ -22,10 +22,6 @@ type InlineRichContentProps = {
 
 export const InlineRichContent = ({ value }: InlineRichContentProps) => {
   const contentArray = Array.isArray(value) ? value : value ? [value] : [];
-
-  const bulletCount = contentArray.filter(
-    (part) => typeof part === "object" && part?.bullet,
-  ).length;
 
   const FlagIcon = ({
     src,
@@ -104,94 +100,91 @@ export const InlineRichContent = ({ value }: InlineRichContentProps) => {
   );
   const useSrOnlySummary = hasRichTokens && !hasInteractiveTokens;
 
+  const tokenPlainText = (part: ContentValue): string => {
+    if (typeof part === "string") return part;
+    if (part.lineBreak) return " ";
+    if (part.parts) return part.parts.map(tokenPlainText).join("");
+    return part.part ?? "";
+  };
+
   const plainText = useSrOnlySummary
-    ? contentArray
-        .map((part) => {
-          if (typeof part === "string") return part;
-          if (part.lineBreak) return " ";
-          return part.part ?? "";
-        })
-        .join("")
+    ? contentArray.map(tokenPlainText).join("")
     : "";
 
-  const renderedContent = contentArray.map((part, i) => {
-        if (typeof part === "string") return part;
+  const tokenContent = (
+    part: ContentToken,
+    key: string | number,
+  ): ReactNode => {
+    if (part.lineBreak) {
+      return <span key={key} className="block" aria-hidden="true" />;
+    }
 
-        if (part.lineBreak) {
-          return <span key={i} className="block" aria-hidden="true" />;
-        }
-
-        let content: ReactNode = part.part;
-
-        const isBullet = part.bullet;
-        const isLastBullet =
-          isBullet &&
-          bulletCount > 1 &&
-          !contentArray
-            .slice(i + 1)
-            .some((v) => typeof v === "object" && v?.bullet);
-
-        switch (part.type) {
-          case "bold":
-            content = <b>{part.part}</b>;
-            break;
-          case "strong":
-            content = <strong>{part.part}</strong>;
-            break;
-          case "italic":
-            content = <em>{part.part}</em>;
-            break;
-          case "mark":
-            content = <Mark>{part.part}</Mark>;
-            break;
-          case "attentionMark":
-            content = <AttentionMark>{part.part}</AttentionMark>;
-            break;
-          case "answerMark":
-            content = (
-              <AnswerMark number={part.number}>{part.part}</AnswerMark>
-            );
-            break;
-          case "bold-mark":
-            content = <BoldMark>{part.part}</BoldMark>;
-            break;
-          case "underline":
-            content = <Underline>{part.part}</Underline>;
-            break;
-          case "partOfSpeech":
-            content = <PartOfSpeech>{part.part}</PartOfSpeech>;
-            break;
-          case "stressed":
-            content = <Stressed>{part.part}</Stressed>;
-            break;
-          case "phonetics":
-            content = <Phonetics>{part.part}</Phonetics>;
-            break;
-          case "portuguese":
-            content = <Portuguese>{part.part}</Portuguese>;
-            break;
-          case "bold-portuguese":
-          case "portuguese-bold":
-            content = <PortugueseBold>{part.part}</PortugueseBold>;
-            break;
-        }
-
+    switch (part.type) {
+      case "bold":
+        return <b>{part.part}</b>;
+      case "strong":
+        return <strong>{part.part}</strong>;
+      case "italic":
+        return <em>{part.part}</em>;
+      case "mark":
+        return <Mark>{part.part}</Mark>;
+      case "attentionMark":
+        return <AttentionMark>{part.part}</AttentionMark>;
+      case "answerMark":
         return (
-          <span key={i} className={styles.inlineItem}>
-            {renderIcons(part)}
-            {part.audio && (
-              <span className="inline-audio">
-                <Audio
-                  src={part.audio}
-                  fallbackText={part.part}
-                  asButton
-                />
-              </span>
-            )}
-            {content}
-          </span>
+          <AnswerMark number={part.number}>
+            {part.parts
+              ? part.parts.map((nested, nestedIndex) =>
+                  typeof nested === "string"
+                    ? nested
+                    : tokenContent(nested, `${key}-${nestedIndex}`),
+                )
+              : part.part}
+          </AnswerMark>
         );
-      });
+      case "bold-mark":
+        return <BoldMark>{part.part}</BoldMark>;
+      case "underline":
+        return <Underline>{part.part}</Underline>;
+      case "partOfSpeech":
+        return <PartOfSpeech>{part.part}</PartOfSpeech>;
+      case "stressed":
+        return <Stressed>{part.part}</Stressed>;
+      case "phonetics":
+        return <Phonetics>{part.part}</Phonetics>;
+      case "portuguese":
+        return <Portuguese>{part.part}</Portuguese>;
+      case "bold-portuguese":
+      case "portuguese-bold":
+        return <PortugueseBold>{part.part}</PortugueseBold>;
+      default:
+        return part.part;
+    }
+  };
+
+  const renderedContent = contentArray.map((part, i) => {
+    if (typeof part === "string") return part;
+
+    if (part.lineBreak) {
+      return <span key={i} className="block" aria-hidden="true" />;
+    }
+
+    return (
+      <span key={i} className={styles.inlineItem}>
+        {renderIcons(part)}
+        {part.audio && (
+          <span className="inline-audio">
+            <Audio
+              src={part.audio}
+              fallbackText={part.part}
+              asButton
+            />
+          </span>
+        )}
+        {tokenContent(part, i)}
+      </span>
+    );
+  });
 
   if (useSrOnlySummary) {
     return (

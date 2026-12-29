@@ -4,7 +4,8 @@ export const maxTtsTextLength = 2000;
 // v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
 // v14: força regeneração dos MP3 de Everyday Activities gravados antes da troca.
 // v15: dicionário e chunks passaram a ser sintetizados pelo Fish Audio.
-export const ttsAudioVersion = 15;
+// v16: chunks passaram a ser MP3s manuais e descarta o cache anterior deles.
+export const ttsAudioVersion = 16;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
@@ -23,11 +24,6 @@ export type TtsAudioOptions = {
    * `dictionary/chunks/{letra}`.
    */
   reuseDictionary?: boolean;
-  /**
-   * Texto que vem depois do trecho, usado como contexto (ex.: em “get a”
-   * seguido de “taxi”, o “a” vira artigo /ə/ em vez de letra).
-   */
-  nextText?: string;
   /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
   accent?: "uk";
 };
@@ -119,7 +115,6 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   if (options.folder) params.set("folder", options.folder);
   if (options.name) params.set("name", options.name);
   if (options.reuseDictionary) params.set("reuse", "dictionary");
-  if (options.nextText) params.set("next", options.nextText);
   if (options.accent) params.set("accent", options.accent);
   params.set("kind", options.kind ?? "word");
 

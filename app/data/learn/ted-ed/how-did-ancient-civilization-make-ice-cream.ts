@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 // Palavras e conceitos-chave extraídos diretamente da legenda
@@ -210,7 +210,8 @@ export const howDidAncientCivilizationsMakeIceCream = {
           en: [
             ...content({
               parts: [
-                "On a hot spring afternoon in 1963, two men, sent by the American CIA, snuck into the cafeteria of the Havana Libre Hotel. Their directive was to retrieve a poison pill from the freezer and slip it into the chocolate milkshake of Fidel Castro, the Cuban leader who was known to devour up to 18 scoops of ice cream after lunch. While exact details of the story are contested, it's rumored that the pill, however, froze to the freezer coils and broke, foiling the CIA’s plan and granting Castro many more days to satiate his sweet tooth.",
+                "On a hot spring afternoon in 1963, two men, sent by the American CIA, snuck into the cafeteria of the Havana Libre Hotel. Their directive was to retrieve a poison pill from the freezer and slip it into the chocolate milkshake of Fidel Castro, the Cuban leader who was known to devour up to 18 scoops of ice cream after lunch. ",
+                answerMark("While exact details of the story are contested, it's rumored that the pill, however, froze to the freezer coils and broke, foiling the CIA’s plan and granting Castro many more days to satiate his sweet tooth.", 1),
               ],
             }),
           ],
@@ -230,7 +231,8 @@ export const howDidAncientCivilizationsMakeIceCream = {
           en: [
             ...content({
               parts: [
-                "And finding the means to freeze these delicacies wasn’t always easy. Wealthy Mediterranean nobility sent laborers to trek up high mountains to harvest glacial ice and snow. Meanwhile, ancient Persians built shallow insulated pools of water and utilized a technique known as sky cooling. At night, the shallow pools would naturally radiate heat into the dry desert skies, causing them to dip below the ambient temperature and freeze.",
+                "And finding the means to freeze these delicacies wasn’t always easy. Wealthy Mediterranean nobility sent laborers to trek up high mountains to harvest glacial ice and snow. ",
+                answerMark("Meanwhile, ancient Persians built shallow insulated pools of water and utilized a technique known as sky cooling. At night, the shallow pools would naturally radiate heat into the dry desert skies, causing them to dip below the ambient temperature and freeze.", 2),
               ],
             }),
           ],
@@ -250,7 +252,8 @@ export const howDidAncientCivilizationsMakeIceCream = {
           en: [
             ...content({
               parts: [
-                "In 1692, Antonio Latini, a Neapolitan chef, recorded a recipe for a unique milk-based version, which some historians dub the first ice cream. In the 18th century, ice cream expanded its reach as these recipes set sail alongside European settlers to North America. Yet it was still mainly enjoyed by the upper classes as the process to make it was quite laborious, and its main ingredients— sugar, salt, and cream— were expensive. George Washington is said to have spent the equivalent of $6,600 in today’s dollars on ice cream in one summer alone.",
+                answerMark("In 1692, Antonio Latini, a Neapolitan chef, recorded a recipe for a unique milk-based version, which some historians dub the first ice cream.", 3),
+                " In the 18th century, ice cream expanded its reach as these recipes set sail alongside European settlers to North America. Yet it was still mainly enjoyed by the upper classes as the process to make it was quite laborious, and its main ingredients— sugar, salt, and cream— were expensive. George Washington is said to have spent the equivalent of $6,600 in today’s dollars on ice cream in one summer alone.",
               ],
             }),
           ],
@@ -280,7 +283,8 @@ export const howDidAncientCivilizationsMakeIceCream = {
           en: [
             ...content({
               parts: [
-                "When the sale of alcohol was banned in 1920, many American saloons reinvented themselves as soda fountains, and breweries like Anheuser-Busch and Yuengling pivoted to producing ice cream. At the same time, refrigeration technology was improving rapidly. By the end of World War II, the average American home had a freezer that could house a quart of ice cream. Even trucks could be equipped with freezers full of frozen treats.",
+                answerMark("When the sale of alcohol was banned in 1920, many American saloons reinvented themselves as soda fountains, and breweries like Anheuser-Busch and Yuengling pivoted to producing ice cream.", 4),
+                " At the same time, refrigeration technology was improving rapidly. By the end of World War II, the average American home had a freezer that could house a quart of ice cream. Even trucks could be equipped with freezers full of frozen treats.",
               ],
             }),
           ],

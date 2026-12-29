@@ -220,11 +220,6 @@ export async function onRequestGet(context) {
 
   const name = normalizeName(url.searchParams.get("name"));
   const namedPath = folder && name ? `audio/${folder}/${name}` : null;
-  const nextText =
-    (url.searchParams.get("next") ?? "")
-      .replace(/\s+/g, " ")
-      .trim()
-      .slice(0, 240) || null;
   const textHash = normalizeTextHash(url.searchParams.get("h"));
   const kind = normalizeKind(url.searchParams.get("kind"));
   const accent = normalizeAccent(url.searchParams.get("accent"));
@@ -237,6 +232,7 @@ export async function onRequestGet(context) {
   // (`dictionary/{letra}`). Frases continuam na pasta de chunks.
   const dictionaryPath =
     chunkLetter && name ? `audio/dictionary/${chunkLetter}/${name}` : null;
+  const isChunksFolder = folder?.startsWith("dictionary/chunks/") ?? false;
   const baseStorePath = dictionaryPath ?? namedPath;
   const storePath =
     baseStorePath && accent === "uk" ? `${baseStorePath}-uk` : baseStorePath;
@@ -269,11 +265,6 @@ export async function onRequestGet(context) {
   }
 
   const hash = await hashText(text);
-  const nextHash = nextText
-    ? (await hashText(nextText)).slice(0, 8)
-    : null;
-  const withContext = (value) => (nextHash ? `${value}-${nextHash}` : value);
-  const identityHash = textHash ? withContext(textHash) : null;
   const legacyKey = `${legacyCachePrefix}/${hash.slice(0, 2)}/${hash}`;
   const keys = storePath
     ? [`${storePath}.mp3`, `${storePath}.wav`]
@@ -309,11 +300,14 @@ export async function onRequestGet(context) {
       // extensão.
       // O rclone grava a metadata em minúsculas; aceita as duas formas.
       const custom = stored.object.customMetadata ?? {};
-      const storedHash = custom.textHash ?? custom.texthash ?? null;
+      // Chunks são manuais: o arquivo no R2 é sempre a versão oficial.
+      const storedHash = isChunksFolder
+        ? null
+        : (custom.textHash ?? custom.texthash ?? null);
       const upToDate =
         !storedHash ||
-        !identityHash ||
-        storedHash === withVoice(identityHash);
+        !textHash ||
+        storedHash === withVoice(textHash);
       if (!upToDate) continue;
 
       const response = storedResponse(context.request, stored.object, "hit");
@@ -322,6 +316,14 @@ export async function onRequestGet(context) {
       }
       return response;
     }
+  }
+
+  // Chunks são gravados manualmente: sem arquivo no R2, o navegador fala.
+  if (isChunksFolder) {
+    return Response.json(
+      { error: "Audio not available." },
+      { status: 404, headers: { "Cache-Control": "no-store" } },
+    );
   }
 
   // Só o dicionário é sintetizado no servidor; as lições usam MP3s curados
@@ -350,7 +352,7 @@ export async function onRequestGet(context) {
       isCoolingDown,
       markCooldown,
     },
-    { folder, kind, nextText, accent },
+    { folder, kind, accent },
   );
 
   if (!result) {
@@ -394,7 +396,7 @@ export async function onRequestGet(context) {
         },
         customMetadata: {
           provider,
-          textHash: withVoice(withContext(textHash ?? hash.slice(0, 8))),
+          textHash: withVoice(textHash ?? hash.slice(0, 8)),
         },
       }),
     );

@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 
 import { shuffle } from "@/utils/shuffle";
 
@@ -299,9 +299,15 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "As Uruk grew, farmers chopped down trees to make room for more crops. In Anuradhapura, however, trees were ",
-                mark("sacred"),
-                ", and this respect encouraged the city to preserve and even plant more of them.",
+                "As Uruk grew, farmers chopped down trees to make room for more crops. ",
+                answerMark(
+                  [
+                    "In Anuradhapura, however, trees were ",
+                    mark("sacred"),
+                    ", and this respect encouraged the city to preserve and even plant more of them.",
+                  ],
+                  2,
+                ),
               ],
             }),
           ],
@@ -311,9 +317,15 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "At first, Uruk's expansion seemed successful. But without trees to filter the water supply, the irrigation system became ",
-                mark("contaminated"),
-                ", and mineral deposits eventually made the soil too salty for agriculture.",
+                "At first, Uruk's expansion seemed successful. ",
+                answerMark(
+                  [
+                    "But without trees to filter the water supply, the irrigation system became ",
+                    mark("contaminated"),
+                    ", and mineral deposits eventually made the soil too salty for agriculture.",
+                  ],
+                  1,
+                ),
               ],
             }),
           ],
@@ -345,9 +357,14 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "Their ",
-                mark("roots"),
-                " protect against mudslides, help soil retain water, filter out toxins, and reduce the need for storm drains and water treatment plants.",
+                answerMark(
+                  [
+                    "Their ",
+                    mark("roots"),
+                    " protect against mudslides, help soil retain water, filter out toxins, and reduce the need for storm drains and water treatment plants.",
+                  ],
+                  3,
+                ),
               ],
             }),
           ],
@@ -369,9 +386,15 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "In the 1870s, Manhattan had few trees outside its parks. Without enough ",
-                mark("shade"),
-                ", buildings absorbed far more solar radiation during deadly heat waves.",
+                "In the 1870s, Manhattan had few trees outside its parks. ",
+                answerMark(
+                  [
+                    "Without enough ",
+                    mark("shade"),
+                    ", buildings absorbed far more solar radiation during deadly heat waves.",
+                  ],
+                  4,
+                ),
               ],
             }),
           ],
@@ -381,7 +404,10 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "In modern Hong Kong, dense skyscrapers and underground infrastructure make it difficult for trees to grow, contributing to poor air quality and related health problems.",
+                answerMark(
+                  "In modern Hong Kong, dense skyscrapers and underground infrastructure make it difficult for trees to grow, contributing to poor air quality and related health problems.",
+                  5,
+                ),
               ],
             }),
           ],
@@ -429,9 +455,14 @@ export const whyCitiesNeedTrees = {
           en: [
             ...content({
               parts: [
-                "Today, vegetation covers more than ",
-                underline("50% of Singapore's landmass"),
-                ", reducing the need for air conditioning and encouraging lower-pollution transportation.",
+                answerMark(
+                  [
+                    "Today, vegetation covers more than ",
+                    underline("50% of Singapore's landmass"),
+                    ", reducing the need for air conditioning and encouraging lower-pollution transportation.",
+                  ],
+                  6,
+                ),
               ],
             }),
           ],

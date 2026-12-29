@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 
 import { shuffle } from "@/utils/shuffle";
 
@@ -211,7 +211,10 @@ export const whenWillTheNextIceAgeHappen = {
           en: [
             ...content({
               parts: [
-                'This is because it is the most recent era in which ice covered a very extensive area, and "Ice Age" is an informal term without a simple, established definition.',
+                answerMark(
+                  'This is because it is the most recent era in which ice covered a very extensive area, and "Ice Age" is an informal term without a simple, established definition.',
+                  1,
+                ),
                 " ",
               ],
             }),
@@ -286,11 +289,16 @@ export const whenWillTheNextIceAgeHappen = {
           en: [
             ...content({
               parts: [
-                "One of the main conductors in the atmosphere is ",
-                mark("carbon dioxide"),
-                ", a ",
-                mark("greenhouse gas"),
-                " that traps heat.",
+                answerMark(
+                  [
+                    "One of the main conductors in the atmosphere is ",
+                    mark("carbon dioxide"),
+                    ", a ",
+                    mark("greenhouse gas"),
+                    " that traps heat.",
+                  ],
+                  2,
+                ),
               ],
             }),
           ],
@@ -316,11 +324,16 @@ export const whenWillTheNextIceAgeHappen = {
           en: [
             ...content({
               parts: [
-                "Over thousands of years, ",
-                mark("carbon dioxide"),
-                " levels have remained relatively low, and repeated ",
-                mark("glacial periods"),
-                " have been caused by cycles of Earth's movement around the Sun.",
+                answerMark(
+                  [
+                    "Over thousands of years, ",
+                    mark("carbon dioxide"),
+                    " levels have remained relatively low, and repeated ",
+                    mark("glacial periods"),
+                    " have been caused by cycles of Earth's movement around the Sun.",
+                  ],
+                  3,
+                ),
               ],
             }),
           ],
@@ -525,9 +538,14 @@ export const whenWillTheNextIceAgeHappen = {
           en: [
             ...content({
               parts: [
-                "Computers predict a temperature increase of 1 to 4 °C by 2100, depending on how much additional ",
-                mark("fossil fuels"),
-                " we will use.",
+                answerMark(
+                  [
+                    "Computers predict a temperature increase of 1 to 4 °C by 2100, depending on how much additional ",
+                    mark("fossil fuels"),
+                    " we will use.",
+                  ],
+                  4,
+                ),
               ],
             }),
           ],

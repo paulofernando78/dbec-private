@@ -12,7 +12,7 @@ import {
   Brush,
   PlayingCardsFan,
 } from "lucide-react";
-import { shortVideosPath } from "@/data/learn/short-videos";
+import { shortClipsPath } from "@/data/learn/short-clips";
 
 export type NavLinkItem = {
   href: string;
@@ -103,8 +103,8 @@ export const links: NavItem[] = [
         subgroup: "authentic content",
         children: [
           {
-            href: shortVideosPath,
-            label: "short videos (B2+)",
+            href: shortClipsPath,
+            label: "SHORT CLIPS (B2+)",
             icon: BookMarked,
           },
           {

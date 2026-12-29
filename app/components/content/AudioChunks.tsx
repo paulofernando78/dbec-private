@@ -61,13 +61,6 @@ export function AudioChunks({
         const text = chunk.text.trim();
         const word = chunkWord(text);
         const spoken = word ?? text;
-        const nextChunk = items[index + 1]?.text.trim();
-        // “get a” (/ə/, não a letra A) e “the” (/ðə/ ou /ði/ conforme a próxima
-        // palavra) usam o próximo chunk como contexto, sem falá-lo.
-        const nextText =
-          nextChunk && /\b(?:a|the)[^\p{L}\p{N}]*$/iu.test(text)
-            ? nextChunk
-            : undefined;
 
         return (
           <Audio
@@ -79,7 +72,6 @@ export function AudioChunks({
                     name: ttsAudioName(spoken),
                     kind: chunkTtsKind(spoken),
                     reuseDictionary: Boolean(word),
-                    nextText,
                   })
                 : ""
             }
@@ -90,7 +82,6 @@ export function AudioChunks({
                 ? `Play linking sound: ${text}`
                 : `Play ${text}`
             }
-            showIcon={false}
             wrapperClassName={`h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0! ${
               chunk.kind === "linking"
                 ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"

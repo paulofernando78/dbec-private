@@ -60,7 +60,7 @@ type VideoSequenceProps = {
   script?: ScriptProps;
   /** Texto do botão que abre a atividade em tela cheia. */
   openLabel?: string;
-  /** Já abre o player em tela cheia ao montar (ex.: Short Videos). */
+  /** Já abre o player em tela cheia ao montar (ex.: Short Clips). */
   defaultOpen?: boolean;
 };
 

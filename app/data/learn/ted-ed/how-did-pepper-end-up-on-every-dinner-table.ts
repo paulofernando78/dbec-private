@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 const words = [
@@ -251,9 +251,15 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               parts: [
                 "In ",
                 underline("1606"),
-                ", a large trading ship struck a rock off the coast of Lisbon, Portugal. As the vessel's valuable contents floated to the surface, locals flocked to the sea to scavenge what they could. But it wasn't precious metals, silks, or gemstones they were after — it was black ",
-                mark("peppercorns"),
-                ".",
+                ", a large trading ship struck a rock off the coast of Lisbon, Portugal. As the vessel's valuable contents floated to the surface, locals flocked to the sea to scavenge what they could. ",
+                answerMark(
+                  [
+                    "But it wasn't precious metals, silks, or gemstones they were after — it was black ",
+                    mark("peppercorns"),
+                    ".",
+                  ],
+                  1,
+                ),
               ],
             }),
           ],
@@ -291,7 +297,8 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
               parts: [
                 "Black, green, red, and white peppercorns were all produced using the ",
                 underline("same plant"),
-                " by processing the fruit differently. To create black peppercorns, for example, growers picked the fruits before they ripened and left them to dry and darken in the sun.",
+                " by processing the fruit differently. ",
+                answerMark("To create black peppercorns, for example, growers picked the fruits before they ripened and left them to dry and darken in the sun.", 2),
               ],
             }),
           ],
@@ -339,11 +346,16 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
           en: [
             ...content({
               parts: [
-                "And when Visigoths captured Rome in ",
-                underline("410 AD"),
-                ", they demanded over 3,000 pounds of black peppercorns as part of the city's ",
-                mark("ransom"),
-                ".",
+                answerMark(
+                  [
+                    "And when Visigoths captured Rome in ",
+                    underline("410 AD"),
+                    ", they demanded over 3,000 pounds of black peppercorns as part of the city's ",
+                    mark("ransom"),
+                    ".",
+                  ],
+                  3,
+                ),
               ],
             }),
           ],
@@ -363,11 +375,16 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
           en: [
             ...content({
               parts: [
-                "In the late 15th century, Lisbon became Europe's new leader in the pepper ",
-                mark("trade"),
-                " after ",
-                underline("Vasco da Gama"),
-                " discovered a direct sea route connecting Portugal to India.",
+                answerMark(
+                  [
+                    "In the late 15th century, Lisbon became Europe's new leader in the pepper ",
+                    mark("trade"),
+                    " after ",
+                    underline("Vasco da Gama"),
+                    " discovered a direct sea route connecting Portugal to India.",
+                  ],
+                  4,
+                ),
               ],
             }),
           ],
@@ -399,9 +416,15 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
           en: [
             ...content({
               parts: [
-                "Experts believe that ancient civilizations in what is today Mexico first domesticated chilies many millennia earlier. Like black pepper, chilies activate heat and pain receptors, but with a more potent chemical compound called ",
-                mark("capsaicin"),
-                ", leading Europeans to dub this hot fruit \"pepper\" as well.",
+                "Experts believe that ancient civilizations in what is today Mexico first domesticated chilies many millennia earlier. ",
+                answerMark(
+                  [
+                    "Like black pepper, chilies activate heat and pain receptors, but with a more potent chemical compound called ",
+                    mark("capsaicin"),
+                    ", leading Europeans to dub this hot fruit \"pepper\" as well.",
+                  ],
+                  5,
+                ),
               ],
             }),
           ],
@@ -423,7 +446,8 @@ export const howDidPepperEndUpOnEveryDinnerTable = {
           en: [
             ...content({
               parts: [
-                "By the mid-17th century, black pepper production had spread well beyond India and the cost of pepper fell. But while it lost its allure as a status symbol, it remained in wide use.",
+                answerMark("By the mid-17th century, black pepper production had spread well beyond India and the cost of pepper fell.", 6),
+                " But while it lost its allure as a status symbol, it remained in wide use.",
               ],
             }),
           ],

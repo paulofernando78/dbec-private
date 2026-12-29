@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 
 import { shuffle } from "@/utils/shuffle";
 
@@ -330,11 +330,16 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "The oldest evidence of beer brewing dates back ",
-            underline("13,000 years"),
-            " to what’s now modern-day ",
-            underline("Israel"),
-            ", but experts believe the drink developed independently across the world.",
+            answerMark(
+              [
+                "The oldest evidence of beer brewing dates back ",
+                underline("13,000 years"),
+                " to what’s now modern-day ",
+                underline("Israel"),
+                ", but experts believe the drink developed independently across the world.",
+              ],
+              1,
+            ),
           ],
           pt: "A evidência mais antiga da produção de cerveja remonta a 13 mil anos, no que hoje é Israel, mas especialistas acreditam que a bebida surgiu de forma independente em diferentes partes do mundo.",
         },
@@ -372,9 +377,14 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "First, the starches in the cereal ",
-            mark("grains"),
-            " had to be converted into fermentable sugars.",
+            answerMark(
+              [
+                "First, the starches in the cereal ",
+                mark("grains"),
+                " had to be converted into fermentable sugars.",
+              ],
+              2,
+            ),
           ],
           pt: "Primeiro, os amidos presentes nos grãos de cereais precisavam ser convertidos em açúcares fermentáveis.",
         },
@@ -390,9 +400,14 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "Unbeknownst to brewers at the time, wild ",
-            mark("yeast"),
-            " found its way into the mixture — carried through the air, on fruit, or via reused tools still harboring yeasts from prior brews.",
+            answerMark(
+              [
+                "Unbeknownst to brewers at the time, wild ",
+                mark("yeast"),
+                " found its way into the mixture — carried through the air, on fruit, or via reused tools still harboring yeasts from prior brews.",
+              ],
+              3,
+            ),
           ],
           pt: "Sem que os cervejeiros da época soubessem, leveduras selvagens chegavam à mistura pelo ar, por frutas ou por ferramentas reutilizadas que ainda continham leveduras de produções anteriores.",
         },
@@ -486,7 +501,7 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "These green flowers are rich in acidic compounds, imbuing beer with a new bitter flavor and acting as a preservative.",
+            answerMark("These green flowers are rich in acidic compounds, imbuing beer with a new bitter flavor and acting as a preservative.", 4),
           ],
           pt: "Essas flores verdes são ricas em compostos ácidos, dando à cerveja um novo sabor amargo e funcionando como conservante.",
         },
@@ -515,15 +530,20 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "In ",
-            underline("1876"),
-            ", French chemist ",
-            underline("Louis Pasteur"),
-            " identified ",
-            mark("yeast"),
-            "'s role in beer ",
-            mark("fermentation"),
-            ".",
+            answerMark(
+              [
+                "In ",
+                underline("1876"),
+                ", French chemist ",
+                underline("Louis Pasteur"),
+                " identified ",
+                mark("yeast"),
+                "'s role in beer ",
+                mark("fermentation"),
+                ".",
+              ],
+              5,
+            ),
           ],
           pt: "Em 1876, o químico francês Louis Pasteur identificou o papel da levedura na fermentação da cerveja.",
         },
@@ -549,10 +569,15 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            underline("Lagers"),
-            ", which include pilsners and bocks, are fermented with ",
-            mark("yeasts"),
-            " that thrive at colder temperatures and live at the bottom of fermentation vessels.",
+            answerMark(
+              [
+                underline("Lagers"),
+                ", which include pilsners and bocks, are fermented with ",
+                mark("yeasts"),
+                " that thrive at colder temperatures and live at the bottom of fermentation vessels.",
+              ],
+              6,
+            ),
           ],
           pt: "As lagers, que incluem as pilsners e as bocks, são fermentadas com leveduras que prosperam em temperaturas mais baixas e permanecem no fundo dos tanques de fermentação.",
         },
@@ -578,19 +603,25 @@ export const howDidAncientCivilizationsBrewBeer = {
         },
         {
           en: [
-            "Others draw on ancient methods, like Belgian ",
-            underline("Lambics"),
-            ", which rely on spontaneous ",
-            mark("fermentation"),
-            " with wild ",
-            mark("yeast"),
-            ".",
+            answerMark(
+              [
+                "Others draw on ancient methods, like Belgian ",
+                underline("Lambics"),
+                ", which rely on spontaneous ",
+                mark("fermentation"),
+                " with wild ",
+                mark("yeast"),
+                ".",
+              ],
+              7,
+            ),
           ],
           pt: "Outras recorrem a métodos antigos, como as Lambics belgas, que dependem da fermentação espontânea com leveduras selvagens.",
         },
         {
           en: [
-            "Meanwhile, there are still new challenges to navigate. The growing demand for non-alcoholic beers has pushed producers to find ways to limit or remove alcohol while still preserving flavor.",
+            "Meanwhile, there are still new challenges to navigate. ",
+            answerMark("The growing demand for non-alcoholic beers has pushed producers to find ways to limit or remove alcohol while still preserving flavor.", 8),
           ],
           pt: "Enquanto isso, ainda há novos desafios a enfrentar. A crescente demanda por cervejas sem álcool levou os produtores a encontrar maneiras de limitar ou remover o álcool sem perder o sabor.",
         },

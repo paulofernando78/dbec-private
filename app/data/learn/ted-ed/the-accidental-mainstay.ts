@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 const words = [
@@ -137,7 +137,7 @@ export const theAccidentalMainstay = {
           pt: "Uma percussão suave e um aroma tostado acompanham a transformação violenta de sementes duras em flocos semelhantes a nuvens. Mas como as pessoas chegaram a um alimento tão peculiar?",
         },
         {
-          en: [...content({ parts: ["All modern corn descends from a tall grass called ", mark("teosinte"), ". Indigenous people in what is now southern Mexico began selectively breeding it about ", underline("9,000 years ago"), "."] })],
+          en: [...content({ parts: ["All modern corn descends from a tall grass called ", mark("teosinte"), ". ", answerMark(["Indigenous people in what is now southern Mexico began selectively breeding it about ", underline("9,000 years ago"), "."], 1)] })],
           pt: "Todo o milho moderno descende de uma gramínea alta chamada teosinto. Povos indígenas do atual sul do México começaram a selecioná-la há cerca de 9 mil anos.",
         },
         {
@@ -145,7 +145,7 @@ export const theAccidentalMainstay = {
           pt: "Uma espiga do teosinto antigo produzia apenas de cinco a doze grãos pequenos. Cada grão tinha uma casca externa dura chamada pericarpo, e algumas variedades explodiam ao atingir determinada temperatura.",
         },
         {
-          en: [...content({ parts: ["Water and starch are sealed inside this shell. Heat turns the moisture into steam, increasing the pressure while the solid starch becomes a gel-like substance."] })],
+          en: [...content({ parts: ["Water and starch are sealed inside this shell. ", answerMark("Heat turns the moisture into steam, increasing the pressure while the solid starch becomes a gel-like substance.", 2)] })],
           pt: "Água e amido ficam selados dentro dessa casca. O calor transforma a umidade em vapor, aumentando a pressão enquanto o amido sólido se torna uma substância semelhante a gel.",
         },
         {
@@ -161,7 +161,7 @@ export const theAccidentalMainstay = {
           pt: "Quando os colonizadores europeus chegaram no final do século XV, os povos indígenas preparavam milho de muitas maneiras. O milho estourado não era um alimento básico, mas relatos europeus registraram milho tostado em algumas celebrações astecas.",
         },
         {
-          en: [...content({ parts: ["Despite their initial reluctance, colonizers eventually cultivated and popped corn too. Their methods remained messy and inconsistent until wire-over-the-fire baskets appeared around ", underline("1837"), "."] })],
+          en: [...content({ parts: ["Despite their initial reluctance, colonizers eventually cultivated and popped corn too. ", answerMark(["Their methods remained messy and inconsistent until wire-over-the-fire baskets appeared around ", underline("1837"), "."], 3)] })],
           pt: "Apesar da relutância inicial, os colonizadores também acabaram cultivando e estourando milho. Seus métodos continuaram bagunçados e inconsistentes até o surgimento, por volta de 1837, de cestos de arame colocados sobre o fogo.",
         },
         {
@@ -173,7 +173,7 @@ export const theAccidentalMainstay = {
           pt: "Na Feira Mundial de 1893, um inventor apresentou a primeira máquina de pipoca: uma carroça que adicionava tempero enquanto os grãos cozinhavam. Logo, vendedores circulavam pelas ruas americanas com máquinas semelhantes.",
         },
         {
-          en: [...content({ parts: ["Movie theaters were a notable exception. Their operators wanted to imitate the prestige of grand theaters and considered popcorn a messy, ", mark("low-brow"), " street food."] })],
+          en: [...content({ parts: ["Movie theaters were a notable exception. ", answerMark(["Their operators wanted to imitate the prestige of grand theaters and considered popcorn a messy, ", mark("low-brow"), " street food."], 4)] })],
           pt: "Os cinemas eram uma exceção marcante. Seus administradores queriam imitar o prestígio dos grandes teatros e consideravam a pipoca uma comida de rua bagunçada e pouco sofisticada.",
         },
         {
@@ -181,11 +181,11 @@ export const theAccidentalMainstay = {
           pt: "A Grande Depressão mudou esse cálculo em 1929. Os filmes ofereciam uma forma de escapar da realidade, enquanto a chegada recente do som os tornava acessíveis a um público maior, incluindo pessoas que não conseguiam ler legendas.",
         },
         {
-          en: [...content({ parts: ["At five or ten cents a bag, popcorn was an affordable luxury, and theater operators recognized the opportunity. Today, a medium bag may cost around sixty cents to make and sell for six dollars—a ", mark("markup"), " of roughly 1,000%."] })],
+          en: [...content({ parts: [answerMark("At five or ten cents a bag, popcorn was an affordable luxury, and theater operators recognized the opportunity.", 5), " Today, a medium bag may cost around sixty cents to make and sell for six dollars—a ", mark("markup"), " of roughly 1,000%."] })],
           pt: "Por cinco ou dez centavos o pacote, a pipoca era um luxo acessível, e os administradores perceberam a oportunidade. Hoje, um pacote médio pode custar cerca de sessenta centavos para produzir e ser vendido por seis dólares — um acréscimo de aproximadamente 1.000%.",
         },
         {
-          en: [...content({ parts: ["Popcorn now generates nearly ", underline("40% of movie-theater profits"), ", helping offset the high prices theaters pay film studios. Its commercial value cemented the association between the snack and the cinema."] })],
+          en: [...content({ parts: [answerMark(["Popcorn now generates nearly ", underline("40% of movie-theater profits"), ", helping offset the high prices theaters pay film studios."], 6), " Its commercial value cemented the association between the snack and the cinema."] })],
           pt: "Atualmente, a pipoca gera quase 40% dos lucros dos cinemas, ajudando a compensar os altos valores pagos aos estúdios. Seu valor comercial consolidou a associação entre o lanche e o cinema.",
         },
         {

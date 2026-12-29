@@ -1,4 +1,4 @@
-import { content } from "@/helpers/content";
+import { answerMark, content } from "@/helpers/content";
 import { shuffle, shuffleOptions } from "@/utils/shuffle";
 
 const words = [
@@ -237,7 +237,11 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "Water is found throughout the natural world and inside every human body. The exact proportion varies according to factors such as age, sex, location, and body composition. Adults are generally between 55 and 60 percent water, while newborn babies contain considerably more.",
+                "Water is found throughout the natural world and inside every human body. The exact proportion varies according to factors such as age, sex, location, and body composition. ",
+                answerMark(
+                  "Adults are generally between 55 and 60 percent water, while newborn babies contain considerably more.",
+                  1,
+                ),
               ],
             }),
           ],
@@ -257,7 +261,11 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "Normal processes such as sweating, urination, bowel movements, and breathing remove between two and three liters of fluid each day. Because these losses are unavoidable, the body has to compensate for them in order to maintain a stable internal level.",
+                answerMark(
+                  "Normal processes such as sweating, urination, bowel movements, and breathing remove between two and three liters of fluid each day.",
+                  6,
+                ),
+                " Because these losses are unavoidable, the body has to compensate for them in order to maintain a stable internal level.",
               ],
             }),
           ],
@@ -267,7 +275,12 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "When receptors in the hypothalamus detect a shortage, they trigger the release of antidiuretic hormone. This causes the kidneys to create channels that allow the blood to absorb and retain more fluid. One visible result is darker, more concentrated urine.",
+                "When receptors in the hypothalamus detect a shortage, they trigger the release of antidiuretic hormone. ",
+                answerMark(
+                  "This causes the kidneys to create channels that allow the blood to absorb and retain more fluid.",
+                  2,
+                ),
+                " One visible result is darker, more concentrated urine.",
               ],
             }),
           ],
@@ -277,7 +290,10 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "As dehydration becomes more severe, energy, mood, skin moisture, and blood pressure can fall. Cognitive impairment may also occur: the brain must work harder to complete ordinary tasks and can temporarily decrease in volume.",
+                answerMark(
+                  "As dehydration becomes more severe, energy, mood, skin moisture, and blood pressure can fall. Cognitive impairment may also occur: the brain must work harder to complete ordinary tasks and can temporarily decrease in volume.",
+                  3,
+                ),
               ],
             }),
           ],
@@ -287,7 +303,16 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "Excess can be devastating as well. During overhydration, sodium electrolytes become diluted and cells begin to swell. If the kidneys cannot process the volume quickly enough, water intoxication may lead to headaches, vomiting, seizures, and, in rare cases, death.",
+                "Excess can be devastating as well. ",
+                answerMark(
+                  "During overhydration, sodium electrolytes become diluted and cells begin to swell.",
+                  7,
+                ),
+                " ",
+                answerMark(
+                  "If the kidneys cannot process the volume quickly enough, water intoxication may lead to headaches, vomiting, seizures, and, in rare cases, death.",
+                  4,
+                ),
               ],
             }),
           ],
@@ -307,7 +332,11 @@ export const theBodysHiddenBalance = {
           en: [
             ...content({
               parts: [
-                "Plain water is an excellent hydrator, but other drinks can replenish fluids too. Food supplies roughly one fifth of daily intake, and many fruits and vegetables contain more than 90 percent water. Maintaining optimal hydration can improve everyday functioning and may support long-term health.",
+                answerMark(
+                  "Plain water is an excellent hydrator, but other drinks can replenish fluids too. Food supplies roughly one fifth of daily intake, and many fruits and vegetables contain more than 90 percent water.",
+                  5,
+                ),
+                " Maintaining optimal hydration can improve everyday functioning and may support long-term health.",
               ],
             }),
           ],

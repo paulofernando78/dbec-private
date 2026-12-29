@@ -57,10 +57,10 @@ export default [
     //! ─────────────────────────────────────────────
 
     route("/authentic-content", "routes/authentic-content.tsx"),
-    route("/authentic-content/short-videos", "routes/short-videos.tsx"),
+    route("/authentic-content/short-clips", "routes/short-clips.tsx"),
     route(
-      "/authentic-content/short-videos/:slug",
-      "routes/short-videos/lesson.tsx",
+      "/authentic-content/short-clips/:slug",
+      "routes/short-clips/lesson.tsx",
     ),
 
     route(

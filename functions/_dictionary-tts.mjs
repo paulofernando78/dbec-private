@@ -121,7 +121,7 @@ export const ttsVoiceTag = (env, options = {}) => {
  *   isCoolingDown?: (provider: string) => boolean | Promise<boolean>;
  *   markCooldown?: (provider: string, seconds: number) => void | Promise<void>;
  * }} [hooks]
- * @param {{ folder?: string | null, kind?: "word" | "example", nextText?: string | null, accent?: "uk" }} [options]
+ * @param {{ folder?: string | null, kind?: "word" | "example", accent?: "uk" }} [options]
  */
 export async function synthesizeDictionaryTts(
   text,
@@ -135,6 +135,8 @@ export async function synthesizeDictionaryTts(
   // Só dicionário e narração offline de audiobook são sintetizados. As lições
   // usam MP3s curados, servidos em /media; sem o arquivo, o navegador fala.
   if (!audiobook && !isDictionaryFolder(options.folder)) return null;
+  // Chunks são gravados manualmente em local-media/R2; nunca sintetiza.
+  if (options.folder?.startsWith("dictionary/chunks/")) return null;
 
   if (hooks.isCoolingDown && (await hooks.isCoolingDown("fish"))) {
     return null;

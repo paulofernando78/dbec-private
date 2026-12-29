@@ -4,12 +4,12 @@ import { Navigate, useParams } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { Surface } from "@/components/ui/Surface";
 import { VideoSequence } from "@/components/authentic-content/VideoSequence";
-import { shortVideoLessons, shortVideosPath } from "@/data/learn/short-videos";
+import { shortClipLessons, shortClipsPath } from "@/data/learn/short-clips";
 
-export default function ShortVideoLesson() {
+export default function ShortClipLesson() {
   const { slug } = useParams();
-  const lesson = shortVideoLessons.find((item) => item.slug === slug);
-  const lessonHref = lesson ? `${shortVideosPath}/${lesson.slug}` : "";
+  const lesson = shortClipLessons.find((item) => item.slug === slug);
+  const lessonHref = lesson ? `${shortClipsPath}/${lesson.slug}` : "";
 
   const handleCompletionChange = useCallback(
     (complete: boolean) => {
@@ -25,13 +25,13 @@ export default function ShortVideoLesson() {
   );
 
   if (!lesson) {
-    return <Navigate to={shortVideosPath} replace />;
+    return <Navigate to={shortClipsPath} replace />;
   }
 
   return (
     <div>
       <PageHeader
-        eyebrow="Learn • Short Videos"
+        eyebrow="Learn • Short Clips"
         title={lesson.title}
         subtitle={[
           new Date(`${lesson.publishedAt}T00:00:00`).toLocaleDateString(
@@ -41,7 +41,7 @@ export default function ShortVideoLesson() {
           lesson.duration,
         ]}
         description={lesson.description}
-        trail={[{ label: "Short Videos", to: shortVideosPath }]}
+        trail={[{ label: "Short Clips", to: shortClipsPath }]}
       />
       <Surface className="grid gap-4">
         <div className="rounded-xl bg-(--white) p-4">

@@ -1,4 +1,4 @@
-import { audio, content, mark, underline } from "@/helpers/content";
+import { answerMark, audio, content, mark, underline } from "@/helpers/content";
 
 import { shuffle } from "@/utils/shuffle";
 
@@ -240,7 +240,11 @@ export const whatCausesConstipation = {
                 "What's behind this ",
                 audio("unsettling"),
                 mark("unsettling"),
-                " phenomenon? Constipation arises in the colon, also known as the large intestine.",
+                " phenomenon? ",
+                answerMark(
+                  "Constipation arises in the colon, also known as the large intestine.",
+                  1,
+                ),
               ],
             }),
           ],
@@ -270,10 +274,12 @@ export const whatCausesConstipation = {
           en: [
             ...content({
               parts: [
-                "As this stool moves through the colon, the organ ",
                 audio("siphons off"),
-                mark("siphons off"),
-                " most of the water it contains, transforming it from liquid to solid.",
+                answerMark([
+                  "As this stool moves through the colon, the organ ",
+                  mark("siphons off"),
+                  " most of the water it contains, transforming it from liquid to solid.",
+                ], 2),
               ],
             }),
           ],
@@ -341,10 +347,13 @@ export const whatCausesConstipation = {
                 "When you're constipated, however, a desire to visit the bathroom isn't enough to ",
                 audio("coax"),
                 mark("coax"),
-                " your body into action. Usually there's two factors behind this problem: the stool's slow movement through the colon and/or pelvic floor ",
+                " your body into action. ",
                 audio("dysfunction"),
-                mark("dysfunction"),
-                ".",
+                answerMark([
+                  "Usually there's two factors behind this problem: the stool's slow movement through the colon and/or pelvic floor ",
+                  mark("dysfunction"),
+                  ".",
+                ], 3),
               ],
             }),
           ],
@@ -426,10 +435,13 @@ export const whatCausesConstipation = {
           en: [
             ...content({
               parts: [
-                "Going a day without a bowel movement isn't necessarily cause for alarm. But if you are experiencing chronic constipation, simple dietary and lifestyle changes, like fibrous vegetables, regular exercise, abdominal massage, and 6 to 8 cups of water per day, may help ",
+                "Going a day without a bowel movement isn't necessarily cause for alarm. ",
                 audio("restore"),
-                mark("restore"),
-                " your daily trip to the toilet.",
+                answerMark([
+                  "But if you are experiencing chronic constipation, simple dietary and lifestyle changes, like fibrous vegetables, regular exercise, abdominal massage, and 6 to 8 cups of water per day, may help ",
+                  mark("restore"),
+                  " your daily trip to the toilet.",
+                ], 4),
               ],
             }),
           ],

@@ -1,7 +1,7 @@
 import { levels } from "@/data/learn/course";
 import { authenticContentTedEdLessons } from "@/data/learn/ted-ed/ted-ed-lessons-card-data";
 import { authenticContentsTedEdRoutes } from "@/data/learn/ted-ed";
-import { shortVideoLessons, shortVideosPath } from "@/data/learn/short-videos";
+import { shortClipLessons, shortClipsPath } from "@/data/learn/short-clips";
 import { lessonRegistry } from "@/data/learn/course/lesson-registry";
 import businessOneLessons from "@/data/language/expressions/business-1/business-1-search.generated.json";
 import {
@@ -385,12 +385,12 @@ const authenticContentItems: readonly SearchItem[] =
     ].join(" "),
   }));
 
-const shortVideoItems: readonly SearchItem[] = shortVideoLessons.map(
+const shortClipItems: readonly SearchItem[] = shortClipLessons.map(
   (lesson) => ({
     title: lesson.title,
-    category: "Authentic Content · Short Videos",
+    category: "Authentic Content · Short Clips",
     description: lesson.description,
-    href: `${shortVideosPath}/${lesson.slug}`,
+    href: `${shortClipsPath}/${lesson.slug}`,
     keywords: lesson.questions
       .map((question) =>
         typeof question.question === "string" ? question.question : "",
@@ -490,7 +490,7 @@ export const searchIndex: readonly SearchItem[] = [
   ...businessTwoItems,
   ...authenticContentItems,
   ...authenticStepItems,
-  ...shortVideoItems,
+  ...shortClipItems,
   ...courseItems,
   ...courseStepItems,
 ].map((item) =>

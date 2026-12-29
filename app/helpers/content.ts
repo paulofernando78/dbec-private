@@ -37,6 +37,8 @@ export type TokenType =
 
 export type ContentToken = {
   part?: string;
+  /** Conteúdo formatado dentro de um token, como um `answerMark` que envolve `mark`/`underline`. */
+  parts?: ContentValue[];
   type?: TokenType;
   icons?: string[];
   audio?: string;
@@ -155,11 +157,13 @@ export const attentionMark = (text: string): ContentToken => ({
 });
 
 // answer mark
-export const answerMark = (text: string, number?: number): ContentToken => ({
-  part: text,
-  type: "answerMark",
-  number,
-});
+export const answerMark = (
+  text: string | RichContent,
+  number?: number,
+): ContentToken =>
+  typeof text === "string"
+    ? { part: text, type: "answerMark", number }
+    : { parts: text, type: "answerMark", number };
 
 // underline
 export const underline = (text: string): ContentToken => ({

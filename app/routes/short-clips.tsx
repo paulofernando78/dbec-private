@@ -4,18 +4,18 @@ import { PageHeader } from "@/components/content/PageHeader";
 import { PageSections } from "@/components/content/PageSections";
 import { AuthenticDateCard } from "@/components/authentic-content/AuthenticDateCard";
 import { AuthenticContent as AuthenticContentIcon } from "@/components/Icons";
-import { shortVideoLessons, shortVideosPath } from "@/data/learn/short-videos";
+import { shortClipLessons, shortClipsPath } from "@/data/learn/short-clips";
 
-const shortVideoCards = shortVideoLessons.map((lesson) => ({
+const shortClipCards = shortClipLessons.map((lesson) => ({
   ...lesson,
   label: lesson.title,
-  href: `${shortVideosPath}/${lesson.slug}`,
+  href: `${shortClipsPath}/${lesson.slug}`,
 }));
 
-const shortVideoYearGroups = shortVideoCards.reduce<
+const shortClipYearGroups = shortClipCards.reduce<
   Array<{
     year: string;
-    lessons: typeof shortVideoCards;
+    lessons: typeof shortClipCards;
   }>
 >((groups, lesson) => {
   const year = lesson.publishedAt.slice(0, 4);
@@ -33,7 +33,7 @@ const shortVideoYearGroups = shortVideoCards.reduce<
   return groups;
 }, []);
 
-export default function ShortVideos() {
+export default function ShortClips() {
   const [lessonCompletion, setLessonCompletion] = useState<
     Record<string, boolean>
   >({});
@@ -68,14 +68,14 @@ export default function ShortVideos() {
 
   return (
     <div>
-      <PageHeader eyebrow="Learn" title="Short Videos" />
+      <PageHeader eyebrow="Learn" title="Short Clips" />
       <PageSections
         showTableOfContents={false}
-        subtitle="Short Videos"
+        subtitle="Short Clips"
         headerIcon={AuthenticContentIcon}
       >
-        <div id="short-videos">
-          {shortVideoYearGroups.map((group) => (
+        <div id="short-clips">
+          {shortClipYearGroups.map((group) => (
             <AuthenticDateCard
               key={group.year}
               year={group.year}

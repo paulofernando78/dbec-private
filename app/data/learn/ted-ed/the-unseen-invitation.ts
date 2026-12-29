@@ -1,4 +1,4 @@
-import { content, mark, underline } from "@/helpers/content";
+import { answerMark, content, mark, underline } from "@/helpers/content";
 import { shuffle } from "@/utils/shuffle";
 
 const words = [
@@ -118,7 +118,7 @@ export const theUnseenInvitation = {
           pt: "Algumas pessoas parecem ser perseguidas por mosquitos enquanto companheiros sentados por perto permanecem intocados. A questão é se essa diferença é real e, caso seja, o que a provoca.",
         },
         {
-          en: [...content({ parts: ["It begins with how and why mosquitoes find us. Males rely on nectar for ", mark("sustenance"), ", whereas females also seek blood to obtain nutrients for their eggs."] })],
+          en: [...content({ parts: ["It begins with how and why mosquitoes find us. ", answerMark(["Males rely on nectar for ", mark("sustenance"), ", whereas females also seek blood to obtain nutrients for their eggs."], 1)] })],
           pt: "Tudo começa com como e por que os mosquitos nos encontram. Os machos dependem do néctar para se alimentar, enquanto as fêmeas também procuram sangue para obter nutrientes para seus ovos.",
         },
         {
@@ -126,11 +126,11 @@ export const theUnseenInvitation = {
           pt: "Diferentes espécies evoluíram para se alimentar de animais distintos. Aproximadamente nos últimos 10 mil anos, várias linhagens de mosquitos desenvolveram, de forma independente, uma preferência por seres humanos.",
         },
         {
-          en: [...content({ parts: ["Permanent settlements helped that adaptation. Even during severe dry seasons, containers and standing water around people allowed mosquitoes to reproduce throughout the year."] })],
+          en: [...content({ parts: [answerMark("Permanent settlements helped that adaptation. Even during severe dry seasons, containers and standing water around people allowed mosquitoes to reproduce throughout the year.", 3)] })],
           pt: "Os assentamentos permanentes favoreceram essa adaptação. Mesmo durante períodos de seca intensa, recipientes e água parada próximos às pessoas permitiam que os mosquitos se reproduzissem o ano inteiro.",
         },
         {
-          en: [...content({ parts: ["A female mosquito's antennae carry hair-like structures with odor receptors. Human-seeking species became highly efficient at locating us, biting where we are unlikely to notice, and using visual cues and changes in air movement to ", mark("evade"), " our attempts to swat them."] })],
+          en: [...content({ parts: [answerMark("A female mosquito's antennae carry hair-like structures with odor receptors.", 4), " Human-seeking species became highly efficient at locating us, biting where we are unlikely to notice, and using visual cues and changes in air movement to ", mark("evade"), " our attempts to swat them."] })],
           pt: "As antenas de uma fêmea possuem estruturas semelhantes a pelos com receptores de odores. As espécies que procuram humanos se tornaram muito eficientes em nos localizar, picar onde dificilmente percebemos e usar sinais visuais e mudanças no ar para escapar de nossas tentativas de abatê-las.",
         },
         {
@@ -146,7 +146,7 @@ export const theUnseenInvitation = {
           pt: "Ao seguir a trilha de dióxido de carbono, o calor corporal e o odor fornecem mais informações. Microrganismos que vivem em nossa pele decompõem suor e óleos, produzindo compostos voláteis que os mosquitos conseguem detectar.",
         },
         {
-          en: [...content({ parts: ["Sweating, drinking alcohol, and pregnancy can temporarily make someone more attractive. The malaria parasite can also alter an infected person's skin chemistry, increasing the likelihood of another mosquito visit."] })],
+          en: [...content({ parts: ["Sweating, drinking alcohol, and pregnancy can temporarily make someone more attractive. ", answerMark("The malaria parasite can also alter an infected person's skin chemistry, increasing the likelihood of another mosquito visit.", 2)] })],
           pt: "Suar, consumir álcool e estar grávida podem tornar alguém temporariamente mais atraente. O parasita da malária também pode alterar a química da pele de uma pessoa infectada, aumentando a probabilidade da visita de outro mosquito.",
         },
         {
