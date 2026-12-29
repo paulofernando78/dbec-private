@@ -209,6 +209,10 @@ export const newZealandAdventure = {
           segments: [
             { text: "“Look!”", start: 0 },
             { text: "Jessica says.", start: 1.06 },
+            { text: "“That", start: 3 },
+            { text: "“boy’s waving", start: 3.5 },
+            { text: "to", start: 5 },
+            { text: "us!”", start: 5.55 },
           ],
           translation: "“Olha!”, diz Jessica.",
         },
