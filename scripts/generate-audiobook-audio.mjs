@@ -1,5 +1,5 @@
-// Gera o MP3 de narração de cada seção dos audiobooks com a mesma voz
-// ElevenLabs do dicionário (River). Seções com `sentences` recebem os clipes
+// Gera o MP3 de narração de cada seção dos audiobooks com a mesma voz Fish
+// Audio do dicionário. Seções com `sentences` recebem os clipes
 // rápidos `{section}/sentence-N.mp3` na raiz da seção (fala corrida da página e
 // coelho); a versão lenta do player “Sentence by sentence” (tartaruga) fica em
 // `{section}/sentence-by-sentence/`. As demais recebem `{section}.mp3`.
@@ -224,8 +224,8 @@ const exists = async (path) => {
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 const env = await readVariables();
-if (!env.ELEVENLABS_API_KEY) {
-  console.error("ELEVENLABS_API_KEY não encontrada em .dev.vars");
+if (!env.FISH_API_KEY) {
+  console.error("FISH_API_KEY não encontrada em .dev.vars");
   process.exit(1);
 }
 
@@ -311,7 +311,7 @@ const generate = async (job) => {
     const result = await synthesizeDictionaryTts(job.text, env, {}, { folder });
 
     if (result && "audio" in result) {
-      // O ElevenLabs devolve MP3 pronto; só converte se o provider mandar WAV.
+      // O Fish Audio devolve MP3 pronto; só converte se o provider mandar WAV.
       const contentType = (result.contentType || "")
         .split(";")[0]
         .trim()

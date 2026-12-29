@@ -3627,6 +3627,20 @@
             "ptExample": "Todos notaram sua vulgaridade."
           }
         ]
+      },
+      {
+        "word": "victimhood",
+        "phonetics": "/ˈvɪk.tɪm.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a victim",
+        "ptDefinition": "condição de vítima; vitimização",
+        "examples": [
+          {
+            "enExample": "The novel examines victimhood and survival.",
+            "ptExample": "O romance examina a condição de vítima e a sobrevivência."
+          }
+        ]
       }
     ]
   },

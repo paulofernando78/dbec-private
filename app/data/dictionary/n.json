@@ -5135,6 +5135,37 @@
             "ptExample": "Todos notaram sua nupcialidade."
           }
         ]
+      },
+      {
+        "word": "nationhood",
+        "phonetics": "/ˈneɪ.ʃən.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a nation",
+        "ptDefinition": "nacionalidade; condição de nação",
+        "examples": [
+          {
+            "enExample": "The region celebrated its new nationhood.",
+            "ptExample": "A região celebrou sua nova condição de nação."
+          }
+        ]
+      },
+      {
+        "word": "neighborhood",
+        "phonetics": "/ˈneɪbə.hʊd/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "neighbourhood",
+          "phonetics": "/ˈneɪ.bɚ.hʊd/"
+        },
+        "enDefinition": "the area around where you live",
+        "ptDefinition": "vizinhança; bairro",
+        "examples": [
+          {
+            "enExample": "They moved to a quiet neighborhood near the park.",
+            "ptExample": "Eles se mudaram para um bairro tranquilo perto do parque."
+          }
+        ]
       }
     ]
   },

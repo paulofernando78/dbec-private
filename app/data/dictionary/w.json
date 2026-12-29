@@ -6873,6 +6873,62 @@
             "ptExample": "Todos notaram sua trabalhabilidade."
           }
         ]
+      },
+      {
+        "word": "widowerhood",
+        "phonetics": "/ˈwɪd.oʊ.ər.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a widower",
+        "ptDefinition": "viuvez masculina; condição de viúvo",
+        "examples": [
+          {
+            "enExample": "He spent his widowerhood alone in the old house.",
+            "ptExample": "Ele passou a viuvez sozinho na casa antiga."
+          }
+        ]
+      },
+      {
+        "word": "widowhood",
+        "phonetics": "/ˈwɪd.əʊ.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a widow",
+        "ptDefinition": "viuvez",
+        "examples": [
+          {
+            "enExample": "She learned to manage the farm during her widowhood.",
+            "ptExample": "Ela aprendeu a administrar a fazenda durante a viuvez."
+          }
+        ]
+      },
+      {
+        "word": "wifehood",
+        "phonetics": "/ˈwʌɪfhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a wife",
+        "ptDefinition": "condição de esposa",
+        "examples": [
+          {
+            "enExample": "The diary describes the duties expected of wifehood at the time.",
+            "ptExample": "O diário descreve os deveres esperados da condição de esposa na época."
+          }
+        ]
+      },
+      {
+        "word": "womanhood",
+        "phonetics": "/ˈwʊmənhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a woman; women as a group",
+        "ptDefinition": "feminilidade; condição feminina",
+        "examples": [
+          {
+            "enExample": "The ceremony marked her passage into womanhood.",
+            "ptExample": "A cerimônia marcou sua passagem para a vida adulta feminina."
+          }
+        ]
       }
     ]
   },

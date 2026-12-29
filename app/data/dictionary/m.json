@@ -9969,6 +9969,89 @@
             "ptExample": "Todos notaram sua mutualidade."
           }
         ]
+      },
+      {
+        "word": "maidenhood",
+        "phonetics": "/ˈmeɪd(ə)nhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an unmarried young woman",
+        "ptDefinition": "juventude solteira; donzelice",
+        "examples": [
+          {
+            "enExample": "The story follows a young woman through her maidenhood.",
+            "ptExample": "A história acompanha uma jovem durante sua juventude solteira."
+          }
+        ]
+      },
+      {
+        "word": "maidhood",
+        "phonetics": "/ˈmeɪd.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or work of being a maid",
+        "ptDefinition": "condição de empregada doméstica",
+        "examples": [
+          {
+            "enExample": "The novel describes the difficult life of maidhood in the nineteenth century.",
+            "ptExample": "O romance descreve a vida difícil das empregadas domésticas no século XIX."
+          }
+        ]
+      },
+      {
+        "word": "manhood",
+        "phonetics": "/ˈmænhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a man or the qualities of a grown man",
+        "ptDefinition": "virilidade; maturidade masculina",
+        "examples": [
+          {
+            "enExample": "He proved his courage as he entered manhood.",
+            "ptExample": "Ele provou sua coragem ao entrar na fase adulta."
+          }
+        ]
+      },
+      {
+        "word": "monkhood",
+        "phonetics": "/ˈmʌŋk.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a monk",
+        "ptDefinition": "vida monástica; condição de monge",
+        "examples": [
+          {
+            "enExample": "He chose monkhood after years of study.",
+            "ptExample": "Ele escolheu a vida monástica depois de anos de estudo."
+          }
+        ]
+      },
+      {
+        "word": "monkshood",
+        "phonetics": "/ˈmʌŋks.hʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a plant with blue or purple flowers and poisonous roots",
+        "ptDefinition": "acônito",
+        "examples": [
+          {
+            "enExample": "Monkshood blooms late in the summer garden.",
+            "ptExample": "O acônito floresce no fim do verão no jardim."
+          }
+        ]
+      },
+      {
+        "word": "motherhood",
+        "phonetics": "/ˈmʌðəhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a mother",
+        "ptDefinition": "maternidade",
+        "examples": [
+          {
+            "enExample": "She wrote about the joys and challenges of motherhood.",
+            "ptExample": "Ela escreveu sobre as alegrias e os desafios da maternidade."
+          }
+        ]
       }
     ]
   },

@@ -43,10 +43,10 @@ export type AudiobookSentenceSegment = {
    */
   phonetics?: string;
   /**
-   * Início do segmento no MP3 da frase, em segundos. O início do próximo
-   * segmento (ou o fim do áudio) encerra este.
+   * Início do segmento no MP3 da frase, em segundos. Opcional: os chunks agora
+   * tocam o próprio áudio (dicionário/chunks) e podem ser autorados sem tempos.
    */
-  start: number;
+  start?: number;
   /** Palavras que formam o grupo quando o segmento é um linking sound. */
   words?: readonly string[];
   kind?: "word" | "linking";

@@ -9855,6 +9855,33 @@
             "ptExample": "Todos notaram seu futuro."
           }
         ]
+      },
+      {
+        "word": "falsehood",
+        "phonetics": "/ˈfɒlsˌhʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a false statement or lie",
+        "ptDefinition": "mentira; falsidade",
+        "examples": [
+          {
+            "enExample": "He was punished for spreading a dangerous falsehood.",
+            "ptExample": "Ele foi punido por espalhar uma mentira perigosa."
+          }
+        ]
+      },
+      {
+        "word": "fatherhood",
+        "phonetics": "/ˈfɑːðəːˌhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a father",
+        "ptDefinition": "paternidade",
+        "examples": [
+          {
+            "enExample": "He took fatherhood seriously and spent time with his children.",
+            "ptExample": "Ele levava a paternidade a sério e passava tempo com os filhos."
+          }
+        ]
       }
     ]
   },

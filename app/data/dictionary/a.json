@@ -14828,6 +14828,88 @@
             "ptExample": "Todos notaram sua axialidade."
           }
         ]
+      },
+      {
+        "word": "adulthood",
+        "phonetics": "/əˈdʌlt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an adult",
+        "ptDefinition": "fase adulta; idade adulta",
+        "examples": [
+          {
+            "enExample": "She reached adulthood in a small coastal town.",
+            "ptExample": "Ela chegou à idade adulta numa pequena cidade costeira."
+          }
+        ]
+      },
+      {
+        "word": "aunthood",
+        "phonetics": "/ˈænt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or condition of being an aunt",
+        "ptDefinition": "condição de tia",
+        "examples": [
+          {
+            "enExample": "She enjoyed aunthood and often looked after her nephews.",
+            "ptExample": "Ela gostava de ser tia e costumava cuidar dos sobrinhos."
+          }
+        ]
+      },
+      {
+        "word": "accolade",
+        "phonetics": "/ˈæk.ə.leɪd/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "strong praise, approval, or admiration that someone receives for something they have done",
+            "ptDefinition": "aclamação; elogio entusiástico; aprovação",
+            "examples": [
+              {
+                "enExample": "Her debut novel received widespread accolades from critics.",
+                "ptExample": "O romance de estreia dela recebeu ampla aclamação da crítica."
+              },
+              {
+                "enExample": "He accepted the accolade with humility and thanked his team.",
+                "ptExample": "Ele aceitou o elogio com humildade e agradeceu à equipe."
+              }
+            ]
+          },
+          {
+            "enDefinition": "an award, honor, or special recognition given for an achievement",
+            "ptDefinition": "honraria; prêmio; reconhecimento",
+            "examples": [
+              {
+                "enExample": "The film won several accolades at international festivals.",
+                "ptExample": "O filme ganhou vários prêmios em festivais internacionais."
+              },
+              {
+                "enExample": "Being invited to speak at the ceremony was a great accolade.",
+                "ptExample": "Ser convidado para falar na cerimônia foi uma grande honraria."
+              }
+            ]
+          }
+        ],
+        "synonyms": [
+          "praise",
+          "acclaim",
+          "tribute",
+          "honor",
+          "award",
+          "recognition"
+        ],
+        "antonyms": [
+          "criticism",
+          "condemnation",
+          "rebuke"
+        ],
+        "notes": [
+          {
+            "enNote": "The plural “accolades” is especially common when talking about praise and awards: “She received accolades for her work.”",
+            "ptNote": "O plural “accolades” é especialmente comum ao falar de elogios e prêmios: “She received accolades for her work.”"
+          }
+        ]
       }
     ]
   },

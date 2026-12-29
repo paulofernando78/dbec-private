@@ -1,22 +1,17 @@
 export const defaultModel: string;
 
-export const defaultOutputFormat: string;
+export const defaultMp3Bitrate: number;
 
-export const wordStability: number;
+export function isFixedProsodyModel(model?: string | null): boolean;
 
-export const exampleStability: number;
-
-export function stabilityFor(kind?: "word" | "example"): number;
-
-export function dictionaryElevenLabs(
+export function dictionaryFishAudio(
   input: string,
   apiKey: string | undefined,
   voiceId: string | undefined,
   model?: string,
-  outputFormat?: string,
   kind?: "word" | "example",
-  nextText?: string | null,
   speed?: number | null,
+  language?: string,
 ): Promise<
   | { audio: Uint8Array; contentType: string; provider: string; model: string }
   | { cooldown: true; seconds: number }

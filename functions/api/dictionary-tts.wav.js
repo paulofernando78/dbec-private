@@ -2,7 +2,6 @@ import { readCookie, verifySession } from "../_auth.js";
 import {
   isDictionaryFolder,
   isServerTtsFolder,
-  providerOrder,
   synthesizeDictionaryTts,
   ttsVoiceTag,
 } from "../_dictionary-tts.mjs";
@@ -337,12 +336,7 @@ export async function onRequestGet(context) {
   // Cada pasta tem um provider fixo; sem a chave dele a página usa a voz do
   // navegador em vez de gerar um áudio com outra voz. Só é exigido na geração:
   // um MP3 já curado no caminho continua sendo servido sem provider.
-  const ttsProvider = providerOrder({ folder })[0];
-  const hasProvider =
-    ttsProvider === "gemini"
-      ? Boolean(context.env.GEMINI_API_KEY)
-      : Boolean(context.env.ELEVENLABS_API_KEY);
-  if (!hasProvider) {
+  if (!context.env.FISH_API_KEY) {
     return Response.json(
       { error: "Server TTS is not configured." },
       { status: 503 },
@@ -370,7 +364,8 @@ export async function onRequestGet(context) {
     ? `${result.provider}:${result.model}`
     : result.provider;
 
-  // O Gemini só entrega WAV; guardar sempre MP3 deixa o arquivo ~10x menor.
+  // O Fish Audio devolve MP3, mas aceita WAV se o modelo for trocado; guardar
+  // sempre MP3 deixa o arquivo ~10x menor.
   // `TTS_MP3=off` desliga a conversão (útil em plano sem CPU para isso).
   let audio = result.audio;
   let contentType = result.contentType;

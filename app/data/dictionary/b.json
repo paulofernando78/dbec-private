@@ -10898,6 +10898,61 @@
             "ptExample": "Todos notaram sua brutalidade."
           }
         ]
+      },
+      {
+        "word": "babyhood",
+        "phonetics": "/ˈbeɪbihʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the time when someone is a baby",
+        "ptDefinition": "primeira infância; fase de bebê",
+        "examples": [
+          {
+            "enExample": "He spent his babyhood in a noisy city apartment.",
+            "ptExample": "Ele passou a fase de bebê num apartamento barulhento da cidade."
+          }
+        ]
+      },
+      {
+        "word": "bachelorhood",
+        "phonetics": "/ˈbætʃ.əl.ər.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an unmarried man",
+        "ptDefinition": "solteirice; estado de solteiro",
+        "examples": [
+          {
+            "enExample": "He enjoyed his bachelorhood before getting married.",
+            "ptExample": "Ele desfrutou da solteirice antes de se casar."
+          }
+        ]
+      },
+      {
+        "word": "boyhood",
+        "phonetics": "/ˈbɔɪˌhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the time of a boy’s youth",
+        "ptDefinition": "infância; meninice",
+        "examples": [
+          {
+            "enExample": "He remembered his boyhood on his grandfather’s farm.",
+            "ptExample": "Ele lembrava da meninice na fazenda do avô."
+          }
+        ]
+      },
+      {
+        "word": "brotherhood",
+        "phonetics": "/ˈbrʌðɚˌhʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the state of being brothers or the bond between people",
+        "ptDefinition": "irmandade; fraternidade",
+        "examples": [
+          {
+            "enExample": "The two soldiers shared a strong brotherhood.",
+            "ptExample": "Os dois soldados compartilhavam uma forte irmandade."
+          }
+        ]
       }
     ]
   },

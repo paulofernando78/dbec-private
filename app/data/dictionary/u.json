@@ -5012,6 +5012,33 @@
             "ptExample": "Todos notaram sua usabilidade."
           }
         ]
+      },
+      {
+        "word": "unhood",
+        "phonetics": "/ʌnˈhʊd/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to remove a hood from something",
+        "ptDefinition": "retirar o capuz; descobrir",
+        "examples": [
+          {
+            "enExample": "The gardener unhooded the young plants in spring.",
+            "ptExample": "O jardineiro descobriu as plantas jovens na primavera."
+          }
+        ]
+      },
+      {
+        "word": "unlikelihood",
+        "phonetics": "/ʌnˈlaɪk.li.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being unlikely; improbability",
+        "ptDefinition": "improbabilidade",
+        "examples": [
+          {
+            "enExample": "The unlikelihood of rain made them leave their umbrellas at home.",
+            "ptExample": "A improbabilidade de chuva fez com que deixassem os guarda-chuvas em casa."
+          }
+        ]
       }
     ]
   },

@@ -9117,19 +9117,72 @@
         "word": "shame",
         "phonetics": "/ʃeɪm/",
         "partOfSpeech": "noun",
-        "enDefinition": "a bad feeling you have when you have done something wrong",
-        "ptDefinition": "vergonha",
+        "uncountable": true,
+        "enDefinition": "the uncomfortable feeling of knowing that you did something wrong or failed to do what was right",
+        "ptDefinition": "vergonha; sentimento de culpa ou humilhação por ter feito algo errado",
         "examples": [
           {
-            "enExample": "He felt shame after shouting at his little brother.",
-            "ptExample": "Ele sentiu vergonha depois de gritar com o irmão menor."
+            "enExample": "He felt deep shame after lying to his parents.",
+            "ptExample": "Ele sentiu muita vergonha depois de mentir para os pais."
+          },
+          {
+            "enExample": "She was filled with shame when she realized how badly she had treated her friend.",
+            "ptExample": "Ela ficou tomada de vergonha quando percebeu o quanto tinha tratado mal a amiga."
           }
         ],
-        "seeAlso": ["embarrassed", "guilty"],
+        "synonyms": ["disgrace", "humiliation", "embarrassment", "guilt"],
+        "antonyms": ["pride", "honor"],
+        "seeAlso": ["ashamed", "embarrassed", "guilt", "shameful", "shameless", "shamelessness"],
         "notes": [
           {
             "enNote": "“What a shame!” means “What a pity!”, not that someone feels shame.",
             "ptNote": "“What a shame!” significa “Que pena!”, e não que alguém sente vergonha."
+          }
+        ]
+      },
+      {
+        "word": "shame",
+        "phonetics": "/ʃeɪm/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to make someone feel ashamed or embarrassed, especially by criticizing them publicly",
+        "ptDefinition": "envergonhar; fazer alguém sentir vergonha ou constrangimento, especialmente com uma crítica pública",
+        "examples": [
+          {
+            "enExample": "The coach shamed the players for arriving late to practice.",
+            "ptExample": "O técnico envergonhou os jogadores por chegarem atrasados ao treino."
+          },
+          {
+            "enExample": "She refused to be shamed for asking a simple question.",
+            "ptExample": "Ela não se deixou envergonhar por fazer uma pergunta simples."
+          }
+        ],
+        "synonyms": ["embarrass", "humiliate", "disgrace"],
+        "antonyms": ["honor", "praise"],
+        "seeAlso": ["ashamed", "shame", "shameful", "shameless"]
+      },
+      {
+        "word": "shameless",
+        "phonetics": "/ˈʃeɪm.ləs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not feeling embarrassed or guilty about behaving badly, or showing no shame",
+        "ptDefinition": "sem vergonha; desavergonhado; que age sem sentir vergonha nem constrangimento",
+        "examples": [
+          {
+            "enExample": "The shameless salesman lied to customers to make a sale.",
+            "ptExample": "O vendedor sem vergonha mentiu para os clientes para fazer uma venda."
+          },
+          {
+            "enExample": "He made a shameless attempt to take credit for her work.",
+            "ptExample": "Ele fez uma tentativa descarada de levar o crédito pelo trabalho dela."
+          }
+        ],
+        "synonyms": ["brazen", "unashamed", "audacious", "impudent"],
+        "antonyms": ["ashamed", "modest", "humble"],
+        "seeAlso": ["shame", "shameful", "shamelessness", "ashamed"],
+        "notes": [
+          {
+            "enNote": "“Shameless” describes someone who shows no shame; “shameful” describes behavior that deserves shame.",
+            "ptNote": "“Shameless” descreve alguém que não demonstra vergonha; “shameful” descreve um comportamento que merece vergonha."
           }
         ]
       },
@@ -17382,17 +17435,24 @@
       },
       {
         "word": "shamelessness",
-        "phonetics": "/ˈʃeɪmləsnəs/",
+        "phonetics": "/ˈʃeɪm.ləs.nəs/",
         "partOfSpeech": "noun",
         "uncountable": true,
-        "enDefinition": "behavior marked by a bold defiance of the proprieties and lack of shame",
-        "ptDefinition": "comportamento marcado por um ousado desafio às conveniências e falta de vergonha",
+        "enDefinition": "the quality of behaving badly without feeling ashamed or embarrassed",
+        "ptDefinition": "falta de vergonha; desfaçatez; cinismo",
         "examples": [
           {
-            "enExample": "Everyone noticed her shamelessness.",
-            "ptExample": "Todos notaram sua falta de vergonha"
+            "enExample": "His shamelessness made everyone at the table uncomfortable.",
+            "ptExample": "A falta de vergonha dele deixou todos na mesa desconfortáveis."
+          },
+          {
+            "enExample": "She was shocked by the shamelessness of his lie.",
+            "ptExample": "Ela ficou chocada com a desfaçatez da mentira dele."
           }
-        ]
+        ],
+        "synonyms": ["audacity", "impudence", "brazenness"],
+        "antonyms": ["shame", "modesty", "humility"],
+        "seeAlso": ["shameless", "shame", "shameful"]
       },
       {
         "word": "shapelessness",
@@ -22719,6 +22779,117 @@
           {
             "enExample": "Everyone noticed her synonymity.",
             "ptExample": "Todos notaram sua sinonímia."
+          }
+        ]
+      },
+      {
+        "word": "sainthood",
+        "phonetics": "/ˈseɪnt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a saint",
+        "ptDefinition": "santidade",
+        "examples": [
+          {
+            "enExample": "The church recognized her sainthood after many years.",
+            "ptExample": "A igreja reconheceu a santidade dela depois de muitos anos."
+          }
+        ]
+      },
+      {
+        "word": "selfhood",
+        "phonetics": "/ˈself.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an individual self",
+        "ptDefinition": "individualidade; identidade pessoal",
+        "examples": [
+          {
+            "enExample": "The poet explored selfhood and memory.",
+            "ptExample": "O poeta explorou a individualidade e a memória."
+          }
+        ]
+      },
+      {
+        "word": "serfhood",
+        "phonetics": "/ˈsɜrf.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being a serf",
+        "ptDefinition": "servidão; condição de servo",
+        "examples": [
+          {
+            "enExample": "Feudal serfhood kept many families tied to the land.",
+            "ptExample": "A servidão feudal mantinha muitas famílias presas à terra."
+          }
+        ]
+      },
+      {
+        "word": "servanthood",
+        "phonetics": "/ˈsɜr.vənt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition or role of being a servant",
+        "ptDefinition": "condição de servo; serviço",
+        "examples": [
+          {
+            "enExample": "The story celebrates humility and servanthood.",
+            "ptExample": "A história celebra a humildade e o serviço."
+          }
+        ]
+      },
+      {
+        "word": "sisterhood",
+        "phonetics": "/ˈsɪstə.hʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the bond between sisters or a group of women",
+        "ptDefinition": "irmandade; sororidade",
+        "examples": [
+          {
+            "enExample": "The two friends formed a lasting sisterhood.",
+            "ptExample": "As duas amigas formaram uma irmandade duradoura."
+          }
+        ]
+      },
+      {
+        "word": "sonhood",
+        "phonetics": "/ˈsʌn.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a son",
+        "ptDefinition": "condição de filho",
+        "examples": [
+          {
+            "enExample": "He spoke about sonhood and family duty.",
+            "ptExample": "Ele falou sobre a condição de filho e o dever familiar."
+          }
+        ]
+      },
+      {
+        "word": "spinsterhood",
+        "phonetics": "/ˈspɪn.stər.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an unmarried woman, especially beyond the usual marrying age",
+        "ptDefinition": "estado de solteira; solteirice",
+        "examples": [
+          {
+            "enExample": "In the past, spinsterhood was often treated with pity.",
+            "ptExample": "No passado, o estado de solteira era frequentemente tratado com pena."
+          }
+        ]
+      },
+      {
+        "word": "statehood",
+        "phonetics": "/ˈsteɪthʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being a state",
+        "ptDefinition": "condição de estado; estadualidade",
+        "examples": [
+          {
+            "enExample": "The territory voted for statehood in a special election.",
+            "ptExample": "O território votou pela condição de estado numa eleição especial."
           }
         ]
       }

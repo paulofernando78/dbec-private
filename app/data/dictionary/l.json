@@ -7606,6 +7606,47 @@
             "ptExample": "Todos notaram sua lisogenicidade."
           }
         ]
+      },
+      {
+        "word": "ladyhood",
+        "phonetics": "/ˈleɪ.di.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or condition of being a lady",
+        "ptDefinition": "condição de dama",
+        "examples": [
+          {
+            "enExample": "She carried herself with grace throughout her ladyhood.",
+            "ptExample": "Ela se portava com elegância durante toda a sua vida de dama."
+          }
+        ]
+      },
+      {
+        "word": "livelihood",
+        "phonetics": "/ˈlaɪvlihʊd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the way a person earns money to live",
+        "ptDefinition": "sustento; meio de vida",
+        "examples": [
+          {
+            "enExample": "Fishing provides a livelihood for many families in the village.",
+            "ptExample": "A pesca garante o sustento de muitas famílias na vila."
+          }
+        ]
+      },
+      {
+        "word": "lustihood",
+        "phonetics": "/ˈlʌs.ti.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being lusty; vigour",
+        "ptDefinition": "vigor; robustez",
+        "examples": [
+          {
+            "enExample": "The old sailor spoke with the lustihood of his youth.",
+            "ptExample": "O velho marinheiro falava com o vigor de sua juventude."
+          }
+        ]
       }
     ]
   },

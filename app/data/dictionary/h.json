@@ -7760,6 +7760,20 @@
             "ptExample": "Todos notaram sua hipotonicidade."
           }
         ]
+      },
+      {
+        "word": "hardihood",
+        "phonetics": "/ˈhɑr.di.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "boldness and courage; hardiness",
+        "ptDefinition": "ousadia; resistência",
+        "examples": [
+          {
+            "enExample": "The explorer’s hardihood impressed his companions.",
+            "ptExample": "A resistência do explorador impressionou seus companheiros."
+          }
+        ]
       }
     ]
   },

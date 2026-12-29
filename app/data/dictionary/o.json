@@ -5285,6 +5285,20 @@
             "ptExample": "Todos notaram sua estabilidade excessiva."
           }
         ]
+      },
+      {
+        "word": "orphanhood",
+        "phonetics": "/ˈɔr.fən.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an orphan",
+        "ptDefinition": "orfandade",
+        "examples": [
+          {
+            "enExample": "The war left many children in orphanhood.",
+            "ptExample": "A guerra deixou muitas crianças na orfandade."
+          }
+        ]
       }
     ]
   },

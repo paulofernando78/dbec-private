@@ -20,7 +20,6 @@ import { defineConfig, type Plugin } from "vite";
 import {
   isDictionaryFolder,
   isServerTtsFolder,
-  providerOrder,
   synthesizeDictionaryTts,
   ttsVoiceTag,
 } from "./functions/_dictionary-tts.mjs";
@@ -990,24 +989,16 @@ const localAuth = (): Plugin => ({
           const readVariable = (name: string) =>
             variables.match(new RegExp(`^${name}=(.*)$`, "m"))?.[1]?.trim();
 
-          const env = {
-            ELEVENLABS_API_KEY: readVariable("ELEVENLABS_API_KEY"),
-            ELEVENLABS_DICTIONARY_VOICE_ID: readVariable(
-              "ELEVENLABS_DICTIONARY_VOICE_ID",
-            ),
-            ELEVENLABS_DICTIONARY_UK_VOICE_ID: readVariable(
-              "ELEVENLABS_DICTIONARY_UK_VOICE_ID",
-            ),
-            ELEVENLABS_MODEL_ID: readVariable("ELEVENLABS_MODEL_ID"),
-            ELEVENLABS_OUTPUT_FORMAT: readVariable("ELEVENLABS_OUTPUT_FORMAT"),
-            ELEVENLABS_DICTIONARY_SPEED: readVariable(
-              "ELEVENLABS_DICTIONARY_SPEED",
-            ),
-            GEMINI_API_KEY: readVariable("GEMINI_API_KEY"),
-            GEMINI_TTS_MODEL: readVariable("GEMINI_TTS_MODEL"),
-            GEMINI_TTS_MODELS: readVariable("GEMINI_TTS_MODELS"),
-            GEMINI_TTS_VOICE: readVariable("GEMINI_TTS_VOICE"),
-          };
+          const fields = [
+    "FISH_API_KEY",
+    "FISH_DICTIONARY_VOICE_ID",
+    "FISH_DICTIONARY_UK_VOICE_ID",
+    "FISH_MODEL_ID",
+    "FISH_DICTIONARY_SPEED",
+  ] as const;
+  const env = Object.fromEntries(
+    fields.map((name) => [name, readVariable(name)]),
+  ) as Record<(typeof fields)[number], string | undefined>;
 
           const voiceTag = ttsVoiceTag(env, { folder, kind, accent });
           const withVoice = (value: string) => `${value}:${voiceTag}`;
@@ -1067,12 +1058,7 @@ const localAuth = (): Plugin => ({
               return;
             }
 
-            const ttsProvider = providerOrder({ folder })[0];
-            const hasProvider =
-              ttsProvider === "gemini"
-                ? Boolean(env.GEMINI_API_KEY)
-                : Boolean(env.ELEVENLABS_API_KEY);
-            if (!hasProvider) {
+            if (!env.FISH_API_KEY) {
               response.statusCode = 503;
               response.end(
                 JSON.stringify({ error: "Server TTS is not configured." }),

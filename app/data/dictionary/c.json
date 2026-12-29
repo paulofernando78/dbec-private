@@ -23647,6 +23647,34 @@
             "ptExample": "Todos falaram sobre a citotoxicidade."
           }
         ]
+      },
+      {
+        "word": "cousinhood",
+        "phonetics": "/ˈkʌz.ən.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relationship or condition of being cousins",
+        "ptDefinition": "parentesco entre primos",
+        "examples": [
+          {
+            "enExample": "Their cousinhood grew stronger during the summer holidays.",
+            "ptExample": "O parentesco entre eles ficou mais forte nas férias de verão."
+          }
+        ]
+      },
+      {
+        "word": "creaturehood",
+        "phonetics": "/ˈkriː.tʃər.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or condition of being a creature",
+        "ptDefinition": "condição de criatura",
+        "examples": [
+          {
+            "enExample": "The philosopher wrote about human creaturehood.",
+            "ptExample": "O filósofo escreveu sobre a condição de criatura humana."
+          }
+        ]
       }
     ]
   },

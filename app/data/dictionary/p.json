@@ -16468,6 +16468,90 @@
             "ptExample": "Todos notaram sua pirogenicidade."
           }
         ]
+      },
+      {
+        "word": "parenthood",
+        "phonetics": "/ˈpɛːrənthʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a parent",
+        "ptDefinition": "parentalidade; paternidade ou maternidade",
+        "examples": [
+          {
+            "enExample": "They prepared carefully for parenthood.",
+            "ptExample": "Eles se prepararam com cuidado para a parentalidade."
+          }
+        ]
+      },
+      {
+        "word": "peoplehood",
+        "phonetics": "/ˈpiː.pəl.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being a people; collective identity",
+        "ptDefinition": "condição de povo; identidade coletiva",
+        "examples": [
+          {
+            "enExample": "The festival strengthened the peoplehood of the community.",
+            "ptExample": "O festival fortaleceu a identidade coletiva da comunidade."
+          }
+        ]
+      },
+      {
+        "word": "personhood",
+        "phonetics": "/ˈpɝ.sən.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being a person",
+        "ptDefinition": "pessoalidade; condição de pessoa",
+        "examples": [
+          {
+            "enExample": "The law protects the personhood of every citizen.",
+            "ptExample": "A lei protege a condição de pessoa de todo cidadão."
+          }
+        ]
+      },
+      {
+        "word": "priesthood",
+        "phonetics": "/ˈpriːstˌhʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the office or condition of being a priest",
+        "ptDefinition": "sacerdócio",
+        "examples": [
+          {
+            "enExample": "He entered the priesthood at the age of twenty-five.",
+            "ptExample": "Ele entrou no sacerdócio aos vinte e cinco anos."
+          }
+        ]
+      },
+      {
+        "word": "prophethood",
+        "phonetics": "/ˈprɑf.ɪt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or role of being a prophet",
+        "ptDefinition": "missão profética; estado de profeta",
+        "examples": [
+          {
+            "enExample": "The book tells stories of prophethood in ancient times.",
+            "ptExample": "O livro conta histórias da missão profética na antiguidade."
+          }
+        ]
+      },
+      {
+        "word": "puppyhood",
+        "phonetics": "/ˈpʌp.i.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the time when a dog is a puppy",
+        "ptDefinition": "fase de filhote",
+        "examples": [
+          {
+            "enExample": "The dog was full of energy during its puppyhood.",
+            "ptExample": "O cachorro era cheio de energia durante a fase de filhote."
+          }
+        ]
       }
     ]
   },

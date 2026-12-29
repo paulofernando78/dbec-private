@@ -8023,6 +8023,48 @@
             "ptExample": "Todos notaram sua gulosidade."
           }
         ]
+      },
+      {
+        "word": "girlhood",
+        "phonetics": "/ˈɡɜrl.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the time of a girl’s youth",
+        "ptDefinition": "infância; meninice",
+        "examples": [
+          {
+            "enExample": "She recalled her girlhood in a quiet village.",
+            "ptExample": "Ela recordava a infância numa vila tranquila."
+          }
+        ]
+      },
+      {
+        "word": "godhood",
+        "phonetics": "/ˈɡɑd.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or condition of being a god",
+        "ptDefinition": "divindade",
+        "examples": [
+          {
+            "enExample": "The hero was offered godhood by the old oracle.",
+            "ptExample": "O herói recebeu do velho oráculo a oferta da divindade."
+          }
+        ]
+      },
+      {
+        "word": "grandparenthood",
+        "phonetics": "/ˈɡrænd.per.ənt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a grandparent",
+        "ptDefinition": "condição de avô ou avó",
+        "examples": [
+          {
+            "enExample": "They celebrated grandparenthood with the whole family.",
+            "ptExample": "Eles celebraram a chegada dos netos com toda a família."
+          }
+        ]
       }
     ]
   },

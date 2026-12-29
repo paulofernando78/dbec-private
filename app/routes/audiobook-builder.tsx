@@ -355,7 +355,7 @@ export default function ListeningBookPage() {
             title="Sentence by Sentence"
             className="scroll-mt-20"
           >
-            <AudioSequencePlayer sentences={sentences} stopLabel="segment" />
+            <AudioSequencePlayer sentences={sentences} />
           </Surface>
         )}
 

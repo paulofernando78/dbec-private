@@ -1,9 +1,10 @@
 export const maxTtsTextLength = 2000;
 // A versão faz parte da URL: suba o número quando a voz ou o formato do áudio mudar, para navegadores e CDN descartarem o áudio sintetizado anterior.
-// v12: dicionário passou a ser sintetizado pelo ElevenLabs.
+// v12: dicionário passou a ser sintetizado pelo ElevenLabs (substituído na v15 pelo Fish Audio).
 // v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
 // v14: força regeneração dos MP3 de Everyday Activities gravados antes da troca.
-export const ttsAudioVersion = 14;
+// v15: dicionário e chunks passaram a ser sintetizados pelo Fish Audio.
+export const ttsAudioVersion = 15;
 
 export type TtsAudioOptions = {
   /** Pasta de destino no R2, espelhando a navegação do site. */
@@ -23,8 +24,8 @@ export type TtsAudioOptions = {
    */
   reuseDictionary?: boolean;
   /**
-   * Texto que vem depois do trecho, usado como contexto para o ElevenLabs
-   * (ex.: em “get a” seguido de “taxi”, o “a” vira artigo /ə/ em vez de letra).
+   * Texto que vem depois do trecho, usado como contexto (ex.: em “get a”
+   * seguido de “taxi”, o “a” vira artigo /ə/ em vez de letra).
    */
   nextText?: string;
   /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
@@ -92,7 +93,7 @@ export const dictionaryTtsFolder = (word: string) =>
 export const chunkTtsFolder = (text: string) =>
   `dictionary/chunks/${slug(text).charAt(0) || "a"}`;
 
-/** Palavra isolada e frase usam estabilidades diferentes no ElevenLabs. */
+/** Palavra isolada e frase usam arquivos e identidades de cache separados. */
 export const chunkTtsKind = (text: string): "word" | "example" =>
   /\s/.test(text.trim()) ? "example" : "word";
 

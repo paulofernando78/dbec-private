@@ -1,7 +1,8 @@
 import {
-  defaultModel as defaultElevenLabsModel,
-  dictionaryElevenLabs,
-} from "./_dictionary-elevenlabs.mjs";
+  defaultModel as defaultFishModel,
+  dictionaryFishAudio,
+  isFixedProsodyModel,
+} from "./_dictionary-fish-audio.mjs";
 
 export const defaultCooldownSeconds = 300;
 
@@ -9,11 +10,11 @@ export const defaultCooldownSeconds = 300;
 // mas usa a mesma voz do dicionário: não existe voz separada de audiobook.
 export const audiobookFolderPrefix = "skills/listening/audiobooks/";
 
-// O dicionário fala mais devagar por padrão, para quem está aprendendo.
-export const defaultDictionarySpeed = 0.85;
+// O modelo gratuito do Fish Audio só aceita velocidade 1.0.
+export const defaultDictionarySpeed = 1;
 
-const minSpeed = 0.7;
-const maxSpeed = 1.2;
+const minSpeed = 0.5;
+const maxSpeed = 2;
 
 const clampSpeed = (value, fallback) => {
   const speed = Number(value);
@@ -23,7 +24,7 @@ const clampSpeed = (value, fallback) => {
 
 // One provider per folder. A fallback provider would switch the voice mid-site;
 // when the provider is unavailable the caller falls back to the browser voice.
-export const providerOrder = () => ["elevenlabs"];
+export const providerOrder = () => ["fish"];
 
 export const isAudiobookFolder = (folder) =>
   Boolean(folder?.startsWith(audiobookFolderPrefix));
@@ -39,43 +40,46 @@ export const isDictionaryFolder = (folder) =>
 export const isServerTtsFolder = (folder) => isDictionaryFolder(folder);
 
 /**
- * Velocidade única do ElevenLabs; 0.85 deixa palavras, exemplos, chunks e
- * narração mais claros para quem está aprendendo.
- *
- * @param {Record<string, string | undefined>} env
- */
-export const resolveDictionarySpeed = (env) =>
-  clampSpeed(env?.ELEVENLABS_DICTIONARY_SPEED, defaultDictionarySpeed);
-
-/**
- * Modelo fixo do ElevenLabs. Trocar de modelo no meio também muda o timbre,
- * então só um modelo é usado.
+ * Modelo fixo do Fish Audio. O padrão é o modelo gratuito `s3-pro-free`.
  *
  * @param {Record<string, string | undefined>} env
  */
 export const resolveDictionaryModel = (env) =>
-  env?.ELEVENLABS_MODEL_ID?.trim() || defaultElevenLabsModel;
+  env?.FISH_MODEL_ID?.trim() || defaultFishModel;
 
 /**
- * Voz e estilo usados em toda a síntese ElevenLabs (dicionário, chunks e
- * narração dos audiobooks): sempre `ELEVENLABS_DICTIONARY_VOICE_ID` (River),
- * exceto a pronúncia britânica do dicionário, que usa a voz própria configurada
- * em `ELEVENLABS_DICTIONARY_UK_VOICE_ID`.
+ * Velocidade única do Fish Audio. Modelos `-free` só aceitam 1.0; nos modelos
+ * pagos o valor vem de `FISH_DICTIONARY_SPEED`.
+ *
+ * @param {Record<string, string | undefined>} env
+ */
+export const resolveDictionarySpeed = (env) => {
+  const model = resolveDictionaryModel(env);
+  if (isFixedProsodyModel(model)) return 1;
+  return clampSpeed(env?.FISH_DICTIONARY_SPEED, defaultDictionarySpeed);
+};
+
+/**
+ * Voz usada em toda a síntese Fish Audio (dicionário, chunks e narração dos
+ * audiobooks): sempre `FISH_DICTIONARY_VOICE_ID`, exceto a pronúncia britânica
+ * do dicionário, que usa `FISH_DICTIONARY_UK_VOICE_ID` quando configurada
+ * (sem ela, usa a mesma voz padrão).
  *
  * @param {Record<string, string | undefined>} env
  * @param {{ accent?: "uk" }} [options]
  */
 export const resolveTtsVoice = (env, options = {}) => {
-  const voiceVariable =
-    options.accent === "uk"
-      ? env?.ELEVENLABS_DICTIONARY_UK_VOICE_ID
-      : env?.ELEVENLABS_DICTIONARY_VOICE_ID;
+  const accent = options.accent === "uk";
+  const defaultVoice = env?.FISH_DICTIONARY_VOICE_ID?.trim();
+  const voice = accent
+    ? env?.FISH_DICTIONARY_UK_VOICE_ID?.trim() || defaultVoice
+    : defaultVoice;
   return {
     // Sem voz configurada a síntese falha e o navegador fala no lugar, o que
     // evita gravar o dicionário inteiro com uma voz escolhida pelo provider.
-    voice: voiceVariable?.trim() || undefined,
+    voice,
     style: undefined,
-    language: undefined,
+    language: accent ? "en-GB" : "en",
     speed: resolveDictionarySpeed(env),
   };
 };
@@ -100,8 +104,8 @@ export const ttsVoiceTag = (env, options = {}) => {
 
   const model = resolveDictionaryModel(env);
   const speed = resolveDictionarySpeed(env);
-  // O tipo de texto entra na identidade porque muda a estabilidade usada: a
-  // mesma string como palavra e como exemplo não soa igual.
+  // O tipo de texto entra na identidade porque mantém o mesmo texto gravado
+  // como palavra e como exemplo em arquivos distintos.
   const kind = options.kind ?? "word";
   const accent = options.accent ? `|${options.accent}` : "";
 
@@ -125,35 +129,31 @@ export async function synthesizeDictionaryTts(
   hooks = {},
   options = {},
 ) {
-  const { voice } = resolveTtsVoice(env, options);
+  const { voice, language } = resolveTtsVoice(env, options);
   const audiobook = isAudiobookFolder(options.folder);
 
   // Só dicionário e narração offline de audiobook são sintetizados. As lições
   // usam MP3s curados, servidos em /media; sem o arquivo, o navegador fala.
   if (!audiobook && !isDictionaryFolder(options.folder)) return null;
 
-  if (hooks.isCoolingDown && (await hooks.isCoolingDown("elevenlabs"))) {
+  if (hooks.isCoolingDown && (await hooks.isCoolingDown("fish"))) {
     return null;
   }
 
-  const result = await dictionaryElevenLabs(
+  const result = await dictionaryFishAudio(
     text,
-    env.ELEVENLABS_API_KEY,
+    env.FISH_API_KEY,
     voice,
     resolveDictionaryModel(env),
-    env.ELEVENLABS_OUTPUT_FORMAT,
     audiobook ? "example" : (options.kind ?? "word"),
-    options.nextText ?? null,
     resolveDictionarySpeed(env),
+    language,
   );
 
   if (result && "audio" in result) return result;
 
   if (result && result.cooldown && hooks.markCooldown) {
-    await hooks.markCooldown(
-      "elevenlabs",
-      result.seconds ?? defaultCooldownSeconds,
-    );
+    await hooks.markCooldown("fish", result.seconds ?? defaultCooldownSeconds);
   }
 
   return null;

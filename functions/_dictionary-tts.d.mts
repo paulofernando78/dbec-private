@@ -1,4 +1,4 @@
-export type DictionaryTtsProvider = "openrouter" | "gemini" | "elevenlabs";
+export type DictionaryTtsProvider = "fish";
 
 export type DictionaryTtsResult = {
   audio: ArrayBuffer | Uint8Array;
@@ -17,7 +17,7 @@ export type DictionaryTtsOptions = {
   folder?: string | null;
   /** Tipo de texto falado: palavra isolada ou frase de exemplo. */
   kind?: "word" | "example";
-  /** Texto seguinte usado como contexto pelo provider (ex.: artigo “a”). */
+  /** Contexto mantido na identidade do cache (o Fish Audio não usa o campo). */
   nextText?: string | null;
   /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
   accent?: "uk";

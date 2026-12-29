@@ -1638,6 +1638,34 @@
             "ptExample": "Todos notaram sua excentricidade"
           }
         ]
+      },
+      {
+        "word": "kinghood",
+        "phonetics": "/ˈkɪŋ.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or office of being king",
+        "ptDefinition": "realeza; condição de rei",
+        "examples": [
+          {
+            "enExample": "The prince prepared for kinghood from an early age.",
+            "ptExample": "O príncipe se preparou para ser rei desde cedo."
+          }
+        ]
+      },
+      {
+        "word": "knighthood",
+        "phonetics": "/ˈnaɪt.hʊd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the rank or title of a knight",
+        "ptDefinition": "cavalaria; título de cavaleiro",
+        "examples": [
+          {
+            "enExample": "He received knighthood for his service to the country.",
+            "ptExample": "Ele recebeu o título de cavaleiro por seus serviços ao país."
+          }
+        ]
       }
     ]
   },
